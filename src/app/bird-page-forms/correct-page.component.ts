@@ -1,6 +1,7 @@
-import { Component, HostBinding, Input, inject } from '@angular/core'
+import { Component, Input, inject } from '@angular/core'
 import { englishName } from '../fan-art/fan-art'
 import { BirdCard } from '../store/app.interfaces'
+import { DEFAULT_LANGUAGE } from '../store/languages'
 import { TranslatePipe } from '../translate.pipe'
 import { correctPageUrl } from './bird-page-forms'
 
@@ -12,8 +13,9 @@ import { correctPageUrl } from './bird-page-forms'
  * passed elsewhere. The page hands it to the frame of the part (`BirdSideComponent.after`), which
  * puts it after the part when the part is drawn and takes it away with it.
  *
- * The part around it says that it is English. The line's words are the site's, so its element
- * says the site's language, and a text of it that the language lacks says English again.
+ * The part around it says that it is English, so a text of the line that the language lacks says
+ * nothing more. A text that the language has is not English: its element says the site's language,
+ * as a word of the site's inside the part does (`BirdSideComponent.relabel()`).
  */
 @Component({
   standalone: false,
@@ -27,20 +29,19 @@ export class CorrectPageComponent {
   @Input()
   card: BirdCard
 
-  @HostBinding('attr.lang')
-  get lang(): string {
-    return this.translate.language()
-  }
-
   // Through the pipe's `transform()` and not `| translate`: the pipe is pure, and on a card's own
   // address the page is drawn before the language file has arrived.
   words(text: string): string {
     return this.translate.transform(text)
   }
 
-  /** Whether a text is shown in English inside another language; its element says so (`appEnglish`). */
-  english(text: string): boolean {
-    return this.translate.inEnglish(text)
+  /**
+   * The language a text is shown in where that is not English: the site's, for a text the language
+   * has. Its element says so (`lang`), inside a part that says English.
+   */
+  spoken(text: string): string | null {
+    const language = this.translate.language()
+    return language !== DEFAULT_LANGUAGE && !this.translate.inEnglish(text) ? language : null
   }
 
   /**

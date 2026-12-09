@@ -114,6 +114,21 @@ and the part's rule on every bird and hummingbird card of the site:
 nothing in the part under no picture,
 and on a bird without a picture the sentence that it has no fan art,
 followed by the link (`src/app/fan-art/part-rule.ts` is the rule as a function of the part as it is drawn, and the spec plants a fault of each kind to see that the rule finds it).
+`src/app/bird-page-forms/bird-page-forms.spec.ts` holds the two places of a bird's page that lead to an issue form (see "A bird's page proposed by players"):
+the address of each form for every card,
+with the card's English name and its id and nothing of the visitor;
+the block of a card without the part "The bird" and the line after the part of a bird that has it,
+what each says,
+how its link opens and what each text says of its language in a stand-in German that has some of the rows;
+a card's page with the frame of the part drawn for real,
+where the block stands after the fan art and before the plate,
+on a hummingbird's page too,
+the line stands after the part's markup inside the part's element,
+an open page goes on from a bird with the part to one without it and back,
+a part that is refused leaves neither,
+and a bird with a map of sightings and no part has the block;
+and a bonus card's dialog,
+which has neither.
 `src/app/bird-card/pack-beak/pack-beak.component.spec.ts` holds the line about the beak of a bird's Fan Art Pack card to the birds whose pack card faces another way, and to its words and symbols.
 `bird-card-detail.component.spec.ts` also renders the page of a bird's card (its parts and their order, what is left out, the fold, the click beside the sheet, the plate's place),
 `src/app/bird-card/card-tiles/card-tiles.component.spec.ts` holds the tiles under that fold and the power in words as their last row,
@@ -494,6 +509,32 @@ and the sentence that there is no fan art wherever there is no picture;
 every string of the part is a row of every language file;
 the pages written at build time have the app's link and say the part in the app's words;
 and the line about the beak of the Fan Art Pack's card is said there in the app's words too.
+`test/bird-page-forms.test.mjs` holds the two forms a bird's page links to,
+and the links,
+to the files beside the app (see "A bird's page proposed by players"):
+the proposing form to a box for each of the ten parts of a page,
+in the format's order,
+with the format's ids and under the format's names,
+which the test reads from the build of the pages;
+the correcting form's list to the same ten and after them the sources,
+the map and the picture;
+both forms to what GitHub documents of issue forms,
+to the label `bird page`,
+and every form but the "Bird art" form to not carrying the label `bird art`;
+both to saying what can be used in the words of the pages' rules,
+what happens next and no more,
+to asking for the source of every fact with its kind,
+for the licence of a source of another kind and for what the credit of an old plate needs,
+and to three statements that each have to be ticked;
+each link to naming the bird and the card and nothing else,
+for every card,
+to opening a form the repository has under the title that form has and to filling in two of its fields;
+each link to a tab of its own,
+with nothing handed to Analytics;
+the page's template to the block's place and to handing the line to the frame of the part;
+every string of the two places to being a row of every language file;
+the pages written at build time to the app's link and words for every card without the part and to nothing for any other;
+and CONTRIBUTING.md and the forms to linking each other.
 `test/plate-boxes.test.mjs` holds the two files a card's page frames its plate with to the pictures (see "The page frames the bird" under "The historical plates"):
 it reads every picture of the pack again,
 from the file's own bytes,
@@ -1079,6 +1120,33 @@ with the app's scripts held back:
 the drawing with its credit,
 no wider than it is drawn with the stylesheet held back too,
 and asked for once by the served page and the app's part together.
+`e2e/bird-page-forms.spec.ts` holds the two places of a bird's page that lead to an issue form (see "A bird's page proposed by players"),
+on birds it finds by the files of the build:
+a bird without the part "The bird" whose name has an apostrophe,
+one whose name has a letter outside the plain Latin ones and whose page has a plate,
+and a hummingbird,
+each with the block after the fan art and before the plate,
+the address read letter for letter,
+the link's name for a screen reader,
+nothing reaching sideways and the link a finger's height;
+a bird with the part,
+with a plate and without,
+with the one line after the part's sources as the last thing in the part's element;
+the block in every frame of the shown page at one place,
+with no request for a file of the part;
+the line in the same frame as the part;
+a German that has some of the rows,
+and every other language of the site as the build has it,
+with the same addresses;
+the keyboard;
+a first visit at 1280,
+1000 and 390px,
+where each link takes a press at its middle and just inside each end and no cookie is written;
+that pressing the links tells Analytics nothing;
+the page a card's address is served with,
+in a browser that runs no script;
+and a bonus card's dialog,
+which has neither.
 `e2e/card-page-scrollbar.spec.ts` is the one spec that runs in a browser with its scrollbars drawn, and holds a page to one scrollbar and the list behind it to its width.
 `e2e/every-card.spec.ts` opens the page of every bird and every hummingbird card in English,
 of the cards with the longest strings in each other language and of the cards with the widest values at more widths between 320px and 1920px,
@@ -1766,6 +1834,11 @@ and nothing else (the test prints how many pages show a picture and how many say
 that each picture a page names is a file of the build,
 that the beak of the pack's card is told with the card's facts on the birds where it counts another way,
 and that no bonus card's page has the part.
+[tools/card-pages/bird-page-forms.test.mjs](tools/card-pages/bird-page-forms.test.mjs) holds the build's pages to the way to propose a bird's page (see "A bird's page proposed by players"):
+the page of every bird and hummingbird without the part "The bird" has the sentence,
+the link with that card's address and the line under it once,
+before its fan art,
+and no other page of the build names either form (the test prints how many pages say the sentence).
 `PAGES_DIR=.preview/wingsearch npm run test:pages` checks a preview build instead.
 Note `npm run preview` serves with http-server, which answers an unknown path under `/wingsearch/` with an empty 404 instead of `wingsearch/404.html`; Pages serves the project's `404.html`.
 
@@ -3465,6 +3538,7 @@ A bonus card keeps its dialog.
   `app-bonus-strip`,
   `.rulings`,
   `app-fan-art` (the one part every page has; see "The Fan art part of a bird's page"),
+  on a card the site has no part "The bird" for `app-propose-page` (the way to propose one; see "A bird's page proposed by players"),
   the plate,
   and for some birds `app-bird-side` at the end (the next two sections).
   Two columns from 761px (the card's is 380px from 1200px, `clamp(260px, 36%, 330px)` below), one column up to 760px (`PHONE` in the component; the same number is in the four stylesheets).
@@ -4161,6 +4235,17 @@ The pages come in batches, and nothing here is written for a number of them: a t
   a batch can bring small maps to stand together in a test,
   which then falls under a floor with no pixel wrong and says nothing against a map (`e2e/README.md` has the numbers).
   It tries the measure with a land a shade off its colour, never with a drawn line, and the look at the lines with a stroke as clear as glass.
+- **After the part comes one line of the site's own**: "Something wrong or missing here?" and the link to the form that corrects a page (`app-correct-page`; see "A bird's page proposed by players").
+  It is no part of the part's markup, which is a page that was passed elsewhere and of which the repository changes no word.
+  The page hands the frame a template (`after`),
+  and the frame puts what the template draws after the part's nodes,
+  inside its own element,
+  in the step that draws the part,
+  and takes it away with the part.
+  So no frame has the part without the line, the part's element is still the last of the sheet, and the record's checks read what they read before: a bird's file, where the line is not.
+  A map that stands alone and a part that is refused are followed by nothing.
+  A text of the line that the language has says the site's language on its own element, as a fixed word of the part does (`relabel()`), and a text it lacks is English like the part around it.
+  The line is not printed.
 - **What a page with the part costs** (measured on 6 Dec 2026 at a server that answers as Pages does, gzip and `max-age=600`, for the Trumpeter Swan, the Red Junglefowl and the Sri Lanka Frogmouth):
   opened and not scrolled,
   15 to 21 kB more than a page without the part (the bird's file and the style sheet);
@@ -4368,6 +4453,97 @@ What is here is the tool that draws the maps, the one way they come in, the chec
   which is room for every bird's file and the list).
   A visitor without a connection has the maps of the pages they have read.
 - **Analytics hears nothing of it**, and no page asks another host for anything because of it: the DOI in a credit is text, not a link.
+
+### A bird's page proposed by players
+
+Anyone can propose the part "The bird" for a bird that has none, or say what is wrong or missing in one, through two issue forms, and a bird's page links to the form that fits it.
+The forms are in `.github/ISSUE_TEMPLATE/`, and [src/app/bird-page-forms/](src/app/bird-page-forms/) has the two places of the page and the forms' addresses.
+**What comes in through a form is material for a page and never a page.**
+A page is made where its pinned sources are,
+read and passed there,
+and taken in by the one way in (see "The bird side of a bird's page"):
+nothing a form brings is written by hand into a bird's file,
+a template or a language file.
+
+- **`bird-page.yml`,
+  "Propose a bird's page"**,
+  has a box for each of the ten parts of a page,
+  in the page's order,
+  each with the format's own id and under the format's own name (`ORDER` and `PARTS` in `scripts/bird-side/build/page/sections.py`).
+  The lead has no name in the format, so its label is the form's own.
+  None of the ten is required: GitHub can require a field and cannot require one of several, so the form's text asks for at least one, and an issue with none of them filled in can still be sent.
+  After the ten it asks for every source with its kind,
+  and that box is required:
+  a Wikipedia article,
+  a Wikidata item,
+  a book in the public domain with its title,
+  its year,
+  the page and where its scan is,
+  or another page with the licence that page states.
+- **`bird-page-correction.yml`,
+  "Correct or add to a bird's page"**,
+  asks which part (a list of the ten, then the sources, the map and the picture),
+  what the page says now,
+  what it should say and where that is from.
+- **Both ask the same of sources, licences and pictures.**
+  For a source that is neither Wikipedia, Wikidata nor a book in the public domain they ask for its licence as that page states it: public domain, CC0, CC BY, CC BY-SA or "I do not know".
+  Both say what can be used,
+  in the words of the pages' own rules (`scripts/bird-side/build/RULES-SECTIONS.md`):
+  free and open sources only,
+  a fact in the sender's own words and never a copied sentence,
+  a page under another licence named as a link and not copied,
+  and nothing of the Cornell Lab's sites but links.
+  An optional box takes an old plate or painting with what a credit needs:
+  the picture's address,
+  who painted it,
+  the work and its year,
+  where the scan is from,
+  the licence as that page states it and why the picture is free.
+  A picture the sender made does not go there: both forms name the "Bird art" form for it (see "Bird art sent by players").
+  Both end with three statements that each have to be ticked:
+  the facts are in the sender's own words and no sentence is copied,
+  each fact names where it is from,
+  and the sender knows that the issue is public.
+  Each begins with what happens next and promises no more than that:
+  the maintainer reads what was sent,
+  with the help of an AI assistant,
+  each fact is checked against its source,
+  and the sender gets an answer in the issue.
+- **The forms are written in the small part of YAML that `scripts/bird-art/issue-form.mjs` reads**, as the "Bird art" form is, and that reader holds them to what GitHub documents of issue forms.
+  **Not checked, because it needs the forms on GitHub:** whether GitHub takes them and how it draws them, and whether a link's two fields arrive filled.
+- **A link fills two fields of each form by their ids, `bird` and `card`.**
+  So those two are one-line fields with exactly those ids in both forms, and no field may take the id of a parameter GitHub reads from that address for itself.
+- **The label of both is `bird page`, and the repository has to have it.**
+  GitHub's "Syntax for issue forms" says of a form's labels: "If a label does not already exist in the repository, it will not be automatically added to the issue."
+  (read on 9 December 2026).
+  No file of the repository makes a label, so until the label is made on GitHub an issue from either form comes in without one.
+  The label `bird art` is the "Bird art" form's alone, and the data test fails on another form that carries it.
+- **A card without the part has a block where the part would begin**: `app-propose-page`, a part of the sheet after the fan art and before the plate.
+  It is the part's own heading, "The bird", the sentence "There is no page about this bird yet.
+  Anyone can propose one.", the link "Propose a page for this bird" and one line about what that takes.
+  Every bird and every hummingbird without the part has it, and a bonus card's dialog has nothing.
+  Which cards those are is the list in the bundle (`BirdSideService.has()`), so the block is drawn with the page, asks for nothing and never arrives later.
+  It stands before the plate because a plate's credit arrives after the page is drawn, and below 1200px a page that ends with its plate holds no room for it: what stood after the plate would move.
+  Its element draws no box of its own (`display: contents`) and its one section is laid out as a part of the sheet,
+  so a test that names the parts of the sheet that have a box (`e2e/fan-art-section.spec.ts`) reads the list it read before.
+  **A bird that has the part by the list and whose file cannot be had, or is refused, has neither the block nor the line**: the site has a page about it, and the next page opened asks for it again.
+- **A bird with the part has one line after the part's sources**: `app-correct-page`, "Something wrong or missing here?" and the link "Correct or add to this page".
+  The frame of the part puts it there (see "The bird side of a bird's page").
+- **Each address is made as the fan art's is** (`proposePageUrl` and `correctPageUrl` in `bird-page-forms.ts`): the form's file, the title, the card's English name and its id, each escaped the same way.
+  The name is the English one in every language, so the address holds the card and nothing of the visitor.
+  Each link opens a tab of its own with `rel="noopener noreferrer"` and says so to a screen reader.
+  Neither sends an event: nothing in either place carries `appAnalyticsEvent`, and the count without cookies is told nothing of them.
+- **The words are rows of the `Other` sheets.**
+  `scripts/bird-page-forms/add-strings.py` adds them to every workbook and makes the language files again, and `list-strings.mjs` beside it reads them from the two templates.
+  The block's heading and "opens GitHub in a new tab" are rows the sheets had.
+  None of the new rows is translated, so every language shows them in English.
+  The block's texts say so (`[appEnglish]`); the line stands inside the part, which says English as a whole, and follows the part's own rule.
+- **The pages written at build time say the block's sentence,
+  its link and its line**,
+  in the app's words,
+  before their fan art and without a heading,
+  for every card that has the block (`renderPropose` in `tools/card-pages/card-pages.mjs`, which reads the list of the birds with the part from the build's own data).
+  The page of a bird with the part holds nothing of the part, so it has no link to either form.
 
 ### View in the address
 

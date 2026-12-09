@@ -7,7 +7,7 @@
 #
 # A link can fill two fields, by their ids: bird and card.
 # (.../issues/new?template=bird-page.yml&bird=Acorn+Woodpecker&card=2)
-# The site's own link does (src/app/bird-page/bird-page-words.ts), and test/bird-page-forms.test.mjs
+# The site's own link does (src/app/bird-page-forms/bird-page-forms.ts), and test/bird-page-forms.test.mjs
 # holds the link and this file to each other.
 #
 # The ten boxes after those two are the ten parts of a page, in the page's order, each with the

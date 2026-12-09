@@ -246,26 +246,32 @@ describe('CorrectPageComponent', () => {
     expect(el.querySelector('h1, h2, h3, h4, img, picture')).toBeNull()
   })
 
-  // The part around the line says that it is English. The line is the site's: it says the site's
-  // language, and a text of it that the language lacks says English again.
-  it('says the site\'s language on its element, and English on a text the language lacks', () => {
+  // The part around the line says that it is English, so a text the language lacks says nothing
+  // more, and a text the language has says the site's language on its own element.
+  it('says the site\'s language on a text the language has, and nothing on one it lacks', () => {
     const el = show(WOODPECKER)
-    expect(el.getAttribute('lang')).toBe('en')
-    expect(el.querySelector('[lang]')).toBeNull()
+    expect(el.getAttribute('lang')).toBeNull()
+    expect(el.querySelector('[lang], [dir]')).toBeNull()
 
     store.setState(state({ translatedContent: GERMAN, language: 'de' }))
     fixture.detectChanges()
 
-    expect(el.getAttribute('lang')).toBe('de')
+    // The element itself says no language: inside the part it is the part's, English.
+    expect(el.getAttribute('lang')).toBeNull()
     expect(text(el.querySelector('a'))).toBe('Diese Seite berichtigen oder ergänzen')
-    expect(el.querySelector('a').getAttribute('lang')).toBeNull()
+    expect(el.querySelector('a').getAttribute('lang')).toBe('de')
     expect(el.querySelector('a').getAttribute('aria-label'))
       .toBe('Diese Seite berichtigen oder ergänzen (öffnet GitHub in einem neuen Tab)')
     expect(text(el.querySelector('.correct-ask'))).toBe('Something wrong or missing here?')
-    expect(el.querySelector('.correct-ask').getAttribute('lang')).toBe('en')
-    expect(el.querySelector('.correct-ask').getAttribute('dir')).toBe('ltr')
+    expect(el.querySelector('.correct-ask').getAttribute('lang')).toBeNull()
+    expect(Array.from(el.querySelectorAll('[lang]')).map(text)).toEqual(['Diese Seite berichtigen oder ergänzen'])
     // The address is the card's, not the language's.
     expect(el.querySelector('a').getAttribute('href')).toBe(correctPageUrl('Acorn Woodpecker', 2))
+
+    // Back in English nothing says a language.
+    store.setState(state())
+    fixture.detectChanges()
+    expect(el.querySelector('[lang], [dir]')).toBeNull()
   })
 
   it('names the card by its English name and its id, whatever the name is on the visitor\'s cards', () => {
@@ -375,9 +381,10 @@ describe('a card\'s page', () => {
     const link = side.querySelector('app-correct-page a')
     expect(link.getAttribute('href')).toBe(correctPageUrl('Acorn Woodpecker', 2))
     expect(text(link)).toBe('Correct or add to this page')
-    // The part says that it is English, and the line says the site's language.
+    // The part says that it is English, and nothing in the line says another language.
     expect(side.getAttribute('lang')).toBe('en')
-    expect(side.querySelector('app-correct-page').getAttribute('lang')).toBe('en')
+    expect(side.querySelector('app-correct-page').getAttribute('lang')).toBeNull()
+    expect(side.querySelector('app-correct-page [lang]')).toBeNull()
   })
 
   it('moves on from a bird with the part to one without it, and back', () => {
