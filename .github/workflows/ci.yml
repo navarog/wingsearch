@@ -233,6 +233,12 @@ jobs:
   # shard that is slow by the tests of the plates' files named above gets shorter only when their
   # tests do. When a shard that holds none of the tests named here takes over 8 minutes, add
   # shards.
+  #
+  # Every time above is of a shard that has a machine as soon as the build job has passed. The
+  # run of a pull request then has 40 jobs that want one at once (these shards, bird-pages and
+  # the visual comparison), where it had 20 with nineteen shards, and a push to master has 39.
+  # Whether GitHub gives this repository that many machines at once was not checked: where it
+  # gives fewer, shards wait for a machine and the last of them ends that much later.
   browser-tests:
     needs: build
     runs-on: ubuntu-latest
