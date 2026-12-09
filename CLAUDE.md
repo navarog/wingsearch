@@ -5355,7 +5355,7 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   **The counter counts visitors, not requests.**
   With "Sessions" on it counts a name once for one browser name behind one internet address in eight hours.
   So its figures say how many such visitors made a first guess, a fourth, or gave up, and not how many guesses were made: a name that such a visitor sends again in that time adds nothing.
-  And what a page tells no second time is in no figure: a game played again on the same page after the results were cleared can be solved without a `-successful`.
+  And what a page does not tell is in no figure: a game that is played again on the same page after the results were cleared can be solved without a `-successful`.
   That is how the counter is described; no test and nothing else in the repository has tried it against a counter.
   So **no sentence a page shows says more than that these things are counted**: none says "every guess" or "each guess", and `test/count.test.mjs` fails on one that does.
 - **Never more than four requests in a second.**
