@@ -26,9 +26,15 @@ import {
 //                       that can stand there does, in that language.
 // card-texts.ts has the measure, in words, and what it cannot see.
 //
-// English is held to more: each card's condition has the size and the number of lines it had before
-// the condition was fitted (room-on-a-bonus-card.english.json, read on the site as it was then, in
-// every place at both sizes), so a change of the fit that moves an English condition fails here.
+// English is held to more: each card's condition is drawn as it was before the condition was fitted
+// (room-on-a-bonus-card.english.json, read on the site as it was then, in every place at both sizes).
+// Every drawing of it has no size that a fit wrote, its size is the part of its card's height that the
+// stylesheet asks for, and it has the lines it had: so a change of the fit that moves an English
+// condition fails here. The record holds no px. A card of a bird's page is as wide as that page leaves
+// it (at 1280px narrower on the page of a bird without a historical plate), and so is its condition:
+// held in px, the record went red with the birds the test happens to read and with no change of the fit.
+// e2e/README.md says what a line of the record is and what to do when a test here says that a line
+// no longer fits.
 //
 // A card's own page is reached inside the open page for every card of a test but the first (as Back
 // and Forward reach it), and so is a bird's page (open-page.ts). On 9 Dec 2026 every text of every card
@@ -40,9 +46,22 @@ import {
 
 type Place = 'list' | 'own page' | 'row' | 'bird\'s page'
 
-/** How every English condition was drawn before the fit: by project, place and card, its size in px and its lines. */
+/**
+ * How every English condition was drawn before the fit: by project, place and card, its size as a
+ * percentage of its card's height (the stylesheet's `cqh`) and its lines.
+ */
 const ENGLISH: Record<string, Record<string, Record<string, [number, number]>>> =
   JSON.parse(readFileSync(join(__dirname, 'room-on-a-bonus-card.english.json'), 'utf8'))
+
+/** A condition as it is drawn: its size as a percentage of its card's height, its lines, and the size a fit wrote on it. */
+interface Reading { ofCard: number, lines: number, fitted: string }
+
+/** How far a size may be from the record's, in percent of the card's height: an eighth of a px on the tallest card. */
+const NEAR = 0.02
+
+/** The least size of a condition as a share of the size its stylesheet asks for, read where the card says it. */
+const LEAST_SHARE = Number(/^export const CONDITION_LEAST_SHARE = (0\.\d+)$/m
+  .exec(readFileSync(join(__dirname, '..', 'src/app/bonus-card/bonus-card.component.ts'), 'utf8'))?.[1])
 
 // What the fit cannot mend, by name: a card whose texts do not fit it at their least sizes. Each
 // line is `project language place card` and what the measure says of it. A card that is here and
@@ -58,27 +77,25 @@ const cookies = (language: string, baseURL: string) => [
 /** What a pass over one place found, a card a line. */
 class Found {
   readonly faults: Record<string, string[]> = {}
-  readonly conditions: Record<string, Record<string, [number, number]>> = {}
-  private readonly seen = new Map<Place, Set<number>>()
+  readonly conditions: Record<string, Record<string, Reading[]>> = {}
 
   constructor(private readonly project: string, private readonly language: string) {}
 
   /**
    * Takes a drawn card of `place`. A card that a place draws more than once (a row's card stands beside
-   * many cards) is judged every time, and its condition is noted the first time.
+   * many cards, a card of a bird's page on many birds' pages) is judged every time, and its condition
+   * is noted every time.
    */
   add(place: Place, id: number, card: Drawn) {
     const { faults } = judge(card)
     if (faults.length) this.faults[`${this.project} ${this.language} ${place} ${id}`] = faults
-    if (!this.seen.has(place)) this.seen.set(place, new Set())
-    if (this.seen.get(place).has(id)) return
-    this.seen.get(place).add(id)
     const condition = card.texts.find(text => text.name === 'condition')
-    ;(this.conditions[place] ??= {})[id] = [condition.size, linesOf(condition).length]
+    ;((this.conditions[place] ??= {})[id] ??= [])
+      .push({ ofCard: 100 * condition.size / card.height, lines: linesOf(condition).length, fitted: condition.fitted })
   }
 
   ids(place: Place): number[] {
-    return [...this.seen.get(place) ?? []].sort((a, b) => a - b)
+    return Object.keys(this.conditions[place] ?? {}).map(Number).sort((a, b) => a - b)
   }
 
   /** The cards of the list above that are of this project and language, and of these places. */
@@ -89,19 +106,37 @@ class Found {
 }
 
 /**
- * Holds each English condition to the size and the lines it had before the fit: every card on record
- * for a place, or with `among` those of them that a test's own cards can show there.
+ * Holds each English condition to being drawn as it was before the fit: every card on record for a
+ * place, or with `among` those of them that a test's own cards can show there. A drawing fits its
+ * line of the record when no fit wrote a size on the condition, its size is the record's part of the
+ * card's height and it has the record's lines.
  */
 function asBefore(found: Found, project: string, places: Place[], among?: number[]) {
+  const record = `${project} of room-on-a-bonus-card.english.json`
   for (const place of places) {
     const before = ENGLISH[project][place]
     const now = found.conditions[place] || {}
-    if (!among) expect(Object.keys(now), `the cards of ${place} that have a size on record`).toEqual(Object.keys(before))
-    else if (place === 'own page') expect(Object.keys(now), 'the cards whose own page has a size on record').toEqual(among.map(String))
-    for (const id of Object.keys(now)) expect(before[id], `the size on record for card ${id}, ${place}`).toBeDefined()
-    const moved = Object.keys(now).filter(id => Math.abs(now[id][0] - before[id][0]) > 0.02 || now[id][1] !== before[id][1])
-      .map(id => `${id}: ${before[id][0]}px in ${before[id][1]} lines, now ${now[id][0]}px in ${now[id][1]}`)
-    expect(moved, `English conditions that are drawn otherwise than before the fit, ${place}`).toEqual([])
+    // A card that came to the site after the record was read has no line. It is named with the line
+    // it would have as it is drawn, and whether a fit made its condition smaller.
+    const unknown = Object.keys(now).filter(id => !before[id]).map(id => {
+      const [first] = now[id]
+      return `"${id}": [${+first.ofCard.toFixed(1)}, ${first.lines}]` + (first.fitted ? `, and the fit made it ${first.fitted}` : '')
+    })
+    expect(unknown, `cards without a line under "${place}" in ${record}, each as it is drawn now`).toEqual([])
+    if (!among) {
+      const undrawn = Object.keys(before).filter(id => !now[id])
+      expect(undrawn, `cards with a line under "${place}" in ${record} that were not drawn there`).toEqual([])
+    } else if (place === 'own page') expect(Object.keys(now), 'the cards whose own pages were read').toEqual(among.map(String))
+    // The first drawing of a card that does not fit its line, and why: a size that a fit wrote is the
+    // fit's doing; anything else is the stylesheet's or the place's.
+    const moved = Object.keys(now).flatMap(id => {
+      const [ofCard, lines] = before[id]
+      const other = now[id].find(drawn => drawn.fitted || Math.abs(drawn.ofCard - ofCard) > NEAR || drawn.lines !== lines)
+      if (!other) return []
+      return [`${id}: on record ${ofCard}% of the card's height in ${lines} lines, drawn ${+other.ofCard.toFixed(2)}% in ${other.lines}`
+        + (other.fitted ? `, made ${other.fitted} by the fit` : ', with no size written by the fit')]
+    })
+    expect(moved, `English conditions that are not drawn as before the condition was fitted, ${place}`).toEqual([])
   }
 }
 
@@ -222,13 +257,18 @@ interface MadeUp {
   /** The card whose condition is changed, and the condition it is given. */
   id: number
   condition: string
+  /** The ground: what the measure says of the condition while it is drawn at the size the stylesheet asks for. */
+  ground: string
 }
 
 const MADE_UP: MadeUp[] = [
   // Forest Ranger: three scoring lines, an explanation and a share of cards, the fullest card there is.
-  { what: 'a condition longer than any language has, on a card with three scoring lines', id: 1042, condition: LONG_WORDS },
+  {
+    what: 'a condition longer than any language has, on a card with three scoring lines', id: 1042, condition: LONG_WORDS,
+    ground: 'condition on points 1',
+  },
   // Avid Asian Avian Admirer: its condition is a table.
-  { what: 'a table taller than any card has', id: 1050, condition: LONG_TABLE },
+  { what: 'a table taller than any card has', id: 1050, condition: LONG_TABLE, ground: 'condition on points 1' },
 ]
 
 /** Answers the stand-in language's file with one card's condition changed. */
@@ -254,7 +294,7 @@ test.describe('bonus cards with made-up words', () => {
       const [first] = await page.evaluate(readCards, OWN_CARD)
 
       // The ground first: at the size the stylesheet asks for, which is the size a condition was always
-      // drawn in, this one lies on the points or leaves the card. The fit's own size is taken off it.
+      // drawn in, this one lies on the card's first scoring line. The fit's own size is taken off it.
       await page.evaluate(selector => {
         const el = document.querySelector<HTMLElement>(selector + ' .description')
         el.style.removeProperty('font-size')
@@ -262,8 +302,7 @@ test.describe('bonus cards with made-up words', () => {
       }, OWN_CARD)
       const [unfitted] = await page.evaluate(readCards, OWN_CARD)
       const asked = unfitted.texts.find(text => text.name === 'condition').size
-      expect(judge(unfitted).faults.join('; '), 'what the measure says of the condition at its stylesheet size')
-        .toMatch(/condition on points 1|outside the card/)
+      expect(judge(unfitted).faults, 'what the measure says of the condition at its stylesheet size').toContain(madeUp.ground)
 
       // The card is fitted again when its width changes, and again when it is back. From what was just
       // left there it comes to the sizes it first had, with nothing on anything and nothing outside.
@@ -276,12 +315,13 @@ test.describe('bonus cards with made-up words', () => {
       const [fitted] = await page.evaluate(readCards, OWN_CARD)
       expect(judge(fitted).faults).toEqual([])
       expect(sizesOf(fitted)).toEqual(sizesOf(first))
-      // The condition was made smaller, in whole px, and not under its least size: six tenths of what
-      // the stylesheet asks for, and 7 px.
+      // The condition was made smaller, in whole px, and not under its least size: the card's own
+      // share of what the stylesheet asks for (`CONDITION_LEAST_SHARE`), and 7 px.
       const condition = fitted.texts.find(text => text.name === 'condition')
       expect(condition.fitted, 'the size the fit wrote on the condition').toMatch(/^\d+px$/)
       expect(condition.size).toBeLessThan(asked)
-      expect(condition.size).toBeGreaterThanOrEqual(Math.max(7, Math.ceil(0.6 * asked)))
+      expect(LEAST_SHARE, 'the least share, as bonus-card.component.ts has it').toBeGreaterThan(0)
+      expect(condition.size).toBeGreaterThanOrEqual(Math.max(7, Math.ceil(LEAST_SHARE * asked)))
     })
   }
 
