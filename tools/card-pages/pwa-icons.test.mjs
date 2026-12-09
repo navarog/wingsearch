@@ -1,0 +1,73 @@
+// Checks, in a real production build, that the icons of the installed app are where a phone asks for them.
+// Run after `npm run build-pages`, with the other tests on the build:
+//
+//   npm run test:pages
+//   PAGES_DIR=.preview/wingsearch npm run test:pages
+//
+// test/pwa-icons.test.mjs holds the icons in the source: opaque, in the sizes and purposes a platform
+// asks for, made by scripts/images/pwa-icons.mjs. Three things it cannot see are in the build alone.
+// A PNG is copied only where a line of angular.json says so. A visit can begin on any page (the
+// list, a card's page, the rules question page, Birdle's), each a copy of the shell, and a phone reads
+// the manifest and the Home Screen icon for iOS from the page it is on, against that page's
+// <base href>. And the service worker must not fetch for every visitor an icon that no page draws.
+
+import { test } from 'node:test'
+import assert from 'node:assert/strict'
+import { readFileSync, readdirSync, existsSync } from 'node:fs'
+import { join, dirname, resolve } from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..')
+const dist = resolve(root, process.env.PAGES_DIR || join('dist', 'wingsearch'))
+
+assert.ok(existsSync(join(dist, 'index.html')), `no build at ${dist}; run npm run build-pages first`)
+
+const pages = ['index.html', '404.html', 'rulings.html', 'birdle.html', ...readdirSync(join(dist, 'card')).map(file => `card/${file}`)]
+  .filter(file => file.endsWith('.html'))
+
+/** The tags of a page's head that say where the app's icons and colour are, as written. */
+const tags = html => [...html.matchAll(/<(?:link|meta)\b[^>]*>/g)].map(m => m[0])
+  .filter(tag => /\brel="(?:manifest|apple-touch-icon)"|\bname="theme-color"/.test(tag))
+const attribute = (tag, name) => new RegExp(`\\b${name}="([^"]*)"`).exec(tag)?.[1]
+const source = tags(readFileSync(join(root, 'src', 'index.html'), 'utf8'))
+const manifest = JSON.parse(readFileSync(join(dist, 'manifest.webmanifest'), 'utf8'))
+
+test('the build has every icon the manifest names, as the source has it', () => {
+  assert.equal(readFileSync(join(dist, 'manifest.webmanifest'), 'utf8'), readFileSync(join(root, 'src', 'manifest.webmanifest'), 'utf8'))
+  assert.ok(manifest.icons.length > 0)
+  for (const icon of manifest.icons) {
+    assert.ok(existsSync(join(dist, icon.src)), `the build has no ${icon.src}: angular.json copies a PNG of that folder only if its name begins with a digit`)
+    assert.ok(readFileSync(join(dist, icon.src)).equals(readFileSync(join(root, 'src', icon.src))), `${icon.src} is not the source's file`)
+  }
+})
+
+test('every page names the manifest, the Home Screen icon for iOS and the colour as src/index.html does, and each address is a file under the site\'s own folder', () => {
+  assert.deepEqual(source.map(tag => attribute(tag, 'rel') ?? attribute(tag, 'name')), ['manifest', 'apple-touch-icon', 'theme-color'])
+  assert.equal(attribute(source[2], 'content').toLowerCase(), manifest.theme_color.toLowerCase())
+  assert.ok(pages.length > 800, `only ${pages.length} pages found`)
+  const wrong = []
+  for (const page of pages) {
+    const html = readFileSync(join(dist, page), 'utf8')
+    if (JSON.stringify(tags(html)) !== JSON.stringify(source)) { wrong.push(`${page}: ${tags(html).join(' ') || 'no such tag'}`); continue }
+    // A card's page is /wingsearch/card/<id>: without the base, `assets/...` would be asked for under card/.
+    const base = /<base href="([^"]*)">/.exec(html)?.[1]
+    if (!base || !base.startsWith('/') || !base.endsWith('/')) { wrong.push(`${page}: its <base href> is ${base}`); continue }
+    for (const tag of tags(html).slice(0, 2)) {
+      const path = new URL(attribute(tag, 'href'), `https://site.invalid${base}`).pathname
+      if (!path.startsWith(base) || !existsSync(join(dist, path.slice(base.length)))) wrong.push(`${page}: ${attribute(tag, 'href')} is ${path}, which is no file of the build`)
+    }
+  }
+  assert.deepEqual(wrong, [])
+})
+
+test('the service worker fetches the manifest with every version, and no icon of the installed app by itself', () => {
+  const worker = JSON.parse(readFileSync(join(dist, 'ngsw.json'), 'utf8'))
+  const base = /<base href="([^"]*)">/.exec(readFileSync(join(dist, 'index.html'), 'utf8'))[1]
+  const icons = [...manifest.icons.map(icon => icon.src), attribute(source[1], 'href')].map(src => base + src)
+  const fetched = worker.assetGroups.filter(group => group.installMode === 'prefetch').flatMap(group => group.urls)
+  assert.ok(fetched.includes(`${base}manifest.webmanifest`), 'the manifest is no longer among the files the worker fetches by itself')
+  assert.deepEqual(icons.filter(icon => fetched.includes(icon)), [], 'every visitor\'s worker would download an icon that no page draws')
+  // Each is still a file the worker knows, so that it serves the one of its version once a phone has asked for it.
+  const known = worker.assetGroups.flatMap(group => group.urls)
+  assert.deepEqual(icons.filter(icon => !known.includes(icon)), [])
+})

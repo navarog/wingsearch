@@ -104,6 +104,9 @@ describe('ConsentComponent with the real translation lookup', () => {
 describe('ConsentComponent and the count without cookies', () => {
   const GA = 'If you accept, Google Analytics counts visits and which features get used. '
     + 'Your language and expansion settings are kept in cookies on this device either way.'
+  const VISITS = 'Every visit is counted without cookies by GoatCounter: the site you came from and your country.'
+  /** The sentence about Birdle, with the puzzle's name in its place. */
+  const PUZZLE = COUNT_WORDS.puzzle.replace('{name}', 'Birdle')
 
   function show(count: Partial<CountService> | null, translated: Record<string, string> = {}) {
     TestBed.configureTestingModule({
@@ -130,6 +133,8 @@ describe('ConsentComponent and the count without cookies', () => {
       },
       heading: element.querySelector('#consent-heading').textContent.trim(),
       line: element.querySelector('.counted')?.textContent.trim() ?? null,
+      /** The line sentence by sentence: each is an element of its own. */
+      sentences: [...element.querySelectorAll('.counted > span')].map(sentence => sentence.textContent),
       text: element.querySelector('.text').textContent.trim(),
       all: element.textContent,
     }
@@ -164,23 +169,24 @@ describe('ConsentComponent and the count without cookies', () => {
     }
   })
 
-  it('asks about Google Analytics alone and says what is counted of every visit, where visits are counted', () => {
-    const { heading, line, text, all } = show({ countsVisits: true, countsViews: false })
+  it('asks about Google Analytics alone and says what is counted of every visit and of Birdle, where visits are counted', () => {
+    const { heading, line, sentences, text, all } = show({ countsVisits: true, countsViews: false })
 
     expect(heading).toBe('May Google Analytics count your visit too?')
-    expect(line).toBe('Every visit is counted without cookies by GoatCounter: the site you came from and your country.')
+    expect(sentences).toEqual([VISITS, PUZZLE])
+    // One line of text, its sentences a space apart.
+    expect(line).toBe(`${VISITS} ${PUZZLE}`)
     expect(text).toBe(GA)
     // Nothing is said of what is not counted yet.
     expect(all).not.toContain('kind of page')
-    expect(all).not.toContain('Birdle')
   })
 
-  it('adds the kinds of pages and Birdle\'s games only where they are counted', () => {
-    const { heading, line, text } = show({ countsVisits: true, countsViews: true })
+  it('adds the kinds of pages only where they are counted, before the sentence about Birdle', () => {
+    const { heading, line, sentences, text } = show({ countsVisits: true, countsViews: true })
 
     expect(heading).toBe('May Google Analytics count your visit too?')
-    expect(line).toBe('Every visit is counted without cookies by GoatCounter: the site you came from and your country. '
-      + 'It also counts the kind of page you open and each Birdle game started and finished.')
+    expect(sentences).toEqual([VISITS, 'It also counts the kind of page you open.', PUZZLE])
+    expect(line).toBe(`${VISITS} It also counts the kind of page you open. ${PUZZLE}`)
     expect(text).toBe(GA)
   })
 
@@ -188,11 +194,12 @@ describe('ConsentComponent and the count without cookies', () => {
     const { heading, line } = show({ countsVisits: true, countsViews: true }, {
       [COUNT_WORDS.heading]: 'Darf Google Analytics deinen Besuch auch zählen?',
       [COUNT_WORDS.visits]: 'Jeder Besuch wird gezählt.',
-      [COUNT_WORDS.views]: 'Auch die Art der Seite und jede {name}-Partie.',
+      [COUNT_WORDS.views]: 'Auch die Art der Seite.',
+      [COUNT_WORDS.puzzle]: 'Ein Besuch bei {name} zählt eigens.',
     })
 
     expect(heading).toBe('Darf Google Analytics deinen Besuch auch zählen?')
-    expect(line).toBe('Jeder Besuch wird gezählt. Auch die Art der Seite und jede Birdle-Partie.')
+    expect(line).toBe('Jeder Besuch wird gezählt. Auch die Art der Seite. Ein Besuch bei Birdle zählt eigens.')
   })
 
   it('offers no link and no word about looking at the counts', () => {
@@ -219,7 +226,7 @@ describe('ConsentComponent and the count without cookies', () => {
     const heading = () => fixture.nativeElement.querySelector('#consent-heading').textContent.trim()
     fixture.autoDetectChanges()
     await fixture.whenStable()
-    expect(line()).toBe(COUNT_WORDS.visits)
+    expect(line()).toBe(`${COUNT_WORDS.visits} ${PUZZLE}`)
 
     TestBed.inject(MockStore).setState({
       app: { translatedContent: {
@@ -229,7 +236,7 @@ describe('ConsentComponent and the count without cookies', () => {
     })
     await fixture.whenStable()
 
-    expect(line()).toBe('Elk bezoek wordt zonder cookies geteld.')
+    expect(line()).toBe(`Elk bezoek wordt zonder cookies geteld. ${PUZZLE}`)
     expect(heading()).toBe('Mag Google Analytics je bezoek ook tellen?')
   })
 })

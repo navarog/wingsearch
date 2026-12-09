@@ -19,7 +19,7 @@ import { birdCards as englishBirds } from '../store/card-data'
 import { NOWHERE_AFTER, ownWish } from '../way-back.service'
 import { WordsModule } from '../words.directive'
 import { CLUES, GUESS_LIMIT, allMatch, valuesOf } from './daily-clues'
-import { HINT_AFTER, answerOf, gameOf, guessable, wasSent, withGiveUp, withGuess, withHint, withSent } from './daily-game'
+import { Game, HINT_AFTER, answerOf, gameOf, guessable, wasSent, withGiveUp, withGuess, withHint, withSent } from './daily-game'
 import { DailyHelpComponent } from './daily-help.component'
 import { DailyLegendComponent } from './daily-legend.component'
 import { birdFinder } from './daily-names'
@@ -84,10 +84,11 @@ interface OpenCard {
  * events, so every count is a part of the count before it. Which of them a puzzle has sent is
  * kept with the game, so a page loaded again sends nothing twice.
  *
- * **What the count without cookies is told** (CountService), for every visitor and only while
- * the site has a views address: that a game of this puzzle began, at its first guess, and that it
- * ended, however it ended. Each holds the puzzle's number and nothing else. Nothing is kept for
- * it: "once" is the game's own record, in which a first guess and an end happen once.
+ * **What the count without cookies is told** (CountService), for every visitor: of a guess its
+ * number in the game and whether it solved the puzzle, and of a game that ends unsolved whether
+ * it ran out of guesses or was given up. Never the bird, the puzzle's number or the day. Nothing
+ * is kept for it: "once" is the game's own record, in which a guess has its number once and a
+ * game ends once, and for as long as a page is open what that page has told (`told`).
  *
  * **A bird's card** opens over the puzzle from the button of a guess's row and, once the game is
  * over, from the day's bird's card in the reveal: the page the list opens for a card
@@ -241,8 +242,11 @@ export class DailyPageComponent {
   readonly shareFallback = signal('')
   /** The puzzle whose results the visitor cleared on this page: Analytics is sent nothing more for it. */
   private uncounted: number | null = null
-  /** What the count without cookies was told while this page was open, as `start 12`. */
-  private readonly toldGames = new Set<string>()
+  /**
+   * What the count without cookies has been told of a puzzle, by its number, as far as this page
+   * knows: the highest number of a guess, and that a game of it has ended. In memory only.
+   */
+  private readonly told = new Map<number, { guesses: number, over: boolean }>()
   /** The card that is open over the puzzle, if one is. */
   private card: OpenCard | null = null
   /** The page has been taken down: the address is no longer the puzzle's. */
@@ -519,17 +523,51 @@ export class DailyPageComponent {
   }
 
   /**
-   * Tells the count without cookies that this puzzle's game began or ended: each once for a puzzle
-   * while this page is open. So a game played again here after the results were cleared is the
-   * same game, and one that was cleared half-way has its end counted when it is played to it:
-   * a start that was sent is not left without its finish.
+   * What the count without cookies has been told of the puzzle of `game`. A puzzle this page is
+   * first asked about begins with what the game's record holds then: those guesses, and that
+   * end, were told by the page they were made on.
    */
-  private countGame(what: 'start' | 'finish') {
-    const game = `${what} ${this.number()}`
-    if (this.toldGames.has(game))
+  private toldOf(game: Game) {
+    let told = this.told.get(game.number)
+    if (!told) {
+      told = { guesses: game.guesses.length, over: !!game.result }
+      this.told.set(game.number, told)
+    }
+    return told
+  }
+
+  /**
+   * Tells the count without cookies of a guess that the game took, and of the end it brought if
+   * the game ran out of guesses. `before` is the game as it was before the guess.
+   *
+   * No number of a guess is told twice for a puzzle while this page is open, and nothing once a
+   * game of the puzzle has ended here. So a game played again on this page after the results
+   * were cleared tells only the guesses beyond those that were told, and a game that had ended
+   * tells nothing.
+   */
+  private countGuess(before: Game, game: Game) {
+    const told = this.toldOf(before)
+    if (told.over)
       return
-    this.toldGames.add(game)
-    this.cookieless.birdle(what, this.number())
+    const made = game.guesses.length
+    if (made > told.guesses) {
+      told.guesses = made
+      this.cookieless.guessed(made, game.result === 'won')
+    }
+    if (game.result) {
+      told.over = true
+      if (game.result === 'lost')
+        this.cookieless.ended('lost')
+    }
+  }
+
+  /** Tells the count without cookies that the game was given up, once for a puzzle while this page is open. */
+  private countGivenUp(before: Game) {
+    const told = this.toldOf(before)
+    if (told.over)
+      return
+    told.over = true
+    this.cookieless.ended('gave')
   }
 
   /** Whether this puzzle's game is one Analytics is told about: its first guess was counted. */
@@ -617,10 +655,9 @@ export class DailyPageComponent {
     this.newDay.set(false)
     this.freshRow.set(bird.id)
 
-    if (made === 1) {
+    this.countGuess(before, game)
+    if (made === 1)
       this.count(SENT.start, 'puzzle_start')
-      this.countGame('start')
-    }
     if (this.counted()) {
       this.analytics.sendEvent('puzzle_guess', { puzzle_number: number, guess_number: made })
       if (game.result === 'won')
@@ -668,11 +705,13 @@ export class DailyPageComponent {
   giveUp() {
     const number = this.number()
     // A game that is over ends no second time.
-    const over = !!this.game().result
+    const before = this.game()
+    const over = !!before.result
     this.givingUp.set(false)
     this.update(progress => withGiveUp(progress, number))
     if (over || this.game().result !== 'gave')
       return
+    this.countGivenUp(before)
     if (this.counted())
       this.count(SENT.gaveUp, 'puzzle_gave_up')
     this.say(this.ending(), this.endingEnglish())
@@ -694,7 +733,6 @@ export class DailyPageComponent {
 
   /** The game has ended while the page was open: solved, out of guesses or given up. */
   private finish() {
-    this.countGame('finish')
     this.arriving.set(true)
     afterNextRender(() => this.reveal()?.focus(), { injector: this.injector })
   }
@@ -753,9 +791,11 @@ export class DailyPageComponent {
    * Removes everything the browser kept for the puzzle, today's game with it. What Analytics was
    * sent for today's puzzle is forgotten too, so for as long as the page stays open it is sent
    * nothing more for it: a game played again on the same page is not counted a second time. The
-   * count without cookies keeps its own "once" for the page (`toldGames`).
+   * count without cookies keeps its own "once" for the page (`told`), which is asked here for
+   * what the record holds of today's game before the record goes.
    */
   clearStats() {
+    this.toldOf(this.game())
     this.uncounted = this.number()
     this.keeper.clear()
     this.progress.set(emptyProgress())

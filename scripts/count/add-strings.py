@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Adds the interface strings of the count without cookies to the translation workbooks.
+"""Adds the interface strings of the count without cookies to the translation workbooks, and takes out the retired ones.
 
 The workbooks are binary and several branches edit them, so this change is made by a script that
 can be run again rather than by hand: on a newer master, discard this branch's copies of
@@ -8,9 +8,11 @@ i18n/*.xlsx and src/assets/data/i18n/*.json, take master's, and run this once mo
     scripts/count/add-strings.py            # template, every language workbook, the language JSON
     scripts/count/add-strings.py --check    # report what is missing, write nothing
 
-It is scripts/plates/add-strings.py with the strings of this folder: the same four steps, done by
+It is scripts/plates/add-strings.py with the strings of this folder: the same steps, done by
 that script's own functions, each a no-op when already done.
 
+  0. takes the rows of the strings that strings.json lists under `retired` out of the Other sheet
+     of the template and of every language workbook, with whatever a translator wrote in them;
   1. appends the strings of scripts/count/strings.json that i18n/template.xlsx lacks to its Other
      sheet (the English text is the key; the Translated cell is left empty);
   2. runs scripts/transform/sync-i18n-sheets.py, which copies the template's new Other rows into
@@ -20,7 +22,9 @@ that script's own functions, each a no-op when already done.
      strings.json, is where a wording is improved;
   4. runs scripts/transform/run.py language-to-json, which regenerates src/assets/data/i18n/*.json.
 
-It only ever adds. A string nobody has translated is shown in English.
+A string nobody has translated is shown in English. A sentence that is reworded gets a new key,
+never a new meaning under the old one: its old key is listed under `retired` with why, and leaves
+by step 0, because its translations say what the site no longer says.
 Needs openpyxl (the transform group of scripts/requirements.txt) and Node: the last step runs
 the two tools of scripts/i18n, which read the workbooks into the translation memory and build
 the language files from it.
@@ -54,6 +58,10 @@ def main():
     with open(os.path.join(HERE, 'strings.json'), encoding='utf-8') as f:
         listed = json.load(f)
     strings = list(listed['strings'])
+    retired = list(listed.get('retired', {}).get('strings', {}))
+    both = [string for string in retired if string in strings]
+    if both:
+        raise SystemExit(f'strings.json lists as retired what it also lists as a string: {both}')
     translations = {language: texts for language, texts in listed.get('translations', {}).items() if language != 'about'}
     for language, texts in translations.items():
         unknown = [string for string in texts if string not in strings]
@@ -62,7 +70,12 @@ def main():
 
     plates = load_plates()
     sync = plates.load_sync()
-    drift = plates.add_to_template(sync, strings, args.check)
+    drift = False
+    if retired:
+        workbooks = sorted(os.path.join(sync.I18N, name) for name in os.listdir(sync.I18N) if name.endswith('.xlsx'))
+        for path in workbooks:
+            drift = plates.retire(sync, path, retired, args.check) or drift
+    drift = plates.add_to_template(sync, strings, args.check) or drift
 
     sync_script = [sys.executable, os.path.join(TRANSFORM, 'sync-i18n-sheets.py')]
     if args.check:

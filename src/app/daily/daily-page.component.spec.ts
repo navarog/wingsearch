@@ -19,10 +19,12 @@ import { DEFAULT_ASSET_PACK, PLATES, hasPlate } from '../store/asset-packs'
 import { birdCards } from '../store/card-data'
 import { TranslatePipe } from '../translate.pipe'
 import { NOWHERE_AFTER } from '../way-back.service'
-import { answerOf, guessable } from './daily-game'
+import { GUESS_LIMIT } from './daily-clues'
+import { answerOf, guessable, withGiveUp, withGuess } from './daily-game'
 import { CARD_DIALOG, CARD_MARK, DailyPageComponent, FROM_REVEAL } from './daily-page.component'
-import { STORAGE_KEY } from './daily-progress'
+import { Progress, STORAGE_KEY, emptyProgress, parseProgress, serializeProgress } from './daily-progress'
 import { dateOf, inPool, keyOfDay, poolOf, scheduleKey } from './daily-schedule'
+import { WORDS } from './daily-words'
 
 /** A card's page as the stand-in for `MatDialog` opened it: what it was opened with, and its own two methods. */
 interface OpenedPage {
@@ -50,6 +52,12 @@ describe('DailyPageComponent', () => {
   let sent: [string, Record<string, number>][]
   /** What the count without cookies was told of a game: every call, with everything it was handed. */
   let games: unknown[][]
+  /** A guess as the count is told it, by its number and whether it solved the puzzle, and an end. */
+  const tried = (number: number, solved = false) => ['guessed', number, solved]
+  const solvedAt = (number: number) => tried(number, true)
+  const upTo = (number: number) => Array.from({ length: number }, (_, at) => tried(at + 1))
+  const OUT_OF_GUESSES = ['ended', 'lost']
+  const GAVE_UP = ['ended', 'gave']
   let store: MockStore
   let location: Location
   /** Every card's page that was opened, oldest first. */
@@ -124,10 +132,11 @@ describe('DailyPageComponent', () => {
             if (counting()) sent.push([name, values])
           },
         } },
-        // The count without cookies: whether this build counts games, and what the page tells it.
+        // The count without cookies: whether this build counts anything, and what the page tells it of a game.
         { provide: CountService, useValue: {
-          countsVisits: countsGames, countsViews: countsGames,
-          birdle: (...told: unknown[]) => games.push(told),
+          countsVisits: countsGames, countsViews: false,
+          guessed: (...told: unknown[]) => games.push(['guessed', ...told]),
+          ended: (...told: unknown[]) => games.push(['ended', ...told]),
         } },
       ],
     })
@@ -988,63 +997,115 @@ describe('DailyPageComponent', () => {
     })
   })
 
-  // The count without cookies (CountService) is told two things of a game, for every visitor
-  // whatever they answered: that it began, at its first guess, and that it ended. Each with the
-  // puzzle's number and nothing else. The page keeps "once" from the game's own record; nothing
-  // is stored for it.
+  // The count without cookies (CountService) is told of a game, for every visitor whatever they
+  // answered: of a guess its number and whether it solved the puzzle, and of a game that ends
+  // unsolved how it ended. Nothing else: no bird and no puzzle's number. The page keeps "once"
+  // from the game's own record and from what it has told while it is open; nothing is stored for it.
+  // What the service sends for each of these calls, and where, is count.service.spec.ts.
   describe('what the count without cookies is told', () => {
+    /** Another tab of the same browser plays: the record changes, and this page hears of it. */
+    function otherTab(change: (progress: Progress) => Progress) {
+      localStorage.setItem(STORAGE_KEY, serializeProgress(change(parseProgress(localStorage.getItem(STORAGE_KEY))), TODAY))
+      window.dispatchEvent(new StorageEvent('storage', { key: STORAGE_KEY }))
+      fixture.detectChanges()
+    }
+    /** The page is closed and loaded again, with what the browser kept. */
+    function reload(how: Parameters<typeof open>[0] = {}) {
+      fixture.destroy()
+      open({ accepted: false, ...how })
+    }
+
     for (const accepted of [false, true])
       describe(accepted ? 'for a visitor who accepted' : 'for a visitor who did not accept', () => {
-        it('a game won in three: its start at the first guess and its end, once each', () => {
+        it('a game won in three: each guess by its number, the last as the one that solved it, and no other end', () => {
           open({ accepted })
           expect(games).toEqual([])
           guess(wrong(1)[0])
-          expect(games).toEqual([['start', 8]])
+          expect(games).toEqual([tried(1)])
           guess(wrong(2)[1])
-          expect(games).toEqual([['start', 8]])
+          expect(games).toEqual([tried(1), tried(2)])
           guess(answer())
-          expect(games).toEqual([['start', 8], ['finish', 8]])
+          expect(games).toEqual([tried(1), tried(2), solvedAt(3)])
         })
 
-        it('a game won at the first guess: both', () => {
+        it('a game won at the first guess: that guess, solved', () => {
           open({ accepted })
           guess(answer())
-          expect(games).toEqual([['start', 8], ['finish', 8]])
+          expect(games).toEqual([solvedAt(1)])
         })
 
-        it('a game lost after eight guesses, and a game given up: one end each', () => {
+        it('a game lost at the limit: every guess as one that did not solve it, and after the last that the game ran out', () => {
           open({ accepted })
-          guess(...wrong(8))
+          guess(...wrong(GUESS_LIMIT - 1))
+          expect(games).toEqual(upTo(GUESS_LIMIT - 1))
+          guess(wrong(GUESS_LIMIT)[GUESS_LIMIT - 1])
           expect(page.game().result).toBe('lost')
-          expect(games).toEqual([['start', 8], ['finish', 8]])
+          expect(games).toEqual([...upTo(GUESS_LIMIT), OUT_OF_GUESSES])
+        })
+
+        it('a game won at the last guess: that guess, solved, and no end', () => {
+          open({ accepted })
+          guess(...wrong(GUESS_LIMIT - 1), answer())
+          expect(page.game().result).toBe('won')
+          expect(games).toEqual([...upTo(GUESS_LIMIT - 1), solvedAt(GUESS_LIMIT)])
+        })
+
+        it('a game given up after two guesses: the two, and that it was given up, once', () => {
+          open({ accepted })
+          guess(...wrong(2))
+          page.giveUp()
+          expect(page.game().result).toBe('gave')
+          expect(games).toEqual([tried(1), tried(2), GAVE_UP])
+          // Asked again, a game that is over ends no second time, and takes no guess.
+          page.giveUp()
+          guess(answer())
+          expect(games).toEqual([tried(1), tried(2), GAVE_UP])
+        })
+
+        // The page draws "Give up" only once a guess was made, so no visitor ends a game before
+        // its first guess. The page's method, called all the same, tells the end alone.
+        it('a game given up before its first guess, for which the page has no button: that it was given up, and nothing else', () => {
+          open({ accepted })
+          page.giveUp()
+          expect(page.game().result).toBe('gave')
+          expect(games).toEqual([GAVE_UP])
+        })
+
+        it('nothing for a guess the game refuses: a bird guessed before, a guess after the end, a guess beyond the limit', () => {
+          open({ accepted })
+          const [first, second] = wrong(2)
+          guess(first, first, second, first, second)
+          expect(games).toEqual([tried(1), tried(2)])
+          guess(answer())
+          guess(...wrong(4))
+          expect(games).toEqual([tried(1), tried(2), solvedAt(3)])
           fixture.destroy()
           localStorage.removeItem(STORAGE_KEY)
           games = []
 
           open({ accepted })
-          guess(...wrong(2))
-          page.giveUp()
-          expect(page.game().result).toBe('gave')
-          expect(games).toEqual([['start', 8], ['finish', 8]])
-          // Asked again, a game that is over ends no second time.
-          page.giveUp()
-          guess(answer())
-          expect(games).toEqual([['start', 8], ['finish', 8]])
+          guess(...wrong(GUESS_LIMIT + 3), answer())
+          expect(page.game().guesses.length).toBe(GUESS_LIMIT)
+          expect(games).toEqual([...upTo(GUESS_LIMIT), OUT_OF_GUESSES])
         })
 
-        it('nothing when the page is loaded again in the middle of a game or on a finished one', () => {
+        it('nothing when the page is loaded again in the middle of a game or on a finished one, then the next guess by its number', () => {
           open({ accepted })
           guess(wrong(1)[0])
           fixture.destroy()
           open({ accepted })
-          expect(games).toEqual([['start', 8]])
+          expect(element.querySelectorAll('app-daily-row').length).toBe(1)
+          expect(games).toEqual([tried(1)])
           guess(wrong(2)[1])
-          expect(games).toEqual([['start', 8]])
+          expect(games).toEqual([tried(1), tried(2)])
           guess(answer())
           fixture.destroy()
           open({ accepted })
           expect(element.querySelector('app-daily-reveal .result').textContent).toBe('Solved in 3!')
-          expect(games).toEqual([['start', 8], ['finish', 8]])
+          // The finished game is drawn from its record, and can be neither guessed at nor given up.
+          guess(wrong(4)[3])
+          page.giveUp()
+          expect(games).toEqual([tried(1), tried(2), solvedAt(3)])
         })
 
         it('nothing for opening the page, the results or how to play, for a hint or for sharing', async () => {
@@ -1062,33 +1123,55 @@ describe('DailyPageComponent', () => {
           page.openStats()
           fixture.detectChanges()
           expect(games).toEqual(before)
-          expect(games).toEqual([['start', 8], ['finish', 8]])
+          expect(games).toEqual([...upTo(3), solvedAt(4)])
         })
       })
 
-    it('is handed the word and the number the page shows, and nothing of the bird, the guesses or how the game went', () => {
+    it('is handed a guess\'s number, whether it solved the puzzle and one of two ends: nothing of the bird, the puzzle or the day', () => {
       const plays = [
         () => guess(...wrong(2, 31), answer(31)),
-        () => guess(...wrong(8, 31)),
+        () => guess(...wrong(GUESS_LIMIT, 31)),
         () => { guess(wrong(1, 31)[0]); page.giveUp() },
+        () => page.giveUp(),
       ]
+      const all: unknown[][] = []
       for (const play of plays) {
         open({ number: 31 })
         play()
         expect(element.querySelector('.number').textContent).toBe('No. 31')
-        // The same two calls whether the game was won in three, lost or given up.
-        expect(games).toEqual([['start', 31], ['finish', 31]])
+        all.push(...games)
         fixture.destroy()
         localStorage.removeItem(STORAGE_KEY)
         games = []
       }
+      expect(all.length).toBe(3 + GUESS_LIMIT + 1 + 2 + 1)
+      for (const [what, ...handed] of all) {
+        if (what === 'guessed') {
+          expect(handed.length).toBe(2)
+          const number = handed[0] as number
+          expect(Number.isInteger(number) && number >= 1 && number <= GUESS_LIMIT).withContext(String(number)).toBe(true)
+          expect(typeof handed[1]).toBe('boolean')
+        } else {
+          expect(what).toBe('ended')
+          expect(handed.length).toBe(1)
+          expect(['lost', 'gave']).toContain(handed[0] as string)
+        }
+      }
+      // The same calls on any day: nothing in them tells one puzzle from another.
+      open({ number: 8 })
+      guess(...wrong(2, 8), answer(8))
+      expect(games).toEqual(all.slice(0, 3))
     })
 
     it('is told the same whether or not Analytics is, and Analytics is told what it was', () => {
       open({ accepted: true })
       guess(...wrong(2), answer())
       const withAnalytics = [...games]
-      expect(names()).toEqual(['puzzle_view', 'puzzle_start', 'puzzle_guess', 'puzzle_guess', 'puzzle_guess', 'puzzle_solved'])
+      expect(sent).toEqual([
+        ['puzzle_view', { puzzle_number: 8 }], ['puzzle_start', { puzzle_number: 8 }],
+        ['puzzle_guess', { puzzle_number: 8, guess_number: 1 }], ['puzzle_guess', { puzzle_number: 8, guess_number: 2 }],
+        ['puzzle_guess', { puzzle_number: 8, guess_number: 3 }], ['puzzle_solved', { puzzle_number: 8, guesses: 3 }],
+      ])
       fixture.destroy()
       localStorage.removeItem(STORAGE_KEY)
       games = []
@@ -1097,93 +1180,229 @@ describe('DailyPageComponent', () => {
       open({ accepted: false })
       guess(...wrong(2), answer())
       expect(games).toEqual(withAnalytics)
+      expect(games).toEqual([tried(1), tried(2), solvedAt(3)])
       expect(sent).toEqual([])
     })
 
     it('keeps nothing in the browser for it: the record of a visitor who did not accept has no mark of what was sent', () => {
       open({ accepted: false })
       guess(...wrong(2), answer())
-      expect(games.length).toBe(2)
+      expect(games.length).toBe(3)
       expect(localStorage.getItem(STORAGE_KEY)).not.toContain('"e"')
       expect(Object.keys(localStorage).filter(key => /count|goat|daily/i.test(key))).toEqual([STORAGE_KEY])
+      expect(Object.keys(sessionStorage).filter(key => /count|goat|daily/i.test(key))).toEqual([])
     })
 
-    it('is told where the browser refuses storage, too', () => {
+    // The game is then kept in memory, and is gone with the page: a page loaded again has no record
+    // to know it by, and its game is a game from its first guess.
+    it('is told where the browser refuses storage, too, and again from the first guess once the page is loaded again', () => {
       spyOn(Storage.prototype, 'setItem').and.throwError(new DOMException('denied', 'SecurityError'))
       open({ accepted: false })
-      guess(...wrong(2), answer())
-      expect(games).toEqual([['start', 8], ['finish', 8]])
+      guess(...wrong(2))
+      expect(games).toEqual([tried(1), tried(2)])
+      reload()
+      expect(element.querySelectorAll('app-daily-row').length).toBe(0)
+      guess(wrong(1)[0], answer())
+      expect(games).toEqual([tried(1), tried(2), tried(1), solvedAt(2)])
     })
 
-    it('is not told again of a game that is played again on the same page after the results were cleared', () => {
+    // The page tells the service of a guess whether or not it is in sight. What the service does
+    // with it then is its own rule (count.service.spec.ts: sent, once the page has been seen).
+    it('is told of a guess that is made while the page is out of sight', () => {
       open({ accepted: false })
-      guess(wrong(1)[0], answer())
-      expect(games).toEqual([['start', 8], ['finish', 8]])
-      page.clearStats()
-      fixture.detectChanges()
-      guess(wrong(1)[0], answer())
-      expect(page.game().result).toBe('won')
-      expect(games).toEqual([['start', 8], ['finish', 8]])
-    })
-
-    // A start that was sent is not left without its finish: the game is the one that was begun.
-    it('is told the end of a game whose results were cleared half-way, when it is played to its end on the same page', () => {
-      open({ accepted: false })
+      const hidden = spyOnProperty(document, 'visibilityState', 'get').and.returnValue('hidden')
+      document.dispatchEvent(new Event('visibilitychange'))
       guess(wrong(1)[0])
-      expect(games).toEqual([['start', 8]])
-      page.clearStats()
-      fixture.detectChanges()
-      guess(wrong(2)[1])
-      expect(games).withContext('the first guess of the game played again is no second start').toEqual([['start', 8]])
+      hidden.and.returnValue('visible')
+      document.dispatchEvent(new Event('visibilitychange'))
       guess(answer())
-      expect(page.game().result).toBe('won')
-      expect(games).toEqual([['start', 8], ['finish', 8]])
-      // And nothing more however often it is cleared and played again.
-      page.clearStats()
-      fixture.detectChanges()
-      guess(wrong(1)[0])
-      page.giveUp()
-      expect(games).toEqual([['start', 8], ['finish', 8]])
+      expect(games).toEqual([tried(1), solvedAt(2)])
     })
 
-    it('is told of a game that is first played after the results were cleared, before any guess of the day', () => {
-      open({ accepted: false })
-      page.clearStats()
-      fixture.detectChanges()
-      guess(wrong(1)[0], answer())
-      expect(games).toEqual([['start', 8], ['finish', 8]])
+    describe('after the results were cleared, on the same page', () => {
+      it('nothing of a finished game that is played again', () => {
+        open({ accepted: false })
+        guess(wrong(1)[0], answer())
+        expect(games).toEqual([tried(1), solvedAt(2)])
+        page.clearStats()
+        fixture.detectChanges()
+        guess(...wrong(3), answer())
+        expect(page.game().result).toBe('won')
+        page.clearStats()
+        fixture.detectChanges()
+        guess(wrong(1)[0])
+        page.giveUp()
+        expect(games).toEqual([tried(1), solvedAt(2)])
+      })
+
+      it('nothing of a game that was given up before its first guess, however it is played afterwards', () => {
+        open({ accepted: false })
+        page.giveUp()
+        page.clearStats()
+        fixture.detectChanges()
+        guess(...wrong(2), answer())
+        expect(games).toEqual([GAVE_UP])
+      })
+
+      // The game is the one that was begun: its first guesses were told, and are not told again.
+      it('no number of a guess a second time: a game cleared half-way tells the guesses beyond those it had told, and its end', () => {
+        open({ accepted: false })
+        guess(...wrong(2))
+        expect(games).toEqual([tried(1), tried(2)])
+        page.clearStats()
+        fixture.detectChanges()
+        guess(...wrong(2))
+        expect(games).withContext('the first two guesses of the game played again').toEqual([tried(1), tried(2)])
+        guess(wrong(3)[2])
+        expect(games).toEqual([tried(1), tried(2), tried(3)])
+        guess(answer())
+        expect(page.game().result).toBe('won')
+        expect(games).toEqual([tried(1), tried(2), tried(3), solvedAt(4)])
+        // And nothing more however often it is cleared and played again.
+        page.clearStats()
+        fixture.detectChanges()
+        guess(...wrong(GUESS_LIMIT))
+        expect(games).toEqual([tried(1), tried(2), tried(3), solvedAt(4)])
+      })
+
+      it('the end of a game cleared half-way that is then given up or runs out of guesses', () => {
+        open({ accepted: false })
+        guess(...wrong(2))
+        page.clearStats()
+        fixture.detectChanges()
+        guess(wrong(1)[0])
+        page.giveUp()
+        expect(games).toEqual([tried(1), tried(2), GAVE_UP])
+        fixture.destroy()
+        localStorage.removeItem(STORAGE_KEY)
+        games = []
+
+        open({ accepted: false })
+        guess(...wrong(2))
+        page.clearStats()
+        fixture.detectChanges()
+        guess(...wrong(GUESS_LIMIT))
+        expect(games).toEqual([...upTo(GUESS_LIMIT), OUT_OF_GUESSES])
+      })
+
+      // A guess of that number was told as one that did not solve the puzzle. The game played
+      // again is solved by a guess of the same number: told, it would be the same guess both ways.
+      it('nothing where the game played again ends at a guess whose number was told, and nothing after that', () => {
+        open({ accepted: false })
+        guess(...wrong(3))
+        page.clearStats()
+        fixture.detectChanges()
+        guess(wrong(1)[0], answer())
+        expect(page.game().result).toBe('won')
+        expect(games).toEqual(upTo(3))
+        page.clearStats()
+        fixture.detectChanges()
+        guess(...wrong(GUESS_LIMIT))
+        expect(page.game().result).toBe('lost')
+        expect(games).toEqual(upTo(3))
+      })
+
+      it('everything of a game that is first played after the results were cleared, before any guess of the day', () => {
+        open({ accepted: false })
+        page.clearStats()
+        fixture.detectChanges()
+        guess(wrong(1)[0], answer())
+        expect(games).toEqual([tried(1), solvedAt(2)])
+      })
+
+      // The page that is loaded on a game knows of it by its record, and takes what the record
+      // holds for told: by the page the guesses were made on.
+      it('nothing a record held when the page was loaded: its guesses are not told again, and a finished game not at all', () => {
+        open({ accepted: false })
+        guess(...wrong(2))
+        reload()
+        expect(games).toEqual([tried(1), tried(2)])
+        page.clearStats()
+        fixture.detectChanges()
+        guess(...wrong(3))
+        expect(games).toEqual([tried(1), tried(2), tried(3)])
+        guess(answer())
+        expect(games).toEqual([tried(1), tried(2), tried(3), solvedAt(4)])
+        reload()
+        page.clearStats()
+        fixture.detectChanges()
+        guess(wrong(1)[0])
+        page.giveUp()
+        expect(games).toEqual([tried(1), tried(2), tried(3), solvedAt(4)])
+      })
     })
 
     // Nothing is kept for the count, so a page that is loaded again knows a game only by its record,
     // and the record is what "Clear my results" removes: the game played after that is a game.
-    it('is told a second start where the results were cleared and the page was loaded again: nothing is kept that could say', () => {
+    it('is told a game from its first guess again once the results were cleared and the page loaded again: nothing is kept for it', () => {
       open({ accepted: false })
       guess(wrong(1)[0])
       page.clearStats()
-      fixture.destroy()
-      open({ accepted: false })
+      reload()
       guess(wrong(1)[0], answer())
-      expect(games).toEqual([['start', 8], ['start', 8], ['finish', 8]])
+      expect(games).toEqual([tried(1), tried(1), solvedAt(2)])
     })
 
-    it('is told of the next day\'s game by its own number when the day turns while the page is open', () => {
+    it('is told the next day\'s game from its first guess when the day turns while the page is open, by the same words', () => {
       open({ accepted: false, hour: 23, minute: 59 })
-      guess(answer())
-      expect(games).toEqual([['start', 8], ['finish', 8]])
+      guess(wrong(1)[0], answer())
+      expect(games).toEqual([tried(1), solvedAt(2)])
       jasmine.clock().tick(2 * 60 * 1000)
       fixture.detectChanges()
       expect(page.number()).toBe(9)
+      expect(games).toEqual([tried(1), solvedAt(2)])
       guess(wrong(1, 9)[0])
-      expect(games).toEqual([['start', 8], ['finish', 8], ['start', 9]])
+      page.giveUp()
+      expect(games).toEqual([tried(1), solvedAt(2), tried(1), GAVE_UP])
+      // Nothing that was handed over tells the two days apart.
+      expect(JSON.stringify(games)).not.toMatch(/[89]/)
+    })
+
+    it('is told nothing for what another tab of the browser plays, and this tab\'s next guess by the number it then has', () => {
+      open({ accepted: false })
+      guess(wrong(1)[0])
+      otherTab(progress => withGuess(progress, TODAY, wrong(2)[1], answer()))
+      expect(element.querySelectorAll('app-daily-row').length).toBe(2)
+      expect(games).toEqual([tried(1)])
+      guess(wrong(3)[2])
+      expect(games).toEqual([tried(1), tried(3)])
+      otherTab(progress => withGiveUp(progress, TODAY))
+      expect(page.game().result).toBe('gave')
+      page.giveUp()
+      guess(answer())
+      expect(games).toEqual([tried(1), tried(3)])
+    })
+
+    it('is told nothing again when another tab clears the results and the game is played again in this one', () => {
+      open({ accepted: false })
+      guess(...wrong(2))
+      otherTab(() => emptyProgress())
+      expect(element.querySelectorAll('app-daily-row').length).toBe(0)
+      guess(...wrong(3))
+      expect(games).toEqual([tried(1), tried(2), tried(3)])
+    })
+
+    // A page that has told nothing of a puzzle knows its game by the record alone. Where another
+    // tab played and then cleared the results, the record is gone as it is after results cleared
+    // and a page loaded again, and this page's game is told from its first guess.
+    it('is told a game from its first guess where another tab played and cleared the results before this page told anything', () => {
+      open({ accepted: false })
+      otherTab(progress => withGuess(withGuess(progress, TODAY, wrong(2)[0], answer()), TODAY, wrong(2)[1], answer()))
+      expect(element.querySelectorAll('app-daily-row').length).toBe(2)
+      expect(games).toEqual([])
+      otherTab(() => emptyProgress())
+      expect(element.querySelectorAll('app-daily-row').length).toBe(0)
+      guess(wrong(1)[0])
+      expect(games).toEqual([tried(1)])
     })
 
     // Both sheets say what is counted of a game. The sentence about the count without cookies
-    // is there only while this build counts games, and the sheets are what they were otherwise.
-    it('is spoken of in the results and in how to play only where games are counted', () => {
+    // is there wherever this build counts visits, and the sheets are what they were otherwise.
+    it('is spoken of in the results and in how to play wherever visits are counted, and nowhere else', () => {
       const kept = 'Your results and streak are kept in this browser, whatever you answered about cookies.'
       const analytics = 'If you accepted cookies, Google Analytics counts that you opened the day\'s puzzle, the number of each guess, '
         + 'and whether you solved it, gave up or shared it. It is never sent a bird\'s name or anything you typed.'
-      const all = 'Every game is counted without cookies at its start and its end, with the puzzle\'s number alone.'
+      const all = WORDS.countedAll
       const said = (sheet: string) =>
         [...element.querySelectorAll(`${sheet} .kept, ${sheet} .counted`)].map(line => line.textContent.trim())
 
@@ -1197,6 +1416,17 @@ describe('DailyPageComponent', () => {
       open({ countsGames: true })
       for (const sheet of ['app-daily-stats', 'app-daily-help'])
         expect(said(sheet)).withContext(sheet).toEqual([kept, all, analytics])
+    })
+
+    // What the counter makes of a name it is sent twice by one visitor is the counter's own: the
+    // sheets say what is counted and never how often. And they say what is sent: a guess's number,
+    // whether it solved the puzzle, how a game ended.
+    it('says in that sentence what is told of a game, and promises no count of every guess', () => {
+      expect(WORDS.countedAll).toMatch(/without cookies/)
+      expect(WORDS.countedAll).toMatch(/guess/)
+      expect(WORDS.countedAll).toMatch(/bird/)
+      expect(WORDS.countedAll).not.toMatch(/\b(every|each|all)\b/i)
+      expect(WORDS.countedAll).not.toMatch(/puzzle's number|start/)
     })
   })
 
