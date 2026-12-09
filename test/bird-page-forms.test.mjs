@@ -317,6 +317,13 @@ test('each link leaves the site in a tab of its own, tells the other site nothin
     // A screen reader is told that the link opens another site in a new tab.
     assert.match(link, /\[attr\.aria-label\]="words\('[^']+'\) \+ ' \(' \+ words\('opens GitHub in a new tab'\) \+ '\)'"/, link)
   }
+  // What a link is given is the address as the function makes it, for the card's English name and
+  // its id, with nothing put after it: not the visitor's language, and no other word of theirs.
+  for (const [name, url] of [['propose-page', 'proposePageUrl'], ['correct-page', 'correctPageUrl']]) {
+    const component = read(`src/app/bird-page-forms/${name}.component.ts`)
+    const given = component.match(/get (?:propose|correct)Url\(\): string \{\s*return ([^\n]+)\n\s*\}/)?.[1]
+    assert.equal(given, `${url}(englishName(this.card.id) ?? this.card['Common name'], this.card.id)`, `${name}: what the link is given`)
+  }
   // No event and no parameter is counted: nothing here is handed to the analytics or to the count
   // without cookies, nothing is kept in the browser, and nothing of the page's address is read.
   for (const file of readdirSync(join(root, 'src/app/bird-page-forms')).filter(name => !name.endsWith('.spec.ts'))) {
