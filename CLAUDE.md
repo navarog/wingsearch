@@ -121,7 +121,7 @@ the block of a card without the part "The bird" and the line after the part of a
 what each says,
 how its link opens and what each text says of its language in a stand-in German that has some of the rows;
 a card's page with the frame of the part drawn for real,
-where the block stands after the fan art and before the plate,
+where the block stands after what the card says and before the fan art,
 on a hummingbird's page too,
 the line stands after the part's markup inside the part's element,
 an open page goes on from a bird with the part to one without it and back,
@@ -1125,7 +1125,7 @@ on birds it finds by the files of the build:
 a bird without the part "The bird" whose name has an apostrophe,
 one whose name has a letter outside the plain Latin ones and whose page has a plate,
 and a hummingbird,
-each with the block after the fan art and before the plate,
+each with the block before the fan art,
 the address read letter for letter,
 the link's name for a screen reader,
 nothing reaching sideways and the link a finger's height;
@@ -3537,8 +3537,8 @@ A bonus card keeps its dialog.
   `.how` (the appendix entry),
   `app-bonus-strip`,
   `.rulings`,
-  `app-fan-art` (the one part every page has; see "The Fan art part of a bird's page"),
   on a card the site has no part "The bird" for `app-propose-page` (the way to propose one; see "A bird's page proposed by players"),
+  `app-fan-art` (the one part every page has; see "The Fan art part of a bird's page"),
   the plate,
   and for some birds `app-bird-side` at the end (the next two sections).
   Two columns from 761px (the card's is 380px from 1200px, `clamp(260px, 36%, 330px)` below), one column up to 760px (`PHONE` in the component; the same number is in the four stylesheets).
@@ -4518,12 +4518,19 @@ a template or a language file.
   (read on 9 December 2026).
   No file of the repository makes a label, so until the label is made on GitHub an issue from either form comes in without one.
   The label `bird art` is the "Bird art" form's alone, and the data test fails on another form that carries it.
-- **A card without the part has a block where the part would begin**: `app-propose-page`, a part of the sheet after the fan art and before the plate.
+- **A card without the part has a block of its own**: `app-propose-page`, a part of the sheet after what the card says and before the fan art.
   It is the part's own heading, "The bird", the sentence "There is no page about this bird yet.
   Anyone can propose one.", the link "Propose a page for this bird" and one line about what that takes.
   Every bird and every hummingbird without the part has it, and a bonus card's dialog has nothing.
   Which cards those are is the list in the bundle (`BirdSideService.has()`), so the block is drawn with the page, asks for nothing and never arrives later.
-  It stands before the plate because a plate's credit arrives after the page is drawn, and below 1200px a page that ends with its plate holds no room for it: what stood after the plate would move.
+  **It stands before the fan art because everything from the fan art on can move under a reader.**
+  The fan art grows when the players' file comes after the page is shown with a picture of the bird,
+  and `e2e/fan-art-section.spec.ts` holds everything outside that part to its place then;
+  the block stood after the fan art at first and that test went red,
+  the block 352px lower.
+  A plate's credit arrives after the page is drawn, and below 1200px a page that ends with its plate holds no room for it.
+  Nothing above the block arrives after the page is shown, so the block never moves.
+  On a page that has the part, the part begins after the fan art and the plate, where its arrival moves nothing; a block cannot stand there.
   Its element draws no box of its own (`display: contents`) and its one section is laid out as a part of the sheet,
   so a test that names the parts of the sheet that have a box (`e2e/fan-art-section.spec.ts`) reads the list it read before.
   **A bird that has the part by the list and whose file cannot be had, or is refused, has neither the block nor the line**: the site has a page about it, and the next page opened asks for it again.

@@ -329,10 +329,12 @@ test('each link leaves the site in a tab of its own, tells the other site nothin
   }
 })
 
-test('the page has the block for a bird without the part, before the plate, and hands the line to the frame of the part', () => {
+test('the page has the block for a bird without the part, before the fan art, and hands the line to the frame of the part', () => {
   const bare = page.replace(/<!--[\s\S]*?-->/g, '')
-  assert.match(bare, /<app-fan-art [^>]*><\/app-fan-art>\s*@if \(proposable\) \{\s*<app-propose-page [^>]*\[card\]="data\.card"><\/app-propose-page>\s*\}\s*@if \(plate\) \{/,
-    'after the fan art and before the plate, whose credit arrives after the page is drawn')
+  // Before the fan art: that part grows when the players' file comes late with a picture of the bird,
+  // and the plate after it gets its credit late, so what stood after either would move under a reader.
+  assert.match(bare, /@if \(proposable\) \{\s*<app-propose-page [^>]*\[card\]="data\.card"><\/app-propose-page>\s*\}\s*<app-fan-art [^>]*><\/app-fan-art>\s*@if \(plate\) \{/,
+    'after what the card says and before the fan art')
   // Whether a bird has the part is known from the list in the bundle: nothing is asked for.
   assert.match(read('src/app/bird-card/bird-card-detail/bird-card-detail.component.ts'),
     /get proposable\(\): boolean \{\s*return !this\.birdSides\.has\(this\.data\.card\['Scientific name'\]\)\s*\}/)

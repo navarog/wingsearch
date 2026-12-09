@@ -250,8 +250,8 @@ export function submitArtUrl(englishName, id) {
 
 // ---- the way to propose the page about a bird ----
 //
-// The page of a bird or a hummingbird the site has no part "The bird" for says so in the app, where
-// that part would begin, and links to the form anyone can propose one with (src/app/bird-page-forms).
+// The page of a bird or a hummingbird the site has no part "The bird" for says so in the app, before
+// its fan art, and links to the form anyone can propose one with (src/app/bird-page-forms).
 // The page written here says the same, before the fan art: the sentence, the link and the line
 // under it, in the app's words and with the app's address; test/bird-page-forms.test.mjs holds the
 // two to each other. It has no heading of its own here. A bird that has the part gets nothing: the

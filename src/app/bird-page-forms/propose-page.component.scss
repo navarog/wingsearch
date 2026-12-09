@@ -13,7 +13,7 @@ $measure: 540px;
     display: contents;
 }
 
-// A part of the sheet like the fan art above it, as wide as the sheet and as far from it.
+// A part of the sheet like the fan art under it, as wide as the sheet and as far from what is above it.
 .propose {
     grid-column: 1 / -1;
     min-width: 0;

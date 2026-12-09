@@ -7,9 +7,9 @@ import { fromOwnServer } from './own-server'
 
 // The two places of a bird's page that lead to an issue form (src/app/bird-page-forms).
 //
-// A bird or a hummingbird the site has no part "The bird" for: after the fan art, under that part's
-// heading, the sentence that there is no page about the bird yet and the link to the form that
-// proposes one. A bird that has the part: one line after the part's sources, inside the part's
+// A bird or a hummingbird the site has no part "The bird" for: after what the card says and before
+// the fan art, under that part's heading, the sentence that there is no page about the bird yet and
+// the link to the form that proposes one. A bird that has the part: one line after the part's sources, inside the part's
 // element and no part of its markup, with the link to the form that corrects it.
 //
 // Which birds have the part changes with every batch of pages, so no test names a bird for having
@@ -106,6 +106,9 @@ const places = (page: Page) => page.evaluate(() => {
     inside: { left: paper.getBoundingClientRect().left + pad, right: paper.getBoundingClientRect().right - pad },
     parts: Array.from(paper.children).map(el => el.localName.startsWith('app-') ? el.localName : el.classList[0]),
     fanArt: one(':scope > app-fan-art'), block: one(':scope > app-propose-page .propose'), blockLink: one(':scope > app-propose-page a'),
+    // The last part of the sheet before the block that has a box of its own.
+    above: box(Array.from(paper.children).filter(el => el.compareDocumentPosition(paper.querySelector(':scope > app-propose-page') ?? el)
+      & Node.DOCUMENT_POSITION_FOLLOWING && el.getBoundingClientRect().height > 0).at(-1) ?? null),
     plate: one(':scope > app-page-plate'), main: one(':scope > app-bird-side > main.bird'), sources: one(':scope > app-bird-side #sources'),
     line: one(':scope > app-bird-side > app-correct-page'), lineLink: one(':scope > app-bird-side > app-correct-page a'),
     partEnds: part ? Array.from(part.children).filter(el => !el.matches('[popover]')).map(el => el.localName) : [],
@@ -121,7 +124,7 @@ const WITHOUT: [string, Card | null][] = [
   ['a hummingbird', HUMMINGBIRD],
 ]
 for (const [what, card] of WITHOUT) {
-  test(`a card without the part "The bird" (${what}) has the block after the fan art, with the link to the proposing form`,
+  test(`a card without the part "The bird" (${what}) has the block before the fan art, with the link to the proposing form`,
     async ({ page, context, baseURL }) => {
       test.skip(!card, none(`card of this kind without the part: ${what}`))
       await returning(context, baseURL)
@@ -146,13 +149,14 @@ for (const [what, card] of WITHOUT) {
       await expect(side(page)).toHaveCount(0)
 
       const at = await places(page)
-      // After the fan art and before the plate, where the page has one.
+      // After what the card says and before the fan art, which the plate follows where the page has one.
       const here = at.parts.indexOf('app-propose-page')
-      expect(at.parts[here - 1]).toBe('app-fan-art')
-      expect(at.parts.slice(here + 1)).toEqual(card.id in PLATES ? ['app-page-plate'] : [])
-      expect(at.block.top).toBeGreaterThanOrEqual(at.fanArt.bottom - 0.5)
+      expect(here).toBeGreaterThanOrEqual(2)
+      expect(at.parts.slice(here + 1)).toEqual(card.id in PLATES ? ['app-fan-art', 'app-page-plate'] : ['app-fan-art'])
+      expect(at.block.top).toBeGreaterThanOrEqual(at.above.bottom - 0.5)
+      expect(at.fanArt.top).toBeGreaterThanOrEqual(at.block.bottom - 0.5)
       // On no part of the page, inside the sheet's margins, and the page does not scroll sideways.
-      // The plate is beside what the card says from 1200px and under the block below that: never on the block.
+      // The plate is beside what the card says from 1200px and under the fan art below that: never on the block.
       const clear = !at.plate || at.plate.top >= at.block.bottom - 0.5 || at.plate.bottom <= at.block.top + 0.5
         || at.plate.left >= at.block.right - 0.5 || at.plate.right <= at.block.left + 0.5
       expect(clear, 'the plate is clear of the block').toBe(true)
@@ -374,21 +378,22 @@ test('the keyboard reaches each link after what stands before it, and Enter pres
   test.skip(!APOSTROPHE || !WITH_PART, none('bird of each kind'))
   await returning(context, baseURL)
 
-  // A bird without the part: Tab goes from the link that sends a picture to the link that proposes a page.
+  // A bird without the part: the link that proposes a page is the stop before the first of the fan art.
   await open(page, APOSTROPHE)
   await keepHere(page, 'app-propose-page a')
-  await page.locator('.card-page app-fan-art .submit a').focus()
-  await page.keyboard.press('Tab')
   const propose = block(page).getByRole('link')
+  const next = page.locator('.card-page app-fan-art a[href]').first()
+  await next.focus()
+  await page.keyboard.press('Shift+Tab')
   await expect(propose).toBeFocused()
   await expect(propose).toHaveAccessibleName(`${PROPOSE} (${OPENS})`)
-  // The keyboard's place shows on it, as on the link above it.
+  // The keyboard's place shows on it, as on the link under it.
   expect(await propose.evaluate(link => link.matches(':focus-visible') && getComputedStyle(link).textDecorationLine)).toBe('underline')
   await page.keyboard.press('Enter')
   expect(await presses(page)).toBe(1)
-  // Back to the link before it, and the block has one stop.
-  await page.keyboard.press('Shift+Tab')
-  await expect(page.locator('.card-page app-fan-art .submit a')).toBeFocused()
+  // The block has one stop: Tab goes on to the fan art.
+  await page.keyboard.press('Tab')
+  await expect(next).toBeFocused()
 
   // A bird with the part: the line's link is the last stop of the part, after the last link of the sources.
   await open(page, WITH_PART, true)

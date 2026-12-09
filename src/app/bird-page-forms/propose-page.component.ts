@@ -5,16 +5,17 @@ import { TranslatePipe } from '../translate.pipe'
 import { proposePageUrl } from './bird-page-forms'
 
 /**
- * What the page of a bird or a hummingbird has where the part "The bird" would begin, while the
- * site has no such part for it: the part's heading, the sentence that there is no page about the
- * bird yet, and the link to the form anyone can propose one with
+ * What the page of a bird or a hummingbird has in the place of the part "The bird", while the site
+ * has no such part for it: the part's heading, the sentence that there is no page about the bird
+ * yet, and the link to the form anyone can propose one with
  * (`.github/ISSUE_TEMPLATE/bird-page.yml`).
  *
  * The page decides who has it (`BirdCardDetailComponent.proposable`), from the list of the birds
  * that have the part, which is in the bundle: nothing is asked for, and nothing arrives later.
  *
  * It draws no box of its own (`display: contents`): its one section is laid out as a part of the
- * page's sheet, after the fan art.
+ * page's sheet, after what the card says and before the fan art. Nothing above it arrives after
+ * the page is shown, so it never moves; what stands from the fan art on can.
  */
 @Component({
   standalone: false,

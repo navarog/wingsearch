@@ -94,17 +94,18 @@
       </div>
     }
 
+    <!-- A bird the site has no part "The bird" for: that part's heading, the sentence that there is
+         no page about the bird yet, and the way to propose one. After what the card says and before
+         the fan art: everything from the fan art on can move under a reader (the fan art when the
+         players' file comes late with a picture of the bird, the plate's credit when it arrives). -->
+    @if (proposable) {
+      <app-propose-page class="propose-part" [card]="data.card"></app-propose-page>
+    }
+
     <!-- Fan art: on every card's page, and the same whatever "Bird display" is set to. It holds the
          pictures the site has of the bird, or the sentence that it has none, and the way to send a
          picture. -->
     <app-fan-art class="fan-art-part" [card]="data.card"></app-fan-art>
-
-    <!-- A bird the site has no part "The bird" for: that part's heading, the sentence that there is
-         no page about the bird yet, and the way to propose one. Before the plate, whose credit
-         arrives after the page is drawn and would move what stood under it. -->
-    @if (proposable) {
-      <app-propose-page class="propose-part" [card]="data.card"></app-propose-page>
-    }
 
     <!-- The plate, where the site has one for this card: beside the name on a wide screen, after
          everything the card says on a narrower one. Without one the part is left out and the sheet

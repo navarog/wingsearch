@@ -633,7 +633,7 @@ saying which kind,
 where the build has none.
 A bird without the part whose name has an apostrophe and whose page has no plate,
 one whose name has a letter outside the plain Latin ones and whose page has a plate,
-and a hummingbird must each have the block after the fan art and before the plate:
+and a hummingbird must each have the block after what the card says and before the fan art:
 the part's heading,
 the sentence,
 one link and the line under it,
@@ -660,8 +660,9 @@ the ones it has must say nothing in the block and German in the line,
 which stands inside a part that says English,
 and the addresses must be the ones of the English site.
 In every other language of the site, as the build has it, each text of the block must be the language's where its file has it and English, saying so, where it has not.
-Tab must go from the link that sends a picture to the link that proposes a page,
-and from the last control of the part to the line's link;
+The link that proposes a page must be the keyboard's stop before the first link of the fan art,
+and Tab must go on from it to that link,
+and Tab must go from the last control of the part to the line's link;
 each must show the keyboard's place and take Enter,
 which the test keeps from opening anything.
 On a first visit, with the cookie question unanswered, at 1280x800, 1000x800 and 390x844, each link must take a press at its middle and just inside each end, and no cookie may be written.
