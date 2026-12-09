@@ -5586,7 +5586,7 @@ The cards' title fonts (Cardenio Modern, Amatic SC, Yellowtail) were always the 
   a ruling that names the Tūī,
   a plate's credit,
   the names in the daily puzzle's list of birds,
-  and every Lithuanian text with a `ū` in it.
+  and in Lithuanian the appendix entries and the bonus cards' texts with a `ū` in them.
   A long vowel that stood alone was drawn right, by `latin-ext`.
   Open Sans draws such a letter in parts in the same way and places the bar by the anchors its files have.
   Pangolin's files have no anchors: they class the bar as a mark, its outline lies before the pen, and it is drawn over the letter it follows (measured, like the rest).
