@@ -1,5 +1,8 @@
 import { TestBed } from '@angular/core/testing'
-import { COUNT_ADDRESSES, COUNT_WINDOW, COUNT_WORDS, CountService, LIVE_HOST, PageKind, countLine, pageKind } from './count.service'
+import {
+  COUNT_ADDRESSES, COUNT_WINDOW, COUNT_WORDS, CountService, GameEnd, LIVE_HOST, PageKind, countLines, pageKind,
+} from './count.service'
+import { GUESS_LIMIT } from './daily/daily-clues'
 import { DAILY_PATH } from './daily/daily-route'
 import { RULINGS_PATH } from './store/router'
 
@@ -136,7 +139,23 @@ function browse({ host = LIVE_HOST, address = `https://${host}/wingsearch/`, ref
 }
 
 const visit = `${VISITS} p=/`
+/** Birdle's own line, and what is told of a game: all of it goes where the visit goes. */
+const puzzle = `${VISITS} p=/birdle`
+const told = (name: string) => `${VISITS} p=${name} e=true`
 const view = (kind: PageKind) => `${VIEWS} p=wingsearch-view-${kind} e=true`
+
+/** The numbers a guess can have in its game. */
+const NUMBERS = Array.from({ length: GUESS_LIMIT }, (_, at) => at + 1)
+/**
+ * Everything the service can ever send as a name, made from the game's limit of guesses: the
+ * visit's path and Birdle's, two names for each number of a guess, and the two ends of a game that
+ * was not solved. To the visits address, all of it. With a views address, one of four names goes
+ * there for a page that is opened, and nothing else.
+ */
+const TRIES = NUMBERS.flatMap(number => [`birdle-try-${number}-unsuccessful`, `birdle-try-${number}-successful`])
+const ENDS = ['birdle-out-of-tries', 'birdle-gave-up']
+const EVERY_NAME = ['/', '/birdle', ...TRIES, ...ENDS]
+const EVERY_VIEW = ['list', 'card', 'rulings', 'birdle'].map(kind => `wingsearch-view-${kind}`)
 
 describe('CountService', () => {
   describe('the request', () => {
@@ -157,7 +176,7 @@ describe('CountService', () => {
       const { count, sent } = browse({ webdriver: true, views: VIEWS })
 
       count.visit('list')
-      count.birdle('start', 3)
+      count.guessed(3, false)
 
       expect(sent.map(({ fields }) => fields.b)).toEqual(['153', '153', '153'])
       expect(sent[0].url).toBe(`${VISITS}?p=%2F&b=153`)
@@ -168,7 +187,9 @@ describe('CountService', () => {
 
       count.visit('card')
       count.page('rulings')
-      count.birdle('finish', 3)
+      count.page('birdle')
+      count.guessed(3, true)
+      count.ended('gave')
 
       expect([...new Set(sent.flatMap(({ fields }) => Object.keys(fields)))].sort()).toEqual(['b', 'e', 'p', 'r'])
     })
@@ -179,9 +200,13 @@ describe('CountService', () => {
       it(`sends nothing from a build shown under another name (${host})`, () => {
         const { count, sent } = browse({ host, views: VIEWS })
 
-        count.visit('list')
+        count.visit('birdle')
         count.page('card')
-        count.birdle('start', 3)
+        count.page('birdle')
+        count.guessed(1, false)
+        count.guessed(2, true)
+        count.ended('lost')
+        count.ended('gave')
 
         expect(sent).toEqual([])
       })
@@ -189,9 +214,13 @@ describe('CountService', () => {
     it('sends nothing from inside a frame', () => {
       const { count, sent } = browse({ framed: true, views: VIEWS })
 
-      count.visit('list')
+      count.visit('birdle')
       count.page('card')
-      count.birdle('start', 3)
+      count.page('birdle')
+      count.guessed(1, false)
+      count.guessed(2, true)
+      count.ended('lost')
+      count.ended('gave')
 
       expect(sent).toEqual([])
     })
@@ -305,16 +334,17 @@ describe('CountService', () => {
   })
 
   describe('with no views address, as the site ships', () => {
-    it('sends the visit and nothing for a page that is opened or a game of Birdle', () => {
-      const { count, said } = browse()
+    it('sends the visit, Birdle\'s own line and what is told of a game, and nothing for a page that is opened', () => {
+      const { count, said, pass } = browse()
 
       count.visit('list')
       for (const kind of ['card', 'card', 'list', 'rulings', 'birdle', 'list'] as const)
         count.page(kind)
-      count.birdle('start', 3)
-      count.birdle('finish', 3)
+      count.guessed(1, false)
+      count.guessed(2, true)
+      pass(2000)
 
-      expect(said()).toEqual([visit])
+      expect(said()).toEqual([visit, puzzle, told('birdle-try-1-unsuccessful'), told('birdle-try-2-successful')])
     })
 
     it('says that it counts visits and not views, which is what the pages\' words go by', () => {
@@ -333,8 +363,12 @@ describe('CountService', () => {
         count.visit('list')
         for (const kind of ['card', 'list', 'rulings', 'birdle'] as const)
           count.page(kind)
-        count.birdle('start', 3)
-        count.birdle('finish', 3)
+        for (const number of NUMBERS) {
+          count.guessed(number, false)
+          count.guessed(number, true)
+        }
+        count.ended('lost')
+        count.ended('gave')
 
         expect(sent).toEqual([])
         expect(listeners.size).toBe(0)
@@ -350,7 +384,8 @@ describe('CountService', () => {
 
         count.visit(kind)
 
-        expect(said()).toEqual([visit, view(kind)])
+        // Birdle's own line is the visits address's, with or without a views address.
+        expect(said()).toEqual(kind === 'birdle' ? [visit, puzzle, view(kind)] : [visit, view(kind)])
       }
     })
 
@@ -361,7 +396,7 @@ describe('CountService', () => {
         count.visit(kind)
         count.page(kind)
 
-        expect(said()).toEqual([visit, view(kind)])
+        expect(said()).toEqual(kind === 'birdle' ? [visit, puzzle, view(kind)] : [visit, view(kind)])
       }
     })
 
@@ -391,7 +426,7 @@ describe('CountService', () => {
       count.page('list')
       pass(2000)
 
-      expect(said()).toEqual([visit, view('list'), view('rulings'), view('list'), view('birdle'), view('list')])
+      expect(said()).toEqual([visit, view('list'), view('rulings'), view('list'), puzzle, view('birdle'), view('list')])
     })
 
     it('does not count the rules question page again when a card opened from it is closed', () => {
@@ -441,38 +476,380 @@ describe('CountService', () => {
       expect(said()).toEqual([visit, view('card')])
     })
 
-    it('names a game of Birdle by its number, at its start and at its end, and nothing else of it', () => {
-      const { count, said } = browse({ views: VIEWS })
-
-      count.birdle('start', 12)
-      count.birdle('finish', 12)
-
-      expect(said()).toEqual([`${VIEWS} p=wingsearch-birdle-start-12 e=true`, `${VIEWS} p=wingsearch-birdle-finish-12 e=true`])
-    })
-
-    it('sends nothing for a puzzle number that is no whole number above zero', () => {
-      const { count, sent } = browse({ views: VIEWS })
-
-      for (const number of [0, -1, 1.5, NaN, Infinity, '7' as unknown as number, undefined as unknown as number])
-        count.birdle('start', number)
-
-      expect(sent).toEqual([])
-    })
-
-    it('sends every name as wingsearch-view-<one of four> or wingsearch-birdle-<start or finish>-<number>', () => {
+    it('sends a view under one of four names, and nothing else to the views address: nothing of Birdle\'s own line or of a game', () => {
       const { count, sent, pass } = browse({ views: VIEWS })
 
       count.visit('list')
-      for (const kind of ['card', 'rulings', 'birdle', 'list'] as const)
+      for (const kind of ['card', 'rulings', 'birdle', 'list', 'birdle'] as const)
         count.page(kind)
-      pass(2000)
-      count.birdle('start', 1700)
-      count.birdle('finish', 1700)
+      pass(5000)
+      for (const number of NUMBERS) {
+        count.guessed(number, number === GUESS_LIMIT)
+        pass(2000)
+      }
+      count.ended('lost')
+      count.ended('gave')
+      pass(5000)
 
-      const names = sent.filter(({ to }) => to === VIEWS).map(({ fields }) => fields.p)
-      expect(names.length).toBe(7)
-      for (const name of names)
-        expect(name).toMatch(/^wingsearch-(view-(list|card|rulings|birdle)|birdle-(start|finish)-[0-9]+)$/)
+      const views = sent.filter(({ to }) => to === VIEWS).map(({ fields }) => fields.p)
+      expect(views).toEqual(['list', 'card', 'rulings', 'birdle', 'list', 'birdle'].map(kind => `wingsearch-view-${kind}`))
+      for (const name of views)
+        expect(EVERY_VIEW).toContain(name)
+      // And every one of them is marked as an event; a path is the visits address's.
+      expect(sent.filter(({ to }) => to === VIEWS).every(({ fields }) => fields.e === 'true' && !fields.r)).toBe(true)
+    })
+  })
+
+  // Birdle has a line of its own at the visits address: the path /birdle, as / is the visit's.
+  describe('Birdle\'s own line', () => {
+    it('goes with the visit when the page loaded on Birdle, after it, and names the site the visitor came from as the visit does', () => {
+      const { count, sent, said } = browse({ referrer: `https://www.example.com/thread/${WORD}` })
+
+      count.visit('birdle')
+      count.page('birdle')
+
+      expect(said()).toEqual([`${visit} r=https://www.example.com`, `${puzzle} r=https://www.example.com`])
+      // A path, and no event: the counter keeps it with the visit's.
+      expect(sent.map(({ fields }) => fields.e)).toEqual([undefined, undefined])
+    })
+
+    it('names no site when the browser names none, or this site itself', () => {
+      for (const referrer of ['', 'https://navarog.github.io/wingsearch/', `https://navarog.github.io/wingsearch/card/12?find=${WORD}`]) {
+        const { count, sent } = browse({ referrer })
+
+        count.visit('birdle')
+
+        expect(sent.map(({ fields }) => fields)).withContext(referrer).toEqual([{ p: '/' }, { p: '/birdle' }])
+      }
+    })
+
+    it('is sent the first time the router arrives at Birdle where the page loaded elsewhere, and then names no site', () => {
+      for (const kind of ['list', 'card', 'rulings'] as const) {
+        const { count, said, pass } = browse({ referrer: 'https://www.example.com/a' })
+
+        count.visit(kind)
+        count.page(kind)
+        expect(said()).withContext(kind).toEqual([`${visit} r=https://www.example.com`])
+
+        count.page('birdle')
+        pass(2000)
+        expect(said()).withContext(kind).toEqual([`${visit} r=https://www.example.com`, puzzle])
+      }
+    })
+
+    it('is sent once for a page load, however often Birdle is opened', () => {
+      const { count, said, pass } = browse()
+
+      count.visit('list')
+      for (const kind of ['list', 'birdle', 'list', 'birdle', 'card', 'birdle', 'rulings', 'birdle'] as const)
+        count.page(kind)
+      pass(5000)
+
+      expect(said()).toEqual([visit, puzzle])
+    })
+
+    it('is sent once where the page loaded on Birdle and comes back to it', () => {
+      const { count, said, pass } = browse()
+
+      count.visit('birdle')
+      for (const kind of ['birdle', 'list', 'birdle', 'card', 'birdle'] as const)
+        count.page(kind)
+      pass(5000)
+
+      expect(said()).toEqual([visit, puzzle])
+    })
+
+    it('waits with the visit while the page has not been seen, and is sent when Birdle is what is shown then', () => {
+      const { count, said, show } = browse({ visible: false })
+
+      count.visit('birdle')
+      count.page('birdle')
+      expect(said()).toEqual([])
+
+      show()
+      expect(said()).toEqual([visit, puzzle])
+    })
+
+    it('is not sent for a hidden page that has left Birdle by the time it is seen, until Birdle is opened again', () => {
+      const { count, said, show, pass } = browse({ visible: false })
+
+      count.visit('list')
+      count.page('birdle')
+      count.page('list')
+      show()
+      expect(said()).toEqual([visit])
+
+      count.page('birdle')
+      pass(2000)
+      expect(said()).toEqual([visit, puzzle])
+    })
+
+    it('is sent when a page that was opened unseen is first looked at on Birdle, without a site: the page loaded elsewhere', () => {
+      const { count, said, show } = browse({ visible: false, referrer: 'https://www.example.com/a' })
+
+      count.visit('list')
+      count.page('birdle')
+      show()
+
+      expect(said()).toEqual([`${visit} r=https://www.example.com`, puzzle])
+    })
+
+    it('is nothing a card opened over another page brings: only the router\'s arrival at Birdle is', () => {
+      const { count, said, pass } = browse()
+
+      count.visit('card')
+      for (const kind of ['card', 'list', 'rulings', 'card', 'card', 'list'] as const)
+        count.page(kind)
+      pass(5000)
+
+      expect(said()).toEqual([visit])
+    })
+  })
+
+  // Of a game the service is handed the number of a guess, whether it solved the puzzle, and how
+  // a game ended that no guess solved. It writes the names; nothing of the bird or the day can be in them.
+  describe('a game of Birdle', () => {
+    it('names a guess by its number and by whether it solved the puzzle, as an event at the visits address', () => {
+      const { count, said, pass } = browse()
+
+      count.visit('birdle')
+      pass(2000)
+      count.guessed(1, false)
+      count.guessed(2, false)
+      count.guessed(3, true)
+
+      expect(said().slice(2))
+        .toEqual([told('birdle-try-1-unsuccessful'), told('birdle-try-2-unsuccessful'), told('birdle-try-3-successful')])
+    })
+
+    it('names a game that ran out of guesses and a game that was given up, and has no name for a solved one', () => {
+      const { count, said, pass } = browse()
+
+      count.visit('birdle')
+      pass(2000)
+      count.ended('lost')
+      count.ended('gave')
+      count.ended('won' as GameEnd)
+
+      expect(said().slice(2)).toEqual([told('birdle-out-of-tries'), told('birdle-gave-up')])
+    })
+
+    it('has both names for every number up to the game\'s limit, and they are the names that were asked for', () => {
+      const { count, sent, pass } = browse()
+
+      count.visit('list')
+      pass(2000)
+      for (const number of NUMBERS)
+        for (const solved of [false, true]) {
+          count.guessed(number, solved)
+          pass(2000)
+        }
+
+      expect(sent.slice(1).map(({ fields }) => fields.p)).toEqual(TRIES)
+      expect(TRIES.length).toBe(2 * GUESS_LIMIT)
+      expect(TRIES.slice(0, 6)).toEqual([
+        'birdle-try-1-unsuccessful', 'birdle-try-1-successful', 'birdle-try-2-unsuccessful', 'birdle-try-2-successful',
+        'birdle-try-3-unsuccessful', 'birdle-try-3-successful',
+      ])
+    })
+
+    it('sends nothing for a number that is no whole number from 1 to the limit', () => {
+      const { count, sent, pass } = browse()
+      count.visit('birdle')
+      pass(2000)
+      const before = sent.length
+
+      const none = [0, -1, 1.5, GUESS_LIMIT + 0.5, GUESS_LIMIT + 1, GUESS_LIMIT * 2, 1700, NaN, Infinity, -Infinity,
+        '3' as unknown as number, [3] as unknown as number, null as unknown as number, undefined as unknown as number]
+      for (const number of none)
+        for (const solved of [false, true]) {
+          count.guessed(number, solved)
+          pass(2000)
+        }
+
+      expect(sent.length).toBe(before)
+    })
+
+    it('sends nothing for an end it has no name for', () => {
+      const { count, sent, pass } = browse()
+      count.visit('birdle')
+      pass(2000)
+      const before = sent.length
+
+      for (const how of ['won', 'finish', 'start', 'toString', 'constructor', '__proto__', '', 'gave-up', 'LOST', 12, null, undefined]) {
+        count.ended(how as GameEnd)
+        pass(2000)
+      }
+
+      expect(sent.length).toBe(before)
+    })
+
+    it('calls a guess successful only when it is told so in so many words', () => {
+      const { count, sent, pass } = browse()
+      count.visit('list')
+      pass(2000)
+
+      for (const solved of ['won', 1, {}, 'false']) {
+        count.guessed(2, solved as unknown as boolean)
+        pass(2000)
+      }
+
+      expect(sent.slice(1).map(({ fields }) => fields.p)).toEqual(new Array(4).fill('birdle-try-2-unsuccessful'))
+    })
+
+    it('goes to the visits address with a views address set too, and nothing of it to the views address', () => {
+      const { count, sent, pass } = browse({ views: VIEWS })
+
+      count.visit('birdle')
+      pass(2000)
+      count.guessed(GUESS_LIMIT, false)
+      count.ended('lost')
+      count.ended('gave')
+      pass(2000)
+
+      expect(sent.map(({ to, fields }) => `${to} ${fields.p}`)).toEqual([
+        `${VISITS} /`, `${VISITS} /birdle`, `${VIEWS} wingsearch-view-birdle`,
+        `${VISITS} birdle-try-${GUESS_LIMIT}-unsuccessful`, `${VISITS} birdle-out-of-tries`, `${VISITS} birdle-gave-up`,
+      ])
+    })
+
+    it('names no site: where the visitor came from goes with the two paths alone', () => {
+      const { count, sent, pass } = browse({ referrer: 'https://www.example.com/a' })
+
+      count.visit('birdle')
+      pass(2000)
+      count.guessed(1, true)
+      count.ended('gave')
+
+      expect(sent.map(({ fields }) => fields.r)).toEqual(['https://www.example.com', 'https://www.example.com', undefined, undefined])
+    })
+
+    it('is told while the page is out of sight, once the page has been seen: the visit was counted', () => {
+      const { count, said, show, pass } = browse()
+
+      count.visit('birdle')
+      pass(2000)
+      show(false)
+      count.guessed(4, false)
+      count.ended('gave')
+
+      expect(said().slice(2)).toEqual([told('birdle-try-4-unsuccessful'), told('birdle-gave-up')])
+    })
+
+    it('is told nothing of on a page that has never been in sight, and nothing of it later: there is no visit to go with', () => {
+      const { count, said, show } = browse({ visible: false })
+
+      count.visit('birdle')
+      count.guessed(1, false)
+      count.guessed(2, true)
+      count.ended('gave')
+      expect(said()).toEqual([])
+
+      show()
+      expect(said()).toEqual([visit, puzzle])
+    })
+
+    it('sends the last wrong guess and the end it brings as two requests, the guess first', () => {
+      const { count, said, pass } = browse()
+
+      count.visit('birdle')
+      pass(2000)
+      count.guessed(GUESS_LIMIT, false)
+      count.ended('lost')
+
+      expect(said().slice(2)).toEqual([told(`birdle-try-${GUESS_LIMIT}-unsuccessful`), told('birdle-out-of-tries')])
+    })
+  })
+
+  // The complete list. Whatever the service is handed, by the page or by anything else, a name it
+  // sends is one of these: the two paths, two names for each number of a guess, the two ends. The
+  // list is made from the game's limit, so a game of more guesses has more names and a test that
+  // still holds.
+  describe('everything that can ever be sent', () => {
+    /** Hands the service everything, sensible and not, and returns what left. */
+    function everything(views: string) {
+      const all: Sent[] = []
+      for (const kind of ['list', 'card', 'rulings', 'birdle'] as const)
+        for (const referrer of ['', `https://www.example.com/${WORD}`]) {
+          const { count, sent, pass } = browse({ views, referrer, address: WORDY })
+          count.visit(kind)
+          for (const next of ['card', 'birdle', 'list', 'rulings', 'birdle', 'card', kind] as const) {
+            count.page(next)
+            pass(2000)
+          }
+          for (let number = -3; number <= GUESS_LIMIT + 5; number += 0.5)
+            for (const solved of [false, true]) {
+              count.guessed(number, solved)
+              pass(2000)
+            }
+          for (const number of [1700, 20261209, NaN, Infinity, '2' as unknown as number])
+            count.guessed(number, true)
+          for (const how of ['lost', 'gave', 'won', 'start', 'finish', WORD, '8', 'constructor']) {
+            count.ended(how as GameEnd)
+            pass(2000)
+          }
+          all.push(...sent)
+        }
+      return all
+    }
+
+    it('is the two paths, two names for each number of a guess and the two ends, at the visits address', () => {
+      for (const views of ['', VIEWS]) {
+        const names = everything(views).filter(({ to }) => to === VISITS).map(({ fields }) => fields.p)
+
+        expect([...new Set(names)].sort()).withContext(views).toEqual([...EVERY_NAME].sort())
+      }
+      expect(EVERY_NAME.length).toBe(2 + 2 * GUESS_LIMIT + 2)
+      expect(new Set(EVERY_NAME).size).toBe(EVERY_NAME.length)
+    })
+
+    it('is one of four views at the views address, and nothing at all there without one', () => {
+      expect(everything('').filter(({ to }) => to !== VISITS)).toEqual([])
+      const sent = everything(VIEWS)
+      expect([...new Set(sent.map(({ to }) => to))].sort()).toEqual([VIEWS, VISITS].sort())
+      expect([...new Set(sent.filter(({ to }) => to === VIEWS).map(({ fields }) => fields.p))].sort()).toEqual([...EVERY_VIEW].sort())
+    })
+
+    it('marks every name but the two paths as an event, and names a site with the paths alone', () => {
+      for (const { fields } of everything(VIEWS)) {
+        expect(fields.e).withContext(fields.p).toBe(fields.p.startsWith('/') ? undefined : 'true')
+        if (fields.r)
+          expect(['/', '/birdle']).withContext(fields.r).toContain(fields.p)
+        expect(Object.keys(fields).filter(name => !['p', 'r', 'e'].includes(name))).toEqual([])
+      }
+    })
+
+    // A puzzle's number, a day and a card's number are all digits. The one number a name can
+    // hold is the number of the guess it was handed, which is at most the game's limit.
+    it('holds no digit in any name but the number of the guess, which is the number the service was handed', () => {
+      const { count, sent, pass } = browse({ views: VIEWS })
+      count.visit('birdle')
+      pass(2000)
+      for (const number of NUMBERS)
+        for (const solved of [false, true]) {
+          const before = sent.length
+          count.guessed(number, solved)
+          pass(2000)
+          expect(sent.slice(before).map(({ fields }) => fields.p.replace(/\D/g, ''))).toEqual([String(number)])
+        }
+
+      for (const { fields: { p } } of everything(VIEWS)) {
+        const digits = p.replace(/\D/g, '')
+        if (/^birdle-try-/.test(p)) {
+          expect(p).toMatch(/^birdle-try-[1-9][0-9]*-(un)?successful$/)
+          expect(Number(digits)).withContext(p).toBeGreaterThanOrEqual(1)
+          expect(Number(digits)).withContext(p).toBeLessThanOrEqual(GUESS_LIMIT)
+        } else {
+          expect(digits).withContext(p).toBe('')
+        }
+      }
+    })
+
+    it('holds nothing of the page\'s address or of the page the visitor came from in any request', () => {
+      for (const { url, init } of everything(VIEWS)) {
+        expect(url).not.toContain(WORD)
+        expect(JSON.stringify(init)).not.toContain(WORD)
+      }
     })
   })
 
@@ -542,8 +919,11 @@ describe('CountService', () => {
       show()
       for (const kind of ['card', 'list', 'rulings', 'birdle', 'list', 'card', 'card', 'card'] as const)
         count.page(kind)
-      count.birdle('start', 3)
-      count.birdle('finish', 3)
+      pass(10000)
+      count.guessed(1, false)
+      count.guessed(2, true)
+      count.ended('lost')
+      count.ended('gave')
       pass(10000)
 
       // No cookie, no storage, no title, no path, search or fragment of the address: none was asked for, and nothing was set.
@@ -568,12 +948,15 @@ describe('CountService', () => {
         count.page(pageKind(url))
       pass(10000)
 
-      expect(sent.length).toBe(6)
+      // The visit, five views and Birdle's own line.
+      expect(sent.length).toBe(7)
       for (const { url, init } of sent) {
         expect(url).not.toContain(WORD)
         expect(JSON.stringify(init)).not.toContain(WORD)
       }
       expect(sent[0].fields).toEqual({ p: '/', r: 'https://www.example.com' })
+      // The page did not load on Birdle: its line names no site.
+      expect(sent.filter(({ fields }) => fields.p === '/birdle').map(({ fields }) => fields)).toEqual([{ p: '/birdle' }])
     })
   })
 })
@@ -655,49 +1038,72 @@ describe('where the counts go', () => {
     const asked = spyOn(window, 'fetch')
 
     const count = TestBed.inject(CountService)
-    count.visit('list')
+    count.visit('birdle')
     count.page('card')
-    count.birdle('start', 3)
+    count.guessed(3, true)
+    count.ended('gave')
 
     expect(asked).not.toHaveBeenCalled()
   })
 })
 
 describe('what the pages say about the count', () => {
-  const said = (countsVisits: boolean, countsViews: boolean) =>
-    countLine({ countsVisits, countsViews } as CountService, text => `<${text}>`)
+  const said = (countsVisits: boolean, countsViews: boolean, translate = (text: string) => `<${text}>`) =>
+    countLines({ countsVisits, countsViews } as CountService, translate)
+  const texts = (countsVisits: boolean, countsViews: boolean, translate?: (text: string) => string) =>
+    said(countsVisits, countsViews, translate).map(({ text }) => text)
+  const puzzleLine = COUNT_WORDS.puzzle.replace('{name}', 'Birdle')
 
-  it('is nothing where nothing is counted', () => {
-    expect(said(false, false)).toBe('')
+  it('is nothing where nothing is counted, whatever the views address says', () => {
+    expect(said(false, false)).toEqual([])
+    expect(said(false, true)).toEqual([])
   })
 
-  it('is the sentence about visits where visits are counted, through the translation', () => {
-    expect(said(true, false)).toBe(`<${COUNT_WORDS.visits}>`)
+  it('is the sentence about visits and the sentence about Birdle where visits are counted, each through the translation', () => {
+    expect(texts(true, false)).toEqual([`<${COUNT_WORDS.visits}>`, `<${puzzleLine}>`])
   })
 
-  it('adds the sentence about pages and Birdle only where views are counted', () => {
-    const views = 'It also counts the kind of page you open and each Birdle game started and finished.'
-    expect(said(true, true)).toBe(`<${COUNT_WORDS.visits}> <${views}>`)
+  it('adds the sentence about kinds of pages only where views are counted, between the two', () => {
+    expect(texts(true, true)).toEqual([`<${COUNT_WORDS.visits}>`, `<${COUNT_WORDS.views}>`, `<${puzzleLine}>`])
   })
 
   // Birdle is a name: no row of the sheets spells it, and the sentence has a place for it.
   it('puts the puzzle\'s name in after the translation', () => {
-    const german = (text: string) => text === COUNT_WORDS.views ? 'Auch die Art der Seite und jede {name}-Partie.' : text
-    expect(countLine({ countsVisits: true, countsViews: true } as CountService, german))
-      .toBe(`${COUNT_WORDS.visits} Auch die Art der Seite und jede Birdle-Partie.`)
+    const german = (text: string) => text === COUNT_WORDS.puzzle ? 'Ein Besuch bei {name} wird eigens gezählt.' : text
+    expect(texts(true, false, german)).toEqual([COUNT_WORDS.visits, 'Ein Besuch bei Birdle wird eigens gezählt.'])
   })
 
   it('does not use a translation that has lost the place of the name: it would not say whose games are counted', () => {
-    const lost = (text: string) => text === COUNT_WORDS.views ? 'Auch die Art der Seite und jede Partie.' : text
-    expect(countLine({ countsVisits: true, countsViews: true } as CountService, lost))
-      .toBe(`${COUNT_WORDS.visits} ${COUNT_WORDS.views.replace('{name}', 'Birdle')}`)
+    const lost = (text: string) => text === COUNT_WORDS.puzzle ? 'Ein Besuch wird eigens gezählt.' : text
+    expect(said(true, false, lost)).toEqual([{ text: COUNT_WORDS.visits, english: true }, { text: puzzleLine, english: true }])
+  })
+
+  it('says of each sentence whether it is the English one: a language can have one and lack another', () => {
+    const some = (text: string) => text === COUNT_WORDS.visits ? 'Jeder Besuch wird gezählt.' : text
+    expect(said(true, true, some)).toEqual([
+      { text: 'Jeder Besuch wird gezählt.', english: false },
+      { text: COUNT_WORDS.views, english: true },
+      { text: puzzleLine, english: true },
+    ])
+    const all = (text: string) => `${text.replace('{name}', '«{name}»')} (übersetzt)`
+    expect(said(true, true, all).map(({ english }) => english)).toEqual([false, false, false])
+    expect(texts(true, false, all)[1]).toContain('«Birdle»')
   })
 
   it('holds the sentences whole', () => {
     expect(COUNT_WORDS).toEqual({
       heading: 'May Google Analytics count your visit too?',
       visits: 'Every visit is counted without cookies by GoatCounter: the site you came from and your country.',
-      views: 'It also counts the kind of page you open and each {name} game started and finished.',
+      views: 'It also counts the kind of page you open.',
+      puzzle: 'A visit to {name}, a game\'s guesses and how it ends are counted too.',
     })
+  })
+
+  // What the counter makes of a name it is sent twice by one visitor is the counter's: a page
+  // says "counted" and never how often.
+  it('promises of a guess no more than that it is counted: no sentence says every guess or each guess', () => {
+    for (const sentence of [COUNT_WORDS.visits, COUNT_WORDS.views, COUNT_WORDS.puzzle])
+      expect(sentence).not.toMatch(/\b(every|each|all)\b[^.]*\bguess/i)
+    expect(COUNT_WORDS.puzzle).not.toMatch(/\b(every|each|all)\b/i)
   })
 })

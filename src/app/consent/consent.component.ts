@@ -1,6 +1,6 @@
 import { Component, EventEmitter, Output, inject } from '@angular/core'
 import { AnalyticsService } from '../analytics.service'
-import { COUNT_WORDS, CountService, countLine } from '../count.service'
+import { COUNT_WORDS, CountSentence, CountService, countLines } from '../count.service'
 import { DEFAULT_LANGUAGE } from '../store/languages'
 import { TranslatePipe, phrase } from '../translate.pipe'
 
@@ -43,14 +43,13 @@ export class ConsentComponent {
     return this.count.countsVisits
   }
 
-  /** What is counted whatever the answer, or nothing where nothing is. */
-  counted(): string {
-    return countLine(this.count, text => this.t(text))
-  }
-
-  /** Whether that line is English inside another language: each of its sentences came out as the English one. */
-  countedInEnglish(): boolean {
-    return this.elsewhere() && this.counted() === countLine(this.count, text => text)
+  /**
+   * What is counted whatever the answer, sentence by sentence, or nothing where nothing is. Each
+   * sentence says for itself whether it is English inside another language.
+   */
+  counted(): CountSentence[] {
+    const elsewhere = this.elsewhere()
+    return countLines(this.count, text => this.t(text)).map(({ text, english }) => ({ text, english: elsewhere && english }))
   }
 
   /** Whether a text of the question is shown in English inside another language. */
