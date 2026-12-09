@@ -254,6 +254,8 @@ the sentence about the beak on a bird's page and not on a hummingbird's),
 the credits list,
 whose rows say the same,
 the printed beak direction on a card that shows a plate,
+the beak icon of a page's card that shows none,
+for every bird and so for every mark the card data has,
 and that a card subscribes to the chosen pack once;
 `search.component.spec.ts` covers the "Bird display" select that offers them,
 and `src/app/search/asset-pack-dialog/asset-pack-dialog.component.spec.ts` the note that opens when a pack is chosen there.
@@ -6066,12 +6068,11 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and the credit under the page's plate says so in words.
   **That sentence of the credit was written for a visitor who has chosen the plates, and the page's plate is shown to every visitor.**
   The card of a visitor who has not chosen them shows no plate, so it has the beak icon a card on its page always had, under the eggs, and that icon is drawn for a beak that faces left, right or both.
-  On the pages of 22 birds that have a plate the card then draws no beak icon (counted on 8 Dec 2026:
-  the 21 whose beak faces neither way,
-  and the Great Crested Grebe,
-  whose `LL` that icon's function does not know),
+  On the pages of 21 birds that have a plate the card then draws no beak icon (counted on 8 Dec 2026: the birds with a plate whose beak faces neither way),
   and the credit's "The beak icon shows the printed direction." speaks of an icon that is not there;
   the direction is under the fold "The card in words".
+  The Great Crested Grebe's page is not one of them: its mark, `LL`, counts as facing left and only left (`LeftBeakDirections`), and its card draws the icon that faces left.
+  It was a twenty-second until that icon's function, `getBeakDirectionIcon()`, gave what `beakDirectionIcons()` gives everywhere else: it read a table of its own, which had no `LL`.
   The sentence is a row of the translators' sheets and was left as it is: what it should say is for the site's owner to rule.
   `e2e/display-and-plate.spec.ts` holds what the page does meanwhile.
   It is not under the eggs,
