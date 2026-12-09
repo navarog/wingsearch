@@ -5437,7 +5437,8 @@ over the points under it,
 and what the column still cannot hold leaves the card at its lower edge.
 Until December 2026 the condition was also the one text of a card that was not fitted at all.
 A whole line of it lay on the points on eleven cards in three languages,
-in every place a card is drawn (the Dutch Forest, Grassland and Wetland Ranger, the Ukrainian Forest, Grassland and Wetland Data Analyst, five Japanese cards),
+on the card's own page (the Dutch Forest, Grassland and Wetland Ranger, the Ukrainian Forest, Grassland and Wetland Data Analyst, five Japanese cards),
+and on the Ukrainian and the Japanese ones wherever else the card is drawn,
 a scoring line of the Japanese Cartographer left the card,
 and on nine English tiles of the list the share of cards stood under the card's edge,
 where the tile cuts it off.
@@ -5456,7 +5457,7 @@ A bonus card's condition gives way first, then its share of cards, its explanati
 The scoring lines are in that order because the Japanese Cartographer needs them: its three scoring lines alone are taller than the room a card has for them.
 A text is made smaller only as far as that helps the column, so a text that cannot help (a condition whose box is already at its least height) keeps its size.
 **A card that holds its texts is left exactly as the texts' own fits leave it**,
-which is every English card in every place but those nine tiles,
+which at the two sizes the tests open is every English card in every place but those nine tiles,
 whose explanation is now smaller so that the share of cards is on the card.
 `REACH` is what sees to that:
 the English Forest,
@@ -5485,6 +5486,7 @@ and [e2e/room-on-a-bonus-card.spec.ts](e2e/room-on-a-bonus-card.spec.ts) reads e
 **Left as it is:** a card can still be too full at its least sizes at a width the tests do not open.
 A sweep at 320, 768, 1000 and 1920px (9 Dec 2026) found seventeen such cards at 768 and 1000px, none English and none that the site before the fit did not have there (`e2e/README.md` names them).
 Most are an explanation that is too long at 7px for its box on the smallest cards the site draws, and that is the explanation's own fit, which the column does not change.
+At those widths the fit also moves sixteen English cards that it leaves alone at the two sizes (`e2e/README.md` names them too).
 
 The detail views are off measured heights too.
 In the bonus card's dialog the card wrapper's radius is `clamp(9.75px, 1.365vw, 15.6px)` (2.5% of a card that is `35vw * 1.56` clamped the way its width is;

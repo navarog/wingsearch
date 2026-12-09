@@ -1025,6 +1025,14 @@ It cannot see the letters themselves,
 so a descender that touches a capital inside less than half a box passes,
 it does not say that a text a tile cuts off is cut (such a text is outside the card, and is counted for that),
 and it does not say that a text is too small to read.
+By the pixels of each text photographed alone (looked at once, on 9 Dec 2026, on the cards' own pages in every language) the fitted cards have one such place:
+on the Polish Forest,
+Grassland and Wetland Ranger the foot of a `p` in the condition's last line touches the first scoring line,
+as it did before the condition was fitted.
+And it reads a card's own texts and nothing of the page around the card:
+a bonus card's dialog draws its heading "Official rulings" over the share of cards of a card that has rulings and no appendix entry (the English Bird Bander is one),
+as it did before,
+and the spec does not see that.
 On the site as it was before the condition was fitted the spec is red in every language:
 for a line of the condition on the points of eleven cards,
 the Dutch Forest,
@@ -1085,6 +1093,12 @@ in a row at 768px and in the list and on a bird's page at 1000px;
 and in the list at 1000px the Danish Site Selection Expert's explanation,
 the last text of its card,
 3.5px under the card's edge.
+At those widths the fit moves English cards that it leaves alone at the two sizes:
+the tiles of the three Rangers and the three Population Monitors at 768 and 1000px and the Population Monitors' own pages at 320px,
+whose share of cards left the card before,
+and the Photographer on a bird's page at 768px,
+whose explanation ended in its share of cards.
+On the Rangers' tiles at 1000px the condition is 11px where the stylesheet asks for 12px.
 
 [de-bonus-cards.spec.ts](de-bonus-cards.spec.ts) opens three bonus cards of the Asia expansion in German,
 each from the list and at its own address:
