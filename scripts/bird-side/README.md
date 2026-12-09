@@ -160,8 +160,12 @@ reads everything that is about to be committed beside the pinned articles.
 - **Wikipedia's words**, in the marked blocks of a page and nowhere else: CC BY-SA 4.0, credited on the
   page with the article, its revision and the licence's address.
 - **Wikidata**: CC0.
-- **The books** and the pictures cut from their pages are in the public domain; `build/tools/works.json`
-  and `build/figures/figures-made.json` give the ground for each, and a page says it in its sources.
+- **The books** and the pictures cut from their pages are in the public domain; `build/tools/works.json`,
+  the records of `build/tools/in/works/` (one file a book, for books that `works.json` does not hold;
+  not every one of them is quoted by a page) and
+  `build/figures/figures-made.json` give the ground for each, and a page says it in its sources.
+  The front README names every book a page quotes, and `test/bird-side-books.test.mjs` holds its list
+  to the pages' own Sources and each book to its record.
 - **The food icons** are from the game-icons collection, by Delapouite and Lorc, under CC BY 3.0.
   `build/page/icons.json` names each icon's author and address, `game-icons-license.txt` is the
   collection's own licence file as it was fetched, and a page draws each icon's path unchanged and

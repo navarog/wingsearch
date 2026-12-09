@@ -620,6 +620,17 @@ And it holds the room the page keeps for a plate's credit above the part to the 
 the checks that need the pinned sources,
 and is skipped without `BIRD_SIDE_SOURCES`:
 the workflow has no pinned source and never runs it.
+`test/bird-side-books.test.mjs` holds the old books the part quotes to the two texts that name them:
+every book that a served page names in its Sources is in the front README's list,
+with its writer,
+its title,
+its town and its years,
+the list names no book that no page quotes,
+every such book has its record in the build,
+in `build/tools/works.json` or as a file of `build/tools/in/works/`,
+and the guide of `scripts/bird-side` names both places;
+it tries its reading on the list without each of its titles,
+with a book more and on a line of Sources that it cannot read.
 `tools/card-pages/bird-side.test.mjs`,
 part of `npm run test:pages`,
 holds the build to serving the repository's files of the part byte for byte,
@@ -1376,6 +1387,14 @@ On master the `deploy` job runs as soon as the build job,
 the job `bird-pages` and every shard have passed,
 so **a push to master goes live some minutes later** (the build job, then the slowest shard, which is expected to take 9 to 14 minutes, then the deploy):
 nothing in the workflow waits for an approval.
+**Those times are for jobs that run side by side.**
+Once the build job has passed,
+the run of a pull request has 40 jobs that want a machine at once,
+the 38 shards,
+the job `bird-pages` and the visual comparison,
+where it had 20 with nineteen shards,
+and a push to master has 39.
+Whether GitHub gives this repository that many machines at once was not checked: where it gives fewer, shards wait for a machine and the deploy comes that much later.
 Each of the ten master pushes of 3 Dec 2026 was live two to four minutes after the push, when the build job, which then held the browser tests too, took at most 3 min 30 s.
 The `deploy` job deploys to the `github-pages` environment; a required reviewer on that environment would add a wait, but that is a repository setting the workflow cannot show (not checked).
 Every run also uploads the built site as a downloadable artifact for local inspection.
@@ -3642,6 +3661,9 @@ The pages come in batches, and nothing here is written for a number of them: a t
   and requires each refusal.
   **Never write a sentence about a bird into a template, a stylesheet, TypeScript, a bird's file or a language file**: it is changed in the build, where the sources are, read again, and taken in.
   [scripts/bird-side/README.md](scripts/bird-side/README.md) has the files, the tools and the licences.
+  **A batch whose pages quote a book that no page quoted before brings that book into the front README's list**,
+  which is written by hand and which a take-in does not write:
+  `test/bird-side-books.test.mjs` fails until the list names the book as the pages' Sources give it.
 - **Every statement has its record, and that is the rule of the part.**
   `scripts/bird-side/record/facts/<bird>.tsv` has a line for every statement and thing it rests on, and `record/texts/<bird>.tsv` one for every other text that is not a fixed word.
   `scripts/bird-side/check.py` reads what the site serves and fails on a statement without a line,
