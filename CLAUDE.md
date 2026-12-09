@@ -348,7 +348,7 @@ and it holds the table of `i18n/README.md` that tells translators where the rows
 and the language file made from it,
 to having each key once and every row the chips of a sentence read (see "Internationalization").
 `test/data-corrections.test.mjs` holds the points of the bonus cards that were read on a printed card to that card,
-and the points of one bird to a number that was read on no printed card,
+and five birds to a value that was read on no printed card (the points of one, and a habitat, a food cost or a facing of four others),
 and says in its comments where each was read.
 Photographer pays 6 points for 6+ birds:
 the data said 7 from 2020 to December 2026,
@@ -367,7 +367,7 @@ The German and the Lithuanian Photographer said 4 and 7 points until December 20
 and the test holds each to the 3 and 6 it says since:
 a script wrote the English card's numbers into the two lines,
 and no printed German or Lithuanian card was read (see "Internationalization").
-The bird is Horsfield's Bushlark (card 297),
+The bird with the points is Horsfield's Bushlark (card 297),
 which the test holds to 3 points:
 a visitor reported 3 where the data said 2,
 the Wingspan Wiki's page for the card says 3,
@@ -376,6 +376,16 @@ from January to October 2025,
 until a spreadsheet that was brought in whole put the 2 back,
 which stood until December 2026.
 The printed card itself was not read, and the test's comment says so.
+The four others are held to the value the data had until that spreadsheet came,
+which is also the value on the Wingspan Wiki's page for each card:
+the Green Bee-Eater (card 398) lives in forest and grassland and not in wetland,
+the Eurasian Hobby (card 111) costs one food,
+an invertebrate or a rodent,
+and not one of each,
+the Purple Martin (card 192) faces left,
+and Gould's Finch (card 289) faces right.
+The data said the other value of each from October 2025 to December 2026.
+No printed card was read for any of the four, and the test's comments say so.
 `test/aligned-with-english.test.mjs` holds the record of the translated lines whose numbers a script set to the English card's,
 `i18n/aligned-with-english.json` (see "Internationalization"):
 the record names exactly the lines that are aligned,
@@ -511,7 +521,10 @@ a credit under a licence names one the site owner allowed,
 the address of its text and whom the page says to name,
 a person whom a record's own quotes name as the maker of the picture,
 with life dates,
-is counted in its ground,
+has a year of death in that record,
+the line about the artist ground names who died last of those the credit says drew the plate,
+in the records and in the site's file,
+and this file names the one plate whose record has a later year for someone that line does not count,
 a plate from a book that prints neither name of its card has a line that says what ties it to the bird,
 and quotes the name where the line says so,
 a file of Wikimedia Commons that was found later by the bird's name quotes the words of its own page that give the card's scientific name,
@@ -537,6 +550,8 @@ It also runs `scripts/plates/import-plates.py`,
 which is the rule:
 on the committed record,
 on records changed so that each rule in turn is broken (the message has to name the field),
+on the Southern Rough-Winged Swallow's record with the author of its book in the line about the ground,
+which is refused,
 on a record whose credit is changed to "artist not named",
 which is refused without the quoted lettering of its plate and beside the ground that rests on the artist and taken otherwise,
 on a record of a book whose only ground would be the words "No Known Copyright Issues",
@@ -1192,6 +1207,25 @@ the way Back and Forward go on to it,
 and the same page in a window made another size.
 Its head says what was measured to be the same on that road as on a page loaded for every look, and a test takes it for nothing else.
 `e2e/readable-text.spec.ts` holds the page's own text to 4.5 to 1 against its ground (see "Grey text, and what switched off looks like").
+`e2e/bonus-card-cross.spec.ts` holds the cross that closes a bonus card,
+from the pixels a browser paints (the same section):
+the cross to 3 to 1 on its disc,
+and the disc,
+by its face or by its rim,
+to 3 to 1 on every pixel round it,
+with the list behind it at its top,
+at a card's coloured band and at the background between two rows of cards;
+what the keyboard shows on it;
+the cross and the disc held to the same 3 to 1 under the pointer and under a press;
+its size and its name;
+a press at its middle on a first visit at 1280,
+1000 and 390px;
+the disc whole above the card on a phone 320,
+360 and 390px wide,
+as the card opens and with the card scrolled under the disc,
+by its pixels and by what every point of it takes of a press;
+and the two other crosses that close a dialog,
+each on a ground of its own.
 `e2e/fan-art-filter.spec.ts` reads the flag of the Fan Art Pack filter and holds the build to the state it says (see "The Fan Art Pack").
 Hidden:
 the open panel has no switch,
@@ -3333,7 +3367,7 @@ A bonus card keeps its dialog.
   no power reached past its band,
   and the smallest letters were 10px (Japanese and Portuguese, on a phone 320px wide).
   `e2e/every-card.spec.ts` holds every bird's row to saying what its drawn card says.
-- **Under the fold, 40 birds have a line about another beak** (`app-pack-beak`, [src/app/bird-card/pack-beak/](src/app/bird-card/pack-beak/)).
+- **Under the fold, 39 birds have a line about another beak** (`app-pack-beak`, [src/app/bird-card/pack-beak/](src/app/bird-card/pack-beak/)).
   The Fan Art Pack's card of those birds has a beak that counts another way than the card's own (see "The Fan Art Pack"),
   and the page says so where it tells the card's facts:
   "Beak direction",
@@ -3360,7 +3394,10 @@ A bonus card keeps its dialog.
   The bar closes nothing: it tells the page that the cross was pressed (`left`), and the page leaves the card (see "Leaving a card").
   The cross is a box of 48px above 760px and of 44px up to there, where the bar is 48px tall, and takes touches over Material's 48px either way.
   Its middle is where the close icon had its middle at every width, and the bar is as tall as it was with two controls (52px, and 48px up to 760px).
-  `styles.scss` trims the corner button of the bonus card's dialog to 40px below 600px and leaves the page's bar out of that rule (`:not(.card-page-panel)`): it used to trim the bar's button too.
+  The cross in the corner of a bonus card's dialog is sized by that dialog's own stylesheet (see "Grey text, and what switched off looks like"):
+  `styles.scss` used to trim every icon button of a card's dialog to 40px below 600px,
+  the bar's too at first,
+  and has no such rule now.
   The bar had a way back in words at its left end ("All cards", "Back to the question", "Back to Birdle"); it is gone, and the card's name, when the bar shows it, begins at the bar's left edge.
   `Back to the question` is still a row of the `Other` sheets, and no page shows it.
 - **The bar names the card only while the page's heading is out of view.**
@@ -4737,7 +4774,46 @@ So:
   the cookie question.
   The power in words on a bird's page is on no picture: it is the last row under the fold, on the tiles' paper whatever its kind, and is held to the line like any other text.
   The footer's text is not looked at.
-  Two places are known to be under 3 to 1 and are left as they are: the site's name over the background, and the white cross that closes a bonus card.
+  One place is known to be under 3 to 1 and is left as it is: the site's name over the background.
+- **The cross that closes a bonus card has a ground of its own, because the dialog has none.**
+  A bonus card's dialog has no surface,
+  so its cross stands on whatever lies behind the dialog:
+  the dimmed list,
+  a card's coloured band,
+  the site's background,
+  and on a desktop the corner of the carousel's title.
+  It was white at half strength: 1.54 to 1 over the dimmed search panel on a phone, and 1.04 to 1 where it lay over the carousel's title.
+  What can lie there runs from black to that title's paper with every brightness between, so no one colour is 3 to 1 on all of it.
+  The cross is white on a dark disc, which is the button itself (15 to 1, whatever is behind), and the disc has a white rim of 2px.
+  Where the ground is light the disc's face stands out from it by 3 to 1 or more,
+  and where it is dark the rim does;
+  the face alone on a dark ground is under 3 to 1,
+  and so is the rim alone on a light one.
+  That covers a ground of any brightness for as long as the face's luminance is 0.066 or less,
+  so the dialog's stylesheet also sets how strong the layer is that Material lays over a button under the pointer,
+  the keyboard and a press.
+  Under a press, the strongest of the three, the cross is 9.8 to 1 on the face and the disc 3.15 to 1 on the grey that suits it least.
+  The disc is 48px where it was,
+  and 44px below 600px,
+  2px from the window's corner,
+  where the box was 40px;
+  it is above the card (`z-index`),
+  which it reaches a few pixels into on a screen narrower than about 360px,
+  and whose edge passes under it once the card is scrolled,
+  on every phone from 320 to 390px wide (7px of the disc at 390px).
+  The keyboard shows on it as a rim of 5px, drawn inside the disc, so that the pane cannot cut it off.
+  `e2e/bonus-card-cross.spec.ts` reads these from the pixels:
+  the cross on its disc and the disc on what lies round it,
+  left alone,
+  under the pointer,
+  under a press and with the keyboard on it,
+  and the disc whole above the card.
+  Of its size it holds 42px or more each way, inside the window.
+  Of the site's other dialogs two draw a cross,
+  each on a ground of its own:
+  the rules question page (the same symbol, `#666666` on the page's paper, 5.3 to 1) and a bird's page (a character in the page's ink on its bar, 9.2 to 1);
+  the others close with the word "Close",
+  and the same spec holds the two.
 - **The reader follows a text's ancestors only.**
   A ground that something else darkens (the layer Material lays over a chip with the keyboard on it, the shadow of an open list) is not seen; for such a place look at the pixels.
 
@@ -5649,7 +5725,7 @@ Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
 - The filter (`query.fanArt`) narrows to those birds and is a bird property like the nest: bonus cards pass, hummingbirds do not.
   Unlike the sets it is **not** kept in a cookie, because it narrows rather than describing a collection, and Reset clears it.
   `displayedStats.fanArtCards` is the count on its toggle.
-- A bird's page shows both beak directions where they score differently: 40 birds, judged by left/right the way the beak filter reads a card, so the Great Crested Grebe's `LL` → `L` does not count.
+- A bird's page shows both beak directions where they score differently: 39 birds, judged by left/right the way the beak filter reads a card, so the Great Crested Grebe's `LL` → `L` does not count.
   The line stands with the card's facts, under the fold (see "A bird's page").
   **The page shows nothing else of the pack's card.**
   Until 6 December 2026 its "Fan art" part had a small heading "Fan Art Pack" with the card's flavour text under it,
@@ -6107,7 +6183,9 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     After the artist,
     the work and the year the credit says why this plate is in the public domain:
     one of five sentences (`GROUND_TEXT`),
-    with the artist who died last and the year after the `artist` ground.
+    with the one who died last of those who drew the plate,
+    and the year,
+    after the `artist` ground.
     Three things can be true of a plate that a reader of its ground should be told,
     and each is then a sentence of its own after the ground,
     under the plate and in the list (`groundFacts()` in `plates.service.ts`, from fields of the credit):
@@ -6294,7 +6372,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   The Archive's page of that volume says "Plates illustrated by C.W. Wyatt" and gives his life dates,
   and the text of the volume's scan has his initials before "del" at the plate's caption,
   as a machine read them.
-  So the credit names Claude W. Wyatt, and the ground counts him and Sharpe, who died last and is named in the ground's line.
+  So the credit names Claude W. Wyatt, and so does the line about the ground; the record keeps Sharpe's year as it was read.
   Nobody has looked at the leaf itself.
   23 of the birds the review left out have a record after all,
   of another scan or another plate,
@@ -6906,16 +6984,37 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     its two rows of the fetch table and its credit are that file's,
     and the folder's README has a section on it.
 - **The grounds say what must be true, the record says where it was read.**
-  `artist`: everyone the source names as an artist died more than 100 years ago (1925 or earlier), not only the artist the credit prints.
-  **What is accounted for is the page's Artist field**,
+  `artist`: those who drew the plate died more than 100 years ago (1925 or earlier).
+  **The credit's line about this ground names the one who drew the plate.**
+  Where a record says who drew the plate, the line counts those who drew it, the names of the credit's first line, and names the one of them who died last, with the year.
+  Someone else a record has a year of death for,
+  the author of the plate's book where the scan's page names him as its author,
+  is counted only where the record names no one who drew the plate:
+  a credit that ends "and others" (the four plates of *Nederlandsche Vogelen*),
+  where the line counts everyone.
+  The line used to count everyone on every plate.
+  Under the Southern Rough-Winged Swallow's plate (card 681) it then named the author of the book,
+  "(Richard Bowdler Sharpe, 1909)",
+  where it now names the one who drew the plate,
+  "(Claude W. Wyatt, 1900)".
+  No other plate's line changed with the rule,
+  and `test/plates.test.mjs` names card 681 as the one plate whose record has a later year for someone the line does not count,
+  so that a second is looked at.
+  **A year that is too late still keeps a plate off this ground,
+  whoever's it is**:
+  the import refuses a record where anyone it has a year of death for died after 1925,
+  counted in the line or not,
+  so that nothing comes onto the ground by being left out of the line.
+  No record has such a year today; whether a plate may stand on this ground when only the author of its book died less than 100 years ago is the site owner's to rule on when it comes up.
+  **What a record accounts for is the page's Artist field**,
   and beyond it whoever the hand review names:
-  a person named elsewhere on the page (the author of the book in the Description of card 310) is not counted by the record itself.
+  a person named elsewhere on the page (the author of the book in the Description of card 310) has no year in the record itself.
   One such person mattered:
   the Toco Toucan's page (card 692) names John Gould in its Artist field and says in its Description that the illustration is by Edward Lear,
-  so the review credits Lear and counts both.
+  so the review credits Lear and the record has a year for both.
   `test/plates.test.mjs` now fails on a record whose own quotes name a maker of the picture,
   with life dates,
-  who is not counted;
+  and that has no year of death for them;
   it reads only what a record quotes,
   so a page that names an illustrator in words no record quotes is still for a reader to find.
   A page can also name no illustrator at all where its book has one, and no test can see that.
