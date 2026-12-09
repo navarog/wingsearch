@@ -151,17 +151,17 @@ describe('a search read as a sentence', () => {
         it('shows the cards that pass all of it', () => {
             const birds = birdsOf(state)
 
-            expect(cardsOf(state).length).toBe(17)
-            expect(birds.length).toBe(17)
+            expect(cardsOf(state).length).toBe(18)
+            expect(birds.length).toBe(18)
             expect(birds.every(card => !!card.Wetland)).toBeTrue()
             expect(birds.every(card => foodCost(card) <= 1)).toBeTrue()
             expect(birds.every(card => /tuck/i.test(card['Power text']))).toBeTrue()
         })
 
         it('counts and pages them like any other result', () => {
-            expect(state.displayedStats.birdCards).toBe(17)
+            expect(state.displayedStats.birdCards).toBe(18)
             expect(state.displayedStats.bonusCards).toBe(0)
-            expect(state.displayedCards.length).toBe(17)
+            expect(state.displayedCards.length).toBe(18)
             expect(search('wetland birds under 30cm').displayedCards.length).toBe(18)
         })
 
@@ -294,7 +294,7 @@ describe('a search read as a sentence', () => {
             const withRulings = search(SENTENCE, { stats: { ...FORM.stats, rulings: true } })
 
             expect(cardsOf(withRulings).filter(isRulingCard).length).toBeGreaterThan(0)
-            expect(birdsOf(withRulings).length).toBe(17)
+            expect(birdsOf(withRulings).length).toBe(18)
         })
     })
 

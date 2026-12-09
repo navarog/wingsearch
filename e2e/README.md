@@ -1098,7 +1098,41 @@ so it does not see a ground that something else darkens:
 the layer Material lays over a chip while the keyboard is on it,
 or the shadow of an open list on what lies beside it.
 The faces of the cards are left out, because they follow the printed cards.
-Two places are known to be under 3 to 1 and are not in the test: the site's name over the background, and the white cross that closes a bonus card.
+One place is known to be under 3 to 1 and is not in the test: the site's name over the background.
+The cross that closes a bonus card was the other; it stands on a disc of its own now, and the test of the bonus card reads it like any symbol.
+
+[bonus-card-cross.spec.ts](bonus-card-cross.spec.ts) holds that cross, from the pixels a browser paints.
+A bonus card's dialog has no surface of its own, so the cross stands on whatever lies behind the dialog, and it was white at half strength: 1.54 to 1 over the dimmed search panel at 390x844.
+It is white on a dark disc with a white rim.
+The test puts the list behind the open card at its top,
+at a card's coloured band and at the background between two rows of cards (it opens the card over the list as it stands, the way Forward does),
+and requires the cross to be 3 to 1 on its disc and every pixel of the three CSS pixels round the disc to be 3 to 1 from the disc's face or from its rim;
+it also works out that no grey from black to white is a ground on which both are lost.
+A second test puts the keyboard on the cross:
+the rim is thicker,
+by the pixels just inside it,
+and the cross and the disc keep their lines under the layer Material lays over a button that has the keyboard.
+A third puts the mouse's pointer on the cross and then holds a press on it:
+under each the disc's face is lighter,
+by the layer Material lays over it,
+and the cross and the disc keep their lines;
+let go,
+the press leaves the card.
+A fourth,
+on a first visit at 1280x800,
+1000x800 and 390x844,
+holds the cross to one button named "Close",
+42px or more each way,
+that takes a press at its middle and at the corners of a square about it;
+the press leaves the card and answers nothing of the cookie question.
+A fifth is about the card under the disc,
+on a phone 320,
+360 and 390px wide:
+the disc reaches into the card's corner on a narrow phone,
+and over the card's edge on each of the three once the card is scrolled under it.
+As the card opens and with the card scrolled by 40px, every point of the disc takes the press, every pixel of the rim's ring is white and every pixel of the ring just inside it is the disc's face.
+The last measures the two other crosses that close a dialog, the rules question page's and a bird's page's, against every pixel under them.
+[way-back.spec.ts](way-back.spec.ts) holds where the cross leads.
 
 [plates.spec.ts](plates.spec.ts) covers the historical plates,
 which are the last option of the "Bird display" select;

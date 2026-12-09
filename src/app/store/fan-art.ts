@@ -3,7 +3,7 @@ import { BeakDirection, BirdCard, LeftBeakDirections, RightBeakDirections } from
 /**
  * The Wingspan Fan Art Pack: 255 alternate-art cards, one per bird, for birds of the base game and the
  * European, Oceania and Asia sets. Each is mechanically identical to its regular card apart from what
- * the artwork changes -- its flavour text, and on 40 birds the way the beak faces.
+ * the artwork changes -- its flavour text, and on 39 birds the way the beak faces.
  *
  * `wingspan-card-list.xlsx` records all three on the regular bird's row, so there is no separate card
  * to show: a bird either has a Fan Art card or it does not.

@@ -51,7 +51,8 @@ export interface PlateCredit {
   /** Why the plate is in the public domain. A plate that rests on its licence alone has none. */
   ground?: PlateGround
   /**
-   * For the `artist` ground: the artist who died last, and when. Beside a ground that rests on a
+   * For the `artist` ground: who died last of those who drew the plate, and when, which the line
+   * about the ground names. Beside a ground that rests on a
    * year: the artist who is known to have died less than 100 years ago, which the credit then says.
    */
   last?: string

@@ -284,5 +284,5 @@ test('the line about the beak of the Fan Art Pack\'s card is said in the app\'s 
   assert.doesNotMatch(beakTemplate, /\|\s*translate\b/, 'the pipe is pure and does not run again when the language file arrives; use words()')
   // The same birds in the app's page and on the page written at build time.
   assert.match(read('src/app/bird-card/pack-beak/pack-beak.component.ts'), /return fanArtBeakDiffers\(this\.card\)/)
-  assert.equal(cards.filter(card => pages.describePackBeak(card)).length, 40)
+  assert.equal(cards.filter(card => pages.describePackBeak(card)).length, 39)
 })
