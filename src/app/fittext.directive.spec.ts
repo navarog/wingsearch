@@ -275,6 +275,41 @@ describe('FitTextDirective', () => {
       expect(sizes()).toEqual({ condition: '', scoring: '', note: '', share: '' })
     })
 
+    // A fit that ran before a font or a picture of the column had arrived was a fit of other lines: the
+    // column is fitted again when one arrives. Sizes that no pass would leave stand in for that earlier
+    // fit, and nothing of the host changes, so only the arrival can have asked for the pass.
+    it('are fitted again when a font has arrived', async () => {
+      host.condition.set(4)
+      host.scoring.set(8)
+      await settle()
+      const first = sizes()
+      expect(first.condition).toBe('11px')
+
+      el('condition').style.fontSize = '9px'
+      el('share').style.fontSize = '7px'
+      document.fonts.dispatchEvent(new Event('loadingdone'))
+      await settle()
+      expect(sizes()).toEqual(first)
+    })
+
+    it('are fitted again when a picture in one of them has loaded', async () => {
+      host.condition.set(4)
+      host.scoring.set(8)
+      await settle()
+      const first = sizes()
+      // A picture in a scoring line, as a card's feather is; it takes no room here, so the sums stay.
+      const picture = document.createElement('img')
+      picture.hidden = true
+      el('scoring').append(picture)
+
+      el('condition').style.fontSize = '9px'
+      el('share').style.fontSize = '7px'
+      // `load` does not bubble: the texts hear it on its way down.
+      picture.dispatchEvent(new Event('load'))
+      await settle()
+      expect(sizes()).toEqual(first)
+    })
+
     it('are fitted in one pass a frame, whichever of them asked', async () => {
       await settle()
       host.title.set(2)
