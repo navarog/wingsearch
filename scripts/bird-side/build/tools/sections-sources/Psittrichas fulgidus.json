@@ -1,0 +1,26 @@
+{
+ "bird": "Psittrichas fulgidus",
+ "files": {
+  "sections/wikipedia/Pesquet%27s_parrot.html": {
+   "url": "https://en.wikipedia.org/wiki/Pesquet%27s_parrot",
+   "fetched": "2026-12-07T12:27:53Z",
+   "bytes": 188072,
+   "sha256": "f16a4aebb679ac7d8734249e4b38daf151bcf20d62b3e14f695e00b433fca8d6",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q80736.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q80736.json",
+   "fetched": "2026-12-05T03:04:47Z",
+   "bytes": 123892,
+   "sha256": "deed673a89e4f165e280e7857d7ea6c8800516ff0dc18fb677cd82d88328d8f1",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q80736.html": {
+   "url": "https://www.wikidata.org/wiki/Q80736",
+   "fetched": "2026-12-07T12:28:09Z",
+   "bytes": 432730,
+   "sha256": "48b96bff5a69763a976dd05a1f423b611b5e7a7e10ea823f995c19f5e985382b",
+   "licence": "CC0 1.0"
+  }
+ }
+}

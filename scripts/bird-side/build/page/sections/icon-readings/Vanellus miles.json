@@ -1,0 +1,14 @@
+{
+ "bird": "Vanellus miles",
+ "readings": [
+  {
+   "icon": "delapouite/shrimp",
+   "word": "small crustaceous animals",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a shrimp or prawn seen from the side, body curled, with long feelers, a round eye, a segmented back, small legs underneath and a fanned tail (could also be: a crayfish or small lobster, less likely since no big claws are drawn)",
+   "verdict": "fits",
+   "note": "A shrimp is a plain example of a small crustacean, which is what the words name.",
+   "round": "icons-12a-1"
+  }
+ ]
+}

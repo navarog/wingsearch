@@ -1,0 +1,100 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals: THE EIDER DUCK. Second line: the name is set in a capital S followed by small capitals (SOMATÉRIA MOLLÍSSIMA), read as type style for Somatéria mollíssima; the acute accents on the E and on the first I of -LÍSS- are in the print; (Linnæus). has the æ ligature and the full stop after the bracket.",
+   "words": "THE EIDER DUCK. Somatéria mollíssima (Linnæus)."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "northward is divided north-/ward at a line end.",
+   "words": "The Eider Duck is only a winter-visitor in somewhat small numbers to Wales and the western and southern coasts of England, but along the east side it gradually becomes more abundant northward, and along the coast of Northumberland, especially on the Farne Islands, it has been known for centuries as a breeding bird."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "In Scotland it nests in suitable localities up to the Orkneys and Shetlands; while in the Outer Hebrides it is decidedly increasing, and it breeds freely on Tiree, as well as on Colonsay, Jura and Islay, and in some localities in Argyll."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "On the Irish coast only about thirty-six examples have been obtained, chiefly in cold weather."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "Færoes has the æ ligature in the print.",
+   "words": "This species is abundant in Iceland, the Færoes, and Norway, where it is protected by law; thence northward it can be traced to Jan Mayen, Spitsbergen and Franz Josef Land."
+  },
+  "range4-1": {
+   "same": true,
+   "note": "In the last line the first stroke of the m of mouth is weak, so the letter looks a little like a dotless i followed by n; it is read as m. A small blot touches the t of to in known to extend.",
+   "words": "It also breeds on both islands of Novaya Zemlya, but it is rare at the mouth of the Yenesei; while eastward it is not known to extend beyond Cape Chelyuskin, and has not been found by recent travellers at the mouth of the Lena or in Kamchatka."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "In winter our Eider occurs irregularly on the coasts of Europe, and exceptionally as far south as the Adriatic and other portions of the Mediterranean; occasionally on inland waters."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "sea-level is divided sea-/level at a line end, so the print cannot show whether the hyphen belongs to the word. 1,000 has a comma in the print.",
+   "words": "The nest is usually among coarse herbage on low islands at no great distance from water; but it has occasionally been found a mile or even more inland, and also at upwards of 1,000 feet above sea-level."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "A faint speck stands low in the space before and (after sea-weed,); it looks like a stain, not printed punctuation. The m of sometimes is slightly weak in its first stroke but reads as m.",
+   "words": "The materials are grasses, fine sea-weed, and sometimes heather, while during incubation, which lasts about 28 days, the celebrated down is gradually added."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "The mark between 5 and 8 is a short rule, read as an en dash; it looks longer than the hyphen of greenish-grey in the next line.",
+   "words": "The duck, when disturbed, squirts a stinking liquid over her eggs; these, 5–8 in number, vary from greenish-grey to bright green: measurements 3 in. by 2 in."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "Towards the end of May, when the ducks begin to sit, the drakes leave them and form small parties."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "The second o of food is worn on its left side but reads as o. The fraction is printed as a small 1 over 2 after the figure 2. Both long dashes are in the print; a faint thin line runs into the second dash after length.",
+   "words": "The food, obtained by diving, consists of mussels—some of which, swallowed entire, are 2½ in. in length—crustaceans, and sea-weed; while, in confinement, worms, slugs and the raw flesh of other birds are freely eaten."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "Several broods have been hatched in the Zoological Gardens."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "sickle-shaped and rosy-buff are divided sickle-/shaped and rosy-/buff at line ends, so the print cannot show whether those hyphens belong to the words. The l of halfway is slightly thin near the top but reads as l; halfway is one word in the print.",
+   "words": "The adult male in very early spring has the bill greenish; down its centre halfway to the nostrils there reaches a wedge of black feathers, like those of the sides of the bill, forehead and crown, the last being bisected by a white line running to the pale green nape and divided by another white line from a green patch on each side of the neck; cheeks, back and wing-coverts white; long sickle-shaped secondaries yellowish-white; quills, rump and tail nearly black, with a patch of white on each side of the last; breast rosy-buff; belly black; legs and toes dull green."
+  },
+  "size4-1": {
+   "same": true,
+   "words": "In summer the white feathers are shed, and the back becomes nearly black."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Length ends one line and 23 in. begins the next.",
+   "words": "Length 23 in.; wing 11 in."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "Length ends the first line, 23 in. begins the second.",
+   "words": "Length 23 in."
+  },
+  "number2-1": {
+   "same": true,
+   "words": "wing 11 in."
+  },
+  "size5-1": {
+   "same": true,
+   "words": "The female is chiefly buff with dark bars, but is very ruddy in first plumage; quills and tail-feathers dull black."
+  },
+  "habitat3-1": {
+   "same": true,
+   "words": "The front figure in the wood-cut represents an old male, and an immature bird of the same sex is in the background."
+  },
+  "size6-1": {
+   "same": true,
+   "words": "The male does not attain full plumage until the third spring."
+  }
+ }
+}

@@ -1,0 +1,1422 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Ciconia ciconia",
+ "common": "White Stork",
+ "card": {
+  "id": 242,
+  "common": "White Stork",
+  "set": "european",
+  "points": 8.0,
+  "wingspan_cm": 160,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "Storks were symbols of life or family in multiple ancient cultures.",
+  "power": "Discard all remaining face-up [card] and refill the tray. If you do, draw 1 of the new face-up [card].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "legge1880-2",
+   "leaf": 503,
+   "page": "1119",
+   "lines": [
+    [
+     503,
+     28
+    ],
+    [
+     503,
+     29
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 503,
+     "page": "1119",
+     "text_layer": "CICONIA ALBA. (THE WHITE STORK.)",
+     "text": "CICONIA ALBA. (THE WHITE STORK.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The White Stork”, Ciconia alba: the card’s bird under an older species name; “Ardea ciconia, Linn.” is the first of the names the book lists under the heading; the book sets this whole account as a footnote under the pages of its White-necked Stork (“I … include my notice of this bird as a footnote only”)",
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n502/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 504,
+   "page": "1120",
+   "lines": [
+    [
+     504,
+     17
+    ],
+    [
+     504,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 504,
+     "page": "1120",
+     "text_layer": "Distribution.—Until very recently the Stork has never been noticed in Ceylon; and up to the present time, so far as | am aware, no specimens have actually been procured in the island.",
+     "text": "Distribution.—Until very recently the Stork has never been noticed in Ceylon; and up to the present time, so far as I am aware, no specimens have actually been procured in the island.",
+     "differences": [
+      {
+       "text_layer": "| am aware",
+       "scan": "I am aware"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n503/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n503/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 504,
+   "page": "1120",
+   "lines": [
+    [
+     504,
+     18
+    ],
+    [
+     504,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 504,
+     "page": "1120",
+     "text_layer": "I have, however, received undoubted evidence of its occurrence in the south-east of the island, where Mr. Bligh met with it near Yala at the beginning of last year; and | accordingly include the species in the avifauna of Ceylon.",
+     "text": "I have, however, received undoubted evidence of its occurrence in the south-east of the island, where Mr. Bligh met with it near Yāla at the beginning of last year; and I accordingly include the species in the avifauna of Ceylon.",
+     "differences": [
+      {
+       "text_layer": "Yala",
+       "scan": "Yāla"
+      },
+      {
+       "text_layer": "| accordingly",
+       "scan": "I accordingly"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n503/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n503/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 504,
+   "page": "1120",
+   "lines": [
+    [
+     504,
+     40
+    ],
+    [
+     504,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 504,
+     "page": "1120",
+     "text_layer": "Dr. Scully found it common in the plains of Kashgharia from April to August, breeding there, and the young remaining until October.",
+     "text": "Dr. Scully found it common in the plains of Kashgharia from April to August, breeding there, and the young remaining until October.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n503/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n503/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 504,
+   "page": "1120",
+   "lines": [
+    [
+     504,
+     43
+    ],
+    [
+     504,
+     46
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 504,
+     "page": "1120",
+     "text_layer": "It is found in Persia and Palestine, passing northward in April through the latter country in such vast flocks that the entire country (rocky hills, oliveyards, sandy plains, and even the dunghills in villages) is covered with them; they remain, moving north a few miles a day, till they have cleared off all the snakes, lizards, frogs, or fish, and they then disappear.",
+     "text": "It is found in Persia and Palestine, passing northward in April through the latter country in such vast flocks that the entire country (rocky hills, oliveyards, sandy plains, and even the dunghills in villages) is covered with them; they remain, moving north a few miles a day, till they have cleared off all the snakes, lizards, frogs, or fish, and they then disappear.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n503/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n503/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 504,
+   "page": "1120",
+   "lines": [
+    [
+     504,
+     47
+    ],
+    [
+     504,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 504,
+     "page": "1120",
+     "text_layer": "In Southern Africa it winters in abundance, being found in Cape Colony and in Damara Land, and is said by Layard, on reliable evidence, to breed in the former region.",
+     "text": "In Southern Africa it winters in abundance, being found in Cape Colony and in Damara Land, and is said by Layard, on reliable evidence, to breed in the former region.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n503/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n503/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 504,
+   "page": "1120",
+   "lines": [
+    [
+     504,
+     48
+    ],
+    [
+     504,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 504,
+     "page": "1120",
+     "text_layer": "It is found on the west coast, and in the northern parts of the continent is very abundant, especially on passage northwards to Europe, in many countries of which it breeds.",
+     "text": "It is found on the west coast, and in the northern parts of the continent is very abundant, especially on passage northwards to Europe, in many countries of which it breeds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n503/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n503/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 505,
+   "page": "1121",
+   "lines": [
+    [
+     505,
+     6
+    ],
+    [
+     505,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 505,
+     "page": "1121",
+     "text_layer": "About January vast numbers of Storks pass through Morocco and over the Straits of Gibraltar, spreading over portions of Spain (in the south of which they commence to lay as early as the latter half of March), and extending northward through France to the Low countries, and eastward thence into Denmark, where it used to be very abundant prior to the draining of the extensive marshes and morasses of the country.",
+     "text": "About January vast numbers of Storks pass through Morocco and over the Straits of Gibraltar, spreading over portions of Spain (in the south of which they commence to lay as early as the latter half of March), and extending northward through France to the Low countries, and eastward thence into Denmark, where it used to be very abundant prior to the draining of the extensive marshes and morasses of the country.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n504/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n504/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range7",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 505,
+   "page": "1121",
+   "lines": [
+    [
+     505,
+     9
+    ],
+    [
+     505,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 505,
+     "page": "1121",
+     "text_layer": "Further north still it strays in small numbers into Norway, and perhaps more numerously into Sweden.",
+     "text": "Further north still it strays in small numbers into Norway, and perhaps more numerously into Sweden.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n504/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n504/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range8",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 505,
+   "page": "1121",
+   "lines": [
+    [
+     505,
+     10
+    ],
+    [
+     505,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 505,
+     "page": "1121",
+     "text_layer": "On its way northward it has from time to time visited the British Isles, having been met with or killed in Hampshire, Wiltshire, Oxfordshire, Suffolk, Norfolk, and Yorkshire, and very rarely in Scotland, having once been shot as far north as Shetland.",
+     "text": "On its way northward it has from time to time visited the British Isles, having been met with or killed in Hampshire, Wiltshire, Oxfordshire, Suffolk, Norfolk, and Yorkshire, and very rarely in Scotland, having once been shot as far north as Shetland.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n504/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n504/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range9",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 505,
+   "page": "1121",
+   "lines": [
+    [
+     505,
+     13
+    ],
+    [
+     505,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 505,
+     "page": "1121",
+     "text_layer": "Eastward in Europe the migratory stream of Storks seems to be less powerful; but though they pass through Italy in small numbers, visiting the Mediterranean isles on their way over from Africa, yet they muster in considerable force in Germany.",
+     "text": "Eastward in Europe the migratory stream of Storks seems to be less powerful; but though they pass through Italy in small numbers, visiting the Mediterranean isles on their way over from Africa, yet they muster in considerable force in Germany.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n504/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n504/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range10",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 505,
+   "page": "1121",
+   "lines": [
+    [
+     505,
+     15
+    ],
+    [
+     505,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 505,
+     "page": "1121",
+     "text_layer": "Further east again it is more numerous, migrating abundantly from Egypt into Greece, and passing northward into Southern Russia; in Northern Russia it is rare, though it occurs in the Governments of Moscow and Jaroslaf, and further west, in Poland, is very common.",
+     "text": "Further east again it is more numerous, migrating abundantly from Egypt into Greece, and passing northward into Southern Russia; in Northern Russia it is rare, though it occurs in the Governments of Moscow and Jaroslaf, and further west, in Poland, is very common.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n504/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n504/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 505,
+   "page": "1121",
+   "lines": [
+    [
+     505,
+     20
+    ],
+    [
+     505,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 505,
+     "page": "1121",
+     "text_layer": "Habits.—This Stork is the most sociable of its family, migrating in large flocks, the members of which keep together throughout their journey and fly at an immense altitude.",
+     "text": "Habits.—This Stork is the most sociable of its family, migrating in large flocks, the members of which keep together throughout their journey and fly at an immense altitude.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n504/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n504/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 505,
+   "page": "1121",
+   "lines": [
+    [
+     505,
+     21
+    ],
+    [
+     505,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 505,
+     "page": "1121",
+     "text_layer": "When a halt is made in districts where they perceive that food abounds they are very useful in clearing the country of reptiles, locusts, and small vermin, not frequenting the vicinity of water, but spreading themselves over the plains and fields, each bird keeping a little apart from its neighbour.",
+     "text": "When a halt is made in districts where they perceive that food abounds they are very useful in clearing the country of reptiles, locusts, and small vermin, not frequenting the vicinity of water, but spreading themselves over the plains and fields, each bird keeping a little apart from its neighbour.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n504/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n504/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 505,
+   "page": "1121",
+   "lines": [
+    [
+     505,
+     28
+    ],
+    [
+     505,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 505,
+     "page": "1121",
+     "text_layer": "Storks are said to utter no note.",
+     "text": "Storks are said to utter no note.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n504/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n504/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits4",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 505,
+   "page": "1121",
+   "lines": [
+    [
+     505,
+     28
+    ],
+    [
+     505,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 505,
+     "page": "1121",
+     "text_layer": "They have a habit, when under the influence of any emotion, of clattering their bills, throwing back their heads always while so doing, and violently snapping their mandibles together.",
+     "text": "They have a habit, when under the influence of any emotion, of clattering their bills, throwing back their heads always while so doing, and violently snapping their mandibles together.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n504/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n504/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest7",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 505,
+   "page": "1121",
+   "lines": [
+    [
+     505,
+     33
+    ],
+    [
+     505,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 505,
+     "page": "1121",
+     "text_layer": "In Europe it is strictly preserved, and its annual return to the towns and villages where its nests are situated is looked for with great interest by the inhabitants, many of whom consider it a very lucky circumstance to have a Stork’s nest built on their chimneys.",
+     "text": "In Europe it is strictly preserved, and its annual return to the towns and villages where its nests are situated is looked for with great interest by the inhabitants, many of whom consider it a very lucky circumstance to have a Stork’s nest built on their chimneys.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n504/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n504/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest8",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 505,
+   "page": "1121",
+   "lines": [
+    [
+     505,
+     35
+    ],
+    [
+     505,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 505,
+     "page": "1121",
+     "text_layer": "In Denmark it is the subject of many legends and nursery tales; and the fact of a dead young one or an addled egg being often thrown out of the nest has given rise to the superstition among the peasantry that the bird throws them down to pay its rent.",
+     "text": "In Denmark it is the subject of many legends and nursery tales; and the fact of a dead young one or an addled egg being often thrown out of the nest has given rise to the superstition among the peasantry that the bird throws them down to pay its rent.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n504/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n504/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest9",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 505,
+   "page": "1121",
+   "lines": [
+    [
+     505,
+     39
+    ],
+    [
+     505,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 505,
+     "page": "1121",
+     "text_layer": "Vidification.—The Stork either nests on trees or on the roofs of buildings; the former are often chosen in Africa and also in Asia; but in European towns the nests are placed nearly always on buildings.",
+     "text": "Nidification.—The Stork either nests on trees or on the roofs of buildings; the former are often chosen in Africa and also in Asia; but in European towns the nests are placed nearly always on buildings.",
+     "differences": [
+      {
+       "text_layer": "Vidification",
+       "scan": "Nidification"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n504/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n504/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest10",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 505,
+   "page": "1121",
+   "lines": [
+    [
+     505,
+     41
+    ],
+    [
+     505,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 505,
+     "page": "1121",
+     "text_layer": "The nest is a very large structure of sticks, which is added to year after year until the walls become very high and the fabric so massive that occasionally part of it has to be removed during the winter to relieve the roof of the house from the weight.",
+     "text": "The nest is a very large structure of sticks, which is added to year after year until the walls become very high and the fabric so massive that occasionally part of it has to be removed during the winter to relieve the roof of the house from the weight.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n504/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n504/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size8",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 505,
+   "page": "1121",
+   "lines": [
+    [
+     505,
+     45
+    ],
+    [
+     505,
+     47
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 505,
+     "page": "1121",
+     "text_layer": "The number of eggs laid varies from three to five; they are pure white, and measure about 2°8 to 3-2 inches in length by 2-0 to 2-2 in breadth.",
+     "text": "The number of eggs laid varies from three to five; they are pure white, and measure about 2·8 to 3·2 inches in length by 2·0 to 2·2 in breadth.",
+     "differences": [
+      {
+       "text_layer": "2°8 to 3-2",
+       "scan": "2·8 to 3·2"
+      },
+      {
+       "text_layer": "2-0 to 2-2",
+       "scan": "2·0 to 2·2"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n504/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n504/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name2",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 503,
+   "page": "1119",
+   "lines": [
+    [
+     503,
+     33
+    ],
+    [
+     503,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 503,
+     "page": "1119",
+     "text_layer": "La Cigogne, Butt. Ois, viii. p. 117; Cegonha, Portuguese. Lag-lag, Haji lag-lag, Hind.",
+     "text": "La Cigogne, Buff. Ois. viii. p. 117; Cegonha, Portuguese. Lag-lag, Haji lag-lag, Hind.",
+     "differences": [
+      {
+       "text_layer": "Butt. Ois,",
+       "scan": "Buff. Ois."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n502/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n502/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size9",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 503,
+   "page": "1119",
+   "lines": [
+    [
+     503,
+     34
+    ],
+    [
+     503,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 503,
+     "page": "1119",
+     "text_layer": "Adult female (Furreedpore). Length 51:75 inches; wing 24:0, expanse 77:5; tail 9°75; tarsus 8°5; bill from gape 7°75, at front 7°10 (Cripps).",
+     "text": "Adult female (Furreedpore). Length 51·75 inches; wing 24·0, expanse 77·5; tail 9·75; tarsus 8·5; bill from gape 7·75, at front 7·10 (Cripps).",
+     "differences": [
+      {
+       "text_layer": "51:75",
+       "scan": "51·75"
+      },
+      {
+       "text_layer": "24:0",
+       "scan": "24·0"
+      },
+      {
+       "text_layer": "77:5",
+       "scan": "77·5"
+      },
+      {
+       "text_layer": "tail 9°75",
+       "scan": "tail 9·75"
+      },
+      {
+       "text_layer": "8°5",
+       "scan": "8·5"
+      },
+      {
+       "text_layer": "gape 7°75",
+       "scan": "gape 7·75"
+      },
+      {
+       "text_layer": "7°10",
+       "scan": "7·10"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n502/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n502/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 7 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range11",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 504,
+   "page": "1120",
+   "lines": [
+    [
+     504,
+     37
+    ],
+    [
+     504,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 504,
+     "page": "1120",
+     "text_layer": "In India the Stork is acommon cold-weather visitant, being tolerably frequent in the Deccan, distributed throughout the region between there and Caleutta, near which place it occurs occasionally, as also in Furreedpore, further east; but beyond the confines of Bengal it does not extend.",
+     "text": "In India the Stork is a common cold-weather visitant, being tolerably frequent in the Deccan, distributed throughout the region between there and Calcutta, near which place it occurs occasionally, as also in Furreedpore, further east; but beyond the confines of Bengal it does not extend.",
+     "differences": [
+      {
+       "text_layer": "is acommon",
+       "scan": "is a common"
+      },
+      {
+       "text_layer": "Caleutta",
+       "scan": "Calcutta"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n503/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n503/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits5",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 505,
+   "page": "1121",
+   "lines": [
+    [
+     505,
+     26
+    ],
+    [
+     505,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 505,
+     "page": "1121",
+     "text_layer": "They are held sacred in Mohammedan countries, and are consequently excessively tame; Col. Irby was informed on credible authority that in some towns in Morocco there is a Stork hospital, where birds that fall from a nest, or get injured in any other way, are sent and cared for!",
+     "text": "They are held sacred in Mohammedan countries, and are consequently excessively tame; Col. Irby was informed on credible authority that in some towns in Morocco there is a Stork hospital, where birds that fall from a nest, or get injured in any other way, are sent and cared for!",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n504/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n504/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range2",
+     "nest2",
+     "food2",
+     "range4",
+     "range5",
+     "nest4",
+     "range7",
+     "range8",
+     "range9",
+     "range10",
+     "habits2",
+     "food3",
+     "voice1",
+     "habits4",
+     "nest7",
+     "nest8",
+     "nest9",
+     "nest10",
+     "size8",
+     "name2",
+     "size9",
+     "range11",
+     "habits5"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 503,
+   "parts": [
+    [
+     "B. p. 276 (1849);",
+     "Hume, Str."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 503,
+   "parts": [
+    [
+     "Length 51:75 inches;",
+     "(Egypt: Brit."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 503,
+   "parts": [
+    [
+     "Wing 23-75 inches;",
+     "B. Mus.)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number1",
+   "leaf": 503,
+   "parts": [
+    "Wing 23-75 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 503,
+   "parts": [
+    "Wing 24:5 inches; tail 9-0;",
+    {
+     "leaf": 504,
+     "p": [
+      "= Head and nape",
+      "Europe”: Brit."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 504,
+   "parts": [
+    "Wing 21°5 inches, bill at front 6-1."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 504,
+   "parts": [
+    [
+     "Iris deep brown;",
+     "skin blackish."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 504,
+   "parts": [
+    [
+     "Bill yellowish orange,",
+     "horny (Scully)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 504,
+   "parts": [
+    [
+     "A young bird",
+     "61b. 0°50z."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number2",
+   "leaf": 504,
+   "parts": [
+    "wing 19-8 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 504,
+   "parts": [
+    [
+     "Suddenly rounding a",
+     "its beak."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 504,
+   "parts": [
+    [
+     "What caused the",
+     "capacious pouch!”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 504,
+   "parts": [
+    [
+     "Subsequently to the",
+     "the island."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 504,
+   "parts": [
+    [
+     "It nests in the",
+     "in North-eastern"
+    ],
+    {
+     "leaf": 505,
+     "p": [
+      "colour as the",
+      "metallic green."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 505,
+   "parts": [
+    [
+     "An immature bird",
+     "as Africa."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 505,
+   "parts": [
+    [
+     "Finally, it occasionally",
+     "of Europe."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 505,
+   "parts": [
+    [
+     "The males arrive",
+     "every year."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 505,
+   "parts": [
+    [
+     "In India and",
+     "open plains."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 505,
+   "parts": [
+    [
+     "They are held",
+     "tame; Col."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 505,
+   "parts": [
+    [
+     "Irby was informed",
+     "cared for!"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest11",
+   "leaf": 505,
+   "parts": [
+    [
+     "The old birds",
+     "another spot."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 505,
+   "parts": [
+    [
+     "The young are",
+     "their stomachs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 504,
+   "parts": [
+    [
+     "In the north-west",
+     "the Indus."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "range2",
+  "nest2",
+  "food2",
+  "range4",
+  "range5",
+  "nest4",
+  "range7",
+  "range8",
+  "range9",
+  "range10",
+  "habits2",
+  "food3",
+  "voice1",
+  "habits4",
+  "nest7",
+  "nest8",
+  "nest9",
+  "nest10",
+  "size8",
+  "name2",
+  "size9",
+  "range11",
+  "habits5"
+ ]
+}

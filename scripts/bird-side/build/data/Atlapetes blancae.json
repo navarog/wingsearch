@@ -1,0 +1,49 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Atlapetes blancae",
+ "common": "Antioquia Brushfinch",
+ "card": {
+  "id": 605,
+  "common": "Antioquia Brushfinch",
+  "set": "americas",
+  "points": 5.0,
+  "wingspan_cm": 27,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "seed": 1,
+   "fruit": 1,
+   "nectar": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "South America"
+  ],
+  "fact_line": "This extremely rare bird was only formally named in 2007; there may be as few as 50 of them.",
+  "power": "For each hummingbird on your player mat, draw 1 new bonus card; keep 1.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Atlapetes blancae.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 27,
+  "volumes_not_searched": 0,
+  "headings_found": 7,
+  "lines_to_read": 23,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, the leaves the look names. No line has the bird’s name. The headings the look names carry only a like species word (schistacea, schistaceus, blancoi, and the French words blanc and blanche) and are other birds’: a hawk, a forktail, a fox sparrow, a flycatcher and French names of other birds in the British Museum’s Catalogue, and “28. A. schistacea” of another genus in Gray’s Genera, vol. 3, leaf 189. The lines in lists are indexes of French and Spanish names. The genus heading “Atlapetes” in the British Museum’s Catalogue, vol. 12, leaves 758 and 759, opens the entries of other species (“1. Atlapetes chlorurus.”). No held book has an account of this bird: it is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

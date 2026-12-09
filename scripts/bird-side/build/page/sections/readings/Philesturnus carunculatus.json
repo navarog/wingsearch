@@ -1,0 +1,1202 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is named for the saddle of colour on its back.",
+   "key_sha256": "d2a1276ec4d19f14660d4b548f69e88edf83768733f4c9cff99e3fbbd1c7790a",
+   "note": "Buller 1873 says the bird \"derives its popular name\" from its colours: the ferruginous \"covers the back\" and sweeps over the wings \"suggestive of saddle-flaps\".",
+   "rests_on": [
+    "range4",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book explains: of its two colours, black and a rusty one, the rusty covers the back, makes a sharp edge across the shoulders and sweeps over the wings like the flaps of a saddle.",
+   "key_sha256": "b3ab9be707dea21c7c909e00773e3b69b3647c7c7909549e29787a178c6f27e3",
+   "note": "This matches \"black and ferruginous, the latter of which covers the back, forms a sharply defined margin across the shoulders, and sweeps over the wings in a manner suggestive of saddle-flaps\". The source is Buller's 1873 book, as the line says.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "myth1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A Māori myth tells where the orange mark comes from. Māui, a demi-god, asked the tīeke, which is this bird, to bring him some water. It would not, and acted as if it had not heard.",
+   "key_sha256": "404e893c4fddf2ba404b8f244ebda6cc4ff9dcc041ad538a1907fc361b9b0587",
+   "note": "The myth sentence says \"the orange mark […]\". The lead gives \"South Island saddleback […]\".",
+   "rests_on": [
+    "wp:In_Māori_culture/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "myth1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "So Māui seized it and scorched the feathers on its back.",
+   "key_sha256": "1a1d15928558d0a3d5cc0af8e3c34f179f589be65beeae7505fb6105fdcda44b",
+   "note": "The grounds say \"Māui grabbed the […]\".",
+   "rests_on": [
+    "wp:In_Māori_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "two1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another bird is called the North Island saddleback. It and this bird were once counted as one species.",
+   "key_sha256": "69d8f0947a30a88cea141b317348e863d80073595ef16df3a5565fdd97374cf3",
+   "note": "The grounds say \"Both the North […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "two1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book that this page quotes wrote of one saddleback, found in the North Island and in the South Island as well.",
+   "key_sha256": "474cc442b663054d33379cdd5f8a602ee40ca893245cf8bb288ee5c8d5eba6f5",
+   "note": "The 1873 book treats one species, \"CREADION CARUNCULATUS. (THE SADDLE-BACK.)\". It reports birds \"in the North Island\" and says \"it occurs also, and more plentifully, in many parts of the South Island\".",
+   "rests_on": [
+    "H:s",
+    "voice1",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book on the saddlebacks of both islands describes the grown male: glossy black, but for the back, the coverts of the wings and those above and below the tail, which are a bright rusty colour.",
+   "key_sha256": "0a28c74874c3c21a059a6d302f3c76655d0da8b7045cda416d5fea0ed40ffa0f",
+   "note": "The book gives \"Adult male. General plumage glossy black; back, wing-coverts, upper and lower tail-coverts bright ferruginous\". Its text covers both the North Island and the South Island.",
+   "rests_on": [
+    "look1",
+    "voice1",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird, in the same book, is dark ashy brown all over and paler below, with bright reddish tail-coverts and a few reddish spots on the small wing-coverts.",
+   "key_sha256": "b482891810e73fcc9dd4d4c697ec4b5535bcde2e606b94394996004abe9a3ceb",
+   "note": "The book gives \"Young. The entire plumage dark cinereous brown, paler on the underparts … the upper and lower tail-coverts and a few spots on the small wing-coverts bright rufous\". The line leaves out the umber tinge, which is allowed.",
+   "rests_on": [
+    "look4"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "fam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It belongs to the family of the New Zealand wattlebirds.",
+   "key_sha256": "c2b7e3b39a6dc92a76ca60d8ad4ab97f70a6f667cf7d769d7b6d1fcb00083db3",
+   "note": "The lead calls it a passerine bird \"in […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "fam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1873 book describes the wattles: a fleshy one hangs from each corner of the mouth, shaped like a cucumber seed and of a changeable bright yellow.",
+   "key_sha256": "bc6acbc1796cf0ef5948365109c0a12e87958bcf98da5425d3d6df3c31c6d1ea",
+   "note": "Buller 1873 says \"From the angle of the mouth on each side there hangs a fleshy wattle … shaped like a cucumber-seed, and of a changeable bright yellow colour\".",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book on the saddlebacks of both islands says the bird lives largely on larvae, grubs and insects.",
+   "key_sha256": "150f274b65372217dbaf923fd252a8d0651c5881222ebed59235055916340ead",
+   "note": "\"larvæ, grubs, and insects, on which this species largely subsists\" matches, hedge \"largely\" kept. The 1873 book covers both islands (North Island examples of C. carunculatus, \"many parts of the South Island\").",
+   "rests_on": [
+    "food1",
+    "voice1",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill, says the book, is strong, sharply cut and shaped like a wedge: well fitted for digging into rotting plant matter in search of them.",
+   "key_sha256": "a0b9fd75e5abe9e823fed961f543a0ca3984518af9d3a35e601919c549910906",
+   "note": "\"strong, sharply cut, and wedge-shaped, being well adapted for digging into decaying vegetable matter in search of larvæ, grubs, and insects\" is rendered faithfully; \"them\" refers back to those foods.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A Māori man told the writer of an 1873 book on the saddlebacks of both islands that the bird returns, for many seasons in a row, to the cavity where it once raised a brood.",
+   "key_sha256": "8a059b54fc23e789359715650e0432944e1027a87f11b1c9169526fe09874c5a",
+   "note": "\"informed by an intelligent Maori that this bird is accustomed to repair, for many successive seasons, to the cavity in which it has once reared its brood\" carries the line.",
+   "rests_on": [
+    "nest4",
+    "voice1",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then, the man said, he had found a nest that held four eggs.",
+   "key_sha256": "785c5870f1e1248d19adf9b679bab571833fa9b90ecf2d26ad202740632731e4",
+   "note": "\"he has occasionally found a nest containing four\" matches \"now and then … four eggs\".",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book on the saddlebacks of both islands calls the bird active in all its movements: it seldom stays more than a few seconds in one position.",
+   "key_sha256": "33033c0c093cefb6f159a72cc9611282fbbb899d9a88d7a480263a8a6adb64fa",
+   "note": "\"Active in all its movements, it seldom remains more than a few seconds in one position\" matches, with \"seldom\" kept.",
+   "rests_on": [
+    "habits5",
+    "voice1",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It darts through the branches, or goes up a tree trunk in a string of nimble hops, often in a spiral.",
+   "key_sha256": "3cd90906e2abcf7be306bbc1832607af99c33a9f8a227a6bf34e9ed781462f83",
+   "note": "\"darts through the branches or climbs the boles of the trees, performing the ascent by a succession of nimble hops, and often spirally\" matches, with \"often\" kept.",
+   "rests_on": [
+    "habits5"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, says the book, are short and feeble. It flies fast, but with great effort, and only ever a short way.",
+   "key_sha256": "2efdd60f2e456669e4879592bbe3a0e1bb07b1d6714aba5b5567fbc36b3c90b6",
+   "note": "\"The wings are short and feeble, and the flight of the bird, though rapid, is very laboured, and always confined to a short distance\" carries \"fast\", \"great effort\" and \"only ever a short way\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book calls it a noisy bird by nature. Excited or alarmed, it hurries through the woods with quickly repeated cries of “tiaki-rere”.",
+   "key_sha256": "55cf552f27e9b926c84889bac415b6dbcbd7bd8fe49afe7d3ffc6565f4c27d38",
+   "note": "\"naturally a noisy bird, and when excited or alarmed … hurrying through the woods with cries of 'tiaki-rere,' quickly repeated\" matches. Leaving out \"very clamorous\" is only an omission.",
+   "rests_on": [
+    "voice5"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At other times it has a scale of short flute notes, clear and musical. In the breeding season the male performs to his mate in a soft strain that the book finds exquisitely sweet.",
+   "key_sha256": "86ccc2b022b961170ca79e53638a34c63193f7caeef0d80131d3adf4c11ff8fc",
+   "note": "\"At other times it has a scale of short flute-notes, clear and musical … during the breeding-season, when the male performs to his mate in a soft strain of exquisite sweetness\" matches.",
+   "rests_on": [
+    "voice5"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The South Island is filled whole, though the book says only “many parts” of it; Otago, where the book has the bird watched, is marked too. The North Island, where the book’s writer got birds, is not drawn; nor is Collingwood.",
+   "key_sha256": "ee0a29ec3d56bb8537390b7a6ed1fd51ed957da60a1ca881e4077bb6a12ad8e1",
+   "note": "The legend fills the South Island for \"in many parts of the South Island\" and marks Otago for \"as observed by him in Otago\". The North Island (\"I have obtained fully coloured examples\") and \"near Collingwood\" are listed as named but not drawn, as the line says.",
+   "rests_on": [
+    "range6",
+    "habits6",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a forest bird of New Zealand’s South Island, found nowhere else in the world.",
+   "key_sha256": "8f9309a6049442aef2c8e693c7c8f9ec1e16a0a8970a4e21d9d709fe3b27fef5",
+   "note": "The grounds say it is 'forest-dwelling' and 'endemic to the […]', which carries 'found nowhere else in the world'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wd:P183"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the early 1800s it was spread widely all through the South Island and Stewart Island. By 1905 it was left only on the South Cape Islands, which lie off Stewart Island’s coast.",
+   "key_sha256": "ef8ef9ed4403ef043c7daecfcc7fe08ec5609c275e5435fe68c1a466faf354dc",
+   "note": "The grounds say 'widely distributed throughout […]' in the early 19 […], and 'By 1905 … confined to the […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "moved",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Moved in early 1964: 36 birds",
+   "key_sha256": "c3ae0fcdf8cf74cdffe52da556735c317a5a59b5ddf03400a50e6c90534a6f9e",
+   "note": "The grounds say 'In early 1964 […] … were translocated'; the number, the time and the name of the figure match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "moved-big",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Big Island received: 21 birds",
+   "key_sha256": "c38dee693290516f8808348c43249f667a0ca93954392eb99eebf0b216e3abd4",
+   "note": "The grounds say 'Big Island received […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The writer of the 1873 book got fully coloured saddlebacks in the North Island, all the year round. Of the South Island he wrote that the bird was found in many parts of it too, and more plentifully.",
+   "key_sha256": "a9666d531ba289f1d6b7cd8e0bd1cf9ba610080fb26b0bef90681e5950367f87",
+   "note": "The North Island part matches 'obtained fully coloured examples of C. carunculatus all the year round'. But the second quote begins 'it occurs also, and more plentifully', and the grounds do not show what 'it' refers to, so they do not clearly carry that the bird is meant.",
+   "rests_on": [
+    "voice1",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is down as At Risk and Declining at present, on the list of the Department of Conservation.",
+   "key_sha256": "c0a140f9c5a48fca896ae0b58e4b71f0d0f35800a6e09ccea8f8859b38a8d270",
+   "note": "The grounds say 'The Department of […]'.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When the 1800s drew to a close the bird was in decline and near to dying out, because of predators that people had brought in.",
+   "key_sha256": "8eb7595a59a0f188ec157fd92170e80450561ee81dddb5de5d1e8b2d6bceb8e4",
+   "note": "The grounds say 'by the end […]', and the century is the 19th from the sentence before.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Big South Cape Island had ship rats brought to it in 1962. Because of them three other animals died out: a bat, the Stewart Island snipe and Stead’s bush wren.",
+   "key_sha256": "ffd6e3d5301bfd289b53ab93b86da16f462d9b334c41462fdf9e03850445acbe",
+   "note": "The grounds say 'In 1962, ship […]'. 'A bat' is only a plainer name.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Moving more birds and getting rid of predators let the population recover. It is now estimated at about 2,000.",
+   "key_sha256": "7b5cfa6e7d0b40cf8ec5e8c9228985ea316d5781027d70437e6ddb880ecb0eee",
+   "note": "The grounds say 'Further translocations and […]'. The hedges are kept as 'estimated at about'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1994 the Department of Conservation set up a recovery plan. Its aims: to keep the wild populations going, to use quarantine, and to clear predators from islands that might suit birds moved there.",
+   "key_sha256": "6e4358eb255cc010f83bc0be4c6a40ef1351b70f107b526bd6248fe7ada51396",
+   "note": "The grounds say the plan was 'established […]'.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Outbreaks of two diseases, avian pox and avian malaria, put it at risk. In 2002 and again in 2007 an outbreak killed a high share of the birds that caught the disease.",
+   "key_sha256": "77a49fda9bacf7acdc5b3324bce5dc144f6f5e25c357cdca7eeeda5c7ee501ad",
+   "note": "Grounds: \"at risk of […].\" The line keeps both years and limits the deaths to infected birds.",
+   "rests_on": [
+    "wp:Threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Avian malaria has not been in New Zealand for long, so saddlebacks have had little contact with it. That makes them especially vulnerable.",
+   "key_sha256": "e02a9902db2b5fa8c8390c987372a8b5e94ac7a465512c33506de921ffe3e6b3",
+   "note": "Grounds: \"especially vulnerable as […].\"",
+   "rests_on": [
+    "wp:Threats/p1/s2"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Otago a Dr. Hector noticed something odd, an 1873 book reports: wherever he saw a flock of Yellow-heads, as the book calls them, one saddleback was always with it.",
+   "key_sha256": "00b496c7c43000aabde218f074b7d78c2e7a4ea1021d9d7f266400240dd190af",
+   "note": "Grounds: \"a peculiarity in the habits of this species, as observed by him in Otago\" and \"Wherever he saw a flock of Yellow-heads there was invariably one of these Saddle-backs in attendance.\" The source is Buller's 1873 book.",
+   "rests_on": [
+    "habits6"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It mixed freely with them, as if it were keeping watch over the flock. What for, the book finds hard to imagine.",
+   "key_sha256": "399b5f058e5c83dce567710ecbdca56b17576a396a5905e3459417159b232971",
+   "note": "Grounds: \"mingling freely with them and, as it were, exercising a general supervision over the flock\" and \"for what purpose it is difficult to imagine.\"",
+   "rests_on": [
+    "habits6"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1873 book had called the brown young by a name of their own, C. cinereus. Museum specimens part-way between the two plumages made him conclude that they are nothing but the young of the saddleback.",
+   "key_sha256": "efe87752221141a839898e7a6886fe3aac47c214130143fceda97e8d921255fd",
+   "note": "Grounds: \"my C. cinereus is nothing but the young of this species\", reached after \"examining the specimens in the Canterbury Museum exhibiting transitional states of plumage\". The young are described as \"dark cinereous brown\".",
+   "rests_on": [
+    "range1",
+    "look4"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds in the young plumage were seen in Otago and near Collingwood. In the North Island, where he got fully coloured birds all the year round, neither he nor, as far as he knew, any other collector had ever met with one; he calls that very remarkable.",
+   "key_sha256": "16db9ca371f238695dccec2ca4703920a926868ee08c2d7115d700689e4b122a",
+   "note": "Grounds: C. cinereus was \"observed ... in Otago in the summer\" and seen \"near Collingwood in the month of August\". In the North Island he \"obtained fully coloured examples ... all the year round\", and it was \"never yet been met with by myself or, so far as I am aware, by any other collector in the North Island\", which he calls \"a very remarkable circumstance\".",
+   "rests_on": [
+    "range1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The naturalist who first described it formally, Johann Friedrich Gmelin in 1789, put it with the starlings. He worked from an older account of a “wattled stare”, and “stare” is an old word for a starling.",
+   "key_sha256": "8e004a9c14f499a7267eb1876a97c602612fdf22b2d6f4a2bd69917d6585405e",
+   "note": "Grounds: \"first formally described […] ... Johann Friedrich Gmelin\" and \"placed it with […]\". The description was \"based ... on the 'wattled stare'\" of Latham (1783), and \"stare\" is \"an […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia also calls it the tīeke.",
+   "key_sha256": "ce0945fdf1d40485e95d17346f6dfa8a11c70e3e04965a01a61913b6f1fb85e8",
+   "note": "Grounds: \"The South Island […])\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book lists three native names: Tieke, Tiraweke and Purourou.",
+   "key_sha256": "6dc60f2167e117bc02d1f007f4b48ceeb82fd8585a850009ff556f44d9b47ab7",
+   "note": "Grounds: \"Native names.—Tieke, Tiraweke, and Purourou.\" The source is Buller's 1873 book.",
+   "rests_on": [
+    "name6"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carunculatus, the last word of its scientific name, comes from the Latin for a little bit of flesh, and points to the wattles.",
+   "key_sha256": "e60f762ff74912e664b75945324993fc2688f850c92a0865c0363695572031d2",
+   "note": "Grounds: \"The specific epithet […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1873 book calls each wattle a caruncle as well.",
+   "key_sha256": "81d91a149b680766e863c16280f84d657a2e63c0157b61402ab6df1f5f44d5c1",
+   "note": "The book says \"on each side there hangs a fleshy wattle, or caruncle\", which carries the line.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus, Philesturnus, was set up in 1832 by Isidore Geoffroy Saint-Hilaire, a zoologist from France. The North Island saddleback stands in it too.",
+   "key_sha256": "2f92f57c19911b28fee12bc63978b303baa5c7b31e830941b88e7a8104de20ae",
+   "note": "The grounds say it \"is now placed […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1873 book has it as Creadion carunculatus, “the Saddle-back”.",
+   "key_sha256": "a5449033b0681b31e4f9c8bf06ae10231e132c06b20034619b3a4b8a8232ca49",
+   "note": "The book's heading is \"CREADION CARUNCULATUS. (THE SADDLE-BACK.)\", p. 149 of the 1873 book.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both weights are Wikidata’s.",
+   "key_sha256": "917ecfc70bca290893b6512ad64d2842946c3a530e6ac604812458364cddd5a2",
+   "note": "Both 81 g (male, adult weight) and 69 g (female, adult weight) are Wikidata statements on Q760674.",
+   "rests_on": [
+    "wd:P2067:1",
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are an 1873 book’s. A beetle stands for “insects”.",
+   "key_sha256": "d54b74de8944c5e5b87087f025ef13ee447d1f0e8f44fea7c5939829b4951301",
+   "note": "\"grubs\" and \"insects\" are words of Buller's 1873 book. The picture under \"insects\" is a flying beetle, judged a stand-in.",
+   "rests_on": [
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in the North Island, I have obtained fully coloured examples of C. carunculatus all the year round”, and the map does not draw it: the passage tells the birds of this island apart from those seen in Otago and near Collingwood: here the book’s writer got fully coloured ones all the year round, there others saw birds in another plumage.",
+   "key_sha256": "414249b08f5ac970c23085e282cc2c9065296ab401012346a2474e71361ad426",
+   "note": "The passage sets \"the so-called C. cinereus in Otago … near Collingwood\" (others' sightings of another plumage) against \"in the North Island, I have obtained fully coloured examples … all the year round\". The note gives this fairly.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “near Collingwood”, and the map does not draw it: a place near which four birds were seen; no area of the map’s set has that name.",
+   "key_sha256": "762e662317fd3129e25903910e06f08e70f9e3d5f1923caf71632690faaad4b0",
+   "note": "\"Captain Hutton saw four birds in this plumage near Collingwood\" carries the first part. The grounds do not list the map's set, so \"no area of the map's set has that name\" cannot be checked from them.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The South Island and Otago are filled from a book of 1873: the map shows where the bird was then, not where it was left. The South Cape Islands, where alone it was left by 1905 (first line below), the two islands that birds were moved to in 1964, and Stewart Island are not marked on it. Nor is the North Island filled, though the book’s writer got birds there: the saddleback of that island was once counted as one species with this bird.",
+   "key_sha256": "d4390440c9088ff94122f23698644b9c7987de961255275cb65a823c0e97c8c6",
+   "note": "The map's rule shows \"Lives: South Island, Otago\" from the 1873 book. The South Cape Islands (\"By 1905 … confined to the […]\"), Big and Kaimohu Islands (1964) and Stewart Island are not among the filled areas. \"Both the North […]\" carries the stated reason for not filling the North Island.",
+   "rests_on": [
+    "range6",
+    "habits6",
+    "voice1",
+    "wp:lead/p1/s1",
+    "wd:P183",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "voice1",
+    "range6",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The birds were taken off Big South Cape Island by New Zealand’s Wildlife Service, to islands free of pests. Kaimohu Island received the other 15.",
+   "key_sha256": "450b929228df5127aba0439c8a8e6ce4e27d735100234257e4c547ef04c6d31c",
+   "note": "\"36 individuals on […]\" and \"Big Island received […]\" carry the note.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Island” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in many parts of the South Island”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9b88acf02786ccf11ae2212d6c24be409045fca39f6c8d5242b959137dc3a149",
+   "note": "The book says \"it occurs also, and more plentifully, in many parts of the South Island\", which carries Lives for the South Island. The book means only parts of it, which is no fault under the rule.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Otago” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “as observed by him in Otago”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fbb1ba3e01ed3d0c1084a6c2265f8b6b05a4640c19ca17b4c6686c2c5ff84a1b",
+   "note": "The book says the bird's habits were \"observed by him in Otago\", which places the bird in Otago. That carries \"Lives\"; the book may mean only part of the region, which is no fault under the rule.",
+   "rests_on": [
+    "habits6"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "ca5b323733a9f47683bcd10aadc4a8ef21406875861d4b8cca96d2354329ddff",
+   "note": "The sentence speaks only of outbreaks of […] in 2002 and 2007. It states no Red List status and no year for one.",
+   "rests_on": [
+    "wp:Threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "b3d1c1c67359215e8057b7dde03504962f00b425aaf8794383b4087efba8ac91",
+   "note": "\"A threatened species […]\" is a national conservation plan. It is not a Red List status and gives no Red List year.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The saddle",
+   "key_sha256": "b316151947d5cbd8970ada07dd4573b919600b1ef75a8ec8ad72c33b2fb99914",
+   "note": "The part tells of the name from the \"saddle-flaps\" of colour, the Māori myth of the scorched back, and the related North Island saddleback. \"The saddle\" fits what the bird is known for and claims nothing more.",
+   "rests_on": [
+    "range4",
+    "H:s",
+    "range4",
+    "wp:In_Māori_culture/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:In_Māori_culture/p1/s2",
+    "wp:lead/p1/s2",
+    "H:s",
+    "voice1",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long",
+   "key_sha256": "21aa65eeba569f128c64dead7c687ff137cb66e087746b997addf455d8efdc27",
+   "note": "\"Total length 10 inches\" is 25.4 cm, and it is the bird's length.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "From an 1873 book.",
+   "key_sha256": "865a4dfe0c2288e400fa85261d527ccac3472691cbaf950cd7358c6cae0d2018",
+   "note": "The figure comes from Buller, A History of the Birds of New Zealand, 1873. The kind of source and the year are right.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings spread, in inches, in the same book:",
+   "key_sha256": "de0b24af644e4be7d8433372cd96d465a30391f4cfdfd3f4846905149685af89",
+   "note": "\"extent of wings 12·5\" is the wingspan, not the wing (\"wing, from flexure, 4\"). The same 1873 book is the source, and inches is the unit set by \"Total length 10 inches\".",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male weighs",
+   "key_sha256": "cd2875fa10f718a5bf54de4da64b29e4d76666d3b800e8f654e6a58ac2c710af",
+   "note": "Wikidata: \"mass: 81 gram; sex or gender: male organism; adult weight\".",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female weighs",
+   "key_sha256": "729910b720cd20e11141b063ef5af57b4f27b4c25be43b8f60bc985f1c21b919",
+   "note": "Wikidata: \"mass: 69 gram; sex or gender: female organism; adult weight\".",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "48f130de0f577d905739d4e3906992c9dc0b87fdaa8f112e8564b9e909c9025b",
+   "note": "The part holds length, wingspan and weights, and describes the plumage, the young and the wattles. \"Size and look\" claims no more than that.",
+   "rests_on": [
+    "number1",
+    "size1",
+    "wd:P2067:1",
+    "wd:P2067:2",
+    "look1",
+    "voice1",
+    "range6",
+    "look4",
+    "wp:lead/p1/s1",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "4275d7508522fafdea8cb3789e9e8165854531286bd536e76270a8d8eece064e",
+   "note": "The book says \"the number of eggs is generally three\", so the name \"Eggs in a clutch\" fits the figure \"generally three\".",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "What a Māori man told the writer of an 1873 book.",
+   "key_sha256": "a93a0000da48a5e68ee63c5dadd15cd9020e7a6ab81c5a26d68a3d7c16b8e58d",
+   "note": "Buller's 1873 book says \"I was informed by an intelligent Maori that ... the number of eggs is generally three, he has occasionally found a nest containing four\". The informant is \"he\", and the year matches the grounds.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", which is what stands under the line.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "fba3255218ef10f0afa05511eaf74cd1d9ad97f315f33bc3ce76fbc31f891303",
+   "note": "Everything under the title speaks of where the bird is or was found: the article's \"endemic to the […]\", its past spread and confinement to the South […], the translocations, and the 1873 book's \"many parts of the South Island\", Otago and the North Island. As a section name, the title claims nothing beyond these.",
+   "rests_on": [
+    "range6",
+    "habits6",
+    "voice1",
+    "voice1",
+    "range6",
+    "habits6",
+    "voice1",
+    "wp:lead/p1/s1",
+    "wd:P183",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "voice1",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The writer of the 1873 book got fully coloured saddlebacks in the North Island, all the year round. His account of the Saddle-back adds that it is found in many parts of the South Island too, and more plentifully.",
+   "key_sha256": "cdf428b42e5f58960f654be0f587c714e52cf6ecee91ac748c928e7033632003",
+   "note": "Buller 1873 p.150: \"in the North Island, I have obtained fully coloured examples of C. carunculatus all the year round\" and \"it occurs also, and more plentifully, in many parts of the South Island\", within the account headed \"THE SADDLE-BACK\" on p.149. The line keeps \"many parts\" and \"more plentifully\".",
+   "rests_on": [
+    "H:s",
+    "voice1",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “near Collingwood”, and the map does not draw it: named only for four birds that one man saw near it, in one month.",
+   "key_sha256": "ba49fc1ae46636fe0a4fd8910c14d7922db33e6915753d823adeeeecc85512d9",
+   "note": "\"Captain Hutton saw four birds in this plumage near Collingwood in the month of August\" carries the line: four birds, one man, one month. The map lists Collingwood as named but not drawn.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The South Island and Otago are filled from a book of 1873: the map shows where the bird was then, not where it was left. The South Cape Islands, where alone it was left by 1905 (first line below), the two islands that birds were moved to in 1964, and Stewart Island are not marked on it. Nor is the North Island filled, though the book’s writer got birds there: the saddleback of that island was once counted as one species with this bird.",
+   "key_sha256": "7d09ca9199c66e50b76b14150f6646835b881fe09ae2bea9ae5bb13aa663041b",
+   "note": "The grounds carry the 1873 fill, the 1905 confinement to the South […], the 1964 move to Big and Kaimohu Islands, and the map's fill of South Island and Otago only. But the reason given for leaving the North Island unfilled is not in the grounds: they say only that the two saddlebacks \"were formerly considered conspecific\", not that Buller's North Island birds were the North Island saddleback.",
+   "rests_on": [
+    "range6",
+    "habits6",
+    "voice1",
+    "wp:lead/p1/s1",
+    "wd:P183",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "H:s",
+    "voice1",
+    "range6",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "cb2e618425f79254fdcf486c172f7dbef1d175c45c65d215c2fec2c54fb0b01c",
+   "note": "The section holds where the bird lives and lived: \"endemic to the […]\", the 1873 book's places, \"confined to the […]\" by 1905, and the 1964 moves. A plain title like this claims nothing beyond these, though the map under it shows the 1873 range, not today's.",
+   "rests_on": [
+    "range6",
+    "habits6",
+    "voice1",
+    "voice1",
+    "range6",
+    "habits6",
+    "voice1",
+    "wp:lead/p1/s1",
+    "wd:P183",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "H:s",
+    "voice1",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The South Island and Otago are filled from a book of 1873: the map shows where the bird was then, not where it was left. The South Cape Islands, where alone it was left by 1905 (first line below), the two islands that birds were moved to in 1964, and Stewart Island are not marked on it. The North Island is not filled either, though the book’s writer got birds there; the page’s first part tells of the North Island saddleback, another bird, once counted as one species with this one.",
+   "key_sha256": "9a3a56d5d579c5c7d491401159a42afed4ad50ed65442a36d0d4cc3e735b96c6",
+   "note": "Each claim is carried by the grounds. The map's 'Lives: South Island, Otago' rests on Buller 1873 ('in many parts of the South Island'; Hector 'observed by him in Otago'), and 'By 1905 … confined to the […]' supports where it was left. 'Big Island received […]' gives the two islands of 1964, 'I have obtained fully coloured examples … in the North Island' backs the North Island remark, and 'formerly considered conspecific' backs the last sentence. The places the note points to ('first line below', 'the page's first part') cannot be checked from these grounds.",
+   "rests_on": [
+    "range6",
+    "habits6",
+    "voice1",
+    "wp:lead/p1/s1",
+    "wd:P183",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "H:s",
+    "voice1",
+    "range6",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "It is a forest bird, found nowhere in the world but New Zealand. Wikipedia’s article gives the South Island as its one home.",
+   "key_sha256": "566c0037be1f92c960ce84b502045d2acdce08622feb35d2a54af8a6d40cfb78",
+   "note": "The grounds say \"forest-dwelling\" and \"endemic to the […]\", and Wikidata says \"endemic to: New Zealand\". These carry both a forest bird found only in New Zealand and the South Island as its one home.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wd:P183"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "The South Island and Otago are filled from a book of 1873: the map shows where the bird was then, not where it was left. The South Cape Islands, where alone it was left by 1905 (first line below), the two islands that birds were moved to in 1964, and Stewart Island are not marked on it. The North Island is not filled either, though the book’s writer got birds there; the page’s first part tells of the North Island saddleback, another bird, once counted as one species with this one.",
+   "key_sha256": "b83c35f775237e54578cd0dbb0086df4942d668c64ef8ad61d2075e856e4fd61",
+   "note": "Most of the note is carried: the map fills South Island and Otago from Buller's 1873 book, the article says \"confined to the […]\" by 1905, and 1964 birds went to Big Island and Kaimohu Island. But setting the North Island saddleback beside Buller's North Island birds can be read to say his birds were that other species, which no ground says; \"first part\" and \"first line below\" are placements the grounds cannot confirm.",
+   "rests_on": [
+    "range6",
+    "habits6",
+    "voice1",
+    "wp:lead/p1/s1",
+    "wd:P183",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "H:s",
+    "voice1",
+    "range6",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "a25d8c541591054c0f4e4e79a8596872e20cd97bce7a44f0bb2f53b04d481ede",
+   "note": "The title stands over the map (Lives: South Island, Otago, from Buller 1873) and over the range lines: endemic to the […], wide spread in the early 19 […] by 1905, and the 1964 moves. As a heading for where the bird lives and lived, it claims nothing beyond these.",
+   "rests_on": [
+    "range6",
+    "habits6",
+    "voice1",
+    "voice1",
+    "range6",
+    "habits6",
+    "voice1",
+    "wp:lead/p1/s1",
+    "wd:P183",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "H:s",
+    "voice1",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "The South Island and Otago are filled from a book of 1873: the map shows where the bird was then, not where it was left. The South Cape Islands, where alone it was left by 1905, the two islands that birds were moved to in 1964, and Stewart Island are not marked on it. The North Island is not filled either, though the book’s writer got birds there.",
+   "key_sha256": "9aad08c6a1c455c1db13f161a92d7470068dee35f40bbb527b0128c67dc734cb",
+   "note": "The 1873 book says the bird occurs \"in many parts of the South Island\" and was \"observed by him in Otago\", and its writer obtained examples \"in the North Island … all the year round\". The map fills only South Island and Otago and lists the North Island as named but not drawn. The article says the birds were \"confined to […]\" by 1905 and that in 1964 they went to two islands, Big Island and Kaimohu Island; none of these, nor Stewart Island, is among the map's fills.",
+   "rests_on": [
+    "range6",
+    "habits6",
+    "voice1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "H:s",
+    "voice1",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "The words under the pictures are an 1873 book’s. A beetle stands for “insects”.",
+   "key_sha256": "5ab8dcccd9757ba6c8ca55fb982e12cdf501b7e60ed5f5326db1b9585938e0ef",
+   "note": "Both words, “grubs” and “insects”, come from Buller, A History of the Birds of New Zealand, 1873 (“larvæ, grubs, and insects”), so “an 1873 book’s” fits. The picture under “insects” is a scarab beetle that the reader marked as a stand-in, which the note's “A beetle stands for ‘insects’” says plainly.",
+   "rests_on": [
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "627",
+   "verdict": "true",
+   "line": "The South Island is filled whole, though the book says only “many parts” of it; Otago, where the book has the bird watched, is marked too. The North Island, where the book’s writer got birds, is not filled; and no fill is made for Collingwood.",
+   "key_sha256": "9195b5975d6a79eff33d19b19c26d69790b56b4e0dfdeee8cacdfb74ca4f44d4",
+   "note": "The map's own words give \"Lives: South Island, Otago\" and \"Named in the book, not drawn: in the North Island … ; near Collingwood\". The book says the bird was \"observed by him in Otago\" and \"in the North Island, I have obtained fully coloured examples\", and it says only \"many parts of the South Island\", which the line itself admits.",
+   "rests_on": [
+    "range6",
+    "habits6",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "627",
+   "verdict": "doubt",
+   "line": "The South Island and Otago are filled from a book of 1873: the map shows where the bird was then, not where it was left. No fill of their own have the South Cape Islands, where alone it was left by 1905, the two islands that birds were moved to in 1964, and Stewart Island. The area that the map calls South Island takes Stewart Island in, so its northern end shows filled at the picture’s lower edge. The North Island is not filled either, though the book’s writer got birds there.",
+   "key_sha256": "3a28da807c97deefcc90596d27e51f37630f18ea70e9916c8c55fbbe09c3083d",
+   "note": "Most of the note is carried: the 1873 fills, \"confined to the […]\" by 1905, the 1964 move to Big Island and Kaimohu Island, and the North Island left unfilled. But nothing in the grounds says the map's South Island area takes Stewart Island in, or that its northern end shows filled at the picture's lower edge; the grounds give only the picture's span (40° S to 47° S).",
+   "rests_on": [
+    "range6",
+    "habits6",
+    "voice1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "H:s",
+    "voice1",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "627",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "e96e07f7ddd6617f7982b2649d8e074d59f55c81c9378249259b146761e1c202",
+   "note": "The part holds the article's \"endemic to the […]\", Wikidata's \"endemic to: New Zealand\", the past range and the 1873 book's places. All of these speak of where the bird lives or lived, and the title claims nothing more.",
+   "rests_on": [
+    "range6",
+    "habits6",
+    "voice1",
+    "voice1",
+    "range6",
+    "habits6",
+    "voice1",
+    "wp:lead/p1/s1",
+    "wd:P183",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "H:s",
+    "voice1",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Philesturnus carunculatus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "628",
+   "verdict": "true",
+   "line": "The South Island and Otago are filled from a book of 1873: the map shows where the bird was then, not where it was left. No fill of their own have the South Cape Islands, where alone it was left by 1905, the two islands that birds were moved to in 1964, and Stewart Island: the only fills are the two areas that the map calls South Island and Otago. The North Island is not filled either, though the book’s writer got birds there.",
+   "key_sha256": "b4f675c40df005571540e20fec3c43b7947609bbb3cd32665cd3d61678edcd13",
+   "note": "The map legend reads \"Lives: South Island, Otago\" and lists the North Island as \"Named in the book, not drawn\", which matches Buller's 1873 words (\"in many parts of the South Island\", \"in Otago\", \"in the North Island, I have obtained fully coloured examples\"). The article carries the rest: \"By 1905 ... confined to the […]\", the early-1964 move to Big Island and Kaimohu Island, and Stewart Island in the early-19 […] range.",
+   "rests_on": [
+    "range6",
+    "habits6",
+    "voice1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "H:s",
+    "voice1",
+    "range6"
+   ]
+  }
+ ]
+}

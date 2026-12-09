@@ -1,0 +1,574 @@
+{
+ "bird": "Galerida theklae",
+ "slug": "theklas-lark",
+ "name": "Thekla's Lark",
+ "sources": {
+  "wikipedia": "Thekla%27s_lark",
+  "wikidata": "Q851570"
+ },
+ "why": [
+  "The article spends two of its few sentences on the name: a naturalist gave it in 1857, for a sister who had just died. Nothing else in it is told of this lark alone, so the lead is the name. How the bird differs from the crested lark and from the skylark stands under Size and look.",
+  "The bird has no book and no picture: the page rests on a short article of 25 sentences, the item’s status and the card’s nest. The article has no measure of the bird, so the one figure is the clutch, with its bar. The map is filled for the one sentence that lists thirteen lands; the 20 words of Wikipedia’s that this page may show go to those names, the clutch and two food words."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Named for a sister",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This lark bears a woman’s name. Alfred Edmund Brehm named it in 1857 for Thekla Brehm, his sister, who had died not long before.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "She was born in 1833 and died in 1857, the very year the bird got its name.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The bird itself wears a crest that is spiky and long, and it can raise it.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "size1",
+      "say": "Among larks it is on the small side: a Eurasian skylark is slightly bigger.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "size1b",
+      "say": "Next to that skylark it looks greyer, and its wings and tail have no white edge as the skylark’s do.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Above, it is mainly grey with dark streaks; below, it is whitish. Its breast has black streaks.",
+      "on": [
+       "wp:Description/p1/s8",
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Males and females look much alike.",
+      "on": [
+       "wp:Description/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "In colour it is much like the crested lark, a widespread bird: mostly brown or brownish-grey. Its rump and back are greyer than the crested lark’s.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "It is the smaller of the two and somewhat greyer, and its bill is shorter.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "In flight, grey shows under its wings. A crested lark’s underwings are reddish.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is a common bird where the land is dry and open, and often lives at some height.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It typically lives on rugged land where scrub grows, among bare patches and semi-arid grassland.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour_and_ecology/p1/s2",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour_and_ecology/p1/s2",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats insects, seeds and weed. Insects are a special favourite in the breeding season.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–6",
+        "unit": "eggs",
+        "as": "two to six eggs",
+        "on": [
+         "wp:Behaviour_and_ecology/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "clutch",
+        "label": "One clutch"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is on the ground.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "eggs1",
+      "say": "A clutch has at least two eggs and at most six.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It does not migrate: it stays in the same parts all year.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "song1",
+      "say": "The bird sings a varied, tuneful song. Mimicry is part of it, and so are mournful whistles.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "song2",
+      "say": "It may sing as it flies, from the ground, or from a perch out in the open.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "song2b",
+      "say": "Compared with a crested lark’s song, it is the softer and the more tuneful.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "su-PRX",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Portugal"
+     }
+    },
+    {
+     "area": "su-ESX",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Spain"
+     }
+    },
+    {
+     "area": "su-FXX",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "France"
+     }
+    },
+    {
+     "area": "MAR",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Morocco"
+     }
+    },
+    {
+     "area": "SAH",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Western Sahara"
+     }
+    },
+    {
+     "area": "DZA",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Algeria"
+     }
+    },
+    {
+     "area": "TUN",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Tunisia"
+     }
+    },
+    {
+     "area": "LBY",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw8",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Libya"
+     }
+    },
+    {
+     "area": "EGY",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw9",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Egypt"
+     }
+    },
+    {
+     "area": "ETH",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw10",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Ethiopia"
+     }
+    },
+    {
+     "area": "ERI",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw11",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Eritrea"
+     }
+    },
+    {
+     "area": "SOM",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw12",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Somalia"
+     }
+    },
+    {
+     "area": "KEN",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw13",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Kenya"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Each land is filled whole, though the sentence does not say how much of a land the bird lives in. For Spain, Portugal and France the main part alone is filled.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for one sentence of Wikipedia’s, which lists thirteen lands as the bird’s home all year. The Iberian Peninsula of the first line below is Spain and Portugal on the map, each as its main part; France is drawn as its main part too. North and East Africa are filled only in the lands that the sentence lists, not whole.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "mapw8",
+     "mapw9",
+     "mapw10",
+     "mapw11",
+     "mapw12",
+     "mapw13",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in the north and east of Africa, as far south as Kenya, and on the Iberian Peninsula.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Thirteen lands are named as its home. It is native to each of them and stays there all year.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In parts of Spain there are fewer and fewer of these larks.",
+      "on": [
+       "wp:lead/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "All the same, the bird is common and its range is very wide.",
+      "on": [
+       "wp:lead/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Several of its East African subspecies differ deeply in their genes, from one another and from the Mediterranean birds. That makes them strong candidates to be counted as separate species.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Scientists recognise twelve subspecies of this lark.",
+      "on": [
+       "wp:Subspecies/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The Malabar lark and this bird were once held by some experts to be one and the same species.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Thekla is a Greek name of modern times. Behind it stands Theokleia, from ancient Greek: kleos means glory or honour, and theos means god.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "People also call it the Thekla lark, the Thekla crested-lark or the short-crested lark.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The IUCN’s rating for it is least concern.",
+   "on": [
+    "wp:lead/p1/s6"
+   ],
+   "why": "the status tile says so already, from Wikidata; the sentence gives no other status and no year"
+  },
+  {
+   "say": "Its home lands in Africa are Morocco, Western Sahara, Algeria, Tunisia, Libya, Egypt, Ethiopia, Eritrea, Somalia and Kenya; the three others are Portugal, Spain and France.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ],
+   "why": "the map’s legend lists all thirteen by name; a line would say them a second time"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "how much it weighs.",
+   "looked": "Wikipedia, “Thekla’s lark”, the revision of 7 December 2026: no sentence gives a weight, and neither does its box, a list or a caption. Wikidata, item Q851570, revision 2569231855: no mass."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Thekla’s lark”, the revision of 7 December 2026: no sentence gives one, and neither does its box, a list or a caption. Wikidata, item Q851570, revision 2569231855: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The lead: the article does not say what the bird is known for. The name’s story has two sentences of its own and is told of no other lark, so it leads; that the bird is hard to tell from the crested lark is nowhere said in so many words, only how the two differ.",
+  "No measure: the article gives no length, no weight and no wingspan, only that the bird is a little smaller than a skylark and than the crested lark. The card prints a wingspan of 34 cm; no source in hand gives one, so it is not shown.",
+  "Not used from Wikidata: a “litter size” of 3.5 (a count with a fraction, by its look a mean); 12 days on the eggs (its source is a work this site links and never copies); the range map image (no source of its own, and a page reads nothing from a map of someone else’s). The clutch is the article’s.",
+  "The food: the sentence writes “weed”, in the singular, before the seeds; it may mean the seeds of weeds. The line keeps the word as it stands.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article’s opening gives the same status and names no year.",
+  "France: the opening names the Iberian Peninsula and Africa only; the sentence that lists the lands has France among them, and the list of subspecies puts the bird in the far south of France alone. The map fills France’s main part whole, by the rule of names; the range line keeps to the opening’s words.",
+  "The map rests on one sentence, 13 places, all “All year” for its words native and resident. By the rulings of 7 Dec 2026 Spain, Portugal and France are drawn as their main parts: the sentences speak of the bird in Europe and name no far part. The opening’s Iberian Peninsula is the same two main parts. Somalia is drawn as the whole land of that name in the set, Somaliland with it.",
+  "Not drawn: the regions Northern Africa and Eastern Africa for the opening’s words (the sentence gives an end, Kenya, and another sentence names the lands one by one: the lands are filled). The list of subspecies, which is no sentence and is not cited, also names the Balearic Islands and Mauritania, and gives parts for most lands (the north-west of Egypt, the north of Kenya); none of that is drawn.",
+  "Wikipedia’s own words: the page may show 20. Fourteen are the lands’ names in the legend, four are the clutch as written, two stand under the food pictures. So the twelve subspecies stand in a line and not as a figure."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s6",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

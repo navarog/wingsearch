@@ -1,0 +1,26 @@
+{
+ "bird": "Gulosus aristotelis",
+ "files": {
+  "sections/wikipedia/European_shag.html": {
+   "url": "https://en.wikipedia.org/wiki/European_shag",
+   "fetched": "2026-12-07T12:38:26Z",
+   "bytes": 268330,
+   "sha256": "7a2e45247d4d06c3f2994b2f2133b8843507b41429089ee8603347582da07327",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q83020448.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q83020448.json",
+   "fetched": "2026-12-05T05:46:01Z",
+   "bytes": 32201,
+   "sha256": "78308d53348e9f8abf271b8d3bdff9f54c37cd14fa49e9d18401cbcef9a8c9c2",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q83020448.html": {
+   "url": "https://www.wikidata.org/wiki/Q83020448",
+   "fetched": "2026-12-07T12:39:12Z",
+   "bytes": 171084,
+   "sha256": "dc8da2d9c335a426f4fac0a7c64102fe26e216b90ab34bd6799df5d8b64e7eac",
+   "licence": "CC0 1.0"
+  }
+ }
+}

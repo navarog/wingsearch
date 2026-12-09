@@ -1,0 +1,38 @@
+{
+ "book": {
+  "item": "centurybirdsfro00Goul",
+  "server": "ia800609.us.archive.org",
+  "dir": "/27/items/centurybirdsfro00Goul",
+  "work": "gould1831",
+  "volume": "gould1831",
+  "text_file": "centurybirdsfro00Goul/centurybirdsfro00Goul_djvu.xml",
+  "scandata_file": "centurybirdsfro00Goul/centurybirdsfro00Goul_scandata.xml",
+  "record_file": "centurybirdsfro00Goul/record.json"
+ },
+ "files": {
+  "centurybirdsfro00Goul/centurybirdsfro00Goul_djvu.xml": {
+   "url": "https://ia800609.us.archive.org/27/items/centurybirdsfro00Goul/centurybirdsfro00Goul_djvu.xml",
+   "sha256": "d1bcc0e086f76a9295b0fadbdac1950dc6bca98645ea30dad92d94a61b08c9b6",
+   "bytes": 3166898,
+   "fetched": "2026-12-07T00:09:39Z",
+   "kind": "text layer",
+   "log": "fetch-log line 7733 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "centurybirdsfro00Goul/centurybirdsfro00Goul_scandata.xml": {
+   "url": "https://ia800609.us.archive.org/27/items/centurybirdsfro00Goul/centurybirdsfro00Goul_scandata.xml",
+   "sha256": "b41cbb697487792e01682bfe80b93750a84d0b5018ab4edde320f3f248e806ad",
+   "bytes": 145167,
+   "fetched": "2026-12-07T00:09:45Z",
+   "kind": "scan data",
+   "log": "fetch-log line 7734 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "centurybirdsfro00Goul/record.json": {
+   "url": "https://archive.org/metadata/centurybirdsfro00Goul",
+   "sha256": "fb4987a4662409cda26ca4d262ded8d585976c632cfaf2acc7108fdccacd5e10",
+   "bytes": 66415,
+   "fetched": "2026-12-04T17:57:38Z",
+   "kind": "record",
+   "log": "fetch-log line 4165 of an earlier log; taken from the fetch tool’s cache"
+  }
+ }
+}

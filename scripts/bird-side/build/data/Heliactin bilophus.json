@@ -1,0 +1,46 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Heliactin bilophus",
+ "common": "Horned Sungem",
+ "card": {
+  "id": 2026,
+  "common": "Horned Sungem",
+  "set": "americas",
+  "points": 0,
+  "wingspan_cm": 0,
+  "egg_limit": 0,
+  "nest": "none",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {},
+  "food_or": false,
+  "food_alt": false,
+  "continents": [],
+  "fact_line": null,
+  "power": null,
+  "color": "white",
+  "predator": false,
+  "card_type": "Hummingbird",
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/hummingbirds.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Heliactin bilophus.json",
+  "result": "a heading carries the species word under another genus: read the leaf",
+  "volumes_searched": 98,
+  "volumes_not_searched": 0,
+  "headings_found": 4,
+  "lines_to_read": 5,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026: every line the look prints, and the leaf of each line that carries the bird’s own genus, its name or its group name. No line is this bird’s. The headings are a lark’s, “OTOCORYS BILOPHA”, the Desert Horned Lark (Whitaker’s Birds of Tunisia, vol. 1, leaves 359 and 361; Irby’s Ornithology of the Straits of Gibraltar, leaf 142, and its index, leaf 379). No heading and no account of the Horned Sungem was found. The bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

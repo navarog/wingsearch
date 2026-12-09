@@ -1,0 +1,26 @@
+{
+ "bird": "Eulampis jugularis",
+ "files": {
+  "sections/wikipedia/Purple-throated_carib.html": {
+   "url": "https://en.wikipedia.org/wiki/Purple-throated_carib",
+   "fetched": "2026-12-07T13:58:44Z",
+   "bytes": 153429,
+   "sha256": "1a47f558db3a106eff88ba1b3bce6678152dcea288f61e8ff441b77d6d033b10",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q784919.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q784919.json",
+   "fetched": "2026-12-05T05:39:45Z",
+   "bytes": 121938,
+   "sha256": "4922225dc5e60bc3432ca235828cb6004573b17671ed369cf70ba551a2f247db",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q784919.html": {
+   "url": "https://www.wikidata.org/wiki/Q784919",
+   "fetched": "2026-12-07T13:58:50Z",
+   "bytes": 441322,
+   "sha256": "c77fcd772b13f6caf6b508f6e7eb9498dede99b8186b065d0b3d8ff1f1cf378a",
+   "licence": "CC0 1.0"
+  }
+ }
+}

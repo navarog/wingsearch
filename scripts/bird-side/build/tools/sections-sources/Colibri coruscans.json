@@ -1,0 +1,26 @@
+{
+ "bird": "Colibri coruscans",
+ "files": {
+  "sections/wikipedia/Sparkling_violetear.html": {
+   "url": "https://en.wikipedia.org/wiki/Sparkling_violetear",
+   "fetched": "2026-12-07T13:59:05Z",
+   "bytes": 147624,
+   "sha256": "9fb4208bb5d2df7093e09639da89598f497d6f305d0065b2ca9eda91d593abbc",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q929489.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q929489.json",
+   "fetched": "2026-12-05T05:40:36Z",
+   "bytes": 125933,
+   "sha256": "2f840e382110da4bb73a6928eb07ba4d95b0fb96798b47b1bcb6ca8096f6c39d",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q929489.html": {
+   "url": "https://www.wikidata.org/wiki/Q929489",
+   "fetched": "2026-12-07T13:59:10Z",
+   "bytes": 452695,
+   "sha256": "50a7405a770eff1ac148d1a1628fe4cc13a6a27b001904cd1abaee9fba0bf753",
+   "licence": "CC0 1.0"
+  }
+ }
+}

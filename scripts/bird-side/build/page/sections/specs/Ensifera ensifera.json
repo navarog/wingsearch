@@ -1,0 +1,718 @@
+{
+ "bird": "Ensifera ensifera",
+ "slug": "sword-billed-hummingbird",
+ "name": "Sword-Billed Hummingbird",
+ "sources": {
+  "wikipedia": "Sword-billed_hummingbird",
+  "wikidata": "Q385548"
+ },
+ "why": [
+  "The article says one thing of this bird before all else: leave the tail out, and no other known bird carries a bill that outgrows its body. So the lead is the bill, with its length as the one large figure, and Size and look sets that bill on a ruler beside the bird measured without it.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and the card’s nest. Its map is filled for the one sentence that names five countries, each with its clause. The passionflower it evolved with runs through Food, Range, Conservation and the fun facts, as it runs through the article; the heights it lives at stand on a ruler; the one block of Wikipedia’s words is the sound it makes, written out."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The sword bill",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Leave out the tail, and this bird’s bill is longer than its body. No other bird is known to be built like that.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "The bill alone",
+       "stat": {
+        "id": "bill",
+        "fig": "8–12",
+        "unit": "cm",
+        "as": "8–12 centimetres",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "No hummingbird has a bigger bill. And set against the length of the body, no bird of any kind has.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "The bill is black and heavy, and bends upward a little.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s2",
+       "wp:Description/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The long bill helps it feed at flowers with corollas so long that other species cannot get in.",
+      "on": [
+       "wp:Description/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "An adult without its bill",
+        "stat": {
+         "id": "len",
+         "fig": "13–14",
+         "unit": "cm",
+         "as": "13–14 centimetres",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Its bill",
+        "other": true,
+        "of": "bill"
+       }
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "An adult’s weight",
+       "stat": {
+        "id": "weight",
+        "fig": "10–15",
+        "unit": "g",
+        "as": "10–15 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "It is one of the largest hummingbirds of all.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "size1b",
+      "say": "On average a male is slightly the larger. His bill is shorter than a female’s, but his wings and tail are longer.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A male is bronze-green above and metallic green below. His head is coppery-bronze, his throat dusky, his belly dark grey; behind the eye sits a discreet white spot, and the tail is forked.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A female is like him above but white below; her greyish throat and belly are speckled with green. Young birds look much like females.",
+      "on": [
+       "wp:Description/p2/s3",
+       "wp:Description/p2/s5",
+       "wp:Description/p2/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in wet, humid mountain forest and at its edges, in shrubland and gardens, and in patches of páramo.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "It lives at heights of",
+        "stat": {
+         "id": "elev",
+         "fig": "1,700–3,500",
+         "unit": "m",
+         "as": "1,700–3,500 m",
+         "on": [
+          "wp:Habitat_and_distribution/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "It is commonest at",
+        "other": true,
+        "stat": {
+         "id": "elev-most",
+         "fig": "2,400–3,100",
+         "unit": "m",
+         "as": "2,400–3,100 m",
+         "on": [
+          "wp:Habitat_and_distribution/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In some places it has taken to habitats made by people.",
+      "on": [
+       "wp:Status_and_conservation/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is a specialist. Mainly it feeds on nectar from flowers whose corollas are long.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Above all it takes nectar from passionflowers: Passiflora mixta and others. Datura stramonium, Brugmansia sanguinea and flowers of the genus Fuchsia are on its list too.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Diet_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet_and_feeding/p1/s3",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. The bird also hunts them: it catches flying ones with its bill held open."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It probes a flower from underneath. As a trap-line feeder it has a set round of flowers, and visits them in an order that is regular and does not change.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "The bird and one passionflower, Passiflora mixta, evolved together: an extreme case of coevolution.",
+      "on": [
+       "wp:Co-evolution_with_Passiflora_mixta/p1/s1",
+       "wp:Co-evolution_with_Passiflora_mixta/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "This flower depends on the bird to pollinate it. The bird, for its part, gets food of high quality.",
+      "on": [
+       "wp:Co-evolution_with_Passiflora_mixta/p1/s1",
+       "wp:Co-evolution_with_Passiflora_mixta/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is a cup made of moss. Usually it hangs high above the ground, among the fibres of roots.",
+      "on": [
+       "wp:Reproduction/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "February to March is when it breeds.",
+      "on": [
+       "wp:Reproduction/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "When it perches it tilts its bill upward. The heavy bill then strains it less, and it balances better.",
+      "on": [
+       "wp:Perching_and_preening/p1/s1"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Vocalizations/p1/s1",
+      "from": "a low",
+      "to": "trrr"
+     },
+     "lead_in": "The sound it makes, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "As hummingbirds typically can, it is able to hover in the air and to fly backwards.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "To get nectar it pushes its long bill down a flower’s tube and drinks. Then it backs out, hovers for a few seconds, and does it all again.",
+      "on": [
+       "wp:Co-evolution_with_Passiflora_mixta/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "VEN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Habitat_and_distribution/p1/s1",
+      "from": "western Venezuela"
+     }
+    },
+    {
+     "area": "COL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Habitat_and_distribution/p1/s1",
+      "from": "Colombia"
+     }
+    },
+    {
+     "area": "ECU",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Habitat_and_distribution/p1/s1",
+      "from": "Ecuador"
+     }
+    },
+    {
+     "area": "PER",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Habitat_and_distribution/p1/s1",
+      "from": "Peru"
+     }
+    },
+    {
+     "area": "BOL",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Habitat_and_distribution/p1/s1",
+      "from": "Bolivia"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Each of the five countries is filled whole, though the sentence places the bird in their Andes. Of Venezuela it names the west alone.",
+    "on": [
+     "wp:Habitat_and_distribution/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled only from a sentence of Wikipedia’s. Of South America it fills the five countries which that sentence names, each one whole; of Venezuela the sentence names only the west. The Andes, where the sentence places the bird, are a mountain range and no area of the map.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in the Andes of South America: in Bolivia, Peru, Ecuador and Colombia, and in the west of Venezuela.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s1",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "As a rule it does not migrate. In Colombia and north-western Venezuela, though, it moves about locally: higher up early in the wet season, and back down in the dry season.",
+      "on": [
+       "wp:Habitat_and_distribution/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Its range goes hand in hand with that of one group of plants: the subgenus Tacsonia, within the genus Passiflora. The cause is its highly specialised bill and way of feeding.",
+      "on": [
+       "wp:Habitat_and_distribution/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "The bird and the passionflower Passiflora mixta share one range along the mountains of the Andes.",
+      "on": [
+       "wp:Co-evolution_with_Passiflora_mixta/p1/s1",
+       "wp:Co-evolution_with_Passiflora_mixta/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its two most likely threats are the changing climate and the cutting down of forests. Both may cost it habitat and sources of food, Passiflora mixta above all.",
+      "on": [
+       "wp:Status_and_conservation/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Nobody has counted how many there are in the world, because the range is large and sightings are uncommon.",
+      "on": [
+       "wp:Status_and_conservation/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Three reasons are given for its status: a large range, no significant fall in numbers, and no major threats.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Several protected areas are among the places where it is known to live.",
+      "on": [
+       "wp:Status_and_conservation/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "If the birds became fewer, the flowers of Passiflora mixta would most likely become fewer too: the two are so closely tied by their coevolution.",
+      "on": [
+       "wp:Co-evolution_with_Passiflora_mixta/p1/s8",
+       "wp:Co-evolution_with_Passiflora_mixta/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Most hummingbirds preen with their bills. This one’s bill is so long that it scratches and preens with its feet instead.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Grooming with the feet takes longer than the usual way, with the beak.",
+      "on": [
+       "wp:Perching_and_preening/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Its bill and the flower tube it pushes the bill down are almost exactly equal in length.",
+      "on": [
+       "wp:Co-evolution_with_Passiflora_mixta/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Other species, insects for one, may get at the flower’s nectar too. But they pierce the base and feed through the hole, not down the tube.",
+      "on": [
+       "wp:Co-evolution_with_Passiflora_mixta/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In the “Jungles” episode of Planet Earth II, a documentary series of the BBC, it is seen flying through the forest.",
+      "on": [
+       "wp:In_art_and_media/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Ensifera, the word that is both halves of its scientific name, means sword-wielder. It joins two Latin words: ferre, to carry, and ensis, a sword. The name points to the large bill.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Auguste Boissonneau was the first to describe it, in 1839, under the name Ornismya ensifera. He worked from specimens that came from Santa Fé, Bogotá, in Colombia.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "In 1843 René Lesson moved it into the genus Ensifera.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The International Ornithologists’ Union has made sword-billed hummingbird its official common name. People also call it the swordbill, or the swordbill hummingbird.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s4",
+       "wp:Taxonomy_and_systematics/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Its genus, Ensifera, holds no other species.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "In 1939 Willoughby Lowe described a subspecies from one museum specimen. It has since been merged again: that specimen had likely been discoloured, or had plumage that was not normal.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s2",
+       "wp:Taxonomy_and_systematics/p2/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata has one mass, 1.16 gram, marked “birth weight”.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "not a grown bird’s weight, and nothing read says whether an egg or a hatchling was weighed; the adult’s weight is the article’s"
+  },
+  {
+   "say": "Wikidata says it is active by day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "the statement’s source is an item without a readable name, and the fact is true of most small birds"
+  },
+  {
+   "say": "Its wings bear more load for their sweep than is average in its family.",
+   "on": [
+    "wp:Behavior_and_ecology/p1/s2"
+   ],
+   "why": "the sentence’s term is one a child of ten does not know, and the article does not explain it"
+  },
+  {
+   "say": "The female’s tail is forked less deeply and has a greyish-white edge.",
+   "on": [
+    "wp:Description/p2/s6"
+   ],
+   "why": "read by itself the sentence does not say whose tail it means; only its neighbours do"
+  },
+  {
+   "say": "Chin and throat are white in some males.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "left out for length; the look of the male already fills a tile"
+  },
+  {
+   "say": "The build of the Passiflora mixta flower keeps nearly every other species from feeding at it.",
+   "on": [
+    "wp:Co-evolution_with_Passiflora_mixta/p1/s3"
+   ],
+   "why": "the lead already says that its flowers are out of other species’ reach, and the sentence needs the names of flower parts"
+  },
+  {
+   "say": "Preening clears parasites off the body’s outside and spreads oil over the feathers.",
+   "on": [
+    "wp:Perching_and_preening/p1/s3"
+   ],
+   "why": "said of preening in general, not a fact of this species"
+  },
+  {
+   "say": "It also drinks from three more passionflowers and from plants of the genera Aethanthus, Salpichroa and Solanum.",
+   "on": [
+    "wp:Diet_and_feeding/p1/s1"
+   ],
+   "why": "a list of names; the line keeps Passiflora mixta, two more species and Fuchsia"
+  },
+  {
+   "say": "The article calls the species monotypic today.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s4"
+   ],
+   "why": "a term to explain; the line on the merged subspecies says the same in plain words"
+  },
+  {
+   "say": "The article’s opening says outright that climate change and deforestation threaten it.",
+   "on": [
+    "wp:lead/p2/s4"
+   ],
+   "why": "the fuller sentence in the article’s part on status hedges (the most probable threats, which may lead to losses); the page keeps the hedged form"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "how many eggs it lays.",
+   "looked": "Wikipedia, “Sword-billed hummingbird”, the revision of 22 October 2026: its part on reproduction has two sentences, one on the breeding months and one on the nest; nothing in the article gives a number of eggs. Wikidata, item Q385548, as it stood on 14 November 2026: no clutch size."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Sword-billed hummingbird”, the revision of 22 October 2026: no sentence, list, table or caption gives one. Wikidata, item Q385548, as it stood on 14 November 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The bill and the body: the article says the bill outgrows the body once the tail is left out, and gives 8 to 12 cm for the bill and 13 to 14 cm for an adult measured without the bill. The two sit together only if the tail is counted in the second figure, which no sentence says. The page shows both as the article gives them, and its first line names the tail.",
+  "The line on the bill’s colour and shape rests on a sentence that begins with “It”; the sentences before and after it are about the bill, and the page reads it so.",
+  "Threats: the article gives the want of major threats as one reason for the status, and in the same part names climate change and deforestation as the two likeliest dangers. Both are on the page, each with its hedge; the unhedged wording of the article’s opening is not used.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article states the same status in two sentences and names no year.",
+  "The map rests on one sentence. Filled as “lives”: Venezuela (the sentence says its west; a part, filled whole), Colombia, Ecuador and Peru (the sentence has the bird in their Andes; a part, filled whole; the clause read “named” until the second reading of the half), Bolivia (the far end of the range; it joins Peru). The sentence places the bird in the Andes, a mountain range that the set does not have, so every fill is wider than the range.",
+  "Ecuador is filled as the whole land, which in the map’s set holds the Galapagos Islands too; the set also has Ecuador’s main part. The guide asks for the whole land where a source names no far part by itself, and the ruling of 7 Dec 2026 on main parts speaks of lands of Europe; so the whole land is drawn, and the case is named in the hand-back.",
+  "South America, a continent of the map’s set, is named in the article’s first sentence for its Andean regions only; the countries are the parts that another sentence names, and the continent is not filled. Colombia is named once more for the place the first specimens came from, and Colombia with north-western Venezuela for local movements: nothing more to draw.",
+  "Food pictures: the build holds no picture of nectar, the main food, which is said in a line. The one picture is a beetle for “insects”, a pair a reader of pictures has already held as a stand-in.",
+  "Wikidata’s mass of 1.16 gram is marked as a birth weight and its diel cycle cites an item without a readable name: neither is shown (see the candidates).",
+  "The breeding months are given by the article for no land in particular, and no source in hand gives a clutch.",
+  "The card of this bird is of the hummingbirds’ kind: its nest reads “none”, and the page shows that as the card’s, beside the article’s moss cup.",
+  "“Corolla” is the article’s word and stands in two lines; where a sentence itself speaks of the corolla’s tube the page says “tube”."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p2/s4",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Status_and_conservation/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

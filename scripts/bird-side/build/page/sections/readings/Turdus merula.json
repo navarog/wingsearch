@@ -1,0 +1,1430 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Turdus merula",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male blackbird’s song is a low, fluting warble, rich and full of changes. He sings it from a tree, a rooftop or some other high perch, mostly between March and June.",
+   "key_sha256": "8d1a7363a13b5f0a006f367a3035ca9126187aefb9151aa496d3b36eb35ada9c",
+   "note": "'varied, melodious, low […]'. The hedge 'mainly' is kept as 'mostly', and leaving out 'sometimes into the […]' is an allowed omission.",
+   "rests_on": [
+    "wp:Songs_and_calls/p1/s3",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls the song powerful, heard at its best after an April shower, and credits the bird with a considerable power of mimicry.",
+   "key_sha256": "9c5fa2810d8fbd68cb783f23b44cfe684e9358af054eb1348f5bcbba62396f0c",
+   "note": "Saunders 1899 says 'powerful song—heard at its best after an April shower' and 'gifted with a considerable power of mimicry'. The source kind and year match.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The blackbird of most of Europe is known to copy sounds it hears: other birds’ songs, and sounds people make, such as a whistle or a car alarm.",
+   "key_sha256": "49b0ccad9a89fb6e2b551427b78e7f99e199ab8b473dcb059c8ca7f62f311485",
+   "note": "'The nominate subspecies […]', and that subspecies 'is found throughout […]'.",
+   "rests_on": [
+    "wp:Songs_and_calls/p2/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "How long: 23.5–29 cm",
+   "key_sha256": "c7bfe352dcc33fad7c2fed878b5f1dd8a04b567afe31fd09247a7d698a3fc731",
+   "note": "The number and unit match: '23.5–29 cm … in length'. But the sentence gives this for 'the nominate subspecies […]', and the bare label 'How long' can be read as the length of the whole species.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "How heavy: 80–125 g",
+   "key_sha256": "6d16b96af70806592b5648cf7a852b2e7b2a71091cb18241b60aeadf50bbf5bc",
+   "note": "The figure matches: 'weighs 80–125 g'. But it is stated for 'the nominate subspecies […]', and the label 'How heavy' can be read as covering the whole species.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book describes the grown male: glossy black all over, with the bill and the edges of the eyelids orange-yellow.",
+   "key_sha256": "d66cb21a0b498cfa5f963a4abc53571c937e5687b4512c89b690b28c34a8d2ec",
+   "note": "Saunders 1899: 'The adult male has the entire plumage glossy-black; bill and edges of the eyelids orange-yellow'.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is brown, not black. An 1899 book has her umber-brown, paler and more reddish on the throat and breast, with darker streaks.",
+   "key_sha256": "095b0023dd713abea8cbe884e0248ea3d2a20b509611137edf20c6bcdad6a433",
+   "note": "Saunders 1899: 'The female is umber-brown, paler and more rufous on the throat and breast, with darker streaks'. 'Reddish' is a plain rendering of 'rufous', and 'not black' follows from 'umber-brown'.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In most of the places where it lives it is common in woods. It prefers trees that shed their leaves (deciduous trees), with thick undergrowth.",
+   "key_sha256": "9aba106a8065069c4939d8c56afdcb9ebd62aa2b8cacc6b050a6396bf298d951",
+   "note": "'common over most […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Gardens are its best breeding ground; woods typically hold about a tenth as many pairs.",
+   "key_sha256": "b3e94cddf3ea1789106af90d1b679f53dc62e0dc288fffc9ccd3fc46d33f83e0",
+   "note": "The ground says 'woodland typically holding […]', meaning pairs per hectare. The line's 'about a tenth as many pairs' drops the per-area sense and can be read as a tenth of the total number of pairs.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "dens",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pairs on one hectare of gardens: up to 7.3 pairs",
+   "key_sha256": "094fe0b6ee43f504fac556c5ab48683ebbab5640ad2f1012127bba9441252a5e",
+   "note": "'gardens … supporting up to […]'. The number, the unit and the hedge 'up to' all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book lists its food: worms, insects and their larvae, slugs and snails, with seeds and berries in winter and fruit in summer.",
+   "key_sha256": "9d0e1a93bdaeed0e56d114b3581b74c1b85f3d2305729d9fb6288c31df3e60a6",
+   "note": "Matches Saunders 1899: \"worms, insects and their larvæ, slugs and snails, with seeds, hawthorn- and other berries in winter, and fruit in summer\". Dropping \"hawthorn\" only leaves a detail out.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The ground is where it mostly feeds. It tugs earthworms out of the soil: usually it spots them with its eyes, but sometimes it hears them.",
+   "key_sha256": "120c5b588a1fdd4a8ca97b330cfc52b86c37d8151168d3b8b44d4c03875747c6",
+   "note": "\"feeds mainly on […]\" and \"usually finding them […]\" are kept as \"mostly\", \"usually\" and \"sometimes\".",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 12–14 days",
+   "key_sha256": "d29a0442b8cd965ada37f0ebb51947f6053cb750e16fc3cf9e9e1622286ec924",
+   "note": "\"The female incubates […]\": the number, unit and span are the sentence's, and the name fits incubation.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book describes the eggs: greenish-blue, with spots and streaks of reddish-brown.",
+   "key_sha256": "dd60f991b0cf3aaccf754dd2ff6655dcef782c5d1d7953c6d0d5896c7de0f9f3",
+   "note": "\"of a greenish-blue, spotted and streaked with reddish-brown\" (Saunders 1899). The clutch size and measurements are only left out.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a cup that the female builds alone, out of grasses, leaves and other plants, bound with mud.",
+   "key_sha256": "4a248881e594a5d60e80a97839371c88ce930af3b3c535f82053a9188792840a",
+   "note": "\"cup-shaped nest […]\" and \"built by the […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s5",
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: the usual nesting places are bushes, especially evergreens, and hedgerows. Several broods are hatched in a season, the first often by the end of March.",
+   "key_sha256": "5a93d69ef007787499145182f6e0cf74d53018fee1259da78959db01ac9b8b1f",
+   "note": "\"usual nesting-places ... bushes, especially evergreens and hedge-rows\" and \"Several broods ... the first often by the end of March\" (1899). The line's comma sets hedgerows slightly apart, but both are still among the usual places, and \"often\" is kept.",
+   "rests_on": [
+    "nest3",
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male guards his breeding territory. He chases other males away, or threatens them with a “bow and run”: a short run, then a lift and a bow of the head as the tail dips.",
+   "key_sha256": "594f372c62ecacce4b4960585cc985dc0415531dbd7a9bac8d783ce9e2f6fc79",
+   "note": "\"defends its breeding […]\" and \"a short run […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "tail",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book gives a way to know a blackbird even in bad light: the moment it perches, it sharply raises its tail.",
+   "key_sha256": "3c7f5e229f380f96e0e93e3ca60def868c04bfa1b1f43a3a461dfefa3e794a11",
+   "note": "\"may be recognized, even in a bad light, is its habit of sharply raising its tail the moment it perches\" (1899).",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "call1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says its noisy, rattling alarm-note must be familiar to everyone.",
+   "key_sha256": "2699fd5c75dd0fef0f11832e6c1a7804333a519a50b287e33b5068b6b6b118ae",
+   "note": "\"its noisy, rattling alarm-note ... must be familiar to every one\" (1899).",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "map2w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "the book puts the bird’s “highest breeding-range” in Norway: it breeds there. A ruling of the map’s owner (7 Dec 2026) draws Norway as its main part",
+   "key_sha256": "bf256ee88e85ac0e605ee1535d28031cd22ed3b95bec5cdd44c583481e91e012",
+   "note": "The book says \"About 67° N. lat. in Norway appears to be its highest breeding-range\", which implies breeding in Norway but under the hedges \"about\" and \"appears\", both of which the line drops. The ruling of 7 Dec 2026 on drawing Norway is not in the grounds, so I cannot check it.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "For “the British Islands” the United Kingdom, Ireland and the Isle of Man are filled, and for “Asia Minor” Turkey. Norway’s main part is filled whole, though the book has the bird breeding only up to about 67° N. there. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "d2996c13ae9d5c02498092d957e8dc9a2d2e38bb15892c920c709314d5d128d9",
+   "note": "The book says 'About 67° N. lat. in Norway appears to be its highest breeding-range'. The line drops the hedge 'appears' and states the limit as fact ('breeding only up to about 67° N.'). The rest matches the legend: British Islands → United Kingdom, Ireland, Isle of Man; Asia Minor → Turkey. The grounds show a 'Named in the book, not drawn' list but do not show that it sits under 'About this map'.",
+   "rests_on": [
+    "nest1",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The blackbird breeds in Europe, in North Africa and in western Asia. People have introduced it to New Zealand and to Australia as well.",
+   "key_sha256": "b46c4d1a08feafc8437585bb8c295be92eafd72b59603527eda8fe0058680513",
+   "note": "Matches 'It breeds in […].'",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Blackbirds of the west and south of the range stay put. Those of the north fly south for the winter, at the farthest to tropical Asia and the north of Africa.",
+   "key_sha256": "3fe22b457f8784f74a7f2b1ec8a88af414a03f6573e1d15d4a214bbf6be7ecd0",
+   "note": "Matches 'Populations in the […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book of British birds says the blackbird had lately spread northward and westward, and that large numbers visit in autumn and winter.",
+   "key_sha256": "ac98d6b00eeba2563b76cf9d96edff3167e2a7ada5e1b138225b14bbb0c1c66b",
+   "note": "Matches the 1899 Saunders words 'has spread northward and westward of late years' and 'large numbers visit us in autumn and winter'.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe alone is thought to hold 79 to 160 million blackbirds.",
+   "key_sha256": "678e9e1c992b0785dbdbe128e1aba5cc382a123744269b68eca7633fce02e261",
+   "note": "'Thought to hold' keeps the hedge of 'an estimated 79 […]'.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Usutu virus, which mosquitoes spread, has markedly cut the numbers of Europe’s blackbirds. In 1996 it was detected in Italy; since then it has spread to more countries.",
+   "key_sha256": "1437737ebdedda1949885c69da171acc211fd5acce6a44abf9851d52dbf59ae9",
+   "note": "Matches 'significantly reduced by […]' and 'detected in Italy […]'.",
+   "rests_on": [
+    "wp:Status_and_conservation/p4/s1",
+    "wp:Status_and_conservation/p4/s2"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "life1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On average a blackbird can expect to live 2.4 years. The oldest on record, known from ringing, reached 21 years plus 10 months.",
+   "key_sha256": "09c27488eaa0e8ff36ac0a28d6f6ab6b6356cf2a67345edc3e4162eb8fb1f2ba",
+   "note": "Matches 'average life expectancy […]'.",
+   "rests_on": [
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A blackbird can sleep with half its brain: one half is in effect asleep while the other shows the signs of being awake. So it can rest and still stay partly alert.",
+   "key_sha256": "d566d2e78eee7a921fafe623e3f3b7cbdf48afb13b172ae9853b4952b1da48c0",
+   "note": "Matches 'one hemisphere of […]' and 'retaining a degree […]'.",
+   "rests_on": [
+    "wp:Natural_threats/p5/s1",
+    "wp:Natural_threats/p5/s2",
+    "wp:Natural_threats/p5/s3"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the evening the male that holds a territory always calls “chink-chink”, to keep other blackbirds from roosting there overnight. It usually fails.",
+   "key_sha256": "0eaa0881ba1d7e0ef9007c0947f887ef378ae86cba5ad4c2d045d808b9ba15b5",
+   "note": "Matches 'The territorial male […].'",
+   "rests_on": [
+    "wp:Songs_and_calls/p1/s5"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says that young blackbirds sometimes help their parents to feed the second brood.",
+   "key_sha256": "393a5ccd3dd1d8fc0a1aff09e23b78f1b7d4d32715bac9bc13da8cb9b8c8e2a4",
+   "note": "Matches the 1899 Saunders words 'the young of this species sometimes assist the parents in feeding the second brood'.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name “blackbird” was first written down in 1486. In English of that time only smaller or young birds were called “birds”, and large ones like crows “fowl”; so this was the one widespread, easily seen “black bird” of the British Isles.",
+   "key_sha256": "a2e2f21b88606471cbfe1cf18adcc470bc54abe393cbaf30c9b7ed9b5423c7bd",
+   "note": "The grounds say \"first recorded in 1486\", that \"bird\" was used […]\" and larger ones such […] \"fowl\" (Old English up to […], which covers 1486), and that the blackbird was […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p3/s1",
+    "wp:Taxonomy_and_systematics/p3/s2",
+    "wp:Taxonomy_and_systematics/p3/s3"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It was also called the ouzel, a name in use until roughly the 17th century.",
+   "key_sha256": "ebda87153a5e1823edc48f583962a90c9611528a50b5c58f92238abbbb8a7d4f",
+   "note": "The grounds say \"Until about the […]\". \"Roughly\" keeps the hedge \"about\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p3/s4"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1899 book begins its account with Shakespeare’s words for the bird: “the Ouzel-cock so black of hue”.",
+   "key_sha256": "f3a3269a5812051ef71cd0ee3cb853b12ca21e8f1160471a4b872bc506c3a707",
+   "note": "Saunders 1899, p. 13 does quote \"the Ouzel-cock so black of hue\" of Shakespeare. The grounds give only this one sentence and do not show that it is where the account begins.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects” and a cherry for “fruit”. The three words are an 1899 book’s.",
+   "key_sha256": "9980bf2b1812bf12553417748bbffcc46719d7dc06e0999ee9cc78e76a69e6a1",
+   "note": "\"insects\", \"berries\" and \"fruit\" all stand in Saunders 1899, p. 14. The insects picture is a beetle (\"stand-in\"), and the fruit picture's file is delapouite/cherry, though no reader has checked that picture.",
+   "rests_on": [
+    "food1",
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “even in the Outer Hebrides it is increasing as a breeding-species, and it now nests in Orkney, and is said to have done so in Shetland, to which it is chiefly an autumn and winter visitor”, and the map does not draw it: no area of the map’s set has the name of one of these three island groups.",
+   "key_sha256": "46b20d5c3efda3b3a8cb40eaae689f2c5f704796e07fca634a165bb19b3db616",
+   "note": "The quote matches Saunders p. 13, and the Outer Hebrides, Orkney and Shetland are island groups, which are no ground for a fill. The map's set of names is not among the grounds, so I could not check it directly.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In the Færoes the Blackbird has occurred in spring; it undoubtedly wandered to Iceland in the winter of 1877, and it has been recorded from the island of Jan Mayen”, and the map does not draw it: the book has the bird in these three places only as a straggler: it “has occurred”, it “wandered” there in one winter, it “has been recorded”.",
+   "key_sha256": "b1cfc53355d19b297cc7d3b931bfd910b2dc61891f95532bcefb428a4df3ec91",
+   "note": "The book says the bird \"has occurred in spring\" in the Færoes, \"wandered to Iceland in the winter of 1877\" and \"has been recorded from\" Jan Mayen. These are stray records only.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “both sides of the Mediterranean”, and the map does not draw it: the shores of a sea, told without the name of a land; no area of the map’s set has that name.",
+   "key_sha256": "695f4899789040895913ec5d09c87c60dadff68e09c932f023a72725cbd4e62b",
+   "note": "\"both sides of the Mediterranean\" names the shores of a sea and no land, and a sea is no ground for a fill.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “even in the sultry depths of the Ghôr in Palestine”, and the map does not draw it: the book names one valley, the Ghôr, in the Palestine of 1899, which is not one area of the map’s set; the map’s owner has ruled (7 Dec 2026) that a book’s “Palestine” is not drawn.",
+   "key_sha256": "c95ced7200fe4094ec9043ee2a6834c2910c15074a358cb2b19e7f551a0f9f2e",
+   "note": "The quote matches p. 13. The ruling of 7 Dec 2026 on a book's \"Palestine\" is not among my grounds, nor is the map's set, so I cannot confirm the reason the line gives.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In Russia it does not appear to range further north or east than the valley of the Volga”, and the map does not draw it: a limit told by a river’s valley: the book says how far north and east the bird ranges in Russia, and a limit is not drawn.",
+   "key_sha256": "98b14207c03b99d9f6aad6b604d00424200f7edf35a63caacdd1b2d0f0ac9515",
+   "note": "\"does not appear to range further north or east than the valley of the Volga\" is a limit, and a limit is not drawn.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “being represented in Turkestan, Afghanistan, and Kashmir by a larger resident species or form”, and the map does not draw it: the book does not place this bird in these three lands: it says a larger species or form stands for it there.",
+   "key_sha256": "61279d344c7cf1597ad181595e5cd6d6af4d16cf42c1fb7c184647553b898184",
+   "note": "The book says the bird is \"represented in Turkestan, Afghanistan, and Kashmir by a larger resident species or form\" (Merula maxima), so it does not place this bird there.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The fills are from a book of 1899; Sweden, New Zealand and Tasmania are added from sentences of Wikipedia’s. Of Australia only Tasmania is filled: the mainland’s south-east, which the sentence also names, is no area of the map’s set. Not drawn: the book’s “both sides of the Mediterranean”, its “Ghôr in Palestine” and its Russia as far as “the valley of the Volga”; nor the rest of Europe and of western Asia, nor North Africa, from the first line below.",
+   "key_sha256": "f431d0decd4b41cc97bdf0ea350bfc585c9ab6b69619dbe2befea44b78dd2d3a",
+   "note": "The map's lists agree with the note: book fills, Sweden, New Zealand and Tasmania from Wikipedia, and the not-drawn Mediterranean, Ghôr and Volga. But the reason it gives for leaving mainland Australia unfilled (\"no area of the map's set\") cannot be checked, since the grounds do not give the set.",
+   "rests_on": [
+    "nest1",
+    "nest2",
+    "nest2",
+    "wp:Status_and_conservation/p3/s1",
+    "wp:Status_and_conservation/p2/s1",
+    "wp:In_popular_culture/p10/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “of general distribution throughout the British Islands, where it may be considered as a resident”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ca0804c1829e2e5dd5538a8136437c012931ac39fa4b5018d400a28090a00a7a",
+   "note": "The book's words are \"throughout the British Islands … resident\". \"British Islands\" names a larger group of islands, not the United Kingdom or an older or shorter name for it, and no ruling lets such a group name fill its parts.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “of general distribution throughout the British Islands, where it may be considered as a resident”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "50c451ad80e9e160c759514f0af3cb67f24fca66ea84d6054d5635c5245df0d0",
+   "note": "\"British Islands\" is a group name and does not name Ireland by its own or an older name; no ruling is given that lets it count as Ireland.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Isle of Man” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “of general distribution throughout the British Islands, where it may be considered as a resident”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a9c3c0ef8847a49885f3f7a9c0052ea2e778362dc9f5d3a2dd29f3aa7561031a",
+   "note": "\"British Islands\" does not name the Isle of Man; it is the name of a wider group, and no ruling lets it fill each member.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “About 67° N. lat. in Norway appears to be its highest breeding-range”. The legend’s word rests on: the book puts the bird’s “highest breeding-range” in Norway: it breeds there. A ruling of the map’s owner (7 Dec 2026) draws Norway as its main part. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "74614860ffd41826959169e29b23353de38d55ac6ca39695fe989e40d1f81a41",
+   "note": "\"About 67° N. lat. in Norway appears to be its highest breeding-range\" is chiefly a northern limit, which the rule does not fill, and it is hedged by \"appears\". Breeding in Norway is only implied by \"south of which it is found nesting\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Azores” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it is found nesting down to the Azores, Madeira, the Canaries, both sides of the Mediterranean, Asia Minor”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "cd797e65cdcd4f1e9950d642d7b4f15fcfb1a00d8c03dc4ed326ae63442c1a23",
+   "note": "\"it is found nesting down to the Azores\": the book names the Azores among the places where it nests, so Breeds fits.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Madeira” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it is found nesting down to the Azores, Madeira, the Canaries, both sides of the Mediterranean, Asia Minor”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "085439b24c70098b7e8832dd9fe0402d1839ee9304df9288b8792ab6c64f4ce3",
+   "note": "\"found nesting down to … Madeira\": the book names Madeira as a nesting place.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canary Islands” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it is found nesting down to the Azores, Madeira, the Canaries, both sides of the Mediterranean, Asia Minor”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2b6fe42ae17c6ea051c6ca48aa63aa9ad52a4a44dacb6ca0a6295fe8b1c45499",
+   "note": "\"found nesting down to … the Canaries\": \"the Canaries\" is a shorter name for the Canary Islands, named as a nesting place.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Turkey” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “it is found nesting down to the Azores, Madeira, the Canaries, both sides of the Mediterranean, Asia Minor”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "887f146f54e6b333b4623a1b2a958bdfcbefb7d7c2dee4696e0588a6cb9c2bf9",
+   "note": "\"found nesting … Asia Minor\": Asia Minor is an older name for the Anatolian part of Turkey, so the book means only part of the area, which is no fault under the rule.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Sweden”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "d5229ab0ff909cdba302ab6fd7fd015f099e948ab1c277722f7c956279027110",
+   "note": "\"Sweden, which has […]\" says the bird breeds in Sweden, without a hedge.",
+   "rests_on": [
+    "wp:In_popular_culture/p10/s1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Zealand” is filled and listed under “Lives”, for these words of Wikipedia’s: “New Zealand”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "72f11a3732b5c6a2d51a9da4b55e8dde103d1548da1bdbbcdef9d21b1e898cf0",
+   "note": "\"The introduced common […]\" names New Zealand as a place where the bird lives. It has no hedge and no cut-off population.",
+   "rests_on": [
+    "wp:Status_and_conservation/p3/s1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tasmania” is filled and listed under “Lives”, for these words of Wikipedia’s: “Tasmania”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "390a0c8943abab7d8ec9fd7ddf174142e34f58029805854f6b70ca79b108a05f",
+   "note": "\"has since spread ... to include all […]\" says the bird lives in Tasmania, without a hedge.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "52d5f47c38616f610704c83c9083138b632ad1193ff1d2078772314e098c7641",
+   "note": "The sentence states only \"categorised as least concern\" and gives no year. Nothing in it is another or newer Red List status.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song",
+   "key_sha256": "d778b656c6640711d83ed073c8f60e7e09e3d1c3065ae6fe36455b2854cae64b",
+   "note": "Everything under the title is about the song: \"varied, melodious, low […]\", \"powerful song\" and the mimicry of sounds. \"The song\" claims nothing more.",
+   "rests_on": [
+    "wp:Songs_and_calls/p1/s3",
+    "wp:lead/p2/s1",
+    "voice2",
+    "wp:Songs_and_calls/p2/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "8bc374c92abe26e01efff96f429e9cf6d3710e23e592943a3777671e08f2e330",
+   "note": "Wikidata gives \"wingspan: 36 centimetre\", and \"Wings spread\" names that figure plainly.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "0668e2cc9feef04b97180d615de053f18e425a520467b2f54ac328763ed237f4",
+   "note": "The 36 cm figure is Wikidata's own: \"Wikidata's item of the bird (Q25234) says: wingspan: 36 centimetre\".",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its length",
+   "key_sha256": "b9b671fe6c82fd1c1febafff03809d49dae86a58c85b4590d7bc4f51a096bac6",
+   "note": "The source gives the length of \"the nominate […]\". \"Its length\" can be read as the length of the whole species, which says more than the grounds.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "a5119805e583cb56f7b5b8bef829386adb0a7856076c990926dd5c57f8f289d7",
+   "note": "\"Its wings, spread\" names the Wikidata figure \"wingspan: 36 centimetre\".",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "2b710d56c29e19f196444a0982c031c5f780694bc901a90a9ec39c5c52f16c7d",
+   "note": "Under the title stand length, wingspan, weight and the plumage of the male and female from the 1899 book. All of that is size and look, and the title claims nothing beyond it.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2050",
+    "wp:Description/p1/s1",
+    "size1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "fae55a6446e9a4cb76e228b6adebff35f94642d7ffaa219ee52f523bb97142d7",
+   "note": "\"She lays three […]) ... eggs\" is the number laid in one nesting, which is a clutch. The page keeps the hedge \"usually\".",
+   "rests_on": [
+    "wp:Breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "cf0fad8d5a3b593d972dfe5703280363b53ce3478bd38ae4c9bea4ef708ac6a8",
+   "note": "The grounds name the source as Howard Saunders, An Illustrated Manual of British Birds, 1899, which is a book of 1899, and it gives \"The 4–6 eggs\", matching \"4–6 eggs\".",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the page shows \"bowl\" under this label.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "63a49533fefee8fa5acdd0b1ab46ec884b267ca00715d2c996113a95ee3b6f57",
+   "note": "What stands under the title is the Red List status (least concern), population and range figures, the Usutu virus decline, and the life expectancy of […] with the oldest ringed bird at 21 years and […]. This is conservation and life span, so the title claims nothing more.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Status_and_conservation/p1/s1",
+    "wp:Status_and_conservation/p4/s1",
+    "wp:Status_and_conservation/p4/s2",
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "len",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "How long (subspecies merula): 23.5–29 cm",
+   "key_sha256": "7bc03812d06b73418fbea86067b7ab2b679a30c0db2985347f7c34a7db3b51b4",
+   "note": "The sentence gives \"T. m. merula […]\". The number, unit, span and subspecies all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "How heavy (subspecies merula): 80–125 g",
+   "key_sha256": "e723ca2c237e8758f8ebcae8202b6c37f376bc67df9b2981f3911e675a11bff2",
+   "note": "The sentence gives \"weighs 80–125 g\" for the nominate subspecies […]. The line matches it.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Gardens are its best breeding ground; woods typically hold about a tenth as many pairs to the hectare.",
+   "key_sha256": "9bad271057f3c6614bc1b1ec44845d8f79c48002b518d95f87b625c1e91dcd25",
+   "note": "The ground says \"gardens provide the […]\" and \"woodland typically holding […]\". The line keeps both \"typically\" and \"about\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Of the book’s nesting places the map fills the Azores, Madeira, the Canary Islands and, for “Asia Minor”, Turkey, each whole. The British Islands, Norway and Russia, which the book also names, are not drawn for its words.",
+   "key_sha256": "55bb3e441a19f9ed6ca2c3ebd2ec712c9fae766aa920564452032d6062cbc739",
+   "note": "The legend fills Azores, Madeira, Canary Islands and Turkey (not marked as a part) for the book's nesting words. The book's British Islands, its Norway latitude limit and Russia stand under \"Named in the book, not drawn\"; Norway is filled only for Wikipedia's words.",
+   "rests_on": [
+    "nest1",
+    "nest2",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1899 book gives Shakespeare’s words for the bird: “the Ouzel-cock so black of hue”.",
+   "key_sha256": "f79f70bc543467e512eeb195935f80e5e2c6808c37479e96650638719b9e2450",
+   "note": "Saunders' Illustrated Manual of British Birds, 1899, says \"The Blackbird, 'the Ouzel-cock so black of hue' of Shakespeare\". The line names the right kind of source and year.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “of general distribution throughout the British Islands, where it may be considered as a resident”, and the map does not draw it: the name of a group of islands and not of one land; no area of the map’s set has that name.",
+   "key_sha256": "14073edfaf8cc36a03b5b2d1012f54d653c165331fd890fa28a286b832b65016",
+   "note": "\"British Islands\" is a name for a group of islands, and the map's areas shown (Scotland, England, Ireland) do not carry that name. The book's words are also not drawn on the map.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “About 67° N. lat. in Norway appears to be its highest breeding-range”, and the map does not draw it: a limit told by a line of latitude, with the hedge “appears”: the book says how far north the bird breeds.",
+   "key_sha256": "e2f0d8152bef29eabf4ea3bdedc4cd2091f78dc6ff096cfcca0b49f0eb0a4894",
+   "note": "\"About 67° N. lat. in Norway appears to be its highest breeding-range\" is a northern limit given by latitude, with the hedges \"About\" and \"appears\". The note reports this correctly.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “even in the sultry depths of the Ghôr in Palestine”, and the map does not draw it: the book names a valley, the Ghôr, and no area of the map’s set has that name; its “Palestine” is a land as it was called in 1899, which is not one area of the set.",
+   "key_sha256": "8c7b1cbcb6cbe199cba9a34622ea51b558cd2fa59816a62555f585f4beff726d",
+   "note": "The book does name \"the Ghôr in Palestine\", a valley. However, the grounds do not give the map's set of areas, so I cannot check the claim that \"Palestine\" is not one area of it.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Only the Azores, Madeira, the Canary Islands and Turkey are filled from a book of 1899; the other fills are for sentences of Wikipedia’s. Those name only England’s north and the south of Norway (drawn as its main part), and of Australia they name Tasmania and the mainland’s south-east, which is not drawn; Ireland is named as a winter land. Not drawn for the book’s words: its “British Islands”, where it calls the bird a resident, Norway, “both sides of the Mediterranean”, the “Ghôr in Palestine” and Russia as far as “the valley of the Volga”. Nor are the rest of Europe and of western Asia, or North Africa, from the first line below.",
+   "key_sha256": "9936823e2a7bba21a2fa5dd7be23e051ce7202a4296f410ba75641433776f7e5",
+   "note": "The cited sentences name \"the north of England\", \"southern Norway (or […] \"(to Ireland) in winter\". The not-drawn list matches the map's \"Named in the book, not drawn\". The Europe, western Asia […] line is not filled on the map.",
+   "rests_on": [
+    "nest2",
+    "wp:Status_and_conservation/p3/s1",
+    "wp:Status_and_conservation/p2/s1",
+    "wp:In_popular_culture/p10/s1",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” is filled and listed under “Lives”, for these words of Wikipedia’s: “Scotland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "cd9e482979f18d7fa37caa823e73388bc95599085bf8f3e0770958ebccf942d1",
+   "note": "\"Female blackbirds in Scotland ... migrate more (to […]\" names Scotland as a place where the birds are, with no hedge. That carries the \"Lives\" fill.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “England” is filled and listed under “Lives”, for these words of Wikipedia’s: “England”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "36ea442fecc230270caae44369305497b9bf60ab7471f76a8988d547486003cd",
+   "note": "“Female blackbirds in […]” places the bird in the north of England, a part of England. Under the page's rule, a part fills the whole land as “Lives”.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Norway”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "40c9cd2bb7a72386739ce0e6c649f031204643743f0d03516aeca4ffe5fed2d9",
+   "note": "“migrate from southern […])” says the birds are found in southern Norway, a part of Norway. Under the rule, that part fills the main area as “Lives”.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” is filled and listed under “Winters”, for these words of Wikipedia’s: “Ireland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "d1d4a163a961cb9600c67c369117c6e212043cc75d9c75960c920818c4514e84",
+   "note": "“migrate more (to […]” names Ireland, unhedged, as where these birds go for the winter, which carries “Winters”.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Length, subspecies merula",
+   "key_sha256": "52753e9d15e8dc5d629f0169c73a01f1864e735b5764fb706617cc32d658eb34",
+   "note": "“The common blackbird […] … in length” gives a length of subspecies merula, which matches the row name and the figure shown.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The book names “even in the sultry depths of the Ghôr in Palestine”, and the map does not draw it: the book names a single valley, the Ghôr, with the word “even”, and a valley is not a place that the map draws.",
+   "key_sha256": "50b3cc89c4807a1a382ebc8a5c1e26aa5e0fbe90be313101f8f3eab4339fdc30",
+   "note": "The book does say “even in the sultry depths of the Ghôr”, and the Ghôr is a single valley. But the same words also say the bird nests there “in Palestine”. The map rule allows a fill when the book means only part of an area, and the grounds do not give the map's set, so they do not show that the map cannot draw this or that it leaves it out.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Of the book’s nesting places the map fills the Azores, Madeira, the Canary Islands and, for “Asia Minor”, Turkey, each whole. The British Islands, Norway and Russia, which the book also names, are not drawn for its words.",
+   "key_sha256": "90f423915e238d4b1a1cf61ee1945c264ab1e875e5801dcb39a1ba73ec923cf7",
+   "note": "The legend fills Azores, Madeira, Canary Islands and Turkey under Breeds for the book's \"it is found nesting down to the Azores, Madeira, the Canaries, … Asia Minor\". Asia Minor is only part of Turkey, which the line openly says is filled whole. The \"British Islands\", \"Norway\" and \"Russia\" passages stand under \"Named in the book, not drawn\"; Norway, Scotland and England are filled only for Wikipedia's words.",
+   "rests_on": [
+    "nest1",
+    "nest2",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "Only the Azores, Madeira, the Canary Islands and Turkey are filled from a book of 1899; the other fills are for sentences of Wikipedia’s. Those name only England’s north and the south of Norway (drawn as its main part), and of Australia they name Tasmania and the mainland’s south-east, which is not drawn; Ireland is named as a winter land. Not drawn for the book’s words: its “British Islands”, where it calls the bird a resident, Norway, “both sides of the Mediterranean”, the “Ghôr in Palestine” and Russia as far as “the valley of the Volga”. Nor are the rest of Europe and of western Asia, or North Africa, from the first line below.",
+   "key_sha256": "1905e2aa972ce7199be0cc9b25acb06e20bce29d1a7253ec18b0e4e6e3bd77c4",
+   "note": "The fills and their sources match the grounds: \"north of England\", \"southern Norway (or […] \"(to Ireland) in winter\". But \"where it calls the bird a resident\" drops the book's hedge \"where it may be considered as a resident, excepting in some of the bleaker islands\".",
+   "rests_on": [
+    "nest2",
+    "wp:Status_and_conservation/p3/s1",
+    "wp:Status_and_conservation/p2/s1",
+    "wp:In_popular_culture/p10/s1",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "605",
+   "verdict": "doubt",
+   "line": "Only the Azores, Madeira, the Canary Islands and Turkey are filled from a book of 1899; the other fills are for sentences of Wikipedia’s. Those name only England’s north and the south of Norway (drawn as its main part), and of Australia they name Tasmania and the mainland’s south-east, which is not drawn; Ireland is named as a winter land. Not drawn for the book’s words: its “British Islands”, Norway,“both sides of the Mediterranean”, the “Ghôr in Palestine” and Russia as far as “the valley of the Volga”. Nor are the rest of Europe and of western Asia, or North Africa, from the first line below.",
+   "key_sha256": "c59afa2010a9cc945b5346a8cd2afdd1ae9664c5309724e8fea6ad7e6c87bb08",
+   "note": "The book fills (Azores, Madeira, Canaries, Turkey for \"Asia Minor\") match the map, and Tasmania, south-eastern Australia and Ireland as a winter land match their sentences. But \"Those name only England's north and the south of Norway\" can be read as saying the Wikipedia sentences name nothing else, when they also give Scotland, Sweden and New Zealand. The Norway sentence also names \"as far north […]\", not only \"southern Norway\".",
+   "rests_on": [
+    "nest2",
+    "wp:Status_and_conservation/p3/s1",
+    "wp:Status_and_conservation/p2/s1",
+    "wp:In_popular_culture/p10/s1",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "606",
+   "verdict": "true",
+   "line": "Only the Azores, Madeira, the Canary Islands and Turkey are filled from a book of 1899; the other fills are for sentences of Wikipedia’s. England is filled whole though its sentence names the north, and Norway as its main part though its sentence names the south, or north as far as Trondheim. Of Australia only Tasmania is filled, though the sentence has the bird in all of the south-east. Ireland is filled as a winter land only. Not drawn for the book’s words: its “British Islands”, Norway, “both sides of the Mediterranean”, the “Ghôr in Palestine” and Russia as far as “the valley of the Volga”. Nor are the rest of Europe and of western Asia, or North Africa, from the first line below.",
+   "key_sha256": "d12b280bf62ba31924c8722d1b49479e830058655bebe5a49484b97932970bdd",
+   "note": "The map's legend matches the note: Azores, Madeira, Canary Islands and Turkey (\"Asia Minor\") are the 1899 Saunders fills, and the rest rest on Wikipedia sentences. England is drawn whole from \"the north of England\", Norway as its main part from \"southern Norway […])\", Tasmania alone from \"all of south […]\", and Ireland under Winters only. None of the British Islands, the Mediterranean, the Ghôr in Palestine, the Volga or the rest of Europe, western Asia […] is filled for those words.",
+   "rests_on": [
+    "nest2",
+    "wp:Status_and_conservation/p3/s1",
+    "wp:Status_and_conservation/p2/s1",
+    "wp:In_popular_culture/p10/s1",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "703",
+   "verdict": "true",
+   "line": "A beetle stands for “insects” and a cherry for “fruit”. The three words are an 1899 book’s.",
+   "key_sha256": "1d2925c67569cec65ee83080bb221c1c8064af6bdf2ef480d080d0b2380e8f94",
+   "note": "The grounds show the three words \"insects\", \"berries\" and \"fruit\" in Saunders' 1899 Illustrated Manual of British Birds (\"worms, insects and their larvæ … hawthorn- and other berries in winter, and fruit in summer\"), so the line names the right kind of source and year. The pictures under \"insects\" and \"fruit\" are a beetle (a stand-in, which \"stands for\" fairly says) and cherries.",
+   "rests_on": [
+    "food1",
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "the book’s own words are “of general distribution throughout the British Islands, where it may be considered as a resident”; and the rule of names in the writers’ guide: a name that holds several areas (“the British Islands”) fills each of them, and the legend’s word those of which the book says it",
+   "key_sha256": "5a6fd24343541f4b815d94e2a798ba3e80d05b6d71dcfa1dbe07c0061da6a2a4",
+   "note": "The quoted words, “of general distribution throughout the British Islands, where it may be considered as a resident”, stand in Saunders 1899, p. 13. “May be considered as a resident” carries the legend's word All year.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "which",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "For the book’s “British Islands” the map fills the United Kingdom, Ireland and the Isle of Man, each whole. Of the book’s nesting places farther off it fills the Azores, Madeira, the Canary Islands and, for “Asia Minor”, Turkey. Norway and Russia, which the book also names, are not drawn for its words.",
+   "key_sha256": "829fa48d1e0046c0a19b6496c5050044c550b632121aa45fecf65c72b588e73a",
+   "note": "The legend and map grounds show United Kingdom, Ireland and Isle of Man under All year for “British Islands”, and Azores, Madeira, Canary Islands and Turkey under Breeds for “found nesting down to … Asia Minor”. Norway and Russia are listed as named in the book but not drawn for its words; Norway is filled only for Wikipedia's words.",
+   "rests_on": [
+    "nest1",
+    "nest2",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "801",
+   "verdict": "doubt",
+   "line": "The United Kingdom, Ireland and the Isle of Man are filled for a book of 1899, which has the bird resident throughout “the British Islands”; so are the Azores, Madeira, the Canary Islands and Turkey. The other fills are for sentences of Wikipedia’s. Norway is filled as its main part though its sentence names the south, or north as far as Trondheim. Of Australia only Tasmania is filled, though the sentence has the bird in all of the south-east. Not drawn for the book’s words: Norway, “both sides of the Mediterranean”, the “Ghôr in Palestine” and Russia as far as “the valley of the Volga”. Nor are the rest of Europe and of western Asia, or North Africa, from the first line below.",
+   "key_sha256": "191935c2b75baa186ed76398d2fedb04852abc98333e0c31427e5c96dd6d57e7",
+   "note": "“Has the bird resident throughout ‘the British Islands’” loses the book's hedge “may be considered as a resident” and its exception “excepting in some of the bleaker islands” (Shetland is chiefly a winter haunt). The rest of the note matches the map grounds and the Norway and Australia sentences.",
+   "rests_on": [
+    "nest1",
+    "nest2",
+    "wp:Status_and_conservation/p3/s1",
+    "wp:Status_and_conservation/p2/s1",
+    "wp:In_popular_culture/p10/s1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "801",
+   "verdict": "doubt",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “of general distribution throughout the British Islands, where it may be considered as a resident”. The legend’s word rests on: the book’s own words are “of general distribution throughout the British Islands, where it may be considered as a resident”; and the rule of names in the writers’ guide: a name that holds several areas (“the British Islands”) fills each of them, and the legend’s word those of which the book says it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "adaa7d9ca95991f4c6d7e923cdf070406eeb874abb1ddbe55100f1832b2140fa",
+   "note": "“British Islands … may be considered as a resident” does cover the United Kingdom. But the book sets apart “some of the bleaker islands” and says Shetland gets the bird chiefly as “an autumn and winter visitor”, so filling the whole UK as All year may hold a land the book sets apart.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “of general distribution throughout the British Islands, where it may be considered as a resident”. The legend’s word rests on: the book’s own words are “of general distribution throughout the British Islands, where it may be considered as a resident”; and the rule of names in the writers’ guide: a name that holds several areas (“the British Islands”) fills each of them, and the legend’s word those of which the book says it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "51330aac214d950ebba179018ea6cbe65fd262bd4e7a35347bad713b457e63da",
+   "note": "Ireland lies within “the British Islands”, where the book says the bird is of general distribution and “may be considered as a resident”, which carries All year. The excepted bleaker islands mean only a part, which is no fault under the rule.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "801",
+   "verdict": "true",
+   "line": "On the map the area “Isle of Man” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “of general distribution throughout the British Islands, where it may be considered as a resident”. The legend’s word rests on: the book’s own words are “of general distribution throughout the British Islands, where it may be considered as a resident”; and the rule of names in the writers’ guide: a name that holds several areas (“the British Islands”) fills each of them, and the legend’s word those of which the book says it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4c94afde15b1da86f4e3e65c2f9e5b9fcc102a718690257afa1bbc964c7b1b1f",
+   "note": "The Isle of Man lies within “the British Islands”, where the book says the bird “may be considered as a resident”. The fill rests on the multi-area name rule, and the book names no exception for this island.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "803",
+   "verdict": "doubt",
+   "line": "the book’s own words are “of general distribution throughout the British Islands, where it may be considered as a resident, excepting in some of the bleaker islands”: a resident of the islands as a whole, small islands excepted; and the rule of names in the writers’ guide: a name that holds several areas (“the British Islands”) fills each of them, whole, also where the book means only a part of it",
+   "key_sha256": "b40c8761575a872f6271550937816b35d21e9e225dc919b1a6a313ecedbecd1f",
+   "note": "The quotation is exact. But the gloss 'a resident of the islands as a whole, small islands excepted' turns the book's 'excepting in some of the bleaker islands' into 'small islands', and drops 'some' and the hedge 'may be considered as'. The writers'-guide rule is not in the grounds.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "which",
+   "kind": "say",
+   "round": "803",
+   "verdict": "true",
+   "line": "For the book’s “British Islands” the map fills the United Kingdom, Ireland and the Isle of Man, each whole. Of the book’s nesting places farther off it fills the Azores, Madeira, the Canary Islands and, for “Asia Minor”, Turkey. Norway and Russia, which the book also names, are not drawn for its words.",
+   "key_sha256": "c17953826303a32d3b02695227423f64fea081fd871847578e7d6e0a0b5b3da3",
+   "note": "The legend fills United Kingdom, Ireland and Isle of Man for 'British Islands', and Azores, Madeira, Canary Islands and Turkey for 'found nesting down to the Azores, Madeira, the Canaries, … Asia Minor'. Norway is filled only for Wikipedia's words, and Norway and Russia stand under 'Named in the book, not drawn'.",
+   "rests_on": [
+    "nest1",
+    "nest2",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "803",
+   "verdict": "true",
+   "line": "The United Kingdom, Ireland and the Isle of Man are filled for a book of 1899, which says the bird “may be considered as a resident” throughout “the British Islands”, some of the bleaker islands excepted; so are the Azores, Madeira, the Canary Islands and Turkey. The other fills are for sentences of Wikipedia’s. Norway is filled as its main part though its sentence names the south, or north as far as Trondheim. Of Australia only Tasmania is filled, though the sentence has the bird in all of the south-east. Not drawn for the book’s words: Norway, “both sides of the Mediterranean”, the “Ghôr in Palestine” and Russia as far as “the valley of the Volga”. Nor are the rest of Europe and of western Asia, or North Africa, from the first line below.",
+   "key_sha256": "3df2ed00684feaf90eb3b6ae4dd3257fbca0d55db7b085d4d4d42e975c03b1f3",
+   "note": "Each claim matches the legend and the sentences. Tasmania is filled though the sentence has 'all of south […]'. Norway is filled for 'southern Norway (or […])'. The Mediterranean, Russia ('the valley of the Volga') and Norway stand among 'Named in the book, not drawn', and no area for the Ghôr in Palestine is filled.",
+   "rests_on": [
+    "nest1",
+    "nest2",
+    "wp:Status_and_conservation/p3/s1",
+    "wp:Status_and_conservation/p2/s1",
+    "wp:In_popular_culture/p10/s1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "803",
+   "verdict": "true",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “of general distribution throughout the British Islands, where it may be considered as a resident, excepting in some of the bleaker islands”. The legend’s word rests on: the book’s own words are “of general distribution throughout the British Islands, where it may be considered as a resident, excepting in some of the bleaker islands”: a resident of the islands as a whole, small islands excepted; and the rule of names in the writers’ guide: a name that holds several areas (“the British Islands”) fills each of them, whole, also where the book means only a part of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "132ad55b421b326d8afab8abe72e89ad78211414195ab6313575ca89213dd123",
+   "note": "'British Islands' holds the United Kingdom, and the book says 'may be considered as a resident', which matches 'All year'. The book sets apart 'some of the bleaker islands' and Shetland (a winter visitor), so it means only a part of the area, which is no fault under the rule.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "803",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “of general distribution throughout the British Islands, where it may be considered as a resident, excepting in some of the bleaker islands”. The legend’s word rests on: the book’s own words are “of general distribution throughout the British Islands, where it may be considered as a resident, excepting in some of the bleaker islands”: a resident of the islands as a whole, small islands excepted; and the rule of names in the writers’ guide: a name that holds several areas (“the British Islands”) fills each of them, whole, also where the book means only a part of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "bda147e10f418e84fd523bb08c932b030eb74344ec4d349c51bb50bff681353d",
+   "note": "'throughout the British Islands … a resident' covers Ireland, and the book sets no exception against Ireland. Filling the country whole for the shared island name follows the rule of names.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "803",
+   "verdict": "true",
+   "line": "On the map the area “Isle of Man” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “of general distribution throughout the British Islands, where it may be considered as a resident, excepting in some of the bleaker islands”. The legend’s word rests on: the book’s own words are “of general distribution throughout the British Islands, where it may be considered as a resident, excepting in some of the bleaker islands”: a resident of the islands as a whole, small islands excepted; and the rule of names in the writers’ guide: a name that holds several areas (“the British Islands”) fills each of them, whole, also where the book means only a part of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6c5392d9df0b1931b5423a37c72c15392eb4c5a94211f43193d0586e15f4f6a3",
+   "note": "The Isle of Man lies within 'the British Islands', where the bird 'may be considered as a resident'. The book names no exception for it; 'some of the bleaker islands' is unspecified.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "804",
+   "verdict": "doubt",
+   "line": "the book’s own words are “of general distribution throughout the British Islands, where it may be considered as a resident, excepting in some of the bleaker islands”; and a rule of the writers’ guide for the map: a name that holds several areas, as “the British Islands” does, fills each of them",
+   "key_sha256": "c54c029eb3bea45deba1b63ce223b468bb8b2396fcf86c900fed7169e01ebe0f",
+   "note": "The quotation matches Saunders 1899 word for word. The grounds do not carry the claimed 'rule of the writers' guide' that a name holding several areas, such as 'the British Islands', fills each of them, and no ruling given to me says so.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "804",
+   "verdict": "doubt",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “of general distribution throughout the British Islands, where it may be considered as a resident, excepting in some of the bleaker islands”. The legend’s word rests on: the book’s own words are “of general distribution throughout the British Islands, where it may be considered as a resident, excepting in some of the bleaker islands”; and a rule of the writers’ guide for the map: a name that holds several areas, as “the British Islands” does, fills each of them. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7e66d3bc249d0159349f24ccff64a9740198d1f70e5e9050b2836709a69d3e35",
+   "note": "'the British Islands' is not the name, or an older or shorter name, of the United Kingdom: it is a group that also holds Ireland and the Isle of Man, so the fill rests only on the unsupported guide rule. The book also hedges the residence ('may be considered as a resident, excepting in some of the bleaker islands') and makes Shetland 'chiefly an autumn and winter visitor', which weighs against 'All year' for the whole area.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "804",
+   "verdict": "doubt",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “of general distribution throughout the British Islands, where it may be considered as a resident, excepting in some of the bleaker islands”. The legend’s word rests on: the book’s own words are “of general distribution throughout the British Islands, where it may be considered as a resident, excepting in some of the bleaker islands”; and a rule of the writers’ guide for the map: a name that holds several areas, as “the British Islands” does, fills each of them. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0619474cdc323d0a0710a37e61e1d385a3b5cdc7388cbc7ae1ae4922d99cd890",
+   "note": "The book says the bird is 'of general distribution throughout the British Islands, where it may be considered as a resident', which does include Ireland. But 'British Islands' does not name Ireland as a single land, so filling Ireland rests on the guide rule the line asserts and that I was not given as a ruling.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "804",
+   "verdict": "doubt",
+   "line": "On the map the area “Isle of Man” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “of general distribution throughout the British Islands, where it may be considered as a resident, excepting in some of the bleaker islands”. The legend’s word rests on: the book’s own words are “of general distribution throughout the British Islands, where it may be considered as a resident, excepting in some of the bleaker islands”; and a rule of the writers’ guide for the map: a name that holds several areas, as “the British Islands” does, fills each of them. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2f6d06557bc7a68a3ab699f0323c0f551816e4c6a0d9b7fc29cf7c75125c1796",
+   "note": "The Isle of Man falls within 'the British Islands', where the book calls the bird a resident, and the book does not set it apart. Still, the book never names the Isle of Man, so the fill depends on the unsupported rule that a group name fills each area it holds.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "805",
+   "verdict": "doubt",
+   "line": "the book’s own words are “of general distribution throughout the British Islands, where it may be considered as a resident, excepting in some of the bleaker islands”; and the rule of names in the writers’ guide: a name that holds several areas (“the British Islands”) fills each of them, whole, also where the book means only a part of it",
+   "key_sha256": "99519aac55a83d57a52c24fb2cc3d3cf19594d997275a56f38d750b53989c5e4",
+   "note": "The quoted words match the 1899 Saunders book exactly. The 'rule of names in the writers' guide' (that 'the British Islands' fills each area it holds) is not among my grounds or rulings, so I cannot confirm what it carries.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "805",
+   "verdict": "doubt",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “of general distribution throughout the British Islands, where it may be considered as a resident, excepting in some of the bleaker islands”. The legend’s word rests on: the book’s own words are “of general distribution throughout the British Islands, where it may be considered as a resident, excepting in some of the bleaker islands”; and the rule of names in the writers’ guide: a name that holds several areas (“the British Islands”) fills each of them, whole, also where the book means only a part of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e0ec3b9fea19adb7f285c717eb86f88e0d108c92029127aeef1fb4d52513d476",
+   "note": "The book says 'throughout the British Islands, where it may be considered as a resident', which fits 'All year'. That it means only part of the UK (it excepts 'some of the bleaker islands' and calls Shetland 'chiefly an autumn and winter visitor') is no fault under the rule. But 'British Islands' is not a name of the United Kingdom itself, and the 6 Dec 2026 ruling covers names in Wikipedia sentences, so filling the UK by the item's own 'writers' guide' rule is unverified.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "805",
+   "verdict": "doubt",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “of general distribution throughout the British Islands, where it may be considered as a resident, excepting in some of the bleaker islands”. The legend’s word rests on: the book’s own words are “of general distribution throughout the British Islands, where it may be considered as a resident, excepting in some of the bleaker islands”; and the rule of names in the writers’ guide: a name that holds several areas (“the British Islands”) fills each of them, whole, also where the book means only a part of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1f063720e088e60e72165d2aaf5c7011eb198e6ccce6e54236069dd3c3fb275c",
+   "note": "'the British Islands … where it may be considered as a resident' would take in Ireland only through the item's unverified 'writers' guide' rule. 'British Islands' is not a name of Ireland itself, and the 6 Dec 2026 ruling is given for Wikipedia sentences, not books.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Turdus merula",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "805",
+   "verdict": "doubt",
+   "line": "On the map the area “Isle of Man” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “of general distribution throughout the British Islands, where it may be considered as a resident, excepting in some of the bleaker islands”. The legend’s word rests on: the book’s own words are “of general distribution throughout the British Islands, where it may be considered as a resident, excepting in some of the bleaker islands”; and the rule of names in the writers’ guide: a name that holds several areas (“the British Islands”) fills each of them, whole, also where the book means only a part of it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9fc0a7dd70538de0d860e7431788b3c45c5927d1f8aff9e11c9f8d5b91f823a5",
+   "note": "The book's words never name the Isle of Man; it is filled only by reading 'the British Islands' as holding it under the item's 'writers' guide' rule. That rule is not among the rulings given to me, so whether the fill is carried is unclear.",
+   "rests_on": [
+    "nest1"
+   ]
+  }
+ ]
+}

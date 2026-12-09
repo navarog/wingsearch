@@ -1,0 +1,452 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Vireo olivaceus",
+ "common": "Red-Eyed Vireo",
+ "card": {
+  "id": 202,
+  "common": "Red-Eyed Vireo",
+  "set": "core",
+  "points": 3.0,
+  "wingspan_cm": 25,
+  "egg_limit": 2.0,
+  "nest": "wild",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "Nearsighted vireos flock with other birds that make noise if predators are around.",
+  "power": "Play an additional bird in your [forest]. Pay its normal cost.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 419,
+   "page": "363",
+   "lines": [
+    [
+     419,
+     46
+    ],
+    [
+     419,
+     47
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 419,
+     "page": "363",
+     "text_layer": "V. oliva'ceus. (Lat. olivaceus, olive-colored. Fig. 219.) Red-eyed Greenlet. The Preacher.",
+     "text": "V. oliva'ceus. (Lat. olivaceus, olive-colored. Fig. 219.) Red-eyed Greenlet. The Preacher.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "V. olivaceus, “Red-eyed Greenlet”: the card's bird; the book calls the vireos greenlets",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n416/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 419,
+   "page": "363",
+   "lines": [
+    [
+     419,
+     47
+    ],
+    [
+     419,
+     52
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 419,
+     "page": "363",
+     "text_layer": "Above, olive-green; crown ash, edged on each side with a blackish line, below this a white superciliary line, below this again a dusky stripe through eye; under parts white, faintly shaded with greenish -yellf)w ahnig sides, and tinged with the same on under wing- and tail-coverts; wings and tail dusky, the feathers edged with olive outside, with whitish inside: bill dusky above, pale below; feet leaden-blue; eyes red: no dusky maxillary streaks; no apparent spurious quill.",
+     "text": "Above, olive-green; crown ash, edged on each side with a blackish line, below this a white superciliary line, below this again a dusky stripe through eye; under parts white, faintly shaded with greenish-yellow along sides, and tinged with the same on under wing- and tail-coverts; wings and tail dusky, the feathers edged with olive outside, with whitish inside; bill dusky above, pale below; feet leaden-blue; eyes red: no dusky maxillary streaks; no apparent spurious quill.",
+     "differences": [
+      {
+       "text_layer": "greenish -yellf)w ahnig sides",
+       "scan": "greenish-yellow along sides"
+      },
+      {
+       "text_layer": "whitish inside:",
+       "scan": "whitish inside;"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n416/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n416/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "age",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 419,
+   "page": "363",
+   "lines": [
+    [
+     419,
+     52
+    ],
+    [
+     420,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 419,
+     "page": "363",
+     "text_layer": "Little different with age, sex, or season; young and fall birds the",
+     "text": "Little different with age, sex, or season; young and fall birds the",
+     "differences": []
+    },
+    {
+     "leaf": 420,
+     "page": "364",
+     "text_layer": "brightest colored, especially on sides, crissum, and lining of wings.",
+     "text": "brightest colored, especially on sides, crissum, and lining of wings.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n416/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n416/mode/1up",
+    "https://archive.org/details/keytonorthameric01coue/page/n417/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 420,
+   "page": "364",
+   "lines": [
+    [
+     420,
+     2
+    ],
+    [
+     420,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 420,
+     "page": "364",
+     "text_layer": "length 5.75-6.25",
+     "text": "length 5.75–6.25",
+     "differences": [
+      {
+       "text_layer": "5.75-6.25",
+       "scan": "5.75–6.25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n417/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n417/mode/1up"
+   ],
+   "label": "Length",
+   "value": "5.75–6.25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "14.6–15.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 420,
+   "page": "364",
+   "lines": [
+    [
+     420,
+     3
+    ],
+    [
+     420,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 420,
+     "page": "364",
+     "text_layer": "extent 9.75-10.75",
+     "text": "extent 9.75–10.75",
+     "differences": [
+      {
+       "text_layer": "9.75-10.75",
+       "scan": "9.75–10.75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n417/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n417/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "9.75–10.75",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "24.8–27.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 420,
+   "page": "364",
+   "lines": [
+    [
+     420,
+     3
+    ],
+    [
+     420,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 420,
+     "page": "364",
+     "text_layer": "Eastern N. Am.; N. to Hudson's Bay and even Greenland; W. sometimes to Utah, Washington, and British Columbia; breeds throughout its N. Am. range, and winters from the Gulf States southward to northern",
+     "text": "Eastern N. Am.; N. to Hudson’s Bay and even Greenland; W. sometimes to Utah, Washington, and British Columbia; breeds throughout its N. Am. range, and winters from the Gulf States southward to northern",
+     "differences": [
+      {
+       "text_layer": "Hudson's",
+       "scan": "Hudson’s"
+      }
+     ]
+    },
+    {
+     "leaf": 420,
+     "page": "364",
+     "text_layer": "g. Am.",
+     "text": "S. Am.",
+     "differences": [
+      {
+       "text_layer": "g. Am.",
+       "scan": "S. Am."
+      }
+     ],
+     "joins": "runs on; the text layer has other lines between"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n417/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n417/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 420,
+   "page": "364",
+   "lines": [
+    [
+     420,
+     13
+    ],
+    [
+     420,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 420,
+     "page": "364",
+     "text_layer": "In most places the most abundant species of the genus, in woodland; a voluble, tireless songster.",
+     "text": "In most places the most abundant species of the genus, in woodland; a voluble, tireless songster.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n417/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n417/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 420,
+   "page": "364",
+   "lines": [
+    [
+     420,
+     15
+    ],
+    [
+     420,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 420,
+     "page": "364",
+     "text_layer": "Eggs 0.80 X 0.55; nest often in a sapling.",
+     "text": "Eggs 0.80 × 0.55; nest often in a sapling.",
+     "differences": [
+      {
+       "text_layer": "0.80 X 0.55",
+       "scan": "0.80 × 0.55"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n417/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n417/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "age",
+     "len",
+     "ext",
+     "range1",
+     "voice1",
+     "nest1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size2",
+   "leaf": 420,
+   "parts": [
+    [
+     "Large; length 5.75-6.25;",
+     "tarsus 0.75."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: the length and the extent are kept as numbers"
+  }
+ ],
+ "uses": [
+  "size1",
+  "age",
+  "len",
+  "ext",
+  "range1",
+  "voice1",
+  "nest1"
+ ]
+}

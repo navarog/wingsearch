@@ -1,0 +1,836 @@
+{
+ "bird": "Corvus splendens",
+ "slug": "house-crow",
+ "name": "House Crow",
+ "sources": {
+  "wikipedia": "House_crow",
+  "wikidata": "Q507383"
+ },
+ "why": [
+  "Both sources say the same thing first: this crow lives where people live. The article knows no population away from people, and the 1880 book finds it in the towns of India and of Sri Lanka’s coast. So the lead is the crow beside people, with its length on a ruler; the page has no picture, because the packet names no figure of the book.",
+  "The book is one of the birds of Sri Lanka: the page tells its Sri Lankan passages as the island’s, gives its measures in its own inches, and fills the map from its words and, for the lands it does not name, from the article’s sentences. The lands that ships and people took the bird to are told in lines and left off the map."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The crow that lives beside people",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "All through its range this crow goes with people’s settlements, small villages as well as large cities. No population is known that lives apart from people.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s1",
+       "wp:Invasive_species/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "An 1880 book says it thrives to a marvellous degree in the towns of India, mainly through its utter boldness, its disregard of people, its thieving and its accurate powers of observation.",
+      "on": [
+       "habits6"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It comes from Asia. Now it lives in many other parts of the world too, and shipping helped it get there.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "40",
+         "unit": "cm",
+         "as": "40 cm",
+         "on": [
+          "wp:lead/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "A rich, glossy black covers its crown and forehead, its throat and the upper breast. The neck and the breast are lighter, a grey-brown. Legs, tail and wings are black.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A grown male’s weight",
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:2"
+        }
+       },
+       {
+        "label": "A grown female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:3"
+        }
+       }
+      ],
+      "note": "Both weights are Wikidata’s. It names one work, on the body sizes of birds, as its source for each."
+     }
+    },
+    {
+     "line": {
+      "id": "size-book",
+      "say": "An 1880 book on the birds of Sri Lanka gives these measures of the grown male and female, the length in inches. Females, it adds, average smaller than males:",
+      "on": [
+       "size11"
+      ]
+     },
+     "more": {
+      "id": "size-book-q",
+      "quote": "size11",
+      "from": "Length 15·75",
+      "to": "bill to gape 1·9 to 2·0"
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Where it lives, the number of people has exploded, and the crows have multiplied in step with them.",
+      "on": [
+       "wp:Distribution_and_habitat/p5/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In Sri Lanka, an 1880 book says, it is very abundant but keeps to the coast in a curious way: chiefly in towns and right around them. Inland it is found only as a straggler, and even then not many miles from the coast.",
+      "on": [
+       "range1",
+       "range4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "In Singapore a study looked at where they roost. The sites they preferred were well lit and busy with people, near sources of food, in tall trees whose dense crowns stood apart from other trees.",
+      "on": [
+       "wp:Roosting/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "grain"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "fruits"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A beetle stands for “insects”, cherries stand for “fruits”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its food is largely this: refuse, the rubbish around people’s homes; small mammals and reptiles; small invertebrates, insects among them; fruits and grain; eggs and nestlings.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "It has also been seen to swoop down out of the air and snatch baby squirrels.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Most of its food it takes from the ground, and some from trees when a chance comes.",
+      "on": [
+       "wp:Diet/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "3–5 eggs",
+        "on": [
+         "wp:Nesting/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a typical nest of sticks, and now and then one tree holds several. It likes best to nest in a large tree whose crown is big.",
+      "on": [
+       "wp:Nesting/p1/s2",
+       "wp:Nesting/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Now and then house crows nest on telephone towers. But to breed with success they seem to need at least some trees around them.",
+      "on": [
+       "wp:Nesting/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest-book",
+      "say": "An 1880 book has the nests in the fork of a tree, built of sticks and lined with coir fibre, small roots, wool, hair or anything else that will do.",
+      "on": [
+       "size7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "In India and in Peninsular Malaysia breeding is at its height from April to July. An 1880 book counts three to four eggs, which vary much in shape, and gives their size in inches:",
+      "on": [
+       "wp:Nesting/p1/s4",
+       "nest4",
+       "size8"
+      ]
+     },
+     "more": {
+      "id": "eggs-q",
+      "quote": "size8",
+      "from": "averaging about",
+      "to": "1·08 inch"
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Voice/p1/s1",
+      "from": "harsh and usually",
+      "to": "\"kaaw-kaaw\""
+     },
+     "lead_in": "Its voice, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "roost",
+      "say": "House crows roost together, near people’s homes and often above busy streets.",
+      "on": [
+       "wp:Roosting/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "roost-b",
+      "say": "Before they fly into the roost trees they gather on TV antennas, roofs, roadside trees and open fields, where they feed or preen.",
+      "on": [
+       "wp:Roosting/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "tools",
+      "say": "It is one of the few species of the crow family whose use of tools has been well documented.",
+      "on": [
+       "wp:Tool_usage/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "grebes",
+      "say": "An 1880 book tells of this crow’s love of mischief: at Colombo it kept darting down at the little grebes on the lake, apparently just to see them disappear under the water.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "LKA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "very abundant in Ceylon",
+       "to": "very abundant in Ceylon"
+      }
+     },
+     {
+      "area": [
+       "su-INX",
+       "NPL"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range5",
+       "from": "inhabits the whole of India",
+       "to": "it is found in Nepal"
+      }
+     },
+     {
+      "area": "su-INL",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range11",
+       "from": "extends across to the Laccadive Islands",
+       "to": "extends across to the Laccadive Islands"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range7",
+       "from": "as far to the north-west as Sindh",
+       "to": "as far to the north-west as Sindh"
+      },
+      "why": "an end of the range: the book says how far to the north-west the bird extends"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range6",
+       "from": "it reappears",
+       "to": "in Malacca"
+      },
+      "why": "a place beyond the lands of the dark race, cut off from the rest of the range, where the book cannot say whether the bird is a migrant or a resident"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "India is drawn as its main part and filled whole, though the book says the bird does not reach the interior of Sikkim; the Laccadive Islands are filled as the area Lakshadweep. Sri Lanka is filled whole, though the book finds the bird there round the coast, chiefly in and near towns. Sindh, which the book gives as the north-western end, and Malacca are not drawn for the book’s words, and no land east of the Bay of Bengal is filled for them: there, the book says, a dark race, Corvus insolens, replaces this crow, and the lands filled there are filled for sentences of Wikipedia’s.",
+    "on": [
+     "range5",
+     "range11",
+     "range1",
+     "range4",
+     "range7",
+     "range6"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "PAK",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Pakistan"
+     }
+    },
+    {
+     "area": "BGD",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Bangladesh"
+     }
+    },
+    {
+     "area": "MDV",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Maldives"
+     }
+    },
+    {
+     "area": [
+      "MMR",
+      "THA"
+     ],
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "southern Myanmar",
+      "to": "south Thailand"
+     }
+    },
+    {
+     "area": "IRN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "coastal southern Iran"
+     }
+    },
+    {
+     "area": "MYS",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Nesting/p1/s4",
+      "from": "Peninsular Malaysia"
+     }
+    },
+    {
+     "area": "SGP",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Distribution_and_habitat/p4/s2",
+      "from": "Singapore"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Sri Lanka, India’s main part, Nepal and Lakshadweep (the Laccadive Islands) are filled from a book of 1880, the places marked “Wikipedia” from the article. A land is filled whole where its source names a part: Sri Lanka (the coast), Myanmar and Thailand (the south), Iran (the southern coast), Malaysia (the peninsula). Southern Asia, named as a whole in the first line below, is filled only in the lands named one by one. Malaysia and Singapore are filled, though the first line below does not list them among the native lands. Not filled: East Africa with Zanzibar and Port Sudan, where the bird was introduced; the Netherlands and Florida, each named for one place only; Australia, and Socotra in Yemen, where it has been wiped out.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "nd1",
+     "nd2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "rng3",
+     "eggs1",
+     "hab3",
+     "con2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is widespread in southern Asia. Its native lands are India, Pakistan, Nepal, Bangladesh and Sri Lanka, the Maldives and the Laccadive Islands, the south of Myanmar and of Thailand, and the southern coast of Iran.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "East Africa got it as an introduced bird: at Port Sudan, and around Zanzibar in about 1897. It reached Australia on a ship, but there it has so far been exterminated.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "In Europe it has bred since 1998 in Hook of Holland, a harbour town of the Netherlands. A small population has also settled in the New World, in the area of St. Petersburg in Florida.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1",
+       "wp:Invasive_species/p1/s5",
+       "wp:Distribution_and_habitat/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1880 book has it all over India, from the south to the Himalayas, in Nepal, and across to the Laccadive Islands; north-west it reaches as far as Sindh, where the book calls it plentiful.",
+      "on": [
+       "range5",
+       "range11",
+       "range7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Across the whole of the tropics it has great potential as an invader.",
+      "on": [
+       "wp:Invasive_species/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "By April 2009 the introduced house crows of Socotra, an island of Yemen, had been eradicated, to keep them from harming species found only on Socotra.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "An 1880 book questions whether towns would not come to much harm in the end if the crow were gone: it calls the bird a most useful scavenger, which clears streets and back yards of everything thrown out of the houses.",
+      "on": [
+       "food6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "An 1880 book tells how this crow would snatch the bread from children’s hands, or glide without a sound through the breakfast-room window, pick the most tempting cutlet from the table, and be off again before the servant could stop the thief.",
+      "on": [
+       "habits3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1880 book repeats Blyth’s report of some nests made of nothing but wires off soda-water bottles, stolen from heaps that servants had set aside for sale.",
+      "on": [
+       "nest5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In a laboratory, house crows have passed the mirror-mark test, a test used to find out whether an animal recognises itself.",
+      "on": [
+       "wp:Self-recognition/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It goes by other names too: Colombo crow, Ceylon crow, Indian crow and greynecked crow.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Louis Vieillot, a French ornithologist, gave it the name Corvus splendens in 1817, when he formally described it from a specimen that had been collected in Bengal. Splendens is Latin for “brilliant” or “glittering”.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1880 book heads its account “Corone splendens” and calls the bird the Common Grey Crow. It lists two more English names, each with a writer’s name beside it: the Indian Hooded Crow (Kelaart) and the Common Indian Crow (Jerdon).",
+      "on": [
+       "H:s",
+       "name8"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Among the local names it lists: Kag or Kak in Bengali, Manchi-kaki in Telugu, Nalla-kaka in Tamil, and Kakum among the Tamils of Sri Lanka.",
+      "on": [
+       "name9",
+       "name10"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "In size it comes after the carrion crow and before the jackdaw, and it is slimmer than both.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "left out for length; the ruler in the lead shows the length"
+  },
+  {
+   "say": "Bill thickness and the depth of some plumage colours change from region to region. The article lists four forms: one with a grey collar, one with a very pale collar in dry country and Iran, a darker grey one in the south with the Maldives and Sri Lanka, and the darkest, without a grey collar, in Myanmar.",
+   "on": [
+    "wp:lead/p1/s5",
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s3",
+    "wp:Taxonomy/p2/s4"
+   ],
+   "why": "left out for length: the page stood over 60 statements with it"
+  },
+  {
+   "say": "Wikidata has a weight at birth of 13.7 grams, from the same work as the two grown weights.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "left out for length; the ruler keeps to the grown male and female"
+  },
+  {
+   "say": "Wikidata has a “litter size” of 4.5.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "no whole number: by its look a mean, and the item does not say so; a page may not show it as a count. The article’s figure stands as the clutch"
+  },
+  {
+   "say": "Wikidata has 16 days for the eggs.",
+   "on": [
+    "wd:P7770"
+   ],
+   "why": "its source is the Handbook of the Birds of the World, a work this site links and never copies; no other source in hand gives the days"
+  },
+  {
+   "say": "Being a scavenger that eats everything lets it thrive among so many people; it is highly opportunistic and can get by on nearly anything edible; markets and rubbish dumps are places to see it after scraps; it has been seen eating sand after a meal of carcasses.",
+   "on": [
+    "wp:Distribution_and_habitat/p5/s2",
+    "wp:Diet/p1/s4",
+    "wp:Diet/p1/s5",
+    "wp:Diet/p1/s6"
+   ],
+   "why": "left out for length; the first line of Food says what it eats"
+  },
+  {
+   "say": "In South Asia the Asian koel parasitizes it.",
+   "on": [
+    "wp:Nesting/p1/s3"
+   ],
+   "why": "the sentence gives the bare word and not what the koel does; a child would need that told, and no source in hand tells it"
+  },
+  {
+   "say": "Tall buildings often stood around the roost sites of the Singapore study.",
+   "on": [
+    "wp:Roosting/p1/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A few places in one part of Hong Kong have had a population of 200 to 400 birds.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "a small group in some parks and an estate of one city, cut off from the rest: not on the page and not filled on the map"
+  },
+  {
+   "say": "Singapore had a high density of the birds in 2001, and work to hold the population down was being planned.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s2"
+   ],
+   "why": "the density is written per km, by its look a square kilometre whose raised 2 was lost: no figure is shown from it. The plan is left out for length"
+  },
+  {
+   "say": "One bird has stayed in a harbour of southern Ireland since 2010; single birds were seen in Spain, Poland, Hungary and Belgium.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Invasive_species/p1/s5"
+   ],
+   "why": "single birds, not populations: not on the page, and none of these lands is filled"
+  },
+  {
+   "say": "Modelling of its niche gives an estimate that it could also last on some coasts of Europe’s south and north-west.",
+   "on": [
+    "wp:Invasive_species/p1/s3"
+   ],
+   "why": "left out for length; an estimate from a model, and the line on the tropics says the wider thing"
+  },
+  {
+   "say": "In 2016 it was put on a list of foreign species that invade and are of concern to a Union.",
+   "on": [
+    "wp:Invasive_species/p1/s4"
+   ],
+   "why": "the sentence does not say which Union or whose list it is; a line for a child would have to, and no source in hand does"
+  },
+  {
+   "say": "It is suspected that the bird may spread certain viruses, the one behind Newcastle disease among them; it has been found to carry a fungus that can make people ill; crows of Tanzania had no blood parasites, those of Calcutta many.",
+   "on": [
+    "wp:Relationship_to_humans/p1/s1",
+    "wp:Relationship_to_humans/p1/s2",
+    "wp:Relationship_to_humans/p1/s3",
+    "wp:Relationship_to_humans/p2/s1",
+    "wp:Relationship_to_humans/p2/s2"
+   ],
+   "why": "names of diseases and parasites that the article does not explain; nothing a child would repeat"
+  },
+  {
+   "say": "The crow is very common in the arts of South Asia, and one Hindu deity is usually shown riding a crow or with a crow as an emblem.",
+   "on": [
+    "wp:Cultural_depictions/p1/s1",
+    "wp:Cultural_depictions/p2/s1"
+   ],
+   "why": "art and belief of people, not facts of the bird; left out for length"
+  },
+  {
+   "say": "The 1880 book finds the crow gifted with as much intelligence as any of its family, if not more.",
+   "on": [
+    "habits6"
+   ],
+   "why": "left out for length; the lead’s small line takes the livelier half of the same passage"
+  },
+  {
+   "say": "The 1880 book says the inside of a nest usually measures about 6 inches across, and that the eggs are typically slightly pointed ovals.",
+   "on": [
+    "size7",
+    "nest4"
+   ],
+   "why": "left out for length; a measure of the book’s would need a line of its own words"
+  },
+  {
+   "say": "The 1880 book has more names: three from “Hind.”, one each from the Sinhalese and from the Portuguese of Sri Lanka.",
+   "on": [
+    "name9",
+    "name10"
+   ],
+   "why": "“Hind.” is not written out in the passage; the book’s English for the Sinhalese name uses a word for people that this page does not repeat; a list of names without a meaning is no line for a child"
+  },
+  {
+   "say": "The 1880 book has specimens from Darjiling in the national collection.",
+   "on": [
+    "range5"
+   ],
+   "why": "a town inside a land the map fills whole; left out for length"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “House crow”, the revision of 4 November 2026: no sentence gives one, nor does its box, a list or a caption. Wikidata, item Q507383, as it stood on 3 November 2026: no wingspan. Legge, 1880, vol. 1, p. 349: the only measure of a wing is “wing 10·0 to 11·0”; no spread of the wings is given."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler of one row (the length).",
+  "Length: the article’s 40 cm and the book’s 15·75 to 17·0 inches agree. The book’s stands in a line in its own unit, not as a figure. The passage of measures (size11) does not say where the birds were measured; the page says only that the book is one of the birds of Sri Lanka.",
+  "Weight: the article has none. Wikidata gives 317 grams for a grown male and 270 grams for a grown female, each from one work on the body sizes of birds; they stand on one ruler, each row named for its sex. Wikidata’s weight at birth is under candidates.",
+  "Wingspan: no source in hand gives one (the article, the item and the kept passages were read; the book’s “wing 10·0 to 11·0” is a wing, not a spread). The game card prints 81 cm; it is not shown. The sources say so once, in a not_found note.",
+  "Clutch: the article has 3 to 5 eggs, the 1880 book three to four; Wikidata’s 4.5 is a mean by its look and may not be shown. The article’s figure stands as the figure and the book’s count is told in the line on the eggs: both are shown.",
+  "The mirror test: the article goes further than the page and calls this crow the one species of its family known to pass. The writer knows of reports that magpies passed it too, from memory and from no source in hand, so the page says only what is safe either way: that house crows passed the test in a laboratory. The game card’s own fact line says the same of these birds.",
+  "The density in Singapore: the article writes it per km. By its look that is a square kilometre whose raised 2 was lost, so the page shows no figure from that sentence (candidates).",
+  "The map, the book’s fills (Legge, 1880; all “Lives”): Sri Lanka for “very abundant in Ceylon”, filled whole though the book finds the bird round the coast and chiefly in towns; India’s main part and Nepal for “inhabits the whole of India from the south to the Himalayas; it is found in Nepal”; Lakshadweep (the set’s subunit) for “extends across to the Laccadive Islands”. India is drawn as its main part because the book names the Laccadives, a far part, by themselves; the Andaman and Nicobar Islands, which no source in hand names, so stay plain. The book’s Laccadive Islands take in Amini, so the name is read as the older name of the whole group that is Lakshadweep today.",
+  "The map, not drawn for the book: Sindh (an end of the range, “as far to the north-west as”, and the name of a province; Pakistan is filled for the article’s sentence) and Malacca (a place the book names apart, unsure whether the bird migrates there or stays; Malaysia is filled for the article’s sentence). Sikkim lies inside India’s fill, though the book says the bird does not reach its interior: the line under the legend says so. Darjiling is a town inside the fill.",
+  "Myanmar, ruling C: the book says that east of the Bay of Bengal a dark race, which it names Corvus insolens, replaces this crow. The article does not count that bird apart: it lists insolens, of Myanmar, as the darkest form of the house crow, and names the south of Myanmar among the native lands. So ruling C does not hold, and Myanmar is filled for the article’s sentence; nothing is filled there for the book.",
+  "The map, the places from sentences (all “Lives”): Pakistan, Bangladesh and the Maldives by “named”, from the list of native lands; Myanmar and Thailand as one place by “part” (the sentence names the south of each, a part the set does not have); Iran by “part” (the sentence names its southern coast); Malaysia by “part” (the peninsula, named for the months when breeding is at its height); Singapore by “named” (named for a density of birds and for a roost study).",
+  "Iran: the southern coast is a small part beside the land, and the ruling on a part the set does not have would allow leaving Iran plain. It is filled whole, as the rule’s first form says and as this half’s first page did for Iran’s south-west; the line under the map names the part.",
+  "Malaysia and Singapore, a finding for the builder: the article’s list of native lands has neither, yet one sentence names Peninsular Malaysia for breeding and two name Singapore (a density, a roost study), and no sentence says how the bird came to be there. Nothing of the rule keeps them plain (no hedge, no cut-off flock, not named in passing, and they join Thailand’s fill), so both are filled, and the line under the map says that they are not on the native list. The writer believes, from memory and from no source in hand, that people brought the bird to both.",
+  "Not filled, each named under the map: East Africa with Zanzibar and Port Sudan (the article says the bird was introduced there; Zanzibar and Sudan are areas of the set); the Netherlands (one harbour town where it has bred since 1998, cut off from every other fill; a second sentence speaks of a population reported from there) and Florida (a small population around one city); Australia (exterminated) and Socotra in Yemen (eradicated). Not on the page and not filled: Hong Kong (a small group in one part of the city), Ireland, Spain, Poland, Hungary and Belgium (single birds), Tanzania (named in a sentence on blood parasites).",
+  "Between the rulings: southern Asia is named as a whole by the first sentence on the range, which then lists the native lands. The region holds lands the book fills, so it is no place of its own; the lands of the list are filled one by one, and the line under the map says that the region is filled only so far.",
+  "S3: no sentence of the article speaks of a Red List status. One sentence says the bird was put on a list of invasive species in 2016; it is no status of the bird’s own survival, and it is under candidates because it does not say whose list it is.",
+  "Words for people in the book: the servant of the breakfast passage (the book’s “Appu”) and the servants of the wire nests (the book’s “native servants”) are told in today’s plain words, and the nurse of the breakfast passage is left out; the book’s English for the Sinhalese name is not repeated.",
+  "Food pictures: “insects” under the beetle, “grain” under the ears of wheat and “fruits” under the cherries were all read before. Refuse, the food the article names first, has no picture in the build and is said in a line.",
+  "Bengali and Tamil in the names: the passage writes “Beng.” and “Tam.”; the page writes the two out. “Hind.” is not written out and its three names are left off.",
+  "Length of the page: 59 statements and about 1,480 words on the face, above the 900 to 1,000 a page with a map usually has: the legend lists ten places with their words, and the two lines under the map have to name five lands filled whole for a part, the region filled only so far, and the lands of the introduced birds that are left out."
+ ]
+}

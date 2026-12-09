@@ -1,0 +1,60 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Scientific name in full capitals as in the words; the English name is set in capitals and small capitals (type style). A pencil tick stands after CACATUA; it is not print.",
+   "words": "Sp. 391. CACATUA GALERITA. Great Sulphur-crested Cockatoo."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The marks after Car and Cur are raised, comma-shaped marks of the form of the curly apostrophe, as the words have them; whether the printer meant an apostrophe or a stress mark of that shape cannot be told from the cut-out.",
+   "words": "Car’away and Cur’riang, Aborigines of New South Wales."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "A pencil stroke runs under 'other'; it is not print.",
+   "words": "If we regard the White Cockatoo of Tasmania and that of the adjacent continent as mere varieties of each other, this species has a very extensive range."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "A small dot stands low after 'trivial' with no space following; it looks like a speck or a damaged sort, not a full stop.",
+   "words": "On a close examination of specimens from different parts of Australia, a decided variation is observable in the form of the bill, but of too trivial a character, in my opinion, to warrant their being considered as distinct."
+  },
+  "food3-1": {
+   "same": true,
+   "words": "The crops and stomachs of those killed in Tasmania were very muscular, and contained seeds, grain, native bread (a species of fungus), small tuberous and bulbous roots, and in most instances large stones."
+  },
+  "food4-1": {
+   "same": true,
+   "words": "As may be readily imagined, this bird is not regarded"
+  },
+  "food4-2": {
+   "same": true,
+   "note": "The print divides 'newly-' / 'sown' at a line end, so the hyphen of 'newly-sown' cannot be proved or disproved from this cut-out.",
+   "words": "with favour by the agriculturist, upon whose fields of newly-sown grain and ripening maize it commits the greatest devastation; it is consequently hunted and shot down wherever it is found, a circumstance which tends much to lessen its numbers."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "The first m of 'remembering' is a broken sort (looks like a dotless i followed by n); the word is otherwise clear.",
+   "words": "It evinces a decided preference for the open plains and cleared lands, rather than for the dense brushes near the coast; and, except when feeding or reposing on the trees after a repast, the presence of a flock, which sometimes amounts to thousands, is certain to be indicated by their screaming notes, the discordance of which may be easily conceived by those who have heard the peculiarly loud, piercing, grating scream of the bird in captivity, always remembering the immense increase of the din occasioned by the large number of birds emitting their harsh notes at the same moment"
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "still I considered this annoyance amply compensated by their sprightly actions and the life their snowy forms imparted to the dense and never-varying green of the Australian forest"
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "The situations chosen for the purpose of nidification vary with the nature of the locality the bird inhabits; the eggs are usually deposited in the holes of trees, but they are also placed in fissures in the rocks wherever they may present a convenient site: the crevices of the white cliffs bordering the Murray, in South Australia, are annually resorted to for this purpose by thousands of this bird, and are said to be completely honeycombed by them."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "The eggs are two in number, of a pure white, rather pointed at the smaller end, one inch and seven lines long by one inch two and a half lines broad."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "A small speck stands under the l of 'occipital'; not a mark of punctuation.",
+   "words": "All the plumage white, with the exception of the elongated occipital crest, which is deep sulphur-yellow"
+  }
+ }
+}

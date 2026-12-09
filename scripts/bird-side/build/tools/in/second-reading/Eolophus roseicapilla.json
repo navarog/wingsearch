@@ -1,0 +1,52 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Second line is set in small capitals with larger initials (ROSE-BREASTED COCKATOO); taken as type style.",
+   "words": "Sp. 394. CACATUA ROSEICAPILLA. Rose-breasted Cockatoo."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "The print has curly single quotation marks round Beagle, the full stop inside the closing mark, as the words have.",
+   "words": "This beautiful Cockatoo is abundantly dispersed over a great part of the interior of Australia; both Oxley and Sturt speak of it as inhabiting the country to the north-west of the Blue Mountains; in fact, few travellers have visited the interior without having had their attention attracted by its appearance; and I myself saw it in great numbers on the plains bordering the river Namoi, particularly under the Nundewar range of Sir Thomas Mitchell; I possess specimens also from the north coast, procured by the officers of the ‘Beagle.’ A difference, however, which may hereafter prove to be specific, exists between the birds from New South Wales and those of the north coast."
+  },
+  "habitat3-1": {
+   "same": true,
+   "words": "The Rose-breasted Cockatoo possesses considerable power of wing, and frequently passes in flocks over the plains with a long sweeping flight, at one minute displaying their beautiful silvery grey backs, at the next by a simultaneous change of position bringing their rich rosy breasts into view, the effect of which is so beautiful that it is a source of regret to me that my readers cannot participate in the pleasure I have derived from the sight."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "I was informed by the natives of the Namoi that the bird had but recently arrived in the district, and they supposed it had migrated from the north."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "During the years 1839 and 1840 it bred in considerable numbers in the boles of the large Eucalypti skirting the Nundewar range, and afforded an abundant supply of young ones for the draymen and stock-keepers to transport to Sydney, where they were sold for a considerable sum to be shipped to England; and as the bird is very hardy, bears cold and confinement extremely well, and is perfectly contented in a cage, there are, perhaps, more of this species living in Europe at the present time than of any other member of the genus."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "In Australia I have seen it as tame as the ordinary denizens of the farm-yard, enjoying perfect liberty, and coming round the door to receive food in company with the pigeons and poultry, amongst which it mingled on terms of intimate friendship."
+  },
+  "habitat4-1": {
+   "same": true,
+   "words": "I have not yet seen specimens of this bird from any part of the Swan River colony, neither did I observe it in any part"
+  },
+  "habitat4-2": {
+   "same": true,
+   "words": "of South Australia that I visited; the eastern and northern portions of Australia are evidently those most frequented by it."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "The eggs, which are white, are generally three in number, about an inch and a half long by an inch and an eighth broad."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "The print goes on with a comma after the last word 'grey'; not compared.",
+   "words": "Crown of the head pale rosy white; all the upper surface grey"
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "The young at first are covered with long, fine downy feathers, which at an early age give place to the colours which characterize the plumage of the adult."
+  }
+ }
+}

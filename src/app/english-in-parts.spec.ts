@@ -380,29 +380,40 @@ describe('English inside another language, in the parts that say their texts thr
       return { fixture, el: fixture.nativeElement as HTMLElement }
     }
 
-    it('marks the heading, the line about the count and the sentence where the language lacks them', () => {
+    it('marks the heading, each sentence about the count and the sentence about Analytics where the language lacks them', () => {
       const { fixture, el } = show({ countsVisits: true, countsViews: true })
+      const sentences = () => Array.from(el.querySelectorAll('.counted > span'))
       nothingMarked(el)
 
       store.setState(german({ [COUNT_WORDS.heading]: 'Darf Google Analytics deinen Besuch auch zählen?', [GA]: 'Wenn du zustimmst.' }))
       fixture.detectChanges()
       expect(unmarked(el.querySelector('#consent-heading'))).toBe(true)
-      expect(english(el.querySelector('.counted'))).toBe(true)
+      // The line's sentences are elements of their own, and each says for itself that it is English.
+      expect(sentences().map(english)).toEqual([true, true, true])
+      expect(unmarked(el.querySelector('.counted'))).toBe(true)
       expect(unmarked(el.querySelector('.text'))).toBe(true)
       expect(Array.from(el.querySelectorAll('button.choice')).map(english)).toEqual([true, true])
 
-      // One of the line's two sentences in German: the line is neither language's.
+      // One of the line's sentences in German: that one says nothing, and the others say that they are English.
       store.setState(german({ [COUNT_WORDS.visits]: 'Jeder Besuch wird ohne Cookies gezählt.' }))
       fixture.detectChanges()
       expect(text(el.querySelector('.counted'))).toContain('Jeder Besuch wird ohne Cookies gezählt. It also counts')
-      expect(unmarked(el.querySelector('.counted'))).toBe(true)
+      expect(unmarked(sentences()[0])).toBe(true)
+      expect(sentences().map(english)).toEqual([false, true, true])
       expect(english(el.querySelector('#consent-heading'))).toBe(true)
       expect(english(el.querySelector('.text'))).toBe(true)
 
-      // A translation of the second sentence that lost the place of the puzzle's name is not used.
-      store.setState(german({ [COUNT_WORDS.views]: 'Auch die Art der Seite wird gezählt.' }))
+      // The sentence about the puzzle has a place for the puzzle's name, which is filled in after the translation.
+      store.setState(german({ [COUNT_WORDS.puzzle]: 'Ein Besuch bei {name} wird eigens gezählt.' }))
       fixture.detectChanges()
-      expect(english(el.querySelector('.counted'))).toBe(true)
+      expect(text(sentences()[2])).toBe('Ein Besuch bei Birdle wird eigens gezählt.')
+      expect(sentences().map(english)).toEqual([true, true, false])
+
+      // A translation of it that lost the place of the puzzle's name is not used: the sentence is English, and says so.
+      store.setState(german({ [COUNT_WORDS.puzzle]: 'Ein Besuch wird eigens gezählt.' }))
+      fixture.detectChanges()
+      expect(text(sentences()[2])).toBe(COUNT_WORDS.puzzle.replace('{name}', 'Birdle'))
+      expect(sentences().map(english)).toEqual([true, true, true])
 
       store.setState(site)
       fixture.detectChanges()

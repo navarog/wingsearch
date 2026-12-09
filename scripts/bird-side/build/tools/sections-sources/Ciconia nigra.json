@@ -1,0 +1,26 @@
+{
+ "bird": "Ciconia nigra",
+ "files": {
+  "sections/wikipedia/Black_stork.html": {
+   "url": "https://en.wikipedia.org/wiki/Black_stork",
+   "fetched": "2026-12-07T12:31:56Z",
+   "bytes": 450362,
+   "sha256": "37d943f37e1d65405bd9de480dc1fa0ad083473acca6e2e59b7541f981659578",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25398.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25398.json",
+   "fetched": "2026-12-05T05:22:30Z",
+   "bytes": 211010,
+   "sha256": "5528e9836eddfadcc27f451cf6dd93e9c4dac64f4b92f0003516102f144a9872",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25398.html": {
+   "url": "https://www.wikidata.org/wiki/Q25398",
+   "fetched": "2026-12-07T12:32:12Z",
+   "bytes": 744369,
+   "sha256": "dec04ada993c5b824f656fe4f9057d18821f6c378f50aa0e83b5abad51442e7c",
+   "licence": "CC0 1.0"
+  }
+ }
+}

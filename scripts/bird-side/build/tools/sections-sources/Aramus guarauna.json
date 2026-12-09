@@ -1,0 +1,26 @@
+{
+ "bird": "Aramus guarauna",
+ "files": {
+  "sections/wikipedia/Limpkin.html": {
+   "url": "https://en.wikipedia.org/wiki/Limpkin",
+   "fetched": "2026-12-07T14:25:15Z",
+   "bytes": 269610,
+   "sha256": "769500f0f40091d66db2c0641adaa1cea92721606561d230cda47122390263ad",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q725276.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q725276.json",
+   "fetched": "2026-12-05T05:32:58Z",
+   "bytes": 143970,
+   "sha256": "791e4ca69a85b32af67607e14487f0b74f57ef2250e10a97b0772cd219aa34ef",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q725276.html": {
+   "url": "https://www.wikidata.org/wiki/Q725276",
+   "fetched": "2026-12-07T14:25:21Z",
+   "bytes": 525141,
+   "sha256": "032b78bbc6a87981300e3eb91c67422a071defd4170fdef4cd246e155481e9ea",
+   "licence": "CC0 1.0"
+  }
+ }
+}

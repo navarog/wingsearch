@@ -1,0 +1,62 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The stress mark after sparve is printed as a short slanting stroke (a prime); the words give a straight apostrophe in that place, read as the same mark. The word or between KESTREL and WINDHOVER is in small letters in the print. Common names are in capitals and small capitals as type style.",
+   "words": "F. (T.) sparve'rius. (Lat. sparverius, a sparrower. Figs. 462, 463, 464.) American Kestrel or Windhover. Rusty-crowned Falcon. Sparrow Hawk."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Temperate N. Am., very abundant."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "Curly double quotation marks round Windhover in print and in the words; Eu-ropean is divided at a line end.",
+   "words": "Its characteristic habit is to hover or poise in the air over some object which seems to promise a meal, and then pounce down upon the prey; whence the name “Windhover” for the corresponding European species."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "sea-son is divided at a line end.",
+   "words": "The birds are very active and noisy during the breeding season."
+  },
+  "nest5-1": {
+   "same": true,
+   "note": "yellowish- stands at a line end and brown begins the next line, so the print alone cannot show whether the hyphen belongs to the word; the words keep it (yellowish-brown).",
+   "words": "Eggs 3–7, mostly 4 or 5, nearly spheroidal, about 1.33 × 1.12; ground-color usually buffy, or pale yellowish-brown; blotched all over with dark brown, the splashes of which are usually largest and most numerous toward the greater end, at or around which they may run into a crown or wreath."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "Falconinæ is printed in italics with the ligature æ, as in the words; fam-ily is divided at a line end.",
+   "words": "Smallest of our Falconinæ; sexes unlike in color, but of nearly the same size, contrary to the rule in this family."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "The dash between 20.00 and 23.00 is set close and looks a little shorter than the other three dashes of the line; I could not tell for certain whether it is the same en dash or a hyphen. The figures and points agree.",
+   "words": "Length, either sex, 10.00–11.00; extent 20.00–23.00; wing 6.50–8.00; tail 4.50–6.00; tarsus 1.35"
+  },
+  "look2-1": {
+   "same": true,
+   "note": "imme-diately is divided at a line end.",
+   "words": "Despite its great variation in markings, aside from the normal sexual differences, this elegant little Falcon will be immediately recognized by the subgeneric characters of Tinnunculus, its small size, and entirely peculiar coloration."
+  },
+  "nest7-1": {
+   "same": true,
+   "note": "The cut-out also shows the caption of Fig. 464 to the right; not part of the words.",
+   "words": "They build no nest, but lay in hollows of trees"
+  },
+  "nest8-1": {
+   "same": true,
+   "words": "or similar nooks in rocks or about buildings, occasionally in a hole in the ground of a cut bank, but very rarely occupy the open nest of some other bird."
+  },
+  "nest9-1": {
+   "same": true,
+   "words": "They are laid from March to June in different localities, and have even been found fresh in July and August."
+  },
+  "cap464-1": {
+   "same": true,
+   "note": "FIG. is in capitals and small capitals as type style; the dash after 464. is a long dash.",
+   "words": "Fig. 464. — Sparrow Hawk, Florida, nat. size. (L. A. Fuertes.)"
+  }
+ }
+}

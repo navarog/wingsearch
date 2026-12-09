@@ -1,0 +1,885 @@
+{
+ "bird": "Vanellus indicus",
+ "slug": "red-wattled-lapwing",
+ "name": "Red-Wattled Lapwing",
+ "sources": {
+  "wikipedia": "Red-wattled_lapwing",
+  "wikidata": "Q752398"
+ },
+ "why": [
+  "The article’s opening says what the bird is known for: a loud alarm that people have put into words, and an everyday name made from those words; the 1880 book hears nearly the same words. So the lead is the call, with the book’s rendering quoted and the bird’s length on a ruler; the page has no picture, because the packet names no figure of the book.",
+  "The book is one of the birds of Sri Lanka: its measures stand in its own inches as the island’s, and the map is filled from the book’s words for Sri Lanka and India and from the article’s sentences for the lands the book does not name. Where the book had another species in Burma, the article has a subspecies of this bird; the page tells both, and the region stays plain on the map because the article names no land of it."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "“Did he do it?”",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its loud alarm calls tell that a person or an animal is on the move. People have put the sound into words in various ways, such as “pity to do it” or “did he do it”, and from these words comes its colloquial name.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "Watchful by day as by night, it sounds its alarm when it notices an intruder. Hunters counted that as a nuisance.",
+      "on": [
+       "wp:Description/p4/s6"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "35",
+         "unit": "cm",
+         "as": "about 35 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1880 book on the birds of Sri Lanka calls its notes harsh and rather amusing, uttered constantly on the wing or when it is approached on the ground, particularly at night: a shrill cry, then others that resemble the words",
+      "on": [
+       "voice3"
+      ]
+     },
+     "more": {
+      "id": "lead2-q",
+      "quote": "voice3",
+      "from": "Pity to do it",
+      "to": "Did you do it?"
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its back and wings are of a light brown that shines purple to green. Black are the head and a bib over the front and the back of the neck. Between the two colours runs a clear white patch, from tail and belly along the neck’s sides up to the sides of the crown.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "A fleshy red wattle sits ahead of each eye. The bill is red and tipped with black; the legs are long and yellow.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The bird’s length",
+        "stat": {
+         "id": "len-mm",
+         "fig": "320–350",
+         "unit": "mm",
+         "as": "320–350 mm",
+         "on": [
+          "wp:Description/p3/s2"
+         ]
+        }
+       },
+       {
+        "label": "One wing",
+        "other": true,
+        "stat": {
+         "id": "wing-mm",
+         "fig": "208–247",
+         "unit": "mm",
+         "as": "208–247 mm",
+         "on": [
+          "wp:Description/p3/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size-book",
+      "say": "An 1880 book on the birds of Sri Lanka gives these measures of the island’s grown male and female:",
+      "on": [
+       "size11"
+      ]
+     },
+     "more": {
+      "id": "size-book-q",
+      "quote": "size11",
+      "from": "Length 12·6",
+      "to": "tail 3·9 to 4·3"
+     }
+    },
+    {
+     "line": {
+      "id": "span",
+      "say": "Wikidata gives its wingspan as 0.683 metre (68.3 cm), from a study of the risk of birds colliding at a wind farm in India’s northern Western Ghats.",
+      "on": [
+       "wd:P2050"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It usually goes about in pairs or threes. Its places are grazing land and ploughed fields, open country with plenty of water, and the edges and dry beds of puddles and tanks. Forest clearings have it too, around hollows that rain has filled.",
+      "on": [
+       "wp:Description/p4/s1",
+       "wp:Description/p4/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Usually it is seen not far from water. Like other lapwings it is a bird of the ground and is not able to perch.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "An 1880 book on the birds of Sri Lanka has it widely spread through the low country, though somewhat choosy about its places. It says the bird may not seldom be found in newly burnt clearings in the low-country jungles, searching the charred soil for larvae.",
+      "on": [
+       "range3",
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cricket",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "crickets",
+        "to": "crickets"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "beetles",
+        "to": "beetles"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are an 1880 book’s. An insect that could as well be a grasshopper stands for “crickets”, a scarab beetle for “beetles”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Snails, insects of many kinds and other invertebrates are among its food; most of it is picked up off the ground. It may eat some grains as well.",
+      "on": [
+       "wp:Diet/p1/s1",
+       "wp:Diet/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "An 1880 book lists worms, crickets, beetles and water insects (“aqueous insects”, it says), and notes a record of corn found in its stomach.",
+      "on": [
+       "food1",
+       "food2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "To feed it makes short runs, then tips forward at a slant, legs unbent, and picks the food up: the typical manner of a plover. At times it may stir insects out of soft soil with its legs.",
+      "on": [
+       "wp:Description/p4/s4",
+       "wp:Diet/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Most of its feeding is done by day, though it may feed at night as well. It is said to feed by night and to be especially lively around the time of the full moon.",
+      "on": [
+       "wp:Diet/p1/s3",
+       "wp:Description/p4/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–4",
+        "unit": "eggs",
+        "as": "About 3–4 black-blotched buff eggs",
+        "on": [
+         "wp:Behaviour_and_ecology/p1/s6"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Days to hatch",
+       "stat": {
+        "id": "incub",
+        "fig": "28–30",
+        "unit": "days",
+        "as": "28 to 30 days",
+        "on": [
+         "wp:Behaviour_and_ecology/p1/s14"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It breeds mainly from March to August. The nest is a scrape or hollow in the ground; sometimes pebbles, or the droppings of goats or hares, lie round its edge.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1",
+       "wp:Behaviour_and_ecology/p1/s5",
+       "wp:lead/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1880 book on the birds of Sri Lanka has it choose a raised spot in a meadow, a bund in a paddy field, or a dry place in a marsh or weedy tank. There it scrapes a hollow in the soil, sometimes lined with little round pellets of mud that look as if the bird had made them with its bill.",
+      "on": [
+       "habitat7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are buff with black blotches, in shape a little like a peg-top, and 42 by 30 mm on average. Their colours hide them and usually match the ground, so a nest is hard to find. An 1880 book found the eggs generally three in number and gives the size of a small series in inches:",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s6",
+       "wp:Behaviour_and_ecology/p1/s7",
+       "nest4",
+       "size7"
+      ]
+     },
+     "more": {
+      "id": "eggs-book-q",
+      "quote": "size7",
+      "from": "1·62 to 1·71 inch in length",
+      "to": "1·15 to 1·2 in breadth"
+     }
+    },
+    {
+     "line": {
+      "id": "par1",
+      "say": "Male and female both sit on the eggs; the male seems to take his turn above all towards the hot hours of noon. The chicks, patterned to hide, go after their parents to feed as soon as they have hatched, and when danger threatens they hide, flat on the ground or down in the grass.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s12",
+       "wp:Behaviour_and_ecology/p1/s13",
+       "wp:lead/p1/s7"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Near the nest, the grown birds fly around, dive at possible predators and call noisily, or try to distract them with a display. At plant-eaters that threaten the nest they flash their wings.",
+      "on": [
+       "wp:lead/p1/s6",
+       "wp:Behaviour_and_ecology/p1/s11",
+       "wp:Behaviour_and_ecology/p1/s12"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "An 1880 book says that a parent frightened from her eggs leaves the nest stealthily, flies a little way off, settles and runs to and fro; but when young are hidden in the grass the old birds are very noisy and fly round and round with loud cries.",
+      "on": [
+       "nest5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "When it defends its nest, or when a hawk hunts it, it can fly with remarkable agility. Otherwise it flies rather slowly, with deliberate flaps.",
+      "on": [
+       "wp:Description/p4/s7"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Healthy grown birds have few predators. Hugh B. Cott made the claim that their flesh is unpleasant to eat; his evidence was what a geologist from India had noted: a tiger cub, though hungry, refused to eat the meat.",
+      "on": [
+       "wp:Behaviour_and_ecology/p4/s1",
+       "wp:Behaviour_and_ecology/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Outside the breeding season, in winter, it sometimes gathers in large numbers. Now and then large flocks form, of 26 to 200 birds.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Description/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "LKA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habits1",
+       "from": "one of the most well-known Waders in Ceylon",
+       "to": "one of the most well-known Waders in Ceylon"
+      }
+     },
+     {
+      "area": "IND",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "size6",
+       "from": "In India it is",
+       "to": "one of the best-known birds in the country"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "size6",
+       "from": "up to Cashmir",
+       "to": "in the Suliman hills"
+      },
+      "why": "an end of the range (the book says how far up the bird extends) and, west of it, a range of hills where one observer met with it"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range7",
+       "from": "on the island of Henjam",
+       "to": "on the island of Henjam"
+      },
+      "why": "an island in the Persian Gulf, of which the book says only that the bird was procured there"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range10",
+       "from": "in North-east Cachar it is only a straggler",
+       "to": "in Burmah it is replaced by the allied species"
+      },
+      "why": "a place where the book calls the bird only a straggler, and a land where the book says an allied species takes its place"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Sri Lanka and India are each filled whole, though the book has the bird in the low country of the island. Cutch, Kattiawar, Guzerat, Sindh, the North-west Provinces and Furreedpore, also named in the book, get no fill of their own. Kashmir, which the book gives as the upper end of the range, is not filled for the book’s words; it is filled for a sentence of Wikipedia’s. The Suliman hills, the island of Henjam, North-east Cachar and Burma are named in the book and not drawn.",
+    "on": [
+     "habits1",
+     "range3",
+     "size6",
+     "range8",
+     "range10",
+     "range7"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "TUR",
+      "IRN",
+      "IRQ",
+      "AFG"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Description/p2/s1",
+      "from": "Turkey, Iran, Iraq, Afghanistan"
+     }
+    },
+    {
+     "area": "PAK",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Pakistan"
+     }
+    },
+    {
+     "area": [
+      "KAS",
+      "NPL"
+     ],
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Kashmir/Nepal"
+     }
+    },
+    {
+     "area": "BGD",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Description/p2/s3",
+      "from": "eastern Bangladesh"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Sri Lanka and India are filled from a book of 1880, the places marked “Wikipedia” from the article. Filled whole, though the source names a part: Bangladesh (the east), Nepal and Kashmir (up to 1,800 m). Iran is filled whole for a sentence that names it whole; the first line below names only its south-west. West Asia, South Asia with the Indian subcontinent, and Southeast Asia, named below as regions, are not filled as regions: only those of their lands that a source names are. So Southeast Asia, where the article has another subspecies and the 1880 book an allied species (in Burma), stays plain. Baluchistan, Sindh, Kanyakumari, the valley of the Indus and the Persian Gulf with its island of Henjam get no fill of their own.",
+    "of": [
+     "map1",
+     "map2",
+     "nd1",
+     "nd2",
+     "nd3",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding range starts in West Asia, with Iraq, the Persian Gulf and south-west Iran, and runs east over South Asia: Afghanistan, Baluchistan, Pakistan, Sri Lanka and the whole of the Indian subcontinent, as far as Kanyakumari and as high as 1,800 m in Kashmir and Nepal. Southeast Asia, further to the east, has another subspecies. By and large the birds are resident.",
+      "on": [
+       "wp:Distribution/p1/s1",
+       "wp:Distribution/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Across this wide range the plumage differs a little, and four subspecies are recognised. One lives all over India. A slightly paler and larger one is found in Afghanistan, Iraq, Iran, Turkey and the valley of the Indus. Sri Lanka’s is smaller and dark. The fourth, of eastern Bangladesh and north-eastern India, has a white cheek that black surrounds.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1880 book on the birds of Sri Lanka calls it one of the island’s best-known waders. In India, it says, the bird reaches from the far south up to Kashmir and is abundant everywhere in Sindh. In Furreedpore it was found to be a permanent resident; further east than that it grows scarce, and in Burma an allied species replaces it. The book adds that it was procured on Henjam, an island in the Persian Gulf.",
+      "on": [
+       "habits1",
+       "size6",
+       "range8",
+       "range10",
+       "range7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Over much of South Asia it is abundant: almost any wetland within its range has it to show. In the west of the range, though, it is declining.",
+      "on": [
+       "wp:Distribution/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Many eggs are lost: mongooses, crows and kites prey on them. Fewer chicks die, and after the first week their chances of living get better.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s16",
+       "wp:Behaviour_and_ecology/p1/s17"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Where farm work threatened nests, people have moved them by hand, shifting the eggs little by little.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In hot weather it soaks its belly feathers to cool the eggs; the wet feathers also bring water to its chicks. Other lapwings do the same.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "There are records of nests on a railway track, among the stones that lie between the rails; the grown bird left the nest when a train passed. In residential areas it sometimes takes to roof-tops for nesting.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s9",
+       "wp:Behaviour_and_ecology/p1/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A local belief in parts of India says that this bird lies on its back to sleep, its legs pointing up. A Hindi saying that goes with the belief asks whether the lapwing can hold up the heavens; it is used of people who take on tasks too great for their ability or strength.",
+      "on": [
+       "wp:In_culture/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In Medieval Latin, Vanellus meant a lapwing; the word is a diminutive of Latin vanus, “winnowing” or “fan”. The second part of the scientific name, indicus, is Latin for “India”.",
+      "on": [
+       "wp:Taxonomy/p1/s6",
+       "wp:Taxonomy/p1/s7",
+       "wp:Taxonomy/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Its local names mostly imitate a sound (they are onomatopoeic): titahri in Hindi, titawi in Marathi, titodi in Gujarati, hatatut in Kashmiri. The Tamil name aal-kaati means “human indicator”.",
+      "on": [
+       "wp:Description/p7/s1"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "An 1880 book, which heads its account “Lobivanellus indicus”, has the Tamil name from Sri Lanka as Al-kati, literally “Man pointer”, Kiralla and Kibulla from the Sinhalese, and Verklikker from the Dutch of the island. Sportsmen, it says, called the bird “Pity to do it” or “Did you do it?” after its cry.",
+      "on": [
+       "H:s",
+       "name5",
+       "name6"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "It may move up and down the mountains in spring and autumn, as in northern Baluchistan or north-west Pakistan, and in the monsoon it spreads far and wide.",
+   "on": [
+    "wp:Distribution/p1/s2"
+   ],
+   "why": "cut to keep the page under 60 statements; the first line of Range keeps that the birds are by and large resident"
+  },
+  {
+   "say": "A courting male puffs up his feathers, points his beak upwards and shuffles round the female; several males may display close together.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Behaviour_and_ecology/p1/s4"
+   ],
+   "why": "left out for length: Behaviour keeps to the defence of the nest, the flight and the flocks"
+  },
+  {
+   "say": "It bathes in pools when there is water and often preens; it rests with its tarsi flat against the ground, or at other times on one leg.",
+   "on": [
+    "wp:Behaviour_and_ecology/p3/s1",
+    "wp:Behaviour_and_ecology/p3/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The sexes look alike; a male’s wing is 5% longer, and his carpal spur tends to be longer.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "left out for length; the page’s measures are given for the bird, not by sex"
+  },
+  {
+   "say": "The bill measures 31–36 mm, the tail 104–128 mm and the tarsus 70–83 mm.",
+   "on": [
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s4"
+   ],
+   "why": "the ruler keeps to the length and the wing, to stay under 60 statements; “tarsus” would need a word of explanation that the sentence does not give"
+  },
+  {
+   "say": "The wing of the race that lives all over India averages 223 mm, that of Sri Lanka’s birds 217 mm.",
+   "on": [
+    "wp:Description/p3/s2",
+    "wp:Description/p2/s2"
+   ],
+   "why": "left out for length; the line on the races says that Sri Lanka’s birds are smaller"
+  },
+  {
+   "say": "In flight it shows clear white bars on the wings; the short tail has a black tip.",
+   "on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s4"
+   ],
+   "why": "left out for length: Size and look has its four tiles"
+  },
+  {
+   "say": "It is a large plover, a lapwing of Asia, and belongs to the wader family Charadriidae.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "left out for length; the name of a family is no line for a child"
+  },
+  {
+   "say": "About 40% of breeding attempts succeed; about 43% of the eggs are lost, and 8.3% of the chicks.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s15",
+    "wp:Behaviour_and_ecology/p1/s16",
+    "wp:Behaviour_and_ecology/p1/s17"
+   ],
+   "why": "figures with no study, place or year named: by their look one study’s. The page tells who takes the eggs and that chicks fare better, without the figures"
+  },
+  {
+   "say": "In parts of Rajasthan eggs laid on high ground are taken as a sign that good rains will come; the Bhils of Malwa read eggs in dry stream beds as a warning of late rains or drought, and eggs on the banks as a sign of normal rains.",
+   "on": [
+    "wp:In_culture/p2/s1",
+    "wp:In_culture/p2/s3",
+    "wp:In_culture/p2/s4"
+   ],
+   "why": "beliefs of people, not facts of the bird; the saying about the heavens is the livelier one"
+  },
+  {
+   "say": "People who practise folk medicine are known to collect its eggs.",
+   "on": [
+    "wp:In_culture/p2/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Some worms that live inside it have been described; in Pakistan captive birds have died of an infection of the airways.",
+   "on": [
+    "wp:Behaviour_and_ecology/p4/s3",
+    "wp:Behaviour_and_ecology/p4/s4"
+   ],
+   "why": "nothing a child would repeat"
+  },
+  {
+   "say": "Birds with abnormally pale plumage, called leucistic, have been noted.",
+   "on": [
+    "wp:Description/p6/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Buffon first described it in 1781, in his natural history of birds, and hunters of its lands had long known it well; the scientific name came in 1783 from Pieter Boddaert, as Tringa indica; Goa is its type locality.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "the history of the name is less worth a child’s while than its meaning and the local names"
+  },
+  {
+   "say": "It stood in other genera, Sarcogrammus and Lobivanellus among them, before it was merged into Vanellus, which Brisson set up in 1760.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "cut to keep the page under 60 statements; the book’s heading, with Lobivanellus in it, is told in Its names"
+  },
+  {
+   "say": "Wikidata has a “litter size” of 3.5.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "no whole number: by its look a mean, and the item does not say so; a page may not show it as a count. The article’s figure stands as the clutch"
+  },
+  {
+   "say": "Wikidata has 28 days for the eggs.",
+   "on": [
+    "wd:P7770"
+   ],
+   "why": "its source is the Handbook of the Birds of the World, a work this site links and never copies; the article’s 28 to 30 days stand as the figure"
+  },
+  {
+   "say": "The 1880 book has it breed in the Western Province in May, June and July; its writer took a nest in July at Hurullé tank.",
+   "on": [
+    "nest3"
+   ],
+   "why": "left out for length; the article’s months take these in"
+  },
+  {
+   "say": "The 1880 book describes the eggs as stone-grey or olive, clouded with dusky bluish grey and thickly marked with blackish sepia, most thickly round the large end; the inside of the nest is sometimes of the eggs’ colour.",
+   "on": [
+    "nest4"
+   ],
+   "why": "left out for length; the article’s colours stand on the page"
+  },
+  {
+   "say": "The 1880 book says that at night it is a most watchful bird, ever ready to alarm the jungle with its cries, a habit that annoyed the hunters who shot by the tanks and supplied the market at Trincomalee with venison; in India the notes earned it the popular name “Did you do it?”.",
+   "on": [
+    "voice4",
+    "voice5"
+   ],
+   "why": "the article’s line on hunters stands in the lead; the book calls those hunters by a word of its time, which the page does not repeat"
+  },
+  {
+   "say": "The 1880 book says it takes, in Sri Lanka, the place of the equally familiar Lapwing of the British Isles.",
+   "on": [
+    "habits1"
+   ],
+   "why": "a comparison with another bird; left out for length"
+  },
+  {
+   "say": "The 1880 book also gives the tarsus, the bare tibia, the middle toe with its claw, the bill to the gape and the spur in the breeding season; and more names: Goa Sandpiper, Indian Lapwing, Plover, Pewit, Titai, Titi, Tituri and Titiri from different parts of India, and a Telugu name.",
+   "on": [
+    "size11",
+    "name5"
+   ],
+   "why": "a list of measures and of names without their meaning is no line for a child"
+  },
+  {
+   "say": "The 1880 book calls it common in Cutch, Kattiawar and Guzerat, less abundant in Sindh than in the North-west Provinces, and met with in the Suliman hills up to 3500 feet.",
+   "on": [
+    "range8",
+    "range10",
+    "size6"
+   ],
+   "why": "places inside lands the map fills whole, or not drawn; left out for length"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Red-wattled lapwing”, the revision of 20 October 2026: no sentence gives one, nor does its box, a list or a caption. Wikidata, item Q752398, revision 2547924287: no mass. Legge, 1880, vol. 2, pp. 962–964, the passages kept: none."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler of one row (the length).",
+  "The map, the book’s fills (Legge, 1880; both “Lives”): Sri Lanka for the words that call it one of the best-known waders in Ceylon, filled whole though the book has it in the low country; India for the words that call it one of the best-known birds of that country, filled as IND (the India of 1880; no state is filled, because the book names India itself).",
+  "The map, the book’s words not drawn: Kashmir (“up to Cashmir”, an end of the range) with the Suliman hills (a range of hills); the island of Henjam in the Persian Gulf (the book says only that the bird was procured there); North-east Cachar (a straggler) with Burma (an allied species in its place). Cutch, Kattiawar, Guzerat, Sindh, the North-west Provinces and Furreedpore are parts, provinces or districts that say where in a filled land; they have no entry of their own and are named in the line “which”. Guzerat is today’s Gujarat, a state the set has; it is not filled by itself because the book names India. The line “which” says that Kashmir is filled for a sentence and not for the book: a second reader doubted a first wording that called it not drawn.",
+  "The map, the places from sentences (all “Lives”): Turkey, Iran, Iraq and Afghanistan by the clause “named”, for the sentence that gives the lands of the paler, larger race; Pakistan by “named”, and Kashmir with Nepal by “part” (the sentence has the bird there up to 1,800 m), for the sentence on the breeding range; Bangladesh by “part” (its east), for the sentence on the white-cheeked race. The sentence on the breeding range speaks of breeding; the map has every place under “Lives”, so that the legend does not set breeding lands apart from the book’s.",
+  "Turkey: only the sentence on the races names it, and names it whole; the article’s list of subspecies (not a sentence, so not cited) has that race from the south-east of Turkey, and the sentence on the breeding range starts in Iraq. Filled whole by the rule of names; the set has no part of Turkey. A finding for the builder.",
+  "Iran: the sentence on the races names it whole, the sentence on the breeding range its south-west. The set has no part of Iran, so it is filled whole either way; the line under the map says so.",
+  "Kashmir, between the rulings: the batch’s rule lists the book’s “Cashmere” among the names that no area of the set bears, but the set has an area “Jammu and Kashmir” (KAS, of the level of a country), which the fills of India and Pakistan do not cover. The book’s “up to Cashmir” is a limit and is not drawn. The article’s sentence names Kashmir as a place of the bird (up to 1,800 m), so KAS is filled for the sentence, in one place with Nepal, by the clause “part”.",
+  "Southeast Asia, between the rulings: the article names the region whole, with another subspecies there, and names no land of it in a sentence. A first build filled the set’s region South-Eastern Asia for it; the generator let it through and the checker was red, because the region as the set draws it holds the Andaman and Nicobar Islands (the checker named the paths of that state and of the Nicobars), which the book’s fill of India already paints. So the region is left plain and named under the map (ruling B), as the batch’s rule says for a region that holds a land the book fills. No land of it is listed one by one. The map therefore ends in the east at Bangladesh, short of the range the first line of Range gives.",
+  "Burma: the 1880 book says an allied species replaces the bird there (the kept passage does not name it). The article counts the white-cheeked birds of eastern Bangladesh and India’s north-east as a race of this bird and has one more subspecies in Southeast Asia: it does not count the birds of that land apart, so ruling C does not apply. Nothing is filled or left out for it: the book gives no fill for Burma (it has the bird missing there), and no sentence of the article names a land of Southeast Asia. The article’s list of subspecies (not a sentence, so not cited) carries the white-cheeked race on to the south of China, the Malay Peninsula and the north of Sumatra. The page tells both, in the lines of Range and under the map.",
+  "West Asia and South Asia: the sentence names them with their lands in brackets; the lands are filled (Iraq and Iran; Afghanistan, Pakistan, Kashmir, Nepal; Sri Lanka and India from the book), the regions are not. The Persian Gulf (a sea), Baluchistan and the valley of the Indus (no area of the set) get no fill.",
+  "Length: the article gives about 35 cm in one sentence and 320–350 mm in another; the two agree, and both stand (the first on the lead’s ruler, the second beside the wing). The book’s 12·6 to 13·0 inches for Sri Lanka’s birds is 32 to 33 cm by the writer’s own reckoning, which fits the article’s word that the island’s race is smaller. It stands in a line in its own unit.",
+  "Clutch: the article has about 3–4 (and three to four in its opening); the 1880 book has generally three; Wikidata’s 3.5 is a mean by its look and may not be shown. The article’s figure stands as the clutch, the book’s is told in the line on the eggs.",
+  "Days to hatch: the article’s 28 to 30 stand; Wikidata’s 28 rests on a work this site links and never copies, and is not shown.",
+  "Egg size: the article’s 42 by 30 mm on average and the book’s 1·62 to 1·71 by 1·15 to 1·2 inch agree (41 to 43 by 29 to 30 mm by the writer’s own reckoning). The kept passage does not say whose eggs the small series was, so the page does not either.",
+  "Egg colour: the article has buff eggs blotched with black, the book stone-grey or olive ones marked with blackish sepia. The sources in hand do not settle whether that is a difference of birds or of words; the article’s stands on the page, the book’s under candidates.",
+  "Wingspan: the article has none. Wikidata’s 0.683 metre rests on a study of collision risk at one wind farm in India’s Western Ghats; the game card prints 81 cm. The page tells Wikidata’s figure in a line that names the study, not as a figure of its own or a row of a ruler; the card’s is not shown. The two differ by 13 cm and nothing in hand settles it: a finding for the builder.",
+  "Weight: no source in hand gives one; the note under not_found says what was read.",
+  "The shares of eggs and chicks lost and of breeding success (three sentences): figures with no study, place or year; by their look one study’s. They are not shown; the page tells who takes the eggs and that chicks fare better.",
+  "The colloquial name: the article spells it out, the four words of the call and “bird”. The line says only that the name comes from these words, and the title gives the four words: the name as the article writes it would be a row of five of the article’s words.",
+  "S3: no sentence of the article speaks of a status (its box does, with the same status as Wikidata’s; a box is not cited). status_read is empty.",
+  "Food pictures: “crickets” under the cricket picture and “beetles” under the beetle picture are pairs read before (both stand-ins, named under the pictures); no new pair.",
+  "The book’s word for the hunters of the island is of its time; that passage is not used on the page, and the candidate that tells it calls them hunters.",
+  "The local names: the article’s word is onomatopoeic; it does not say that the sound they imitate is the bird’s call, so the line does not either.",
+  "“Bund” and “tank” in the book’s line on the nest are the book’s own words (a bank, a reservoir, by the writer’s knowledge); the kept passage does not explain them, so the line keeps them as they are.",
+  "Length of the page: 58 statements and about 1,810 words on the face, within what the other pages of this half have (about 1,280 to 1,830). The legend, the line “which” and the line under the map take about 300 of them.",
+  "Rounds: 601 (56 items; 54 true, 2 doubt: the line “which” and the line under the map), 602 (2 items; the line under the map doubted once more, for naming Iran among the lands whose source names a part), 603 (1 item, true). No line was dropped.",
+  "Mend after the second reader’s review: the third range line hung the book’s “further east” on Sindh, in the far west; in the book the words follow Furreedpore, where the bird is a permanent resident. The line now names Furreedpore before them. It does not say “east of Bengal”: the kept passage names Furreedpore and not Bengal, and a reader who is given the passage alone could not hold the word against it. Furreedpore is named in the line “which” as getting no fill of its own; the line under the map was left as it was and does not list it. The candidate that told of Furreedpore as left out no longer names it."
+ ]
+}

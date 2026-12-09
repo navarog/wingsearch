@@ -1,0 +1,99 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two lines. English name in capitals with hyphen and full stop. Latin name set in small capitals with a capital C, stress mark on the first I of LIVIA present, comma after it; J. F. Gmelin with full stop.",
+   "words": "THE ROCK-DOVE. Columba lívia, J. F. Gmelin."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "The Rock-Dove is, I believe, only to be found in a truly wild state in localities where caves or deep fissures exist, and such as these are few and far between in the east and south of England."
+  },
+  "range7-1": {
+   "same": true,
+   "words": "Even in some places which appear to offer the requisite conditions—such as the Channel Islands—this species is little known; while it is very local in Devonshire, and only a few frequent the cliffs of Cornwall."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "It can be traced along the coast of Wales and to one spot in Cumberland, as well as to the Isle of Man, while on the eastern sea-board it is found near Flamborough Head."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "A small speck stands under the h of have; taken as dirt.",
+   "words": "Birds—apparently wild—sometimes frequent holes in cliffs inland, as well as on the coast, but they are open to the suspicion of being partially domesticated individuals which have reverted to a wild state, or the descendants of such."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "Curly apostrophe in Abb's; curly double quotation marks around Ua' Caloman, with the apostrophe after Ua and the comma inside the closing mark; curly single marks around doo-cave. with the full stop inside. All as in the words.",
+   "words": "Along the coast of Scotland, from St. Abb’s Head northward, the wild Rock-Dove is widely distributed; while in the Shetlands and Orkneys, as well as in the Hebrides, and along the west side, almost every district has its “Ua’ Caloman,” or ‘doo-cave.’"
+  },
+  "range4-1": {
+   "same": true,
+   "note": "wave-hollowed falls across a line end (wave- / hollowed), so the print cannot show whether the hyphen belongs to the word.",
+   "words": "In Ireland, especially among the rugged wave-hollowed cliffs facing the Atlantic, the Rock-Dove is abundant, and there the breed is found in all its purity."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "Færoes with the ligature.",
+   "words": "In the Færoes this species is plentiful, but in Scandinavia it is very"
+  },
+  "habitat1-2": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "birds is apparent.",
+     "picture_has": "birds is apparent,",
+     "class": "punctuation"
+    }
+   ],
+   "note": "The mark after apparent looks like a comma (a point with a small tail below the line), not a clean full stop. A sentence ends there (wide space, then a capital I in Individuals), so a full stop would be expected; it may be a damaged or over-inked full stop, but it cannot be read as a full stop for certain. The same mark shows in the cut-out range5-1. All else agrees.",
+   "words": "local, and in the rest of Europe it is decidedly uncommon, except in mountainous regions, such as the Pyrenees and the various ranges of Spain and Italy; while even there, a considerable admixture of semi-domesticated birds is apparent.",
+   "then": "corrected: looked at on the page's picture, the mark after “apparent” is printed as a comma where a sentence ends (a misprint of the book's); no fix corrects the book, so the passage now ends before that clause, at “Spain and Italy”; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "Three printed lines, clear print. The words run from the start of the first line to 'Italy' in the third; the print goes on after 'Italy' with ' ; while even there, a considerable admixture of', which lies after the last word given and was not compared. Commas after 'local', 'uncommon' and 'regions' are as given; 'Europe', 'Pyrenees', 'Spain', 'Italy' are capitalised as given.",
+    "words": "local, and in the rest of Europe it is decidedly uncommon, except in mountainous regions, such as the Pyrenees and the various ranges of Spain and Italy"
+   }
+  },
+  "range5-1": {
+   "same": true,
+   "note": "pro-ceeding divided at the line end; one word.",
+   "words": "Individuals from the Canaries and the coasts and rocky islands in the west of the Mediterranean have generally a distinct band of white on the croup, but, proceeding eastward, this has a tendency to become less pure and narrower than in northern examples, until in specimens from the Jordan valley that part is grey."
+  },
+  "range6-1": {
+   "same": true,
+   "words": "Birds identical with our own have, however, been obtained in Baluchistan, Afghanistan, Northern India and Kashmir, but about Gilgit and eastward the representative is C. rupestris."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "A small speck stands over the i of which in the second line, looking like a stress mark; taken as dirt.",
+   "words": "In the British Islands the favourite resorts of the Rock-Dove are deep caverns, on the ledges of which a slight nest is constructed, sometimes as early as March; while young and even unhatched eggs have been found in September, so that at least two broods must be reared in the year."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Both points (1.5 and 1.15) are raised, as in the words.",
+   "words": "The 2 white eggs measure 1·5 by 1·15 in."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "Like other members of the family, this species is partial to grain, but it makes amends by eating the roots of the couch-grass (Triticum repens), and the seeds of various troublesome weeds, as well as considerable quantities of snails."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "It drinks frequently, and both wild and tame Pigeons have been seen to settle on the water like Gulls and drink whilst floating down stream."
+  },
+  "habits3-1": {
+   "same": true,
+   "words": "It has a marked objection to alighting on trees—a peculiarity which is still shared by its domesticated relatives."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "In size and general hue the Rock-Dove much resembles the Stock-Dove, but the green on the neck is prolonged to the throat; the mantle is of a paler grey; two very distinct black bars cross the wing-coverts and the secondaries; the croup is white, and the black bar near the tip of the tail-feathers is much narrower than in the Stock-Dove; the upper breast is dark grey with hardly any tinge of vinous; and the axillaries and under wing-coverts are white—a very conspicuous distinction in flight."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "As usual, females are slightly smaller and duller than males; while in the young the metallic tints are wanting."
+  }
+ }
+}

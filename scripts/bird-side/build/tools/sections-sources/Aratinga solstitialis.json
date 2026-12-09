@@ -1,0 +1,26 @@
+{
+ "bird": "Aratinga solstitialis",
+ "files": {
+  "sections/wikipedia/Sun_conure.html": {
+   "url": "https://en.wikipedia.org/wiki/Sun_conure",
+   "fetched": "2026-12-07T12:59:11Z",
+   "bytes": 209968,
+   "sha256": "ce9dbb30b91963dee68be46e56fb777a16957bc318076412cd1e0de8e3c5fe10",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q225039.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q225039.json",
+   "fetched": "2026-12-05T05:36:24Z",
+   "bytes": 135833,
+   "sha256": "4d692017bf1eadfe030e4aee6a34ea0a660a4569be86c486c42ab6df98ade115",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q225039.html": {
+   "url": "https://www.wikidata.org/wiki/Q225039",
+   "fetched": "2026-12-07T12:59:21Z",
+   "bytes": 488714,
+   "sha256": "929f7450803cabf6c9a5bc9c408bc8d5bb5d7223343bbf90b5b6d753f9b29275",
+   "licence": "CC0 1.0"
+  }
+ }
+}

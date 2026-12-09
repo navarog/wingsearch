@@ -1,0 +1,864 @@
+{
+ "bird": "Ploceus philippinus",
+ "slug": "baya-weaver",
+ "name": "Baya Weaver",
+ "sources": {
+  "wikipedia": "Baya_weaver",
+  "wikidata": "Q1319774"
+ },
+ "why": [
+  "The article’s opening says what the bird is known for: its hanging nest, woven of leaves; the 1880 book calls the same nest wonderful. So the lead is the nest, with a ruler that sets the bird beside the strips it weaves; the page has no picture, because the packet names no figure of the book.",
+  "The book is one of the birds of Sri Lanka: the page tells its lines as that book’s, gives its measures in its own inches, and fills the map from its words (Sri Lanka, India) and, for Myanmar, from a sentence of the article. The days of building, of sitting and of the young in the nest stand on one ruler."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The hanging nest",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This bird is known for its nest: woven of leaves, shaped like a retort, and hung up. It is usually on a thorny tree or a palm frond, beside water or right above it, where a predator has a hard time getting at it.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "A long upright tube leads to an entrance in the side of the nesting chamber, which is the middle of the nest.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The bird’s size",
+        "stat": {
+         "id": "len",
+         "fig": "15",
+         "unit": "cm",
+         "as": "15 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Strips it weaves",
+        "other": true,
+        "stat": {
+         "id": "strip",
+         "fig": "20–60",
+         "unit": "cm",
+         "as": "between 20 and 60 cm",
+         "on": [
+          "wp:Breeding/p1/s6"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The males do the building. With their strong beaks the birds cut strips from paddy leaves, palm fronds and rough grasses, gather them, weave them and knot them. One nest can take up to 500 trips.",
+      "on": [
+       "wp:Breeding/p1/s5",
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1880 book on the birds of Sri Lanka calls the nest wonderful, and its long entrance-tube the most striking part. The tube, it says,",
+      "on": [
+       "size5"
+      ]
+     },
+     "more": {
+      "id": "lead3q",
+      "quote": "size5",
+      "from": "attains occasionally",
+      "to": "4 feet!"
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is the size of a sparrow. In the plumage they wear when not breeding, males and females alike look like female house sparrows.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A breeding male has a bright yellow crown and a dark brown mask; his bill is blackish brown and his breast yellow.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size-book",
+      "say": "An 1880 book on the birds of Sri Lanka gives these measures of the adult male, in inches:",
+      "on": [
+       "size12"
+      ]
+     },
+     "more": {
+      "id": "size-book-q",
+      "quote": "size12",
+      "from": "Length 5·7",
+      "to": "bill to gape 0·65 to 0·7."
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Weight of a grown bird",
+       "stat": {
+        "id": "weight",
+        "wd": "P2067:2"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "You find its flocks in grassland, on cultivated land, in scrub and in secondary growth.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "For roosting they pick reed-beds that border water.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour_and_ecology/p1/s2",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour_and_ecology/p1/s4",
+        "from": "grain"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Behaviour_and_ecology/p1/s7",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Flocks search for seeds together, picking them off the ground and off the plants themselves.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Wild grasses (Guinea grass is one) and crops like rice are what they depend on, for food and for nesting material alike. As food they take seedlings that are just germinating, and grain in its early stages.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "They also eat insects, butterflies among them, and sometimes take molluscs, geckos and small frogs, especially as food for their young.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–4",
+        "unit": "eggs",
+        "as": "about two to four white eggs",
+        "on": [
+         "wp:Breeding/p3/s4"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Building the whole nest",
+        "other": true,
+        "stat": {
+         "id": "build",
+         "fig": "18",
+         "unit": "days",
+         "as": "about 18 days",
+         "on": [
+          "wp:Breeding/p2/s4"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Sitting on the eggs",
+        "stat": {
+         "id": "incub",
+         "fig": "14–17",
+         "unit": "days",
+         "as": "about 14 to 17 days",
+         "on": [
+          "wp:Breeding/p3/s4"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Young in the nest",
+        "stat": {
+         "id": "fledge",
+         "fig": "17",
+         "unit": "days",
+         "as": "about 17 days",
+         "on": [
+          "wp:Breeding/p3/s6"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "A male starts many nests and leaves them partly built. Hanging from one, he flaps his wings and calls to females passing by. Only when a female has looked the nest over and accepted him does he complete it, and the entrance tunnel is what he adds.",
+      "on": [
+       "wp:Breeding/p3/s2",
+       "wp:Breeding/p2/s5",
+       "wp:Breeding/p2/s6",
+       "wp:Breeding/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Males and females alike are polygamous. Once he has mated, a male typically goes on to court other females, at other partly built nests.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white, and the female sits on them. An 1880 book generally found three or four, and describes them as long ovals of a pure white without gloss, quite unspotted. Of their size it says:",
+      "on": [
+       "wp:Breeding/p3/s4",
+       "nest27",
+       "size11"
+      ]
+     },
+     "more": {
+      "id": "eggs-book-q",
+      "quote": "size11",
+      "from": "They average",
+      "to": "0·65 inch."
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is a social bird. Its flocks fly in tight formation and often carry out complicated manoeuvres.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1",
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "col1",
+      "say": "The colonies they nest in are typically of 20–30 at the most, and lie close to food, to water and to nesting material. A nest away from any colony is not unknown.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "col1b",
+      "say": "An 1880 book tells of a very large and noisy colony: a large flock nesting in neighbouring trees, with from one to a dozen or so nests hung from the branches of each. It calls the birds “busy little architects”.",
+      "on": [
+       "nest9"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Behaviour_and_ecology/p1/s9",
+      "from": "a continuous chit-chit",
+      "to": "cheee-eee-ee"
+     },
+     "lead_in": "Its calls, in Wikipedia’s words"
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "LKA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range9",
+       "from": "In the south-west and south of Ceylon",
+       "to": "breeds"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "range3",
+       "from": "The Baya is common",
+       "to": "low country"
+      }
+     },
+     {
+      "area": "IND",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range5",
+       "from": "found throughout peninsular and continental India",
+       "to": "found throughout peninsular and continental India"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range5",
+       "from": "would appear",
+       "to": "Burmah and Tenasserim"
+      },
+      "why": "the book says only that it would appear to reach there, by one writer’s first reports, and adds that the same writer later took the bird of those regions for another kind"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "not found in the Philippine archipelago",
+       "to": "not found in the Philippine archipelago"
+      },
+      "why": "the book says the bird is missing there"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range5",
+       "from": "Nepal, Sikhim, and Eastern Bengal",
+       "to": "Nepal, Sikhim, and Eastern Bengal"
+      },
+      "why": "the book names them as the home of a bird that one writer took for another kind, P. baya, not as places of this bird"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Sri Lanka is filled whole, though the book speaks of its low country, and of its south-west, south and north as breeding places. India is filled whole. The book’s Burmah, named with a doubt, is not drawn for the book; Myanmar is filled for a sentence of Wikipedia’s.",
+    "on": [
+     "range9",
+     "range3",
+     "range5"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "MMR",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Breeding/p2/s3",
+      "from": "Burma"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Sri Lanka and India are filled from a book of 1880, Myanmar for a sentence of Wikipedia’s. The first line below names Southeast Asia and the Indian subcontinent whole; the map fills neither region for its name, only those three lands in them, so it shows less than that line says. The Philippines, where the 1880 book says the bird is not found, are left plain.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "nd2",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives all over the Indian subcontinent, and in Southeast Asia too.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "The birds are prone to move about locally with the seasons, as rain and food come and go.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1880 book on the birds of Sri Lanka calls it common throughout all the low country, though more numerous in the provinces by the sea than in the interior.",
+      "on": [
+       "range3"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "It breeds during the monsoons. The 1880 book gives the months for Sri Lanka: from May and June until August in the south-west and south, from October until January in the north.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "range9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Within its range the bird is widespread and common.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "After the harvest they glean grain from the fields, paddy and other kinds. People sometimes count them as pests, because now and then they damage crops that are ripening.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "An 1880 book on the birds of Sri Lanka calls the bird very destructive in paddy-fields: it settles near them in large colonies and feeds greedily on the grain.",
+      "on": [
+       "food3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Thorns and water do not keep every nest safe: it is not unusual for crows to prey on nests. Lizards or rodents may destroy broods as well.",
+      "on": [
+       "wp:Breeding/p4/s1",
+       "wp:Breeding/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A folk belief widespread in India: the baya sticks fireflies onto the walls of its nest with mud, to light up the inside at night. An 1880 book already tells of such an idea held in India: that the pieces of clay in the nest are meant for sticking flies on, to light up the compartment at night.",
+      "on": [
+       "wp:In_culture/p1/s1",
+       "habits4",
+       "nest19"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The birds do add mud or dung, in blobs, to the inside of the nest chamber. It has been suggested that this may help to keep the nest steady when the wind is strong. Layard, a writer named in the 1880 book, suggested the clay might be for sharpening the bill.",
+      "on": [
+       "wp:Breeding/p1/s7",
+       "wp:Breeding/p2/s7",
+       "habits4",
+       "nest19"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In earlier times street performers in India trained bayas to entertain people. Firing toy cannons, threading beads and picking up coins were among the things the birds were trained to do; such uses were noted as far back as Akbar’s time.",
+      "on": [
+       "wp:In_culture/p2/s1",
+       "wp:In_culture/p2/s3",
+       "wp:In_culture/p2/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "To a female, where a nest hangs matters more than how it is built. Nests are usually found near water or hanging over it, but what she prefers is one high in a tree, over dry land, on a thin branch.",
+      "on": [
+       "wp:Breeding/p2/s8",
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Mathurin Jacques Brisson, a French zoologist, described the bird in 1760 from a specimen that he believed, wrongly, to have come from the Philippines. Later the mistake was realised; Sri Lanka was then named as the type locality instead.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1880 book calls the name philippinus “an inappropriate name altogether”, because the bird is not found in the Philippine archipelago.",
+      "on": [
+       "range2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The 1880 book heads its account “The Common Weaver-bird” and calls the bird the Baya. Among the Tamils of Sri Lanka, it says, the name is Thuckenam kuruvi, literally “Basket-maker bird”.",
+      "on": [
+       "H:s",
+       "range3",
+       "name9"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Its bill is stout and shaped like a cone, its tail short and square.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "left out for length: Size and look has its four tiles"
+  },
+  {
+   "say": "Out of the breeding season the two sexes look much the same: streaked dark brown and buff on top, plain and whitish underneath, a long buff eyebrow, a horn-coloured bill, no mask.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "left out for length; the line on the sparrow look says the main thing"
+  },
+  {
+   "say": "The 1880 book found the bird about the borders of open land or scrubby wastes, near water more often than away from it; it names low trees, palms and strips of jungle between paddy-fields as its haunts.",
+   "on": [
+    "habitat2",
+    "nest6"
+   ],
+   "why": "was on a first build and cut to keep the page under 60 statements; the lead already puts the nest near water"
+  },
+  {
+   "say": "The 1880 book calls its flight strong and rapid, and has it roosting in flocks, not seldom in large reed-beds, in company with flocks of munias.",
+   "on": [
+    "habitat3"
+   ],
+   "why": "left out for length; the article’s line on the roost stands"
+  },
+  {
+   "say": "The 1880 book thought the males’ long whistles were meant to encourage the females while the nests are built.",
+   "on": [
+    "nest6"
+   ],
+   "why": "a guess of the old writer’s (“appear to be uttered”)"
+  },
+  {
+   "say": "An 1880 book: while the nests are being built the whole flock keeps up a chirping without a stop, and now and then a male, clinging to the nest he is making, gives a long grating whistle.",
+   "on": [
+    "nest22"
+   ],
+   "why": "read true in round 601, then cut to bring the page to 58 statements: the block of the article’s own words already gives the call"
+  },
+  {
+   "say": "Out of the breeding season the call has a lower intensity; now and then the birds bathe in dust; kept in captivity they settle into a stable pecking order.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s10",
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p3/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "What sets off breeding is the surroundings, the length of the day among them; the readiness to breed ends late in summer, and the birds’ loss of response to long days can end by itself.",
+   "on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "physiology that needs words no child of ten has; the page says only that the bird breeds in the monsoons"
+  },
+  {
+   "say": "Nests often hang above water from thorny acacias or from palms, now and then from a telephone wire or a roadside tree in town; they are often on the east side of a tree, which is believed to shelter them from the south-west monsoon; in Burma they are often built beneath the eaves of houses, a thing not common in India.",
+   "on": [
+    "wp:Breeding/p1/s8",
+    "wp:Breeding/p1/s9",
+    "wp:Breeding/p2/s3"
+   ],
+   "why": "left out for length: the lead tells where the nest hangs; the sentence on Burma is used for the map"
+  },
+  {
+   "say": "On the way to a whole nest there is a half-way “helmet stage”, for which the article gives about eight days.",
+   "on": [
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "the sentence does not make plain whether the stage lasts eight days or is reached after eight; no row of the ruler is given to it"
+  },
+  {
+   "say": "Mice and other birds, munias for one, sometimes use nests the weavers have left; munias and Indian silverbills sometimes take nests over to breed in.",
+   "on": [
+    "wp:Breeding/p1/s10",
+    "wp:Breeding/p4/s3"
+   ],
+   "why": "weighed as a fun fact; the three chosen are livelier"
+  },
+  {
+   "say": "Young males may put up experimental nests among reeds.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "weighed as a fun fact and as a small line; cut to keep the page under 60 statements"
+  },
+  {
+   "say": "A male may sometimes help to feed the chicks; a female may lay in another female’s nest; a young bird moults out of its first plumage some four to six months later and may settle as far as two kilometres from where it hatched; a female can breed after a year, a male half a year later; there are two moults a year.",
+   "on": [
+    "wp:Breeding/p3/s5",
+    "wp:Breeding/p3/s8",
+    "wp:Breeding/p3/s9",
+    "wp:Breeding/p3/s10",
+    "wp:Breeding/p3/s11",
+    "wp:Breeding/p3/s12"
+   ],
+   "why": "left out for length: Nesting has its four tiles"
+  },
+  {
+   "say": "In the breeding season the crown of the male shows more fat metabolism; fats carry the yellow pigments of the crown.",
+   "on": [
+    "wp:Breeding/p3/s13",
+    "wp:Breeding/p3/s14"
+   ],
+   "why": "chemistry, not a line for a child"
+  },
+  {
+   "say": "Five subspecies are recognised: one over much of India’s mainland, one that reaches east into Southeast Asia, and the darker-backed birds of south-west India as a third.",
+   "on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3"
+   ],
+   "why": "left out for length; the sentences name only two of the five by a place, and the article’s list of the five is no sentence the page can cite"
+  },
+  {
+   "say": "Carl Linnaeus coined the two-part name Loxia philippina for the bird; today it stands in the genus Ploceus, which Georges Cuvier introduced in 1816.",
+   "on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "the sentence on Linnaeus gives a year for the twelfth edition of his book that looks wrong (see doubts), and without it the line is dry; the story of the mistaken Philippines stands"
+  },
+  {
+   "say": "Old accounts of trained bayas: one bird would carry a sweet to a lady’s lips when its master gave a sign, load a toy cannon, or twirl a thin stick lit at both ends over its head.",
+   "on": [
+    "wp:In_culture/p2/s4",
+    "wp:In_culture/p2/s5",
+    "wp:In_culture/p2/s6",
+    "wp:In_culture/p2/s7"
+   ],
+   "why": "three of these sentences are one long quotation of Edward Blyth’s inside the article, cut into sentences; the fun fact rests on the article’s own sentences on the same tricks"
+  },
+  {
+   "say": "A text of about 1590, quoted in the article, likens the baya to a wild sparrow that is yellow, calls it clever and tame, and says it will fetch small coins and come when called from far off.",
+   "on": [
+    "wp:In_culture/p3/s1",
+    "wp:In_culture/p3/s2",
+    "wp:In_culture/p3/s3",
+    "wp:In_culture/p3/s4",
+    "wp:In_culture/p4/s4"
+   ],
+   "why": "a quotation of an old text that the article sets apart, with its credit cut into scraps of sentences; a line could not name its source cleanly"
+  },
+  {
+   "say": "The article lists local names in many languages, baya in Hindi and names in Tamil and Sinhala among them.",
+   "on": [
+    "wp:Local_names/p1/s1"
+   ],
+   "why": "the list is one long row with names in other scripts; a page shows no name in another script, and the checker refuses a line that rests on a sentence with such marks. The 1880 book’s names stand instead"
+  },
+  {
+   "say": "The 1880 book has more names: Tatta kurulla and Wada kurulla in Sinhalese, Pastro carpenteiro among the Portuguese of Sri Lanka, Manja-kuruvi in Tamil, Parsupu-pitta in Telugu, Chindora, Bawi and Talbali from Bengal, and Buffon’s Le Toucnam-courvi.",
+   "on": [
+    "name9",
+    "name10"
+   ],
+   "why": "a list of names without their meaning is no line for a child; the one name the book translates stands"
+  },
+  {
+   "say": "The 1880 book names places inside India: common in the Deccan, found in suitable places in Southern India, common in the cold season at the Sambhur Lake and on the plains round Mount Aboo, found in the North-west Provinces and Central Bengal and abundant throughout Chota Nagpur.",
+   "on": [
+    "range11",
+    "range8"
+   ],
+   "why": "districts, a lake and a mountain inside India, which the map fills whole for the book’s own word; left out for length"
+  },
+  {
+   "say": "Wikidata has a “litter size” of 3.2.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "no whole number: by its look a mean, and the item does not say so; a page may not show it as a count. The article’s figure stands as the clutch"
+  },
+  {
+   "say": "Wikidata has 14 days for the eggs.",
+   "on": [
+    "wd:P7770"
+   ],
+   "why": "its source is the Handbook of the Birds of the World, a work this site links and never copies; the article’s 14 to 17 days stand on the ruler"
+  },
+  {
+   "say": "Wikidata has a second mass, 2.36 gram, marked as the weight at birth.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "a hatchling’s weight, from the same paper as the adult’s 25 g; one weight is enough for the page"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Baya weaver”, the revision of 22 November 2026: no sentence gives one. Wikidata, item Q1319774, revision 2543874788: no wingspan. Legge, 1880, vol. 2, p. 641: the only measure of a wing is “wing 2·6 to 2·8”; no spread of the wings is given."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler (the bird beside the strips it weaves).",
+  "The map, the book’s fills (Legge, 1880; both “Lives”): Sri Lanka for the words that name Ceylon’s south-west and south as where the bird breeds, with the legend’s word resting on the passage that calls it common throughout all the low country (that passage does not name the island; the book is one of the birds of Ceylon); filled whole, the set has no part of the island. India for “found throughout peninsular and continental India”: IND, the whole land, since the book names India itself and none of its far parts.",
+  "Burmah and Tenasserim: the book says only that the bird would appear to reach there, by Hume’s first writings, and that Hume later took the bird of those regions for another kind. A hedge, so it is not filled for the book and stands under “Named in the book, not drawn”. Myanmar is filled for the article’s sentence on nests built beneath eaves in Burma (clause “named”, kind “Lives”: the sentence tells of nests built there and gives no season).",
+  "Nepal, Sikhim and Eastern Bengal: the book names them as the home of what Hume took for Blyth’s P. baya, a bird the book’s passage sets apart from this one. Not places of this bird in the book’s words, so not filled; listed as not drawn with that reason. No sentence of the article names any other land of the range. The article has more lands only in its list of the five subspecies, which is a list and not sentences: Pakistan, the south of Nepal, Bhutan, Bangladesh, the south-west of China, Thailand, the south of Laos and of Vietnam, the Malay Peninsula, Sumatra, Borneo, Java and Bali. A place of the map rests on a sentence or on the book, so those lands stay plain: the map shows less than the bird’s range. By ruling B that is no fault; the line under the map says that it shows less. The reader of round 601 doubted a first wording of that line which could be read to say that no source names other lands; the line now says only what the map does. A finding for the builder: a list of the article names lands that no sentence does.",
+  "Between the rulings, the Indian subcontinent: the article’s opening names it whole. It holds India and Sri Lanka, which the book fills, so it cannot be a place from a sentence; it is named under the map as named and not filled beyond those two.",
+  "Between the rulings, Southeast Asia: the opening names it whole too, and it holds no land the book fills, so the generator would let it stand as a place from a sentence. It is not filled whole, for two reasons: another sentence names a part of it that the set has (Burma), and by the rule of parts a land is then filled in its named parts only; and the region as the set has it holds the Philippines, where the 1880 book says the bird is not found and where, by the article, Brisson’s specimen was wrongly believed to come from. Myanmar alone is filled; the line under the map says that the map shows less than the first line of Range.",
+  "The Philippines: not filled, listed as not drawn (the book says the bird is missing there) and named under the map.",
+  "Linnaeus’s year: the article dates the twelfth edition of Systema Naturae, in which Linnaeus named the bird, to 1776; the article’s own box of the species gives 1766 as the year of Linnaeus’s name, so the sentence’s year looks like a slip. The page shows no line on Linnaeus; the fact is under candidates. A finding for the builder.",
+  "Length: the article’s 15 cm and the book’s 5·7 to 6·0 inches for the adult male agree (about 14.5 to 15.2 cm, the writer’s own sum, not shown). The article gives the 15 cm in brackets after “sparrow-sized”, without the word length, so the row of the ruler is named “The bird’s size”. The book’s measures stand in a line in the book’s own unit, not as figures.",
+  "Whose measures: the passage says “Adult male” and not where the birds were taken; the page calls them the book’s measures of the adult male and says the book is one of the birds of Sri Lanka. Another kept passage calls “our Ceylonese bird” the same as that of Southern India.",
+  "Weight: no sentence of the article gives one, and the kept passages have none. Wikidata’s 25 gram, marked as the adult weight, rests on a paper on avian body sizes; it stands as a figure named as Wikidata’s. Wikidata’s other mass (2.36 gram, at birth) is not shown.",
+  "Wingspan: no source in hand gives one (note nf-span). The game card prints 27 cm; a card’s figure is not shown.",
+  "Clutch: the article has about two to four eggs (the figure); the 1880 book generally found three or four (in the line on the eggs); Wikidata’s 3.2 is a mean by its look and may not be shown. They do not disagree.",
+  "Days on the eggs: the article’s span of 14–17 days, hedged with “about”, stands; Wikidata’s 14 days rest on a link-only work and are not shown.",
+  "The colonies: the article’s sentence gives “up to 20–30” without saying of what (nests, pairs or birds); the line keeps the bare figure and adds no unit. The game card’s own line speaks of up to 60 nests in one tree; a card’s line is no source of a page.",
+  "Flies or fireflies: the article has fireflies stuck on with mud; the 1880 book has flies stuck on the pieces of clay. Each is told as its source tells it, in one fun fact.",
+  "An old writer’s word: the book speaks of “the natives of India”; the page says “an idea held in India” and does not repeat the word.",
+  "The type locality: the page keeps the article’s term and does not explain it, because no source in hand says what a type locality is.",
+  "The call: the block of the article’s own words shows the call as written there (nine words). The sentence goes on to say that males give it in chorus; the page leaves that out, since it is not plain whether the whole call or only its wheezy end is meant.",
+  "“Baya”: the book marks it “Hind.” in its list of names; the page says only that the book calls the bird the Baya, and does not spell out the abbreviation.",
+  "S3: no sentence of the article names a Red List status, the IUCN, or a year of listing; the generator found none either. The article’s box of the species gives the same status as Wikidata’s (least concern), in a box and not in a sentence. The opening’s words that the bird is widespread and common stand as a line of Conservation.",
+  "Food pictures: the three pairs (seeds, grain, insects) were all read before; the page asks for no new reading. The beetle is a stand-in and is named under the pictures.",
+  "Length of the page: 58 statements and about 1,350 words on the face, above the 900 to 1,000 a page with a map usually has: two rulers, the legend with the book’s words, and three places listed as not drawn."
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Print and words agree. The ligature is an oe-ligature in the bold name (clear) and in the italic Latin word (small at this size; it reads as the oe-ligature, not ae, but italic oe and ae are close and I cannot be wholly certain of the italic one). The common names stand in small capitals (type style). The stress mark after 'coeru' is printed as a short slanted tick (prime-like, not a curly apostrophe); the words give it as a straight apostrophe in the same place.",
+   "words": "F. cœru'lea. (Lat. cœrulea, blue.) Little Blue Heron. Little White Heron (not to be confused with Little White Egret)."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "All figures and marks agree, including the comma after 3.40 and the ae-ligature in 'tibiae'. Decimal points stand on the line as full stops.",
+   "words": "Length about 24.00; extent 40.00–42.00; wing about 10.50; tail 4.25; bill 3.00–3.40, tarsus the same, or rather more; tibiæ bare 2.00."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "All three lines agree, including the three semicolons and the abbreviations S., N., W., S.",
+   "words": "S. Atlantic and Gulf States, resident, abundant; N. in summer often to the Middle States, casually to New England and Nova Scotia; W. to Kansas and Nebraska; S. through West Indies and Central America to South America."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "All agree. The dash between 3 and 4 is short in the print; at this size I cannot tell for certain whether it is a hyphen or a short dash, the words have an en dash.",
+   "words": "Nesting as usual; eggs 3–4, 1.75 × 1.25, of usual shape and color."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "All agree. A small raised speck stands between 'entirely' and 'white' at the height of the top of the small letters; it looks like a blemish of the paper or ink, not a printed mark, and the words have nothing there.",
+   "words": "In another phase, entirely white; but generally showing traces of blue here and there, especially on ends of primaries."
+  },
+  "len-1": {
+   "same": true,
+   "note": "The words run over a line end in the print: 'Length about' closes the first line and '24.00' opens the second. Capital L, figures 24.00 and a full stop on the line as decimal point all agree; the print is clear.",
+   "words": "Length about 24.00"
+  },
+  "ext-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "40.00–42.00",
+     "picture_has": "40.00-42.00",
+     "class": "punctuation"
+    }
+   ],
+   "note": "Letters, figures and decimal points (full stops on the line) agree. The one doubtful place is the stroke between 40.00 and 42.00: the words have an en dash, and the print shows a short stroke that looks like a hyphen, narrower than a figure, the same short stroke as in 'bill 3.00-3.40' on the same line and shorter-looking than the dash in the Pagophila eburnea cut-out. The print is not worn; at this size I cannot tell for certain whether the sort is a hyphen or a short en dash, so I do not count it in favour of the words.",
+   "words": "extent 40.00–42.00",
+   "then": "kept: enlarged to 300 %, the stroke between 40.00 and 42.00 is lightly inked and 19 to 20 pixels wide on the cut-out, as wide as the stroke of “3.00–3.40” in the same line and of “16.00–19.00” in the Ivory Gull’s account of this book (19 to 21 pixels); a hyphen of the same print is 11 to 13 pixels wide. It is the dash that this book sets between the two ends of a span, and the first reading stands"
+  }
+ }
+}

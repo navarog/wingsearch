@@ -1,0 +1,26 @@
+{
+ "bird": "Dicrurus paradiseus",
+ "files": {
+  "sections/wikipedia/Greater_racket-tailed_drongo.html": {
+   "url": "https://en.wikipedia.org/wiki/Greater_racket-tailed_drongo",
+   "fetched": "2026-12-07T12:48:01Z",
+   "bytes": 227170,
+   "sha256": "0194f95da97b15c295a77476a71c9c798f2c5a310ebfaf365ecc888c26bcde35",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q856531.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q856531.json",
+   "fetched": "2026-12-05T00:44:31Z",
+   "bytes": 132024,
+   "sha256": "25188ec068bf885b4e8722a4d26bcc1c99796deab3cff1c6bd1bd862a590276e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q856531.html": {
+   "url": "https://www.wikidata.org/wiki/Q856531",
+   "fetched": "2026-12-07T12:48:27Z",
+   "bytes": 458178,
+   "sha256": "4a86b758c402435316619a7f523c11a61666482544d88f6d7b78ed248c3d2799",
+   "licence": "CC0 1.0"
+  }
+ }
+}

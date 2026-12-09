@@ -156,9 +156,21 @@ and `src/app/store/filter-choice.spec.ts` holds what a click in such a row does 
 the request,
 when it is sent and when not,
 the host a visitor came from,
-the names of a page view and of a game of Birdle,
+Birdle's own line,
+the names of a guess of a game of Birdle and of a game's end,
+everything that can ever be sent as a list made from the game's limit of guesses,
+the names of a page view,
 the limit of four requests a second,
 and what the question and the footer say with each of the two addresses set and empty (see "The count without cookies").
+`src/app/daily/daily-page.component.spec.ts` holds the puzzle's page,
+and among it what the page tells the count of a game:
+a guess once,
+by its number and by whether it solved the puzzle,
+the two ends,
+and what it tells after a page loaded again,
+results cleared,
+storage refused,
+midnight with the page open and a game that another tab played on.
 The sentence search (see "Reading a search as a sentence") has three:
 `sentence-search.spec.ts` for the parser as plain functions,
 `sentence-search.reducer.spec.ts` for what the reducer does with a reading,
@@ -311,7 +323,10 @@ nothing in `src` loads a stylesheet or a font from another host,
 and that check is itself run against the ways such a line can be written;
 Jost,
 Open Sans and Pangolin keep every subset,
-each under the `unicode-range` Google's stylesheet gave it;
+each under the `unicode-range` Google's stylesheet gave it,
+but for Jost's two `latin` faces,
+whose range is Google's less exactly the two marks U+0304 and U+0308;
+no face of Jost can draw in parts a letter that another face of Jost has whole (see "Fonts are files of the site");
 every Latin and Cyrillic letter the language files use has a glyph in all three (for Jost that takes the site's own two `ukrainian` files);
 and `ngsw-config.json` has the service worker fetch the first screen's fonts with every version (see "Fonts are files of the site").
 `test/icon-font.test.mjs` holds the icon font to the list of icons beside it: every icon a template asks for is in the list, every listed icon is used, and the file holds exactly the list.
@@ -480,8 +495,10 @@ and looks for the same kinds of slip in all 150 cards of the six packs.
 the two lines of `src/index.html` that hold the count addresses and that no other file names a host of the counter's,
 that no script comes from another host,
 what the service's code reads of the page and that it names no cookie and no store,
-the four sentences about the count,
+the sentences about the count,
 which are rows of every language file and keep their names in every translation,
+that none of them promises a count of every guess,
+that a sentence the site shows no more is in no language file and in no translation memory,
 the notes that `i18n/README.md` has for translators about those rows,
 and that no browser test writes the cookie question's heading itself (see "The count without cookies").
 `test/de-asia-bonus-cards.test.mjs` holds the German bonus cards of the Asia expansion (ids 1039 to 1049) to their two fields (see "Internationalization"):
@@ -733,6 +750,7 @@ on rings made up for the test,
 on the base's own rings,
 and on the edges the build's function finds with either.
 The four scripts are plain Python with no package to install and make no request; on a machine without `python3` their tests are skipped and say so, and in the workflow they are never skipped.
+In the workflow they run in a job of their own, `bird-pages`, and the build job's data step leaves them to it (see "Deployment").
 It also holds the folders to holding no pinned source,
 the first layout's generator to being gone,
 the app's lists of the markup it lets in to the check's,
@@ -749,6 +767,21 @@ And it holds the room the page keeps for a plate's credit above the part to the 
 the checks that need the pinned sources,
 and is skipped without `BIRD_SIDE_SOURCES`:
 the workflow has no pinned source and never runs it.
+`test/bird-side-books.test.mjs` holds the old books the part quotes to the two texts that name them:
+every book that a served page names in its Sources is in the front README's list,
+with its writer,
+its title,
+and its own town and years in the bracket that follows its title,
+so that in an item of the list that names two books the years of one do not pass for the other's,
+a later edition is named after its title by its words and its years,
+the list names no book that no page quotes,
+every such book has its record in the build,
+in `build/tools/works.json` or as a file of `build/tools/in/works/`,
+and the guide of `scripts/bird-side` names both places;
+it tries its reading on the list without each of its titles,
+with a book more,
+with the years of two books of one item exchanged,
+on a made-up item of two books and on a line of Sources that it cannot read.
 `tools/card-pages/bird-side.test.mjs`,
 part of `npm run test:pages`,
 holds the build to serving the repository's files of the part byte for byte,
@@ -1433,8 +1466,13 @@ with no cookie,
 no referrer and nothing kept;
 nothing of the address and nothing from use;
 the host a visitor came from;
+Birdle's own line,
+with the visit of a page that was loaded on Birdle and otherwise the first time Birdle is opened,
+once for a page load;
 the page views and their limit of four a second with a views address,
-and on the build as it is what its own two lines say and nothing else;
+and on the build as it is what its own two lines say and nothing else,
+in the order it leaves,
+through every kind of page and a game of Birdle;
 nothing at a local address,
 under another name,
 in a frame or while the page is hidden;
@@ -1444,7 +1482,15 @@ and the words about the count and the question's place on a first visit (see "Th
 `e2e/count-lines.ts` reads the two count lines of the build under test, once, and says what a build with those lines sends and says.
 Every browser test that finds the cookie question by its heading asks it for the heading (`QUESTION`), and the tests of the build as it is ask it for the requests and the sentences.
 So no browser test changes when a line does, as none changes with the flag of the Fan Art Pack filter, and a build with either line changed is held to its own state by the same tests.
-`e2e/daily.spec.ts` holds what the count is told of a game of Birdle.
+`e2e/daily.spec.ts` holds what the count is told of a game of Birdle:
+a game won,
+a game lost at the limit and a game given up,
+each by its names in the order they leave;
+a page loaded again,
+storage refused,
+results cleared,
+a guess made while the page is out of sight;
+and that nothing of a game goes to a views address.
 `e2e/own-origin.spec.ts` checks the fonts (a first visit asks no other host for anything while the banner waits,
 but,
 under the published name,
@@ -1456,11 +1502,26 @@ in Polish and Ukrainian too),
 `e2e/ukrainian-letters.spec.ts` checks that in Ukrainian no text set in Jost outside the footer is left to a system font (the footer has a heart in it, which no text font has),
 that each of the six letters the site adds is drawn as the letter of Jost it was made from (`І і Ї ї` as its `I i Ï ï`, `Є є` as its `Э э` turned half a turn),
 and that no other language downloads the two files that see to it,
+`e2e/marks-over-letters.spec.ts` checks that a letter with a mark has the mark over itself and not over the letter after it (every such letter of the build's data files,
+in every text family the build serves in several files,
+in each style and weight the site asks for,
+between two of its plain letters and alone,
+read from the pixels of a canvas;
+the line of the Kea's page that read "Maōri",
+a text in another language with the same mark and a text that a page sets in italics,
+read from the pixels of the page;
+and a letter and a mark that Unicode has no single character for,
+which Jost still draws with the mark after the letter and which is held to that),
 `e2e/icons.spec.ts` checks that every icon in the icon font's list comes out as one glyph of that font and not as its name spelt out,
 and `e2e/offline-fonts.spec.ts` and `e2e/offline-pictures.spec.ts`,
 the two specs that let the service worker register,
 are about a visit without a connection:
 the worker fetches the fonts of the first screen and of a card's dialog by itself and after one visit has kept every font the page loaded;
+a letter whose file the worker did not fetch by itself,
+a long vowel in a ruling,
+is drawn whole all the same,
+by a font of the device,
+which is known and held to that;
 and after one visit the first screen,
 the open filter panel and a card opened from the list come back with every picture and no failed request,
 which they also do when the worker has only what it fetched by itself (then without the birds' own pictures, and with nothing broken in their place);
@@ -1611,6 +1672,7 @@ builds and runs `test:pages` on the build (the `build` job),
 and then runs the browser smoke tests against that build in a job of their own,
 `browser-tests`;
 pull requests also get the visual comparison against their base.
+The checks of the part about the bird that run Python are a job of their own as well, `bird-pages`, which starts beside the build job (below).
 The browser tests run as shards,
 side by side:
 the job's `shard` list says how many,
@@ -1618,7 +1680,8 @@ each shard downloads the site the build job uploaded (the `wingsearch-site` arti
 and a red shard uploads its report as `playwright-report-shard-<n>`.
 They were one step of the build job until 4 Dec 2026, when that step had grown to 10 min 41 s and, with the tests of one more pull request, the job no longer ended inside its 20 minutes.
 They were six shards until 7 Dec 2026, when the slowest shard's job took 19 min 38 s of its 20 minutes on master and was cancelled at the limit on the next pull request.
-They are nineteen now, and a shard's limit is 40 minutes.
+They were nineteen until 8 Dec 2026, when the three slowest jobs took 12 min 14 s, 12 min 6 s and 11 min 22 s with the part about the bird on 193 birds.
+They are thirty-eight now, and a shard's limit is 40 minutes.
 `test/ci-browser-shards.test.mjs` holds the workflow to what makes the shards the whole suite:
 the list is 1 to its length with none left out,
 the command divides by that length,
@@ -1640,13 +1703,29 @@ Those nine are tests a language,
 a bird or a handful of birds now,
 and some go on from one look to the next inside an open page (`e2e/open-page.ts`),
 where that was measured to be the same look as a load.
-By the same runs' times the slowest of nineteen shards takes a little over 7 minutes of tests and most of the others under 5.
+By the same runs' times the slowest of nineteen shards took a little over 7 minutes of tests and most of the others under 5.
 That was with the part about the bird on twenty birds.
-The list grows with the birds that have the part: with 110 it was a quarter longer, and with 193 it is a fifth longer again.
-One machine's times laid on the lists make the slowest shard longer by a quarter and then by half on that machine.
+The list grows with the birds that have the part: with 110 it was a quarter longer, with 193 a fifth longer again, and with 392 it is a third longer again.
+One machine's times laid on the lists made the slowest of nineteen shards longer by a quarter and then by half on that machine.
 By the most the workflow's machines were measured to take over such tests,
-that is about 11 minutes of tests,
-with three more shards near it (`e2e/README.md` has that reckoning, which no run of the workflow has timed).
+that was about 11 minutes of tests with 193 birds,
+and the workflow's own run of that list was that most:
+its slowest job took 12 min 14 s.
+With 392 birds one machine's times of the list of 8 Dec 2026 made the slowest of nineteen shards about 19 minutes of tests by that most,
+and the slowest of thirty-eight about 12 and a half,
+with four more shards over 10.
+The list of 9 Dec 2026 is about a tenth longer again,
+by the tests of other changes,
+and its cuts fall another way:
+one of the thirty-eight shards holds every test of the maps on the phone,
+where the cuts of the day before had dealt them over two.
+By one machine's times of a run of that list that shard takes 12.8 minutes of tests on that machine and about 17 by that most,
+with three more shards over 10 (`e2e/README.md` has both reckonings, which no run of the workflow has timed).
+Three of those four hold short tests of `e2e/bird-side.spec.ts` and nothing else,
+the maps on either screen and the late credit in a language on the phone,
+so they are slow by the number of those tests and get shorter with more shards,
+as the cuts fall;
+the fourth holds the desktop tests of `e2e/plate-large.spec.ts` and of the files beside it in the list.
 **No browser test should take a minute or more in the workflow.**
 `e2e/README.md` ("How long a test may take") has that rule and the one about where a slow test stands in the list, for whoever writes a test with a loop in it.
 `node scripts/ci/slow-browser-tests.mjs <log of a run>` lists a run's slow tests from its log (`gh run view <run id> --log`);
@@ -1655,9 +1734,36 @@ after a pull request that adds such a test,
 and before the number of shards is changed.
 `test/slow-browser-tests.test.mjs` holds it to a log the test makes up.
 The shard that holds those files' tests gets shorter only when they do; the comment above the job has the numbers, what moves them and when to add shards.
-On master the `deploy` job runs as soon as the build job and every shard have passed,
-so **a push to master goes live some minutes later** (the build job, then the slowest shard, which is expected to take 10 to 12 minutes, then the deploy):
+The checks of `test/bird-side.test.mjs` that run Python (the pages against their record, the faults planted for that check, the way in and the measure of a map's pixels) run in the job `bird-pages`,
+which starts with the build job and needs nothing of it.
+They read every page of the part,
+so they take longer with every bird that has one:
+on one machine about 4 and a half minutes with 193 birds and 11 and a half with 392,
+which no run of the workflow has timed.
+They were part of the build job's data step until 8 Dec 2026, when that job, which every shard waits for, took 9 min 28 s with 193 birds.
+The build job's data step still runs the file with every other data test and sets `BIRD_SIDE_RECORD` to `in-its-own-job`,
+at which the file skips those checks and says where they run;
+the job `bird-pages` runs the file whole,
+with nothing set.
+`test/ci-bird-pages.test.mjs` holds the two to each other:
+one job runs the file by itself,
+the variable is set on the build job's data step and nowhere else,
+nothing lets that job pass red or skip its step,
+the deploy needs it,
+and the file reads the variable in one line and gives the skip to exactly its tests that run a script.
+**When that job takes longer than the slowest shard, the check is what to cut, by bird.**
+On master the `deploy` job runs as soon as the build job,
+the job `bird-pages` and every shard have passed,
+so **a push to master goes live some minutes later** (the build job, then the slowest shard, which is expected to take 11 to 18 minutes, then the deploy):
 nothing in the workflow waits for an approval.
+**Those times are for jobs that run side by side.**
+Once the build job has passed,
+the run of a pull request has 40 jobs that want a machine at once,
+the 38 shards,
+the job `bird-pages` and the visual comparison,
+where it had 20 with nineteen shards,
+and a push to master has 39.
+Whether GitHub gives this repository that many machines at once was not checked: where it gives fewer, shards wait for a machine and the deploy comes that much later.
 Each of the ten master pushes of 3 Dec 2026 was live two to four minutes after the push, when the build job, which then held the browser tests too, took at most 3 min 30 s.
 The `deploy` job deploys to the `github-pages` environment; a required reviewer on that environment would add a wait, but that is a repository setting the workflow cannot show (not checked).
 Every run also uploads the built site as a downloadable artifact for local inspection.
@@ -2183,14 +2289,15 @@ the room is as tall as the question there,
 the row of links follows the form in the flow (it is not pulled up while the form holds the question, or it would lie on the question on a window 850 to 1500px wide),
 and only a row taller than the question pushes the links and the cards down.
 The room for everyone else is 300px, which is a question 200px tall with its margin and the links' 64px.
-The question is 234px tall there,
+The question is 254px tall there,
 in every language of the site (see "Cookies, consent, and preferences" for its size),
-so the cards of a first visit start 650px down the page at 1280×800 and those of a visitor who has answered 616px.
+so the cards of a first visit start 670px down the page at 1280×800 and those of a visitor who has answered 616px.
 Until the question had its line about the count without cookies it was 200px tall in English, and the two started alike; in German it was 240px.
-With a views address the question has a sentence more and is 254px tall, 274px in German and Japanese, and the cards of a first visit start that much lower.
+It was 234px while that line was the sentence about visits alone, before the sentence about Birdle came after it.
+With a views address the question has a sentence more and is 274px tall, 254px in Danish, Spanish and Portuguese, and the cards of a first visit start that much lower.
 **When the question leaves the form** (it is answered, or the footer's Cookie settings is opened before it is) the room is the 300px again with the links in its foot,
 and the cards are where every other visitor has them in one step:
-34px further up,
+54px further up,
 in every language.
 Only the panel's opening and closing slide the room.
 That is why the row's `min-height` on a first visit with the panel closed is the keyword `auto` and not `0`: a transition runs from one length to another and never from a keyword.
@@ -3971,11 +4078,12 @@ A bonus card keeps its dialog.
 
 ### The bird side of a bird's page
 
-Some birds' pages end with "The bird" (193 of the 707 on 8 December 2026; `src/assets/data/bird-side/index.json` says which):
+Some birds' pages end with "The bird",
+and some hummingbirds' pages too (`src/assets/data/bird-side/index.json` says which):
 the bird itself,
 after everything the card says,
 in ten sections in one order (a lead, size and look, habitat, food, nesting, behaviour, range with a map, conservation, fun facts, its names) and then the sources.
-Some have nine sections, because their sources say nothing for one (33 of the 193).
+Some have fewer, because their sources say nothing for a section: most of those have nine, and a few have eight or seven.
 Every statement has what it rests on behind a small "i".
 Every other card's page is as it was and asks for nothing of the part.
 A bird's page can also show a map of recorded sightings, in one frame with the range map of the part (the next section); no bird has one yet.
@@ -4018,6 +4126,9 @@ The pages come in batches, and nothing here is written for a number of them: a t
   and requires each refusal.
   **Never write a sentence about a bird into a template, a stylesheet, TypeScript, a bird's file or a language file**: it is changed in the build, where the sources are, read again, and taken in.
   [scripts/bird-side/README.md](scripts/bird-side/README.md) has the files, the tools and the licences.
+  **A batch whose pages quote a book that no page quoted before brings that book into the front README's list**,
+  which is written by hand and which a take-in does not write:
+  `test/bird-side-books.test.mjs` fails until the list names the book as the pages' Sources give it.
 - **Every statement has its record, and that is the rule of the part.**
   `scripts/bird-side/record/facts/<bird>.tsv` has a line for every statement and thing it rests on, and `record/texts/<bird>.tsv` one for every other text that is not a fixed word.
   `scripts/bird-side/check.py` reads what the site serves and fails on a statement without a line,
@@ -4033,7 +4144,8 @@ The pages come in batches, and nothing here is written for a number of them: a t
   `scripts/bird-side/test_take_in.py` holds the way in itself, on a hand-over it makes of the repository's own pages.
 - **Which checks run where.**
   In the workflow,
-  inside `npm run test:data`:
+  in the job `bird-pages`,
+  which runs `test/bird-side.test.mjs` by itself (the build job's `npm run test:data` leaves them to it; see "Deployment"):
   `check.py`,
   with the build's own tests of the map's rule,
   of every page's map and of the base's borders,
@@ -4069,11 +4181,11 @@ The pages come in batches, and nothing here is written for a number of them: a t
   `src/assets/data/bird-side/index.json` (scientific name to file name) is imported, so `BirdSideService.sideOf()` answers `null` at once for every other bird and no request is made.
   That list is the one thing of the part that every visitor downloads,
   and it grows with the pages:
-  at 193 birds it is 8.3 kB,
-  and the first load is 3.2 kB more than it was at 110 birds (1.3 kB gzipped),
+  at 392 birds it is 17.2 kB,
+  and the first load is 8.2 kB more than it was at 193 birds (3.1 kB gzipped),
   some 40 bytes a bird.
   Keyed by scientific name, like the species links, because ids are positional.
-  A bird's own file (57 to 120 kB, 9 to 20 kB gzipped) is fetched when its page opens,
+  A bird's own file (56 to 128 kB, 7 to 21 kB gzipped) is fetched when its page opens,
   and with the first of a visit the part's style sheet,
   `assets/bird-side/part.css` (34 kB, 6 kB gzipped),
   as a `<link>`.
@@ -4146,9 +4258,13 @@ The pages come in batches, and nothing here is written for a number of them: a t
   On the Eurasian Wryneck's page the box also holds the address of an archived copy of that source,
   a word that is longer than a box is wide on any screen:
   it scrolls sideways by 316px at 390px and by 124px in a window 1280px wide.
+  The Willow Tit's box holds such an address too, and scrolls by 327px and by 135px.
+  One box that scrolls is behind another statement:
+  on the Pheasant Coucal's page a habitat of Wikidata's has an address of the IUCN Red List as its source,
+  and its box scrolls sideways by 47px at 390px.
   That is the pages' own style,
   so it is not mended on the site:
-  `e2e/bird-side.spec.ts` pins each such box by name (`KNOWN_TO_SCROLL`, and `KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW` for the one that scrolls there too),
+  `e2e/bird-side.spec.ts` pins each such box by name (`KNOWN_TO_SCROLL`, and `KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW` for the ones that scroll there too),
   fails on a box that is not pinned,
   and fails on a pin whose box no longer scrolls.
   **The CDK's overlay itself carries `popover`**, so a test that looks for a box asks for `app-bird-side [popover]`: `closest('[popover]')` is true of every element of a card's page.
@@ -4206,16 +4322,16 @@ The pages come in batches, and nothing here is written for a number of them: a t
   read to the end,
   258 to 334 kB,
   of which the lands are 243 kB and a book's picture up to 70 kB.
-  For all 193 birds of 8 December 2026,
+  For all 392 birds of 8 December 2026,
   by the sizes of the files gzipped as Pages serves them:
   opened and not scrolled,
-  15 to 26 kB;
+  13 to 26 kB;
   read to the end,
-  260 to 404 kB,
+  258 to 404 kB,
   with a book's picture of up to 134 kB.
   A second visit inside the browser's ten minutes asks the server for nothing, and after them every file is answered with a 304.
   The next bird of the same visit costs its own file.
-  A page without the part asks for no file of it, and for the same files with 193 birds as with 110: what it pays is the list in the bundle (above).
+  A page without the part asks for no file of it, and for the same files with 392 birds as with 193: what it pays is the list in the bundle (above).
   The bundle had become 26 kB smaller (4 kB gzipped) when the first layout went.
 - **Nothing of the part is fetched ahead of time.**
   No page of the build names one of its files,
@@ -4241,6 +4357,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   A bird's plate stands above the part below 1200px, for every visitor, and its credit arrives after the page is drawn (see "A bird's page").
   So on a sheet that has the part (`.sheet:has(> .bird-side)`) the page holds the credit's room below 1200px as well: the room of the plate's narrowest column, the 270px one, at every width.
   The number is that column's own for a bird's page, written a second time at the end of `bird-card-detail.component.scss`.
+  A hummingbird's page that has the part holds the same room, the bird's, which is more than a hummingbird's credit takes.
   `test/bird-side.test.mjs` fails when they differ, so **a plate import that raises the column's room raises the room there in the same commit**.
   `e2e/bird-side.spec.ts` holds the credit back,
   lets it go and requires every part of the sheet to begin where it began:
@@ -4323,7 +4440,7 @@ What is here is the tool that draws the maps, the one way they come in, the chec
   when the first card's page opens,
   and for a bird's file when its page opens.
   With every one of the 747 cards on it the list is 32.6 kB (11.3 kB gzipped).
-  In the bundle it would be about as much more for every first load, the list's as well, where the part's own list of 193 birds is 3.4 kB gzipped.
+  In the bundle it would be about as much more for every first load, the list's as well, where the part's own list of 392 birds is 6.6 kB gzipped.
   Today it is 215 bytes, and that request is the one thing a card's page asks for that it did not ask for before.
   A list or a file that cannot be had leaves the page as it is without the map, and the next page asks again.
 - **One frame, two views** (`MapFrame` in `map-frame.ts`).
@@ -4560,7 +4677,7 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   and takes away the 12px a link keeps above itself (without that the cards started 12px lower once the question was answered).
   While the search form shows chips under its panel the row is not pulled up: it follows the form in the flow, 12px under the chips (see "Reading a search as a sentence").
   On a first visit the cookie question is in that room, as content of the form, and the row follows the form in the flow instead: pulled up behind the question, a link would lie on it.
-  The question is 34px taller than the room has for it,
+  The question is 54px taller than the room has for it,
   so in a window from 850px wide the cards start that much lower on a first visit than once the question is answered,
   and go up by it in one step at the answer (see "Reading a search as a sentence").
   On a phone the question stands in the flow above the links, and the links and the cards move up when it is answered, as the cards always did there.
@@ -4573,7 +4690,12 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   `AppComponent.loadDaily()` imports `daily-page.component` when the address is the puzzle's,
   and everything of the game hangs off that import:
   the components are standalone and nothing in `app.module.ts` names them.
-  What the list's first load holds of the puzzle is the link, the name, the title and five texts (`daily-route.ts`).
+  What the list's first load holds of the puzzle is the link,
+  the name,
+  the title and five texts (`daily-route.ts`),
+  and the game's limit of guesses (`daily-limit.ts`),
+  which the count without cookies reads because the names it sends follow that limit.
+  **The count's service imports nothing else of the game**: the builder moves a file into the first load whole, and with the limit read from `daily-clues.ts` the clues' code came with it.
   Because one chunk is now loaded on demand, the builder splits the first load into two script files (a shared chunk, preloaded from `index.html`, and `main`).
   `build-output.test.mjs` fails if a page names the puzzle's chunk up front.
   The service worker does fetch the chunk by itself (`/*.js` of its `app` group), which is what lets `/birdle` open without a connection.
@@ -4777,12 +4899,13 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   in `counted` of `daily-words.ts`,
   what Analytics counts of a game for a visitor who accepted.
   Nothing on the page carries `appAnalyticsEvent`; a card opened over the puzzle, from a row or from the reveal, sends nothing.
-- **The count without cookies is told that a game began and that it ended**,
-  with the puzzle's number,
-  once a views address is set;
-  the build ships without one,
-  and then a game sends nothing (see "The count without cookies").
-  The two sheets say so in `countedAll` of `daily-words.ts`, before the sentence about Analytics, and only while games are counted.
+- **The count without cookies is told a game's guesses and how a game ended that no guess solved**,
+  for every visitor,
+  wherever visits are counted:
+  a guess by its number in the game and by whether it solved the puzzle,
+  and the end of a game that ran out of guesses or was given up (see "The count without cookies").
+  It is told nothing of the bird, of the puzzle's number or of the day, and nothing that was typed.
+  The two sheets say so in `countedAll` of `daily-words.ts`, before the sentence about Analytics, wherever visits are counted.
 - **Words** (`daily-words.ts`):
   every sentence goes through the lookup and is a row of the `Other` sheets (`scripts/daily/add-strings.py`);
   none is translated yet,
@@ -5181,15 +5304,18 @@ The things worth knowing before touching it:
   On a site that counts nothing it has no such line and is the box it was: 347px at the most and, in English, 200px tall, so that the list does not move at the answer.
   Everything below is about the question with its line.
   At 347px that line took three lines of text, four in the longest languages, and the question grew by as much.
-  At 460px the line is two lines in every language of the site and the sentence under it at most four,
+  At 460px the line is three lines in every language of the site,
+  the sentence about visits and after it the sentence about Birdle,
+  and the sentence under it at most four,
   so from 850px the question is one height in all of them:
-  234px,
+  254px,
   where it was 200px in English and up to 240px in translation.
-  On a phone it is as wide as the screen leaves it (385px on a screen of 390px) and 234 to 290px tall by the language,
+  (With the sentence about visits alone the line was two lines and the question 234px.)
+  On a phone it is as wide as the screen leaves it (385px on a screen of 390px) and 254 to 310px tall by the language,
   where it was 200 to 240px;
-  on a screen 320px wide it is 290 to 350px,
+  on a screen 320px wide it is 330 to 390px,
   where it was 220 to 280px.
-  With a views address it has one sentence more: 254px from 850px (274px in German and Japanese) and 274 to 310px on a screen of 390px.
+  With a views address it has one sentence more: 274px from 850px (254px in Danish, Spanish and Portuguese), 274 to 330px on a screen of 390px and 350 to 410px on one of 320px.
   **The two choices are `#005a00` and not `darkgreen`.**
   The picture the question stands on has a darker patch at its lower left,
   where the choices are,
@@ -5201,8 +5327,8 @@ The things worth knowing before touching it:
   From 850px the room under the closed panel is then the 300px it is for every other visitor,
   with the two links in its foot,
   which has 200px for the question;
-  the question is 234px tall there in every language,
-  and the list goes up by those 34px;
+  the question is 254px tall there in every language,
+  and the list goes up by those 54px;
   the list is at its place in one step,
   as it was when the question was a sibling of the form.
   On a phone the links and the list go up to the panel in one step.
@@ -5226,13 +5352,16 @@ Every visit to the published site is counted,
 for every visitor,
 whatever they answered about Google Analytics:
 [src/app/count.service.ts](src/app/count.service.ts) sends one request to GoatCounter's `/count` address when a page is first seen.
-That request is the whole count: no script of the counter's is loaded, and Google's tag and this service know nothing of each other.
+Birdle is counted on a line of its own, and of a game of Birdle a guess and how the game ended, by requests of the same kind to the same address.
+Those requests are the whole count: no script of the counter's is loaded, and Google's tag and this service know nothing of each other.
 
 - **The addresses are two lines of `src/index.html`, and stand nowhere else.**
-  `<meta name="count-visits">` holds this site's own counter, which counts visits: with its "Sessions" on, one browser name behind one internet address is one visit in eight hours.
-  `<meta name="count-views">` is for a second counter, one that several sites share and that counts every request it is sent: page views by kind, and Birdle's games.
-  **It ships empty, so nothing is sent for a page view or for a game.**
+  `<meta name="count-visits">` holds this site's own counter, which counts visits, Birdle and what is told of a game.
+  With its "Sessions" on, one browser name behind one internet address is one visit in eight hours, and is counted once in that time for each other name it sends.
+  `<meta name="count-views">` is for a second counter, one that several sites share and that counts every request it is sent: page views by kind.
+  **It ships empty, so nothing is sent for a page view.**
   Putting `https://navarog.goatcounter.com/count` into it switches those on.
+  **Nothing of Birdle's own line or of a game goes to it**, set or empty.
   Emptying `count-visits` switches the whole count off, whatever the other line says, and the pages then say nothing about a count.
   **Either line is the whole change: nothing else in the repository names the state a build is in.**
   The pages' words follow the lines,
@@ -5260,15 +5389,26 @@ That request is the whole count: no script of the counter's is loaded, and Googl
 - **What is sent** is a `POST` without a body,
   its fields in the address:
   `p`,
-  which is `/` for a visit;
+  which is `/` for a visit,
+  `/birdle` for Birdle's own line,
+  and a name for a guess,
+  a game's end or a page view;
   `r`,
-  on a visit,
+  on a visit and on Birdle's line of a page that was loaded on Birdle,
   the site the visitor came from;
-  `e=true` on a page view or a game;
+  `e=true` on a guess,
+  a game's end or a page view,
+  which tells the counter that the name is an event and no path;
   and `b=153` from an automated browser (`navigator.webdriver`),
   which the counter answers and does not count.
-  With a views address a page view is `wingsearch-view-list`, `-card`, `-rulings` or `-birdle`, and a game of Birdle is `wingsearch-birdle-start-<number>` and `wingsearch-birdle-finish-<number>`.
-  The names carry the site because the address is shared.
+  A guess is `birdle-try-<n>-unsuccessful` or `birdle-try-<n>-successful`, with its number in the game from 1, and a game that no guess solved ends as `birdle-out-of-tries` or `birdle-gave-up`.
+  A solved game has its last guess's `-successful` and no other end.
+  The names follow `GUESS_LIMIT`:
+  `count.service.spec.ts` makes the list of everything that can be sent from that limit (with eight guesses, sixteen names of a guess, the two ends and the two paths),
+  and holds the service to it whatever it is handed.
+  **No name holds a bird, the puzzle's number, a day or anything typed**: the one digit in a name is the number of a guess.
+  With a views address a page view is `wingsearch-view-list`, `-card`, `-rulings` or `-birdle`.
+  Those names carry the site because that address is shared; the visits address is the site's own, and its names carry none.
   The request is made with `credentials: 'omit'` and `referrerPolicy: 'no-referrer'`: the browser sends no cookie with it, keeps none from the answer, and names no page in a `Referer` header.
   What a browser adds by itself is the internet address it connects from (from which the counter takes the country),
   its own name (`User-Agent`),
@@ -5276,7 +5416,10 @@ That request is the whole count: no script of the counter's is loaded, and Googl
   and the header `Origin`,
   which names the site's host.
 - **The service is never handed an address, a title or a card.**
-  `AppComponent` tells it the kind of page, one of four words (`pageKind`), and Birdle's page the puzzle's number.
+  `AppComponent` tells it the kind of page, one of four words (`pageKind`).
+  Birdle's page tells it the number of a guess and whether that guess solved the puzzle (`guessed()`), and how a game ended that no guess solved, one of two words (`ended()`).
+  A number that is no whole number from 1 to the game's limit sends nothing, and neither does any other word for an end.
+  **Every word that is sent is written in the service**: nobody hands it a name.
   Of the page's own address it reads the host name and the origin.
   Of the page the visitor came from it keeps the host (`https://www.example.com`),
   nothing where that is this site itself,
@@ -5293,26 +5436,56 @@ That request is the whole count: no script of the counter's is loaded, and Googl
   the referring page's address) and looks for it in every request.
   **Handing the service anything else, or adding a field, changes what the pages may truthfully say** (the last point).
 - **A visit is counted when the page is first seen**, once for each page that is loaded: a tab opened in the background is no visit until it is looked at (`visibilityState`).
+- **Birdle's own line is the path `/birdle`,
+  once for a page load**,
+  when Birdle is first in sight:
+  with the visit where the page was loaded on Birdle,
+  and otherwise the first time the router arrives at Birdle.
+  **The visit's `/` is sent for every page load, Birdle's too.**
+  So `/` goes on meaning a visit to the site, as it did before Birdle had a line, and `/birdle` says how many of those visits opened Birdle.
+  The line names the site the visitor came from, as `/` does, only where the page was loaded on Birdle: a visitor who went there from the list came to Birdle from this site.
+  It is a path and no event, it does not wait for a views address, and Birdle opened a second time after the same load sends nothing.
 - **A page view is a route, never a keystroke.**
   The page a load opens is a view, sent with the visit.
   After that a card that is opened is one, another card again, and the list, the rules question page and Birdle are one each time they take the screen from another of the three.
   A card that closes over the page it was opened from is none: that page never left.
   Nothing typed, no filter and no step through the history of one page is a view, because none of them moves the router to another kind of page.
   A card opened over Birdle is none either (it adds a history entry and no route), and an address `/card/<id>` that names no card is still counted as `card`.
-- **Birdle keeps "once" itself.**
-  `DailyPageComponent` tells the service at the first guess of a day's puzzle and in `finish()`,
-  which runs when a game ends while the page is open:
-  solved,
-  out of guesses or given up,
-  and the name does not say which.
-  A page loaded again draws the game from its record and calls neither.
-  The views address counts every request, so two players behind one internet address whose browsers have the same name are two games, which a counter that kept "once" itself would take for one.
-  Nothing is stored for it (the bits of `DayRecord.e` are Analytics' own), so a game is counted a second time where the browser refuses storage and the page is loaded and played again.
-  For as long as a page is open it tells each of the two once for a puzzle (`toldGames`).
-  So results cleared and the day's game played again on the same page are not counted again,
-  and a game whose results were cleared half-way has its end counted when it is played to it:
-  a start that was sent is not left without its finish.
-  Results cleared and the page loaded again are a second start, and a second finish if that game is played to its end: the record is what the clearing removes, and nothing else is kept that could say.
+- **Birdle keeps "once" itself, from the game's own record.**
+  `DailyPageComponent` tells the service after each guess that the game took (`countGuess`) and when a game is given up (`countGivenUp`).
+  The last wrong guess of a game that ran out of guesses is followed by the game's end, as a second request.
+  The page draws "Give up" only once a guess was made, so no visitor's game ends before its first guess.
+  What the game does not take (a bird that was guessed before, a guess after the end) is no guess and is told as none.
+  A page loaded again draws the game from its record and tells nothing of it: the next guess is told by its number.
+  **Nothing is stored for the count** (the bits of `DayRecord.e` are Analytics' own).
+  For as long as a page is open it remembers for each puzzle how many guesses were told and whether the game is over (`told`),
+  and what it remembers of a puzzle begins at what the game's record holds the first time the page asks:
+  at a guess,
+  at a give-up,
+  or when the results are cleared,
+  before the record goes.
+  So results cleared and the day's game played again on the same page tell no number of a guess a second time,
+  and nothing once a game of that puzzle has ended there;
+  a game whose results were cleared half-way tells the guesses beyond those that were told,
+  and how it ends,
+  but for one that is solved at a guess whose number was told,
+  which tells nothing more (the guess that solved it has that number, and a solved game has no other end);
+  a new day's puzzle on a page that was left open over midnight is told from its first guess,
+  by the same names,
+  with no second `/birdle`;
+  and a game that another tab played on is told from where its record stands.
+  A guess made while the page is out of sight is told like any other once the page has been seen; a page that was never in sight has no visit, and tells nothing of a game either.
+  Results cleared and the page loaded again are a game told from its first guess,
+  and so is a game in a browser that refuses storage once the page is loaded again:
+  the record is what could say,
+  and it is gone.
+  So is a game on a page that had told nothing of the puzzle when another tab played it and cleared the results.
+  **The counter counts visitors, not requests.**
+  With "Sessions" on it counts a name once for one browser name behind one internet address in eight hours.
+  So its figures say how many such visitors made a first guess, a fourth, or gave up, and not how many guesses were made: a name that such a visitor sends again in that time adds nothing.
+  And what a page does not tell is in no figure: a game that is played again on the same page after the results were cleared can be solved without a `-successful`.
+  That is how the counter is described; no test and nothing else in the repository has tried it against a counter.
+  So **no sentence a page shows says more than that these things are counted**: none says "every guess" or "each guess", and `test/count.test.mjs` fails on one that does.
 - **Never more than four requests in a second.**
   The counter takes four requests a second from one internet address and browser name and refuses the fifth, and a browser writes a refused request to the console.
   `inTurn` lets four leave in any second and a tenth and sends the rest when there is room; past sixteen that wait, the newest are dropped.
@@ -5338,29 +5511,54 @@ That request is the whole count: no script of the counter's is loaded, and Googl
   so its lines are made alike in length (`text-wrap: balance`):
   broken where the width ends,
   its last line was the one word "country.".
-  With a views address a second sentence follows in both places (`COUNT_WORDS.views`), and Birdle's how-to-play and results sheets get one of their own (`countedAll` in `daily-words.ts`).
+  A second sentence follows in both places, about Birdle (`COUNT_WORDS.puzzle`): a visit to it, a game's guesses and how it ends are counted too.
+  With a views address the sentence about kinds of pages stands between the two (`COUNT_WORDS.views`).
+  Birdle's how-to-play and results sheets have a sentence of their own wherever visits are counted (`countedAll` in `daily-words.ts`):
+  a guess's number and result,
+  how a game ended,
+  no bird and nothing typed.
+  **Each sentence of the line is an element of its own** (`countLines()`),
+  in the question and in the footer,
+  so that each says for itself whether it is English:
+  nine languages have the sentence about visits and none has the two others,
+  and a mark on the whole line would call the translated sentence English,
+  or the English ones the language's.
   With no visits address the question has the heading it always had, and its size (see "Cookies, consent, and preferences"), and no page speaks of a count.
   **A visitor must never read that something is counted while it is not, nor the reverse.**
-  So no sentence about kinds of pages or about Birdle's games is drawn while `count-views` is empty, and a sentence that is drawn says only what the service sends.
+  So no sentence about kinds of pages is drawn while `count-views` is empty, none about Birdle while `count-visits` is, and a sentence that is drawn says only what the service sends.
   A local build, which sends nothing, shows what the published site says, because it is the same build.
   No page links to the counter, and no sentence offers a look at the numbers: the counts are the owner's.
-  The four sentences are rows of the `Other` sheets, from `scripts/count/strings.json` by `scripts/count/add-strings.py`, which works as the plates' script does.
-  `i18n/README.md` tells translators about them: a note for each row, where Birdle's sentence stands, and that the rows say exactly what the site sends and nothing of who can see the counts.
+  The five sentences are rows of the `Other` sheets, from `scripts/count/strings.json` by `scripts/count/add-strings.py`, which works as the plates' script does.
+  **A sentence that is reworded gets a new key**,
+  and its old key is listed under `retired` in `strings.json` with why:
+  the script takes its row out of the template and of every language's workbook,
+  with the translations in it.
+  Two went that way when a game came to be counted by its guesses:
+  the sentence about page views,
+  which also spoke of games started and finished and which nine languages had translated,
+  and Birdle's sentence about a game's start and end with the puzzle's number.
+  `i18n/README.md` tells translators about the rows:
+  a note for each,
+  where Birdle's sentence stands and the five things it says,
+  that the rows say exactly what the site sends,
+  that none says "every guess" or "each guess",
+  and nothing of who can see the counts.
   The script does not write that file.
   **A merge that takes the workbooks and the language files from `master` takes those 23 files and not the folder**, or the notes go with it, as they did once; `test/count.test.mjs` fails then.
-  The three of the question and the footer are translated in the nine languages that have the rest of the question translated,
+  The heading and the sentence about visits are translated in the nine languages that have the rest of the question translated,
   by machine,
   read by no native speaker;
   Lithuanian and Turkish show them in English,
   as they show the question's other paragraph.
-  Birdle's sentence is English in every language, like every sentence of Birdle.
+  The sentence about kinds of pages and the sentence about Birdle are English in every language, and say so, until a translator has their rows.
+  Birdle's sentence in its sheets is English in every language, like every sentence of Birdle.
   It is two lines of the how-to-play sheet on a phone 390px wide, and with them the sheet still shows all it says on a screen 844px tall.
   A third line, which a longer sentence was, cut the sheet's last sentence off behind its button there; on a smaller phone the sheet scrolls with or without the sentence.
   The question and the footer read them through a method (`heading()`, `counted()`), not `| translate`, because both are on screen before the language file arrives.
-  The second sentence names Birdle,
+  The sentence about Birdle names it,
   and Birdle's name is no row of the sheets (see "The daily puzzle"):
   its row has the place `{name}`,
-  `countLine()` puts the name in after the translation,
+  `countLines()` puts the name in after the translation,
   and a translation that has lost the place is not used.
   `test/count.test.mjs` holds each translation to the names of its sentence (Google Analytics, GoatCounter, the place of Birdle's name).
 
@@ -5647,7 +5845,7 @@ The cards' title fonts (Cardenio Modern, Amatic SC, Yellowtail) were always the 
 - **[src/_fonts.scss](src/_fonts.scss) is Google's stylesheet with the addresses changed**,
   plus two faces of the site's own (next point):
   the same 31 faces in the same order (Jost in 3 subsets × upright and italic, Open Sans in 10 × 2, Pangolin in 5),
-  each with the `unicode-range` Google gave it,
+  each with the `unicode-range` Google gave it (but for two marks in Jost's `latin` faces, the point after the next),
   plus Material Icons and the `.material-icons` class `<mat-icon>` relies on.
   `styles.scss` pulls it in first, so the rules sit where Google's did in the built stylesheet.
   **Order matters**: where two ranges overlap the browser takes the face declared last, so do not sort the rules.
@@ -5679,6 +5877,68 @@ The cards' title fonts (Cardenio Modern, Amatic SC, Yellowtail) were always the 
   A range that narrow means no other language ever downloads them; `e2e/ukrainian-letters.spec.ts` checks both halves.
   It is a modified version of the font, which the OFL allows (Jost reserves no font name); the files are named "Jost Ukrainian Letters" inside and keep the copyright notice.
   Letters from two files are not kerned against each other, which costs `І і Ї ї` nothing (Jost has no pairs for `I i Ï ï`) and costs `Є є` the pairs Jost has for `С с`.
+- **Jost's two `latin` faces leave two marks out of Google's range: U+0304, the bar over a long vowel, and U+0308, the two dots.**
+  A reader of the Kea's page saw "Maōri" where the text says "Māori".
+  Jost's `latin` file has no `ā`; it has an `a`, and it has the bar as a glyph of its own.
+  Where a face has no glyph for a letter and has the letter's parts, a browser's shaper draws the parts, and it does not go on to a later face that has the letter whole.
+  The faces of a family are asked last rule first, so the `latin` face was asked before `latin-ext`, and with the bar in its range it drew `ā` as an `a` and a bar.
+  **Jost's files place no mark over a letter**:
+  they have no anchors for marks and class the marks' glyphs as letters,
+  so the bar is drawn where its outline lies,
+  which is after the pen,
+  and after an `a` the pen is where the next letter begins.
+  So in every text set in Jost a long vowel had its bar over what follows it,
+  the next letter inside a word and the space or the full stop after a word's end,
+  in every weight,
+  upright and in italics:
+  the parts about the bird,
+  the native names on a bird's page,
+  a ruling that names the Tūī,
+  a plate's credit,
+  the names in the daily puzzle's list of birds,
+  and in Lithuanian the appendix entries and the bonus cards' texts with a `ū` in them.
+  Only a long vowel that was the whole of its text was drawn right, by `latin-ext`: a plain letter, a digit, a space or a full stop beside it brought the `latin` face.
+  Open Sans draws such a letter in parts in the same way and places the bar by the anchors its files have.
+  Pangolin's files have no anchors: they class the bar as a mark, its outline lies before the pen, and it is drawn over the letter it follows (measured, like the rest).
+  The cards' names are set in Cardenio Modern, one file that has the letters whole.
+  Without the two marks the `latin` face cannot draw such a letter in parts, and `latin-ext`, which has each as one glyph, is asked.
+  The same was true of `Ÿ Ẅ ẅ`, with the two dots.
+  `latin-ext` keeps both marks, so a letter and a mark that a text holds as two characters are still drawn by it as the one glyph it has.
+  **What it costs**:
+  a page whose text in Jost holds such a letter asks for `jost-latin-ext-wght-normal.woff2` (17 kB) where it did not before,
+  which the Kea's page and the page of a plate whose credit has such a letter now do;
+  the list and a card without such a letter ask for the same files as before.
+  **Without a connection such a letter is Jost's only where the worker has kept that file.**
+  The `first-screen-fonts` group does not name it (see "A returning visitor without a connection" below).
+  So a worker that has only what it fetched by itself answers the page's request for the file with an error,
+  and a font of the device draws the letter:
+  whole,
+  with its bar over it,
+  in another face than the letters beside it.
+  That is a visitor whose worker has not kept the file,
+  one who has read no page that asks for it while there was a connection,
+  on the texts the bundle holds:
+  a ruling that names the Tūī,
+  the native names,
+  the names in the daily puzzle's list of birds.
+  Before, Jost drew the letter there as it did with a connection, in parts, with the bar after it.
+  A worker that has kept the file draws the letter in Jost.
+  It keeps it once a page that asks for it was read with a connection (a first visit hands it over, `src/app/offline-files.ts`),
+  and takes it along to the next version of the site (measured from a build before the mend to a build with it).
+  `e2e/offline-fonts.spec.ts` holds the first of the two to what it is: the letter whole, from a font of the device, and the file asked for in vain.
+  Naming the file in the group would have every visitor's worker download 17 kB more,
+  and would change what that spec takes the group to be (the fonts of the first screen and of the first card, no more and no fewer);
+  that is the site owner's to decide,
+  and the test's message says what to turn round then.
+  Tried on a copy of the build whose list names the file: that worker draws the letter in Jost.
+  **What it does not mend**: a letter and a mark that Unicode has no single character for, which is how some Ukrainian names are printed with their stress (`а` and U+0301).
+  No file can hold such a letter whole, so Jost draws the stress after its letter, as it drew the bar; Open Sans and Pangolin place it.
+  That needs a file of Jost that places marks, which is a changed font.
+  And a letter that no file of Jost holds (`ǖ`, `ȳ`) is no longer drawn by Jost in parts, with its bar on the next letter: a browser takes it whole from a font of the device.
+  The site's texts hold none.
+  `test/fonts.test.mjs` holds the two ranges and the rule (no face of Jost can draw in parts a letter that another face of Jost has whole),
+  and `e2e/marks-over-letters.spec.ts` measures where a browser draws the marks.
+  **A mark added to a range of Jost needs that rule and that spec green**, and so does a new file of Jost.
 - **The files come from npm packages** (`@fontsource-variable/jost`, `@fontsource-variable/open-sans`, `@fontsource/pangolin`, `material-icons`),
   copied into the repository rather than depended on,
   like the fonts that were already here.
@@ -5749,6 +6009,7 @@ The cards' title fonts (Cardenio Modern, Amatic SC, Yellowtail) were always the 
   A new visitor's browser already has the first seven in its cache when the worker installs, so those cost them nothing (measured: seven font files at the server, as without the group).
   The eighth is a download the worker adds to a first visit, so that a card opened without a connection has its notes in the site's face and not in the device's.
   `e2e/offline-fonts.spec.ts` fails if the first screen or the first card's dialog starts to load a font the group lacks, or the group names one they no longer load.
+  It also holds what a page shows of a letter whose file the group does not name: Jost's long vowels are such letters (see "What it costs" above).
   (2) Every other font (the other italics, the subsets another language uses) is in the lazy group,
   which keeps a file only once a request for it has passed through the worker,
   and a first visit loads its fonts before the worker exists.
@@ -6017,7 +6278,7 @@ Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
 
 Every bird's and every hummingbird's page has one part headed "Fan art",
 after the rulings and before the plate and,
-on the few birds that have it,
+on the birds that have it,
 the part about the bird itself:
 `app-fan-art`,
 in [src/app/fan-art/](src/app/fan-art/).
@@ -7446,7 +7707,8 @@ and `plates/plate-boxes.mjs` writes the heights of the plates' frames into `src/
 which is part of the bundle (see "A bird's page").
 `scripts/bird-side/` is of another kind:
 its check and the faults it plants are plain Python with no dependency and make no request,
-and CI runs both inside `npm run test:data`,
+and CI runs both,
+in a job of their own (`bird-pages`; on a machine of one's own they are part of `npm run test:data`),
 to hold a part of some birds' pages to its record (see "The bird side of a bird's page");
 the browser tests run its measure of a map's pixels on pictures they take;
 only the way in (`take-in.py`),

@@ -1,0 +1,26 @@
+{
+ "bird": "Platalea regia",
+ "files": {
+  "sections/wikipedia/Royal_spoonbill.html": {
+   "url": "https://en.wikipedia.org/wiki/Royal_spoonbill",
+   "fetched": "2026-12-07T12:54:10Z",
+   "bytes": 167252,
+   "sha256": "5ef2a4838fdb4d38bc019372e058070571ce2f4033a36ae35b7f42c80d39b5d2",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q722981.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q722981.json",
+   "fetched": "2026-12-05T03:05:48Z",
+   "bytes": 134726,
+   "sha256": "d21fc925a89c4afde134d3c82ae3b8a5778873925f96b4020e0bc0ccb6aa0924",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q722981.html": {
+   "url": "https://www.wikidata.org/wiki/Q722981",
+   "fetched": "2026-12-07T12:54:47Z",
+   "bytes": 480762,
+   "sha256": "6ee2aac627c2b3ca0893b6566a3a05558b880179a54d8c2e15a7d9dd701c1b70",
+   "licence": "CC0 1.0"
+  }
+ }
+}

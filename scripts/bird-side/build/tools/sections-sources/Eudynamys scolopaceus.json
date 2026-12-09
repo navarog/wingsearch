@@ -1,0 +1,26 @@
+{
+ "bird": "Eudynamys scolopaceus",
+ "files": {
+  "sections/wikipedia/Asian_koel.html": {
+   "url": "https://en.wikipedia.org/wiki/Asian_koel",
+   "fetched": "2026-12-07T12:30:54Z",
+   "bytes": 346734,
+   "sha256": "aa9874ce5012ca4bdbc25501144056a255dd24daa2dce78d501a2f8a3537122d",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q798401.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q798401.json",
+   "fetched": "2026-12-07T12:31:30Z",
+   "bytes": 157344,
+   "sha256": "a5c264c933b85bb5247e806c26c5599742026b4d9bcd7ea1996b6aa644e7273a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q798401.html": {
+   "url": "https://www.wikidata.org/wiki/Q798401",
+   "fetched": "2026-12-07T12:31:15Z",
+   "bytes": 550363,
+   "sha256": "555a36976dbcd4ad8c2305a778ef7f526ada73856a2acb59fc99f3f0aa4487eb",
+   "licence": "CC0 1.0"
+  }
+ }
+}

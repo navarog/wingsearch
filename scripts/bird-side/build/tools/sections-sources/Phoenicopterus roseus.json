@@ -1,0 +1,26 @@
+{
+ "bird": "Phoenicopterus roseus",
+ "files": {
+  "sections/wikipedia/Greater_flamingo.html": {
+   "url": "https://en.wikipedia.org/wiki/Greater_flamingo",
+   "fetched": "2026-12-07T14:24:44Z",
+   "bytes": 283807,
+   "sha256": "9ef3de3b4ed12b6c0a42bb6fe0d01270e83dc2f733a5124265d02c5258c21bbe",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q179863.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q179863.json",
+   "fetched": "2026-12-05T00:41:35Z",
+   "bytes": 188924,
+   "sha256": "730bb98a2b876b2af30bc079c36188820fbabcf42a5f3127062dbe9e1c9a91fb",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q179863.html": {
+   "url": "https://www.wikidata.org/wiki/Q179863",
+   "fetched": "2026-12-07T14:24:49Z",
+   "bytes": 639464,
+   "sha256": "c77047a9db69dcd369e7da8b08568613a6f8c59ae8c69d20d0d736fd74efa8d8",
+   "licence": "CC0 1.0"
+  }
+ }
+}

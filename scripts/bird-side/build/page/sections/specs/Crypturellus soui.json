@@ -1,0 +1,625 @@
+{
+ "bird": "Crypturellus soui",
+ "slug": "little-tinamou",
+ "name": "Little Tinamou",
+ "sources": {
+  "wikipedia": "Little_tinamou",
+  "wikidata": "Q609761"
+ },
+ "why": [
+  "What the article tells of this bird before anything else about how it lives: there are many of them and people hardly ever see one; it is found by ear. So the lead is the hidden bird and its voice, and its looks stand under Size and look with the weights of the two sexes on one ruler.",
+  "The bird has no book and no picture: the page rests on the article, on the item’s status and three more of its statements, and on the card’s nest. The article is short, so the parts are short; the map is filled for the one sentence that names lands of the map’s set."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Heard, seldom seen",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "There are plenty of these birds, yet people rarely catch sight of one.",
+      "on": [
+       "wp:Behavior/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Out in the field, it is noticed by ear more often than by eye.",
+      "on": [
+       "wp:Behavior/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "It is a shy and secretive bird.",
+      "on": [
+       "wp:Behavior/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "call1",
+      "say": "Its call is a whistle: a soft whinny that goes down. Males and females both make it.",
+      "on": [
+       "wp:Behavior/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "call1b",
+      "say": "It also gives a row of single notes that speeds up at the end.",
+      "on": [
+       "wp:Behavior/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "21.4–24",
+        "unit": "cm",
+        "as": "approximately 21.4 to 24 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A female’s weight",
+        "stat": {
+         "id": "w-f",
+         "fig": "174–238",
+         "unit": "g",
+         "as": "174–238 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ],
+         "others": [
+          {
+           "id": "w-f-wd",
+           "wd": "P2067:3"
+          }
+         ]
+        }
+       },
+       {
+        "label": "A male’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-m",
+         "fig": "207",
+         "unit": "g",
+         "as": "around 207 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ],
+         "q": "about",
+         "others": [
+          {
+           "id": "w-m-wd",
+           "wd": "P2067:2"
+          }
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sexes1",
+      "say": "Of the two, the female is the bigger and heavier bird, by a little.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "sexes1b",
+      "say": "Usually she is also the more brightly coloured one; males tend to look darker, with less of a reddish tone.",
+      "on": [
+       "wp:Description/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its feathers are sooty brown with no bars, and shade into grey on the head. The front of the neck is whitish.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Underneath, male and female are cinnamon buff, she in a lighter shade. Legs may be yellow, olive or grey.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in tropical lowland forest, lowland evergreen forest, forest along river banks and regrown (secondary) forest, and in lowland shrubland too.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It lives at heights of up to 2,000 m.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behavior/p1/s5",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behavior/p1/s5",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Behavior/p1/s5",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for insects; of those the bird eats some, the article says."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats seeds and berries, and some insects as well.",
+      "on": [
+       "wp:Behavior/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "typically two glossy dark-purple eggs",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ],
+        "q": "usually"
+       },
+       "whose": "As many as three have been seen."
+      },
+      {
+       "kicker": "Weight at birth",
+       "stat": {
+        "id": "birthw",
+        "wd": "P2067:1"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a small dip in the floor of the forest. Now and then a few leaves line it, at a tree’s foot or in thick brush.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The birds breed between May and October.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are glossy and dark purple. They are oval, without the pointed end and the blunt end that eggs usually have.",
+      "on": [
+       "wp:Breeding/p1/s5",
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An egg measures about 43.1 mm by 32.4 mm.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "The female does the courting. Sitting on the eggs is the male’s work, and he alone cares for the young.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "young1b",
+      "say": "A bird lays its first eggs at one year old.",
+      "on": [
+       "wp:Breeding/p1/s12"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is able to fly, but it runs instead unless it has to take wing.",
+      "on": [
+       "wp:Behavior/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It is highly territorial. A bird that comes onto its ground is attacked, unless it is its mate.",
+      "on": [
+       "wp:Behavior/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Wikidata lists it as a bird of the day (diurnal).",
+      "on": [
+       "wd:P9566"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": [
+      "sub-central-america",
+      "con-south-america"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Central and South America"
+     }
+    },
+    {
+     "area": "su-TTD",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Trinidad"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Central America and South America are filled whole, with every land in them, though the sentence gives only the two names. Of Trinidad and Tobago, only the island of Trinidad is filled.",
+    "on": [
+     "wp:lead/p1/s2"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for one sentence of Wikipedia’s. It names Central America, South America and Trinidad and no smaller part of them, so the two big lands are filled whole. Every land the lines below name is filled.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its home is Central America and South America. It also lives on Trinidad, an island of the Caribbean.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It does not migrate: it is a resident that breeds where it lives.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It gets by fairly well where forest has been cleared, and on plantations or farmland.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It looks like a quail or a grouse, yet it is no close relative of those birds.",
+      "on": [
+       "wp:Taxonomy/p2/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "One study found a male that sat on his nest for as long as 14 days without leaving it.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A chick is able to run almost from the moment it hatches. On its first day it starts pecking at the ground.",
+      "on": [
+       "wp:Breeding/p1/s10",
+       "wp:Breeding/p1/s9"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "By week 3 to 4 it can fly fully.",
+      "on": [
+       "wp:Breeding/p1/s11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "title": "Its names and kin",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The word soui copies the bird’s own sound. It comes from the name the bird had in the local language of Cayenne.",
+      "on": [
+       "wp:Taxonomy/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Cayenne lies in French Guiana, and is the bird’s “type locality”: the place its first description is tied to.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Johann Hermann, a French naturalist, described it formally in 1783 and named it Tinamus soui.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "He worked from “Le Souï”, a bird the Comte de Buffon had described in 1778.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Crypturellus joins two Ancient Greek words, for “hidden” and for “tail”, to an ending that makes things small: “small hidden tail”.",
+      "on": [
+       "wp:Taxonomy/p2/s4",
+       "wp:Taxonomy/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Male and female alike have almost no tail.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "kin1",
+      "say": "Tinamous belong to a group of birds that also holds the flightless ostriches and emus. Tinamous themselves can fly, though in general not strongly.",
+      "on": [
+       "wp:Taxonomy/p2/s2",
+       "wp:Taxonomy/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "kin1b",
+      "say": "This is one of 21 species of its genus, and has fourteen subspecies of its own, which differ in the colours of their plumage.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Subspecies/p1/s1",
+       "wp:Subspecies/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It lives alone or in a pair.",
+   "on": [
+    "wp:Behavior/p1/s1"
+   ],
+   "why": "the sentence has one joined word for it that a second reader may take in more than one way; shy and secretive are told"
+  },
+  {
+   "say": "An engraving coloured by hand, the work of F.-N. Martinet, went with Buffon’s text.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "a fact about an old book’s picture, not about the bird; left out for length"
+  },
+  {
+   "say": "Its genus was set up in 1914 by two British ornithologists, Brabourne and Chubb.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "the page tells what the genus name means and how many species it holds; who set it up is less a child’s question"
+  },
+  {
+   "say": "The range it is found over is given as 9,500,000, with a unit of length.",
+   "on": [
+    "wp:Conservation/p1/s1"
+   ],
+   "why": "the sentence writes the size of the range in km where an area is meant (the figure in brackets beside it is in square miles); a page cannot show the figure with either unit"
+  },
+  {
+   "say": "The length and the breadth of an egg on one ruler.",
+   "on": [
+    "wp:Breeding/p1/s6"
+   ],
+   "why": "the one hedge of the sentence stands before the first of the two numbers only, and the sentence does not say which is the length; the two stand in a line as the sentence gives them"
+  },
+  {
+   "say": "As many as 14 days without a break on the nest, as a figure.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "told as a fun fact in a line; a figure would have had to stand under Nesting as well"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Little tinamou”, the revision of 6 November 2026: no sentence gives one. Wikidata, item Q609761: no wingspan among its statements."
+  },
+  {
+   "id": "nf-threats",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Little tinamou”, the revision of 6 November 2026: its part on conservation is one sentence, which gives the status and the size of the range; no sentence names a threat or says how the numbers change."
+  }
+ ],
+ "doubts": [
+  "The weights: the article has about 207 g for males and 174 to 238 g for females; Wikidata has 198 g for a male and 235 g for a female, from a paper on body sizes. The article’s stand on the ruler, Wikidata’s in the boxes behind them. The male’s 207 g lies inside the females’ span, while another sentence calls females slightly larger and heavier: both are shown as the article has them.",
+  "Wikidata’s 20 g is marked as a weight at birth; the page names it so and does not say whose weight it is in other words.",
+  "The clutch: the article says typically two, with up to three seen; Wikidata’s count of 2 agrees and is not shown a second time. Wikidata’s 19 days on the eggs cite the Handbook of the Birds of the World, a work this site links and never copies: not shown, and the article gives no days.",
+  "The size of the range stands in the article with a unit of length where an area is meant; the page shows no figure for it.",
+  "The height of 2,000 m ends a list of habitats in its sentence; whether it is meant of the shrublands alone or of all of them the sentence does not settle. The page says only that the bird lives up to that height.",
+  "The egg’s colour is told twice in the article, once as glossy dark purple and once as glossy and a drab purple; the page says glossy and dark purple.",
+  "“Type locality” is explained on the page in a few words of this site’s own; the article only names the place.",
+  "The article calls Johann Hermann a French naturalist; the page says what the article says.",
+  "The map rests on one sentence, the article’s second. Filled: Central America and South America as one place for the one joined name, each whole (clause: named), and Trinidad as the main island of Trinidad and Tobago (clause: named). On the map’s set Central America takes in Mexico, and South America the Falkland Islands and the Galápagos; the sentence names no part, so by the ruling of 6 Dec 2026 the lands are filled whole. French Guiana is named once more, as the land of the type locality: it lies inside the fill of South America and is no place of its own.",
+  "The food pictures: grain under seeds and a blackcurrant under berries were read as fitting, a beetle under insects as a stand-in; the note under them says so. The card’s food (seed, fruit) and its wingspan of 38 cm are not shown: a page shows only the card’s nest.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article’s one sentence on it says the same and names no year."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

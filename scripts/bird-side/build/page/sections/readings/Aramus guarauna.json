@@ -1,0 +1,1049 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Aramus guarauna",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The Limpkin feeds on molluscs, and apple snails are its main food by far.",
+   "key_sha256": "f828619cff58ca5cb32f4bff48ccf29d9c606b557262125277f769414c70652f",
+   "note": "The grounds say the diet is 'dominated by […]'. 'Its main food by far' adds a strength ('by far') that 'dominated' may not carry.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its long, heavy bill stays slightly open just short of the tip. That makes it work like tweezers when the bird takes a snail out of its shell.",
+   "key_sha256": "bfa7c22b55bbf554ea5482bc3fe9c496168bd52fbdf9aaf019e77e40c95f61c1",
+   "note": "'long, heavy' and 'slightly open near […]' carry the line.",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "share70",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Apple snails, among stomach contents: 70%",
+   "key_sha256": "3252aee998dc4ebccf780203684cd276a419000f73117d65c6724e7219d55ab0",
+   "note": "'looking at stomach […]'. The figure and what it measures match; the line only leaves out that this was one study.",
+   "rests_on": [
+    "wp:Feeding/p2/s8"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "share27",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Unidentified molluscs, probably apple snails: 27%",
+   "key_sha256": "a9f4d7d02577840d7ac303d437b3f83cc1b1339612c5b409c04ab9df24ac03df",
+   "note": "'27% unidentified mollusc […]'. The figure and the hedge 'probably' are kept.",
+   "rests_on": [
+    "wp:Feeding/p2/s8"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An apple snail that it finds is carried away to land, or to water that is very shallow, and put down in mud so that the shell’s opening faces up.",
+   "key_sha256": "5cf68c11393dc58b15642a5221b53bcb0fb11380f631857e54f3aff342305ee2",
+   "note": "'carries it to […]' matches the line.",
+   "rests_on": [
+    "wp:Feeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Next it skilfully takes off the snail’s lid and pulls the animal out, and the shell seldom breaks. Getting it out needs 10 to 20 seconds.",
+   "key_sha256": "dec1750e2c5a1740bc0cdde5f3d17f8ef08e8ff924db15220b7b2a2b564a62fd",
+   "note": "'deftly removes the […]' and 'The extraction takes […]' match the line.",
+   "rests_on": [
+    "wp:Feeding/p3/s2",
+    "wp:Feeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In many Limpkins the bill’s tip bends a little toward the right, the way an apple snail’s shell does. Heaps of empty shells are often left behind at the spots it favours.",
+   "key_sha256": "a9de2339f2780b6b60917dcc5489d5efddf3dcbb7ff919a381bcc11d2645512a",
+   "note": "'in many individuals […]' and 'often leaves piles […]' match, with the hedges 'many' and 'often' kept.",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "wp:Feeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 64–73 cm",
+   "key_sha256": "696f3fbd7be5df3d6113a3897faec023110c16d701a07e7d3e1779a850242171",
+   "note": "'64–73 cm […]' matches the figure and its name.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 101–107 cm",
+   "key_sha256": "9596691e0debdd1b41225a56b8e708061e8b81b984f760f6528f007fd5c67eca",
+   "note": "'a wingspan of […]' matches, and the figure is said of the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 900–1,300 g",
+   "key_sha256": "74fbacbb281717de4dd032caddcd641fc4fae951ca287589b6c075e178a126d1",
+   "note": "'Body mass ranges […]' matches the figure and its span.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its feathers are dull in colour: dark brown, and on the upper side glossed with olive. White marks on head, neck, and much of its back and underside make the body seem streaked, and head and neck seem light grey.",
+   "key_sha256": "15d495e41fbae71307546ff492104f4b6e170c254ab842f5582e16e17fd8d1c1",
+   "note": "Grounds: 'plumage is drab […]' and 'head, neck, wing […]'. The line leaves out the wing coverts and the rear exception but adds nothing.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has a long neck, long dark-grey legs, a short tail, and wings that are rounded and broad. The male is slightly bigger than the female, but the two are feathered alike.",
+   "key_sha256": "0fef64f1e1a06d56002d7752ee889a1013aa779d7327dc9ca9620714b59a923e",
+   "note": "Grounds: 'long, dark-gray […] ... no difference in plumage'. The line matches them.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in swamps and marshes of fresh water, often ones with tall reeds, and in mangroves too. In the Caribbean, dry brushland is one more of its homes.",
+   "key_sha256": "299895c47d550945aa42e2b6873ad6f03dd284cac405318428a34e9fe0ad0c78",
+   "note": "Grounds: 'freshwater marshes and […]' and 'In the Caribbean […]'. The hedge 'often' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Florida, knowing where apple snails live is the best way to tell where Limpkins are.",
+   "key_sha256": "345e8423f0467c3a2601060b3240cb2f80d3b02abb7e25f42a75b2eb69b61167",
+   "note": "Grounds: 'In Florida, the […]'. The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its second food, after apple snails: freshwater mussels, and snails of other kinds.",
+   "key_sha256": "b1a50fc2ce72a026e0ac1952f7fbfd612a70e27ae46d886de1cce7cd4b68c2d2",
+   "note": "Grounds: the diet is 'dominated by […]', and 'Freshwater mussels ... as well as […]'. 'Second food, after apple snails' follows from these.",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seeds, worms, lizards, frogs, insects, and crustaceans such as crayfish count for less. They may become important in a drought or a flood, when the birds may be driven to feeding places that are less than ideal.",
+   "key_sha256": "1df969f9a07f15685f320c78e5d94af0f97ada46c738d1575e6af50d34401c63",
+   "note": "Grounds: 'Less important prey […]' and 'may be important […]'. Both hedges ('may') are kept.",
+   "rests_on": [
+    "wp:Feeding/p2/s4",
+    "wp:Feeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its feeding places are mainly shallow water and plants that float on it, such as water lettuce and water hyacinth.",
+   "key_sha256": "7372cd757c5e02032fec55ef620cb84d2e15617af2f2c25eee755975b2e28920",
+   "note": "Grounds: 'forage primarily in […]'. 'Primarily' is kept as 'mainly'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–8 eggs",
+   "key_sha256": "2b1856d093fada13791e160a709105114b8a19cc91bf7198bb15db269c73a0a3",
+   "note": "Grounds: 'The clutch consists […]'. The span and name match.",
+   "rests_on": [
+    "wp:Reproduction_and_breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 27 days",
+   "key_sha256": "1fb2a1b10bb2587cf1d80e724bd40e688076428cbb8cae39a0510710a78e9f8e",
+   "note": "Grounds: 'The incubation period […]'. The figure and the hedge 'about' match.",
+   "rests_on": [
+    "wp:Reproduction_and_breeding/p4/s8"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is bulky, built of sticks, rushes or other material. It may sit on the ground, among thick floating plants, in a bush, or in a tree, high or low.",
+   "key_sha256": "e5ba3a5d408f6010775ac2a76a392f347aa6639d83268435f885d08b839b3a83",
+   "note": "Grounds: 'Nests may be built ... on the ground […]' and 'bulky structures of […]'. The hedge 'may' is kept.",
+   "rests_on": [
+    "wp:Reproduction_and_breeding/p3/s1",
+    "wp:Reproduction_and_breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has the nest on the ground or near it, in masses of reeds, on grassy hummocks or in low thick bushes. It calls the eggs drab or buffy, spotted and splashed with brown.",
+   "key_sha256": "dcad71358e0e7897fe44ccea57599904acb29eb1773bbcec34751eba539318aa",
+   "note": "The 1903 Coues book says 'built on the ground or near it, in masses of reeds, grassy hummocks, or low thick bushes' and 'drab or buffy, spotted and splashed with brown and neutral tints'. Leaving out the neutral tints is allowed.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg measures 6.0 cm by 4.4 cm. The eggs differ a great deal in colour: the ground colour goes from grey-white by way of buff to a deep olive, with blotches and speckles of light brown and sometimes of purplish grey.",
+   "key_sha256": "a793d13ac418f3760433d6a1badea7955404dcd7fa1b3aec834763c1e03cfbbe",
+   "note": "The grounds say the eggs 'measure 6.0 cm […]', that 'the egg color […]', and 'gray-white through […]'. The line matches.",
+   "rests_on": [
+    "wp:Reproduction_and_breeding/p4/s1",
+    "wp:Reproduction_and_breeding/p4/s2",
+    "wp:Reproduction_and_breeding/p4/s3"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The whole clutch hatches inside 24 hours. The chicks come out covered in down and able to walk, run and swim.",
+   "key_sha256": "35281f50b2b0225fd3bde29598d778b89ed24c0cd07189d74f164272c6acccea",
+   "note": "The grounds say 'all the eggs […]' and 'hatch covered with […]'.",
+   "rests_on": [
+    "wp:Reproduction_and_breeding/p4/s8",
+    "wp:Reproduction_and_breeding/p5/s1"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "age-size",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Age at which the young are as big as adults: 7 weeks",
+   "key_sha256": "2004d3dda8658e891e64647b334318ead18b7d8ad056fd6f02be0671bc7d268f",
+   "note": "The grounds say 'they reach adult […]'. There is no hedge in the source, and the number and unit match.",
+   "rests_on": [
+    "wp:Reproduction_and_breeding/p5/s3"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "age-leave",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Age at which they leave their parents: about 16 weeks",
+   "key_sha256": "d8384ac36bf85944e5a6b63e1729d3f8445cd21b45b6994966de7d09546d49c7",
+   "note": "The grounds say 'leave their parents […]'. The hedge 'about' is kept.",
+   "rests_on": [
+    "wp:Reproduction_and_breeding/p5/s3"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The call is heard mostly at night, at dawn and at dusk. It is a bird more easily heard than seen.",
+   "key_sha256": "118fed43cc0594d7ce9ba1514a50615a9c4a330c639321b75cf6a62c13b46469",
+   "note": "'Most often given […]' is rendered as 'mostly', so the hedge is kept. 'Easier to hear […]' matches.",
+   "rests_on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Limpkins are active in the daytime, and they look for food at night as well.",
+   "key_sha256": "89b277857850c87cd53cf02849f08161361c999be2d157d3893fbc4cd30446be",
+   "note": "The grounds say 'active during the […]'.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Left unpersecuted, they are very tame and easy to approach. Even so, they usually keep near cover.",
+   "key_sha256": "d3d05f93c872f78f8c881c2cd9c4c58f7622ddff8cd4eb2c955ea45123f9ca80",
+   "note": "The grounds say 'Where they are […]' and 'usually found near cover'. The hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s2",
+    "wp:Behavior_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its long toes let it stand on water plants that float. It can swim well, as a grown bird and as a newly hatched chick, but it seldom does.",
+   "key_sha256": "15a163ee626533538bddd1a7250981df7f4d0aae73274a13e75066f7e32b481a",
+   "note": "The grounds say 'Because of their […]' and 'swim well, both […]'.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p2/s1",
+    "wp:Behavior_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Florida is filled for the book’s own word. For “some of the West Indies” the whole Caribbean is filled, though the book means only some of the islands. The book’s “S. to Central America” is a limit and is not drawn for the book; the lands of Central America are filled for a sentence of Wikipedia’s.",
+   "key_sha256": "03763cdad3f4ea79b0dfebb724c0e760ed1cf693fd36c2d0c47ee7462705178f",
+   "note": "The legend shows Florida and Caribbean filled for the book's words, and Central America's lands filled for Wikipedia's words. The map lists 'S. to Central America' as 'Named in the book, not drawn'. That the book means only some islands is said openly, and the rule allows it.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range begins in the peninsula of Florida and in the south of Mexico. From there it runs on through Central America and the Caribbean, and ends in the north of Argentina. The Okefenokee Swamp, in the south of Georgia, belongs to it too.",
+   "key_sha256": "3feb9951e69acdb7a3dd34db941b9972b1681bb69840338722fe234aac89b8d6",
+   "note": "The grounds say 'from peninsular Florida […]'. The line restates this faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "East of the Andes it is found widely in South America; on the western side of those mountains it goes no farther than the Equator.",
+   "key_sha256": "f2b7c9d3876f23d7b3b13f19b379c3100e5c3e710e5ae00ccec4b18f56ca4897",
+   "note": "The grounds say 'occurs widely east […]'. The line matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It makes some local migrations, though how much of this goes on is not fully understood. In Brazil, birds that breed in some seasonal marshes go away in the dry season and come back with the rains.",
+   "key_sha256": "96a69e9d6784d7a72616380f7dbbf8794844a1f54498a275ca917a9703d03158",
+   "note": "The hedges 'some localized migrations', 'not fully understood' and 'some seasonal marshes' are all kept. The dry-season leaving and return with the rains match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "far",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How far one Florida study found tagged birds from their breeding place: up to 325 km",
+   "key_sha256": "71f8a58b9ac454f4216fc4d4318407cf8354dde1082d4422221f0aa3ae50722f",
+   "note": "The grounds say 'One study in […]'. The figure, unit, the hedge 'up to' and the name all fit.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s5"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Since 2014 reports of Limpkins have kept growing all over the United States, and since 2022 they have grown faster. New populations have become established beyond Florida and the south of Georgia. Nobody is sure why; climate change is one likely cause that has been suggested.",
+   "key_sha256": "7fc841e7d0f46fabef2091e3612bcd92ee94b5e5375967438d331e25e241518d",
+   "note": "The grounds say 'increasing since 2014', 'accelerating since 2022', 'establishment of new […]', 'reasons ... unclear' and 'climate change is […]'. All of these are carried.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s7",
+    "wp:Distribution_and_habitat/p3/s8"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "American alligators are reported to attack and eat Limpkins. Its nests, it seems, are raided by crows, snakes, muskrats and raccoons.",
+   "key_sha256": "2dde27abf0f2fae34cca40d74f6bc600bd4bea9581132351f4b5fff84353852c",
+   "note": "'Reported to be […]' is kept. 'Apparently preyed upon' is rendered as 'it seems', with the same four nest predators.",
+   "rests_on": [
+    "wp:Ecology/p1/s1",
+    "wp:Ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Film makers have used its call: for the hippogriff in a Harry Potter film (the one with the Prisoner of Azkaban), and as a jungle sound in Tarzan films.",
+   "key_sha256": "b3e51b0eab4cb46efed657062b191f68e51d62e536e3442b5d6edf5e7f87de5a",
+   "note": "The grounds say 'used for jungle […]'. The line matches.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People of the Amazon hold that once the Limpkin begins calling, the river will rise no further.",
+   "key_sha256": "d7c9f29cac44e3e7a62f523b57752de703f2695e6caa794db90f62727470b0d6",
+   "note": "The grounds say 'in the Amazon […]'. The line matches.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says the bird would be a giant if it were a rail, yet is a pygmy among cranes.",
+   "key_sha256": "a27dfc2342ec19a873b31c34b0d1b80e1bafed8e2cc98e257f98e129ab7b96ce",
+   "note": "The source is Coues, Key to North American Birds, 1903, a book. It says 'The bird would be a giant if it were a Rail, but is a pygmy among Cranes', which the line gives correctly.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is related to both rails and cranes, and it is the only living species of its family.",
+   "key_sha256": "ddb7e3fdf93bd89c3b95b2cdfec07e312110347108f536286b95cd4a7a737575",
+   "note": "The grounds say 'related to rails […]'. 'Only living species' is the same as 'only extant species'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name Limpkin comes from the way it walks: it seems to limp.",
+   "key_sha256": "77afbab83127a96f22f4269efd1aed11280a67437f5379599d2c666e288de986",
+   "note": "The ground says \"Its name derives […].\" The line says just that.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Crying bird, courlan and carrao are other names it has gone by. Many of its names in the lands where it lives imitate its call: carau in Argentina, carão in Brazil, guareáo in Cuba.",
+   "key_sha256": "e405bc74bb5494ca01c1d03ace52dad737cfe5728a054b6b3aeb6f16755d9aca",
+   "note": "The grounds give \"carrao\", \"courlan\" and […]\", and say \"Many of the […] … are onomatopoeic\". Carau (Argentina), carão (Brazil) and guareáo (Cuba) stand among the examples; leaving out Venezuela is no fault.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:Relationship_with_humans/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it A. giganteus, from the Latin for gigantic, and lists these names: Greater Courlan or Courliri, Crying-bird, Clucking-hen, Carau, Limpkin.",
+   "key_sha256": "8e64194448d6b0f89c59fa890cfc41789ca03f380cbc84ed1d1a06c8afbe53df",
+   "note": "Coues, Key to North American Birds, 1903, has \"A. gigan'teus. (Lat. giganteus, gigantic …)\" and lists exactly \"Greater Courlan or Courliri. Crying-bird. Clucking-hen. Carau. Limpkin.\" The book and year are right.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "These shares are of what was found inside stomachs.",
+   "key_sha256": "0401cc6f961f6b4493808b5c84eeab24ce501a2dffa1f82b2c4572b35e09c941",
+   "note": "The sentence says \"looking at stomach […]\". Both shares are of stomach contents.",
+   "rests_on": [
+    "wp:Feeding/p2/s8",
+    "wp:Feeding/p2/s8"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "These three are among the less important things it eats. A beetle stands for “insects”. The words are Wikipedia’s.",
+   "key_sha256": "d46a0e7eaa4cb541d6e6ac1f178241a0183bc036e9a0b58c22fc5a55dbaacc7a",
+   "note": "The sentence reads \"Less important prey […] … as well as seeds.\" The beetle picture is judged a stand-in for \"insects\", as the note says. The note claims nothing of the unread frog picture.",
+   "rests_on": [
+    "wp:Feeding/p2/s4",
+    "wp:Feeding/p2/s4",
+    "wp:Feeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents feed the young.",
+   "key_sha256": "1b26cae1e4025df6d289a4af30eaaaf99e6170f04d0f904371034fe84e559932",
+   "note": "The sentence reads \"They are fed […]\".",
+   "rests_on": [
+    "wp:Reproduction_and_breeding/p5/s3",
+    "wp:Reproduction_and_breeding/p5/s3"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “S. to Central America”, and the map does not draw it: a limit (“S. to”): the book says how far south the bird goes, and names no land of Central America by itself.",
+   "key_sha256": "b9badd1676d32cf0a4dcc7fd5ce47aecba2419c0e64c21f6e81e2d6b85a214a8",
+   "note": "The book says \"and S. to Central America\". That is a limit of how far south the bird goes and names no single land, so leaving it undrawn is right.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Florida and the Caribbean are filled from a 1903 book, which says only “some of the West Indies”. Every other place is filled for a sentence of Wikipedia’s, each land whole: Georgia, though its sentence names only the Okefenokee Swamp, in the south of the state; Mexico, though the sentence says southern Mexico; Central America as its seven lands, from Belize and Guatemala to Panama; Brazil; and Argentina, though the bird reaches only its north. Of South America only Brazil and Argentina are filled, the two lands of it that a sentence names by themselves; the other lands east of the Andes, where the bird is found widely, are left plain, and the Andes are mountains, not an area of the map. Of the United States only Florida and Georgia are filled. The Amazon, named in a fun fact, is no area of the map either.",
+   "key_sha256": "e3d3ad10d52913a9a96e8a178fed814d75bf01abd2faeb552148db1912544547",
+   "note": "The book gives \"Florida, some of the West Indies\". The range sentence names the Okefenokee Swamp […], southern Mexico, Central America and northern Argentina, and another sentence names Brazil (\"birds breeding […]\"). The note's account of the map's fills, of the Andes and of the Amazon fun fact matches the grounds and the stated map.",
+   "rests_on": [
+    "range1",
+    "range1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s3",
+    "wp:Distribution_and_habitat/p3/s7",
+    "wp:Distribution_and_habitat/p3/s8",
+    "wp:Relationship_with_humans/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Florida” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Florida”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fd69060cc419fb5ab29dcf448a88ddae9231f3ef49ccc30020c8110aa596b6da",
+   "note": "The book's range line \"Florida, some of the West Indies …\" names Florida as a place where the bird is found, which carries \"Lives\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” (a subregion of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Barbados, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Montserrat, Caribbean Netherlands, Puerto Rico, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “some of the West Indies”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2bd3f7639555a556367c4852eff8abf16eed92bf987ff4b91ee5878cfd54df31",
+   "note": "\"some of the West Indies\" names the West Indies, an older name for the Caribbean islands, as a place where the bird is found. Under the rule the whole area is filled though the book means only a part of it (\"some\").",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Georgia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Georgia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "a5c0caa94c5f46dc48a36e4f694c9e4fe4430d2814a1fde9effc2040bad5ced6",
+   "note": "\"the Okefenokee Swamp […]\" names a part of Georgia where the limpkin occurs. Under the page's rule a part fills the whole land; the sentence covers only southern Georgia.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "fcc71a61f2d4269527405c9ae369645ab24160377debe5b3c2df8ff9e70bde21",
+   "note": "\"southern Mexico\" is named as within the range where the limpkin occurs. Under the part-fills-whole rule it fills Mexico, though the sentence covers only the south.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Belize”, “Guatemala”, “Honduras”, “El Salvador”, “Nicaragua”, “Costa Rica” and “Panama” are filled and listed under “Lives”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "dd65441c5b34234d9da64bef0ead8c9162dc869f92d827d4daa44dbfb3afd7af",
+   "note": "\"through the Caribbean […]\" names Central America, without a hedge, as land the bird occurs in. The seven listed areas are the lands of Central America.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “Brazil”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "49f1a8779101c55bd127d5df8cbaa421df91e6948ce08a70e8d27c8640a3fff3",
+   "note": "\"In Brazil, birds […]\" states that the bird breeds, and so lives, in Brazil. The \"some\" limits the marshes, not the bird's presence, and \"Lives\" claims no more than that.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” is filled and listed under “Lives”, for these words of Wikipedia’s: “Argentina”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "2491134f4c1f6631e87e0189ccfffc6d2787c2c701db9a6aa05ccb37a8eb4282",
+   "note": "\"to northern Argentina\" puts the bird's range into a part of Argentina. Under the part-fills-whole rule it fills Argentina, though the sentence covers only the north.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The snail eater",
+   "key_sha256": "812d2fdaa16092c09a9f3c212b9e937f459cacfbaac9c313b3de43ae96e5d6b0",
+   "note": "The title stands over statements that it \"feeds on […]\" and how it extracts snails. \"The snail eater\" claims nothing beyond these.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Feeding/p2/s1",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Feeding/p2/s8",
+    "wp:Feeding/p2/s8",
+    "wp:Feeding/p3/s1",
+    "wp:Feeding/p3/s2",
+    "wp:Feeding/p3/s3",
+    "wp:Description/p1/s8",
+    "wp:Feeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "2870afc12a2f1541bf55e5ebb63ba757dd7204bab09689a4f82404ded5bd01d6",
+   "note": "\"64–73 cm […]\" is a length, as the row name says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length in a 1903 book",
+   "key_sha256": "f776bb74dc9e97e9edcf355353b600478d4df1e5782301e9e4da0b1880edae39",
+   "note": "\"Length 24.00–28.00\" in Coues, Key to North American Birds, 1903, is a book of that year. 24–28 in converts to 61.0–71.1 cm.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "9e11e04518259b9800c0b5451ca725c42f2ff838476481ce6976f2136166f29a",
+   "note": "\"with a wingspan […]\" matches \"Its wings, spread\" and the figure shown.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread, in a 1903 book",
+   "key_sha256": "9179de257272061011473c3e4c7327d3a009550ffb0bb415712004cb83b7217c",
+   "note": "\"extent 40.00–44.00\" in Coues's 1903 Key is the spread of the wings. 40–44 in converts to 101.6–111.8 cm, and the 1903 book is named rightly.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "e91141c2a7d46ad899772bbf81a09b9dd592f7ea41b8cbe25375d7d3987a341d",
+   "note": "The title stands over length, wingspan, mass, plumage ('drab—dark brown […]') and shape ('long neck', 'broad and rounded' wings). All of that is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "len",
+    "ext",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "3a42e1a589211e5fd0a5547598f6b2502855f5e5827842d2a02e0d15026caa6d",
+   "note": "The quotation is from Elliott Coues, Key to North American Birds, vol. 2, 1903, which is a book of 1903.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The card prints 'nest: platform', and the page shows 'platform'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its usual call, in Wikipedia’s words",
+   "key_sha256": "3440d261ee04fd61cadae8c2c4488193f15c6216397fd33a552a569547351861",
+   "note": "Wikipedia says 'Its common vocalization is…'. 'Usual call' is a plain rendering of 'common vocalization', and the quoted words are the article's own.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "5df53828cab34850552f30fa277af450f1e55bbb6f1401132211fa891a51438d",
+   "note": "The part holds the call and when it is given ('most often given […]'), plus activity, tameness, standing on plants and swimming. That is behaviour and voice.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s1",
+    "wp:Behavior_and_ecology/p1/s1",
+    "wp:Behavior_and_ecology/p1/s2",
+    "wp:Behavior_and_ecology/p1/s3",
+    "wp:Behavior_and_ecology/p2/s1",
+    "wp:Behavior_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and enemies",
+   "key_sha256": "377da7dd8fa3c2689e51ba1d803640259256dcae8f19f717c2fd37df088d2efe",
+   "note": "The part holds the Red List status 'least concern' (Wikidata), the US range growth since 2014, and predators: alligators, plus 'snakes, raccoons, crows […]' at nests. 'Enemies' fits the predators; the range growth sits loosely under the title but is not against it.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Distribution_and_habitat/p3/s7",
+    "wp:Distribution_and_habitat/p3/s8",
+    "wp:Ecology/p1/s1",
+    "wp:Ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The Limpkin feeds on molluscs, and apple snails dominate its diet.",
+   "key_sha256": "982717b241ae67d2eb8f19f5b0ad1578971b9476ca3cbbfe392f59d434f9643d",
+   "note": "The grounds say \"It feeds on […]\", and the line says only that, in plainer words.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The snail eater",
+   "key_sha256": "a4e7e70e8a850ac18e06b4560b9645c41244f3383bf1f2649e2be89ce6327b30",
+   "note": "\"The snail eater\" is carried by \"the diet of […]\" and by the lines on taking snails from their shells. It claims no \"only\" and nothing those statements do not say.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Feeding/p2/s1",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Feeding/p2/s8",
+    "wp:Feeding/p2/s8",
+    "wp:Feeding/p3/s1",
+    "wp:Feeding/p3/s2",
+    "wp:Feeding/p3/s3",
+    "wp:Description/p1/s8",
+    "wp:Feeding/p3/s5"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Where they are left in peace, they are very tame and easy to approach. Even so, they usually keep near cover.",
+   "key_sha256": "bdac5c0664e46d028762618266ced5eb20ed0dca75aa0d0b5b350bea27164032",
+   "note": "\"Left in peace\" plainly renders \"where they are […]\". \"Usually keep near cover\" keeps the hedge of \"they are usually […]\".",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s2",
+    "wp:Behavior_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "66a0c373d45b9e350923ca582e6889b7e7c9f5af2f8cfad1c97a6231d356b41c",
+   "note": "What stands under the title is the call (\"loud wild wail\", \"most often given […] behaviour (active by day and foraging at night, tame where not persecuted, standing on floating plants, swimming seldom). \"Behaviour and voice\" claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s1",
+    "wp:Behavior_and_ecology/p1/s1",
+    "wp:Behavior_and_ecology/p1/s2",
+    "wp:Behavior_and_ecology/p1/s3",
+    "wp:Behavior_and_ecology/p2/s1",
+    "wp:Behavior_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "These three are among the less important things it eats. A beetle stands for “insects”. The words are Wikipedia’s.",
+   "key_sha256": "6ea717680a3fafabf7c879d4760550464926013be2b4883113e904cc315e2083",
+   "note": "The sentence \"Less important prey […]\" names all three as less important. The beetle picture is marked a stand-in for \"insects\", as the line says.",
+   "rests_on": [
+    "wp:Feeding/p2/s4",
+    "wp:Feeding/p2/s4",
+    "wp:Feeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "con2",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "American alligators are reported to attack and eat Limpkins. Their nests, it seems, are raided by crows, snakes, muskrats and raccoons.",
+   "key_sha256": "695441a7cce01a7f1d7ad5a0fc3c075ff802083ccb8777b9ea94d40535ed50ab",
+   "note": "The line keeps both hedges: \"are reported to […]\" stays \"reported\", and \"apparently preyed upon […]\" becomes \"it seems\". The four nest predators are the same, only in another order.",
+   "rests_on": [
+    "wp:Ecology/p1/s1",
+    "wp:Ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aramus guarauna",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Conservation and enemies",
+   "key_sha256": "9a636467056e837803336fe3919fc3f2b9ee16c213bfcd560e9e35fc8b45c9ac",
+   "note": "The title stands over the Red List status \"least concern\", the spread of reports and populations, and the predators (alligators; snakes, raccoons, crows, muskrats). \"Conservation and enemies\" fairly names these and claims nothing more.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Distribution_and_habitat/p3/s7",
+    "wp:Distribution_and_habitat/p3/s8",
+    "wp:Ecology/p1/s1",
+    "wp:Ecology/p1/s3"
+   ]
+  }
+ ]
+}

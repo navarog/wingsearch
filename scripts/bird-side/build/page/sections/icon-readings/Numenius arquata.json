@@ -1,0 +1,14 @@
+{
+ "bird": "Numenius arquata",
+ "readings": [
+  {
+   "icon": "lorc/crab",
+   "word": "small crabs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a crab seen from the front and slightly above: a domed shell, two round eyes, and two big pincers held in front; no walking legs drawn (could also be: a lobster or crayfish seen head-on (because only shell, eyes and claws are drawn); crab is likelier)",
+   "verdict": "fits",
+   "note": "The picture shows a crab, and a small icon says nothing against the crab being small, so it shows what the words name.",
+   "round": "702"
+  }
+ ]
+}

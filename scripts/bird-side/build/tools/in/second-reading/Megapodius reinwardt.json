@@ -1,0 +1,43 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The second line is set in small capitals with larger initials (AUSTRALIAN MEGAPODE.), taken as type style. A hand-drawn tick stands below MEGAPODIUS; it is not print.",
+   "words": "Sp. 478. MEGAPODIUS TUMULUS, Gould. Australian Megapode."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "The discovery of a species of Megapodius in Australia is no more than might have been expected, considering that New Guinea and the adjacent islands are the great nursery of this extraordinary tribe of birds."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "The full stop after 'coast' has a faint brownish speck just above it, so at a glance it looks a little like a colon; the speck is stain-coloured, not ink, and I read a full stop.",
+   "words": "The Megapodius tumulus is rather numerously spread over the whole of the Cobourg Peninsula on the north coast of the Australian continent; future research will doubtless require us to assign to it a much wider range, probably over many of the islands lying off the east coast."
+  },
+  "size17-1": {
+   "same": true,
+   "note": "'chestnut-brown' is divided at a line end exactly at its hyphen, so the picture cannot show whether the hyphen belongs to the word; 'cinnamon-brown' stands hyphened within a line twice in the same passage.",
+   "words": "Head and crest very deep cinnamon-brown; back of the neck and all the under surface very dark grey; back and wings cinnamon-brown; upper and under tail-coverts dark chestnut-brown; tail blackish brown; irides generally dark brown, but in some specimens light reddish brown; bill reddish brown, with yellow edges; tarsi and feet bright orange, the scales on the front of the tarsi from the fourth downwards and the scales of the toes dark reddish brown."
+  },
+  "native1-1": {
+   "same": true,
+   "note": "The mark over the final a is a short straight bar (a macron), as in the words; the cut-out is small, and a very shallow breve could not be told from it for certain. The name has three o at the start (O, o, o) as in the words.",
+   "words": "Oooregoorgā, Aborigines of the Cobourg Peninsula."
+  },
+  "name8-1": {
+   "same": true,
+   "words": "Jungle-fowl, Colonists of Port Essington."
+  },
+  "hen1-1": {
+   "same": true,
+   "note": "'Pha-sianus' is divided at a line end.",
+   "words": "The size of this bird is about that of a hen Pheasant (Phasianus colchicus)."
+  },
+  "notes1-1": {
+   "same": true,
+   "note": "The print goes on after 'interest' with a colon and a dash; that is after the last word given and not compared.",
+   "words": "The following account of its habits is taken from Gilbert’s notes; and, novel and extraordinary as those of Talegallus and Leipoa may have been considered, this will be read with even greater interest"
+  }
+ }
+}

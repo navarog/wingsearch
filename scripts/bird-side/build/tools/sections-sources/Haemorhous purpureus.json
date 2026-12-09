@@ -1,0 +1,26 @@
+{
+ "bird": "Haemorhous purpureus",
+ "files": {
+  "sections/wikipedia/Purple_finch.html": {
+   "url": "https://en.wikipedia.org/wiki/Purple_finch",
+   "fetched": "2026-12-07T12:27:38Z",
+   "bytes": 173299,
+   "sha256": "f6b73aef3be8468d17f625c85cafdd7eaa1700a8fd08b7762db2ccec7164d29f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q27075782.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q27075782.json",
+   "fetched": "2026-12-05T05:50:14Z",
+   "bytes": 125133,
+   "sha256": "d23c7015e5c0a3f9b03d5571ca732d0519ceccff1ef271ad8713fef55cbf57f3",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q27075782.html": {
+   "url": "https://www.wikidata.org/wiki/Q27075782",
+   "fetched": "2026-12-07T12:27:48Z",
+   "bytes": 465079,
+   "sha256": "4c7aacd3f7bc7e3c99732a9da40520514be1d5729c4c0a2c38d634da70564a1c",
+   "licence": "CC0 1.0"
+  }
+ }
+}

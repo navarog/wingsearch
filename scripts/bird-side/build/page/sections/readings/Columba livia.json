@@ -1,0 +1,1182 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Columba livia",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird is the pigeon in its wild form. People often just say “pigeon”, but the pigeons most of us know are tamed forms of it.",
+   "key_sha256": "108e5fa9e2124f492be1173ad7fecbdfacf0e4ec51227d74e1f0dc5a6b6a47e3",
+   "note": "Matches \"often simply referred […]\" and \"the pigeons familiar […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has been a domestic bird for several thousand years, perhaps for as long as 5,000, and about 1,000 breeds of domestic pigeon descend from it.",
+   "key_sha256": "5e8b8193e8ec5cd3155e24769a73443a70ecc57d467ee8d0447d98f74577b5f2",
+   "note": "\"Domesticated for several […]\", the hedge in \"may have been […]\" (kept as \"perhaps\"), and \"about 1,000 different breeds\" are all carried.",
+   "rests_on": [
+    "wp:Domestication/p1/s1",
+    "wp:Domestication/p1/s2",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Domestic pigeons that escaped are where the world’s feral pigeons come from: the city or street pigeons.",
+   "key_sha256": "2fcc58cb45cf9eeeab94a686c30bc75b9fcc16655c9adb2ae37e8cb29eb66f44",
+   "note": "\"Escaped domestic pigeons […]\" and \"also called city […]\".",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:Domestication/p2/s1"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book suspects that birds which seem wild, in cliff holes inland and on the coast, may be partly tame pigeons gone wild again, or their descendants.",
+   "key_sha256": "951c773345583cee0eaf0d76a90d9025871a43b1a4a0ceab2fdc04a6a873ec9f",
+   "note": "The 1899 Saunders book says birds \"apparently wild\" in \"holes in cliffs inland, as well as on the coast\" are \"open to the suspicion of being partially domesticated individuals which have reverted… or the descendants of such\". The line describes such birds and makes no claim of how often they are there, so the lost \"sometimes\" does no harm.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 30–35 cm",
+   "key_sha256": "b201bdf01ec5c48a4d308647972d8bfff159bdfe37058f39aa531e7bd5dc4cdb",
+   "note": "The sentence says \"30 to 35 cm… long\". The page does not say the figure is for the adult of […], but the number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 62–68 cm",
+   "key_sha256": "a9f93681c4903477655e003509c9c74f3f0a84f802c38e1ce99cf45d21f352cc",
+   "note": "The sentence gives \"a 62 to […]… wingspan\", which is the wingspan and not the wing, as the line has it.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 238–380 g",
+   "key_sha256": "47781c8fc14bbba111273140bd03dd60b0aaa34ce2fc47992e079ca42a94538d",
+   "note": "\"Weight for wild […]\". The line does not say the figure is for wild or feral birds, nor that overfed birds can weigh more, but the figure itself is right.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wild birds are pale grey all over, and the sexes differ little. Head, neck and chest are dark bluish-grey, with a glossy sheen of green to reddish-purple on the neck.",
+   "key_sha256": "e86609c0336cda1822be777d0ae717feafe25e2ab49b7e9b3562e237a5faae6c",
+   "note": "\"Uniformly pale grey… few differences being […]\" and \"dark bluish-grey […]\". Leaving out the wing bars is allowed.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: two very distinct black bars cross the wing, the “croup” is white, and white feathers under the wing are very conspicuous in flight.",
+   "key_sha256": "1da47801dd3ea3fc56df89f9d06f9d37148815537913d2152c382eccdd9f48ad",
+   "note": "The 1899 book has \"two very distinct black bars cross the wing-coverts and the secondaries\", \"the croup is white\", and \"the axillaries and under wing-coverts are white—a very conspicuous distinction in flight\".",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book believed the truly wild bird is found only where there are caves or deep fissures. It has, the book adds, a marked objection to settling on trees.",
+   "key_sha256": "c1eb6b641cdffbece6bb7be4c917728aa086accc976e6f9ec4896cd419ce3274",
+   "note": "\"I believe, only to be found in a truly wild state in localities where caves or deep fissures exist\" and \"a marked objection to alighting on trees\", both from the 1899 book.",
+   "rests_on": [
+    "range1",
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wild birds live among rock formations and on cliff faces, and nest in crevices. What people build makes an excellent stand-in for cliffs, so rock doves are very common where people live.",
+   "key_sha256": "929dcb7fb4ea2e67a903d1d0867f9283ff06212fcd5ee371fcb5fa34a69ec8bf",
+   "note": "The line follows \"reside in rock […]\" and \"Human structures provide […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Relationship_to_humans/p2/s2"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says it is partial to grain, but “makes amends” by eating the roots of couch-grass, the seeds of various troublesome weeds, and snails in considerable quantities.",
+   "key_sha256": "9c04cccd8536cc380323967a1c15df59f5fff26948ab89e455f35bf412c875de",
+   "note": "The 1899 book (Saunders, p. 484) says \"partial to grain, but it makes amends by eating the roots of the couch-grass … seeds of various troublesome weeds, as well as considerable quantities of snails\". The year and kind of source match.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats both plants and animals but prefers plants, chiefly grains and fruit. It may sometimes take small animals without backbones, such as insect larvae or worms.",
+   "key_sha256": "f808918b1cb1552d40d247fcd5cb1ef2bfa96c02972b56164bb9a384995e14c0",
+   "note": "The grounds say \"omnivorous, but prefer […]\" and \"may sometimes consume […]\". The line keeps the hedges and only leaves out \"as a protein supplement\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "902a4308ea1184ed0435999219502c73523c993670b901f8c69700dc627928f4",
+   "note": "The sentence says \"Two white eggs […]\".",
+   "rests_on": [
+    "wp:Life_cycle/p4/s2"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 17–19 days",
+   "key_sha256": "da9a90ebe2800a4457de93fe69aef22ae50627e8d19a7d21c9d742793a8732f9",
+   "note": "The sentence says \"incubation … lasts 17 to […]\". The span and unit match, and \"sat on\" is a plain word for incubation.",
+   "rests_on": [
+    "wp:Life_cycle/p4/s2"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: in the British Islands it likes deep caverns best, and builds a slight nest on their ledges, sometimes as early as March.",
+   "key_sha256": "1f33b9c39517b851c9dead8d9e421bff1d12b3aeff1cb69544185ca48efc8a9c",
+   "note": "The 1899 book says \"In the British Islands the favourite resorts of the Rock-Dove are deep caverns, on the ledges of which a slight nest is constructed, sometimes as early as March\". The line matches, including the hedge \"sometimes\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sticks and straw make a flimsy platform for a nest, set under cover on a ledge.",
+   "key_sha256": "fa0343eb8388df2359b9cbe25a31f02ef8249ef53381cfcde4be197361ae7544",
+   "note": "The sentence says \"The nest is […]\".",
+   "rests_on": [
+    "wp:Life_cycle/p4/s1"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "care1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents sit on the eggs, and for a time both look after the young. In their first few days chicks get only “pigeon milk”, which both parents make in their crops.",
+   "key_sha256": "03c8be0422e42ca9ce65f79194567c29d1a8fe9471c63ffe91cce71d0ef3ae36",
+   "note": "The grounds say \"incubation, shared by […] … exclusively on crop milk\" and \"produced in the […]\".",
+   "rests_on": [
+    "wp:Life_cycle/p4/s2",
+    "wp:Life_cycle/p3/s2",
+    "wp:Life_cycle/p4/s4",
+    "wp:Life_cycle/p4/s5"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "flock",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Birds in a flock: 50–500 birds",
+   "key_sha256": "1876bb01fa1f05265b9ef886959b9a45ee1dbc223823d98ccb173c64f2059ceb",
+   "note": "The sentence gives the figure under hedges: \"often gregarious, living […])\". The bare label \"Birds in a flock: 50–500\" can be read as a fixed flock size, which the sentence does not say.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A startled pigeon in a flock takes off with a loud clap, the cue for the others to fly. The faster it beats its wings, the louder the noise, and so the bigger the danger it signals.",
+   "key_sha256": "04d0c67e0e81b0411f3506149c14a9b3578c6efd627475b5aa879baedc990d66",
+   "note": "The grounds say \"when disturbed a […]\" and \"noise … increases the faster […]\". The line's \"signals\" keeps that this is the danger the bird perceives.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call is a soft coo that wavers slightly. At the sight of a predator it gives an alarm call like a grunt.",
+   "key_sha256": "1ca7ac0347dc1089573c677853d0d46e7c0a4e858ea7a08aa55763ee198068bc",
+   "note": "The grounds say \"a soft, slightly […]\" and \"The alarm call […]\"; the line matches both.",
+   "rests_on": [
+    "wp:Vocalisations/p1/s1",
+    "wp:Vocalisations/p1/s5"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "map5w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "the book has the bird “very local” there; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole",
+   "key_sha256": "bb0d6570f1e0555a4e724e8ea0456f8ba7a2c468df16f08e4b400ef620f0d52b",
+   "note": "The book's words \"in Scandinavia it is very local\" carry the first part. The ruling of 7 Dec 2026 on filling Norway (main part) and Sweden is not given in the grounds or the instructions, so it cannot be checked.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Scotland and Wales are filled whole, though the book speaks of their coasts, and India whole for its “Northern India”. Norway’s main part and Sweden stand for “Scandinavia”. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "b4634a99ed44c416881f24a6d2fb6097163cf9a0cc65e92597d22e0744d7fb5f",
+   "note": "The fills of Scotland, Wales, India, Norway (main part) and Sweden match the legend and \"Lives:\" list, and the grounds do show a \"Named in the book, not drawn\" list. The grounds never show a part titled \"About this map\", so the line's name for where that list stands is not carried.",
+   "rests_on": [
+    "range3",
+    "range2",
+    "range6",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By nature it is a resident of North Africa and of Europe’s south and west, with a range that reaches into South Asia, and of nowhere else. From 1603 on, European ships took it to most other parts of the world.",
+   "key_sha256": "5b07f1c8330305dc55fd7ccc995841a01544f747f3702f4a29b8521fdbfca1a6",
+   "note": "\"restricted to a […]\" carries \"nowhere else\", and \"introduced into most […]\" carries the second sentence.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In many places the wild form is endangered. Its nominate subspecies holds on most notably in Scotland’s far north and west, above all in the Outer Hebrides.",
+   "key_sha256": "ece0fc5859c6bfb84b71fd805d3c00c81b42977e6613dc48e49c9d51fadc770e",
+   "note": "\"endangered in many […]\" matches the line.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Counting wild and feral birds together, Europe alone is estimated to hold 17 to 28 million, and the whole world up to 120 million.",
+   "key_sha256": "f2522f7b31b6a9dba708e7a194095535443abb4eadbb12b0ec55dd39b3f138a6",
+   "note": "\"an estimated population […]\" keeps the hedges \"estimated\" and \"up to\".",
+   "rests_on": [
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "life-wild",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Life span, wild: 3–5 years",
+   "key_sha256": "5b9bf7d914a4bd239d09bda809d88751f7e3f7c4848c2cc7d25255540bab5106",
+   "note": "\"ranges from 3 […]\" gives the same span, unit and setting.",
+   "rests_on": [
+    "wp:Life_cycle/p5/s1"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "life-kept",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Life span, in captivity: 15 years",
+   "key_sha256": "c84208631f17394e0ce1e293db2920e00c4c9624d3bbae2f40d61cba6d965d0c",
+   "note": "\"to 15 years […]\" gives the figure as stated. The source adds that longer-lived specimens were reported, which the line may leave out.",
+   "rests_on": [
+    "wp:Life_cycle/p5/s1"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says wild and tame pigeons alike have been seen to settle on the water like gulls and drink while floating downstream.",
+   "key_sha256": "88186dcb6297375f692855f0457d1b50324235ec048a51edbf9e99e036acabb7",
+   "note": "The 1899 Saunders manual says \"both wild and tame Pigeons have been seen to settle on the water like Gulls and drink whilst floating down stream\"; the book's kind and year are right.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When a rock dove stamps its feet, one particular foot goes first. That shows the birds are “footed”, much as people favour one hand.",
+   "key_sha256": "dbe2769ecd5dc3b0547a1ab5efffa676012f9ac273d9270a9e45d2f172491ba3",
+   "note": "\"Foot stamping is […]\" matches the line.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s5"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Tunisia, one population has made its home inside a deep well.",
+   "key_sha256": "415c55f039af898eb8b78184f387713788533ea8cb7ee6b5f8f34770f336d316",
+   "note": "The ground says 'a population living […]'. The line says the same and adds nothing.",
+   "rests_on": [
+    "wp:Relationship_to_humans/p2/s8"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Rock dove” is the official English name: the International Ornithological Congress gives it as the standard. Other names for the bird are rock pigeon and common pigeon.",
+   "key_sha256": "5e12b604bb8924aef99d43650bd92114d1a39a6e523bc06c46238a4f1ca615b5",
+   "note": "The grounds give 'The official standard […]' and 'also known as […]'.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a German naturalist, formally described the bird in 1789 and coined its name, Columba livia.",
+   "key_sha256": "878010f5a26036b339f0f6916e9f10a44ba329c153ece3130725b246563da1d7",
+   "note": "The grounds give 'formally described in […]'.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s1",
+    "wp:Taxonomy_and_systematics/p2/s2"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both are measures of adult birds of the nominate subspecies.",
+   "key_sha256": "1cbeb04ec6612f7342c36166cb9958d1cc0073a5a5efaca36f659ef7479666e5",
+   "note": "The ground says 'The adult of […] wingspan'. Both figures are of adults of the nominate subspecies.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Channel Islands—this species is little known; while it is very local in Devonshire, and only a few frequent the cliffs of Cornwall”, and the map does not draw it: the book says only that the bird is little known in the Channel Islands; Devonshire and Cornwall are names no area of the map’s set has.",
+   "key_sha256": "1649a5c6a1dd4562dd5bf39bed13ea7d3f6a63c9454b07df445eb1b7ca82ecd2",
+   "note": "The book says the species is 'little known' in the Channel Islands, 'very local in Devonshire' and that 'only a few frequent the cliffs of Cornwall'. The note reports this rightly. The map's set of names is not among the grounds, so I could not check that Devonshire and Cornwall are absent from it.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to one spot in Cumberland”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "8debe9a85e7003474e80ff99e843f57ff814a2d958a1fab48804f616e78fbee9",
+   "note": "The book names 'one spot in Cumberland', a county name. The map's set is not among the grounds, so I could not check that it lacks the name.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “near Flamborough Head”, and the map does not draw it: a headland; no area of the map’s set has that name.",
+   "key_sha256": "39419d0d77b38779193e45940cca85247388498a0582570d6db72e68d62341b3",
+   "note": "The book says 'found near Flamborough Head', which is a headland. Not drawing it is correct; the map's set is not among the grounds to check the name against.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “in the Shetlands and Orkneys, as well as in the Hebrides”, and the map does not draw it: no area of the map’s set has these names; the islands lie in Scotland, which is filled.",
+   "key_sha256": "5cc7f555f6bf574b05f1425122e5b1888f270c04bf6e719a81131d4bbe097ca9",
+   "note": "The book names 'the Shetlands and Orkneys, as well as in the Hebrides' as places with a 'doo-cave'. The grounds do not show that these islands lie in Scotland, nor that the page fills Scotland. The book's 'coast of Scotland ... widely distributed' hints at Scotland but does not carry the note's claim.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “the Pyrenees and the various ranges of Spain and Italy”, and the map does not draw it: ranges of mountains, which the map does not draw; Spain and Italy themselves lie in Europe, which is filled.",
+   "key_sha256": "718ce088041b282d794c2abbd5e34ecf33746694e076a35a093bac1faa9a1efb",
+   "note": "The book names 'the Pyrenees and the various ranges of Spain and Italy'. The grounds do not show that the page fills Europe, nor that Spain and Italy are not areas of the map's set. If they are, the note's reason ('lie in Europe, which is filled') would be wrong.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the coasts and rocky islands in the west of the Mediterranean”, and the map does not draw it: coasts and islands of a sea, told by a direction; no area of the map’s set has that name.",
+   "key_sha256": "37393bc3e9150c6d255f5637377c4ec4d62be6d70aa8941f62eb10cb2f4eab4f",
+   "note": "The book's 'coasts and rocky islands in the west of the Mediterranean' are coasts and islands of a sea, told by a direction. The book speaks of them only for the white band on the croup, so not drawing them is correct.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Jordan valley”, and the map does not draw it: the valley of a river; the map draws no river.",
+   "key_sha256": "ddefad4950881bdfad1beb05b2cfd5d63f5742ab89f5c30defc265a3686f9994",
+   "note": "The book names \"the Jordan valley\" only as the source of grey-rumped specimens. It is a river valley, and the page's rule fills no river, so leaving it undrawn is right.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “Baluchistan”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "5ef38e00edef2a077abfebc0736b003c1060986a382084471b77d94854e6fbb9",
+   "note": "The book does name \"Baluchistan\", and the map lists it as named but not drawn. The names of the map's set are not among the grounds, so I cannot confirm that no area has that name.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899. They cover all Europe, though the book calls the bird decidedly uncommon in most of it and the line below has only the south and west. They leave out North Africa, and of South Asia they hold only Afghanistan, India, and Jammu and Kashmir.",
+   "key_sha256": "03ff207fa3db41f19ef1c647888ad3bfcea6f725d9356eaaf451008371c0f2bb",
+   "note": "The map lists \"Europe\" under Lives, from Saunders 1899: \"in the rest of Europe it is decidedly uncommon\". Wikipedia's line has \"western and southern […]\". The map has no North African land except the Canaries, and Afghanistan, India, and Jammu and Kashmir are its only South Asian fills.",
+   "rests_on": [
+    "range3",
+    "range2",
+    "range4",
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "range5",
+    "range6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "note-11",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some birds have been reported to live longer.",
+   "key_sha256": "3a5836105a1a5fd6393e39f3c22895805432f00cff1bb951d350221482233ad7",
+   "note": "The sentence says \"though longer-lived […]\".",
+   "rests_on": [
+    "wp:Life_cycle/p5/s1",
+    "wp:Life_cycle/p5/s1"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Along the coast of Scotland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "435836134441a5afa580335d4535e72087004051ef95864e71e946327aca71ef",
+   "note": "\"Along the coast of Scotland ... the wild Rock-Dove is widely distributed\" says the bird is found there. The book means only the coast, which the rule allows.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “along the coast of Wales and to one spot in Cumberland, as well as to the Isle of Man”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0a2d323e0bbee22eb531300c48571fcf2978a7e204079d4a7f286f26021e1b2a",
+   "note": "\"It can be traced along the coast of Wales\" says the bird is found there. The book means only the coast, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Isle of Man” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “along the coast of Wales and to one spot in Cumberland, as well as to the Isle of Man”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2ab4f73aa74bf01331ab8ad6525f65f5b92c8743feccc6c252993d52a9f16c21",
+   "note": "\"It can be traced ... to the Isle of Man\" says the bird is found there.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Ireland, especially among the rugged wave-hollowed cliffs facing the Atlantic, the Rock-Dove is abundant”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "77ee84f4a4a5af327c4fb5658c621fb17418fb6098d06ad879a4d819e78bd0bb",
+   "note": "\"In Ireland ... the Rock-Dove is abundant\" says the bird is found there. The book means especially the Atlantic cliffs, which the rule allows.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Faroe Islands” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In the Færoes this species is plentiful”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3a47b74899484d081e642998eabebca469c7e202d621f7a0b893529f459a296f",
+   "note": "\"In the Færoes this species is plentiful\" uses an older spelling of Faroe Islands and says the bird is found there.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Scandinavia it is very local”. The legend’s word rests on: the book has the bird “very local” there; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b009a30075fee34b09e66844cf3638fe8b93472c270c2c43c091ca8d1990c83d",
+   "note": "\"in Scandinavia it is very local\" still says the bird is found there, though only in places. The ruling of 7 Dec 2026 fills the main part of Norway whole for \"Scandinavia\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Scandinavia it is very local”. The legend’s word rests on: the book has the bird “very local” there; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "281837d25129f6f23b68a3a40fc90fb27ec08c4a8d565828d8eb5877b4051a13",
+   "note": "The book says \"in Scandinavia it is very local\", so the bird is found there. The 7 Dec 2026 ruling fills Sweden whole for the book's \"Scandinavia\", though 'very local' means only parts of it.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “in the rest of Europe it is decidedly uncommon”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3d502c3e0a65cb3396cc284e79928c58ab555deb63a931a12d19930bd3b49c8a",
+   "note": "\"In the rest of Europe it is decidedly uncommon\" in a manual of British birds is set against the Færoes, Scandinavia and, by implication, Britain. Filling the whole continent takes in lands such as the United Kingdom, Ireland and Iceland, which the words may not mean to cover.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canary Islands” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Individuals from the Canaries”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f4d04cc0a3dd82f593e4e5971167c226d2f1a394f33656f99353c9571622d214",
+   "note": "\"Individuals from the Canaries ... have generally a distinct band of white on the croup\" names birds from the Canaries, so the bird is found there. 'Canaries' is the short name of the Canary Islands, though the sentence is mainly about plumage.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Afghanistan” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Afghanistan, Northern India and Kashmir”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ad448fc1d8f8d41ed06f541b228f1d788cdf3125c8ff3150abaad1e47f89f57a",
+   "note": "\"Birds identical with our own have, however, been obtained in Baluchistan, Afghanistan\" says the bird is found in Afghanistan.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Afghanistan, Northern India and Kashmir”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8e06fe93711803d2e88cf67077ba0e10ad2541106000414ba0e47d87e82c2075",
+   "note": "The bird \"obtained in ... Northern India\" means only part of India; under the rule the whole area is still filled.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Jammu and Kashmir” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Afghanistan, Northern India and Kashmir”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c73db1b8113095dd421150c3cbc434edf435d5fc52e22965ff2bb524983e445c",
+   "note": "The book's \"Kashmir\" may not match the map's \"Jammu and Kashmir\", and the area may hold Jammu, which the word does not name. The book also sets apart \"about Gilgit and eastward\" (C. rupestris), which may overlap the area.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "7115adfe371df54c247f0b71cc860a85c757ba89bd9e429ddb55c7555d64b8dc",
+   "note": "The sentence says only \"a least-concern […]\" and gives no other status or any year.",
+   "rests_on": [
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The pigeon’s wild ancestor",
+   "key_sha256": "d2e7549d7ac634378515c2de3f01de96252f65af20fa9bf4d8ca6d22ae918322",
+   "note": "Grounds: \"the rock dove […] domestic pigeon ... is descended from […]\". These carry 'the pigeon's wild ancestor'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Domestication/p1/s1",
+    "wp:Domestication/p1/s2",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "wp:Domestication/p2/s1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "aad8be679bb78f45d601aaa57f7c9ddd2855cf7bfb1c38836362251d64132839",
+   "note": "\"30 to 35 cm ... long\" is the length shown in the row. The source says this of the adult of […], and the label leaves that out without claiming more.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "0279a2d4b93ebb9c52e6912925e440a8379ad41ead96541329d1b8553b997da9",
+   "note": "\"a 62 to […] ... wingspan\" is the span of the spread wings, as the row's name says.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3e49ca3988ae6630acfa04a1e669b9d0cf5852d62d6665693f93d3c197bda0fa",
+   "note": "The title stands over the length (30–35 cm), wingspan (62–68 cm), weight (238–380 g) and plumage descriptions, all of which are size and look. It claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:lead/p2/s1",
+    "wp:Description/p3/s1",
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "5b3d1f8e4e223fb66ef6efcc614be421d98c5db103378bdd6d499e4ccbff3e94",
+   "note": "The quoted words come from Howard Saunders, An Illustrated Manual of British Birds, 1899, p. 484. That is a book of 1899, as the label says.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the label introduces exactly that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "8fb63285c35c0d0ff3ad8af98fcb6da3072883dc7fb8e53e8ac966f4e01a23ca",
+   "note": "The title stands over flocking (50 to 500 birds), the clapping take-off that warns the flock, and the coo and grunt-like alarm call. These are behaviour and voice.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Vocalisations/p1/s1",
+    "wp:Vocalisations/p1/s5"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "e0f4aa4a8fa7f30a05a2eff01bb4fe463a376e0df79bcced8a5da6ecc309d837",
+   "note": "The title stands over the IUCN status (least concern), the wild type being endangered in many […] population estimates, and the lifespan of 3–5 years wild and 15 years captive. These fit conservation and life span.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Description/p1/s3",
+    "wp:lead/p3/s3",
+    "wp:Life_cycle/p5/s1",
+    "wp:Life_cycle/p5/s1"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "flock",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Often in flocks of: 50–500 birds",
+   "key_sha256": "8c13cc9f34f08e77334d2d6738340e7249da319a78e87ebbbe7d7802739cb05b",
+   "note": "The source says \"often gregarious, living […]\". The line keeps the hedge \"often\" and the span, and leaving out \"dependent on the […]\" is an allowed omission.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "map5w",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "the book’s own words are “in Scandinavia it is very local”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole",
+   "key_sha256": "c53ff8c3563d929af5e93c141e1c85a04202748e1a672d66925206b53ddbea77",
+   "note": "The book's words \"in Scandinavia it is very local\" are quoted rightly. The grounds do not show the ruling of 7 Dec 2026; I judged it as the item names it.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Scotland and Wales are filled whole, though the book speaks of their coasts; India whole for its “Northern India”; Spain and Italy, as their main parts, for their mountain ranges. Norway’s main part and Sweden stand for “Scandinavia”. Kashmir, named beside India, is not drawn.",
+   "key_sha256": "d15868df71f2326c545d6017e0b1875acc61aa3c079034306f6366a15736cffb",
+   "note": "This matches the legend: Scotland and Wales are filled whole for coastal words, India for \"Northern India\", Spain and Italy (main parts) for \"the various ranges\", and Norway (main part) and Sweden for \"Scandinavia\". Kashmir is listed under \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range3",
+    "range2",
+    "range6",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “in the Shetlands and Orkneys, as well as in the Hebrides”, and the map does not draw it: no area of the map’s set has these names.",
+   "key_sha256": "07e8cb1a65fd9f30cb7328101ec95117a0d3d46dd4c0ec852e287482fdd1614b",
+   "note": "The map's set of areas is not among the grounds, so I cannot check that no area bears the names Shetland, Orkney or Hebrides.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “in the rest of Europe it is decidedly uncommon”, and the map does not draw it: “the rest of Europe” is no single area of the map’s set, and a fill of the whole continent would take in lands that these words set apart.",
+   "key_sha256": "3fd5140b808efda1e8814cc54770c01b0f0791b6d0440bad0be74fe5c60c3854",
+   "note": "The words \"in the rest of Europe it is decidedly uncommon, except in mountainous regions\" set apart the Faroes, Scandinavia, Spain and Italy. A fill of the whole continent would therefore take in lands the words set apart.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “the Pyrenees”, and the map does not draw it: a range of mountains, which the map does not draw.",
+   "key_sha256": "09cf83bcc93d77f9955c145ffc37eb2531d54fc4e9a5c667d10559d24ceba1b1",
+   "note": "\"the Pyrenees\" names a range of mountains, and the page's rule says a range of mountains is not filled.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “Baluchistan”, and the map does not draw it: the map’s set of areas has none of that name.",
+   "key_sha256": "6d7beab33b0f438689abb2542b0f670f00b062da0771056f2cbb59bd1020f532",
+   "note": "The map's set is not given in the grounds, so I cannot check that no area named Baluchistan is in it.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "note-11",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “Kashmir”, and the map does not draw it: the map’s area of this name, Jammu and Kashmir, holds more land than the book’s word names.",
+   "key_sha256": "84f2f2588587644bc5fa47cfd3913f50ce01ad6976be2b1efda8a9a4077acbac",
+   "note": "The grounds do not show that the map's set has an area \"Jammu and Kashmir\". The book's word is only \"Kashmir\", so I cannot check how much more land that area holds.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "note-12",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899. The rest of Europe, where the book calls the bird decidedly uncommon, is left plain. North Africa, named in the line below, is not drawn, and of South Asia only the book’s Afghanistan and India are.",
+   "key_sha256": "b44e9a9316a47f950c91aa387f3c0805fd4c5b2eb0faf590f03b5278894286c1",
+   "note": "The book is of 1899, and \"the rest of Europe\" is listed as not drawn. No North African area is among the fills (the Canary Islands are named by the book itself), and of South Asia only Afghanistan and India are filled.",
+   "rests_on": [
+    "range3",
+    "range2",
+    "range4",
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "range5",
+    "range6",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Scandinavia it is very local”. The legend’s word rests on: the book’s own words are “in Scandinavia it is very local”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6c4d7b1d383f7d02f09cf15a17db3ae6aa943f55dabd968424fc569167ed910a",
+   "note": "The book says \"in Scandinavia it is very local\", which means the bird is found there. \"Scandinavia\" is not a name of Norway itself, so the fill rests on the named ruling of 7 Dec 2026 (\"the main part of Norway and Sweden are filled\"), and I judged by that ruling.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Scandinavia it is very local”. The legend’s word rests on: the book’s own words are “in Scandinavia it is very local”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5daa4e0de60b69b53036353ca07b87374abe94e407d9cfbdace3518fbfb35526",
+   "note": "The book says \"in Scandinavia it is very local\", so the bird is found there, though locally. The ruling of 7 Dec 2026 fills Sweden whole for \"Scandinavia\", and that the book means only parts of it is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the various ranges of Spain and Italy”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e5ee49ceb4a234b38f54049dc3d2e1c7b6c5cea5bc1bc8c668410277b609cbc9",
+   "note": "\"except in mountainous regions, such as ... the various ranges of Spain\" says the bird is found, and not uncommon, in Spain's mountains. The area named is Spain, not a range set as a limit, and that only part of Spain is meant is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Italy (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the various ranges of Spain and Italy”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e514f43f4b56e06a91d3a5625fc740eeaf2af5c7e0e5a3dcd10829421737f1a0",
+   "note": "\"the various ranges of Spain and Italy\" are named as places where the bird is found and is not uncommon. The book means only Italy's mountains, which is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "How big depends on how much food there is.",
+   "key_sha256": "04d233b3f567574f243b584506f8a7d7806edde31e64a0b9526112ac82c32253",
+   "note": "The sentence says flocks of 50 […] are \"dependent on the […]\", which the line gives in plainer words for the flock size.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Scotland and Wales are filled whole, though the book speaks of their coasts; India whole for its “Northern India”; Spain and Italy, as their main parts, for their mountain ranges. Norway’s main part and Sweden stand for “Scandinavia”. Baluchistan and Kashmir, named beside Afghanistan and India, are not drawn.",
+   "key_sha256": "1adab71dfe5989d75ed7be5f4dbec198782c4b2be54fa4c62e78dc5d8dfeaa41",
+   "note": "The legend fills Scotland and Wales for \"Along the coast of Scotland\" and \"along the coast of Wales\", India for \"Northern India\", Spain and Italy (main parts) for \"the various ranges of Spain and Italy\", and Norway (main part) and Sweden for \"in Scandinavia it is very local\". Baluchistan and Kashmir stand under \"Named in the book, not drawn\", as the line says.",
+   "rests_on": [
+    "range3",
+    "range2",
+    "range6",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “in the Shetlands and Orkneys, as well as in the Hebrides”, and the map does not draw it: groups of islands; the map does not draw them by themselves.",
+   "key_sha256": "cdbcf64049999de85fc7c7beb2677bd0cff885fa0a6932047e7e8f8faa2d932e",
+   "note": "The book names \"in the Shetlands and Orkneys, as well as in the Hebrides\", which are groups of islands, and the map lists them as not drawn. The line claims nothing beyond that.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “Baluchistan”, and the map does not draw it: the first name of the book’s row of four; the map has no area to fill for it, and draws the two names after it.",
+   "key_sha256": "f7c9cd32f8f6901650af581503282b0fc925353aa3f5a01e850babbc264c4a36",
+   "note": "In \"Baluchistan, Afghanistan, Northern India and Kashmir\" Baluchistan is the first of four, and the next two (Afghanistan, India) are drawn per the legend. That the map's set has no area for Baluchistan is not shown in these grounds, though its listing as \"not drawn\" agrees.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "note-11",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “Kashmir”, and the map does not draw it: the last name of the book’s row of four; the map has no area for it alone, and the book goes on to set “about Gilgit and eastward” apart for another bird.",
+   "key_sha256": "72cd208b458cd65002c225d11004e1682a5fb153a6f2a6beb26952fcf597436b",
+   "note": "Kashmir is the last of the four, and the book goes on \"but about Gilgit and eastward the representative is C. rupestris\", which sets that part apart for another bird. That the map has no area for Kashmir alone agrees with its listing as not drawn.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "which",
+   "kind": "say",
+   "round": "606",
+   "verdict": "doubt",
+   "line": "Scotland and Wales are filled whole, though the book speaks of their coasts; India whole for its “Northern India”; Spain and Italy, as their main parts, for their mountain ranges. Norway’s main part and Sweden stand for “Scandinavia”. Baluchistan and Kashmir, named beside Afghanistan and India, are not drawn. Of the island of Ireland, Northern Ireland is left plain.",
+   "key_sha256": "68303587fffba09009f193bbd6fe9a08b3a5c3d5ff54c02ca7afafee9821ef6b",
+   "note": "Most of the line matches the map's grounds. Scotland and Wales are filled whole, though the book says 'Along the coast of Scotland' and 'along the coast of Wales'. 'Northern India' gives India, 'the various ranges of Spain and Italy' give Spain (main part) and Italy (main part), and 'Scandinavia' gives Norway (main part) and Sweden. Baluchistan and Kashmir are listed as 'Named in the book, not drawn'. But the grounds show only 'Ireland' filled and never name Northern Ireland, so they do not show whether 'Ireland' is the island or the state, nor that Northern Ireland is left plain.",
+   "rests_on": [
+    "range3",
+    "range2",
+    "range6",
+    "habitat1",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Columba livia",
+   "fact": "which",
+   "kind": "say",
+   "round": "607",
+   "verdict": "true",
+   "line": "Scotland and Wales are filled whole, though the book speaks of their coasts; India whole for its “Northern India”; Spain and Italy, as their main parts, for their mountain ranges. Norway’s main part and Sweden stand for “Scandinavia”. Baluchistan and Kashmir, named beside Afghanistan and India, are not drawn. For the book’s Ireland the map fills the area Ireland alone.",
+   "key_sha256": "39ad9eb50c2296b5da77cdf991a966857163f77b78182f26853db10c8f2e9d27",
+   "note": "The legend fills Scotland and Wales for the book's \"Along the coast of Scotland\" and \"along the coast of Wales\". It fills India for \"Northern India\", Spain and Italy (main parts) for \"the various ranges of Spain and Italy\", and Norway (main part) and Sweden for \"Scandinavia\". Baluchistan and Kashmir appear under \"Named in the book, not drawn\", and for the book's \"In Ireland\" only the area Ireland is filled, so each part of the line matches the map's own words.",
+   "rests_on": [
+    "range3",
+    "range2",
+    "range6",
+    "habitat1",
+    "range4"
+   ]
+  }
+ ]
+}

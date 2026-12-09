@@ -1,0 +1,1240 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Sturnia pagodarum",
+ "common": "Brahminy Starling",
+ "card": {
+  "id": 452,
+  "common": "Brahminy Starling",
+  "set": "promoAsia",
+  "points": 1.0,
+  "wingspan_cm": 31,
+  "egg_limit": 4.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "The scientific name of this omnivore refers to its habit of perching on pagodas.",
+  "power": "Discard up to 3 [wild]. For each, tuck 1 [card] from the deck behind this bird. If you discard at least 1 [wild], gain 1 [die] from the birdfeeder.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "legge1880-2",
+   "leaf": 49,
+   "page": "677",
+   "lines": [
+    [
+     49,
+     0
+    ],
+    [
+     49,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 49,
+     "page": "677",
+     "text_layer": "STURNIA PAGODARUM (THE BRAHMINY MYNA.)",
+     "text": "STURNIA PAGODARUM. (THE BRAHMINY MYNA.)",
+     "differences": [
+      {
+       "text_layer": "PAGODARUM (THE",
+       "scan": "PAGODARUM. (THE"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Brahminy Myna”, Sturnia pagodarum: the card’s bird under the name it has today",
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n48/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 50,
+   "page": "678",
+   "lines": [
+    [
+     50,
+     9
+    ],
+    [
+     50,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 50,
+     "page": "678",
+     "text_layer": "Distribution —This pretty bird is not very well known in Ceylon, being confined to the dry parts of the island, in which it issomewhat local.",
+     "text": "Distribution.—This pretty bird is not very well known in Ceylon, being confined to the dry parts of the island, in which it is somewhat local.",
+     "differences": [
+      {
+       "text_layer": "Distribution —This",
+       "scan": "Distribution.—This"
+      },
+      {
+       "text_layer": "issomewhat",
+       "scan": "is somewhat"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n49/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n49/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 50,
+   "page": "678",
+   "lines": [
+    [
+     50,
+     17
+    ],
+    [
+     50,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 50,
+     "page": "678",
+     "text_layer": "I am not aware that it inhabits the interior, as I have never met with it many miles from the sea-shore.",
+     "text": "I am not aware that it inhabits the interior, as I have never met with it many miles from the sea-shore.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n49/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n49/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 50,
+   "page": "678",
+   "lines": [
+    [
+     50,
+     20
+    ],
+    [
+     50,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 50,
+     "page": "678",
+     "text_layer": "It is, however, found in Ramisserum Island and on the coast of the Carnatic, in parts of which territory it is abundant; but Jerdon remarks that it is rare on the Malabar sea-board.",
+     "text": "It is, however, found in Ramisserum Island and on the coast of the Carnatic, in parts of which territory it is abundant; but Jerdon remarks that it is rare on the Malabar sea-board.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n49/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n49/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 50,
+   "page": "678",
+   "lines": [
+    [
+     50,
+     24
+    ],
+    [
+     50,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 50,
+     "page": "678",
+     "text_layer": "Its range extends far towards the north-west, for it is found in the Mount Aboo, Guzerat, and Sambhur-Lake districts, and has lately been procured at Trainhee in Sindh; in Kattiawar and about Kutch it is scarce.",
+     "text": "Its range extends far towards the north-west, for it is found in the Mount Aboo, Guzerat, and Sambhur-Lake districts, and has lately been procured at Trainhee in Sindh; in Kattiawar and about Kutch it is scarce.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n49/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n49/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range7",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 50,
+   "page": "678",
+   "lines": [
+    [
+     50,
+     32
+    ],
+    [
+     50,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 50,
+     "page": "678",
+     "text_layer": "In the lower regions of Nepal and Cashmere, and also in the lesser ranges of the latter province, it is likewise, according to Jerdon, found.",
+     "text": "In the lower regions of Nepal and Cashmere, and also in the lesser ranges of the latter province, it is likewise, according to Jerdon, found.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n49/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n49/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range8",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 50,
+   "page": "678",
+   "lines": [
+    [
+     50,
+     34
+    ],
+    [
+     50,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 50,
+     "page": "678",
+     "text_layer": "In Burmah it is replaced by S. bwmanica and S. nemoricola; but Jerdon states that it is found in Assam and Arrakan, whether correctly or not I am unable to say, as the above-mentioned species, together with S. malabarica, are the only members of the genus recorded in ‘Stray Feathers’ from that side of the bay.",
+     "text": "In Burmah it is replaced by S. burmanica and S. nemoricola; but Jerdon states that it is found in Assam and Arrakan, whether correctly or not I am unable to say, as the above-mentioned species, together with S. malabarica, are the only members of the genus recorded in ‘Stray Feathers’ from that side of the bay.",
+     "differences": [
+      {
+       "text_layer": "bwmanica",
+       "scan": "burmanica"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n49/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n49/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat5",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 50,
+   "page": "678",
+   "lines": [
+    [
+     50,
+     37
+    ],
+    [
+     50,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 50,
+     "page": "678",
+     "text_layer": "Habits—The Brahminy Myna frequents open bushy plains, bare fields, low scrubs, clearings in the jungle, &e.",
+     "text": "Habits.—The Brahminy Myna frequents open bushy plains, bare fields, low scrubs, clearings in the jungle, &c.",
+     "differences": [
+      {
+       "text_layer": "Habits—The",
+       "scan": "Habits.—The"
+      },
+      {
+       "text_layer": "&e.",
+       "scan": "&c."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n49/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n49/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 50,
+   "page": "678",
+   "lines": [
+    [
+     50,
+     38
+    ],
+    [
+     50,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 50,
+     "page": "678",
+     "text_layer": "It feeds on the ground, associating in moderately sized flocks, which alight on the tops of bushes or small trees when disturbed.",
+     "text": "It feeds on the ground, associating in moderately sized flocks, which alight on the tops of bushes or small trees when disturbed.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n49/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n49/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 50,
+   "page": "678",
+   "lines": [
+    [
+     50,
+     40
+    ],
+    [
+     50,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 50,
+     "page": "678",
+     "text_layer": "In Ceylon I never saw it in company with the Acridotheres about cattle; but in India it is said to have this habit.",
+     "text": "In Ceylon I never saw it in company with the Acridotheres about cattle; but in India it is said to have this habit.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n49/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n49/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 50,
+   "page": "678",
+   "lines": [
+    [
+     50,
+     42
+    ],
+    [
+     50,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 50,
+     "page": "678",
+     "text_layer": "I have found its food to consist chiefly of insects and Coleoptera of various kinds; but it also feeds on seeds, buds, and small fruits.",
+     "text": "I have found its food to consist chiefly of insects and Coleoptera of various kinds; but it also feeds on seeds, buds, and small fruits.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n49/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n49/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 50,
+   "page": "678",
+   "lines": [
+    [
+     50,
+     43
+    ],
+    [
+     50,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 50,
+     "page": "678",
+     "text_layer": "Its ordinary note is a rather mellow whistling call, which it utters both on the wing and when feeding in company.",
+     "text": "Its ordinary note is a rather mellow whistling call, which it utters both on the wing and when feeding in company.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n49/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n49/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 51,
+   "page": "679",
+   "lines": [
+    [
+     51,
+     1
+    ],
+    [
+     51,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 51,
+     "page": "679",
+     "text_layer": "Jerdon remarks that it has a variety of calls and a rather pleasing song, and that it is frequently caged and domesticated, imitating any other bird placed near it.",
+     "text": "Jerdon remarks that it has a variety of calls and a rather pleasing song, and that it is frequently caged and domesticated, imitating any other bird placed near it.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n50/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n50/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 51,
+   "page": "679",
+   "lines": [
+    [
+     51,
+     4
+    ],
+    [
+     51,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 51,
+     "page": "679",
+     "text_layer": "Nidification.—In the northern parts of Ceylon this Myna breeds in July and August, and nests, I am informed, in holes of trees; the same is the case in Northern India; but im Madras it is said by Jerdon to build about large buildings, pagodas, houses, &c., although some correspondents of Mr. Hume testify to its preferring trees to these latter situations.",
+     "text": "Nidification.—In the northern parts of Ceylon this Myna breeds in July and August, and nests, I am informed, in holes of trees; the same is the case in Northern India; but in Madras it is said by Jerdon to build about large buildings, pagodas, houses, &c., although some correspondents of Mr. Hume testify to its preferring trees to these latter situations.",
+     "differences": [
+      {
+       "text_layer": "but im Madras",
+       "scan": "but in Madras"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n50/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n50/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 51,
+   "page": "679",
+   "lines": [
+    [
+     51,
+     7
+    ],
+    [
+     51,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 51,
+     "page": "679",
+     "text_layer": "Mr. Blewitt, an experienced Indian oologist, has found the nest in mango-, tamarind-, and jamun-trees from May until July, and says that feathers, grass, and sometimes an odd piece of rag are loosely placed on the bottom of the hole for the eggs to repose on.",
+     "text": "Mr. Blewitt, an experienced Indian oologist, has found the nest in mango-, tamarind-, and jamun-trees from May until July, and says that feathers, grass, and sometimes an odd piece of rag are loosely placed on the bottom of the hole for the eggs to repose on.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n50/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n50/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size9",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 51,
+   "page": "679",
+   "lines": [
+    [
+     51,
+     11
+    ],
+    [
+     51,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 51,
+     "page": "679",
+     "text_layer": "they average in size, according to Mr. Hume, 0°97 inch in length by 0°75 inch in breadth.",
+     "text": "they average in size, according to Mr. Hume, 0·97 inch in length by 0·75 inch in breadth.",
+     "differences": [
+      {
+       "text_layer": "0°97 inch in length by 0°75",
+       "scan": "0·97 inch in length by 0·75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n50/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n50/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name8",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 49,
+   "page": "677",
+   "lines": [
+    [
+     49,
+     12
+    ],
+    [
+     49,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 49,
+     "page": "677",
+     "text_layer": "The Black-headed Myna, Jerdon, B. of India; The Pagoda Starling, Pagoda Myna (Kelaart). Popoya Maina, Hind. (Jerdon); Monghyr Pawi, Bengal.; Puhaia, Upper Provinces of India (Blyth); Martintro, Portuguese in Ceylon.",
+     "text": "The Black-headed Myna, Jerdon, B. of India; The Pagoda Starling, Pagoda Myna (Kelaart). Popoya Maina, Hind. (Jerdon); Monghyr Pawi, Bengal.; Puhaia, Upper Provinces of India (Blyth); Martintro, Portuguese in Ceylon.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n48/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n48/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size10",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 49,
+   "page": "677",
+   "lines": [
+    [
+     49,
+     15
+    ],
+    [
+     49,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 49,
+     "page": "677",
+     "text_layer": "Adult male and female. Length 8:0 to 83 inches; wing 4:1 to 4:3; tail 2:3 to 2°7; tarsus 1:05 to 1:2; middle toe and claw 1:1; bill to gape 1:05.",
+     "text": "Adult male and female. Length 8·0 to 8·3 inches; wing 4·1 to 4·3; tail 2·3 to 2·7; tarsus 1·05 to 1·2; middle toe and claw 1·1; bill to gape 1·05.",
+     "differences": [
+      {
+       "text_layer": "8:0 to 83",
+       "scan": "8·0 to 8·3"
+      },
+      {
+       "text_layer": "4:1 to 4:3",
+       "scan": "4·1 to 4·3"
+      },
+      {
+       "text_layer": "2:3 to 2°7",
+       "scan": "2·3 to 2·7"
+      },
+      {
+       "text_layer": "1:05 to 1:2",
+       "scan": "1·05 to 1·2"
+      },
+      {
+       "text_layer": "claw 1:1",
+       "scan": "claw 1·1"
+      },
+      {
+       "text_layer": "gape 1:05",
+       "scan": "gape 1·05"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n48/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n48/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range9",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 50,
+   "page": "678",
+   "lines": [
+    [
+     50,
+     19
+    ],
+    [
+     50,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 50,
+     "page": "678",
+     "text_layer": "On the mainland it is by no means restricted to maritime districts, occurrmg throughout the Indian peninsula, particularly where there are temples and other large buildings.",
+     "text": "On the mainland it is by no means restricted to maritime districts, occurring throughout the Indian peninsula, particularly where there are temples and other large buildings.",
+     "differences": [
+      {
+       "text_layer": "occurrmg",
+       "scan": "occurring"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n49/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n49/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range10",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 50,
+   "page": "678",
+   "lines": [
+    [
+     50,
+     30
+    ],
+    [
+     50,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 50,
+     "page": "678",
+     "text_layer": "In the N.W. Provinces it is a common resident, and to Lower Bengal it is a casual visitor at the end of the hot season, being, as Blyth says, often procurable from Calcutta bird-catchers.",
+     "text": "In the N.W. Provinces it is a common resident, and to Lower Bengal it is a casual visitor at the end of the hot season, being, as Blyth says, often procurable from Calcutta bird-catchers.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n49/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n49/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range2",
+     "habitat2",
+     "range4",
+     "habitat3",
+     "range7",
+     "range8",
+     "habitat5",
+     "food1",
+     "habits3",
+     "food2",
+     "food3",
+     "voice1",
+     "nest1",
+     "nest2",
+     "size9",
+     "name8",
+     "size10",
+     "range9",
+     "range10"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 49,
+   "parts": [
+    [
+     "Hein.i. p. 204",
+     "(1863); Holdsw."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 49,
+   "parts": [
+    [
+     "Feath. 1873, p.",
+     "Ball, Str."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 49,
+   "parts": [
+    "Feath. 1874, p. 419; Legge, Ibis, 1875, p. 398."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 49,
+   "parts": [
+    "Feath. 1877, p. 407; Ball, ibid. 1878, vii. p. 221."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 49,
+   "parts": [
+    [
+     "Birds, ii. p.",
+     "Ann. & Mag."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name6",
+   "leaf": 49,
+   "parts": [
+    "Hist. 1854, xiii. p. 217."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 49,
+   "parts": [
+    [
+     "Length 8:0 to",
+     "gape 1:05."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 49,
+   "parts": [
+    [
+     "Iris white or",
+     "claws yellow."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 49,
+   "parts": [
+    [
+     "Lores, head above,",
+     "with buff."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 49,
+   "parts": [
+    [
+     "Birds of the",
+     "so yellow."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 49,
+   "parts": [
+    [
+     "Mr. Ball gives",
+     "the N.W."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 49,
+   "parts": [
+    [
+     "Provinces have the",
+     "the N.W."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 49,
+   "parts": [
+    [
+     "Himalayas—wings 4-1 and",
+     "scarcely indicated."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 50,
+   "parts": [
+    [
+     "Sturnia malabariea, Gmelin",
+     "in Ceylon."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 50,
+   "parts": [
+    [
+     "It may be well,",
+     "4-1 inches."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name7",
+   "leaf": 50,
+   "parts": [
+    [
+     "The female is",
+     "less white."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 50,
+   "parts": [
+    [
+     "Layard found it",
+     "not uncommon."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 50,
+   "parts": [
+    [
+     "Kelaart mentions it",
+     "Kalmuni Lake."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 50,
+   "parts": [
+    [
+     "Thence southwards I",
+     "particular places."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 50,
+   "parts": [
+    "I found large flocks of it between Kirinde and Yala."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 50,
+   "parts": [
+    [
+     "Dr. Fairbank records",
+     "district; Messrs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 50,
+   "parts": [
+    [
+     "In his list of",
+     "adds Raipur."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 50,
+   "parts": [
+    [
+     "Provinces it is",
+     "Calcutta bird-catchers."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 50,
+   "parts": [
+    [
+     "They are wary",
+     "to bush."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 50,
+   "parts": [
+    [
+     "It has a strong",
+     "wing again."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits5",
+   "leaf": 50,
+   "parts": [
+    "It roosts in the foliage of low shady trees, retiring early."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 50,
+   "parts": [
+    [
+     "In Lower Bengal",
+     "among cattle"
+    ],
+    {
+     "leaf": 51,
+     "p": [
+      "in company with",
+      "other insects."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range2",
+  "habitat2",
+  "range4",
+  "habitat3",
+  "range7",
+  "range8",
+  "habitat5",
+  "food1",
+  "habits3",
+  "food2",
+  "food3",
+  "voice1",
+  "nest1",
+  "nest2",
+  "size9",
+  "name8",
+  "size10",
+  "range9",
+  "range10"
+ ]
+}

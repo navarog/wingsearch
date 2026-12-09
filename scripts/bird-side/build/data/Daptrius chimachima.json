@@ -1,0 +1,49 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Daptrius chimachima",
+ "common": "Yellow-Headed Caracara",
+ "card": {
+  "id": 708,
+  "common": "Yellow-Headed Caracara",
+  "set": "americas",
+  "points": 4.0,
+  "wingspan_cm": 85,
+  "egg_limit": 3.0,
+  "nest": "platform",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "The crested caracara feeds on both live prey and carrion.",
+  "power": "If there is an [invertebrate] or [rodent] in the birdfeeder immediately after another player resets it, cache 1 of that food from the supply on this bird.",
+  "color": "pink",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Daptrius chimachima.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 32,
+  "volumes_not_searched": 0,
+  "headings_found": 3,
+  "lines_to_read": 19,
+  "read_by_a_person": "The look names the bird's entries in two catalogues: Godman's Biologia Centrali-Americana (cu31924000110498, leaves 136 and 137, “1. Milvago chimachima.”: older names, a Latin description, “Hab. Panama … South America from Colombia to Paraguay”, and a few lines that it is a common hawk with the habits of Polyborus) and the Catalogue of the Birds in the British Museum, volume 1 (leaf 57, “7. Ibycter chimachima.”: older names). A catalogue's entry is no account. The other leaves carry headings of other birds of the genera Polyborus and Milvago (Sclater and Hudson's “309. MILVAGO CHIMANGO”, the Chimango). No account of the bird in a held book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

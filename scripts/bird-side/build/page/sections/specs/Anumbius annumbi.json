@@ -1,0 +1,760 @@
+{
+ "bird": "Anumbius annumbi",
+ "slug": "firewood-gatherer",
+ "name": "Firewood-Gatherer",
+ "sources": {
+  "wikipedia": "Firewood-gatherer",
+  "wikidata": "Q1082127"
+ },
+ "why": [
+  "The bird is named for the sticks it gathers, and both sources dwell on its nest: the article has a smallish bird with a very big nest, the book of 1888–89 tells how the sticks are carried and dropped. So the lead is the house of sticks, with the bird’s length set against its nest on one ruler; the page has no picture, because the packet names no figure of the book.",
+  "The book’s two measures of the bird are numbers of the packet and stand on a ruler beside the article’s length; its measures of the nest stay in its own feet and inches. The map is filled from the book’s list of three lands and, for one state of Brazil, from a sentence of the article. Days on the eggs and days to fledging share a ruler."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A house of sticks",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A smallish bird with a very big nest: a cylinder that it weaves out of thorny twigs.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "A book of 1888–89 says its best known name, Leñatero or “Firewood-Gatherer”, comes from the quantity of sticks it collects for building.",
+      "on": [
+       "voice1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The bird’s length",
+        "stat": {
+         "id": "len",
+         "fig": "18–20",
+         "unit": "cm",
+         "as": "18 to 20 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its nest’s height, usually",
+        "other": true,
+        "stat": {
+         "id": "nesth",
+         "fig": "110",
+         "unit": "cm",
+         "as": "usually up to 110 cm",
+         "on": [
+          "wp:Breeding/p1/s4"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "Its nest’s width, usually up to",
+        "other": true,
+        "stat": {
+         "id": "nestw",
+         "fig": "40",
+         "unit": "cm",
+         "as": "40 cm",
+         "on": [
+          "wp:Breeding/p1/s4"
+         ]
+        }
+       }
+      ],
+      "note": "Some known nests are double that size."
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It builds with large sticks and drops a great many: often, a book of 1888–89 says, as much fallen material lies under the tree as would fill a barrow.",
+      "on": [
+       "nest11"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A book of 1888–89 has the nest resting aslant among the branches, and gives its size in feet and inches:",
+      "on": [
+       "size3"
+      ]
+     },
+     "more": {
+      "id": "lead3q",
+      "quote": "size3",
+      "from": "about two feet in depth",
+      "to": "ten to twelve inches in diameter"
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "27–45",
+        "unit": "g",
+        "as": "27 to 45 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Whole length, in a book of 1888–89",
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       },
+       {
+        "label": "Wing, in a book of 1888–89",
+        "other": true,
+        "stat": {
+         "id": "wing-book",
+         "number": "number2"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Among the ovenbirds, its family, it is an unusual one: it looks somewhat like a pipit.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Male and female share one plumage. Grown birds have a dull brown back, a crown with narrow blackish streaks, a wide whitish stripe over the eye, and a white throat with black speckles in a line at its side.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s7",
+       "wp:Description/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in open landscapes of many kinds: savanna and scrub, pastures and farm fields, grasslands (some of them wet for part of the year), the rims of open woods, and clumps of trees close to farmhouses.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "A book of 1888–89 calls it utterly unconcerned by the presence of people: a tree to its liking may stand close to a house, or much exposed to the winds.",
+      "on": [
+       "habits2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "Often the nest sits in plain view: in a lone tree, on a utility pole’s crossbar, on some other exposed support. Usually it is at most 4 m above the ground, though one can be as much as 24 m up.",
+      "on": [
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "hab3b",
+      "say": "A book of 1888–89 says it builds in an isolated tree in the open and prefers a dwarf tree with very scanty foliage: small twigs and leaves that stick out hinder it as it carries sticks up.",
+      "on": [
+       "nest10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food2",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, the word of a book of 1888–89; “seeds” is Wikipedia’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its food is arthropods, grown ones and larvae alike, and seeds.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "A book of 1888–89 says it feeds on the ground only, creeping about with its body carried level and searching intently for insects.",
+      "on": [
+       "food2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Usually a pair looks for food together, sometimes a group, in which there may be nest helpers. Food is picked from the ground and off low plants.",
+      "on": [
+       "wp:Feeding/p1/s2",
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–5",
+        "unit": "eggs",
+        "as": "usually three to five eggs",
+        "on": [
+         "wp:Breeding/p1/s9"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "A book of 1888–89 says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest5",
+         "from": "five white eggs",
+         "to": "five white eggs"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Sitting on the eggs",
+        "stat": {
+         "id": "incub",
+         "fig": "16",
+         "unit": "days",
+         "as": "about 16 days",
+         "on": [
+          "wp:Breeding/p1/s10"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "From hatching to fledging",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "17–18",
+         "unit": "days",
+         "as": "about 17 or 18 days",
+         "on": [
+          "wp:Breeding/p1/s10"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The door is a hole near the nest’s top. A tunnel winds from it to the chamber, where the lining is soft: feathers, plant fibres and other soft stuff.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A book of 1888–89 has the entrance at the top, a crooked or spiral passage leading down, and the breeding-chamber at the lower end, lined with wool and soft grass.",
+      "on": [
+       "nest5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A book of 1888–89 says the eggs are white and vary considerably in shape: some are much more sharply pointed than others.",
+      "on": [
+       "nest5"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Breeding falls in the southern spring and summer, roughly from September to February, and there are often two broods in that time.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "All the year round, a book of 1888–89 says, the birds resort to the nest and its tree. There they sit perched a great deal and repeat at intervals a song or call of:",
+      "on": [
+       "nest1",
+       "voice2"
+      ]
+     },
+     "more": {
+      "id": "beh1q",
+      "quote": "voice2",
+      "from": "four or five loud ticking chirps",
+      "to": "a long trilling note"
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Often a pair sings a duet, both birds together.",
+      "on": [
+       "wp:Vocalization/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Sometimes, says a book of 1888–89, the young stay with their parents for three or four months; the whole family feeds in company and roosts together in the old nest.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "A book of 1888–89 says it pairs for life; by Wikipedia’s article, the bird is believed to be monogamous: to keep to one mate.",
+      "on": [
+       "habitat1",
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh4b",
+      "say": "Young birds of the season’s first brood often lend a hand when the nest for the second is built.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "ARG",
+       "URY",
+       "PRY"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "Argentina",
+       "to": "Paraguay"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "voice1",
+       "from": "Patagonia",
+       "to": "Patagonia"
+      },
+      "why": "the name of a region, not of a country; the book names it beside the Argentine country"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Each of the three lands in the book’s list is filled whole. Patagonia, which the book names beside the Argentine country, is a region and has no fill of its own.",
+    "on": [
+     "range1",
+     "voice1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "BR-RS",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Rio Grande do Sul"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Argentina, Uruguay and Paraguay are filled whole from a book of 1888–89, though the first lines below have the bird only in Argentina’s north, as far south as Río Negro Province, and in Paraguay’s centre and east. Patagonia, a region that the book names beside that country, has no fill of its own. Of Brazil only Rio Grande do Sul is filled, for a sentence of Wikipedia’s; Goiás and Minas Gerais, which the second line below names as the other end of the range there, are left plain. Bolivia, with one recent first record, is not filled.",
+    "of": [
+     "map1",
+     "nd1",
+     "mapw1",
+     "rng1",
+     "rng2",
+     "rng3",
+     "rng4"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Four countries have it: Uruguay, Paraguay, Brazil and Argentina. Wherever it lives, it stays all year.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Movement/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2",
+      "say": "It lives in essentially the whole of Uruguay and the centre and east of Paraguay; in Brazil from Minas Gerais and Goiás southward across Rio Grande do Sul; in northern Argentina from the provinces of Misiones and Formosa down to Río Negro Province.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Bolivia has a recent first record of the bird too.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng4",
+      "say": "A book of 1888–89 calls it common and very well known throughout the Argentine country and Patagonia, and in Uruguay and Paraguay too; in Argentina, it says, the bird is a resident.",
+      "on": [
+       "voice1",
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range is very large. Nobody knows how many there are, but the number is believed to be growing.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "No immediate threats to it have been found. Several protected areas have it; it is counted as anything from uncommon to common in places.",
+      "on": [
+       "wp:Status/p1/s3",
+       "wp:Status/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A book of 1888–89 tells how it fetches a stick from far afield, takes it up exactly by the middle and carries it like a balancing-pole. If one end hits a twig at the nest, the stick drops.",
+      "on": [
+       "nest3",
+       "nest11"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The bird is not discouraged, the book says: after a brief interview with its mate it flies cheerfully away to gather more wood.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Two or three nests are sometimes seen on one tree, says a book of 1888–89, and it adds that Azara says he has seen as many as six.",
+      "on": [
+       "nest9"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A book of 1888–89 has word from a Mr. Barrows at Concepcion of nests sometimes four feet long, of several nests sometimes joined together and all occupied at once, and of one nest used, in some cases, for several seasons running.",
+      "on": [
+       "size4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "A book of 1888–89 lists the names it goes by: Leñatero, the best known; Espinero, which the book gives in English as Thorn-bird; Tiru-riru, in imitation of its note; and Añumbi, the Guarani name.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A book of 1888–89 heads its account “Anumbius acuticaudatus”; Wikipedia’s article gives the scientific name as Anumbius annumbi. Its genus holds no other bird, and no subspecies of it are recognised.",
+      "on": [
+       "H:s",
+       "wp:lead/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "By its genes, its closest relative is the lark-like brushrunner; the two may be sister species.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It can be met from close to sea level up to 1,000 m.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "cut for length after the first build (59 statements, over 1,400 words on the face); Habitat keeps the kinds of land"
+  },
+  {
+   "say": "A grown bird’s forehead is dull rufous; a young bird has none of that colour there, and its streaks above are less distinct.",
+   "on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s14"
+   ],
+   "why": "cut for length after the first build; Size and look keeps what tells the bird at a glance"
+  },
+  {
+   "say": "More of the plumage: a pale rump, wings mostly dull brown, a tail whose middle pair of feathers is pointed while the others end in some white, a breast with blurry streaks, a pale buff belly, darker flanks; and the colours of eye, bill, legs and feet.",
+   "on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s12",
+    "wp:Description/p1/s13"
+   ],
+   "why": "a list of feathers is no line for a child of ten"
+  },
+  {
+   "say": "The article writes the song out twice, each time as someone’s quoted description, and gives a sharp call.",
+   "on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s2",
+    "wp:Vocalization/p1/s4"
+   ],
+   "why": "a song written out could stand only as a block of the article’s own words, and the page may show 39 of those at most, which the figures need; the three sentences also carry square brackets and inner quotation marks. The book’s description of the song stands on the page instead"
+  },
+  {
+   "say": "Wikidata has a “litter size” of 3.9.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "no whole number: by its look a mean, and the item does not say so; a page may not show it as a count. The article’s span and the book’s five eggs stand"
+  },
+  {
+   "say": "Wikidata has 16 days for the eggs.",
+   "on": [
+    "wd:P7770"
+   ],
+   "why": "its source is the Handbook of the Birds of the World, a work this site links and never copies; the article gives the same number with “about”, and that stands on the ruler"
+  },
+  {
+   "say": "Wikidata names a file with a map of the range.",
+   "on": [
+    "wd:P181"
+   ],
+   "why": "a file of someone else’s, and the statement names no source; nothing is read from a map of someone else’s"
+  },
+  {
+   "say": "The game card prints a wingspan of 30 cm, grassland as habitat, and invertebrates and seeds as food.",
+   "on": [],
+   "why": "of the card only the nest is shown on a page; no source in hand gives a wingspan, and a note in the sources says so"
+  },
+  {
+   "say": "The article says that a nest is sometimes used again.",
+   "on": [
+    "wp:Breeding/p1/s8"
+   ],
+   "why": "the fun fact from the book says the same of Concepcion (for several seasons running), with more to it"
+  },
+  {
+   "say": "Grazing, at least when moderate, does not drive it off, nor does other disturbance by people; presumably it gains to a degree when forest is cleared.",
+   "on": [
+    "wp:Status/p1/s5"
+   ],
+   "why": "cut for length after the first build; the sentence stands in the article inside quotation marks with square brackets, and is the least a child would repeat of Conservation"
+  },
+  {
+   "say": "The article places the bird in the subfamily Furnariinae.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the name of a rank, of no use to a child; the family is named under Size and look"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Firewood-gatherer”, the revision of 30 November 2026: no sentence gives one. Wikidata, item Q1082127, revision 2557975960: no wingspan. Sclater and Hudson, 1888–89, vol. 1, p. 189: the only measure of a wing is “wing 3·6”; no spread of the wings is given."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler (the bird’s length against its nest).",
+  "The book’s year: the packet cites volume 1 as 1888–89, so every line that names the book says “a book of 1888–89”.",
+  "Length: the article has 18 to 20 cm; the book’s whole length of 8·3 inches is 21.1 cm, a little above that span. Both are shown: the article’s on the lead’s ruler and again under Size and look, the book’s as a row of its own on that second ruler, named as the book’s. The article’s stands first, as the newer source for a figure of the living bird.",
+  "The wing: the book’s “wing 3·6” (9.1 cm) is the length of one wing, not a wingspan; its row is named “Wing”. No source in hand gives a wingspan (a note in the sources says so); the card’s 30 cm is not shown.",
+  "The nest’s size: three measures that do not agree, each shown as its source’s. The article: as a rule at most 110 cm high and 40 cm wide, with nests of twice the size known (the lead’s ruler; the article’s hedge stands before the height and governs the width too, so it is in the names of both rows). The book: about two feet in depth and ten to twelve inches in diameter, in the book’s own words (about 61 cm, and 25 to 30 cm: well under the article’s upper figures). Barrows at Concepcion, as the book reports him: sometimes four feet long with an average diameter of two feet (a fun fact; the diameter is left out). The feet and inches are not turned into centimetres on the page: those passages are no numbers of the packet.",
+  "The clutch: the article has three to five as the usual number; the book says five white eggs are laid; Wikidata’s 3.9 is a mean by its look and may not be shown. The article’s stands as the figure, with the book’s words under it.",
+  "Where it feeds: the article has it picking food from the ground and from low plants; the book says exclusively on the ground. Both are on the page, each as its source’s (food1b, food2).",
+  "A garbled word: the article’s sentence on foraging has “ll groups”, where a word seems to have lost its beginning (perhaps “small”). The page says “a group” and gives no size.",
+  "The pair: the book says it pairs for life; the article says only that people think it monogamous. Both stand in one line (beh4).",
+  "Arthropods: the article’s word for the food is kept without an explanation, since no source in hand gives one; the book’s line beside it says insects.",
+  "The map, the book’s fills (Sclater and Hudson, 1888–89; all “Lives”): Argentina, Uruguay and Paraguay, for the book’s list “Hab. Argentina, Uruguay, Paraguay.”, each filled whole. “Lives” and not “All year”: the book calls the bird a resident in Argentina only, and one legend word for the three lands is plainer; that it stays all year is said in the first line under the map, from the article.",
+  "Patagonia: the book has the bird throughout the Argentine country and Patagonia. Patagonia is a region with no area of its own in the map’s set, so it is listed as named and not drawn. Most of it lies inside the Argentina that is filled (the writer’s knowledge, not a source’s).",
+  "Argentina, the book against the article: the book has the bird throughout the country and in Patagonia; the article only in the north, as far down as the province of Río Negro. The set has no provinces of Argentina, the book’s fill of the whole land stands by the rule of names, and the line under the map says what the article says.",
+  "Brazil, between the rulings: the article names Brazil whole in its opening and, in its section on distribution, by three states that the set has: Goiás and Minas Gerais as the northern end, Rio Grande do Sul as the southern. By the rule of parts Brazil is filled in its named parts and not whole. Rio Grande do Sul is filled by the clause “end”: it joins Uruguay and Argentina on the map. Goiás and Minas Gerais are not filled: as an end of the range they would stand apart from every other fill (São Paulo, Paraná, Santa Catarina and Mato Grosso do Sul lie between, by the writer’s knowledge, and the sentence names none of them). So the map shows less of Brazil than the lines say, which is no fault by ruling B; the line under the map says it. A second reader doubted a first wording of that line which gave the reason itself (that the two states would stand apart on the map: the map’s reason, which no source carries); the line now says that the second line below names them as the other end of the range and that they are left plain.",
+  "Bolivia: the article’s opening has a recent first record there. One record is no place of the bird by the rule of names (a hedge), so Bolivia is not filled, and the line under the map says so.",
+  "Concepcion: the district where Barrows watched the bird is named in a fun fact as the book names it. The kept passage does not say in which land it lies, and the page does not either; it is no area of the map.",
+  "S3: one sentence of the article speaks of a status (the first of its Status section: the same status as Wikidata’s, no year). It is named in status_read.",
+  "The scientific name: the book’s heading has Anumbius acuticaudatus, the article Anumbius annumbi. No source in hand says how the two names relate, so the page gives each as its source’s and does not call one the older.",
+  "“The presence of man” in the book is told as “the presence of people”.",
+  "Food pictures: both pairs were read before (a beetle as a stand-in for “insects”, the grain for “seeds”); the page wants no new reading.",
+  "Length of the page: 56 statements and about 1,350 words on the face, above the 900 to 1,000 that a page with a map usually has. Nearly half the statements are the book’s, and each names the book and its two years; the line under the map has to name three lands left out and two filled wider than the article says. After the first build (59 statements, 1,435 words) three statements went to the candidates and a dozen lines were shortened."
+ ]
+}

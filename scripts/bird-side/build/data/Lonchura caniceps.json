@@ -1,0 +1,47 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Lonchura caniceps",
+ "common": "Grey-Headed Mannikin",
+ "card": {
+  "id": 295,
+  "common": "Grey-Headed Mannikin",
+  "set": "oceania",
+  "points": 2.0,
+  "wingspan_cm": 15,
+  "egg_limit": 3.0,
+  "nest": "wild",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "These birds use grass to build ball-shaped nests high in trees.",
+  "power": "Play a bird. Pay its normal food cost, but ignore 1 [egg] in its egg cost. If it has a “when played” or “game end” power, you may use it.",
+  "color": "yellow",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Lonchura caniceps.json",
+  "result": "a heading carries the species word under another genus: read the leaf",
+  "volumes_searched": 34,
+  "volumes_not_searched": 0,
+  "headings_found": 6,
+  "lines_to_read": 13,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, every leaf the look names. No heading is this bird’s. The species word stands under other genera in the British Museum’s Catalogue of Birds, a catalogue (a shrike, a warbler, a junco, a flycatcher, a barbet and a dove, vols. 3, 7, 12, 14, 19 and 21), and in lists of that Catalogue and of Gray’s Genera of Birds. Under “Genus MUNIA, Hodgson.” in Gould’s Handbook to the Birds of Australia (1865), vol. 1, leaf 442, stands the Yellow-rumped Finch, another bird. The bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

@@ -1,0 +1,1060 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have carried this bird out of Asia to many lands around the world, and its range is growing so fast that in 2000 a commission of the IUCN named it one of the hundred worst invasive species in the world. Only three birds are on that list.",
+   "key_sha256": "1745e52a7883542b4cb3c57a86cc02cd26c9488a9e8e1675ef97f0644b401bc1",
+   "note": "The grounds give 'introduced to many […]', native to Asia, 'increasing at such […]\"'. The line matches these.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a bird of open woodland that eats both plants and animals and has a strong instinct to hold a territory. To life in towns and cities it has adapted extremely well.",
+   "key_sha256": "2c020761ec5fc0aa60bdbe4003fae3d258ba3cbadd6ad6b1b1daf224c8977e17",
+   "note": "The grounds say 'An omnivorous open […]'. The line says the same in plainer words.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "len-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males’ average length: 23.82 cm",
+   "key_sha256": "6805b9b131094946becc127b449e2279e8654ced1d47b1f1be8598862dff77ff",
+   "note": "The grounds give male common mynas 'an average length […]'. The number, unit and the name 'average length' match.",
+   "rests_on": [
+    "wp:Characteristics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "len-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females’ average length: 22.97 cm",
+   "key_sha256": "ab5238075788d04cb15fde593bf218025be4f9645b10aec4683612abf94d795b",
+   "note": "The grounds give 'a females average […]'. The number, unit and name match.",
+   "rests_on": [
+    "wp:Characteristics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Canberra, 110 mynas were set free between 1968 and 1971. By 1991 the city had on average 15 of them to the square kilometre; just three years on, a second study put the average at 75 in the same area.",
+   "key_sha256": "4b922c07231573c194f0e1b2ad0777c6816c70a500f8d0d88f51744df6d3ef0a",
+   "note": "The grounds give '110 common mynas […]', 'By 1991… averaged 15 birds […]' and 'Only three years […]… of 75… in the same area'. All of it is carried.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p4/s2",
+    "wp:Distribution_and_habitat/p4/s3"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is readily told by its brown body, its black hood and, behind the eye, a yellow patch that is bare. The bill is bright yellow, and so are the legs; the tail has a white tip.",
+   "key_sha256": "32307d75299d48ed0b649edaccbe70b1dd8cdc68f6fc9ea99d133ac904764858",
+   "note": "The grounds give 'brown body, black […]' and 'a white tail tip'. The line adds nothing.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "wt-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males’ average weight: 109.8 g",
+   "key_sha256": "acf22831767370b16cfb217318372b251e27f8125b0c347af19e9f29d0112b99",
+   "note": "The grounds say 'males having an […]'. The figure, unit and 'average' match.",
+   "rests_on": [
+    "wp:Characteristics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "wt-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females’ weight: 120–138 g",
+   "key_sha256": "47c8b95e8e3a57552927300fd8fae5e8328d06556a7ed7e00fa48561d6bd3da6",
+   "note": "The grounds say 'females weighing from […]'. The span and unit match, and the line adds no hedge.",
+   "rests_on": [
+    "wp:Characteristics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka gives these measures of the island’s myna, grown male and female:",
+   "key_sha256": "4e5e3a46a2245a4d856a8abbf0ffc603110d5d03e1ee299a8814e4aae8dd3eb0",
+   "note": "The source is 'A History of the Birds of Ceylon, vol. 2, 1880', and Ceylon is Sri Lanka. 'ACRIDOTHERES MELANOSTERNUS (THE CEYLONESE MYNA)' and 'Adult male and female' carry 'the island's myna, grown male and female'.",
+   "rests_on": [
+    "size7",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "span",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives the spread of its wings as 0.378 metre (37.8 cm), from a study of the risk of birds colliding at a wind farm in India’s Western Ghats.",
+   "key_sha256": "03d930ec9a62dd3e0c281e1b99734aa2036a2a3fded76ddb1c7e274fcbc2cca3",
+   "note": "Wikidata gives 'wingspan: 0.378 metre', stated in 'Avian collision threat assessment at Bhambarwadi Wind Farm Plateau in northern Western Ghats, India'. The line's figure and its description of the source match; dropping 'northern' is only a leaving-out.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Open woodland, farmed land and the surroundings of people’s homes are where it is typically found, and it thrives in towns and suburbs. In the Himalayas it breeds from 0 up to 3,000 m.",
+   "key_sha256": "2a04e7ecc97cc006dd54c8f739e417c357c99826dce2cbe27714a4a6d5005fda",
+   "note": "Matches \"typically found in […]\" and \"breed at elevations […] … in the Himalayas\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its success in the cities of Sydney and Canberra likely goes back to its origins. Having evolved in India’s open woodlands, it is fitted in advance for places with tall upright structures and little or no plant cover on the ground: city streets are such places.",
+   "key_sha256": "dd81e17797b1758cf54b85ab2da25fb09de35b1002f9e3e48e422bc40d82d4f4",
+   "note": "Keeps the hedge \"likely\" and the claim \"pre-adapted to […]\". Leaving out the urban nature preserves is only an omission.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s1"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book found Sri Lanka’s myna exceedingly abundant on the island’s cultivated land, at home in the rice fields among cattle and buffaloes. It adds that the island’s bird was not so familiar about houses and in towns as the myna of India.",
+   "key_sha256": "f1883de448fbb52780bb5dc0d3a97eca6c92a0a8ff90cd9c0fe809f5fdaedd7c",
+   "note": "Legge's 1880 History of the Birds of Ceylon says \"exceedingly abundant in the cultivated portions of Ceylon\", \"taking up its abode in the native husbandman's paddy-field … attending on his cattle and buffaloes\", and \"has not the same familiar habits in dwelling about houses and in towns as its Indian ally\".",
+   "rests_on": [
+    "range3",
+    "food1",
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like most starlings it eats both animals and plants. Seeds, grain and fruits are among its foods, the nectar and petals of flowers, insects and grubs, earthworms, small mammals and reptiles, and the waste that people throw away.",
+   "key_sha256": "1bae46f676bfffb6afe1742defc345f72a0e062764e075f79e0b3fc6428e5cc9",
+   "note": "\"Like most starlings […]\", and every food named is in the source's list. Leaving out arachnids and crustaceans is only an omission.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on Sri Lanka’s birds lists flies drawn to cattle, the ticks that live on them, caterpillars and worms, and grubs scratched out of cattle dung.",
+   "key_sha256": "e7ff1500223ea8819639301b576648d50f726313d6b1fe3a8fbe485ea740a2b7",
+   "note": "Legge 1880 names \"flies attracted by the animals, ticks living on them\" and says the bird \"feeds on caterpillars and worms\" and \"scratches in the ordure of cattle for grubs\".",
+   "rests_on": [
+    "food1",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for insects among the grass, grasshoppers above all, and most of the many kinds of insect it eats are picked up from the ground. It also takes its chance with the insects that grazing cattle stir up, or a grass field set on fire.",
+   "key_sha256": "362490297437298317f8cac60972916eb5a039513c5dc31df4a631afc824709a",
+   "note": "Matches \"forages on the […]\" and \"opportunistic feeder on […]\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3",
+    "wp:Food_and_feeding/p1/s4",
+    "wp:Food_and_feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes mynas even wade into shallow water to catch fish. They take other birds’ eggs and young as prey, and near roads they may feed on animals killed by traffic.",
+   "key_sha256": "1e43eba196e91b942e88cba0933133ce1204d98e35cf5ee3711a199dbbdc1c53",
+   "note": "Keeps \"sometimes even wade […]\" and \"may also appear […]\", with the hedges intact.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s8",
+    "wp:Food_and_feeding/p1/s7",
+    "wp:Food_and_feeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch, normally: 4–6 eggs",
+   "key_sha256": "027f07e1e06a0b8092714a66a7c61cafe775a4c842f97b10654ba4253eb4b67a",
+   "note": "\"The normal clutch […]\": same span, and \"normally\" keeps the hedge.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sitting on the eggs: 17–18 days",
+   "key_sha256": "6ba8ef47de77caa859d0f3e966caa5f6d570bf96d2aa6f8c7e1962dded780af5",
+   "note": "\"The incubation period […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young in the nest: 22–24 days",
+   "key_sha256": "f463c99aa87f6ca605e62f0d9d9904e65ea46f813854254b2da6a623dcdc7325",
+   "note": "\"fledging period is […]\": same span, and \"young in the nest\" is a plain wording of the fledging period.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They build the nest in a hole of a tree or of a wall. Mynas also use nests made by woodpeckers and parakeets, and take easily to nest boxes.",
+   "key_sha256": "747b48c7cc7364bfba27ea59dd4e641e9b94d60172dcf9fe7a7b57c48a90319f",
+   "note": "Grounds say 'building their nest […]' and 'uses the nests […]'. The line keeps all of this and adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka says the island’s myna breeds from February until May, and often chooses a coconut palm that a woodpecker has hollowed out, where it makes a nest of grass, fibres and roots.",
+   "key_sha256": "7d4f3ffa230fa4de1c4e3b60527c5bd51db80aa1168049ffd9f804ec0f841e34",
+   "note": "Legge 1880, Birds of Ceylon, says 'breeds in Ceylon from February until May' and 'often choosing a cocoanut-palm which has been hollowed out by a Woodpecker … makes a nest of grass, fibres, and roots'. The hedge 'often' is kept.",
+   "rests_on": [
+    "nest1",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg measures 30.8 by 21.99 mm on average. An 1880 book gives Sri Lanka’s myna from three to five eggs: broad ovals of one colour, without spots, pale bluish or green.",
+   "key_sha256": "e8c64bc2001e7e064ed4107e191753df1e1c28fc3e5be03360540fe415efc36c",
+   "note": "'average size of […]' matches. The book's 'three to five', 'broad ovals', 'uniform, unspotted, pale bluish or ethereal green' are rendered faithfully in plainer words.",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "nest4",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "talk",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A singing myna often bobs its head, with its feathers fluffed. People keep mynas in cages for their singing and their “speaking”; an 1880 book on the birds of Sri Lanka calls the island’s myna a favourite cage bird, which people teach to speak.",
+   "key_sha256": "267de5703aec562838eda3f669ea02d8babcbd5824b4abf678f99f77a1b09c5d",
+   "note": "'often fluffs its […]' and 'popular as cage […]' match. The book's 'favourite caged bird with the natives, who teach it to speak' matches; 'people' for 'natives' is only plainer.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s3",
+    "voice2",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "roost",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mynas sleep together in roosts the whole year, by themselves or in flocks mixed with other birds such as crows, parakeets and cattle egrets. A roost may hold fewer than a hundred birds, or thousands. Before they sleep there, they all call at once.",
+   "key_sha256": "ab57afcd90cd95fc076de566a350b41a9be1a6f7b134d04446fd875a1eac67dd",
+   "note": "'roost communally throughout […]' matches. So do 'range from less […]' and 'vocalise in unison'.",
+   "rests_on": [
+    "wp:Roosting_behaviour/p1/s1",
+    "wp:Roosting_behaviour/p1/s2",
+    "wp:Vocalization/p1/s4"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "roostb",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka tells of one such roost, a large reed bed on the shore of a lake: little flocks came flying low and fast over the water from every side, and settled among the reeds with much chatter and squabbling.",
+   "key_sha256": "c87a409529964203910c6ef7cc85033bee57fc3652c0592654f33648afda44ba",
+   "note": "The book's 'on the shores of the Bolgodde Lake; here a large reed-bed … little flocks flying low and swiftly across the broad expanse of water, and settling down with much chattering, fighting, and squabbling in the tall and sheltering reeds' carries every part of the line.",
+   "rests_on": [
+    "habitat2",
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "pair",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One usually sees mynas in pairs, and a pair is believed to stay together for life. A breeding male will defend an area of up to 0.83 hectares. Where towns are crowded, males tend to defend only the space right around the nest.",
+   "key_sha256": "ea0110efd1b747f334078e4d849cd7dfd2bbef24c6cab11c089e59a15797a585",
+   "note": "'usually seen in pairs', 'believed to pair […]' and 'males in densely […]' all match, with the hedges kept.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Breeding/p1/s1",
+    "wp:Threat_to_native_birds/p1/s2"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sri Lanka is filled whole, though the book speaks of the island’s cultivated parts, and India whole, though the book speaks of its low country. Tenasserim, which the book names after Burmah, gets no fill of its own. Victoria and Mauritius are not filled: the book says people brought the bird to both. Nor is Australia, which the book names for the Indian bird’s way of living about houses.",
+   "key_sha256": "3b9c53fae9f9b9184444300496e7f6850e103623f987dc0ead548bdd2c248e6e",
+   "note": "The legend fills Sri Lanka from 'cultivated portions of Ceylon' and India and Myanmar from 'low country of the empire, extending into Burmah'. Tenasserim lies in Myanmar's fill without one of its own. Victoria and Mauritius are 'acclimatized' and 'introduced' and are not drawn, and Australia is named only for 'domestic propensities'; the map does not fill it.",
+   "rests_on": [
+    "range3",
+    "range5",
+    "range6",
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Asia is its home. The article lists its first home range: Iran, Afghanistan, Turkmenistan, Tajikistan and Uzbekistan; Pakistan, India, Sri Lanka, Bangladesh, Bhutan and Nepal; Myanmar, Malaysia, the peninsula of Thailand, Singapore and Indochina; China; and Japan, the mainland as well as the Ryukyu Islands.",
+   "key_sha256": "60da1f76c5ec306dbe92b9ad647b84abe5765e164a6280a04852c7554f7ba8f7",
+   "note": "Every land in the line stands in 'initial home range […]'. The line only reorders them.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have since taken it to many other lands, among them Australia, New Zealand, South Africa, Israel, Hawaii, Fiji and Mauritius.",
+   "key_sha256": "254efd424126f8125728842bbcdd01620cfbae4e680291905d2bb499cf593e09",
+   "note": "Australia, New Zealand, South Africa, Israel, Hawaii, Fiji and Mauritius all stand in 'has been introduced […] …'. 'Among them' marks the list as partial.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Australia got it between 1863 and 1872: first Victoria, where it was to keep insects down in Melbourne’s market gardens. An 1880 book already reports it at home on the housetops of Melbourne’s suburbs.",
+   "key_sha256": "0c7aaa0416907c54ff60d58b2406394b43da51348a80d44bd3a45862d1f363fb",
+   "note": "The article says it was 'first introduced […]'. Legge's 1880 book has it 'frequenting the villas in the suburbs and everywhere making itself at home upon the housetops' in Melbourne.",
+   "rests_on": [
+    "wp:Australia/p2/s1",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "rng4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Israel it began late in the 1990s, when a few mynas escaped or were let out of captivity in Tel-Aviv. Their numbers exploded: in a bird survey of 2024, only one other bird of Israel was observed more often.",
+   "key_sha256": "895d76cc0d894f04cff072ddb282dd9e652c646325a4ded5a49f1e95b7ae0eaf",
+   "note": "The grounds say 'in the late […]', its 'population had exploded […] 2024 birding survey it was 'the second most […]'. That matches 'only one other bird was observed more often'.",
+   "rests_on": [
+    "wp:Israel/p1/s1",
+    "wp:Israel/p1/s2"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The myna nests in hollows, and compared with the native birds that do the same it is extremely aggressive. That has let it push many of their breeding pairs out, so that they raise fewer young.",
+   "key_sha256": "9b6a4e9587aa7ff574662ff52d6c7246c4f51f79d9439b1309533e1c7fdf0147",
+   "note": "The grounds call it 'a hollow-nesting […] 'extremely aggressive' compared to native hollow-nesters. They say this let it 'displace many breeding […]'.",
+   "rests_on": [
+    "wp:Threat_to_native_birds/p1/s1",
+    "wp:Threat_to_native_birds/p1/s2",
+    "wp:Threat_to_native_birds/p2/s1"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Australia it has chased birds as big as galahs from their nests; in Hawaii many native birds lose out to it over food and places to nest.",
+   "key_sha256": "f3e4fbef8b09faf75ac51993f8cb7d09476106e150b2df30f22e53a90cf29a74",
+   "note": "The grounds say it can 'chase native birds […]' in Australia. In Hawaii it […]'.",
+   "rests_on": [
+    "wp:Threat_to_native_birds/p2/s2",
+    "wp:United_States/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To control it, people use cage traps, poison, shooting and devices that scare birds away. Whether killing works and is justified has been debated, and scientists have reached little agreement on how much the myna harms native species.",
+   "key_sha256": "a4a036fa0a05f98ffd3b976755b63e3cff6eb4e120c7458c5d925d10a6832108",
+   "note": "'Poison, shooting, cage […]'. The grounds also say 'effectiveness and ecological […]' and there is 'little […]'.",
+   "rests_on": [
+    "wp:Control/p1/s3",
+    "wp:Control/p4/s1",
+    "wp:Australia/p1/s6"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A myna’s nest holds twigs and roots, and rubbish too. The birds are known to have built with tin foil, tissue paper and the cast-off skin of a snake.",
+   "key_sha256": "b60a8746b398c14d9d41093bbfe66dfe8d6f33d392f7e5b2a5d8dfffe44d4293",
+   "note": "The grounds list 'twigs, roots, tow […]'; the line leaves out tow. They also say mynas 'have been […]'.",
+   "rests_on": [
+    "wp:Breeding/p2/s5",
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book tells of a nest in a hollow palm stem that was the cross beam of a swing at an orphan school. The children’s noisy play seemed not to trouble the birds in the least.",
+   "key_sha256": "86d5d0506814ce67d8fdc222ffd32c3e8b79a923f9c953bd4395a953e520c212",
+   "note": "Legge, 1880: 'a nest in the end of a hollow areca-palm which was the cross beam of a swing used by the children of the Orphan School'. He says the noise of their play was 'viewed by the birds with the utmost unconcern'.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When the French took it from Pondicherry in southern India to Mauritius during the 18th century, to keep insects in check, they even fined anyone who persecuted the bird.",
+   "key_sha256": "41c2ca7ea865e8ef78e4cd445e9119d1e70abc4b8dd51ced01df1b0ea80e3210",
+   "note": "'The French introduced […]'. Another sentence places 'Pondicherry in southern India'.",
+   "rests_on": [
+    "wp:Invasive_species/p1/s2",
+    "wp:Taxonomy/p2/s4"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name suits a hunter of grasshoppers: Acridotheres, the name of its genus, means “grasshopper hunter”. The second word, tristis, means “sad” or “gloomy” in Latin.",
+   "key_sha256": "497ed598e936ca8c016b13d3a5c6a73f900c39a0af00471a5b55b18f539a0ff0",
+   "note": "It forages 'especially for grasshoppers […]\"'. The grounds also say 'tristis is Latin […]\"'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3",
+    "wp:Etymology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is also called the Indian myna, and some spell the word mynah. In Singapore its local name is gembala kerbau, which means “buffalo shepherd”; a Sanskrit name for it says that it is fond of arguments, for its quarrelsome nature.",
+   "key_sha256": "005b1565dbbed51544c455ca9cc241ef9cd814a7a5dd1369a2ed398e3e78b9c6",
+   "note": "The grounds give 'Indian myna' and 'sometimes spelled mynah', and say it is 'locally […]\"' in Singapore. The Sanskrit name kalahapriyā means 'one who […] its quarrelsome nature.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:In_culture/p1/s1",
+    "wp:In_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka gives the island’s myna a heading of its own, “the Ceylonese Myna”, Acridotheres melanosternus: a race darker than the Indian bird, with black in the middle of the breast. Today it is one of the two subspecies of the common myna. The book has Gon kawada as a Sinhalese name for it, and Field-Myna as the Europeans’ name.",
+   "key_sha256": "6844f868bbfd9b7331b3d33514d068b7dd8b3827ec51b6251392330c100fca27",
+   "note": "Legge's heading reads 'ACRIDOTHERES MELANOSTERNUS. (THE CEYLONESE MYNA.)', and he describes it as darker, with black in the 'centre of the breast'. The article says 'Two subspecies are recognised' and calls melanosternus the Sri Lankan one; 'Gon kawada… Sinhalese' and 'Field-Myna of Europeans' also stand in the book.",
+   "rests_on": [
+    "H:s",
+    "range1",
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p2/s1",
+    "name4",
+    "name5"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males are the longer birds, though females are on average the heavier ones.",
+   "key_sha256": "c7c89abe9ff5a9b2fb636ea6c1d437870b3186fbc92915e4dcf9c67e4c68167c",
+   "note": "The sentence says 'Despite females on […]', giving 23.82 cm against 22.97 cm.",
+   "rests_on": [
+    "wp:Characteristics/p1/s2",
+    "wp:Characteristics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "For males the article gives an average, for females a span.",
+   "key_sha256": "efe2957807d9c7f83ae8ee6b2e38ecb218b93e2ecb5025fcf36e77fb253ece04",
+   "note": "The sentence gives males 'an average weight […]', which is an average for one sex and a span for the other.",
+   "rests_on": [
+    "wp:Characteristics/p1/s1",
+    "wp:Characteristics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A beetle stands for “insects”, cherries stand for “fruits”.",
+   "key_sha256": "fca9c994b74e2f9da2239953493fb965dc792008b2123f154722accd92a03dcf",
+   "note": "The words 'insects', 'grain' and 'fruits' come from the article's food sentence. The readers marked the scarab beetle and the cherries as 'stand-in', so these pictures stand for the words rather than show them.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “successfully acclimatized in Victoria, where it may be seen in Melbourne frequenting the villas in the suburbs and everywhere making itself at home upon the housetops. It has also been introduced, with the same result, into the Mauritius”, and the map does not draw it: the book says the bird was acclimatized in the one and introduced into the other: people brought it to both.",
+   "key_sha256": "58ac50c7fd20559dafa58499a7026158b1f10db530c54e18b440d0f516ec585b",
+   "note": "The book says 'successfully acclimatized in Victoria' and 'also been introduced, with the same result, into the Mauritius', which both mean the bird was brought there. The map's own description lists the passage as 'Named in the book, not drawn'.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map shows the home range only. Sri Lanka, India and Myanmar are filled from a book of 1880, the places marked “Wikipedia” from the article’s list of the first home range; Thailand is filled whole, though the article names its peninsula. Indochina, a region in that list, is not filled. The lands people brought the bird to are left plain: Australia with Victoria, New Zealand, South Africa, Israel, Hawaii, Fiji and Mauritius.",
+   "key_sha256": "76fb42e2963c66b280db9faf1340762fc96949eb25512a393e928f23d14eb429",
+   "note": "The map lists Sri Lanka, India and Myanmar (from the book) and the article's home-range lands, with 'Thailand' filled whole although the article says 'peninsular Thailand'. Indochina is not in the Lives list, and none of the lands the bird was introduced to are filled.",
+   "rests_on": [
+    "range3",
+    "range5",
+    "range6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Australia/p2/s1",
+    "range6",
+    "wp:Israel/p1/s1",
+    "wp:Israel/p1/s2",
+    "wp:Threat_to_native_birds/p2/s2",
+    "wp:United_States/p1/s1",
+    "wp:Invasive_species/p1/s2",
+    "wp:Taxonomy/p2/s4"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “exceedingly abundant in the cultivated portions of Ceylon”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7469efe9b0f7bf06a489354443c60d2cbba9ea650b698a27f593aac53d4ab81a",
+   "note": "'Ceylon' is the older name of Sri Lanka, and the book says the bird is 'exceedingly abundant' there. The book means only 'the cultivated portions', which the rule allows.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Its near ally in India is a very abundant bird and is scattered over all the low country of the empire, extending into Burmah”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0cd44cf3aac0ac270d8586efe01a4111638d861988d955d0cf6bdfaf454a3bb4",
+   "note": "The 'near ally in India' is the Indian bird A. tristis, which the book calls 'a very abundant bird… scattered over all the low country'. That places this species in India; the book means only the low country, which the rule allows.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Myanmar” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Its near ally in India is a very abundant bird and is scattered over all the low country of the empire, extending into Burmah”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3c6e1b85cf07f79766f8eb96f9fc3be1a1bd74045aec88cf607ea9d4ff11fc9a",
+   "note": "'extending into Burmah' says the bird's range reaches into Burma, an older name for Myanmar, so it is presence and not a bare limit. The book means only part of the land, which the rule allows.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Iran” and “Pakistan” are filled and listed under “Lives”, for these words of Wikipedia’s: “Iran, Pakistan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a2ec56fd7a2377951169e123ef833872acefb0c7f822a1a27549386bea1927f8",
+   "note": "The sentence names 'Iran, Pakistan' in the bird's 'initial home range', with no hedge on either.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Nepal”, “Bhutan” and “Bangladesh” are filled and listed under “Lives”, for these words of Wikipedia’s: “Nepal, Bhutan, Bangladesh”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e675f1fe0c9ebcfe513e9efb29a2e63b1b55c73e41facd4ea42d87dde9744846",
+   "note": "The sentence names \"Nepal, Bhutan, Bangladesh\" within the common myna's native \"initial home range\", with no hedge, so the Lives fill is carried.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Afghanistan”, “Uzbekistan”, “Tajikistan” and “Turkmenistan” are filled and listed under “Lives”, for these words of Wikipedia’s: “Afghanistan, Uzbekistan, Tajikistan, Turkmenistan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "d28abe7b7db8e74b047645ceb24781baa6727b442e796dffc2dfa848e6c52721",
+   "note": "\"Afghanistan, Uzbekistan, Tajikistan, Turkmenistan\" are named plainly within the bird's native \"initial home range\", which carries the Lives fill.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Malaysia” and “Singapore” are filled and listed under “Lives”, for these words of Wikipedia’s: “Malaysia, Singapore”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "20f95bae49d88226f02ddca089ca054e0dee5de7c5cd64b274deadfa71fb4f8e",
+   "note": "\"Malaysia, Singapore\" are named without hedge within the bird's native \"initial home range\", which carries the Lives fill.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Thailand” is filled and listed under “Lives”, for these words of Wikipedia’s: “peninsular Thailand”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "ac467f026cf6ccab0e72babbeb96568de13f12490dc69a622c6a9fe9be15ed33",
+   "note": "The sentence says only \"peninsular Thailand\", a stated part of the land. Filling the whole of Thailand claims more than these words, and the part-for-whole allowance is given for books, not for Wikipedia sentences.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Japan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Japan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "bc26924122682446a202ff1bda56dcff18a15a6cf50edc6a6a34688b70397e26",
+   "note": "\"Japan (both mainland […])\" is named as part of the native \"initial home range\", so the whole land is meant.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “People's Republic of China” is filled and listed under “Lives”, for these words of Wikipedia’s: “China”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "97cd4a75feaef43ef44d71e6a48d42d1e5660b530fb7ec6c0398a5ae2de2489f",
+   "note": "\"China\" is named plainly within the native \"initial home range\", and \"People's Republic of China\" is the same land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "0caccb91bdf42ca14cc08501e1a33c996d73f35e8a401ba6d138fa5ee3bc58ee",
+   "note": "The sentence speaks only of the IUCN Species Survival Commission's 2000 list \"100 of the […] is not a Red List status, so no other status or newer year is stated.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "9b3b58b7404c62d14ba4ebde35f7fa8c65388f8d5d90fc5f5c314f03f3f4601c",
+   "note": "\"Among 100 of […]\" (2000) is an invasive-species listing, not a Red List status. The sentence gives no other status or newer year.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "9adb4f71c0a6ccf88d4261f8e8081a3dd1781042b1a672764c63f0da2399c1d7",
+   "note": "\"One of only […]\" is not a Red List status. The sentence states no status and no year.",
+   "rests_on": [
+    "wp:Invasive_species/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The invader",
+   "key_sha256": "c432f5ed32ba08846753d2fe33ba080c8df9551d25a5db0f60bde01f09337167",
+   "note": "The title \"The invader\" stands over text that rests on \"introduced to many […]\" and on the IUCN commission naming it \"one of […]\". It claims nothing beyond these grounds.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s2",
+    "wp:Characteristics/p1/s2",
+    "wp:Characteristics/p1/s2",
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p4/s2",
+    "wp:Distribution_and_habitat/p4/s3"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "dc65a58ccede72a98172a25d0f99f73f032c8581bf396e2993f362fa6f078e79",
+   "note": "Everything under the title is size or look: the plumage, bill, legs and tail tip, the weights of males (average 109.8g) and females (120g-138g), Legge's 1880 measures and Wikidata's 0.378 metre wingspan. The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Characteristics/p1/s1",
+    "wp:Characteristics/p1/s1",
+    "size7",
+    "H:s",
+    "size7",
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints 'nest: cavity', and the page shows 'cavity' under these words.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its calls, in Wikipedia’s words",
+   "key_sha256": "cd1e9357369fee7d211d7f902764b4de2233b4f43101d287347f528ee0700abb",
+   "note": "The block quotes Wikipedia's sentence 'The calls includes […]'', so it is Wikipedia's own words about its calls.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Sri Lanka is filled whole, though the book speaks of the island’s cultivated parts, and India whole, though the book speaks of its low country. Tenasserim, which the book names after Burmah, gets no fill of its own. Victoria and Mauritius are not filled: the book says people brought the bird to both. Nor is Australia, which the book names for the Indian bird’s way of living about houses.",
+   "key_sha256": "e448b2c2bd523ccc26b4cdbe1ab804559d5f2b4a782f71328e7317c04623d884",
+   "note": "The book speaks of \"the cultivated portions of Ceylon\" and \"all the low country\" of India \"extending into Burmah and Tenasserim\", and the map lists only Sri Lanka, India and Myanmar. Victoria and Mauritius are \"Named in the book, not drawn\" because the bird was \"acclimatized\" and \"introduced\" there. Australia appears only for the Indian ally's \"domestic propensities\" and is not among the filled lands.",
+   "rests_on": [
+    "range3",
+    "range5",
+    "range6",
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The map shows the home range only. Sri Lanka, India and Myanmar are filled from a book of 1880, the places marked “Wikipedia” from the article’s list of the first home range; Thailand is filled whole, though the article names its peninsula. Indochina, a region in that list, is not filled. The lands people brought the bird to are left plain: Australia with Victoria, New Zealand, South Africa, Israel, Hawaii, Fiji and Mauritius.",
+   "key_sha256": "3004904e6c5459f549485af3f9d05599322d346976af6715f66fa533f6015211",
+   "note": "The book of 1880, the article's list, \"peninsular Thailand\" and the unfilled Indochina are rendered rightly. But \"The picture shows: 38° E to 152° E, 56° N to 0°\", so Australia, New Zealand, South Africa, Israel, Hawaii, Fiji and Mauritius lie outside the drawn area: they are not \"left plain\" on the map but not on it at all.",
+   "rests_on": [
+    "range3",
+    "range5",
+    "range6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Australia/p2/s1",
+    "range6",
+    "wp:Israel/p1/s1",
+    "wp:Israel/p1/s2",
+    "wp:Threat_to_native_birds/p2/s2",
+    "wp:United_States/p1/s1",
+    "wp:Invasive_species/p1/s2",
+    "wp:Taxonomy/p2/s4"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Thailand” is filled and listed under “Lives”, for these words of Wikipedia’s: “Thailand”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "4c43c3ffb20deacff5e6f829bae00c99acb789ecfdb928c0e7dac70c7a325180",
+   "note": "The sentence names \"peninsular Thailand\" in the bird's \"initial home range\", which carries Lives. Under the page's clause a part fills the whole land; the sentence means only the peninsula.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The map shows the home range only. Sri Lanka, India and Myanmar are filled from a book of 1880, the places marked “Wikipedia” from the article’s list of the first home range; Thailand is filled whole, though the article names its peninsula. Indochina, a region in that list, is not filled. No fill is made for the lands people brought the bird to: Australia with Victoria, New Zealand, South Africa, Israel, Hawaii, Fiji and Mauritius.",
+   "key_sha256": "dd4d1e4e8ef3508619fe3293c6c14e0bec809f33d8099372ca618a769afc3acf",
+   "note": "The note matches the map as drawn: Thailand is filled whole against \"peninsular Thailand\", Indochina is left unfilled, and the lands named under \"introduced to many […]\" get no fill. But the 1880 book's words for India and Burmah are \"Its near ally in India is a very abundant bird … extending into Burmah\", which speaks of a related bird, not this one, so saying India and Myanmar are \"filled from a book of 1880\" claims more than those words carry; only Ceylon is said of the bird itself.",
+   "rests_on": [
+    "range3",
+    "range5",
+    "range6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Australia/p2/s1",
+    "range6",
+    "wp:Israel/p1/s1",
+    "wp:Israel/p1/s2",
+    "wp:Threat_to_native_birds/p2/s2",
+    "wp:United_States/p1/s1",
+    "wp:Invasive_species/p1/s2",
+    "wp:Taxonomy/p2/s4"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The map shows the home range only. Sri Lanka is filled from a book of 1880 on the island’s myna; India and Myanmar from the same book’s words on its “near ally in India”, the Indian bird, which today counts as the same species. The places marked “Wikipedia” are filled from the article’s list of the first home range; Thailand whole, though the article names its peninsula. Indochina, a region in that list, is not filled. No fill is made for the lands people brought the bird to: Australia with Victoria, New Zealand, South Africa, Israel, Hawaii, Fiji and Mauritius.",
+   "key_sha256": "231f18a87068fa4e239e599c8002f7be9bf027c5092397a756fe15ec91c66b5e",
+   "note": "Each claim is carried by the grounds. Legge 1880 says the bird is \"exceedingly abundant in the cultivated portions of Ceylon\", and its \"near ally in India\" is \"scattered over all the low country of the empire, extending into Burmah\". The article says the Indian subspecies […] the Sri Lankan melanosternus are the \"Two subspecies\" of one species, and its list names \"peninsular Thailand\" and \"Indochina\". The map's 'Lives' list matches the note: it fills Thailand, leaves out Indochina and leaves out every introduced land (Victoria and Mauritius are \"Named in the book, not drawn\"). The article names more introduced lands (Canada, Turkey, Kazakhstan and others), but the note's list repeats the ones the page names and the map fills none of them.",
+   "rests_on": [
+    "range3",
+    "range5",
+    "range6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Australia/p2/s1",
+    "range6",
+    "wp:Israel/p1/s1",
+    "wp:Israel/p1/s2",
+    "wp:Threat_to_native_birds/p2/s2",
+    "wp:United_States/p1/s1",
+    "wp:Invasive_species/p1/s2",
+    "wp:Taxonomy/p2/s4",
+    "H:s",
+    "range1",
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p2/s1",
+    "name4",
+    "name5"
+   ]
+  },
+  {
+   "bird": "Acridotheres tristis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "To control it, people use cage traps, poison, shooting and devices that scare birds away. Whether killing works and is justified has been debated. For Australia, the article says, scientists have reached little agreement on how much the myna harms native species.",
+   "key_sha256": "a734c8c849a7ac2bde24c823e450e0a2a30edc57cf42beaab2eff47f4fb8f8fe",
+   "note": "The control methods match 'Poison, shooting, cage […]', and 'whether killing works and is justified' matches 'effectiveness and ecological […]'. The 'little scientific consensus' sentence opens with 'However' right after 'In Australia, the […]', so tying it to Australia follows the article.",
+   "rests_on": [
+    "wp:Control/p1/s3",
+    "wp:Control/p4/s1",
+    "wp:Australia/p1/s1",
+    "wp:Australia/p1/s6"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,932 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The grown male’s face is black, and so is his chin. On his neck is a faint, iridescent purple band, which can be seen only in certain light.",
+   "key_sha256": "4848751580af5e1cb4972a6c67bc79e752846b78b888cff86c9b1fce49ad0e32",
+   "note": "The grounds say \"a black face […]\" and \"the faint iridescent […]\", which the line matches.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When the sunlight falls on it just right, the band is a glossy purple. A book of the 1850s calls the bird the Purple-throated Humming Bird.",
+   "key_sha256": "c91174e610f5c93a2135bf4790cc0eaa2525a1b54592fcfea94d0942c76228d2",
+   "note": "\"Glossy purple gorget […])\" carries the first sentence. Cassin's 1853–55 book heads Trochilus alexandri \"The Purple-throated Humming Bird\", which fits \"a book of the 1850s\".",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:Taxonomy/p1/s1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female has no patch on her throat. Females look much like the ruby-throated hummingbird, and so the two species are hard to tell apart; often, though, the black-chinned females are larger.",
+   "key_sha256": "9af385c1d637fb7aa1fc3545911cf9eaca0761cc93def8947d9f35f9b946258a",
+   "note": "\"No throat patch\" is in the grounds, as are \"similar features to […]\" and \"often ... larger\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of the 1850s says that this bird is about the size of the ruby-throated Humming Bird, or slightly larger.",
+   "key_sha256": "44f51a809f2b38040b9dfef3f87facecf0afe7ce70c5536b0184562f368db46b",
+   "note": "Cassin (1853–55) says \"about the size of, or slightly larger than the ruby-throated Humming Bird\", and the line keeps both the hedge and the source.",
+   "rests_on": [
+    "range23"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People frequently take the females for Anna’s hummingbirds. A larger beak, body and head set them apart.",
+   "key_sha256": "17e390bf92b3d15102c842910f6c78ebfe6c2ba1d8a71772069f5afd4b285c86",
+   "note": "The grounds say \"Frequently mistaken for […]\", which the line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 8.25 cm",
+   "key_sha256": "6b22533636c56cbdbccebf3ddb3cdb98ca13cb0b86ae79dafed35e2c9e1150d7",
+   "note": "The grounds say \"8.25 cm (3.25 […]\": the number, the unit and the name of the figure all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of the 1850s gives the measures of a skin: “Total length of skin, about 3¼ inches; wing, 2 1⁄10; tail, 1 inch.”",
+   "key_sha256": "a6a8477d637fa109b900dca35dd6af4e153f34f854957f9fa2d37490df74b79f",
+   "note": "The quotation matches Cassin's words exactly, and the book is dated 1853–55.",
+   "rests_on": [
+    "size5"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds are metallic green on top and white-grey underneath, and their flanks are green. The bill is slender, straight and long. A grown male’s tail is dark and forked; a female’s is dark and rounded, and has white tips.",
+   "key_sha256": "fbcf2df94dbae85c1ef373b29be64f8fdb45a48fc2341dda6b427f112c2feba9",
+   "note": "The grounds say \"metallic green above […]\", \"long, straight and slender\" bill, a male \"dark forked tail\" and a female \"dark rounded tail […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds are feathered much like grown females, except that the feathers of the back have buff edges, and their tail is not forked. A young male may have purple feathers on his throat as well.",
+   "key_sha256": "2b2977a3885c71919afad5c6bcd868563954881a107c38969687a8bd0f9f5d4c",
+   "note": "The grounds say \"similar to that […]\", that juvenile males \"may […]\", and that juveniles \"do not […]\". The hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in many kinds of places: deserts, mountains and mountain forests, woodlands, meadows, orchards and chaparral. It can be found in some built-up areas too.",
+   "key_sha256": "4e875bb1b68f1013a6d669f419718cfcf9872149ceeb2860c374d73ac27c095b",
+   "note": "Every habitat in the line is listed in the two grounds sentences, and \"some urban areas\" is kept as \"some built-up areas\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For breeding it takes open, semi-arid country, usually near water.",
+   "key_sha256": "edbad999ceeff573230458d566e7c532c93460ff528842c8d81c3cbcece023b3",
+   "note": "The source says \"breeding habitat is […]\". The line keeps the hedge \"usually\" and only leaves out the places.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males and females do not use the same habitats for their breeding territories.",
+   "key_sha256": "ed14c0b9df3f128da047cee7077a3e90b9b0d1da56864b76eee9cda8038dca9f",
+   "note": "The source says \"males and females ... use different habitats […]\". The line restates this.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It commonly feeds at plants that give nectar, and on spiders and smaller insects as well. In the regions where it lives it is an important pollinator.",
+   "key_sha256": "110bc85713c613d36ed3946fcab558006faf8cc6dba7c7822ce95b397b22e3ca",
+   "note": "The source says \"commonly feed on […]\" and \"important pollinators to […]\". The line keeps \"commonly\" and adds nothing.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can be seen at flowers at any height, from ground level up into the trees. To catch insects it flies through a swarm, or it picks prey off a spider’s web.",
+   "key_sha256": "eebb0aadad760de918fe6440bd49bc1a3fd504edcf2ae69cb1eba506eb43596f",
+   "note": "The source says \"feeding on flowers […]\". The line gives both ways of catching insects as alternatives, as the source does.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Capillary action carries nectar from its tongue to its mouth. The tongue has small grooves, and through them the nectar passes into the bill as the tongue is drawn back.",
+   "key_sha256": "a5957b2a393de8005173dbf4727a4cbc2b4286d3e813a4ac9ab48cd1d8a6742b",
+   "note": "The source says \"from their tongue […]\" and \"small grooves that […]\". The line restates both.",
+   "rests_on": [
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "food4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The mother feeds her young on insects and nectar that she brings up again, with her bill pushed deep into their throats.",
+   "key_sha256": "ac89a8429922f7bcfabf811db62bb5f56aaa1f7aa4c56f5b11da66eb4eeffb2e",
+   "note": "The source says \"She feeds the […]\". \"Brings up again\" is a plain rendering of \"regurgitating\".",
+   "rests_on": [
+    "wp:Nesting/p1/s5"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "7ad0d16be15f23aa1cb4230522861abd3f5e3f539a1adfcbdd6d22cd6c25c631",
+   "note": "The source says \"The female lays […]\". That is a clutch of 2.",
+   "rests_on": [
+    "wp:Nesting/p1/s4"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "nesth",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Height it prefers for a nest: 1.8–3.7 m",
+   "key_sha256": "e684b9516511dba390171cb673d89b8c11742183ac7bd7926d3bcedaf3751fb0",
+   "note": "The source says \"prefer to nest […]\". The number, unit, span and the word \"prefer\" all match.",
+   "rests_on": [
+    "wp:Nesting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 13–16 days",
+   "key_sha256": "1682d83a47a3e74a09a417f8a39a0d0c592de25f1d9751711427ed35e8c81bbc",
+   "note": "The source says \"incubating the eggs […]\". The figure matches.",
+   "rests_on": [
+    "wp:Nesting/p1/s4"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Age at fledging: about 20–21 days",
+   "key_sha256": "f5eead6238f2fd122f0005565d8bd9de2a907c0b2587ff25e42ae2809f0de28a",
+   "note": "The source says \"The young fledge […]\". The figure matches and the hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Nesting/p1/s6"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds the nest, well hidden, in a sheltered spot in a tree or shrub, often on an exposed level branch below the canopy. She makes it of plant fibres, spider silk, lichens and downy feathers.",
+   "key_sha256": "cd050c7884e3dfc855c2e24572c2d8517c305d580383ed9acc7a331fe6a3ed52",
+   "note": "Grounds: 'well-camouflaged nest […]' and 'often on exposed […]'. The line keeps the hedge 'often'.",
+   "rests_on": [
+    "wp:Nesting/p1/s1",
+    "wp:Nesting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Words that a book of the 1850s prints: “composed of fine mosses, lined with the feathery down of various seeds, and containing two white eggs”.",
+   "key_sha256": "8edf781dd763a95266e0577ac99ef92c1d67b103a241a7ecac046063585b4cdf",
+   "note": "The quotation matches the words of Cassin's book. The grounds date the book 1853–55, which is the 1850s.",
+   "rests_on": [
+    "food8"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At a time she lays two eggs, both white and each about 8 mm across, and she may breed two or three times in a year.",
+   "key_sha256": "1737ea078d987e5cc226172763f2ddaf7c78ea46c70201b33ecee346f86b2f5a",
+   "note": "Grounds: 'lays two white […]'. The hedges 'about' and 'may' are kept.",
+   "rests_on": [
+    "wp:Nesting/p1/s4"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young are almost bare of feathers when they hatch. Within three weeks they have grown a full set.",
+   "key_sha256": "60d8542a22f7d6ebc2995c74083a20080abd7ae9c689ea2d49b458eb7a9039d7",
+   "note": "Grounds: 'born almost featherless […]'.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "climb",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males climb, to start courtship: 10–15 m",
+   "key_sha256": "f8ed947a5dedb8e75c58b3e1609903d967b2cccbb50821ccc0c467f237cbc0ba",
+   "note": "Grounds: 'To start off […]'. The number, unit and span all match.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "arcs",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Arcs they then dive in: 15–20 m",
+   "key_sha256": "7b829d484c741938aefffe8135e4541cb23e43d0408b2efc4a2070603a6af46c",
+   "note": "Grounds: 'before diving in […]'. The figure is the size of the arches, as the line's name says.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "dive1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male follows a female till she perches, and then makes a string of display dives to catch her attention. As he comes near her at the bottom of a dive, he fans his tail out and shuts it, and his outer tail feathers sound a high trill.",
+   "key_sha256": "b79f6de597ed36a92631c368d638df5c599007026057012d85f4173fa31612c9",
+   "note": "Grounds: 'pursue a female […]' and 'fans out and […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "calls1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like the other hummingbirds of its genus, it communicates in runs of high chirps. It calls while foraging, in mating and to its young. A louder, higher chirp warns of a predator nearby or defends a territory.",
+   "key_sha256": "e524fbcc5d5421cfa92b72043746c6adf7dcd299204a375314617f418fc87c4f",
+   "note": "Grounds: 'Hummingbirds of the […]', and 'louder, more high […]'.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s2",
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "calls1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hovering, it gives a faint, low hum. The trills of the courtship dives come from tail and wing feathers, not from the syrinx.",
+   "key_sha256": "95f5e9832d0305d4b03192a426e08ee62dafa0068268241bebc250154188e20d",
+   "note": "Grounds: 'When hovering … produce a faint […]' and 'trilling sounds are […]'.",
+   "rests_on": [
+    "wp:lead/p1/s6",
+    "wp:Vocalization/p1/s4",
+    "wp:Vocalization/p1/s5"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "terr1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can be territorial at feeders and at other small feeding places, and grows more defensive in the breeding season. Where there are many birds in an area and several sources of food, it is less territorial.",
+   "key_sha256": "55b187d1dec1ba50ac047692a98cdaa46282ddb45fe8125b150d71dac9b9e712",
+   "note": "Grounds: 'can exhibit territorial […]' and 'if there are […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "California and Mexico are each filled whole for the book’s “Hab. California and Mexico.” The book says that within the United States only one man had noticed the bird, in California; so for the book’s words that state is filled, and the rest of the United States, without Alaska and Hawaii, is filled for a sentence of Wikipedia’s. The burying-ground at Sacramento city and Guaymas, single places, are not drawn; nor is North America, which the book says of another bird.",
+   "key_sha256": "8d26dabbd1db7e229751c2630fd36e4be6ccbd0db0be8ae46d31b0930d4a7a2a",
+   "note": "The line matches the legend: California and Mexico are filled for \"Hab. California and Mexico.\" and the United States (main part) for Wikipedia's \"the western United States\". Sacramento city and Guaymas are not drawn, and \"of North America\" is said of T. colubris, another bird.",
+   "rests_on": [
+    "range25",
+    "range20",
+    "range24",
+    "range21",
+    "range23",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of the west of the United States is home to it. Northward the range reaches into British Columbia, eastward to Oklahoma, and southward as far as Mexico.",
+   "key_sha256": "590ba22b8bf3307fd797b3ac0bd2925ca41ba9bb87d12a68d99a8bc61dafc08a",
+   "note": "This restates \"found in most […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding grounds lie in the west of the United States, in the north of Mexico and in the south of British Columbia. Once the breeding season has ended, most of the birds of the north migrate down to southern regions.",
+   "key_sha256": "2b9f1ab71ba83af73b109c00c16d88acf9ac29dab0ea78c412bc1cca8a30dcb3",
+   "note": "This follows \"western United States […]\" and \"most of the […]\". Leaving out \"usually near water\" is only an omission.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of the 1850s gives its home as California and Mexico. Within the United States, it says, only one man had noticed the bird, and in one locality only; he saw it at Guaymas, in Mexico, too.",
+   "key_sha256": "26464775bf3a8ee334d8c0993737eff9a9017aecfa17a0f8910a47c33f4a34f3",
+   "note": "The book (1853–55) gives \"Hab. California and Mexico\", \"noticed only by Dr. Heermann\", \"in one locality only\" and \"also at Guaymas, in Mexico\".",
+   "rests_on": [
+    "range25",
+    "range20",
+    "range24",
+    "range21"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "growth",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Population growth, per decade: 14.6%",
+   "key_sha256": "cba28f70ff9346aed398c83f4f864cc2cc38ab4bb533b5e9f3fc2fe1da6f89bd",
+   "note": "The figure and its name match the sentence's \"growth (14.6% increase […])\".",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The label “least concern” was given because its range is broad and its population is considerable in size and growing.",
+   "key_sha256": "8a4f3c007586b09a757c72fbe03ddc1a773e9af662e76458daeefe51ef98403b",
+   "note": "This matches \"labeled as a […]\".",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From 2009 to 2021 its population stayed fairly stable on trend maps, though the late years brought some decline.",
+   "key_sha256": "a0da751f42e63290b20d2f97e815bb2d488d50e543edb73bae889323274637de",
+   "note": "This matches \"relatively stable population […]\". The hedges \"fairly\" and \"some\" are kept.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Research suggests it may choose on purpose to build close to where larger, predatory birds have active nests. Those big predators do not hunt the hummingbird, and their presence puts off birds of other kinds, which might want its eggs or its new chicks.",
+   "key_sha256": "ab8b8baea5f68c2fd3d1705af5c5b98c860031c94d77ca58f9a4d4270d34a2a3",
+   "note": "The line keeps the hedge of \"Research also suggests […]\". The rest follows the sentence's words about the predators deterring other birds interested in the eggs or newly […].",
+   "rests_on": [
+    "wp:Nesting/p1/s3"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of the 1850s tells of a collector who detected this bird in one locality only: the burying-ground at Sacramento city.",
+   "key_sha256": "94cfcfe1f29cd8c9028cc87841f323ed2213b1567fd49f7f7e3971dd344d4c32",
+   "note": "This matches \"He detected it in one locality only, which was the burying-ground at Sacramento city\". The book's dates are 1853–55, and Heermann's \"fine collection\" makes him a collector.",
+   "rests_on": [
+    "range20",
+    "range24"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Several pairs stayed there through the season of incubation and reared their young, finding suitable food and protection among the flowering plants.",
+   "key_sha256": "f9b07a9d839a576cd6daf3a8078bdfb744e4edded5e16789cfcaf29b4e735dd2",
+   "note": "This follows \"There several pairs remained during the season of incubation, and reared their young, finding suitable food and protection amongst the flowering plants\".",
+   "rests_on": [
+    "range24",
+    "food7"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is known to cross-breed with four other kinds of hummingbird: Costa’s, Anna’s, the Lucifer and the broad-tailed.",
+   "key_sha256": "13d0eb74096055a828c25446d08ad3647169bdbc19ea13007b700ff07d6c0c0e",
+   "note": "The grounds read \"known to hybridize […]\". That is four kinds, all named in the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name is Archilochus alexandri. It belongs to the family Trochilidae.",
+   "key_sha256": "022117c453d89da8e75875878faf7da219b55f57555651662fe8cbe9cef3a5fc",
+   "note": "The grounds read \"(Archilochus alexandri) is […]\". The name and the family match.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of the 1850s heads its account Trochilus alexandri, with the names Bourcier and Mulsant set after it.",
+   "key_sha256": "758c2b6049a66ab38c886d5069754cf6c836cabc4c9ebca4985b37cecb6276cb",
+   "note": "The grounds read \"TROCHILUS ALEXANDRI.— Bourcier and Mulsant\", from Cassin, 1853–55. A book of the 1850s heading the account so is what they show.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: the weight of a grown bird. Read for it: Wikipedia, “Black-chinned hummingbird”, the revision of 24 November 2026: no sentence, list, table or caption gives a weight. Wikidata, item Q973463, as it stood on 22 September 2026: one mass, 0.48 gram, marked “birth weight”, which the page shows; none of a grown bird. Cassin, 1853–55, pp. 141–148: none in the passages held, which give only the measures of a skin.",
+   "key_sha256": "523042d59c03efe65efd134de024acc21a7d782f5278189072101d48a4c85a48",
+   "note": "No sentence, list, table, caption or box entry of the article gives a weight. Wikidata's only mass is 0.48 gram marked \"birth weight\", and Cassin gives only \"Total length of skin... wing... tail\"."
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Black-chinned hummingbird”, the revision of 24 November 2026: no sentence, list, table or caption gives one. Wikidata, item Q973463, as it stood on 22 September 2026: no wingspan. Cassin, 1853–55, pp. 141–148: none in the passages held, which give a skin’s wing only (“wing, 2 1⁄10”).",
+   "key_sha256": "3383b2eae54db96f235c9a9378af71a8a0f6bc6c6e7e62529c21fd29974f32ff",
+   "note": "No part of the article gives a wingspan, and Wikidata has no P2050. Cassin gives only \"wing, 2 1⁄10\", the wing of a skin."
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "About 20 seconds pass while he repeats them.",
+   "key_sha256": "d0093817faeb633bacd6d556a6d5d4361ed6ae66f543e3fb2869494c598e97bb",
+   "note": "The grounds read \"diving in 15 […]\". The hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Within the limits of the United States”, and the map does not draw it: a land named for one district: the book says that there only one man has noticed the bird, and that his collection was made in California.",
+   "key_sha256": "78fab5243e3502d52f4b23ab6f5760281d447be1267e2bf2f3549dcc68dbeeb7",
+   "note": "The grounds read \"Within the limits of the United States... has been noticed only by Dr. Heermann, whose fine collection made in California\". The line's claims about the book hold, though the phrase \"a land named for one district\" is awkward.",
+   "rests_on": [
+    "range20"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “the burying-ground at Sacramento city”, and the map does not draw it: a burying-ground in a town, the one locality where the bird was detected; no area of the map’s set has that name.",
+   "key_sha256": "c16ac78dac147990144f9e798fc4e8c0ab05d9bf7a6262ffa4afc21bc8df8491",
+   "note": "The book says \"He detected it in one locality only\": Dr. Heermann, within the United States. The line's \"the one locality where the bird was detected\" drops that limit and can read as the only place at all, yet the book says he also saw it at Guaymas.",
+   "rests_on": [
+    "range24"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “at Guaymas”, and the map does not draw it: a single place where the bird was seen, not a land; no area of the map’s set has that name.",
+   "key_sha256": "fd8c7ae1ff31e4feff3ad910ebdb2618eacb112fa4765b002f92eed26a28f3ad",
+   "note": "The grounds read \"He saw this bird also at Guaymas, in Mexico\". Guaymas is a single place, and no area of the set bears that name.",
+   "rests_on": [
+    "range21"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “of North America”, and the map does not draw it: said of another bird, the ruby-throated Humming Bird, with which the book compares this one in size.",
+   "key_sha256": "12f2f7124ffabeab5850289c031ad15befce24004e90c044e6bac8c17330b663",
+   "note": "The grounds read \"about the size of, or slightly larger than the ruby-throated Humming Bird (T. colubris) of North America\". \"Of North America\" is said of the other bird, in a size comparison.",
+   "rests_on": [
+    "range23"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "California and Mexico are filled from a book of the 1850s, as “Lives”. The United States without Alaska and Hawaii, and British Columbia, are filled as “Breeds” for a sentence of Wikipedia’s: each whole, though that sentence names only the west of the one and the south of the other. California keeps the book’s “Lives”. Canada is filled in British Columbia only. Mexico is filled whole, though the lines below have the bird breed only in its north. Oklahoma, where the first line below ends the range to the east, has no mark of its own: it lies inside the United States.",
+   "key_sha256": "5a6eed8bece76acc7b87a6d7448611e68fe65f3b55ccadb82cb4171fc5dc75ae",
+   "note": "The note matches the map line (Lives: California, Mexico; Breeds: United States (main part), British Columbia). It openly admits that the sentence names only the western United States, southern British Columbia and northern Mexico, and that Oklahoma is only the limit in \"east to Oklahoma\". Cassin's 1853–55 book is rightly called a book of the 1850s.",
+   "rests_on": [
+    "range25",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s3",
+    "range25",
+    "range20",
+    "range24",
+    "range21"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “California” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Hab. California and Mexico.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "906318cd8878c3d556382be632b4780b241a1f74f5b105582c362491aa97f844",
+   "note": "\"Hab. California and Mexico.\" names California as the bird's home, which carries \"Lives\". The book's one stated locality is Sacramento, only a part of the state, which is no fault under the rule.",
+   "rests_on": [
+    "range25"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Hab. California and Mexico.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8af545911842a4f393cedae00b85c2d91ffe1a62e1a5380da49fa9626d317c23",
+   "note": "\"Hab. California and Mexico.\" names Mexico as the bird's home, which carries \"Lives\". The book's one locality there is Guaymas, a part only, which is no fault under the rule.",
+   "rests_on": [
+    "range25"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “United States (main part)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “the western United States”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "e0a42e8797f06ce0bf9f11d27eaacbe76232403f8b91b340a41afc977a702a24",
+   "note": "The sentence gives breeding habitat only in \"the western […]\", yet the whole main part of the country is filled as \"Breeds\". The allowance for filling a whole area from a part is given for book items, not for Wikipedia's sentences, so the fill can be read as claiming breeding in the east as well.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “British Columbia” is filled and listed under “Breeds”, for these words of Wikipedia’s: “southern British Columbia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "c286ecfb87a48eecf94fbe42153cc4e8a9f617723a2c690e50ec9c5dd87b7f74",
+   "note": "The sentence names only \"southern British Columbia\" as breeding habitat, yet the whole province is filled as \"Breeds\". The fill claims more than the sentence carries, and the allowance for a part is given for books only.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "d360c164e1ccce4aa28ddfca035a0f0bf0c089f79ac6e4ec2e5c763e3354c7df",
+   "note": "The sentence says only \"labeled as a […]\" and gives no year, so it states no other status and no newer year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Black chin, purple band",
+   "key_sha256": "79943bf8e2769988d61ee675659b4d047a52d1206a0c2c9d0b6b458777d32003",
+   "note": "The grounds carry both parts of the title: \"The adult male […]\" and \"iridescent, purple band […]\". They describe the male's marks, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:Taxonomy/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:Taxonomy/p1/s1",
+    "H:s",
+    "wp:Description/p1/s5",
+    "wp:lead/p1/s5",
+    "range23",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight at birth",
+   "key_sha256": "b30df5b474efc875b69f4aa061db5282507cf93b2f5a82f08123e404e9753d1e",
+   "note": "Wikidata gives \"mass: 0.48 gram; ... has role: birth weight\", which the name \"Weight at birth\" matches.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "4acd265ff286b3ced6d4d8573704b08c6379c143d9847498e7075fd8e51ec560",
+   "note": "The 0.48 g figure comes from Wikidata's item Q973463, as the line says.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "79ff7a911a78fd251c0cedb7ecadd06d8fdb4dc384d84b67ce74f704fa4ac0ed",
+   "note": "What stands under the title is the length (8.25 cm), the birth weight, the book's skin measures and the plumage and bill descriptions, all of size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067",
+    "size5",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The label \"On the game card, the nest is:\" stands over \"bowl\", and the game card prints \"nest: bowl.\" It claims nothing beyond that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "California and Mexico are each filled whole for the book’s “Hab. California and Mexico.” The book says that within the United States only one man had noticed the bird, in California; so for the book’s words that state is filled, and the rest of the United States, without Alaska and Hawaii, is filled for a sentence of Wikipedia’s. The burying-ground at Sacramento city and Guaymas, single places, are not drawn; nor is North America, which the book says of another bird.",
+   "key_sha256": "bb4b13ff21e8ae0b31829ee3958df8aba47311b68206df54634319c078279cda",
+   "note": "The book's words carry each part of the line. \"Hab. California and Mexico\" fills both areas, and \"noticed only by Dr. Heermann, whose fine collection made in California\" carries the one man in California. The burying-ground and Guaymas are single places, and \"of North America\" is said of the ruby-throated Humming Bird (T. colubris), another bird.",
+   "rests_on": [
+    "range25",
+    "range20",
+    "range24",
+    "range21",
+    "range23",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “the burying-ground at Sacramento city”, and the map does not draw it: a burying-ground in a town, where one man detected the bird; no area of the map’s set has that name.",
+   "key_sha256": "d5488e0f76e479cb296df3dbc3dad6780f4526b78ecd23255838fa0a60d9f1c9",
+   "note": "The book says \"He detected it in one locality only, which was the burying-ground at Sacramento city.\" That is one man at one burying-ground, and no area of the map's set has that name.",
+   "rests_on": [
+    "range24"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "California and Mexico are filled from a book of the 1850s. The United States without Alaska and Hawaii, and British Columbia, are filled for a sentence of Wikipedia’s: each whole, though the first line below gives the bird only most of the west of the United States, and British Columbia as the northern end of its range. Canada is filled in British Columbia only. Every place is marked “Lives”: the map does not tell the breeding grounds from the rest. Mexico is filled whole, though the lines below have the bird breed only in its north. Oklahoma, where the first line ends the range to the east, has no mark of its own: it lies inside the United States.",
+   "key_sha256": "a1c88863f822cfc477da75e66fa3fa7840ffcaff1696a5071f83aef7bf08edbd",
+   "note": "Each claim matches the grounds. The book is dated 1853–55, and \"most of the […]\" matches what the note says of the United States, British Columbia and Oklahoma. \"Breeding habitat ... northern Mexico\" carries breeding only in the north, and the map lists every area under Lives.",
+   "rests_on": [
+    "range25",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s3",
+    "range25",
+    "range20",
+    "range24",
+    "range21"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “most of the western United States”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "78e5c73a72ab74a7066aa41e7c524e90f087860fcf3f6095d0ce831f7b8309c2",
+   "note": "\"Found in most […]\" says the bird lives in the United States, in a part of it. The rule's clause that a part fills the land whole is the one the line names.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Archilochus alexandri",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “British Columbia” is filled and listed under “Lives”, for these words of Wikipedia’s: “British Columbia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "4eb14b52e1944cb8846542bb66e1fa72ff16fa95c8010a7a62949aee9c546983",
+   "note": "\"Reaching north into […]\" says the range extends into British Columbia, so the bird is found there. This carries the Lives fill.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  }
+ ]
+}

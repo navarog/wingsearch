@@ -1,0 +1,26 @@
+{
+ "bird": "Anthracothorax nigricollis",
+ "files": {
+  "sections/wikipedia/Black-throated_mango.html": {
+   "url": "https://en.wikipedia.org/wiki/Black-throated_mango",
+   "fetched": "2026-12-07T13:58:13Z",
+   "bytes": 164652,
+   "sha256": "6d62c80fc30bb65ac36d63148880cbad0d1e8a4f45e218c3fdd9ecb1e0f06849",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q998729.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q998729.json",
+   "fetched": "2026-12-05T05:38:22Z",
+   "bytes": 128250,
+   "sha256": "128efdc6aadac1565432f63fa6e47a6e0212f439eaec51a14abaad26f528d290",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q998729.html": {
+   "url": "https://www.wikidata.org/wiki/Q998729",
+   "fetched": "2026-12-07T13:58:19Z",
+   "bytes": 457568,
+   "sha256": "7dd8e009b36c0a79adc4fc2382c67849d7a824b3918b487925b1c8cae6275cbf",
+   "licence": "CC0 1.0"
+  }
+ }
+}

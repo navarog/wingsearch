@@ -1,0 +1,26 @@
+{
+ "bird": "Ensifera ensifera",
+ "files": {
+  "sections/wikipedia/Sword-billed_hummingbird.html": {
+   "url": "https://en.wikipedia.org/wiki/Sword-billed_hummingbird",
+   "fetched": "2026-12-07T13:56:29Z",
+   "bytes": 271971,
+   "sha256": "fde6f81f2caa47496e63e32a6e5e8c6ea3a61895b32987cbabffe6fcea167c2b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q385548.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q385548.json",
+   "fetched": "2026-12-05T05:41:02Z",
+   "bytes": 121788,
+   "sha256": "269b9aec0208cda0df4377ee6819428270218bcfb3bd371ec16355fa93b7805e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q385548.html": {
+   "url": "https://www.wikidata.org/wiki/Q385548",
+   "fetched": "2026-12-07T13:56:34Z",
+   "bytes": 443108,
+   "sha256": "b89539e5dbbbd0149874ee26f436748e217849e14b9a72ed536d83002ec18cb8",
+   "licence": "CC0 1.0"
+  }
+ }
+}

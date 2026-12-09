@@ -1,0 +1,79 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two lines of capitals, both with their full stops clear of the edges: ESTRELDA AMANDAVA. / (THE RED WAXBILL.)",
+   "words": "ESTRELDA AMANDAVA. (THE RED WAXBILL.)"
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "After the breeding-season the male assumes the plumage of the female."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "Long dash after 'Distribution.' and after 'man' as in the words.",
+   "words": "Distribution.—In 1870, when I detected this little bird in the vicinity of Colombo, I was under the impression, as it had not been before noticed in Ceylon, that it owed its visit to the island to the agency of man—in short, that it had been liberated from ships calling at the port."
+  },
+  "range5-1": {
+   "same": true,
+   "words": "I have since become aware that it wanders about a good deal in India, appearing suddenly in districts, remaining for some time, and then departing; and as it occurs in the south of the peninsula it is possible that it may have been driven down to Ceylon by the north-west wind which had been blowing before I first discovered it in January 1870."
+  },
+  "habitat5-1": {
+   "same": true,
+   "note": "'disap-peared' is divided at a line end in the print; one word.",
+   "words": "The spot where I met with it was in the Guinea-grass field attached to my quarters on the Galle face; there were about a dozen birds in the flock, and they came daily to the field for about a fortnight; they appeared again the following month (February), and after staying a short time again disappeared."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "Habits.—I noticed that the little flock of Amaduvads which frequented my field were constantly on the move, the restless little birds flying up and settling down continually; they clung actively to the stalks, and reached out their heads, plucking out the seeds of the grass with great avidity."
+  },
+  "voice3-1": {
+   "same": true,
+   "words": "In June the male bird uttered a low sweet little song when perched on the top of a grass-stalk, which scarcely bent its head beneath the tiny weight."
+  },
+  "range13-1": {
+   "same": true,
+   "words": "They are caught in great numbers in Bengal, and sent abroad to Europe and various parts in the East."
+  },
+  "habitat7-1": {
+   "same": true,
+   "words": "In India it is said to affect bushy ground, gardens, and sugar-cane fields, as well as grass; and the male, according to Jerdon, fights with much spirit, being kept for that purpose by the natives."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "Nidification.—This little bird has two broods in the year, and breeds in the plains from November till February and from June till August; but in the Nilghiris, writes Mr. Hume, the breeding-season lasts from May till December."
+  },
+  "food3-1": {
+   "same": true,
+   "words": "The nest is described as an oblate spheroid mass, loosely but not untidily built of fine grass, and lined with fine seed-down; the entrance circular and at one side."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "Miss Cockburn observes that they are fond of placing their nests at the roots of bushes."
+  },
+  "size7-1": {
+   "same": true,
+   "note": "Raised points in 0·55 and 0·43; curly double quotation marks in the print, the opening one followed by a space, the closing one after 'inch.'",
+   "words": "The eggs are pointed ovals in shape, pure white, and of course very small, averaging in size only “ 0·55 to 0·43 inch.”"
+  },
+  "name4-1": {
+   "same": true,
+   "words": "Amaduvad, Europeans in India. Lal (male), Munia (female), but usually Lal-munia, Hind.; Yerra jinuwayi, Telugu."
+  },
+  "size8-1": {
+   "same": true,
+   "note": "All six figures read with raised points: 4·1, 1·6, 1·7, 0·5, 0·62, 0·4.",
+   "words": "Adult male (Colombo, June). Length 4·1 inches; wing 1·6; tail 1·7; tarsus 0·5; middle toe and claw 0·62; bill at front 0·4."
+  },
+  "range14-1": {
+   "same": true,
+   "note": "'Fair-bank' is divided at a line end in the print; one word.",
+   "words": "It ascends the Nilghiris to an elevation of 6000 feet to breed; near Mahabaleshwar it is rare according to Dr. Fairbank; further north it occurs, as an instance of local distribution, at Mount Aboo, but is not found, writes Mr. Hume, in any part of Cutch, Kattiawar, or Jodhpoor, although it is common in Sindh during the inundation."
+  },
+  "range15-1": {
+   "same": true,
+   "words": "to me the most tenable, viz., that it had escaped from confinement; and I accordingly do not give it a place in the Ceylonese avifauna as an ordinary straggler to the island."
+  }
+ }
+}

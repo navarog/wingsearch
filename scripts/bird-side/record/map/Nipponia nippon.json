@@ -1,0 +1,27 @@
+{
+ "bird": "Nipponia nippon",
+ "fills": [
+  {
+   "area": "CN-SN",
+   "kind": "lives",
+   "words": "Shaanxi",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "KOR",
+   "kind": "lives",
+   "words": "South Korea",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "JPN",
+   "kind": "lives",
+   "words": "Japan",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

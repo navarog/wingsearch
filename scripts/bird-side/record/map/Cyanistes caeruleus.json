@@ -1,0 +1,111 @@
+{
+ "bird": "Cyanistes caeruleus",
+ "fills": [
+  {
+   "area": "su-SCT",
+   "kind": "lives",
+   "words": "In Scotland",
+   "fact": "map2"
+  },
+  {
+   "area": "TUR",
+   "kind": "lives",
+   "words": "common in Asia Minor",
+   "fact": "map3"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "breeds",
+   "words": "In Norway the Blue Titmouse breeds",
+   "fact": "map4"
+  },
+  {
+   "area": "SYR",
+   "kind": "lives",
+   "words": "Syria",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GEO",
+   "kind": "lives",
+   "words": "Georgia, Iran, Iraq",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IRN",
+   "kind": "lives",
+   "words": "Georgia, Iran, Iraq",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IRQ",
+   "kind": "lives",
+   "words": "Georgia, Iran, Iraq",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IRL",
+   "kind": "lives",
+   "words": "Ireland",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-ENG",
+   "kind": "lives",
+   "words": "the United Kingdom",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-WLS",
+   "kind": "lives",
+   "words": "the United Kingdom",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-NIR",
+   "kind": "lives",
+   "words": "the United Kingdom",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "does not appear to reach the Outer Hebrides",
+   "why": "by the book the bird does not appear to reach them, and no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "only a wanderer to the Orkneys and Shetlands",
+   "why": "only a wanderer there, by the book’s words, and no area of the map’s set has those names",
+   "fact": "nd2"
+  },
+  {
+   "words": "as far north as lat. 64°, but further east its range does not extend beyond 61° N., nor is the bird found in Russia beyond the Ural Mountains",
+   "why": "limits of the range: two lines of latitude, and a range of mountains beyond which the book says the bird is missing",
+   "fact": "nd3"
+  },
+  {
+   "words": "except in some of the Greek islands",
+   "why": "the book says the bird is missing there, and the map’s set has no area for those islands",
+   "fact": "nd4"
+  },
+  {
+   "words": "still larger flocks pass by Heligoland",
+   "why": "flocks that pass by, and no area of the map’s set has that name",
+   "fact": "nd5"
+  },
+  {
+   "words": "generally distributed over the remainder of Europe",
+   "why": "“the remainder of Europe” is no area of the map’s set: the set’s Europe also holds lands that these words leave out",
+   "fact": "nd6"
+  }
+ ]
+}

@@ -1,0 +1,452 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Progne subis",
+ "common": "Purple Martin",
+ "card": {
+  "id": 192,
+  "common": "Purple Martin",
+  "set": "core",
+  "points": 2.0,
+  "wingspan_cm": 46,
+  "egg_limit": 3.0,
+  "nest": "cavity",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "Native Americans hung gourds as houses for these birds, because they eat so many bugs.",
+  "power": "Tuck 1 [card] from your hand behind this bird. If you do, draw 1 [card].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 412,
+   "page": "356",
+   "lines": [
+    [
+     412,
+     37
+    ],
+    [
+     412,
+     37
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 412,
+     "page": "356",
+     "text_layer": "P. su'bis. (Lat. subtil, name of an unknown bird. Fig. 213.) Purple Martin.",
+     "text": "P. su'bis. (Lat. subis, name of an unknown bird. Fig. 213.) Purple Martin.",
+     "differences": [
+      {
+       "text_layer": "subtil",
+       "scan": "subis"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "P. subis, “Purple Martin”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n409/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 412,
+   "page": "356",
+   "lines": [
+    [
+     412,
+     37
+    ],
+    [
+     412,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 412,
+     "page": "356",
+     "text_layer": "Adult (J: Intense lustrous steel-blue. Wings and tail blackish, with bluish lustre. Bill black; feet blackish.",
+     "text": "Adult ♂: Intense lustrous steel-blue. Wings and tail blackish, with bluish lustre. Bill black; feet blackish.",
+     "differences": [
+      {
+       "text_layer": "Adult (J:",
+       "scan": "Adult ♂:"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n409/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n409/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 412,
+   "page": "356",
+   "lines": [
+    [
+     412,
+     39
+    ],
+    [
+     412,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 412,
+     "page": "356",
+     "text_layer": "Length 7.50-8..50",
+     "text": "Length 7.50–8.50",
+     "differences": [
+      {
+       "text_layer": "7.50-8..50",
+       "scan": "7.50–8.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n409/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n409/mode/1up"
+   ],
+   "label": "Length, male",
+   "value": "7.50–8.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "19.1–21.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 412,
+   "page": "356",
+   "lines": [
+    [
+     412,
+     39
+    ],
+    [
+     412,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 412,
+     "page": "356",
+     "text_layer": "extent 15.50",
+     "text": "extent 15.50",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n409/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n409/mode/1up"
+   ],
+   "label": "Extent, male",
+   "value": "15.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "39.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "hen",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 412,
+   "page": "356",
+   "lines": [
+    [
+     412,
+     41
+    ],
+    [
+     412,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 412,
+     "page": "356",
+     "text_layer": "9: Dark grayish-brown, glossed on back and head with steel-blue. Wings and tail fuscous, paler on inner webs, with narrow gray edgings. Beneath, whitish, shaded with dark gray in most parts, the feathers very generally with dusky shaft-line.",
+     "text": "♀: Dark grayish-brown, glossed on back and head with steel-blue. Wings and tail fuscous, paler on inner webs, with narrow gray edgings. Beneath, whitish, shaded with dark gray in most parts, the feathers very generally with dusky shaft-line.",
+     "differences": [
+      {
+       "text_layer": "9: Dark",
+       "scan": "♀: Dark"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n409/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n409/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "young",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 412,
+   "page": "356",
+   "lines": [
+    [
+     412,
+     43
+    ],
+    [
+     412,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 412,
+     "page": "356",
+     "text_layer": "Young birds of both sexes resemble adult 9 , though the young males are rather darker. The steelblue appears at first in patches.",
+     "text": "Young birds of both sexes resemble adult ♀, though the young males are rather darker. The steel-blue appears at first in patches.",
+     "differences": [
+      {
+       "text_layer": "adult 9 ,",
+       "scan": "adult ♀,"
+      },
+      {
+       "text_layer": "steelblue",
+       "scan": "steel-blue"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n409/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n409/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 412,
+   "page": "356",
+   "lines": [
+    [
+     412,
+     45
+    ],
+    [
+     412,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 412,
+     "page": "356",
+     "text_layer": "Eggs 3-5, 0.95 to 1.00 X 0.70 to 0.75.",
+     "text": "Eggs 3–5, 0.95 to 1.00 × 0.70 to 0.75.",
+     "differences": [
+      {
+       "text_layer": "1.00 X 0.70",
+       "scan": "1.00 × 0.70"
+      },
+      {
+       "text_layer": "3-5",
+       "scan": "3–5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n409/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n409/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 412,
+   "page": "356",
+   "lines": [
+    [
+     412,
+     45
+    ],
+    [
+     412,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 412,
+     "page": "356",
+     "text_layer": "U. S. and British Provinces, abundant and generally distributed; breeds throughout its range, usually in the East in boxes provided for its accommodation, in the West in holes in trees; winters extralimital. in S. Am.",
+     "text": "U. S. and British Provinces, abundant and generally distributed; breeds throughout its range, usually in the East in boxes provided for its accommodation, in the West in holes in trees; winters extralimital, in S. Am.",
+     "differences": [
+      {
+       "text_layer": "extralimital. in",
+       "scan": "extralimital, in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n409/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n409/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "look",
+     "len",
+     "ext",
+     "hen",
+     "young",
+     "nest1",
+     "nest2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 412,
+   "parts": [
+    "Bill black; feet blackish."
+   ],
+   "why": "proposed by the chooser and not kept: it stands inside the male's description, which is kept whole"
+  },
+  {
+   "item": "size2",
+   "leaf": 412,
+   "parts": [
+    [
+     "Length 7.50-8..50; extent",
+     "with steel-blue."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: the length and the extent are kept as numbers, the female's description as a passage of its own"
+  }
+ ],
+ "uses": [
+  "look",
+  "len",
+  "ext",
+  "hen",
+  "young",
+  "nest1",
+  "nest2"
+ ]
+}

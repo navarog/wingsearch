@@ -1,0 +1,143 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two lines of capitals; both Æ ligatures and the full stops inside and before the bracket are as given.",
+   "words": "PLATYCERCUS NOVÆ ZEALANDIÆ. (RED-FRONTED PARRAKEET.)"
+  },
+  "size2-1": {
+   "same": true,
+   "note": "All decimal points are raised points in the print (5·5, ·8, ·8, 1·15), as given.",
+   "words": "Extreme length 12 inches; wing, from flexure, 5·5; tail 6; culmen ·8; tarsus ·8; longer fore toe and claw 1·15; longer hind toe and claw 1."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Extreme length 12 inches"
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Raised points in 10·25 and ·75, as given.",
+   "words": "Extreme length 10·25 inches; extent of wings 14; wing, from flexure, 5; tail 5; tarsus ·75; longer fore toe and claw 1."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Raised point in 10·25, as given.",
+   "words": "Extreme length 10·25 inches"
+  },
+  "range3-1": {
+   "same": true,
+   "note": "The first word is printed THE in capital and small capitals (paragraph opening); taken as type style, not counted.",
+   "words": "The Red-fronted Parrakeet is very generally dispersed over the whole country, but is more plentiful in the southern portion of the North Island than in the far north, where the yellow-fronted species predominates."
+  },
+  "habitat7-1": {
+   "same": true,
+   "words": "It frequents every part of the bush, but appears to prefer the outskirts, where the vegetation is low and shrubby, as also the wooded margins of creeks and rivers."
+  },
+  "habitat8-1": {
+   "same": true,
+   "words": "It is often met with amongst the dense koromiko (Veronica) which covers the low river-flats, or among the bushes of Leptospermum and other scrub."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "Apostrophe in farmer's is a curly one in the print, as given.",
+   "words": "It seldom ventures beyond the shelter of the woods, unless it be to visit the farmer’s fields for its tithe of grain, or to reach some distant feeding-place, when it rises rather high in the air and flies rapidly, but in a somewhat zigzag course."
+  },
+  "voice3-1": {
+   "same": true,
+   "note": "Curly double quotation marks in the print, the comma inside the closing mark, as given.",
+   "words": "When on the wing it utters a hurried chattering note; and when alarmed, or calling to its fellows, it emits a cry resembling the words “twenty-eight,” with a slight emphasis on the last syllable."
+  },
+  "voice4-1": {
+   "same": true,
+   "words": "It often resorts to the tops of the highest trees, but may always be enticed downwards by imitating this note."
+  },
+  "habits2-1": {
+   "same": true,
+   "note": "Footnote asterisk stands before the full stop, as given.",
+   "words": "It is gregarious, forming parties of from three to twelve or more in number, except in the breeding-season, when it is generally met with in pairs *."
+  },
+  "food2-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "their larvae; for",
+     "picture_has": "their larvæ ; for",
+     "class": "ligature"
+    }
+   ],
+   "note": "The print sets larvæ with the æ ligature; the words give it as two letters, ae. Everything else agrees.",
+   "words": "Its food consists chiefly of berries and seeds; but I suspect that it also devours small insects and their larvae; for I have observed flocks of a dozen or more on the ground, engaged apparently in a search of that kind, and it is a well-established fact that several of the Australian members of this group subsist partly on insect food.",
+   "then": "corrected: looked at on the page’s picture (leaf 259, printed page 139), the print sets “larvæ” with the ligature, as the second reader said; the pick now has the fix and the ligature is listed among the differences; read again after the correction: the same",
+   "read_again": {
+    "same": true,
+    "note": "All of the words are in the picture, from 'Its food consists' (second line of the cut-out, indented) to 'insect food.' and agree letter for letter: semicolons after 'seeds' and 'larvæ' (the print sets a thin space before each, not counted), 'larvæ' with the æ ligature in both, commas after 'ground' and 'kind', hyphen in 'well-established' standing mid-line, capital 'A' in 'Australian', full stop after 'food'. The print is clear; no letter or mark was doubtful. The cut-out also shows a part line above and text after 'food.' ('When the corn-fields ...'), not compared.",
+    "words": "Its food consists chiefly of berries and seeds; but I suspect that it also devours small insects and their larvæ; for I have observed flocks of a dozen or more on the ground, engaged apparently in a search of that kind, and it is a well-established fact that several of the Australian members of this group subsist partly on insect food."
+   }
+  },
+  "food3-1": {
+   "same": true,
+   "words": "When the corn-fields are ready for the harvest, flocks of this gaily-coloured Parrakeet resort to them to feed on the ripe grain; and it is very pretty to see them, on any alarm being given, rise in the air together and settle on a fence, or on the limb of a dead tree, to wait till the danger has passed, keeping up all the time a low, pleasant chatter."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Footnote asterisk after nest and before the full stop, as given.",
+   "words": "A hole in a decaying or dead tree affords this species a natural breeding-place, the eggs being laid on the pulverized rotten wood at the bottom; for, as a rule, there is no further attempt at forming a nest *."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "I ought to mention, however, that in the Canterbury Museum there is a loose nest, formed of moss, and lined with fern-hair and green Parrakeet feathers, which was taken from the hollow of a tree and is assigned (I believe correctly) to this species."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "The months of November and December constitute the breeding-season."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "The eggs vary in number from three to seven; and a native stated that he once found a nest containing as many as eleven; but five is the usual number."
+  },
+  "food5-1": {
+   "same": true,
+   "note": "A small raised speck stands before 'that he has frequently' and another after 'crop.'; both look like dirt on the page, not punctuation.",
+   "words": "Captain Mair informs me that a pair of these birds bred in the hollow trunk of a hinau-tree for several successive years, although robbed of their young every season, and that he has frequently observed the cock bird feeding the hen, during incubation, by regurgitating berries from his crop."
+  },
+  "nest6-1": {
+   "same": true,
+   "words": "Although exhibiting a preference for hollow trees, they sometimes nest in the holes or crevices of rocks."
+  },
+  "habitat17-1": {
+   "same": true,
+   "words": "On the Upper Wanganui the natives pointed out to me a small round cavity in the perpendicular cliff forming the bank of the river, and assured me that this was the entrance to a small chamber where a pair of Parrakeets had reared their young in security for many years."
+  },
+  "size10-1": {
+   "same": true,
+   "note": "Raised points in 1·05 and ·85, as given.",
+   "words": "The eggs are very broadly oval, measuring 1·05 by ·85 inch; they are pure white and are very finely granulate on the surface, sometimes with minute limy excrescences near the larger end."
+  },
+  "names1-1": {
+   "same": true,
+   "words": "Native names. Kakariki, Kakawariki, Powhaitere, Porere, and Torete."
+  },
+  "look1-1": {
+   "same": true,
+   "words": "Adult male. General plumage bright grass-green, lighter, or rather yellowish-green, on the underparts."
+  },
+  "look2-1": {
+   "same": true,
+   "words": "Forehead, crown, and streak across the eye terminating on the ear-coverts deep crimson, with a spot of the same, more or less distinct, on each side of the rump; on the nape a broad basal mark of yellowish white, observable only when the plumage is disturbed or raised."
+  },
+  "female1-1": {
+   "same": true,
+   "words": "Adult female. Of similar plumage to the male, although the frontal crimson cap is not so conspicuous. It is, however, somewhat smaller."
+  },
+  "look3-1": {
+   "same": true,
+   "words": "Irides cherry-red; upper mandible bluish white, with a black tip; lower mandible bluish black; feet pale brown."
+  },
+  "number3-1": {
+   "same": true,
+   "note": "Raised point in 10·25, as given.",
+   "words": "Extreme length 10·25 inches; extent of wings 14"
+  }
+ }
+}

@@ -1,0 +1,749 @@
+{
+ "bird": "Vanellus chilensis",
+ "slug": "southern-lapwing",
+ "name": "Southern Lapwing",
+ "sources": {
+  "wikipedia": "Southern_lapwing",
+  "wikidata": "Q855348"
+ },
+ "why": [
+  "The lead is the bird’s temper: the article has it guarding nest and young with noise against anyone who comes, and gives it spurs under the wings; the book of 1888–89, written from the pampas, is at its fullest on the screaming, the swoops and the war on all comers. The page has no picture, because the packet names no figure of the book.",
+  "The book carries much of Nesting, Behaviour and the fun facts and is named as old each time; the figures of the living bird are Wikipedia’s, with Wikidata’s wingspan beside them, and the length stands on a ruler against the book’s own measure. The map is filled for sentences of Wikipedia’s alone; the book’s three words on the range stand as a line under it."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The noisy guard",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It guards its nest and its young noisily and fiercely. Every intruder, people included, is met with threats, calls and low flights.",
+      "on": [
+       "wp:Ecology/p2/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Under its wings it has red, bony spurs, used to frighten foes and to fight birds of prey.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "A book of 1888–89 calls the wing-spurs coral-red.",
+      "on": [
+       "size3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A book of 1888–89: they fly to meet a person who is still far off, hover over him with loud screams, and now and then dash down close to his head, threatening to strike with their wing-spurs.",
+      "on": [
+       "voice10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "The 1888–89 book calls it a king among the plovers and, for its jealous, aggressive nature, a tyrant among birds.",
+      "on": [
+       "habits2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "32–38",
+        "unit": "cm",
+        "as": "32 to 38 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "250–425",
+        "unit": "g",
+        "as": "approximately 250 to 425 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Whole length in a book of 1888–89",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "No other wader of South America wears a crest.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A book of 1888–89 describes the crest as long, slender and black.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The head stands out: mostly grey, but black on the forehead and on a throat patch that runs down onto the black breast.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is a bird of open grassland and of the banks of lakes and rivers.",
+      "on": [
+       "wp:Ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Once the breeding season is over, it spreads out into wetlands, and into tropical grassland that floods for part of the year.",
+      "on": [
+       "wp:Ecology/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Ecology/p1/s4",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/cricket",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Ecology/p1/s4",
+        "from": "grasshoppers"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats mainly insects and other small animals without a backbone, earthworms and cutworms among them, and small fish as well.",
+      "on": [
+       "wp:Ecology/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It hunts with a run-and-wait method, mainly by night and often in flocks.",
+      "on": [
+       "wp:Ecology/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Ecology/p2/s3",
+        "from": "2–3 (rarely 4)"
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "clutch-wd",
+         "wd": "P7725"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Its eggs are olive-brown, and it lays them on bare ground.",
+      "on": [
+       "wp:Ecology/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A book of 1888–89: eggs of different nests vary greatly in size, ground-colour and black marks; no two birds lay eggs exactly alike.",
+      "on": [
+       "nest6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "It breeds co-operatively. The social group is one or two young of the season before, together with the breeding pair.",
+      "on": [
+       "wp:Ecology/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest3",
+      "say": "A book of 1888–89: while the female is on the nest, the male keeps watch twenty or thirty yards off and gives a low warning cry at danger.",
+      "on": [
+       "nest7"
+      ]
+     },
+     "more": {
+      "id": "nest3b",
+      "say": "The 1888–89 book: as a rule the birds pair for life and stay always where they breed.",
+      "on": [
+       "nest15"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Description/p2/s3",
+      "from": "a very loud",
+      "to": "keek-keek-keek"
+     },
+     "lead_in": "Its call, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A book of 1888–89 tells of a play for three. One bird flies over to a neighbouring pair; the pair step in behind the visitor, and all three march rapidly in step, with loud drumming notes in time.",
+      "on": [
+       "voice2",
+       "voice3",
+       "voice4"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Then the leader stretches out his wings, and the other two stoop until their beaks touch the ground, sinking their voices to a murmur.",
+      "on": [
+       "voice5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "The 1888–89 book: each couple lives always on its own plot of ground and guards it jealously.",
+      "on": [
+       "habits4"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "It is forever at war there with most living creatures, above all men, dogs, rheas and birds of prey.",
+      "on": [
+       "food3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "In flight it flaps slowly. A broad white bar then shows on the wing, between the black flight feathers and the grey-brown back.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "which": {
+    "id": "which",
+    "say": "South America is filled whole, though its sentence leaves out dense forest, the higher Andes and the dry western coast. So is Central America, though its sentence says only that the bird has been spreading through it.",
+    "on": [
+     "wp:lead/p1/s2",
+     "wp:lead/p1/s4"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "con-south-america",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "South America"
+     }
+    },
+    {
+     "area": [
+      "BLZ",
+      "GTM",
+      "HND",
+      "SLV",
+      "NIC",
+      "CRI",
+      "PAN"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s4",
+      "from": "Central America"
+     }
+    },
+    {
+     "area": "su-TTD",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s5",
+      "from": "Trinidad"
+     }
+    },
+    {
+     "area": "su-TTG",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s5",
+      "from": "Tobago"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s. The 1888–89 book’s “Eastern South America”, in the last line below, is not drawn by itself: the whole continent is filled. Barbados, in the second line, is left plain: birds get there only now and then.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is a common, widespread resident all over South America, but not in dense forest (most of the Amazon, for one), in the higher Andes or on the dry coast along much of the west.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Río de la Plata’s river basin is where it is especially common.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It got to Trinidad in 1961 and to Tobago in 1974, and its numbers on both islands have grown rapidly. Now and then birds get as far north as Barbados, where a single pair nested in 2007 and had chicks.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Through Central America, too, it has been spreading in recent years.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A book of 1888–89 gives its range in three words: Eastern South America.",
+      "on": [
+       "range3"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "The 1888–89 book found the bird excessively abundant on the pastoral pampas and resident there, yet says some certainly migrate: small parties were seen now and then in spring and autumn, flying steadily at a great height.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Cattle ranching has spread widely and made more open grassland. The lapwing has gained from that.",
+      "on": [
+       "wp:Ecology/p1/s1",
+       "wp:Ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "A book of 1888–89: they may be hunted with guns, their eggs taken year after year, even their ground ploughed up, but they still refuse to be driven out.",
+      "on": [
+       "nest1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "A writer of the book tells of picking up as many as sixty-four eggs in a morning’s ride.",
+      "on": [
+       "nest9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Where it nests near an airport, it is a danger to air traffic.",
+      "on": [
+       "wp:Ecology/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A book of 1888–89 tells of a trick. If its show of violence fails to frighten an enemy, the bird lands some way off, runs along stooping low, sits on a slight hollow as if on a nest, and gathers small sticks or straws about itself.",
+      "on": [
+       "nest10",
+       "nest11"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "A writer of the book had not observed this sitting on an imaginary nest in any other bird.",
+      "on": [
+       "nest12"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The 1888–89 book: when a flock of sheep passes over the nest, the bird stands on it to defend its eggs. Even with a dozen sheep clustered round, it stands undaunted and beats their faces with its wings.",
+      "on": [
+       "nest13",
+       "nest14"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Even a floodlit soccer pitch will do: in cities like Buenos Aires or Rio de Janeiro the bird can be seen walking or feeding on one during a televised match.",
+      "on": [
+       "wp:Ecology/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "In Chile it is commonly called queltehue, in Paraguay tero-tero, in Uruguay and Argentina tero, and in Brazil quero-quero.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "A book of 1888–89 has Téru-téru for the Argentine country, from its ever-repeated two-syllable cry, and Queltregue west of the Andes.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A book of 1888–89 heads its account “Cayenne Lapwing”, under the scientific name Vanellus cayennensis.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The northern subspecies are sometimes split off as a species of their own, which is then called Vanellus cayennensis.",
+      "on": [
+       "wp:Description/p3/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "Wikidata has a grown bird at 270 g.",
+   "on": [
+    "wd:P2067:2"
+   ],
+   "why": "it lies inside Wikipedia’s span, which stands as the figure; a second weight under it would add nothing"
+  },
+  {
+   "say": "Wikidata has a weight of 27.8 g, marked as a birth weight.",
+   "on": [
+    "wd:P2067:1"
+   ],
+   "why": "the article gives no weight of a chick to set beside it"
+  },
+  {
+   "say": "The book’s description gives the wings a large yellow spine.",
+   "on": [
+    "size1"
+   ],
+   "why": "the same book’s running text calls the wing-spurs coral-red, and the article calls them red; the yellow is told in the doubts, not on the page"
+  },
+  {
+   "say": "Its legs, its eye ring and most of its bill are pink, and the remaining underparts are white.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "left out for length; the crest and the head are told"
+  },
+  {
+   "say": "The 1888–89 book speaks of the pastoral pampas as the district from which the giant grasses have disappeared.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "the pampas stand in the last line of Range; said twice it only made the page longer"
+  },
+  {
+   "say": "Its upper side is brownish grey in the main, with bronze gloss on its shoulders; a white border runs between the black face and the grey head; rump white, tail black.",
+   "on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p2/s2"
+   ],
+   "why": "Size and look has its four tiles; the crest and the head are what a child would look for"
+  },
+  {
+   "say": "Long ago it seems to have ranged more widely: lapwing bones of the late Pleistocene from Florida are now held to be like this bird’s of that time, only smaller.",
+   "on": [
+    "wp:Fossil_record/p1/s1",
+    "wp:Fossil_record/p1/s2"
+   ],
+   "why": "needs the Pleistocene and a fossil name explained; Range is full, and the bones are no place of the bird today"
+  },
+  {
+   "say": "It has a display flight, flapping and aerobatic, and breeds on grassland and at times on ploughed fields.",
+   "on": [
+    "wp:Ecology/p2/s2"
+   ],
+   "why": "left out for length: the page stood above 60 statements"
+  },
+  {
+   "say": "The 1888–89 book: the march of three goes on all the year round, at all hours of the day and on moonlight nights too.",
+   "on": [
+    "habits5"
+   ],
+   "why": "the march has a line and a smaller line already"
+  },
+  {
+   "say": "The 1888–89 book: the female leaves the nest sometimes by running, oftener by flying, and so the nest is easy to find on the open pampas.",
+   "on": [
+    "nest8"
+   ],
+   "why": "Nesting has its four tiles"
+  },
+  {
+   "say": "The 1888–89 book: while they sit, the birds grow more irritable as the chick grows in the shell, and attack any bird of prey that comes near the nest.",
+   "on": [
+    "food4"
+   ],
+   "why": "the lead and Behaviour tell the fierce defence already"
+  },
+  {
+   "say": "The 1888–89 book: sometimes it tries to lead a person from the nest by feigning lameness, as many other species do.",
+   "on": [
+    "nest12"
+   ],
+   "why": "the imaginary nest is the rarer trick and stands among the fun facts"
+  },
+  {
+   "say": "The 1888–89 book: the bird’s loud cries bring the shepherd, if he is following the sheep, and the eggs are taken.",
+   "on": [
+    "nest14"
+   ],
+   "why": "a sad end to the fun fact about the sheep; Conservation tells of the eggs taken"
+  },
+  {
+   "say": "The 1888–89 book calls it considerably larger than the Lapwing of the Old World, which it closely resembles.",
+   "on": [
+    "size2"
+   ],
+   "why": "the page shows no figure of the other lapwing to measure it against"
+  },
+  {
+   "say": "The 1888–89 book gives it red legs, crimson irides and a rosy beak tipped with black.",
+   "on": [
+    "size3"
+   ],
+   "why": "the article’s colours stand on the face; the book’s differ a little and are told in the doubts"
+  },
+  {
+   "say": "It is a wader of the order Charadriiformes.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "a word of classification that says little to a child of ten"
+  },
+  {
+   "say": "The birds of Patagonia are sometimes counted with the nominate subspecies, and birds around Uruguay apparently grade into one another.",
+   "on": [
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s5"
+   ],
+   "why": "detail of subspecies; Its names says how many there are"
+  },
+  {
+   "say": "It has three or four subspecies, which differ slightly in the colour of the head and in voice.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "left out for length; a count of subspecies says little to a child of ten"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead.",
+  "The length: Wikipedia gives 32 to 38 cm; the book’s whole length of 13·0 inches is 33.0 cm and lies inside that. Both stand on one ruler.",
+  "The wingspan: the article gives none. Wikidata’s 0.82 m (its source is a paper on the allometry of wings) is shown and named as Wikidata’s; the game card prints 80 cm, which a page does not show.",
+  "The weight: Wikipedia’s span of about 250 to 425 g is the figure. Wikidata has 270 g for a grown bird (inside the span, not shown) and 27.8 g marked as a birth weight (not shown).",
+  "The clutch: Wikipedia has 2–3, rarely 4; Wikidata has 4, from a paper on clutch sizes. Both are shown, Wikidata’s under Wikipedia’s.",
+  "Days on the eggs: the article gives none. Wikidata’s 27 days cites the Handbook of the Birds of the World, a work this site links and never copies: not shown.",
+  "The spurs: the article calls them red, the book’s running text coral-red, the book’s formal description “a large yellow spine”. The page gives the article’s red and the book’s coral-red; the yellow stays in the candidates.",
+  "The legs: the article has them pink; the book says red legs in its text and flesh-coloured feet in its description. The page gives the article’s colours.",
+  "Where the eggs lie: the article’s last words on it are not plain (it writes of bare ground and then a word that looks like a slip for “scrape”). The page says only that the eggs are laid on bare ground.",
+  "The book’s name: its heading is Vanellus cayennensis, “Cayenne Lapwing”. The article says that name is used today for the northern subspecies when they are split off, and counts among them the form that lives south of the Amazon. The article names South America as a whole for the bird, so no land is held back from the map for the book’s older species.",
+  "The map, South America: the book’s range is three words, “Eastern South America”. By the rule of names the continent was first filled for them (a part fills the area the words name); the second reader of round 601 read that fill false, because “Eastern” sets the western lands apart. The continent is now filled as “All year” for the article’s sentence that has the bird resident throughout it; the dense forest, the higher Andes and the dry western coast that the sentence leaves out are no areas of the map’s set, so nothing is taken out, and the line under the legend says so. The book’s words stand as a line under the map. No `map` of the book’s is given: the checker refuses a box that speaks of a book on a map no book fills.",
+  "The map, the far islands: the set’s continent South America holds the Falkland Islands and the Galápagos, which no source names for the bird; they are filled with it. A first line under the legend said so and was read “doubt” (its reader is not given what the continent holds), so the page does not say it.",
+  "The map, Central America: one sentence of the article’s opening says the bird has been spreading through it in recent years. It is filled as the seven lands from Belize and Guatemala to Panama (the set’s own Central America would add Mexico), each whole, by the clause “named”. A sentence of the fossil part says the bird is not regular anywhere outside South America today: the article is at odds with itself here, and the map follows the opening.",
+  "The map, the islands: Trinidad and Tobago are filled, each as its own area, for the sentence that has the bird reaching them in 1961 and 1974 and increasing fast. Barbados is left plain: the same sentence has birds there only sporadically, with one pair nesting in 2007. Florida is no place of the bird today (bones of the late Pleistocene), and California is named for another, extinct lapwing.",
+  "Places in the book that fill nothing: “the Argentine country” stands in a line about what the bird is called, and “the Lapwing of La Plata” is a name for the bird; the pastoral pampas are plains that no area of the set names. All three lie inside the filled continent.",
+  "Who speaks in the book: it has two authors, and the passages say “I” without a name. The page says “a writer of the book”.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status.",
+  "Food pictures: “insects” under the beetle was read before (a stand-in, named under the pictures); “grasshoppers” under the cricket is a new pair for the reader of pictures. Earthworms, cutworms and small fish have no picture in the build and are said in a line.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s)."
+ ]
+}

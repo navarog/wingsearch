@@ -1,0 +1,14 @@
+{
+ "bird": "Geopelia placida",
+ "readings": [
+  {
+   "icon": "lorc/wheat",
+   "word": "grass-seeds",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "three stalks of a grain plant standing side by side, each with an ear of paired pointed grains at the top, like ears of wheat or barley (could also be: leafy sprigs, twigs with leaves or herbs; ears of grain are likelier)",
+   "verdict": "fits",
+   "note": "The picture shows ears of grain on their stalks, like wheat or barley, and such ears are the seed heads of grasses, so it is a plain example of grass seeds, though it shows seeds in the ear of a cereal rather than loose seeds of wild grass.",
+   "round": "701"
+  }
+ ]
+}

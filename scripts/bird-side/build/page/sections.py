@@ -69,6 +69,7 @@ sys.path.insert(0, HERE)
 import make  # noqa: E402
 sys.path.insert(0, TOOLS)
 import overlap  # noqa: E402
+import ties  # noqa: E402
 import wikidata_entity  # noqa: E402
 import wikipedia_read  # noqa: E402
 
@@ -196,6 +197,8 @@ LICENCE_NOTE_NO_BOOK = {
 }
 # what the data file says of a passage of a book that a second reader has compared with the cut-out of its page's picture (tools/build_data.py)
 READ_TWICE = 'read against the picture a second time'
+# what stands beside a difference the second reader found, until somebody has looked at the place (tools/second_merge.py writes it)
+OPEN_ANSWER = 'NOT YET LOOKED AT'
 # under the place of a sentence, in every box that rests on Wikipedia
 WP_NOT_COPIED = 'The sentence is not copied here. Wikipedia’s text is under CC BY-SA 4.0.'
 MOST_WORDS_OF_A_FIGURE = 8                       # how a figure is written in its sentence: the number, its unit, its hedge, and no more
@@ -286,6 +289,23 @@ NO_STATUS = 'Wikidata gives no status with a reference.'
 NO_STATUS_FROM = 'Looked for on Wikidata alone; this site has not read the Red List itself.'
 NO_STATUS_LOOKED = {'none': 'Wikidata, item %s, as it stood on %s: it has no statement “IUCN conservation status”.',
                     'bare': 'Wikidata, item %s, as it stood on %s: its statement “IUCN conservation status” names no source.'}
+# The ties (ruled 6 Dec 2026): a bird whose status or article Wikidata holds on another item than the card's own is taken by its row
+# of the list of ties (tools/ties.py, tools/in/ties.json). Its page says under which name Wikidata holds what it took, in these fixed
+# words and no others: at the status (the Conservation part) and at the article (the Sources). The tie itself is never shown as a fact.
+# Each line is made here from the names the pinned items carry, is a text of the page (PAGE-TEXTS.tsv) and stands in the sheet for
+# translation (the frame is translated; a scientific name and a title stay). The row's “says” names which of them a bird's page shows.
+TIE_WORDS = {
+    'status-name': 'Wikidata holds this status under the name %s.',
+    'article-name': 'Wikidata links this article under the name %s.',
+    'site-link': 'That name is tied to the card by this site’s own list of species, which gives the card the article that Wikidata links under that name; the tie rests on no statement of Wikidata’s.',
+    'subspecies-held': 'The card’s own name, %s, is the name of a subspecies; the name on Wikidata is the name of a species.',
+    'subspecies-status': 'The card names a subspecies, %s; the status is the species’.',
+    'subspecies-article': 'The card names a subspecies, %s; the article is the species’.',
+    'title': 'Wikidata links the title “%s”; the article stands under the title “%s”.',
+}
+WD_LINE = 'Wikidata’s item of the bird (%s) says: %s: %s%s.'
+WD_LINE_TIED = 'Wikidata’s item %s, under the name %s, says: %s: %s%s.'       # a statement of an item that is not the card's own (a tied bird)
+TIE_MADE = 'ties: the bird’s row of the list of ties and the names of the pinned items (tools/ties.py); the frame is the build’s (sections.py, TIE_WORDS)'
 # what a second reader is asked of a sentence that speaks of a status, on a page that shows none
 STATUS_NONE_SHOWN = ('Wikidata gives this bird no Red List status with a reference, and the page shows no status. The sentence of Wikipedia’s given as the '
                      'ground speaks of a status or a listing; the page does not state one from it.')
@@ -507,6 +527,14 @@ class SBird(make.Bird):
         self.wp_sentences = {k: v['text'] for k, v in self.wp['sentences'].items()}
         self.wd_files = ['sections/wikidata/%s.json' % src['wikidata'], 'sections/wikidata/%s.html' % src['wikidata']]
         self.wdr = wikidata_entity.read(*[os.path.join(SOURCES_DIR, f) for f in self.wd_files])
+        # the item the status is read in: the page's own item, but for a bird taken by its row of the list of ties whose status is another item's
+        self.wds, self.wds_files = self.wdr, self.wd_files
+        self.tie = ties.of(name)     # the bird's row of the list of ties; None for every other bird (and for a row of kind NONE)
+        self.tie_said = set()        # which of the row's fixed words the page has shown
+        if self.tie is not None:
+            self.tied()
+        elif 'wikidata_status' in src:
+            raise SystemExit('%s: the spec names an item for the status ("wikidata_status"), and the bird is not taken by a row of the list of ties' % name)
         self.measures = {}           # fact id -> the overlap measure of a line that rests on Wikipedia
         self.signs = []              # the icons of the headings, for the credit
         self.food_icons = []
@@ -526,6 +554,116 @@ class SBird(make.Bird):
         self.map_reads = []          # each of them as a second reader is given it: the land, what the map does with it, the words, the sentence
         self.in_legend = False       # the statement being written stands in the map's legend
         self.measured = []           # every title, name and note with its measure against Wikipedia's sentences (note 17 of the second reading)
+
+    def tied(self):
+        """A bird taken by its row of the list of ties (tools/ties.py): the spec names the items the row names, every item
+        of the row is pinned in the bird's own list, and the row holds against the pinned data (the taxon names, the links,
+        every statement of the tie, the one status with a reference). Nothing of the tie is typed in a spec."""
+        tie, src, name = self.tie, self.spec['sources'], self.name
+        want = {'wikidata': tie['article_item']}
+        if tie['status_item'] != tie['article_item']:
+            want['wikidata_status'] = tie['status_item']
+        if {k: src[k] for k in ('wikidata', 'wikidata_status') if k in src} != want:
+            raise SystemExit('%s: the bird is taken by its row of the list of ties: the spec’s "sources" name the item %s for the article ("wikidata")%s, and no other'
+                             % (name, tie['article_item'], (' and the item %s for the status ("wikidata_status")' % tie['status_item']) if 'wikidata_status' in want else ''))
+        for q in tie['items']:
+            for f in ('sections/wikidata/%s.json' % q, 'sections/wikidata/%s.html' % q):
+                if f not in SOURCES:
+                    raise SystemExit('%s: %s, a file of an item of the bird’s row of the list of ties, is not pinned (tools/sections_pin.py)' % (name, f))
+        read, why = ties.hold(tie, lambda q: ties.pinned(q, os.path.join(SOURCES_DIR, 'sections', 'wikidata')), name)
+        if read is None:
+            raise SystemExit('%s: the bird’s row of the list of ties does not hold against the pinned files: %s' % (name, why))
+        for where in ('status', 'article'):      # the name the page will say is a taxon name of the pinned item it is said of
+            q = tie[where + '_item']
+            if q and tie[where + '_held_under_the_name'] not in read['items'][q]['names']:
+                raise SystemExit('%s: the row of the list of ties says Wikidata holds the %s under the name “%s”, which the pinned data of %s does not give as a taxon name'
+                                 % (name, where, tie[where + '_held_under_the_name'], q))
+        for q in tie['items']:       # the data and the page of every item of the row are of one revision
+            other = wikidata_entity.read(os.path.join(SOURCES_DIR, 'sections/wikidata/%s.json' % q), os.path.join(SOURCES_DIR, 'sections/wikidata/%s.html' % q))
+            if q == want.get('wikidata_status'):
+                self.wds, self.wds_files = other, ['sections/wikidata/%s.json' % q, 'sections/wikidata/%s.html' % q]
+        same = lambda a, b: a.replace('_', ' ').strip() == b.replace('_', ' ').strip()
+        if tie['article_link_is'] == 'a redirect':
+            came = ties.redirected_from(os.path.join(SOURCES_DIR, self.wp_file))
+            if not same(came, tie['article']) or same(self.wp['title'], tie['article']):
+                raise SystemExit('%s: the row of the list of ties takes the link “%s” as it stands, a link to a redirect; the pinned page says it was reached %s'
+                                 % (name, tie['article'], ('under “%s”' % came) if came else 'under its own title'))
+        elif not same(self.wp['title'], tie['article']) and not same(self.wp.get('page_name', ''), tie['article']):
+            raise SystemExit('%s: the pinned article names itself “%s”, the row of the list of ties takes “%s”' % (name, self.wp['title'], tie['article']))
+        if 'site-link' in tie['says'] and not same(LINKS['birds'].get(name, {}).get('w', ''), tie['article']):
+            raise SystemExit('%s: the tie of this bird is the site’s own species link, and the bird’s links (page/sections/links/%s.json) do not name the article “%s”'
+                             % (name, name, tie['article']))
+        if 'subspecies' in tie['says'] or 'subspecies-held' in tie['says']:
+            if len(name.split()) != 3:
+                raise SystemExit('%s: the row of the list of ties says the card names a subspecies, and the card’s name has not three words' % name)
+            species, _ = ties.pinned(tie['status_item'], os.path.join(SOURCES_DIR, 'sections', 'wikidata'))
+            ranks = [c['mainsnak']['datavalue']['value']['id'] for c in species.get('claims', {}).get('P105', []) if c.get('rank') != 'deprecated' and c['mainsnak'].get('snaktype') == 'value']
+            if ranks != [ties.SPECIES]:
+                raise SystemExit('%s: the row of the list of ties says the status is a species’, and the pinned data of %s does not give it the rank of a species' % (name, tie['status_item']))
+        unknown = [k for k in tie['says'] if k not in ties.SAYS]
+        if unknown:
+            raise SystemExit('%s: the row of the list of ties asks for words this build does not have (%s)' % (name, ', '.join(unknown)))
+
+    def wd(self, key=''):
+        """The item a statement of Wikidata's is read in, by its key (“P141”, “P2067:2”) or its property: the status in the
+        item the row of the list of ties names for it, every other statement in the page's item. One item for a bird
+        without such a row."""
+        return self.wds if str(key).partition(':')[0] == 'P141' else self.wdr
+
+    def wd_statement(self, key):
+        """A statement of Wikidata's by its key, read in the item the key belongs to. A statement that ties the items of a
+        bird of the list of ties is never read: the tie is the ground on which the page takes what it takes, and is
+        shown nowhere as a fact."""
+        if self.tie and str(key).partition(':')[0] in {s['property'] for s in self.tie['tie_statements']}:
+            raise SystemExit('%s: “wd:%s” names a statement that ties the bird’s items: the tie is never shown as a fact, and no line of the page rests on it' % (self.name, key))
+        return wikidata_entity.statement(self.wd(key), key)
+
+    def wd_of(self, key=''):
+        """(the reading, its two pinned files) of the item a statement is read in."""
+        return (self.wds, self.wds_files) if self.wd(key) is self.wds else (self.wdr, self.wd_files)
+
+    def wd_used(self):
+        """The items the page's statements rest on, each once: the page's item, the item of the status."""
+        keys = [r[3:] for f in self.facts for r in f['refs'] if r.startswith('wd:')]
+        out = []
+        for r in (self.wdr, self.wds):
+            if any(self.wd(k) is r for k in keys) and not any(r is x for x in out):
+                out.append(r)
+        return out
+
+    def tie_says(self, where):
+        """The fixed words a tied bird's page shows at its status ('status', in the Conservation part) or at its article
+        ('article', in the Sources): under which name Wikidata holds what was taken there; for a link taken as it stands,
+        under which title the article stands; and, where what is taken is another item's than the card's own, that the card
+        names a subspecies and that the tie is the site's own species link, for the birds whose row says so."""
+        tie, out = self.tie, []
+        says = tie['says']
+
+        def line(key, *names):
+            self.tie_said.add(key if not key.startswith('subspecies-') or key == 'subspecies-held' else 'subspecies')
+            return self.T('data-wd', 'tie:%s:%s' % (where, key), TIE_WORDS[key] % names if names else TIE_WORDS[key], TIE_MADE)
+        if where + '-name' in says:
+            out.append(line(where + '-name', tie[where + '_held_under_the_name']))
+        if where == 'article' and 'title' in says:
+            out.append(line('title', tie['article'], self.wp['title']))
+        if tie[where + '_item'] != tie['card_item']:         # what is taken here is another item's than the card's own
+            if 'subspecies-held' in says:
+                out.append(line('subspecies-held', self.name))
+            if 'subspecies' in says:
+                out.append(line('subspecies-' + where, self.name))
+            if 'site-link' in says:
+                out.append(line('site-link'))
+        return out
+
+    def tie_gate(self):
+        """Held when the page is whole: a tied bird's page has said every one of its row's fixed words (a page without a
+        status tile, or without a line that rests on the article, would not)."""
+        if self.tie is not None:
+            left = [k for k in self.tie['says'] if k not in self.tie_said]
+            if left:
+                raise SystemExit('%s: the bird is taken by its row of the list of ties, and the page does not say: %s. The words stand at the status '
+                                 '(a status tile in the Conservation part) and at the article (the Sources, on a page with a line that rests on the article)'
+                                 % (self.name, ', '.join(left)))
 
     def without_first_layout(self, name):
         """What make.Bird.__init__ sets, for a bird that has no page in the first layout (the test holds the two side by
@@ -607,8 +745,8 @@ class SBird(make.Bird):
         m = re.search(r'last edited on (\d+ \w+ \d{4})', self.wp['last_edited'])
         return m.group(1) if m else ''
 
-    def wd_day(self):
-        return make.day_words(self.wdr['modified'])
+    def wd_day(self, r=None):
+        return make.day_words((r or self.wdr)['modified'])
 
     def wp_place(self, e):
         """Where a sentence of the pinned revision stands, in words: the article, the section, the paragraph, the sentence, the day."""
@@ -622,7 +760,7 @@ class SBird(make.Bird):
                 raise SystemExit('%s: the pinned revision of “%s” has no sentence %s' % (self.name, self.wp['title'], ref[3:]))
             return dict(s, ref=ref, kind='wikipedia')
         if ref.startswith('wd:'):
-            return {'ref': ref, 'kind': 'wikidata', 'st': wikidata_entity.statement(self.wdr, ref[3:])}
+            return {'ref': ref, 'kind': 'wikidata', 'st': self.wd_statement(ref[3:])}
         if ref.startswith('card:'):
             if ref[5:] not in self.data['card']:
                 raise SystemExit('%s: the card data has no “%s”' % (self.name, ref[5:]))
@@ -654,7 +792,12 @@ class SBird(make.Bird):
 
     def wd_line(self, st):
         marks = ('; marked: ' + '; '.join('%s: %s' % (q['property'], q['value']) for q in st['qualifiers'])) if st['qualifiers'] else ''
-        return 'Wikidata’s item of the bird (%s) says: %s: %s%s.' % (self.wdr['item'], st['property'], st['value'], marks)
+        r = self.wd(st['property_id'])
+        if self.tie is not None and r['item'] != self.tie['card_item']:
+            # a tied bird, and an item that is not the card's own: the line says under which name Wikidata holds it
+            names = self.tie['status_held_under_the_name'] if r is self.wds else self.tie['article_held_under_the_name']
+            return WD_LINE_TIED % (r['item'], names, st['property'], st['value'], marks)
+        return WD_LINE % (r['item'], st['property'], st['value'], marks)
 
     def wd_ref_line(self, st):
         if st.get('imported_only'):
@@ -676,14 +819,14 @@ class SBird(make.Bird):
                                 self.L(WP_NOT_COPIED), E(self.wp['permalink'] + (('#' + e['section']) if e['section'] != 'lead' else '')),
                                 E(self._label('Read it in this revision')))])
         if e['kind'] == 'wikidata':
-            st = e['st']
+            st, r = e['st'], self.wd(ref[3:])
             made = 'wikidata: made from the pinned entity data and item page (tools/wikidata_entity.py)'
-            src = self.T('data-source', 'wikidata', 'Wikidata, item %s, as it stood on %s. Wikidata’s data is free for all (CC0).' % (self.wdr['item'], self.wd_day()),
+            src = self.T('data-source', 'wikidata', 'Wikidata, item %s, as it stood on %s. Wikidata’s data is free for all (CC0).' % (r['item'], self.wd_day(r)),
                          'wikidata: the item and the day of the pinned revision', more=' data-of="%s"' % E(ref))
             return ''.join([self.L('Wikidata’s statement', 'p', 'kicker'),
                             self.T('data-passage', ref, self.wd_line(st), made, 'p', 'looked'),
                             self.T('data-wd', ref, self.wd_ref_line(st), made, 'p', 'looked'),
-                            '<p class="src">%s <a href="%s" data-label>%s</a></p>' % (src, E(self.wdr['permalink']), E(self._label('See the item on Wikidata')))])
+                            '<p class="src">%s <a href="%s" data-label>%s</a></p>' % (src, E(r['permalink']), E(self._label('See the item on Wikidata')))])
         if e['kind'] == 'card':
             return ''.join([self.L('The game card', 'p', 'kicker'),
                             self.T('data-passage', ref, 'The card prints: %s: %s.' % (e['key'], e['value']), 'data: the card, as the data holds it', 'p', 'looked'),
@@ -716,7 +859,7 @@ class SBird(make.Bird):
                 self.figs[fid] = (figures_of(s['fig']), s['unit'])
                 inner = ((('<small class="q">%s</small>' % E(q)) if q else '') + E(s['fig']) + '<small>' + E(gap + s['unit']) + '</small>') if big_number else E(fact['shown'])
             elif new == 'wd':
-                st = wikidata_entity.statement(self.wdr, s['wd'])
+                st = self.wd_statement(s['wd'])
                 if not st['referenced']:
                     raise SystemExit('%s: %s rests on a statement of Wikidata’s that names no source%s (%s); a page may not show it'
                                      % (self.name, fid, ' of its own, only the Wikimedia project it was imported from' if st.get('imported_only') else '', s['wd']))
@@ -1018,10 +1161,10 @@ class SBird(make.Bird):
     def wd_status(self):
         """The item's statement of a status that a page may show: the one of the best rank, when it has a reference. Else None,
         and which of the two it is: 'none' (no statement) or 'bare' (it names no source)."""
-        sts = self.wdr['statements'].get('P141', [])
+        sts = self.wds['statements'].get('P141', [])
         if not sts:
             return None, 'none'
-        st = wikidata_entity.statement(self.wdr, 'P141')
+        st = wikidata_entity.statement(self.wds, 'P141')
         return (st, '') if st['referenced'] else (None, 'bare')
 
     def no_status(self, t):
@@ -1030,15 +1173,15 @@ class SBird(make.Bird):
         st, how = self.wd_status()
         if st is not None:
             raise SystemExit('%s: the page says Wikidata gives no status with a reference, and the pinned item has one (“%s”): show it (a status tile)' % (self.name, st['value']))
-        note = self.S({'id': t['no_status']['id'], 'none': NO_STATUS, 'looked': NO_STATUS_LOOKED[how] % (self.wdr['item'], self.wd_day())})
+        note = self.S({'id': t['no_status']['id'], 'none': NO_STATUS, 'looked': NO_STATUS_LOOKED[how] % (self.wds['item'], self.wd_day(self.wds))})
         self.facts[-1].update(what='status', stands=False, in_the_item=True)
         self.status_none = True
         return ('<div class="sx-tile sx-status" data-status="none">%s<p class="sx-means">%s</p><p class="whose">%s <a href="%s" data-label>%s</a></p></div>' % (
-            self.L('Red List status', 'p', 'kicker'), note, self.L(NO_STATUS_FROM), E(self.wdr['permalink']), E(self._label('See the item on Wikidata'))))
+            self.L('Red List status', 'p', 'kicker'), note, self.L(NO_STATUS_FROM), E(self.wds['permalink']), E(self._label('See the item on Wikidata'))))
 
     def status(self, t):
         s = t['status']
-        st = wikidata_entity.statement(self.wdr, s['wd'])
+        st = self.wd_statement(s['wd'])
         year, how = wikidata_entity.reference_year(st)
         if st['property_id'] != 'P141' or year is None or st['value'] not in STATUS_MEANS:
             raise SystemExit('%s: the status needs a statement of P141 whose reference names a year, and a line for what “%s” means' % (self.name, st['value']))
@@ -1052,9 +1195,11 @@ class SBird(make.Bird):
                 raise SystemExit('%s: what the article says of the status (also) is a line of the page’s own that rests on sentences of Wikipedia’s' % self.name)
             also = '<p class="sx-also">%s %s</p>' % (self.L(STATUS_ALSO, 'span', 'kicker'), self.S(t['also']))
             self.fact(t['also']['id'])['status_also'] = True
-        return ('<div class="sx-tile sx-status" data-status="%s">%s<p class="sx-statusword">%s</p><p class="whose">%s %s</p><p class="sx-means">%s</p>%s</div>' % (
+        # a bird taken by its row of the list of ties: under which name Wikidata holds the status, in the build's fixed words
+        tie = ('<p class="whose sx-tie">%s</p>' % ' '.join(self.tie_says('status'))) if self.tie is not None else ''
+        return ('<div class="sx-tile sx-status" data-status="%s">%s<p class="sx-statusword">%s</p><p class="whose">%s %s</p>%s<p class="sx-means">%s</p>%s</div>' % (
             E(st['value']), self.L('Red List status', 'p', 'kicker'), word,
-            self.T('data-wd', 'wd:%s:year' % s['wd'], STATUS_WHEN[how] % year, made), self.L(STATUS_FROM),
+            self.T('data-wd', 'wd:%s:year' % s['wd'], STATUS_WHEN[how] % year, made), self.L(STATUS_FROM), tie,
             self.L(STATUS_MEANS[st['value']]), also))
 
     def count_gate(self):
@@ -1064,7 +1209,7 @@ class SBird(make.Bird):
         for f in self.facts:
             for ref in f['refs']:
                 if ref.startswith('wd:') and ref[3:].partition(':')[0] in WD_COUNTS:
-                    st = wikidata_entity.statement(self.wdr, ref[3:])
+                    st = self.wd_statement(ref[3:])
                     if not whole_number(st['amount']):
                         raise SystemExit('%s: %s rests on Wikidata’s “%s” of %s, which is no whole number: by its look a mean, and the item does not say so; '
                                          'a page may not show it as a count' % (self.name, f['id'], st['property'], st['amount']))
@@ -1089,7 +1234,7 @@ class SBird(make.Bird):
                                      % (self.name, f['id'], few(f['shown'])))
             st = None
         else:
-            st = wikidata_entity.statement(self.wdr, 'P141')
+            st = wikidata_entity.statement(self.wds, 'P141')
             year, how = wikidata_entity.reference_year(st)
         self.status_reads = []
         for ref in given:
@@ -1439,12 +1584,14 @@ class SBird(make.Bird):
         if used('wp:'):
             line = self.T('data-source', 'wikipedia', 'Wikipedia, “%s”, the revision of %s (no. %s). Text under CC BY-SA 4.0.' % (self.wp['title'], self.wp_day(), self.wp['revision']),
                           'wikipedia: the title, the day and the number of the pinned revision (tools/wikipedia_read.py)')
+            if self.tie is not None:     # a bird taken by its row of the list of ties: under which name Wikidata links the article, in the build's fixed words
+                line = ' '.join([line] + self.tie_says('article'))
             out.append('<li>%s <a href="%s" data-label>%s</a> <a href="https://creativecommons.org/licenses/by-sa/4.0/" data-label>%s</a></li>' % (
                 line, E(self.wp['permalink']), E(self._label('This revision')), E(self._label('The licence'))))
-        if used('wd:'):
-            line = self.T('data-source', 'wikidata', 'Wikidata, item %s, as it stood on %s (revision %s). Data under CC0.' % (self.wdr['item'], self.wd_day(), self.wdr['revision']),
+        for r in self.wd_used():         # one item; two for a tied bird whose status and whose other statements are read in two items
+            line = self.T('data-source', 'wikidata', 'Wikidata, item %s, as it stood on %s (revision %s). Data under CC0.' % (r['item'], self.wd_day(r), r['revision']),
                           'wikidata: the item, the day and the number of the pinned revision (tools/wikidata_entity.py)')
-            out.append('<li>%s <a href="%s" data-label>%s</a></li>' % (line, E(self.wdr['permalink']), E(self._label('The item'))))
+            out.append('<li>%s <a href="%s" data-label>%s</a></li>' % (line, E(r['permalink']), E(self._label('The item'))))
         works, volume_of = [], {}
         for f in self.facts:
             for ref in f['refs']:
@@ -1542,6 +1689,7 @@ class SBird(make.Bird):
         self.status_gate()
         self.count_gate()
         sources = self.part_sources()
+        self.tie_gate()
         if len(self.facts) < FEWEST_STATEMENTS:    # B1: not shown thin. The bird is set aside and listed (tools/batch_aside.py)
             raise SystemExit('%s: SET ASIDE: the page has %d statements; a page has %d or more (the thinnest of the twenty keeps that many without its book). '
                              'The bird is set aside and listed, not shown thin' % (self.name, len(self.facts), FEWEST_STATEMENTS))
@@ -1615,9 +1763,9 @@ def read_as(bird, fact):
 def grounds_of(bird, fact):
     out = [bird.ground(r) for r in fact['refs']]
     if fact['kind'] == 'none' and fact.get('in_the_item'):     # a status not found (B5): read against the pinned item's own statements of a status
-        sts = bird.wdr['statements'].get('P141', [])
+        sts = bird.wds['statements'].get('P141', [])
         out.append('Wikidata’s item of the bird (%s), revision %s, its statements “IUCN conservation status” (P141): %s' % (
-            bird.wdr['item'], bird.wdr['revision'], ' '.join(bird.wd_line(st) + ' ' + bird.wd_ref_line(st) for st in sts) or 'none.'))
+            bird.wds['item'], bird.wds['revision'], ' '.join(bird.wd_line(st) + ' ' + bird.wd_ref_line(st) for st in sts) or 'none.'))
     elif fact['kind'] == 'none':                     # read against the whole pinned article, lists, tables, captions and box included: the reading is held to that text
         out.append('The pinned article, whole: its sentences, and what stands in its lists, tables, captions and box (given after the items). SHA-256 of that text: %s'
                    % hashlib.sha256(bird.whole_article()[1].encode('utf-8')).hexdigest())
@@ -1696,10 +1844,11 @@ def facts_rows(bird):
                                  'wpq': 'the shown words stand in the sentence exactly; shown as Wikipedia’s own, marked CC BY-SA 4.0 with a link to the revision'}.get(f['kind'], ''))
             elif e['kind'] == 'wikidata':
                 st = e['st']
-                row.update(passage=bird.wd_line(st) + ' ' + bird.wd_ref_line(st), book='Wikidata, item %s' % bird.wdr['item'],
-                           text_layer_file=' '.join(bird.wd_files), text_layer_sha256=' '.join(SOURCES[x]['sha256'] for x in bird.wd_files),
-                           scan=bird.wdr['permalink'], source_kind='wikidata', source_revision=str(bird.wdr['revision']), licence='CC0 1.0',
-                           proved='the statement %s is read in the pinned entity data by tools/wikidata_entity.py (fetched %s)' % (st['statement'], SOURCES[bird.wd_files[0]]['fetched']),
+                wd, wd_files = bird.wd_of(ref[3:])       # the item the statement is read in: for a tied bird's status, the item its row names for it
+                row.update(passage=bird.wd_line(st) + ' ' + bird.wd_ref_line(st), book='Wikidata, item %s' % wd['item'],
+                           text_layer_file=' '.join(wd_files), text_layer_sha256=' '.join(SOURCES[x]['sha256'] for x in wd_files),
+                           scan=wd['permalink'], source_kind='wikidata', source_revision=str(wd['revision']), licence='CC0 1.0',
+                           proved='the statement %s is read in the pinned entity data by tools/wikidata_entity.py (fetched %s)' % (st['statement'], SOURCES[wd_files[0]]['fetched']),
                            note='Wikidata’s value in Wikidata’s words; what it cites was not read')
             elif e['kind'] == 'card':
                 row.update(passage='The card prints: %s: %s.' % (e['key'], e['value']), book='The game card, from ' + bird.data['card']['from'],
@@ -1712,6 +1861,14 @@ def facts_rows(bird):
                     raise SystemExit('%s: %s rests on the passage “%s” of its book, and the data file does not say that the passage was read a second time against the '
                                      'picture of its page (it says: %s). Cut it out and have it read (tools/second.py, tools/second_merge.py), then make the data file '
                                      'again (tools/build_data.py)' % (bird.name, f['id'], e['id'], checks.get('words_second_reading') or 'nothing'))
+                if OPEN_ANSWER in checks['words_second_reading']:
+                    left = [k + 1 for k, p in enumerate(e['parts']) for a in checks.get('second_reading_found', [])
+                            if OPEN_ANSWER in (a.get('then') or '') and p['text'] in (a.get('words'), (a.get('read_again') or {}).get('words'))]
+                    which = ' and '.join('part %d (“%s-%d” in the list of answers)' % (k, e['id'], k) for k in sorted(set(left))) or 'a part'
+                    raise SystemExit('%s: %s rests on the passage “%s” of its book, and a difference that the second reading found in %s has not been looked at '
+                                     '(the data file says: %s). Look at the place on the picture of the page; then mend the passage and have it read again, or '
+                                     'write what was seen in the place of “%s” in that answer (tools/in/second-reading/%s.json), and make the data file again '
+                                     '(tools/build_data.py)' % (bird.name, f['id'], e['id'], which, checks['words_second_reading'], OPEN_ANSWER, bird.name))
                 note = {'say': 'a short plain sentence; to be judged against the passage: does it say anything the passage does not?',
                         'quote': 'the shown words stand in the passage exactly', 'word': 'the shown words stand in the passage exactly'}.get(f['kind'], '')
                 if f['kind'] == 'number':

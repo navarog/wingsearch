@@ -1,0 +1,1182 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Psittacula krameri",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A popular pet: birds that escaped have settled in a number of cities round the world, in the north and west of Europe too.",
+   "key_sha256": "8994cf141f86a10ca4d3246453f315b4ac7bdd1ba3f850f7e458c00f4eabc79b",
+   "note": "The line matches \"escaped birds have […]\".",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today no other parrot breeds so far north. Fitted for cold winters at the foot of the Himalaya, it stands a European winter with ease.",
+   "key_sha256": "3e8bbede14819889976521a1a0ad80488542a1ee32431a445277304d5c5d7bd4",
+   "note": "The line matches \"now breeds further […]\" and \"adaptations to cold […]\".",
+   "rests_on": [
+    "wp:Distribution/p2/s2",
+    "wp:Europe/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length, tail and all: 37–43 cm",
+   "key_sha256": "47edf3d918955df2eef2b547d18e6f7b32b54870f378a4fdf2f16e8d1deeb201",
+   "note": "The figure is the sentence's: \"37–43 cm ... in length, including […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wild range is in two separate pieces: the Indian subcontinent, and the tropical north of Africa. In many other places it lives because birds bred for the trade in exotic pets escaped and founded populations.",
+   "key_sha256": "42af619f1111715be54e4b53db5e8538a78d06bf018ac6090b05d9d9dc705658",
+   "note": "The line matches \"disjunct native range […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Few parrots have coped so well with land that people have changed: this one has come through the growth of towns and the felling of forests.",
+   "key_sha256": "1582cc24daf4617452bb937d301a295bb7b390ebb8fd1b63ba8a55beb3f1772b",
+   "note": "The line is a fair plain-words version of \"One of the […]\".",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "tail-as",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tail, Asian birds: 16–29 cm",
+   "key_sha256": "570181ba4f28b4aedad6296795b3cd2f6c7494d537716d32269764c938487b18",
+   "note": "The figure matches \"the tail length is ... 16 to 29 cm ... in Asian birds\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "tail-af",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tail, African birds: 17–27 cm",
+   "key_sha256": "80064522ef1d7dfc12cd8fdb7bcb9252afd343c2abe019979539dc74f55ceb76",
+   "note": "The figure matches \"the tail length […] ... in African birds\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "w-as",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight, Asian birds: 104–143 g",
+   "key_sha256": "2e8839b29fa215c1a4a38500b2ba049f3ac83c0696596a9fe5a07fde12605e04",
+   "note": "The figure matches \"104–143 g ... in Asian birds\". The line leaves out \"(rarely to 174 g)\", which is an omission and not a fault.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "w-af",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight, African birds: 51–93 g",
+   "key_sha256": "ec8bc00e106c44465b97e3f62920f48295ece134e4a30ef316d2754699d7b53a",
+   "note": "The figure matches \"Weight ranges from […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wild birds of both sexes are green; the beak is red and the tail blue. Only the grown male wears the neck ring, pink and black; females and young birds show none, or a shadow of one in pale to dark grey.",
+   "key_sha256": "eeac90314272ca03b0a2fcbd521111759de6316bdbd52f0d4f28b8628e093bfe",
+   "note": "The line matches \"Both sexes have […]\" and \"adult males have […] ... female, and immature birds ... either show no […]\".",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka measured grown males, in inches:",
+   "key_sha256": "1b322552611920d12aaa280f09bc298525ab8278047670b4b09c2712e860ce20",
+   "note": "Grounds read \"Adult male. Length to front of cere 13·5 to 16·1 inches…\" from Legge's 1880 History of the Birds of Ceylon. Ceylon is Sri Lanka.",
+   "rests_on": [
+    "size7"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka has it on plains with open timber, in scrub near coconut plantations and in low jungle by the sea: wherever wild berries and fruit abound.",
+   "key_sha256": "ed3a9d93c1131e1258d5ff3c800fa70a00a1c0eb0f44aa795e9361812c7f7167",
+   "note": "This follows \"openly-timbered plains, scrubby land in the vicinity of cocoanut cultivation, low jungle along the sea-coast, and… all localities where it can obtain an abundance of wild berries and fruit\".",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It gathers in flocks to roost among the coconut trees, the book says, often in the middle of a village and, as at Trincomalee, even of a town.",
+   "key_sha256": "ecdf31378e32da48655ed809030ec631c9f832924899ae3e65fb6a85786f578e",
+   "note": "Grounds: \"assembles in flocks… to roost among the cocoanut-trees, often in the midst of a village, and even, as at Trincomalie, in the centre of a town\". Leaving out \"of far greater number\" is no fault.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The cities it has escaped into give it few predators, and the gardens of the suburbs and their bird feeders supply the berries, fruit, nuts and seeds it prefers.",
+   "key_sha256": "24f662fdce22056722680e2b93674ff6b70d6273785ed639effb17bbd86cf6e1",
+   "note": "The source says it \"has escaped or […]\". The line's \"escaped into\" drops the release, so it can be read to say all urban birds escaped.",
+   "rests_on": [
+    "wp:Feral_birds/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wild birds usually eat fruit and berries, seeds, grains and nuts, buds, nectar and vegetables, and insects as well.",
+   "key_sha256": "8c0ddc4ccc518c91c2892726458ce05251415b03435cc919edcc0e4250fb8147",
+   "note": "The line keeps the hedge \"usually\" and lists the same foods: \"buds, nectar, fruit […]\".",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wild flocks will also go several miles to feed in farm fields and orchards, where the damage they do is extensive.",
+   "key_sha256": "fcb00249bd40ff3acc43ab30d96e9acebeaa94a83b9e3164731ecb061f5ac876",
+   "note": "This matches \"Wild flocks also […]\".",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In India it feeds on cereal grains, and in winter on pigeon peas too. In Egypt it eats mulberries in spring and dates in summer, and feeds in fields of sunflowers and corn.",
+   "key_sha256": "984eecb73a0e7d3a115acd2e72460d1c1841683e8e31662e30cefb7516525ba7",
+   "note": "India: \"cereal grains, and […]\". Egypt: \"during the spring… mulberry, and in summer… dates… and eat from […]\". The line adds no season to the sunflower and corn fields.",
+   "rests_on": [
+    "wp:Diet/p2/s1",
+    "wp:Diet/p2/s2"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book has it nest in holes in trees, often high above the ground, in March and April; the eggs lie on the dead wood at the bottom of the hole.",
+   "key_sha256": "08c968ca0d18d8061e1b2732e531c8fa840a62ffd3708975390c22b688e06cd7",
+   "note": "Grounds: \"breeds in holes in trees, often at a considerable height\", \"on the dead wood at the bottom of the cavity\" and \"nesting-time is in March and April\", all from Legge 1880.",
+   "rests_on": [
+    "nest2",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book tells of a hen that sat so close that she had to be pushed off the nest by hand; even then she stayed in the hole, though it had three entrances.",
+   "key_sha256": "4bdb618f94b2205bebc88e137fffd53858da670ab0530954e1cd96ad3466946c",
+   "note": "This follows \"Captain Butler writes that he had to push one off her nest with his hand, and even then she would not leave the hole, although there were no less than three entrances\".",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white and without gloss, broad ovals in shape. The 1880 book gives their average size, after Mr. Hume, as:",
+   "key_sha256": "dc194225778f5c5a1463d906a6068a3a3244dca7a970b3a6b4947826215633f9",
+   "note": "This follows \"white, are devoid of gloss, and are broad ovals in shape; they measure as the average size, according to Mr. Hume\" from Legge 1880.",
+   "rests_on": [
+    "size6"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In north-western India pairs form from September to December. In that cold season they pick and defend nest sites, and so avoid competing for them with other birds. From April to June the parents look after the young.",
+   "key_sha256": "6c927799f84e21eb2ef1c519b5e32e1a3789209fdd0dee6d23a795a0bff2fd0b",
+   "note": "Matches 'form pairs from […]', and 'From April to […].'",
+   "rests_on": [
+    "wp:Reproduction/p1/s1",
+    "wp:Reproduction/p1/s3",
+    "wp:Reproduction/p1/s5"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A noisy bird: nobody could mistake its squawking call. It does not migrate.",
+   "key_sha256": "ed9a95bfe076393f4601af73f94630864ca73ce46e389a5bdf2d5f9179752565",
+   "note": "'noisy species with […]' and 'non-migratory' carry both sentences.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males and females alike can mimic human speech. The bird first listens to what is around it, then imitates the speaker’s voice.",
+   "key_sha256": "d1e450b7a9765455b57496bf671901da9a19f11ebc5a2b3fde164ded20c36432",
+   "note": "'Both males and […]' and 'First, the bird […].'",
+   "rests_on": [
+    "wp:Mimicry/p1/s1",
+    "wp:Mimicry/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Beside other talking parrots its speech is extremely clear. An 1880 book already said that it learns to talk well.",
+   "key_sha256": "d67aed461e3cf3fded5b34aa659db4798d660a6265b782920f183c34c23ba86c",
+   "note": "'extremely clear speech […]' and the 1880 book of Legge: 'it learns to talk well'. Source kind and year match.",
+   "rests_on": [
+    "wp:Mimicry/p1/s5",
+    "habits6"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1880 book often wondered at the skill of the flocks: they twist between the trunks of a palmyra grove with the speed of an arrow and strike none. Yet sometimes, he adds, they have flown against the walls of houses and been killed.",
+   "key_sha256": "a5c16169eb60223e61b84d25de1084263cf1170a0350852b4b4addf976a59e5f",
+   "note": "Follows 'I have often wondered at the skill with which flocks ... twist between the trunks of a tolerably thick palmyra-grove, flying with arrow-like speed, and do not strike against them' and 'it is on record that they have flown against the walls of houses and been killed'. The 1880 book is the right kind and year.",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "false",
+   "line": "Sri Lanka is filled whole, though the book speaks of the island’s dry low country. India and Myanmar are filled whole for “all India” and “Burmah”, Senegal and The Gambia for the old name “Senegambia”. Not drawn: North-eastern Africa, a part of a continent; the peninsula down to the latitude of Penang, an end of the range; Sindh, which has no fill of its own.",
+   "key_sha256": "d5da054897332d1982a3c8be1e3a27250f261f92282b9660edae2e0687fe1e0b",
+   "note": "The map's own list of what is named but not drawn has only 'North-eastern Africa; extends down the peninsula to the latitude of Penang'. Sindh is not among them, and it lies within Pakistan, which the legend fills, so 'Not drawn: … Sindh' claims what the grounds do not say.",
+   "rests_on": [
+    "range3",
+    "range7",
+    "range12",
+    "range11",
+    "range10"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Africa it lives in a narrow belt right across the continent, between roughly 4° and 17° north. In Asia it lives on the Indian subcontinent and in Sri Lanka, from the Indus valley of Pakistan in the west to the Irrawaddy valley of Myanmar in the east.",
+   "key_sha256": "3b7138f100681d8b4064e6cbd13a195371e44f5e5f2f728314f4ab888338dc66",
+   "note": "'narrow belt across […]' ('roughly' keeps the hedge) and 'from the […]'.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka calls it very abundant in the dry low country of the island, common throughout all India and in Burmah, and found also in North-eastern Africa and Senegambia.",
+   "key_sha256": "9f56931835e5cd375bb9b114151c11e4b1fb41d5dfe1ce202164e8b2a893d895",
+   "note": "The 1880 book says 'very abundant in the districts which it affects; it is an inhabitant of all the dry low-country parts of Ceylon', 'common throughout all India', 'In Burmah it is likewise common' and 'also found in North-eastern Africa and Senegambia'.",
+   "rests_on": [
+    "range3",
+    "range7",
+    "range12",
+    "range11"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People carried it much further. Late in the 20th century it began to colonise many other countries, from birds that escaped from captivity or were released on purpose. On a large scale it has settled in the UK, the Netherlands, Belgium, France, Germany and Italy; birds gone wild are also established in Japan, the Middle East, South Africa and the U.S.",
+   "key_sha256": "b26875650e990b8c62de6e0a49b743534d4ca656f2efce59f347d8d78ca2aabb",
+   "note": "'Since the late […]', and 'Feral populations are […]'.",
+   "rests_on": [
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p2/s3",
+    "wp:Feral_birds/p2/s1"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "eu",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Counted in Europe, 2015: 85,220 birds",
+   "key_sha256": "ad8feada78676299444bfa4c52bd473f4dfa5455ae6e8ee31670f6986c0940ee",
+   "note": "'A Europe-wide […]'. The name and the number match.",
+   "rests_on": [
+    "wp:Europe/p2/s1"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers seem to be going up. But in some parts of the range where it is native there are fewer of them, since it is popular as a pet and unpopular with farmers.",
+   "key_sha256": "c67c9b1ab1b039b7ddc947b6b5cab147024e5b32195abf9b15ac7e928359630c",
+   "note": "The line matches 'its population appears […]' and 'popularity as a […]', with the hedges 'appears' and 'some' kept.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a park in Seville the parakeets grew 20-fold and the greater noctule, Europe’s largest bat, declined sharply: the parakeets attacked the bats at tree holes, often killing them, and took over most of the holes the bats had used.",
+   "key_sha256": "dcc786c6c998a213311e59d8af44c2e811c81509065b890be054ca8e9f6343a9",
+   "note": "Each part has a ground: 'increased 20-fold', 'declined sharply', 'attacked the greater […]' and 'Europe's largest bat'.",
+   "rests_on": [
+    "wp:Aggression_toward_other_animals/p1/s1",
+    "wp:Aggression_toward_other_animals/p1/s2",
+    "wp:Aggression_toward_other_animals/p1/s3",
+    "wp:Europe/p3/s1"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Within 14 years the bats came to occupy 81% fewer tree holes.",
+   "key_sha256": "a0da08a67505ba2d0bfe68841a51373bafd1c8e11cba77a9f8be1dd71e301f33",
+   "note": "The ground says 'In 14 years […]%'; the line restates it faithfully.",
+   "rests_on": [
+    "wp:Aggression_toward_other_animals/p1/s4"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Brussels is estimated to have up to 5,000 pairs. They go back to a population that the owner of an attraction park and zoo by the Atomium set free in 1974, wishing for a more colourful Brussels.",
+   "key_sha256": "5b938d087d5ed6bdbf8aba90b5a3da076dba85342293fcd1bdd76b0fae593072",
+   "note": "'as many as […]' carries the hedged 'is estimated to have up to'. The origin rests on 'set free in […]'.",
+   "rests_on": [
+    "wp:Belgium,_the_Netherlands,_and_Luxembourg/p1/s3",
+    "wp:Belgium,_the_Netherlands,_and_Luxembourg/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book noted that caged birds in England always grew noisy at about 5 or 6 o’clock, even on long summer evenings: exactly the time when they go to roost in their home country.",
+   "key_sha256": "156ed8ba24cb887fc2b81c05c3638ad95d06243c1d9439a688be8e8c3e28c374",
+   "note": "The ground is Legge's 1880 book, which says caged specimens in England 'always become noisy, even in the long summer evenings, about 5 or 6 o'clock, the exact time of going to roost in their native country'.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Keeping it as a pet is an old story: the Greeks of ancient times kept the subspecies from India, the Romans the one from Africa.",
+   "key_sha256": "c210a38a46e68835d0d1373fb9b532245047d3e470b5e643b66f6e37bdf457ee",
+   "note": "'long history in aviculture' carries 'an old story'. 'ancient Greeks kept […]' carries the rest.",
+   "rests_on": [
+    "wp:Aviculture/p1/s1",
+    "wp:Aviculture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other names: ring-necked parakeet and, in everyday talk, Indian ringneck.",
+   "key_sha256": "4f6694270d4d2b3c8568fd6bf43ca9362a9ef7256451cb80a6efdd8d71898f47",
+   "note": "The ground says 'also known as […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Psittacula comes from psittacus, Latin for parrot, in a form that means a small one. Krameri honours Wilhelm Heinrich Kramer, a German naturalist.",
+   "key_sha256": "e6cfb293142760e38166a4e052d3966e3c97308724ce3466bc4da2e0b17b5236",
+   "note": "'a diminutive of […]\"' carries 'a form that means a small one'. The ground also says the name 'commemorates the German […]'.",
+   "rests_on": [
+    "wp:Etymology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book heads its account “Palæornis torquatus” and lists other names: Buffon’s “La Perruche à collier rose”, the “Rose-collared Parrakeet”, “Mango Parrot” in India, and “Small Green Parrot” among Europeans in Ceylon.",
+   "key_sha256": "feea84a8b6ebc7976383dd984aaf90d6b57ff870ea4063ad0241a7f50ccd12ca",
+   "note": "The 1880 book's heading is 'PALÆORNIS TORQUATUS'. It lists 'La Perruche à collier rose, Buffon', 'Rose-collared Parrakeet, Kelaart', 'Mango Parrot in India' and 'Small Green Parrot… Europeans in Ceylon'; the line leaves some names out, which is allowed.",
+   "rests_on": [
+    "H:s",
+    "name8"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Sinhalese the book gives Rana girawa; it also names a part of the island the Girawa Pattu, or “Province of Parrots”.",
+   "key_sha256": "f3238a03dfbe8bfd816cdceaa042aa13ad71615a1553719f4fadefaa01bf740e",
+   "note": "The book gives 'Rana girawa, Sinhalese' and names 'the Girawa Pattu, or \"Province of Parrots\"' as a district of the island.",
+   "rests_on": [
+    "name10",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Four subspecies are recognised, two of Africa and two of Asia. Genetic studies suggest that the African and the Asian birds should probably be treated as two separate species.",
+   "key_sha256": "d5f78523bd51da2c3266a26a63aebd59f0feb09caad3fb339e036d498949ca4c",
+   "note": "The grounds say \"Four subspecies are […]\" and \"genetic evidence from studies … suggest they should […]\". The line keeps the hedge \"probably\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tail is a large part of the whole length, and a male’s is longer than a female’s. The spread of the wings is Wikidata’s figure.",
+   "key_sha256": "a9e3092285c856033dbfa9789410c3e2447a145da0f0cfca2936949a166bf9d5",
+   "note": "The grounds give \"including the tail […]\". The 45 cm wingspan is Wikidata's (Q208060).",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "An Asian bird rarely weighs as much as 174 g.",
+   "key_sha256": "bf90d0d561cd6e0ec701d1ba4973bbc8952681a6d110df17a8a816b954de9ed5",
+   "note": "The grounds say \"104–143 g […] line keeps the hedge \"rarely\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “North-eastern Africa”, and the map does not draw it: a part of a continent, told by a direction; the book names no land in it.",
+   "key_sha256": "9154b3b1bbf7e26829272ea96dcd750cca689b581c6b10e0d32e10c23aa1bd02",
+   "note": "The book says \"found in North-eastern Africa and Senegambia\". \"North-eastern Africa\" is a direction within a continent and names no land, so it is rightly not drawn.",
+   "rests_on": [
+    "range11"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “extends down the peninsula to the latitude of Penang”, and the map does not draw it: a limit: the book says how far down the peninsula the bird extends.",
+   "key_sha256": "abdc2c944afc346caf46d1ee2dd254634c5ba6da4d85d6d5b8ec37480b129edc",
+   "note": "The book says \"extends down the peninsula to the latitude of Penang\". This is a limit of extent, so it is rightly not drawn.",
+   "rests_on": [
+    "range12"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map shows the wild range only. Sri Lanka, India, Myanmar, Senegal and The Gambia are filled from a book of 1880, the last two for its “Senegambia”; Pakistan, marked “Wikipedia”, as the western end of the Asian range. Of the belt across Africa and of the Indian subcontinent, both named whole in the first line below, only these lands are filled; the book’s “North-eastern Africa” is not drawn. Egypt, named on this page only for what the bird eats there, is not filled. Nor is any land people carried the bird to: Europe with the six lands named below, Japan, the Middle East, South Africa and the U.S.",
+   "key_sha256": "c448e593d77890fbdd0fadf7b61848b56c34a866cf4817537886d7c3cbfe6042",
+   "note": "The listed fills match the map's rule text: Ceylon, India, Burmah and Senegambia from the 1880 book, and Pakistan from \"from the Indus […]\". On the page Egypt appears only in the feeding line. The feral lands match \"Germany, France, Belgium […]\" and \"Europe, the U […]\".",
+   "rests_on": [
+    "range3",
+    "range7",
+    "range12",
+    "range11",
+    "range11",
+    "range12",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "range3",
+    "range7",
+    "range12",
+    "range11",
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p2/s3",
+    "wp:Feral_birds/p2/s1",
+    "wp:Europe/p2/s1",
+    "wp:Diet/p2/s1",
+    "wp:Diet/p2/s2"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “an inhabitant of all the dry low-country parts of Ceylon”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e5876c820c093309676fbf1c8fd6ec8ab278976bb100fbc838b8c446103cfd40",
+   "note": "The book says \"an inhabitant of all the dry low-country parts of Ceylon\". Ceylon is the older name of Sri Lanka, and \"inhabitant\" carries \"Lives\". The book means only part of the island, which is no fault under the rule.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “common throughout all India”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f5164e51117efd423b9388d64a1b05b4a5ba8dab2f149a752bb158654afd44fb",
+   "note": "The book says \"common throughout all India, from the south of the Madras Presidency to the foot of the Himalayas\", which carries \"Lives\". The book's India of 1880 is wider than the map's India but covers it.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Myanmar” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Burmah it is likewise common”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e4aa256ce9c1ea9e80d981e13038a853f3da81ebd6f329c8fe898c9af61e595c",
+   "note": "The book says \"In Burmah it is likewise common\". Burmah is the older name of Myanmar, and \"common\" carries \"Lives\".",
+   "rests_on": [
+    "range12"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Senegal” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Senegambia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3a00d07b3f074b2d5ecb3ad777c315cd1d4ce3eb2868e27c98bbbde0be738739",
+   "note": "The book says \"It is also found in … Senegambia\". Senegambia is an older name for the land of Senegal and the Gambia, so it holds Senegal, and \"found\" carries \"Lives\". It may mean only part of Senegal, which is no fault under the rule.",
+   "rests_on": [
+    "range11"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “The Gambia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Senegambia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c3433d0e0684e37fe2e478880a37231a90be67609efa84f06836c8c5101c6bd8",
+   "note": "The book says only “found in … Senegambia”. That is a wider region holding Senegal as well as The Gambia, not an older or shorter name for The Gambia alone, so it is unclear that the words place the bird in The Gambia.",
+   "rests_on": [
+    "range11"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Pakistan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Pakistan”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "992d9b43a5a7ab4e5e4e6eed3de5eadbc537a2f1652d95ad346e6086f8149bc5",
+   "note": "“from the Indus […] …” puts part of the range inside Pakistan, not merely at a limit beyond it. That carries “Lives”, though only part of the land is meant.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2019). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "4925478239e9e9382efa1defe73bac217c4228728764a83784b1b8502630d98c",
+   "note": "The sentence says “listed as least […] … IUCN” and gives no other status and no year.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2019). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "fdba754638d4b89ef620a2eaa87652bf4e68ca7e31c60cf351f4653d24270f90",
+   "note": "The sentence speaks only of the IUCN accepting a new genus. It states no Red List status and no year.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s2"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The pet parrot that went wild",
+   "key_sha256": "64590171a8f4a8837b0bfb5437f9329601c6df8e2d1aabc555a640722a26f6e5",
+   "note": "The title rests on “As a popular […]”. The part below also gives the native range, so the title claims nothing against its grounds.",
+   "rests_on": [
+    "wp:lead/p3/s2",
+    "wp:Distribution/p2/s2",
+    "wp:Europe/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Whole length",
+   "key_sha256": "c2582c418e2e75c438f15c4e5d687ac408f11b729d7200b0adc1348ec8956752",
+   "note": "“37–43 cm … in length, including […] … of their total length” supports “Whole length”.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "596222aa81535b800fd830969f75ea33282157ed0daf88d72f4d6650e405730e",
+   "note": "Wikidata gives “wingspan: 45 centimetre”, which is the spread wings.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "b6db67e6002f616178776c054a66b9b3be138be570068af5ec91155fb8389db1",
+   "note": "Under the title stand tail lengths, wingspan, weights, plumage and the 1880 measurements, all of size and look.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wd:P2050",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s4",
+    "size7",
+    "size7"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "bf76d7350373bfd82a8e6a1ad3c4b2a6ea22473765e5e47d7a0e2183b9901397",
+   "note": "The book says “lays four or five white eggs”, which is a clutch.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words of an 1880 book.",
+   "key_sha256": "0d91708ceedbb82712074af2bf30e630d050b90c99ca099c3851ee3562946795",
+   "note": "The figure quotes Legge, A History of the Birds of Ceylon, 1880, p. 173, a book of 1880.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs",
+   "key_sha256": "1227b70d1cafd7a2e0f0fc96c76d2b2de6183fed16fe55baf2e6442910a0fc2e",
+   "note": "Wikidata gives 'egg incubation period: 23 day'. 'Days on the eggs' is a plain name for the incubation period and claims nothing more.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "22d6add6e2ab6653abbb4ad6e7de76d1245318d5b9f433a375fe6e639fcc12d5",
+   "note": "The 23 days comes from Wikidata's item Q208060 ('egg incubation period: 23 day'), so 'Wikidata's figure' is right.",
+   "rests_on": [
+    "wd:P7770"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints 'nest: cavity', and the line only introduces that word.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Found in 10 countries of Europe.",
+   "key_sha256": "d98d7075ad661a0368069f15a37d5f29251da0c37c9c14106356087404119d35",
+   "note": "The grounds say the 2015 count 'found 85,220 rose […]'. Under the figure 'Counted in Europe, 2015', 'Found in 10 countries of Europe' says what the count found and no more.",
+   "rests_on": [
+    "wp:Europe/p2/s1"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The cities where it has escaped or been set free give it few predators, and the gardens of the suburbs and their bird feeders supply the berries, fruit, nuts and seeds it prefers.",
+   "key_sha256": "bc5ef6027700f257a8a37867f127a75a4afdf6cfbc5adc2e8c8d77228e8f8459",
+   "note": "The source says it 'has escaped or […] that its 'preferred diet of […]'. The line keeps all of this and adds nothing.",
+   "rests_on": [
+    "wp:Feral_birds/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Sri Lanka is filled whole, though the book speaks of the island’s dry low country; India and Myanmar are filled whole for “all India” and “Burmah”. Not drawn: North-eastern Africa and Senegambia, regions of Africa and not single lands, and the peninsula down to the latitude of Penang, an end of the range. Sindh, which the book also names, is no place of its own on the map: it lies in Pakistan, which is filled for a sentence of Wikipedia’s.",
+   "key_sha256": "c00a6a2d525e012e56e9675f4d04dd5d6d116aab79adaf2d98c0f3eff81fae24",
+   "note": "The fills are carried: 'all the dry low-country parts of Ceylon' (a part, no fault under the rule), 'common throughout all India' and 'In Burmah it is likewise common'. But the grounds never say that Sindh lies in Pakistan; they only show Pakistan filled for 'Pakistan' (Wikipedia's words).",
+   "rests_on": [
+    "range3",
+    "range7",
+    "range12",
+    "range11",
+    "range10"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “North-eastern Africa and Senegambia”, and the map does not draw it: two regions of Africa, not lands of their own: a part of the continent told by a direction, and the old name of a wider region.",
+   "key_sha256": "94478f2d7b6c8d9f965d9473aec7ddbf93d611ce8ea3c910a9820f8e114bb5e4",
+   "note": "The book says 'It is also found in North-eastern Africa and Senegambia', and the map not drawing it is shown. But the grounds do not say that Senegambia is 'the old name of a wider region'.",
+   "rests_on": [
+    "range11"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map shows the wild range only. Sri Lanka, India and Myanmar are filled from a book of 1880; Pakistan, marked “Wikipedia”, as the western end of the Asian range. Africa is not drawn: the article gives only a belt across the continent, and the book only “North-eastern Africa and Senegambia”, regions and not single lands. The Indian subcontinent, named whole in the first line below, is filled only in the lands a source names. Egypt, named on this page only for what the bird eats there, is not filled. Nor is any land people carried the bird to: Europe with the six lands named below, Japan, the Middle East, South Africa and the U.S.",
+   "key_sha256": "b836093c0dc5ce9c79abcc685e2828edd34d30a25f9a088a8285b5c2d5be45c9",
+   "note": "The note matches the grounds: Sri Lanka, India and Myanmar are filled from the 1880 book, and Pakistan is the west end ('from the Indus […]'). The article gives Africa only as 'a narrow belt'. The page names Egypt only for food, and the introduced lands (six European countries, Japan, Middle East, South Africa, U.S.) are not filled. The Wikipedia Egypt sentence also mentions nesting in palm trees, but the note speaks only of what the page shows.",
+   "rests_on": [
+    "range3",
+    "range7",
+    "range12",
+    "range11",
+    "range12",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "range3",
+    "range7",
+    "range12",
+    "range11",
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p2/s3",
+    "wp:Feral_birds/p2/s1",
+    "wp:Europe/p2/s1",
+    "wp:Diet/p2/s1",
+    "wp:Diet/p2/s2"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Sri Lanka is filled whole, though the book speaks of the island’s dry low country; India and Myanmar are filled whole for “all India” and “Burmah”. Not drawn: North-eastern Africa, a part of a continent; Senegambia, of which the book says only that the bird is also found there; and the peninsula down to the latitude of Penang, an end of the range. No fill rests on the book’s Sindh, named there on Mr. Hume’s word.",
+   "key_sha256": "fd35ea427440017f6d968fd7d496c2741b946016f720f60aa7577f2a8ece706e",
+   "note": "The book says \"all the dry low-country parts of Ceylon\", \"common throughout all India\", \"In Burmah it is likewise common\" and \"It is also found in North-eastern Africa and Senegambia\", and the range \"extends down the peninsula to the latitude of Penang\". Sindh rests on \"Mr. Hume the same as regards Sindh\", and the legend fills Pakistan from Wikipedia, not from the book.",
+   "rests_on": [
+    "range3",
+    "range7",
+    "range12",
+    "range11",
+    "range10"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “Senegambia”, and the map does not draw it: the book says only, in one line, that the bird is also found there.",
+   "key_sha256": "8dea5979ddacd1665076be00efaed3c54e68ea6e8ccce86452801f5de018fc32",
+   "note": "The book's only words on it are \"It is also found in North-eastern Africa and Senegambia\", and the map lists Senegambia as named in the book but not drawn.",
+   "rests_on": [
+    "range11"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The map shows the wild range only. Sri Lanka, India and Myanmar are filled from a book of 1880; Pakistan, marked “Wikipedia”, as the western end of the Asian range. Africa is not drawn: the article gives only a belt across the continent, and the book only “North-eastern Africa and Senegambia”, regions and not single lands. The Indian subcontinent, named whole in the first line below, is filled only in the lands a source names. Egypt, named on this page only for what the bird eats there, is not filled. Nor is any land people carried the bird to: Europe with the six lands named below, Japan, the Middle East, South Africa and the U.S.",
+   "key_sha256": "9da4f61d76e31e689fb3af3f0830120c80fa2972016cae4cc4ae955e73d3e721",
+   "note": "Wikipedia gives \"from the Indus […]\" and \"a narrow belt […]\" for Africa. The page names Egypt only for mulberries, dates, sunflower and corn, and the introduced lands match \"Germany, France, Belgium […]\" and \"Europe, the U […]\", none of which the map fills.",
+   "rests_on": [
+    "range3",
+    "range7",
+    "range12",
+    "range11",
+    "range11",
+    "range12",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "range3",
+    "range7",
+    "range12",
+    "range11",
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p2/s3",
+    "wp:Feral_birds/p2/s1",
+    "wp:Europe/p2/s1",
+    "wp:Diet/p2/s1",
+    "wp:Diet/p2/s2"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The map shows the wild range only. Sri Lanka, India and Myanmar are filled from a book of 1880; Pakistan, marked “Wikipedia”, as the western end of the Asian range. Africa is not drawn: the article gives only a belt across the continent and names no land in it, and the book adds only “North-eastern Africa and Senegambia”, in one line. The Indian subcontinent, named whole in the first line below, is filled only in the lands a source names. Egypt, named on this page only for what the bird eats there, is not filled. No land that people carried the bird to is filled: Europe with the six lands named below, Japan, the Middle East, South Africa and the U.S.",
+   "key_sha256": "e022e2e0635ac0a68d15884fc6aac69e9eac579f4ee52c963b1481a858fca683",
+   "note": "The map lists Lives: Sri Lanka, India, Myanmar, Pakistan. The book of 1880 gives 'Ceylon', 'all India' and 'Burmah', and adds Africa only as 'North-eastern Africa and Senegambia' in one line. The article's Africa sentence names no land, only a belt and the Sudanian savannas; Egypt appears only in the feeding sentence; and the introduced lands (six European lands, Japan, the Middle East, South Africa, the U.S.) are absent from the fill. The grounds do not show where on the page the Indian subcontinent line stands, so 'the first line below' was not checked.",
+   "rests_on": [
+    "range3",
+    "range7",
+    "range12",
+    "range11",
+    "range11",
+    "range12",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "range3",
+    "range7",
+    "range12",
+    "range11",
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p2/s3",
+    "wp:Feral_birds/p2/s1",
+    "wp:Europe/p2/s1",
+    "wp:Diet/p2/s1",
+    "wp:Diet/p2/s2"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "The map shows the wild range only. Sri Lanka, India and Myanmar are filled from a book of 1880; Pakistan, marked “Wikipedia”, as the western end of the Asian range. Africa is not drawn: the article gives only a belt across the continent and names no land in it, and the book adds only “North-eastern Africa and Senegambia”, in one line. The Indian subcontinent, named whole in the first line below, is filled only in the lands a source names. Egypt, named on this page only for what the bird eats there, is not filled. No land that people carried the bird to is filled: Europe with the six lands named below, Japan, the Middle East, South Africa and the United States.",
+   "key_sha256": "2ac62d9c844a464562e2a8bd90eaf8fd94d8ac95b8109ab6c06772434a712d1b",
+   "note": "The note matches its grounds. The 1880 book names Ceylon, \"all India\" and Burmah; the Wikipedia sentence names Pakistan only as the western end (\"from the Indus […]\") and names no land in its African belt; the book's Africa is the single line \"North-eastern Africa and Senegambia\"; the page's Egypt line speaks only of food; and the map's Lives list holds just Sri Lanka, India, Myanmar and Pakistan, none of the introduced lands.",
+   "rests_on": [
+    "range3",
+    "range7",
+    "range12",
+    "range11",
+    "range11",
+    "range12",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "range3",
+    "range7",
+    "range12",
+    "range11",
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p2/s3",
+    "wp:Feral_birds/p2/s1",
+    "wp:Europe/p2/s1",
+    "wp:Diet/p2/s1",
+    "wp:Diet/p2/s2"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "which",
+   "kind": "say",
+   "round": "610",
+   "verdict": "doubt",
+   "line": "Sri Lanka is filled whole, though the book speaks of the island’s dry low country; India is drawn as its main part for “all India”, and Myanmar is filled for “Burmah”. Not drawn: the Andaman Islands, where the book says the bird was introduced and has disappeared again; North-eastern Africa, a part of a continent; Senegambia, of which the book says only that the bird is also found there; and the peninsula down to the latitude of Penang, an end of the range. No fill rests on the book’s Sindh, named there on Mr. Hume’s word.",
+   "key_sha256": "b820794322c204847da8cadb4d5e2ff6336bb3d0a014e7c990709edc43e6709e",
+   "note": "Sri Lanka, India and Myanmar match the legend and the book's lines on Ceylon, 'all India' and 'In Burmah it is likewise common'. The Andaman, Penang and Sindh points also hold. But the reason given for leaving Senegambia undrawn ('says only that the bird is also found there') is odd: 'It is also found in … Senegambia' is exactly a 'found there' statement, so it can be read as misstating why the land is not filled.",
+   "rests_on": [
+    "range3",
+    "range7",
+    "range12",
+    "range13",
+    "range11",
+    "range10"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "610",
+   "verdict": "true",
+   "line": "The book names “introduced into the Andaman Islands by Col. Tytler, but Mr. Hume says it has now entirely disappeared”, and the map does not draw it: people brought the bird there, the book says, and it is gone again: no place where it lives.",
+   "key_sha256": "80f1dffcded9dc8d38318f9ceef2df8c836739b108a7ced543708bcb5e4d83df",
+   "note": "The book says 'It was introduced into the Andaman Islands by Col. Tytler, but Mr. Hume says it has now entirely disappeared', which carries 'people brought the bird there … and it is gone again'.",
+   "rests_on": [
+    "range13"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "610",
+   "verdict": "true",
+   "line": "The map shows the wild range only. Sri Lanka, India’s main part and Myanmar are filled from a book of 1880; Pakistan, marked “Wikipedia”, as the western end of the Asian range. The Andaman Islands are not filled: the book says the bird was introduced there and has disappeared again. Africa is not drawn: the article gives only a belt across the continent and names no land in it, and the book adds only “North-eastern Africa and Senegambia”, in one line. The Indian subcontinent, named whole in the first line below, is filled only in the lands a source names. Egypt, named on this page only for what the bird eats there, is not filled. No land that people carried the bird to is filled: Europe with the six lands named below, Japan, the Middle East, South Africa and the United States.",
+   "key_sha256": "c85433f91cd05cbefcd1254f7740a784dfe4f8e7ddb89f8cfa7597991f1e4963",
+   "note": "The fills match the 1880 book and Wikipedia's 'from the Indus […]'. Africa is given only as 'a narrow belt […]', Egypt only in the feeding sentence, and the feral lands (Germany, France, Belgium […], the UK; the U.S […], Japan) are not filled.",
+   "rests_on": [
+    "range3",
+    "range7",
+    "range12",
+    "range13",
+    "range11",
+    "range11",
+    "range12",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "range3",
+    "range7",
+    "range12",
+    "range11",
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p2/s3",
+    "wp:Feral_birds/p2/s1",
+    "wp:Europe/p2/s1",
+    "wp:Diet/p2/s1",
+    "wp:Diet/p2/s2"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "610",
+   "verdict": "true",
+   "line": "On the map the area “India (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “common throughout all India”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f25069430adb1f4fea6bef9e707dca2479d3553a26aac6ef71b27692af1c11e4",
+   "note": "'This species is common throughout all India' names India and says the bird is found there, which carries 'Lives' for India (main part).",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Psittacula krameri",
+   "fact": "which",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "Sri Lanka is filled whole, though the book speaks of the island’s dry low country; India is drawn as its main part for “all India”, and Myanmar is filled for “Burmah”. Not drawn: the Andaman Islands, where the book says the bird was introduced and has disappeared again; North-eastern Africa and Senegambia, which the book adds in a single line; and the peninsula down to the latitude of Penang, an end of the range. No fill rests on the book’s Sindh, named there on Mr. Hume’s word.",
+   "key_sha256": "3dbb017f72d2bd52c58b27fa8afe380b0e39a4e6756fcc911d9ba20e0ce676e5",
+   "note": "Every part of the line matches the grounds. The legend fills Sri Lanka for \"all the dry low-country parts of Ceylon\", India (main part) for \"common throughout all India\" and Myanmar for \"In Burmah it is likewise common\". The not-drawn list holds the Andamans (\"introduced… has now entirely disappeared\"), North-eastern Africa, Senegambia (one sentence) and \"down the peninsula to the latitude of Penang\", and Pakistan rests on Wikipedia's words, not on the book's Sindh, which is \"Mr. Hume the same as regards Sindh\".",
+   "rests_on": [
+    "range3",
+    "range7",
+    "range12",
+    "range13",
+    "range11",
+    "range10"
+   ]
+  }
+ ]
+}

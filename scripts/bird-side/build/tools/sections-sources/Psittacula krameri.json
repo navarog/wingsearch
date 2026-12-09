@@ -1,0 +1,26 @@
+{
+ "bird": "Psittacula krameri",
+ "files": {
+  "sections/wikipedia/Rose-ringed_parakeet.html": {
+   "url": "https://en.wikipedia.org/wiki/Rose-ringed_parakeet",
+   "fetched": "2026-12-07T12:46:48Z",
+   "bytes": 421841,
+   "sha256": "5dc3b73168828ad8cf46733180811905d15e116154d2c6effe40512d560b9c8f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q208060.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q208060.json",
+   "fetched": "2026-12-05T05:27:24Z",
+   "bytes": 193889,
+   "sha256": "a4c2d5691911fafae382099613d8a921dfe448a7324674405ddd1010b93af79d",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q208060.html": {
+   "url": "https://www.wikidata.org/wiki/Q208060",
+   "fetched": "2026-12-07T12:47:04Z",
+   "bytes": 688587,
+   "sha256": "e710039224569fb9298af5981062bc64b1024086a4a15bcf10b9ed68024492b5",
+   "licence": "CC0 1.0"
+  }
+ }
+}

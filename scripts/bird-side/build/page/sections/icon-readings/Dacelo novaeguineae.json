@@ -1,0 +1,23 @@
+{
+ "bird": "Dacelo novaeguineae",
+ "readings": [
+  {
+   "icon": "lorc/crab",
+   "word": "crabs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a crab seen from the front: a domed shell on top, two round eyes under it, and two big pincers held up in front; no walking legs drawn (could also be: a lobster's or crayfish's front end with its claws, less likely; at a quick glance even a face peeping out under a cap)",
+   "verdict": "fits",
+   "note": "The picture shows a crab from the front, with its domed shell, two eyes and two raised pincers, which is the thing the word names.",
+   "round": "icons-12a-1"
+  },
+  {
+   "icon": "lorc/snake",
+   "word": "snakes",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a snake seen from the side or above, body curved in an S with a pointed tail, head raised with the mouth open and a fang showing (could also be: the letter S, or a worm or eel, both much less likely because of the open-mouthed head)",
+   "verdict": "fits",
+   "note": "The picture is plainly a snake, its body in an S-curve and its head raised with open mouth.",
+   "round": "icons-12a-1"
+  }
+ ]
+}

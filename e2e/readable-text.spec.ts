@@ -174,7 +174,7 @@ test('the list as it opens, the cookie question, a search that finds nothing', a
   // The question stands on a picture: its heading, the line about the count without cookies (on a
   // build that counts visits), its words and its two buttons are held to the pixels under them.
   const question = at(opened, 'app-consent')
-  expect(question.length, 'texts of the cookie question').toBe(SAYS.line ? 5 : 4)
+  expect(question.length, 'texts of the cookie question').toBe(4 + SAYS.sentences.length)
   expect(question.map(text => text.ground), 'the question is on a picture').toEqual(question.map(() => null))
   await onPictures(page, opened, text => question.includes(text))
   expect(question.map(text => text.ratio), 'the picture was measured under each').not.toContain(null)

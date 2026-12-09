@@ -1,0 +1,424 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Threskiornis moluccus",
+ "common": "Australian Ibis",
+ "card": {
+  "id": 266,
+  "common": "Australian Ibis",
+  "set": "oceania",
+  "points": 5.0,
+  "wingspan_cm": 118,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia",
+   "Oceania"
+  ],
+  "fact_line": "In urban areas, this bird is nicknamed “bin chicken” for its habit of eating trash.",
+  "power": "Shuffle the discard pile, then draw 2 [card] from it. Choose 1 and tuck it behind this bird or add it to your hand. Discard the other.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-2",
+   "leaf": 296,
+   "page": "284",
+   "lines": [
+    [
+     296,
+     5
+    ],
+    [
+     296,
+     6
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 296,
+     "page": "284",
+     "text_layer": "Sp. 539. THRESKIORNIS STRICTIPENNIS. Wuitt Isis.",
+     "text": "Sp. 539. THRESKIORNIS STRICTIPENNIS. White Ibis.",
+     "differences": [
+      {
+       "text_layer": "Wuitt Isis.",
+       "scan": "White Ibis."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Threskiornis strictipennis, “White Ibis”: the card’s bird under an older name, Gould’s name for the white ibis of Australia",
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n295/mode/1up",
+   "note": "The print sets the English name in capitals and small capitals; it is set here with small letters, as the heading of the same book’s other birds in this build is.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 296,
+   "page": "284",
+   "lines": [
+    [
+     296,
+     10
+    ],
+    [
+     296,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 296,
+     "page": "284",
+     "text_layer": "White Ibis of the Colonists of New South Wales.",
+     "text": "White Ibis of the Colonists of New South Wales.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n295/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n295/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 296,
+   "page": "284",
+   "lines": [
+    [
+     296,
+     13
+    ],
+    [
+     296,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 296,
+     "page": "284",
+     "text_layer": "The same cause that induced the Straw-necked Ibis (Carphibis spinicollis) to visit New South Wales in such abundance during the year 1839 acted equally on the present bird, which was not only observed at the same period, but the two species were frequently seen m company; one marked difference, however, was noticed, namely, that while the Carphibis spinicollis visited equally the lagoons and the plains, the Zhreshiornis strictipennis confined itself solely to the wet hollows of flats, the banks of rivers, lagoons, &c., wading knee-deep among the rushes and green herbage in search of frogs, newts, and insects, upon which it feeds; when satiated it mounted upon the bare branches of the large gum-trees bordering the feeding-place, and then became so watchful that it could not be approached within gun-shot without the utmost caution.",
+     "text": "The same cause that induced the Straw-necked Ibis (Carphibis spinicollis) to visit New South Wales in such abundance during the year 1839 acted equally on the present bird, which was not only observed at the same period, but the two species were frequently seen in company; one marked difference, however, was noticed, namely, that while the Carphibis spinicollis visited equally the lagoons and the plains, the Threskiornis strictipennis confined itself solely to the wet hollows of flats, the banks of rivers, lagoons, &c., wading knee-deep among the rushes and green herbage in search of frogs, newts, and insects, upon which it feeds; when satiated it mounted upon the bare branches of the large gum-trees bordering the feeding-place, and then became so watchful that it could not be approached within gun-shot without the utmost caution.",
+     "differences": [
+      {
+       "text_layer": "seen m company",
+       "scan": "seen in company"
+      },
+      {
+       "text_layer": "Zhreshiornis",
+       "scan": "Threskiornis"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n295/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n295/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 296,
+   "page": "284",
+   "lines": [
+    [
+     296,
+     27
+    ],
+    [
+     296,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 296,
+     "page": "284",
+     "text_layer": "The natives as well as the colonists assured me that it was seldom so abundant as at the period of my visit, and I believe that many seasons sometimes elapse without its appearing there at all.",
+     "text": "The natives as well as the colonists assured me that it was seldom so abundant as at the period of my visit, and I believe that many seasons sometimes elapse without its appearing there at all.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n295/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n295/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 296,
+   "page": "284",
+   "lines": [
+    [
+     296,
+     30
+    ],
+    [
+     296,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 296,
+     "page": "284",
+     "text_layer": "I encountered this bird either im pairs or in small flocks of from five to twenty in number, but it was never a hundredth part so plentiful as the Carphibis spinicollis.",
+     "text": "I encountered this bird either in pairs or in small flocks of from five to twenty in number, but it was never a hundredth part so plentiful as the Carphibis spinicollis.",
+     "differences": [
+      {
+       "text_layer": "im pairs",
+       "scan": "in pairs"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n295/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n295/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 297,
+   "page": "285",
+   "lines": [
+    [
+     297,
+     1
+    ],
+    [
+     297,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 297,
+     "page": "285",
+     "text_layer": "Like that bird it must retire to some unknown part of Australia, doubtless towards the interior, a single skin from the north coast being all that I have ever seen from any other part of the country.",
+     "text": "Like that bird it must retire to some unknown part of Australia, doubtless towards the interior, a single skin from the north coast being all that I have ever seen from any other part of the country.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n296/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n296/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 297,
+   "page": "285",
+   "lines": [
+    [
+     297,
+     10
+    ],
+    [
+     297,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 297,
+     "page": "285",
+     "text_layer": "Head and upper half of the neck bare, and with the bill of a deep slaty black; back of the head and neck crossed by ten narrow distinct bands of rose-pink, and on the crown of the head a series of oval spots, arranged in the form of a star, of the same colour; the whole of the body and wings white, tinged with buff; the feathers on the fore part of the neck long, narrow, lanceolate and stiff; primaries tipped with deep bluish green; webs of the tertiaries extremely prolonged and recurved, and of a deep blue-black mingled with white; thighs and knees deep purple; tarsi and feet light purple; irides dark brown.",
+     "text": "Head and upper half of the neck bare, and with the bill of a deep slaty black; back of the head and neck crossed by ten narrow distinct bands of rose-pink, and on the crown of the head a series of oval spots, arranged in the form of a star, of the same colour; the whole of the body and wings white, tinged with buff; the feathers on the fore part of the neck long, narrow, lanceolate and stiff; primaries tipped with deep bluish green; webs of the tertiaries extremely prolonged and recurved, and of a deep blue-black mingled with white; thighs and knees deep purple; tarsi and feet light purple; irides dark brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n296/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n296/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "gould1865-2",
+   "leaf": 297,
+   "page": "285",
+   "lines": [
+    [
+     297,
+     21
+    ],
+    [
+     297,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 297,
+     "page": "285",
+     "text_layer": "Total length 30 inches",
+     "text": "Total length 30 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n296/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n296/mode/1up"
+   ],
+   "label": "Total length",
+   "value": "30",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "76.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "food1",
+     "range2",
+     "habits1",
+     "voice1",
+     "size1",
+     "number1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 296,
+   "parts": [
+    [
+     "Threskiornis strictipennis, Gould,",
+     "vi. pl. 46."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 297,
+   "parts": [
+    "Total length 30 inches; bill 6; wing 144; tail 6; tarsiA."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "food1",
+  "range2",
+  "habits1",
+  "voice1",
+  "size1",
+  "number1"
+ ]
+}

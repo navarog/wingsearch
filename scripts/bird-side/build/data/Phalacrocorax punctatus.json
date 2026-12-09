@@ -1,0 +1,248 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Phalacrocorax punctatus",
+ "common": "Spotted Shag",
+ "card": {
+  "id": 541,
+  "common": "Spotted Shag",
+  "set": "promoNZ",
+  "points": 5.0,
+  "wingspan_cm": 95,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "These elegantly patterned shags can form roosting flocks numbering up to 2,000.",
+  "power": "Tuck up to 5 [card] from your hand behind this bird.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-2",
+   "leaf": 594,
+   "page": "582",
+   "lines": [
+    [
+     594,
+     3
+    ],
+    [
+     594,
+     4
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 594,
+     "page": "582",
+     "text_layer": "Sp. 24. PHALACROCORAX PUNCTATUS. SporreD CoRMORANT.",
+     "text": "Sp. 24. PHALACROCORAX PUNCTATUS. Spotted Cormorant.",
+     "differences": [
+      {
+       "text_layer": "SporreD CoRMORANT.",
+       "scan": "Spotted Cormorant."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Phalacrocorax punctatus”, “Spotted Cormorant”: the card’s bird under the card’s own scientific name; the book calls it a Cormorant where the card says Shag",
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n593/mode/1up",
+   "note": "The print sets the English name in capitals and small capitals; it is set here with small letters after the first of each word.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 594,
+   "page": "582",
+   "lines": [
+    [
+     594,
+     14
+    ],
+    [
+     594,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 594,
+     "page": "582",
+     "text_layer": "Pa-degga-degga, Aborigines of New Zealand.",
+     "text": "Pa-degga-degga, Aborigines of New Zealand.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n593/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n593/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 594,
+   "page": "582",
+   "lines": [
+    [
+     594,
+     17
+    ],
+    [
+     594,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 594,
+     "page": "582",
+     "text_layer": "This beautiful species of Cormorant is a native of New Zealand; but although numbers of Europeans have now for many years visited those islands, it is extremely rare in our collections, and the following brief note by Latham is all that has been recorded respecting it.",
+     "text": "This beautiful species of Cormorant is a native of New Zealand; but although numbers of Europeans have now for many years visited those islands, it is extremely rare in our collections, and the following brief note by Latham is all that has been recorded respecting it.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n593/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n593/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 594,
+   "page": "582",
+   "lines": [
+    [
+     594,
+     25
+    ],
+    [
+     594,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 594,
+     "page": "582",
+     "text_layer": "It builds among rocks, and not unfrequently on trees when growing near the water.",
+     "text": "It builds among rocks, and not unfrequently on trees when growing near the water.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n593/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n593/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "voice1",
+     "nest1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 594,
+   "parts": [
+    "Zool., vol. xi. p. 88. nevius, Cuv."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 594,
+   "parts": [
+    "Crested Shag, Cook’s last Voy., vol. i. p. 151."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 594,
+   "parts": [
+    "Syn., vol. vi. p. 602, pl. civ."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 594,
+   "parts": [
+    [
+     "Phalacrocorax punctatus, Gould,",
+     "vii pl. 71."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "voice1",
+  "nest1"
+ ]
+}

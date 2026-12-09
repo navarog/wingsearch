@@ -19,6 +19,20 @@
 // `cyrillic` rule on purpose: its range covers the six code points too, and the later rule is
 // asked first, so if a later Jost brings these letters itself, the designer's own are drawn.
 //
+// A second thing is not Google's: the range of Jost's two `latin` faces. It is Google's without
+// two marks, U+0304 (the bar over a long vowel) and U+0308 (the two dots). The `latin` face is
+// asked before `latin-ext` and has no ā. Where a face has no glyph for a letter and has the
+// letter's parts, a browser draws the parts, and with the bar in its range this face drew ā as
+// an a and a bar. Jost's files place no mark over its letter (the glyph of a mark is drawn after
+// the pen, where the next letter stands), so the bar stood over the next letter: "Maōri" for
+// "Māori", in every word that is not one letter long. The same goes for Ā Ē ē Ī ī Ō ō Ū ū and,
+// with the two dots, for Ÿ Ẅ ẅ. Without the two marks the `latin` face cannot draw such a letter
+// in parts, and `latin-ext`, which has each of them as one glyph, is asked for it. `latin-ext`
+// keeps both marks, so it still draws a letter and a mark that a text holds as two characters.
+// Open Sans and Pangolin keep Google's ranges: their files place a mark over its letter.
+// e2e/marks-over-letters.spec.ts measures where the marks are drawn, and test/fonts.test.mjs
+// holds the two ranges.
+//
 // styles.scss loads this module first, so these rules open the built stylesheet. That is where
 // the three text families already were, and the icon rules used to sit inline in index.html
 // before every other rule: `.material-icons` must not move behind a rule of the same weight.
@@ -88,7 +102,7 @@
     font-weight: 100 900;
     font-display: swap;
     src: url('assets/fonts/jost-latin-wght-italic.woff2') format('woff2');
-    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
 // Jost, upright
@@ -130,7 +144,7 @@
     font-weight: 100 900;
     font-display: swap;
     src: url('assets/fonts/jost-latin-wght-normal.woff2') format('woff2');
-    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
 // Open Sans, italic

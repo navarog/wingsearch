@@ -1,0 +1,1385 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Leipoa ocellata",
+ "common": "Malleefowl",
+ "card": {
+  "id": 310,
+  "common": "Malleefowl",
+  "set": "oceania",
+  "points": 2.0,
+  "wingspan_cm": 86,
+  "egg_limit": 6.0,
+  "nest": "ground",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "seed": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "A malleefowl mound nest holds the record for largest ground nest, weighing 299 metric tons.",
+  "power": "Lay 1 [egg] on each of your birds with a [ground] nest, including this one.",
+  "color": "yellow",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-2",
+   "leaf": 167,
+   "page": "155",
+   "lines": [
+    [
+     167,
+     4
+    ],
+    [
+     167,
+     5
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 167,
+     "page": "155",
+     "text_layer": "Sp. 477. LEIPOA OCELLATA, Gould. OcELLATED LEIPOA.",
+     "text": "Sp. 477. LEIPOA OCELLATA, Gould. Ocellated Leipoa.",
+     "differences": [
+      {
+       "text_layer": "OcELLATED LEIPOA.",
+       "scan": "Ocellated Leipoa."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Leipoa ocellata, Gould, “Ocellated Leipoa” (“Native Pheasant, Colonists of Western Australia”): the card's bird under its older English name",
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n166/mode/1up",
+   "note": "The print sets the English name in capitals and small capitals; it is set here with small letters, as the heading of the same book’s other birds in this build is.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 167,
+   "page": "155",
+   "lines": [
+    [
+     167,
+     7
+    ],
+    [
+     167,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 167,
+     "page": "155",
+     "text_layer": "Ngow, Aborigines of the lowland; Ngow-oo, of the mountain districts of Western Australia.",
+     "text": "Ngow, Aborigines of the lowland; Ngow-oo, of the mountain districts of Western Australia.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n166/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n166/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 167,
+   "page": "155",
+   "lines": [
+    [
+     167,
+     9
+    ],
+    [
+     167,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 167,
+     "page": "155",
+     "text_layer": "Native Pheasant, Colonists of Western Australia.",
+     "text": "Native Pheasant, Colonists of Western Australia.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n166/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n166/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 167,
+   "page": "155",
+   "lines": [
+    [
+     167,
+     11
+    ],
+    [
+     167,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 167,
+     "page": "155",
+     "text_layer": "This remarkable bird is among the most important of the ornithological novelties which the exploration of Western and Southern Australia has unfolded to us.",
+     "text": "This remarkable bird is among the most important of the ornithological novelties which the exploration of Western and Southern Australia has unfolded to us.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n166/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n166/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 167,
+   "page": "155",
+   "lines": [
+    [
+     167,
+     14
+    ],
+    [
+     167,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 167,
+     "page": "155",
+     "text_layer": "Like the Wattled Talegallus, it is rendered highly interesting from the circumstance of its not hatching its own eggs, which, instead of being incubated in the usual way, are deposited in mounds of mixed sand and herbage, and there left for the heating of the mass to develope the young, which, when accomplished, force their way through the sides of the mound and commence an active life from the moment they see the light of day.",
+     "text": "Like the Wattled Talegallus, it is rendered highly interesting from the circumstance of its not hatching its own eggs, which, instead of being incubated in the usual way, are deposited in mounds of mixed sand and herbage, and there left for the heating of the mass to develope the young, which, when accomplished, force their way through the sides of the mound and commence an active life from the moment they see the light of day.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n166/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n166/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 167,
+   "page": "155",
+   "lines": [
+    [
+     167,
+     22
+    ],
+    [
+     167,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 167,
+     "page": "155",
+     "text_layer": "The Ocellated Leipoa appears to be more peculiarly suited for a plain and open country than for the tangled brush; and it is most curious to observe how beautifully the means employed by Nature for the reproduction of the species is adapted to the situations it is destined to inhabit.",
+     "text": "The Ocellated Leipoa appears to be more peculiarly suited for a plain and open country than for the tangled brush; and it is most curious to observe how beautifully the means employed by Nature for the reproduction of the species is adapted to the situations it is destined to inhabit.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n166/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n166/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 167,
+   "page": "155",
+   "lines": [
+    [
+     167,
+     26
+    ],
+    [
+     167,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 167,
+     "page": "155",
+     "text_layer": "The following sketches of its economy, as far as it has yet been ascertained, were sent me by Gilbert and Sir George Grey, and are here given in their own words",
+     "text": "The following sketches of its economy, as far as it has yet been ascertained, were sent me by Gilbert and Sir George Grey, and are here given in their own words",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n166/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n166/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest29",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 171,
+   "page": "159",
+   "lines": [
+    [
+     171,
+     18
+    ],
+    [
+     171,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 171,
+     "page": "159",
+     "text_layer": "In a subsequent letter Gilbert states that the flavour of the egg is very similar to that of the Tortoise or Turtle, and that when mixed with tea its similarity to the peculiar roughness and earthy flavour of that of the Hawk’s-bill Turtle is very remarkable.",
+     "text": "In a subsequent letter Gilbert states that the flavour of the egg is very similar to that of the Tortoise or Turtle, and that when mixed with tea its similarity to the peculiar roughness and earthy flavour of that of the Hawk’s-bill Turtle is very remarkable.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n170/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n170/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size15",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 177,
+   "page": "165",
+   "lines": [
+    [
+     177,
+     28
+    ],
+    [
+     178,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 177,
+     "page": "165",
+     "text_layer": "Besides the above valuable notes by Gilbert and Sir George Grey, Mr. Richard Schomburgk has kindly sent me a copy of the ‘ Leopoldina,’",
+     "text": "Besides the above valuable notes by Gilbert and Sir George Grey, Mr. Richard Schomburgk has kindly sent me a copy of the ‘Leopoldina,’",
+     "differences": [
+      {
+       "text_layer": "‘ Leopoldina,’",
+       "scan": "‘Leopoldina,’"
+      }
+     ]
+    },
+    {
+     "leaf": 177,
+     "page": "165",
+     "text_layer": "containmg a communication from him respecting this bird, which, in the main, agrees with the above statements; but he has been led to believe that an interval of three or four days elapses between the laying of the eggs by one female; he also particularly remarks upon the base of the mound being sunk in the",
+     "text": "containing a communication from him respecting this bird, which, in the main, agrees with the above statements; but he has been led to believe that an interval of three or four days elapses between the laying of the eggs by one female; he also particularly remarks upon the base of the mound being sunk in the",
+     "differences": [
+      {
+       "text_layer": "containmg",
+       "scan": "containing"
+      }
+     ]
+    },
+    {
+     "leaf": 178,
+     "page": "166",
+     "text_layer": "ground to the depth of twenty or twenty-four inches, and the cavity filled with leaves of the Hucalypti, on the top of and surrounding which the mound of sand and mixed herbage is raised.",
+     "text": "ground to the depth of twenty or twenty-four inches, and the cavity filled with leaves of the Eucalypti, on the top of and surrounding which the mound of sand and mixed herbage is raised.",
+     "differences": [
+      {
+       "text_layer": "the Hucalypti",
+       "scan": "the Eucalypti"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n176/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n176/mode/1up",
+    "https://archive.org/details/handbooktobirdso02gou/page/n177/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 178,
+   "page": "166",
+   "lines": [
+    [
+     178,
+     4
+    ],
+    [
+     178,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 178,
+     "page": "166",
+     "text_layer": "Mr. Schomburgk also states that an egg he took home and placed under a domestic hen was hatched the next day, and the young bird appeared covered with feathers and capable of at once obtaining its own food.",
+     "text": "Mr. Schomburgk also states that an egg he took home and placed under a domestic hen was hatched the next day, and the young bird appeared covered with feathers and capable of at once obtaining its own food.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n177/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n177/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 178,
+   "page": "166",
+   "lines": [
+    [
+     178,
+     8
+    ],
+    [
+     178,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 178,
+     "page": "166",
+     "text_layer": "The Ocellated Leipoa is altogether a more slender and elegantly formed bird than the Wattled ‘Talegallus, and moreover differs from that bird in having the head and neck thickly clothed with feathers, and in being adorned with a beautifully variegated style of colourmg.",
+     "text": "The Ocellated Leipoa is altogether a more slender and elegantly formed bird than the Wattled Talegallus, and moreover differs from that bird in having the head and neck thickly clothed with feathers, and in being adorned with a beautifully variegated style of colouring.",
+     "differences": [
+      {
+       "text_layer": "Wattled ‘Talegallus",
+       "scan": "Wattled Talegallus"
+      },
+      {
+       "text_layer": "of colourmg.",
+       "scan": "of colouring."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n177/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n177/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 178,
+   "page": "166",
+   "lines": [
+    [
+     178,
+     16
+    ],
+    [
+     178,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 178,
+     "page": "166",
+     "text_layer": "back and wings conspicuously marked with three distinct bands of greyish white, brown, and black near the tip of each feather, the marks assuming an ocellate form",
+     "text": "back and wings conspicuously marked with three distinct bands of greyish white, brown, and black near the tip of each feather, the marks assuming an ocellate form",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n177/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n177/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size17",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 178,
+   "page": "166",
+   "lines": [
+    [
+     178,
+     27
+    ],
+    [
+     178,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 178,
+     "page": "166",
+     "text_layer": "Total length 24 inches; bill 13; wing 12; tail 83; tarsi 24.",
+     "text": "Total length 24 inches; bill 1½; wing 12; tail 8½; tarsi 2½.",
+     "differences": [
+      {
+       "text_layer": "bill 13",
+       "scan": "bill 1½"
+      },
+      {
+       "text_layer": "tail 83",
+       "scan": "tail 8½"
+      },
+      {
+       "text_layer": "tarsi 24.",
+       "scan": "tarsi 2½."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n177/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n177/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "gould1865-2",
+   "leaf": 178,
+   "page": "166",
+   "lines": [
+    [
+     178,
+     27
+    ],
+    [
+     178,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 178,
+     "page": "166",
+     "text_layer": "Total length 24 inches",
+     "text": "Total length 24 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n177/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n177/mode/1up"
+   ],
+   "label": "Total length",
+   "value": "24",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "61.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look3",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 178,
+   "page": "166",
+   "lines": [
+    [
+     178,
+     28
+    ],
+    [
+     178,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 178,
+     "page": "166",
+     "text_layer": "The female so nearly resembles the male in the colouring and general markings of her plumage, that a separate description is quite unnecessary; I may remark, however, that she is somewhat smaller in size.",
+     "text": "The female so nearly resembles the male in the colouring and general markings of her plumage, that a separate description is quite unnecessary; I may remark, however, that she is somewhat smaller in size.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n177/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n177/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "range1",
+     "range2",
+     "nest1",
+     "habitat2",
+     "habits3",
+     "nest29",
+     "size15",
+     "food3",
+     "look1",
+     "look2",
+     "size17",
+     "number1",
+     "look3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 167,
+   "parts": [
+    [
+     "Leipoa ocellata, Gould,",
+     "pl. ‘78."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 167,
+   "parts": [
+    [
+     "The following sketches",
+     "28, 1842."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 167,
+   "parts": [
+    [
+     "“This morning I",
+     "in search"
+    ],
+    {
+     "leaf": 168,
+     "p": [
+      "of the Leipoa’s",
+      "seeing it."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 168,
+   "parts": [
+    [
+     "So anxious was",
+     "the atmosphere."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 168,
+   "parts": [
+    [
+     "About a hundred",
+     "three eggs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 168,
+   "parts": [
+    [
+     "Although we saw",
+     "yards, we were"
+    ],
+    {
+     "leaf": 169,
+     "p": [
+      "obliged to cooey,",
+      "its offspring."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 169,
+   "parts": [
+    [
+     "Mr. Drummond, who",
+     "abont 89°."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 169,
+   "parts": [
+    [
+     "In both the nests",
+     "in height."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 169,
+   "parts": [
+    [
+     "I remarked in",
+     "a hollow."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 169,
+   "parts": [
+    "The eggs",
+    {
+     "leaf": 170,
+     "p": [
+      "are deposited in",
+      "forma circle."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 170,
+   "parts": [
+    [
+     "I regret we were",
+     "eggs complete."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 170,
+   "parts": [
+    [
+     "Is it not singular",
+     "same time?"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 170,
+   "parts": [
+    [
+     "No one considering",
+     "even more."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 170,
+   "parts": [
+    [
+     "Like those of",
+     "light salmon."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 170,
+   "parts": [
+    [
+     "During the whole",
+     "of incubating."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 170,
+   "parts": [
+    [
+     "The native informed",
+     "wished to"
+    ],
+    {
+     "leaf": 171,
+     "p": [
+      "see, not daring",
+      "shot at it."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 171,
+   "parts": [
+    [
+     "Mr. Roe, the",
+     "one mound.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest10",
+   "leaf": 171,
+   "parts": [
+    [
+     "In a subsequent",
+     "the scrub."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 171,
+   "parts": [
+    [
+     "The eyes of the",
+     "clear blue."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 171,
+   "parts": [
+    [
+     "Its food consists",
+     "various shrubs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 172,
+   "parts": [
+    [
+     "It possesses the",
+     "so doing."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size9",
+   "leaf": 172,
+   "parts": [
+    [
+     "The sand and",
+     "outer edge."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size10",
+   "leaf": 172,
+   "parts": [
+    [
+     "“The mound appears",
+     "the ground."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 172,
+   "parts": [
+    [
+     "Over this first",
+     "before stated."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size11",
+   "leaf": 172,
+   "parts": [
+    [
+     "“When an egg",
+     "dead leaves."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest11",
+   "leaf": 172,
+   "parts": [
+    [
+     "The egg is placed",
+     "end downwards."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size12",
+   "leaf": 172,
+   "parts": [
+    [
+     "The egg which",
+     "dead leaves."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest12",
+   "leaf": 172,
+   "parts": [
+    [
+     "When a second",
+     "alluded to."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest13",
+   "leaf": 172,
+   "parts": [
+    [
+     "When a third",
+     "a square."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size13",
+   "leaf": 172,
+   "parts": [
+    [
+     "When the fourth",
+     "last there"
+    ],
+    {
+     "leaf": 173,
+     "p": [
+      "is a circle of",
+      "different planes."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest14",
+   "leaf": 173,
+   "parts": [
+    [
+     "“T enclose three",
+     "very accurate."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest15",
+   "leaf": 173,
+   "parts": [
+    [
+     "Tl l ily 1 AA",
+     "laid bare."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest16",
+   "leaf": 173,
+   "parts": [
+    [
+     "It shows the",
+     "interior nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest18",
+   "leaf": 175,
+   "parts": [
+    [
+     "“«« One of the",
+     "one another."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 175,
+   "parts": [
+    [
+     "They were built",
+     "the scrub."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest19",
+   "leaf": 175,
+   "parts": [
+    [
+     "“The eggs are",
+     "freshly laid."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size14",
+   "leaf": 175,
+   "parts": [
+    [
+     "As the time of",
+     "hatching eggs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest20",
+   "leaf": 175,
+   "parts": [
+    [
+     "“There are two",
+     "vertical position."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest21",
+   "leaf": 175,
+   "parts": [
+    [
+     "This is so great,",
+     "hatch M 2"
+    ],
+    {
+     "leaf": 176,
+     "p": [
+      "these eggs under",
+      "or Ngow."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 176,
+   "parts": [
+    [
+     "The name in Western",
+     "wider range."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 176,
+   "parts": [
+    "It is found in all the scrubby districts of South Australia."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest22",
+   "leaf": 176,
+   "parts": [
+    [
+     "“The farthest point",
+     "that neighbourhood."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest23",
+   "leaf": 176,
+   "parts": [
+    [
+     "I have never",
+     "the nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat7",
+   "leaf": 176,
+   "parts": [
+    [
+     "The female commences",
+     "to shoot."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest24",
+   "leaf": 176,
+   "parts": [
+    [
+     "Both sexes approach",
+     "the mound."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest25",
+   "leaf": 176,
+   "parts": [
+    "After every sunrise the female lays an egg, and lays",
+    {
+     "leaf": 177,
+     "p": "altogether from eight to ten.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest26",
+   "leaf": 177,
+   "parts": [
+    [
+     "If the natives",
+     "one summer."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest27",
+   "leaf": 177,
+   "parts": [
+    [
+     "From the commencement",
+     "were hatched)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 177,
+   "parts": [
+    [
+     "The mother, who",
+     "runs to it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 177,
+   "parts": [
+    [
+     "The male bird",
+     "young ones."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest28",
+   "leaf": 177,
+   "parts": [
+    [
+     "“The natives frequently",
+     "and quicksighted."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 177,
+   "parts": [
+    [
+     "They run very",
+     "ill health."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size16",
+   "leaf": 178,
+   "parts": [
+    [
+     "Head and crest",
+     "blackish brown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 172,
+   "parts": [
+    [
+     "“The mounds they",
+     "of adome."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest30",
+   "leaf": 173,
+   "parts": [
+    [
+     "a circle of eight eggs",
+     "intervening between each."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "range1",
+  "range2",
+  "nest1",
+  "habitat2",
+  "habits3",
+  "nest29",
+  "size15",
+  "food3",
+  "look1",
+  "look2",
+  "size17",
+  "number1",
+  "look3"
+ ]
+}

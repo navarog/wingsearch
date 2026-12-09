@@ -1,0 +1,26 @@
+{
+ "bird": "Lanius collurio",
+ "files": {
+  "sections/wikipedia/Red-backed_shrike.html": {
+   "url": "https://en.wikipedia.org/wiki/Red-backed_shrike",
+   "fetched": "2026-12-07T12:26:30Z",
+   "bytes": 185673,
+   "sha256": "7d283c03b512f4d1d53483f0d11ad35a21666840b4104b4e3bc660d19c78919b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q26671.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q26671.json",
+   "fetched": "2026-12-05T02:56:23Z",
+   "bytes": 222810,
+   "sha256": "d0eb4cb980721be8254194145d1a0202c7715fb846cf3800ccb2bccca9333b3f",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q26671.html": {
+   "url": "https://www.wikidata.org/wiki/Q26671",
+   "fetched": "2026-12-07T12:26:41Z",
+   "bytes": 809971,
+   "sha256": "e4ba47388723ee0ba5145dc30ffe267264051a3615bf4ac73ac4b94467232e88",
+   "licence": "CC0 1.0"
+  }
+ }
+}

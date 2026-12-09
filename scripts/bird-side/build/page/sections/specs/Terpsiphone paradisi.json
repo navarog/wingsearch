@@ -1,0 +1,779 @@
+{
+ "bird": "Terpsiphone paradisi",
+ "slug": "indian-paradise-flycatcher",
+ "name": "Indian Paradise Flycatcher",
+ "sources": {
+  "wikipedia": "Indian_paradise_flycatcher",
+  "wikidata": "Q568512"
+ },
+ "why": [
+  "The article’s opening and the 1880 book both dwell on the grown male: two middle tail feathers that trail far behind him, and a plumage that is rufous in some males and white in others. So the lead is the tail, with the bird’s length and its streamers on one ruler; the page has no picture, because the packet names no figure of the book.",
+  "The book is one of the birds of Sri Lanka and calls the bird a partial migrant to the island: its habits, its local names with their meaning and its measures of old males are told as the book’s, the measures in the book’s own inches. The article says nothing of habitat, so that part is the book’s alone. The map has Sri Lanka from the book and ten lands from the one sentence of the article that lists them."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The long tail",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Males have long middle tail feathers. When a young male is grown, his tail feathers reach up to 24 cm, and the two in the middle go on as long, drooping streamers of up to 30 cm.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Length, beak to tail",
+        "stat": {
+         "id": "len",
+         "fig": "20–50",
+         "unit": "cm",
+         "as": "20–50 cm",
+         "on": [
+          "wp:lead/p2/s1"
+         ]
+        }
+       },
+       {
+        "label": "Grown birds’ length",
+        "stat": {
+         "id": "len2",
+         "fig": "19–22",
+         "unit": "cm",
+         "as": "19–22 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "The two tail streamers",
+        "other": true,
+        "stat": {
+         "id": "streamers",
+         "fig": "30",
+         "unit": "cm",
+         "as": "up to 30 cm",
+         "on": [
+          "wp:Description/p1/s6"
+         ],
+         "q": "up to"
+        }
+       }
+      ],
+      "note": "Both lengths are the article’s, from two places in it; it does not say why they differ."
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Grown males come in two looks: some are mainly bright rufous above, others mainly white. Some specimens are in between, to some degree.",
+      "on": [
+       "wp:Description/p2/s3",
+       "wp:Description/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "An 1880 book on the birds of Sri Lanka says that in its white plumage it is a conspicuous and beautiful sight against the dark-green leaves, as it darts about whisking its long tail to and fro.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size-book",
+      "say": "The same book gives these measures of an old male with the long tail, in inches:",
+      "on": [
+       "size9"
+      ]
+     },
+     "more": {
+      "id": "size-book-q",
+      "quote": "size9",
+      "from": "Length 17·75 to 21·0 inches",
+      "to": "longer than the adjacent pair"
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "How it looks",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "The head is glossy black and carries a crest. Bill and eyes are black as well, and the bill is round and sturdy.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A female is short-tailed. She is rufous on her back and wings, with a black head; her throat and underside are greyish.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:lead/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young",
+      "say": "A young male looks very like a female, but his throat is black and his eyes are ringed with blue. He is rufous and short-tailed at first; the long tail comes in his second or third year.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "An 1880 book on the birds of Sri Lanka calls it very fond of the neighbourhood of water: it is always found in shady trees around tanks, swamps and wet paddy fields, or along rivers and streams in the forests.",
+      "on": [
+       "habitat4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "The same book calls it a very tame bird, without the slightest fear of people. It often makes its home in jack, bread-fruit and other cultivated trees next to cottages.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cricket",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p2/s4",
+        "from": "grasshoppers"
+       }
+      },
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:lead/p2/s4",
+        "from": "flies"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It feeds on insects. Flies, praying mantises, butterflies and grasshoppers are among those named.",
+      "on": [
+       "wp:lead/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Its prey is typically caught in the air. The bird then beats it on a rock to kill it, and takes out the insides.",
+      "on": [
+       "wp:lead/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "An 1880 book on the birds of Sri Lanka says that after taking its prey it does not return to its perch but darts off to another, and so moves about more than is usual with other flycatchers.",
+      "on": [
+       "food3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4",
+        "unit": "eggs",
+        "as": "up to four eggs",
+        "on": [
+         "wp:Behaviour_and_ecology/p1/s5"
+        ],
+        "q": "up to"
+       },
+       "also": {
+        "label": "An 1880 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "The number of eggs usually laid is four",
+         "to": "The number of eggs usually laid is four"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Sitting on the eggs",
+        "stat": {
+         "id": "incub",
+         "fig": "14–16",
+         "unit": "days",
+         "as": "14 to 16 days",
+         "on": [
+          "wp:Behaviour_and_ecology/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "Young in the nest",
+        "stat": {
+         "id": "fledge",
+         "fig": "9–12",
+         "unit": "days",
+         "as": "9 to 12 days",
+         "on": [
+          "wp:Behaviour_and_ecology/p1/s3"
+         ]
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It breeds from May to July. Twigs and spider webs go into the nest, a tidy cup at the tip of a branch low down.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1",
+       "wp:Behaviour_and_ecology/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "By an 1880 book it is usually placed on a horizontal branch, often where three or four twigs spring from it, and those twigs are built into its sides. In “Cashmere” (the book’s spelling), it adds, nests were found high up in apple and mulberry trees, made of fine hair-like strips of bark.",
+      "on": [
+       "nest5",
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1880 book describes the eggs: the ground colour is pinkish white or salmon-pink, speckled more or less thickly with rather bright brownish-red spots, chiefly at the large end. It gives their average size in inches:",
+      "on": [
+       "nest3",
+       "size8"
+      ]
+     },
+     "more": {
+      "id": "eggs-book-q",
+      "quote": "size8"
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A male and a female live as a pair (socially monogamous, the article says) and share the work: both build the nest, sit on the eggs, brood the chicks and feed them.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "An 1880 book on the birds of Sri Lanka says it can fly much farther than most flycatchers: it often crosses some wide paddy field with ease and speed.",
+      "on": [
+       "habitat7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "The same book finds it very lively in the evenings before it roosts, darting at passing insects. Its note is harsh, and the book writes it so:",
+      "on": [
+       "food2"
+      ]
+     },
+     "more": {
+      "id": "note-q",
+      "quote": "food2",
+      "from": "uttering its harsh note",
+      "to": "tchrēēt"
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "LKA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "voice1",
+       "from": "a partial migrant to Ceylon",
+       "to": "a partial migrant to Ceylon"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range13",
+       "from": "To the westward it extends to the province of Guzerat",
+       "to": "the vicinity of Kattiawar"
+      },
+      "why": "the western end of the range"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest2",
+       "from": "In Cashmere Dr. Henderson found the nests of these birds",
+       "to": "In Cashmere Dr. Henderson found the nests of these birds"
+      },
+      "why": "named for nests that one man found there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Sri Lanka is the one land filled from the book, which calls the bird a partial migrant to Ceylon. On the mainland the book gives the range by its ends: from the far south of the peninsula to the Himalayas, and westward to the province of Guzerat. Ends of a range are not drawn; nor is Cashmere, which the book names for nests that were found there.",
+    "on": [
+     "voice1",
+     "range13",
+     "nest2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "BGD",
+      "IND"
+     ],
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Bangladesh, India"
+     }
+    },
+    {
+     "area": [
+      "NPL",
+      "PAK"
+     ],
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Nepal, Pakistan"
+     }
+    },
+    {
+     "area": [
+      "AFG",
+      "BTN",
+      "CHN",
+      "MMR"
+     ],
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Afghanistan, Bhutan, China, Myanmar"
+     }
+    },
+    {
+     "area": [
+      "TJK",
+      "TKM"
+     ],
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Tajikistan and Turkmenistan"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Sri Lanka is filled from a book of 1880. The ten other lands, marked “Wikipedia”, come from one sentence of the article and are filled whole, though it says “most of” for India and Bangladesh and “parts of” for the other eight. The Indian subcontinent is drawn only in the lands the map fills. Tropical Asia, where the bird spends the winter, is not drawn: no land is named for it. Not drawn for the book’s words: its range on the mainland, given by its ends, with Guzerat as the western one, and “Cashmere”, named for nests found there. Madhya Pradesh has no mark of its own.",
+    "of": [
+     "map1",
+     "nd1",
+     "nd2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "rng3",
+     "rng3b",
+     "nest1b",
+     "nam4"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The Indian subcontinent is its home. Most of India, Bangladesh and Sri Lanka have birds that stay all year and birds that breed, and so do parts of Pakistan, Nepal, Bhutan, Myanmar, China, Afghanistan, Turkmenistan and Tajikistan.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It migrates, and tropical Asia is where it passes the winter.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Winter brings two kinds of these birds together in Sri Lanka and in the south of India: those that breed there and migrants on a visit. On the island that is so above all in the highlands and in the west.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1880 book on the birds of Sri Lanka calls it a partial migrant to the island, whose movements are perhaps harder to study than any other bird’s there. The adults in red and white plumage, it says, arrive about the last week of October, spread over the whole country, and have not all left again until late in May.",
+      "on": [
+       "voice1",
+       "range4"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "On the mainland the same book finds it from the far south of the peninsula to the Himalayas, and westward as far as the province of “Guzerat”.",
+      "on": [
+       "range13"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "listed since 2004 as Least Concern.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Across the world its numbers are thought to be stable.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Sometimes a pair builds its nest close to a nesting pair of drongos. The drongos keep predators away.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Indian white-eyes, birds of another species, have been noted feeding the chicks of paradise flycatchers: one such case is on record.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "For the two colours of the males several readings are possible. Males may come in a rufous and a white form; the rufous ones may be not quite adult; or two species might even live side by side that differ only in the male.",
+      "on": [
+       "wp:Description/p4/s1",
+       "wp:Description/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "An 1880 book gives its Sinhalese names with their meaning: Ginni hora, “Fire-thief”, for the red bird, and Radde hora, “Rag- or Cotton-thief”, for the white one.",
+      "on": [
+       "name11"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The book’s explanation: in flight its long tail is stretched out like a piece of rag or cotton, and that odd look has earned it the curious local names it is known by.",
+      "on": [
+       "habits2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The same book heads its account “The Paradise Flycatcher”, and has “Bird of Paradise” as its name among Europeans in Ceylon. A Tamil name it gives, Wāl-kondalati, is translated “Long-tailed Bulbul”.",
+      "on": [
+       "H:s",
+       "name10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Carl Linnaeus, a naturalist from Sweden, formally described the bird in 1758 and named it Corvus paradisi. Today the genus Terpsiphone holds 17 paradise flycatchers, and this bird is one of them.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Until 2015 it was counted as one species with two others, the Amur paradise flycatcher and Blyth’s; the three together went by the name Asian paradise flycatcher.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Madhya Pradesh has made it its state bird; there people call it Doodhraj.",
+      "on": [
+       "wp:In_culture/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "The wings measure 86 to 92 mm.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "the sentence says “their” right after one on females, so it is unclear whose wings these are; the 1880 book’s old male has a wing of 3·7 to 3·8 inches, which is more. Not shown rather than shown as the bird’s."
+  },
+  {
+   "say": "Long-tailed rufous males mostly lack dark shaft streaks on wing and tail feathers; white males have black ones, and sometimes black feather edges too.",
+   "on": [
+    "wp:Description/p2/s5"
+   ],
+   "why": "a detail for the hand, not for a child; left out for length"
+  },
+  {
+   "say": "Early in the 1960s a study went through 680 museum males with long tails, from seven collections: rufous males were rare in the far south-east of the range, and unevenly patterned in-between birds turned up all over the Indian area and less so in China.",
+   "on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s4",
+    "wp:Description/p3/s5"
+   ],
+   "why": "the article says the count was made before Blyth’s and the Amur paradise flycatchers were split off, so part of it is about birds counted apart today; the fun fact keeps only the possible readings"
+  },
+  {
+   "say": "The genus Terpsiphone dates from 1827 and is owed to Constantin Gloger; paradise flycatchers once stood with the Old World flycatchers and now stand with the monarch flycatchers.",
+   "on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3",
+    "wp:lead/p1/s1"
+   ],
+   "why": "left out for length; Its names has its four tiles"
+  },
+  {
+   "say": "The article counts three subspecies and then lists them.",
+   "on": [
+    "wp:Subspecies/p1/s1"
+   ],
+   "why": "the list itself is no sentence the page can cite; the bare count says little"
+  },
+  {
+   "say": "Chicks hatch after roughly three weeks, 21 to 23 days.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s6"
+   ],
+   "why": "it cannot stand beside the 14 to 16 days on the eggs that another sentence of the same paragraph gives, and it does not say what day it counts from; the sentence that names the period outright stands on the ruler (see doubts)"
+  },
+  {
+   "say": "The 1880 book has a report that the bird breeds about Madewatchiya in April and May.",
+   "on": [
+    "nest4"
+   ],
+   "why": "the passage does not say where that place lies, and the months differ from the article’s May to July; one man’s report from one place, not shown beside the article’s season"
+  },
+  {
+   "say": "The 1880 book has it not uncommon at Mount Aboo and found at Sambhur and Ajmere, near the western end of its range.",
+   "on": [
+    "range13"
+   ],
+   "why": "single places of old records; left out for length"
+  },
+  {
+   "say": "The 1880 book’s old male: wing 3·7 to 3·8, tarsus 0·7, middle toe and claw 0·6, bill to gape 1·0 to 1·1 inches.",
+   "on": [
+    "size9"
+   ],
+   "why": "the quotation on the page stops after the tail, which is what the lead is about"
+  },
+  {
+   "say": "Wikidata has a “litter size” of 3.5.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "no whole number: by its look a mean, and the item does not say so; a page may not show it as a count. The article’s figure stands as the clutch, with the book’s words under it"
+  },
+  {
+   "say": "Wikidata has 14 days for the eggs.",
+   "on": [
+    "wd:P7770"
+   ],
+   "why": "its source is the Handbook of the Birds of the World, a work this site links and never copies; the article’s 14 to 16 days stand on the ruler"
+  },
+  {
+   "say": "More names of the 1880 book: Shah bulbul for the white bird and Sultana bulbul for the red, both Hindi; Taklah, Tonka pigli pitta, Wāl-kuruvi; Ladram de fogo among the Portuguese of Ceylon for the red bird; “The Pyed Bird of Paradise” of Edwards.",
+   "on": [
+    "name10",
+    "name11"
+   ],
+   "why": "the book gives no meaning for them, and a list of names without one is no line for a child; cut to keep the page under 60 statements"
+  },
+  {
+   "say": "No source in hand names a threat to the bird.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "a “not found” note for threats was written and taken out again to keep the page under 60 statements; the page says what the article says, that the numbers are thought stable"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Indian paradise flycatcher”, the revision of 23 November 2026: no sentence gives one, nor does its box, a list or a caption. Wikidata, item Q568512, revision 2553630176: no mass. Legge, 1880, vol. 1, pp. 404–407, the passages kept: no weight."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Indian paradise flycatcher”, the revision of 23 November 2026: one sentence gives the length of the wings, none their spread. Wikidata, item Q568512, revision 2553630176: no wingspan. Legge, 1880, vol. 1, p. 404: the old male’s “wing 3·7 to 3·8” is the length of one wing; no spread is given."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler. No picture was opened.",
+  "Two lengths in one article: the opening gives 20–50 cm, measured between beak and tail; the description gives 19–22 cm for grown birds. Both stand on the lead’s ruler, each row named for what its sentence says, and the note under the ruler says that the article does not explain the difference. One reading would make them agree (the shorter figure being the bird without the male’s streamers, which reach 30 cm), but that is the writer’s own sum and no source in hand says it, so the page does not.",
+  "The book’s measures (size9) are of old males with the long tail: 17·75 to 21·0 inches overall, which fits the upper end of the article’s 20–50 cm. They stand as a quotation in the book’s inches, cut after the tail; nothing is turned into centimetres as a figure of the book.",
+  "Days on the eggs, a disagreement inside the article: one sentence gives the incubation period as 14 to 16 days, with 9 to 12 days for the nestlings; three sentences on, another has the chicks hatching after roughly 21 to 23 days, without a word on what day it counts from. Both cannot be the time on the eggs. The page shows the first: it names the period outright, it comes with the nestling period, and Wikidata’s 14 days (from a handbook this site only links, so not shown) sides with it. The second sentence is shown nowhere on the page; a first draft had it as a third row of the ruler with a note that the two differ, and it was taken off as the likelier fault. A finding for the builder.",
+  "The title of the second part is “How it looks”: a first title, “Size and look”, was read false in round 601, because no measure stands under it; the lengths and the book’s measures are in the lead, where the tail is.",
+  "Wings: the article’s 86–92 mm stands in a sentence that says “their” straight after one about females, so whose wings they are is unclear; the book’s old male has 3·7 to 3·8 inches, which is longer. Not shown (candidates).",
+  "Clutch: the article says up to four; the book says four is the usual number; Wikidata’s 3.5 is a mean by its look and may not be shown. The article’s figure stands with the book’s words under it. The kept passages on the eggs do not say where the eggs were taken (the nests are partly told from other observers, in Kashmir and from a Captain Hutton), so the page says only that the book describes them.",
+  "Breeding months: the article has May to July; the book has one correspondent’s report of breeding about Madewatchiya in April and May, a place the passage does not locate. Only the article’s months are on the page; the book’s report is under candidates.",
+  "The map, the book’s one fill (Legge, 1880; “Lives”): Sri Lanka for “a partial migrant to Ceylon”. A partial migrant is no straggler: by the book the adults spread over the whole country from late October to late May, and another kept passage reports breeding.",
+  "The map, the book’s words not drawn: the mainland range is told by its ends (from the far south of the peninsula to the Himalayas; westward to the province of Guzerat and the neighbourhood of Kattiawar), and no kept passage names India itself, so nothing on the mainland is filled for the book. Guzerat is today’s Gujarat by the writer’s knowledge, an area of the set, but the book names it as the western end of the range; a fill of that state would also have kept India from being filled for the article’s sentence. Cashmere is named for nests one man found; by the batch’s rule it is a part that is not filled for a book. Mount Aboo, Sambhur and Ajmere are single places inside the range. Burmah, Malacca and the Malayan archipelago are the lands of T. affinis, which the book treats as another species (its nearest ally): not lands of the book’s bird, and named nowhere on the page.",
+  "The map, the places from the article (all “Lives”, all by the clause “part”, all from the one sentence of the opening that lists the lands): India and Bangladesh (“most of”); Pakistan, Nepal, Myanmar, China, Bhutan, Afghanistan, Turkmenistan and Tajikistan (“parts of”). Each is filled whole. They are grouped into four places of at most four names and set in another order than the sentence’s (the pair of Nepal and Pakistan before the group of four): with the sentence’s order the checker refused the map’s own text for a row of five of the article’s words. The sentence also names Sri Lanka, which the book already fills with the same kind.",
+  "China: the sentence says only that parts of it have the bird, not which parts or how large. It is filled whole by the clause “part”; the batch’s rule lets a land stay plain where the part named is small beside the land, but no source in hand says how small it is here. The line under the map says that only parts are meant. A finding for the builder: if the part is known to be a sliver, China could be left plain.",
+  "Between the rulings: (a) the Indian subcontinent, named whole as the bird’s home, holds Sri Lanka, which the book fills, so it cannot be a place from a sentence; it is drawn only in the lands the same sentence goes on to list, and the line under the map says so (ruling B). (b) Tropical Asia, the winter quarters by the article, is no area of the set and no land is named for it: not drawn, said under the map. (c) The south of India: the set has an area called South (India), and one sentence says that winter brings local breeders and visiting migrants together there and on Sri Lanka. That sentence adds what happens in winter and does not narrow the range, and a direction word is a part the set does not have in the rule’s sense; India is filled whole for the sentence that names it. (d) Madhya Pradesh is an area of the set, but its sentence is about a state symbol and a local name, not about where the bird lives: named in passing, no fill of its own (it lies inside India, which is filled).",
+  "Ruling C, and the bird the book sets apart: the book gives Burmah, Malacca and parts of the Malayan archipelago to T. affinis, which it treats as another species. The article does not say that the bird of Myanmar is counted apart: it lists Myanmar among the lands that have this bird in parts, and of the 2015 split it says only which birds were taken out, naming no land for them. So ruling C does not hold here: Myanmar is filled for the article’s sentence, and nothing is filled or left out for the book, which names no land for its own bird beyond those the article names.",
+  "The legend’s kind: the sentence speaks of resident and breeding populations without saying which land has which, so every place stands under “Lives”, not under “All year” or “Breeds”.",
+  "Status: Wikidata has least concern from the Red List’s edition 2021.3. The article states the same status and adds the year 2004 as the start of the listing; that year stands in the second line of the status tile. No other sentence speaks of a status, so status_read is empty.",
+  "Three sentences of the article are damaged: the one on how prey is killed ends, after its full stop, with a loose fragment about a tree with a dense canopy (the fragment is not used); one sentence of the description breaks off after its first words (not used); the sentence on the state bird ends in a comma (the line on Madhya Pradesh rests on it).",
+  "Habitat: the article has a heading for it but no sentence on it; the game card’s “forest” may not be shown. The part is the 1880 book’s alone, from what its writer saw in Sri Lanka, and the lines say so.",
+  "Old words: the book’s “native cottages” are told as cottages and its “native appellations” as local names; “tanks” is kept as the book’s word for the waters it means, and “Ceylon” where a name is given as used there.",
+  "The fun fact on the two colours rests on a sentence that speaks of a phenomenon without naming it; the paragraph before it is about how the share of rufous and white males differs from region to region, among 680 museum males examined when two birds now split off were still counted in. The page tells the possible readings as possible and leaves the count out.",
+  "Food pictures: “grasshoppers” under the cricket picture is a pair not yet read for this page (the checker stays red for it until a reader of pictures has held it); “flies” under the fly picture was read before as fitting. Butterflies and praying mantises have no picture and are said in the line.",
+  "Weight and wingspan: no source in hand gives either; both have a “not found” note. The game card prints a wingspan of 27 cm, which a page may not show.",
+  "Length of the page: 58 statements and about 1,470 words on the face, above the 900 to 1,000 a page with a map usually has: the legend lists eleven lands with their words, the book’s two places not drawn stand under the map, and two long lines explain what the map leaves out."
+ ]
+}

@@ -29,8 +29,13 @@ const HERE = 'scripts/bird-side'
 const read = file => fs.readFileSync(new URL('../' + file, import.meta.url), 'utf8')
 const python = process.env.PYTHON || 'python3'
 const hasPython = spawnSync(python, ['--version']).status === 0
-// On a machine without Python the tests are skipped and say so; in the workflow they never are.
-const needsPython = { skip: !hasPython && !process.env.CI && `needs ${python}` }
+// The workflow runs this file twice: with every other data test in its build job, and by itself in the job
+// bird-pages, which starts beside the build. The tests that run Python read every page of the part, so they
+// grow with the birds, and they are left to that job: the build job's step says so with this variable
+// (test/ci-bird-pages.test.mjs holds the workflow to setting it there and nowhere else).
+const ELSEWHERE = process.env.BIRD_SIDE_RECORD === 'in-its-own-job'
+// On a machine without Python the tests are skipped and say so; in the workflow's job of their own they never are.
+const needsPython = { skip: ELSEWHERE ? 'run by the job bird-pages of the workflow' : !hasPython && !process.env.CI && `needs ${python}` }
 const run = (script, args = []) => spawnSync(python, ['-I', '-B', `${HERE}/${script}`, ...args], {
   cwd: root, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024, env: { ...process.env, PYTHONDONTWRITEBYTECODE: '1' },
 })
@@ -218,12 +223,18 @@ test('the app lets in the markup the check lets in: the two lists are one', () =
   assert.deepEqual(listOfApp('MAP_PROPERTIES'), listOfCheck('MAP_PROPERTIES'))
   assert.ok(listOfApp('MAP_PROPERTIES').length >= 8)
   assert.deepEqual(listOfApp('MAP_PROPERTIES').filter(name => /position|inset|^top$|^left$|content|font|visibility|opacity|transform|z-index|^--/.test(name)), [])
-  for (const [inApp, inCheck] of [['A_MAP_SELECTOR', 'MAP_SELECTOR'], ['A_MAP_VALUE', 'MAP_VALUE']]) {
+  for (const [inApp, inCheck] of [['A_MAP_SELECTOR', 'MAP_SELECTOR'], ['A_MAP_VALUE', 'MAP_VALUE'], ['A_MAP_ID', 'MAP_ID']]) {
     const pattern = app.match(new RegExp(`const ${inApp} = '([^']+)'`))[1].replaceAll('\\\\', '\\')
     assert.ok(check.includes(`${inCheck} = re.compile(r'${pattern}')`), `${inApp} is not the check’s ${inCheck}`)
   }
   const never = app.match(/const NEVER_IN_A_STYLE = \/(.+)\/i$/m)[1]
   assert.ok(check.includes(`NEVER_IN_A_STYLE = r'${never}'`), 'what a map’s style may never hold is not what the check refuses')
+  // Both look for those words in the style with every map's own id read as "#map" (a bird's name is in the id, and
+  // "url" in "curlew"), and in nothing else: each has the one place where it reads a style for them.
+  assert.ok(app.includes(`if (NEVER_IN_A_STYLE.test(css.replace(MAP_ID, '#map')))`), 'the app does not read a map’s style for those words as the check does')
+  assert.ok(check.includes(`never = re.search(NEVER_IN_A_STYLE, MAP_ID.sub('#map', css), re.I)`), 'the check does not read a map’s style for those words as the app does')
+  assert.equal(app.split('NEVER_IN_A_STYLE').length - 1, 2)
+  assert.equal(check.split('NEVER_IN_A_STYLE').length - 1, 2)
   // And the app does not hand the markup to Angular as HTML, nor switch its guard off for it.
   // (Read without its comments, which say why.)
   for (const file of files('src/app/bird-side').filter(name => name.endsWith('.ts') && !name.endsWith('.spec.ts'))) {

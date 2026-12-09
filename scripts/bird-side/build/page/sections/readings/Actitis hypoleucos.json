@@ -1,0 +1,935 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It flies low over the water on stiff wings: a flight that marks this bird out.",
+   "key_sha256": "5aabb317d04386e52f3d599d550ecd5e4c72e28d6383007e51895570db4eecbb",
+   "note": "\"distinctive stiff-winged […]\" carries both the low, stiff-winged flight and that it marks the bird out.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As it looks for food it pumps its tail and thrusts its head. Such movements are typical of both birds of its genus, Actitis.",
+   "key_sha256": "0f70ef837d56dc9535f5c0a190212125fc8895131541acd581b1dcf904e4a779",
+   "note": "\"pumping tail and […]\", and the genus is made up of this bird and the spotted sandpiper, so \"both birds of its genus\" holds.",
+   "rests_on": [
+    "wp:Relationship_to_humans/p1/s3",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a small wader. Its genus, Actitis, holds just two birds: this one and its sister species from America, the Spotted Sandpiper.",
+   "key_sha256": "d034171565eab5f6d47a1d2d048f3df27a6263e7df807934d993e1afa2a2ede6",
+   "note": "\"a small Palearctic wader\" and \"This bird and […]\" carry \"just two birds\"; leaving out \"Palearctic\" is an omission only.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each of the two takes the other’s place in its own part of the world.",
+   "key_sha256": "e229bd37c6ad9c954e9df8a4e47940cd87558202870a2cdad6c9b2d224a4ea16",
+   "note": "\"They are parapatric […]\"; the line leaves out the hybridizing, which is no fault.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Out of breeding plumage it looks very much like that sister, which is slightly larger. Its legs and feet are darker, and the pattern on its wing, seen in flight, is crisper: that tends to give it away.",
+   "key_sha256": "a707b343588a40d917609c6b433daf4ae97d0e6f4030c57742db4ba1a1daebc9",
+   "note": "\"very similar to […] ... in non-breeding plumage\" and \"darker legs and […]\"; the hedge \"tend to\" is kept.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length of an adult: 18–20 cm",
+   "key_sha256": "0f084993e721506b1efbc89d7b5b42bc6a3680aeb166f566ded6e68f8dd699b6",
+   "note": "\"The adult is […] ... long\": the number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 32–35 cm",
+   "key_sha256": "a167a0e54793c9a2eb1adef7b1434c2aabc951d94475511eb3206a0a804de95f",
+   "note": "\"with a 32 […] ... wingspan\": the line names the wingspan, with the same figures.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "span-wd",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives a smaller wingspan: 0.273 metre.",
+   "key_sha256": "db488db8f19e448c2c4243b154cf50c84b874753bcdfbd183fdb28881d203755",
+   "note": "Wikidata states \"wingspan: 0.273 metre\", which is smaller than the article's \"32–35 cm\".",
+   "rests_on": [
+    "wd:P2050",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its upper side is greyish-brown and its underside white. The bill is pale at the base and dark at the tip; the short legs and feet are dark yellowish.",
+   "key_sha256": "c608a3b499a82d4ab7c245fc6bded2b609d5a599311b1366d5ccbd2775e7e821",
+   "note": "\"greyish-brown upperparts […]\" covers every part of the line.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls the grown bird’s upper side pale glossy or bronzy brown, with irregular dark brown bars across each feather.",
+   "key_sha256": "50660c16d1543f0298629abed9371dd93dd6d437f0bf55d6976883d06bb2e2fb",
+   "note": "Gould's Handbook to the Birds of Australia, 1865: \"adults have all the upper surface pale glossy or bronzy brown, each feather crossed with irregular bars of dark brown\". The kind of source and the year match.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter plumage it is duller, and the bars on its wings show more, though still only from close by. Young birds are barred more heavily above, and their wing feathers have buff edges.",
+   "key_sha256": "cf280a140c448ca7bad612ca3a8c35cf5e7f0ffdcc7131c9158b8aa8cba17bfc",
+   "note": "Matches 'duller and have […]' and 'Juveniles are more […].'",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1865 book says male and female are exactly alike in colour and differ little in size; it has the young barred or freckled with darker brown above.",
+   "key_sha256": "792c16ad44df94f85ee1dca8c6b66b4f7613846471bf429c85faff0c92b5a405",
+   "note": "Matches Gould 1865: 'sexes are precisely alike in the colour of their plumage, and but little difference exists in their size' and the young 'have the brown feathers of the upper surface barred or freckled with darker brown'. The source is correctly named as an 1865 book.",
+   "rests_on": [
+    "look2"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts by sight, in shallow water or on the ground. What it picks up is small: insects and crustaceans, for example, and other invertebrates.",
+   "key_sha256": "90cfad6f820bb5694ace1d4d692b4753cc94483939465e20f205a207fe96a84f",
+   "note": "Matches 'forages by sight […]'. 'For example' keeps the sense of 'such as'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects may even be caught on the wing.",
+   "key_sha256": "9e4d558a3fed4e6b82823388a9625bc31ccb38f0e65f2db19a744b71da671178",
+   "note": "Matches 'it may even […]', and the hedge 'may' is kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book names aquatic insects and molluscs with very small shells as its food.",
+   "key_sha256": "8fe6740fdcbea20bf79b8eeca4acf03e619daf6f21cb809a4028d371122589d9",
+   "note": "Matches Gould 1865: 'Its food consists of aquatic insects and very small-shelled mollusks.'",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is on the ground, close to fresh water.",
+   "key_sha256": "4d498dde4c13f54864d0fd323f30777f5abfecf354ed2bcddb7f1a7497a50be8",
+   "note": "Matches 'It nests on […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Europe, says an 1865 book, it makes a slight nest in a tuft of rushes at the edge of a stream.",
+   "key_sha256": "562746785c51aee7039571542cab7025fb28e06f5eb0c424849b83822c31afc2",
+   "note": "Matches Gould 1865: 'In Europe this species makes its slight nest in a tuft of rushes bordering a stream'.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1865 book calls the eggs large and pointed.",
+   "key_sha256": "181d1b9c9283d94e7be5e4cda9ef485ed5b315fb50e2e4dfa7ff7d13b1607a99",
+   "note": "Matches 'its four large pointed eggs'. Leaving out the number is no fault.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is usually met alone, and now and then in a small group. Around migration, or at roosts in the breeding season, bigger flocks sometimes come together.",
+   "key_sha256": "2e8781a2aae45ea9d4cf30fbcce4ead20f03221cf7337e5edafa0083c4d22f62",
+   "note": "Matches 'usually encountered alone […]'. The hedges 'usually', 'occasionally' and 'sometimes' are kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only seldom does it join a flock of mixed species.",
+   "key_sha256": "12e67763464da03a9695f6768a01837ffc4d410c4fe80c4bef65687f1f728302",
+   "note": "Matches 'It seldom joins […].' 'Only seldom' does not go beyond 'seldom'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds that have stopped in the Palau region leave for their breeding grounds around April’s last week to May’s first.",
+   "key_sha256": "7c26fc0207ffeccfdca4642aac0267a0809a5194e73b81def9be0367488d997c",
+   "note": "The grounds say \"They depart the […]\", and the line keeps the hedge \"around\".",
+   "rests_on": [
+    "wp:Distribution_and_migration/p1/s2",
+    "wp:Distribution_and_migration/p1/s3"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe and Africa are each filled whole. The British Islands lie in Europe and are marked “Lives”, since the book’s words on them say no more; China and Japan are filled for specimens its writer compared. The book also names the Indian Islands, the Old World, the colonies, Swan River and Port Essington: they are not drawn.",
+   "key_sha256": "e8187ec256c918fb45130661a20916ff2512e457fa1d59b758263809362fb929",
+   "note": "The line matches the legend: Europe is filled under Breeds (\"In Europe this species makes its slight nest\"), Africa under Lives (\"from north to south\"), the United Kingdom and Ireland under Lives (\"those killed in the British Islands\"), and China and Japan under Lives for \"specimens from China, Japan\". The Indian Islands, the Old World, the colonies, Swan River and Port Essington are listed as named in the book and not drawn.",
+   "rests_on": [
+    "nest1",
+    "range3",
+    "range4",
+    "range2",
+    "range1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds across most of the temperate and subtropical parts of Asia and Europe. For the winter it moves to Australia, Africa and the south of Asia.",
+   "key_sha256": "9b0a352c47e76a14909a9496dd8c2f139def463860985c96fb46fefebd6e0318",
+   "note": "The sentence says it \"breeds across most […]\", which the line restates faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Palau, in Micronesia, lies on the eastern edge of the route it takes; there hundreds may gather for a rest on the way.",
+   "key_sha256": "4069f7285d56d19cf6c23df4e108443a9fa27fbf32021c03b8f5117f845ff40a",
+   "note": "The sentence says \"The eastern edge […]\", and the line keeps \"may\".",
+   "rests_on": [
+    "wp:Distribution_and_migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1865 on the birds of Australia says it is spread very generally over Africa, from north to south, and that specimens from China, Japan and the Indian Islands are exactly like those killed in the British Islands.",
+   "key_sha256": "aa4d8e98fd63f817a2e7c435e1ba13a0e0a98e60cea06fe5c53eab522b038a07",
+   "note": "The ground is Gould's Handbook to the Birds of Australia, 1865, saying \"very generally distributed over Africa from north to south\" and \"precisely like those killed in the British Islands\". The line names the right kind of source and year.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To its writer the bird appeared to be found almost everywhere in the Old World. If it is the same as Europe’s Common Sandpiper, as he had come to believe, then it lives in nearly every country of the world, he wrote.",
+   "key_sha256": "515606476af654af6c1f0764750c86729ba3328f790b755f5f45b5c8df2bd463",
+   "note": "The book says the bird \"appears to be almost universally distributed over the Old World\" and \"induces me now to believe that it is identical; and, if so, the species is an inhabitant of nearly every country of the world\". The line keeps both the hedge and the condition.",
+   "rests_on": [
+    "range4",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s writer had seen specimens from every colony except the one on the north coast, but could not say in which the bird was most plentiful.",
+   "key_sha256": "e3dfdf52bd422a9894829f34566a26e5991106d11cb07f3b70462b54803bdb8c",
+   "note": "The book says \"I have seen specimens of this bird from every colony, with the exception of that on the north coast, I am unable to say in which it is most plentiful\", which the line restates.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He never met it himself on his travels. Gilbert, he writes, observed it at Swan River and at Port Essington.",
+   "key_sha256": "48c96f1e8cb412057eec9d67e9c1f6fb205827a5b8c753679379dca7f21c3291",
+   "note": "The book says \"I did not meet with it myself in any of my various wanderings, but Gilbert observed it both at Swan River and at Port Essington\", which the line restates.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird is common and widespread. That is the reason for its rank of least concern, says Wikipedia’s article.",
+   "key_sha256": "5b137378807c9951f0ecdb749d8d512b929c1d0211b5ef6661e2e52644e714ca",
+   "note": "The sentence says \"widespread and common […]\". The line keeps the stated reason and only leaves out the list's name.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some Australian states, though, count it as a vulnerable species.",
+   "key_sha256": "ae8ec16cdfd95dc65e84ca6c5ef5e9498829d2ba71bdf000bfd23fdbb3217235",
+   "note": "The sentence says it \"is a vulnerable […]\", and the line keeps \"some\".",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is one of the birds covered by AEWA, an agreement to conserve the migratory waterbirds of Africa and Eurasia.",
+   "key_sha256": "f267713cd3577ed8114eb4f30a77974a4cb13d82f0885b13baa1a79016692caf",
+   "note": "The grounds say the common sandpiper […]'. The line says no more than that.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird in danger may hold on to a parent’s body, and the parent flies it off to safety.",
+   "key_sha256": "0f958597b01e561f7d48dc6488240f2d14cccf7eddcf2467998fb22c7423cb14",
+   "note": "The grounds say 'When threatened, the […]'. The line keeps the hedge 'may', and the flying off stands under it.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In Nukumanu, the language of Papua New Guinea’s Nukumanu Islands, it has two names. One of them is thought somewhat taboo, and is not used when women and children are around.",
+   "key_sha256": "7ab41b13970c437b4cdbb6cabfe4c386bf02fd3df887bed12c2179681634b64e",
+   "note": "The grounds name 'usually called tiritavoi' and 'Another Nukumanu name … matakakoni'. They do not say these are its only two names, so 'it has two names' can be read as a count the grounds do not carry. The taboo part ('considered somewhat taboo […]') is carried.",
+   "rests_on": [
+    "wp:Relationship_to_humans/p1/s1",
+    "wp:Relationship_to_humans/p1/s2"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The usual name is tiritavoi. The other, matakakoni, points at the way the bird pumps its tail and thrusts its head while it feeds.",
+   "key_sha256": "1079f8fd56e2c937d53dd9b8b7e56edee465d99ff831d2eb2fd14fed4556d23c",
+   "note": "The grounds say matakakoni is used 'in reference to […]', and 'usually called tiritavoi'. Leaving out the literal meaning is not a fault.",
+   "rests_on": [
+    "wp:Relationship_to_humans/p1/s1",
+    "wp:Relationship_to_humans/p1/s2",
+    "wp:Relationship_to_humans/p1/s3"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A stray bird may settle down among breeding Spotted Sandpipers, and the two species then hybridise. A stray Spotted Sandpiper may do the same among these birds.",
+   "key_sha256": "52000b15c1f711412a3b5938d0a27dbc5ffde61291e7fdae2cfbc26c43b03230",
+   "note": "The grounds say 'stray birds of […]'. There 'may' governs the hybridizing too, while the line's 'and the two species then hybridise' reads as certain once a bird has settled.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, formally described it in 1758 and named it Tringa hypoleucos.",
+   "key_sha256": "257e1f1fd97083a46d7b67466d669544ffb40f1472514d700676e0d984d3b3ee",
+   "note": "The grounds say 'formally described by […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Actitis comes from an Ancient Greek word for “coast-dweller”. The second word, hypoleucos, joins the Greek for “beneath” and “white”.",
+   "key_sha256": "c002a6159009658dc6917d4568e5f9a0c4116a1e493ecd5a947f9398a747a52e",
+   "note": "The grounds say 'Actitis is from […]\"' and 'hypoleucos combines the […]\"'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book on the birds of Australia calls it the well-known Summer Snipe, and gives “Green Sandpiper” as its name among the colonists of Port Essington.",
+   "key_sha256": "34a54db534ed9c17e1dff728eb977f9d3c61645322b6ed7ee4097f870378cf12",
+   "note": "Gould's 'Handbook to the Birds of Australia', 1865, speaks of 'the well-known Summer Snipe' and lists 'Green Sandpiper, Colonists of Port Essington'. The kind of source and the year match.",
+   "rests_on": [
+    "range4",
+    "name5"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its writer had formerly regarded the bird he describes as distinct from the Common Sandpiper of Europe; a more careful comparison led him to believe it identical.",
+   "key_sha256": "3ddf87717e8c08a4b37869cde18648d493ee73a0d4e89f702263f95b9d957340",
+   "note": "The grounds say 'I formerly regarded this bird as distinct from the Common Sandpiper of Europe; but a more careful and minute comparison induces me now to believe that it is identical'.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Common sandpiper”, the revision of 18 November 2026: no sentence, list, table or caption gives one. Wikidata, item Q18850, as it stood on 13 November 2026: no mass. Gould, 1865, vol. 2, pp. 263–264: lengths only.",
+   "key_sha256": "67084b408963838e2b2778c4b7fd6c0cdd5cb7b1bad17da22215aa1f0db19db1",
+   "note": "No sentence, caption, box row or list item of the article gives a weight or mass. The Wikidata statements hold no P2067 (mass), only P141, P2050 and P181. The book's size passage gives only 'Total length … bill … wing … tail … tarsi' lengths."
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flying beetle stands for “insects”, a shrimp for “crustaceans”.",
+   "key_sha256": "c5123842040ec81f4c73f3e972d876b521656c582181dba7e754b38b3ce437f4",
+   "note": "The source sentence lists \"insects, crustaceans\"; the beetle picture was read as a scarab, a stand-in for insects, and the shrimp picture sits under \"crustaceans\". The line claims only that each picture stands for its word.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the Indian Islands”, and the map does not draw it: a group of islands named as a whole; no area of the map’s set has that name.",
+   "key_sha256": "038225b31af5460838652055855b80c757790b6266a55439eed9069e9691589e",
+   "note": "The book names \"the Indian Islands\" only as a whole group of islands (\"specimens from China, Japan, and the Indian Islands\"). Islands named as a group are not filled.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “appears to be almost universally distributed over the Old World”, and the map does not draw it: the book says only that it appears so, and “almost”; and the Old World is no area of the map’s set.",
+   "key_sha256": "fc98bf661e43b146bbc7d2e72f2e10b4f32bf2ed9082ab87569eaac5f39f69e6",
+   "note": "The book says the bird \"appears to be almost universally distributed over the Old World\". That carries both a hedge (\"appears\", \"almost\") and an area that is not one of the map's set.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “if so, the species is an inhabitant of nearly every country of the world”, and the map does not draw it: said under an “if so” and with a “nearly”; the words name no country.",
+   "key_sha256": "bc8b4b9917eda9c9e039e8e135c82cb1b304359521ba65d28bb732319e923c81",
+   "note": "The book's words are \"if so, the species is an inhabitant of nearly every country of the world\". They are conditional, hedged with \"nearly\", and name no country.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “every colony, with the exception of that on the north coast”, and the map does not draw it: colonies that the words do not name; no area of the map’s set has such a name.",
+   "key_sha256": "c128819dc7ba33d0d39d9620bbf138ca3ce506146f48d58933c565311e11b5ef",
+   "note": "\"every colony, with the exception of that on the north coast\" names no colony by name, so there is nothing on the map's set to fill.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “at Swan River and at Port Essington”, and the map does not draw it: two places where one man observed the bird, by their names a river and a port; no area of the map’s set has either name.",
+   "key_sha256": "4e15a3356270f8689524bb84d898421f603ed6982b7e5da23cdc02e5964bb1b7",
+   "note": "\"Gilbert observed it both at Swan River and at Port Essington\": one man, two places, named as a river and a port. Neither is an area of the map's set.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe, the British Islands, Africa, China and Japan are filled from a book of 1865; Southern Asia and Australia, as “Winters”, for a sentence of Wikipedia’s. The first line below has the bird breed in most of Asia’s temperate and subtropical parts too, and has it in Africa in winter: of Asia only China, Japan and Southern Asia are filled, and Africa is marked “Lives”, as the book has it. Palau is not filled.",
+   "key_sha256": "b76de4f0aa7201f611caca18bfc20c5093b0e221a750a9a06dd95e5a3a3d277d",
+   "note": "The map's own words list Lives: United Kingdom, Ireland, Africa, China, Japan; Breeds: Europe; Winters: Southern Asia, Australia. This matches the book (\"In Europe ... nest\", \"distributed over Africa\", \"specimens from China, Japan\", \"British Islands\") and the Wikipedia sentence (\"migrates to ... southern Asia and […]\"); Palau is absent from the map.",
+   "rests_on": [
+    "nest1",
+    "range3",
+    "range3",
+    "range3",
+    "wp:Distribution_and_migration/p1/s1",
+    "wp:Distribution_and_migration/p1/s1",
+    "wp:Distribution_and_migration/p1/s1",
+    "wp:Distribution_and_migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Breeds”, for these words of the book: “In Europe this species makes its slight nest”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "28b2a2957f6a2b5a23dbcee2b504862d79da3f3a6452e1f99b360da041c3c512",
+   "note": "\"In Europe this species makes its slight nest\" says the bird nests in Europe, which carries \"Breeds\" for Europe. The book speaks of Europe as a whole.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “those killed in the British Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b162c09159e6cfbe84c643646b789dfa07c61df12b80c8d34c25a9735ade450f",
+   "note": "\"those killed in the British Islands\" shows the bird is found in the British Islands, an older name taking in the United Kingdom, so \"Lives\" holds. The book may mean only part of the area, which is no fault under the rule.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “those killed in the British Islands”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d75f4e7ae1c6bff44a3f9d5e709fc332b2b2941a03c4aacbef683732e818f482",
+   "note": "\"those killed in the British Islands\": Ireland lies within the British Islands, and birds killed there show the bird is found there, so \"Lives\" holds. The book may mean only part of the area, which is no fault under the rule.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Africa” (a continent of the map’s set; it holds: Angola, Ilemi Triangle, Burundi, Benin, Burkina Faso, Botswana, Central African Republic, Ivory Coast, Cameroon, Democratic Republic of the Congo, Republic of the Congo, Comoros, Cape Verde, Djibouti, Algeria, Egypt, Eritrea, Canary Islands, Ethiopia, Mayotte, Gabon, Ghana, Guinea, The Gambia, Guinea-Bissau, Equatorial Guinea, Kenya, Liberia, Libya, Lesotho, Morocco, Madagascar, Mali, Mozambique, Mauritania, Malawi, Namibia, Niger, Nigeria, Madeira, Rwanda, Western Sahara, Sudan, South Sudan, Senegal, Sierra Leone, Somalia, São Tomé and Príncipe, Eswatini, Chad, Togo, Tunisia, Tanzania, Uganda, South Africa (main part), Zambia, Zimbabwe) is filled whole and listed under “Lives”, for these words of the book: “very generally distributed over Africa from north to south”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1cb74bd5984a94c1be68d7d85d2f0f16a6faf79dae0a0841c7afc8b223f694f2",
+   "note": "The book says the bird is \"very generally distributed over Africa from north to south\", which says it is found across the continent. That fits \"Lives\"; \"from north to south\" spans the land rather than setting a limit.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “People's Republic of China” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “specimens from China, Japan”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e76ff5d4d844e6c4f0d14cdc98802d3364bb250466c61d1789ac0ff20527c524",
+   "note": "\"specimens from China ... are precisely like those killed in the British Islands\" says the bird was taken in China, so it is found there. The book does not say in which part, which is no fault under the rule.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Japan” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “specimens from China, Japan”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ce739118e732e22ebce978e8396e9db5d601654e87c39cec5d81683e0fe77444",
+   "note": "\"specimens from ... Japan\" says the bird was obtained in Japan, so it is found there; that carries \"Lives\" under the rule.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Southern Asia” is filled and listed under “Winters”, for these words of Wikipedia’s: “southern Asia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f2d58b8af45712d26c6c0e6b4a7d1565e674f6b5b7c982a5ef7f261ff77f854f",
+   "note": "\"migrates to Africa […]\" names southern Asia as a wintering place, without a hedge.",
+   "rests_on": [
+    "wp:Distribution_and_migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia” is filled and listed under “Winters”, for these words of Wikipedia’s: “Australia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6114d642c18b2695c632433ce941d9ae39de45254254cbc882105bdb58227a7e",
+   "note": "\"migrates to ... Australia in winter\" names Australia as a wintering place, without a hedge.",
+   "rests_on": [
+    "wp:Distribution_and_migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "873bc993352e88fdd2ef2a073c43aa2c67720b1ed81ebe438a2285b11911ac4c",
+   "note": "The sentence states \"least concern on […]\" and no newer year. \"vulnerable species in […]\" is a state listing, not a Red List status.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Stiff wings and a pumping tail",
+   "key_sha256": "a3c821751e7e5a62f4fa26fbd4e0a03f033064b8679b23a2c539f62ff9a67795",
+   "note": "\"distinctive stiff-winged flight\" and \"the pumping tail […]\" carry both parts of the title.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Relationship_to_humans/p1/s3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "c8abce26f474041944a688cfe4e909c242bcaa75993b5e74abdf27760e97c84a",
+   "note": "What stands under the title is length, wingspan, plumage, bill and legs, all of which are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2050",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "look1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "look2"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "1bbd03148e45c3e688d6df11724726b2c75dd963cde0fe0963862adf8d7b822a",
+   "note": "\"deposits its four large pointed eggs\" in its nest describes the eggs of one clutch.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book’s word, for the bird in Europe.",
+   "key_sha256": "aae1889914c74eb8ab0a680c0476e04b694c1d481fd8b011906e5b91b1a4d2a0",
+   "note": "The ground is from Gould's 1865 book and begins \"In Europe this species makes its slight nest\", so \"an 1865 book's word, for the bird in Europe\" matches.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The label introduces what the game card prints, and the card gives \"nest: ground\", which the page shows as \"ground\". The label claims nothing beyond the card's own words.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In Nukumanu, the language of Papua New Guinea’s Nukumanu Islands, it is usually called tiritavoi. Another name for it there is thought somewhat taboo, and is not used when women and children are around.",
+   "key_sha256": "05a221230a94df5798d89a1cf726d52044e971a8ae326db2733eb7490c3737f2",
+   "note": "The grounds say \"usually called tiritavoi\" and that another name \"is considered somewhat […]\". The line keeps both the hedges and the facts.",
+   "rests_on": [
+    "wp:Relationship_to_humans/p1/s1",
+    "wp:Relationship_to_humans/p1/s2"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "That other name, matakakoni, points at the way the bird pumps its tail and thrusts its head while it feeds.",
+   "key_sha256": "274a5fb34625bcf006f2b117b1a1d50067d4474f9d59dcb23db81ebf745c0e8e",
+   "note": "The grounds say matakakoni is \"in reference to […]\". The line says the same in plainer words, with 'while it feeds' for 'during foraging'.",
+   "rests_on": [
+    "wp:Relationship_to_humans/p1/s2",
+    "wp:Relationship_to_humans/p1/s3"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "A stray bird may settle down among breeding Spotted Sandpipers and hybridise with them. A stray Spotted Sandpiper may do the same among these birds.",
+   "key_sha256": "f490b79eac0be20c2bd2b1d71a4ae09e097a45feb5943a7bb75b94443992fe84",
+   "note": "The grounds say \"stray birds of […]\", which fits the line's two-way claim and keeps its \"may\". But the given sentence says only \"They\" and \"either species\" and never names the Spotted Sandpiper, so the grounds do not show that the other species is that bird.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "A stray bird may settle down among breeding Spotted Sandpipers and hybridise with them. A stray Spotted Sandpiper may do the same among these birds.",
+   "key_sha256": "e50167bae98494713f893d80aae8166a093294696c7907775872665ce6c7de51",
+   "note": "The grounds say \"stray birds of […]\". The line keeps the hedge \"may\" and states both directions, which matches the grounds.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "A flying beetle stands for “insects”, a shrimp for “crustaceans”.",
+   "key_sha256": "e863cb161b169953cece2c0a94e54b449c196efb06d8340f85bbee3db5385bf5",
+   "note": "The picture under “insects” is a beetle with wings spread (delapouite/flying-beetle), judged a stand-in, which “stands for” fits. The picture under “crustaceans” is a shrimp, judged to fit; both words are the article's “insects, crustaceans”.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "which",
+   "kind": "say",
+   "round": "627",
+   "verdict": "true",
+   "line": "Europe and Africa are each filled whole. The British Islands lie in Europe and are marked “Lives”, since the book’s words on them say no more; China and Japan are filled for specimens its writer compared. The book also names the Indian Islands, the Old World, the colonies, Swan River and Port Essington: no fill is made for these words.",
+   "key_sha256": "7faed53b1000198c637d3cb919360d2fd48c4f117d694f8ef7325c1a7a17c3b3",
+   "note": "The legend fills Europe under Breeds for \"In Europe this species makes its slight nest\" and Africa under Lives for \"very generally distributed over Africa from north to south\". It marks United Kingdom and Ireland Lives for \"those killed in the British Islands\", and China and Japan Lives for \"specimens from China, Japan … are precisely like\". The Indian Islands, Old World, colonies, Swan River and Port Essington are listed as named but not drawn; the Wikipedia winter fills are only left out, which is allowed.",
+   "rests_on": [
+    "nest1",
+    "range3",
+    "range4",
+    "range2",
+    "range1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Actitis hypoleucos",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "627",
+   "verdict": "true",
+   "line": "The writer of the book on Australia’s birds had seen specimens from every colony except the one on the north coast, but could not say in which the bird was most plentiful.",
+   "key_sha256": "969e068a2c5071b3e52a94d1f523b438de1aba408b43f5c08c742cac7a99a035",
+   "note": "Gould's Handbook to the Birds of Australia says \"I have seen specimens of this bird from every colony, with the exception of that on the north coast, I am unable to say in which it is most plentiful\". The line says no more.",
+   "rests_on": [
+    "range1"
+   ]
+  }
+ ]
+}

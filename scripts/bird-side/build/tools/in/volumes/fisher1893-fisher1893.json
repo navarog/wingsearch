@@ -1,0 +1,38 @@
+{
+ "book": {
+  "item": "hawksowlsofunite00fish",
+  "server": "ia800600.us.archive.org",
+  "dir": "/30/items/hawksowlsofunite00fish",
+  "work": "fisher1893",
+  "volume": "fisher1893",
+  "text_file": "hawksowlsofunite00fish/hawksowlsofunite00fish_djvu.xml",
+  "scandata_file": "hawksowlsofunite00fish/hawksowlsofunite00fish_scandata.xml",
+  "record_file": "hawksowlsofunite00fish/record.json"
+ },
+ "files": {
+  "hawksowlsofunite00fish/hawksowlsofunite00fish_djvu.xml": {
+   "url": "https://ia800600.us.archive.org/30/items/hawksowlsofunite00fish/hawksowlsofunite00fish_djvu.xml",
+   "sha256": "b47720b7613341d1c18257cf7625077c58f33dc52746927336d439051cbe3f56",
+   "bytes": 8947603,
+   "fetched": "2026-12-07T00:05:21Z",
+   "kind": "text layer",
+   "log": "fetch-log line 7689 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "hawksowlsofunite00fish/hawksowlsofunite00fish_scandata.xml": {
+   "url": "https://ia800600.us.archive.org/30/items/hawksowlsofunite00fish/hawksowlsofunite00fish_scandata.xml",
+   "sha256": "7b6327cb0021f531148ada43a20b74b6569f4a269de9a4c967667775639e8f12",
+   "bytes": 172813,
+   "fetched": "2026-12-07T00:05:27Z",
+   "kind": "scan data",
+   "log": "fetch-log line 7690 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "hawksowlsofunite00fish/record.json": {
+   "url": "https://archive.org/metadata/hawksowlsofunite00fish",
+   "sha256": "6fed337ba76d017374846948cb21b54ae56703ebac8d10908b074a75eac3bf80",
+   "bytes": 56602,
+   "fetched": "2026-12-04T17:43:28Z",
+   "kind": "record",
+   "log": "fetch-log line 3886 of an earlier log; taken from the fetch tool’s cache"
+  }
+ }
+}

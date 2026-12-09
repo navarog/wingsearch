@@ -1,0 +1,46 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Eupetomena macroura",
+ "common": "Swallow-Tailed Hummingbird",
+ "card": {
+  "id": 2022,
+  "common": "Swallow-Tailed Hummingbird",
+  "set": "americas",
+  "points": 0,
+  "wingspan_cm": 0,
+  "egg_limit": 0,
+  "nest": "none",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {},
+  "food_or": false,
+  "food_alt": false,
+  "continents": [],
+  "fact_line": null,
+  "power": null,
+  "color": "white",
+  "predator": false,
+  "card_type": "Hummingbird",
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/hummingbirds.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Eupetomena macroura.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 98,
+  "volumes_not_searched": 0,
+  "headings_found": 24,
+  "lines_to_read": 47,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026: every line the look prints, and the leaf of each line that carries the bird’s own genus, its name or its group name. No line is this bird’s. The headings with the species word are of other genera: two birds of Australia (Amytis and Centropus macrourus: Gould’s Handbook, vol. 1, leaves 352 and 650; Gould’s Birds of Australia, vol. 1, leaf 81, and vol. 3, leaf 129; Gray’s Genera, vol. 3, leaf 464, a line of a list of names), a partridge (Dendrortyx macrourus: Gould’s monograph of the Odontophorinae, leaf 108; the British Museum’s Catalogue, vol. 22, leaf 416), a trogon (Gould’s monograph of the trogons, leaf 88), a dove (Zenaidura macroura: Fisher, leaves 66, 75, 102 and 167; “C. macroura” in Coues’s Key, vol. 2, leaf 195, is an older name in the text of the doves), a jacamar (Sclater’s monograph, leaf 81) and a nightjar (“C. macrourus Horsf.”: Jerdon, leaf 183). “Hummingbird.” (Coues’s Key, vol. 2, leaf 30, line 33) is the end of the English name of a North American hummingbird, Allen’s. The other headings with “tailed” name other hummingbirds: the Broad-tailed and the Dusky-tailed (Coues’s Key, vol. 2, leaves 30 and 33), the Golden-tailed Humming-bird (Sclater and Hudson, vol. 2, leaf 36: Chrysuronia ruficollis) and the Racket-tailed Humming-bird (Sharpe, leaves 18 and 111 to 118: Loddigesia mirabilis). The headings of the older genus Trochilus are other hummingbirds’: Trochilus colubris and T. violijugularis (Coues’s Key, vol. 2, leaves 26 and 630), the Mango, the Anna and the Ruby-throated Humming-bird under Audubon’s “Genus I—TROCHILUS” (vol. 4, leaves 351 to 377), T. alexandri (Cassin, leaf 271; the Biologia Centrali-Americana, Aves vol. 2, leaf 368) and T. anna (the Pacific Railroad Reports, vol. 10, leaf 828); “Sylvia trochilus” is a warbler (Gould’s Birds of Europe, vol. 2, leaves 336 and 337; Gray’s Genera, vol. 3, leaf 480). The headings of the genus Campylopterus (the Biologia, Aves vol. 2, leaves 332 and 334) are the Violet Sabrewing’s. No heading and no account of the Swallow-tailed Hummingbird was found. The bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

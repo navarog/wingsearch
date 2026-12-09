@@ -1,0 +1,48 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Larosterna inca",
+ "common": "Inca Tern",
+ "card": {
+  "id": 638,
+  "common": "Inca Tern",
+  "set": "americas",
+  "points": 5.0,
+  "wingspan_cm": 85,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "South America"
+  ],
+  "fact_line": "These terns’ “moustache” feathers may signal fitness—they are longer in healthier terns.",
+  "power": "Discard up to 3 [card] from your hand to draw that many [card].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Larosterna inca.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 27,
+  "volumes_not_searched": 0,
+  "headings_found": 7,
+  "lines_to_read": 19,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, the leaves the look names. One entry is this bird’s: “1. Nænia inca.” in the British Museum’s Catalogue, vol. 25, leaf 152, with “Sterna inca, Lesson” and “Larosterna inca, Blyth” among its older names. It is a catalogue’s entry: the older names with where each was printed, the plumage with its measures, where it is found and the museum’s specimens. The other headings carry a like species word under other genera and are other birds’ (incana, incanus, and “2. Scardafella inca.”, a dove); the lines in a list are a toucan’s (“Rhamphastos inca”); the genus headings open other terns’ entries. By the plan’s rule a catalogue’s entry is no account: the bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

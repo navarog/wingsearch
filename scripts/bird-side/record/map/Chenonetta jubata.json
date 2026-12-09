@@ -1,0 +1,93 @@
+{
+ "bird": "Chenonetta jubata",
+ "fills": [
+  {
+   "area": "AU-SA",
+   "kind": "lives",
+   "words": "In South Australia it is one of the commonest of the water birds",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-NSW",
+   "kind": "lives",
+   "words": "the colony of New South Wales",
+   "fact": "map2"
+  },
+  {
+   "area": "AU-WA",
+   "kind": "lives",
+   "words": "Australia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AU-NT",
+   "kind": "lives",
+   "words": "Australia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AU-QLD",
+   "kind": "lives",
+   "words": "Australia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AU-VIC",
+   "kind": "lives",
+   "words": "Australia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AU-ACT",
+   "kind": "lives",
+   "words": "Australia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AU-X02",
+   "kind": "lives",
+   "words": "Australia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AU-TAS",
+   "kind": "lives",
+   "words": "Tasmania",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "any of the islands in Bass’s Straits",
+   "why": "the book says the bird seldom, if ever, goes there, and no area of the map’s set has that name",
+   "fact": "nd1"
+  },
+  {
+   "words": "at Swan River",
+   "why": "a river; no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "on the east coast generally",
+   "why": "a coast told by a direction; no area of the map’s set has that name",
+   "fact": "nd3"
+  },
+  {
+   "words": "between the 25th and 30th degrees of south latitude",
+   "why": "two lines of latitude, given as the limits of a range that the book calls only probable",
+   "fact": "nd4"
+  },
+  {
+   "words": "No specimen has yet been procured at Port Essington, nor, as far as I am aware, on any part of the north coast",
+   "why": "the book says the bird had not been found there, and names a port and a coast, which are no areas of the map’s set",
+   "fact": "nd5"
+  }
+ ]
+}

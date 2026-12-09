@@ -1,0 +1,36 @@
+{
+ "bird": "Platycercus eximius",
+ "fills": [
+  {
+   "area": "AU-NSW",
+   "kind": "lives",
+   "words": "one of the commonest birds of New South Wales and Tasmania",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-TAS",
+   "kind": "lives",
+   "words": "one of the commonest birds of New South Wales and Tasmania",
+   "fact": "map1"
+  },
+  {
+   "area": "su-NZN",
+   "kind": "lives",
+   "words": "the North Island",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "on the south side of the Derwent",
+   "why": "one side of a river, not a land; the writer says he never saw the bird there",
+   "fact": "nd1"
+  },
+  {
+   "words": "the district of the Upper Hunter, and was formerly very numerous at Paramatta, particularly in the neighbourhood of Rose Hill",
+   "why": "a district, a place and its neighbourhood; no area of the map’s set has any of these names",
+   "fact": "nd2"
+  }
+ ]
+}

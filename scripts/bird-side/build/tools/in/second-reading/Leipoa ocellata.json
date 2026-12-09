@@ -1,0 +1,80 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Scientific name in full capitals, 'Gould.' in italics, English name in capitals and small capitals (type style).",
+   "words": "Sp. 477. LEIPOA OCELLATA, Gould. Ocellated Leipoa."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Ngow, Aborigines of the lowland; Ngow-oo, of the mountain districts of Western Australia."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Native Pheasant, Colonists of Western Australia."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "This remarkable bird is among the most important of the ornithological novelties which the exploration of Western and Southern Australia has unfolded to us."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "The print has 'develope' with the final e, as the words have it.",
+   "words": "Like the Wattled Talegallus, it is rendered highly interesting from the circumstance of its not hatching its own eggs, which, instead of being incubated in the usual way, are deposited in mounds of mixed sand and herbage, and there left for the heating of the mass to develope the young, which, when accomplished, force their way through the sides of the mound and commence an active life from the moment they see the light of day."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "A small reddish speck stands high between 'The' and 'Ocellated'; it is a stain, not print.",
+   "words": "The Ocellated Leipoa appears to be more peculiarly suited for a plain and open country than for the tangled brush; and it is most curious to observe how beautifully the means employed by Nature for the reproduction of the species is adapted to the situations it is destined to inhabit."
+  },
+  "habits3-1": {
+   "same": true,
+   "note": "The print goes on after 'words' with a colon and a dash, beyond the last word given.",
+   "words": "The following sketches of its economy, as far as it has yet been ascertained, were sent me by Gilbert and Sir George Grey, and are here given in their own words"
+  },
+  "nest29-1": {
+   "same": true,
+   "note": "The apostrophe in Hawk's-bill is curly in the print, as in the words.",
+   "words": "In a subsequent letter Gilbert states that the flavour of the egg is very similar to that of the Tortoise or Turtle, and that when mixed with tea its similarity to the peculiar roughness and earthy flavour of that of the Hawk’s-bill Turtle is very remarkable."
+  },
+  "size15-1": {
+   "same": true,
+   "note": "Single curly quotation marks round Leopoldina, the comma inside the closing mark, as in the words.",
+   "words": "Besides the above valuable notes by Gilbert and Sir George Grey, Mr. Richard Schomburgk has kindly sent me a copy of the ‘Leopoldina,’"
+  },
+  "size15-2": {
+   "same": true,
+   "words": "containing a communication from him respecting this bird, which, in the main, agrees with the above statements; but he has been led to believe that an interval of three or four days elapses between the laying of the eggs by one female; he also particularly remarks upon the base of the mound being sunk in the"
+  },
+  "size15-3": {
+   "same": true,
+   "words": "ground to the depth of twenty or twenty-four inches, and the cavity filled with leaves of the Eucalypti, on the top of and surrounding which the mound of sand and mixed herbage is raised."
+  },
+  "food3-1": {
+   "same": true,
+   "words": "Mr. Schomburgk also states that an egg he took home and placed under a domestic hen was hatched the next day, and the young bird appeared covered with feathers and capable of at once obtaining its own food."
+  },
+  "look1-1": {
+   "same": true,
+   "words": "The Ocellated Leipoa is altogether a more slender and elegantly formed bird than the Wattled Talegallus, and moreover differs from that bird in having the head and neck thickly clothed with feathers, and in being adorned with a beautifully variegated style of colouring."
+  },
+  "look2-1": {
+   "same": true,
+   "words": "back and wings conspicuously marked with three distinct bands of greyish white, brown, and black near the tip of each feather, the marks assuming an ocellate form"
+  },
+  "size17-1": {
+   "same": true,
+   "note": "The halves are set as piece fractions; figures 24, 1 1/2, 12, 8 1/2, 2 1/2 read clearly.",
+   "words": "Total length 24 inches; bill 1½; wing 12; tail 8½; tarsi 2½."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Total length 24 inches"
+  },
+  "look3-1": {
+   "same": true,
+   "words": "The female so nearly resembles the male in the colouring and general markings of her plumage, that a separate description is quite unnecessary; I may remark, however, that she is somewhat smaller in size."
+  }
+ }
+}

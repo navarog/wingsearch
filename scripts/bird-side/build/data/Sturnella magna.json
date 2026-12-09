@@ -1,0 +1,629 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Sturnella magna",
+ "common": "Eastern Meadowlark",
+ "card": {
+  "id": 584,
+  "common": "Eastern Meadowlark",
+  "set": "promoUS",
+  "points": 4.0,
+  "wingspan_cm": 38,
+  "egg_limit": 4.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 2,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "A male eastern meadowlark’s territory may include more than one nesting female.",
+  "power": "Lay 2 [egg] on this bird. All other players lay 1 [egg] on a bird with a [ground] nest.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 528,
+   "page": "472",
+   "lines": [
+    [
+     528,
+     18
+    ],
+    [
+     528,
+     19
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 528,
+     "page": "472",
+     "text_layer": "S. mag'na. (Lat. magna, large. Fig. 319.) Field Lark. Old-field Lark. Meadow Lark.",
+     "text": "S. mag'na. (Lat. magna, large. Fig. 319.) Field Lark. Old-field Lark. Meadow Lark.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "S. magna, “Field Lark”, “Meadow Lark”: the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n525/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 528,
+   "page": "472",
+   "lines": [
+    [
+     528,
+     23
+    ],
+    [
+     528,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 528,
+     "page": "472",
+     "text_layer": "Length of $ 10.00-11.00; extent about 17.00; wing 4.50 or more; tail 3.50; bill 1.35; tarsus 1.40.?: Length 9.00-9.50; extent about 15.00; wing 4.25; tail 3.00.",
+     "text": "Length of ♂ 10.00–11.00; extent about 17.00; wing 4.50 or more; tail 3.50; bill 1.35; tarsus 1.40. ♀: Length 9.00–9.50; extent about 15.00; wing 4.25; tail 3.00.",
+     "differences": [
+      {
+       "text_layer": "of $ 10.00",
+       "scan": "of ♂ 10.00"
+      },
+      {
+       "text_layer": "1.40.?:",
+       "scan": "1.40. ♀:"
+      },
+      {
+       "text_layer": "10.00-11.00",
+       "scan": "10.00–11.00"
+      },
+      {
+       "text_layer": "9.00-9.50",
+       "scan": "9.00–9.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n525/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n525/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 528,
+   "page": "472",
+   "lines": [
+    [
+     528,
+     25
+    ],
+    [
+     528,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 528,
+     "page": "472",
+     "text_layer": "Varies greatly in size, like Agelcmis; southernbred birds much smaller than northern.",
+     "text": "Varies greatly in size, like Agelæus; southern-bred birds much smaller than northern.",
+     "differences": [
+      {
+       "text_layer": "Agelcmis",
+       "scan": "Agelæus"
+      },
+      {
+       "text_layer": "southernbred",
+       "scan": "southern-bred"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n525/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n525/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 528,
+   "page": "472",
+   "lines": [
+    [
+     528,
+     26
+    ],
+    [
+     528,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 528,
+     "page": "472",
+     "text_layer": "Eastern U. S. and British Provinces; N. to about 54°; mixing in the Upper Mississippi valley with neglecta, and extending to edge of the Plains; everywhere abundant in open country; winters usually from the Middle States southward; imperfectly migratory; partially gregarious when not breeding; strictly terrestrial; an agreeable vocalist.",
+     "text": "Eastern U. S. and British Provinces; N. to about 54°; mixing in the Upper Mississippi valley with neglecta, and extending to edge of the Plains; everywhere abundant in open country; winters usually from the Middle States southward; imperfectly migratory; partially gregarious when not breeding; strictly terrestrial; an agreeable vocalist.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n525/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n525/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 528,
+   "page": "472",
+   "lines": [
+    [
+     528,
+     30
+    ],
+    [
+     528,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 528,
+     "page": "472",
+     "text_layer": "Breeds throughout its range; nest of* dried grass, etc., on the ground, usually domed or covered in some way in the grass-clump, occasionally at the end of a long arch-way; the fabric is thick-walled, with comparatively small cavity, measuring usually 6 or 7 inches acros.s outside, and 3 or 4 in depth, with a cavity of only about 3x2 inches.",
+     "text": "Breeds throughout its range; nest of dried grass, etc., on the ground, usually domed or covered in some way in the grass-clump, occasionally at the end of a long arch-way; the fabric is thick-walled, with comparatively small cavity, measuring usually 6 or 7 inches across outside, and 3 or 4 in depth, with a cavity of only about 3 × 2 inches.",
+     "differences": [
+      {
+       "text_layer": "of* dried",
+       "scan": "of dried"
+      },
+      {
+       "text_layer": "acros.s",
+       "scan": "across"
+      },
+      {
+       "text_layer": "3x2",
+       "scan": "3 × 2"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n525/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n525/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 528,
+   "page": "472",
+   "lines": [
+    [
+     528,
+     33
+    ],
+    [
+     528,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 528,
+     "page": "472",
+     "text_layer": "Eggs 3-7, usually 4-6, oftenest 5, crystal white, rarely tinged, speckled with reddish and pur[)lisli, in endless, variation of size, number, and shade of the markings, but neither veined nor clouded; very variable in size, from 0.85 X 0.72 to 1.20 X 0.90, averaging 1.10 X 0.80.",
+     "text": "Eggs 3–7, usually 4–6, oftenest 5, crystal white, rarely tinged, speckled with reddish and purplish, in endless variation of size, number, and shade of the markings, but neither veined nor clouded; very variable in size, from 0.85 × 0.72 to 1.20 × 0.90, averaging 1.10 × 0.80.",
+     "differences": [
+      {
+       "text_layer": "pur[)lisli, in endless,",
+       "scan": "purplish, in endless"
+      },
+      {
+       "text_layer": "0.85 X 0.72",
+       "scan": "0.85 × 0.72"
+      },
+      {
+       "text_layer": "1.20 X 0.90",
+       "scan": "1.20 × 0.90"
+      },
+      {
+       "text_layer": "1.10 X 0.80",
+       "scan": "1.10 × 0.80"
+      },
+      {
+       "text_layer": "3-7",
+       "scan": "3–7"
+      },
+      {
+       "text_layer": "4-6",
+       "scan": "4–6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n525/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n525/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 528,
+   "page": "472",
+   "lines": [
+    [
+     528,
+     36
+    ],
+    [
+     528,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 528,
+     "page": "472",
+     "text_layer": "Two or three broods may be reared.",
+     "text": "Two or three broods may be reared.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n525/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n525/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "lenm",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 528,
+   "page": "472",
+   "lines": [
+    [
+     528,
+     23
+    ],
+    [
+     528,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 528,
+     "page": "472",
+     "text_layer": "Length of $ 10.00-11.00",
+     "text": "Length of ♂ 10.00–11.00",
+     "differences": [
+      {
+       "text_layer": "of $ 10.00",
+       "scan": "of ♂ 10.00"
+      },
+      {
+       "text_layer": "10.00-11.00",
+       "scan": "10.00–11.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n525/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n525/mode/1up"
+   ],
+   "label": "Length, male",
+   "value": "10.00–11.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "25.4–27.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "extm",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 528,
+   "page": "472",
+   "lines": [
+    [
+     528,
+     23
+    ],
+    [
+     528,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 528,
+     "page": "472",
+     "text_layer": "Length of $ 10.00-11.00; extent about 17.00",
+     "text": "Length of ♂ 10.00–11.00; extent about 17.00",
+     "differences": [
+      {
+       "text_layer": "of $ 10.00",
+       "scan": "of ♂ 10.00"
+      },
+      {
+       "text_layer": "10.00-11.00",
+       "scan": "10.00–11.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n525/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n525/mode/1up"
+   ],
+   "label": "Extent, male",
+   "value": "17.00",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "43.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "lenf",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 528,
+   "page": "472",
+   "lines": [
+    [
+     528,
+     24
+    ],
+    [
+     528,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 528,
+     "page": "472",
+     "text_layer": "?: Length 9.00-9.50",
+     "text": "♀: Length 9.00–9.50",
+     "differences": [
+      {
+       "text_layer": "?:",
+       "scan": "♀:"
+      },
+      {
+       "text_layer": "9.00-9.50",
+       "scan": "9.00–9.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n525/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n525/mode/1up"
+   ],
+   "label": "Length, female",
+   "value": "9.00–9.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "22.9–24.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "extf",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 528,
+   "page": "472",
+   "lines": [
+    [
+     528,
+     24
+    ],
+    [
+     528,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 528,
+     "page": "472",
+     "text_layer": "?: Length 9.00-9.50; extent about 15.00",
+     "text": "♀: Length 9.00–9.50; extent about 15.00",
+     "differences": [
+      {
+       "text_layer": "?:",
+       "scan": "♀:"
+      },
+      {
+       "text_layer": "9.00-9.50",
+       "scan": "9.00–9.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n525/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n525/mode/1up"
+   ],
+   "label": "Extent, female",
+   "value": "15.00",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "38.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "range1",
+     "nest1",
+     "size2",
+     "nest2",
+     "nest3",
+     "lenm",
+     "extm",
+     "lenf",
+     "extf"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "size1",
+  "range1",
+  "nest1",
+  "size2",
+  "nest2",
+  "nest3",
+  "lenm",
+  "extm",
+  "lenf",
+  "extf"
+ ]
+}

@@ -1,0 +1,664 @@
+{
+ "bird": "Heliothryx auritus",
+ "slug": "black-eared-fairy",
+ "name": "Black-Eared Fairy",
+ "sources": {
+  "wikipedia": "Black-eared_fairy",
+  "wikidata": "Q521821"
+ },
+ "why": [
+  "Of all the article tells, one habit sets this hummingbird apart for a child: besides drinking at the front of a flower, it makes a hole low down in the flower and “robs” the nectar. So the lead is its two ways to the nectar; the bird’s look, which its name speaks of, stands under Size and look.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and the card’s nest. The article is short, so the few words of Wikipedia’s that the page may show go to the figures first (length, weight, the two elevations, the clutch, the two spans of days) and then to the names of the lands in the map’s legend; the height of the nest, the calls and the subspecies are said in lines."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Two ways to the nectar",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This hummingbird gets at nectar in two ways. It puts its bill inside the flower, or it pierces the flower at its base and “robs” the nectar.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Among the hummingbirds it belongs to the group called the mangoes.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "10.1–13.7",
+        "unit": "cm",
+        "as": "10.1 to 13.7 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "4–6.3",
+        "unit": "g",
+        "as": "4 to 6.3 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "In the nominate subspecies the male is a bright, shiny green above and pure white below. His tail is long and pointed: darkish blue down the middle, white at the sides.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "A black patch lies below his eye, and the feathers that cover his ears glitter purple. His bill is black, straight and short.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "The female looks similar, but her face has no purple. Greyish dots mark her throat and breast, and in her tail the outer three pairs of feathers are black-banded at the base.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look3b",
+      "say": "Young birds look like the female, except for cinnamon edges on the feathers of their upper side.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look4",
+      "say": "In the subspecies auriculatus there is green on the male’s chin and on the sides of his throat.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "look4b",
+      "say": "In the subspecies phainolaemus the green of the male’s throat and chin varies, and the female lacks the grey spots that the nominate female has on her underside.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is wet forest, primary and secondary alike. It lives inside the forest and at its edges too.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Most common below",
+        "stat": {
+         "id": "elev1",
+         "fig": "400",
+         "unit": "m",
+         "as": "400 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s7"
+         ]
+        }
+       },
+       {
+        "label": "It occurs",
+        "other": true,
+        "stat": {
+         "id": "elev2",
+         "fig": "800",
+         "unit": "m",
+         "as": "as high as 800 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s7"
+         ],
+         "q": "up to"
+        }
+       }
+      ],
+      "note": "Both figures are elevations: how high up the land is."
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Flowering plants of various kinds give it its nectar.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s3",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”: the bird also feeds on small ones."
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two eggs",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Sitting on the eggs",
+        "stat": {
+         "id": "incub",
+         "fig": "15–16",
+         "unit": "days",
+         "as": "15 to 16 days",
+         "on": [
+          "wp:Breeding/p1/s5"
+         ]
+        }
+       },
+       {
+        "label": "From hatching to fledging",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "23–26",
+         "unit": "days",
+         "as": "23 to 26 days",
+         "on": [
+          "wp:Breeding/p1/s5"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a little cup built of plant down. It sits on an upright branch, usually 3 to 30 m above the ground.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The nest is built, the eggs are sat on and the young are cared for by the female alone.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A bird is in its second year when it first breeds.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It mostly looks for food in the middle storey of the forest and up in the canopy. In terra firme forest, though, it will feed at every level.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Among its calls are a short, high-pitched note and a richer one. It repeats them at intervals.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It is believed to stay in the same place all year. Still, reports from southern Brazil tell of some irregular movements.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "COL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Colombia"
+     }
+    },
+    {
+     "area": "ECU",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Ecuador"
+     }
+    },
+    {
+     "area": "VEN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Venezuela"
+     }
+    },
+    {
+     "area": [
+      "GUY",
+      "SUR",
+      "su-GUF"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "the Guianas"
+     }
+    },
+    {
+     "area": "BR-PA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Pará"
+     }
+    },
+    {
+     "area": "BR-MA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Maranhão"
+     }
+    },
+    {
+     "area": "PER",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "Peru"
+     }
+    },
+    {
+     "area": "BOL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw8",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "Bolivia"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Colombia, Ecuador, Venezuela, Peru and Bolivia are filled whole, though the sentences name only the south-east of Colombia, the east of Ecuador and of Peru, the north-east of Venezuela and the centre of Bolivia. Pará and Maranhão are filled whole too, where the sentence says “south of the Amazon”. “The Guianas” is drawn as Guyana, Suriname and French Guiana.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1",
+     "wp:Distribution_and_habitat/p1/s2",
+     "wp:Distribution_and_habitat/p1/s4"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for sentences of Wikipedia’s. Colombia, Ecuador, Venezuela, Peru and Bolivia are each filled whole, though the lines below name only a part of each; the Guianas are filled as three lands. Brazil is filled in its parts only: the two states named for one subspecies. Its north beyond the Amazon, its centre and its south-east have no fill of their own; Bahia and São Paulo are named only as the two ends of the stretch where a separate population lives. The four countries without the bird, in the first line below, are left plain.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "mapw8",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Of the countries on the South American mainland, only four are without it: Uruguay, Paraguay, Chile and Argentina.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The nominate subspecies lives in north-eastern Venezuela and the Guianas, in the part of northern Brazil that lies north of the Amazon, in the east of Ecuador and in south-eastern Colombia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "The subspecies phainolaemus lives south of the Amazon in two states of Brazil, Maranhão and Pará.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Two separate populations make up the subspecies auriculatus. One lives in central Bolivia, in eastern Peru and, south of the Amazon, in the centre of Brazil, east to the Tapajós River.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "The other lives in south-eastern Brazil, from Bahia down to the state of São Paulo and, irregularly, still further south.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Nobody knows how many of these birds there are. Their number is believed to be going down.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Its range is very large, and the bird is found in several protected areas. In parts of that range it is considered fairly common.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Its genus name, Heliothryx, joins two Ancient Greek words: hēlios, “sun”, and thrix, “hair”.",
+      "on": [
+       "wp:Taxonomy/p1/s5",
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Its genus has only two members: the purple-crowned fairy is one, this bird the other. Some authors used to treat the two as one species.",
+      "on": [
+       "wp:Taxonomy/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Unlike that other fairy, it also eats small insects, caught in flight.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It breeds all through the year.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Johann Friedrich Gmelin, a German naturalist, formally described the bird in 1788. He named it Trochilus auritus: Trochilus was the genus where he placed all the other hummingbirds too.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "His description rested on two older ones: one that Mathurin Jacques Brisson gave in 1760, the other the Comte de Buffon’s, of 1779.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Auritus is Latin and means “-eared”.",
+      "on": [
+       "wp:Taxonomy/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Friedrich Boie, a German zoologist, introduced its present genus, Heliothryx, in 1831.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It has three recognised subspecies.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Cayenne, in French Guiana, is its type locality.",
+      "on": [
+       "wp:Taxonomy/p1/s7"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The two older descriptions carried French names: Brisson’s named the bird for Cayenne, Buffon’s for its ears.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "the names are French and long, and a page shows few of Wikipedia’s own words; this page spends them on figures and lands"
+  },
+  {
+   "say": "Gmelin described it in his own edition of the Systema Naturae of Linnaeus.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "left out for length; the line on the first description names the man and the year"
+  },
+  {
+   "say": "The mangoes are the subfamily Polytminae.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "a Latin name more than a child needs; the lead names the group in English"
+  },
+  {
+   "say": "The purple-crowned fairy’s scientific name is H. barroti, and the two fairies now count as a superspecies.",
+   "on": [
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "a term a child does not know; the fun fact says that the two were once treated as one species"
+  },
+  {
+   "say": "The nest’s height as a figure: usually 3 to 30 m.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "as a figure it would take the page past the share of Wikipedia’s own words it may show; the height is said in the line on the nest"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Black-eared fairy”, the revision of 28 September 2025: no sentence, list, table or caption gives one. Wikidata, item Q521821, as it stood on 16 October 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The lead: the article does not say in so many words what the bird is known for. The page leads with the two ways it takes nectar, the robbing through a hole at the flower’s foot among them; that choice is the writer’s. In round 601 a second reader would not pass the title “The nectar robber” (robbing is one of the two ways), so the title names both.",
+  "The look: the article describes the male of the nominate subspecies and then says how the female, the young and the two other subspecies differ. The page keeps the word nominate, since the sentences do; it does not explain it.",
+  "The days on the eggs: the article has 15 to 16 days. Wikidata’s 15 days cite the Handbook of the Birds of the World, a work this site links and never copies, and are not shown.",
+  "The card is a hummingbird’s card: its nest reads none, and the page shows that as the card’s. Nothing else of the card is shown.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article names the same status and no year, and adds that the number of birds is unknown and thought to fall. The page says the second as a line.",
+  "Staying or moving: the article calls the bird sedentary with a hedge, speaks of irregular movements in southern Brazil, and has the south-eastern population reach irregularly beyond São Paulo. The page says all three and does not weigh them.",
+  "The map rests on sentences alone. Filled, each as Lives: Colombia, Ecuador, Venezuela, Peru and Bolivia (each whole, clause part: the sentences name the south-east, the east, the north-east, the east and the centre of them); Guyana, Suriname and French Guiana as one place for the one name the Guianas (clause named; a region’s name that holds three areas of the set, drawn like Korea or Scandinavia in the rulings); Pará and Maranhão (clause part: the sentence adds that the subspecies lives south of the Amazon, and Pará lies on both banks). Ten areas in eight places.",
+  "Ecuador is one of the lands of the Americas that the set has twice. The whole land (ECU) is filled, the Galapagos with it, as the guide says: no sentence names a far part by itself. The page says nothing of it.",
+  "Brazil is filled in its parts only, by the ruling of 6 Dec 2026 on parts and whole lands: sentences name four states of it. Two are filled. Bahia and São Paulo are not: they are named as the two ends of a stretch (from the one south to the other) of a population the article calls separate, and neither touches another fill, nor do they touch each other. So nothing is drawn for northern Brazil beyond the Amazon, for central Brazil or for the south-east, and the line under the map says so.",
+  "Uruguay, Paraguay, Chile and Argentina: the opening names them as the mainland countries without the bird. They stay plain. They are not listed as Not here, since the map has no wider fill to take them out of.",
+  "French Guiana is also named as the land of the type locality (Cayenne); the fill rests on the Guianas of the range sentence, not on that.",
+  "Peru and Bolivia rest on a sentence that begins with One: the population it speaks of is named in the sentence before it. A second reader is given the one sentence.",
+  "The food picture: nectar has no picture in the build and is said in a line. The one picture, a flying beetle under the article’s word insects, is a pair the shared list holds as a stand-in; the line under it says so.",
+  "The calls stand in the article as a quotation, another work’s words. The page tells them in a line of its own and shows none of the written syllables."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

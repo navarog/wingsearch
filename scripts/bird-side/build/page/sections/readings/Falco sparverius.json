@@ -1,0 +1,958 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Falco sparverius",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No falcon in the Americas is smaller, and none is more common.",
+   "key_sha256": "88a70bde0e11b0c6bfe76b1a1a1c96bb9e460643f30cb31dbc1d514e032e2353",
+   "note": "The line rewords \"the smallest and […]\" and keeps its scope.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it “this elegant little Falcon”.",
+   "key_sha256": "bff99b1998bfcf819b3105aa997e0ed6d2e08bedd28fb7ca9a1033861bcddcff",
+   "note": "Coues, Key to North American Birds, vol. 2, 1903, p. 675 has the words \"this elegant little Falcon\"; the line gives the right kind of source and year.",
+   "rests_on": [
+    "look2"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "How big one is depends on its subspecies and its sex: the range is roughly two to one, from about a blue jay’s weight to about a mourning dove’s.",
+   "key_sha256": "bb703ccdce7d64d929cd24ea683769ed1a8b35f06a8e1320d3275bb74efcb005",
+   "note": "The line keeps the hedges of \"a roughly two […]\" and \"from about the […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight: usually 80–143 g",
+   "key_sha256": "6b808b73cfab263dccfb80eadad9d5d50f024e48dd9c3725b631266a30cb0345",
+   "note": "\"The male typically […]\": the number, unit and sex match, and \"usually\" keeps the hedge of \"typically\".",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight, typically: 86–165 g",
+   "key_sha256": "2b5f86b6772651346e98af4fe809459ec4168263cc4991e6075bfb4ed669c2aa",
+   "note": "\"the female 86 […]\" falls under \"typically\", and the line keeps that hedge.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 22–31 cm",
+   "key_sha256": "161764a2e6f78496ac99dbb2eece002f8fed3ea5b863bf998a397814a2ff08c0",
+   "note": "\"ranges from 22 […] ... in length\" is given as the bird's length, as the line says.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 51–61 cm",
+   "key_sha256": "7e09702450f1d11c6d72f48ab60e5c2561162a61185b251aec7e1e05126b1881",
+   "note": "\"with a wingspan […]\": the figure is the wingspan, which the line calls wings spread.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "sex1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is the larger bird: within one subspecies, typically by about 10% to 15%. The two differ more in their feathers than in their size.",
+   "key_sha256": "9619a083d698c81bcc8d5a21aa13e79996fa10933d307d777a0734c5017dc2a6",
+   "note": "The line rests on \"typically about 10 […]\" and \"the sexes differ […]\", and keeps both hedges.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "His wings are blue-gray and spotted with black; her wings and back are rufous, barred with dark brown.",
+   "key_sha256": "e355dfcd1db7d0ab20ab96c888119db54989723618a2a7b118fcb50dd9a69c1c",
+   "note": "The line rests on \"Males have blue […]\".",
+   "rests_on": [
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s6"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both have a white head whose top is bluish-gray, and on each side of it two narrow black marks that run up and down. Other falcons have one.",
+   "key_sha256": "50cc945609ab7f65f4f79cf305412355210f9fadd762da5b23efd992ec10a67a",
+   "note": "The line rests on \"In both sexes […]\" and \"two narrow, vertical […]\".",
+   "rests_on": [
+    "wp:Description/p3/s10",
+    "wp:Description/p3/s11"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in many kinds of open or half-open country, grasslands, meadows and deserts among them. Towns and suburbs can have it too.",
+   "key_sha256": "a93cf26bd47e4afe2db02d6b289632be83c6257259170a273d89d2828c2e00b3",
+   "note": "Matches \"a wide variety […]\" and \"can also be […].\"",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p1/s1",
+    "wp:Ecology_and_behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three things its home must have: perches, open ground to hunt over, and holes to nest in, whether natural or made by people.",
+   "key_sha256": "448ab8c0b210efb76d51e873c87fd854375e8901a2a6ab3e5361410bcbccdc80",
+   "note": "Restates \"must include perches […]).\"",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can live in very different places: in tropical Central America, north of the Arctic Circle, and more than 4,500 m up in the Andes.",
+   "key_sha256": "112c3dc9e22e6f500ac42d1fef18d640800ddc7af9cb5ee0194a53fae15ce277",
+   "note": "Matches \"above the Arctic […] ... in the Andes Mountains.\"",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its typical meals are insects, grasshoppers among them, and also mice, lizards and small birds such as sparrows.",
+   "key_sha256": "819f4259577c1dffe274c75edf24c05cdc4beb2a9597f2f5eb2ea1a79da21cc8",
+   "note": "Keeps the hedge \"typically\" and lists \"grasshoppers and other […]).\"",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There are reports of kestrels that killed squirrels, bats, snakes and scorpions.",
+   "key_sha256": "7f37bd2b3bbdefb8e5ea0a7d1cf8664373ae71f6dcf7d979bef2e38afd014a1f",
+   "note": "Keeps \"has also been […]\" as reports.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–7 eggs",
+   "key_sha256": "89659a132b1badf60c62588560cece1a15946179ec457dff4b31f24932f1f29e",
+   "note": "\"Three to seven eggs\" gives 3–7. Leaving out the typical four or five is an omission, not a fault.",
+   "rests_on": [
+    "wp:Reproduction/p3/s1"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: usually 30 days",
+   "key_sha256": "3f020230330dc46446a47f780312340efe4f46cfbed61afc107c11f939da56b6",
+   "note": "\"Incubation usually lasts […]\": the hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Reproduction/p3/s6"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until the young can leave: 28–31 days",
+   "key_sha256": "97686ffd99656a69cec034bdde05698951f9cbf47c16c36fcab2613e3a8ec695",
+   "note": "\"After 28–31 days ... they are able […].\"",
+   "rests_on": [
+    "wp:Reproduction/p3/s11"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is a hole: in a cliff, a building or a tree, and commonly a nest box.",
+   "key_sha256": "4c7a8dcdb0732d615f6b77fec850c97ddf2981af5ba0776059ddadea4656a4b9",
+   "note": "\"nests in cavities […]\" and \"also commonly utilize […]\". Leaving out the other structures is an omission.",
+   "rests_on": [
+    "wp:lead/p2/s5",
+    "wp:Reproduction/p2/s5"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book puts it plainly: “They build no nest, but lay in hollows of trees”.",
+   "key_sha256": "200d529076c91a96b6e4afd4690476328610c8704c6ab0401df2d07742d00380",
+   "note": "The ground is a quotation from Coues, Key to North American Birds, vol. 2, 1903. The quote and the year match.",
+   "rests_on": [
+    "nest7"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Her eggs are cream or white, splotched with gray or brown. She lays them approximately 24 to 72 hours apart.",
+   "key_sha256": "efbfb2490427d78975fa850dd17b67477b89f4939010b5366bb2c49138008e4c",
+   "note": "The grounds give \"white to cream […]\" and \"laid approximately 24 […]\"; the line keeps both, with the hedge.",
+   "rests_on": [
+    "wp:Reproduction/p3/s5",
+    "wp:Reproduction/p3/s1"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "care1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sitting on the eggs is mainly the female’s work; the male does 15–20% of it. The chicks grow fast: after 16–17 days they weigh as much as a grown bird.",
+   "key_sha256": "94d206e028058dade7c5f7b54c775e3c55a48cb420d95412dc66bc2a8c3fa111",
+   "note": "The grounds give \"mainly the responsibility […]\" and \"reaching an adult […]\"; the line matches.",
+   "rests_on": [
+    "wp:Reproduction/p3/s6",
+    "wp:Reproduction/p3/s10"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main way of hunting saves energy: it sits on a perch and waits until prey comes near.",
+   "key_sha256": "2e4fb7e45028683b6b414853acb34f3a739bbc5ab27ff3e5d48efbc4824d227e",
+   "note": "The grounds give \"primary mode of […]\" and \"hunts in an […]\"; \"main way\" matches \"primary mode\".",
+   "rests_on": [
+    "wp:Feeding/p1/s4",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts by “kiting” too: it hovers on fast-beating wings and scans the ground.",
+   "key_sha256": "6ab7493aa171e98dfddc7179f96d86435cdc9420c26d9909baf298957b20f04b",
+   "note": "The grounds give \"also hunts by […]\"; the line matches.",
+   "rests_on": [
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it the bird’s characteristic habit to “hover or poise in the air over some object which seems to promise a meal, and then pounce down upon the prey”.",
+   "key_sha256": "b999f29d890fb0a5330422663a673bb0291f5238ab5c7f20e2626f22f4902782",
+   "note": "The grounds are Coues, Key to North American Birds, 1903, which reads \"Its characteristic habit is to hover or poise…\". The quote is exact and the kind of source and year are right.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Before it strikes, it typically bobs its head and its tail. Then it flies straight at the prey and seizes it with its talons.",
+   "key_sha256": "9846cf7981bdce130965daa4566a579ca0f2aa3a88f836b8941f66ac6b2a83bd",
+   "note": "The grounds give \"characteristically bobs its […]\"; \"typically\" is a fair rendering of \"characteristically\".",
+   "rests_on": [
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has three basic calls. One is the “whine”, one the “chitter”, and one the “klee”, also written “killy”: upset or excited, it usually gives that one as a fast row of notes.",
+   "key_sha256": "9ef007aa0e37000be00fca5df50368bbaeb06e83f0b7b9d1f7088be9dcee454b",
+   "note": "The grounds give \"three basic vocalizations […]\" and \"usually delivered as […] … when upset or excited\"; the hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book says “Temperate N. Am.”: the temperate part of North America. For those words the map fills Canada and the main part of the United States, each whole, which is more land than the book means.",
+   "key_sha256": "eaa5238ad734f67aa5e48e6aac05f498d66dda2098111e047a590fe85fcee268",
+   "note": "The book's words are \"Temperate N. Am.\"; the legend fills Canada and United States (main part) for them. The line rightly says the map fills more land than the book means.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found over nearly all of North and South America, from Alaska and northern Canada to Tierra del Fuego at South America’s southern tip. It is missing from North America’s Arctic edge and from the Amazon’s densest rainforest.",
+   "key_sha256": "8a389d958fe6760291c7eb017bcd8bae951c644128cb89ce217ae014a9a3ee03",
+   "note": "The grounds give \"almost throughout North […]\" and \"from northern Canada […]\"; the line matches.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Ecology_and_behavior/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of the birds that breed in Canada or in the north of the United States fly south for the winter. Some join the smaller kestrels that live in Mexico all year; sometimes they get as far as the Caribbean and Central America.",
+   "key_sha256": "c0a0afc398d1bd49c94142490bedf37ac570538b7d36eb1dc3d0dd2c66c646c5",
+   "note": "The grounds give \"Most birds breeding […]\" and \"sometimes going as […]\"; the hedges are kept.",
+   "rests_on": [
+    "wp:lead/p3/s3",
+    "wp:Ecology_and_behavior/p2/s1"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Kestrels whose breeding grounds lie farther south than about 35° north usually stay all year.",
+   "key_sha256": "a4db0f90496523c49101c7885a0d87fffb929d1e102ee45e923b465049d5fe73",
+   "note": "The grounds say \"Birds that breed […]\". The line keeps both \"about\" and \"usually\".",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Least concern as well. It speaks of an IUCN assessment of 2025, by which the world holds an estimated 9.2 million grown kestrels.",
+   "key_sha256": "88667fa0003481a7215ebfffa8e2ab2be7b359b8d413e6a146ee7e8497b16015",
+   "note": "The grounds say \"classed as least […]\" and \"As of its […]\". The line keeps the year, the figure and \"estimated\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s3",
+    "wp:Status_and_conservation/p1/s8"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is likely the most numerous falcon of North America, though its numbers are hard to count.",
+   "key_sha256": "e92f031cfd7caa2c3d8bc55621e3ce60114f8735a212d8e28f3185351ece4ea3",
+   "note": "The grounds say \"likely the most […]\". The hedge \"likely\" is kept, and leaving out the reason is allowed.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book called it “very abundant”.",
+   "key_sha256": "4d5d1be832cfc2adcc0f6cfe6384823c1e53b7da3a9ffeaeac93cfc74e6aa73e",
+   "note": "The grounds print \"Temperate N. Am., very abundant\" from Coues, Key to North American Birds, 1903. The book and the year match, and the quoted words are exact. The line leaves out \"Temperate N. Am.\", which is an omission, not an addition.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the 1700s and 1800s it became more numerous, probably because forests were cut down for farming: the pastures that followed suited it perfectly.",
+   "key_sha256": "3d3ed923f3f0eda6baf9a62cdc436798f6bc9f655404236a97bef8f725bd1ccc",
+   "note": "The grounds say \"population increase occurred […]\" and that the pastures \"provided an […]\". The line keeps \"probably\", and the centuries match.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s6",
+    "wp:Status_and_conservation/p1/s7"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Counts of breeding birds point to a long, slow but steady fall in North America’s breeding population. In New England and on California’s coast, among other regions, the fall is faster.",
+   "key_sha256": "8f3c9c348d1deaebe3e3e1ec243f8221dd2d0823f50df753e957f69f0ffd35f4",
+   "note": "The grounds say \"long-term and […]\". The line's \"among other regions\" carries the force of \"such as\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The subspecies of the south-eastern United States has fallen by 82% since 1940: longleaf pines were cleared for fields, and places to nest went with them.",
+   "key_sha256": "d3951f5707c048c1aaec9c405e8503b86a045ce202183553fec650f5db53e718",
+   "note": "The grounds say \"southeastern U.S. subspecies ... has declined 82 […]\" and that this is \"a result […]\". The line matches both.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1",
+    "wp:Status_and_conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has two black spots on each side of its nape. What they are for is debated. The idea most widely accepted calls them “false eyes”: a help against possible attackers.",
+   "key_sha256": "4223a9e56dfcde07e4ed7a9ebca01f601961394289f8e7f09490d01ddf2f1ca8",
+   "note": "The grounds say \"Two black spots […]\" and \"function ... is debated, but […]'\" that \"help to protect […]\". The line matches.",
+   "rests_on": [
+    "wp:Description/p3/s12",
+    "wp:Description/p3/s13"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "DNA shows that by descent it is not really a kestrel: its genes put it nearer to all the other falcons. Its name has stayed as it was.",
+   "key_sha256": "102df0d52d34db4c6a5138da8dfd811fb68df3fda5c849b21148e2c619cb3593",
+   "note": "The grounds say \"DNA analysis shows ... genetically more closely […]\" and \"has not been renamed\". The line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts small prey that mostly lives on the ground, in the same way as the true kestrels; fitting itself to that kind of life has left it with a body and hunting ways like theirs.",
+   "key_sha256": "17a7ac57bf98f22c4984c56456a68aad221d39b89da55789369233333f8f49f3",
+   "note": "The grounds say \"convergent evolution to […]\". The line's \"mostly\" keeps \"largely\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Falconers often fly it, beginners above all. Trained and kept at the right weight, it can hunt birds the size of sparrows and starlings, and now and then catches one up to about twice its own weight.",
+   "key_sha256": "73383ee575271d8f84fd0bf9bd1c69904efc40148309be4a9eb00e2c428b43e0",
+   "note": "Matches \"often used in […]\" and \"proper training and […]\"; the hedges are kept.",
+   "rests_on": [
+    "wp:lead/p4/s1",
+    "wp:lead/p4/s2"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Until 1983 people mostly called it the “sparrow hawk”, because it had been wrongly linked with the sparrowhawk of Eurasia. That year the American Ornithologists’ Union brought out its checklist’s sixth edition, which officially renamed the bird American Kestrel.",
+   "key_sha256": "f4275a8121bc3d762fa1ddedb783c273322112d135432a92aacf224ad591e4cf",
+   "note": "\"Most commonly used name … 'sparrow hawk', due […]\" until the AOU's 1983 sixth edition, which \"officially renam[ed] the bird 'American kestrel'\"; the line keeps all of this.",
+   "rests_on": [
+    "wp:Etymology/p2/s1",
+    "wp:Etymology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book heads its account with four names: American Kestrel, Windhover, Rusty-crowned Falcon and Sparrow Hawk.",
+   "key_sha256": "45caff080218547a1f709af77720d10e7d98b5d405ab131221601fbf6844027d",
+   "note": "The heading reads \"American Kestrel or Windhover. Rusty-crowned Falcon. Sparrow Hawk.\", which is four names, and the citation gives Coues, Key to North American Birds, 1903.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People also call it the grasshopper hawk, for what it eats, and the killy hawk, for its call.",
+   "key_sha256": "fb54d9968e09029a516bfa87ac8f364da1bac1a7d463fe9c139850be960179b1",
+   "note": "\"grasshopper hawk, due […]\".",
+   "rests_on": [
+    "wp:Etymology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A 1903 book says “Temperate N. Am.”; for those words Canada and the main part of the United States are each filled whole. Alaska, Mexico, the Caribbean, Central America and South America are filled for sentences of Wikipedia’s, each whole. The Arctic edge and the Amazon’s densest rainforest, which the first line below leaves out, lie inside the fills.",
+   "key_sha256": "6b2698427858d112832a223c8fd27d17423f09df889a01ad0b9a8f3ccda17346",
+   "note": "The note describes the map correctly, and it says openly that the Arctic edge and the dense Amazon lie inside the fills. But it presents Canada and the United States as filled for \"Temperate N. Am.\", and those words name neither land, and \"Temperate\" leaves out Arctic Canada.",
+   "rests_on": [
+    "range1",
+    "wp:Ecology_and_behavior/p1/s5",
+    "wp:Ecology_and_behavior/p2/s1",
+    "wp:lead/p3/s1",
+    "wp:lead/p3/s2",
+    "wp:lead/p3/s2",
+    "wp:lead/p1/s4",
+    "wp:Ecology_and_behavior/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Temperate N. Am.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6cc311d6b891d68be3220b5cb0f317c55dca12b1bc630d4d5a0abe98ea62e9cf",
+   "note": "\"Temperate N. Am.\" is not a name of Canada; it names a broader region. Its word \"Temperate\" also sets apart Arctic Canada, which the whole fill holds.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Temperate N. Am.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "cf5e7de9d786205ed726301aff4b4d00d990773654ad948dbc3f18f72780906a",
+   "note": "\"Temperate N. Am.\" names a region of North America, not the United States by its name or an older or shorter one, so the rule's condition that the book's words name the area is not met.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Lives”, for these words of Wikipedia’s: “Alaska”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "f1f768e5fe9f0af57b819b4e955d2f7f61aaa6854d91359f3db119944e90a6dc",
+   "note": "\"distributed from northern […] … Tierra del Fuego\" names Alaska as an end of the range the bird occupies.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "687f2de7f20fcff951b86172900d95101c2fa011029dc21ec5be26791d235ee6",
+   "note": "\"converging with resident […]\" says the bird lives in Mexico year-round, and migrants also come there.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p2/s1"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” is filled and listed under “Lives”, for these words of Wikipedia’s: “the Caribbean”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "d41c236135f64806bb7a7adc949e99655c5d717027ab279762d63eadb8780c8a",
+   "note": "\"Its breeding range extends … into central Mexico […]\" says the bird breeds there, which carries a \"Lives\" fill.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Central America” is filled and listed under “Lives”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3d5d76231b7f5afe8587827423e28388a706fe3939559eedf3417cc0b1a18f59",
+   "note": "The sentence says \"a local breeder […]\". \"Local\" limits it to some places, so it may be the hedge the rule excludes, and a fill of the whole area under \"Lives\" may claim more than this.",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” is filled and listed under “Lives”, for these words of Wikipedia’s: “South America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "337e1022eaf8ec7f77d3a02e5e9c6ba876b475326088572d59cb4b6f68864520",
+   "note": "\"widely distributed throughout […]\" names the land as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The smallest falcon of the Americas",
+   "key_sha256": "cfc766501146b4342d026db10d69634f2f6563e8b179c98de8b17bcd1f31d9cf",
+   "note": "\"the smallest and […]\" carries the title \"The smallest falcon of the Americas\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "look2",
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s6",
+    "cap464"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "d49a8c8d0c8dad8b2aef36de5a4da935460498e02d6eac16cf1d6da47f5c7ca1",
+   "note": "The lines beneath give length, wingspan, the size difference between the sexes and plumage, so \"Size and look\" claims nothing more than they say.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s6",
+    "wp:Description/p3/s10",
+    "wp:Description/p3/s11"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "5d4d9f8337b948680eae5cdb5907bd17f92f552338846472364814abd0de488b",
+   "note": "The quoted words \"Eggs 3–7, mostly 4 or 5\" come from Coues, Key to North American Birds, vol. 2, 1903, so \"A 1903 book\" names the right kind of source and year.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", which the label introduces correctly.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Every place is filled for a sentence of Wikipedia’s, and filled whole. The United States is filled whole but for Alaska and Hawaii, though its sentence names only the north; Alaska is filled for a sentence of its own. The book’s “Temperate N. Am.” is not drawn.",
+   "key_sha256": "72714286b1693d01d0bc1b682446aa30e0b61f8496c976cd5ebb839bb4137130",
+   "note": "The legend and the map's own account match the line. Each fill rests on a Wikipedia sentence: \"northern United States\" for the main United States, \"northern Canada and Alaska\" for Alaska. The book's \"Temperate N. Am.\" is listed as not drawn.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p2/s1",
+    "wp:Ecology_and_behavior/p1/s5",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “Temperate N. Am.”, and the map does not draw it: a part of a continent, for which the map’s set has no area.",
+   "key_sha256": "938dd4c2e9df80ed5f67759e16ad55f99895eaa3901d31d50ac38f803dc12331",
+   "note": "The 1903 Coues book says \"Temperate N. Am., very abundant\". The map's account lists it as \"Named in the book, not drawn\", and it is a part of a continent rather than one of the map's areas.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled for sentences of Wikipedia’s alone. A 1903 book says only “Temperate N. Am.”: a part of a continent, which is not drawn. Each land is filled whole: the United States (without Alaska and Hawaii) though its sentence names the north, Central America though its sentence names the tropics there. The Arctic edge and the Amazon’s densest rainforest, which the first line below leaves out, lie inside the fills.",
+   "key_sha256": "f6582df1b1cf5ebf3bb84819659874594924846db2a6841621b14367699c496c",
+   "note": "The note matches the legend's words, \"northern United States\" and \"the tropics of […]\", and says plainly that each land is filled whole. It also admits that the \"Arctic fringes […]\" lie inside the fills of Canada, Alaska and South America.",
+   "rests_on": [
+    "range1",
+    "wp:Ecology_and_behavior/p2/s1",
+    "wp:Ecology_and_behavior/p2/s1",
+    "wp:Ecology_and_behavior/p1/s5",
+    "wp:Ecology_and_behavior/p2/s1",
+    "wp:lead/p3/s1",
+    "wp:Ecology_and_behavior/p1/s4",
+    "wp:lead/p3/s2",
+    "wp:lead/p1/s4",
+    "wp:Ecology_and_behavior/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Lives”, for these words of Wikipedia’s: “Canada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "699164b762a9bb6ab837910d977eaaf0fb6e6dfb653f3a23a862c1b420796a0e",
+   "note": "\"American kestrels in Canada ... typically migrate south […]\" says, without a hedge on the place, that the bird is found in Canada. That carries \"Lives\" (found there), though the sentence speaks of a migrant presence.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p2/s1"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern United States”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "6d232956cb212b25c235edd01e9a44026119b323ffe24ebd8c60bc9fb6af2a3b",
+   "note": "\"American kestrels in ... the northern United States\" says the bird is found in the United States. The sentence names only the north, and the page openly fills the land whole for that part.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p2/s1"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Central America” is filled and listed under “Lives”, for these words of Wikipedia’s: “the tropics of Central America”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "a856ccf56259bf6c6aa17b2ca337b6084c7119c5ce3284890a36f45b48ac489e",
+   "note": "\"The American kestrel […]\" says the bird lives in Central America. The sentence names the tropics there, and the page fills the whole area for that part.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Until 1983 people mostly called it the “sparrow hawk”, because it had been wrongly linked with the Eurasian sparrowhawk. That year the American Ornithologists’ Union brought out its checklist’s sixth edition, which officially renamed the bird American Kestrel.",
+   "key_sha256": "e09681ca0d101fd3e8f31415ca8b2d13bc6391697ecd7700cd3806b28d8d636f",
+   "note": "Both sentences are carried by the grounds. \"Mostly called it\" matches \"the most commonly […]\", and 1983, the AOU, the sixth edition, the mistaken link with the Eurasian sparrowhawk and \"officially renaming the […]'\" all appear there. Leaving out the genus Accipiter is not a fault.",
+   "rests_on": [
+    "wp:Etymology/p2/s1",
+    "wp:Etymology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The map is filled for sentences of Wikipedia’s alone. A 1903 book says only “Temperate N. Am.”: a part of a continent, which is not drawn. North America is filled in the parts that sentences name, not as a whole. Each of those lands is filled whole: the United States (without Alaska and Hawaii) though its sentence names the north, Central America though its sentence names the tropics there. The Arctic edge and the Amazon’s densest rainforest, which the first line below leaves out, lie inside the fills.",
+   "key_sha256": "305b1d1f9452ef75d04b6ec34b37d45ef03197e0022507cd6a38860e208df343",
+   "note": "The note matches the map's grounds. The book's only place-name is \"Temperate N. Am., very abundant\", and the map lists it as \"Named in the book, not drawn\". The fills are Canada, United States (main part), Alaska, Mexico, Caribbean, Central America and South America, from sentences naming \"northern United States\" and \"the tropics of […]\". The \"Arctic fringes\" and \"densest tropical Amazon rainforest\", which the page line marks as missing, lie inside the Canada, Alaska and South America fills, as the note admits.",
+   "rests_on": [
+    "range1",
+    "wp:Ecology_and_behavior/p2/s1",
+    "wp:Ecology_and_behavior/p2/s1",
+    "wp:Ecology_and_behavior/p1/s5",
+    "wp:Ecology_and_behavior/p2/s1",
+    "wp:lead/p3/s1",
+    "wp:Ecology_and_behavior/p1/s4",
+    "wp:lead/p3/s2",
+    "wp:lead/p1/s4",
+    "wp:Ecology_and_behavior/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "A rat stands for “mice”.",
+   "key_sha256": "7e81596b78c317ee633218fe78c0e065d6885179d0b13fe0efb09fb071ce1eec",
+   "note": "The picture under “mice” is delapouite/rat, which the reader saw as “a rat or mouse” and which was judged a stand-in, so the note that a rat stands for “mice” matches its grounds; “mice” is the article's word (“lizards, mice, and […]”).",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "which",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "Every place is filled for a sentence of Wikipedia’s, and filled whole. The United States is filled whole but for Alaska and Hawaii, though its sentence names only the north; Alaska is filled for a sentence of its own. The book’s “Temperate N. Am.” is not drawn.",
+   "key_sha256": "115062fe9dfaa1bc45773f1b0c31d30a353c45c01bba19015c2c4ba09f55b579",
+   "note": "Every fill in the legend rests on Wikipedia's words: \"Canada\", \"northern United States\", \"Alaska\", \"Mexico\", \"the Caribbean\", \"the tropics of […]\" and \"South America\". The US is drawn as \"United States (main part)\" though its sentence says \"northern\", Alaska rests on its own \"from northern Canada […]\" sentence, and Coues's \"Temperate N. Am.\" is not among the fills.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p2/s1",
+    "wp:Ecology_and_behavior/p1/s5",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "A 1903 book gives its home as “Temperate N. Am.”",
+   "key_sha256": "d16976212cc9f062ba2b90d8b2f880b89949d3ff1616c61d6458b9a9dddb408f",
+   "note": "The ground is Coues, Key to North American Birds, vol. 2, 1903, p. 675: \"Temperate N. Am., very abundant.\" The line names the right kind of source and year and quotes the range words.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Falco sparverius",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "623",
+   "verdict": "true",
+   "line": "The map is filled for sentences of Wikipedia’s alone. A 1903 book says only “Temperate N. Am.”: a part of a continent, which is not drawn. North America is filled in the parts that sentences name, not as a whole. Each of those lands is filled whole: the United States (without Alaska and Hawaii) though its sentence names the north, Central America though its sentence names the tropics there. The Arctic edge and the Amazon’s densest rainforest, which the first line below leaves out, lie inside the fills.",
+   "key_sha256": "a042dd5aaf658277a5cddc9ec5e9273c79a80a8806ba5a99427633430839e54a",
+   "note": "Every legend entry is Wikipedia's words, and the book's only range words are \"Temperate N. Am.\", which are not drawn. The fills are whole lands (\"United States (main part)\", \"Central America\" for \"the tropics of […]\"), and the \"Arctic fringes […]\" that the first line excludes lie inside the Canada/Alaska and South America fills.",
+   "rests_on": [
+    "wp:Ecology_and_behavior/p2/s1",
+    "wp:Ecology_and_behavior/p2/s1",
+    "wp:Ecology_and_behavior/p1/s5",
+    "wp:Ecology_and_behavior/p2/s1",
+    "wp:lead/p3/s1",
+    "wp:Ecology_and_behavior/p1/s4",
+    "wp:lead/p3/s2",
+    "wp:lead/p1/s4",
+    "wp:Ecology_and_behavior/p1/s5"
+   ]
+  }
+ ]
+}

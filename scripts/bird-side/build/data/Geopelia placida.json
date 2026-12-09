@@ -1,0 +1,232 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Geopelia placida",
+ "common": "Peaceful Dove",
+ "card": {
+  "id": 321,
+  "common": "Peaceful Dove",
+  "set": "oceania",
+  "points": 3.0,
+  "wingspan_cm": 25,
+  "egg_limit": 4.0,
+  "nest": "platform",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "This bird is sometimes called the “doodle-doo” because of its distinctive song.",
+  "power": "Discard any number of [seed]. Lay 1 [egg] on this bird for each discarded [seed].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-2",
+   "leaf": 157,
+   "page": "145",
+   "lines": [
+    [
+     157,
+     7
+    ],
+    [
+     157,
+     8
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 157,
+     "page": "145",
+     "text_layer": "Sp. 473. GEOPELIA PLACIDA, Gould. Priacip Dove.",
+     "text": "Sp. 473. GEOPELIA PLACIDA, Gould. Placid Dove.",
+     "differences": [
+      {
+       "text_layer": "Priacip Dove.",
+       "scan": "Placid Dove."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Geopelia placida, Gould, “Placid Dove”: the card's bird",
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n156/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 157,
+   "page": "145",
+   "lines": [
+    [
+     157,
+     11
+    ],
+    [
+     157,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 157,
+     "page": "145",
+     "text_layer": "This bird is abundantly and equally distributed over all parts of the Cobourg Peninsula and the neighbouring islands; its favourite haunts being moist meadows or the grassy banks of small streams, and grass-seeds its principal food.",
+     "text": "This bird is abundantly and equally distributed over all parts of the Cobourg Peninsula and the neighbouring islands; its favourite haunts being moist meadows or the grassy banks of small streams, and grass-seeds its principal food.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n156/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n156/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 157,
+   "page": "145",
+   "lines": [
+    [
+     157,
+     14
+    ],
+    [
+     157,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 157,
+     "page": "145",
+     "text_layer": "It is usually met with in flocks of from twenty to fifty in number, which, when disturbed, generally fly off to the nearest tree; on alighting they jerk the tail very erect, and utter their slowly-repeated and monotonous double note; at other times they coo very faintly, after the manner of the other members of the family.",
+     "text": "It is usually met with in flocks of from twenty to fifty in number, which, when disturbed, generally fly off to the nearest tree; on alighting they jerk the tail very erect, and utter their slowly-repeated and monotonous double note; at other times they coo very faintly, after the manner of the other members of the family.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n156/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n156/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 157,
+   "page": "145",
+   "lines": [
+    [
+     157,
+     21
+    ],
+    [
+     157,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 157,
+     "page": "145",
+     "text_layer": "The Placid Ground-Dove is nearly one-third less than the G. tranquilla, but is so precisely the same in colouring that a description of it is quite unnecessary.",
+     "text": "The Placid Ground-Dove is nearly one-third less than the G. tranquilla, but is so precisely the same in colouring that a description of it is quite unnecessary.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n156/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n156/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "food1",
+     "voice1",
+     "size1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range1",
+   "leaf": 157,
+   "parts": [
+    "Geophelia placida, Gould, Birds of Australia, fol., vol. i."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 157,
+   "parts": [
+    [
+     "It may not be",
+     "to England."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "food1",
+  "voice1",
+  "size1"
+ ]
+}

@@ -1,0 +1,785 @@
+{
+ "bird": "Notiomystis cincta",
+ "slug": "stitchbird",
+ "name": "Stitchbird",
+ "sources": {
+  "wikipedia": "Stitchbird",
+  "wikidata": "Q939459"
+ },
+ "why": [
+  "The lead is the call behind the name: the article has the “tzit tzit” call as the believed source of the name and cites for it the very book this page holds, Buller’s of 1873, whose own words on the sound stand right under it as a quotation. The page has no picture: the leaves of the book’s account hold no figure.",
+  "The article gives no measure of the body, so Size and look stands on the 1873 book’s two figures, on one ruler. Where the article gives numbers they are drawn: its estimates of the population on one ruler, with a note that says they are all the article’s. The map is the book’s alone, the North Island whole; the line under it says that the bird has since gone from nearly all of it. The nest of 1873 is told with the book’s own hedge."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The “stitch” call",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "People believe the Stitchbird owes its common name to the call it gives most: a “tzit tzit” sound.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1873 book likens one of its sounds to two quartz stones struck together: a sharp click.",
+      "on": [
+       "name3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "quote": "name3",
+      "from": "the sound has a fanciful resemblance",
+      "to": "is derived."
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It is very active and calls often.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "number": "number1"
+       },
+       "whose": "An 1873 book’s measure.",
+       "also": {
+        "label": "The same book, for a female:",
+        "stat": {
+         "id": "lenf",
+         "word": "size2",
+         "from": "Total length 7·25 inches",
+         "to": "Total length 7·25 inches"
+        }
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "number": "number2"
+       },
+       "whose": "An 1873 book’s measure."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ],
+      "note": "Both are measures of an 1873 book, turned from inches into centimetres."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A male has a velvety, dark cap and a black head. His body is grey, and a yellow band runs across his chest between the two. His short white ear-tufts can be lifted a little way off the head.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Females and young birds are duller: they lack the black head and the yellow band on the chest.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "It has a fairly thin bill with a slight curve. Its long tongue has a brush at the tip, for gathering nectar.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "An 1873 book found it in deep wooded gullies, and seldom on the summits of the ranges.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It seldom comes down to the ground, and it rarely goes to the flowers of the large canopy trees that tūī and bellbirds favour.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "That may simply be because those two are larger and more aggressive birds, and compete with it.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "lorc/elderberry",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "berries",
+        "to": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Both words are an 1873 book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Nectar is its main food. Small insects add to its diet.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1",
+       "wp:Behaviour_and_ecology/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "An 1873 book lists insects, the honey of various bush-flowers and the smaller kinds of berries.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Its diet takes in more than twenty kinds of native flowers, thirty kinds of fruit, and many kinds of introduced plants as well.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Rātā, pūriri, haekaro, toropapa and matata are important natural sources of nectar. Among the fruits it prefers are tree fuchsia, raukawa, pate, five finger and Coprosma species.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s2",
+       "wp:Behaviour_and_ecology/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wd": "P7725"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It makes its nest in a hole, high in an old tree.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "An 1873 book describes one nest that had been assigned to this bird, correctly as its writer believed. It was found in the bush above the Kai-warawara stream, near Wellington, and kept in the Colonial Museum.",
+      "on": [
+       "nest4"
+      ]
+     },
+     "more": {
+      "id": "nest2b",
+      "say": "It was a shallow structure with thin walls, built of sprays with fibres and dry rootlets of tree-fern laid above; the hollow was of fine grass, lined with cow-hair. Across the top it measured 4·75 inches.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "That nest, the one assigned to the bird, held a single egg: narrow, yellowish-white, thickly spotted and clouded with pale rufous.",
+      "on": [
+       "nest3",
+       "nest4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Notes in the male’s whistle",
+       "stat": {
+        "id": "notes",
+        "fig": "3",
+        "unit": "notes",
+        "as": "three-note whistle",
+        "on": [
+         "wp:Description/p2/s4"
+        ]
+       },
+       "also": {
+        "label": "An 1873 book:",
+        "stat": {
+         "id": "notes-book",
+         "word": "voice1",
+         "from": "a melodious whistling call of three notes",
+         "to": "a melodious whistling call of three notes"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "Its alarm call is a nasal “pek”, much like a bellbird’s. It has a high-pitched whistle too.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "An 1873 book: when excited or alarmed, the male lifts his tail upright and spreads his ear-tufts. The female habitually carries her tail perfectly erect.",
+      "on": [
+       "habits3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Research suggests that it has to compete with the tūī and the New Zealand bellbird, and that it feeds from poorer food sources when those birds are around.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-NZN",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "comparatively common in the southern parts of the North Island",
+       "to": "comparatively common in the southern parts of the North Island"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "as far north as the wooded ranges between Waikato Heads and Raglan",
+       "to": "as far north as the wooded ranges between Waikato Heads and Raglan"
+      },
+      "why": "a limit (“as far north as”), set at ranges between two places; no area is filled for a limit"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "never found in the country north of Auckland",
+       "to": "never found in the country north of Auckland"
+      },
+      "why": "a country told by a direction, where the book says the bird is never found"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range2",
+       "from": "the Barrier Islands",
+       "to": "the Barrier Islands"
+      },
+      "why": "the one locality the book excepts in a country where it says the bird is never found; a single locality set apart like this is not filled"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range3",
+       "from": "never heard of its occurrence anywhere in the South Island",
+       "to": "never heard of its occurrence anywhere in the South Island"
+      },
+      "why": "the writer had never heard of the bird there, so the island is left plain"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "nest4",
+       "from": "in the vicinity of Wellington",
+       "to": "in the vicinity of Wellington"
+      },
+      "why": "one nest assigned to the bird, correctly as the writer believes, was found near there; the place of a single nest gets no fill of its own"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The North Island is filled whole. The 1873 book calls the bird comparatively common in its southern parts and extremely rare beyond the ranges between Waikato Heads and Raglan; north of Auckland it knew it only on the Barrier Islands. The South Island, where the writer had never heard of the bird, is not filled.",
+    "on": [
+     "habitat1",
+     "range2",
+     "range3"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1873 and shows the whole North Island as “Lives”. It does not show what the last line below tells: the bird died out everywhere but on Little Barrier Island and was brought back to a few places.",
+    "of": [
+     "map1",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives only in New Zealand: on the North Island and on islands close off its coast.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wd:P183"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1873 book calls it comparatively common in the southern parts of the North Island, and extremely rare beyond the wooded ranges between Waikato Heads and Raglan.",
+      "on": [
+       "habitat1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "North of Auckland the book knew it only from the Barrier Islands, and its writer had never heard of it in the South Island.",
+      "on": [
+       "range2",
+       "range3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It is rare. It died out everywhere but on Little Barrier Island; people have brought it back to four places on the mainland of the North Island and to two more island sanctuaries.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "Populations moved by people live on Kapiti Island and Tiritiri Matangi Island, and at Zealandia, Bushy Park, Maungatautari and Lake Rotokare.",
+      "on": [
+       "wp:Status_and_conservation/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Grown birds in the wild, as now estimated",
+        "stat": {
+         "id": "pop-all",
+         "fig": "2,500–3,400",
+         "unit": "birds",
+         "as": "mature individuals in the wild are 2,500–3,400",
+         "on": [
+          "wp:lead/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "Adult birds on Little Barrier Island, by estimates",
+        "other": true,
+        "stat": {
+         "id": "pop-hauturu",
+         "fig": "600–6,000",
+         "unit": "birds",
+         "as": "600 to 6000 adult birds",
+         "on": [
+          "wp:Status_and_conservation/p2/s1"
+         ]
+        }
+       },
+       {
+        "label": "Birds on Tiritiri Matangi",
+        "stat": {
+         "id": "pop-tiri",
+         "fig": "150",
+         "unit": "birds",
+         "as": "around 150 individuals",
+         "on": [
+          "wp:Status_and_conservation/p3/s1"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "The article gives both of the first two figures, and it also says that nobody knows the population of the whole world."
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Early in the European settlement of New Zealand it was fairly common. Afterwards it began to decline, fairly quickly: by 1885 it had died out on the mainland and on many of the islands offshore.",
+      "on": [
+       "wp:Status_and_conservation/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Nobody knows exactly why. The thought is that species brought in from elsewhere, black rats above all, and bird diseases brought in too, put pressure on it.",
+      "on": [
+       "wp:Status_and_conservation/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "From the 1980s on, numbers of birds were moved from Hauturu, which is Little Barrier Island, to sanctuaries on other islands, to found separate populations. The population of Little Barrier Island is the only one that keeps going with no help from people.",
+      "on": [
+       "wp:Status_and_conservation/p1/s5",
+       "wp:Status_and_conservation/p2/s1",
+       "wp:Status_and_conservation/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "con3",
+      "say": "The populations founded at the new sites are less varied in their genes, and inbreeding has followed. On Tiritiri Matangi about 30 in every 100 eggs do not hatch because of inbreeding.",
+      "on": [
+       "wp:Status_and_conservation/p2/s4",
+       "wp:Status_and_conservation/p3/s1",
+       "wp:Status_and_conservation/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "No other kind of bird mates face to face.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Three chicks hatched in October 2005 at Zealandia, a sanctuary for wildlife in Wellington, where 60 Stitchbirds had been set free that year.",
+      "on": [
+       "wp:Reintroduction/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Before that, the mainland had gone more than 120 years without a newly hatched Stitchbird chick.",
+      "on": [
+       "wp:Reintroduction/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1873 book says male and female look so unlike that many of the native people took them for two species and gave them different names.",
+      "on": [
+       "voice1"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "Wikipedia lists Māori names for the male alone, such as hihi-paka, and for the female alone, such as mata-kiore.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its other name, hihi, is Māori. Māori has a number of further names for it, among them kotihe, tihe, ihi, tihi and tiora.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1873 book heads its account “Pogonornis cincta. (Stitch-bird.)” and lists as native names Ihi, Hihi, Tihe, Kotihe and Kotihewera.",
+      "on": [
+       "H:s",
+       "name4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It was first described as one of the honeyeaters, a family mainly of Australia and New Guinea. A study of its genes shows that the honeyeaters are no close relatives of it, and in 2007 a new family, the Notiomystidae, was set up for it alone.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s3",
+       "wp:Taxonomy_and_systematics/p1/s4",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Its nearest living relatives belong to the Callaeidae, a group found only in New Zealand.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Thin whiskers grow at the root of the bill and point outward and a little to the front.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "the page stood at 60 statements; the look has its lines"
+  },
+  {
+   "say": "In one nest most of the chicks may have another father than the female’s mate; the article puts the share at up to 79%.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "it needs things explained that are not for a child of ten, and the reason the sentence offers is not for this page"
+  },
+  {
+   "say": "The Tararua Range is where the bird was last sighted on the mainland; that was in the 1880s.",
+   "on": [
+    "wp:Status_and_conservation/p1/s2"
+   ],
+   "why": "the page stood at 60 statements; the line on the decline gives the year 1885"
+  },
+  {
+   "say": "Tries to settle it on Mokoia Island, Cuvier Island and Hen Island, and in the Waitākere Ranges, did not succeed.",
+   "on": [
+    "wp:Status_and_conservation/p2/s3"
+   ],
+   "why": "a list of places; Range names the places where populations live"
+  },
+  {
+   "say": "In autumn 2007, 59 adults from Tiritiri Matangi were set free near Auckland, in the Waitākere Ranges, and chicks fledged there before the year was out.",
+   "on": [
+    "wp:Reintroduction/p2/s1"
+   ],
+   "why": "the article itself counts this attempt among those that failed"
+  },
+  {
+   "say": "Lake Rotokare in Taranaki got 40 birds in 2017, which raised 17 chicks, and 30 more birds in 2018.",
+   "on": [
+    "wp:Reintroduction/p3/s1",
+    "wp:Reintroduction/p3/s2"
+   ],
+   "why": "a row of years and counts; the fun fact tells the first release on the mainland"
+  },
+  {
+   "say": "Early in 2019 Zealandia put a band on its 1000th chick, though its adults are believed to number about 100 still.",
+   "on": [
+    "wp:Reintroduction/p1/s2"
+   ],
+   "why": "the page stood at 60 statements; the ruler keeps to three populations"
+  },
+  {
+   "say": "The islands it was moved to belong to a network of reserves cleared of animals brought in, which shelter the kākāpō and the takahē too.",
+   "on": [
+    "wp:Status_and_conservation/p1/s6"
+   ],
+   "why": "about the reserves more than about this bird"
+  },
+  {
+   "say": "Tiritiri Matangi’s population grew fairly fast and counts among the most successful of those brought back.",
+   "on": [
+    "wp:Status_and_conservation/p3/s1"
+   ],
+   "why": "its count stands on the ruler; the line under it tells of the eggs that fail there"
+  },
+  {
+   "say": "The Red List’s reason for the status, as the article gives it: a very small range and few populations.",
+   "on": [
+    "wp:Status_and_conservation/p3/s4"
+   ],
+   "why": "the status tile says what the status means; Conservation is full"
+  },
+  {
+   "say": "The egg of the nest assigned to the bird measured ·75 inch in length by ·6 in breadth, the 1873 book says.",
+   "on": [
+    "nest3"
+   ],
+   "why": "one egg of one nest that the book itself only believes to be this bird’s; its colour is told"
+  },
+  {
+   "say": "An 1873 book: the male utters his whistle at short intervals and with startling energy.",
+   "on": [
+    "voice1"
+   ],
+   "why": "the book’s three notes stand under the figure; the page stood at 60 statements"
+  },
+  {
+   "say": "Wikidata gives a mass of 3.1 gram, marked as a birth weight.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "not the weight of a grown bird, and the item does not say of what it is the weight at birth (an egg, a chick); the earlier pages of this build do not show such a figure either"
+  },
+  {
+   "say": "For a long time nobody could tell which birds it is related to.",
+   "on": [
+    "wp:lead/p1/s2",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ],
+   "why": "Its names tells the story with its year"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight of the grown bird.",
+   "looked": "Wikipedia, “Stitchbird”, the revision of 25 November 2026: no sentence, list, table or caption gives a weight. Buller, 1873, pp. 98–100: none. Wikidata, item Q939459, as it stood on 1 December 2026, gives one mass: 3.1 gram, marked “birth weight”. This page does not show that figure."
+  }
+ ],
+ "doubts": [
+  "The name: the article has the “tzit tzit” call as the believed source of the name and quotes Buller for the likeness to the word; the 1873 book itself speaks of a sharp clicking sound like two quartz stones struck together and says outright that the popular name is derived from it. Both are shown, each as its source’s; the page does not say that the two describe one sound.",
+  "The book’s words on the likeness to the word “stitch” stand in the article too, as a quotation of Buller. On this page they are shown as the book’s (a quotation of the passage); the checker counts them among the words the page shares with the article.",
+  "The size: the article gives no length, no wingspan and no weight. The 1873 book’s 8 inches (20.3 cm) and its extent of wings of 12·5 inches (31.8 cm) stand on the face; the data file labels both as the male’s, but the passage itself does not say so, and the names over the figures say only what the passage says. The female’s 7·25 inches stand under the length in the book’s own words. The card prints a wingspan of 24 cm, which the page does not show (only the card’s nest is shown).",
+  "The clutch: the article names no number of eggs. Wikidata’s “litter size” of 4 (its source: a paper on avian body sizes) stands as the figure and is named as Wikidata’s. The 1873 book tells of one nest with a single egg, a nest it only believes to be this bird’s: shown as that, in a line.",
+  "The nest: the article has it in holes high in old trees; the nest the 1873 book describes, “assigned” to the bird, was a shallow structure of sprays found in the bush; the card prints “bowl”. Each is shown as its source’s, the book’s with its hedge.",
+  "The numbers of birds: the article’s opening gives 2,500–3,400 grown birds in the wild; its part on conservation says the population of the world is not known and puts Little Barrier Island alone at 600 to 6000 adults. The upper end of the second lies above the first. Both stand on one ruler, with a note that both are the article’s.",
+  "The hatching failure of about 30%: its sentence names no place; it follows the sentence on Tiritiri Matangi and begins “Despite this”, so the line reads it of that island and cites both.",
+  "The Māori names: the article writes kotihe-wera (for the male only), the 1873 book Kotihewera among the native names, without a sex. Both are shown, each with its source. The book’s heading, with its older name of the genus (Pogonornis), stands in the same small line as its native names: a line of its own would have been the page’s 61st statement.",
+  "The 1873 book’s “the natives” is given as “the native people”; the book is about New Zealand, and the article lists Māori names for one sex only, which the small line under the fun fact tells.",
+  "The map, the book’s fill: the North Island (the area “North Island”, a main part of New Zealand in the map’s set) is filled whole as “Lives” for the book’s words on its southern parts. The same book says the bird is extremely rare beyond the ranges between Waikato Heads and Raglan and never found north of Auckland but for the Barrier Islands; the fill is not cut back for that (the rule of names fills the whole area), and the line under the legend says so. The South Island is not filled: the writer had never heard of the bird there. Wellington, near which the assigned nest was found, gets no fill of its own: a single nest, and the place lies inside the filled island.",
+  "The map, the Barrier Islands: no area of the map’s set has that name, and the book gives them as one locality, set apart from every other place it names for the bird. A second reader doubted, three times, a reason that spoke of the map’s set or of the filled island (the grounds given to the reader do not show the set); the reason shown in “About this map” is therefore the second one, which the book’s own words carry. For the same cause the reason beside the country north of Auckland no longer says that the fill of the island is not cut back there; the line under the legend says it.",
+  "The map, the article: no place is added from a sentence. The North Island is the book’s fill already. Wellington (Zealandia), Taranaki (Lake Rotokare) and Auckland (the Waitākere Ranges) are named only for places where people set birds free: small populations cut off from one another, one of them counted as failed; the rule does not fill a land for such a population. Little Barrier Island, Tiritiri Matangi Island and Kapiti Island are no areas of the map’s set. The line under the map says that the map shows the range of 1873 and not what came after.",
+  "The status: Wikidata’s Vulnerable is of the Red List’s edition 2021.3. The article states the same status with the criterion D2 and names no year in its text.",
+  "Not used from Wikidata: the incubation of 16 days, whose source is a handbook that this site links and never copies; the range map image, a file of someone else’s with no source of its own; the mass of 3.1 gram marked as a birth weight.",
+  "The mating face to face stands among the fun facts in one plain line; the card prints the same fact. The article’s sentence on chicks sired by other males is left out: not for a child of ten.",
+  "The article says a chick was “born”; the page says hatched in the first line of that fun fact, where the article says hatched too.",
+  "Length: 60 statements and about 1,260 words on the face; the map with its legend and its lines, and Conservation with its ruler, take the most. Nothing was added to fill the page; what was cut for length is among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s3",
+   "why": "it tells where the bird died out and where it was put back; it states no Red List status and no year"
+  },
+  {
+   "on": "wp:Status_and_conservation/p3/s4",
+   "why": "the same status as Wikidata’s (vulnerable), with the criterion D2 and the reason for it; the sentence names no year"
+  }
+ ]
+}

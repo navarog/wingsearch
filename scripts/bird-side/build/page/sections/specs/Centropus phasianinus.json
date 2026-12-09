@@ -1,0 +1,680 @@
+{
+ "bird": "Centropus phasianinus",
+ "slug": "pheasant-coucal",
+ "name": "Pheasant Coucal",
+ "sources": {
+  "wikipedia": "Pheasant_coucal",
+  "wikidata": "Q369680"
+ },
+ "why": [
+  "The article’s opening sets this bird apart from the other cuckoos of Australia: it sits on its own eggs and brings up its own chicks. So the lead is that, with the days on the eggs and in the nest on one ruler and the male’s share of the work beside it. The packet names no figure of the book, so the page has no picture.",
+  "The article is short (28 sentences), so Gould’s account of 1848 carries much of the page: the domed nest with its two openings, the eggs measured in inches and lines, the climb up a tree by leaps, the colours of the young bird. The map is filled by the states and lands that the sources name, not by the whole of Australia."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The cuckoo that rears its own chicks",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It is a cuckoo, yet it lays no eggs in the nests of other birds. It sits on its eggs itself and brings up its own young, which is unusual among the cuckoos of Australia.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s5"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days on the eggs",
+        "stat": {
+         "id": "incub",
+         "fig": "15",
+         "unit": "days",
+         "as": "15 days",
+         "on": [
+          "wp:Breeding/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "Further days in nest",
+        "other": true,
+        "stat": {
+         "id": "nestl",
+         "fig": "13",
+         "unit": "days",
+         "as": "13 days",
+         "on": [
+          "wp:Breeding/p1/s4"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "male",
+      "say": "Most of the sitting on the eggs and most of the feeding of the young is done by the male. He builds the nest as well.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "oldname",
+      "say": "An 1848 book has the bird under an old name: Centropus phasianus, the Pheasant Cuckoo.",
+      "on": [
+       "H:s",
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "50–70",
+        "unit": "cm",
+        "as": "50 to 70 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A big, heavily built bird whose shape brings a pheasant to mind.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "In its breeding plumage the head, neck, breast and belly are black. The wings are chestnut with bars; the long tail is barred black, brown and cream.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "When the breeding season is over, the black of head and underparts gives way, by moult, to chestnut streaked with white.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sexes",
+      "say": "The writer of the 1848 book cut birds open and learned that the males are always smaller than the females. Fully grown, it also appeared to him, the two sexes are alike in plumage.",
+      "on": [
+       "size3"
+      ]
+     },
+     "more": {
+      "id": "young",
+      "say": "Of the young bird he says: its bill is horn-coloured, and the parts that are black in the grown bird are deep brown, with a tawny stripe down the middle of each feather.",
+      "on": [
+       "size3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "By nature it lives in moist lowland forest and in mangrove forest, in the tropics or the subtropics.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "hab4",
+      "say": "Wikidata lists three kinds of home for it: forest, shrubland and wetland.",
+      "on": [
+       "wd:P2974:1",
+       "wd:P2974:2",
+       "wd:P2974:3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "What it likes best is a place with thick growth low down: typically shrubs under forest trees, or tall grass in grassland or swampy places.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "The thick cover may also be sugar cane on a plantation, or a patch of weeds like blackberry or lantana.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "The 1848 book speaks here of “Centropi”, the birds of this kind. It has them only where the place suits their habits: in swampy spots among the brushes, full of tall grasses and dense herbage.",
+      "on": [
+       "habitat1",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "reptiles"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "amphibians"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "small mammals"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "large insects"
+       }
+      }
+     ],
+     "tiles_note": "Each picture is a stand-in: a snake for “reptiles”, a frog for “amphibians”, a rat for “small mammals”, a flying beetle for “large insects”. The words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Mostly it eats other animals. Big insects and small mammals are on its list, and so are little reptiles and amphibians, and the eggs and young of birds.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It is a hunter that takes its chances: it is known to have attacked birds that were caught in mist nets.",
+      "on": [
+       "wp:Feeding/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–6",
+        "unit": "eggs",
+        "as": "Two to six white oval eggs",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       },
+       "also": {
+        "label": "An 1848 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size1",
+         "from": "from three to five in number",
+         "to": "from three to five in number"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It makes an untidy nest, shaped like a bowl, out of grasses and leaves. The nest sits in tall grass or in bushes, and often the stems above it are tied together as a roof.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The nest of the 1848 book is large, built of dried grasses in the middle of a tuft of grass, and domed.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are oval and white, 38 mm by 29 mm.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The 1848 book has them nearly round and dirty white, in some cases stained with brown, with a rather rough surface, somewhat like that of a Cormorant’s eggs. Its measure: about one inch and four lines long by one inch and two lines broad.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "At Port Essington, the 1848 book says, the nest is sometimes placed among the lower leaves of the Pandanus. That seems to be rare: most often a large tuft of long grass is chosen, as the better shelter.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Its build suits a life spent on the ground.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "The 1848 book says such birds run with ease among the tall grasses and thick herbage of their swampy places.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "When need drives them, the same book says, they fly to the lower branches of the trees. From there they go up by leap after leap, from branch to branch, until they are nearly at the top, and then fly off to a neighbouring tree.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "AU-NSW",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "the coast-line of New South Wales",
+       "to": "the coast-line of New South Wales"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "the eastern, northern and north-western portions of Australia generally",
+       "to": "the eastern, northern and north-western portions of Australia generally"
+      },
+      "why": "three parts of the land told by compass directions alone, with no state’s name; filling the whole land for them would also colour its south and its middle, of which the book says nothing"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range3",
+       "from": "Illawarra",
+       "to": "Illawarra"
+      },
+      "why": "a part of New South Wales by the book’s own words, and that state is filled; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range3",
+       "from": "Moreton Bay",
+       "to": "Moreton Bay"
+      },
+      "why": "a bay, named as the far end of a stretch (“from whence to …”); no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "nest2",
+       "from": "Port Essington",
+       "to": "Port Essington"
+      },
+      "why": "no area of the map’s set has that name"
+     }
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "su-PNX",
+      "ID-PA",
+      "ID-PB"
+     ],
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "lowland New Guinea"
+     }
+    },
+    {
+     "area": "su-TLX",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "eastern Timor"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "New South Wales is filled whole, though the 1848 book speaks only of the greater part of its coast. The book’s eastern, northern and north-western portions of Australia are not drawn: it names no state for them. Illawarra, Moreton Bay and Port Essington are not drawn either; no area of the map has those names.",
+    "on": [
+     "habitat1",
+     "range3",
+     "nest2"
+    ]
+   },
+   "map_note": {
+    "text": "New South Wales is filled from a book of 1848; New Guinea and the east of Timor for a sentence of Wikipedia’s. New South Wales and New Guinea are filled whole, though the sources name only the coast of the one and the lowlands of the other. Nothing else of Australia is filled. The lines below take the bird up to Cape York, then along the top of the land as far as the Pilbara, but they name no state there as a place of the bird; Queensland is named only for the line between two subspecies. The west of Timor is left plain as well. So are the Kai Islands: their coucal now counts as a species of its own.",
+    "of": [
+     "map1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng2b",
+     "rng3",
+     "nam2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in the east and north of Australia, in the east of Timor and in the lowlands of New Guinea.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "In Australia its range runs from the south coast of New South Wales up to Cape York, then along the top of the land as far as the Pilbara.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The 1848 book has such birds along the greater part of the coast of New South Wales, and in the eastern, northern and north-western parts of Australia generally, but only in spots that suit their habits.",
+      "on": [
+       "habitat1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Illawarra, where they were rather rare, was the most westerly part of New South Wales in which its writer had heard of them. From there to Moreton Bay, he says, their numbers gradually grow.",
+      "on": [
+       "range3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The bird has six recognised subspecies. Australia has two of them, with a sharp line between the two: it runs through Central Queensland, near the Burdekin River, and the larger kind lives to its north. One more lives in the east of Timor; the other three are New Guinea’s.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In the north of Australia it has taken well to the cane fields.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The nest in the 1848 book has two openings. While the female sits, her head sticks out of one and her tail out of the other.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Its voice changes with the season. In summer it calls a low “boop boop boop” that goes down; in winter it makes a sharp hissing sound.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The birds of eastern Timor are a little-known kind. They stand out by the white plumage of their upperparts, head and breast.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "John Latham, an ornithologist, described it in 1801 under the name Cuculus phasianinus. He went by a drawing that Thomas Watling had made.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Indonesia’s Kai Islands have a coucal of their own, the Kai coucal. It was once counted as this same species; in 2021 the IOC split it off as a distinct one.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "Wikidata has a “litter size” of 3.9.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "a count with a fraction is by its look a mean, and the item does not say so: the rule shows none"
+  },
+  {
+   "say": "The northern subspecies wears black bands that are darker and stand out more, on what the article calls its rectrices.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "“rectrices” is a word no child of ten knows, and no source in hand says which feathers they are; the line of Range keeps only that the northern kind is the larger"
+  },
+  {
+   "say": "New Guinea’s three subspecies are all darker in plumage than the rest.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "left out for length; the line of Range names the three and where they live"
+  },
+  {
+   "say": "Of New Guinea’s three, one belongs to the island’s south (the Trans-fly), one to the coasts of its east and to the D’Entrecasteaux Islands, and a smaller one to its north.",
+   "on": [
+    "wp:Taxonomy/p1/s6",
+    "wp:Taxonomy/p1/s7",
+    "wp:Taxonomy/p1/s8"
+   ],
+   "why": "a list of names not worth a child’s while; none of the places is an area of the map’s set, and a line that named them would ask for more words under the map"
+  },
+  {
+   "say": "It belongs to the family Cuculidae.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the lead says it is a cuckoo; the family’s Latin name adds nothing for a child"
+  },
+  {
+   "say": "The 1848 book has the grown bird’s bill, head, neck and abdomen black.",
+   "on": [
+    "size3"
+   ],
+   "why": "the article’s line on the breeding plumage says the same and more; the book’s words stand for the young bird, which the article does not describe"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Pheasant coucal”, the revision of 5 December 2026: no sentence gives one, and neither does the article’s box or its one caption. Wikidata, item Q369680, as it stood on 14 November 2026: no mass. Gould, 1848, vol. 4 (unnumbered page): the passages held of the bird’s account give no weight."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Pheasant coucal”, the revision of 5 December 2026: no sentence gives one, and neither does the article’s box or its one caption. Wikidata, item Q369680, as it stood on 14 November 2026: no wingspan. Gould, 1848, vol. 4 (unnumbered page): the passages held of the bird’s account measure the egg, not the bird."
+  },
+  {
+   "id": "nf-threats",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Pheasant coucal”, the revision of 5 December 2026: no sentence speaks of either. Wikidata, item Q369680, as it stood on 14 November 2026: the status alone. Gould, 1848, vol. 4 (unnumbered page): the passages held say how common the birds are from place to place, and nothing on either."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler. No picture file was opened.",
+  "The old name: the 1848 book heads its account Centropus phasianus, Pheasant Cuckoo. The lead says so once, where the page first cites the book, and calls the name old, not older: by the article the first describer’s own species name of 1801 already had the spelling in use today, so the book’s spelling is not the earlier of the two.",
+  "“Centropi”: the book’s passage on range, haunts and habits (habitat1) speaks of the Centropi, the birds of the genus, and not of this species by its name; the next passage (range3) says only “they”. The page quotes the word once, under Habitat, and tells these lines as of “such birds”. That the other Centropi the book knew are counted with this species today is the writer’s own knowledge; no source in hand says it.",
+  "Who sits on the eggs: the 1848 book has the female’s head showing at one opening of the nest while she sits; the article gives most of the sitting to the male. Both stand, each as its source’s: the male’s share in the lead, the book’s sitting female in a fun fact.",
+  "The clutch: the article’s two to six is the figure; the book’s three to five stands under it in the book’s words; Wikidata’s 3.9 is not shown (a fraction).",
+  "The eggs: the article has them white and oval, 38 by 29 mm; the 1848 book nearly round, dirty white, at times stained with brown, about one inch and four lines by one inch and two lines. Both stand. The book’s measure is told in its own units and not turned into millimetres.",
+  "The nest: the article describes an untidy bowl under stems tied into a canopy, the book a large domed nest with two openings. Both stand, each as its source’s.",
+  "Male and female: only the book says which is the larger (the female, always); the article gives one span of length for the bird and no weight.",
+  "Wikidata’s 15 days on the eggs names the Handbook of the Birds of the World as its source, a work this site links and never copies; it is not shown. The article’s 15 days is.",
+  "Wikidata’s item also holds a statement of the lands of the range. The packet does not list it among the statements a page may show, and a map reads nothing but the book’s words and the article’s sentences: it is not used.",
+  "The map, the book’s part: New South Wales is filled for the book’s words on the greater part of its coast (habitat1). The book’s three portions of Australia, told by compass directions, are not drawn. By the rule of names a part of a land fills the land, which would fill all Australia here, its south and middle too, where neither source puts the bird; the ruling of 6 Dec 2026 fills a land in its named parts and not whole, and the one state that the sources name as a place of the bird is New South Wales. So of Australia that state alone is filled, and the map shows much less than the range the lines tell (ruling B of 7 Dec 2026: such a map stays, with its line). A reader may rule otherwise.",
+  "The map, Wikipedia’s part (S1). New Guinea is one place of three areas (the main part of Papua New Guinea and the two Indonesian provinces on the island), filled by the clause “part”, because the range sentence says lowland. The east of Timor is filled as the area “East Timor (main part)”, by the clause “named”: the set has no area for the island, which two lands share, and the area’s land is the island’s east. Queensland was first filled by the clause “part” for the one sentence that names it, the sentence on the two Australian subspecies, which puts the line between them in the middle of that state; a second reader called the fill false in round 601 (a boundary named in passing, not a place of the bird), and it was taken out. The sentence on the range itself names Cape York and the Pilbara, which are no areas of the set, and no state but New South Wales.",
+  "Not filled, and why: Queensland (see above; the article’s box and its one caption name it under a photograph, and a page cites sentences alone); the Northern Territory and Western Australia (the bird lives along Australia’s top by the article and in the north and north-west by the book, but no source in hand names either state; the line under the map says so); Cape York and the Pilbara (no areas of the set); the west of Timor (the opening names the island whole, two other sentences only its east); the Kai Islands and with them Indonesia outside New Guinea (named only for a bird that the article says is now a species of its own); the D’Entrecasteaux Islands (no area of the set, and no line of the page names them); the book’s Illawarra, Moreton Bay and Port Essington (no areas of the set).",
+  "The book’s “most westerly part of New South Wales” for Illawarra is kept in the book’s own word; the page does not say where Illawarra lies.",
+  "S3: no sentence of the article names the Red List, the IUCN or a status (the article’s box does, and a box is no sentence); status_read is empty.",
+  "Conservation is thin: the status and one line (the cane fields). No source in hand names a threat or a trend; a note in the sources says so.",
+  "Food pictures: all four pairs (snake and reptiles, frog and amphibians, rat and small mammals, flying beetle and large insects) were read before, each as a stand-in; no new pair. The article’s reptiles are small ones; the word under the picture is the bare word, and the line beside it keeps “little”.",
+  "Wikipedia’s own words: 25 are shown (four figures as written, four food words, two names in the map’s legend); this short article allows 27.",
+  "The game card’s wingspan (74 cm) and its other fields are not on the page: a page shows only the nest from the card.",
+  "Length: 56 statements and 1,259 words on the face (the legend, the line under it, the line under the map and the fixed lines are counted too). Range alone has 387 of them: the map shows much less than the range, and its lines have to say so.",
+  "Readings: round 601 read 56 items (54 true, 1 doubt, 1 false). The doubt was the book’s line of Range, which had lost the book’s “only” (the birds are there only in spots that suit them); it was worded anew once. The false was Queensland’s fill, which was taken out, and the line under the map was written for the map without it. Round 602 read the three changed items true; round 603 had nothing to read. No line was dropped after rewordings."
+ ]
+}

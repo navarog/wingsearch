@@ -1,0 +1,876 @@
+{
+ "bird": "Vanellus miles",
+ "slug": "masked-lapwing",
+ "name": "Masked Lapwing",
+ "sources": {
+  "wikipedia": "Masked_lapwing",
+  "wikidata": "Q839366"
+ },
+ "why": [
+  "The lead is the swoop: the article says the bird is known for swooping in defence when it nests, and tells how a pair goes about it. The book gives no picture, so the page opens with the lead and a ruler of the bird’s length against its spread wings.",
+  "The bird has two forms, and the 1865 book writes of them as two species: every line that rests on the book says of which form it speaks. The weights of the two forms stand on one ruler. The map is the book’s mainland Australia, for both forms together, with Tasmania, New Guinea and New Zealand added from a sentence of Wikipedia’s."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The swooping guard",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "In the nesting season this bird defends its ground by swooping at intruders. That is what it is known for.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Behaviour/p1/s4"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A nesting pair first calls loudly and spreads its wings, then swoops, fast and low.",
+      "on": [
+       "wp:Behaviour/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "It strikes with its feet if it must, and uses the yellow spur on its wing joint against animals on the ground.",
+      "on": [
+       "wp:Behaviour/p1/s4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "30–37",
+         "unit": "cm",
+         "as": "30 to 37 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ],
+         "others": [
+          {
+           "id": "len-book",
+           "number": "number1"
+          }
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "75–85",
+         "unit": "cm",
+         "as": "75–85 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "big1",
+      "say": "No bird of its family, the Charadriidae, is larger.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "forms1",
+      "say": "It has two forms: miles, of New Guinea and northern Australia, and novaehollandiae, of Australia’s southern and eastern states and of New Zealand.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Weight, form miles",
+        "stat": {
+         "id": "w-n",
+         "fig": "191–300",
+         "unit": "g",
+         "as": "191–300 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "Weight, form novaehollandiae",
+        "other": true,
+        "stat": {
+         "id": "w-s",
+         "fig": "296–412",
+         "unit": "g",
+         "as": "296–412 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       }
+      ],
+      "note": "Novaehollandiae, the southern form, is the larger."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Miles has a neck that is white all round and large yellow wattles; its male has a distinctive mask.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Novaehollandiae has smaller wattles and a black stripe on its neck.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "booklook",
+      "say": "An 1865 book gives the form miles, its “Masked Plover”, longer legs and much bigger fleshy wattles round the eyes than its “Wattled Plover”.",
+      "on": [
+       "range1",
+       "H:s"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Wetland edges and other open, moist places are where it is most common. It is adaptable, though, and can often be met in surprisingly dry country.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "habbook1",
+      "say": "An 1865 book has the form miles very common on the Cobourg Peninsula: in swamps, by lakes and in open spots among the mangroves.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p1/s2",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat2",
+        "word": "food2",
+        "from": "small crustaceous animals",
+        "to": "small crustaceous animals"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”; a shrimp for the words of an 1865 book, on the form miles."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It finds its food on the ground, where it passes most of its time: worms and insects, for example.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Behaviour/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "foodbook",
+      "say": "An 1865 book, of the form miles: in marshes it eats water beetles and small crustaceans; on the plains of the interior, whatever insects it finds there.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wd": "P7725"
+       },
+       "whose": "Wikidata’s figure.",
+       "also": {
+        "label": "An 1865 book, of the form miles:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "two or three in number",
+         "to": "two or three in number"
+        }
+       }
+      },
+      {
+       "kicker": "Weight at birth",
+       "stat": {
+        "id": "hatch",
+        "wd": "P2067:1"
+       },
+       "whose": "Wikidata’s figure."
+      },
+      {
+       "kicker": "Chick fully grown after",
+       "stat": {
+        "id": "grow2",
+        "fig": "4–5",
+        "unit": "months",
+        "as": "four or five months",
+        "on": [
+         "wp:Behaviour/p2/s9"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It will nest on nearly any open ground: a suburban park or garden, a school oval, even a supermarket car park or a flat roof.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Usually it breeds once the winter solstice (21 June) is past, sometimes earlier.",
+      "on": [
+       "wp:Behaviour/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An 1865 book, of the form miles: the eggs lie in a hollow on the bare ground. They are dull olive-yellow, with dark spots and markings all over.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It has many calls, which may be heard at any hour of day or night: calls to its young, courtship calls, a warning call.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "An 1865 book calls the form miles rather noisy: its frequent note is not unlike “Al-ga-ra-ra”, its name among the Aborigines of Port Essington.",
+      "on": [
+       "voice1",
+       "native1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Its most vicious attacks fall on other birds, ravens for one, and on dogs and cats. People are struck much more rarely.",
+      "on": [
+       "wp:Behaviour/p2/s3",
+       "wp:Behaviour/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "In summer and autumn it is a shy, harmless bird.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-AUS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "two1",
+       "from": "inhabit Australia",
+       "to": "the southern parts of the country"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "tasmania1",
+       "from": "I did not observe it in Tasmania",
+       "to": "I did not observe it in Tasmania"
+      },
+      "why": "the book says this of the form novaehollandiae, which its writer did not see there; he only thought it not improbable that it would be found there later"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "common5",
+       "from": "some of the islands in Bass’s Straits",
+       "to": "Green Island"
+      },
+      "why": "the islands of a strait, one of them by name; no area of the map’s set has these names"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat1",
+       "from": "in the Cobourg Peninsula",
+       "to": "in the Cobourg Peninsula"
+      },
+      "why": "no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "spur1",
+       "from": "at Breaker Inlet",
+       "to": "at Breaker Inlet"
+      },
+      "why": "an inlet; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Mainland Australia is filled whole, for the book’s two species together: today’s two forms of the bird. The book has one in the northern parts and the other in the southern.",
+    "on": [
+     "two1",
+     "H:s",
+     "H:w"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "NZL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "New Zealand"
+     }
+    },
+    {
+     "area": [
+      "su-PNX",
+      "ID-PA",
+      "ID-PB"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s1",
+      "from": "New Guinea"
+     }
+    },
+    {
+     "area": "AU-TAS",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Australia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Mainland Australia is filled from a book of 1865; Tasmania, New Guinea and New Zealand for a sentence of Wikipedia’s. New Guinea is filled as three areas of the map: the main part of Papua New Guinea, Papua and Papua Barat. Tasmania is filled for Wikipedia’s “Australia”, though the book’s writer did not observe the form novaehollandiae there.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "nd1",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is native to Australia, above all the continent’s north and east, to New Guinea and to New Zealand.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Novaehollandiae reached Southland, in New Zealand, by itself in the 1930s. It has since spread through the whole country, where it counts as a native that introduced itself.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is a common bird and a conspicuous one.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Some, above all in suburbs where people live, may never breed with success: cars, pets and people on footpaths disturb them more there.",
+      "on": [
+       "wp:Behaviour/p2/s6"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How long it lives",
+       "stat": {
+        "id": "life",
+        "fig": "16",
+        "unit": "years",
+        "as": "approximately 16 years",
+        "on": [
+         "wp:Behaviour/p2/s10"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Many people believe that its spur can inject venom. That is a myth, and false.",
+      "on": [
+       "wp:Behaviour/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It may trick a possible predator: it fiercely guards a nest that does not exist, or hops on a single leg, and so draws eyes away from the real nest.",
+      "on": [
+       "wp:Behaviour/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Because its life is on the ground, it stays alert all the time; it rests, yet never sleeps properly.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Another name for it is masked plover; where it is native it is often called just “plover”, or spur-winged plover. Yet lapwings are not classed with the plovers: they have a subfamily of their own.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Miles is Latin for “soldier”; Vanellus means “lapwing” in Modern Latin.",
+      "on": [
+       "wp:Taxonomy/p1/s8",
+       "wp:Taxonomy/p1/s10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "An 1865 book counts the two forms as two species: the Masked Plover, today’s form miles, and the Wattled Plover, today’s novaehollandiae.",
+      "on": [
+       "H:s",
+       "H:w",
+       "two1"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "In some parts of New South Wales, it says, the Wattled Plover was called the Alarm-bird, for it rises screaming when an intruder comes.",
+      "on": [
+       "alarm1",
+       "H:w"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1865 book passes on what T. F. Gregory reported of the form miles: the spine at its shoulder is used very vigorously, and with advantage, when birds of prey attack it.",
+   "on": [
+    "spur1"
+   ],
+   "why": "the page ran long; the lead keeps to how a pair defends its nest today"
+  },
+  {
+   "say": "An 1865 book, of the form miles: the hood that covers more than half the head is of the clearest gamboge-yellow and, in the living bird, resembles the petal of a flower; it lies close over the feathers and protects them when the beak is plunged into the sand for food.",
+   "on": [
+    "spur1"
+   ],
+   "why": "a fine picture, but three fun facts are the most a page holds"
+  },
+  {
+   "say": "An 1865 book, of the form miles: T. F. Gregory found it in pairs on the sand-banks at Breaker Inlet, where it was very shy.",
+   "on": [
+    "spur1"
+   ],
+   "why": "one place and one visit"
+  },
+  {
+   "say": "A yellow spur, easy to see, sits on the joint of each wing.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the lead tells of the spur already"
+  },
+  {
+   "say": "An 1865 book says its Wattled Plover is black on the sides of the chest and the upper part of the back, where its Masked Plover is black on the crown only.",
+   "on": [
+    "range1"
+   ],
+   "why": "the page ran long; the article’s line on the look of the two forms says nearly as much"
+  },
+  {
+   "say": "An 1865 book, of the form miles: crown and back of the head jet-black, face and under surface pure white, wattles lemon-yellow, legs and feet carmine-red.",
+   "on": [
+    "looks1"
+   ],
+   "why": "Size and look has four tiles"
+  },
+  {
+   "say": "An 1865 book, of the form novaehollandiae: head, back of the neck and sides of the chest black; wattles and eye primrose-yellow; spur yellow.",
+   "on": [
+    "looks5"
+   ],
+   "why": "Size and look has four tiles"
+  },
+  {
+   "say": "An 1865 book, of the form novaehollandiae: the sexes can scarcely be told apart; both have the spur on the shoulder, but the male’s is much more developed.",
+   "on": [
+    "sexes1"
+   ],
+   "why": "the page ran long; the article’s line says that male and female look almost the same"
+  },
+  {
+   "say": "An 1865 book, of the form novaehollandiae: open flats and high dry grounds seemed to suit it equally; the writer saw it on sterile, parched islands and on humid flats covered with grasses.",
+   "on": [
+    "flats1"
+   ],
+   "why": "the page ran long; the article’s line says that the bird adapts to dry country"
+  },
+  {
+   "say": "An 1865 book, of the form novaehollandiae: left unmolested, it comes close to the dwellings of the settlers.",
+   "on": [
+    "tame1"
+   ],
+   "why": "the page ran long; Nesting tells of parks, gardens and car parks today"
+  },
+  {
+   "say": "An 1865 book, of the form novaehollandiae: its food is insects and worms.",
+   "on": [
+    "food5"
+   ],
+   "why": "says what the article’s line on food says already"
+  },
+  {
+   "say": "An 1865 book, of the form miles: the stomach is very muscular.",
+   "on": [
+    "food2"
+   ],
+   "why": "a detail of the inside of the bird; the line keeps what it eats"
+  },
+  {
+   "say": "An 1865 book, of the form miles: the eggs lie at the edge of a flat beside a salt-marsh, are sat on in August and September, and measure one inch and five-eighths by one inch and three-sixteenths.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the page ran long; the measure is in inches and is no figure of the proved data"
+  },
+  {
+   "say": "A strike sometimes damages the bird’s own wing; it usually survives, but cannot fly while the wing mends.",
+   "on": [
+    "wp:Behaviour/p2/s5"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "People are struck less, since they notice more.",
+   "on": [
+    "wp:Behaviour/p2/s4"
+   ],
+   "why": "the reason is the article’s guess and makes the line longer"
+  },
+  {
+   "say": "Groups can be seen at times, above all feeding on a coast.",
+   "on": [
+    "wp:Behaviour/p2/s8"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "For one to two years more the young often keep to their parents, so that families of three to five nest at one spot through the summer.",
+   "on": [
+    "wp:Behaviour/p2/s9"
+   ],
+   "why": "the page ran long; the ruler shows how long a chick takes to grow"
+  },
+  {
+   "say": "At airports it can be a danger: it is slow to leave its nesting ground even for a big aircraft, and bird strikes have followed.",
+   "on": [
+    "wp:Behaviour/p1/s2"
+   ],
+   "why": "the page ran long; Conservation keeps the suburbs, where breeding fails"
+  },
+  {
+   "say": "An 1865 book had the form miles abundant in the northern parts of Australia and the form novaehollandiae common in most parts of New South Wales; the latter had not yet been seen in Western Australia, and the writer did not observe it in Tasmania.",
+   "on": [
+    "range1",
+    "common5",
+    "west1",
+    "tasmania1"
+   ],
+   "why": "the page ran long; the map’s legend and the line under it tell what the book says of Australia"
+  },
+  {
+   "say": "An 1865 book, of the form novaehollandiae: common on some islands of Bass’s Straits, and breeding on Green Island in January 1839.",
+   "on": [
+    "common5"
+   ],
+   "why": "small islands the map cannot draw"
+  },
+  {
+   "say": "The two forms merge into each other in the Lake Eyre basin and in the north of Queensland.",
+   "on": [
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "a fine point of the two forms that a child of ten does not need"
+  },
+  {
+   "say": "Under the name black-shouldered lapwing, novaehollandiae is sometimes counted as a species of its own.",
+   "on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3"
+   ],
+   "why": "the page ran long; Its names keeps the names a child may hear"
+  },
+  {
+   "say": "The name spur-winged plover also belongs to another bird, one of the northern half of the world.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The name Tringa miles was coined in 1783 by Pieter Boddaert; Buffon had described the bird in 1781.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "dates of naming; Its names keeps what the names mean"
+  },
+  {
+   "say": "Vanellus is a small form of a Latin word, vanus, for winnowing or a fan.",
+   "on": [
+    "wp:Taxonomy/p1/s9"
+   ],
+   "why": "the page ran long; the line keeps the meaning of both words of the name"
+  },
+  {
+   "say": "The place the bird was first described from was given as Louisiana by mistake; in 1912 Gregory Mathews set it anew as the Tanimbar Islands (Timor Laut).",
+   "on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "it needs the term “type locality” explained, which no source in hand does; and it would put two far lands on the page that the map leaves out"
+  },
+  {
+   "say": "Wikidata gives an adult’s weight of 258 g.",
+   "on": [
+    "wd:P2067:2"
+   ],
+   "why": "the article’s two spans, one for each form, stand on the ruler; a third figure for no named form would only blur it"
+  },
+  {
+   "say": "Wikidata calls the bird cathemeral: active by day and by night.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "a hard word, with a source given only as an item number; the line on the calls says they are heard by day and by night"
+  },
+  {
+   "say": "In fields and on open land of Australia, and where water is plentiful, it is a common bird.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "Habitat’s first line says as much with the wetlands"
+  },
+  {
+   "say": "Beaches and coastlines are further places where it can be found.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "the page ran long; Habitat keeps the wetlands and the dry country"
+  },
+  {
+   "say": "Novaehollandiae has black marks on the shoulder and at the side of the chest.",
+   "on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3"
+   ],
+   "why": "the page ran long; the neck stripe and the smaller wattles tell the two forms apart"
+  },
+  {
+   "say": "Once the chicks are 60% grown, at two to three months of age, attacks become less likely.",
+   "on": [
+    "wp:Behaviour/p2/s3"
+   ],
+   "why": "a ruler of the growing chick made the page too long; the figure keeps the months to full growth"
+  },
+  {
+   "say": "Commonly two are seen together, a female and a male that look almost the same.",
+   "on": [
+    "wp:Behaviour/p2/s7"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The venom myth may have grown out of fear of the bird’s territorial ways.",
+   "on": [
+    "wp:Behaviour/p2/s2"
+   ],
+   "why": "a guess about a belief; the fun fact keeps that the belief is false"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The two forms and the book: Gould’s Handbook of 1865 has no account of today’s species. It has two species of its genus Lobivanellus: the Masked Plover (L. personatus), which is today’s form miles, and the Wattled Plover (L. lobatus), today’s novaehollandiae. Every line that rests on a passage says of which form the book speaks. One passage stands under the genus and speaks of both: the map’s fill rests on it.",
+  "The names: the book’s “Masked Plover” is one form only, while the article gives masked plover as another name of the whole species. The page says “its Masked Plover” for the book’s bird and tells both uses under Its names.",
+  "Which form is where: the book’s passage under the genus has one species in the northern and the other in the southern parts of Australia; its account of the Masked Plover sets that bird’s north against the Wattled bird’s east. The article has novaehollandiae in the states of the south and the east. The page calls novaehollandiae the southern form only where a sentence of the article does.",
+  "The length: Wikipedia’s 30 to 37 cm stands on the face; the book’s 12 inches (30.5 cm), of the form miles, is behind the “i” and lies inside that span.",
+  "The weight: the article gives a span for each form, and both are on one ruler. Wikidata’s adult weight of 258 g names no form and is not shown; its 32 g at birth is shown as Wikidata’s.",
+  "The wingspan: Wikipedia’s 75–85 cm. Wikidata’s 80 cm cites a work this site links and never copies, and is not shown; the card prints 80.",
+  "The clutch: the article gives none. Wikidata’s 4 (from a paper on clutch sizes) stands on the face; the 1865 book’s “two or three in number”, said of the form miles, stands under it. The two do not agree and both are shown.",
+  "The breeding time: the article has breeding usually after 21 June; the book has the eggs of the form miles sat on in August and September. Only the article’s time is shown; the book’s is among the candidates.",
+  "The report of T. F. Gregory, which the book prints in its account of the Masked Plover, calls the bird a little wader, though the book gives it 12 inches. Nothing of the report is shown; the map’s box names its Breaker Inlet as a place not drawn.",
+  "The map, Australia: the book’s fill is the mainland (the main part), for the words of the passage under the genus: two species inhabit Australia, north and south. The main part and not the whole land, because the book names Tasmania by itself as a place where its writer did not observe the Wattled Plover. New South Wales, which the book names for the Wattled Plover, lies inside the fill and has no place of its own in the legend: two fills may not overlap. Western Australia is filled with the mainland, though the book says the Wattled Plover had not yet been seen there; the book’s Masked Plover is its bird of the north.",
+  "The map, Tasmania: filled for the article’s opening sentence, which names Australia as a land; the words in its brackets tell directions on the continent, not parts that the map’s set has, so the land is filled whole. The mainland is the book’s fill already, and two fills may not overlap: the sentence’s “Australia” is therefore drawn as Tasmania alone. No sentence names Tasmania by itself. The writer of the 1865 book did not observe the Wattled Plover there; his words stay in the map’s box as words of the book that are not drawn, and the line under the map says so.",
+  "The map, New Guinea: the article’s opening sentence names it as one of the bird’s three native lands, so it is filled. No single area of the map’s set has that name: it is one place of three areas, Papua New Guinea’s main part and the Indonesian provinces of Papua and Papua Barat, as the guide fills a name that holds more than one area where a sentence names only the land. The guide’s words on an island that two lands share are of a book’s words, not of a sentence of the article. Papua New Guinea’s main part and not the whole country: the set has Bougainville as an area of its own, and the sentence names the island. The line under the map names the three areas and does not call Papua and Papua Barat Indonesian provinces: a second reader, who is not given the lands of the map’s set, doubted those two words (round 641), so they stand here and not on the page.",
+  "The map, New Zealand: filled whole for the article’s opening sentence. Another sentence names Southland, a region the set has, as the place the bird first reached, in the 1930s; the same sentence says that it has since spread through the whole land; so the land is filled whole and not in that one part.",
+  "Not used for the map: the article’s sentence that has the two forms merge in the Lake Eyre basin and in Queensland’s north (it lies inside the filled mainland and speaks of the forms, not of the range).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status.",
+  "The food pictures: the beetle under “insects” is a pair a reader has held; the shrimp under the book’s “small crustaceous animals” is new and has yet to be read by a reader of pictures. Worms, named beside insects, have no picture in the build and stand in a line.",
+  "The card gives the continents Asia and Oceania and the habitats grassland and wetland; only its nest (ground) is shown."
+ ],
+ "status_read": []
+}

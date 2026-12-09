@@ -1,0 +1,26 @@
+{
+ "bird": "Tangara chilensis",
+ "files": {
+  "sections/wikipedia/Paradise_tanager.html": {
+   "url": "https://en.wikipedia.org/wiki/Paradise_tanager",
+   "fetched": "2026-12-05T03:23:36Z",
+   "bytes": 119517,
+   "sha256": "9790f33dbcb99b9e15c5b5250d64b778f9de1dd36fe33f07626579ce7c9b4c6d",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1543890.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1543890.json",
+   "fetched": "2026-12-05T05:34:05Z",
+   "bytes": 125272,
+   "sha256": "1f01bc793f1e58413f7e8c6b34632e47a2e14457643f49c1f1946a0780a3034e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1543890.html": {
+   "url": "https://www.wikidata.org/wiki/Q1543890",
+   "fetched": "2026-12-07T12:51:08Z",
+   "bytes": 441718,
+   "sha256": "38955c5a81ea64d269f74decceb1b96dbabd81e5c5daadb4c3a64980dc50415d",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -45,6 +45,7 @@ the count of the visit,
 once for each page that is loaded,
 and nothing else to the counter or to any other host.
 What the count is follows the build's two count lines: with a views address also the view of each page, and with no visits address nothing.
+(A page that is loaded on Birdle sends Birdle's own line beside its visit; the pages of that test are the list and a card.)
 
 [count-lines.ts](count-lines.ts) is where the tests learn what the build under test counts.
 It reads the two lines of the build's `index.html` (`<meta name="count-visits">` and `<meta name="count-views">`),
@@ -54,7 +55,8 @@ the heading of the cookie question (`QUESTION`),
 the line about the count in the question and the footer,
 whether Birdle's sheets have their sentence,
 and the requests of a page that is loaded,
-a page that is opened and a game of Birdle.
+a page that is opened,
+a guess of a game of Birdle and a game's end.
 Each line is a switch of the site,
 and the tests follow the lines as they follow the flag of the Fan Art Pack filter:
 **a test that looks for the cookie question takes its heading from there and never writes it out**,
@@ -64,6 +66,8 @@ To try a state the build does not have, change the line in `src/index.html`, bui
 
 [count.spec.ts](count.spec.ts) is about the count without cookies (`src/app/count.service.ts`):
 one request to the counter when a page is first seen,
+one more the first time Birdle is in sight after a page has loaded,
+and of a game of Birdle one for a guess and one for a game that ends unsolved,
 for every visitor,
 whatever they answered about Google Analytics.
 The site counts only under its published name,
@@ -86,16 +90,28 @@ and nothing is kept:
 the stand-in's answer tries to set a cookie,
 and a second test shows that the same answer does leave that cookie when a request asks for cookies to be kept.
 A visitor who declines and one who accepts are counted the same, field for field, with only the answer kept, and nothing of the count in what Google's tag is given.
+Birdle's own line is the path `/birdle` at the visits address:
+with the visit,
+and with the site the visitor came from,
+where the page was loaded on Birdle;
+without that site the first time Birdle is opened from another page;
+and once for a page load,
+however often Birdle is opened again.
 With a views address a walk through the list,
 cards,
 the rules question page and Birdle is exactly the views of the pages that were opened,
-and none for closing a card;
+and none for closing a card,
+with Birdle's own line once at the visits address;
 seven cards opened within a quarter of a second leave no more than four requests in any second.
 The build as it is sends what its two lines say and nothing else,
-through a walk of every kind of page and a game of Birdle:
+through a walk of every kind of page and a game of Birdle,
+in the order the requests leave:
 with the visits address alone the visit,
-to the site's own address,
-and nothing for a page view or a game;
+Birdle's own line the first time Birdle is opened and not the second,
+the game's first guess and how the game ended,
+each to the site's own address,
+and nothing for a page view;
+no name holds a digit but the number of the guess;
 every page it serves has the same two lines,
 each empty or the one address it is for,
 and a request to the real address is refused before it leaves where no stand-in answers for it.
@@ -137,7 +153,7 @@ its buttons and the two links under it each take a press at their middle and nea
 the question is inside the window,
 and its line about the count ends above the falcon.
 The footer's line is held to lines alike in length at 1280, 1000 and 720px, so that it does not end on one word alone.
-With a views address the how-to-play sheet of Birdle still shows all it says on the phone, with its sentence about the count on two lines.
+The how-to-play sheet of Birdle still shows all it says on the phone, with its sentence about the count on two lines.
 With no visits address the question is the box it always was at those three sizes:
 347 by 200px,
 its buttons and the links taking their presses,
@@ -171,6 +187,56 @@ turns that one where it was turned,
 and lays the one over the other.
 The site sets Jost no heavier than regular, so a letter that is wrong only in the heavy weights (Jost's С with the bar of Э is) would show in no picture of a page.
 
+[marks-over-letters.spec.ts](marks-over-letters.spec.ts) is about where the mark of a letter is drawn.
+A reader of the Kea's page saw "Maōri" where the text says "Māori".
+Jost comes in several files, and the file of the plain Latin letters has no long vowel (ā ē ī ō ū).
+While the bar was in that file's `unicode-range`, a browser drew such a letter with the file's plain letter and the file's bar.
+Jost's files do not place a mark over a letter, so the bar stood after its letter: over the next letter inside a word, and over the space or the full stop after a word's end.
+Only a long vowel that was the whole of its text was drawn right.
+Everything the tests go over is read from the build when the tests are listed ([mark-place.ts](mark-place.ts)):
+every letter with a mark that a data file holds,
+the text families the stylesheet cuts into files by `unicode-range`,
+and of the weights the build's stylesheets name those that a family's files have.
+For each family and style one test draws every letter on a canvas of the list's page,
+in each weight,
+between two of its own plain letters and alone,
+and beside each the same text with the letter's plain form.
+The ink that only the first has is the mark's.
+The mark is beside its letter when more than half of that ink stands in the columns after the letter's own place,
+where the next letter is,
+and over it otherwise;
+in italics the columns lean as the stem of an l does.
+When the test was written a mark that was drawn after its letter had 84% of its ink there at the least, and a mark that its designer set over a narrow letter 24% at the most.
+Each text is drawn with two different fonts of the device behind the family, so the test knows what the family does not draw.
+A letter whose plain letter the family lacks (a Greek one, in Jost) is the page's next family's and is not judged;
+one that a font of the device draws both in a word and alone is not judged either,
+and both kinds are named in the test's annotations;
+one that the family draws alone and not in a word,
+or the other way round,
+fails.
+A letter whose mark gives no ink fails as unreadable.
+What the measure cannot see is said in the file:
+the mark's height and its shape,
+a mark that is off its letter's middle with less than half of its ink after the letter,
+a mark that stands before its letter,
+and what a page does to its text that a canvas does not.
+So three more tests read a page's own text, on both screens.
+Each takes two pictures of the place,
+one as it is and one with the letter's plain form put into the page's text node,
+and reads the mark from where the two differ:
+in the line of the Kea's page that the fault was reported on,
+in a text in another language with the same mark (of the build's languages the one whose appendix entries hold the most letters with that mark, and its first card that has one),
+and in a text that a page sets in italics,
+the appendix entry in a bonus card's dialog (again the language whose bonus cards' entries hold the most such letters, and its first bonus card that has one).
+In italics a letter leans out of its box and its mark with it, and the page's measure does not take the lean out as the canvas does.
+In that entry the bar of a right letter stood 0.08 em right of its box's middle when the test was written, with all of its ink over the box, and the bar of a wrong one had all of its ink after it.
+The test fails, and says so, when the entry is no longer set in italics.
+The browser must also say that it drew each of the three texts with no font of the device.
+One kind of letter is still drawn wrong, and the tests hold it to that: a letter and a mark that Unicode has no single character for, which is how some Ukrainian names are printed with their stress.
+No file can hold such a letter whole.
+Open Sans and Pangolin place the mark, and Jost draws it after its letter, as it drew the bar.
+The test expects that of Jost and fails on the day such a letter is drawn right, so that the expectation goes with the mend.
+
 [icons.spec.ts](icons.spec.ts) is about the icon font, which holds only the icons the site uses (`src/assets/fonts/material-icons.list`).
 A name the font does not have is drawn as its letters,
 so for every name in that list the browser must report one glyph,
@@ -198,6 +264,25 @@ Second,
 after a single visit to a card's page in Polish,
 every font file the page loaded must be in the worker's cache,
 the ones outside that group included (`src/app/offline-files.ts` hands them over).
+Third, a letter whose file the worker does not have.
+The group is the fonts of the first screen and not every file of a family: Jost's long vowels (ā ē ī ō ū) are in its `latin-ext` file, which a page asks for when a text of its holds one.
+The test finds its text in the build:
+the first card with a ruling of its own that holds a letter with a mark which a file of Jost is for,
+by the `unicode-range` of the stylesheet's rules,
+and none of the files of the group.
+The worker is registered as in the first test, the test waits until its store holds everything it fetches by itself, the connection is cut, and the card's page is opened by its address.
+The browser must then say that it drew the text with as many glyphs as the same text with the letter's plain form in its place:
+a letter in two parts,
+a plain letter and its mark,
+is how a mark came to stand after its letter ([marks-over-letters.spec.ts](marks-over-letters.spec.ts), above),
+and the build from before that was mended fails here.
+It must also say that a font of the device drew some of the text, and the page must have asked for a font file in vain, which may be no file of the group.
+Those two are known and left as they are: the letter is whole and in another face than the letters beside it.
+The test's message says what to turn round on the day the group names the file.
+The pixels are not read here, because a letter from a font of the device is of another width than its plain form and the line then moves by a part of a pixel.
+One failed request is allowed by its address:
+to say which fonts drew a text the browser's inspector reads the page's own document once more from the browser's cache,
+and a document that the worker served is not there.
 
 Then the pictures, and here the page is loaded without a connection.
 After one visit to the list the connection is cut and the page loaded again:
@@ -1734,6 +1819,10 @@ The page says which one it is shown in:
 German's after a switch and English's again,
 and on the English site no element says a language of its own.
 In German a text the language file has is unmarked and one it has not says `lang="en" dir="ltr"`.
+Of the cookie question that is each sentence about the count that the German file has no row for,
+and nothing else:
+the test reads the German file and the build's two count lines for which those are,
+so it does not change when a translator writes one.
 A link from before Japanese took the code `ja` (`?lang=jp`) opens in Japanese, and a cookie from before Danish took `da` (`language=dk`) shows Danish, each from the one file under today's code.
 In Turkish a card's page sets a Turkish name in Turkish capitals (the dotted `İ`) and an English name,
 which says it is English,
@@ -1973,32 +2062,43 @@ and by Back.
 Every hit must name the puzzle's plain address and its title, the stand-in must have heard of no change of the address, and no hit may hold a bird's name or the mark of the card's history entry.
 Each of these ends by making the stand-in speak.
 
-The group after it is about the count without cookies, with the counter's stand-in of count.spec.ts and a views address set, which the build ships empty.
+The group after it is about the count without cookies, with the counter's stand-in of count.spec.ts.
+Everything of a game goes to the visits address, and the requests are read in the order they left.
 For a visitor who has not answered and for one who declined,
-a game that is won is one `wingsearch-birdle-start-<number>` at the first guess and one `wingsearch-birdle-finish-<number>` at the end,
-with the number the page shows:
-none for opening the page,
-for typing,
+a game that is won at the fourth guess is Birdle's own line (`/birdle`) with the visit,
+`birdle-try-1-unsuccessful` to `birdle-try-3-unsuccessful` and `birdle-try-4-successful`,
+and no other end:
+none for typing,
 for the two sheets,
-for a later guess,
 a hint,
-a share,
-or for a page loaded again in the middle of the game or after it.
-A game lost after eight guesses and a game given up, on the next day with the page left open, are each one start and one finish, under the new day's number.
-Every request is the path or one of those fixed names with the two marks the counter reads,
+a share or the results,
+and a page loaded again in the middle of the game or after it is a visit and Birdle's line and tells nothing of the game it draws.
+A game lost at the limit is every guess as one that did not solve the puzzle and then `birdle-out-of-tries`,
+the guess before its end;
+the next day's game,
+with the page left open,
+has the names the day before had and no second `/birdle`.
+A game given up is `birdle-gave-up` after its guesses; before the first guess the page offers no way to give up.
+Every request is a path or one of the names of the list the test makes from the game's limit of guesses,
+with the two marks the counter reads,
 and holds no bird,
 no typed letter,
-no number of guesses and no result;
+no puzzle's number and no day;
 the browser keeps the game and,
 where one was given,
 the answer about cookies,
 and the game's record has no mark of anything sent.
-After Accept Google's tag gets its events as before and the count the same two.
-With storage refused the game is played and counted;
-after "Clear my results" the day's game played again on the same page is no second start or finish,
-and a game whose results were cleared half-way and that is then played to its end is the one start and its finish;
-and two browsers with one name are two starts and two finishes,
-each marked as an event and none with `ns`.
+After Accept Google's tag gets its six events as before and the count what it gets without.
+With a views address too, that address is sent the view of the puzzle's page and nothing of a game.
+With storage refused the game is played and counted,
+and counted again from its first guess once the page is loaded again;
+after "Clear my results" the day's game played again on the same page tells nothing a second time,
+a game whose results were cleared half-way tells the guesses beyond those it had told and how it ends,
+and results cleared and the page loaded again are a game told from its first guess;
+a guess made while the page is out of sight is told like any other;
+and two browsers with one name each send their own requests by the same names,
+each event marked as one and none with `ns`.
+What the counter makes of a name that the same browser name behind the same internet address sends again is the counter's own, and no test shows it.
 
 [daily-card.spec.ts](daily-card.spec.ts) is a bird's card opened over the puzzle.
 A guess's row has one button,
@@ -2256,7 +2356,9 @@ On every bird's page,
 at both sizes,
 every statement must have exactly the words of its lines in `record/facts/<bird>.tsv` and every line must be shown,
 every other marked text (a passage, where it stands, a figure behind a number, a picture's lines, what the map says of a place) must be a line of `record/texts/<bird>.tsv`,
-the parts must come in their order with the row of their names above them and the sources at the end,
+the parts must be the parts its record has statements of (most pages have the ten, some nine, a few eight or seven),
+in their order,
+with the row of their names above them and the sources at the end,
 every small "i" must be named after its statement and so must the box it opens,
 every button that opens a box must be what lies at its own middle and must open its own box and no other,
 whole inside the window and with words in it,
@@ -2279,9 +2381,10 @@ and are pinned by name** (`KNOWN_TO_SCROLL`):
 the box behind the wingspan on the Red Crossbill's page and on the Bearded Reedling's,
 and on the pages of birds that came later.
 It holds the address that Wikidata names as its source, a word with no place to break, which is 3 or 2px wider than the box at 390px.
-The Eurasian Wryneck's box also holds the address of an archived copy of that source,
-which is 316px wider than the box at 390px and 124px wider in a window 1280px wide:
-it is the one box that is pinned for the wide window too (`KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW`).
+The Eurasian Wryneck's box and the Willow Tit's also hold the address of an archived copy of that source,
+which is 316 and 327px wider than the box at 390px and 124 and 135px wider in a window 1280px wide:
+they are the boxes that are pinned for the wide window too (`KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW`).
+One pinned box is behind another statement, a habitat of Wikidata's on the Pheasant Coucal's page: its source is an address of the IUCN Red List, which is 47px wider than the box at 390px.
 That is how the pages were passed: the pages' own browser tests look at the width of a page and not of a box, and a page is mended where it is made.
 A pin whose box no longer scrolls fails, so it goes with the correction, and a box of another page that scrolls sideways fails until it is mended or pinned.
 Two tests plant what those looks are there for and require each to be named:
@@ -2371,16 +2474,16 @@ the pictures of every map were the same,
 byte for byte,
 taken either way.
 The measure's floors, which say that enough pixels were compared for the count to mean anything, hold for the maps of each test together, which asks more than the maps of all the birds together did.
-Of the 193 maps of 8 December 2026 five are under a floor alone at the desktop's size (a map of a coast and a few islands has next to nothing to compare),
-and of the tests the one that comes nearest has 1.34 times what its floor asks.
+Of the 392 maps of 8 December 2026 twenty-five are under a floor alone at the desktop's size (a map of a coast and a few islands has next to nothing to compare),
+and of the tests the one that comes nearest has 1.28 times what its floor asks.
 The tests follow the index, so a bird that gets the part moves the birds after it from test to test.
 **A test that falls under a floor with no pixel wrong has small maps that came to stand together, and says nothing against a map.**
-Of the orders those birds could stand in, about one in seventeen has such a test at the desktop's size, and none at the phone's, where a map has five times the pixels.
-More maps a test make that rarer and every such test longer: with seven or eight a test it is two orders in a thousand.
+Of the orders those birds could stand in, about one in nine has such a test at the desktop's size, and none at the phone's, where a map has five times the pixels.
+More maps a test make that rarer and every such test longer: with seven a test it is one order in a hundred, and with eight three in a thousand.
 The maps are dealt evenly so that no test is what the fives leave over.
 Cut into plain fives, the last test held the last one, two or three maps of the index, and the index ends with the Silvereye's map, which has a third of a floor alone.
 With 193 birds that test had 1.10 times what its floor asks, and with any one bird but the Silvereye taken out of the list it was two maps under a floor, with no pixel wrong.
-Dealt evenly, no list with one of the 193 birds taken out has a test under a floor.
+Dealt evenly, no list with one of the 392 birds taken out has a test under a floor.
 A test of its own gives the land of one map a shade off its colour to see the measure say so; it draws no line to try it, because a map with a border is drawn nowhere.
 Another gives an area of a map a stroke that is as clear as glass, to see the look at the map's lines find it: it is asked of the styles alone, with nothing drawn.
 In another language of the site the page above the part must speak that language,
@@ -2656,11 +2759,12 @@ Run it when a shard has become slow, after a pull request that adds a test with 
 ### In CI: shards, side by side
 
 In CI the tests run in a job of their own, `browser-tests`, once the build job has passed.
-The job runs as several copies at the same time, the shards (the `shard` list of the job in `.github/workflows/ci.yml` says how many: nineteen since 7 Dec 2026, six before).
+The job runs as several copies at the same time,
+the shards (the `shard` list of the job in `.github/workflows/ci.yml` says how many: thirty-eight since 8 Dec 2026, nineteen from 7 Dec 2026 and six before).
 Each copy downloads the site the build job built and checked (the `wingsearch-site` artifact) into `dist/wingsearch` and runs its part of the tests on it, served as above:
 
 ```bash
-npm run test:e2e -- --shard=2/19   # the second of nineteen parts, as the second copy runs it
+npm run test:e2e -- --shard=2/38   # the second of thirty-eight parts, as the second copy runs it
 ```
 
 Playwright cuts the list of tests into parts of about the same number of tests, so every test is in exactly one shard; a shard runs its tests two at a time, as the whole suite did.
@@ -2670,9 +2774,9 @@ A red shard does not stop the others, and uploads its report as `playwright-repo
 To see that the shards together are the whole suite, list the tests of each and compare with the list of all (after a build; the lists are made from it):
 
 ```bash
-npx playwright test --list | grep ' › ' | sort > /tmp/all.txt
-for i in $(seq 19); do npx playwright test --list --shard=$i/19; done | grep ' › ' | sort > /tmp/shards.txt
-cmp /tmp/all.txt /tmp/shards.txt && echo "$(wc -l < /tmp/all.txt) tests, each in one shard"
+npx playwright test --list | grep ' › ' | sort > all.txt
+for i in $(seq 38); do npx playwright test --list --shard=$i/38; done | grep ' › ' | sort > shards.txt
+cmp all.txt shards.txt && echo "$(wc -l < all.txt) tests, each in one shard"; rm all.txt shards.txt
 ```
 
 The parts are about equal in the number of their tests, not in time: the tests of one file on one screen stand together in the list, so a file of slow tests makes its shard the slowest.
@@ -2705,30 +2809,35 @@ and that of twelve to 10.
 GitHub's machines differ as well: the same tests took between two thirds and four thirds of the time from one of the two runs to the other.
 Every number of that reckoning is of the list with the part about the bird on twenty birds.
 The tests of `bird-side.spec.ts` grow with the birds that have the part, none of them long, and the list with them.
-No run of the workflow has timed the list with 110 birds or the list with 193, so what follows is one machine's times.
+No run of the workflow had timed the list with 110 birds or the list with 193 when they were reckoned, so what follows is one machine's times.
 With 110 birds the tests of `bird-side.spec.ts` were five and a half times as many as with twenty, and the list was a quarter longer and took a quarter more time in all.
 One machine's times of 8 Dec 2026,
 laid on both lists and played the same way,
 gave the slowest shard 5.6 minutes of tests where the list with twenty birds had 4.4:
 a quarter more,
 which would be about 9 minutes where the reckoning above has a little over 7.
-With 193 birds the list is a fifth longer than with 110 and takes a quarter more time in all.
+With 193 birds the list was a fifth longer than with 110 and took a quarter more time in all.
 One machine's times of a run of each list on 8 Dec 2026,
 each laid on its own list and played the same way,
-give the slowest shard 7.8 minutes of tests where the list with 110 birds has 5.1:
+gave the slowest of nineteen shards 7.8 minutes of tests where the list with 110 birds had 5.1:
 half as much again on that machine.
-That shard holds short tests of `bird-side.spec.ts` and nothing else.
+That shard held short tests of `bird-side.spec.ts` and nothing else.
 Brought to the workflow's speed by the most its machines were measured to take (twice as long as the machine a test was measured on,
 by "How long a test may take" above,
 and 1.3 to 1.6 times as long over the tests of the maps and of the late credit,
 by the comments above those tests),
 it would take about 11 minutes of tests,
 where the slowest shard of the list with 110 birds would take about 9.
+The workflow's own run of the list with 193 birds was that most:
+on 8 Dec 2026 the three slowest of the nineteen jobs took 12 min 14 s,
+12 min 6 s and 11 min 22 s,
+each with about a minute's set-up in it,
+and the fastest 3 min 4 s.
 Cut plainly into the other numbers of shards named above,
 from six to twenty-four,
-the same times make the slowest shard of the list with 193 between 1.1 and 1.6 times as long as that of the list with 110,
-as the cuts fall.
-Four shards take 5.4 to 7.8 minutes on that machine and no other as much as 4:
+the same times made the slowest shard of the list with 193 between 1.1 and 1.6 times as long as that of the list with 110,
+as the cuts fell.
+Four of the nineteen shards took 5.4 to 7.8 minutes on that machine and no other as much as 4:
 the second,
 with tests of `bird-side.spec.ts` on the desktop and nothing else,
 the twelfth and the thirteenth,
@@ -2736,6 +2845,36 @@ with its tests on the phone and nothing else,
 and the eighth,
 with the desktop tests of `plate-large.spec.ts` and of `plates.spec.ts`.
 A shard that holds only this file's tests is slow by their number and not by a long test, so it gets shorter with more shards, as a shard of the plates' tests does not.
+With 392 birds the list is a third longer than with 193.
+One machine's times of a run of that list on 8 Dec 2026,
+laid on it and played the same way,
+made the slowest of nineteen shards 12.5 minutes of tests on that machine,
+and about 19 by the most the workflow's machines were measured to take.
+So the shards are thirty-eight since: by the same times the slowest of them took 8.9 minutes of tests on that machine and about 12 and a half by that most, with four more shards over 10 by it.
+The list of 9 Dec 2026 is about a tenth longer again, by the tests that other changes brought, and a test added anywhere moves every cut after it.
+In that list one of the thirty-eight shards holds every test of the maps on the phone and another every test of the maps on the desktop,
+where the cuts of the day before had dealt each screen's over two shards.
+One machine's times of a run of that list,
+played the same way,
+make the first of the two the slowest:
+12.8 minutes of tests on that machine and about 17 by that most,
+with three more shards over 10 by it.
+No run of the workflow has timed either list.
+Three of those four hold tests of `bird-side.spec.ts` and nothing else,
+the tests of the maps on the phone,
+the tests of the maps on the desktop and the tests of the late credit in a language on the phone:
+short tests that stand together in the list by the hundred.
+The fourth holds the desktop tests of `plate-large.spec.ts` and of the files beside it in the list.
+More shards make a shard of the first kind shorter only as the cuts fall:
+by the same times the slowest of forty-four takes about 13 and a half minutes by that most,
+of forty-eight 15,
+of fifty-two 11 and a half,
+of sixty 10 and a half and of seventy just under 10.
+Those tests standing apart in the list,
+a few among the tests a bird,
+would do more than more shards:
+by the same times the slowest of thirty-eight would then take about 13 minutes by that most,
+of forty-eight 11 and of sixty 9 and a half.
 The job's limit is for a stuck run and is set well above all of that; the comment above the job has the numbers and says when to add shards.
 `test/ci-browser-shards.test.mjs` holds the workflow to the numbers (the shards are 1 to their number with none left out,
 the deploy needs them all,

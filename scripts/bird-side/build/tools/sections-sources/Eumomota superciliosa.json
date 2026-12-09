@@ -1,0 +1,26 @@
+{
+ "bird": "Eumomota superciliosa",
+ "files": {
+  "sections/wikipedia/Turquoise-browed_motmot.html": {
+   "url": "https://en.wikipedia.org/wiki/Turquoise-browed_motmot",
+   "fetched": "2026-12-07T12:59:47Z",
+   "bytes": 265639,
+   "sha256": "10937954341d5cb33c3d96317a841ba8159eeec31ec93572e067655783ce8c34",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q922754.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q922754.json",
+   "fetched": "2026-12-05T05:37:05Z",
+   "bytes": 119958,
+   "sha256": "7c2ec01d383a4e8d5b0905728f505172b3566ba71a010cb68edd047f62f7ad4c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q922754.html": {
+   "url": "https://www.wikidata.org/wiki/Q922754",
+   "fetched": "2026-12-07T12:59:52Z",
+   "bytes": 431751,
+   "sha256": "88da43430d305c72c12059c4a83250f9a665860f3f069144aefb9f502c8755ba",
+   "licence": "CC0 1.0"
+  }
+ }
+}

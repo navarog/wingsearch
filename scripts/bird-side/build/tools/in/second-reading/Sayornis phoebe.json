@@ -1,0 +1,82 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Letters, the Greek word, ligatures (phœ, Phœbe, Gæa, onomatopœia), curly double quotation marks and punctuation agree; the names are set in capitals and small capitals (type style). The stress mark after 'phœ' is printed as a slanted prime-like stroke (′); the words give it as a straight apostrophe ('). The mark stands in the same place and was not counted as a difference. The Greek letters are small; the accent on the iota shows as an acute stroke.",
+   "words": "S. phœ'be. (Name in form Gr. φοίβη, Phoibe, Lat. Phœbe, a Titaness, daughter of Uranus and Gæa; also, a title or surname of Diana, as the Moon goddess; but as applied to this bird probably a mere onomatopœia, like “pewit” and “pewee.” Fig. 350.) Pewit Flycatcher. Water Pewee. Bridge Phœbe. Phœbe-bird."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "'secondaries' is divided at a line end and read as one word.",
+   "words": "Adult ♂ ♀: Dull olivaceous-brown; head much darker fuscous brown, almost blackish, usually in marked contrast with back; below, soiled whitish, or palest possible yellow, particularly on belly; sides, and breast nearly or quite across, shaded with grayish-brown; wings and tail dusky; outer tail-feather, inner secondaries, and usually wing-coverts, edged with whitish; a whitish ring round eye; bill and feet black."
+  },
+  "season-1": {
+   "same": true,
+   "words": "Varies greatly in shade; the foregoing is the average spring condition. As summer passes, plumage becomes much duller and darker brown, from wearing of the feathers; then, after moult, fall specimens are much brighter than in spring, the under parts being decidedly yellow, at least on the belly."
+  },
+  "young-1": {
+   "same": true,
+   "note": "'particularly' is divided at a line end and read as one word.",
+   "words": "Very young birds have some feathers skirted with rusty, particularly on edges of wing- and tail-feathers."
+  },
+  "sexes-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "dimensions",
+     "picture_has": "dimen- (end of the first line; the second line of the cut-out begins at ' of ♂.', 'sions' is cut off at the left edge)",
+     "class": "missing from the picture"
+    }
+   ],
+   "note": "The cut-out is trimmed at its left edge (its first line begins in the middle of a word, 'rly on edges'), so the continuation 'sions' of the divided word 'dimen-sions' does not show. All that is in the picture agrees: 'Sexes alike; ♀ averaging at the lesser dimen-' and 'of ♂.'",
+   "words": "Sexes alike; ♀ averaging at the lesser dimensions of ♂.",
+   "then": "kept: written by the builder's hand, after the place was looked at on the page's picture: the reader's cut-out lacks the first word of its second line. On the whole lines of the page (leaf 578) one line ends “Sexes alike; ♀ averaging at the lesser dimen-” and the next begins “sions of ♂.”: “dimensions” is whole in the print, and the first reading stands"
+  },
+  "len-1": {
+   "same": true,
+   "words": "length 6.75–7.25"
+  },
+  "ext-1": {
+   "same": true,
+   "note": "'extent' ends one line and '10.75–11.75' begins the next.",
+   "words": "extent 10.75–11.75"
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "The mark after 'winter' is a little blotted; it looks like a semicolon, as in the words.",
+   "words": "Eastern U. S. and British Provinces, N. to the Fur Countries, W. to the Dakotas, Nebraska, Kansas, Indian Territory and most of Texas, casually to Colorado and British Columbia; S. into Mexico in winter; Cuba; very abundant in open places, fields, along streams, and almost as domestic as the Barn Swallow, or House Wren."
+  },
+  "name1-1": {
+   "same": true,
+   "note": "The apostrophe in 'Wilson’s' and the double quotation marks are curly in print as in the words; 'September' is divided at a line end.",
+   "words": "One of the very earliest arrivals in spring (whence Wilson’s name of nunciola, “little messenger”), becoming generally distributed in the U. S. in March, and a late loiterer in fall through September or even October; winters abundantly in the Southern States, and breeds thence northward throughout its range."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "Letters, breves (pĕ, wĭt, phĕ, bĕ), the long dash and punctuation agree. The three stress marks (after 'wee', 'wĭt' and 'phĕ') are printed as slanted prime-like strokes (′); the words give them as straight apostrophes ('). They stand in the same places and were not counted as differences. 'phĕ′-' stands at a line end with 'bĕ,' on the next line, so the print cannot show whether that hyphen is the syllable hyphen or only the line division; the words have 'phĕ'-bĕ'.",
+   "words": "Its ordinary note is harsh and abrupt, unlike the drawling pe-a-wee' of Contopus virens — sounding like pĕ-wĭt' phĕ'-bĕ, whence the name."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'dripping' is divided at a line end and read as one word.",
+   "words": "The typical nest is affixed to the side of a vertical rock over water, often itself moist or dripping, and composed of mud, grass, and especially moss, making a pretty object, lined with hay or feathers."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "The bird now builds anywhere about houses, bridges, and other buildings; its attachment to particular spots is so strong that it will return year after year, and often persist"
+  },
+  "nest2-2": {
+   "same": true,
+   "words": "in nesting under the most discouraging circumstances."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "Eggs 3–8, usually 4–5–6, from 0.80 × 0.60 to 0.67 × 0.55, averaging 0.75 × 0.57; normally pure white, not seldom sparsely dotted with reddish-brown."
+  },
+  "eggs-1": {
+   "same": true,
+   "words": "Eggs 3–8, usually 4–5–6"
+  }
+ }
+}

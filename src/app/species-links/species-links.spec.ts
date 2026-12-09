@@ -9,6 +9,7 @@ import { BirdCardDetailComponent } from '../bird-card/bird-card-detail/bird-card
 import { IconizePipe } from '../iconize.pipe'
 import { SafePipe } from '../safe.pipe'
 import { RulingSourcePipe } from '../ruling-source.pipe'
+import { BIRD_SIDES } from '../bird-side/bird-side.service'
 import { BirdSightingsService } from '../bird-sightings/bird-sightings.service'
 import { CommunityArtService } from '../fan-art/community-art.service'
 import { PagePlates } from '../page-plate/page-plates.service'
@@ -129,6 +130,9 @@ describe('species links', () => {
           // Nor is the bird's historical plate, which the page shows where the site has one and then
           // asks for the plates' credits: these birds' pages are drawn here without one.
           { provide: PagePlates, useValue: { plateOf: () => of(null) } },
+          // Nor is the part about the bird itself, which some of the birds named here have, and more with
+          // every batch: a page of these specs has none, and asks for no bird's file.
+          { provide: BIRD_SIDES, useValue: {} },
         ],
         // The card art, Material and the icon registry are not what is under test here.
         schemas: [NO_ERRORS_SCHEMA],

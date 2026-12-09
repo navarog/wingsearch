@@ -1,0 +1,114 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Letters, figures and punctuation agree; the names are set in capitals and small capitals (type style). The stress mark after 'cardina' is printed as a slanted prime-like stroke (′); the words give it as a straight apostrophe ('). The mark stands in the same place and was not counted as a difference.",
+   "words": "C. cardina'lis. (Figs. 310, 311.) Cardinal Grosbeak. Cardinal Redbird. Crested Redbird. Virginia Redbird. Virginia Nightingale."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "Adult ♂: Rich red, usually vermilion, sometimes rosy; pure and intense on crest and under parts, darker on back, where obscured with ashy-gray, as it is also on upper surfaces of wings and tail; feathers of wings"
+  },
+  "size1-2": {
+   "same": true,
+   "words": "fuscous on inner webs. A jet-black mask on face, entirely surrounding bill, extending on throat. Bill coral-red; feet brown."
+  },
+  "len-1": {
+   "same": true,
+   "note": "Decimal points are on the line (full stops); the dash between 8.00 and 9.00 is of en-dash length.",
+   "words": "Length 8.00–9.00"
+  },
+  "ext-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "11.00–12.00 (en dash)",
+     "picture_has": "11.00-12.00 (a short, light dash, hyphen length)",
+     "class": "punctuation"
+    }
+   ],
+   "note": "Letters and figures agree. The dash between 11.00 and 12.00 is visibly shorter and lighter than the dashes in 8.00–9.00 and 3.50–4.00 on the same line and about the length of the hyphen in 'coral-red'; it looks like a hyphen, not an en dash. The mark is small and I could not tell for certain, so I did not decide in favour of the words.",
+   "words": "extent 11.00–12.00",
+   "then": "kept: written by the builder's hand, after the place was looked at on the page's picture: the line of the measures cut whole and enlarged to 250 %, and the figure alone to 500 %: the stroke between 11.00 and 12.00 is as long as the strokes of 8.00–9.00 and 3.50–4.00 on the same line and stands at their height; it is thinner, lightly inked; an en dash, as the book sets between two figures, and the first reading stands"
+  },
+  "hen-1": {
+   "same": true,
+   "note": "'somewhat' is divided at a line end (some-what) and read as one word.",
+   "words": "♀ rather less: Ashy-brown, paler and somewhat yellowish-brown below, with traces of red; reddening much as in ♂ on crest, wings, and tail."
+  },
+  "young-1": {
+   "same": true,
+   "words": "Young ♂: At first like ♀, but soon reddening; at an early age, bill dark."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Eastern U. S. southerly, seldom N. to the Connecticut Valley;"
+  },
+  "habitat1-2": {
+   "same": true,
+   "words": "lower Hudson Valley, and Great"
+  },
+  "habitat1-3": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "to the",
+     "picture_has": "to th + the left part of a round letter, cut by the right edge of the picture",
+     "class": "missing from the picture"
+    }
+   ],
+   "note": "All words agree up to 'to th'. The last letter of 'the' is cut by the right edge of the cut-out: only the left curve of a round letter shows (it fits e, but also c or o), so it cannot be read for certain.",
+   "words": "Lakes region, and only casually further N.; W. to the",
+   "then": "kept: written by the builder's hand, after the place was looked at on the page's picture: the reader's cut-out ends inside the last word. On the whole lines of the page (leaf 511, enlarged to 150 %) the line reads “Lakes region, and only casually further N.; W. to the Great Plains; resident in the Bermu-”: the word is “the”, whole, and the first reading stands"
+  },
+  "habitat1-4": {
+   "same": true,
+   "note": "The print ends the line with 'Bermu-' (word divided at the line end); the words stop at 'Bermu'.",
+   "words": "Great Plains; resident in the Bermu"
+  },
+  "habitat1-5": {
+   "same": true,
+   "words": "das; along the Mexican border shading into other varieties."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "A bird of striking appearance and brilliant vocal powers, resident and abundant from the Middle States southward; inhabits thickets, tangle, and undergrowth of all kinds, whence issue its rich rolling whistling notes, while the performer, brightly clad as he is, often eludes observation by his shyness, vigilance, and activity."
+  },
+  "nest1-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "0.70–0.80 (en dash)",
+     "picture_has": "0.70-0.80 (a short, light dash, hyphen length)",
+     "class": "punctuation"
+    }
+   ],
+   "note": "Letters, figures, the × signs and all other marks agree; 'marbling' is divided at a line end. The dash between 0.70 and 0.80 is visibly shorter and lighter than the dash in 1.00–1.10 just before it; it looks like a hyphen, not an en dash. Small mark, not certain; I did not decide in favour of the words.",
+   "words": "The nest, built loosely of bark-strips, twigs, leaves, and grasses, is placed in a bush, vine, or low thick tree; eggs 1.00–1.10 × 0.70–0.80, profusely marked with browns, from reddish to dark chocolate, with neutral tint in the shell, usually in fine dotting or marbling pattern.",
+   "then": "kept: written by the builder's hand, after the place was looked at on the page's picture: the egg's measures enlarged to 400 %: the stroke between 0.70 and 0.80 is as long as the one between 1.00 and 1.10 just before it and stands at its height; it is thinner, lightly inked; an en dash, and the first reading stands"
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "The cut-out is trimmed at its left edge (the line begins at 'pattern.'), but all the words given are in the picture.",
+   "words": "Two or three broods are reared in the South."
+  },
+  "cage-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "Grosbeak,",
+     "picture_has": "Gros- (end of the first line; the second line of the cut-out begins at 'the Cardinal', 'beak,' is cut off at the left edge)",
+     "class": "missing from the picture"
+    }
+   ],
+   "note": "The cut-out is trimmed at its left edge, so the continuation 'beak,' of the divided word 'Gros-beak,' does not show. All that is in the picture agrees: 'Like the Rose-breasted Gros-' and 'the Cardinal is a favorite cage-bird.'",
+   "words": "Like the Rose-breasted Grosbeak, the Cardinal is a favorite cage-bird.",
+   "then": "kept: written by the builder's hand, after the place was looked at on the page's picture: the reader's cut-out lacks the first word of its second line. On the whole lines of the page (leaf 512) one line ends “Like the Rose-breasted Gros-” and the next begins “beak, the Cardinal is a favorite cage-bird.”: “Grosbeak,” is whole in the print, and the first reading stands"
+  },
+  "name-1": {
+   "same": true,
+   "words": "(C. virginianus of all former eds. of the Key; but by the canons of the A. O. U., in the formulation of which I took part, I am obliged to use the miserable tautonymy of Cardinalis cardinalis, so offensive to literary good taste.)"
+  }
+ }
+}

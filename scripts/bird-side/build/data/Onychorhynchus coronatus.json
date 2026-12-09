@@ -1,0 +1,48 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Onychorhynchus coronatus",
+ "common": "Tropical Royal Flycatcher",
+ "card": {
+  "id": 695,
+  "common": "Tropical Royal Flycatcher",
+  "set": "americas",
+  "points": 3.0,
+  "wingspan_cm": 28,
+  "egg_limit": 3.0,
+  "nest": "wild",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "Males of this species have a spectacular crest, but it is rarely displayed outside of courtship.",
+  "power": "Give 1 [invertebrate] from your personal supply to another player to gain 2 [invertebrate] from the general supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Onychorhynchus coronatus.json",
+  "result": "a heading carries the species word under another genus: read the leaf",
+  "volumes_searched": 32,
+  "volumes_not_searched": 0,
+  "headings_found": 29,
+  "lines_to_read": 41,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, every leaf the look names. None is this bird’s: the headings that carry its species word are an eagle’s and a hawk-eagle’s (the British Museum’s Catalogue of Birds, vol. 1, leaves 239 and 286), two jays’ (vol. 3, leaves 129 and 336), the Myrtle Warbler’s (vol. 10, leaf 329), a sparrow’s (vol. 12, leaf 620), the Crowned Pigeon’s (vol. 21, leaf 644), a lapwing’s (vol. 24, leaf 194), manakins’ (Hellmayr’s Catalogue, item catalogueofbirds136hell, leaves 29 to 33 and 88) and a tyrant’s (“113. TÆNIOPTERA CORONATA (Vieill.)”, Sclater and Hudson 1888, vol. 1, leaf 157); the lines “Muscicapa coronata, Gm.” are older names of the Vermilion Flycatcher (the Catalogue, vol. 14, leaf 235). The royal flycatchers stand in the Catalogue, vol. 14, under the genus “62. MUSCIVORA.”, which gives Onychorhynchus as an older name of the genus (leaf 215): four entries of a catalogue (leaves 216 to 218), none under the word coronatus. Salvin and Godman’s Biologia Centrali-Americana, Aves, vol. 2 (item cu31924000110480), leaves 62 and 63 (printed pages 53 and 54), has “1. Muscivora mexicana.” with an account of the bird of Mexico and Central America (haunts by streams, the crest, a hanging nest, two eggs); whether that bird is the card’s was not settled from the leaves, and the text is held as a catalogue and is no volume of the build. The bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

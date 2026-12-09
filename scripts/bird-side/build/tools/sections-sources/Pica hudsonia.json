@@ -1,0 +1,26 @@
+{
+ "bird": "Pica hudsonia",
+ "files": {
+  "sections/wikipedia/Black-billed_magpie.html": {
+   "url": "https://en.wikipedia.org/wiki/Black-billed_magpie",
+   "fetched": "2026-12-07T12:46:02Z",
+   "bytes": 334914,
+   "sha256": "b32b6a4855ea33e5ee76aede8b3a2d9707a8c14b9c1323c3f6d83cfff96c869a",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q254057.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q254057.json",
+   "fetched": "2026-12-05T02:37:30Z",
+   "bytes": 113827,
+   "sha256": "88f5fc98193def13c71022eb4469c31721016162802e3a0cf9a02de1cfe081f9",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q254057.html": {
+   "url": "https://www.wikidata.org/wiki/Q254057",
+   "fetched": "2026-12-07T12:46:27Z",
+   "bytes": 424007,
+   "sha256": "700d7e291d2b25277b9fa2eaab3cda9f363f10d885944d9d2680fb32e783456b",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,557 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Microcarbo melanoleucos",
+ "common": "Little Pied Cormorant",
+ "card": {
+  "id": 307,
+  "common": "Little Pied Cormorant",
+  "set": "oceania",
+  "points": 4.0,
+  "wingspan_cm": 88,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia",
+   "Oceania"
+  ],
+  "fact_line": "This common diving bird is also called the little shag, or its Māori name, kawaupaka.",
+  "power": "Lay 1 [egg] on each of your birds with a [platform] nest, including this one.",
+  "color": "yellow",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-2",
+   "leaf": 505,
+   "page": "493",
+   "lines": [
+    [
+     505,
+     10
+    ],
+    [
+     505,
+     11
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 505,
+     "page": "493",
+     "text_layer": "Sp. 655. PHALACROCORAX MELANOLEUCUS. Litrte CorMorRAnt.",
+     "text": "Sp. 655. PHALACROCORAX MELANOLEUCUS. Little Cormorant.",
+     "differences": [
+      {
+       "text_layer": "Litrte CorMorRAnt.",
+       "scan": "Little Cormorant."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Phalacrocorax melanoleucus, “Little Cormorant”: the card's bird under its older name",
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n504/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 505,
+   "page": "493",
+   "lines": [
+    [
+     505,
+     23
+    ],
+    [
+     505,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 505,
+     "page": "493",
+     "text_layer": "Little Shag, Colonists of Swan River.",
+     "text": "Little Shag, Colonists of Swan River.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n504/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n504/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 505,
+   "page": "493",
+   "lines": [
+    [
+     505,
+     26
+    ],
+    [
+     505,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 505,
+     "page": "493",
+     "text_layer": "This Cormorant is dispersed over every part of Australia, wherever a locality suitable for its existence occurs, but is nowhere very abundant.",
+     "text": "This Cormorant is dispersed over every part of Australia, wherever a locality suitable for its existence occurs, but is nowhere very abundant.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n504/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n504/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 505,
+   "page": "493",
+   "lines": [
+    [
+     505,
+     28
+    ],
+    [
+     505,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 505,
+     "page": "493",
+     "text_layer": "It evinces a greater preference for deep armlets of the sea, inland rivers and lagoons, than for the rocky shores of the coast.",
+     "text": "It evinces a greater preference for deep armlets of the sea, inland rivers and lagoons, than for the rocky shores of the coast.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n504/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n504/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 505,
+   "page": "493",
+   "lines": [
+    [
+     505,
+     30
+    ],
+    [
+     506,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 505,
+     "page": "493",
+     "text_layer": "Both in Tasmania and New South Wales and also in South Australia, I observed it far inland, wherever there was sufficient water to afford it a supply of food, a solitary individual, or at most a single pair, being all that was to be seen in any one district; here it may be seen perched:",
+     "text": "Both in Tasmania and New South Wales and also in South Australia, I observed it far inland, wherever there was sufficient water to afford it a supply of food, a solitary individual, or at most a single pair, being all that was to be seen in any one district; here it may be seen perched",
+     "differences": [
+      {
+       "text_layer": "seen perched:",
+       "scan": "seen perched"
+      }
+     ]
+    },
+    {
+     "leaf": 506,
+     "page": "494",
+     "text_layer": "erect on its favourite snag of some fallen tree resting on the bed of the river, or on the leafless branch of a Fucalyptus bordering the stream.",
+     "text": "erect on its favourite snag of some fallen tree resting on the bed of the river, or on the leafless branch of a Eucalyptus bordering the stream.",
+     "differences": [
+      {
+       "text_layer": "Fucalyptus",
+       "scan": "Eucalyptus"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n504/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n504/mode/1up",
+    "https://archive.org/details/handbooktobirdso02gou/page/n505/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 506,
+   "page": "494",
+   "lines": [
+    [
+     506,
+     3
+    ],
+    [
+     506,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 506,
+     "page": "494",
+     "text_layer": "The shyness of its disposition renders it very difficult of approach, particularly if its natural timidity has been increased by the discharge of a gun in the immediate neighbourhood of its haunts.",
+     "text": "The shyness of its disposition renders it very difficult of approach, particularly if its natural timidity has been increased by the discharge of a gun in the immediate neighbourhood of its haunts.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n505/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n505/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 506,
+   "page": "494",
+   "lines": [
+    [
+     506,
+     6
+    ],
+    [
+     506,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 506,
+     "page": "494",
+     "text_layer": "Its food generally consists of fish, but I once observed several individuals, on a lagoon formed by the abundance of rain that had fallen a few days — before, busily employed in feeding upon the insects and their larvee, which the united agency of the warmth and moisture had brought into life; from the muddy state of the water, they had so soiled their silvery neck and breast as to be scarcely recognizable.",
+     "text": "Its food generally consists of fish, but I once observed several individuals, on a lagoon formed by the abundance of rain that had fallen a few days before, busily employed in feeding upon the insects and their larvæ, which the united agency of the warmth and moisture had brought into life; from the muddy state of the water, they had so soiled their silvery neck and breast as to be scarcely recognizable.",
+     "differences": [
+      {
+       "text_layer": "days — before",
+       "scan": "days before"
+      },
+      {
+       "text_layer": "larvee",
+       "scan": "larvæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n505/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n505/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 506,
+   "page": "494",
+   "lines": [
+    [
+     506,
+     14
+    ],
+    [
+     506,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 506,
+     "page": "494",
+     "text_layer": "At Port Essington this species is said to construct its nest and rear its young in the tea-trees (Me/aleuce) bordering the rivers near the coast, seven or eight pairs associating for the purpose in a single tree; at this time they are exceedingly pugnacious. ‘The eggs are stated to be six m number, but this requires confirmation.",
+     "text": "At Port Essington this species is said to construct its nest and rear its young in the tea-trees (Melaleucæ) bordering the rivers near the coast, seven or eight pairs associating for the purpose in a single tree; at this time they are exceedingly pugnacious. The eggs are stated to be six in number, but this requires confirmation.",
+     "differences": [
+      {
+       "text_layer": "(Me/aleuce)",
+       "scan": "(Melaleucæ)"
+      },
+      {
+       "text_layer": "‘The eggs",
+       "scan": "The eggs"
+      },
+      {
+       "text_layer": "six m number",
+       "scan": "six in number"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n505/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n505/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 506,
+   "page": "494",
+   "lines": [
+    [
+     506,
+     25
+    ],
+    [
+     506,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 506,
+     "page": "494",
+     "text_layer": "Crown of the head, a broad line down the back of the neck, back, rump, and flanks deep shining steel-bluish black; wingcoverts and scapularies greyish black, each feather margined with deep black; primaries and tail black; sides of the face, throat, and all the under surface pure white; irides greyish white; bill yellow, except the culmen, which is dark horncolour; orbits dull reddish brown; throat yellow; legs and feet black.",
+     "text": "Crown of the head, a broad line down the back of the neck, back, rump, and flanks deep shining steel-bluish black; wing-coverts and scapularies greyish black, each feather margined with deep black; primaries and tail black; sides of the face, throat, and all the under surface pure white; irides greyish white; bill yellow, except the culmen, which is dark horn-colour; orbits dull reddish brown; throat yellow; legs and feet black.",
+     "differences": [
+      {
+       "text_layer": "wingcoverts",
+       "scan": "wing-coverts"
+      },
+      {
+       "text_layer": "horncolour",
+       "scan": "horn-colour"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n505/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n505/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "sexes1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 506,
+   "page": "494",
+   "lines": [
+    [
+     506,
+     20
+    ],
+    [
+     506,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 506,
+     "page": "494",
+     "text_layer": "The sexes are precisely alike in colouring, and I suspect that the young assume the white plumage of the under surface from the period of their leaving the nest, as I have never met with a specimen in which that part was of any other colour.",
+     "text": "The sexes are precisely alike in colouring, and I suspect that the young assume the white plumage of the under surface from the period of their leaving the nest, as I have never met with a specimen in which that part was of any other colour.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n505/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n505/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "range2",
+     "habitat2",
+     "food1",
+     "habits1",
+     "food2",
+     "nest1",
+     "size1",
+     "sexes1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 505,
+   "parts": [
+    "Nat., tom. vill. p. 88. dimidiatus, Cuv."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 505,
+   "parts": [
+    [
+     "Go-go-go, Aborigines of",
+     "Western Australia."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 505,
+   "parts": [
+    [
+     "Phalacrocorax melanoleucus, Gould,",
+     "pl. ‘70."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 506,
+   "parts": [
+    [
+     "The sexes are",
+     "other colour."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "range2",
+  "habitat2",
+  "food1",
+  "habits1",
+  "food2",
+  "nest1",
+  "size1",
+  "sexes1"
+ ]
+}

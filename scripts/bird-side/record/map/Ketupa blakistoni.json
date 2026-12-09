@@ -1,0 +1,13 @@
+{
+ "bird": "Ketupa blakistoni",
+ "fills": [
+  {
+   "area": "su-JPK",
+   "kind": "lives",
+   "words": "Hokkaido",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

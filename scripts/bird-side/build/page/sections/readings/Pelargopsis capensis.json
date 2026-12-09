@@ -1,0 +1,1196 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A very large kingfisher with a very large, heavy bill. The bill is bright red, and so are the legs.",
+   "key_sha256": "7330c19582a37bea177cb5d4fe6ef3718357caf645484eef8d7660c2a6b3979a",
+   "note": "\"It is a […]\" carry every part of the line.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 35 cm",
+   "key_sha256": "849a19d3086411ef13b9976ef969cc86aa81dff8e90661e5b42e13ea37626784",
+   "note": "\"measuring 35 cm […]\": the number, the unit and the name match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "bill-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka measured grown males in inches. The bill alone comes to about a quarter of the whole bird’s length:",
+   "key_sha256": "394903f2455b8f4ee91972a33c30a644dd6d2f63408cac02079263d5fda6df66",
+   "note": "The 1880 Legge book on Ceylon gives \"bill to gape 3·6 to 3·75\" against \"Length 14·75 to 15·3 inches\". That is about 0.24–0.25, so \"about a quarter\" holds. The ranges imply more than one male was measured.",
+   "rests_on": [
+    "size9"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For all its size it is often hard to notice: it sits quietly on a perch while it looks for food.",
+   "key_sha256": "1ab12dc9e13d60dadc2ee64ced6ae37407011dc6fc5c586b7abe59331a92084d",
+   "note": "\"It perches quietly […]\": the line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Habits/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird has an olive-brown head, a green back, and blue wings and tail. Its neck and underparts are buff.",
+   "key_sha256": "b6aa5d155d9c2b59f03b1f132b51c12e137e30ce34e4f03293c38d9ded5cc7bf",
+   "note": "\"green back, blue […]\" and \"Its underparts and […]\" match the line.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female have similar colours.",
+   "key_sha256": "1c3b989ef6c6d99b8ac626abc9136540a713e5c813c5127c62986cc187236996",
+   "note": "\"The sexes are […].\"",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "races",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Thirteen races are told apart, mostly by small differences of plumage. One race stands out, that of the Philippines’ Sulu Archipelago: it is white on its head, its neck and its underparts.",
+   "key_sha256": "fa9396d8a4125488efc39ec1007bca542d87f6d0298391782d8592881b65b48d",
+   "note": "\"13 races or […]\" carries the line, with \"mostly\" kept.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka gives these measures of a grown male:",
+   "key_sha256": "ff1210203a82c75babb47196e38b8313411aa7f5d164612365ba6ed2282cf370",
+   "note": "The 1880 Legge book on the birds of Ceylon gives \"Adult male. Length 14·75 to 15·3 inches; wing...\", which are the measures the line introduces.",
+   "rests_on": [
+    "size9"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "size-book-f",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "And these of a female, whose wing and tail run a little longer:",
+   "key_sha256": "1fa368882cb029ef1a322fff69e442e8984fca4da257c1b402472a9ad6b138af",
+   "note": "The female's \"wing 6·0 to 6·3; tail 4·0 to 4·4\" is a little longer than the male's \"wing 5·75 to 5·9; tail 3·75 to 4·0\".",
+   "rests_on": [
+    "size10",
+    "size9"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It lives in many kinds of well-wooded country close to lakes, rivers or coasts. Mostly it is found at streams and ponds of the lowlands, where trees give cover.",
+   "key_sha256": "040f8f8f6129e7a310223742cb3b5678897920ae49c7922fb6af4f4853f309bb",
+   "note": "The first sentence is fine. The second ground begins \"This is found mostly...\", and it is unclear whether \"This\" means the species or something else, such as a subspecies, so the line may give it to the whole bird wrongly.",
+   "rests_on": [
+    "wp:Habits/p1/s1",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1880 book on the birds of Sri Lanka found it on the island more or less on all the rivers and wild streams, and also at the brackish lagoons and backwaters round the eastern and northern coasts, at large lakes near the sea, and in large paddy fields ringed by jungle.",
+   "key_sha256": "61113cf7616efecf70b19dd16b85f2226f132998f7f997f4bd0c11446ccc3ac4",
+   "note": "The book places the 'large sea-board lakes' and the 'large jungle-begirt paddy-fields' in the Western Province ('in the latter district'). The line drops that limit, so the paddy fields read as island-wide; the rest matches 'more or less on all the rivers and wild streams throughout the island' and 'brackish lagoons and backwaters round the eastern and northern coasts'.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts fish, and also young birds, rodents, crabs and frogs. It has been recorded eating fruits, too.",
+   "key_sha256": "242a3c69692736f71c46e2ad1e089b82eafa829fd0d9ec454aa419d3a96a11bf",
+   "note": "'hunts fish, frogs […]' and 'were also recorded […]' carry the line.",
+   "rests_on": [
+    "wp:Habits/p1/s4",
+    "wp:Habits/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1880 book on the birds of Sri Lanka found, as far as his own experience went, that it feeds entirely on fish and frogs. Another observer he names found it feeding on crabs and small molluscs as well as on fish.",
+   "key_sha256": "bc99b8daa196d29dc9e690bd5b8a8ad34fc04acb42269dcbd2ae74cec7e44a32",
+   "note": "'as far as my experience goes, feeds entirely on fish and frogs' and 'Layard found this bird feeding on crabs and small Mollusca, as well as on fish' match; the 1880 Ceylon book is named rightly.",
+   "rests_on": [
+    "food2",
+    "food6"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1880 book calls it solitary and rather sluggish. It takes up a post on a branch of a forest tree that hangs over water, or in the mangroves along a brackish lagoon, and at long intervals plunges headlong down on its prey, splashing up the water.",
+   "key_sha256": "d7d04a93e116ff5d13c3f451159169c985996ea3c36d8bd30c5b3e0d6583fd9b",
+   "note": "'solitary in habit and rather sluggish', 'branches of forest-trees overhanging water, or in the mangroves lining brackish lagoons', 'at long intervals plunges headlong down on its prey, splashing up the water' match.",
+   "rests_on": [
+    "food3"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 2–5 eggs",
+   "key_sha256": "7eac79562bb830a6028b1abf52c48aefdca18a7c0ab048f717618ad0e1a0ad41",
+   "note": "'A clutch of […] ... eggs is typical' carries 'usually 2–5 eggs'.",
+   "rests_on": [
+    "wp:Habits/p3/s4"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a hole that the grown birds dig: in the bank of a river, in a rotting tree, or in a termite nest up in a tree. Both birds of a pair share the digging.",
+   "key_sha256": "0c32dac2b672c424e344cd0327c030db076a342c0959bb8b78287e9a1ca1e7b3",
+   "note": "'Adults dig their […]' and 'Both members of […]' match.",
+   "rests_on": [
+    "wp:Habits/p3/s1",
+    "wp:Habits/p3/s2"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They start by flying at the soil and striking it loose. Once there is a place to perch, they cling on and peck the hole out.",
+   "key_sha256": "2176c1031ad3188af6fcb3d489839849e97dde9b41028b7e01126c9e90e3b204",
+   "note": "'initially strike the […]' matches.",
+   "rests_on": [
+    "wp:Habits/p3/s3"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "nest-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka says it breeds in secluded spots, digging a deep hole in the side of a river bank beneath shady trees, and that on the island it nests in the first three or four months of the year. One nest there lay 7 feet in from the entrance of its hole.",
+   "key_sha256": "123571d96f9cb310bc85bab1938ba4fb8deb533dfe52083986fe8daf123baf58",
+   "note": "'excavating a deep hole in the side of a river-bank ... beneath shady trees' (the bund of a tank is left out), 'nesting-time in Ceylon is during the first three or four months' and the Jaffna nest 'situated 7 feet from the entrance to the hole' match.",
+   "rests_on": [
+    "nest1",
+    "nest2",
+    "size8"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "nest-book-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book tells of a nest with five young ones, found in May on streams that run out of the Himalayas. Deserted holes near it looked as if each had served for breeding in an earlier year.",
+   "key_sha256": "4688dfdf1957ce13c3312034a8df13fc9d0c1c236f7b5656d571f430671d01c2",
+   "note": "'Mr. Thompson found it breeding in May on the streams debouching from the Himalayas, and speaks of a nest containing five young ones, near which there were some deserted habitations ... served its turn as a breeding-place in former years' carries the line, reported in the same 1880 book.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are round and white. In length an egg is roughly 34 to 39 mm; across, it is roughly 29 to 32 mm. The 1880 book describes two eggs from one nest in Sri Lanka:",
+   "key_sha256": "4302a52cbbdb808b49aa701496db5ae56c1b4d58e068e391b72af780cf8ee884",
+   "note": "'round white eggs' and 'about 34 to […]' match with the hedge kept; the Creasey nest with 'two eggs' in the Jaffna district, Ceylon, is rightly given to the 1880 book.",
+   "rests_on": [
+    "wp:Habits/p3/s4",
+    "wp:Habits/p3/s5",
+    "size8"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The call comes again about every 5 seconds. This noisy kingfisher cackles as well.",
+   "key_sha256": "f9cb5a785256a008ec0232be10f00fb4011a48f928a05296d3d36315b1522974",
+   "note": "The grounds say the call is \"repeated about every […]\" and that this \"noisy kingfisher\" also gives \"cackling ke-ke-ke\". The line keeps the hedge \"about\".",
+   "rests_on": [
+    "wp:Habits/p4/s1"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "voice-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka tells of loud, discordant cries, and of a far-sounding laugh, very early in the morning, that wakes the traveller who has stopped for the night beside a forest-lined river.",
+   "key_sha256": "5b42f0c6e6d6f477cfde69e37785efc768ae006ae88d30fcefea3aff79ff22d2",
+   "note": "Legge 1880 (Birds of Ceylon) has \"loud discordant cries\" and \"very early astir in the morning, awakening with its far-sounding laugh the traveller who has halted for the night on the borders of the forest-lined river\". The line follows this closely.",
+   "rests_on": [
+    "voice1",
+    "habitat6"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "flight",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In flight it looks laboured and flaps a lot, yet it holds a direct course.",
+   "key_sha256": "849072cd1bd46f377098e166e8ab63ab2b5be6660f37d5337bfa469bc2e42ee1",
+   "note": "The source says the flight is \"laboured and […]\". \"Flaps a lot\" can be read as more than \"flapping\" carries.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "flight-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The 1880 book has it move on to another likely spot with a straight and powerful flight.",
+   "key_sha256": "ad1828e0b53b10fee3088ec05f4ee3ad7978f5c850b1a5b6fdc1f39f04c38b85",
+   "note": "The book says it \"generally moves on\", and only \"every now and then\". The line drops \"generally\" and so reads as a fixed habit; \"straight and powerful flight\" is otherwise fine.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "move",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It stays put all through its range, or largely so: it is able to spread to new places, and when the weather is dry it may go looking for water.",
+   "key_sha256": "9a6078cc117f3f3eab32c2f0de8fb0dd8e61237e550c5cd7512f089635d79b1f",
+   "note": "The grounds give \"sendentary throughout its range\" and \"largely sedentary but […]\". The line keeps both \"largely\" and \"may\".",
+   "rests_on": [
+    "wp:lead/p1/s6",
+    "wp:Habits/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "India is filled whole, though the book says the bird was met only rarely in the north-west. Sindh and the Sambhur Lake, where it does not appear to be found, and the lower Himalayas, a limit of its range, are not drawn. Burma is not filled for the book, which puts a paler race there; it is filled as a part of Southeast Asia, for a sentence of Wikipedia’s.",
+   "key_sha256": "535ad5bb7c090c485e271a4bbba88e1a8388e6048bb11c5b31e4ad50707a7324",
+   "note": "The line matches the legend and the map grounds. India is filled for \"found over all India\", with \"met but rarely in the north-west\" noted. Sindh, the Sambhur Lake and the lower Himalayas are listed as not drawn, and Burma (\"replaced by the paler race\") is filled only as South-Eastern Asia for Wikipedia's \"Southeast Asia\".",
+   "rests_on": [
+    "habitat4",
+    "range1",
+    "habitat5",
+    "range2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in Southeast Asia and the tropical Indian subcontinent: India is one end of its range, Indonesia the other.",
+   "key_sha256": "cf35bece8b0852e8d6f8be1cca7d2070b93121bbf9a770ba43b22387078222ad",
+   "note": "The sentence says the bird is \"distributed in the […]\". Leaving out \"widely but sparsely\" is an omission, not a fault.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "rng-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book, after an earlier writer, has it over all India, from the extreme south to Bengal. It adds that the bird extends to the lower Himalayas, and that in Sindh it does not appear to be found.",
+   "key_sha256": "ef044a4f214e10f719458939332e1b1a5935ab6bfd75cf057c54ca61e28d23fa",
+   "note": "The book gives \"Jerdon remarks ... found over all India, from the extreme south to Bengal\", \"it extends to the lower Himalayas\" and \"in Sindh it does not appear to be found\". The line keeps the hedge \"does not appear\".",
+   "rests_on": [
+    "habitat4",
+    "range2",
+    "habitat5"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "rng-book-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Burma, the same book says, a paler race takes its place.",
+   "key_sha256": "79db15044fef125ec406b14036e695e640f155846f85693f91d7f877aba0adbb",
+   "note": "The book says \"In Burmah it is replaced by the paler race P. burmanica\".",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article has it widespread, but sparse. An 1880 book found it common in Bengal and not uncommon about Calcutta, but rarely met in the north-west.",
+   "key_sha256": "97d1ff8e28de0cbb2aa7ac545df8f0a27a99148d42a9270acc0bfcd0010819ef",
+   "note": "Wikipedia says \"widely but sparsely distributed\". Legge 1880 says \"common in Bengal\", \"not uncommon about Calcutta\" and \"met but rarely in the north-west\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Linnaeus named it capensis, for South Africa’s Cape of Good Hope. Yet in Africa the bird is not found at all.",
+   "key_sha256": "cefcf68b2b35389910979699ca2e8f49134f0c7d1f8a8b9be7daaa2b20d84972",
+   "note": "The grounds say \"specific epithet capensis […]\" and place that Cape in South Africa (Brisson sentence). They also say \"The species does […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s7",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Brisson, on whose account Linnaeus based his description, believed that the specimen he had was from that Cape. Today the specimen’s real origin is known: West Bengal in India, near Chandannagar.",
+   "key_sha256": "74b75fd34ea2710bcf81a1788e77087ac15c49b03e399813b19fbca3effac103",
+   "note": "The grounds say \"Linnaeus based his […] ... Brisson's\" account and that Brisson \"believed his […]\". They also say \"now known to […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This kingfisher keeps a territory, and it will chase away eagles! Other large predators get the same treatment.",
+   "key_sha256": "dff5c6edd410653f8fa2c377fc3815d25872428728ea7aebd61129ba6c920aba",
+   "note": "The ground says \"It is territorial […].\" The line restates this.",
+   "rests_on": [
+    "wp:Habits/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1880 book saw it, when gun-shots disturbed it, take long flights across wide paddy fields and then, once it had reached a safe place, shout loudly for a quarter of an hour.",
+   "key_sha256": "457e1c90466fa499d2972863f88082f160898c9d7cadf1ce3c63d304f3772a1e",
+   "note": "Legge, A History of the Birds of Ceylon, 1880, p. 297: \"when disturbed by gun-shots, take long flights across extensive paddy-fields ... shout vociferously for a quarter of an hour\". The source kind and year are right.",
+   "rests_on": [
+    "habitat7"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a naturalist from Sweden, was first to describe it formally, in 1766. The name he coined was Alcedo capensis.",
+   "key_sha256": "4bafed6335113e0a6c1914852c7321856a6141c8ae72584681c046f7e7e6c1ee",
+   "note": "The grounds say \"by the Swedish […]\" and \"He coined the […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus today is Pelargopsis; Constantin Gloger, a German zoologist, introduced it in 1841.",
+   "key_sha256": "efacafd4c91084e4beb6c3d3c1801587120ddb78d43ab2b5d971c836f4312d64",
+   "note": "The ground says \"The current genus […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s8"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka heads its account “Pelargopsis gurial”, “The Indian Stork-billed Kingfisher”. India’s birds were once placed in a subspecies called gurial; today that race is treated as one with the race capensis.",
+   "key_sha256": "ad08128ea4d767f9720efe134b3b8b30021c72810e3490c018380e6febad7cf9",
+   "note": "Legge 1880, a book on Ceylon (Sri Lanka), heads its account \"PELARGOPSIS GURIAL. (THE INDIAN STORK-BILLED KINGFISHER.)\". The article says \"the birds in […]\".",
+   "rests_on": [
+    "H:s",
+    "wp:Taxonomy/p3/s2"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the bird’s other names that book lists the Gurial Kingfisher, the Cape Kingfisher and the Brown-headed Kingfisher.",
+   "key_sha256": "bd9bfaeea72a793ba0d0dccb5b5af9b5d9d6d3a04711cf7a309ad075c781c4cd",
+   "note": "The book lists \"The Gurial Kingfisher, Latham ... The Cape Kingfisher, Kelaart; Brown-headed Kingfisher, Jerdon\" among other names.",
+   "rests_on": [
+    "name9"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book gives two Sinhalese names: Maha pelihuduwa, which it translates as “Great Kingfisher”, and Waturanuwa.",
+   "key_sha256": "5a7ce6fd891adb7269532fb7d2bb9fcf616cbfbff1b9b95121bc542d980ffba5",
+   "note": "The book gives \"Maha pelihuduwa, lit. 'Great Kingfisher,' also Waturanuwa, Sinhalese.\"",
+   "rests_on": [
+    "name10"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Stork-billed kingfisher”, the revision of 23 November 2026: no sentence gives one. Wikidata, item Q862819, revision 2569280313: no wingspan. Legge, 1880, vol. 1, pp. 295–297: the only measures of a wing are “wing 5·75 to 5·9” for the male and “wing 6·0 to 6·3” for the female; no spread of the wings is given.",
+   "key_sha256": "01b03c2e03d54b1b9ffc446d1f67b901e3dc168cd77d050e71b2f1513b5c95ee",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan, and the Wikidata statements hold no P2050. Legge gives only \"wing 5·75 to 5·9\" for the male and \"wing 6·0 to 6·3\" for the female, as the line says."
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Stork-billed kingfisher”, the revision of 23 November 2026: no sentence gives one. Wikidata, item Q862819, revision 2569280313: no mass. Legge, 1880, vol. 1, pp. 295–297, the passages kept: none.",
+   "key_sha256": "5d48fe779158ec684f7992743a4ef05c79ef5158eb0ee853c4cf3991f14a4303",
+   "note": "No sentence, list, table or box line of the article gives a weight; the only measurements are length (35 cm) and egg size. Wikidata has no P2067 mass statement, and the book passages give lengths and wing figures but no weight."
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Stork-billed kingfisher”, the revision of 23 November 2026: no sentence speaks of either. Wikidata, item Q862819, revision 2569280313: the status alone. Legge, 1880, vol. 1, pp. 295–297, the passages kept: nothing on either.",
+   "key_sha256": "f840b66a3119f14a07e5f1ccb80ccc953de21d78483fce4f789f9025d86d4418",
+   "note": "The article speaks of no threat and no rise or fall in numbers: \"widely but sparsely distributed\" is a range, not a trend, and the box gives only \"Least Concern (IUCN 3.1)\". Wikidata holds only the P141 status, and the book passages say nothing on either."
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A rat stands for “rodents”. “Frogs” and “crabs” are an 1880 book’s words; “rodents” is Wikipedia’s word.",
+   "key_sha256": "025d24434924b47203632ca49c77237218d70edd7f3182b89e137e8472951cbc",
+   "note": "The book has \"feeds entirely on fish and frogs\" and \"feeding on crabs and small Mollusca\", and Wikipedia has \"hunts fish, frogs […]\". The rat picture is judged a stand-in for rodents.",
+   "rests_on": [
+    "food2",
+    "food6",
+    "wp:Habits/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “At the Sambhur Lake and in Sindh it does not appear to be found”, and the map does not draw it: the book says the bird does not appear to be found at either place.",
+   "key_sha256": "5850ed0c40654f7182cbc56eea41c94ab8943c6def3dd5208e73d25c7d172ae7",
+   "note": "This matches \"At the Sambhur Lake and in Sindh it does not appear to be found.\"",
+   "rests_on": [
+    "habitat5"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “it extends to the lower Himalayas”, and the map does not draw it: a limit of its range (“extends to”), and a range of mountains.",
+   "key_sha256": "494bfbe635caba87714d46d4a8e77f6187e4f8e2636ea7be70ce849a0ea09bcb",
+   "note": "\"it extends to the lower Himalayas\" is a limit of the range, and it names a range of mountains.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In Burmah it is replaced by the paler race P. burmanica”, and the map does not draw it: the book says a paler race takes the bird’s place there, so nothing is filled for these words.",
+   "key_sha256": "4fbaf8071fb43ac73f003bafce2910b3f241dfbd9d33be732109bcf6a2c3962e",
+   "note": "This matches \"In Burmah it is replaced by the paler race P. burmanica\": the book places a paler race there, not this bird.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sri Lanka and India are filled from a book of 1880; Southeast Asia, marked “Wikipedia”, is filled as a whole region for a sentence of the article. The Indian subcontinent, named in the first line below, is not filled as a region: of its lands the map fills only the two that the book names, so it shows less than that line says. Burma, where the book puts a paler race, is not filled for the book; it lies in Southeast Asia and is filled with it. Not drawn: Sindh, where the book says the bird does not appear to be found; the Himalayas, a range of mountains; South Africa, named under Fun facts only for the bird’s scientific name.",
+   "key_sha256": "cd598c177a4fe58dcaf55e6ebf97065876c1377037016c628dd2bdc33aab4e6c",
+   "note": "The map lists Lives: Sri Lanka, India, South-Eastern Asia, from \"habitat in Ceylon\", \"found over all India\" and the lead's \"Southeast Asia\". The notes on Burma, Sindh (\"does not appear to be found\"), the Himalayas and South Africa (named only for the epithet, with \"does not occur […]\") all agree with the grounds.",
+   "rests_on": [
+    "habitat4",
+    "habitat4",
+    "wp:lead/p1/s1",
+    "habitat5",
+    "range2",
+    "range3",
+    "wp:lead/p1/s1",
+    "habitat4",
+    "range2",
+    "habitat5",
+    "range3",
+    "wp:Description/p1/s7",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s7",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “regulate its habitat in Ceylon”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "085075127dbab55e9128926979b31453ca80775cbc0582889c0d4b735281b3c0",
+   "note": "Ceylon is an older name of Sri Lanka, and \"the same conditions which regulate its habitat in Ceylon\" says the bird lives there.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “found over all India”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a38ad06c0e266dbc9fb23479cc3e5f8c5939936b2bff9bfa0a179783742dbd97",
+   "note": "\"it is found over all India, from the extreme south to Bengal\" says the bird is found in India. The book gives this after Jerdon, and it may mean the larger India of 1880, which holds the modern area.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South-Eastern Asia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Southeast Asia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "852079351f6317b5b24a82dfda324b3db4765c0d0f5dcd3a573f7ceebb2c195c",
+   "note": "\"widely but sparsely […]\" names the region as the bird's range. \"Sparsely\" speaks of density, not a hedge on presence.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The big red bill",
+   "key_sha256": "4aa2259a3d25816cdb07f53c4fd5f14d99577e0b19bef3ae7ca994bfe375d699",
+   "note": "The grounds say \"The very large […]\" and the bird has \"a heavy bill\", so the title \"The big red bill\" claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s1",
+    "size9",
+    "size9",
+    "wp:Habits/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "5ed111607e382bcd5a5bb96ca27deaf021b80319ce38fa28930a5d5de3ef0415",
+   "note": "What stands under it gives the length (35 cm, and the 1880 book's measures) and the plumage (\"green back, blue […]\"), which fits \"Size and look\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:Description/p1/s7",
+    "size9",
+    "size9",
+    "size10",
+    "size9",
+    "size10"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", and the page shows \"cavity\" under these words.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call, in Wikipedia’s words",
+   "key_sha256": "bf729e9658f5bf1178ad725eb493d2ade9b795a57b2b09096a150bdf5cc2c266",
+   "note": "The quoted words \"a low and […]\" stand verbatim in Wikipedia's sentence on \"The call of […]\".",
+   "rests_on": [
+    "wp:Habits/p4/s1"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "ddae3382191597a472cae79c498afcf28537aea07bc3310d28018b9514f1b61c",
+   "note": "Under it stand the calls (\"peer-por-por\", \"loud discordant cries\"), the flight (\"laboured and flapping […]\") and the movements (\"largely sedentary\"), all behaviour or voice.",
+   "rests_on": [
+    "wp:Habits/p4/s1",
+    "wp:Habits/p4/s1",
+    "voice1",
+    "habitat6",
+    "wp:Description/p1/s5",
+    "voice1",
+    "wp:lead/p1/s6",
+    "wp:Habits/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It lives in many kinds of well-wooded country close to lakes, rivers or coasts. This kingfisher is found mostly at streams and ponds of the lowlands, where trees give cover; wherever it lives, it stays all year.",
+   "key_sha256": "af667a7f3b62d67f4b8e6e6c222fa97694f74f53674d10cba5ede5a29f86e8e3",
+   "note": "The line follows 'variety of well […]' and 'found mostly in […]'. 'Sendentary throughout its range' carries 'wherever it lives, it stays all year'.",
+   "rests_on": [
+    "wp:Habits/p1/s1",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka found it on the island more or less on all the rivers and wild streams, and also at the brackish lagoons and backwaters round the eastern and northern coasts. In the Western Province it found the bird at the large lakes near the sea, in large paddy fields ringed by jungle, and on four rivers that it names.",
+   "key_sha256": "a55ee972adfd25b4431b1bb96b71cdc058890371ad0c712ab28bdf69599b260a",
+   "note": "The line matches Legge 1880: 'more or less on all the rivers and wild streams throughout the island', 'brackish lagoons and backwaters round the eastern and northern coasts' and 'large sea-board lakes of the Western Province'. It also matches 'in the latter district … jungle-begirt paddy-fields, and on the Gindurah, Kaluganga, Kelaniganga, and Maha-oya rivers'.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "flight",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "When it flies, the flight is flapping and laboured, yet direct.",
+   "key_sha256": "b076fe55eed328e1c1677d1efb37447929df45ae3edef2b857a5b76a5c06c6cb",
+   "note": "The line matches 'laboured and flapping […]'.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "flight-b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "After its cries, the 1880 book says, it generally moves on to some other likely spot with a straight and powerful flight.",
+   "key_sha256": "a6f4cc49a9ce1f3364c9c5ee464b89d9c8e4a0468a9816a939efe95c01b2fab1",
+   "note": "The line matches 'gives out its loud discordant cries, and generally moves on to some other likely spot with a straight-on-end and powerful flight'. 'Generally' is kept, and 'straight' is a plainer word for 'straight-on-end'.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "move",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Though it largely stays put, it is able to spread to new places, and when the weather is dry it may go looking for water.",
+   "key_sha256": "e703532cf8bf10aceae5d8a4a702ffabd9cd51430e0114ebecf3124f44748430",
+   "note": "The line matches 'largely sedentary but […]'. The hedges 'largely' and 'may' are kept.",
+   "rests_on": [
+    "wp:Habits/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "e43ac41ed7d001fa7dddc2dcbb5010101d81dd99d53a219b1bb35d8beb21be97",
+   "note": "The lines under the title speak of calls and cries (voice) and of flight and movement (behaviour). The title claims nothing more than they say.",
+   "rests_on": [
+    "wp:Habits/p4/s1",
+    "wp:Habits/p4/s1",
+    "voice1",
+    "habitat6",
+    "wp:Description/p1/s5",
+    "voice1",
+    "wp:Habits/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "voice-book",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka says that every now and then it gives out loud, discordant cries and generally moves on to some other likely spot, with a straight and powerful flight. Very early in the morning, the book adds, its far-sounding laugh wakes the traveller who has stopped for the night beside a forest-lined river.",
+   "key_sha256": "bf91ee3a2569dd212c3150e593e8e845bd95363632c3ea3ca321f3d6aff9dee0",
+   "note": "The line follows Legge's 1880 book on the birds of Ceylon (p. 297): \"loud discordant cries\", \"moves on to some other likely spot with a straight-on-end and powerful flight\", and \"very early astir… awakening with its far-sounding laugh the traveller who has halted for the night on the borders of the forest-lined river\".",
+   "rests_on": [
+    "voice1",
+    "habitat6"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "India is filled whole, though the book says the bird was met only rarely in the north-west. Sindh and the Sambhur Lake, where it does not appear to be found, and the lower Himalayas, a limit of its range, are not drawn. Burma, where the book puts a paler race in the bird’s place, is not filled.",
+   "key_sha256": "d031bafaf82900f8671b41a6a74b260ad34556cae49f57e005ec24f43988eb59",
+   "note": "The book carries each part: \"met but rarely in the north-west\", \"At the Sambhur Lake and in Sindh it does not appear to be found\", \"it extends to the lower Himalayas\" and \"In Burmah it is replaced by the paler race\". The line matches the map's \"Named in the book, not drawn\" list and its four fills.",
+   "rests_on": [
+    "habitat4",
+    "range1",
+    "habitat5",
+    "range2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “In Burmah it is replaced by the paler race P. burmanica”, and the map does not draw it: the book says a paler race takes the bird’s place there.",
+   "key_sha256": "55504e341cc53b7d861b93245ebdb6dda8e7c6e2562d585026b05dc0127c97a2",
+   "note": "The book's \"In Burmah it is replaced by the paler race P. burmanica\" carries the line, and the map lists that phrase as not drawn.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Sri Lanka and India are filled from a book of 1880; Indonesia and the Philippines, marked “Wikipedia”, for sentences of the article: Indonesia whole, as the far end of the range, and the Philippines whole, though the sentence names only the Sulu Archipelago. Southeast Asia and the Indian subcontinent, named as regions in the first line below, are not filled as regions: of their lands the map fills only these four, so it shows less than that line says. Burma, where the book puts a paler race in the bird’s place, is not filled. Not drawn: Sindh, where the book says the bird does not appear to be found; the Himalayas, a range of mountains; South Africa, named under Fun facts only for the bird’s scientific name.",
+   "key_sha256": "e5d1663a8cfa745c7433689edff09551353fd1e37ea46cb787e14677b2033b53",
+   "note": "Each claim has its ground: the 1880 book for Sri Lanka and India, \"from India to Indonesia\" for Indonesia, and \"Sulu Archipelago in […]\" for the Philippines. The Sindh, lower Himalayas and Burma words are in the not-drawn list, and the capensis/Cape of Good Hope sentences show South Africa is named only for the name.",
+   "rests_on": [
+    "habitat4",
+    "habitat4",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s7",
+    "habitat5",
+    "range2",
+    "range3",
+    "wp:lead/p1/s1",
+    "habitat4",
+    "range2",
+    "habitat5",
+    "range3",
+    "wp:Description/p1/s7",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s7",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the area “Indonesia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Indonesia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "a9f62bf500f5eaaff667ce0976309070c85604b3a8ce94a2245d04de0bd24ff5",
+   "note": "\"Distributed in… Southeast Asia, from […]\" names Indonesia as the far end of the range the bird lives in.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "On the map the area “Philippines” is filled and listed under “Lives”, for these words of Wikipedia’s: “Philippines”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "4272ef7bc5b309ad33dcab221930f0214785b45c4164c831971524fd49ca593a",
+   "note": "The sentence speaks of the plumage of one race, \"P. c. gigantea […]\". It names only the Sulu Archipelago and the Philippines largely in passing, so it is unclear that it carries a fill of the whole Philippines.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "5722ec06966273e432e54d2675ae030d7598436fa654baf028185cd00bc37c38",
+   "note": "Under the title stand the calls (\"peer-por-por\", cackling), the book's cries and laugh, the flight (\"laboured and flapping […]\") and movements (\"largely sedentary but […]\"). All of these are behaviour or voice.",
+   "rests_on": [
+    "wp:Habits/p4/s1",
+    "wp:Habits/p4/s1",
+    "voice1",
+    "habitat6",
+    "wp:Description/p1/s5",
+    "wp:Habits/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "India is filled whole, though the book says the bird was met only rarely in the north-west. Sindh and the Sambhur Lake, where it does not appear to be found, and the lower Himalayas, a limit of its range, are not drawn. Burma, where the book puts a paler race in the bird’s place, is not filled.",
+   "key_sha256": "ed72381d313fc96d1efaac23cc2a2c3b44371d99c96ebb8bace3a676bd3aadcd",
+   "note": "The grounds carry each part. India is filled for \"found over all India\", and the line itself keeps \"met but rarely in the north-west\". \"does not appear to be found\" at Sambhur Lake and in Sindh, and \"extends to the lower Himalayas\", stand in the map's not-drawn list, and Burma, where \"it is replaced by the paler race P. burmanica\", is unfilled.",
+   "rests_on": [
+    "habitat4",
+    "range1",
+    "habitat5",
+    "range2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "Sri Lanka and India are filled from a book of 1880; Indonesia, marked “Wikipedia”, for a sentence of the article that names it as the far end of the range, and it is filled whole. Southeast Asia and the Indian subcontinent, named as regions in the first line below, are not filled as regions: of their lands the map fills only these three, so it shows less than that line says. The Philippines are not filled: a sentence names only their Sulu Archipelago, for one race. Burma, where the book puts a paler race in the bird’s place, is not filled. Not drawn: Sindh, where the book says the bird does not appear to be found; the Himalayas, a range of mountains; South Africa, named under Fun facts only for the bird’s scientific name.",
+   "key_sha256": "4c32f90df5b493e42cb3641fb70357f3d9926e5df338bf3b3ae81ec3cc1c7f7a",
+   "note": "The map fills only Sri Lanka, India and Indonesia. Indonesia rests on \"from India to Indonesia\", and the Philippines are named only as \"P. c. gigantea […]\". Burma's \"replaced by the paler race\", Sindh's \"does not appear to be found\" and the Cape of […] named only for \"capensis\" are all rightly left unfilled; the note correctly says the map shows less than the regions line.",
+   "rests_on": [
+    "habitat4",
+    "habitat4",
+    "wp:lead/p1/s1",
+    "habitat5",
+    "range2",
+    "range3",
+    "wp:lead/p1/s1",
+    "habitat4",
+    "range2",
+    "habitat5",
+    "range3",
+    "wp:Description/p1/s7",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s7",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "bill-book",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka, which calls its bird the Indian Stork-billed Kingfisher, measured grown males in inches. The bill alone comes to about a quarter of the whole bird’s length:",
+   "key_sha256": "00569cda775dc4c561f6912ad1644b179499882c4bab3cec47e35bbbface0953",
+   "note": "Legge 1880, Birds of Ceylon, heads it 'THE INDIAN STORK-BILLED KINGFISHER' and gives 'Adult male. Length 14·75 to 15·3 inches … bill to gape 3·6 to 3·75'. That bill is about 0.24–0.25 of the length, so 'about a quarter' holds.",
+   "rests_on": [
+    "H:s",
+    "size9"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "The 1880 book gives these measures of a grown male of its Indian Stork-billed Kingfisher:",
+   "key_sha256": "c9a688d3ff833f045768a3dade25bf08dde6cccae0a0af7f0405db4ad0edbdbb",
+   "note": "Legge 1880 gives the 'Adult male' measures under the heading 'THE INDIAN STORK-BILLED KINGFISHER', as the line says.",
+   "rests_on": [
+    "H:s",
+    "size9"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "Wikipedia’s article has it widespread, but sparse. An 1880 book found it common in Bengal, but rarely met in the north-west.",
+   "key_sha256": "2658323cf8f5937e918f860f0fa5b126445fe9070d1db0dbb565a682f202b559",
+   "note": "'widely but sparsely distributed' carries 'widespread, but sparse'. The book's 'common in Bengal, but has been met but rarely in the north-west' carries the second sentence.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "605",
+   "verdict": "doubt",
+   "line": "Sri Lanka and India are filled from a book of 1880; Indonesia, marked “Wikipedia”, for a sentence of the article that names it as the far end of the range, and it is filled whole. Southeast Asia and the Indian subcontinent, named as regions in the first line below, are not filled as regions: of their lands the map fills only these three, so it shows less than that line says. The Philippines are not filled: a sentence names only their Sulu Archipelago, for one race. Burma, today’s Myanmar, where the book puts a paler race in the bird’s place, is not filled. Not drawn: Sindh, where the book says the bird does not appear to be found; the Himalayas, a range of mountains; South Africa, named under Fun facts only for the bird’s scientific name.",
+   "key_sha256": "d9c1aeafb2712c236084d9139d69d24edac9f58abff3271aa92f8599e688cc4f",
+   "note": "The fills match the grounds: Ceylon and 'all India' from the book, and Indonesia from 'from India to Indonesia'. Sulu stands for one race only, and Burmah is 'replaced by the paler race'. But nothing in the grounds shows that the Cape of […] line stands under 'Fun facts', or that the region line is the 'first line below'.",
+   "rests_on": [
+    "habitat4",
+    "habitat4",
+    "wp:lead/p1/s1",
+    "habitat5",
+    "range2",
+    "range3",
+    "wp:lead/p1/s1",
+    "habitat4",
+    "range2",
+    "habitat5",
+    "range3",
+    "wp:Description/p1/s7",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s7",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "605",
+   "verdict": "true",
+   "line": "The big red bill",
+   "key_sha256": "fd8b69c477e80cd5db7469d9bf9948f7638c58d5afe79658d253259a31fe1af1",
+   "note": "'The very large […]' carry a title about the big red bill, for a part that says what the bird is known for.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s1",
+    "H:s",
+    "size9",
+    "size9",
+    "wp:Habits/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "605",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "575b9ec7390f1ecb256418cf56c53758e1aa62df13e2b140fc3811ef7b6d73ef",
+   "note": "Under it stand the plumage lines ('green back, blue […]', 'buff') and the 1880 length, wing and tail measures, so 'Size and look' claims no more than these.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:Description/p1/s7",
+    "H:s",
+    "size9",
+    "size9",
+    "size10",
+    "size9",
+    "size10"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "606",
+   "verdict": "true",
+   "line": "Sri Lanka and India are filled from a book of 1880; Indonesia, marked “Wikipedia”, for a sentence of the article that names it as the far end of the range, and it is filled whole. Southeast Asia and the Indian subcontinent, which a line of this page names as the bird’s range, are not filled as regions: of their lands the map fills only these three, so it shows less than that line says. The Philippines are not filled: a sentence names only their Sulu Archipelago, for one race. Burma, today’s Myanmar, where the book puts a paler race in the bird’s place, is not filled. Not drawn: Sindh, where the book says the bird does not appear to be found; the Himalayas, a range of mountains; South Africa, which this page names only for the bird’s scientific name.",
+   "key_sha256": "1d6eab3c32a7c61fa191b050dc425369099f65c2143ee7ce8a57bacbb8e3c7b0",
+   "note": "The note matches its grounds. The map lists \"Lives: Sri Lanka, India, Indonesia\", and Ceylon and \"over all India\" come from Legge's 1880 book, while Indonesia rests on \"from India to Indonesia\". The other points also hold: the Philippines are named only for \"P. c. gigantea […]\", Burma for \"replaced by the paler race\", Sindh keeps the hedge \"does not appear to be found\", and South Africa appears only in the capensis/Cape of Good Hope line. The grounds do not show the \"Wikipedia\" marking, so that detail was not checked.",
+   "rests_on": [
+    "habitat4",
+    "habitat4",
+    "wp:lead/p1/s1",
+    "habitat5",
+    "range2",
+    "range3",
+    "wp:lead/p1/s1",
+    "habitat4",
+    "range2",
+    "habitat5",
+    "range3",
+    "wp:Description/p1/s7",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s7",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "A rat stands for “rodents”. “Frogs” and “crabs” are an 1880 book’s words; “rodents” is Wikipedia’s word.",
+   "key_sha256": "c7090d0480912aa4e3c144e1ee206e5a1d47634cf8a9cb96c8acaccb80da5114",
+   "note": "The 1880 Legge book has \"feeds entirely on fish and frogs\" and \"Layard found this bird feeding on crabs\". Wikipedia's \"hunts fish, frogs […]\" supplies \"rodents\", and the rat picture is marked as a stand-in for it.",
+   "rests_on": [
+    "food2",
+    "food6",
+    "wp:Habits/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pelargopsis capensis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "It lives in many kinds of well-wooded country close to lakes, rivers or coasts. This kingfisher is found mostly at streams and ponds of the lowlands, where trees give cover. All through its range it is sedentary: a bird that does not migrate.",
+   "key_sha256": "d9730863218ec5daba61afaa925c150543fa9050595afcd31e94acaf5c491fb7",
+   "note": "Each sentence matches its ground: 'a variety of […]' (the hedge 'mostly' is kept), and 'sedentary throughout its range'. 'A bird that does not migrate' only explains what sedentary means and adds nothing.",
+   "rests_on": [
+    "wp:Habits/p1/s1",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s6"
+   ]
+  }
+ ]
+}

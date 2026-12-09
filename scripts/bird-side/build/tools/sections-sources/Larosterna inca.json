@@ -1,0 +1,26 @@
+{
+ "bird": "Larosterna inca",
+ "files": {
+  "sections/wikipedia/Inca_tern.html": {
+   "url": "https://en.wikipedia.org/wiki/Inca_tern",
+   "fetched": "2026-12-07T12:53:50Z",
+   "bytes": 224985,
+   "sha256": "7b91e616b42ec8b8dbefe43193bae55af4697187019fff3fab89c43ddc223890",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q839862.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q839862.json",
+   "fetched": "2026-12-05T05:32:32Z",
+   "bytes": 129825,
+   "sha256": "2098c76a528fc6584cd82dff3b98acfc722d2319532f91a0f18e2e4e9df09c67",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q839862.html": {
+   "url": "https://www.wikidata.org/wiki/Q839862",
+   "fetched": "2026-12-07T12:54:26Z",
+   "bytes": 467296,
+   "sha256": "38d48e1eb327807120e0290c25e8ab1d67977e0cf5c2b040b83f8610f4ea84f9",
+   "licence": "CC0 1.0"
+  }
+ }
+}

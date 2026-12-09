@@ -1,0 +1,141 @@
+{
+ "bird": "Dicrurus paradiseus",
+ "fills": [
+  {
+   "area": "LKA",
+   "kind": "lives",
+   "words": "chiefly an inhabitant of the dry region of Ceylon",
+   "fact": "map1"
+  },
+  {
+   "area": "IND",
+   "kind": "lives",
+   "words": "ranges through India",
+   "fact": "map2"
+  },
+  {
+   "area": "MMR",
+   "kind": "lives",
+   "words": "into Burmah",
+   "fact": "map3"
+  },
+  {
+   "area": "THA",
+   "kind": "lives",
+   "words": "spreads eastwards through Siam",
+   "fact": "map4"
+  },
+  {
+   "area": "su-CHH",
+   "kind": "lives",
+   "words": "Hainan",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-AC",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-SU",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-SB",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-RI",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-JA",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-SS",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-BE",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-LA",
+   "kind": "lives",
+   "words": "Sumatra",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-BT",
+   "kind": "lives",
+   "words": "Java",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-JK",
+   "kind": "lives",
+   "words": "Java",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-JB",
+   "kind": "lives",
+   "words": "Java",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-JT",
+   "kind": "lives",
+   "words": "Java",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-YO",
+   "kind": "lives",
+   "words": "Java",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-JI",
+   "kind": "lives",
+   "words": "Java",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the peninsula of Malacca",
+   "why": "a peninsula, where the book says the bird is lost in its typical form and a smaller race lives",
+   "fact": "nd1"
+  }
+ ]
+}

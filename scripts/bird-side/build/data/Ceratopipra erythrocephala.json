@@ -1,0 +1,48 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Ceratopipra erythrocephala",
+ "common": "Golden-Headed Manakin",
+ "card": {
+  "id": 627,
+  "common": "Golden-Headed Manakin",
+  "set": "americas",
+  "points": 3.0,
+  "wingspan_cm": 15,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "fruit": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "Manakins are known for elaborate mating rituals that include fancy footwork and display flights.",
+  "power": "Attract or return 1 [emerald] or [mango] hummingbird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Ceratopipra erythrocephala.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 32,
+  "volumes_not_searched": 0,
+  "headings_found": 45,
+  "lines_to_read": 69,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, the leaves the look names. The bird’s own entries are catalogue entries: “Pipra erythrocephala erythrocephala (Linnaeus). Golden-headed Manakin.” and the entries of its forms in Hellmayr’s Catalogue of Birds of the Americas, 1929, leaves 40 to 45 (the older names with their places, and the range), and the lines of older names in the British Museum’s Catalogue, vol. 14, leaves 319 and 320. In Salvin and Godman’s Biologia Centrali-Americana, Aves, vol. 2, leaf 119, the name stands in a remark under another Pipra; in vol. 1, leaf 343, “P. erythrocephala” is a tanager of the genus Pyranga. The other headings are other birds’ (the species word under other genera, and other manakins with “headed” or “golden” in their names); the lines in lists are indexes. By the plan’s rule a catalogue’s entry is no account: the bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

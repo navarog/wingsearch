@@ -1,0 +1,887 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a dabbling duck. An 1865 book gives the name that colonists had for it: the Shovel-nosed Duck.",
+   "key_sha256": "563ec61faa43e05427f028d1a8a376df320218fd9a52c1c1f92e63fe2a998e89",
+   "note": "Wikipedia says it is a species […]. Gould 1865 says \"Shovel-nosed Duck of the Colonists\", and the line names the source and year rightly.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "name2"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That book finds it very like two other species, Spatula clypeata of Europe and Spatula variegata of New Zealand: in size, in build, and most of all in the shape of the bill.",
+   "key_sha256": "5eb35c1bb81fd5fa068d228d3dd108b021beecd588902fced69c67acefe29702",
+   "note": "\"In size and structure, and particularly in the conformation of the bill ... closely assimilates to the Spatula clypeata of Europe and the Spatula variegata of New Zealand\" carries every part of the line.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The three are plainly distinct, says the book, and its writer had no doubt that their habits are alike.",
+   "key_sha256": "02064b4949c260c00aa3de461b99bd0449d5fa85abbfd4fda23609d838190b05",
+   "note": "\"whose distinctive characters are most plainly marked\" carries \"plainly distinct\". \"are doubtless all characterized by a similarity of habits\" is fairly rendered as the writer having no doubt.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People also call it spoonbill, spoonie, spoony, shoveller or shoveler.",
+   "key_sha256": "b16002056ca1bad5b747549f3755e5c7cf7dc798d051ebce6fd79642cdb8fde1",
+   "note": "The line has the same five names as \"spoonbill, shoveler, spoony […]\".",
+   "rests_on": [
+    "wp:Naming/p2/s1"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its size: 46–53 cm",
+   "key_sha256": "36cd098f632a4c784375a61a9cefa326a28b2fdc8badb114105d61cc0deba793",
+   "note": "\"It ranges from […]\" gives the same span and unit. \"Size\" claims no more than the sentence, which does not name the measure.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "look-m",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s head is blue-grey. Before each eye stands an upright white crescent.",
+   "key_sha256": "4501196464a22412c6994283b0991eba8529a856e67ca9a65239c1798b3ae368",
+   "note": "\"blue-grey head […]\" carries the line.",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "look-mb",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book has his crown, and the space round the base of his bill, brownish black. On each side of the face, between bill and eye, it sees:",
+   "key_sha256": "bc93420911fa42d31db3d709c0ff4aff1eaa7a1d39c9efd157031dd9af2a981f",
+   "note": "\"crown of the head and the space surrounding the base of the bill brownish black; on either side of the face between the bill and the eye\" carries the line. The line ends with a colon and states nothing beyond the grounds.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "look-f",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female’s head and neck are buff with dark brown streaks, says the book.",
+   "key_sha256": "45aa701d68098f2cc08a8ff84fe4d5968c7355427c97f19770a808fa8547838b",
+   "note": "\"head and neck buff, striated with dark brown\" is the source for this, from Gould 1865.",
+   "rests_on": [
+    "look2"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "look-s",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By the book, the male’s dress is much the finest in spring, the pairing time. At other times he can scarcely be told from the female, whose plumage does not change.",
+   "key_sha256": "8249741d789cc34dc735a8a899cfdf12ec34dd63d1d72bc017d612fa60ab3d7b",
+   "note": "\"that of the spring or pairing-time being much the finest; at other times the male is so much like the female, which undergoes no change of plumage, as scarcely to be distinguishable\" carries the line. Leaving out \"Like most of its tribe\" is only an omission.",
+   "rests_on": [
+    "look3"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in swamps where plants grow thick.",
+   "key_sha256": "10f1a6b73deb00c88428837bf819edf00d0abe7ae3d331886b892d108416d258",
+   "note": "\"It lives in […]\" says the same in plainer words.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book finds it on fresh water: rivers, creeks, marshes, lakes and pools, near the coast and in the interior alike.",
+   "key_sha256": "8ecc0ae3397542b1da6d838708b3814ffe458ea0f8aa3186db3bf47e1781959f",
+   "note": "Grounds: 'Freshwater rivers, creeks, marshes, lakes, and pools both near the coast and in the interior of the country' (Gould, Handbook, 1865). The line matches, and the source kind and year are right.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its writer often met it in one flock together with other common ducks of the country.",
+   "key_sha256": "0a71d41493b0ed7c2d4af580bd9ccc60583f72f8452da61a65cf82c63df1e6ba",
+   "note": "Grounds: 'I frequently met with it in company with other common ducks of the country, all united in one flock.' 'Often' fairly renders 'frequently'.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book says it feeds on water plants, shelled molluscs and water insects.",
+   "key_sha256": "9608418ce3bc29c633b9d9f4113ac67fa4b7b3a05d18d8f4b707f2744575b3c5",
+   "note": "Grounds: 'It feeds on aquatic plants, shelled mollusks, and water insects.' 'Water plants' is a plainer word for 'aquatic plants'.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "nest-nz",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In New Zealand the birds may mate as early as August, yet they rarely nest before October.",
+   "key_sha256": "da9f368ec72414af520b382980859fe884e9902f10c6b627b76285aec81b3c5f",
+   "note": "The grounds say 'Mating will occur […]', but that sentence does not name New Zealand. Only the courtship sentence does, so it is unclear whether these timings are said of New Zealand.",
+   "rests_on": [
+    "wp:Courtship_and_breeding_in_New_Zealand/p1/s12",
+    "wp:Courtship_and_breeding_in_New_Zealand/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "nest-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1865 book did not manage to find where it breeds, so he could give no account of its nest or its eggs.",
+   "key_sha256": "07fcc3670ed376e82ac3be54c856c53bd74284036e0deb7efe59b3b4d87e5653",
+   "note": "Grounds: 'I did not succeed in finding the breeding-places of this species, consequently I am unable to give any account of its incubation, nest, or eggs' (Gould, 1865). Leaving out incubation is not a fault.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "court1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In New Zealand courtship starts about August. The male, called the drake, calls out and bobs his head while he swims up to the female, the duck.",
+   "key_sha256": "1b3f6f6e632ae866e5258592bde29f03631b75af37532da089d6df76f6588600",
+   "note": "Grounds: 'Courtship in New […]).' 'About' keeps the hedge 'around'.",
+   "rests_on": [
+    "wp:Courtship_and_breeding_in_New_Zealand/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "chase",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Often several drakes go after a duck that already has a mate. Mated males are generally aggressive and do not put up with this from bachelors; a fight may follow.",
+   "key_sha256": "32093b6ca8ac96f14e8a0d40125eba8e6ad4da7768774bb3f83d4075531fff35",
+   "note": "Grounds: 'Often several drakes […].' The hedges 'often', 'generally' and 'may' are kept.",
+   "rests_on": [
+    "wp:Courtship_and_breeding_in_New_Zealand/p1/s3"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "flight",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Courtship flights are common, mostly in the morning and the evening: the duck makes a short, fast flight, and one or more drakes follow her, usually two.",
+   "key_sha256": "cf91b30bf05bced6cf2d859b167de65ac7009282ae30291eb06062cf7a291613",
+   "note": "Grounds: 'Courtship flights are […].' The hedges 'mostly' and 'usually two' are kept.",
+   "rests_on": [
+    "wp:Courtship_and_breeding_in_New_Zealand/p1/s4"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "flight-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Such a flight tests how fast and how agile the drakes are. Her choice of the winner may be biased, above all if one of them is already her mate.",
+   "key_sha256": "745fc9ee9ce505a665197a804b4d5c62a965b77fd8cf029e031a47548994cf1b",
+   "note": "Grounds: 'This tests the […]' and 'The duck may […].' 'May' and 'above all' match the source.",
+   "rests_on": [
+    "wp:Courtship_and_breeding_in_New_Zealand/p1/s5",
+    "wp:Courtship_and_breeding_in_New_Zealand/p1/s6"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each land the book names is filled whole: New South Wales, South Australia, Tasmania, and Western Australia too, where the book calls the bird much more rare. The rest of Australia’s mainland is left plain, though the book speaks of the continent’s southern portion. Swan River and the islands in Bass’s Straits are not drawn.",
+   "key_sha256": "a160a739458ed7b3b8a78b0f8d4fd796618681e7004ac91b8917edfbb531f176",
+   "note": "The book names New South Wales, South Australia, Tasmania ('more abundant') and Western Australia ('much more rare') as places where the bird is found, and the map fills these under Lives. The line rightly says the rest of the mainland is unfilled despite 'southern portion of Australia', and that Swan River and the islands in Bass's Straits are not drawn.",
+   "rests_on": [
+    "habitat2",
+    "range2",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in the south-west and the south-east of Australia, in Tasmania, and in New Zealand.",
+   "key_sha256": "9f48fc4e218815b3e4e671f577727d6ec688dbd536b048425eac63fa15ca391f",
+   "note": "The grounds say \"They occur in […]\", and the line says the same.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says it ranges widely from east to west but, so far as was then known, keeps to the southern part of Australia.",
+   "key_sha256": "80339edc14913777613184ccda0332fb63f741c642d6d1610dfb17c324341457",
+   "note": "Gould 1865 says \"ranging widely from east to west\" and \"so far as is yet known, is confined to the southern portion of Australia\". The line keeps that hedge and names the right book and year.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book calls it more abundant in Tasmania and on the islands in Bass’s Straits, and much more rare in Western Australia than in the other lands it lists.",
+   "key_sha256": "1f9cb2d0330175a2a5d090e618eec27eb086c61892df7c00d0b96bee118b8d7d",
+   "note": "The book says \"more abundant in Tasmania and the islands in Bass’s Straits\" and \"much more rare in Western Australia than in any other of the countries I have enumerated\". The line carries both without adding anything.",
+   "rests_on": [
+    "range2",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Australia a law protects it: the Act of 1974 on national parks and wildlife.",
+   "key_sha256": "00f8d80fef4bc48f17b216f2e80c69248c0feb5548380579891caa16601044d0",
+   "note": "The ground says \"In Australia it […]\", which the line restates in plainer words.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says settlers often shot and ate it: its flesh was held little, if at all, worse than the Australian Wild Duck’s.",
+   "key_sha256": "a0ba9931ee76f0848bc3ea292e2593a230e90e3f2607955f575c99303ccecef9",
+   "note": "Gould 1865 says the flesh is \"little if at all inferior to that of the Australian Wild Duck\" and that it is \"frequently shot and eaten by the settlers\". \"Often\" renders \"frequently\" faithfully.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A duck sometimes even lets her droppings fall in mid-flight on a drake that chases her, if she does not fancy him at all.",
+   "key_sha256": "be57caadc277b44181cf6e615d24b9d1676a541bd7e86957199d1eda3c2b737b",
+   "note": "The ground says \"She will even […]\". The line keeps \"sometimes\", and \"does not fancy him at all\" is a plain rendering of \"especially not to […]\".",
+   "rests_on": [
+    "wp:Courtship_and_breeding_in_New_Zealand/p1/s7"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There are a lot more males than females, and nobody has explained why.",
+   "key_sha256": "9c7dabe34bd388bf0f319dcdf43a2931c9a43198a43fdcb104a0b016dbae6a7e",
+   "note": "The ground speaks of an \"unexplained sex ratio […]\", which the line matches.",
+   "rests_on": [
+    "wp:Courtship_and_breeding_in_New_Zealand/p1/s8"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among broods of ducklings no such difference is found.",
+   "key_sha256": "3567324a210b8598e4f1f8d9fcbfd0f886db1929bf78497fcdf1012e4bc5586c",
+   "note": "The ground says \"This difference is […]\", which the line matches.",
+   "rests_on": [
+    "wp:Courtship_and_breeding_in_New_Zealand/p1/s9",
+    "wp:Courtship_and_breeding_in_New_Zealand/p1/s8"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male whose breast shows a lot of white feathers is usually without a mate.",
+   "key_sha256": "60bf0de57dc641cedc68b81f7274ee6aaa777344b6e70686f9842e328eaadf42",
+   "note": "\"Males with a […]\" is the same as \"usually without a mate\"; the hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Courtship_and_breeding_in_New_Zealand/p1/s10"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Such white feathers often mark an older bird: males in their first year almost never have them.",
+   "key_sha256": "9e4d4006699a9f4fd9edb6efd32afc7feee1287a51424514ae68eda6b503faa2",
+   "note": "The ground says the feathers \"are often […]\". The line keeps both hedges, \"often\" and \"almost never\".",
+   "rests_on": [
+    "wp:Courtship_and_breeding_in_New_Zealand/p1/s11",
+    "wp:Courtship_and_breeding_in_New_Zealand/p1/s10"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Latham, an English ornithologist, described the bird in 1801.",
+   "key_sha256": "278128a4010a7e26f047fe1b7e0bb50b33a9e76f2689d9fb95f3d8c857657952",
+   "note": "The ground says the bird \"was described by […]\", which matches the line.",
+   "rests_on": [
+    "wp:Naming/p3/s1"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Māori the bird is called kuruwhengi.",
+   "key_sha256": "6d11762b4b959329828b0bab57893a417a2a19eb8260ef4262c0bb999c41be21",
+   "note": "The ground says \"The Māori name […].\"",
+   "rests_on": [
+    "wp:Naming/p2/s2"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Whatever country it lives in, its common name is Australasian shoveler. Earlier it was sorted into two subspecies.",
+   "key_sha256": "3c2603d8884c790a0511f56fd2f4410e0efa5605a15b77cd7917831d5d393d2b",
+   "note": "The ground says the name holds \"no matter which […]\" and that it \"was previously […]\"; the line only rewords these.",
+   "rests_on": [
+    "wp:Naming/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book heads its account “Australian Shoveller”. It counts Spatula variegata of New Zealand as another species.",
+   "key_sha256": "97cb13cf00d7b1bca016a3592a4536eba8201141557339367a645a7e18181d83",
+   "note": "Gould's 1865 Handbook heads the account \"SPATULA RHYNCHOTIS. Australian Shoveller\". It speaks of \"the Spatula variegata of New Zealand\" as one of \"the three species\".",
+   "rests_on": [
+    "H:s",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a number of eggs in a clutch. Read for it: Wikipedia, “Australasian shoveler”, the revision of 17 October 2026: no sentence gives one. Gould, 1865, vol. 2, pp. 368–370: the writer says he did not find the breeding-places and can give no account of the eggs. Wikidata, item Q28106912, as it stood on 21 August 2026: none.",
+   "key_sha256": "65986d1190571b0d57beec61930f3c7c0b3dac2f899f7acb1fcb5f179387f0b8",
+   "note": "No sentence, list or box of the article gives a clutch size. Gould says he is \"unable to give any account of its incubation, nest, or eggs\". The Wikidata file gives no P7725 statement."
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Australasian shoveler”, the revision of 17 October 2026: no sentence gives one. Gould, 1865, vol. 2, pp. 368–370: none. Wikidata, item Q28106912, as it stood on 21 August 2026: none.",
+   "key_sha256": "3b5300b471f531eec9e39573a43b745b124ee4a822cc4c00692532bc2fb4222d",
+   "note": "The article gives only a length (\"46 to 53 cm\") and no wingspan anywhere. The book passages give none, and Wikidata has no P2050 statement."
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Australasian shoveler”, the revision of 17 October 2026: no sentence gives one. Gould, 1865, vol. 2, pp. 368–370: none. Wikidata, item Q28106912, as it stood on 21 August 2026: none.",
+   "key_sha256": "b9905a8416137e5772920973533c01ce4a0564475206173064e66c0c7f1971b0",
+   "note": "No part of the article gives a mass. The book passages give none, and Wikidata has no P2067 statement."
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Swan River”, and the map does not draw it: named by a river; no area of the map’s set has that name.",
+   "key_sha256": "f454463a8a3790e0e1ad4e1736adcd534964266c5828efaf936bcb5e30caaa4e",
+   "note": "The book names \"Swan River\" among the lands within the bird's range, and that name is a river's. The map's set of names is not among this item's grounds, so \"no area of the map's set has that name\" cannot be checked further.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the islands in Bass’s Straits”, and the map does not draw it: islands named only by the strait they lie in; no area of the map’s set has that name.",
+   "key_sha256": "f94836b5114c0e9c66b2e1f312ae0e2322af761dea307b562e17288e8b813cc7",
+   "note": "The book says the bird is \"more abundant in Tasmania and the islands in Bass’s Straits\", which names the islands only by their strait. The map's set is not given here to check further.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Australia is filled in its parts only: New South Wales, South Australia, Western Australia and Tasmania, each whole, from a book of 1865 that calls the bird much more rare in Western Australia. New Zealand is filled for a sentence of Wikipedia’s. That sentence puts the bird in the south-west and the south-east of Australia, parts for which the map has no area: the rest of the mainland is left plain. The islands in Bass’s Straits, named in a line below, are not drawn.",
+   "key_sha256": "1c2d700ba3553a48c033a466eb1ed951c77b3ee224bbd73a68ad2d638173714a",
+   "note": "The map lists Lives for NSW, SA, WA, Tasmania and New Zealand. The book names NSW, SA, Tasmania, and WA as \"much more rare\" (so present there), and Wikipedia's sentence gives \"southwestern and southeastern […]\". The note's account of the fills and of the islands not drawn matches the map line.",
+   "rests_on": [
+    "habitat2",
+    "habitat2",
+    "habitat2",
+    "range2",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s5",
+    "habits1",
+    "range2",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New South Wales” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “New South Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3e46cbbb32a4abf80fd4160502b7440ab997429d69206a3000ce111faaccc7d8",
+   "note": "\"New South Wales, South Australia, and Swan River all come within the range of its habitat\" says the bird is found in New South Wales.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Australia” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “South Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f0417045e324999f19d46c66fb00a0801682052b4df145295a564dc2a98366c9",
+   "note": "The same words, \"New South Wales, South Australia, and Swan River all come within the range of its habitat\", name South Australia as within its range.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Western Australia” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “much more rare in Western Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b551d49d32bde9fdac607d2e8a6f2a6932b98882d5b2948e2444130c9d56ffef",
+   "note": "\"much more rare in Western Australia\" says it is there, rare but not a straggler, and \"Swan River\" (in Western Australia) is named within its range. The book's words may mean only a part of the state, which the rule allows.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tasmania” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “more abundant in Tasmania”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0d0901d0524a53b36a30fe683cce4e01e29c156e1855dca4d132513ff75ca191",
+   "note": "\"It is, however, more abundant in Tasmania\" says the bird is present there.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Zealand” is filled and listed under “Lives”, for these words of Wikipedia’s: “New Zealand”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "d97b38ddf77e09141dfc65f52d7e46b374b16f6a9fcc48d79129fe0ac83345fb",
+   "note": "\"They occur in […]\" names New Zealand plainly, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The shovel-nosed duck",
+   "key_sha256": "9916bbd0998a49c11f38a78e8f0f957c672e3ef17a3383cbb946195352a71b07",
+   "note": "The 1865 book gives \"Shovel-nosed Duck of the Colonists\", and the part under the title speaks of that name and the bill. The title claims nothing beyond it.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "name2",
+    "habitat1",
+    "habitat1",
+    "wp:Naming/p2/s1"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "88992fd47a41d2b589aba1c9cf7db3da3e5e0ba981f53ed5337dac951c1ae813",
+   "note": "Under the title stand the length (46–53 cm) and the plumage of the male and female, which is size and look.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s6",
+    "look1",
+    "look1",
+    "look2",
+    "look3"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its waters and its food",
+   "key_sha256": "acdbcd839b6dec6e4c328544c0a0f67a0fa5664ef2ca79b23cb384bdf982148f",
+   "note": "Under the title stand the swamps and fresh waters it lives on and \"It feeds on aquatic plants, shelled mollusks, and water insects\".",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "habitat3",
+    "habits2",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "\"The game card: nest: ground.\" The label only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The call heard most from the drakes, in Wikipedia’s words",
+   "key_sha256": "4e4952736a9aaf82fa8b282d19a6a626acdfd7f7d2f0692793433690c459e3c2",
+   "note": "\"The most heard […]...'\" supports the drakes' call being the one heard most.",
+   "rests_on": [
+    "wp:Courtship_and_breeding_in_New_Zealand/p1/s2"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Courtship in New Zealand",
+   "key_sha256": "e100619a33306e126476dd9a5df1672f6ef367b9a2c3a2b3044c155f962786d2",
+   "note": "Only the first ground says 'Courtship in New […]'. The later sentences on the 'Sock, sock-sock' calls, the pursuits and the courtship flights do not name New Zealand, and the calls are given as the drakes' 'most heard vocalisations', not as courtship calls, so the title may claim more than all it stands over.",
+   "rests_on": [
+    "wp:Courtship_and_breeding_in_New_Zealand/p1/s1",
+    "wp:Courtship_and_breeding_in_New_Zealand/p1/s2",
+    "wp:Courtship_and_breeding_in_New_Zealand/p1/s3",
+    "wp:Courtship_and_breeding_in_New_Zealand/p1/s4",
+    "wp:Courtship_and_breeding_in_New_Zealand/p1/s5",
+    "wp:Courtship_and_breeding_in_New_Zealand/p1/s6"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "nest-nz",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Mating may come as early as August, about when courtship starts in New Zealand. The birds rarely nest before October.",
+   "key_sha256": "4ee00e41e2e1e3779da9b1512ea3937d013c4189ac0b3edd94fe917df8a3cf22",
+   "note": "The grounds say \"Mating will occur […]\" and \"Courtship in New […]\". The line's \"may\" only softens \"will\", and its \"about when\" rightly links two things the grounds both put around August.",
+   "rests_on": [
+    "wp:Courtship_and_breeding_in_New_Zealand/p1/s12",
+    "wp:Courtship_and_breeding_in_New_Zealand/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Drakes and ducks",
+   "key_sha256": "da8f71e71a9135b0fb9998a505473e7e355a0fe4e81f1ab8cd3295835dc51906",
+   "note": "Everything under the title is about the drake (male) and the duck (female) in courtship: the drake's calls, drakes pursuing a paired duck, and the courtship flights. \"Drakes and ducks\" claims nothing beyond these grounds.",
+   "rests_on": [
+    "wp:Courtship_and_breeding_in_New_Zealand/p1/s1",
+    "wp:Courtship_and_breeding_in_New_Zealand/p1/s2",
+    "wp:Courtship_and_breeding_in_New_Zealand/p1/s3",
+    "wp:Courtship_and_breeding_in_New_Zealand/p1/s4",
+    "wp:Courtship_and_breeding_in_New_Zealand/p1/s5",
+    "wp:Courtship_and_breeding_in_New_Zealand/p1/s6"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "nest-nz",
+   "kind": "say",
+   "round": "627",
+   "verdict": "true",
+   "line": "Mating may come as early as August, about when courtship starts in New Zealand, and nesting rarely begins before October.",
+   "key_sha256": "f42af98e82ebdf2fed2e92b96de24f89c81ab56b252f65023299228ab65e7ef3",
+   "note": "The line matches \"Mating will occur […].\" It ties this to \"Courtship in New […]\" without claiming more than either sentence says.",
+   "rests_on": [
+    "wp:Courtship_and_breeding_in_New_Zealand/p1/s12",
+    "wp:Courtship_and_breeding_in_New_Zealand/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "which",
+   "kind": "say",
+   "round": "627",
+   "verdict": "doubt",
+   "line": "Each land the book names is filled whole: New South Wales, South Australia, Tasmania, and Western Australia too, where the book calls the bird much more rare. The rest of Australia’s mainland is left plain, though the book speaks of the continent’s southern portion. No fill of their own is made for Swan River or for the islands in Bass’s Straits; those of the islands that belong to Tasmania are filled with it.",
+   "key_sha256": "d12170afd8312060d428099730cef7f006f88671910a1d2c16e0fd75fb1b361b",
+   "note": "\"Each land the book names is filled whole\" overclaims: the book also names Swan River and the islands in Bass's Straits, which the map does not draw. Nothing in the grounds says that the Bass Strait islands belonging to Tasmania are filled with it. Filling Western Australia whole from \"much more rare in Western Australia\" is allowed by the rule, though the book means only its southern part (\"confined to the southern portion of Australia\").",
+   "rests_on": [
+    "habitat2",
+    "range2",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "627",
+   "verdict": "true",
+   "line": "In New Zealand the courting begins around August. A duck sometimes even lets her droppings fall in mid-flight on a drake that chases her, if she does not fancy him at all.",
+   "key_sha256": "302de334f7d4f687fbd05fa6bb6555029e67e10d674131c7083d76bc77e3b829",
+   "note": "\"She will even […]\" keeps the hedge \"sometimes\". \"Courtship in New […]\" keeps \"around\".",
+   "rests_on": [
+    "wp:Courtship_and_breeding_in_New_Zealand/p1/s7",
+    "wp:Courtship_and_breeding_in_New_Zealand/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "627",
+   "verdict": "true",
+   "line": "New Zealand’s drakes court with calls and bobbing heads. There are a lot more males than females, and nobody has explained why.",
+   "key_sha256": "4ae3cd1ac60483701a8ca258ea5df81c2856b78ce724bf5418901e5bd40362fb",
+   "note": "\"vocalisations from the drake... accompanied with head-bobbing\" and \"a clear and […]\" carry both statements.",
+   "rests_on": [
+    "wp:Courtship_and_breeding_in_New_Zealand/p1/s8",
+    "wp:Courtship_and_breeding_in_New_Zealand/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "627",
+   "verdict": "true",
+   "line": "In New Zealand a courting drake swims up to the duck. A male whose breast shows a lot of white feathers is usually without a mate.",
+   "key_sha256": "104c26445d53ce9f454e8a6e827be2ad0b0e7e39079c0ac522e91a304b66b877",
+   "note": "\"Males with a […]\" matches \"usually without a mate\". \"head-bobbing whilst […]\" carries the drake swimming up to her.",
+   "rests_on": [
+    "wp:Courtship_and_breeding_in_New_Zealand/p1/s10",
+    "wp:Courtship_and_breeding_in_New_Zealand/p1/s1"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "627",
+   "verdict": "true",
+   "line": "The book names “Swan River”, and the map does not draw it: listed as one of the “countries” of the bird; no area of the map’s set has that name, and the same sentence goes on to speak of Western Australia, which is filled.",
+   "key_sha256": "d93aa28a0e07e75bed8ba4fdffd96aff7c1bb40c01f055919b8ccbb0ebb37d9e",
+   "note": "The book lists Swan River among \"the countries I have enumerated\" in the same sentence that names Western Australia. The map's rule lists Swan River as \"Named in the book, not drawn\" and Western Australia as filled.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "627",
+   "verdict": "doubt",
+   "line": "Australia is filled in its parts only: New South Wales, South Australia, Western Australia and Tasmania, each whole, from a book of 1865 that calls the bird much more rare in Western Australia. New Zealand is filled for a sentence of Wikipedia’s. That sentence puts the bird in the south-west and the south-east of Australia, parts for which the map has no area: the rest of the mainland is left plain. The islands in Bass’s Straits, named in a line below, have no fill of their own; those of them that belong to Tasmania are filled with it.",
+   "key_sha256": "35fd2aef7317103571d6bffab3be31cd134f59c19c166e220c0bcf70ac15ac72",
+   "note": "The fills match the map's rule and the sources: NSW, SA, WA and Tasmania come from the 1865 book, and New Zealand from \"They occur in […].\" The claim that the Bass Strait islands belonging to Tasmania are filled with it is not carried by any ground.",
+   "rests_on": [
+    "habitat2",
+    "habitat2",
+    "habitat2",
+    "range2",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s5",
+    "habits1",
+    "range2",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "which",
+   "kind": "say",
+   "round": "628",
+   "verdict": "true",
+   "line": "New South Wales, South Australia, Tasmania and Western Australia are each filled whole for the book’s words; of Western Australia the book says that the bird is much more rare there. The rest of Australia’s mainland is left plain, though the book speaks of the continent’s southern portion. No fill of their own is made for Swan River or for the islands in Bass’s Straits.",
+   "key_sha256": "515be14ba55ab56e0e036dcdc94832b494225450b64a7e4d5cc159fdd081a3b2",
+   "note": "The legend fills New South Wales, South Australia, Western Australia and Tasmania under Lives for the book's words \"New South Wales, South Australia\", \"much more rare in Western Australia\" and \"more abundant in Tasmania\". The map's text lists Swan River and \"the islands in Bass's Straits\" as \"named in the book, not drawn\", and the book does say \"confined to the southern portion of Australia\".",
+   "rests_on": [
+    "habitat2",
+    "range2",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "628",
+   "verdict": "doubt",
+   "line": "Australia is filled in its parts only: New South Wales, South Australia, Western Australia and Tasmania, each whole, from a book of 1865 that calls the bird much more rare in Western Australia. New Zealand is filled for a sentence of Wikipedia’s. That sentence puts the bird in the south-west and the south-east of Australia, parts for which the map has no area: the rest of the mainland is left plain. The islands in Bass’s Straits, named in a line below, have no fill of their own.",
+   "key_sha256": "0a23668cd24f3314abdae79e8b4de8c329c66814d32073068363f386b45b8216",
+   "note": "The fills, the 1865 book, \"much more rare in Western Australia\", New Zealand from \"They occur in […]\" and the line on Bass's Straits all match the grounds. But the grounds do not give the map's set of areas, so they cannot carry the claim that south-west and south-east Australia are \"parts for which the map has no area\"; south-east Australia could, for instance, match an area such as Victoria.",
+   "rests_on": [
+    "habitat2",
+    "habitat2",
+    "habitat2",
+    "range2",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s5",
+    "habits1",
+    "range2",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Spatula rhynchotis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "629",
+   "verdict": "true",
+   "line": "Australia is filled in its parts only: New South Wales, South Australia, Western Australia and Tasmania, each whole, from a book of 1865 that calls the bird much more rare in Western Australia. New Zealand is filled for a sentence of Wikipedia’s. That sentence puts the bird in the south-west and the south-east of Australia; no fill is made for those words, and the rest of the mainland is left plain. The islands in Bass’s Straits, named in a line below, have no fill of their own.",
+   "key_sha256": "ac67c13cae1fae1abce58c01db468486436f9add64a34ffb3014b69bbe89cf34",
+   "note": "The map lists Lives for New South Wales, South Australia, Western Australia, Tasmania and […], and the 1865 Gould words carry each of these: \"New South Wales, South Australia, and Swan River\", \"much more rare in Western Australia\" and \"more abundant in Tasmania\". New Zealand rests on the Wikipedia sentence; the south-west and south-east of Australia and the islands in Bass's Straits are not drawn, as the line says (\"Named in the book, not drawn\").",
+   "rests_on": [
+    "habitat2",
+    "habitat2",
+    "habitat2",
+    "range2",
+    "wp:lead/p1/s5",
+    "wp:lead/p1/s5",
+    "habits1",
+    "range2",
+    "habitat2"
+   ]
+  }
+ ]
+}

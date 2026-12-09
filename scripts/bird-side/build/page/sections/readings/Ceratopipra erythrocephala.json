@@ -1,0 +1,827 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it is time to breed, the males put on a show together: they dart, slide and jump from one perch to the next.",
+   "key_sha256": "44d9e2c6e950c7dc5d48f0d2f8e0c09516a9047fb7ebcceeb1fb70881c46cc3c",
+   "note": "The ground says \"At breeding time […].\" A \"show together\" is a plain rendering of cooperative lekking.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "perch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The perch’s height: 6–12 m",
+   "key_sha256": "324c038c62aa1b9191ce94df694ccb5190593701994166c26e157b604bc04e90",
+   "note": "The ground gives \"a horizontal perch […]\". The number, the unit, the span and the name all match.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "group",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A group may hold: up to 12 birds",
+   "key_sha256": "e676317412308762c25732d4b12fce0145890d4b7918852eff76677b142fec27",
+   "note": "The ground says \"Groups of up […].\" The \"up to\" and the \"may\" are both kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The show is a courtship display. The place that the males share for it is called a lek.",
+   "key_sha256": "761a7e146710b8658cf8e4433125b0fb9c638ae7098bc2080134235e2e4b158d",
+   "note": "The ground says \"give a courtship […]\". \"Place that the males share\" plainly renders \"communal lek\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each male holds a level perch. From it he quickly darts, slides or jumps to others.",
+   "key_sha256": "81bc0eaaf974528cf362dea15bcc98ecee534cb8507a98557e5ae00b22358402",
+   "note": "The ground says \"Each male occupies […].\" Level means horizontal, and quickly means rapidly.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 9.4 cm",
+   "key_sha256": "cd9986be7cd08d40b7d9c591658d9717f48e5d52d39f73427310986dfa5fd4ce",
+   "note": "The ground says \"about 9.4 centimetres […]\". The hedge \"about\" and the figure are kept, and the name is length.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like other manakins, it is compact and has bright colours.",
+   "key_sha256": "b1a6bf8259504bb5e23e8136dabfcb6eab6dc40ae24d9c7cb04abba138841993",
+   "note": "The ground says \"Like other manakins […]\". The line says nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "weight-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article gives 12.5 g as a typical weight.",
+   "key_sha256": "92b21276327c66f3f8daf5fc65c7b16bc808b2af573be2e6041b5f8f1591cf21",
+   "note": "The ground says \"typically ... weighing 0.44 oz […])\", so \"typical weight\" is right. The ground is given as an article sentence; the grounds themselves do not label it Wikipedia, so that part is taken as the item states it.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The grown male is black, with a golden head. His thighs are red and white, his legs pink and his bill yellowish.",
+   "key_sha256": "cf50682f08adc2e79c1dfbae122d5d00985e909d116fcbb565dc322cc827284b",
+   "note": "The grounds say \"black apart from […]\" and \"apart from a […]\", with \"white and red […]\". The second ground carries \"golden head\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is olive-green, and so are young males. They look like the females of the white-bearded manakin, but they are smaller, their tails are shorter, and their legs are pinkish instead of bright orange.",
+   "key_sha256": "bbb68059362226a5baaf97bc5ce7777be8eca52bb4d3c651f2ff7516a2a39846",
+   "note": "The ground says \"female and young […]\". Every part of the line matches.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in tropical forests, in wet ones and in dry ones.",
+   "key_sha256": "98fe79c1133240220c8bb45ff01dfe63ab8b473b642d72733fc640ffa0cb9c96",
+   "note": "The source says it 'breeds in tropical […]'. A bird that breeds there lives there, and the forests of that tropical region are tropical forests. The line leaves out second growth and plantations, which is allowed.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird is common in forests, and also in plantations and in second growth.",
+   "key_sha256": "8a4133af778dbb0622973946c2f892680c88b3162b057a31bfa009f0edb7beb3",
+   "note": "The source says 'It is a […].' The line restates this faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually it lives no higher than about 1,100 m above the sea.",
+   "key_sha256": "5f8f3a8ad6f5514ad150a2e676db23c202ffc9553b4ee9c8be78d45f9454062b",
+   "note": "The source says the upper limit 'is usually […]'. The line keeps both 'usually' and 'about'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "hab3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then it is found up at about 1,350 m.",
+   "key_sha256": "4fa677fd60a318735beae52eb30468713f866e5d1be99da8994fd1c36a983d3f",
+   "note": "The source says 'occasionally found has […]'. The line keeps 'occasionally' as 'now and then' and 'c.' as 'about'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fruit is its food, with some insects and spiders as well; other manakins eat the same.",
+   "key_sha256": "1789585e22c9040a7763ec60ed5961a9a549b10d62c183db89559cdee65dcaba",
+   "note": "The source says 'Like other manakins […].' The line keeps the hedge 'some' and the comparison with other manakins.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "4bcd657ddbcd6f11b4eebfcfc42426a23aedd0e0477e7f5d37f16d9db96bdbde",
+   "note": "The source says 'two brown-mottled […]', which carries a clutch of 2 eggs.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 16–17 days",
+   "key_sha256": "8960c83f18fefc16c6d9ca67c779c7c3cbf7a6f6e1022fa4e9146356b832c9e8",
+   "note": "The source says 'incubated ... for about 16 […]'. The number, the span and the hedge 'about' all match.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female makes the nest. It is cup-shaped and shallow, and sits low down in a tree.",
+   "key_sha256": "bf880d30c4366b0f5a780d85117b1caeab0815e86778ac17dcdb02cb41e12ed0",
+   "note": "The source says 'The female builds […].' The line says the same.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are yellowish, mottled with brown.",
+   "key_sha256": "996a7e4304ee50747b3d0e8d7276decabcc200a98ce01638bfbc7bf81fe77d46",
+   "note": "The source says 'two brown-mottled […]'. The line matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female alone sits on them.",
+   "key_sha256": "564c887b30525f0040f06b9290f1a47a25d560db28bff6a6db7332c08784ec48",
+   "note": "The source says 'incubated entirely by […] alone' carries this.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "During the display the wings whirr, and there is a buzzing call: zit-zit.",
+   "key_sha256": "fbf2584714ca4ad48079ec37a926fcc8df73b50ebd935244a11f0af055098e11",
+   "note": "The grounds say \"The display is […]\", which is exactly what the line says.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its display song buzzes, and it has several other calls too. One of them goes pir pir prrrrrt, with a buzz.",
+   "key_sha256": "39f161887f51d76642328c146d5400c2c73d9505c643da35e209fb5f35637956",
+   "note": "\"Apart from the […]\": \"several other calls\" is a fair plain rendering of \"a number of\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Peru is filled whole, though the sentence names only northern Peru. “The Guianas” are drawn as Guyana, Suriname and French Guiana. Brazil is filled whole.",
+   "key_sha256": "494b217fac32f71d5ef32551d32d29949e54eb6c07125a78338b6c94976580a7",
+   "note": "The legend shows \"northern Peru\" filled as Peru, \"the Guianas\" as Guyana, Suriname and French Guiana, and Brazil as Brazil. The line describes this faithfully and flags that Peru is filled whole for \"northern Peru\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range starts in Panama, in Colombia and on Trinidad. To the south and east it reaches northern Peru, Brazil and the Guianas.",
+   "key_sha256": "fae50e04b87a24080e72761f84f57eecfa6ddb5e55fe1e698ad8f8ea3eee96e2",
+   "note": "\"found from Panama […]\": the line restates this without adding anything.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To the south of two rivers, the Amazon and the Ucayali, the bird is missing.",
+   "key_sha256": "e355e2c7a988a435f5865dff3c017720eaf255e075746667b05e65812f1e338c",
+   "note": "\"It is not […]\" matches the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in the tropical parts of Central America and South America.",
+   "key_sha256": "ebe33e352f7e78192c8c74c4c8410f65319c237f95c2baa3522ad8cb90818766",
+   "note": "\"breeds in tropical […]\": the line says the same and leaves out the habitats.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a fairly common bird, and its range is wide.",
+   "key_sha256": "f9c86a354759120790f68c83817f994a76576d71566603ad27edb1d46b807b08",
+   "note": "\"This is a […]\" matches the line.",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The IUCN counts it as a bird of least concern because its range is large.",
+   "key_sha256": "3a3604c1f03249012ba175ed8304d0110d48e7ae251fbc0531fd155c74969692",
+   "note": "\"has a large […] … IUCN\" carries the \"because\" of the line.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The second word of its scientific name, erythrocephala, is built from Ancient Greek words for “red” and “-headed”. Yet the male’s head is golden.",
+   "key_sha256": "d21ccb429edc20854c4455a3e21188702c3ee93ce7c05d277d24881591cfc903",
+   "note": "The epithet combines eruthros \"red\" with -kephalos \"-headed\", and \"Males are entirely […]\". The line's contrast is drawn from the male only, as the grounds give it.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1743 George Edwards, an English naturalist, drew the bird and described it in a book. His name for it was a “tit-mouse”: a black one, golden-headed.",
+   "key_sha256": "3507efd44510195875320885d9016ef8c2b1bdfadc303c856f2404f30dd58503",
+   "note": "\"'Golden-headed black […]\": the year, the man, the book and the name all match.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "His sketch was made from a mounted bird that Charles Lennox owned, the second Duke of Richmond. The Duke thought it had come from Surinam, a Dutch colony in South America.",
+   "key_sha256": "86ffb9162e636a7fc11c1ef398826f2f27118d5db4edf6d82c544e16c855e55d",
+   "note": "The grounds say Edwards \"sketched a mounted […]\" and that the Duke \"believed\" it came from \"the Dutch colony […]\". The line keeps the hedge \"thought\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, formally described the bird in 1758 and named it Parus erythrocephalus.",
+   "key_sha256": "bf126eae423f39cc341f1fda497d07e204017a938386b8c50cd3bbbcc2671b60",
+   "note": "\"formally described in […]\". The line leaves out the edition, which is allowed.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He went by the “tit-mouse” that Edwards had described.",
+   "key_sha256": "7dc5f24afc1dc68c48c2b0ebc3ef2d57e5db49db63e3869f8b8ae2c3440a4a55",
+   "note": "\"Linnaeus based his […] ... by ... George Edwards\". The line adds nothing to this.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The genus it now belongs to, Ceratopipra, holds five species. Charles Lucien Bonaparte, a naturalist from France, introduced the genus in 1854.",
+   "key_sha256": "39c8f68d3b6ff87f7ab16c635c1cfb01d2b5a7c765b3fc164317422069c7a466",
+   "note": "\"one of five […]\". The count, year and person all match.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two subspecies of it are recognised.",
+   "key_sha256": "f053c805468ad2daf55af44965aa7acff91d3b93f821f8fec1ee28dc738fb59c",
+   "note": "\"Two subspecies are recognised\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "nf-threats",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Golden-headed manakin”, the revision of 23 November 2026: no sentence names a threat or says how the numbers change. Wikidata, item Q27075189: no statement on either.",
+   "key_sha256": "bd7e687bf52efa047b670a29976da4435a8427bdba5f1a8e069c0156d9bc11d8",
+   "note": "The article says only \"fairly common species […] ... Least Concern\". It names no threat and no rise or fall in numbers in its text, box or lists. Wikidata has only status, measurement, clutch, incubation and map statements."
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A cherry stands for fruit, and a beetle for insects.",
+   "key_sha256": "d84a9413fd540cc488fdbeb765cb86f1e48c92755f69aa4986261743c49d2158",
+   "note": "The beetle picture was read as \"a scarab beetle\" and judged a \"stand-in\" for insects, so that half holds. The picture under \"fruit\" is \"unread\" (the reader wrote \"\"), so the grounds do not show that it is a cherry or that it stands for fruit.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s, the one the first line below rests on. Trinidad is an island that the sentence names as one end of the range; it touches no other fill and is left plain. Brazil and Peru are filled whole, though of Peru the sentence names only the north, and south of the two rivers in the second line the bird is missing. Central America and South America, named in the third line, are filled only in the lands the legend lists. The two rivers have no fill of their own.",
+   "key_sha256": "1c747885c0d01401a91c4c6c0b1ec0536c903f05ae1f5676603221fd1a8a91f1",
+   "note": "The map's fills are \"Lives: Panama, Colombia, Guyana, Suriname, French Guiana, Brazil, Peru\". These match the one sentence \"found from Panama […] ... northern Peru\". Trinidad is unfilled, Peru and Brazil are filled whole as the note admits, there is no Breeds fill, and the rivers have no fill, all as the note says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Panama” is filled and listed under “Lives”, for these words of Wikipedia’s: “Panama”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "bc21108688053ac4a81a366bde9b73a4f78f795b449df26aac08e1c9b8097d7e",
+   "note": "\"This manakin is […] ...\" names Panama as the start of the range where the bird is found, which carries a \"Lives\" fill.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "003dc2d06ae06366eefa7fc903dd7a230b78cb8b0872d6f01c9ff483b48e9cd0",
+   "note": "\"found from Panama […] ...\" names Colombia as part of the range where the bird is found, which carries a \"Lives\" fill.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Guyana”, “Suriname” and “French Guiana” are filled and listed under “Lives”, for these words of Wikipedia’s: “the Guianas”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "eece9bf833b8adccfdcfa025a9d6f2b6e2c4f5bc9ca9f09c8919c5d0d0572add",
+   "note": "The sentence says the bird \"is found from […]\", so it names the Guianas as part of where the bird lives. Taking \"the Guianas\" as Guyana, Suriname and French Guiana is the usual reading.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “Brazil”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "4f0bc15d546cdfe994956d8262c7c52f1bb2fe17206bb21ce154f92aefff78bd",
+   "note": "\"found ... to the Guianas […]\" names Brazil as part of the bird's range, which carries a fill under Lives.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Peru”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "a2b67ed14c85ca25d29d8b3820e6274de59748cb19602e290fe5b6f8f6ce3f8e",
+   "note": "\"found ... to ... northern Peru\" says the bird lives in Peru. The sentence means only the north of the land, which the page's rule fills whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "53c9acd45ad830800ba6f0e1d8522e85c1f054771fe74547f9e232315acc3d6c",
+   "note": "The sentence states only the IUCN rating \"least concern\" and gives no year, so it states no other status and no newer year.",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "16884d0b6d0cd01b4980977b4450afaca0e4ad3bcfa5f50bf1ec569473d6e6bd",
+   "note": "\"considered a species […] ... IUCN\" is the same status as Wikidata's, and the sentence gives no year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The males’ show",
+   "key_sha256": "fa97d2c047dc64c5611ce0cb816ef985e19a9e5e5e49df70d743e1293e9eb592",
+   "note": "The grounds speak of the males' cooperative lekking and courtship display (\"males are involved […]\"), so \"The males' show\" claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings, tip to tip",
+   "key_sha256": "30e3e83ab62ade89a67102bf42ad2aaa38f4faa581bdd20e218a4316b027b818",
+   "note": "Wikidata's figure is a \"wingspan: 0.185 metre\", which \"Wings, tip to tip\" names rightly.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult’s weight",
+   "key_sha256": "6124a7f6c0ea1e333d46f1d796ee5dc3901e6815b9050216c46b3a5af0817f2d",
+   "note": "Wikidata gives \"mass: 13.5 gram\" with the role \"adult weight\", which matches \"An adult's weight\".",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "375ba414dd97ff5568c38c956ab7ac86e8466463e1390d94c2e397c7f650425a",
+   "note": "What stands under the title is length, wingspan, weight and plumage (\"compact, brightly coloured\", \"black apart from […]\"), which is size and look.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wd:P2050",
+    "wd:P2067",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "44d5a1f1724c5c479c0dcc89b332b330e9d9e0dd5ade80bdd4e9051bfa281592",
+   "note": "The figure that follows is Wikidata's \"litter size: 2\", so \"Wikidata has:\" names its source rightly.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl.\" and the page shows \"bowl\" under the label, so \"On the game card, the nest is:\" claims nothing more than the card says.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "A beetle stands for insects.",
+   "key_sha256": "b42b556b0ff7357fa2f80cec0a154a5b2d9e85f6cbd348b12623cc95f9cb589a",
+   "note": "The picture under “insects” is a beetle that the reader judged a “stand-in” for the word, and the article says they eat “some insects”. The note claims only that the beetle stands for insects, not that the bird eats beetles.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "alt1",
+   "kind": "fig",
+   "round": "605",
+   "verdict": "true",
+   "line": "Its usual upper limit: about 1,100 m",
+   "key_sha256": "c21510e56188eebd0c10d53e1c170d6099269933f027b5e178df70011161fd27",
+   "note": "The grounds say \"upper altitudinal limit […]\". The line keeps both the \"usually\" and the \"about\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "alt2",
+   "kind": "fig",
+   "round": "605",
+   "verdict": "true",
+   "line": "Now and then, up to about: 1,350 m",
+   "key_sha256": "f46db3c09dc3b51902c99216673bca1de1ccfc27f9f67dae06c8e78040e84e04",
+   "note": "The grounds say \"occasionally found has […]\". \"Now and then, up to about\" keeps the hedge and the circa.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "The female alone sits on them, for about 16 to 17 days.",
+   "key_sha256": "007f961ea1197f769e3edb1057c88918d7d2822e96b0f0b44681000b9df43cac",
+   "note": "The grounds say \"incubated entirely by […]\". The line matches this, hedge included.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "which",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "Peru is filled whole, though the sentence names only northern Peru. “The Guianas” are drawn as Guyana, Suriname and French Guiana. Brazil is filled whole.",
+   "key_sha256": "b43d1d9ffca0d1d5262aa3321f09f10f88921c90181023cc24a58444bf3f49f6",
+   "note": "The legend and the map's Lives list show Peru, Brazil and Guyana, Suriname, French Guiana for \"Guianas\". The sentence names \"northern Peru\", as the line says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "Both are heights above the sea.",
+   "key_sha256": "12a57c4f1223636f7cf45ad0ff758e35e43e5dc09aa0e6f8f64c7706b3f40b36",
+   "note": "The grounds give both as \"upper altitudinal limit\" figures and end with \"ASL\" (above sea level).",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s, the one the first line below rests on. Trinidad is an island that the sentence names as one end of the range; it touches no other fill and is left plain. Brazil and Peru are filled whole, though of Peru the sentence names only the north, and south of the two rivers in the second line the bird is missing. Central America and South America, named in the third line, are filled only in the lands the legend lists. The two rivers have no fill of their own.",
+   "key_sha256": "f6c807db48b7f5eb1ce0cf0cc89cf33102a5876d9aeb94c8a9f3d2297af4c649",
+   "note": "Trinidad is named in \"from Panama, Colombia […]\" and is absent from the map's Lives list. \"Not found south […]\", \"northern Peru\" and \"tropical Central and […]\" match the note's account of what the map does.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "605",
+   "verdict": "true",
+   "line": "On the map the areas “Guyana”, “Suriname” and “French Guiana” are filled and listed under “Lives”, for these words of Wikipedia’s: “Guianas”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "93e353c39bf0f7044e7cdc912414d2a13bd655ffa549c8ee1e35eea4d4e206c2",
+   "note": "\"Found from ... south and east […]\" names the Guianas as a range end where the bird is found. Here the Guianas are drawn as Guyana, Suriname and French Guiana.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "605",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Lives”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "a8a34f09b7a52c874ac28bef2ad17696129279b575159a61f5f71a9b97230b7d",
+   "note": "\"Found ... to ... northern Peru\" says the bird lives in a part of Peru. Filling Peru whole goes beyond the north the sentence names, which the page's rule states openly.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ceratopipra erythrocephala",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "608",
+   "verdict": "true",
+   "line": "A beetle stands for insects.",
+   "key_sha256": "09a30d6f331d4598baaecaa9176545fc2bbaeb0cb46d489c04b6b5447a283f40",
+   "note": "The picture under \"insects\" is a beetle (\"a scarab beetle ... wings spread\") judged a \"stand-in\" for the word, and the article says they eat \"some insects\"; the note claims only that the beetle stands for insects, which the grounds carry.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  }
+ ]
+}

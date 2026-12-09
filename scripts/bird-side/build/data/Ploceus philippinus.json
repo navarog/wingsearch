@@ -1,0 +1,1578 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Ploceus philippinus",
+ "common": "Baya Weaver",
+ "card": {
+  "id": 361,
+  "common": "Baya Weaver",
+  "set": "asia",
+  "points": 3.0,
+  "wingspan_cm": 27,
+  "egg_limit": 3.0,
+  "nest": "wild",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "These gregarious birds may weave up to 60 nests in a single tree.",
+  "power": "Tuck up to 3 [card] from your hand behind this bird. If you tuck at least 1 [card], lay 1 [egg] on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "legge1880-2",
+   "leaf": 11,
+   "page": "641",
+   "lines": [
+    [
+     11,
+     0
+    ],
+    [
+     11,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 11,
+     "page": "641",
+     "text_layer": "PLOCEUS PHILIPPINUS. (THE COMMON WEAVER-BIRD.)",
+     "text": "PLOCEUS PHILIPPINUS. (THE COMMON WEAVER-BIRD.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Common Weaver-bird”, Ploceus philippinus: the card’s bird under the name it has today; the book calls it the Baya",
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n10/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 12,
+   "page": "642",
+   "lines": [
+    [
+     12,
+     9
+    ],
+    [
+     12,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 12,
+     "page": "642",
+     "text_layer": "The specific name philippinus, which I here employ and which appears to be the correct one, is not aptly applied to our Indian species, and is, in fact, an inappropriate name altogether, as the bird is not found in the Philippine archipelago.",
+     "text": "The specific name philippinus, which I here employ and which appears to be the correct one, is not aptly applied to our Indian species, and is, in fact, an inappropriate name altogether, as the bird is not found in the Philippine archipelago.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n11/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n11/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 12,
+   "page": "642",
+   "lines": [
+    [
+     12,
+     29
+    ],
+    [
+     12,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 12,
+     "page": "642",
+     "text_layer": "Distribution —The Baya is common throughout all the low country, but I have always found it more numerous in the maritime provinces than in the interior.",
+     "text": "Distribution.—The Baya is common throughout all the low country, but I have always found it more numerous in the maritime provinces than in the interior.",
+     "differences": [
+      {
+       "text_layer": "Distribution —The",
+       "scan": "Distribution.—The"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n11/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n11/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 12,
+   "page": "642",
+   "lines": [
+    [
+     12,
+     41
+    ],
+    [
+     12,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 12,
+     "page": "642",
+     "text_layer": "This Weaver-bird is found throughout peninsular and continental India, and would appear, from Mr. Hume’s first writings on the subject, to extend to Burmah and Tenasserim, although from later disquisitions in ‘Stray Feathers’ it would appear that he identifies the bird inhabiting those regions with what he considers Blyth’s true P. baya from Nepal, Sikhim, and Eastern Bengal.",
+     "text": "This Weaver-bird is found throughout peninsular and continental India, and would appear, from Mr. Hume’s first writings on the subject, to extend to Burmah and Tenasserim, although from later disquisitions in ‘Stray Feathers’ it would appear that he identifies the bird inhabiting those regions with what he considers Blyth’s true P. baya from Nepal, Sikhim, and Eastern Bengal.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n11/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n11/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range8",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 13,
+   "page": "643",
+   "lines": [
+    [
+     13,
+     3
+    ],
+    [
+     13,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 13,
+     "page": "643",
+     "text_layer": "Crossing the empire to the eastward, we find it in the North-west Provinces and Central Bengal, and throughout Chota Nagpur, where Mr. Ball found it abundant.",
+     "text": "Crossing the empire to the eastward, we find it in the North-west Provinces and Central Bengal, and throughout Chota Nagpur, where Mr. Ball found it abundant.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n12/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n12/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 13,
+   "page": "643",
+   "lines": [
+    [
+     13,
+     10
+    ],
+    [
+     13,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 13,
+     "page": "643",
+     "text_layer": "Habits.—This Weaver-bird is found about the borders of open land or scrubby wastes in the vicinity of water more frequently than away from it.",
+     "text": "Habits.—This Weaver-bird is found about the borders of open land or scrubby wastes in the vicinity of water more frequently than away from it.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n12/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n12/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 13,
+   "page": "643",
+   "lines": [
+    [
+     13,
+     11
+    ],
+    [
+     13,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 13,
+     "page": "643",
+     "text_layer": "It affects low trees, palms, strips of jungle between paddy-fields and the like, and congregates in large flocks, which keep up an incessant chattering and a repetition of longdrawn sibilant whistles on the part of the males, which appear to be uttered as an encouragement to the females during the process of building their laboriously constructed nests.",
+     "text": "It affects low trees, palms, strips of jungle between paddy-fields and the like, and congregates in large flocks, which keep up an incessant chattering and a repetition of long-drawn sibilant whistles on the part of the males, which appear to be uttered as an encouragement to the females during the process of building their laboriously constructed nests.",
+     "differences": [
+      {
+       "text_layer": "longdrawn",
+       "scan": "long-drawn"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n12/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n12/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 13,
+   "page": "643",
+   "lines": [
+    [
+     13,
+     32
+    ],
+    [
+     13,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 13,
+     "page": "643",
+     "text_layer": "The Baya has a strong rapid flight; it roosts in flocks, and not unfrequently resorts to large reed-beds, in common with the next species, and there takes up its quarters for the night in company with flocks of Munias.",
+     "text": "The Baya has a strong rapid flight; it roosts in flocks, and not unfrequently resorts to large reed-beds, in common with the next species, and there takes up its quarters for the night in company with flocks of Munias.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n12/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n12/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 13,
+   "page": "643",
+   "lines": [
+    [
+     13,
+     34
+    ],
+    [
+     13,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 13,
+     "page": "643",
+     "text_layer": "It is very destructive in paddy-fields, establishing itself im the vicinity of these in large colonies, and feeding greedily on the grain.",
+     "text": "It is very destructive in paddy-fields, establishing itself in the vicinity of these in large colonies, and feeding greedily on the grain.",
+     "differences": [
+      {
+       "text_layer": "itself im the",
+       "scan": "itself in the"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n12/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n12/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range9",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 13,
+   "page": "643",
+   "lines": [
+    [
+     13,
+     39
+    ],
+    [
+     13,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 13,
+     "page": "643",
+     "text_layer": "Nidification.—In the south-west and south of Ceylon the Common Weaver-bird breeds from May and June until August, and in the north from October until January.",
+     "text": "Nidification.—In the south-west and south of Ceylon the Common Weaver-bird breeds from May and June until August, and in the north from October until January.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n12/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n12/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest9",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 13,
+   "page": "643",
+   "lines": [
+    [
+     13,
+     40
+    ],
+    [
+     13,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 13,
+     "page": "643",
+     "text_layer": "It chooses trees standing in open places or on the borders of fields, cheenas, lakes, &c., and nearly always associates in a large flock, which make their nests in adjacent trees, suspending from one to a dozen or so to the branches of each, the whole number accommodating a very large and noisy colony of these busy little architects.",
+     "text": "It chooses trees standing in open places or on the borders of fields, cheenas, lakes, &c., and nearly always associates in a large flock, which make their nests in adjacent trees, suspending from one to a dozen or so to the branches of each, the whole number accommodating a very large and noisy colony of these busy little architects.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n12/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n12/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size5",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 13,
+   "page": "643",
+   "lines": [
+    [
+     13,
+     46
+    ],
+    [
+     13,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 13,
+     "page": "643",
+     "text_layer": "Much has been written about the nidification of the Weaver-bird, and there must be few inhabitants in Ceylon who are not familiar with its wonderful nest, the most striking part of which is the long entrance-tube, which attains occasionally a length of 4 feet!",
+     "text": "Much has been written about the nidification of the Weaver-bird, and there must be few inhabitants in Ceylon who are not familiar with its wonderful nest, the most striking part of which is the long entrance-tube, which attains occasionally a length of 4 feet!",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n12/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n12/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest19",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 14,
+   "page": "644",
+   "lines": [
+    [
+     14,
+     38
+    ],
+    [
+     14,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 14,
+     "page": "644",
+     "text_layer": "During the time the egg-compartment is being built, the pieces of clay are attached, about which there are so many different theories.",
+     "text": "During the time the egg-compartment is being built, the pieces of clay are attached, about which there are so many different theories.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n13/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n13/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits4",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 14,
+   "page": "644",
+   "lines": [
+    [
+     14,
+     39
+    ],
+    [
+     14,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 14,
+     "page": "644",
+     "text_layer": "Layard suggests that it might be for sharpening the bird’s bill on; the natives of India have an idea (Jerdon, /oc. cit.) that they are intended to stick flies on in order to light up the compartment at night!",
+     "text": "Layard suggests that it might be for sharpening the bird’s bill on; the natives of India have an idea (Jerdon, loc. cit.) that they are intended to stick flies on in order to light up the compartment at night!",
+     "differences": [
+      {
+       "text_layer": "/oc. cit.",
+       "scan": "loc. cit."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n13/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n13/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest22",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 14,
+   "page": "644",
+   "lines": [
+    [
+     14,
+     45
+    ],
+    [
+     14,
+     47
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 14,
+     "page": "644",
+     "text_layer": "During the time the Weaver-birds are building, the whole flock keep up an incessant chirping, varied now and then by the long grating whistle uttered by the male as he clings to the nest he is making.",
+     "text": "During the time the Weaver-birds are building, the whole flock keep up an incessant chirping, varied now and then by the long grating whistle uttered by the male as he clings to the nest he is making.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n13/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n13/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest27",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 15,
+   "page": "645",
+   "lines": [
+    [
+     15,
+     7
+    ],
+    [
+     15,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 15,
+     "page": "645",
+     "text_layer": "I have generally found the number of eggs laid by the Baya to be three or four; they are long ovals in shape, and of a pure but glossless white colour, quite unspotted.",
+     "text": "I have generally found the number of eggs laid by the Baya to be three or four; they are long ovals in shape, and of a pure but glossless white colour, quite unspotted.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n14/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n14/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size11",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 15,
+   "page": "645",
+   "lines": [
+    [
+     15,
+     8
+    ],
+    [
+     15,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 15,
+     "page": "645",
+     "text_layer": "They average in size about 0:9 by 0°65 inch.",
+     "text": "They average in size about 0·9 by 0·65 inch.",
+     "differences": [
+      {
+       "text_layer": "0:9 by 0°65",
+       "scan": "0·9 by 0·65"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n14/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n14/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name9",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 11,
+   "page": "641",
+   "lines": [
+    [
+     11,
+     12
+    ],
+    [
+     11,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 11,
+     "page": "641",
+     "text_layer": "Le Toucnam-courvi, Buffon, Nat. Hist. Ois. iii. p. 465; Baya, Hind.; Chindora, Bengal.; Bawi or Talbali, Bengal.; Parsupu-pitta, Telugu; Manja-kuruvi, Tamil (Jerdon); Pastro carpenteiro, Portuguese in Ceylon; Thuckenam kuruvi, lit. “ Basket-maker bird,” Ceylonese ‘Tamils.",
+     "text": "Le Toucnam-courvi, Buffon, Nat. Hist. Ois. iii. p. 465; Baya, Hind.; Chindora, Bengal.; Bawi or Talbali, Bengal.; Parsupu-pitta, Telugu; Manja-kuruvi, Tamil (Jerdon); Pastro carpenteiro, Portuguese in Ceylon; Thuckenam kuruvi, lit. “ Basket-maker bird,” Ceylonese Tamils.",
+     "differences": [
+      {
+       "text_layer": "‘Tamils",
+       "scan": "Tamils"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n10/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n10/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name10",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 11,
+   "page": "641",
+   "lines": [
+    [
+     11,
+     16
+    ],
+    [
+     11,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 11,
+     "page": "641",
+     "text_layer": "Tatta kurulla and Wada kurulla, Sinhalese.",
+     "text": "Tatta kurulla and Wada kurulla, Sinhalese.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n10/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n10/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size12",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 11,
+   "page": "641",
+   "lines": [
+    [
+     11,
+     17
+    ],
+    [
+     11,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 11,
+     "page": "641",
+     "text_layer": "Adult male. Length 5:7 to 6:0 inches; wing 2°6 to 2°8; tail 1:8 to 2:0; tarsus 0°8; middle toe and claw 0°9 to 0:95; bill to gape 0°65 to 0°7.",
+     "text": "Adult male. Length 5·7 to 6·0 inches; wing 2·6 to 2·8; tail 1·8 to 2·0; tarsus 0·8; middle toe and claw 0·9 to 0·95; bill to gape 0·65 to 0·7.",
+     "differences": [
+      {
+       "text_layer": "5:7 to 6:0",
+       "scan": "5·7 to 6·0"
+      },
+      {
+       "text_layer": "2°6 to 2°8",
+       "scan": "2·6 to 2·8"
+      },
+      {
+       "text_layer": "1:8 to 2:0",
+       "scan": "1·8 to 2·0"
+      },
+      {
+       "text_layer": "tarsus 0°8",
+       "scan": "tarsus 0·8"
+      },
+      {
+       "text_layer": "0°9 to 0:95",
+       "scan": "0·9 to 0·95"
+      },
+      {
+       "text_layer": "0°65 to 0°7",
+       "scan": "0·65 to 0·7"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n10/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n10/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range11",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 12,
+   "page": "642",
+   "lines": [
+    [
+     12,
+     50
+    ],
+    [
+     13,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 12,
+     "page": "642",
+     "text_layer": "At any rate our Ceylonese bird is found in suitable places in Southern India, and is common in the Deccan, from which the Rey. Dr, Fairbank records it; in the north-west it is common at the Sambhur Lake and in the plains",
+     "text": "At any rate our Ceylonese bird is found in suitable places in Southern India, and is common in the Deccan, from which the Rev. Dr. Fairbank records it; in the north-west it is common at the Sambhur Lake and in the plains",
+     "differences": [
+      {
+       "text_layer": "Rey. Dr, Fairbank",
+       "scan": "Rev. Dr. Fairbank"
+      }
+     ]
+    },
+    {
+     "leaf": 13,
+     "page": "643",
+     "text_layer": "round Mount Aboo in the cold season, and also in the surrounding districts, according to Mr. Hume.",
+     "text": "round Mount Aboo in the cold season, and also in the surrounding districts, according to Mr. Hume.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n11/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n11/mode/1up",
+    "https://archive.org/details/historyofbirdsof02legg/page/n12/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range2",
+     "range3",
+     "range5",
+     "range8",
+     "habitat2",
+     "nest6",
+     "habitat3",
+     "food3",
+     "range9",
+     "nest9",
+     "size5",
+     "nest19",
+     "habits4",
+     "nest22",
+     "nest27",
+     "size11",
+     "name9",
+     "name10",
+     "size12",
+     "range11"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 11,
+   "parts": [
+    "Nat. i. p. 305. no. 36 (1760), ex Brisson."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 11,
+   "parts": [
+    [
+     "A. S. B. p. 115",
+     "Ann. & Mag."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 11,
+   "parts": [
+    "Hist. 1854, xiii. p. 257; Walden, Trans."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 11,
+   "parts": [
+    "Feath. 1878, p. 399; Ball, ibid. 1878, vii. p. 222."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 11,
+   "parts": [
+    [
+     "B. 1844, xiii.",
+     "(1863); Holdsw."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name6",
+   "leaf": 11,
+   "parts": [
+    [
+     "R. S. Tasmania,",
+     "Ball, Str."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name7",
+   "leaf": 11,
+   "parts": [
+    [
+     "Feath. 1874, p.",
+     "vii. p. 85."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 11,
+   "parts": [
+    [
+     "Iris hazel-brown; bill",
+     "brownish.: Breeding-plumage."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 11,
+   "parts": [
+    "Soft parts as in the winter male, and the plumage similar."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 11,
+   "parts": [
+    [
+     "On leaving the",
+     "margins yellowish."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 12,
+   "parts": [
+    [
+     "A Malabar skin",
+     "own collection."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name8",
+   "leaf": 12,
+   "parts": [
+    [
+     "The late Marquis",
+     "the present."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 12,
+   "parts": [
+    [
+     "Furthermore, Brisson describes",
+     "P. baya."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 12,
+   "parts": [
+    [
+     "Mr. Hume writes",
+     "the breeding-season."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 12,
+   "parts": [
+    [
+     "He recognizes a",
+     "and nape.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 12,
+   "parts": [
+    [
+     "It is very local,",
+     "is migratory."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 12,
+   "parts": [
+    [
+     "It is, I think,",
+     "the island."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 12,
+   "parts": [
+    [
+     "I have seen it",
+     "large flocks."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 12,
+   "parts": [
+    "Iam not aware that it has been found in the hills."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 12,
+   "parts": [
+    [
+     "Feath. 1878) we",
+     "requires elucidation."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 12,
+   "parts": [
+    [
+     "At any rate our",
+     "the Rey."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 12,
+   "parts": [
+    [
+     "Dr, Fairbank records",
+     "the plains"
+    ],
+    {
+     "leaf": 13,
+     "p": [
+      "round Mount Aboo",
+      "Mr. Hume."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 13,
+   "parts": [
+    [
+     "It has lately",
+     "Kurrachee collectorate."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 13,
+   "parts": [
+    [
+     "In the region",
+     "same district."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 13,
+   "parts": [
+    [
+     "A young pair",
+     "early age."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 13,
+   "parts": [
+    [
+     "As soon as they",
+     "get fed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 13,
+   "parts": [
+    [
+     "A miniature cannon",
+     "the touch-hole.””"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 13,
+   "parts": [
+    [
+     "He further remarks,",
+     "its performance.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 13,
+   "parts": [
+    [
+     "Its movements about",
+     "of corn."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest10",
+   "leaf": 13,
+   "parts": [
+    [
+     "At times they",
+     "very interesting."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest11",
+   "leaf": 13,
+   "parts": [
+    [
+     "The nest is composed",
+     "the colony."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest12",
+   "leaf": 13,
+   "parts": [
+    "I have seen a whole batch of nests constructed 4n2",
+    {
+     "leaf": 14,
+     "p": [
+      "of fine strips",
+      "overhanging water."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest13",
+   "leaf": 14,
+   "parts": [
+    [
+     "Again, blades of",
+     "breeding settlement."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range10",
+   "leaf": 14,
+   "parts": [
+    [
+     "In the southern",
+     "durable material."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 14,
+   "parts": [
+    [
+     "I have seen a",
+     "nearly 6 fect."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 14,
+   "parts": [
+    [
+     "On referrmg to",
+     "the nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 14,
+   "parts": [
+    [
+     "The neck, or",
+     "entrance to it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest14",
+   "leaf": 14,
+   "parts": [
+    [
+     "Carrying a long",
+     "seconds only."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest15",
+   "leaf": 14,
+   "parts": [
+    [
+     "The body of the",
+     "a handle."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest16",
+   "leaf": 14,
+   "parts": [
+    [
+     "It is curious",
+     "male nest!"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size9",
+   "leaf": 14,
+   "parts": [
+    [
+     "It is the keystone",
+     "of inches."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest17",
+   "leaf": 14,
+   "parts": [
+    [
+     "On one side of",
+     "egg-chamber. ......"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest18",
+   "leaf": 14,
+   "parts": [
+    [
+     "This ‘ spout,’",
+     "commenced to sit."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size10",
+   "leaf": 14,
+   "parts": [
+    [
+     "It is generally",
+     "above mentioned.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest20",
+   "leaf": 14,
+   "parts": [
+    [
+     "Jerdon himself was",
+     "the wind."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest21",
+   "leaf": 14,
+   "parts": [
+    [
+     "From my own observation",
+     "was used."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest23",
+   "leaf": 14,
+   "parts": [
+    [
+     "Many nests are",
+     "a roosting-place."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest24",
+   "leaf": 14,
+   "parts": [
+    [
+     "This is, I think,",
+     "small, the"
+    ],
+    {
+     "leaf": 15,
+     "p": "neck not strong enough, or some such weak point.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest25",
+   "leaf": 15,
+   "parts": [
+    [
+     "I am strengthened",
+     "be deserted."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest26",
+   "leaf": 15,
+   "parts": [
+    [
+     "Again, as Jerdon",
+     "her eggs.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest28",
+   "leaf": 15,
+   "parts": [
+    [
+     "On entering the",
+     "surprising rapidity."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 15,
+   "parts": [
+    [
+     "I have several",
+     "the tube."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest29",
+   "leaf": 15,
+   "parts": [
+    [
+     "Jerdon, in his",
+     "all carefully.’”_."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range2",
+  "range3",
+  "range5",
+  "range8",
+  "habitat2",
+  "nest6",
+  "habitat3",
+  "food3",
+  "range9",
+  "nest9",
+  "size5",
+  "nest19",
+  "habits4",
+  "nest22",
+  "nest27",
+  "size11",
+  "name9",
+  "name10",
+  "size12",
+  "range11"
+ ]
+}

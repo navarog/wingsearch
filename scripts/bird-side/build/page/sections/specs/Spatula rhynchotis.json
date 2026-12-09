@@ -1,0 +1,559 @@
+{
+ "bird": "Spatula rhynchotis",
+ "slug": "australasian-shoveler",
+ "name": "Australasian Shoveler",
+ "sources": {
+  "wikipedia": "Australasian_shoveler",
+  "wikidata": "Q28106912"
+ },
+ "why": [
+  "Both sources come to the bill by way of the names: the article lists spoonbill and spoony among them, and the 1865 book gives the colonists’ Shovel-nosed Duck and dwells on the shape of the bill. So the lead is the name and the bill; the packet names no figure of the book, so the page has no picture.",
+  "The article is short (22 sentences), and more than half of it tells of courtship, in a section headed as of New Zealand; that gets a part of its own. The 1865 book carries the look, the waters, the food and the range in Australia, and says itself that its writer never found the nest: the page stands much on the book and has one figure."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The shovel-nosed duck",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It is a dabbling duck. An 1865 book gives the name that colonists had for it: the Shovel-nosed Duck.",
+      "on": [
+       "wp:lead/p1/s1",
+       "name2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "That book finds it very like two other species, Spatula clypeata of Europe and Spatula variegata of New Zealand: in size, in build, and most of all in the shape of the bill.",
+      "on": [
+       "habitat1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "The three are plainly distinct, says the book, and its writer had no doubt that their habits are alike.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "People also call it spoonbill, spoonie, spoony, shoveller or shoveler.",
+      "on": [
+       "wp:Naming/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its size",
+        "stat": {
+         "id": "len",
+         "fig": "46–53",
+         "unit": "cm",
+         "as": "from 46 to 53 cm",
+         "on": [
+          "wp:lead/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look-m",
+      "say": "The male’s head is blue-grey. Before each eye stands an upright white crescent.",
+      "on": [
+       "wp:lead/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look-mb",
+      "say": "An 1865 book has his crown, and the space round the base of his bill, brownish black. On each side of the face, between bill and eye, it sees:",
+      "on": [
+       "look1"
+      ]
+     },
+     "more": {
+      "id": "look-mq",
+      "quote": "look1",
+      "from": "a broad lunar-shaped line of white",
+      "to": "a broad lunar-shaped line of white"
+     }
+    },
+    {
+     "line": {
+      "id": "look-f",
+      "say": "The female’s head and neck are buff with dark brown streaks, says the book.",
+      "on": [
+       "look2"
+      ]
+     },
+     "more": {
+      "id": "look-s",
+      "say": "By the book, the male’s dress is much the finest in spring, the pairing time. At other times he can scarcely be told from the female, whose plumage does not change.",
+      "on": [
+       "look3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "title": "Its waters and its food",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in swamps where plants grow thick.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1865 book finds it on fresh water: rivers, creeks, marshes, lakes and pools, near the coast and in the interior alike.",
+      "on": [
+       "habitat3"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "Its writer often met it in one flock together with other common ducks of the country.",
+      "on": [
+       "habits2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "The book says it feeds on water plants, shelled molluscs and water insects.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "line": {
+      "id": "nest-nz",
+      "say": "Mating may come as early as August, about when courtship starts in New Zealand, and nesting rarely begins before October.",
+      "on": [
+       "wp:Courtship_and_breeding_in_New_Zealand/p1/s12",
+       "wp:Courtship_and_breeding_in_New_Zealand/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest-book",
+      "say": "The writer of an 1865 book did not manage to find where it breeds, so he could give no account of its nest or its eggs.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Drakes and ducks",
+   "tiles": [
+    {
+     "line": {
+      "id": "court1",
+      "say": "In New Zealand courtship starts about August. The male, called the drake, calls out and bobs his head while he swims up to the female, the duck.",
+      "on": [
+       "wp:Courtship_and_breeding_in_New_Zealand/p1/s1"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Courtship_and_breeding_in_New_Zealand/p1/s2",
+      "from": "Sock, sock-sock",
+      "to": "sock, sock-sock"
+     },
+     "lead_in": "The call heard most from the drakes, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "chase",
+      "say": "Often several drakes go after a duck that already has a mate. Mated males are generally aggressive and do not put up with this from bachelors; a fight may follow.",
+      "on": [
+       "wp:Courtship_and_breeding_in_New_Zealand/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "flight",
+      "say": "Courtship flights are common, mostly in the morning and the evening: the duck makes a short, fast flight, and one or more drakes follow her, usually two.",
+      "on": [
+       "wp:Courtship_and_breeding_in_New_Zealand/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "flight-b",
+      "say": "Such a flight tests how fast and how agile the drakes are. Her choice of the winner may be biased, above all if one of them is already her mate.",
+      "on": [
+       "wp:Courtship_and_breeding_in_New_Zealand/p1/s5",
+       "wp:Courtship_and_breeding_in_New_Zealand/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "AU-NSW",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat2",
+       "from": "New South Wales",
+       "to": "New South Wales"
+      }
+     },
+     {
+      "area": "AU-SA",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habitat2",
+       "from": "South Australia",
+       "to": "South Australia"
+      }
+     },
+     {
+      "area": "AU-WA",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "habitat2",
+       "from": "much more rare in Western Australia",
+       "to": "much more rare in Western Australia"
+      }
+     },
+     {
+      "area": "AU-TAS",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range2",
+       "from": "more abundant in Tasmania",
+       "to": "more abundant in Tasmania"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat2",
+       "from": "Swan River",
+       "to": "Swan River"
+      },
+      "why": "listed as one of the “countries” of the bird; no area of the map’s set has that name, and the same sentence goes on to speak of Western Australia, which is filled"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "the islands in Bass’s Straits",
+       "to": "the islands in Bass’s Straits"
+      },
+      "why": "islands named only by the strait they lie in; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "New South Wales, South Australia, Tasmania and Western Australia are each filled whole for the book’s words; of Western Australia the book says that the bird is much more rare there. The rest of Australia’s mainland is left plain, though the book speaks of the continent’s southern portion. No fill of their own is made for Swan River or for the islands in Bass’s Straits.",
+    "on": [
+     "habitat2",
+     "range2",
+     "habits1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "NZL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s5",
+      "from": "New Zealand"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Australia is filled in its parts only: New South Wales, South Australia, Western Australia and Tasmania, each whole, from a book of 1865 that calls the bird much more rare in Western Australia. New Zealand is filled for a sentence of Wikipedia’s. That sentence puts the bird in the south-west and the south-east of Australia; no fill is made for those words, and the rest of the mainland is left plain. The islands in Bass’s Straits, named in a line below, have no fill of their own.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "mapw1",
+     "rng1",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in the south-west and the south-east of Australia, in Tasmania, and in New Zealand.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1865 book says it ranges widely from east to west but, so far as was then known, keeps to the southern part of Australia.",
+      "on": [
+       "habits1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "The book calls it more abundant in Tasmania and on the islands in Bass’s Straits, and much more rare in Western Australia than in the other lands it lists.",
+      "on": [
+       "range2",
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In Australia a law protects it: the Act of 1974 on national parks and wildlife.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "An 1865 book says settlers often shot and ate it: its flesh was held little, if at all, worse than the Australian Wild Duck’s.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In New Zealand the courting begins around August. A duck sometimes even lets her droppings fall in mid-flight on a drake that chases her, if she does not fancy him at all.",
+      "on": [
+       "wp:Courtship_and_breeding_in_New_Zealand/p1/s7",
+       "wp:Courtship_and_breeding_in_New_Zealand/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "New Zealand’s drakes court with calls and bobbing heads. There are a lot more males than females, and nobody has explained why.",
+      "on": [
+       "wp:Courtship_and_breeding_in_New_Zealand/p1/s8",
+       "wp:Courtship_and_breeding_in_New_Zealand/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Among broods of ducklings no such difference is found.",
+      "on": [
+       "wp:Courtship_and_breeding_in_New_Zealand/p1/s9",
+       "wp:Courtship_and_breeding_in_New_Zealand/p1/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In New Zealand a courting drake swims up to the duck. A male whose breast shows a lot of white feathers is usually without a mate.",
+      "on": [
+       "wp:Courtship_and_breeding_in_New_Zealand/p1/s10",
+       "wp:Courtship_and_breeding_in_New_Zealand/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "Such white feathers often mark an older bird: males in their first year almost never have them.",
+      "on": [
+       "wp:Courtship_and_breeding_in_New_Zealand/p1/s11",
+       "wp:Courtship_and_breeding_in_New_Zealand/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "John Latham, an English ornithologist, described the bird in 1801.",
+      "on": [
+       "wp:Naming/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "In Māori the bird is called kuruwhengi.",
+      "on": [
+       "wp:Naming/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Whatever country it lives in, its common name is Australasian shoveler. Earlier it was sorted into two subspecies.",
+      "on": [
+       "wp:Naming/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "An 1865 book heads its account “Australian Shoveller”. It counts Spatula variegata of New Zealand as another species.",
+      "on": [
+       "H:s",
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "The 1865 book gives a name used by the Aborigines of the lowland districts of Western Australia.",
+   "on": [
+    "range1"
+   ],
+   "why": "the book prints the name with a mark over one letter that is no letter of Latin or Latin Extended; left out rather than shown without it"
+  },
+  {
+   "say": "Its genus is Spatula.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "of little worth to a child; the lead keeps the dabbling duck, and the genus name stands in the book’s line on the two other species"
+  },
+  {
+   "say": "New South Wales, South Australia and Swan River all lie within its range, says the 1865 book.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "the map’s legend already shows the book’s own words for the two colonies, and the line under it tells of Swan River; said once more it only made the part longer"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "a number of eggs in a clutch.",
+   "looked": "Wikipedia, “Australasian shoveler”, the revision of 17 October 2026: no sentence gives one. Gould, 1865, vol. 2, pp. 368–370: the writer says he did not find the breeding-places and can give no account of the eggs. Wikidata, item Q28106912, as it stood on 21 August 2026: none."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Australasian shoveler”, the revision of 17 October 2026: no sentence gives one. Gould, 1865, vol. 2, pp. 368–370: none. Wikidata, item Q28106912, as it stood on 21 August 2026: none."
+  },
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Australasian shoveler”, the revision of 17 October 2026: no sentence gives one. Gould, 1865, vol. 2, pp. 368–370: none. Wikidata, item Q28106912, as it stood on 21 August 2026: none."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead.",
+  "What the book is an account of: the 1865 book writes of the bird of Australia and counts the shoveller of New Zealand as another species, which it names apart (Spatula variegata); the article counts New Zealand’s birds with this one. Every line that rests on the book is told as the book’s, none of the book’s words is used of New Zealand, and the last line of Its names says how the book counts.",
+  "The map, the book’s fills: New South Wales and South Australia are filled for their names, which the book gives as within the range; Tasmania for “more abundant in Tasmania”; Western Australia for “much more rare in Western Australia”. A land that a book calls rare for the bird is filled (ruled on 7 Dec 2026: rare is not a straggler); the line under the legend and the line under the map both say that the book calls the bird much more rare there.",
+  "The map, the mainland: the book says the bird keeps to the southern portion of Australia and then names lands of it. A land of which a source names parts that the map’s set has is filled in those parts and not whole, so the mainland as one area is not filled; the line under the legend and the line under the map say that Australia is filled in its parts only.",
+  "The map, the article’s Australia: its one sentence on the range names the south-west and the south-east of Australia, parts for which the map’s set has no area. By the rule such a part would fill the land whole (clause “part”), but the generator refuses that fill: the mainland would paint over the whole of each of the book’s three fills there. So no fill of Australia rests on the sentence, Victoria and the other states the book does not name stay plain, and the map shows less land than the first line of Range says; the line under the map names the two parts.",
+  "The map, New Zealand: filled whole from the article’s sentence, which names it outright as a place of the bird (clause “named”). It is not filled from the book, where New Zealand is named only for another species. Tasmania is named by both sources and is filled for the book’s words; a sentence does not name a book’s fill again.",
+  "Not drawn: Swan River (named by a river; the same sentence of the book speaks of Western Australia by its own name, and that state is filled) and the islands in Bass’s Straits (named only by their strait). Europe is named in the book for another species, Spatula clypeata, in a comparison, and is no place of this bird.",
+  "The male’s head: the article has it blue-grey with an upright white crescent before the eyes; the 1865 book has the crown and the space round the base of the bill brownish black, with a broad white line shaped like the moon between bill and eye. Both are on the page, each as its source’s.",
+  "Size: the article gives one span, 46 to 53 cm, and does not say what is measured; the figure is named “Its size” and is not called a length. It is the page’s only figure of size, and it stands as a ruler of one row, because the checker asks for a bar on a page that shows figures.",
+  "Courtship: more than half of the article is one section headed as of New Zealand. Its first sentence names the country; the later ones (on the many males, on the white breast feathers, on the month of nesting) do not. So the part is titled “Drakes and ducks” and only its first line names the country; a first title, “Courtship in New Zealand”, was doubted by a reader for that reason. The line on mating and nesting gives the months as its sentence does and says of New Zealand only what the first sentence says: that courtship starts there around August. The three fun facts were first told without the country, as their sentences are; the second reader of the half found that this makes facts of New Zealand’s birds read as the species’ everywhere. A reader of a line will not have “in New Zealand” on a sentence that does not name the country, so each fun fact now begins with a sentence of its own that names it, carried by the section’s first sentence, and the line on mating and nesting is one sentence.",
+  "Nesting: no source in hand gives a clutch, an egg or a nest. The book’s writer says he found no breeding-place; the article gives only the months for New Zealand. So the part has two lines and the card’s nest, and a note under “Looked for, and not found” for the clutch.",
+  "The wingspan and the weight: the article, the book and the item give none. The game card prints a wingspan of 75 cm; a page shows only the card’s nest.",
+  "Food pictures: none. The food rests on the book alone (water plants, shelled molluscs, water insects); the build has no picture of a water plant or of a mollusc, and no reader has held the flying beetle against “water insects”. The food is said in a line.",
+  "The book’s line with a name used by the Aborigines of the lowland districts of Western Australia is a name, not a statement of range; it is not shown, because the print sets a mark over one letter that is no letter of Latin or Latin Extended.",
+  "The law: the article gives the Act’s full title with its year. The line of Conservation says it in other words (the Act of 1974 on national parks and wildlife), because the title as written is a row of more than five words of the article.",
+  "The place wp:Naming/p1/s1 holds two sentences cut as one; the second ends in a colon, and what follows it in the article is a list, not a sentence. The page says only that the bird was earlier sorted into two subspecies and does not name them.",
+  "S3: no sentence of the article names a Red List status, the IUCN or a year of listing; the sentence on the law in Australia states no status. Nothing is added to the status tile and status_read is empty.",
+  "Wikipedia’s own words: 13 on the page (the figure as written, New Zealand in the legend, the call in its block); 5% of this short article is 17.",
+  "Length: 48 statements and 917 words on the face (the legend and the status’s fixed lines are counted too). 22 of the statements rest on the 1865 book: the article is short, and every one of its 22 sentences is used.",
+  "The map, the islands in Bass’s Straits: no fill is made for the book’s words on them, and the lines about the map say so. The set’s area “Tasmania” holds the main island and eight smaller ones, among them the two large islands at either end of the strait, so those islands are filled with Tasmania and show filled on the map; the lines first said that the islands “are not drawn”, which the picture contradicts (second reader of the half). What the picture shows of them cannot be said in a line of the page: a reader of a line is given the map’s words and not its picture, and held a sentence on it to be without a ground (round 627). It is told here and in the report’s second pass."
+ ]
+}

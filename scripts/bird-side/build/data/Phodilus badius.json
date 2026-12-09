@@ -1,0 +1,385 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Phodilus badius",
+ "common": "Oriental Bay-Owl",
+ "card": {
+  "id": 411,
+  "common": "Oriental Bay-Owl",
+  "set": "asia",
+  "points": 5.0,
+  "wingspan_cm": 71,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "The feathers on an owl's face collects sound waves and direct them toward the owl's ears.",
+  "power": "Activate the “When Activated” (brown) powers of all of your other [predator].",
+  "color": "teal",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "blanford1895",
+   "leaf": 279,
+   "page": "268",
+   "lines": [
+    [
+     279,
+     27
+    ],
+    [
+     279,
+     27
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 279,
+     "page": "268",
+     "text_layer": "1154. Photodilus badius. The Bay Owl.",
+     "text": "1154. Photodilus badius. The Bay Owl.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Photodilus badius”, “The Bay Owl”: the card’s bird, its genus name in the book’s longer spelling (the card has Phodilus)",
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n279/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "name5",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 279,
+   "page": "268",
+   "lines": [
+    [
+     279,
+     39
+    ],
+    [
+     279,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 279,
+     "page": "268",
+     "text_layer": "The Bay Screech-Owl, Jerdon.",
+     "text": "The Bay Screech-Owl, Jerdon.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n279/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n279/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 280,
+   "page": "269",
+   "lines": [
+    [
+     280,
+     21
+    ],
+    [
+     280,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 280,
+     "page": "269",
+     "text_layer": "Length 11*5; tail 3-8; wing 8*75; tarsus 2",
+     "text": "Length 11·5; tail 3·8; wing 8·75; tarsus 2",
+     "differences": [
+      {
+       "text_layer": "Length 11*5;",
+       "scan": "Length 11·5;"
+      },
+      {
+       "text_layer": "tail 3-8;",
+       "scan": "tail 3·8;"
+      },
+      {
+       "text_layer": "wing 8*75;",
+       "scan": "wing 8·75;"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n280/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n280/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 280,
+   "page": "269",
+   "lines": [
+    [
+     280,
+     22
+    ],
+    [
+     280,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 280,
+     "page": "269",
+     "text_layer": "The Eastern Himalayas as far west as Nepal at low elevations (perhaps farther west, for Mr. B. Thompson told Mr. Hume he had shot this species in Hehra Hun), also Assam, Cachar, Manipur, Burma (where it is rare), and the Malay countries, including Java and Borneo.",
+     "text": "The Eastern Himalayas as far west as Nepal at low elevations (perhaps farther west, for Mr. R. Thompson told Mr. Hume he had shot this species in Dehra Dún), also Assam, Cachar, Manipur, Burma (where it is rare), and the Malay countries, including Java and Borneo.",
+     "differences": [
+      {
+       "text_layer": "Mr. B. Thompson",
+       "scan": "Mr. R. Thompson"
+      },
+      {
+       "text_layer": "in Hehra Hun)",
+       "scan": "in Dehra Dún)"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n280/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n280/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 280,
+   "page": "269",
+   "lines": [
+    [
+     280,
+     27
+    ],
+    [
+     280,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 280,
+     "page": "269",
+     "text_layer": "A very nocturnal bird, living in forest, and conse¬ quently very rarely seen.",
+     "text": "A very nocturnal bird, living in forest, and consequently very rarely seen.",
+     "differences": [
+      {
+       "text_layer": "conse¬ quently",
+       "scan": "consequently"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n280/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n280/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "blanford1895",
+   "leaf": 280,
+   "page": "269",
+   "lines": [
+    [
+     280,
+     28
+    ],
+    [
+     280,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 280,
+     "page": "269",
+     "text_layer": "Nothing is known of the nidifieation.",
+     "text": "Nothing is known of the nidification.",
+     "differences": [
+      {
+       "text_layer": "the nidifieation.",
+       "scan": "the nidification."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n280/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/TheFaunaOfBritishIndiaBirdsVolIII/page/n280/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "name5",
+     "size1",
+     "range1",
+     "habitat1",
+     "nest1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 279,
+   "parts": [
+    [
+     "Set. xxi, p.",
+     "Sharpe , Cat ."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 279,
+   "parts": [
+    [
+     "P. ix, p. 245;",
+     "Salvadori, Ann."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 279,
+   "parts": [
+    [
+     "Phoduus nipalensis, Gray,",
+     "nec Gray."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 279,
+   "parts": [
+    [
+     "Broad frontal tract",
+     "not pectinate."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 279,
+   "parts": [
+    [
+     "The absence of",
+     "of Stnx."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "name5",
+  "size1",
+  "range1",
+  "habitat1",
+  "nest1"
+ ]
+}

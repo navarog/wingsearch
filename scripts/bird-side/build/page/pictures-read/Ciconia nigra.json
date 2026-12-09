@@ -1,0 +1,25 @@
+{
+ "bird": "Ciconia nigra",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf629",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a tall bird standing on long thin legs among bushes and grasses, seen from the side. It has a long, straight, pointed bill, a dark head, neck, back and wings, and a white belly.",
+   "agrees": true,
+   "remark": "The figure is a wood engraving in black line on cream paper of a stork standing on two long thin legs, side on and facing right, with a long, straight, pointed bill, a dark head, neck, upper back and folded wing, and white underparts below the wing; bushes stand at the left and behind it, grasses at its feet. Everything the line says can be seen and it says nothing that is not there. It leaves out that the bird faces right, the pale ring of bare skin round the eye, the long loose dark feathers hanging from the lower neck, the pool with reeds at the right, and a second small bird perched on a bare branch in the distance at the right.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf629",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 389, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page carries the running head CICONIIDAE. and the printed number 389, and the figure fills the upper part of the page, above the heading THE BLACK STORK. and the text, so the page number and the place are right. I searched all four quarters and read no name, initials or monogram: the only loose marks are scribbled ground strokes at the lower left and a tiny loop in the broken ground line under the feet, and none of them reads as lettering. The author Saunders and the year 1899 cannot be seen on these pictures and are not judged here.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  }
+ ]
+}

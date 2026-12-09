@@ -1,0 +1,669 @@
+{
+ "bird": "Philesturnus carunculatus",
+ "slug": "south-island-saddleback",
+ "name": "South Island Saddleback",
+ "sources": {
+  "wikipedia": "South_Island_saddleback",
+  "wikidata": "Q760674"
+ },
+ "why": [
+  "The lead is the saddle: the bird is named for it, the 1873 book explains the name by it, and the article tells a Māori story of how the mark came about. The page has no picture, because the packet names no figure of the book.",
+  "The 1873 book wrote of the saddlebacks of both islands as one bird, and the article says the two were once held to be one species. So the page says this in its first part, tells every word of the book as the book’s, and says where a passage speaks of birds of the North Island. The article is short (22 sentences) and nearly all of it is used; Habitat has no part of its own (the forest stands in the first line of Range), and more of the page than usual rests on the book."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The saddle",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It is named for the saddle of colour on its back.",
+      "on": [
+       "range4",
+       "H:s"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "An 1873 book explains: of its two colours, black and a rusty one, the rusty covers the back, makes a sharp edge across the shoulders and sweeps over the wings like the flaps of a saddle.",
+      "on": [
+       "range4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "myth1",
+      "say": "A Māori myth tells where the orange mark comes from. Māui, a demi-god, asked the tīeke, which is this bird, to bring him some water. It would not, and acted as if it had not heard.",
+      "on": [
+       "wp:In_Māori_culture/p1/s1",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "myth1b",
+      "say": "So Māui seized it and scorched the feathers on its back.",
+      "on": [
+       "wp:In_Māori_culture/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "two1",
+      "say": "Another bird is called the North Island saddleback. It and this bird were once counted as one species.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "two1b",
+      "say": "An 1873 book that this page quotes wrote of one saddleback, found in the North Island and in the South Island as well.",
+      "on": [
+       "H:s",
+       "voice1",
+       "range6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "number": "number1"
+       },
+       "whose": "From an 1873 book.",
+       "also": {
+        "label": "Its wings spread, in inches, in the same book:",
+        "stat": {
+         "id": "span-book",
+         "word": "size1",
+         "from": "extent of wings 12·5",
+         "to": "extent of wings 12·5"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A grown male weighs",
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:1"
+        }
+       },
+       {
+        "label": "A grown female weighs",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:2"
+        }
+       }
+      ],
+      "note": "Both weights are Wikidata’s."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "An 1873 book on the saddlebacks of both islands describes the grown male: glossy black, but for the back, the coverts of the wings and those above and below the tail, which are a bright rusty colour.",
+      "on": [
+       "look1",
+       "voice1",
+       "range6"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A young bird, in the same book, is dark ashy brown all over and paler below, with bright reddish tail-coverts and a few reddish spots on the small wing-coverts.",
+      "on": [
+       "look4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "fam1",
+      "say": "It belongs to the family of the New Zealand wattlebirds.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "fam1b",
+      "say": "The 1873 book describes the wattles: a fleshy one hangs from each corner of the mouth, shaped like a cucumber seed and of a changeable bright yellow.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/maggot",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "grubs",
+        "to": "grubs"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are an 1873 book’s. A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "An 1873 book on the saddlebacks of both islands says the bird lives largely on larvae, grubs and insects.",
+      "on": [
+       "food1",
+       "voice1",
+       "range6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Its bill, says the book, is strong, sharply cut and shaped like a wedge: well fitted for digging into rotting plant matter in search of them.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "nest4",
+        "from": "generally three",
+        "to": "generally three"
+       },
+       "whose": "What a Māori man told the writer of an 1873 book."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "A Māori man told the writer of an 1873 book on the saddlebacks of both islands that the bird returns, for many seasons in a row, to the cavity where it once raised a brood.",
+      "on": [
+       "nest4",
+       "voice1",
+       "range6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Now and then, the man said, he had found a nest that held four eggs.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "An 1873 book on the saddlebacks of both islands calls the bird active in all its movements: it seldom stays more than a few seconds in one position.",
+      "on": [
+       "habits5",
+       "voice1",
+       "range6"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "It darts through the branches, or goes up a tree trunk in a string of nimble hops, often in a spiral.",
+      "on": [
+       "habits5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its wings, says the book, are short and feeble. It flies fast, but with great effort, and only ever a short way.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "The book calls it a noisy bird by nature. Excited or alarmed, it hurries through the woods with quickly repeated cries of “tiaki-rere”.",
+      "on": [
+       "voice5"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "At other times it has a scale of short flute notes, clear and musical. In the breeding season the male performs to his mate in a soft strain that the book finds exquisitely sweet.",
+      "on": [
+       "voice5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "su-NZS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range6",
+       "from": "in many parts of the South Island",
+       "to": "in many parts of the South Island"
+      }
+     },
+     {
+      "area": "NZ-OTA",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habits6",
+       "from": "as observed by him in Otago",
+       "to": "as observed by him in Otago"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "voice1",
+       "from": "in the North Island, I have obtained fully coloured examples",
+       "to": "all the year round"
+      },
+      "why": "the passage tells the birds of this island apart from those seen in Otago and near Collingwood: here the book’s writer got fully coloured ones all the year round, there others saw birds in another plumage"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "voice1",
+       "from": "near Collingwood",
+       "to": "near Collingwood"
+      },
+      "why": "named only for four birds that one man saw near it, in one month"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The South Island is filled whole, though the book says only “many parts” of it; Otago, where the book has the bird watched, is marked too. The North Island, where the book’s writer got birds, is not filled; and no fill is made for Collingwood.",
+    "on": [
+     "range6",
+     "habits6",
+     "voice1"
+    ]
+   },
+   "map_note": {
+    "text": "The South Island and Otago are filled from a book of 1873: the map shows where the bird was then, not where it was left. No fill of their own have the South Cape Islands, where alone it was left by 1905, the two islands that birds were moved to in 1964, and Stewart Island: the only fills are the two areas that the map calls South Island and Otago. The North Island is not filled either, though the book’s writer got birds there.",
+    "of": [
+     "map1",
+     "map2",
+     "nd1",
+     "rng1b",
+     "moved",
+     "moved-big",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is a forest bird, found nowhere in the world but New Zealand. Wikipedia’s article gives the South Island as its one home.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wd:P183"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "In the early 1800s it was spread widely all through the South Island and Stewart Island. By 1905 it was left only on the South Cape Islands, which lie off Stewart Island’s coast.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Moved in early 1964",
+        "stat": {
+         "id": "moved",
+         "fig": "36",
+         "unit": "birds",
+         "as": "36 individuals",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s1"
+         ]
+        }
+       },
+       {
+        "label": "Big Island received",
+        "other": true,
+        "stat": {
+         "id": "moved-big",
+         "fig": "21",
+         "unit": "birds",
+         "as": "21 individuals",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s2"
+         ]
+        }
+       }
+      ],
+      "note": "The birds were taken off Big South Cape Island by New Zealand’s Wildlife Service, to islands free of pests. Kaimohu Island received the other 15."
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The writer of the 1873 book got fully coloured saddlebacks in the North Island, all the year round. His account of the Saddle-back adds that it is found in many parts of the South Island too, and more plentifully.",
+      "on": [
+       "H:s",
+       "voice1",
+       "range6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "It is down as At Risk and Declining at present, on the list of the Department of Conservation.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "When the 1800s drew to a close the bird was in decline and near to dying out, because of predators that people had brought in.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Big South Cape Island had ship rats brought to it in 1962. Because of them three other animals died out: a bat, the Stewart Island snipe and Stead’s bush wren.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Moving more birds and getting rid of predators let the population recover. It is now estimated at about 2,000.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "In 1994 the Department of Conservation set up a recovery plan. Its aims: to keep the wild populations going, to use quarantine, and to clear predators from islands that might suit birds moved there.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Outbreaks of two diseases, avian pox and avian malaria, put it at risk. In 2002 and again in 2007 an outbreak killed a high share of the birds that caught the disease.",
+      "on": [
+       "wp:Threats/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "Avian malaria has not been in New Zealand for long, so saddlebacks have had little contact with it. That makes them especially vulnerable.",
+      "on": [
+       "wp:Threats/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In Otago a Dr. Hector noticed something odd, an 1873 book reports: wherever he saw a flock of Yellow-heads, as the book calls them, one saddleback was always with it.",
+      "on": [
+       "habits6"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "It mixed freely with them, as if it were keeping watch over the flock. What for, the book finds hard to imagine.",
+      "on": [
+       "habits6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The writer of an 1873 book had called the brown young by a name of their own, C. cinereus. Museum specimens part-way between the two plumages made him conclude that they are nothing but the young of the saddleback.",
+      "on": [
+       "range1",
+       "look4"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Birds in the young plumage were seen in Otago and near Collingwood. In the North Island, where he got fully coloured birds all the year round, neither he nor, as far as he knew, any other collector had ever met with one; he calls that very remarkable.",
+      "on": [
+       "range1",
+       "voice1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The naturalist who first described it formally, Johann Friedrich Gmelin in 1789, put it with the starlings. He worked from an older account of a “wattled stare”, and “stare” is an old word for a starling.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Wikipedia also calls it the tīeke.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1873 book lists three native names: Tieke, Tiraweke and Purourou.",
+      "on": [
+       "name6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Carunculatus, the last word of its scientific name, comes from the Latin for a little bit of flesh, and points to the wattles.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The 1873 book calls each wattle a caruncle as well.",
+      "on": [
+       "food2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Its genus, Philesturnus, was set up in 1832 by Isidore Geoffroy Saint-Hilaire, a zoologist from France. The North Island saddleback stands in it too.",
+      "on": [
+       "wp:Taxonomy/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "The 1873 book has it as Creadion carunculatus, “the Saddle-back”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Threats/p1/s1",
+   "why": "speaks of a danger from two diseases, in plain words; it names no list, no category and no year of a listing"
+  },
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "tells of a plan for the bird’s recovery, set up in 1994, and of the plan’s aims; the word that sounds like a status is part of what kind of plan it is, and the sentence states no status of the bird"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata gives its daily cycle as diurnality: it is active by day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "true of most small birds, and nothing a child would repeat"
+  },
+  {
+   "say": "The writer of the older account, John Latham, had examined a specimen from New Zealand that was kept in a London museum.",
+   "on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "the fun fact on the starlings is long enough without it"
+  },
+  {
+   "say": "The 1873 book also gives the folded wing, the tail, the bill, the tarsus and two toes with their claws.",
+   "on": [
+    "size1"
+   ],
+   "why": "measures of parts, which are no numbers of the data; the length and the spread of the wings stand on the page"
+  },
+  {
+   "say": "The young bird’s wings and scapulars are tinged with umber, the 1873 book says.",
+   "on": [
+    "look4"
+   ],
+   "why": "a fine point of colour; the line on the young bird is long enough"
+  },
+  {
+   "say": "After the story of Māui the article adds that the bird has become important for Māori.",
+   "on": [
+    "wp:In_Māori_culture/p1/s2"
+   ],
+   "why": "the sentence does not make clear what became important, or how"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead.",
+  "Whose bird the book describes: Buller’s account of 1873 is of the Saddle-back of both islands of New Zealand, and its writer got birds of his own in the North Island. The article’s opening says that this bird and the saddleback of the North Island were once held to be one species. So the page says in its first part that the book wrote of one saddleback for both islands; every line from the book is told as the book’s; the first book line of Size and look, Food, Nesting and Behaviour says that the book writes of the saddlebacks of both islands; and the two lines that rest on what the writer got in the North Island (the last line of Range, and the second fun fact) name that island. No passage says of a habit on which island it was seen, except the birds in young plumage (Otago, near Collingwood) and the flocks of Yellow-heads (Otago).",
+  "The map, the North Island (ruling of 7 Dec 2026 on an old book whose species took in birds that are counted apart today): the book’s writer got fully coloured birds in the North Island all the year round, and by the rule of names the island would be filled. It is not filled: the article says that the saddleback of that island was once held to be the same species as this bird, it speaks of the two as two birds, and it names the North Island nowhere as a place of this one. The book’s words stand among the places not drawn and as the last line of Range, and the line under the map says that the island is not filled, though the book’s writer got birds there. The reason given on the page for not drawing it says what the passage itself carries (it tells the birds of that island apart from those seen in Otago and near Collingwood); the ruling’s ground is said here. The line under the map first set the article’s word on the two saddlebacks beside the book’s birds; a second reader held that this could be read to say that the book’s birds of the North Island were the other species, which no source in hand says in so many words, so the line now says only what is filled and what is not.",
+  "The map, the South Island: filled whole as “Lives” for the book’s words on many parts of it, as the area “South Island”; Otago is marked inside it for the habit that a Dr. Hector observed there. The article’s opening names the South Island too, as the bird’s only home; no place is added from the article, because the book’s fill already shows the island. Collingwood is a place for which the map’s set has no area; a second reader could not check that from the passage, so the reason on the page says what the passage carries (four birds that one man saw near it, in one month). The Canterbury Museum, whose specimens the book’s writer examined, is a museum and no place where the book has the bird.",
+  "The map, the small islands: the article has the bird left only on the South Cape Islands by 1905, and has 36 birds moved in early 1964 off Big South Cape Island, to Big Island and to Kaimohu Island; it speaks of further moves without naming where. By this half’s own rule on lands where people brought the bird (the builder’s; not a ruling of the owner’s), such a place is filled only where the map’s set has an area for it: the set has no area of its own for any of these islands, nor for Stewart Island, so no fill is made for them. The set’s “South Island” does take Stewart Island in (the island is one of the shapes of the area’s southernmost region), so it is filled with that area; the picture is cut for the main island, and Stewart Island’s northern end shows filled at its lower edge. By the ruling of 7 Dec 2026 on a part that the set lacks, the line under the map says which islands the article names and that they have no fill of their own, and that the only fills are the two areas the map calls South Island and Otago. What the picture shows of them cannot be said in a line of the page: a reader of a line is given the map’s words and not its picture, and held a sentence on it to be without a ground (round 627). It is told here and in the report’s second pass. The map therefore shows where the 1873 book had the bird, not where it was left, and the line under it says so. The picture of the map is cut for the South Island.",
+  "Where the bird lives today: the article’s opening calls the South Island the bird’s only home, while its part on distribution has it left only on islands off Stewart Island by 1905 and moved to other islands from 1964. The page gives both, each as the article says it, and says no more of where the bird lives today: no sentence lists its present islands.",
+  "The clutch: no sentence of the article gives one. Wikidata has a clutch and an incubation period whose only source is a handbook that this site may link to and may not copy; they are not shown. The figure is the 1873 book’s “generally three”, which a Māori man told the book’s writer; his nest of four stands in a line. The two sources disagree: Wikidata’s clutch is smaller than the book’s. The book’s stands because it is the one clutch a page may show, told as what the writer was told, in a book on the saddlebacks of both islands; a reader may rule that Nesting should show no clutch at all.",
+  "Weights: the article gives none. Wikidata’s two (a grown male, a grown female) each name as their source a handbook of the birds of Australia, New Zealand and the Antarctic, and are shown as Wikidata’s, on one ruler.",
+  "The wingspan: the book’s “extent of wings 12·5” is no number of the data; it stands under the length in the book’s own words, and the words before it say that the measure is in inches, as the length is that stands before it in the same passage. The game card has 35 cm, which a page may not show.",
+  "Colours: the book’s “ferruginous” is said as a rusty colour, its “cinereous brown” as ashy brown, its “rufous” as reddish. The article calls the mark orange; each source’s word stays in its own line.",
+  "The name tīeke: the article gives it beside the English name and uses it in the story of Māui, without saying in so many words that it is the Māori name. The page says only that Wikipedia also calls the bird so, and sets the 1873 book’s native names under it.",
+  "Figures: 36 and 21 stand as figures of birds. The 15 birds for Kaimohu Island and the population of about 2,000 stand in sentences that name no unit after the number, so they are said in a note and in a line.",
+  "S3: the article’s opening gives a listing that stands today and is not the Red List’s (the line names the department that keeps it); it is shown beside Wikidata’s status as the article’s. Two more sentences were found by the generator’s words (a danger from disease; a recovery plan): neither states a status, and both are named in status_read.",
+  "Food pictures: “insects” under the flying beetle was read before (a stand-in); “grubs” under the maggot is a new pair, to be read by the reader of pictures.",
+  "The story of Māui: the article’s sentence is not well formed. The page tells what it carries (the demi-god asks for water, the bird will not fetch it and feigns not to hear, its back feathers are scorched) and leaves out its last clause, on what the bird means to Māori.",
+  "“Yellow-heads” is the book’s name for another bird (Orthonyx ochrocephala in the same passage) and is kept as the book writes it. The three animals that the rats ended are not this bird: the sentence stands in the article’s account of where the saddleback was left, between the year 1905 and the move of 1964, and the line is told as part of that account. The bat is not named on the page: with its name the line ran along the article’s sentence."
+ ]
+}

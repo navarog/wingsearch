@@ -1,0 +1,26 @@
+{
+ "bird": "Bombycilla cedrorum",
+ "files": {
+  "sections/wikipedia/Cedar_waxwing.html": {
+   "url": "https://en.wikipedia.org/wiki/Cedar_waxwing",
+   "fetched": "2026-12-07T12:46:38Z",
+   "bytes": 225202,
+   "sha256": "971b01a67b4157bf10a20f659d7f3e5556cb884110023318697136ba40326c5e",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q184314.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q184314.json",
+   "fetched": "2026-12-05T02:39:40Z",
+   "bytes": 151199,
+   "sha256": "0eec3d0cc2b72638fa983ab7dca3f7b69e449c83e2a5fb6cccdbb8315e6c33c1",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q184314.html": {
+   "url": "https://www.wikidata.org/wiki/Q184314",
+   "fetched": "2026-12-07T12:46:53Z",
+   "bytes": 552185,
+   "sha256": "5ad70c7bd09f3aefbb1104c95bac9044a5c14e25c87781e0f994f680f7a4670f",
+   "licence": "CC0 1.0"
+  }
+ }
+}

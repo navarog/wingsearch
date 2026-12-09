@@ -8,7 +8,7 @@ import { NavigationEnd, Router } from '@angular/router'
 import { filter } from 'rxjs/operators'
 import { AnalyticsService } from './analytics.service'
 import { CookiesService } from './cookies.service'
-import { CountService, countLine, pageKind } from './count.service'
+import { CountSentence, CountService, countLines, pageKind } from './count.service'
 import { SHELL_WORDS, dailyTitle, isDailyUrl } from './daily/daily-route'
 import { HOME_TITLE } from './display/display.component'
 import { DEFAULT_LANGUAGE, languageCode } from './store/languages'
@@ -127,19 +127,20 @@ export class AppComponent implements OnInit {
     this.consentFloating = true
   }
 
-  /**
-   * What is counted of every visit, in the footer for good: the cookie question says it too, but
-   * only to a visitor who has not answered yet. Nothing where nothing is counted.
-   */
-  counted(): string {
-    return countLine(this.count, text => this.t(text))
+  /** Whether anything is counted without cookies: the footer then has its line about it. */
+  get counting(): boolean {
+    return this.count.countsVisits
   }
 
-  /** Whether that line is English inside another language: each of its sentences came out as the English one. */
-  countedInEnglish(): boolean {
+  /**
+   * What is counted of every visit, in the footer for good: the cookie question says it too, but
+   * only to a visitor who has not answered yet. Sentence by sentence, each saying for itself
+   * whether it is English inside another language. Nothing where nothing is counted.
+   */
+  counted(): CountSentence[] {
     // A lookup that stands in for the site's in a spec may have `transform()` alone.
     const elsewhere = (this.translate.language?.() ?? DEFAULT_LANGUAGE) !== DEFAULT_LANGUAGE
-    return elsewhere && this.counted() === countLine(this.count, text => text)
+    return countLines(this.count, text => this.t(text)).map(({ text, english }) => ({ text, english: elsewhere && english }))
   }
 
   t(text: string): string {

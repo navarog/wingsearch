@@ -1,0 +1,825 @@
+{
+ "bird": "Phalacrocorax punctatus",
+ "slug": "spotted-shag",
+ "name": "Spotted Shag",
+ "sources": {
+  "wikipedia": "Spotted_shag",
+  "wikidata": "Q27074616"
+ },
+ "why": [
+  "The lead is the look that named the bird: the article has the adults’ small black spots as the reason for the name and calls the black double crest very distinctive. The 1865 book has only a few lines on the bird; its word “beautiful” stands in the lead, its note on the nest under Habitat, its two names under Its names.",
+  "Where the article gives numbers they are drawn: a chick’s growth, day by day, on one ruler; the flock, the colony, the distances and the count of pairs as figures. The dive times stand in a line, since the build has no unit for seconds. Food has no pictures: the build holds none of a fish. The map is the book’s one fill, New Zealand, with a line that says where in it the bird mainly is."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Spots and a double crest",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This shag is named for its spots. On an adult, the back and the wings are dotted with small black ones.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A black double crest, curved downward, grows on its forehead and on its nape, and is very distinctive.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Adults that are not breeding have no crest, and are paler underneath.",
+      "on": [
+       "wp:Description/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1865 book calls it a beautiful species of cormorant. It says the bird was then extremely rare in collections, though Europeans had visited New Zealand for many years.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How tall",
+       "stat": {
+        "id": "tall",
+        "fig": "64–74",
+        "unit": "cm",
+        "as": "usually between 64 and 74 centimetres",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "How heavy, usually",
+       "stat": {
+        "id": "weight",
+        "fig": "700–1,200",
+        "unit": "g",
+        "as": "between 700 and 1,200 grams",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is a medium-sized bird of the sea with a very slim body, feathered in grey and blue.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Its bill is long, slender and hooked, orange-brown in colour; its feet are yellow-orange.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The iris of its eye is brown, inside a blue ring. Between eye and bill it has a little patch of bare skin, which turns green-blue shortly before the breeding season.",
+      "on": [
+       "wp:Description/p1/s7",
+       "wp:Description/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "Male and female look very much alike, but their calls and the way they behave when mating tell them apart.",
+      "on": [
+       "wp:Description/p1/s10",
+       "wp:Description/p1/s11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It seldom goes into fresh water or into closed-in estuaries.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "For nesting it prefers cliffs on rocky coasts, where it takes ledges or cracks and forms colonies of more than a thousand birds.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "An 1865 book gives a brief note on its nesting: it builds among rocks, and not seldom on trees growing near the water.",
+      "on": [
+       "nest1",
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "While breeding, the birds are mostly at their breeding places. At other times they are spread more widely, over other stretches of coast.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats mainly small fish and sea animals without backbones.",
+      "on": [
+       "wp:Diet_and_foraging/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "To catch a fish it dives from the surface of the sea, then drives itself along under water with its webbed feet.",
+      "on": [
+       "wp:Diet_and_foraging/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "At times one may be seen fishing by itself; more often a number of them fish together, following a shoal or making long dives.",
+      "on": [
+       "wp:Diet_and_foraging/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "A dive lasts about 30 seconds on average, and between two dives the bird usually rests 10 to 15 seconds on the surface.",
+      "on": [
+       "wp:Diet_and_foraging/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "The record for one dive stands at 70 seconds.",
+      "on": [
+       "wp:Diet_and_foraging/p1/s5"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How far from shore it can feed",
+       "stat": {
+        "id": "feed",
+        "fig": "16",
+        "unit": "km",
+        "as": "up to 16 km",
+        "on": [
+         "wp:Diet_and_foraging/p1/s1"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p1/s1",
+        "from": "one to four (usually three)"
+       }
+      },
+      {
+       "kicker": "Days both parents guard the chicks",
+       "stat": {
+        "id": "guard",
+        "fig": "30",
+        "unit": "days",
+        "as": "about 30 days",
+        "on": [
+         "wp:Breeding/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "chick1",
+      "say": "A newly hatched chick is naked, weak and completely blind, with very poor coordination.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "leave1",
+      "say": "On leaving the nest the article gives two answers. One sentence says: not before a chick is 52 days old. Another has many gone from the nests by the time the contour feathers are complete, from day 40 to day 50.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s15",
+       "wp:Breeding/p1/s16"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Age when its eyes start to open",
+        "stat": {
+         "id": "g-eyes",
+         "fig": "4–6",
+         "unit": "days",
+         "as": "Between day 4 and 6",
+         "on": [
+          "wp:Breeding/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "Age when the down grows thicker",
+        "stat": {
+         "id": "g-down",
+         "fig": "12–17",
+         "unit": "days",
+         "as": "between day 12 and 17",
+         "on": [
+          "wp:Breeding/p1/s8"
+         ]
+        }
+       },
+       {
+        "label": "Age when spotted feathers grow on the wings",
+        "stat": {
+         "id": "g-spots",
+         "fig": "24–30",
+         "unit": "days",
+         "as": "Between day 24 and 30",
+         "on": [
+          "wp:Breeding/p1/s12"
+         ]
+        }
+       },
+       {
+        "label": "Age when it is almost as big as an adult",
+        "stat": {
+         "id": "g-size",
+         "fig": "30–35",
+         "unit": "days",
+         "as": "Between day 30 and 35",
+         "on": [
+          "wp:Breeding/p1/s14"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are blue with a chalky covering. The nest under them has a base of sticks and is often lined with seaweed.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The two birds of a pair share the work of sitting on the eggs and raising the chicks. They may breed at any time of year.",
+      "on": [
+       "wp:Breeding/p1/s19",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Normally it makes little noise, except at the places where it rests, roosts or nests. When it does make a sound, that is a loud grunt.",
+      "on": [
+       "wp:Description/p1/s12",
+       "wp:Description/p1/s13"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "In the air they usually keep a V-formation.",
+      "on": [
+       "wp:Description/p1/s14"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Pairs in a breeding colony, sometimes even",
+       "stat": {
+        "id": "colony",
+        "fig": "700",
+        "unit": "pairs",
+        "as": "even 700 pairs",
+        "on": [
+         "wp:Breeding/p1/s18"
+        ]
+       }
+      },
+      {
+       "kicker": "Birds in a large winter flock",
+       "stat": {
+        "id": "flock",
+        "fig": "2,000",
+        "unit": "birds",
+        "as": "up to 2000 birds",
+        "on": [
+         "wp:Breeding/p1/s23"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "In winter it forms large flocks. These often fly in long lines between the places where they feed and where they roost.",
+      "on": [
+       "wp:Breeding/p1/s23"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "NZL",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "voice1",
+       "from": "a native of New Zealand",
+       "to": "a native of New Zealand"
+      }
+     }
+    ],
+    "not_drawn": []
+   },
+   "which": {
+    "id": "which",
+    "say": "New Zealand is filled whole: an 1865 book calls the bird a native of that land, and these words of it name no smaller place.",
+    "on": [
+     "voice1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1865, which names New Zealand as a whole. The first line below says more: the bird is mainly on the South Island, and on the North Island in some places.",
+    "of": [
+     "map1",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in New Zealand and nowhere else. It is mainly a bird of the South Island; on the North Island it lives in some places.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It breeds on coasts only: those of New Zealand and of some of the islands offshore.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Near Stewart Island and on the west coast its numbers are high. There are large colonies near Christchurch, around Banks Peninsula, and on Shag Rock, a rocky outcrop in Wellington Harbour.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Once breeding is over, most stay within",
+       "stat": {
+        "id": "stay",
+        "fig": "200",
+        "unit": "km",
+        "as": "within 200 kilometres",
+        "on": [
+         "wp:Breeding/p1/s22"
+        ]
+       },
+       "whose": "of their breeding grounds."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Breeding pairs in New Zealand, by estimates",
+       "stat": {
+        "id": "pop",
+        "fig": "10,000–50,000",
+        "unit": "pairs",
+        "as": "between 10,000 and 50,000 breeding pairs",
+        "on": [
+         "wp:Description/p1/s16"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In the Hauraki Gulf it was once common, but its numbers have fallen significantly in the last century.",
+      "on": [
+       "wp:Conservation_status/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "DNA tests have lately pointed to the birds from the north of New Zealand being genetically distinct. That adds to the worry over the decline still going on in and around Auckland.",
+      "on": [
+       "wp:Conservation_status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Some birds drown after fishing nets catch them by accident.",
+      "on": [
+       "wp:Predators,_parasites_and_disease/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "It does not appear to suffer much from predators or disease.",
+      "on": [
+       "wp:Predators,_parasites_and_disease/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Red-billed gulls are commonly found hanging about a colony. When the parents have fed their young and gone off for more food, a gull flies to the nest and stands on its edge, where its manner and its voice give the impression of swearing.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s3",
+       "wp:Breeding/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The young at once bring up some of their food, and the gull eats it.",
+      "on": [
+       "wp:Breeding/p2/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It often carries a few small stones in its gizzard. They might help to grind its food, or to keep unwanted parasites out of its gut.",
+      "on": [
+       "wp:Diet_and_foraging/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Among the ticks that might trouble it is one, Ixodes jacksoni, which appears only on this bird.",
+      "on": [
+       "wp:Predators,_parasites_and_disease/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is also called pārekareka.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1865 book gives “Pa-degga-degga” as its name among the native people of New Zealand.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Johann Forster first called it the “crested shag”. He shot the bird when out hunting with the explorer James Cook, on Cook’s second voyage.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Forster’s assistant, the Swede Anders Sparrman, described it in 1786 under the name Pelicanus punctatus.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1865 book heads its account “Spotted Cormorant”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Because it looks so unlike the typical shags, it once had a genus apart for a while, Stictocarbo, shared with the Pitt shag, a similar bird. Later genetic studies place it among the typical shags after all.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A 60-cent stamp of 1988, one of a New Zealand set for the country’s native birds, showed it.",
+   "on": [
+    "wp:In_culture/p1/s1",
+    "wp:In_culture/p1/s2"
+   ],
+   "why": "about people more than about the bird; the three fun facts are things of the bird itself"
+  },
+  {
+   "say": "In 1930 the birds of Stewart Island were described as a species of their own, the blue shag, known by a narrow white stripe on head and neck.",
+   "on": [
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "the article does not say what became of that species; Its names has four tiles"
+  },
+  {
+   "say": "A study of 2014 puts it in a group of cormorants of the Old World; the line it shares with the Pitt shag split from one that led to three Australian cormorants.",
+   "on": [
+    "wp:Taxonomy/p4/s1",
+    "wp:Taxonomy/p4/s2"
+   ],
+   "why": "hard for a child of ten"
+  },
+  {
+   "say": "The Pitt shag is also the bird most closely related to it.",
+   "on": [
+    "wp:Taxonomy/p4/s2"
+   ],
+   "why": "the page passed 60 statements; the Pitt shag is named in the line on the genus"
+  },
+  {
+   "say": "Even so, New Zealand’s fish stocks are barely affected by it.",
+   "on": [
+    "wp:Diet_and_foraging/p1/s2"
+   ],
+   "why": "the page passed 60 statements; about fishing more than about the bird"
+  },
+  {
+   "say": "A flying bird looks pale and slender, with a darker rump and tail.",
+   "on": [
+    "wp:Description/p1/s15"
+   ],
+   "why": "the page passed 60 statements; Size and look has the colours"
+  },
+  {
+   "say": "Later in life the birds breed in pairs, each with a single mate.",
+   "on": [
+    "wp:Breeding/p1/s17"
+   ],
+   "why": "the page passed 60 statements; Nesting says that the two of a pair share the work"
+  },
+  {
+   "say": "Another sentence gives the clutch as 3 to 4 eggs.",
+   "on": [
+    "wp:Breeding/p1/s19"
+   ],
+   "why": "it lies inside the one to four of the figure shown; told in the doubts"
+  },
+  {
+   "say": "In 1855 a French ornithologist, Bonaparte, set up Stictocarbo as a genus for this bird.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "the line on the genus says it without the year and the name of its maker"
+  },
+  {
+   "say": "How much food there was used to limit its numbers; the article ties that to a rise in the late 1980s.",
+   "on": [
+    "wp:Description/p1/s17"
+   ],
+   "why": "the sentence does not say clearly what changed, and the page does not guess"
+  },
+  {
+   "say": "A chick’s begging turns towards its parent between day 7 and day 11; from day 18 to 23 it moves about faster, though clumsily, and its tail feathers are about 1 cm long.",
+   "on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s10",
+    "wp:Breeding/p1/s11"
+   ],
+   "why": "the ruler of a chick’s days keeps to four rows"
+  },
+  {
+   "say": "Contour feathers show from day 35 to day 40; the young that have left their nests by day 40 to 50 gather in small groups, their tails fully grown.",
+   "on": [
+    "wp:Breeding/p1/s15",
+    "wp:Breeding/p1/s16"
+   ],
+   "why": "the ruler keeps to four rows; what these sentences say of leaving is told in the line of the two answers"
+  },
+  {
+   "say": "A few chicks begin leaving their nests earlier still; the sentence stands right after the one on day 24 to 30.",
+   "on": [
+    "wp:Breeding/p1/s12",
+    "wp:Breeding/p1/s13"
+   ],
+   "why": "a first wording gave these days for it; a second reader doubted that the sentence is tied to them, so the line keeps to day 40 to 50"
+  },
+  {
+   "say": "Counted in birds, the same estimates run from 20,000 to 100,000.",
+   "on": [
+    "wp:Description/p1/s16"
+   ],
+   "why": "the pairs are shown; the second figure is the first doubled"
+  },
+  {
+   "say": "The gulls that rob the young build their own colony close by.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "the fun fact is long enough"
+  },
+  {
+   "say": "Lice, three more ticks, a flea and worms that may live on or in it are listed by their Latin names.",
+   "on": [
+    "wp:Predators,_parasites_and_disease/p1/s2",
+    "wp:Predators,_parasites_and_disease/p1/s3",
+    "wp:Predators,_parasites_and_disease/p1/s4",
+    "wp:Predators,_parasites_and_disease/p1/s6"
+   ],
+   "why": "a list of names; the one tick that is this bird’s alone is among the fun facts"
+  },
+  {
+   "say": "It flies fast up to its perch on the cliff, and the article calls that approach spectacular.",
+   "on": [
+    "wp:Breeding/p1/s21"
+   ],
+   "why": "a judgement more than a fact"
+  },
+  {
+   "say": "In flight male and female are hard to tell from each other.",
+   "on": [
+    "wp:Description/p1/s14"
+   ],
+   "why": "Size and look says already how alike the two are"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan in the article or in the 1865 book.",
+   "looked": "Wikipedia, “Spotted shag”, the revision of 15 August 2026: no sentence, list, table or caption gives one. Gould, 1865, vol. 2, p. 582: none. Wikidata, item Q27074616, as it stood on 8 September 2026, does give a wingspan: 95, with the unit named only by an item number, stated in a handbook. This page does not show that figure."
+  }
+ ],
+ "doubts": [
+  "The clutch: one sentence of the article gives one to four eggs, usually three; another gives 3 to 4. The first stands as the figure, in the article’s words; the second lies inside it and is not shown.",
+  "Leaving the nest: one sentence has no chick leave its nest before it is 52 days old; others have many gone by day 40 to 50, and some starting to leave in a sentence that follows the one on day 24 to 30. The page tells the 52 days and the 40 to 50 in one line and settles nothing; the earlier start is not told, since its sentence names no day (a second reader doubted the first wording).",
+  "The colony: one sentence has colonies of more than a thousand birds, another has breeding colonies of sometimes as many as 700 pairs. Each stands as its sentence gives it, the first in a line under Habitat, the second as a figure under Behaviour.",
+  "The size: the article gives a height, 64 to 74 cm, and no length. The page names the figure “How tall”.",
+  "The weight: “usually” stands before the height in the sentence and may be meant of the weight too; a second reader doubted the figure without it, so the name over the figure now carries the word (“How heavy, usually”).",
+  "The wingspan: Wikidata’s 95 cm rests on the Handbook of the Birds of the World, which this site links and never copies, so it is not shown; the card prints 95. The note in the sources says what was read and that the figure is not shown; it does not name the handbook, since the checker lets the names of the Cornell Lab’s works stand only in the links, and it gives no reason, since a second reader found no ground for one in what the note rests on.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article says only that the bird is held to be not threatened, and names no list and no year.",
+  "The dive: about 30 seconds, 10 to 15 seconds of rest, 70 seconds at the longest. The build has no unit for seconds, so the three stand in two lines and not on a ruler. No request was written: a writer of one bird writes only its spec.",
+  "The map, the book: the 1865 book names New Zealand and no smaller place, so the whole land is filled as “Lives”, with the far islands the map’s set counts as New Zealand’s; the article names none of those islands for the bird. The book’s line “Pa-degga-degga, Aborigines of New Zealand” gives a name and is no place.",
+  "The map, the article: no place is added from a sentence. The South Island and the North Island lie inside the book’s fill with the same legend word, and a sentence may not name a filled land again. “Breeds” was not drawn for the South Island alone: its sentence says the bird breeds on New Zealand’s coasts and is mainly found on that island, and such a fill would show the North Island as a land where it does not breed. The west coast (written small, a coast and not the region of that name), Stewart Island, Banks Peninsula, Wellington Harbour and the Hauraki Gulf are no areas of the map’s set; Auckland is named only for a decline around it.",
+  "The nest: the book’s note is one it takes from Latham; it has the bird build among rocks and often enough on trees, where the article has cliffs, ledges and cracks. Both are shown, the book’s as the book’s.",
+  "The other name: the article gives pārekareka beside the English name and does not say whose word it is; the page says only that the bird is also called so.",
+  "Food: the build has no picture of a fish, and no other picture stands for a main food, so Food has lines only.",
+  "The lead: spots and crest are taken as what the bird is known for; the spots gave the name, and the first name given to it was for the crest."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p1/s1",
+   "why": "it says the bird is held to be not threatened, which fits Wikidata’s Least Concern; it names no list, no category of the Red List and no year"
+  }
+ ]
+}

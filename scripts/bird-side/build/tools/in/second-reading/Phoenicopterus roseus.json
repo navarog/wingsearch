@@ -1,0 +1,47 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals as in the words. Second line is set in small capitals with a large initial P (type style); it has the ligature Œ and stress marks on the O of PHŒNICÓPTERUS and the O of RÓSEUS, as in the words.",
+   "words": "THE FLAMINGO. Phœnicópterus róseus, Pallas."
+  },
+  "habits2-1": {
+   "same": true,
+   "note": "Acute accent on étang and grave accent on Valcarès are in the print; Rhone without an accent, as in the words.",
+   "words": "Flocks still resort to the lagoons of the Rhone delta, and in years when there is plenty of water they breed on the étang de Valcarès; while still larger communities are found at the mouth of the Guadalquivir in the south of Spain, and at Tunis and other suitable places in North Africa."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "The Flamingo also breeds in the Cape Verde Islands; ranges over the whole of Africa; and inhabits Asia from the Caspian to Lake Baikal."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The final e of 'the' at the ends of the third and fourth lines is clipped by the edge of the scan ('according to the', 'was the'); the words are not in doubt. Short dash in 86–89 as in the words; 'erro-neously' divided at the line end.",
+   "words": "It had long been known that Flamingoes bred in colonies, depositing their eggs on nests built of mud, and raised to heights varying from a few inches to about two feet, according to the liability of the soil to inundation; but Mr. Abel Chapman was the first to prove, from personal observation (Ibis, 1884, pp. 86–89), that the birds sit with their long legs doubled under their bodies, and do not stand astride of their nests, as popularly supposed and erroneously pictured."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Raised points in 3·6 and 2·25; colon after greenish-blue.",
+   "words": "The eggs, laid about May 24th, are 2 in number, and have a very chalky-white surface, beneath which the shell is greenish-blue: measurements 3·6 by 2·25 in."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "Mr. W. Eagle Clarke found that in the Camargue the food consisted of minute crustaceans (Artemia salina), &c."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "Flamingoes feed by day; their cry, formation in flight, and moult are Anserine, and they swim with ease."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "The print divides 'wing-' / 'coverts' at a line end, so the picture cannot show whether the hyphen of 'wing-coverts' belongs to the word; all else agrees.",
+   "words": "The adult has the general plumage rosy-white, with scarlet wing-coverts and black quills; irides and bare skin next the eye yellow; bill rosy at the base, black at the tip; legs and feet pinkish-red."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Short dashes in 50–60 and 16–17 as in the words.",
+   "words": "The length to the tip of the tail varies, irrespective of age or sex, from 50–60 in.; wing 16–17 in."
+  }
+ }
+}

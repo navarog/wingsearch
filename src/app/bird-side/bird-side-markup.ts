@@ -14,7 +14,7 @@
  * whole part is refused: a page without the part is a page as it always was, and a part with a
  * piece taken out would no longer be the part that was read and passed.
  *
- * The lists are the check's (`TAGS`, `ATTRIBUTES`, `STYLE_OF_AN_ELEMENT`, `MAP_SELECTOR`, `MAP_PROPERTIES` and
+ * The lists are the check's (`TAGS`, `ATTRIBUTES`, `STYLE_OF_AN_ELEMENT`, `MAP_SELECTOR`, `MAP_ID`, `MAP_PROPERTIES` and
  * `MAP_VALUE` in `scripts/bird-side/check.py`); `test/bird-side.test.mjs` holds the two to each other.
  *
  * One element of a part is a style sheet: a map's own `<style>`, which says how each land of this bird's
@@ -43,6 +43,10 @@ const A_STYLE = '(?:(?:left|width):[\\d.]+%|opacity:[\\d.]+|white-space:normal|p
 const STYLE_OF_AN_ELEMENT = new RegExp(`^${A_STYLE}(?:;${A_STYLE})*;?$`)
 // What the map's own style may not hold: anything that fetches a file or reaches outside its rules.
 const NEVER_IN_A_STYLE = /[<@\\]|url|expression|import|behavior|binding/i
+// A map's own id is made of its bird's name, and a name is no word of a style: "url" stands in "curlew". The words
+// above are looked for in the style with those ids read as "#map".
+const A_MAP_ID = '#map-[a-z0-9-]+-b(?![A-Za-z0-9_-])'
+const MAP_ID = new RegExp(A_MAP_ID, 'g')
 // What it may hold. A rule begins at a map and goes down from there: no comma outside a bracket, which
 // would begin a second selector anywhere on the page, and no sign that reaches a neighbour or a parent.
 const A_MAP_SELECTOR = '(?:\\.rangemap|\\.rm-b|#map-[a-z0-9-]+-b)(?![A-Za-z0-9_-])(?:[ .#:A-Za-z0-9_-]|\\([ .#:,A-Za-z0-9_-]*\\))*'
@@ -64,7 +68,7 @@ export const BASE_TO = '/base'
 
 /** What is wrong with a map's own style, or nothing. */
 function styleFault(css: string): string | null {
-  if (NEVER_IN_A_STYLE.test(css))
+  if (NEVER_IN_A_STYLE.test(css.replace(MAP_ID, '#map')))
     return 'the map’s style holds more than rules of fill and stroke'
   for (const [, selector, declarations] of css.matchAll(A_RULE)) {
     if (!MAP_SELECTOR.test(selector.trim()))

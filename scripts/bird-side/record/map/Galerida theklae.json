@@ -1,0 +1,97 @@
+{
+ "bird": "Galerida theklae",
+ "fills": [
+  {
+   "area": "su-PRX",
+   "kind": "all-year",
+   "words": "Portugal",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-ESX",
+   "kind": "all-year",
+   "words": "Spain",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-FXX",
+   "kind": "all-year",
+   "words": "France",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MAR",
+   "kind": "all-year",
+   "words": "Morocco",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SAH",
+   "kind": "all-year",
+   "words": "Western Sahara",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "DZA",
+   "kind": "all-year",
+   "words": "Algeria",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TUN",
+   "kind": "all-year",
+   "words": "Tunisia",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "LBY",
+   "kind": "all-year",
+   "words": "Libya",
+   "fact": "mapw8",
+   "source": "wikipedia"
+  },
+  {
+   "area": "EGY",
+   "kind": "all-year",
+   "words": "Egypt",
+   "fact": "mapw9",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ETH",
+   "kind": "all-year",
+   "words": "Ethiopia",
+   "fact": "mapw10",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ERI",
+   "kind": "all-year",
+   "words": "Eritrea",
+   "fact": "mapw11",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SOM",
+   "kind": "all-year",
+   "words": "Somalia",
+   "fact": "mapw12",
+   "source": "wikipedia"
+  },
+  {
+   "area": "KEN",
+   "kind": "all-year",
+   "words": "Kenya",
+   "fact": "mapw13",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}
