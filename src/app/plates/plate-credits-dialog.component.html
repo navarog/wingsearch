@@ -30,7 +30,8 @@
               >{{row.source}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a></span>
           }
           @if (row.licence; as licence) {
-            <span class="licence" [appEnglish]="licenceInEnglish(row)">{{licenceLine(row).before}}<a [href]="licence.url" target="_blank" rel="noopener noreferrer"
+            <span class="licence" [class.whole-names]="!!licence.offered" [appEnglish]="licenceInEnglish(row)">{{licenceLine(row).before}}<a
+              [href]="licence.url" target="_blank" rel="noopener noreferrer"
               >{{licenceName(licence)}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>{{licenceLine(row).after}}@if (licence.offered; as offered) {<a
               class="offered" [href]="offered.url" target="_blank" rel="noopener noreferrer"
               >{{licenceName(offered)}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>}{{licenceLine(row).end}}</span>
