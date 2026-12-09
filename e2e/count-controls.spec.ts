@@ -88,7 +88,8 @@ for (const [consent, who] of WHO) {
     expect(told.controls()).toEqual(names)
     expectOnlyNames(told)
     for (const count of told.counts.filter(({ to }) => to !== VISITS)) expect(count.fields.p, count.url).toMatch(/^wingsearch-view-(list|card|rulings|birdle)$/)
-    expect((await kept(told)).cookies.filter(cookie => !cookie.startsWith('consent=')), 'cookies but the answer').toEqual([])
+    // No cookie comes of the count: a visitor who has answered keeps the answer and the sets they switched, and one who has not keeps nothing.
+    expect((await kept(told)).cookies.filter(cookie => !consent || !/^(consent|expansion\.[A-Za-z]+)=/.test(cookie)), 'cookies but the site\'s own').toEqual([])
     await leave(told)
   }
 
@@ -349,7 +350,10 @@ test.describe('what is never in a name', () => {
       expect(request).not.toContain('/wingsearch/')
     }
     // No name holds a digit, and the one digit of any request is the mark of an automated browser and the number of the guess.
-    for (const count of told.counts) expect(count.url.replace(/[?&]b=153$/, ''), count.url).toMatch(/^[^0-9]*(birdle-try-1-[a-z]+&e=true)?$/)
+    for (const count of told.counts) {
+      const fields = [...new URL(count.url).searchParams].map(([field, value]) => `${field}=${value}`).filter(field => field !== 'b=153')
+      expect(fields.join(' '), count.url).toMatch(/^p=([^0-9]*|birdle-try-1-[a-z]+)( e=true)?$/)
+    }
     await leave(told)
   })
 
@@ -409,7 +413,7 @@ test.describe('what is never in a name', () => {
     await page.locator('mat-expansion-panel-header').focus()
     await page.keyboard.press('Enter')
     await expect(page.locator('mat-expansion-panel-header')).toHaveAttribute('aria-expanded', 'true')
-    await page.getByRole('button', { name: 'fish', exact: true }).focus()
+    await page.getByRole('button', { name: 'seed', exact: true }).focus()
     await page.keyboard.press('Space')
     await page.getByRole('button', { name: 'bowl nest', exact: true }).focus()
     await page.keyboard.press('Enter')
@@ -422,6 +426,8 @@ test.describe('what is never in a name', () => {
     await page.keyboard.press('Enter')
     const sheet = page.getByRole('dialog')
     await expect(sheet.locator('.sheet')).toBeVisible()
+    // The page holds back what it holds until it is whole, and what is not shown takes no keyboard.
+    await expect(sheet.locator('details.fold > summary')).toBeVisible()
     await sheet.locator('details.fold > summary').focus()
     await page.keyboard.press('Enter')
     await expect(sheet.locator('details.fold')).toHaveAttribute('open', '')
@@ -477,10 +483,12 @@ test('twenty controls pressed in one moment: every name is sent, in the order of
   test.skip(isMobile, 'what is sent does not depend on the window: the desktop project')
   const told = await counted(browser, baseURL, { consent: 'denied' })
   const { page } = told
-  // A page with a card of each kind on it, and the rulings among the cards.
-  await page.goto('./?find=hummingbird')
+  await staysHere(told.context)
+  // A list with a few rulings, some birds and a bonus card on it.
+  await page.goto('./?find=falcon&rulings=on')
   await expect(tiles(page).first()).toBeVisible()
-  for (const kind of ['bird', 'hummingbird', 'bonus']) await expect(page.locator(`.card-tile app-${kind}-card`).first()).toBeAttached()
+  await expect(page.locator('app-ruling-card a[target="_blank"]').first()).toBeAttached()
+  for (const kind of ['bird', 'bonus']) await expect(page.locator(`.card-tile app-${kind}-card`).first()).toBeAttached()
   await openFilters(page)
   await page.getByRole('combobox', { name: 'Expansions' }).click()
   await expect(page.getByRole('option', { name: 'Oceania expansion' })).toBeVisible()
@@ -501,7 +509,12 @@ test('twenty controls pressed in one moment: every name is sent, in the order of
       handle.dispatchEvent(new FocusEvent('focus'))
       for (const type of ['keydown', 'keyup']) handle.dispatchEvent(new KeyboardEvent(type, { keyCode: code, bubbles: true } as KeyboardEventInit))
     }
+    // What is on the list first, while the list is as it was loaded: the presses after it change it.
     const press: [string, () => void][] = [
+      ['link-source', () => one('app-ruling-card a[target="_blank"]').click()],
+      ['card-opened-bird', () => one('.card-tile mat-card:has(app-bird-card)').click()],
+      ['card-opened-bonus', () => one('.card-tile mat-card:has(app-bonus-card)').click()],
+      ['rules-link', () => one('.list-links a.finder-link').click()],
       ['filter-power', () => named('pink power').click()],
       ['filter-food', () => named('fish').click()],
       ['filter-nest', () => named('bowl nest').click()],
@@ -510,18 +523,14 @@ test('twenty controls pressed in one moment: every name is sent, in the order of
       ['filter-rulings', () => one('.rulings-toggle').click()],
       ['filter-card-kinds', () => one('.stats-entry').click()],
       ['filter-habitats', () => Array.from(document.querySelectorAll<HTMLElement>('.stats-entry')).pop().click()],
-      ['filter-eggs', () => key(one('[aria-label="Fewest eggs"]'), 39)],
-      ['filter-points', () => key(one('[aria-label="Fewest points"]'), 39)],
-      ['filter-wingspan', () => key(one('[aria-label="Smallest wingspan"]'), 39)],
-      ['filter-food-cost', () => key(one('[aria-label="Lowest food cost"]'), 39)],
+      ['filter-eggs', () => key(one('[role="slider"][aria-label="Fewest eggs"]'), 39)],
+      ['filter-points', () => key(one('[role="slider"][aria-label="Fewest points"]'), 39)],
+      ['filter-wingspan', () => key(one('[role="slider"][aria-label="Smallest wingspan"]'), 39)],
+      ['filter-food-cost', () => key(one('[role="slider"][aria-label="Lowest food cost"]'), 39)],
       ['filter-expansions', () => Array.from(document.querySelectorAll<HTMLElement>('mat-option.expansion-option')).pop().click()],
       ['search-typed', () => one('mat-expansion-panel-header input').dispatchEvent(new InputEvent('input', { bubbles: true }))],
-      ['language-opened', () => one('.language-select .mat-mdc-select-trigger').click()],
       ['filter-reset', () => one('button[aria-label="Reset all filters"]').click()],
-      ['rules-link', () => one('.list-links a.finder-link').click()],
-      ['card-opened-bird', () => one('.card-tile mat-card:has(app-bird-card)').click()],
-      ['card-opened-hummingbird', () => one('.card-tile mat-card:has(app-hummingbird-card)').click()],
-      ['card-opened-bonus', () => one('.card-tile mat-card:has(app-bonus-card)').click()],
+      ['language-opened', () => one('.language-select .mat-mdc-select-trigger').click()],
     ]
     const began = performance.now()
     for (const [name, go] of press) {

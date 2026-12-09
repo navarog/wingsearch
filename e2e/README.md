@@ -40,9 +40,11 @@ see "When the tests' own server does not answer" below.
 On a first visit, with the filter panel open and then on a card's page, every request made while the cookie banner waits must be to the site.
 Its first test shows the build under the published name,
 as count.spec.ts does,
-because there one request does leave the site:
+because there requests do leave the site:
 the count of the visit,
 once for each page that is loaded,
+the name of the one control the test uses on the way,
+the opening of the filter panel,
 and nothing else to the counter or to any other host.
 What the count is follows the build's two count lines: with a views address also the view of each page, and with no visits address nothing.
 (A page that is loaded on Birdle sends Birdle's own line beside its visit; the pages of that test are the list and a card.)
@@ -56,7 +58,8 @@ the line about the count in the question and the footer,
 whether Birdle's sheets have their sentence,
 and the requests of a page that is loaded,
 a page that is opened,
-a guess of a game of Birdle and a game's end.
+a guess of a game of Birdle,
+a game's end and a control that is used (`uses`).
 Each line is a switch of the site,
 and the tests follow the lines as they follow the flag of the Fan Art Pack filter:
 **a test that looks for the cookie question takes its heading from there and never writes it out**,
@@ -67,7 +70,8 @@ To try a state the build does not have, change the line in `src/index.html`, bui
 [count.spec.ts](count.spec.ts) is about the count without cookies (`src/app/count.service.ts`):
 one request to the counter when a page is first seen,
 one more the first time Birdle is in sight after a page has loaded,
-and of a game of Birdle one for a guess and one for a game that ends unsolved,
+of a game of Birdle one for a guess and one for a game that ends unsolved,
+and one for a control the first time it is used after a page has loaded (count-controls.spec.ts, below, is about those),
 for every visitor,
 whatever they answered about Google Analytics.
 The site counts only under its published name,
@@ -101,13 +105,16 @@ With a views address a walk through the list,
 cards,
 the rules question page and Birdle is exactly the views of the pages that were opened,
 and none for closing a card,
-with Birdle's own line once at the visits address;
+with Birdle's own line once at the visits address,
+and there the names of the three controls the walk presses (a bird's tile and the two links under the search panel) and nothing of them at the views address;
 seven cards opened within a quarter of a second leave no more than four requests in any second.
 The build as it is sends what its two lines say and nothing else,
 through a walk of every kind of page and a game of Birdle,
 in the order the requests leave:
 with the visits address alone the visit,
 Birdle's own line the first time Birdle is opened and not the second,
+the name of each control the walk presses,
+the first time it is pressed after the load,
 the game's first guess and how the game ended,
 each to the site's own address,
 and nothing for a page view;
@@ -124,10 +131,11 @@ a made-up word in `find`,
 `ask`,
 an unknown parameter,
 the fragment and an unknown path is in no request's address or headers;
-typing,
+of typing,
 filters,
 Back and Forward,
-a page shown again and the cookie question's answers add no request;
+a page shown again and the cookie question's answers the count is told the names of the controls that were used (the search field, the opening of the panel, the row of power colours) and nothing else,
+with no word that was typed and no value that was picked in any request;
 and of the page a visitor came from the count holds the host,
 tried from a page of another site that hands on its whole address,
 from a sister site and from the site itself.
@@ -159,6 +167,93 @@ With no visits address the question is the box it always was at those three size
 its buttons and the links taking their presses,
 its four texts held to the picture under them,
 and the list where it was once the question is answered.
+
+[count-controls.spec.ts](count-controls.spec.ts) is about what the count is told of the controls:
+the name of a control,
+at the visits address,
+the first time the control is used after a page has loaded.
+It shows the build under the published name with the counter's stand-in, as count.spec.ts does.
+[controls-walk.ts](controls-walk.ts) is a walk through the controls,
+screen by screen,
+as a visitor with a pointer makes it:
+the search field and the filter panel;
+the list,
+with a ruling among the cards,
+a tile of each kind of card,
+a bonus card's dialog and the rules question page;
+a bird's page;
+the part about the bird;
+and Birdle,
+from its link on the list to the end of a game.
+Each step of a walk says, before it is made, the name the count has for the control and what Google Analytics hears of the press, so the two lists are written where the control is pressed.
+The walk finds a control by what a visitor finds it by (its name, its place) and never by the attribute the count goes by,
+because the same walk has to be the walk of a build from before the count knew a control.
+A link that leaves the site is pressed and kept from opening its tab (`staysHere`),
+since the tests refuse every request to another host. count-controls.spec.ts takes each walk for a visitor who has not answered the cookie question,
+one who declined and one who accepted,
+on both screens,
+and requires the names in the order of first use,
+each once after a load,
+nothing else at the visits address but the visit and what a game of Birdle sends,
+nothing at a views address but page views (the visitor who declined is handed one),
+and no cookie but the site's own.
+The first test holds the walks to the list: between them, and with the test of a bird's two maps, they send every name the service has.
+[count-names.ts](count-names.ts) reads that list from the service's own file, so a name is written once.
+**A control that is counted is pressed in a walk**, or that test fails on the name nothing sends.
+A row has one name:
+two tests press every button of each row of the panel,
+every handle of the sliders,
+every count chip and every set,
+one of each after each load,
+and require the row's name each time.
+One test presses every kind of link to a source,
+with a made-up picture of a player answered in the place of the players' file:
+the scan and the licence of a plate under the plate and in the list of credits,
+and a player's name and licence.
+One turns the frame of a bird's two maps,
+with the made-up maps of map-two-views.spec.ts (it needs `python3`):
+by a chip,
+and then by an arrow or,
+on the phone,
+by a finger;
+the frame as the page draws it says nothing.
+What is never in a name:
+one test types a made-up word into every field of the site (the search field, the field of the bonus cards, the rules question, Birdle's guess box),
+opens a card by its German name,
+follows a ruling's link to another card,
+presses a ruling's source and picks a language,
+and looks in every request to the counter,
+address and headers,
+for the word,
+the card's names and numbers,
+the ruling's id,
+the host of its source and the language.
+One holds that nothing is sent for what the page does by itself:
+a search,
+filters and a language from the address,
+a card and a rules question opened by their address,
+the note beside a ruling under the mouse and with the keyboard's focus,
+Back and Forward,
+the sheet a newcomer to Birdle is shown,
+and the list scrolled.
+One makes the presses from the keyboard, one, on the phone, with a finger, after a finger that scrolls the list and opens nothing.
+The last presses twenty controls in one moment, from inside the page, and requires twenty requests in the order of the presses and never more than four in any second.
+
+[analytics-controls.spec.ts](analytics-controls.spec.ts) takes the same walks at the tests' own address, where nothing is counted, with the stand-in for Google's tag (analytics-stand-in.ts).
+For a visitor who accepted it requires the events of the walk,
+event for event with its label and in its category,
+as the walk writes them down;
+for a visitor who has not answered and for one who declined it requires that no host of Google's is asked for anything.
+The lists are what Analytics was told of these walks before the count knew a control.
+So the file is the same test on a build from before and on one from after,
+and it is how to see that the count took nothing from Analytics and gave it nothing:
+build the commit before,
+and run the file on it with `E2E_SITE`.
+Two things in the lists are not what one would guess,
+and both were so before:
+a press on the label of the empty search field is told twice (a click on the label and one on the box it names),
+so the walk presses the field once it holds a word;
+and the field of the bonus cards is told once for the press on it and once more for the card picked from its list.
 Jost,
 Open Sans,
 Pangolin and Material Icons must each be declared by `@font-face` rules that name the site's own files,

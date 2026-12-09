@@ -9,6 +9,7 @@ import {
   BIRDLE, COUNTS, GOOGLE, HEADING, LINE, LINES, LINES_AS_BUILT, MORE, OLD_HEADING, PUZZLE, PUZZLE_ROW, QUESTION, SAYS, STATE, USED, ends,
   guesses, loads, opens, says, uses,
 } from './count-lines'
+import { isControl } from './count-names'
 import {
   COUNTER, COUNTER_COOKIE, Counted, LIVE, LIVE_ORIGIN, NOTHING, SHIPPED_VIEWS, SHIPPED_VISITS, VIEWS, VISITS, counted, kept, leave,
 } from './count-stand-in'
@@ -415,10 +416,15 @@ test.describe(`the build as it is (${STATE})`, () => {
       ...guesses(1, solved), ...(solved ? [] : ends('gave-up')), ...opens('list'), ...opens('birdle'),
     ]
     // No more than four leave in a second, so the last of them follow a little later.
-    await expect.poll(() => told.arrived, { timeout: 10_000 }).toEqual(everything)
+    await expect.poll(() => asked(told), { timeout: 10_000 }).toEqual([...everything].sort())
     await settled(told)
-    expect(told.arrived, 'everything that was counted, in the order it was sent').toEqual(everything)
     expect(asked(told)).toEqual([...everything].sort())
+    // In the order it was sent. A control's name leaves at the press and what the page it opens
+    // sends leaves a moment later, and of two requests that close together the stand-in can hear
+    // of the second first: the order is held among the names and among everything else.
+    const named = (addresses: string[], control: boolean) => addresses.filter(address => isControl(new URL(address).searchParams.get('p')) === control)
+    expect(named(told.arrived, true), 'the names of the controls, in the order they were sent').toEqual(named(everything, true))
+    expect(named(told.arrived, false), 'everything else that was counted, in the order it was sent').toEqual(named(everything, false))
     for (const count of told.counts) {
       expect(count.method).toBe('POST')
       expect(count.body).toBeNull()
@@ -708,7 +714,7 @@ test.describe('what is never sent', () => {
     // The search field, the panel and the row of power colours each said that they were used, once.
     // A chip that was taken away, Back and Forward, the footer's button and the two answers said nothing.
     expect(told.controls()).toEqual(['search-typed', 'filters-opened', 'filter-power'])
-    for (const request of everything(told)) expect(request).not.toMatch(new RegExp(`${WORD}|heron|wetland|tuck|brown|accept|decline|granted|denied`, 'i'))
+    for (const request of everything(told)) expect(request).not.toMatch(new RegExp(`${WORD}|heron|wetland|tuck|brown|decline|granted|denied|consent`, 'i'))
     await leave(told)
   })
 

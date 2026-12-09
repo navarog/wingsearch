@@ -26,9 +26,9 @@ export const ANATOMIST = 1000
 const BIRDLE_LINK = 'Birdle Guess today\'s bird Play'
 /** The question the walk asks on the rules question page. */
 const QUESTION = 'brown-headed cowbird lay egg'
-/** The id of the first ruling of the list while the rulings are shown, and of the first result of that question: what Analytics is told of their sources. */
-const FIRST_RULING = 'TO-PIN'
-const FIRST_RESULT = 'TO-PIN'
+/** The id of the first ruling of the list the walk loads (the cowbirds, with the rulings shown), and of the first result of that question: what Analytics is told of their sources. */
+const FIRST_RULING = '20200109a'
+const FIRST_RESULT = '20200109b'
 
 export interface Walked {
   /** A page is about to be loaded: every control is counted anew after it, and Analytics is told of the page. */
@@ -144,21 +144,27 @@ export async function panel(page: Page, said: Walked) {
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
 
-  // The search field: a press on it, and something typed into it.
-  said.press(null, 'Main search')
-  await searchBox(page).click()
+  // The search field: something typed into it, and a press on it. The press comes second: over an
+  // empty box lies the field's label, and a press on a label is a click on the label and one more
+  // on the box it names, which Analytics hears as two.
   said.press('search-typed')
   await searchBox(page).pressSequentially('heron')
   await expect(page).toHaveURL(/find=heron/)
+  said.press(null, 'Main search')
+  await searchBox(page).click()
   await searchBox(page).fill('')
 
   said.press('filters-opened')
   await openFilters(page)
 
-  // The field of the bonus cards: a card picked from its list.
+  // The field of the bonus cards: a press on it, and a card picked from its list. The keyboard is
+  // put on the field first, which lifts the field's label off the box the press is made on.
+  const bonus = page.getByRole('combobox', { name: 'Search birds by applicable bonus cards' })
+  await bonus.focus()
   said.press(null, 'Search by bonus cards')
-  await page.getByRole('combobox', { name: 'Search birds by applicable bonus cards' }).click()
-  said.press('bonus-filter')
+  await bonus.click()
+  // Analytics is told of the field once more at the pick, as it always was.
+  said.press('bonus-filter', 'Search by bonus cards')
   await page.locator('mat-option.bonus-card-option').first().click()
   await expect(page.locator('mat-chip-row')).toHaveCount(1)
 
@@ -206,8 +212,13 @@ export async function panel(page: Page, said: Walked) {
 /** The list: a tile of each kind of card, a ruling among the cards, a bonus card's dialog, and the link to the rules question page with what it opens. */
 export async function list(page: Page, said: Walked) {
   said.load()
-  await page.goto('./?rulings=on')
+  // A search that lists a few rulings and, after them, a few birds.
+  await page.goto('./?find=cowbird&rulings=on')
   await expect(tiles(page).first()).toBeVisible()
+  // The page scrolled to its end: no control, and Analytics is told of the scroll, once for a list this short.
+  said.press(null, 'Scroll cards')
+  await page.mouse.wheel(0, 4000)
+  await page.waitForTimeout(400)
   // A ruling among the cards: its source. Analytics is told the ruling's id with it, as it always was.
   said.press('link-source', heard('Ruling source', FIRST_RULING))
   await page.locator('app-ruling-card').first().locator('a[target="_blank"]').first().click()
@@ -337,9 +348,10 @@ export async function birdPart(page: Page, said: Walked) {
     await expect(box).toBeHidden()
   }
 
-  // A source in the list at the part's end, and the bird's pages on other sites.
+  // A source in the list at the part's end, and the bird's pages on other sites. (A box that is
+  // closed holds links too, which nobody can press.)
   said.press('link-source')
-  await part.locator('a[target="_blank"]:not(nav.sx-links a)').last().click()
+  await part.locator('a[target="_blank"]:not(nav.sx-links a):visible').last().click()
   said.press('link-species')
   await part.locator('nav.sx-links a').first().click()
 }
@@ -363,7 +375,7 @@ export async function birdle(page: Page, said: Walked) {
 
   said.press('birdle-sheet')
   await page.locator('.open-help').click()
-  await helpSheet(page).getByRole('button', { name: 'Start guessing' }).click()
+  await helpSheet(page).locator('button.done').click()
   said.press('birdle-sheet')
   await page.locator('.open-stats').click()
   await page.locator('app-daily-stats .done').click()

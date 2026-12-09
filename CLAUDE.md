@@ -157,10 +157,28 @@ when it is sent and when not,
 the host a visitor came from,
 Birdle's own line,
 the names of a guess of a game of Birdle and of a game's end,
-everything that can ever be sent as a list made from the game's limit of guesses,
+the name of a control that is used,
+once for a page load and never before the page was seen,
+at the visits address alone,
+with no field but the name's,
+and nothing for a string that is no name of the list,
+everything that can ever be sent as a list made from the game's limit of guesses and from the list of the controls,
+with that list written out and held under sixty,
 the names of a page view,
 the limit of four requests a second,
 and what the question and the footer say with each of the two addresses set and empty (see "The count without cookies").
+`src/app/count.directive.spec.ts` holds the directive a template counts a control with to stand-in controls of each kind:
+a click on a button,
+a link and a fold's line,
+a key that the site's own handler makes a click of,
+something typed into a text field,
+a panel's header when the panel is opened,
+a select when its list is opened,
+an option that the visitor picks,
+an option of an autocomplete,
+a slider's handle moved to another value,
+nothing while the page is drawn or for a value the page sets itself,
+and nothing of the control but the name it was written with.
 `src/app/daily/daily-page.component.spec.ts` holds the puzzle's page,
 and among it what the page tells the count of a game:
 a guess once,
@@ -464,6 +482,12 @@ what the service's code reads of the page and that it names no cookie and no sto
 the sentences about the count,
 which are rows of every language file and keep their names in every translation,
 that none of them promises a count of every guess,
+or of every button or each click,
+the names of the controls,
+small letters and hyphens,
+each handed over by a template or by the code as it is written and each name of the list by something,
+the guide's table of them,
+which has the list's rows in the list's order with the files that hand each over,
 that a sentence the site shows no more is in no language file and in no translation memory,
 the notes that `i18n/README.md` has for translators about those rows,
 and that no browser test writes the cookie question's heading itself (see "The count without cookies").
@@ -1406,7 +1430,8 @@ the same for a visitor who has not answered,
 one who declined and one who accepted,
 with no cookie,
 no referrer and nothing kept;
-nothing of the address and nothing from use;
+nothing of the address,
+and from use the names of the controls that were used and nothing else;
 the host a visitor came from;
 Birdle's own line,
 with the visit of a page that was loaded on Birdle and otherwise the first time Birdle is opened,
@@ -1421,6 +1446,39 @@ in a frame or while the page is hidden;
 a counter that fails;
 the count through the service worker;
 and the words about the count and the question's place on a first visit (see "The count without cookies").
+`e2e/count-controls.spec.ts` holds what the count is told of the controls (see "The count without cookies"),
+under the published name with the same stand-in:
+a walk through each screen (`e2e/controls-walk.ts`: the search and the filter panel, the list with a bonus card and the rules question page, a bird's page, the part about the bird, Birdle),
+on both screens,
+for a visitor who has not answered,
+one who declined and one who accepted,
+with each control's name once in the order of first use,
+no cookie but the site's own,
+and nothing of it at a views address;
+that the walks and the test of a bird's two maps send every name of the list between them;
+every button of a row,
+every handle of a slider,
+every count chip and every set by its row's one name;
+every kind of link to a source;
+a bird's two maps turned by a chip,
+an arrow and a finger,
+with made-up maps;
+a made-up word typed into every field,
+a card opened,
+a ruling's link pressed and a language picked,
+none of which is in any request;
+nothing for what the page does by itself or for a control that is looked at and not pressed;
+the keyboard;
+a tap,
+and a finger that scrolls;
+and twenty controls pressed in one moment,
+which leave four a second.
+`e2e/count-names.ts` reads the list of the names from the service's own file, so no browser test writes the list a second time.
+`e2e/analytics-controls.spec.ts` takes the same walks at the tests' own address and holds what Google Analytics is told on the way:
+for a visitor who accepted every event with its label,
+as the walk writes them down where each control is pressed,
+and for a visitor who has not answered or who declined nothing at all.
+The walk finds a control by what a visitor finds it by and never by the attribute the count goes by, so it is the same walk on a build from before the count knew a control.
 `e2e/count-lines.ts` reads the two count lines of the build under test, once, and says what a build with those lines sends and says.
 Every browser test that finds the cookie question by its heading asks it for the heading (`QUESTION`), and the tests of the build as it is ask it for the requests and the sentences.
 So no browser test changes when a line does, as none changes with the flag of the Fan Art Pack filter, and a build with either line changed is held to its own state by the same tests.
@@ -4778,6 +4836,13 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   and the end of a game that ran out of guesses or was given up (see "The count without cookies").
   It is told nothing of the bird, of the puzzle's number or of the day, and nothing that was typed.
   The two sheets say so in `countedAll` of `daily-words.ts`, before the sentence about Analytics, wherever visits are counted.
+  Of the page's buttons it is told three,
+  like the controls of every other page,
+  each by a name of its own and once for a page load:
+  that a sheet was opened ("How to play", "Results" or "Your results"),
+  that a hint was shown,
+  and that "Share" was pressed.
+  The sheets' sentence is about a game and does not name them: the sentence about the controls does, in the cookie question and in the footer of the same page.
 - **Words** (`daily-words.ts`):
   every sentence goes through the lookup and is a row of the `Other` sheets (`scripts/daily/add-strings.py`);
   none is translated yet,
