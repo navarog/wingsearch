@@ -161,6 +161,13 @@ async function misses(link: Locator): Promise<string[]> {
   }).filter(Boolean))
 }
 
+/**
+ * On how many lines a link stands. The name of a ShareAlike licence has a hyphen in it, where a line
+ * may end: on a phone the list's row read "CC BY-" and "SA 3.0" under it.
+ */
+const linesOf = (link: Locator) => link.evaluate(a =>
+  new Set([...a.getClientRects()].filter(line => line.width && line.height).map(line => Math.round(line.top))).size)
+
 /** What of a credit's or a row's words reaches past the box it stands in, sideways. */
 const cut = (box: Locator) => box.evaluate(holder => {
   const edges = holder.getBoundingClientRect()
@@ -412,6 +419,8 @@ for (const [what, made, shown] of [
       expect(await fitOf(credit(dialog))).toEqual(FITS)
       for (const pressed of await credit(dialog).locator('a').all())
         expect(await misses(pressed), 'a press on a link of the credit').toEqual([])
+      for (const name of await credit(dialog).locator('.licence a').all())
+        expect(await linesOf(name), 'the lines the name of a licence stands on, under the plate').toBe(1)
 
       // The bird's row in the list of credits: the same line, to the letter, with the same links.
       const [underThePlate] = await said(credit(dialog).locator('.licence'))
@@ -426,6 +435,8 @@ for (const [what, made, shown] of [
       expect(await cut(row), 'words of the row that reach past it').toEqual([])
       for (const pressed of await row.locator('a').all())
         expect(await misses(pressed), 'a press on a link of the row').toEqual([])
+      for (const name of await row.locator('.licence a').all())
+        expect(await linesOf(name), 'the lines the name of a licence stands on, in the list').toBe(1)
 
       await page.waitForLoadState('networkidle')
       expect(guard.requests.filter(outside(baseURL)), 'requests that left the site').toEqual([])
