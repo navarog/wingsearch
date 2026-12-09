@@ -1,0 +1,40 @@
+{
+ "bird": "Ketupa blakistoni",
+ "files": {
+  "sections/wikipedia/Blakiston%27s_fish_owl.html": {
+   "url": "https://en.wikipedia.org/wiki/Blakiston%27s_fish_owl",
+   "fetched": "2026-12-07T14:04:30Z",
+   "bytes": 276436,
+   "sha256": "f5b421b4b51cba7b898c9a52fc4218e0cff914a5e821454d768bd305406d37a1",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1137288.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1137288.json",
+   "fetched": "2026-12-06T13:15:54Z",
+   "bytes": 131437,
+   "sha256": "f0de39f7777e913bd9ff86442fed102aa6868618e17539e3fcb5abab36b9610e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1137288.html": {
+   "url": "https://www.wikidata.org/wiki/Q1137288",
+   "fetched": "2026-12-07T14:04:41Z",
+   "bytes": 464339,
+   "sha256": "36200a15b79aed589152b558217844e060d5c7f8b7820f5eb8f0a9d4d215e0c9",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25654576.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25654576.json",
+   "fetched": "2026-12-05T05:46:27Z",
+   "bytes": 17661,
+   "sha256": "6c236474f664798eb14ab305d580c7da1ae0e4cf5c030052eccb2b547fa66ce8",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25654576.html": {
+   "url": "https://www.wikidata.org/wiki/Q25654576",
+   "fetched": "2026-12-07T14:04:35Z",
+   "bytes": 120853,
+   "sha256": "ba60424b63b43f5c4250d2c2e69af4f7af207b559574448fde2db5c5e7de46aa",
+   "licence": "CC0 1.0"
+  }
+ }
+}

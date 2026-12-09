@@ -1,0 +1,716 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Manorina melanocephala",
+ "common": "Noisy Miner",
+ "card": {
+  "id": 317,
+  "common": "Noisy Miner",
+  "set": "oceania",
+  "points": 3.0,
+  "wingspan_cm": 41,
+  "egg_limit": 6.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "nectar": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "These birds are cooperative breeders, with as many as 22 males attending a nest.",
+  "power": "Tuck 1 [card] from your hand behind this bird. If you do, lay up to 2 [egg] on this bird. All other players may lay 1 [egg].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-1",
+   "leaf": 588,
+   "page": "574",
+   "lines": [
+    [
+     588,
+     17
+    ],
+    [
+     588,
+     18
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 588,
+     "page": "574",
+     "text_layer": "Sp. 3538. MYZANTHA GARRULA, Vig. and Horsf. GarruLous Honey-EATER.",
+     "text": "Sp. 353. MYZANTHA GARRULA, Vig. and Horsf. Garrulous Honey-eater.",
+     "differences": [
+      {
+       "text_layer": "Sp. 3538.",
+       "scan": "Sp. 353."
+      },
+      {
+       "text_layer": "GarruLous Honey-EATER.",
+       "scan": "Garrulous Honey-eater."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Myzantha garrula, Vigors and Horsfield, “Garrulous Honey-eater”: the card's bird under its older name",
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n587/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "g",
+   "volume": "gould1865-1",
+   "leaf": 588,
+   "page": "574",
+   "lines": [
+    [
+     588,
+     11
+    ],
+    [
+     588,
+     11
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 588,
+     "page": "574",
+     "text_layer": "Genus MYZANTHA, Vigors and Horsfield.",
+     "text": "Genus MYZANTHA, Vigors and Horsfield.",
+     "differences": []
+    }
+   ],
+   "level": "genus",
+   "speaks_of": "the genus Myzantha, Vigors and Horsfield: the group the book puts this bird in",
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n587/mode/1up",
+   "of": "of the genus",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "genus1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 588,
+   "page": "574",
+   "lines": [
+    [
+     588,
+     13
+    ],
+    [
+     588,
+     15
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 588,
+     "page": "574",
+     "text_layer": "They are noisy, familiar birds, attractive in their manners, though not in their plumage.",
+     "text": "They are noisy, familiar birds, attractive in their manners, though not in their plumage.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n587/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n587/mode/1up"
+   ],
+   "of": "of the genus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "native1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 588,
+   "page": "574",
+   "lines": [
+    [
+     588,
+     27
+    ],
+    [
+     588,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 588,
+     "page": "574",
+     "text_layer": "Cobaygin, Aborigines of New South Wales.",
+     "text": "Cobaygin, Aborigines of New South Wales.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n587/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n587/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "miner1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 588,
+   "page": "574",
+   "lines": [
+    [
+     588,
+     28
+    ],
+    [
+     588,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 588,
+     "page": "574",
+     "text_layer": "Miner, Colonists of Van Diemen’s Land.",
+     "text": "Miner, Colonists of Van Diemen’s Land.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n587/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n587/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 588,
+   "page": "574",
+   "lines": [
+    [
+     588,
+     30
+    ],
+    [
+     588,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 588,
+     "page": "574",
+     "text_layer": "Tasmania, and all parts of the colonies of New South Wales, Victoria, and South Australia, are alike inhabited by this wellknown bird.",
+     "text": "Tasmania, and all parts of the colonies of New South Wales, Victoria, and South Australia, are alike inhabited by this well-known bird.",
+     "differences": [
+      {
+       "text_layer": "wellknown",
+       "scan": "well-known"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n587/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n587/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 588,
+   "page": "574",
+   "lines": [
+    [
+     588,
+     32
+    ],
+    [
+     589,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 588,
+     "page": "574",
+     "text_layer": "On comparing examples from Tasmania with",
+     "text": "On comparing examples from Tasmania with",
+     "differences": []
+    },
+    {
+     "leaf": 589,
+     "page": "575",
+     "text_layer": "others killed on the continent of Australia, a difference is found to exist in their relative admeasurements, the Tasmanian birds being more robust and larger in every respect; still as not the slightest difference is observable in the markings of their plumage, I consider them to be merely local varieties and not distinct species.",
+     "text": "others killed on the continent of Australia, a difference is found to exist in their relative admeasurements, the Tasmanian birds being more robust and larger in every respect; still as not the slightest difference is observable in the markings of their plumage, I consider them to be merely local varieties and not distinct species.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n587/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n587/mode/1up",
+    "https://archive.org/details/handbooktobirdso01gou/page/n588/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 589,
+   "page": "575",
+   "lines": [
+    [
+     589,
+     7
+    ],
+    [
+     589,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 589,
+     "page": "575",
+     "text_layer": "The natural habits of this bird lead it to frequent the thinly timbered forests of Hucalypti clothing the plains and low hills, rather than the dense brushes.",
+     "text": "The natural habits of this bird lead it to frequent the thinly timbered forests of Eucalypti clothing the plains and low hills, rather than the dense brushes.",
+     "differences": [
+      {
+       "text_layer": "Hucalypti",
+       "scan": "Eucalypti"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n588/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n588/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "companies1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 589,
+   "page": "575",
+   "lines": [
+    [
+     589,
+     10
+    ],
+    [
+     589,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 589,
+     "page": "575",
+     "text_layer": "It moves about in small companies of from four to ten in number.",
+     "text": "It moves about in small companies of from four to ten in number.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n588/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n588/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 589,
+   "page": "575",
+   "lines": [
+    [
+     589,
+     11
+    ],
+    [
+     589,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 589,
+     "page": "575",
+     "text_layer": "In disposition it is restless, inquisitive, bold, and noisy, and frequently performs the most grotesque actions, spreading out the wings and tail, hanging from the branches in every possible variety of position, and keeping up all the time an incessant babbling: were this only momentary or for a short time, their droll attitudes and singular note would be rather amusing than otherwise; but when they follow you through the entire forest, leaping and flying from branch to branch, they become very troublesome and annoying,",
+     "text": "In disposition it is restless, inquisitive, bold, and noisy, and frequently performs the most grotesque actions, spreading out the wings and tail, hanging from the branches in every possible variety of position, and keeping up all the time an incessant babbling: were this only momentary or for a short time, their droll attitudes and singular note would be rather amusing than otherwise; but when they follow you through the entire forest, leaping and flying from branch to branch, they become very troublesome and annoying,",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n588/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n588/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 589,
+   "page": "575",
+   "lines": [
+    [
+     589,
+     21
+    ],
+    [
+     589,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 589,
+     "page": "575",
+     "text_layer": "The nest is cup-shaped and about the size of that of the European Thrush, very neatly built of fine twigs and coarse grass, and lined either with wool and hair, or fine soft hairlike strips of bark, frequently mixed with feathers; it is usually placed among the small upright branches of a moderately sized tree.",
+     "text": "The nest is cup-shaped and about the size of that of the European Thrush, very neatly built of fine twigs and coarse grass, and lined either with wool and hair, or fine soft hair-like strips of bark, frequently mixed with feathers; it is usually placed among the small upright branches of a moderately sized tree.",
+     "differences": [
+      {
+       "text_layer": "hairlike",
+       "scan": "hair-like"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n588/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n588/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "cut_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 589,
+   "page": "575",
+   "lines": [
+    [
+     589,
+     26
+    ],
+    [
+     589,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 589,
+     "page": "575",
+     "text_layer": "The eggs, which vary considerably, are thirteen lines long by nine and a half lines broad, are of a bluish white, marked all over with reddish brown, without any indication of the zone at the larger end so frequently observable in the eggs of other species.",
+     "text": "The eggs, which vary considerably, are thirteen lines long by nine and a half lines broad, are of a bluish white, marked all over with reddish brown, without any indication of the zone at the larger end so frequently observable in the eggs of other species.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n588/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n588/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "sexes1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 589,
+   "page": "575",
+   "lines": [
+    [
+     589,
+     31
+    ],
+    [
+     589,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 589,
+     "page": "575",
+     "text_layer": "The sexes offer no other external difference than that the female is a trifle smaller than the male.",
+     "text": "The sexes offer no other external difference than that the female is a trifle smaller than the male.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n588/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n588/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "looks1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 589,
+   "page": "575",
+   "lines": [
+    [
+     589,
+     33
+    ],
+    [
+     590,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 589,
+     "page": "575",
+     "text_layer": "Face grey; crown of the head dull black; ear-coverts and a crescent-shaped mark inclining upwards to the angle of the bill glossy black; all the upper surface light greyish brown;",
+     "text": "Face grey; crown of the head dull black; ear-coverts and a crescent-shaped mark inclining upwards to the angle of the bill glossy black; all the upper surface light greyish brown;",
+     "differences": []
+    },
+    {
+     "leaf": 590,
+     "page": "576",
+     "text_layer": "the feathers at the back of the neck tipped with silvery grey; primaries dark brown margined externally with grey; secondaries dark brown on their inner webs, the outer webs grey at the tip, and wax-yellow at the base; tail greyish brown, with dark brown shafts, and all but the two centre feathers largely tipped with brownish white; chin grey, a patch of dark brown down the centre; under surface grey; the feathers of the breast with a narrow crescent-shaped mark of brown near the tip of each; irides dark hazel; naked space beneath the eye, bill and feet yellow.",
+     "text": "the feathers at the back of the neck tipped with silvery grey; primaries dark brown margined externally with grey; secondaries dark brown on their inner webs, the outer webs grey at the tip, and wax-yellow at the base; tail greyish brown, with dark brown shafts, and all but the two centre feathers largely tipped with brownish white; chin grey, a patch of dark brown down the centre; under surface grey; the feathers of the breast with a narrow crescent-shaped mark of brown near the tip of each; irides dark hazel; naked space beneath the eye, bill and feet yellow.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n588/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n588/mode/1up",
+    "https://archive.org/details/handbooktobirdso01gou/page/n589/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "genus1",
+     "native1",
+     "miner1",
+     "range2",
+     "range3",
+     "habitat1",
+     "companies1",
+     "habits1",
+     "nest1",
+     "eggs1",
+     "sexes1",
+     "looks1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "food1",
+   "leaf": 588,
+   "parts": [
+    "Chattering Honey-eater, Lath."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 588,
+   "parts": [
+    [
+     "Hist., vol. iv.",
+     "du Nouv."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 588,
+   "parts": [
+    "Nat., tom. xxvil. p. 427."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 588,
+   "parts": [
+    [
+     "Av., Manorhina, sp.",
+     "Manorhina, sp. 2."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 588,
+   "parts": [
+    [
+     "Myzantha garrula, Gould,",
+     "iv. pl. 76."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "genus1",
+  "native1",
+  "miner1",
+  "range2",
+  "range3",
+  "habitat1",
+  "companies1",
+  "habits1",
+  "nest1",
+  "eggs1",
+  "sexes1",
+  "looks1"
+ ]
+}

@@ -1,0 +1,948 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Amazilia rutila",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its colour gave this hummingbird its name: a brilliant brown gold.",
+   "key_sha256": "55e892e08242f1da2ce11f80fdfcc4719807518567fc8c49b4405a1b9c286822",
+   "note": "The grounds say the bird is \"named for its […]\", and the line says only that.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cinnamon to cinnamon rufous is the colour of the underside in adults of the subspecies rutila; chin and upper throat are paler.",
+   "key_sha256": "175ac68a42e52eaceb5745f29217d5048f89feb6ae9806ba7dbbe0247fddd788",
+   "note": "The grounds say adults of \"the […]\"; the line matches this.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Their upper side is a metallic bronze green.",
+   "key_sha256": "e57fe10a74c6cc0dfb07bc79f4347469139a8a967f2d0f1e4bcc905e54620fb4",
+   "note": "The grounds give \"metallic bronze green upperparts\" for adults of the […]. \"Their\" refers back to those adults in the line before.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The colour of the tail lies between rufous chestnut and a deep cinnamon rufous. Its feathers have tips of a dark metallic bronze.",
+   "key_sha256": "d02ac6084236d8965606ebe52ff196a8fb0d56824b6274eb8d5ff34c181c320e",
+   "note": "The grounds say \"deep cinnamon rufous […]\" and \"the feathers have […]\". The line leaves out the outer edges, which is no fault.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings are slate-coloured, brownish and dark.",
+   "key_sha256": "a51acfe23e2b60c515521903bd20409c6670545d5dcbbc55aab78bf1c719fbaa",
+   "note": "The grounds say \"a dark brownish slate\". The line gives the same three qualities in plainer words and adds nothing.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 9.5–11.5 cm",
+   "key_sha256": "340df31b958cf8077522d82b3c2650175a9def397b054ec1750cfbe616a3c673",
+   "note": "The grounds say \"9.5 to 11.5 […]\"; the number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, on average: about 5–5.5 g",
+   "key_sha256": "5923a84421063c4a350642ace80f54b052033436cd2f7b6473e0eb7aeb037fb0",
+   "note": "The grounds say \"on average weighs […]\"; both hedges, \"on average\" and \"about\", are kept.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s bill is red, tipped with black. A female’s is black for the most part, and red at its base.",
+   "key_sha256": "6b7492ed41dfff8feef684772ba462e4e3181589d0f522edbb63b3fb217d663d",
+   "note": "The grounds say \"Males' bills are […]\"; \"for the most part\" keeps the hedge \"mostly\".",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird looks much like an adult. But its bill is black all over, and the feathers of its face, crown and rump are edged with rufous.",
+   "key_sha256": "a3cc11941328c05c82e827f5162343534d23a7c0ac300f0c6a4202703ae80359",
+   "note": "The grounds say juveniles are \"similar […]\"; the line matches this.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Next to rutila, the subspecies graysoni is significantly darker and larger; otherwise the two are similar.",
+   "key_sha256": "adc9cb5f1630462cd41f74da09c524db294117a8b7becf35ecd559106a06e22d",
+   "note": "The grounds say \"A. r. graysoni […]\", and the nominate is A. r. rutila.",
+   "rests_on": [
+    "wp:Description/p3/s3",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "look3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two more subspecies resemble rutila. In diluta the green above is slightly less intense, and the underside paler and pinker; in corallirostris the colours are richer and deeper overall.",
+   "key_sha256": "88d4d65bbc3e1ab2dc7198e12619d50a5dea257e1b6fe57d9f5eb0edb9fc58db",
+   "note": "The grounds say diluta is 'similar […]', and corallirostris is 'also similar… overall its colors […]'. The line matches this.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its forests are deciduous or semi-deciduous, primary as well as secondary. It lives in thorn forest too.",
+   "key_sha256": "7b5a420fe39a99501929f3c9d88bc2024025c44263d0c064605ff740de7090e8",
+   "note": "'inhabits primary and […]' carries every part of the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "elev",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "How high up it ranges: about 1,600 m",
+   "key_sha256": "9a42397244eb9f85969a9ffbe0e5e1ebccfcd8cd69a9cae4cebf3eba61b6f1a8",
+   "note": "The sentence gives a span, 'from sea level […]'. The figure keeps only the upper limit, so it can be read as saying the bird ranges at about 1,600 m rather than up to it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Typically it lives at sea level or only a little higher, often near the coast and in lowlands.",
+   "key_sha256": "673044eee085095902ead87a0d842877e263aadc227a397f52cf8a9cc4268990",
+   "note": "'typically found at […]' is kept with its hedges 'typically' and 'often'.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In the south of its range it is also found further inland, where it is warmer.",
+   "key_sha256": "57a1995adde502ec2fd812a09782bf228f962606621f73dcbedf3f4050cc07a9",
+   "note": "The source says 'further inland in […]', which limits it to the warmer places inland. The line's 'further inland, where it is warmer' can be read as saying inland is warmer in general, and the bird is found throughout it.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds on nectar, which it takes from flowering plants of a great many kinds.",
+   "key_sha256": "af6f7f25e588147ec2e8cd744d0eec8182132bc8b222fd69842e590673e0d4b2",
+   "note": "'feeds on nectar […]' carries the line. Leaving out the insects is not a fault.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually it looks for food from the understory up to the mid-story. It will go to taller trees that are in flower as well.",
+   "key_sha256": "63df55a9b0fc7669ddbb8334265e183b50c9ccd949d745ce07529bc347d8609e",
+   "note": "'usually forages from […]' is kept, including the hedge 'usually'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "47654d50280971485883b58d98b124166242c49b833f73c2ac8e242734650622",
+   "note": "'The clutch size […]' matches the figure.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is cup-shaped, made of spider web and plant material, and sits on a horizontal branch.",
+   "key_sha256": "24190d39a38723cf9f59217a7efcfdfa67c023b87b9aee6cf811dcbbcb8d686a",
+   "note": "'a cup made […]' matches the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Under the cup of three nests from western Mexico was a small platform, made of pieces of wood.",
+   "key_sha256": "06db4100521a1e0bd7aee39a574b18632e0f5b68020da534f01fce9f033ffd53",
+   "note": "'Three nests in […]' matches the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "nest2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Kapok seed fibres made the cup; outside it had lichens, grass and bits of wood. All three nests stood in semi-deciduous forest.",
+   "key_sha256": "562d2f89b58d10a3ad27fed0350378dcb5d09da8e6d6e1b2bfabded40bf29ea9",
+   "note": "The line matches \"The cup was […]\" and \"All three were […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A clutch is two eggs. Of its breeding phenology (the timing of its breeding), not much more is known.",
+   "key_sha256": "b441f6c7b84dd3b0d363b458586e3da7120ea059aef07fc0c5e36ef519b14262",
+   "note": "The line matches \"The clutch size […]\". The gloss in brackets only explains the word.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is territorial: it defends the places where it feeds against other hummingbirds that intrude, and against bees and butterflies too.",
+   "key_sha256": "b810b7da3f70017fd4635db88eddb909275bd220fc21ac9ec141e9c0e4722863",
+   "note": "The line matches \"territorial and defends […].\"",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is made of chips: varied, thin and high, and slightly squeaky.",
+   "key_sha256": "a9d70d0f8417a69e8468f888a32a35cbb25b00d6a6707333787a07d601ffebde",
+   "note": "The line matches \"varied, high, thin […]\". It leaves out the transcriptions, which is allowed.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People describe the call as “tzip”, buzzy and scratchy, and as “chik”, hard to sharp.",
+   "key_sha256": "950ca22b03d43d8c900569e8ac12129b90c0e6aab429d26c7346b271cbdf7a6c",
+   "note": "The line matches \"has been described […]'\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Every land in the list is filled whole. Guerrero is filled though its sentence tells only of one specimen, collected near Acapulco. Mexico as a whole is not filled.",
+   "key_sha256": "253ae5d6b973bde358cdff43e5fe103abf0c47139eb4962bb2c9337d9d51baeb",
+   "note": "The legend lists Guerrero under Lives, and its only sentence is the specimen \"collected near Acapulco, Guerrero\". Mexico is not among the filled lands. The map fills the named areas under Lives.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it is found along Mexico’s Pacific coast, on the west, and from there southwards through Guatemala and El Salvador, then Honduras, then Nicaragua and Costa Rica.",
+   "key_sha256": "744b53832caf1cb09d2973f25ab4c36256f8efafe8933748a67b9e37abf37972",
+   "note": "\"predominantly found along […]\": \"Mostly\" keeps the hedge, and the order is the source's.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found in Belize as well, and in three states in the south of Mexico: Yucatán, Quintana Roo and Campeche.",
+   "key_sha256": "b68c681046c087602b2c4fc44138528bd9168cc641209a5a87d7edd3f1b38c87",
+   "note": "The line matches \"also found in […]\". Naming them as three states is correct.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Everywhere in its range it is a resident: it stays the year round.",
+   "key_sha256": "9a4f57f80d3bed023b5786126e8be06aed80c3186c61aed70cd38e417b7da83c",
+   "note": "The line matches \"resident throughout its range.\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the Islas Marías the subspecies graysoni has a restricted range that is cut off. That is why the idea has been put forward of treating it as a species of its own.",
+   "key_sha256": "4fefb665822bbcd9961789dabb9c2118b3773d0cca146665c63bfbbe02faef13",
+   "note": "The line matches \"It has been […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p4/s1",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mature birds, by an estimate: at least: 500,000 birds",
+   "key_sha256": "8cdfd4758eca37ff56f90300e0c5abbc23d857c105411663ef8b652b7bd70f8a",
+   "note": "The ground says \"population is estimated […]\". The number, the hedge \"at least\" and \"estimate\" are all kept.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is large, and its numbers are thought to be stable.",
+   "key_sha256": "cadf9837b41861e581650c8fe7607ec8e5d2aa186f5158042ea8c92573d2d4fa",
+   "note": "The ground says \"It has a […] \"estimated to be ... stable\". \"Thought to be stable\" keeps the hedge.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its only threat seems to be that habitat is destroyed in some places.",
+   "key_sha256": "fd871b1bcfacda3b18e4626aee96a5c06cb670b901c1c51b3de6cc2fbe366882",
+   "note": "The ground says \"Localized habitat destruction […]\". \"Seems\" keeps \"appears\", and \"in some places\" renders \"localized\".",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding season differs from one part of its range to another. In every month of the year, it is breeding season somewhere.",
+   "key_sha256": "c88e0951fcfa6eeb25e00ba742a89c125ec1d21069a9578ecffe0a8e665cd67a",
+   "note": "The ground says \"breeding season varies […]\". The line restates this plainly.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus name, Amazilia, goes back to an Inca heroine in a novel: “Les Incas”, by Jean-François Marmontel.",
+   "key_sha256": "d4477d5c9f4e89e64af6e8c16f8b14252c8e13d0332cdf94016a2987897e18d4",
+   "note": "The ground says \"The generic name […]...\". The shortened title is an omission, not an addition.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "René Lesson, a French naturalist, described it formally in 1842. He went by a specimen that he had collected in south-western Mexico, near Acapulco in Guerrero.",
+   "key_sha256": "f77970e6eb05962a71379fddb52a18b1ed6e78f30d9572c7218d28e88fd53ed6",
+   "note": "The ground says \"formally described in […]\". The line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lesson’s genus for the new species was Ornismya, and the name he coined Ornismya cinnamomea. But that second word was already in use: Paul Gervais had used O. cinnamomeus before, for another hummingbird, described in 1835.",
+   "key_sha256": "31ad2e895adad6b11909ac4da4e6dbcfd1710bc2237ebcd3ef08f093e21fca85",
+   "note": "The grounds say \"placed the new […] ... Ornismya cinnamomea\" and \"Paul Gervais had […]\". The line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1843 Adolphe Delattre, a French ornithologist, gave Lesson’s hummingbird a new name: O. rutila.",
+   "key_sha256": "178069a8eb99ee15e3bda8eb78cf4b811f933bd703477382571c9b1ccd72df3d",
+   "note": "The ground says \"In 1843, French […]\". The line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Auburn, red or golden: that is what rutilus means in Latin, and the name rutila is taken from that word.",
+   "key_sha256": "63ccf141d5af398272bc7e1e31210ce33d641543c109ed19b4fcbb4ba7c5463b",
+   "note": "The ground says \"rutila is from […]\\\"\". The line keeps the same three meanings.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today the bird stands in the genus Amazilia. Lesson first introduced that genus in 1843.",
+   "key_sha256": "3c1dee7b6d109f72adcd14edaa03e94564bcede7b0e3ef79135e6ea30ae0fd63",
+   "note": "The ground says \"Today, the cinnamon […]\". The line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "subsp",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Subspecies recognised: 4 subspecies",
+   "key_sha256": "e157303a0cf2a8366e705e68028d8448fe0f1b592eed5923b8012c488b4ef998",
+   "note": "The ground says \"Four subspecies are recognised\", which matches 4 subspecies.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Cinnamon hummingbird”, the revision of 11 October 2026: no sentence, list, table or caption gives one. Wikidata, item Q204066, as it stood on 27 November 2026: no wingspan.",
+   "key_sha256": "59ee2ae42f76361826ca7b926c6ef7b27a61ba28b7b96853aaec18cb55d7ec4d",
+   "note": "No sentence, list, table, caption or box row of the article gives a wingspan. The Wikidata statements read (P141, P181, P7725) include no P2050 wingspan."
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, which the bird eats as well.",
+   "key_sha256": "3a462e79ade28d69a503e143750b7276d0cbda0774c1dd95edfa8068b213056e",
+   "note": "\"It feeds on nectar ... and also eats insects\" carries \"eats as well\". The beetle picture is noted as a stand-in for the word, which the line says.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled only for sentences of Wikipedia’s. Mexico is filled in its parts only: the four states that the legend lists. The Pacific coast of Mexico, which the first line below names, is no area of the map and has no fill of its own; the Islas Marías have none either. So in Mexico the map shows less land than the lines below tell of.",
+   "key_sha256": "62b0c2d8371c6a5fcb8321af6d69952326ffd66eea363f433863a9cf6ba7af93",
+   "note": "The map's legend fills Campeche, Quintana Roo, Yucatán and Guerrero, the four Mexican states the note names. It has no area for \"the Pacific western […]\" or the Islas Marías, so the note truly says the map shows less of Mexico than the lines tell of.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s3",
+    "wp:Taxonomy/p1/s1",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "wp:Taxonomy/p4/s1",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Guatemala” is filled and listed under “Lives”, for these words of Wikipedia’s: “Guatemala”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "fcd8facd091e385bc024bfa4af7c1dd7034682bf16af950c51c7d92a9692d321",
+   "note": "\"found ... south through Guatemala\" names Guatemala as a place the bird is found. \"Predominantly\" says where most of the range lies and does not weaken its presence there.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “El Salvador” is filled and listed under “Lives”, for these words of Wikipedia’s: “El Salvador”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "26e4ac96a092747f5babc5125fc73b2f519257cb6048ab7a34f3a6a02d897714",
+   "note": "\"found ... south through Guatemala […]\" names El Salvador as a place the bird is found.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Honduras” is filled and listed under “Lives”, for these words of Wikipedia’s: “Honduras”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "28bdb133e624d47d257e2b3671ef5351555a4039ff07ee0d0a039674178fba33",
+   "note": "\"found ... south through ... Honduras\" names Honduras as a place the bird is found.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Nicaragua” is filled and listed under “Lives”, for these words of Wikipedia’s: “Nicaragua”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "12b4ce7f37d2da3a7cbf525e1f5e8b31d3509ca1748c2e1558a1ed50e7666219",
+   "note": "\"found ... south through ... Nicaragua\" names Nicaragua as a place the bird is found.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Costa Rica” is filled and listed under “Lives”, for these words of Wikipedia’s: “Costa Rica”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9d92a963929fa62afffa9260b47b6474be4d7c6249c465a68c61191b2086d184",
+   "note": "\"found ... south through ... Nicaragua and Costa Rica\" names Costa Rica as a place the bird is found.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Belize” is filled and listed under “Lives”, for these words of Wikipedia’s: “Belize”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "557a10d97e54f221ee70fb6b440c9141c78778af92faf65e5463aa1cbf33fa27",
+   "note": "\"They are also […]\" states plainly that the bird is found in Belize.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Campeche” is filled and listed under “Lives”, for these words of Wikipedia’s: “Campeche”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "8fcda9a4013b20fd176018741119db9f8e940aee5a37752ecb85edf531508857",
+   "note": "\"They are also […]...\" names Campeche as a place where the bird is found, with no hedge.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Quintana Roo” is filled and listed under “Lives”, for these words of Wikipedia’s: “Quintana Roo”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f70efb43d45988e947796dbb738ff36ee3f58c9ff880812db20b00ecbd8819b6",
+   "note": "The same sentence says they are \"also […]\" Quintana Roo, with no hedge.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Yucatán” is filled and listed under “Lives”, for these words of Wikipedia’s: “Yucatán”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7411f5c4cba821de8cb2d93345b17dbfc86a4470f192b77a8617f73b53c6a68b",
+   "note": "The same sentence says they are \"also […]\" Yucatán, with no hedge.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Guerrero” is filled and listed under “Lives”, for these words of Wikipedia’s: “Guerrero”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "0c27e3ba254fd5d4a85857a9f1c384b9df99ddf6e0de87fb69233b051fc12da1",
+   "note": "Guerrero is named only in passing, as the place where Lesson collected the type specimen \"near Acapulco, Guerrero\". The sentence does not say the bird lives there.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "12afc6af8c8a0aa4de47fd7ab333d7bc2493e9be5af73d073484dbac04611ce3",
+   "note": "\"The IUCN has […]\" states the same status and gives no year, so no newer one.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The colour in its name",
+   "key_sha256": "0e470669d1585b3a84ced19a08d0524a57ef5608653d9d14a8f5c1687d8ce12c",
+   "note": "The article says the bird is \"named for its […]\", and the lines below describe its colours. The title claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "fed2349dd38c3659fbbf71a079452f4e46b3bdc71584aaf0e59cf9ba197fb60c",
+   "note": "The lines below give length, weight, bill colour and plumage of adults, juveniles and subspecies, which is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p3/s3",
+    "wp:Description/p1/s2",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "It ranges upwards from sea level.",
+   "key_sha256": "9ebe0b157395f3c7bb7387c1ac2bde4d7075f28936f94b10799d358bae8e52d4",
+   "note": "\"It ranges from […]\" carries the line \"ranges upwards from sea level\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "09807a4691503b100683db25165a75ec7fba9a2e2dcca959ac1bae473e4b77d5",
+   "note": "The figure 2 is Wikidata's \"litter size: 2\", so \"Wikidata has:\" names the right source.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "The game card prints \"nest: none\", which is what the line introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "elev",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "From sea level it ranges up to: about 1,600 m",
+   "key_sha256": "62a01113cb826b90295f69ad56596edb46d7dea90202efb748f912b7a487fda9",
+   "note": "The figure matches \"from sea level […]\": the number, the unit and the hedge \"about\" are all kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In the south of its range it is also found in warmer places further inland.",
+   "key_sha256": "599c67bc53e2a0bfef55ed531ecb3f55b27094497c03301fb83ee08b80de2f92",
+   "note": "The line rests on \"as well as […]\" and adds nothing to it.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Every land in the list is filled whole. Mexico as a whole is not filled. Guerrero is not filled either: its sentence is about the naming of the bird, and tells only of one specimen, collected near Acapulco.",
+   "key_sha256": "e329269a6ccd259f68a1b10e01d3940a36425216cd46fae872e8ff3f2b76945c",
+   "note": "The map's Lives list holds exactly the nine lands of the legend, and neither Mexico nor Guerrero is among them. The Guerrero sentence is about the formal description and names only \"a specimen he […]\".",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled only for sentences of Wikipedia’s. Mexico is filled in its parts only: the three states that the legend lists. The Pacific coast of Mexico, which the first line below names, is no area of the map and has no fill of its own; the Islas Marías have none either. So in Mexico the map shows less land than the lines below tell of.",
+   "key_sha256": "22d1c064cabaa248b5d4248c04f03167abc159292e848998f828bea167d76a05",
+   "note": "The legend gives Wikipedia's words for each fill, and in Mexico it fills only Campeche, Quintana Roo […] the Islas Marías (named for graysoni's range) are not in the map's Lives list, so the map shows less of Mexico than those lines tell of.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "wp:Taxonomy/p4/s1",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "which",
+   "kind": "say",
+   "round": "610",
+   "verdict": "true",
+   "line": "Every land in the list is filled whole. Mexico as a whole is not filled. Guerrero is not filled either: its sentence is about the naming of the bird, and tells only of one specimen, collected near Acapulco.",
+   "key_sha256": "a5eeca04e69635fc452fb602b025e60eb8717bd4e9742e57a592ebbe66a0277f",
+   "note": "The legend fills only the nine lands named in the two range sentences, each whole. Mexico as a whole has no fill. Guerrero appears only in the naming sentence, about a specimen Lesson 'had collected near […]', which does not carry a fill.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "610",
+   "verdict": "true",
+   "line": "The map is filled only for sentences of Wikipedia’s. Mexico is filled in its parts only: the three states that the legend lists. The Pacific coast of Mexico, which the first line below names, is no area of the map and has no fill of its own; the Islas Marías have none either. So in Mexico the map shows less land than the lines below tell of.",
+   "key_sha256": "2d150779a6d67830c0207db9b6d97ea8093f7893626213b5c73207ecfe3360b2",
+   "note": "In Mexico the legend fills only Campeche, Quintana Roo […] the Islas Marías (graysoni's 'restricted and isolated range') get no fill, so the map does show less of Mexico than the lines tell of.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "wp:Taxonomy/p4/s1",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "610",
+   "verdict": "true",
+   "line": "The highest ground it lives on",
+   "key_sha256": "a4151be667cbc167bafc701a3db08b5c1d6a3ae9ac4c51a55ccb9baec0261215",
+   "note": "'It ranges from […]' makes 1,600 m the upper limit of its range. The row shows 'about 1,600 m' with the hedge kept, so the label claims no more than the sentence.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Amazilia rutila",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "People describe its call in two ways: as buzzy and scratchy, and as hard to sharp.",
+   "key_sha256": "497f9d564d7684eccd6de6cd216379d5b4ea5ce300b592f648a3b378e0c55017",
+   "note": "The grounds say the call \"has been […]'\". That is two descriptions, and the line keeps their words; leaving out \"tzip\" and \"chik\" is only an omission.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1046 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This small parrot lives nowhere but New Zealand. It is bright green, with red markings on its head.",
+   "key_sha256": "719b1095d4c3472ec782a61a7fd9c2438d8ae43372c0320c007c8537d222974e",
+   "note": "Wikidata gives 'endemic to: New Zealand', and the article says 'a small parrot […]' with 'bright green plumage […]'.",
+   "rests_on": [
+    "wd:P183",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is easiest to know by its bright yellow-green feathers and the crimson on its forehead, the front of its crown and a stripe through each eye.",
+   "key_sha256": "0c1df7483a771be56914fec6d92893f300a71f615bc14d1a736c126aee7a1f02",
+   "note": "The article has 'bright yellow-green […]'. Leaving out the lores is an omission, not a fault.",
+   "rests_on": [
+    "wp:Adults/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book calls this bird the Red-fronted Parrakeet, Platycercus novæ zealandiæ.",
+   "key_sha256": "c66ce10c2a7d13162c5639eaa38589b794fffec81cee081f03996c4ad9238493",
+   "note": "Buller's 1888 second edition heads the account 'PLATYCERCUS NOVÆ ZEALANDIÆ. (RED-FRONTED PARRAKEET.)'.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book describes the male as bright grass-green, with forehead, crown and a streak across the eye deep crimson.",
+   "key_sha256": "d7ecf207c991f42147cef91dff39cc5306f4c042d42ff5027f6ec22528cc304a",
+   "note": "The book says of the adult male 'General plumage bright grass-green' and 'Forehead, crown, and streak across the eye ... deep crimson'.",
+   "rests_on": [
+    "look1",
+    "look2"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is a little smaller than the male, with a smaller, narrower bill and a yellow stripe under the wing.",
+   "key_sha256": "e18aa8fc4358935e4511766263d7c6cf62049ae1801f03e5c8194e9db37dab38",
+   "note": "The article says 'Females are slightly […]' and 'Their bill is […]'.",
+   "rests_on": [
+    "wp:Females/p1/s1",
+    "wp:Females/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can live in many kinds of place: open ground, forest edges, scrub, forests by the coast and thick temperate rainforest among them.",
+   "key_sha256": "65d44efab6bdc43c5636520ef26805fc5b385135c9b58f0061166e0057ef853c",
+   "note": "The article lists 'a wide variety […]'.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1888 book met it in every part of the bush, but it appeared to prefer the outskirts, where plants grow low and shrubby, and the wooded edges of creeks and rivers.",
+   "key_sha256": "b2d08cb87abcdc56f1ced3a5dcea91caf5915dc5efb61d8fadf82c3969ca8d0f",
+   "note": "The book says the bird 'frequents every part of the bush'. 'Met it in every part' makes this the writer's own encounters, which the words do not state; the rest of the line matches 'appears to prefer the outskirts ... wooded margins of creeks and rivers'.",
+   "rests_on": [
+    "habitat7"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds on a very wide mix of things: buds, leaves, seeds, fruits and flowers of many different plants.",
+   "key_sha256": "007c58271a6b4a7b03931452dbdb58f22cf31f88e10adb4a893f07502f4720d1",
+   "note": "The article says 'highly generalised and […]' and that they eat 'flowers, fruits, seeds […]'.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its food changes with the seasons: mostly flowers in spring and winter, mainly seeds in autumn and summer.",
+   "key_sha256": "e59436478668f3eb301cc777891f75c0eecc95067bb4e918e75e2a65e2f138e8",
+   "note": "The article says 'In winter and […]' and 'In summer and […]'.",
+   "rests_on": [
+    "wp:Diet/p1/s4",
+    "wp:Diet/p1/s5",
+    "wp:Diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book gives its food as chiefly berries and seeds; its writer suspected that it ate small insects and their larvae as well.",
+   "key_sha256": "49b3c88dea2b3ba2204520b1422e5548d97d6f1bb935f2ebfd636055fcf29614",
+   "note": "The book says 'Its food consists chiefly of berries and seeds; but I suspect that it also devours small insects and their larvæ'.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–9 eggs",
+   "key_sha256": "debcadea0b522b254a6b63406063a9a925913901709e6acbe83051f1f4f63b89",
+   "note": "The ground says clutches \"can range from […]\", which matches the 4–9 eggs span.",
+   "rests_on": [
+    "wp:Breeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "clutch-avg",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A clutch, on average: 7 eggs",
+   "key_sha256": "79257bb302764ad9b2821f1887b0e7b907dcc780e336eac02170c2ac37e92902",
+   "note": "The ground says \"On average, clutches […]\".",
+   "rests_on": [
+    "wp:Breeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Days the eggs are sat on: 23–25 days",
+   "key_sha256": "9da398a036e9df0bcb85e4ef90fb40bc10bf349b136a659caf9a87b47d830da4",
+   "note": "The ground says only \"This period last […]\" and does not name the period. It is unclear from it that this is incubation, the time the eggs are sat on.",
+   "rests_on": [
+    "wp:Breeding/p4/s7"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most nests are in holes of big, healthy trees. Holes in cliffs, gaps among plant roots, burrows that seabirds have left and things people built are used too.",
+   "key_sha256": "a9b7776115b3e744b4f87508e84cbd1cacd36c3cfa4fdf851c8aeec7d287edb3",
+   "note": "The ground says nests are \"mostly […]\", and the other cavities match the listed holes in cliffs […] roots, abandoned seabird burrows […].",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book has the eggs laid on powdered rotten wood at the bottom of a hole in a dead or decaying tree, as a rule with no nest made.",
+   "key_sha256": "3049af0eed41c9ec12d89f023aade1e1db0073dd98bf629cdf39b8448221b72c",
+   "note": "Buller 1888 (2nd ed.) says the eggs are \"laid on the pulverized rotten wood at the bottom\" of a hole in a decaying or dead tree, \"as a rule, there is no further attempt at forming a nest\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white and oval, with a faint shine that fades while they are sat on. They are laid from November to January.",
+   "key_sha256": "f6c5a544ef0414dcc28bd310a60e4ef7f09978912153884dda4057e1b825fe3e",
+   "note": "The ground says \"oval and white […]\" and \"Egg laying takes […]\". Leaving out the December peak is no fault.",
+   "rests_on": [
+    "wp:Breeding/p4/s3",
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book calls the eggs pure white and very broadly oval, “measuring 1·05 by ·85 inch”.",
+   "key_sha256": "d0d9674d77fc90981eeaf453237192e352387e591319e27622ac8603b32d9c15",
+   "note": "Buller 1888 says \"very broadly oval, measuring 1·05 by ·85 inch; they are pure white\", and the quote is exact.",
+   "rests_on": [
+    "size10"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "chick0",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chick just hatched, on average: 4.6 g",
+   "key_sha256": "5c232a7b0fb3b093e5f7103a8252be8655d5ca0a3dc32ece7e84b7a67ef839f7",
+   "note": "The ground says hatchlings \"weigh on average […]\".",
+   "rests_on": [
+    "wp:Breeding/p5/s3"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "chick30",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chick, 30 days old: about 83 g",
+   "key_sha256": "d81d364749098e3b0faf2fef33602a28f89a2e1a683205e6f39f2c562a9ecbb0",
+   "note": "The ground says \"30 days after hatching ... have grown up […]\", and the hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p5/s10"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "You can know it by its calls: a soft, musical chatter.",
+   "key_sha256": "86ff149a0c6da96709b5dced533b0453055b20680f093d7d2c7bbc70543ba795",
+   "note": "The ground says they \"can be recognised […]\".",
+   "rests_on": [
+    "wp:Vocalisations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book: it seldom left the shelter of the woods. Flying to a far-off feeding place, it rose rather high and went fast, on a somewhat zigzag course.",
+   "key_sha256": "7123d2812c2e334765e468d58c57e96de4547d342e092c2d838e85a624b9f5cb",
+   "note": "The book says 'seldom ventures beyond the shelter of the woods' and, when it goes 'to reach some distant feeding-place', it 'rises rather high in the air and flies rapidly, but in a somewhat zigzag course'. The line leaves out the farmer's fields, which is allowed.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1888 book says it goes about in parties of three to twelve or more, but is generally met in pairs in the breeding season.",
+   "key_sha256": "748302d9c3004e0aa2c443c73769202c08aac0a96c4e1939a756eada6a56a40a",
+   "note": "The book says 'parties of from three to twelve or more in number, except in the breeding-season, when it is generally met with in pairs'. The line keeps the hedge 'generally'.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Early in October the male starts taking his mate to look at holes for a nest. He stands guard while she carefully explores one. To show that it suits her, she goes in and out again and again.",
+   "key_sha256": "53af42b7ba7bd106b64a26989a22d68a4d2d3813f19b6470e5aca6b967edcb94",
+   "note": "The grounds say 'In the beginning […]', and 'repeatedly entering and […]'. The line matches these.",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1888 book names one land, the North Island, where the bird was more plentiful in the south: the island is filled whole. The book’s “whole country” is not drawn.",
+   "key_sha256": "9f746ea01383315af29a56f59240c78357c6a78d777ec5aba433c18db9eb8304",
+   "note": "The book says the bird is 'very generally dispersed over the whole country, but is more plentiful in the southern portion of the North Island'. That carries 'Lives' for the North Island, and filling the whole island is allowed under the rule. 'Whole country' and 'far north' are listed as not drawn, as the line says.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book found it spread very generally over the whole country.",
+   "key_sha256": "5385b9143684fe440dfe58a70f242f9e6d80f86d9b5d09d67cc76debe2e370b0",
+   "note": "The book says 'very generally dispersed over the whole country'. The line keeps 'very generally'.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the mainland it now lives in big blocks of forest in Northland, in Coromandel and in the middle of the North Island, and is extremely scarce.",
+   "key_sha256": "9ce575aeb2af7dae77ddca2686e56def560d73e1b1cdd477ba1309f617b353c3",
+   "note": "The grounds say 'occurs in large […]' and 'those mainland populations […]'.",
+   "rests_on": [
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p2/s3"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the South Island there are records of it from three coasts: the west, the south-east and the south.",
+   "key_sha256": "f3d2a7a37bac01abd86dfe769fb55d443474f7cdb4dd1768c57cd34a65aeef44",
+   "note": "The grounds say 'records of them […]'.",
+   "rests_on": [
+    "wp:Distribution/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The rest of its birds live only on Stewart Island / Rakiura, on the Auckland Islands farther south, and on a number of islands off the coast.",
+   "key_sha256": "176c04eb6131f3422ee8e7c602848000d4ef482c9c35884ec60d14c439441a87",
+   "note": "The grounds say 'The rest of […]'. 'Confined' carries the line's 'only'.",
+   "rests_on": [
+    "wp:Distribution/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Chatham Islands have their own subspecies of this parrot; so have the Kermadec Islands.",
+   "key_sha256": "adea735eb2b7e3eb224c3f5a3475b49098317cac1d8974d16e3a4644847bf23a",
+   "note": "The grounds say 'The other subspecies […]'.",
+   "rests_on": [
+    "wp:Distribution/p2/s5"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Earlier it was counted as near threatened; it is now of least concern.",
+   "key_sha256": "1215b7a51cef5acdb3c66c5cb93bd5204d366548a276a0e58da056c378d8d01a",
+   "note": "The grounds say 'It used to […]' (read as 'least concern'). The line leaves out the reason, which is allowed.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the 1880s it was extremely abundant. Then its numbers on the mainland fell drastically: animals that people brought in harm it easily, above all possums, rats and stoats.",
+   "key_sha256": "0156e3e5564b6a409afe6f8d34a3c7be014ff0bc005ffa4fd4b63f66de08dde9",
+   "note": "The grounds say \"extremely abundant during […] that numbers \"dropped drastically […]\". The line keeps all of this.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s4",
+    "wp:Status_and_conservation/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tries to bring it back to Tiritiri Matangi Island, from 2004 to 2006, showed that this can succeed where there are no introduced predators.",
+   "key_sha256": "8b45ebfb503461eeb5705b84b35bb44959eef5014cfbce3b89e38204fa54565d",
+   "note": "The grounds say \"attempts on Tiritiri […]\". The line matches.",
+   "rests_on": [
+    "wp:Reintroduction/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book says its cry, when it is alarmed or calls to its fellows, sounds like the words “twenty-eight”, with a slight stress on the last syllable.",
+   "key_sha256": "4048cf74dcc5953dbf670ede772cf0aaa8332035bd89a65c46790b7dd15c366f",
+   "note": "Buller's 1888 second edition says \"when alarmed, or calling to its fellows, it emits a cry resembling the words 'twenty-eight,' with a slight emphasis on the last syllable\". The line matches, and the source and year are right.",
+   "rests_on": [
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book adds that it often sat in the tops of the highest trees, but could always be drawn down by copying that call.",
+   "key_sha256": "47251543bf23211acfaf718d12012071cb197cd61e28c78479a7d3c0ebeda348",
+   "note": "The book says \"It often resorts to the tops of the highest trees, but may always be enticed downwards by imitating this note\". The note meant is the \"twenty-eight\" cry described just before. The hedge \"often\" is kept.",
+   "rests_on": [
+    "voice4",
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A phrase of the Māori language compares noisy chatter or gossip to kākāriki chicks calling from their nest.",
+   "key_sha256": "2ebddaf3b7a07df18f2add7f7d3dd8d55f4b15a1fed8098f5f7e547c833b88fa",
+   "note": "The grounds say \"noisy chattering or […]\". The line matches.",
+   "rests_on": [
+    "wp:Language/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of its nest holes, it has been noticed, open towards the north.",
+   "key_sha256": "712078f5c93a775b967cb7ce81d0d3cc3dc5a68061388defae6dc59ee9cf9574",
+   "note": "The grounds say \"It has also […]\". \"Most\" keeps \"a majority\".",
+   "rests_on": [
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its Māori name is kākāriki. In English it is also called the red-crowned kakariki or the red-fronted parakeet.",
+   "key_sha256": "84c1e43cdc0f0149dd4d11e2fd075abaa1e0ec784ab64018762ef7f32a2b3162",
+   "note": "The grounds give \"red-crowned kakariki […]\". The line matches.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book lists five native names: Kakariki, Kakawariki, Powhaitere, Porere and Torete.",
+   "key_sha256": "132eb41689ae0c548237573b1565ed133f92fb81f855873af611607200b0d351",
+   "note": "Buller's 1888 book, p. 137, says \"Native names. Kakariki, Kakawariki, Powhaitere, Porere, and Torete\". These are the same five names, and the source and year are right.",
+   "rests_on": [
+    "names1"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Several parrots of New Zealand’s outlying islands, of New Caledonia and of Norfolk Island were once counted as this same species. Today they are species of their own.",
+   "key_sha256": "f405a315ed7ae08c0215a037e499feb28660138c37b521e696493bf99fc00373",
+   "note": "The grounds say it \"was once lumped […]\". The line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1888 book gives these in inches: 12, 10·25 and 14.",
+   "key_sha256": "f9522a3d3fda289c325783f5ecb7d2f8e563d7a2a71397a40915a3aa379b9283",
+   "note": "The book gives \"Extreme length 12 inches\" and \"Extreme length 10·25 inches; extent of wings 14\". These figures match the page's 30.5, 26.0 and 35.6 cm in order.",
+   "rests_on": [
+    "number1",
+    "number2",
+    "number3"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cherry stands for “fruits”, which is Wikipedia’s word. “Berries”, “seeds” and “grain” are an 1888 book’s words.",
+   "key_sha256": "5812d33ab1985684280be60419526489f26c1be7c45e1ca6ff33e625168f8e37",
+   "note": "Wikipedia says \"flowers, fruits, seeds […]\", so \"fruits\" is its word, and the cherry is a stand-in for it. The 1888 book has \"berries and seeds\" and \"the ripe grain\".",
+   "rests_on": [
+    "food2",
+    "food2",
+    "food3",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “very generally dispersed over the whole country”, and the map does not draw it: the words hold no name of a land; the book’s country is New Zealand, and the map’s New Zealand takes in far islands whose parakeets are counted as other species today.",
+   "key_sha256": "668637b3a69fc53e223a4b508b2693e4ac265f614a72b2d6fe178322a96b2178",
+   "note": "\"Very generally dispersed over the whole country\" names no land, and the book's title shows its country is New Zealand. Nothing in the grounds says the map's New Zealand takes in far islands whose parakeets are now other species.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “than in the far north”, and the map does not draw it: a direction, not a land of its own; the North Island, of which it is the far end, is drawn.",
+   "key_sha256": "e982a4f1347c1d10be1dfae79fa891c78b573202983d00c0e8bf9a5c8adfba7c",
+   "note": "\"Than in the far north\" is a direction set against \"the southern portion of the North Island\", so it means the North Island's far north. The map lists North Island under Lives.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The North Island is filled whole from a book of 1888; for today Wikipedia names only parts of it (Northland, Coromandel and the middle). The Chatham Islands and the Auckland Islands are marked for sentences of Wikipedia’s. Not drawn: the South Island, of which Wikipedia tells only records from three coasts; and Stewart Island / Rakiura, the smaller offshore islands and the Kermadec Islands, for which the map has no area.",
+   "key_sha256": "58ce7092c771dfb9a5ac237d5aaf672dd91cb73a63edd3f00c3e9fff7e3f13be",
+   "note": "The fills, the parts Wikipedia names (Northland, Coromandel, central North Island) and the South Island's \"West, South and […]\" all match the grounds. The grounds do not show that the map's set has no area for Stewart Island / Rakiura, the offshore islands or the Kermadec Islands, so that stated reason cannot be checked.",
+   "rests_on": [
+    "range3",
+    "wp:Distribution/p2/s4",
+    "wp:Distribution/p2/s5",
+    "range3",
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p2/s3",
+    "wp:Distribution/p2/s2",
+    "wp:Distribution/p2/s4",
+    "wp:Distribution/p2/s5"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North Island (New Zealand)” (a region of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “more plentiful in the southern portion of the North Island”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "24c44b800916657660b130c1a2ac78e6b48b749200bd25f1208363882bfeff48",
+   "note": "The book names the North Island and says the bird is \"more plentiful in the southern portion\" of it, so it is found there. That the book means only a part is no fault under the rule.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Auckland Islands” is filled and listed under “Lives”, for these words of Wikipedia’s: “Auckland Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "0e0fa78a598555f114085a1f959b5af1986160dae8eb13999ea9ea2b8362dd6c",
+   "note": "\"The rest of […]\" names the land as a place of the bird, without a hedge.",
+   "rests_on": [
+    "wp:Distribution/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Chatham Islands (New Zealand)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Chatham Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "692b6d8ba18a7825ac42d5e35f20a51cc0e12eec8540a8b56f029d83ae6f0666",
+   "note": "\"The other subspecies […]\" says a subspecies of the bird lives there.",
+   "rests_on": [
+    "wp:Distribution/p2/s5"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "e92442bbd7ad9458f234813ec1781d8a483ececddcbb732f22b6d185079a7052",
+   "note": "The sentence speaks only of a CITES Appendix I listing. That is not a Red List status, so it states no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The red crown",
+   "key_sha256": "bbfec66a6e223dbc84315bab7c150707d4667d23c4159a3937166357240a16d5",
+   "note": "Wikipedia gives a \"crimson forehead ... and front of […]\". The book gives \"Forehead, crown ... deep crimson\", which carries the title.",
+   "rests_on": [
+    "wd:P183",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Adults/p1/s2",
+    "H:s",
+    "look1",
+    "look2"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A male’s length, 1888 book",
+   "key_sha256": "25bb3717e2150dfb3e7ece83a1df9a8cd00883bd29a37d4460539c5ec2a01cf1",
+   "note": "The ground \"Extreme length 12 inches\" (30.5 cm) is from the 1888 book, but the words given do not show that this length is of the male.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A female’s length, 1888 book",
+   "key_sha256": "d375c85406a82e4b672cc6e2ecd95a2cd04a7af6cee7552b53af0393a24918dc",
+   "note": "The 1888 book and the conversion of 10·25 inches to 26.0 cm hold. But the quoted words 'Extreme length 10·25 inches' do not say the bird measured was a female.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A female’s wings spread, 1888 book",
+   "key_sha256": "2765f60cfacc12e115543d4f91c8a479b035c7b2ce529630ed7af1e4db2636da",
+   "note": "'Extent of wings 14' inches is 35.6 cm and the book is from 1888. The quoted words do not say this was a female.",
+   "rests_on": [
+    "number3"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A male’s length",
+   "key_sha256": "0c3bcab3c29cf4833c0469ebfaabe0a3330d4ab0faa5094aab2c13236ab68a35",
+   "note": "'Extreme length 12 inches' is 30.5 cm. The quoted words do not name the sex, so 'a male's' is not carried by them.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A female’s length",
+   "key_sha256": "1df1e9945eba1bc97803cc69aa516da729220b27db0356099eb75a5574adde6d",
+   "note": "'Extreme length 10·25 inches' is 26.0 cm. The quoted words do not say this was a female.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A female’s wings, spread",
+   "key_sha256": "8d47a01a2d41014585e056ea802c9ca5c7984788b4ef145a31682e9b618b174f",
+   "note": "'Extent of wings 14' inches is 35.6 cm, the wings spread. The quoted words do not say this was a female.",
+   "rests_on": [
+    "number3"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, a male",
+   "key_sha256": "5a09650f0e54779751cd31a2ae31bd3237ef51955dcaa18b0e8832783060106a",
+   "note": "Wikidata gives 'mass: 82 gram; sex or gender: male organism; adult weight'.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "3551c6f3b422aba977b7655b156594d442dd83c47c561121e0ae2d82cd37189f",
+   "note": "The 82 g figure is from Wikidata's item Q198837.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, a female",
+   "key_sha256": "471d4f2d08a9cca3720cac3481968698507480d93fee4bccf3d269c57007dfc9",
+   "note": "Wikidata gives 'mass: 68 gram; sex or gender: female organism; adult weight'.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "22e000fdaedea33985895552ae441b557fb4f580211a211e8ecb8a0403a47d7a",
+   "note": "The 68 g figure is from Wikidata's item Q198837.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "aaf888897ff179970e827c7a1dbda3ea7d73dfd587667b50599c34caab2828c1",
+   "note": "The part holds lengths, wingspan and weights, plus how the sexes differ in look ('slightly smaller with […]'). 'Size and look' fits.",
+   "rests_on": [
+    "number1",
+    "number2",
+    "number3",
+    "wd:P2067:1",
+    "wd:P2067:2",
+    "wp:Females/p1/s1",
+    "wp:Females/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1888 book says:",
+   "key_sha256": "6fa153b7f1e572f776e6c0c36e76142e6544606337ae1e6d0f6e85cc0a0f578d",
+   "note": "The ground is Buller, A History of the Birds of New Zealand, second edition, 1888, a book of 1888. It says \"The eggs vary in number from three to seven\", which is what stands under the label.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "label-14",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", and the label stands over \"cavity\" and claims nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "label-15",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "0fef582decde22473aba71e79eefeafc047444dd31be847e482c5013de70cd88",
+   "note": "Under the title stand the calls (\"soft, musical, chattering calls\") and its conduct: keeping to the woods, its flight, going in parties, and the pair inspecting nest holes. These are voice and behaviour, so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Vocalisations/p1/s1",
+    "food1",
+    "habits2",
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The 1888 book, too, says the female is somewhat smaller than the male.",
+   "key_sha256": "8a4e445bfe0a6b65014b1c40813139401e9d2b773b011151b7a730d73cf92367",
+   "note": "Under 'Adult female', after comparing her plumage to the male's, the book says 'It is, however, somewhat smaller'. The 1888 date matches the grounds.",
+   "rests_on": [
+    "female1"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1888 book says it frequents every part of the bush, but appears to prefer the outskirts, where plants grow low and shrubby, and the wooded edges of creeks and rivers.",
+   "key_sha256": "e464e87ce412ceaa38eae6858773b058f7e6a562be492585273d8e23fe1f2acc",
+   "note": "This closely follows 'frequents every part of the bush, but appears to prefer the outskirts, where the vegetation is low and shrubby, as also the wooded margins of creeks and rivers'. The hedge 'appears to prefer' is kept.",
+   "rests_on": [
+    "habitat7"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The eggs are white and oval, with a faint shine that fades while they are sat on. They are laid from November to January. Only the female sits on them, for 23 to 25 days.",
+   "key_sha256": "76615095630ce4b61a3b4520f3a5dc65699495056ddf17988d0eeba2a8499916",
+   "note": "The grounds say 'oval and white […]', 'from November to January' and 'only the female incubates'. 'This period last […]' comes in the run of incubation sentences, so it reads as the incubation period.",
+   "rests_on": [
+    "wp:Breeding/p4/s3",
+    "wp:Breeding/p4/s1",
+    "wp:Breeding/p4/s4",
+    "wp:Breeding/p4/s5",
+    "wp:Breeding/p4/s6",
+    "wp:Breeding/p4/s7"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The 1888 book gives its measures in inches. The wings are those of the bird 10·25 inches long.",
+   "key_sha256": "40638bbe720072dc59d0c72e152c13bbe1c3633a3f3ee0d1354d141f74f966ae",
+   "note": "The book gives 'Extreme length 10·25 inches; extent of wings 14', so the wing figure goes with the 10·25-inch bird. All the book's measures are given in inches.",
+   "rests_on": [
+    "number1",
+    "number2",
+    "number3"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “very generally dispersed over the whole country”, and the map does not draw it: the words hold no name of a land; the one land the sentence names, the North Island, is drawn.",
+   "key_sha256": "ac7f101032668a657ed9d7882116f9d4e11573d3c2ad3878524ae02e491741f4",
+   "note": "'Very generally dispersed over the whole country' names no land. The sentence's only named land is 'the southern portion of the North Island', and the North Island is drawn.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The North Island is filled whole from a book of 1888; for today Wikipedia names only parts of it (Northland, Coromandel and the middle). The Chatham Islands and the Auckland Islands are marked for sentences of Wikipedia’s. Not drawn: the South Island, of which Wikipedia tells only records from three coasts; Stewart Island / Rakiura; the smaller offshore islands; and the Kermadec Islands.",
+   "key_sha256": "81163ff39107c8a62b702b8a8acc72870841a19ee2af3ca396455f493783149b",
+   "note": "The book says the bird is 'more plentiful in the southern portion of the North Island'. Wikipedia names 'Northland, Coromandel and […]' and 'records … along the West […]' of the South Island. The map list (Lives: North Island, Auckland Islands, Chatham Islands) matches the drawn and undrawn lands the line names.",
+   "rests_on": [
+    "range3",
+    "wp:Distribution/p2/s4",
+    "wp:Distribution/p2/s5",
+    "range3",
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p2/s3",
+    "wp:Distribution/p2/s2",
+    "wp:Distribution/p2/s4",
+    "wp:Distribution/p2/s5"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Length: 12 inches in an 1888 book",
+   "key_sha256": "d9b711fdf2f7a81888f4b5734e909bca1f2e1903bf6ff3a17e4d4952acfad0dd",
+   "note": "The book gives 'Extreme length 12 inches', 1888, and 30.5 cm is a correct conversion.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Length: 10·25 inches in the book",
+   "key_sha256": "f8b13156a83e9383ae1c57cc7876dd6569e2b2b67cff0cc37ff3eb35c0859487",
+   "note": "The book gives 'Extreme length 10·25 inches', and 26.0 cm is a correct conversion.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Wings spread: 14 inches in the book",
+   "key_sha256": "ac5f729282eaff7da24cc7f93483c7d4eef0bf0c53d6df9033f91df7bc6f3220",
+   "note": "The book gives 'extent of wings 14' right after measures in inches, so the unit is inches; 35.6 cm is a correct conversion.",
+   "rests_on": [
+    "number3"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "46561e9e7f030ba66659a5aedf8755b7012ba8ef5270d5d305d6fed94f7080c5",
+   "note": "The part holds lengths, wingspan, masses and how the sexes differ ('slightly smaller with […]'). The title claims nothing beyond these.",
+   "rests_on": [
+    "number1",
+    "number2",
+    "number3",
+    "wd:P2067:1",
+    "wd:P2067:2",
+    "wp:Females/p1/s1",
+    "wp:Females/p1/s2",
+    "female1"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "chick30",
+   "kind": "fig",
+   "round": "612",
+   "verdict": "false",
+   "line": "A chick, 30 days old: up to 83 g",
+   "key_sha256": "dd188f047d824554cbf5d6fe60acb244de90f09f19feb84aa251a3a3df1013c7",
+   "note": "The sentence says the chicks 'have grown up […]'. The line keeps 'up to' but drops 'about', so the figure's hedge is not the sentence's.",
+   "rests_on": [
+    "wp:Breeding/p5/s10"
+   ]
+  },
+  {
+   "bird": "Cyanoramphus novaezelandiae",
+   "fact": "chick30",
+   "kind": "fig",
+   "round": "613",
+   "verdict": "doubt",
+   "line": "A chick, 30 days old, at most: about 83 g",
+   "key_sha256": "d5d85f90a40eaf08dd1131be2ce4aeb77039dea72e6aec1c42a619413bb77da9",
+   "note": "The figure (about 83 g at 30 days) and the hedge \"about\" match \"have grown up […]\". But \"grown up to\" most plainly means the chicks reach that weight, so the line's \"at most\" may turn it into a ceiling the sentence does not clearly state.",
+   "rests_on": [
+    "wp:Breeding/p5/s10"
+   ]
+  }
+ ]
+}

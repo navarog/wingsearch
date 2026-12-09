@@ -1,0 +1,26 @@
+{
+ "bird": "Cissa chinensis",
+ "files": {
+  "sections/wikipedia/Common_green_magpie.html": {
+   "url": "https://en.wikipedia.org/wiki/Common_green_magpie",
+   "fetched": "2026-12-07T12:31:46Z",
+   "bytes": 177930,
+   "sha256": "79fe938573dd318c34f814a13dd9dafe4456b86d071c782579b4d7e219745eec",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q795552.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q795552.json",
+   "fetched": "2026-12-05T05:23:01Z",
+   "bytes": 147321,
+   "sha256": "22119732cbbd16365658ec2931dcb5d2fd9cded5ae599d206b888d41e93bf86b",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q795552.html": {
+   "url": "https://www.wikidata.org/wiki/Q795552",
+   "fetched": "2026-12-07T12:32:02Z",
+   "bytes": 529884,
+   "sha256": "5f9f3eee731f61131cb034c106b2cd13a57c8954aedac28d110aaf01942eb1b8",
+   "licence": "CC0 1.0"
+  }
+ }
+}

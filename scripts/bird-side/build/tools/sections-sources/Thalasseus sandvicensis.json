@@ -1,0 +1,26 @@
+{
+ "bird": "Thalasseus sandvicensis",
+ "files": {
+  "sections/wikipedia/Sandwich_tern.html": {
+   "url": "https://en.wikipedia.org/wiki/Sandwich_tern",
+   "fetched": "2026-12-07T14:24:23Z",
+   "bytes": 225632,
+   "sha256": "6ad2d6481eb8ddf8cc493bfc561945c24236e27e3a09dd90a34ca213e76d7099",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q27547.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q27547.json",
+   "fetched": "2026-12-05T00:45:34Z",
+   "bytes": 181564,
+   "sha256": "d2f0061e783895fe75449d3619970d25328008dca007244784920d9c9f37c67d",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q27547.html": {
+   "url": "https://www.wikidata.org/wiki/Q27547",
+   "fetched": "2026-12-07T14:24:29Z",
+   "bytes": 645669,
+   "sha256": "d1ef2e89f638ceac1896edca70f4b629fda80ea9ff72dd95e659c7f80652e2a8",
+   "licence": "CC0 1.0"
+  }
+ }
+}

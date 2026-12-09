@@ -1,0 +1,871 @@
+{
+ "bird": "Cyanoramphus novaezelandiae",
+ "slug": "red-crowned-parakeet",
+ "name": "Red-Crowned Parakeet",
+ "sources": {
+  "wikipedia": "Red-crowned_kakariki",
+  "wikidata": "Q198837"
+ },
+ "why": [
+  "The lead is the red crown on a green parrot: the article opens with it, the card’s name carries it, and the 1888 book names the bird for its red front. The page has no picture, so the colours are told in words: first the article’s account, then the old book’s, with the book’s own name for the bird.",
+  "The old book’s three measures stand on one ruler, each row named by the book’s inches; Wikidata’s two weights stand beside them, and a chick’s growth on a second ruler. The story of this bird is then and now: spread over the whole country in 1888, extremely scarce on the mainland today. Range and Conservation tell it, and the line under the map says what the map is filled from and what it leaves out."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The red crown",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This small parrot lives nowhere but New Zealand. It is bright green, with red markings on its head.",
+      "on": [
+       "wd:P183",
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is easiest to know by its bright yellow-green feathers and the crimson on its forehead, the front of its crown and a stripe through each eye.",
+      "on": [
+       "wp:Adults/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1888 book calls this bird the Red-fronted Parrakeet, Platycercus novæ zealandiæ.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "The book describes the male as bright grass-green, with forehead, crown and a streak across the eye deep crimson.",
+      "on": [
+       "look1",
+       "look2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Length: 12 inches in an 1888 book",
+        "stat": {
+         "id": "len-m",
+         "number": "number1"
+        }
+       },
+       {
+        "label": "Length: 10·25 inches in the book",
+        "other": true,
+        "stat": {
+         "id": "len-f",
+         "number": "number2"
+        }
+       },
+       {
+        "label": "Wings spread: 14 inches in the book",
+        "kind": "span",
+        "stat": {
+         "id": "span-f",
+         "number": "number3"
+        }
+       }
+      ],
+      "note": "The 1888 book gives its measures in inches. The wings are those of the bird 10·25 inches long."
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How heavy, a male",
+       "stat": {
+        "id": "w-m",
+        "wd": "P2067:1"
+       },
+       "whose": "Wikidata’s figure."
+      },
+      {
+       "kicker": "How heavy, a female",
+       "stat": {
+        "id": "w-f",
+        "wd": "P2067:2"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The female is a little smaller than the male, with a smaller, narrower bill and a yellow stripe under the wing.",
+      "on": [
+       "wp:Females/p1/s1",
+       "wp:Females/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The 1888 book, too, says the female is somewhat smaller than the male.",
+      "on": [
+       "female1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It can live in many kinds of place: open ground, forest edges, scrub, forests by the coast and thick temperate rainforest among them.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "An 1888 book says it frequents every part of the bush, but appears to prefer the outskirts, where plants grow low and shrubby, and the wooded edges of creeks and rivers.",
+      "on": [
+       "habitat7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat1",
+        "word": "food2",
+        "from": "berries",
+        "to": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "word": "food2",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      },
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat3",
+        "word": "food3",
+        "from": "grain",
+        "to": "grain"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Diet/p1/s2",
+        "from": "fruits"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for “fruits”, which is Wikipedia’s word. “Berries”, “seeds” and “grain” are an 1888 book’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It feeds on a very wide mix of things: buds, leaves, seeds, fruits and flowers of many different plants.",
+      "on": [
+       "wp:Diet/p1/s1",
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Its food changes with the seasons: mostly flowers in spring and winter, mainly seeds in autumn and summer.",
+      "on": [
+       "wp:Diet/p1/s4",
+       "wp:Diet/p1/s5",
+       "wp:Diet/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "An 1888 book gives its food as chiefly berries and seeds; its writer suspected that it ate small insects and their larvae as well.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–9",
+        "unit": "eggs",
+        "as": "eggs, yet can range from 4 to 9",
+        "on": [
+         "wp:Breeding/p4/s2"
+        ]
+       },
+       "also": {
+        "label": "An 1888 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest5",
+         "from": "from three to seven",
+         "to": "from three to seven"
+        }
+       }
+      },
+      {
+       "kicker": "A clutch, on average",
+       "stat": {
+        "id": "clutch-avg",
+        "fig": "7",
+        "unit": "eggs",
+        "as": "7 eggs",
+        "on": [
+         "wp:Breeding/p4/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Most nests are in holes of big, healthy trees. Holes in cliffs, gaps among plant roots, burrows that seabirds have left and things people built are used too.",
+      "on": [
+       "wp:Breeding/p3/s1",
+       "wp:Breeding/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1888 book has the eggs laid on powdered rotten wood at the bottom of a hole in a dead or decaying tree, as a rule with no nest made.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white and oval, with a faint shine that fades while they are sat on. They are laid from November to January. Only the female sits on them, for 23 to 25 days.",
+      "on": [
+       "wp:Breeding/p4/s3",
+       "wp:Breeding/p4/s1",
+       "wp:Breeding/p4/s4",
+       "wp:Breeding/p4/s5",
+       "wp:Breeding/p4/s6",
+       "wp:Breeding/p4/s7"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1888 book calls the eggs pure white and very broadly oval, “measuring 1·05 by ·85 inch”.",
+      "on": [
+       "size10"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A chick just hatched, on average",
+        "stat": {
+         "id": "chick0",
+         "fig": "4.6",
+         "unit": "g",
+         "as": "on average 4.6g",
+         "on": [
+          "wp:Breeding/p5/s3"
+         ]
+        }
+       },
+       {
+        "label": "A chick, 30 days old",
+        "other": true,
+        "stat": {
+         "id": "chick30",
+         "fig": "83",
+         "unit": "g",
+         "as": "up to about 83g",
+         "on": [
+          "wp:Breeding/p5/s10"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "You can know it by its calls: a soft, musical chatter.",
+      "on": [
+       "wp:Vocalisations/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "An 1888 book: it seldom left the shelter of the woods. Flying to a far-off feeding place, it rose rather high and went fast, on a somewhat zigzag course.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "The 1888 book says it goes about in parties of three to twelve or more, but is generally met in pairs in the breeding season.",
+      "on": [
+       "habits2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Early in October the male starts taking his mate to look at holes for a nest. He stands guard while she carefully explores one. To show that it suits her, she goes in and out again and again.",
+      "on": [
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s3",
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "NZ-region-north-island",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range3",
+       "from": "more plentiful in the southern portion of the North Island",
+       "to": "more plentiful in the southern portion of the North Island"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range3",
+       "from": "very generally dispersed over the whole country",
+       "to": "very generally dispersed over the whole country"
+      },
+      "why": "the words hold no name of a land; the one land the sentence names, the North Island, is drawn"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range3",
+       "from": "than in the far north",
+       "to": "than in the far north"
+      },
+      "why": "a direction, not a land of its own; the North Island, of which it is the far end, is drawn"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The 1888 book names one land, the North Island, where the bird was more plentiful in the south: the island is filled whole. The book’s “whole country” is not drawn.",
+    "on": [
+     "range3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "NZ-X06",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p2/s4",
+      "from": "Auckland Islands"
+     }
+    },
+    {
+     "area": "NZ-region-chatham-islands",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution/p2/s5",
+      "from": "Chatham Islands"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The North Island is filled whole from a book of 1888; for today Wikipedia names only parts of it (Northland, Coromandel and the middle). The Chatham Islands and the Auckland Islands are marked for sentences of Wikipedia’s. Not drawn: the South Island, of which Wikipedia tells only records from three coasts; Stewart Island / Rakiura; the smaller offshore islands; and the Kermadec Islands.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "An 1888 book found it spread very generally over the whole country.",
+      "on": [
+       "range3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "On the mainland it now lives in big blocks of forest in Northland, in Coromandel and in the middle of the North Island, and is extremely scarce.",
+      "on": [
+       "wp:Distribution/p2/s1",
+       "wp:Distribution/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "On the South Island there are records of it from three coasts: the west, the south-east and the south.",
+      "on": [
+       "wp:Distribution/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The rest of its birds live only on Stewart Island / Rakiura, on the Auckland Islands farther south, and on a number of islands off the coast.",
+      "on": [
+       "wp:Distribution/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "The Chatham Islands have their own subspecies of this parrot; so have the Kermadec Islands.",
+      "on": [
+       "wp:Distribution/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "Earlier it was counted as near threatened; it is now of least concern.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In the 1880s it was extremely abundant. Then its numbers on the mainland fell drastically: animals that people brought in harm it easily, above all possums, rats and stoats.",
+      "on": [
+       "wp:Status_and_conservation/p1/s4",
+       "wp:Status_and_conservation/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Tries to bring it back to Tiritiri Matangi Island, from 2004 to 2006, showed that this can succeed where there are no introduced predators.",
+      "on": [
+       "wp:Reintroduction/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "An 1888 book says its cry, when it is alarmed or calls to its fellows, sounds like the words “twenty-eight”, with a slight stress on the last syllable.",
+      "on": [
+       "voice3"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "The book adds that it often sat in the tops of the highest trees, but could always be drawn down by copying that call.",
+      "on": [
+       "voice4",
+       "voice3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A phrase of the Māori language compares noisy chatter or gossip to kākāriki chicks calling from their nest.",
+      "on": [
+       "wp:Language/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Most of its nest holes, it has been noticed, open towards the north.",
+      "on": [
+       "wp:Breeding/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its Māori name is kākāriki. In English it is also called the red-crowned kakariki or the red-fronted parakeet.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1888 book lists five native names: Kakariki, Kakawariki, Powhaitere, Porere and Torete.",
+      "on": [
+       "names1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Several parrots of New Zealand’s outlying islands, of New Caledonia and of Norfolk Island were once counted as this same species. Today they are species of their own.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The 1888 book: the female’s plumage is like the male’s, though her crimson cap shows less.",
+   "on": [
+    "female1"
+   ],
+   "why": "the page ran long; the book’s word on her size stands under Size and look"
+  },
+  {
+   "say": "Young birds look much like adults; the iris begins brown or dull black and reddens with age, and a young male has the underwing stripe that a female has.",
+   "on": [
+    "wp:Juveniles/p1/s1",
+    "wp:Juveniles/p1/s3",
+    "wp:Juveniles/p1/s4"
+   ],
+   "why": "the page ran long; Size and look has four tiles"
+  },
+  {
+   "say": "In flight the dark blue of the outer wing may show; legs and feet are grey or pale brown, the bill white to grey and tipped with black.",
+   "on": [
+    "wp:Adults/p1/s4",
+    "wp:Adults/p1/s5",
+    "wp:Adults/p1/s6"
+   ],
+   "why": "details of the look; the lead keeps to the green and the red"
+  },
+  {
+   "say": "The 1888 book: eyes cherry-red, the upper half of the bill bluish white with a black tip, the lower bluish black, the feet pale brown.",
+   "on": [
+    "look3"
+   ],
+   "why": "details of the look; the lead keeps to the green and the red"
+  },
+  {
+   "say": "The 1888 book’s other measures of the two birds: the folded wing, the tail, the bill, the leg and the toes, in inches.",
+   "on": [
+    "size2",
+    "size3"
+   ],
+   "why": "parts of two specimens; the lengths and the spread wings are shown"
+  },
+  {
+   "say": "Where the yellow-crowned kakariki lives too, this one favours open areas and the edges of the forest.",
+   "on": [
+    "wp:Habitat/p1/s2"
+   ],
+   "why": "the page ran long, and the line needs a second bird the page does not describe"
+  },
+  {
+   "say": "It was once widespread on both of New Zealand’s main islands, and most of its mainland birds have since gone.",
+   "on": [
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2"
+   ],
+   "why": "the page ran long; the 1888 book’s line on the whole country and the line on the fall of its numbers say as much"
+  },
+  {
+   "say": "Most eggs are laid in December.",
+   "on": [
+    "wp:Breeding/p4/s1"
+   ],
+   "why": "the page ran long; the months of laying are shown"
+  },
+  {
+   "say": "It also takes a few invertebrates, small aphids for one; mealworms can be fed to it.",
+   "on": [
+    "wp:Diet/p1/s3"
+   ],
+   "why": "the page ran long; the book’s line on insects stands under Food"
+  },
+  {
+   "say": "The 1888 book often met it in dense koromiko on low river-flats, and among bushes of Leptospermum and other scrub.",
+   "on": [
+    "habitat8"
+   ],
+   "why": "names of plants a child of ten does not know; the book’s line on the outskirts of the bush stands"
+  },
+  {
+   "say": "The 1888 book: at harvest, flocks came to the corn-fields for the ripe grain; at an alarm they rose together and sat on a fence or a dead limb, chattering low, till the danger was over.",
+   "on": [
+    "food3"
+   ],
+   "why": "the page ran long; the book’s word “grain” stands under a food picture"
+  },
+  {
+   "say": "The 1888 book: it left the woods to visit the farmer’s fields for its share of grain; and the writer had watched flocks of a dozen or more on the ground, searching, as it seemed, for insects.",
+   "on": [
+    "food1",
+    "food2"
+   ],
+   "why": "the page ran long; the lines on its flight and on its food keep the rest of the two passages"
+  },
+  {
+   "say": "In flight and at take-off it has another call, which the article writes out in syllables.",
+   "on": [
+    "wp:Vocalisations/p1/s3"
+   ],
+   "why": "a call written out can stand only as a marked block of Wikipedia’s words; the page tells the call the 1888 book writes out instead"
+  },
+  {
+   "say": "Its calls are stronger and lower than those of the yellow-crowned bird.",
+   "on": [
+    "wp:Vocalisations/p1/s2"
+   ],
+   "why": "a comparison with a bird this page does not describe"
+  },
+  {
+   "say": "The 1888 book: on the wing it gives a hurried chattering note.",
+   "on": [
+    "voice3"
+   ],
+   "why": "the article’s line on the chatter stands; the same passage carries the first fun fact"
+  },
+  {
+   "say": "A pair is one male and one female; when a breeding season is over the two may stay together or part, which possibly hangs on how the nesting went.",
+   "on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "the page ran long; Behaviour has four tiles"
+  },
+  {
+   "say": "The female digs with her feet and the upper half of her bill, making a hollow in the chamber’s floor some 15 cm across and as much as 10–12 cm deep; chewed chips of wood make the bedding.",
+   "on": [
+    "wp:Breeding/p2/s5",
+    "wp:Breeding/p2/s6"
+   ],
+   "why": "Nesting has four tiles; the first to come in if a tile goes"
+  },
+  {
+   "say": "While she sits, the male comes regularly and feeds her with food he brings up again. The 1888 book has a cock bird often seen feeding the sitting hen with berries from his crop.",
+   "on": [
+    "wp:Breeding/p4/s8",
+    "food5"
+   ],
+   "why": "Nesting has four tiles; the two sources agree"
+  },
+  {
+   "say": "Pairs that bred well have been seen back at the same place the next year. The 1888 book tells of a pair that bred in one hollow hinau-tree for several years running, though robbed of their young each season.",
+   "on": [
+    "wp:Breeding/p2/s8",
+    "food5"
+   ],
+   "why": "the page ran long; the two sources agree"
+  },
+  {
+   "say": "The chicks do not all hatch together and are helpless at first; around day 9 the male is let into the nest again; ten days after they leave it the young begin to feed themselves, and four to five weeks after they leave it they are on their own.",
+   "on": [
+    "wp:Breeding/p5/s1",
+    "wp:Breeding/p5/s2",
+    "wp:Breeding/p5/s5",
+    "wp:Breeding/p5/s8",
+    "wp:Breeding/p5/s13",
+    "wp:Breeding/p5/s14"
+   ],
+   "why": "the page ran long; the ruler of a chick’s weight shows the growth"
+  },
+  {
+   "say": "The 1888 book: it sometimes nests in holes or crevices of rocks; the writer was shown a round hole in a river cliff on the Upper Wanganui where a pair was said to have reared young for many years.",
+   "on": [
+    "nest6",
+    "habitat17"
+   ],
+   "why": "the article’s line names holes in cliffs; the river cliff is hearsay in the book"
+  },
+  {
+   "say": "The 1888 book: a loose nest of moss, lined with fern-hair and green parakeet feathers, lay in the Canterbury Museum and was thought to be this bird’s.",
+   "on": [
+    "nest3"
+   ],
+   "why": "one nest in a museum, which the writer himself only believes to be this bird’s"
+  },
+  {
+   "say": "The 1888 book: the breeding season is November and December; five eggs is the usual number, and the writer was told of one nest with eleven.",
+   "on": [
+    "nest4",
+    "nest5"
+   ],
+   "why": "the months lie inside the article’s; the book’s span of eggs stands under the figure, and the eleven is hearsay"
+  },
+  {
+   "say": "From 1976 to 1986, seventeen of the birds were set free near Auckland, in the Waitākere Ranges; the project was not followed closely and apparently failed.",
+   "on": [
+    "wp:Reintroduction/p1/s2",
+    "wp:Reintroduction/p1/s3"
+   ],
+   "why": "the page ran long; the later tries, which worked, are shown"
+  },
+  {
+   "say": "A law of New Zealand of 1953 protects it absolutely, and a treaty regulates trade in it between countries.",
+   "on": [
+    "wp:Status_and_conservation/p1/s1",
+    "wp:Status_and_conservation/p1/s2"
+   ],
+   "why": "law and treaty are hard for a child of ten; the page ran long"
+  },
+  {
+   "say": "On Little Barrier Island a virus disease of parrots’ beaks and feathers was found among these birds.",
+   "on": [
+    "wp:Beak_and_feather_disease_virus/p1/s1"
+   ],
+   "why": "one island’s finding with a hard name; the sentence does not say what it does to the birds"
+  },
+  {
+   "say": "It is common as a cage bird and fairly easy to breed; bred colours include yellow, cinnamon and piebald.",
+   "on": [
+    "wp:Aviculture/p1/s1",
+    "wp:Aviculture/p1/s2"
+   ],
+   "why": "about cage birds, not about the bird in the wild"
+  },
+  {
+   "say": "Its genus holds 12 species at present, and four subspecies of this bird are recognised.",
+   "on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Subspecies/p1/s1"
+   ],
+   "why": "the page ran long; Its names keeps the names and the birds once counted with this one"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "Size: no sentence of the article gives the grown bird’s length, wingspan or weight. The 1888 book’s measures of two birds stand on the face as the book’s (12 and 10·25 inches long; the second bird’s wings 14 inches across). The book’s data name the first a male and the second a female, and the box behind each “i” says so; the passages’ own words do not name the sex, a second reader would not take it from them, and so the rows are named by their inches. The card prints a wingspan of 35, which is the book’s 14 inches in centimetres.",
+  "Weight: Wikidata’s two masses (82 g for a male, 68 g for a female; its source is the Handbook of Australian, New Zealand and Antarctic Birds) are shown as Wikidata’s. The article has weights of chicks only; its chick of 30 days, about 83 g, is as heavy as Wikidata’s grown male.",
+  "The chick of 30 days: the article’s words before the figure can be read as a limit or as plain growth. The figure keeps “about”; the row’s name says only the age.",
+  "The clutch: the article has 4 to 9 eggs, 7 on average; the 1888 book three to seven, usually five (and a hearsay nest of eleven). The article’s stands as the figure, the book’s span under it. Wikidata’s “litter size” of 7 is not shown: the source it names is a paper on another parrot, by its title.",
+  "Days on the eggs: the article’s 23 to 25 days is said in a line, with the sentences before it: the sentence that holds the figure does not itself name what lasts so long, and a second reader would not take it as a figure by itself. Wikidata’s 20 days names the Handbook of the Birds of the World as its source, a work this site links and never copies: not shown.",
+  "The nest tree: the article has most nests in holes of big, sound trees, the 1888 book in a decaying or dead tree. Both are shown, each as its source’s.",
+  "The months: the article has eggs laid from November to January, the 1888 book a breeding season of November and December. The article’s stands; the book’s is among the candidates.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article’s opening says the bird was near threatened before and is of least concern now (with a slip of the pen in the status’s name) and gives no year; that stands under the status as Wikipedia’s.",
+  "“Nowhere but New Zealand”: Wikidata’s statement names a paper as its source, read from the paper’s title; the article’s first sentence says the parrot is from New Zealand. The lead rests on both.",
+  "The article writes the yellow-crowned bird’s name with two letters changed in three places; the line that names that bird is among the candidates and writes kakariki.",
+  "The egg’s measure: the book’s own words and unit stand in quotation marks inside a line of this page that names the book and its year. A quotation by itself, as a smaller line, was shown with no words before it and read badly.",
+  "The call: the 1888 book’s “twenty-eight” is told among the fun facts, in the book’s word. The article’s flight call, written out in syllables, is not shown: it could stand only as a marked block of Wikipedia’s words.",
+  "The map, the book: its passages name one land, the North Island, to say where the bird was more plentiful; it is filled whole as “Lives”. The book’s “whole country” is not drawn: the words hold no land’s name, and the map’s New Zealand holds far islands whose parakeets the article says were once counted with this bird and are species of their own now (ruling C of 7 Dec 2026). So the South Island is not filled for the book.",
+  "The map, the South Island: the article says the bird was once widespread there (a past, not shown as a line) and tells of records along three coasts (a hedge). Neither fills it by the rule of the named lands; the line under the map says so.",
+  "The map, the places from sentences: the Chatham Islands and the Auckland Islands are filled as “Lives”, each named outright as a place of the bird (clause “named”). Northland is named too, but lies inside the North Island, which the book already fills. Stewart Island / Rakiura, Coromandel, the small offshore islands and the Kermadec Islands have no area in the map’s set.",
+  "The map shows the North Island whole for 1888, while the article has the bird extremely scarce on the mainland today and only in three parts of that island. The line under the map says it (ruling B: a map that shows less or other than the page’s words stays, with its line).",
+  "The lead: the red crown is taken as what the bird is known for. Its fall on the mainland, from extremely abundant in the 1880s to extremely scarce, is as much its story and stands under Range and Conservation.",
+  "Not used from Wikidata: the litter size and the incubation period (see above).",
+  "Length: 56 statements; the map with its legend, its two lines and five lines of range is the longest part. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status_and_conservation/p1/s2",
+   "why": "not the Red List: the sentence tells of a treaty on trade between countries (CITES), whose long name holds a status word; it gives the bird no Red List status and no year"
+  }
+ ]
+}

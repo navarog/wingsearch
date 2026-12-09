@@ -1,0 +1,947 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This duck finds its food in mountain streams that are cold, fast and clean. Webbed feet give it the power to swim in a fast-flowing current.",
+   "key_sha256": "cd20f8c067fd8e5e2bdcc496a00027a960b4d7755b4e4a218618c199823b0b3b",
+   "note": "The grounds say it forages 'in cold, fast […]' and has 'webbed feet […]'. The line only leaves things out.",
+   "rests_on": [
+    "wp:Foraging/p1/s1",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book sets the scene far up a mountain gorge, where a foaming torrent rushes over its shingle bed and surges round huge boulders.",
+   "key_sha256": "00de0a52a7307f1a371d64f8db6bdc20458564ff4a125063583b7c1becefbed7",
+   "note": "Buller's 1873 History says 'Far up the mountain-gorge, where the foaming torrent... rushes impetuously over its shingle bed, surging around the huge water-worn boulders'. Source kind and year match.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says it can turn itself round in the water without losing ground, however rapid the stream, as though its body were worked on a pivot.",
+   "key_sha256": "1a87a5fcaf6ddcda8d01bfe6b55b8c03742c451fda44a95c8122b79a2f329478",
+   "note": "Buller 1873 says 'the faculty of turning itself round in the water, and without losing ground, however rapid the stream, as though its body were worked on a pivot'.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book has it climbing the slippery face of the rocks with ease, helped by its wings, which carry a hard knob at the bend.",
+   "key_sha256": "3f57d438c55ce15867366db2a2cbb281407d64d808bf231d129fabc39187a162",
+   "note": "Buller 1873 says 'climbs the slippery face of the rocks with facility, assisting itself... by its wings, which are armed at the flexure with a hard protuberance or knob'.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 50–55 cm",
+   "key_sha256": "344e9a95c6bf3819bb623a939c6651cc4526b42b8701de0a62355390aabf5243",
+   "note": "The sentence says 'The blue duck […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight: 820–970 g",
+   "key_sha256": "035c55569cf26615418d3edc4bfb5a77ecf926dc73ca22a1681cc14299ab0a8b",
+   "note": "The sentence says 'the males weigh […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight: 680–870 g",
+   "key_sha256": "e27404e7060c5d1107857f4fae2be6d165b25dc96bf7c6d6bc4e5ad7369b5acb",
+   "note": "The sentence says 'Females... weighing 680–870 g'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its feathers are a dark grey, like slate. The head has a greenish shine, and the breast is flecked with chestnut.",
+   "key_sha256": "bfb393025a27ec16789d8ca8ee2141789a2ef52ce957af973d2875c00aade5aa",
+   "note": "The grounds say 'dark slate-grey […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female wear mostly the same plumage; she has slightly less chestnut on the chest. The iris of a grown bird’s eye is yellow, a young one’s grey.",
+   "key_sha256": "199b1c72b307b0d713eca0d146cea4873207cc35375bac873e37005c97c22615",
+   "note": "The grounds say the two sexes […]', and juveniles have a 'grey […]'.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p2/s8"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It depends heavily on rivers that are clean and stable. Today it is found on rivers of medium to steep slope, with forest partly covering them overhead and plants along the banks.",
+   "key_sha256": "4b1db2dc65f964222a2a9a297cc79b7ebadaf88fc1298d2829167f1cb96db92e",
+   "note": "The grounds say it 'heavily relies on […] is 'currently located in […]'. The line only leaves out 'stream catchments'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p4/s2"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It rests close to a stable undercut in the river bank, made by the roots of trees, or among heaps of logs.",
+   "key_sha256": "acfa7ec7e2abbbdba7a80d0eaafa9924e9676f6537f3dc47821d3ea92d5cc586",
+   "note": "Grounds: 'Roosting (or resting […].' The line keeps this, with 'heaps of logs' for 'log accumulations'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s3"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1873 book believed that this duck was to be found at the sources of all the mountain streams of his country.",
+   "key_sha256": "7c0b37e6a0ec903e30293902e5666f0605939d5faecff2306791dcbd08beb07a",
+   "note": "Buller's 1873 History of the Birds of New Zealand says 'I believe this Duck is to be found at the sources of all our mountain-streams'. 'His country' renders 'our', and the hedge 'believed' is kept.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives almost wholly on the larvae of water animals without backbones. It also takes silt, and berries off the plants of the riverside.",
+   "key_sha256": "2477289f1553cc203f52adec7f30e2cd8a3a1e323926827747104b1b4155e1f2",
+   "note": "Grounds: 'feeds almost entirely […]' and 'also consumes silt […]'. The line keeps 'almost' and leaving out periphyton is allowed.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s5"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A study on the Manganuioteao, a river in the middle of the North Island, found midge larvae and cased caddisfly larvae to be the commonest prey.",
+   "key_sha256": "34a1a627c470d69cebd02d7b85ae9a39e04f15486c8f163da3d665cb05c002aa",
+   "note": "Grounds: 'Manganuioteao River in […]'. The line says nothing beyond this; it leaves out the caveat about preference, which is allowed.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book: the crops of the Blue Ducks its writer opened were filled with a kind of “caddis-worm”. He assumed that this insect is the duck’s chief food, if not its only food.",
+   "key_sha256": "b7716521f8e477736fd99c1206335aab1918dfb7fba72da72469cc6a7fb0dd3b",
+   "note": "Buller (1873): 'The crops of those I opened were filled with a species of “caddis-worm”' and 'we may assume that it forms the chief if not only the food'. 'He assumed' keeps the hedge.",
+   "rests_on": [
+    "food1",
+    "size5"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It dabbles and it dives for food. When it dabbles, it scours rocks more than it works the top of the water; diving is the way it uses less often.",
+   "key_sha256": "455659efa810762e33f53aed95db4570bb9ef497344ccacbb926871b6284486a",
+   "note": "Grounds: 'both methods–dabbling […] is 'less commonly used'. All three are matched.",
+   "rests_on": [
+    "wp:lead/p4/s4",
+    "wp:Foraging/p1/s2",
+    "wp:Foraging/p1/s6"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The upper bill has a soft flap, shaped like a half circle, that guards it against wear while the duck dabbles.",
+   "key_sha256": "5ef68f3fb16541f1012365db1c8ef0a47f9ed021f68147dd05f9e5707ddb1e57",
+   "note": "Grounds: 'a semicircular soft […]'. The line matches.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–9 eggs",
+   "key_sha256": "a3b57e2fc976792f5762487f07f9152decc60820c84582073f02efadfe602dc3",
+   "note": "Grounds: 'Blue Ducks lay […]'. The number and span match.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "clutch-usual",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch The article also says:: usually 6 eggs",
+   "key_sha256": "4fdc84d13af818598930519ae1302235b2c2169dfcb6dbf55bbd616521fb9978",
+   "note": "Grounds: 'they usually lay […]'. The figure and the hedge 'usually' are kept. The label text is garbled ('The article also says::') but claims nothing more.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 35 days",
+   "key_sha256": "48e2c43a5122bf48fb85bc696227f9a11d6db5e774bfb48ae9f72d8b540c5aaa",
+   "note": "Grounds: 'The incubation period […]'. 'Days the eggs are sat on' names the incubation period correctly.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until a chick is fully fledged: 70 days",
+   "key_sha256": "b20ae727e4ddf164c023301d30afe71e8b27c273ae2e9b9ca4f5c394b121aa3d",
+   "note": "\"chicks fully fledge […]\" gives the same figure, unit and name.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is built of sticks and grasses and lies hidden: under rocks or logs, in a cave, or in thick plants by the river. Nests are also found in hollow logs.",
+   "key_sha256": "eb00f3765fc882f78f91506a4217cbfd7b5ed2b26d06c6aa2b9393f9675bb425",
+   "note": "\"sticks and grasses … hidden under rocks […]\" and \"nests are found […]\" carry the line, which leaves some places out.",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nesting period runs from August to December. The female sits on the eggs; her mate meanwhile keeps intruders out of the territory.",
+   "key_sha256": "762eff1b99bfb274480cf908026d68eaffb82b2318f4c91ec9e81410650384da",
+   "note": "\"nesting period … between August and […]\" carry the line.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eggs are white, shiny and elliptical in shape.",
+   "key_sha256": "3bfacb4ead84298a9040b03a342d3ba5aa89bac81bbbd6d4f6fac5fd9959b5fc",
+   "note": "\"lay 4–9 […]\" and \"eggs are of […]\" carry the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book tells of several eggs of this bird in the Canterbury Museum and gives their measure as “2·6 inches in length by 1·7 in breadth”. It calls them narrower than the eggs of most other ducks, and pale cream-coloured with a slight tinge of green.",
+   "key_sha256": "3a0b342562e4f4e6d8cb23881420f4abb16230d3da5285be79946f0c44bf8a8e",
+   "note": "Buller 1873 says \"several specimens of the egg … in the Canterbury Museum\", \"narrower or more elliptical … than those of most other Ducks\", gives \"2·6 inches in length by 1·7 in breadth\" and \"pale cream-colour, slightly tinged with green\".",
+   "rests_on": [
+    "size7"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair holds a territory along a river all year round. Male and female defend it together and bring up their broods as they do so.",
+   "key_sha256": "3e5673e27d1a6d87564de9685134b965d5e9483cd28dd97b463a903fbd435894",
+   "note": "\"found year-round […]\" and \"both … defend their territories […]\" carry the line.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Mating/p1/s1",
+    "wp:Territoriality/p1/s4"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A male whistles on a high pitch; a female growls with a rattle, or gives grating notes that are low in pitch. The male is by far the more vocal, and his “whio” is usually heard in the morning.",
+   "key_sha256": "dadf6ec03188da95daa2cadb7994d286ccad3d09f8eeb060bd0dfc4239469cff",
+   "note": "The source says \"males vocalise much […]\". There \"usually\" goes with the call, not with the time, and \"by far the more vocal\" is somewhat stronger than \"much more\".",
+   "rests_on": [
+    "wp:Song/p1/s1",
+    "wp:Song/p1/s2",
+    "wp:Territoriality/p1/s7"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book calls it a very tame bird. It often stays perfectly quiet on a boulder until a person comes within a few feet; then it sidles off into the water, swims into the nearest rapid and lets the current hurry it down.",
+   "key_sha256": "9ea0019a8ee1f758a91de3c5ba131e8710619a224f16f1acc917e21c55f811d2",
+   "note": "Buller 1873 says \"very tame or stupid bird, often remaining perfectly quiet on a projecting boulder till you approach within a few feet … swims into the nearest rapid and allows itself to be hurried down by the current\". The line keeps \"often\" and leaves out \"or stupid\".",
+   "rests_on": [
+    "size4"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ducks that hold a territory feed more early in the morning and late in the evening. Those without one tend to feed more around midday.",
+   "key_sha256": "0249374ba4869f251149bb73b34d1e3d7f076e72278d6658a2013efd12338e9b",
+   "note": "\"territorial birds exhibit […]\" is rendered faithfully, with the hedge kept.",
+   "rests_on": [
+    "wp:Foraging/p2/s1"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "New Zealand is filled whole: an 1873 book says that the duck does not occur out of New Zealand, and these words of it name no smaller land. The far north, where the book’s writer never got a specimen, has no fill of its own.",
+   "key_sha256": "9a0da315463b5436a32f0ffa5ca6275d57b4753754a6a62ecd46de6a986115df",
+   "note": "Buller 1873 says \"It does not, however, occur out of New Zealand\", and he believes the duck \"is to be found at the sources of all our mountain-streams\", so it is found in New Zealand. The far north is named only as a place where he never got a specimen, and it is given no fill of its own.",
+   "rests_on": [
+    "range2",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "New Zealand is the only land where this duck lives. It has two subspecies: one on the North Island, the other on the South Island.",
+   "key_sha256": "eda549a335059d869db9d037b7656f6a36d67f93b11979ecde8e8b0f7fa89b6b",
+   "note": "\"endemic to New Zealand\" and \"two subspecies ... one in North […]\" carry the line.",
+   "rests_on": [
+    "wd:P183",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the 1700s, when voyages from Europe to New Zealand grew important, the duck was widespread and plentiful there. The 1950s were the last years in which people commonly saw it.",
+   "key_sha256": "b223a65ecd2962a5daebc9ec668df1fca55c932a56e8be59bd3d9f450ee762c8",
+   "note": "\"In the 18 […] ... widespread and abundant\" and \"last commonly seen […]\" match the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Evidence from the past suggests that it once lived on islands off New Zealand’s coast as well, not only on the North Island and the South Island.",
+   "key_sha256": "e6befe966aeef6a78d981690ea7b8edaa48244dfbf010103bd446082df5f4adc",
+   "note": "\"Historical evidence suggests […]\": the hedge \"suggests\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Exploring the Waiatoto River in 1891, Charlie Douglas was surprised: on an earlier visit the blue ducks had been there in hundreds, and now he had seen only one.",
+   "key_sha256": "6f43c84feaaeb271657f89d8f0446477272aed4a38f06d7d9c5f70da93eb8e24",
+   "note": "\"Charlie Douglas in […]\" and \"When up here […]\" match the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The IUCN calls the duck endangered because its population is shrinking and badly broken up. The NZTCS, New Zealand’s system for classifying threats, lists it as Nationally Endangered.",
+   "key_sha256": "4adead4200064a684b3aa48ffc17d795ee38e00981df1ca62a50af0330e9da32",
+   "note": "\"endangered due to […])\" match the line.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "All Blue Ducks, as a census of 2010 estimated: 2,500–3,000 birds",
+   "key_sha256": "312eafbeb916e99eb77fd3a0c869eb958081e06fc0f48ce3fb42f8a4cc59294e",
+   "note": "\"A 2010 census […]\": the year, the span and the hedge \"estimated\" are kept.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "stoat",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females lost to stoats in the moulting season, in a 2022 study: 57%",
+   "key_sha256": "62cc792c316a4842ada3d43943a3e7b26dcf880efd7372104937990d360b8e04",
+   "note": "\"A 2022 study […]\" matches the line.",
+   "rests_on": [
+    "wp:Status/p2/s2"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "males",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males, in some populations now: 70%",
+   "key_sha256": "25f52a31d75b2de16e2b4e99da69879a07ffd7aec95b4c0043d028b1738d8df2",
+   "note": "\"some populations are […]\": the hedge \"some\" is kept.",
+   "rests_on": [
+    "wp:Status/p2/s6"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its threats include predators: the stoat, which was introduced, and the weka, a natural one. Poaching, accidents, hydroelectric dams, floods, avalanches and slips are threats as well.",
+   "key_sha256": "b6f0f15ffb1ee1fa14644a928aa82a221a087e74bb90751c0179795b42f4f161",
+   "note": "\"weka (natural) and […])\" and \"poaching, accidents, hydroelectric dams ... floods, avalanches and slips\" match the line.",
+   "rests_on": [
+    "wp:Status/p2/s1",
+    "wp:Status/p2/s3"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2009 New Zealand’s Department of Conservation began a ten-year programme to protect the duck at eight sites by controlling predators, and then to bring it back all over its former range.",
+   "key_sha256": "e173c2914b07bbe3e545fe0088287fb73b8a2ca9a55cc2fc296adcaafe0440c3",
+   "note": "\"In 2009 ... started a ten […]\" matches the line.",
+   "rests_on": [
+    "wp:Status/p2/s5"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When the duck is frightened, or in a fight, its pale grey bill turns a clear pink.",
+   "key_sha256": "03f342a81cc33105348bddd3681b259e22c0e0aa2ffd8faed306591e09d2ad17",
+   "note": "The ground says that during aggressive confrontations […] pale grey bill changes to a distinct pink. The line says the same.",
+   "rests_on": [
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A duckling’s bill is green when it hatches and takes on its lasting colour eight hours afterwards.",
+   "key_sha256": "094bd054bf2ed66a057c75f123f918275f4a4d26229d8d0830b5deb5e9e4d4a6",
+   "note": "The ground says the bill is […]. Calling it a duckling's bill adds nothing beyond 'at hatching'.",
+   "rests_on": [
+    "wp:Description/p2/s7"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A Blue Duck is pictured on the back of New Zealand’s 10-dollar banknote.",
+   "key_sha256": "fd37496a3d7e8521253f2be9d7e2ea104eceb87674bc4fb2ad6e67ae55332cc8",
+   "note": "The ground says it is depicted on […].",
+   "rests_on": [
+    "wp:Status/p4/s1"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Dogs with specially trained noses help people to find its nests.",
+   "key_sha256": "0485b59042afe88433830079cf56a95cacfdfd7a6529e02326de5688c18a9fa1",
+   "note": "The ground says the WHIONE programme works with specially […]. The line drops the programme's name and dates, which is no fault.",
+   "rests_on": [
+    "wp:Captivity/p1/s4"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the English of New Zealand it commonly goes by whio, its Māori name, said “FEE-oh”. The name comes from the high, wheezy whistle of the male.",
+   "key_sha256": "3b526144808901165cd9cafaf9bd98a242ca65617631df5bcf8a9dfa812a161b",
+   "note": "The ground says it is commonly […], derived from the male's high pitched […].",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book gives the native name as Wio, and says the duck gets that name from its peculiar whistling note.",
+   "key_sha256": "74760d59c0a8325b0399d944871bfc10ca73afeffe89fab5c385f91ff0d40074",
+   "note": "Buller's 1873 book gives 'Native name.—Wio.' and says it utters a peculiar whistling note 'from which it derives its native name'. The kind of source and the year match.",
+   "rests_on": [
+    "name3",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name is made of Ancient Greek words. Hymenolaimus, the name of its genus, joins “skin” or “membrane” with “throat”; malacorhynchos joins “soft” with “bill”.",
+   "key_sha256": "5ebccd16cdd1185d044e23ee3b4bfb897562bf95a39f4f242f9da6dd257826f2",
+   "note": "The grounds say the genus name combines humēn ('skin' or 'membrane […] ('throat'), and the epithet combines malakos ('soft') with rhunkhos ('bill'), both Ancient Greek.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s7",
+    "wp:Taxonomy/p1/s8",
+    "wp:Taxonomy/p1/s9"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Captain Cook saw this duck in Dusky Sound, on the South Island, on the second voyage he made to the South Pacific. In 1777 Cook and Georg Forster, a naturalist, each told of it in his own account of the voyage.",
+   "key_sha256": "930f27981074f2dff72daacb98d0d25c2331cfb41792b77e06291bf40d2b1039",
+   "note": "The grounds say Cook saw it in Dusky Sound […]. They also say that in 1777 Cook and the […] it in their separate accounts.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two more names for it: blue mountain duck, or just mountain duck.",
+   "key_sha256": "dc370544639c75708f7e2ad82dd2e2e54d74f0715b28e156deeebfea0c37d032",
+   "note": "The ground says 'Other names are […].'",
+   "rests_on": [
+    "wp:Taxonomy/p3/s2"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both words under the pictures are Wikipedia’s.",
+   "key_sha256": "b70d6489c3865203faf33f07800f6e2073bf4deef7abb58f2fff7a6d08fc8521",
+   "note": "'larvae' stands in 'aquatic invertebrate larvae' and 'berries' stands in 'berries from riverside plants'. The note speaks only of the words, not of the pictures.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s5"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “at the far north”, and the map does not draw it: a direction, not the name of a land; and the writer never got a specimen there.",
+   "key_sha256": "8d009a15bb00440a11d7270c15a94be8badab84258ff7c2e90e5fb54dca434cf",
+   "note": "The book says \"although I never succeeded in getting a specimen at the far north\". This is a direction, not a land the map can fill, and it says no specimen was got there.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in the Canterbury Museum”, and the map does not draw it: the name of a museum that keeps eggs of the bird; the book does not say there that the bird lives in Canterbury.",
+   "key_sha256": "825ea46080903c9f32f7c4679589dd01af199245050841f3e2966c13a5bb0bac",
+   "note": "The book says \"several specimens of the egg of this bird in the Canterbury Museum\". That names a museum holding eggs and does not say the bird lives in Canterbury.",
+   "rests_on": [
+    "size7"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1873, which names New Zealand as a whole; so the whole land is filled. The first line below says more exactly where the duck lives: on the North Island and on the South Island.",
+   "key_sha256": "731e470482f022ea0ca65eea4bb5dc4603673d0281b65db95e227338036983eb",
+   "note": "The book's \"does not, however, occur out of New Zealand\" names the whole land. The page's next line, resting on \"one in North […]\", places the two subspecies on the two islands.",
+   "rests_on": [
+    "range2",
+    "wd:P183",
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Stoats are a special danger to a female while she nests.",
+   "key_sha256": "f921b65bb4e12a72b9804e81c8e56c88f36e07ba7e70110e9058e75728e06978",
+   "note": "The grounds say \"Female whio are […]\", which the line restates plainly.",
+   "rests_on": [
+    "wp:Status/p2/s2",
+    "wp:Status/p2/s6"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Zealand” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It does not, however, occur out of New Zealand”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5efbbb5655034bece7f2999dd62d405c7805e196caab6b25c14759dd619cf577",
+   "note": "\"It does not, however, occur out of New Zealand\" names New Zealand as the land where the bird occurs. That carries the \"Lives\" fill for the whole country.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "ac4b9e0c38331340615bad09b99035c798baa15d43a685f78483672185877744",
+   "note": "The sentence gives only the NZTCS \"Nationally Endangered\" listing, which is a national list and not a Red List status. Its 2021 is the year of a study, not a newer year for a Red List status.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "At home in the rapids",
+   "key_sha256": "05b7a572e27d6143cff316132401be37f3c047bb8c5dca567a4afa82074473b1",
+   "note": "The book says \"forming alternately shallow rapids and pools of deep water, there the Blue Duck is perfectly at home\". The other lines under the title speak of fast-flowing streams.",
+   "rests_on": [
+    "wp:Foraging/p1/s1",
+    "wp:Description/p2/s1",
+    "voice1",
+    "voice1",
+    "habits2",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread, in an 1873 book",
+   "key_sha256": "523bbcd4f2eb3ce8996820c03a14cb7f49de00ce0f11b239b946a9e47fffce81",
+   "note": "The book gives \"extent of wings 29\" after \"Length 22 inches\", so 29 inches, which is 73.7 cm. The label names the 1873 book rightly.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "5ad792f580e97ccb0dacb2ee79e28467a09a50083f7f96f22bb74fee16497f05",
+   "note": "The article says \"The blue duck […] the row's name matches the figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "8984590fcd2a136b0bf5787be93f512a4834a951f604583de6d5e97d315528bd",
+   "note": "\"extent of wings 29\" inches is the spread of the wings, 73.7 cm, so the row's name matches what the figure is.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "afa3e76f0c5ce5326ea1b6e383c535ef3e9b556c0bb010ced9eb8aeaa7b6ef95",
+   "note": "Under the title stand the length (50–55 cm), Buller's 1873 wing extent of 29 inches (about 73.7 cm), the weights by sex and the plumage and iris colours. All of these are size and look, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "number2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p2/s8"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs",
+   "key_sha256": "18374685c5f3b07efba42a5f00cbea2dd5dbbcdfd409ab0726c3eeac3923c942",
+   "note": "The row name matches 'The incubation period […]'. Incubation is the time on the eggs.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints 'nest: cavity', and the label only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "b60fdeec9a2e053dc6d5e5fcf2fd371eb9be9f051a1b43c3e8243965158cd1c2",
+   "note": "Under the title stand territorial pairs defending all year, the male's whistle and the female's growl, the male calling more with 'whio' in the morning, Buller's 'very tame' bird, and the daily foraging pattern. All of these are behaviour or voice, and the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Mating/p1/s1",
+    "wp:Territoriality/p1/s4",
+    "wp:Song/p1/s1",
+    "wp:Song/p1/s2",
+    "wp:Territoriality/p1/s7",
+    "size4",
+    "wp:Foraging/p2/s1"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A male whistles on a high pitch; a female growls with a rattle, or gives grating notes that are low in pitch. The male calls much more than the female; usually his call is a “whio”, given in the morning.",
+   "key_sha256": "e1e24217c158eaddde587d988605d5424af567f8afdbbb63b5c8326d56210602",
+   "note": "The line matches \"high-pitched whistle\", \"rattling growl or […]\" and \"males vocalise much […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Song/p1/s1",
+    "wp:Song/p1/s2",
+    "wp:Territoriality/p1/s7"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "3592c9f4bcb6f7988f16e2aeb0b518ceb3331dd33c33a23b67b6e216ebbe77ee",
+   "note": "The parts under the title cover territorial pairs and defence, the calls of male and female, tameness and the timing of feeding. All of these are behaviour or voice, so the title claims no more than the grounds.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Mating/p1/s1",
+    "wp:Territoriality/p1/s4",
+    "wp:Song/p1/s1",
+    "wp:Song/p1/s2",
+    "wp:Territoriality/p1/s7",
+    "size4",
+    "wp:Foraging/p2/s1"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Whio is its Māori name. The male’s high-pitched whistle gave the duck that name.",
+   "key_sha256": "488c6340fd0fb4d3740e04ea9aba466970a07e71dcd3fe149af0109b0512e428",
+   "note": "The grounds say \"The male blue […]\", which carries both the name and the reason the line gives.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Hymenolaimus malacorhynchos",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "610",
+   "verdict": "true",
+   "line": "The first picture is a curled grub; it stands for “larvae”. Both words under the pictures are Wikipedia’s.",
+   "key_sha256": "a29656165848ae248bac174d4ee98984d8ef171c618e646a23c6453d449ce6ed",
+   "note": "The reader saw the picture as \"a fat grub (insect larva) curled into a C\", held as a stand-in, so \"stands for\" fits. Both words are Wikipedia's: \"aquatic invertebrate larvae\" and \"berries from […]\".",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s5"
+   ]
+  }
+ ]
+}

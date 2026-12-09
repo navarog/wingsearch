@@ -1,0 +1,1170 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Petroica australis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This robin keeps stores of food. Its prey may be put away whole or in pieces, and each item is hidden in a place of its own.",
+   "key_sha256": "68d183e1871ff80b5d1a0cbc4ea5ea2fde5c0eac10e091c069eadf574bac5ab9",
+   "note": "Grounds: \"Invertebrate prey may […]\" and \"Single items are […].\" The line keeps the \"may\" and only drops \"invertebrate\".",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nobody trained them, and still these robins have shown that they can tell stores of different sizes apart and choose which comes first, with up to 12 items in all.",
+   "key_sha256": "92ea20ddcd7c084bc689f966fa9af840766bdb605ccc187f8baff18bbc298dd0",
+   "note": "Grounds: \"differentiate and prioritise […]\". The line keeps \"up to 12\" and the lack of training.",
+   "rests_on": [
+    "wp:Feeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That appears to be the best skill with numbers on record for any wild animal.",
+   "key_sha256": "c8bd6259d91af5a64362189e473027c334d0752e0f1582fbb733e2320e25d26e",
+   "note": "Grounds: \"which appears to […]\". The line keeps the hedge \"appears\".",
+   "rests_on": [
+    "wp:Feeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It typically hides its prey no more than 10 metres from the spot where it got it, even when that spot lies beyond its own territory.",
+   "key_sha256": "8d2af83e48209d8e9800c1e603e21a789755f11ed65610bc6a481ad973f06ec7",
+   "note": "Grounds: \"typically stored within […]\". The hedge \"typically\" and the figure are kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 10–18 cm",
+   "key_sha256": "0b943bcec63bedb06ae76b8ba719ac37883a07f000a78b4f9207faee3fa0a9bf",
+   "note": "Grounds: \"10–18 cm […]\". The number, the unit and the span all match, and the figure is the length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: about 35 g",
+   "key_sha256": "5700f5b68538e18a6989c15ef18d5bc9e1112fb8dcd1fff9bd487e25336a3369",
+   "note": "Grounds: \"weighing around 35 g\". The page's \"about\" keeps the hedge \"around\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The male is dark grey, but for a clear-cut lower chest of yellowish white. Females and young birds are a lighter grey, and their pale breast is less clear-cut.",
+   "key_sha256": "cb27a74c5bb5ec5eebc3aa7341c40b8796b5fafd78f2906c2fbf0133e98dd359",
+   "note": "Grounds say females and juveniles are \"lighter grey with […]\". The line's \"their pale breast\" adds a colour for the females' breast that the grounds do not give.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a bird about as big as a sparrow.",
+   "key_sha256": "2c51f1a764d53d1ecde4a6cc6db0e374d364bb1fc2e5d505381d2aeb05393798",
+   "note": "Grounds: \"is a sparrow […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book describes a grown male: head, neck, sides of the body and all the upper surface dark sooty grey, with a small yellowish-white spot at the root of the upper half of the bill.",
+   "key_sha256": "2030560ab2d469f0e97cac85841877b7717d118b7dff79b2ce99fd822bbc5aed",
+   "note": "Grounds: Buller, A History of the Birds of New Zealand, 1873, p. 122: \"Adult male. Head, neck, sides of the body, and all the upper surface dark sooty grey ... at the root of the upper mandible a small spot of yellowish white\". The upper mandible is the upper half of the bill, and the book and year are right.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book tells it from its near relative Miro longipes: it is appreciably larger and darker, and the yellowish-white patch on its under surface is more clearly marked.",
+   "key_sha256": "65f5afdc5ca7e7251e4bf2287e91d70d4438c0c19a85d51c4472071671a0d796",
+   "note": "Grounds, the same 1873 book: \"readily be distinguished from M. longipes by its appreciably larger size, its darker coloration, and the more defined patch of yellowish-white on the under surface\". The book also calls Miro longipes \"its near congener\", which carries \"near relative\".",
+   "rests_on": [
+    "look2",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It prefers forests of a simple build: a dense, even roof of leaves above, and fallen leaves all over the ground.",
+   "key_sha256": "03557926630e15b12376f3d9c26a3d0d65b0c48f7e3121935dda7b6b2b01d243",
+   "note": "Grounds: \"prefers structurally simple […]\". The line is a plain restatement.",
+   "rests_on": [
+    "wp:Distribution/p1/s7"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the South Island it is strongly drawn to plantations of Douglas fir, more than to the native kanuka forests or to plantations of Monterey pine.",
+   "key_sha256": "c6f5b5f35068ee3626b654318cc943c7cf32f15b5af070b62329ee44c9c73c2c",
+   "note": "Grounds: \"In the South […]\". The line matches.",
+   "rests_on": [
+    "wp:Distribution/p1/s6"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The cause seems to be the build of the forest, and not so much the food to be had there or the places fit for a nest.",
+   "key_sha256": "2ddbb692954287ecb79abf77ea5871a9567a173fde01c80ff955c91ddb66e3cb",
+   "note": "Grounds: \"apparently due to […]\". \"Seems\" keeps the hedge \"apparently\", and \"not so much\" is a fair plain rendering of \"rather than strict\".",
+   "rests_on": [
+    "wp:Distribution/p1/s7"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of its food is small animals without a backbone, which it finds among the fallen leaves: beetles and other arthropods, and earthworms.",
+   "key_sha256": "39f0e0eeebb4877a3724d97730a0819bc37d997b431100c5bc0e735a189f7b77",
+   "note": "Grounds: \"Invertebrates, including earthworms […] ... diet\". \"Most\" is kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "pct",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The part of a winter day a robin might spend finding or storing food: up to 90%",
+   "key_sha256": "fb5613de5880658fc8d5cada3b978881d7370196f3bcb6a73340c76aa3490993",
+   "note": "Grounds: \"a robin might […]\". \"Might\" and \"up to\" keep the hedges, and the name matches what the figure is.",
+   "rests_on": [
+    "wp:Feeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter the stores hold mainly earthworms. In summer they lean towards cicadas.",
+   "key_sha256": "892b5b593aa742c80fd1451582fbd01151fe916e72413ff2c9e0d4ff04631dcb",
+   "note": "Grounds: \"In the winter […]\". \"Mainly\" and \"lean towards\" match \"primary\" and \"trend\".",
+   "rests_on": [
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then it has been seen eating berries, but berries are not stored.",
+   "key_sha256": "18b740b6baf35adb8d87ca797ddc27eb21e457993837a4f8a7f47f3b718e78fc",
+   "note": "Grounds: \"observed to eat […]\". The line matches.",
+   "rests_on": [
+    "wp:Feeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "false",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "050dd626968c510e4608a6903d5aa1b7421b0a758fed1978d1de3e3aca4cbc1e",
+   "note": "Grounds: \"Modal clutch size […]\". The line drops \"modal\" (the most common size) and states 2 as the clutch size outright, so the hedge is lost.",
+   "rests_on": [
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 18 days",
+   "key_sha256": "2921e5eeb2a2486a7d112fb581548dd1a9934b4584fa0f899e84ae07d2f87172",
+   "note": "Grounds: \"Incubation lasts 18 days\". The figure and its name match.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young go out of the nest after […]",
+   "key_sha256": "ab5e957ee06abc86916076a77ba19f5a82bfebf032096a5ad967037cf15d1d0c",
+   "note": "Grounds: \"chicks leave the […]\". The figure and its name match.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "again",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "From then until the two may breed once more: 5–25 days",
+   "key_sha256": "fe85d5c2fbf01dd6c4224010f3bf8fa21efe7e77b2e3eec30888ba4fe3249db6",
+   "note": "The source says \"Five to 25 […].\" The span, the unit and the hedge \"may\" are kept; \"then\" must mean the fledglings leaving the nest.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "replace",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A new clutch after one is lost can come within: 3–10 days",
+   "key_sha256": "e23f232c65b003b9494eac6690c84fc95c9b4fb0f1a5d7c6a4f1ea9d518787a7",
+   "note": "The source limits this to \"loss of eggs […]\", but the line says any clutch \"lost\". The figure 3–10 days and the \"can\" match.",
+   "rests_on": [
+    "wp:Breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is an open cup. It is built in the fork of a tree or inside a tree hole.",
+   "key_sha256": "a81087a43378893db536bc408197e1d5d888694e7750072a8a3a41858e1bce5d",
+   "note": "This matches \"open-cup nests […].\"",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female alone builds it and sits on the eggs. The male brings food for her and for the hatchlings.",
+   "key_sha256": "97d1b30246c569dbce254f856d3cbbf9d5176a958e41baf5232bfd0335eb98fa",
+   "note": "This matches \"the female is […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding starts in September or in August, the spring of the southern half of the world, which is fairly early. When eggs or nestlings are lost to a predator, a new clutch can follow fairly fast.",
+   "key_sha256": "6129fbe6f50a10d5e722fb7a31ecd9c81beca8d0afa93863e7e84341d23262be",
+   "note": "This matches \"fairly early in […]\" after loss \"to predation\".",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "These robins do not migrate. A pair typically stays together and keeps to its breeding territory the whole year.",
+   "key_sha256": "274ab4a9d473b5106266551c6cb9da3a80518b8580550173871acf0d85a7b095",
+   "note": "The source has \"typically remain monogamous […]\", and the hedge \"typically\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Outside the breeding season the male and the female of a territory compete for food, and each will steal from its mate’s store when it gets the chance.",
+   "key_sha256": "ba100492b4efa57ce7304d85e636646df565046e37d5f0565c3e47a2b7926ea0",
+   "note": "This matches \"will compete for […]\" and \"will steal from […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The males dominate. A male will drive the female off food aggressively, so she gets to a food source only when no male is at it.",
+   "key_sha256": "95d3bf7833ebc7dd0d4ec33b4c98fe9b66f90079783a42a16190b361ebe87793",
+   "note": "This matches \"Males do dominate females... aggressively exclude females […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says its habits differ in no respect from those of Miro longipes, a near relative.",
+   "key_sha256": "d8b8ebc1dfc91232f8520e4952ae1c3a33072405c9fca2412bacc21480d80716",
+   "note": "Buller's 1873 book says \"differ in no respect from those of its near congener Miro longipes\". Calling the congener a \"near relative\" is a plainer word.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season a male courts the female with his full song: loud, clear and without a stop. It can last over half an hour with only very short pauses. He typically sings it from the canopy or from a tree that stands out above it.",
+   "key_sha256": "4804f4156829079e0ad7788a950d86e0c1ed8d9b2018c110f9aace92fb9f91a0",
+   "note": "This matches \"full song to […]\" and \"loud, clear, and continuous... more than 30 […].\"",
+   "rests_on": [
+    "wp:Vocalisation/p1/s2",
+    "wp:Vocalisation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Outside the breeding season a male’s call is a string of loud notes that fall in pitch. They begin in quick succession and end slowly.",
+   "key_sha256": "23e191d7ac91887710a253858f5d471820fec726a38c19cac613a7f2e6e17a2d",
+   "note": "The line matches \"a series of […]\" for a male in the non-breeding season.",
+   "rests_on": [
+    "wp:Vocalisation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The South Island is filled whole, though the sentence calls the birds thinly spread there, with gaps in their range. Stewart Island / Rakiura, named with it, has no fill of its own. An 1873 book’s heading calls the bird the “South-Island Robin”: a name, for which nothing is filled.",
+   "key_sha256": "d4ea7cf0daade545132bc83296fa488fa6197be67bc9f41fb3817c6b2153f5bc",
+   "note": "The line keeps the hedge \"sparsely distributed … not continuous\", rightly says Stewart Island has no fill, and the 1873 Buller heading \"(SOUTH-ISLAND ROBIN.)\" is only a name, so nothing is filled for it.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in no land but New Zealand. There it is thinly spread over Stewart Island / Rakiura and the South Island, and its range has gaps.",
+   "key_sha256": "a73faf40eea034c09edffc0632380b1731145147902a8a5231d9cc5ee94eccd6",
+   "note": "It rests on \"found only in […]\" and \"sparsely distributed through […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The North Island robin once went under this bird’s scientific name, as Petroica australis longipes. Now it is considered a species of its own.",
+   "key_sha256": "b787cc263a013f71cb6f65234483a05747bdc982ce2f536ed490f90642742108",
+   "note": "It rests on \"North Island robin […])\".",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the past it lived in a large part of the South Island’s lowland. Over the last hundred years, loss of habitat and predators brought in by people have left its range far more patchy.",
+   "key_sha256": "0862bf22f9c4c9dd8404cca80765fa866982c28039462e88b88a47110bc3a8cf",
+   "note": "It rests on \"inhabited much of […]\". \"Last hundred years\" is a fair plain reading of \"last century\".",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two populations live on the island’s east coast. In the west and north of the island the birds are slightly more common.",
+   "key_sha256": "fe66566e39bb0b2f6467947f545aea48f70c7133920760c638e21b787f3a006f",
+   "note": "It rests on \"two populations on […]\".",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have moved robins to islands free of predators, among them Nukuwaiata Island, Ulva Island and Motuara Island. New populations took hold fairly well: Motuara alone has around 600 robins.",
+   "key_sha256": "8d7b7104bdc33dbe9e54a9334eed32aaacd18b5f64cbaf49c31e517f674a9d72",
+   "note": "It rests on \"such as Ulva […]\", \"relatively successful\" and \"around 600 individuals […]\". The hedges are kept.",
+   "rests_on": [
+    "wp:Distribution/p1/s5"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A couple of times lately, the Stewart Island robin has been squeezed down to very few birds. The causes were the clearing of forest and the loss of habitat, and predators brought in by people, such as feral cats, stoats and rats.",
+   "key_sha256": "8aeb2f7dbfc5b395a180b5ccde59aeb3a1dff74bea9d74fc9c78ed6f324f4fd2",
+   "note": "It rests on \"a couple of […]\".",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It is down to three small populations, all in swampy Leptospermum scrub. That is not the habitat it likes best, but fewer predatory mammals live there.",
+   "key_sha256": "db4056f22baaf66e6fe3cf481723b50a8335f8f57900383eecc6e70d4adb12e1",
+   "note": "The grounds say only \"relegated to 3 subpopulations\" and do not say they are \"small\". In the source, \"It\" is the South Island robin and the three subpopulations belong to the Stewart Island robin, so on a page about the South Island robin the line's \"It\" can be read as the wrong bird.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have tried several times to move Stewart Island robins to nearby islands that have no introduced predators, or none any more. Many of these moves began with 12 birds or fewer, so inbreeding could hardly be avoided.",
+   "key_sha256": "7f24c8426471f9881384ff960196b57900c1bc8c3e8a8052f39b806008a8b376",
+   "note": "It rests on \"several attempts … to other islands […]\" and \"many … 12 or fewer […]\".",
+   "rests_on": [
+    "wp:Conservation/p1/s3",
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The inbreeding seems to have weakened the birds’ defences against disease and has brought problems with breeding. It remains a worry for this subspecies.",
+   "key_sha256": "669cc38fb38de48eac706ac80960f34a4954181feb0caff57ec3c1885f79d2d1",
+   "note": "The grounds say \"some apparent immunocompetency […]\" and that \"Inbreeding and its […]\". \"Seems to\" keeps the hedge of \"apparent\".",
+   "rests_on": [
+    "wp:Conservation/p1/s5",
+    "wp:Conservation/p1/s7"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where pests are fought with 1080 poison dropped from the air, robins have generally done well: more chicks and more adults survive, and the populations grow.",
+   "key_sha256": "3f5bdff821308e6f8a18b9d44842dc9bcb41d15355586779ad01811316127cca",
+   "note": "The grounds say robins \"have generally […]\". The line keeps \"generally\".",
+   "rests_on": [
+    "wp:South_Island_robins_and_1080_poison/p1/s1",
+    "wp:South_Island_robins_and_1080_poison/p1/s2"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "These robins remember very well where their stores are. A male was once watched emptying as many as five of them in a row before he took the food back to his mate, who was sitting on the eggs.",
+   "key_sha256": "d36b86bf50d6bac8995304af137d841ca424793b6a3b775eceb77fafb500d442",
+   "note": "The grounds say \"a very good […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two robins may begin a day at different weights and still end it at similar weights. A robin that has had more food does more of what costs energy, singing for example, to reach a certain weight by dusk.",
+   "key_sha256": "4538ab5ee7e1834c55bf096bcf0a0bf98577dc0a799a67a79dfe4d1c0499008e",
+   "note": "The grounds say \"two robins might […]\" and that they \"increase energetic behaviours […]\".",
+   "rests_on": [
+    "wp:Vocalisation/p1/s6",
+    "wp:Vocalisation/p1/s7"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "New Zealand robins live a fairly long time. In the wild, some have been recorded at 14 years of age or more.",
+   "key_sha256": "ae4f79a13b209f4820625a0006d1badee4c5a2342ae344ada52a48caa10def18",
+   "note": "The grounds say \"relatively long-lived […]\". \"14 years of age or more\" matches \"at least 14 years\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its Māori name is kakaruai.",
+   "key_sha256": "8aed6fe43bad0d53fe08e1275fec0633690d1171efa75a670eb3efa641eaab52",
+   "note": "The grounds say \"also known in […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book heads its account “Miro albifrons. (South-Island Robin.)”. Today its scientific name is Petroica australis.",
+   "key_sha256": "2f03891642c8c1690aec4ed82877aa04b73bf15cbeda54eac6bd0d61832b8ec7",
+   "note": "The heading \"MIRO ALBIFRONS. (SOUTH-ISLAND ROBIN.)\" comes from Buller's 1873 History of the Birds of New Zealand, p. 122, a book. The current name is given as \"Petroica australis\".",
+   "rests_on": [
+    "H:s",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has two subspecies. One of them is the Stewart Island robin. The ranges of the two do not overlap.",
+   "key_sha256": "221d47b3628cd503f3159f5b05f5a29e24b13718c4f347df08b090fbf83eb144",
+   "note": "The grounds say \"has two subspecies […]\" and \"These subspecies do […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The evidence suggests that the two subspecies have been apart for only 10,000 years, but this bird and the North Island robin for about three million.",
+   "key_sha256": "eb52ea3e0de369aee3239b3898c3f00b64d8fc38dc76b42ef1d77b2e5e7141a2",
+   "note": "The grounds say \"The evidence suggests\", and that the separation time was \"about three […]\" for P. longipes and […] and \"only 10,000 years\" for the two subspecies. The line keeps both the hedge and the figures.",
+   "rests_on": [
+    "wp:Fossil_record/p1/s3",
+    "wp:Fossil_record/p1/s4",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its close relatives are the tomtit, the black robin of the Chatham Islands and the North Island robin.",
+   "key_sha256": "24f0e3cab2c7b77531fae43f2b7785fcc8adf4f0210169b8f87d7413b77c6bce",
+   "note": "The grounds say \"The North Island robin..., the tomtit..., and the black robin... in the Chatham […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The black robin is extremely rare. It seems to have come from this species.",
+   "key_sha256": "34326a411ddf3d00a55ac6996ce4b114d9a81916d067eaeb3526d46e2fa9379f",
+   "note": "The grounds say \"extremely rare black robin\" and that \"P. traversi seems […]\". The line keeps the hedge \"seems\".",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “South Island robin”, the revision of 16 March 2026: no sentence, list, table or caption gives one. Wikidata, item Q1051396, as it stood on 21 August 2026: no wingspan. Buller, 1873, p. 122: the folded wing only (“wing, from flexure, 4”).",
+   "key_sha256": "fdb8dd633852d0596675107140dcb6a20c69df7b069bb06874b75f33955663f0",
+   "note": "No sentence, list, table, caption or box row of the article gives a wingspan. The Wikidata statements have no P2050. The book gives only \"wing, from flexure, 4\"."
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s male comes out just above the top of Wikipedia’s span.",
+   "key_sha256": "182ddf5daa7dc7ecbf49eb6d90f58be2cc51864766357e8eb2185695d4969892",
+   "note": "The book's \"Total length 7·25 inches\" is 18.4 cm, just above the top of Wikipedia's \"10–18 cm […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "number1"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A flying beetle stands for “beetles”. Both words under the pictures are Wikipedia’s. Berries are eaten only on occasion.",
+   "key_sha256": "109a89212f889ba1272592cbb47b4840b525b5af093eb5cce4f047cd205451cc",
+   "note": "Both words stand in Wikipedia's sentences, and the beetle picture is held as a \"stand-in\". But \"have also been […]\" is a report of what was seen. The line's \"are eaten only on occasion\" adds an \"only\" and drops \"observed\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The article gives the reason: the robin’s high metabolic rate.",
+   "key_sha256": "e0c68d0a6d8da6b689c2e7cb08b3e17c721716da8eb45287c8a57c9f181067e0",
+   "note": "The ground reads \"Because of its […].\"",
+   "rests_on": [
+    "wp:Feeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Filled only for one sentence of Wikipedia’s. Of New Zealand, the South Island alone is filled: the North Island stays plain, for its robin is counted today as a species of its own. The gaps in the range and the small islands in the lines below are not shown.",
+   "key_sha256": "d7625dc0a99cccdb8a3c27fb74c6b00cfda98c1f8a69542bb44c9ec2cf751388",
+   "note": "The grounds carry that the bird is found in the South Island […], and that the North Island robin is \"now considered a […]\". They do not say that this is why the map leaves the North Island plain. Also, the fossil record speaks of \"presence throughout lowland […]\" in the past.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s5"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Island” is filled and listed under “Lives”, for these words of Wikipedia’s: “South Island”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "72f694730c06eaacc659b1b38f9eb53d91c5d3b719a9bbf41599719bdfb06c88",
+   "note": "\"The birds are […]\" names the land as a place where the bird lives. \"Sparsely\" and \"not continuous\" describe the spread, not a hedge on whether it is there.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "445833d7b7a51109e374cc46279622818f598d66a6ea49d597dffa2647e48ea1",
+   "note": "The sentence states only \"least concern on […]\", with no other status and no year.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The hidden food stores",
+   "key_sha256": "fb614c981d59a613e6f264108ff153bdb4cc7d1b2f8c5646267c204b96185744",
+   "note": "The statements below are about caching: \"cached whole or […]\", \"cached at separate sites\", \"differentiate and prioritise caches\". \"Hidden food stores\" claims no more than that.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s7",
+    "wp:Feeding/p1/s7",
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1873 book, for a grown male:",
+   "key_sha256": "12a470837eea251fc9e9f2e8aabca9eb8718d471140440b25abb6cbaf68eadc1",
+   "note": "The ground \"Total length 7·25 inches [Buller, 1873, p. 122]\" carries \"An 1873 book\". It does not say the figure is for an adult male. The male is named only in a separate passage (\"Adult male. Head, neck…\") that is not among this item's grounds.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "742067c44ba98b113bf836a092f535e3a7cd406a2a78e7e1e7ee50cd4cef7f53",
+   "note": "The sentence gives '10–18 cm […]', so 'Its length' names the figure correctly.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A grown male, in an 1873 book",
+   "key_sha256": "0ee32fafbffa413e58f8a4e467c559a6cb03000856223393b1ac10a1dac7bc34",
+   "note": "The ground gives only 'Total length 7·25 inches' (18.4 cm) from the 1873 book. It does not show that this length is of an adult male, so 'A grown male' may claim more than the grounds carry.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a5fb292e4d3edd24f34d2d8b95c59fd856594c253c81897d7267d0513c6cc769",
+   "note": "Everything under the title is size, weight or plumage: '10–18 cm', 'around 35 g', 'sparrow-sized', the colour descriptions and the 1873 comparison by 'larger size, its darker coloration'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "number1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5",
+    "wp:lead/p1/s1",
+    "look1",
+    "look2",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The clutch size met most often.",
+   "key_sha256": "479f716c1406c9d1b7c4cdeda2c7f46b55934455fe576285cc6312c5361e9321",
+   "note": "'Modal clutch size […]': the modal value is the one met most often.",
+   "rests_on": [
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "6ad70e2e2f8e305f45329ae6f630ed9d6297e6900ac6c800a8c491585b33d8e3",
+   "note": "The lines are behaviour (non-migratory, competing for food, males dominating, habits like Miro longipes) and voice ('full song', 'A male's call').",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4",
+    "habits1",
+    "wp:Vocalisation/p1/s2",
+    "wp:Vocalisation/p1/s3",
+    "wp:Vocalisation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Where it lives",
+   "key_sha256": "76530ab63fcac6fad6e2e4494ef54c9c4b3e8d064eb8aee85fc33209a088893f",
+   "note": "Most lines are range ('sparsely distributed through […]', translocations). The line on the North Island robin's former name 'P. australis longipes' is taxonomy, not where the bird lives, so the title does not fit all that stands under it.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "H:s",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s5"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Names and relatives",
+   "key_sha256": "ef8526b74efcf4560ba530f8d48040d4505bb220f2a373bcf5a4d922f1b3b5f9",
+   "note": "The lines are the bird's names ('kakaruai', 'Miro albifrons', 'Petroica australis'), its subspecies, and its relatives ('closely related species', the black robin as 'a Chatham Island […]').",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "H:s",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Fossil_record/p1/s3",
+    "wp:Fossil_record/p1/s4",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The male is dark grey, but for a clear-cut lower chest of yellowish white. Females and young birds are a lighter grey, and their breast is less clear-cut.",
+   "key_sha256": "5cd699ace6e6df872cbf9e066a0aaae458f9e824ea823c07f799400e4e9cbab1",
+   "note": "The line follows 'dark grey, except […]' and 'females and juveniles […]' without adding anything.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "replace",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "After a predator takes eggs or nestlings, a new clutch can come within: 3–10 days",
+   "key_sha256": "de7c1f5021335382a9d814f752b7111e5173555182922b99634656b325f0a71e",
+   "note": "The grounds say replacement clutches after 'loss of eggs […] ... within 3–10 days'. The span and the hedge 'can' are kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The Stewart Island robin is left with three subpopulations, all in swampy Leptospermum scrub. That is not the habitat these birds like best, but fewer predatory mammals live there.",
+   "key_sha256": "b1a74a43a0c0d102ca31f2f81b26229a9a9fd0a12e5062df27aeef88b763012b",
+   "note": "The line matches 'relegated to 3 […]', 'not their preferred habitat' and 'less heavily populated […]'.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book’s measure comes out just above the top of Wikipedia’s span.",
+   "key_sha256": "aa543189c8f7d3230dd8513c4a611b9689df0099207773ff65d295b3d8960035",
+   "note": "The book's 'Total length 7·25 inches' is 18.4 cm, which is just above the top of Wikipedia's '10–18 cm'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "number1"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "A flying beetle stands for “beetles”. Both words under the pictures are Wikipedia’s. On occasion the robins were seen eating berries.",
+   "key_sha256": "837e9bdc3e86bc148cf478e136f4dd4b52167d88307e13230c107458be55bcc5",
+   "note": "Both words appear in Wikipedia: 'beetles' in the diet sentence and berries in 'observed to eat […]'. The beetle picture is held to be a stand-in, which 'stands for' admits.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Filled only for one sentence of Wikipedia’s. Of New Zealand, only the South Island is filled. The North Island stays plain: that sentence does not name it, and the robin there is now considered a species of its own. The gaps in the range and the small islands in the lines below are not shown.",
+   "key_sha256": "f1b4102fad67f246895d30a61fb6c9567b3437ca1f6625ab3ddfbf00ece75869",
+   "note": "The fill rests on 'sparsely distributed through […]', which does not name the North Island. But 'the robin there is now considered a species of its own' assumes the North Island robin lives in the North Island, and the grounds only say it is 'now considered a […]'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s5"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1873 book’s measure:",
+   "key_sha256": "d2d5ae10cff3427ba867c53882d6d1f69fff8a48bac9b60ae53d38d14e47a884",
+   "note": "It stands over 18.4 cm, from 'Total length 7·25 inches' in Buller, A History of the Birds of New Zealand, 1873.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "In an 1873 book",
+   "key_sha256": "1409c76f2d690b6b3563a3abb6d9843b47d74c3e58de1070753b54a687d07d50",
+   "note": "The row's figure comes from Buller's book of 1873 ('Total length 7·25 inches').",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "253302f1f82ad841ecbcf7cdd18971871d87fb1c77f22772d67df637a0470032",
+   "note": "Everything under it is about size ('10–18 cm', 'around 35 g', 'sparrow-sized', 7·25 inches) or plumage and how to tell the bird apart, so the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "number1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5",
+    "wp:lead/p1/s1",
+    "look1",
+    "look2",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "0d4eff85cb2db065a719b4053100cf3cc4844341398f316dd62a55e027f25c55",
+   "note": "It stands over 'Modal clutch size […]', which is a count of eggs in a clutch.",
+   "rests_on": [
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Modal: the size met most often.",
+   "key_sha256": "0781df9da6f14239add05f4b2bd6658c5e629d864bd4863b1dc6b58bdfac9674",
+   "note": "The line only glosses the word \"modal\" over \"Modal clutch size […]\". It adds no claim about the bird.",
+   "rests_on": [
+    "wp:Breeding/p2/s6"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "c0adc7ce7c0e40dad9570088a0b51431fa8146d63135fdb625a64990284e6891",
+   "note": "The title stands over lines about range and distribution (\"sparsely distributed through […]\", historic range, translocations). It claims nothing beyond them.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "H:s",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p1/s5"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Names and relatives",
+   "key_sha256": "248255f4a857ef2725bbfbd146b79f32747be235716f5ffc4b58cb9596d088d8",
+   "note": "The title stands over the Māori name \"kakaruai\", the old and current scientific names, the subspecies and the \"closely related species\". All of these are names or relatives.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "H:s",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Fossil_record/p1/s3",
+    "wp:Fossil_record/p1/s4",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:Taxonomy/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Petroica australis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s. Of New Zealand, only the South Island is filled. The North Island stays plain: that sentence does not name it, and the bird called the North Island robin is now considered a species of its own. The gaps in the range and the small islands in the lines below are not shown.",
+   "key_sha256": "6ce0d42aa1ec012f45516dc1b99979fc4142b3acf18cb06dd71e561df253660b",
+   "note": "The map fills only South Island, which matches 'sparsely distributed through […]'. That sentence does not name the North Island, and the grounds say the North Island robin is 'now considered a […]'. Stewart Island, named in the same sentence, is left unfilled, but the note's 'small islands in the lines below are not shown' covers it, along with the gaps ('not continuous').",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s5"
+   ]
+  }
+ ]
+}

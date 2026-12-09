@@ -1,0 +1,23 @@
+{
+ "bird": "Turdus grayi",
+ "readings": [
+  {
+   "icon": "delapouite/flying-beetle",
+   "word": "invertebrates",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a scarab beetle seen from above in the Egyptian style: rounded body with split wing covers, wings spread to both sides, legs, and the front legs holding a round ball or disc above the head (could also be: a fly or other winged insect, or an Egyptian amulet or emblem rather than a living animal; the beetle is likelier)",
+   "verdict": "fits",
+   "note": "The picture shows a beetle seen from above, and a beetle is a plain example of the group of invertebrates, though it is drawn as an ornate Egyptian-style scarab holding a ball and stands for only the insect part of that wide group.",
+   "round": "icons-12a-1"
+  },
+  {
+   "icon": "delapouite/cherry",
+   "word": "fruit",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "three cherries hanging on long stalks that join at the top, with one leaf at the joining point, seen from the side (could also be: other small stalked fruits or berries, less likely)",
+   "verdict": "fits",
+   "note": "The picture shows cherries on their stalks with a leaf, a plain example of fruit.",
+   "round": "icons-12a-1"
+  }
+ ]
+}

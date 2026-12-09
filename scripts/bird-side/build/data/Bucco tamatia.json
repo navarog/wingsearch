@@ -1,0 +1,445 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Bucco tamatia",
+ "common": "Spotted Puffbird",
+ "card": {
+  "id": 685,
+  "common": "Spotted Puffbird",
+  "set": "americas",
+  "points": 3.0,
+  "wingspan_cm": 30,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "South America"
+  ],
+  "fact_line": "The bristles around puffbirds’ beaks probably protect against stings when they eat insects.",
+  "power": "Gain 1 [invertebrate] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "sclater1882-sclater1882",
+   "leaf": 213,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     213,
+     0
+    ],
+    [
+     213,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 213,
+     "page": "unnumbered page",
+     "text_layer": "BUCCO TAMATIA. THE SPECKLED PUFF-BIRD. PLATE XXXI. Fig. 1.",
+     "text": "BUCCO TAMATIA. THE SPECKLED PUFF-BIRD. PLATE XXXI. Fig. 1.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Bucco tamatia, “The Speckled Puff-bird”: the card’s bird under the scientific name it still has",
+   "scan": "https://archive.org/details/monographofjacam00scla/page/n212/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "sclater1882-sclater1882",
+   "leaf": 214,
+   "page": "94",
+   "lines": [
+    [
+     214,
+     6
+    ],
+    [
+     214,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 214,
+     "page": "94",
+     "text_layer": "Gmelin consequently called the present species Bucco tamatia, a name which I continue to use, although many authors have considered it the type of a different genus—Chaunornis sive Nyctactes.",
+     "text": "Gmelin consequently called the present species Bucco tamatia, a name which I continue to use, although many authors have considered it the type of a different genus—Chaunornis sive Nyctactes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/monographofjacam00scla/page/n213/mode/1up",
+   "scans": [
+    "https://archive.org/details/monographofjacam00scla/page/n213/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "sclater1882-sclater1882",
+   "leaf": 214,
+   "page": "94",
+   "lines": [
+    [
+     214,
+     13
+    ],
+    [
+     214,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 214,
+     "page": "94",
+     "text_layer": "In the adjoining territory of British Guiana Schomburgk found it in the deepest woods",
+     "text": "In the adjoining territory of British Guiana Schomburgk found it in the deepest woods",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/monographofjacam00scla/page/n213/mode/1up",
+   "scans": [
+    "https://archive.org/details/monographofjacam00scla/page/n213/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "sclater1882-sclater1882",
+   "leaf": 214,
+   "page": "94",
+   "lines": [
+    [
+     214,
+     20
+    ],
+    [
+     214,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 214,
+     "page": "94",
+     "text_layer": "From Guiana 4. tamatia extends far into the forests of Lower Amazonia.",
+     "text": "From Guiana B. tamatia extends far into the forests of Lower Amazonia.",
+     "differences": [
+      {
+       "text_layer": "Guiana 4. tamatia",
+       "scan": "Guiana B. tamatia"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/monographofjacam00scla/page/n213/mode/1up",
+   "scans": [
+    "https://archive.org/details/monographofjacam00scla/page/n213/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "sclater1882-sclater1882",
+   "leaf": 214,
+   "page": "94",
+   "lines": [
+    [
+     214,
+     20
+    ],
+    [
+     214,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 214,
+     "page": "94",
+     "text_layer": "Mr. Wallace met with it near Para, on the Capim river, and on the Rio Negro.",
+     "text": "Mr. Wallace met with it near Para, on the Capim river, and on the Rio Negro.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/monographofjacam00scla/page/n213/mode/1up",
+   "scans": [
+    "https://archive.org/details/monographofjacam00scla/page/n213/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "sclater1882-sclater1882",
+   "leaf": 214,
+   "page": "94",
+   "lines": [
+    [
+     214,
+     23
+    ],
+    [
+     214,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 214,
+     "page": "94",
+     "text_layer": "Natterer describes the bill as black in both sexes, the iris carmine, and the feet olive-grey.",
+     "text": "Natterer describes the bill as black in both sexes, the iris carmine, and the feet olive-grey.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/monographofjacam00scla/page/n213/mode/1up",
+   "scans": [
+    "https://archive.org/details/monographofjacam00scla/page/n213/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "sclater1882-sclater1882",
+   "leaf": 214,
+   "page": "94",
+   "lines": [
+    [
+     214,
+     11
+    ],
+    [
+     214,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 214,
+     "page": "94",
+     "text_layer": "The examples of Bucco tamatia described by Buffon and Levaillant were received from the French colony of Cayenne; and examples of the well-known “make” of that country are frequently to be met with in collections.",
+     "text": "The examples of Bucco tamatia described by Buffon and Levaillant were received from the French colony of Cayenne; and examples of the well-known “make” of that country are frequently to be met with in collections.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/monographofjacam00scla/page/n213/mode/1up",
+   "scans": [
+    "https://archive.org/details/monographofjacam00scla/page/n213/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "habitat1",
+     "habitat3",
+     "habitat4",
+     "size1",
+     "range2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 213,
+   "parts": [
+    "Hist. ili. p. 215 (1822)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 213,
+   "parts": [
+    [
+     "Hein. iv. p.",
+     "145 (1863)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 214,
+   "parts": [
+    [
+     "“They are seen,”",
+     "low bushes."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 214,
+   "parts": [
+    [
+     "They are by no",
+     "is insects."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 214,
+   "parts": [
+    "I have never heard them utter any cry."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 214,
+   "parts": [
+    "The Macusi Indians call them ‘ Kawari’.”"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 214,
+   "parts": [
+    [
+     "Cabanis and Heine",
+     "the belly."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 214,
+   "parts": [
+    "But, as already noted by My."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 214,
+   "parts": [
+    [
+     "Salvin and myself",
+     "BL. pulmentum."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 215,
+   "parts": [
+    "Bartica Grove, B. G. (Whitely). 5°5 3°0 20 eat 8. — P.L.S."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 215,
+   "parts": [
+    [
+     "Rio Negro (Wallace).",
+     "specimen No. 3."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "habitat1",
+  "habitat3",
+  "habitat4",
+  "size1",
+  "range2"
+ ]
+}

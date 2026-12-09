@@ -1,0 +1,606 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Dacelo novaeguineae",
+ "common": "Laughing Kookaburra",
+ "card": {
+  "id": 303,
+  "common": "Laughing Kookaburra",
+  "set": "oceania",
+  "points": 1.0,
+  "wingspan_cm": 60,
+  "egg_limit": 3.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1,
+   "rodent": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "The name for this large kingfisher comes from “guuguubarra” in Wiradjuri, an Aboriginal language.",
+  "power": "Reset the birdfeeder. If you do, gain 1 [invertebrate], [fish], or [rodent], if there is one.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-1",
+   "leaf": 136,
+   "page": "122",
+   "lines": [
+    [
+     136,
+     8
+    ],
+    [
+     136,
+     9
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 136,
+     "page": "122",
+     "text_layer": "Sp. 60. DACELO GIGAS. Great Brown KIncrIsHER.",
+     "text": "Sp. 60. DACELO GIGAS. Great Brown Kingfisher.",
+     "differences": [
+      {
+       "text_layer": "Great Brown KIncrIsHER.",
+       "scan": "Great Brown Kingfisher."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Dacelo gigas, “Great Brown Kingfisher”: the card's bird under its older name",
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n135/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 136,
+   "page": "122",
+   "lines": [
+    [
+     136,
+     21
+    ],
+    [
+     136,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 136,
+     "page": "122",
+     "text_layer": "Gogo-bera, Aborigines of New South Wales.",
+     "text": "Gogo-bera, Aborigines of New South Wales.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n135/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n135/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 136,
+   "page": "122",
+   "lines": [
+    [
+     136,
+     24
+    ],
+    [
+     136,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 136,
+     "page": "122",
+     "text_layer": "The Dacelo gigas is a bird with which every resident and traveller in New South Wales is more or less familiar, for, independently of its large size, its voice is so extraordinary as to be unlike that of any other bird.",
+     "text": "The Dacelo gigas is a bird with which every resident and traveller in New South Wales is more or less familiar, for, independently of its large size, its voice is so extraordinary as to be unlike that of any other bird.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n135/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n135/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 137,
+   "page": "123",
+   "lines": [
+    [
+     137,
+     23
+    ],
+    [
+     137,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 137,
+     "page": "123",
+     "text_layer": "It frequents every variety of situation; the luxuriant brushes stretching along the coast, the more thinly-timbered forest, the belts of trees studding the parched plains, and the brushes of the higher ranges being alike favoured with its presence; over all these localities it is rather thinly dispersed, being nowhere very numerous.",
+     "text": "It frequents every variety of situation; the luxuriant brushes stretching along the coast, the more thinly-timbered forest, the belts of trees studding the parched plains, and the brushes of the higher ranges being alike favoured with its presence; over all these localities it is rather thinly dispersed, being nowhere very numerous.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n136/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n136/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 137,
+   "page": "123",
+   "lines": [
+    [
+     137,
+     29
+    ],
+    [
+     137,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 137,
+     "page": "123",
+     "text_layer": "Its food, which is of a mixed character, consists exclusively of animal substances; reptiles, msects, and crabs, however, appear to be its favourite diet: it devours lizards with avidity, and it is not an unfrequent sight to see it bearing off a snake in its bill to be eaten at leisure; it also preys on small mammalia.",
+     "text": "Its food, which is of a mixed character, consists exclusively of animal substances; reptiles, insects, and crabs, however, appear to be its favourite diet: it devours lizards with avidity, and it is not an unfrequent sight to see it bearing off a snake in its bill to be eaten at leisure; it also preys on small mammalia.",
+     "differences": [
+      {
+       "text_layer": "msects",
+       "scan": "insects"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n136/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n136/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 138,
+   "page": "124",
+   "lines": [
+    [
+     138,
+     6
+    ],
+    [
+     138,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 138,
+     "page": "124",
+     "text_layer": "When the young are hatched, it defends its breeding-place with great courage and daring, darting down upon any intruder who may attempt to ascend the tree.",
+     "text": "When the young are hatched, it defends its breeding-place with great courage and daring, darting down upon any intruder who may attempt to ascend the tree.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n137/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n137/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name7",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 136,
+   "page": "122",
+   "lines": [
+    [
+     136,
+     22
+    ],
+    [
+     136,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 136,
+     "page": "122",
+     "text_layer": "Laughing Jackass of the Colonists.",
+     "text": "Laughing Jackass of the Colonists.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n135/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n135/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 138,
+   "page": "124",
+   "lines": [
+    [
+     138,
+     1
+    ],
+    [
+     138,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 138,
+     "page": "124",
+     "text_layer": "‘The “Dacelo gigas breeds during the months of August and September, generally selects a hole in a large gum-tree for the purpose, and deposits its beautiful pearl-white eggs, which are one inch and nine lines long by one inch and five lines broad, on the decomposed wood at the bottom.",
+     "text": "The Dacelo gigas breeds during the months of August and September, generally selects a hole in a large gum-tree for the purpose, and deposits its beautiful pearl-white eggs, which are one inch and nine lines long by one inch and five lines broad, on the decomposed wood at the bottom.",
+     "differences": [
+      {
+       "text_layer": "‘The “Dacelo",
+       "scan": "The Dacelo"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n137/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n137/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "sexes1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 138,
+   "page": "124",
+   "lines": [
+    [
+     138,
+     10
+    ],
+    [
+     138,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 138,
+     "page": "124",
+     "text_layer": "The sexes present so little difference in the colouring of their plumage, that they are scarcely distinguishable from each other; neither do the young at a month old exhibit any great variation from the adult, the only difference being that the markings are somewhat darker and the brown more generally diffused.",
+     "text": "The sexes present so little difference in the colouring of their plumage, that they are scarcely distinguishable from each other; neither do the young at a month old exhibit any great variation from the adult, the only difference being that the markings are somewhat darker and the brown more generally diffused.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n137/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n137/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "captive1",
+   "kind": "quotation",
+   "volume": "gould1865-1",
+   "leaf": 138,
+   "page": "124",
+   "lines": [
+    [
+     138,
+     16
+    ],
+    [
+     138,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 138,
+     "page": "124",
+     "text_layer": "It bears confinement remarkably well, and is one of the most amusing birds for the aviary with which I am acquainted: many examples have been brought alive to England; and several are now living in the Gardens of the Zoological Society of London.",
+     "text": "It bears confinement remarkably well, and is one of the most amusing birds for the aviary with which I am acquainted: many examples have been brought alive to England; and several are now living in the Gardens of the Zoological Society of London.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso01gou/page/n137/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso01gou/page/n137/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "voice1",
+     "habitat1",
+     "food1",
+     "nest1",
+     "name7",
+     "eggs1",
+     "sexes1",
+     "captive1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 136,
+   "parts": [
+    "Enl. d’Aubent., p. 40, pl. 663. gigantea, Lath."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 136,
+   "parts": [
+    "Orn., vol. i. p. 245. fusca, Gmel. edit. of Linn."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 136,
+   "parts": [
+    [
+     "Nat., vol. i.",
+     "Guinée, Son."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 136,
+   "parts": [
+    "Misc., vol. i. p. 126, pl. evi."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 136,
+   "parts": [
+    [
+     "Dacelo gigas, G.",
+     "edit. p. 14."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name6",
+   "leaf": 136,
+   "parts": [
+    [
+     "Dacelo gigantea, Gould,",
+     "ii. pl. 18."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 136,
+   "parts": [
+    [
+     "In its disposition",
+     "its extraordi-"
+    ],
+    {
+     "leaf": 137,
+     "p": [
+      "nary gurgling, laughing",
+      "friendly character."
+     ],
+     "joins": "continues-word"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 137,
+   "parts": [
+    [
+     "So remarkable are",
+     "its productions."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 137,
+   "parts": [
+    [
+     "Mr. Caley states",
+     "the colony.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 137,
+   "parts": [
+    [
+     "Captain Sturt says,",
+     "within hearing.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 137,
+   "parts": [
+    [
+     "I recollect shooting",
+     "from its"
+    ],
+    {
+     "leaf": 138,
+     "p": [
+      "bill, and which",
+      "the bottom."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "voice1",
+  "habitat1",
+  "food1",
+  "nest1",
+  "name7",
+  "eggs1",
+  "sexes1",
+  "captive1"
+ ]
+}

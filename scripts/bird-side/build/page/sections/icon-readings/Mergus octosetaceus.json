@@ -1,0 +1,14 @@
+{
+ "bird": "Mergus octosetaceus",
+ "readings": [
+  {
+   "icon": "lorc/maggot",
+   "word": "larvae",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a fat grub (an insect larva such as a beetle grub) seen from the side, curled into a C: a lumpy body in rounded segments, a few short legs inside the curve near the front, a round head with jaws at the right (could also be: a caterpillar or a maggot curled up; at a quick glance also a curled shrimp or even a bushy tree crown or a piece of broccoli, but the head, the jaws and the little legs make a grub likelier)",
+   "verdict": "fits",
+   "note": "The picture shows a curled fat grub with head, jaws and short legs, and a grub is a plain example of a larva, though the shape takes a second look to read.",
+   "round": "608"
+  }
+ ]
+}

@@ -1,0 +1,863 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Archilochus colubris",
+   "fact": "cross1",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "On their spring migration, part of these birds fly from Mexico’s Yucatan Peninsula over the Gulf of Mexico. They reach Florida and Louisiana first.",
+   "key_sha256": "e625a792f6dd7e25845e9445520383754aefd3bcfb82dd42df712565996667f6",
+   "note": "The source says 'portions of the […]'. 'Part of these birds' keeps the hedge of 'portions'.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "km",
+   "kind": "fig",
+   "round": "623",
+   "verdict": "true",
+   "line": "Flown over water without a stop: 800 km",
+   "key_sha256": "3d90c2bff7501c5cbf026351b3b64727eef0a858a014a605f188928713c46996",
+   "note": "The source calls the feat 'an 800 km […]'. The figure, its unit and what it measures match the line.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "hours",
+   "kind": "fig",
+   "round": "623",
+   "verdict": "true",
+   "line": "Time the crossing takes: 20 hours",
+   "key_sha256": "cf4bfff5c38c9dc51b217c20752c04091d720d4222db2bb33905227d0e5d68ae",
+   "note": "The source names 'the 20-hour […]', which matches the figure and its name.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "g3",
+   "kind": "fig",
+   "round": "623",
+   "verdict": "true",
+   "line": "An adult’s body weight: 3 g",
+   "key_sha256": "6547a45c0afc3b011c47b6487338216a0dc9fbbda4bf41074d32c668ff5ab5eb",
+   "note": "The source gives 'an adult hummingbird's […]'. The line names it as an adult's body weight, as the sentence does.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "cross2",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "To get ready for the Gulf crossing these tiny birds can double the fat they carry, researchers found. On the way no food or water is to be had, and they burn the whole of that store.",
+   "key_sha256": "72dac1b3334f23afa0bcf34842f935bf26057c72f531f45ffaeb56f1437b1b81",
+   "note": "The source says 'researchers discovered the […]'. The line keeps 'can' and adds nothing.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "len",
+   "kind": "fig",
+   "round": "623",
+   "verdict": "true",
+   "line": "How long: 7–9 cm",
+   "key_sha256": "fa63999b14b2aa5bcb6904a3a3a34def817c393078737ab0b429086d0a2cf883",
+   "note": "The source says the bird 'is from 7 […] ... long'. The span and unit match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "span",
+   "kind": "fig",
+   "round": "623",
+   "verdict": "true",
+   "line": "Wings spread: 8–11 cm",
+   "key_sha256": "fd09c8547f94630f2c309a852f025ad90d32ea5df5def2a4eeeb0f888a145165",
+   "note": "The source gives 'an 8 to […] ... wingspan', and the line's name 'wings spread' means the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "623",
+   "verdict": "true",
+   "line": "Its bill: up to 2 cm",
+   "key_sha256": "e892f6c421ea9bb995f7f2eade0a7f616b84743244daa8b51defb36f3e7d13fb",
+   "note": "The source says 'Their bill, at […]'. The hedge 'up to' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "623",
+   "verdict": "true",
+   "line": "Its weight can be: 2–6 g",
+   "key_sha256": "aa18edeaf7c18e500394e78ce75f73713eeb27c86fde34302211946a4bb33fb1",
+   "note": "The source says 'Weight can range […]'. The line keeps 'can be' and the same span.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "623",
+   "verdict": "true",
+   "line": "A male, on average: 3.4 g",
+   "key_sha256": "f707f68012bbe9a9ca44fd1cb1bb7ea82dad746636855605991430dcbe126861",
+   "note": "The source gives 'males averaging 3.4 g'. The line keeps 'on average' and says it of the male only.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "623",
+   "verdict": "true",
+   "line": "A female, on average: 3.8 g",
+   "key_sha256": "c01ac63b766b091da0b8afb4903358d97d31d77221ed2455ed0c990c37a05cad",
+   "note": "The ground says \"the slightly larger […]\". The number, the unit and the average all match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "look1",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "Grown birds are metallic green on top and greyish white underneath, and their wings are nearly black. The grown male has a throat patch that shines ruby red, edged narrowly with velvety black along the top. From many angles its red looks dull black.",
+   "key_sha256": "f1d6a4f8f119ecdf519cc4c14722b638716a0e57875a95713814b7cfa43b7d65",
+   "note": "Every clause rests on the grounds: \"metallic green above […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "look2",
+   "kind": "say",
+   "round": "623",
+   "verdict": "doubt",
+   "line": "The female’s throat is white: it may be plain, or it may carry light markings, dusky streaks or dots. A 1903 book has it “sometimes specked with dusky”.",
+   "key_sha256": "6cbf9faea7649575aa9cd75b2ee7002d1ff27ad3c98974d1afbbcaa566021e30",
+   "note": "The source says the throat \"may be plain […]\". The line lists \"light markings, dusky streaks or dots\" as separate options, so the streaks and dots no longer read as light. The Coues 1903 quote \"sometimes specked with dusky\" is exact and correctly dated.",
+   "rests_on": [
+    "wp:Description/p3/s4",
+    "look2"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "It breeds in gardens and orchards, along the edges of forests, and in forests of pine and of deciduous trees.",
+   "key_sha256": "7c4c30605795975dd9b88ce2b90e54ba80b938a4a8d09f552cb2cd4a6e7c79b5",
+   "note": "The ground says \"in deciduous and […]\". The line only leaves out the geography.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "The female builds her nest in a sheltered spot, in a tree or a shrub. The trees she favours are usually deciduous: hackberry, poplar, birch, hornbeam or oak, for example. Pines have been used too.",
+   "key_sha256": "75aa32d1fde2532299436a407695e48351b2970280b2d7b89802d5e29d5174a5",
+   "note": "The grounds say \"a protected location […]\" and \"Favored trees are […]\". The hedges are kept and the trees are given as examples.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "food1",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "Its main food is nectar, from flowers and from trees in flower, together with spiders and small insects.",
+   "key_sha256": "3edcc95cc5400e0797ca3344949ec83108fb22798660d3c31821d072121b3e95",
+   "note": "The ground says \"Nectar from flowers […]\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "A 1903 book: it “feeds on insects and sweets of flowers”.",
+   "key_sha256": "a58d79eca49a0d6480c33af375d8acfbb0744d3283acd8b733cab780ed636df7",
+   "note": "The quote \"Feeds on insects and sweets of flowers\" is exact, and the source is Coues's Key, 1903.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "food2",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "It feeds at flowers with a long tongue that can be stretched out. Insects it catches in flight, or picks off leaves, bark, flowers and spiders’ webs.",
+   "key_sha256": "13237abfa86bf487a3137edbb88dfdd492522a63b6ea7143fe8fcbbeeb60f25f",
+   "note": "The ground says \"long, extendable tongue\", \"catch insects on […]\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "food3",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "Now and then its diet may also include the sugar-rich sap of trees, taken from the wells of sapsuckers.",
+   "key_sha256": "53ab37cda17b5535fcc63df98872785b1aef5f92144b6e7d8b928676cd835705",
+   "note": "The ground says \"may also occasionally […]\". Both hedges, \"may\" and \"occasionally\", are kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "broods",
+   "kind": "fig",
+   "round": "623",
+   "verdict": "true",
+   "line": "Broods in a summer: 1–2 broods",
+   "key_sha256": "e54fcff119b162945639a86c59df50ec6a388245398a1a008ee6f503608189ac",
+   "note": "The ground says \"produce one to […]\".",
+   "rests_on": [
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "brooded",
+   "kind": "fig",
+   "round": "623",
+   "verdict": "true",
+   "line": "Days the chicks are brooded: 12–14 days",
+   "key_sha256": "e7abf8fc109dfc1d6e64a77b95ff4cffe8778176a8550a1a414495bce338bbde",
+   "note": "\"They brood the […]\": the number, unit and span match, and the name is right.",
+   "rests_on": [
+    "wp:Breeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "623",
+   "verdict": "true",
+   "line": "Days old at leaving the nest: 18–22 days",
+   "key_sha256": "430da47e48e38b7af46fde0593bfd8c2e3e4e86f61d4f2657311304da2341cf1",
+   "note": "\"When they are […]\": the figure and its name match.",
+   "rests_on": [
+    "wp:Breeding/p4/s4"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "The nest is usually built on a small tree limb that slopes downward, 3.1 to 12.2 m above the ground. It is made of bud scales held together with spider silk, with lichen outside and a lining of fibres such as animal hair and plant down.",
+   "key_sha256": "9dede2633ff22a92d5d64e561f71d1e80eaba8b75c55f4adb3a936f21a7938d1",
+   "note": "The line keeps \"usually\" and the figure 3.1 to 12.2 m. Bud scales, spider's silk, lichen on the exterior and a lining of plant down and animal hair are all in the grounds.",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "A 1903 book calls it “a beautiful structure, of downy substances, stuccoed with lichens outside”.",
+   "key_sha256": "c69e53f69fdae97caf9e5302ce4130bf65853ede09c25d7505c02e2f09639164",
+   "note": "Coues, Key to North American Birds, 1903, is a book of 1903. The quotation \"a beautiful structure, of downy substances, stuccoed with lichens outside\" is exact.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "A female lays two white eggs (the range is 1 to 3), each about 12.9 mm by 8.5 mm.",
+   "key_sha256": "899f9f31b7e96b7eae5bf30315c0d8c882910d0689b1715fc6c69c06b744a3fa",
+   "note": "\"Females lay two […]\": the count, range and \"about\" are kept.",
+   "rests_on": [
+    "wp:Breeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "It lives alone. Grown birds are not social, except during courtship, which is over in a few minutes, and the female looks after her young as well. Toward other hummingbirds both sexes are aggressive at any age: they may defend a territory, such as a place to feed, and attack and chase those that come into it.",
+   "key_sha256": "659203b65c0160ce877e11b1feaa56c6a4b1ebe774b97cb59708b0cb13d82077",
+   "note": "\"solitary\", \"not social, other […]\" and \"They may defend territories\" are all carried, with the hedge \"may\" kept.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s1",
+    "wp:Behavior_and_ecology/p1/s2",
+    "wp:Behavior_and_ecology/p1/s3",
+    "wp:Behavior_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "A 1903 book has it “generally seen hovering about flowers, sometimes in flocks”.",
+   "key_sha256": "ab17e6db41028f332a9633411f0e1f25b200cbb049d7c73181506e37bc0aef5f",
+   "note": "The 1903 Coues book reads \"generally seen hovering about flowers, sometimes in flocks\", quoted exactly.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "hover",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "The wing can turn almost 180°, which lets the bird fly backward as well as forward and hover in mid-air. While a hummingbird hovers, its wings make up to 80 beats a second.",
+   "key_sha256": "8ff23ac217d510c366370f19e261c47f9ca33ef1d684e348f3129d0cb0a28414",
+   "note": "\"rotate almost 180°\" allows flight \"forward but backward […]\". The line keeps \"up to\" in \"wings beat up […]\" during hovering.",
+   "rests_on": [
+    "wp:Flight/p1/s3",
+    "wp:Flight/p4/s3"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "torpor",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "When it gets colder, above all on cold nights, the birds may save energy by going into a torpor in which the body cools down.",
+   "key_sha256": "375f95962722e412b69c03119acbfb8f304dfa0a4dd1ffaa06aea7ce26fa9704",
+   "note": "\"particularly on cold […]\": the line keeps \"may\" and renders \"hypothermic\" in plain words.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "court",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "To court a female that enters his territory, a male performs a “dive display”: he rises 2.45–3.1 m above her and 1.52–1.82 m to each side of her. If she perches, he starts to fly very fast level arcs under 0.5 m in front of her.",
+   "key_sha256": "18b9282de05080f762ad45d29d7130db7ae8cfe73df3479cc97bb5f31fdaa2b7",
+   "note": "The courtship of females that enter the territory, the \"dive display\" heights of 2.45–3.1 m and 1.52–1.82 m, and the \"very rapid horizontal […]\" all match. Leaving out \"when the females return\" is an omission, not a fault.",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "which",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "The United States (without Alaska and Hawaii) is filled whole for the book’s “U. S.”, though the book means the east and ends the range at the Great Plains. The book’s “Eastern N. Am.”, its limits to the north, west and south, and the two ends between which it has the bird breed are not drawn. Canada and the winter lands are filled for sentences of Wikipedia’s.",
+   "key_sha256": "7f638b2274f7ee223a1cd585aebab69b8fdfa96adf7194e2859c7518a09b8e1c",
+   "note": "The legend fills 'United States (main part)' for the book's 'U. S.', and Canada, Mexico, Central America and the Caribbean for Wikipedia's sentences. The book's 'Eastern N. Am.', 'W. to the Great Plains' and 'breeds from Florida to Labrador' are listed as not drawn, as the line says.",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "It breeds in southern Canada, in Ontario above all, and all through the east of the United States, as far west as the 100th meridian. No hummingbird in the United States has a larger breeding range.",
+   "key_sha256": "76d7a2f6942c9d49fba63bbb9d5018a4fb4e09a8c6011a81cf797249993acb96",
+   "note": "'breeds throughout the […]' and 'this species has […]' of US hummingbirds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "It is a migrant. Most of the winter it spends in Florida, in Central America and the south of Mexico, as far down as the extreme west of Panama, and in the West Indies. Mexico and Florida are where it is mostly seen at that season.",
+   "key_sha256": "2eb7e5cc6f06d7c9bee0690f54535a25091575852f839785ec189c7aa86d1117",
+   "note": "'migratory, spending most […]' and 'In winter, it […]'. The hedges 'most' and 'mostly' are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "A 1903 book gives eastern North America, especially the United States: north to the Fur Countries, west to the Great Plains, and in winter south to Cuba, Mexico and Veragua. It has the bird breed from Florida to Labrador.",
+   "key_sha256": "01e0d4ea733e4949a4a83137d1462face551ad35770f50257e69de3041319f73",
+   "note": "Coues, Key to North American Birds, 1903: 'Eastern N. Am., especially U. S. … N. to the Fur Countries, W. to the Great Plains, and in winter S. to Cuba, Mexico, and Veragua; breeds from Florida to Labrador.'",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "Least concern too, by the Red List in 2023.",
+   "key_sha256": "137e751aee5677016eac7a15a93b64a53ba040b56341d9459767e5f61c5d8486",
+   "note": "'According to the … Red List … in 2023, ruby […]'.",
+   "rests_on": [
+    "wp:Population_and_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "con1",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "Across its breeding range in eastern North America there were 34 to 36 million of these birds as of 2021. No other hummingbird of North America is so numerous.",
+   "key_sha256": "00b0100c75fa0b45b739e46fff846399793a32988ad663c0df3071c2e075d6ad",
+   "note": "'As of 2021 […].'",
+   "rests_on": [
+    "wp:Population_and_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "con2",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "From 1970 until early in the 21st century its numbers grew substantially. All the same, over the census that was reported in 2021 they declined by 17%.",
+   "key_sha256": "400b31f3b2538224bce187e98be18f3f979d523aa96146dc3456e61971cedc5c",
+   "note": "'Despite substantial population […].'",
+   "rests_on": [
+    "wp:Population_and_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "Along a branch, shuffling is the only way it can move. It can use its feet, though, to scratch-preen.",
+   "key_sha256": "e442eb7a280201786d1f37b838601722e4a74526973747eb8e202b6f5d1e9c11",
+   "note": "'can only shuffle […].'",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "People have even come upon its nests on extension cords, on wire and on loops of chain.",
+   "key_sha256": "82ffe810a285d978b0a3aa3c940b848bfaf7b316c55bdc2627bed5bced19a7e2",
+   "note": "'Nests have even […].'",
+   "rests_on": [
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "Even big hunting animals without a backbone have preyed on it: green darners, orb-weaver spiders and praying mantises. More than once a mantis has been seen to ambush a grown hummingbird at a feeder.",
+   "key_sha256": "779a0b881d005b5889343871e4859d0308b5f04f751531d6c2f3c521eb266a63",
+   "note": "'Even large, predatory […] … praying mantises (… ambush adult hummingbirds […].'",
+   "rests_on": [
+    "wp:Longevity_and_mortality/p2/s6"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "Carl Linnaeus, the Swedish naturalist, formally described it in 1758 and named it Trochilus colubris.",
+   "key_sha256": "fa1838d5a1b6d0100cffc7c554355cdb326e1b980aedc059de32a80ae511b1b7",
+   "note": "The ground says it was 'formally described […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "The word colubris comes from the Spanish colibrí, which means hummingbird.",
+   "key_sha256": "de87b89ce9ae077cd3a91287db1a90be69d17cc7be9088e78c087518a631aa3a",
+   "note": "The ground says 'colubris is from […]\"'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "A 1903 book calls the word “Latinized from the barbarous colibri”, and adds a second name for the bird: Scrapper.",
+   "key_sha256": "e1ceae7aed7c3ae8e7719835525b7a6bd25534134201d597d23dcc8818893b7c",
+   "note": "Coues, Key to North American Birds, 1903, prints '(Latinized from the barbarous colibri …) Ruby-throated Hummingbird. Scrapper.' The source kind and year match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "623",
+   "verdict": "true",
+   "line": "Wikipedia calls the female slightly larger than the male.",
+   "key_sha256": "d5f6fda6709cb3c1268220f819da9805fdcdb6b6fbd780b472890c3ad32f9de1",
+   "note": "The ground says 'males averaging 3.4 g … against the slightly […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "623",
+   "verdict": "true",
+   "line": "The book names “Eastern N. Am.”, and the map does not draw it: a part of a continent, for which the map’s set has no area.",
+   "key_sha256": "64bb44a84dfd80cde3e326e05abc750ee0801ce3431a42c6684241e9eb58d616",
+   "note": "The book names 'Eastern N. Am.', a part of a continent, and the map's description lists it under 'Named in the book, not drawn'.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "623",
+   "verdict": "true",
+   "line": "The book names “extends N. to the Fur Countries, W. to the Great Plains, and in winter S. to Cuba, Mexico, and Veragua; breeds from Florida to Labrador”, and the map does not draw it: limits and ends of the range (“N. to”, “W. to”, “S. to”, “from … to …”): the names say how far it reaches each way and between which ends the bird breeds; they are not places of their own, and no area of the map’s set is named the Fur Countries, the Great Plains or Veragua.",
+   "key_sha256": "8e8b3542af6c21cdc9cdbc614bb5387a3b4662fd378a38b8ba07ddd448bd5a93",
+   "note": "'extends N. to … W. to … S. to …; breeds from Florida to Labrador' are limits of the range. The map lists them as not drawn, and the line rightly names no area for the Fur Countries, the Great Plains or Veragua.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "623",
+   "verdict": "true",
+   "line": "From a 1903 book: the United States (without Alaska and Hawaii), filled whole though the first line below gives the bird only its east. The other lands are marked for sentences of Wikipedia’s, each whole: of Canada the first line names only the south, and of Panama the second names only the far west. Florida, which the second line below names as a winter land, has no mark of its own: it lies inside the United States, where the book has the bird breed from Florida to Labrador. The book’s “Eastern N. Am.” is not drawn.",
+   "key_sha256": "6bbc0d6c984561f0284975ae2441c238fabb70f5cbf8af8fee0f3812a3498b38",
+   "note": "The book has 'Eastern N. Am., especially U. S.' and 'breeds from Florida to Labrador'. Wikipedia has 'southern Canada' and 'as far south […]', with Florida among the winter lands. The map lists Breeds: United States (main part), Canada and Winters: Mexico, Central America, Caribbean, so the note's account of what is filled and why matches its grounds.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s4",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "623",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “U. S.”. The legend’s word rests on: “breeds from Florida to Labrador”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "47b021fead6791f3362733a4d5495e55207fcfaf9c3d821cbe7c8daaa7262333",
+   "note": "The book names 'U. S.' as a land where the bird is found ('especially U. S., abundant in summer') and has it 'breeds from Florida to Labrador', a span that begins inside the United States. The book means only the east, which is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "623",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “southern Canada”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "7a92076f2cc1683bab7a9520b3a075c745f1463823150cf8adfd7356e9c91b47",
+   "note": "The sentence says the bird 'breeds … in southern Canada […]'. Southern Canada is a part of the land, which fills it under the rule.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "623",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Winters”, for these words of Wikipedia’s: “southern Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "41343691cae4391e6a9b9db1887d37d5c50a862a5e911afec1cf2041686d5a38",
+   "note": "The sentence says the bird spends 'most of the […] … southern Mexico'. 'Most' qualifies the time spent there, not the place, so the winter fill holds; southern Mexico is a part that fills the land under the rule.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "623",
+   "verdict": "true",
+   "line": "On the map the area “Central America” is filled and listed under “Winters”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b0721ced03e4eb3240b0db4702bff6f5720bc53e2d1d9b24a4a69847fdb770f2",
+   "note": "The sentence says the bird spends most of the […]\", which carries Winters for the area. The words reach only to extreme western Panama, so they cover only part of the area, and the map does not show that limit.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "623",
+   "verdict": "true",
+   "line": "On the map the area “Caribbean” is filled and listed under “Winters”, for these words of Wikipedia’s: “the West Indies”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "0d35fb0b9334d01f14d51869c7365e40db3b1a56e3f9e980d6a148bbbb87311a",
+   "note": "The sentence names \"the West Indies\" among the places where the bird spends the winter; the West Indies are the Caribbean.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "623",
+   "verdict": "true",
+   "line": "Non-stop over the Gulf",
+   "key_sha256": "68be5e807861a8ec307f8b0743cfa98e97adc02940e9e8eadd37dc5091b5f43e",
+   "note": "The grounds speak of \"an 800 km […]\" and \"the 20-hour […]. The page's own text keeps the hedge \"part of these birds\", so the title claims nothing more.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p2/s1",
+    "wp:Behavior_and_ecology/p2/s2",
+    "wp:Behavior_and_ecology/p2/s3",
+    "wp:Behavior_and_ecology/p2/s2",
+    "wp:Behavior_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "623",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "b9f7be2254c3d3616ade013ee235cbf69e506e5e1d9f32c6e2783de3d131a982",
+   "note": "\"from 7 to […] ... long\" is the length, as the row's name says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "623",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "ad8e0e5571848c69d37157d723d3ad45de55af6d25abac6436ce73afa151e1df",
+   "note": "\"an 8 to […] ... wingspan\" is the span of the spread wings, as the row's name says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "623",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "d2bf52dabc11a4f6feb644edc861b363db1b56531d7486e7f0c88b3fc66500ab",
+   "note": "Everything under the title is size (length, wingspan, bill, weight) or look (colours, gorget, female's throat), and all of it is taken from the grounds.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s4",
+    "look2"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "623",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "15377f38cb129147b91f412b58d12c45f3102d47888198fc8d4cb4af10f64f09",
+   "note": "Coues gives \"eggs 2\" as part of his account of the nest, which reads as the number laid in one nest, that is, a clutch.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "623",
+   "verdict": "true",
+   "line": "A 1903 book’s words.",
+   "key_sha256": "3c4d890b5b5bd0f005ad807693f96b94459d264439869ec775e8cb4f79921fd6",
+   "note": "The words \"eggs 2\" come from Elliott Coues, Key to North American Birds, vol. 2, 1903, which is a book of 1903.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "623",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "623",
+   "verdict": "true",
+   "line": "During his courtship displays, in Wikipedia’s words",
+   "key_sha256": "9e7507f4735c6e7a7d40dcf903bf23e448f2110cdd570da7c7b7d1ecee24d557",
+   "note": "The block quotes \"During the courtship […] ...\"; \"his\" for \"the\" adds nothing, since the subject is the male.",
+   "rests_on": [
+    "wp:Vocalization/p2/s1"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "look2",
+   "kind": "say",
+   "round": "624",
+   "verdict": "true",
+   "line": "The female’s throat is white, either plain or with a light marking of dusky streaks or dots. A 1903 book has it “sometimes specked with dusky”.",
+   "key_sha256": "b6c5ecb9cbaff3f24358f125530565dc95e91b8e6eb277e430aa20b97a19d15a",
+   "note": "The article says the female has 'a white throat […]', and 'either plain or with a light marking' keeps that range. The quote 'sometimes specked with dusky' matches Coues's Key to North American Birds, 1903, a book of that year.",
+   "rests_on": [
+    "wp:Description/p3/s4",
+    "look2"
+   ]
+  },
+  {
+   "bird": "Archilochus colubris",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "624",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "255ace866cea06786ffcd415239ba486af577b725a5dc29a7fd43a89480fa75f",
+   "note": "The title stands over length, wingspan, bill, weight and plumage, all taken from the grounds ('7 to 9 cm ... long', 'Adults are metallic […]'). 'Size and look' claims nothing more than these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s4",
+    "look2"
+   ]
+  }
+ ]
+}

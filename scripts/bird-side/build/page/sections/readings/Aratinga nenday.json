@@ -1,0 +1,739 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Aratinga nenday",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A black mask covers this parrot’s face, and its beak is black too. Nothing else about it stands out so much.",
+   "key_sha256": "a56475f4723c73f845e36eb9894e290122057f0ea837a19de0121004d1128e9e",
+   "note": "\"Its most distinguishing characteristic ... is its black […]\" carries both the black mask and beak and the claim that nothing else stands out so much.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its other names come from that black face: black-hooded parakeet, for one, and black-headed parakeet.",
+   "key_sha256": "4679de3eb110e2bce65a74e0c6d3b20e44d7859e9f614c4ff8a9c76431c6f742",
+   "note": "\"from which its […]\" and \"also known as […]\" carry the line; leaving out \"nanday conure\" is no fault.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The rest of it is mostly green. It is a medium-small parrot, at home in the south-central part of South America’s mainland.",
+   "key_sha256": "d7db45a55cb6196380526a08d0526ccfd2916e8d5641e2a67ea05f330e8a19a5",
+   "note": "\"a medium-small […]\" carries the line.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 32–37 cm",
+   "key_sha256": "18f8d00879b44cb61f1800883727b02f2f921ae5389ea6717aa28d920f34ca1e",
+   "note": "\"is 32–37 […]\": the number, unit and span match, and the figure is the body length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 120–140 g",
+   "key_sha256": "43814439e42bfe7b86d2be17b34180c5555ed37cc3211748774fe26d7b52f8a1",
+   "note": "\"weighs 120–140 g\": the number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its tail is long, with a blue edge at the tip. The flight feathers that trail on its wings are black.",
+   "key_sha256": "471b4f895656ad4569e23a36da4ff25381e6c0f2333903ed9bc99d2706f90ab7",
+   "note": "\"black, trailing flight […]\" says the same thing in plainer words.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "High on the chest the green has a touch of blue; lower down it is paler.",
+   "key_sha256": "05052f9340baa119eec35532e44b6cd5a4fb09ede5faa876dfb8bcd37ff2cf80",
+   "note": "\"The upper chest […]\" carries the line; \"a touch of blue\" is a plain rendering of bluish-green.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The feathers over its thighs are red.",
+   "key_sha256": "3b175c5579ebb1858550a811330ec1083ba66c512b61a70f13c1615fede1efc0",
+   "note": "\"Feathers covering the […].\"",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Round the eye it has a bare ring, with no feathers.",
+   "key_sha256": "fcfbdcdb86c2951b40fa28a639e2bc1278a85a48cddf0dbf4939946a5a838fde",
+   "note": "\"The eye has […].\"",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Scrub forest, and clearings in the forest round settlements, are what wild birds mainly use.",
+   "key_sha256": "5e178bbc67ea4cf3143153d2a8329d01d20263eb0735d89fa88dcbd16441dd04",
+   "note": "\"Wild birds primarily […]\": the hedge \"primarily\" is kept as \"mainly\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In South America they are often on open savannah, on pastures and in stockyards.",
+   "key_sha256": "048c7ca853e1d8c8246b8a77eec3b81acaf2695542514e5d1c669d4e19f48941",
+   "note": "\"They frequent open […]\": \"often\" is a fair plain word for \"frequent\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also eats fruit and palm nuts, buds and flowers.",
+   "key_sha256": "6283707d9c4427ad68f5787e419ff659211b60b47d7105f5752d8f7e0843c60b",
+   "note": "\"feeds on seeds […]\": the line names fruit, palm nuts, buds and flowers and leaves out the rest, which is allowed.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds that have gone wild in new places also visit bird feeders.",
+   "key_sha256": "6b6a8d620e4ecf3fe6ebf948064ed8b3395841ea4adf66b9286350336d1123ce",
+   "note": "\"Feral birds also […]\". The second ground says released birds have established populations in Israel, Tenerife and parts of the United States, which carries \"gone wild in new places\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Feral_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–4 eggs",
+   "key_sha256": "18a4499f6934535fb02d39d9356aa28f8eda1dd17a07d10c0b66c916764f1d6d",
+   "note": "\"Females lay three […]\" gives the span 3–4, and the source has no hedge to lose.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For its nest it usually finds a hole in a tree.",
+   "key_sha256": "76af66b9949ea44fc2486d6ceb01a39be4c5017f8ecdb3f79366cd0dcd3191a2",
+   "note": "\"usually find holes […]\": the hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is the female that lays the eggs.",
+   "key_sha256": "7c2dead85a13ac2a838ceb129df8980ac5c8110b6c1438df4928461a081c6c46",
+   "note": "\"Females lay three […]\" carries that the female lays the eggs.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s number for a clutch is 4.",
+   "key_sha256": "544b4eede0ff68449f7603bbfe68e90357f57fe2850ea7cc929a9da5e9c574b2",
+   "note": "Wikidata says \"litter size: 4\", which matches the line.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once the young are raised, all the birds gather in shared roosts, and rather large ones. They do so until it is time to breed again.",
+   "key_sha256": "df7de9c6b3d8088ca5ccd8faa839e53798f81c7274c76274291b204f510d35d0",
+   "note": "\"After raising their […]\" is matched in plainer words.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird is loud, and it is full of energy.",
+   "key_sha256": "00d97d8036a0a93e36e9efd0f5bb433ddef1e94ade174b9000db712d769753b8",
+   "note": "\"It is a […]\" carries both parts of the line.",
+   "rests_on": [
+    "wp:Aviculture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is active by day.",
+   "key_sha256": "9d2bf122829d0366e1e02d50f6b24f3216c07c69a182063c8dde9ffaab0db662",
+   "note": "Wikidata says \"diel cycle: diurnality\", which means active by day.",
+   "rests_on": [
+    "wd:P9566"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "life-sure",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Longest life, checked: 18.7 years",
+   "key_sha256": "fb44fa6eb479c760fef87f1bdedff2db1ff9769a86109e5a49c016c591c6db50",
+   "note": "The ground says \"The longest verified […]\". The line gives the same figure under a matching name.",
+   "rests_on": [
+    "wp:Aviculture/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "life-rep",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Reported in captivity: 30 years",
+   "key_sha256": "84b4b61da6a82b75f08a132c327ded17d6fcebf4c30b022be21fd07ac64f9565",
+   "note": "The ground says \"there are also […]\". The line keeps the sense of a report and the captivity.",
+   "rests_on": [
+    "wp:Aviculture/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bolivia, Brazil, Paraguay and Argentina are each filled whole, though the sentence names only a part of each: the south-east of Bolivia, the south-west of Brazil, the middle of Paraguay and the north of Argentina.",
+   "key_sha256": "07ee1a5fdc9f809ef46262e6435de8e30ded3344f73bb9beca4b4ce8db419cf2",
+   "note": "The legend fills Bolivia, Brazil, Paraguay and Argentina whole for \"southeast Bolivia… southwest Brazil, central […]\". The line says this correctly.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It comes from South America: from south-eastern Bolivia to south-western Brazil, the middle of Paraguay and the north of Argentina.",
+   "key_sha256": "974f9e4acf7f487ce9917a4962843e1590e98eee1a5c64c2f44d257502b9858c",
+   "note": "This matches \"native to South […]\".",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia names the Pantanal as the region it is from.",
+   "key_sha256": "d9984a7baf4e01d8ee068cd8fc8eefb399f7b4c18c07200084b36156340b8935",
+   "note": "The sentence ends \"from the region […]\".",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Cage birds that people let go have settled far away: in Israel, on Tenerife, in several parts of Florida, in San Antonio in Texas and in Los Angeles in California.",
+   "key_sha256": "5a83aa11e86827a22e8bcde4280cb20699c54e3ce7e3920ee19a530c9511c183",
+   "note": "The places and the release match \"Caged birds have […]\". However, \"far away\" is the line's own addition, which the grounds do not state.",
+   "rests_on": [
+    "wp:Feral_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "These flocks now keep themselves going.",
+   "key_sha256": "f5e99938bf1a3aa88dcdfce05bf55ee756b553adf68400cce77cf30e336934f6",
+   "note": "This is a plain rendering of \"established self-sustaining populations\".",
+   "rests_on": [
+    "wp:Feral_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In some areas of South America people count these birds as pests.",
+   "key_sha256": "5cab1b940f6bab6df844b93e2313eedae4eb57534af90122667a4dacbabc5fc5",
+   "note": "The ground says \"in South America […]\". The hedge \"in some areas\" is kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People sometimes keep it as a pet parrot.",
+   "key_sha256": "bdebee0b64a189756576488480d9439f39f486d4efd472f7b33eb0f4bbf35ad0",
+   "note": "The ground says \"sometimes kept as […]\". The hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Aviculture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To do well, such a bird needs a lot to keep its mind busy, a lot of company, and plenty of time out of its cage.",
+   "key_sha256": "ebb17136187c0945acbb20c0aeef13d640f0217a334d8ce89eea8971b33b656c",
+   "note": "This matches \"requires much mental […]\".",
+   "rests_on": [
+    "wp:Aviculture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bird kept by people may learn to talk. It is able to learn tricks as well.",
+   "key_sha256": "eb3ac9df289ad8f24289eaa6698e7c832477120a54beb43a32c21dca586886c0",
+   "note": "The ground says \"When kept in […]\". The line keeps the \"may\" and says nothing more.",
+   "rests_on": [
+    "wp:Aviculture/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A DNA study of 2005 found that the sun conure is its closest relative, and that the two went separate ways 0.5 to 1.3 million years ago.",
+   "key_sha256": "ff25c9515769d0f9bee325c6fdd5f102622234f6f69cd83174ee90af5a660684",
+   "note": "Tavares et al. (2005) used a \"mitochondrial and […]\" and found the closest relative to be the sun conure, with divergence \"0.5 to 1.3 Mya\". The year, the relative and the span all match.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its beak is so strong that the bird may be the wrong pet for small children.",
+   "key_sha256": "24e3c7255cd844c94c96a7894b20f294d91e678ba6f20afaaee0f0dacff95c85",
+   "note": "The ground says \"It may not […]\". The hedge and the reason are kept.",
+   "rests_on": [
+    "wp:Aviculture/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another name for it is nanday conure.",
+   "key_sha256": "a2fc7004f320c5c093b56ad8b04ab2580f8b01d738b5a446564175e62fb3a085",
+   "note": "The lead says \"also known as ... nanday conure\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Scientists used to place it alone in a group of its own, the genus Nandayus (Bonaparte, 1854).",
+   "key_sha256": "57f8a089470002c03503a9420be436e702f08b260560ba3c9c5ae8e014d26006",
+   "note": "The ground says \"previously regarded as […]\". \"Alone in a group of its own\" is a plain rendering of \"monotypic\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Then evidence of how the parrots are related showed that it belongs to the genus Aratinga. When that genus was split into four, this bird stayed in Aratinga.",
+   "key_sha256": "ce27a51cadec6ea2596a8e0970770e6cc6cdceef09eaf28f98947604c13cf8ca",
+   "note": "The grounds say \"phylogenetic evidence showed […]\". They also say that when Aratinga was \"split in four […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three other parrots form one group with it, a DNA study of 2004 found: the golden-capped parakeet, the jandaya parakeet and the sun conure.",
+   "key_sha256": "ef773b7ef69228fca99c95063a73ee04830315bba46df00ce72ed37c95a6132b",
+   "note": "Ribas & Miyaki (2004) made an \"mtDNA-based phylogenetic analysis\" and found a \"monophyletic group […]..., jandaya parakeet..., and golden-capped parakeet\". The three species and the year match.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mixed young, called hybrids, are known from pairs with a sun conure, a jandaya parakeet or a blue-crowned parakeet.",
+   "key_sha256": "c71419847c37b6d8943d708e44bd7b3072c72c98e6e86da33c679a463f6d8478",
+   "note": "The ground says \"Hybrids of the […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fossils found in Argentina, from the Late Pliocene, belong to a relative of long ago: Aratinga vorohuensis.",
+   "key_sha256": "e736d00a27dde4e44b526c9646421d43efbb387b83e982ea2024117733eeb051",
+   "note": "The ground says \"A prehistoric relative […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Nanday parakeet”, the revision of 17 November 2026: no sentence, list, table or caption gives one. Wikidata, item Q27074973, revision 2569983120: no wingspan.",
+   "key_sha256": "fc2ce27d163d481b401c24c7764096d83c9cabb6e4ff37e5607e21a8c2677597",
+   "note": "No part of the article gives a wingspan: not the sentences, captions, lists or box; Description gives only length (32–37 cm) and weight. The Wikidata statements read include no P2050 wingspan."
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "nf-threats",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Nanday parakeet”, the revision of 17 November 2026: it names no threat and no count of birds, and does not say whether the numbers rise or fall. Wikidata, item Q27074973, revision 2569983120: the status alone.",
+   "key_sha256": "236a90cb8e1fc5501379d6ad37c970465f5f55981cc9ae368843eb6c9a49e978",
+   "note": "No part of the article names a threat to the bird, a count, or a rise or fall in numbers. 'Considered as pests […]' is said of the bird, not a threat to it, and Wikidata holds only the status (P141) on this matter."
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 30 years are only reports of birds kept by people; the 18.7 years have been checked.",
+   "key_sha256": "7f8050c935a95c8eee1da55257a618ba32db40736de04ffe112270891efc7bad",
+   "note": "'The longest verified […]' carries both halves of the line.",
+   "rests_on": [
+    "wp:Aviculture/p1/s6",
+    "wp:Aviculture/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Filled only for one sentence of Wikipedia’s, the one on the bird’s home. Bolivia, Brazil, Paraguay and Argentina are filled whole, though that sentence names only the south-east of Bolivia, the south-west of Brazil, the middle of Paraguay and the north of Argentina. The Pantanal is a region and has no fill of its own. Israel, Tenerife, Florida, Texas and California, in the last line below, are not filled: the birds there are flocks cut off from the home range, grown from cage birds that were let go. Of Florida the sentence names only several areas, of Texas only San Antonio, of California only Los Angeles.",
+   "key_sha256": "55e31c0a9dfb8a0a335c00fc7d38826b6da1cf7bc90de993d043abf501645bdc",
+   "note": "The parts named and the places of the feral flocks match the two sentences. 'Flocks cut off from the home range' is not in the grounds, which say only 'Caged birds have […]… established […]'.",
+   "rests_on": [
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Feral_distribution/p1/s1",
+    "wp:Feral_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” is filled and listed under “Lives”, for these words of Wikipedia’s: “southeast Bolivia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "8bd70f60fafd8a4f47d796d4cb04df0c3a6951eda26468c169a3d4820f7a6c60",
+   "note": "'native to South […]' says the bird lives there. Only a part is named, which the rule's clause allows.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “southwest Brazil”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "9a3e5d52d64578ff14d22d0af85ec0baa57c26cf882544b8720fde20603a9407",
+   "note": "'to southwest Brazil' in the native-range sentence says the bird lives there. Only a part is named, which the rule's clause allows.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Paraguay” is filled and listed under “Lives”, for these words of Wikipedia’s: “central Paraguay”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "c744f92e07178e5d383bd84ff264a56150468cc220c68dec9400572cb6c9a00a",
+   "note": "'central Paraguay' in the native-range sentence says the bird lives there. Only a part is named, which the rule's clause allows.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Argentina”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "878d8593543f6a9087f1934de5f54f6a8b46bbb7fac07e8b4caa18fa1b798a89",
+   "note": "'northern Argentina' in the native-range sentence says the bird lives there. Only a part is named, which the rule's clause allows.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The black mask",
+   "key_sha256": "d04e74d616ee87e8d183987a527af576c26d69f45132f7821c3ce5bf6226cd48",
+   "note": "'Its most distinguishing characteristic… is its black […]' carries a title for the part on what the bird is known for.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "cf8b12dbaafb889baad5926eac0331e9fa09328cdf143cd9a8f22205cfcb95ff",
+   "note": "What stands under the title is length, weight and plumage from the Description sentences, so 'Size and look' claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints 'nest: cavity', which the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its habits, and how long it lives",
+   "key_sha256": "fe25a35796dee0d21e3a980ff577e6fb809fa3d140ed3a16900b5bf3f71dfb2c",
+   "note": "The title fits what stands under it: the roosting, loud and energetic, diurnal ('diel cycle: diurnality') lines are habits, and the 18.7-year and 30-year figures are how long it lives ('longest verified lifespan… 18.7 years', '30 years in captivity'). It claims nothing beyond them.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Aviculture/p1/s2",
+    "wd:P9566",
+    "wp:Aviculture/p1/s6",
+    "wp:Aviculture/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its names and relatives",
+   "key_sha256": "78c48cd6ddd752f944b094c3f3f61d1ba06884e9ed37685ddd89cb80b7f7da87",
+   "note": "Under the title stand its other names ('nanday conure') and its relatives: the former genus Nandayus, its place in Aratinga, the group from the 2004 DNA study, the hybrids and the fossil Aratinga vorohuensis. 'Names and relatives' claims no more than these.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Cage birds that people let go have settled in Israel, on Tenerife, in several parts of Florida, in San Antonio in Texas and in Los Angeles in California.",
+   "key_sha256": "449e2dffb9787694629be2b8b12bbaf653fdff52d3237f11c54c81f611fccd10",
+   "note": "The grounds say \"Caged birds have […]\". The line keeps every place and adds none; \"settled\" is a plain word for \"established … populations\".",
+   "rests_on": [
+    "wp:Feral_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga nenday",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s, the one on the bird’s home. Bolivia, Brazil, Paraguay and Argentina are filled whole, though that sentence names only the south-east of Bolivia, the south-west of Brazil, the middle of Paraguay and the north of Argentina. The Pantanal is a region and has no fill of its own. Israel, Tenerife, Florida, Texas and California, in the last line below, are not filled: the sentence names them only for populations that released cage birds have founded, and the map shows only where the bird is native. Of Florida the sentence names only several areas, of Texas only San Antonio, of California only Los Angeles.",
+   "key_sha256": "53cad36951c3385925a067a544cb99e2241ef904b2f6c3e330a766cdcb19e250",
+   "note": "The map fills Lives for Bolivia, Brazil, Paraguay and Argentina only, while the native-range sentence names \"southeast Bolivia … southwest Brazil, central […]\" and the Pantanal as a region. The note says this rightly, and rightly says the released-bird places (Israel, Tenerife, several areas of Florida, San Antonio, Los Angeles) are left unfilled.",
+   "rests_on": [
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Feral_distribution/p1/s1",
+    "wp:Feral_distribution/p1/s1"
+   ]
+  }
+ ]
+}

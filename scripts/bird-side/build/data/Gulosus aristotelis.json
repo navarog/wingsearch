@@ -1,0 +1,741 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Gulosus aristotelis",
+ "common": "European Shag",
+ "card": {
+  "id": 555,
+  "common": "European Shag",
+  "set": "promoUK",
+  "points": 5.0,
+  "wingspan_cm": 95,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Africa"
+  ],
+  "fact_line": "Shags feed together in large flocks, sometimes numbering in the hundreds.",
+  "power": "Tuck [card] 1 from your hand behind this bird to gain 1 [fish] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 591,
+   "page": "363",
+   "lines": [
+    [
+     591,
+     2
+    ],
+    [
+     591,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 591,
+     "page": "363",
+     "text_layer": "THE SHAG, OR GREEN CORMORANT. Phalacr6corax graculus (Linnceus).",
+     "text": "THE SHAG, OR GREEN CORMORANT. Phalacrócorax gráculus (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "Phalacr6corax graculus (Linnceus)",
+       "scan": "Phalacrócorax gráculus (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Shag, or Green Cormorant”, Phalacrocorax graculus (Linnæus)",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n590/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 591,
+   "page": "363",
+   "lines": [
+    [
+     591,
+     4
+    ],
+    [
+     591,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 591,
+     "page": "363",
+     "text_layer": "The Shag, also known as the Scart, Scarf, or Crested Cormorant, may be distinguished from the preceding species by its smaller size, and, when adult, by its prevailing green colour.",
+     "text": "The Shag, also known as the Scart, Scarf, or Crested Cormorant, may be distinguished from the preceding species by its smaller size, and, when adult, by its prevailing green colour.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n590/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n590/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 591,
+   "page": "363",
+   "lines": [
+    [
+     591,
+     11
+    ],
+    [
+     591,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 591,
+     "page": "363",
+     "text_layer": "The Shag is essentially marine, and seldom wanders inland, or to fresh water; its favourite haunts being rugged coasts, especially those honeycombed with caves, or shores margined with fallen rocks and large boulders, amongst which it often makes its nest.",
+     "text": "The Shag is essentially marine, and seldom wanders inland, or to fresh water; its favourite haunts being rugged coasts, especially those honeycombed with caves, or shores margined with fallen rocks and large boulders, amongst which it often makes its nest.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n590/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n590/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 591,
+   "page": "363",
+   "lines": [
+    [
+     591,
+     15
+    ],
+    [
+     591,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 591,
+     "page": "363",
+     "text_layer": "Such situations are frequent on the west coast of Scotland and its islands up to the Shetlands, and to a great extent along Ireland, as well as in South Wales, and in England from the Isle of Wight westward; and in these the Shag is, on the whole, more abundant than the Cormorant.",
+     "text": "Such situations are frequent on the west coast of Scotland and its islands up to the Shetlands, and to a great extent along Ireland, as well as in South Wales, and in England from the Isle of Wight westward; and in these the Shag is, on the whole, more abundant than the Cormorant.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n590/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n590/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 592,
+   "page": "364",
+   "lines": [
+    [
+     592,
+     1
+    ],
+    [
+     592,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 592,
+     "page": "364",
+     "text_layer": "Westward of Iceland the Shag has not yet been found, and, although it is common in the Faeroes and on the coast of Norway, as well as on the islands along the Murman coast of Russian Lapland, it is scarcely known to enter the Baltic, and is rare on the German shores of the North Sea.",
+     "text": "Westward of Iceland the Shag has not yet been found, and, although it is common in the Færoes and on the coast of Norway, as well as on the islands along the Murman coast of Russian Lapland, it is scarcely known to enter the Baltic, and is rare on the German shores of the North Sea.",
+     "differences": [
+      {
+       "text_layer": "Faeroes",
+       "scan": "Færoes"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n591/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n591/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 592,
+   "page": "364",
+   "lines": [
+    [
+     592,
+     5
+    ],
+    [
+     592,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 592,
+     "page": "364",
+     "text_layer": "It breeds in the Channel Islands, and along the Atlantic coasts of France, Spain, Portugal, and Morocco; while a somewhat brighter form, found throughout the Mediterranean and known as F. des/iiaresti, does not appear to me to be specifically distinct.",
+     "text": "It breeds in the Channel Islands, and along the Atlantic coasts of France, Spain, Portugal, and Morocco; while a somewhat brighter form, found throughout the Mediterranean and known as P. desmaresti, does not appear to me to be specifically distinct.",
+     "differences": [
+      {
+       "text_layer": "F. des/iiaresti",
+       "scan": "P. desmaresti"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n591/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n591/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 592,
+   "page": "364",
+   "lines": [
+    [
+     592,
+     10
+    ],
+    [
+     592,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 592,
+     "page": "364",
+     "text_layer": "The nest, formed of sea-weed and grass matted and plastered together, and emitting a horribly frctid smell, is often placed in cliffs, or among fallen rocks and large boulders; but frequently it is on a ledge near the roof of a cave, and so far in that the sitting bird can scarcely be discerned amidst the gloom and spray-mist.",
+     "text": "The nest, formed of sea-weed and grass matted and plastered together, and emitting a horribly fœtid smell, is often placed in cliffs, or among fallen rocks and large boulders; but frequently it is on a ledge near the roof of a cave, and so far in that the sitting bird can scarcely be discerned amidst the gloom and spray-mist.",
+     "differences": [
+      {
+       "text_layer": "frctid",
+       "scan": "fœtid"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n591/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n591/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 592,
+   "page": "364",
+   "lines": [
+    [
+     592,
+     14
+    ],
+    [
+     592,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 592,
+     "page": "364",
+     "text_layer": "The 3-4 eggs — like those of the Cormorant in colour and texture, but smaller, and more variable in shape — are laid in April on our southwest coasts, and Mr. Ussher has found young birds as early as the 14th of May; but in the north incubation is later.",
+     "text": "The 3–4 eggs—like those of the Cormorant in colour and texture, but smaller, and more variable in shape—are laid in April on our south-west coasts, and Mr. Ussher has found young birds as early as the 14th of May; but in the north incubation is later.",
+     "differences": [
+      {
+       "text_layer": "eggs — like",
+       "scan": "eggs—like"
+      },
+      {
+       "text_layer": "shape — are",
+       "scan": "shape—are"
+      },
+      {
+       "text_layer": "southwest",
+       "scan": "south-west"
+      },
+      {
+       "text_layer": "3-4",
+       "scan": "3–4"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n591/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n591/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: looked at on the page’s picture (leaf 592), the line cut out and enlarged to 400 %, and the two marks measured in the picture’s own pixels: the mark between the figures 3 and 4 is about 22 pixels long and one pixel thick, set at the middle of the figures’ height; the hyphen of “spray-mist” in the line above is about 10 pixels long and two thick. The mark is twice the hyphen’s length and thinner: it is the short rule the print sets between two figures and no hyphen, and the first reading (3–4) stands.",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "The 3–4 eggs",
+        "picture_has": "The 3-4 eggs",
+        "class": "punctuation"
+       }
+      ],
+      "note": "Not certain. The mark between the old-style figures 3 and 4 is a short thin stroke that looks about as long as the hyphens in spray-mist and south- on the neighbouring lines, and much shorter than the two long dashes in the same sentence; it looks like a hyphen rather than the en rule the words give, but I cannot measure it and it may be a short en rule. The two long dashes (eggs—like, shape—are) agree. south-/west is divided at a line end, so the picture alone cannot show whether its hyphen belongs to the word; the words give south-west.",
+      "words": "The 3–4 eggs—like those of the Cormorant in colour and texture, but smaller, and more variable in shape—are laid in April on our south-west coasts, and Mr. Ussher has found young birds as early as the 14th of May; but in the north incubation is later.",
+      "then": "kept: looked at on the page’s picture (leaf 592), the line cut out and enlarged to 400 %, and the two marks measured in the picture’s own pixels: the mark between the figures 3 and 4 is about 22 pixels long and one pixel thick, set at the middle of the figures’ height; the hyphen of “spray-mist” in the line above is about 10 pixels long and two thick. The mark is twice the hyphen’s length and thinner: it is the short rule the print sets between two figures and no hyphen, and the first reading (3–4) stands."
+     }
+    ]
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 592,
+   "page": "364",
+   "lines": [
+    [
+     592,
+     22
+    ],
+    [
+     592,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 592,
+     "page": "364",
+     "text_layer": "The Shag lives principally upon sea-fish, for which it dives; the action beginning with a spring out of the water; and it has the power of descending to a considerable depth, for it has been caught in a crab-pot fixed at twenty fathoms below the surface.",
+     "text": "The Shag lives principally upon sea-fish, for which it dives; the action beginning with a spring out of the water; and it has the power of descending to a considerable depth, for it has been caught in a crab-pot fixed at twenty fathoms below the surface.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n591/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n591/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 592,
+   "page": "364",
+   "lines": [
+    [
+     592,
+     25
+    ],
+    [
+     592,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 592,
+     "page": "364",
+     "text_layer": "The note is kroak, kraik, kroak.",
+     "text": "The note is kroak, kraik, kroak.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n591/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n591/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 592,
+   "page": "364",
+   "lines": [
+    [
+     592,
+     35
+    ],
+    [
+     592,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 592,
+     "page": "364",
+     "text_layer": "Length 27 in.; wing io'75 in.",
+     "text": "Length 27 in.; wing 10·75 in.",
+     "differences": [
+      {
+       "text_layer": "io'75",
+       "scan": "10·75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n591/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n591/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 592,
+   "page": "364",
+   "lines": [
+    [
+     592,
+     35
+    ],
+    [
+     592,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 592,
+     "page": "364",
+     "text_layer": "Length 27 in.",
+     "text": "Length 27 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n591/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n591/mode/1up"
+   ],
+   "label": "Length",
+   "value": "27",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "68.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 591,
+   "page": "363",
+   "lines": [
+    [
+     591,
+     6
+    ],
+    [
+     591,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 591,
+     "page": "363",
+     "text_layer": "The illustration is taken from a bird in autumn plumage; the crest, which is assumed very early in spring and only retained for a few months, is tuft-shaped and curved forward.",
+     "text": "The illustration is taken from a bird in autumn plumage; the crest, which is assumed very early in spring and only retained for a few months, is tuft-shaped and curved forward.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n590/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n590/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "tail1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 591,
+   "page": "363",
+   "lines": [
+    [
+     591,
+     9
+    ],
+    [
+     591,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 591,
+     "page": "363",
+     "text_layer": "The young are not so easily recognized on the wing, but may be distinguished on examination by the tail-feathers, which, in this species, are only twelve in number.",
+     "text": "The young are not so easily recognized on the wing, but may be distinguished on examination by the tail-feathers, which, in this species, are only twelve in number.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n590/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n590/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "sexes1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 592,
+   "page": "364",
+   "lines": [
+    [
+     592,
+     35
+    ],
+    [
+     592,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 592,
+     "page": "364",
+     "text_layer": "The sexes are alike in plumage, but the male is the larger.",
+     "text": "The sexes are alike in plumage, but the male is the larger.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n591/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n591/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "name1",
+     "nest1",
+     "range1",
+     "habitat1",
+     "name2",
+     "nest2",
+     "nest3",
+     "food2",
+     "voice1",
+     "size1",
+     "number1",
+     "look1",
+     "tail1",
+     "sexes1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "food1",
+   "leaf": 592,
+   "parts": [
+    "The mode of feeding is identical in the two species."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "name1",
+  "nest1",
+  "range1",
+  "habitat1",
+  "name2",
+  "nest2",
+  "nest3",
+  "food2",
+  "voice1",
+  "size1",
+  "number1",
+  "look1",
+  "tail1",
+  "sexes1"
+ ]
+}

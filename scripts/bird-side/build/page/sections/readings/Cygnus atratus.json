@@ -1,0 +1,970 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Cygnus atratus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A large swan with black feathers and a red bill. Its flight feathers are white.",
+   "key_sha256": "d5d1e567aa4485082c7bdd6814a4b072fd7810227ac3727a5b97fead50e2ceac",
+   "note": "The grounds say \"a large bird […]\" and \"with white flight feathers\"; the line says no more.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In flight, an 1865 book says, the white of the wings stands out strongly against the black of the body.",
+   "key_sha256": "323c325557dc7828bfcf4067339e757c0ee9a1b07b7f810bd6724fd484612a80",
+   "note": "Gould's 1865 Handbook says \"When flying… the white of the wings offering a strong contrast to the black colouring of its body\"; the line drops the herbage, which is allowed, and names the right kind of source and year.",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Before people elsewhere knew that this bird existed, a “black swan” was a creature of myth in Europe. It was used in writing and art as a symbol, the opposite of the well-known mute swan, which is white.",
+   "key_sha256": "9eee4b87cf28751cb5b60622b635e0e42a3c962fca880e4efa4020b9ada4cc1a",
+   "note": "The grounds say \"Even before its […]\"; \"opposite\" is a fair plain rendering of \"in contrast to\".",
+   "rests_on": [
+    "wp:Non-indigenous_cultures/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1697 the expedition of Willem de Vlamingh, a Dutch explorer, explored the Swan River in Western Australia. That was when Europeans first saw black swans.",
+   "key_sha256": "529e316b211b94189d4e528f8098a13808db12208ee4c83dd17058c507bd5fdd",
+   "note": "The grounds say \"first seen by […]\", and the second ground calls him a \"Dutch explorer\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p6/s1",
+    "wp:Non-indigenous_cultures/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other swan has so long a neck for the size of its body.",
+   "key_sha256": "2a951a49870c76ce6a064824bf395fc34e51fc908d6902c1777b4662300b1fc8",
+   "note": "The ground says \"a proportionally longer […]\", which matches \"for the size of its body\".",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long a grown bird is: 110–142 cm",
+   "key_sha256": "c8ef4e178bb44af4cc829be3d1a2488d88d3fd1687761f26bad6fd883906b93d",
+   "note": "The ground says \"Mature black swans […]… in body length\"; the number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 1.6–2 m",
+   "key_sha256": "91e87f749143423a25c8eae3a2f963f9eaa2b60f3c7a738952e7cf40306c59cb",
+   "note": "The ground says \"Their wingspan is […]\"; this is the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "What a male can weigh: 3.8 […]",
+   "key_sha256": "7e4e45bb24a90db5c6a6d92c2eb2322f46074e3639f1bfc480da9eb703cefd06",
+   "note": "The ground says \"Males can weigh […]\", and the line keeps the \"can\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "What a female weighs: 3.7–7.2 kg",
+   "key_sha256": "cd5967bad656db138a6a1e10617a0e05d28e0ccc86913b7296c2431d93ad2d6d",
+   "note": "The ground says \"females weigh 3.7 […]\"; the line matches.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male, called a cob, is a little larger than the female, the pen. His bill is longer and straighter than hers.",
+   "key_sha256": "ce2dc2f2cbb37e3afcecfcf369e14ac8461236a5bff59ded45185b887d3df538",
+   "note": "The ground says \"Cobs (males) are […]\"; the line matches.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young swans are called cygnets. They are greyish brown, and their feathers have pale edges.",
+   "key_sha256": "3ec79dc32b239dc313b59ea24d9752c4ec55984731e69bf5a232e0d3e0813a8b",
+   "note": "The ground says \"Cygnets (immature birds […]\", and the line says just that.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The waters it likes best are lakes, swamps and rivers, whether salt, brackish or fresh, where plants grow under the water and up out of it. The plants give it food and material for its nest.",
+   "key_sha256": "1197fca06fa13cec1274ccbee8cc0dd88b60ea320c998a63ba17b7c5dee48fcd",
+   "note": "The ground says \"preferred habitat extends […]\", and the line keeps all of it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1865 book found it wherever there were rivers, estuaries, lagoons or pools of water of any size, in some places in flocks of many hundreds.",
+   "key_sha256": "f1096680b1d8493f12e926414dd7d8976fba22f00286342185af39df7cc958a3",
+   "note": "Gould's 1865 Handbook is rightly named, but the line drops the limit \"over the whole of the southern portion of Australia, the islands in Bass's Straits, and ... Tasmania\". \"Wherever there were rivers...\" can then be read as anywhere, which is more than the book says.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After breeding it moults and, like many other waterfowl, sheds every flight feather at the same time. For about a month it cannot fly. During those weeks it usually settles on large, open waters, where it is safer.",
+   "key_sha256": "34c3ab153dfcfca997e1140ec734abeb2627479e0b18073486d3fbb6c3a13a38",
+   "note": "The grounds say \"loses all its […]\" and \"will usually settle […]\". The line keeps both hedges, \"about\" and \"usually\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p4/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats almost nothing but plants. Mostly they are plants of the water and the marsh, though the menu changes somewhat with the region and the season.",
+   "key_sha256": "0d0ef5d2ea8bfad7b8e06ca785b828b84ae32589044f63c3566c1bae4b6266fe",
+   "note": "The ground says \"almost exclusively herbivorous\", \"some regional and […]\" and \"generally dominated by […]\". The line keeps these hedges.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the wetlands of New South Wales, reedmace leaves are its most important food. After them come algae that grow under water and water plants such as Vallisneria.",
+   "key_sha256": "862e9dd085e210525019735fb92bbf715f317815fd3ebb815e11e90d6d11f21d",
+   "note": "The ground says \"In New South […]\", and the line matches it.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Feeding in the shallows, it dips neck and head below the surface. It is able to hold its head flat on the bottom and still keep its body level. Where the water is deeper it up-ends to reach farther down.",
+   "key_sha256": "414fd507b45f399c82f7652282c6c5a8adb996269ad6c5ec3b06045316cac7be",
+   "note": "The grounds say \"dip its head […]\" and \"In deeper water […]\", and the line matches them.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s6",
+    "wp:Diet_and_feeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "food4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When a flood puts its usual food out of reach, it feeds on pasture plants on the shore.",
+   "key_sha256": "a0578624f7bb22126c19d9a28736c86df5054629384bd0107f8976c2e936a70a",
+   "note": "The ground says \"in flood situations […]\", and the line matches it.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "false",
+   "line": "Eggs in a clutch: 4–8 eggs",
+   "key_sha256": "32ca367219096fb561d08144e44b18357e9235f1dfaf7f8956297e044247998e",
+   "note": "The sentence says \"A typical clutch […]\", but the figure gives 4–8 without the hedge \"typical\".",
+   "rests_on": [
+    "wp:Nesting_and_reproduction/p2/s5"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 35–40 days",
+   "key_sha256": "ca1fff71cbc7fc4be493a8c639bc678cedef8d09ccc7c3328feab4c01f87ee3c",
+   "note": "The ground says \"incubated for about […]\"; the figure keeps the number, the span and the hedge \"about\".",
+   "rests_on": [
+    "wp:Incubation_and_parental_care/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is basically a big heap of weeds, grasses and reeds, 1 to 1.5 metres across and at most 1 metre high. It stands on an island or in shallow water.",
+   "key_sha256": "f0c9fd327831da28a3efbb42c3b9045851850df5dc27a80bf3266a275647851b",
+   "note": "The grounds say 'essentially a large […]'. 'At most' matches 'up to'.",
+   "rests_on": [
+    "wp:Nesting_and_reproduction/p2/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book: a large nest of flags and other plants, generally placed on an isolated island.",
+   "key_sha256": "857e8d8bf209f6a0a28ebbc44663071030e65080f4c02760678d7a9e4d7844e5",
+   "note": "Gould 1865 says 'of a large size, composed of flags and other herbage, and generally placed on an isolated island'. The year and the kind of source match.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "egg-l",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long an egg is: 9.8–11.82 cm",
+   "key_sha256": "24caf1098e06247ff01a8b8d8940432bcf4dd0b1d6ff258d7df802f9d464f53c",
+   "note": "The grounds give 'egg length was […]'. The figure, unit and name match.",
+   "rests_on": [
+    "wp:Egg_Size/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "egg-g",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "What an egg weighs: 262–347 g",
+   "key_sha256": "bd8323aa940837f2ad7141c9e2723a36053cd855ea8941094d0f2f86a1ee4da1",
+   "note": "The grounds say 'weight ranged 262 […]' for eggs. The figure and name match.",
+   "rests_on": [
+    "wp:Egg_Size/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article calls the eggs greenish white. An 1865 book has them pale green, stained all over with buffy brown.",
+   "key_sha256": "7172d7d74438156e3ed4a2ff49fab4eaba44d7616beb0bede299db1b522790c2",
+   "note": "The article says 'greenish-white eggs'. Gould 1865 says 'of a pale green, stained all over with buffy brown'.",
+   "rests_on": [
+    "wp:Nesting_and_reproduction/p2/s5",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "When it nests: generally in the wetter months of winter, from February to September, says Wikipedia’s article. The 1865 book has the breeding season start in October and last to the middle of January.",
+   "key_sha256": "f53f6c5fcf614741a7a00213bbd4b730cb38c1df175569511071b9f02b92f5f1",
+   "note": "The article's sentence is limited to 'black swans in […]', but the line drops that limit and states the winter season generally. The Gould 1865 part ('commences in October and continues to the middle of January') is faithful.",
+   "rests_on": [
+    "wp:Nesting_and_reproduction/p2/s1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like other swans it mostly keeps one partner, and the pair stays together for life. About 6% of pairs split up.",
+   "key_sha256": "6bf3bb2c6725db95b098099f47bd44b740322880fd93cc85b012bfe3da142236",
+   "note": "The grounds say 'largely monogamous, pairing […])'. The hedges 'mostly' and 'about' are kept.",
+   "rests_on": [
+    "wp:Nesting_and_reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of all pairings, an estimated quarter are of two birds of the same sex, mostly two males.",
+   "key_sha256": "fec85b0d2a3a06986c5caf3b58e4b7ba16fc0c039022520ad0db7dc81d5029ed",
+   "note": "The grounds say 'An estimated one […]'. The hedges are kept.",
+   "rests_on": [
+    "wp:Nesting_and_reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female take turns sitting on the eggs, the female at night, and both rear the cygnets. They start sitting only once the last egg is laid, so that the chicks hatch at the same time.",
+   "key_sha256": "f11ffba7e0d8275b6eaf8c5c5c451a89a0f0adfdb7b412518e272e97ba34abf5",
+   "note": "The grounds say 'Both sexes incubate […]', and 'Incubation begins after […]'.",
+   "rests_on": [
+    "wp:Incubation_and_parental_care/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:Incubation_and_parental_care/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "tend",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Months the parents tend the cygnets: about 9 months",
+   "key_sha256": "9613c6bdd180fafc3f5d25d46f8d0cb693ab57f4e77e779b351c316a9c5eaeef",
+   "note": "The grounds say 'tended by the […]'. The hedge 'about' is kept.",
+   "rests_on": [
+    "wp:Incubation_and_parental_care/p1/s8"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call sounds like a bugle, musical and carrying far. It calls on the water and in flight, and it has softer, crooning notes as well. It can whistle too, above all when disturbed at breeding and nesting time.",
+   "key_sha256": "a50311d7ed0db7fb921e2dc54fa4b583d091d3c5e57dc29b19a3ad754b6f7e43",
+   "note": "Matches \"musical and far […]\", \"softer crooning notes\", and \"whistle, especially when […]\".",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The mainland of Australia is filled whole, though the book speaks of its southern portion and says the bird had not been seen on the north coast. The islands in Bass’s Straits, which it also names, are not drawn. Nor is Europe, where the book speaks of the bird in aviaries.",
+   "key_sha256": "09bea2ed2a1a21f958e65b62be4d0dc79e0d32dbbb7e16eec8c4aeb751dd5743",
+   "note": "The legend fills \"Australia (main part)\" for the book's \"whole of the southern portion\", and the book says \"no notice has been recorded of its having been seen ... on any part of the north coast\". The map lists \"the islands in Bass's Straits\" and \"aviaries in Europe\" as named but not drawn.",
+   "rests_on": [
+    "habitat1",
+    "range3",
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is common in wetlands of the south-west and the east of Australia, and on islands off those coasts. In the centre and the north it is uncommon.",
+   "key_sha256": "fcbd32664e2c6caef9661a6cf891913a02709bb0e1b727d66181459f1ad43122",
+   "note": "Matches \"common in the […]\" and \"uncommon in central […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Inside Australia it is a nomad. It has no set pattern of migration: it moves in answer to rain or drought.",
+   "key_sha256": "a54b1d6951e1616243e2330227d764cae4fb7ac934292112ff33695ee4ac3087",
+   "note": "Matches \"Within Australia, the […]\" and \"no set migratory […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When rain falls in the dry centre, swans move there to nest. If it dries out again before the young are raised, the adults abandon nests, eggs or cygnets for wetter areas.",
+   "key_sha256": "fc06ec9d25448a473294da07b3139b0af0efc3def4c73b9ff3c260e601f88c98",
+   "note": "Matches \"When rain does […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s4",
+    "wp:Distribution_and_habitat/p3/s5"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People brought it to New Zealand in 1864 as an ornamental bird, and it is now common there on larger lakes and on the Chatham Islands. Japan has wild populations too, from birds first imported in 1950–1960.",
+   "key_sha256": "58a6db6016afb6d7d4df1e32bd1c0b46c79a66d2004d57f574cd9fcb16e05568",
+   "note": "Matches \"In 1864 ... introduced to New […] ... and the Chatham Islands\" and \"wild populations in […]\".",
+   "rests_on": [
+    "wp:New_Zealand/p1/s2",
+    "wp:Japan/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "rng4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Britain a small population lives in a few places, but it is not counted as able to keep itself going. Florida and California have reports of black swans, some used to live near a large lake in North Carolina, and in mainland China, too, the bird can be found.",
+   "key_sha256": "f8699b72ed2a13f473bf02a0ecad75b96a067546ee5c6eed56aaa3706b882a06",
+   "note": "Matches \"A small population ... exists\" at the four named places, \"not considered to […]\", \"reported in Florida\", the Orange County, California reports, \"formerly resided in […]\" and \"can also be […]\".",
+   "rests_on": [
+    "wp:Europe/p1/s2",
+    "wp:Europe/p1/s3",
+    "wp:United_States/p1/s1",
+    "wp:United_States/p1/s2",
+    "wp:United_States/p1/s4",
+    "wp:Mainland_China/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Estimated number in the world: up to 500,000 birds",
+   "key_sha256": "3a9dab1756db21aa8f3649ed624627691b61cc2bbd324e4552b5981408a8a4b5",
+   "note": "Matches \"global population is […]\"; the hedge and the number are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No threat that it might die out has been found for this numerous, widespread bird, and no big fall in its numbers.",
+   "key_sha256": "9bd6c00915b85250bbbeaa0862f2ef7c3fc770965a0a7021c31b3896b7a20c7c",
+   "note": "Matches \"No threat of […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s3"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Every state and territory of Australia protects it fully. It must not be shot.",
+   "key_sha256": "2ab8d8b1bfcb26402a7ce0ac51a7fbfdab49fb0ab264c99b448ebf8bb597dbb0",
+   "note": "Matches \"fully protected in […]\".",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "If an egg rolls out of the nest by accident, the male as well as the female will fetch it back with the neck. Among other swans only the female does this.",
+   "key_sha256": "4d556f0377d630b9139b7399b17348c186c575950404aa12755c327933d6664a",
+   "note": "Matches 'both sexes will […])'.",
+   "rests_on": [
+    "wp:Incubation_and_parental_care/p1/s6"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There are white black swans. Such birds are leucistic, and they are believed to be rare in the wild.",
+   "key_sha256": "7789291c3a7cb9b9f9616ae2ba13651771a6f6132aad6ac27b23281f5b5e93c2",
+   "note": "Matches 'White black swans […]', and the hedge 'believed' is kept.",
+   "rests_on": [
+    "wp:Description/p6/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From 1854 to 1902 Western Australia used just one postage stamp. Its design showed this swan, and people knew it as the “Black Swan”.",
+   "key_sha256": "8641371de7b61435409fb5bc8038685c8be87222304215f3dac38c7f7d933345",
+   "note": "Matches 'the sole stamp […]\"'.",
+   "rests_on": [
+    "wp:Non-indigenous_cultures/p4/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From 1870 the swan stood out on Western Australia’s flag. Later it became the state’s emblem and its official bird.",
+   "key_sha256": "346056b06df60fc10cff50779fe3eac871d1270e34f68b61b5ceca3e4963e760",
+   "note": "'From 1870, the […]' and 'following self-government […]' carry the line. 'Later' is a fair rendering of 'following self-government'.",
+   "rests_on": [
+    "wp:Non-indigenous_cultures/p4/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Latham, an English naturalist, described it for science in 1790 under the name Anas atrata. Later it was moved to the genus Chenopis, and in 1997 to the genus Cygnus, with Chenopis as its subgenus. An 1865 book still heads its account Chenopis atrata.",
+   "key_sha256": "00f51032b52c2e0d1700b7534373138b5c315443d342bb98bc7295b1eca974b4",
+   "note": "Latham 1790 as Anas atrata, later in Chenopis, and in 1997 in Cygnus, subgenus Chenopis, are all in the Wikipedia sentences. Gould's 1865 Handbook heads the account 'Sp. 577. CHENOPIS ATRATA', and the line names the source kind and year correctly.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Noongar is spoken across the south of Western Australia. In that language the swan is kuljak or kooldjak (South West and Swan River regions) and gooldjak (south coast).",
+   "key_sha256": "92bdac5ac1dfe4895185857950ad2f5f40f408eccc8721f948250bb8719212a1",
+   "note": "The source reads 'kuljak, kooldjak (Swan […]'. The regional note may attach only to kooldjak, but the line ties kuljak to those regions as well.",
+   "rests_on": [
+    "wp:Indigenous_Australians/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Tasmania, the Teen Toomele Menennye people’s name for it is pickerdar.",
+   "key_sha256": "ee2c97aaa28b1ef21559079c8165cfecfc80111b7558325ed0199728ec0f1bfd",
+   "note": "Matches 'The Teen Toomele […]'.",
+   "rests_on": [
+    "wp:Indigenous_Australians/p2/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book gives Mul-go as the name used by the Aborigines of New South Wales.",
+   "key_sha256": "6dd8cb79a32321693951f2eeb9440376743727f06ccafca09d9f91e9cb634647",
+   "note": "Matches 'Mul-go, Aborigines of New South Wales', from Gould's 1865 Handbook, and the line names that kind of source and year correctly.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the islands in Bass’s Straits”, and the map does not draw it: islands named only by the strait they lie in; no area of the map’s set has that name.",
+   "key_sha256": "8041b855583ffb5904675a6a3304218fdbecc40e7c526317643d3ba44a5b8193",
+   "note": "The book's 'the islands in Bass's Straits' names a group of islands only by their strait. The map's set of names is not given in the grounds, so I judged only that the phrase names no single land.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “so exclusively an inhabitant of the southern and western districts, that no notice has been recorded of its having been seen in Torres Straits, or on any part of the north coast”, and the map does not draw it: districts told only by a direction, then a strait and a coast where the book says the bird had not been seen; no area of the map’s set has any of these names.",
+   "key_sha256": "1c5e0322a1ff6c7c4add3438e91fa42bc35283773b35561fdf4f247dafec9809",
+   "note": "'southern and western districts' is only a direction. 'Torres Straits' and 'the north coast' are where 'no notice has been recorded of its having been seen', so the note describes the book's words correctly.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “on the west coast of Australia, near Dirk Hartog’s Bay”, and the map does not draw it: a stretch of coast and a bay, where two birds were got in 1726; the map’s set has no area for a coast or a bay.",
+   "key_sha256": "8e8fa5d1126395f1eeb38c7d08061757e7df1864c5b5844df1cbee862b9d35f1",
+   "note": "The book says \"In 1726 two were brought alive to Batavia, having been procured on the west coast\". The year belongs to their arrival in Batavia; the book does not say they were got in 1726.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “at South Port River on the 31st of December, and I took five newly-laid eggs on Flinders’ Island, in Bass’s Straits”, and the map does not draw it: a river and an island in a strait, where the writer got young birds and eggs; no area of the map’s set has either name.",
+   "key_sha256": "1e33dc8d977333c2f1807249046c4cbbc237689748e7580216b8005d42acac1d",
+   "note": "The book has \"newly-hatched young … at South Port River\" and \"five newly-laid eggs on Flinders’ Island, in Bass’s Straits\": a river and an island in a strait, as the line says.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “there are few aviaries in Europe which are not adorned with its presence”, and the map does not draw it: the book speaks of birds kept in aviaries there, not of birds living wild.",
+   "key_sha256": "040b31df4c2b9132f16cf9892d7099832fc8eb8452c44344beb563a04025a3fc",
+   "note": "The book has \"as it readily becomes domesticated there are few aviaries in Europe which are not adorned with its presence\": these are kept birds, not wild ones.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The mainland of Australia and Tasmania are filled from a book of 1865, the mainland whole, though the first line below calls the bird uncommon in its centre and north. New Zealand and Japan are filled for sentences of Wikipedia’s; people brought the bird to both. Britain, Florida, California, North Carolina and China, named in the last line below, are not filled: the article tells there of a small population, of reports, of birds no longer there, or says only that the bird can be found.",
+   "key_sha256": "f0147e0f07e4746df08dbacc6849e427da412f0b7f29cc6b2d848cb3280ec216",
+   "note": "The note matches its grounds. The book has \"the whole of the southern portion of Australia\" and \"Tasmania\", and Wikipedia has \"uncommon in central […]\". New Zealand is \"introduced\" and Japan \"originally been imported\". Britain is \"not … self-sustaining\", Florida and California have \"reported\", North Carolina has \"formerly resided\", and China has \"can also be found\".",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "wp:New_Zealand/p1/s2",
+    "wp:Japan/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:New_Zealand/p1/s2",
+    "wp:Japan/p1/s1",
+    "wp:Europe/p1/s2",
+    "wp:Europe/p1/s3",
+    "wp:United_States/p1/s1",
+    "wp:United_States/p1/s2",
+    "wp:United_States/p1/s4",
+    "wp:Mainland_China/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “generally distributed over the whole of the southern portion of Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f55594813173930f95855fd7b33f3840e20cb298bbf716327ad702f6ff92f2db",
+   "note": "The book says \"generally distributed over the whole of the southern portion of Australia\", so the bird lives there. The book means only the southern part, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tasmania” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the still more southern country of Tasmania”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3b0bf304dbd9a0b33e9bc49b0f74eb0b4c42354c3467f4860573d2e4e8f56b25",
+   "note": "The book names \"the still more southern country of Tasmania\" among the places where the bird is \"generally distributed\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Zealand” is filled and listed under “Lives”, for these words of Wikipedia’s: “New Zealand”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "45e571a0d2f3433dec0159020aff8d6c6fa6e18936f33decd850d4e1ee376419",
+   "note": "Wikipedia says the bird \"was introduced to […]\".",
+   "rests_on": [
+    "wp:New_Zealand/p1/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Japan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Japan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a274b701fedd7b91d6a5ed27469355b95b1d9d07f75fd49a9e9b9bdba44ac4e9",
+   "note": "Wikipedia says \"There are also […]\", with no hedge.",
+   "rests_on": [
+    "wp:Japan/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "36567f4624d72dfdd60fac50380757cf22e4199d195d02584a4abf63ba2b77ea",
+   "note": "The sentence says only \"evaluated as Least […]\", with no other status and no year.",
+   "rests_on": [
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The swan that is black",
+   "key_sha256": "85b087a2168384c8ec9dd979a2c6309c7073f025964d84a559b0391c92218f25",
+   "note": "The grounds say \"a large bird […] \"black-feathered birds\", and the myth of the \"black swan\" stands under the title too. The white flight feathers do not undo the title.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s1",
+    "habits3",
+    "wp:Non-indigenous_cultures/p1/s1",
+    "wp:Distribution_and_habitat/p6/s1",
+    "wp:Non-indigenous_cultures/p2/s1",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "d1c392d7830bf56e8280705b255481535fd29b5a05d047d8c641466c79a45c4e",
+   "note": "The title fits what stands under it: body length 110–142 cm, wingspan 1.6–2 m, the male and female weights, 'Cobs (males) are […])' and 'Cygnets … greyish-brown with […]'. It claims nothing beyond those grounds.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says:",
+   "key_sha256": "5e30e6b4fd5ddcc0a08577c90b884353536eccb5ec08d3aade933e7189b6252b",
+   "note": "The quotation comes from John Gould, Handbook to the Birds of Australia, vol. 2, 1865, so 'An 1865 book' names the right kind of source and year. 'from five to eight in number' is quoted exactly.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', and the page shows 'ground' under this label.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "e13df3f8a7a432e5b1d95b367a2aa1919bd88932d84acdd5da80ab49791c85ba",
+   "note": "What stands under the title is pairing, incubation and rearing ('monogamous, pairing for life', 'Both sexes incubate') and calls ('bugle-like sound', 'whistle'). 'Behaviour and voice' fairly covers this and claims nothing more.",
+   "rests_on": [
+    "wp:Nesting_and_reproduction/p1/s1",
+    "wp:Nesting_and_reproduction/p1/s3",
+    "wp:Incubation_and_parental_care/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:Incubation_and_parental_care/p1/s2",
+    "wp:Incubation_and_parental_care/p1/s8",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Across the southern part of Australia, the islands in Bass’s Straits and Tasmania, an 1865 book found it wherever there were rivers, estuaries, lagoons or pools of water of any size, in some places in flocks of many hundreds.",
+   "key_sha256": "c1bf3f4be157c3f287fa7f8925206676962b7ef58d657f7211a858e19e320343",
+   "note": "Gould 1865 says the swan is \"generally distributed over the whole of the southern portion of Australia, the islands in Bass's Straits, and … Tasmania, wherever there are rivers, estuaries…, lagoons, and pools of water of any extent\". \"In some instances\" it is seen in \"flocks of many hundreds\", and the line keeps that hedge as \"in some places\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Eggs in a clutch, typically: 4–8 eggs",
+   "key_sha256": "f4b828697ecaa86c09541596029f10526a61037948258bacb08a87417edcc4ba",
+   "note": "The ground says \"A typical clutch […]\". The line's 4–8, its unit and its hedge \"typically\" all match.",
+   "rests_on": [
+    "wp:Nesting_and_reproduction/p2/s5"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "When it nests: in the Southern hemisphere generally in the wetter months of winter, from February to September, says Wikipedia’s article. The 1865 book has the breeding season start in October and last to the middle of January.",
+   "key_sha256": "ca8b8bfa5ce368972ce2064815185f941f0836545b5a27c68ab74a384f7c2fef",
+   "note": "Wikipedia says \"Generally… nest in the […])\", and the line keeps \"generally\". Gould 1865 says \"The breeding-season commences in October and continues to the middle of January\", which the line gives as it stands.",
+   "rests_on": [
+    "wp:Nesting_and_reproduction/p2/s1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Noongar is spoken across the south of Western Australia. In that language the swan is kuljak, kooldjak (South West and Swan River regions) or, on the south coast, gooldjak.",
+   "key_sha256": "08a5a752674e6c0e33b050570bee4fa8d48575ffd4172ba064033011e2c9cc8f",
+   "note": "The ground says Noongar is \"spoken across southern […]\" and gives \"kuljak, kooldjak (Swan […])\". The line only swaps the order of the two regions.",
+   "rests_on": [
+    "wp:Indigenous_Australians/p1/s1"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “on the west coast of Australia, near Dirk Hartog’s Bay”, and the map does not draw it: a stretch of coast and a bay, where two birds had been got; the map’s set has no area for a coast or a bay.",
+   "key_sha256": "ddf5418c1f4dcca035e65bc9296b94d82837db20ec6d596f6b21767b0646dbdd",
+   "note": "The book says \"two were brought alive to Batavia, having been procured on the west coast of Australia, near Dirk Hartog's Bay\". The line rightly calls this a coast and a bay where two birds were got.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Cygnus atratus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1865 book says:",
+   "key_sha256": "fc8cc655aaa5e2d175f67bab738d7b9eba2ea7ccd6e1d23b9ed15653358cc68e",
+   "note": "The words under the label, \"from five to eight in number\", come from Gould's Handbook to the Birds of Australia, vol. 2, 1865, p. 348. That is a book of 1865, as the label says.",
+   "rests_on": [
+    "size1"
+   ]
+  }
+ ]
+}

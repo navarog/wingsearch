@@ -1,0 +1,325 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Bombycilla cedrorum",
+ "common": "Cedar Waxwing",
+ "card": {
+  "id": 67,
+  "common": "Cedar Waxwing",
+  "set": "core",
+  "points": 3.0,
+  "wingspan_cm": 25,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "fruit": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "These birds secrete red wax on the tips of their wing feathers.",
+  "power": "Tuck 1 [card] from your hand behind this bird. If you do, gain 1 [fruit] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 415,
+   "page": "359",
+   "lines": [
+    [
+     415,
+     44
+    ],
+    [
+     415,
+     49
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 415,
+     "page": "359",
+     "text_layer": "A. oedro'rum. (Lat. cedrus, gen. jil. cedrorum, the cedar. Figs. 215, 21(5.) Cedar Waxwing. Carolina Waxwing. Canada Waxwing. Cedar-bird. Cherry-bihd. The Polite Bird. Recollet.",
+     "text": "A. cedro'rum. (Lat. cedrus, gen. pl. cedrorum, the cedar. Figs. 215, 216.) Cedar Waxwing. Carolina Waxwing. Canada Waxwing. Cedar-bird. Cherry-bird. The Polite Bird. Récollet.",
+     "differences": [
+      {
+       "text_layer": "oedro'rum",
+       "scan": "cedro'rum"
+      },
+      {
+       "text_layer": "jil.",
+       "scan": "pl."
+      },
+      {
+       "text_layer": "21(5.)",
+       "scan": "216.)"
+      },
+      {
+       "text_layer": "Cherry-bihd",
+       "scan": "Cherry-bird"
+      },
+      {
+       "text_layer": "Recollet",
+       "scan": "Récollet"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "A. cedrorum, “Cedar Waxwing”, “Cedar-bird”: the card’s bird, under the genus the book puts it in (Ampelis, whose heading stands on the page before)",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n412/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 416,
+   "page": "360",
+   "lines": [
+    [
+     416,
+     12
+    ],
+    [
+     416,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 416,
+     "page": "360",
+     "text_layer": "Length 6.50-7.2.5; extent 11.50-12.00; wing 3.50-3.75; tail 2.25.",
+     "text": "Length 6.50–7.25; extent 11.50–12.00; wing 3.50–3.75; tail 2.25.",
+     "differences": [
+      {
+       "text_layer": "6.50-7.2.5",
+       "scan": "6.50-7.25"
+      },
+      {
+       "text_layer": "6.50-7.25",
+       "scan": "6.50–7.25"
+      },
+      {
+       "text_layer": "11.50-12.00",
+       "scan": "11.50–12.00"
+      },
+      {
+       "text_layer": "3.50-3.75",
+       "scan": "3.50–3.75"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n413/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n413/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 416,
+   "page": "360",
+   "lines": [
+    [
+     416,
+     26
+    ],
+    [
+     416,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 416,
+     "page": "360",
+     "text_layer": "N. Am. at lai-ge to lat. 54° N. at least; breeds indifferently throughout its N. Am. range, and migrates or rather wanders according to fo(jdsupply; winters in most of the U. S.; goes in flocks nearly the whole year, and is especially fond of resorting to cedar thickets to feed upon the berries; breeds late (June, July), in orchards and groves; nest in trees or bushes, in crotch of a bough or saddled on a limb; eggs 3-6, livid or pale bluish, sharply and usually thickly marked with blackish surface spots and others paler in the shell; narrow and elongate, about 0.82 X 0.60.",
+     "text": "N. Am. at large to lat. 54° N. at least; breeds indifferently throughout its N. Am. range, and migrates or rather wanders according to food-supply; winters in most of the U. S.; goes in flocks nearly the whole year, and is especially fond of resorting to cedar thickets to feed upon the berries; breeds late (June, July), in orchards and groves; nest in trees or bushes, in crotch of a bough or saddled on a limb; eggs 3–6, livid or pale bluish, sharply and usually thickly marked with blackish surface spots and others paler in the shell; narrow and elongate, about 0.82 × 0.60.",
+     "differences": [
+      {
+       "text_layer": "lai-ge",
+       "scan": "large"
+      },
+      {
+       "text_layer": "fo(jdsupply",
+       "scan": "food-supply"
+      },
+      {
+       "text_layer": "0.82 X 0.60",
+       "scan": "0.82 × 0.60"
+      },
+      {
+       "text_layer": "3-6",
+       "scan": "3–6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n413/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n413/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "wax1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 416,
+   "page": "360",
+   "lines": [
+    [
+     416,
+     19
+    ],
+    [
+     416,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 416,
+     "page": "360",
+     "text_layer": "Specimens apparently mature and full-feathered frequently lack the sealing-wax tips.",
+     "text": "Specimens apparently mature and full-feathered frequently lack the sealing-wax tips.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n413/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n413/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "wax2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 416,
+   "page": "360",
+   "lines": [
+    [
+     416,
+     25
+    ],
+    [
+     416,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 416,
+     "page": "360",
+     "text_layer": "They are possibly deciduous, independently of moult of the feather. Their use is unknown.",
+     "text": "They are possibly deciduous, independently of moult of the feather. Their use is unknown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n413/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n413/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "food1",
+     "wax1",
+     "wax2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 416,
+   "parts": [
+    [
+     "Bill plumbeous-black, sometimes",
+     "feet black."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 416,
+   "parts": [
+    "Bill pale at base below; feet plumbeous."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "food1",
+  "wax1",
+  "wax2"
+ ]
+}

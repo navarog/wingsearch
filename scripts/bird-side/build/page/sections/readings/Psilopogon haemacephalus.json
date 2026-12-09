@@ -1,0 +1,994 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is known for its call: steady as a metronome, and much like the sound of a coppersmith’s hammer striking metal.",
+   "key_sha256": "8e347f0f805b69aa42815c80cb7795652d2df2557baa498dcb551454bc87a118",
+   "note": "Grounds: 'known for its […]'. 'Steady as a metronome' and 'much like' fairly render this.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book says the call is slowly repeated and sounds like the striking of a hollow copper vessel.",
+   "key_sha256": "8c28b73d3707754614872f72c1e21846fd63d5bcdad6f6c12d093e1a99e9ffb4",
+   "note": "Legge, A History of the Birds of Ceylon, 1880, is a book of that year. It says 'This is slowly repeated, and sounds like the striking of a hollow copper vessel'. The contrast with the Ceylonese Barbet's 'wok-wok-wok' shows that 'This' is the call.",
+   "rests_on": [
+    "voice5"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 15–17 cm",
+   "key_sha256": "572e0c46ef9a8bae2997397770b4deca5272002137eb7dd6de16beecd7ec4a87",
+   "note": "Grounds: 'It is 15 […]'. The number, unit and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bill stays shut during every call. Bare skin, a patch on each side of the throat, swells and goes flat again at each tuk, the way a rubber bulb does; the bird bobs its head as well.",
+   "key_sha256": "bf79fc6d8ac3a12559a4d0ab397f55c139b16a00663614c283734bf08f4c22a6",
+   "note": "Grounds: 'The beak remains […]'. The line only rewords this.",
+   "rests_on": [
+    "wp:Vocalisation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 30–52.6 g",
+   "key_sha256": "84f4f217d97f08a2ec5af91a7fba26858aac5971d96b37c79b890969e6d01054",
+   "note": "Grounds: 'weighs 30–52.6 g'. The number, unit and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A green bird with a red head; its cheeks and its throat are yellow, and its underside is streaked with grey and black.",
+   "key_sha256": "31ae3b434d1e5cc7d12cbdae5478b66ec5c3613525787d8942af1559f6cfdd3e",
+   "note": "Grounds: 'green with a […]' and 'Its underparts are […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the nesting season its feathers get worn, and that can make the upper back look bluish.",
+   "key_sha256": "fef504be4f686e33ca64463e24fd7fbb2e6b71156cf290a495817e00f108e8e3",
+   "note": "Grounds: 'During the nesting […]'. The line keeps the hedge 'can'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka gives these measures of the grown male and female:",
+   "key_sha256": "e7d42e0685c81a0b5f4480898fd4cf04ac0d5b8aead9c2bf374df2e75ef4dc20",
+   "note": "Legge's 1880 History of the Birds of Ceylon (Ceylon being Sri Lanka) gives the measures under 'Adult male and female'. The label claims nothing more than that.",
+   "rests_on": [
+    "size10"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wherever it lives it is found in gardens, in groves and in thin woodland. Places with dead wood that it can dig nests into are important to it.",
+   "key_sha256": "accb7bd4665745eb9ed35b6735b8179bcd33c3e3656569c1397b120a42a9cc0a",
+   "note": "Grounds: 'Throughout its range […]' and 'Habitats with dead […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Sri Lanka, an 1880 book found it in the hills in scanty jungle and in wooded ravines and hollows; in the low country also in woods and groves, in the gardens of local people and in the grounds round the bungalows of Europeans.",
+   "key_sha256": "c94f9e7dad95e0f6d579f5d36ed40adb6381d0a63d087d64f88967a77444c9cc",
+   "note": "Legge 1880, Ceylon: 'In the hills it affects scanty jungle and wooded ravines and hollows; but in the low country it is found, in addition to jungle, woods, groves, &c., in the gardens of the natives and the grounds surrounding the bungalows of the Europeans'. The line drops the low-country jungle, which is only an omission.",
+   "rests_on": [
+    "habitat5"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "h-palni",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Palni Hills: found below: 1,200 m",
+   "key_sha256": "2549374960a6d7de28396ffcf3dca1e969140600ccdfd5d23892401d5f0524f8",
+   "note": "The ground says \"In the Palni […]\", which matches the line's figure, unit and the word \"below\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "h-him",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Outer Himalayas’ valleys, northern India: up to 910 m",
+   "key_sha256": "6dcdeddf5fb4caea68e5b94e0fead80f66720cb60d55d06f977ef208450fbf90",
+   "note": "The ground says \"in the valleys […]\" in northern India, and the line keeps the place, the \"up to\" and the figure.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats fruit above all. It likes best the figs of the banyan, the peepul and other wild fig trees, and drupes and berries of various kinds.",
+   "key_sha256": "a03230b08afc2c62291fcd736d25285951f3288a2c5f900177b8f8e88232d52d",
+   "note": "\"Predominantly frugivorous\" is carried by \"eats fruit above all\". \"Prefers banyan, peepul […]\" is fairly rendered as \"likes best\".",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then it eats an insect, which it catches in sallies into the air; winged termites above all have been seen eaten. Flower petals are food for it too.",
+   "key_sha256": "0e719b73a0d9288415e8e3f6182945db952773aac3df444d4726f56476d761ae",
+   "note": "The grounds give \"the occasional insect […]\" and \"It also feeds […]\". The line keeps all of these, including the hedges.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "food-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book calls it an inveterate fruit-eater. It says the birds gather in large flocks, in company with pigeons, at the fruit of banyan, bo and palu trees, and are quickly back at the feast after a fright.",
+   "key_sha256": "18ed348e79fb1777355d81d54a44b2be487e9d5ff9baec3cdc4649725e5d1527",
+   "note": "Legge 1880 says \"inveterate fruit-eater\" and \"congregates in large flocks, in company with Pigeons, to feed on the fruit of the Banyan-, Bo-, and Palu-trees, and quickly returns to the feast after being frightened away\". The line follows these words and names the source and year correctly.",
+   "rests_on": [
+    "food1",
+    "food3"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–4 eggs",
+   "key_sha256": "9b8a53e0ec887b98d2c951472dd1b022e64c8f275ac368cf09ebef29e1ddaf52",
+   "note": "\"The female lays […]\" matches 3–4 eggs.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Time on the eggs, estimated: about 2 weeks",
+   "key_sha256": "42a5a85b753179a74003681452563c8a0b0a9b2e96ad8b900b1de1ee18eea192",
+   "note": "The ground says the period \"has been estimated […]\", and the line keeps both \"estimated\" and \"about\". Dropping \"not well known\" does not strengthen the claim.",
+   "rests_on": [
+    "wp:Breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female both dig the nest: a hole in the lower side of a thin branch that lies level.",
+   "key_sha256": "99386a7816c80be5365a67dff45b0c65669f7ae8945c7f928ad58db008690af4",
+   "note": "The ground says \"Both sexes excavate […]\". \"Carves out holes\" supports calling the nest a hole.",
+   "rests_on": [
+    "wp:Breeding/p2/s3",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book has it generally nesting in small decayed branches, which it bores on the lower side when they happen to slant.",
+   "key_sha256": "65505993f6eb9c2a04448208dbc5e77ba5e08c4aaece78cfcc09953ac4fdedba",
+   "note": "Legge 1880 says \"generally nests in small decayed branches, boring them on the lower side when they happen to be slanting\". The line keeps \"generally\" and names the right source and year.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents sit on the eggs. Often a pair raises two broods, one soon after the other.",
+   "key_sha256": "30eeb0460faafd09accfd76b5800d1c2fcf9357c3f56179e497862704a9ec52f",
+   "note": "The grounds say \"Both sexes incubate\" and \"Often two broods […]\", and the line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Breeding/p2/s6",
+    "wp:Breeding/p2/s8"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "eggs-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book calls the eggs long in shape and pure white, and gives their average size, after Hume, as 0·99 by 0·69 inch.",
+   "key_sha256": "6d5f5e0a54b9ab07ff751d364cc11e26e68ef6a28488b727570f3769b831ab60",
+   "note": "The 1880 book says \"of an elongated shape; they are pure white\" and \"they average 0·99 by 0·69 inch (Hume)\".",
+   "rests_on": [
+    "size9"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "months",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding goes on for much of the year, and the months differ from place to place. India’s season is mainly from February to April; Sri Lanka’s runs from December to September.",
+   "key_sha256": "dd628c21e1e5f9d22c5c112800979f4d8a6d9278e9e48350dee9feb2e40af967",
+   "note": "The grounds say \"breeds through much […]\" and \"mainly February to […]\". The hedge \"mainly\" is kept for India.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "months-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka has it breeding from January until June; its writer imagines April to be the month in which most young are reared.",
+   "key_sha256": "6df09d9f3b12075c841403fb79f018f46f046c91035fc71c79ebacdddd4b2032",
+   "note": "The book (Birds of Ceylon, 1880) says \"breeds from January until June, April being, I imagine, the month in which most young are reared\". The line keeps the writer's hedge.",
+   "rests_on": [
+    "range9"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "call1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bird calls on and on, for long periods, always the same. It begins with a soft tuk and works up to an even loudness and pace: 108 to 121 a minute.",
+   "key_sha256": "ca8550f8991487d1f9d3b69cb5d02a3a88a1ad885af92393b8d32932ff502459",
+   "note": "The grounds say \"Repeated monotonously for […]\" and \"varying from 108 […]\".",
+   "rests_on": [
+    "wp:Vocalisation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "call2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One run of calling can go on for up to 204 notes. Through the winter the birds stay silent.",
+   "key_sha256": "31697fdf656187b885c6358a53129818dbaca20cf6bffe104a9bc18efe6a8f09",
+   "note": "The grounds say \"can continue with […]\" and \"They are silent […].\"",
+   "rests_on": [
+    "wp:Vocalisation/p1/s2",
+    "wp:Vocalisation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "beh-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book tells it this way: a disturbed bird flies off a short distance and sits on the top of a nearby tree, twisting its head about and “looking intensely stupid”, until it suddenly remembers that its mate must be somewhere near. Then it starts its call.",
+   "key_sha256": "ea810571808ff9ad54f85e01de39465e87563f728a98f18d0b1e8f03dca5471c",
+   "note": "The line follows the book's words \"flies off a short distance, and sits on the top of a neighbouring tree ... looking intensely stupid, until it suddenly remembers that its mate must be somewhere near, and it then commences its ... call\".",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "soc1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives alone or in small groups. Now and then bigger parties have been seen in Ficus trees loaded with fruit.",
+   "key_sha256": "81bd77ad40e1aeafb0fa607b1649ba5cda7b05a6a9f46cceb565e7b332a78dcd",
+   "note": "The grounds say \"lives solitary or […]\". \"Now and then\" keeps \"occasionally\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "court",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Courting birds sing, puff out the throat, bob the head and flick the tail; there is ritual feeding too, and the birds preen each other.",
+   "key_sha256": "6e26c5d45fd8e7ae76b69a5f418f9b3c9326367722b32eb958550c7263f779c7",
+   "note": "The grounds say \"singing, puffing of […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sri Lanka is filled whole, though the book gives the bird only the dry region of the island. India is filled whole, though the book names its centre and Bengal, and says the bird is not found in the Punjab or the Himalayas. Pegu, the Irrawaddy delta, Tenasserim and Acheen, which the book also names, are not drawn for its words.",
+   "key_sha256": "96b40d3ef3ba296a9359d72a087f613c3a28a05b87763232055f60b2f886b053",
+   "note": "The line truly reports the legend (Sri Lanka and India filled whole for the book's words) and truly reports the book: \"all the dry region of Ceylon\", \"Central India and Bengal\", and \"nor is it found in the Punjab or the Himalayas\". Pegu, the Irrawaddy delta, Tenasserim and Acheen are listed as \"Named in the book, not drawn\"; Aceh is filled only for Wikipedia's \"Sumatra\", which the line's \"for its words\" allows.",
+   "rests_on": [
+    "range10",
+    "range8",
+    "range11",
+    "range12"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Home, for this resident bird, is the Indian subcontinent together with parts of Southeast Asia.",
+   "key_sha256": "ee7920f4c12ff8dc919944312ff5c6b2216c3c0c63cb21cee4eb91b48359b094",
+   "note": "The grounds say \"a resident bird […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "rng-lk",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka finds it throughout the island’s dry region: from a few miles west of Tangalla in the south, round the east side, to the extreme north.",
+   "key_sha256": "c3b33f38828f986463a9404419bdc02da843ae7123bae924768381f0ff900ce8",
+   "note": "Legge 1880 says it is 'diffused throughout all the dry region of Ceylon, commencing in the south a few miles west of Tangalla, and extending round the east side of the island … to the extreme north'. The line leaves out the Madulsima parenthesis, which is allowed.",
+   "rests_on": [
+    "range10"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "rng-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Beyond Sri Lanka, the same book gives it a wide range: widely spread in Central India and Bengal, reaching west into the Guzerat district, and common in Pegu and Tenasserim. It adds that the bird does not get as far as Sindh, and is not found in the Punjab or the Himalayas.",
+   "key_sha256": "8acf0e6a4198a8f11673a6e7b996c4c637a5a57158db07706ad72d3685f9f6bb",
+   "note": "The book says it 'has a wide range', is 'widely distributed' in Central India and Bengal, extends 'westwards into the Guzerat district, but not as far as Sindh, nor is it found in the Punjab or the Himalayas'. It also has Pegu 'common throughout' and Tenasserim 'recorded as common'.",
+   "rests_on": [
+    "range7",
+    "range8",
+    "range11",
+    "range12"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "rng-book-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia, though, has it in the north of India in valleys among the outer Himalayas, and rare in the states of north-western India and in Assam’s wet forests.",
+   "key_sha256": "cb55cd9fd80e26ad6ea349f434882a1fab1470c6cc249c7e9e71f315772021f5",
+   "note": "The article says it 'occurs in […]' in northern India, and that it 'is rare […]'. The line omits the 910 m limit, but omission is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "range8"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In towns there are records of birds colliding with structures, white walls among them. Poisoning by pesticides has been noted as well.",
+   "key_sha256": "e20f225f09e19e47efb8bec60afe9fa89fba8efeb6721dc5a00c63adc277258d",
+   "note": "The grounds say 'In urban areas […]' and 'Pesticide poisoning has […].'",
+   "rests_on": [
+    "wp:Mortality_factors/p1/s2",
+    "wp:Mortality_factors/p1/s3"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds are sometimes caught by predators.",
+   "key_sha256": "4008939c804af0ac78c899057a8df49ded9ade349bf04150ccb02dd5ff8f2af0",
+   "note": "The grounds say 'Adult birds are […]'; the line keeps the hedge 'sometimes'.",
+   "rests_on": [
+    "wp:Mortality_factors/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a day it eats berries weighing nearly 1.5 times to nearly 3 times as much as the bird itself.",
+   "key_sha256": "f711eda115bb3eb694347ad35e6e6e6303d2cf47242cd54feea9136a879898c6",
+   "note": "The grounds say 'nearly 1.5 to […]'; the line has the same span and hedges.",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male bringing berries to the nest for the female has been seen robbed of them by red-vented bulbuls.",
+   "key_sha256": "c054c7b23e4a733219b1c8494d6abc5698e139b2c984b32a4b06082ce81c6b60",
+   "note": "The grounds say 'red-vented bulbuls […].'",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Coppersmiths have been seen driven from their own nest holes by blue-throated barbets.",
+   "key_sha256": "9d740ef51b16551c7b5299a7db1d4fe58b7b0735b70593ed6de5bba94ce3414c",
+   "note": "The grounds say 'Blue-throated barbets […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds roost with their parents, but often go to roost early: that way the parents cannot stop them from getting into the hole.",
+   "key_sha256": "44f3f463d4e8a538efb4d0d7af7e68bfbf2a7f2588395d9564caa9227ac08803",
+   "note": "The grounds say 'Immatures will roost […]'; the line keeps 'often'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The call, like copper being beaten, gave the bird its name. It has also been called the crimson-breasted barbet, or just coppersmith.",
+   "key_sha256": "165bb94678aede3419765e1c6574419454fc8589bf35e9f421d0bc78dfdbc9f6",
+   "note": "The grounds say the call is 'reminiscent of a […]', and that it is 'also called crimson […]'.",
+   "rests_on": [
+    "wp:Vocalisation/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book heads its account “Xantholæma hæmacephala”, the Crimson-breasted Barbet. It has the name Copper-smith from Europeans in Sri Lanka, and gives Tambayat as a name with the literal meaning “Copper-smith”.",
+   "key_sha256": "73994edccd4750fbc910d74a1ddc4c9a31eb39f2c4b7d6fee59a0fbd0b1168a7",
+   "note": "The book heads its account “XANTHOLÆMA HÆMACEPHALA. (THE CRIMSON-BREASTED BARBET.)”. It lists “Copper-smith, Europeans in Ceylon” and “Tambayat, lit. “Copper-smith””, so the line matches its grounds.",
+   "rests_on": [
+    "H:s",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book’s names from Sri Lanka: Kotoruwa and Mal-kotoruwa in Sinhalese, Kokoorupan in Tamil.",
+   "key_sha256": "9b462246facdc7ed39c4d217b7ae3f2d4249bd4fba2a0b97b246204be0c846d9",
+   "note": "The book gives “Kotoruwa, Mal-kotoruwa, Sinhalese; Kokoorupan, Tamil (Layard)”, the same names in the same languages.",
+   "rests_on": [
+    "name6"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1776 Philipp Ludwig Statius Müller gave a barbet of the Philippines the scientific name Bucco haemacephalus.",
+   "key_sha256": "b9d06fdf0798a6350177e9bf782bd6235138381810863fb19ee9897a9bb7795e",
+   "note": "The Taxonomy sentence reads “Bucco haemacephalus was […]”.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Coppersmith barbet”, the revision of 7 September 2026: no sentence gives one. Wikidata, item Q27074872, revision 2541232676: no wingspan. Legge, 1880, vol. 1, p. 218: the only measure of a wing is “wing 3·0 to 3·15”; no spread of the wings is given.",
+   "key_sha256": "38634163ab503492325c27331e1d5fa60cab36e22309d533dd867251508a9413",
+   "note": "No sentence, list, table or box of the article gives a wingspan, and Wikidata has no P2050. The book gives only “wing 3·0 to 3·15”, which is a wing measure, not a spread of the wings."
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A beetle stands for “insects”.",
+   "key_sha256": "464ea01c0ca58a6faf9a46c8e5458d221efdf2a33ce88b3403fdc1c53970c27d",
+   "note": "Both words come from Wikipedia: “berries” from the Diet sentence and “insects” from the lead. The reader called the beetle picture a stand-in for “insects”, and the line says it “stands for” insects.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “not as far as Sindh, nor is it found in the Punjab or the Himalayas”, and the map does not draw it: the book says the bird does not reach the first and is not found in the other two.",
+   "key_sha256": "7ba52b75910f73e150b7c3f7f724b61bf276447b7fba8d94411c1208669e6201",
+   "note": "The book says “not as far as Sindh, nor is it found in the Punjab or the Himalayas”: the bird does not reach the first and is not found in the other two.",
+   "rests_on": [
+    "range8"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “common throughout Pegu, and Dr. Armstrong found it in abundance in thin forest-jungle in the Irrawaddy delta”, and the map does not draw it: a place given on two observers’ word and a river’s delta; the passage names no land for them.",
+   "key_sha256": "c35b071aa0c45042e2401766bbe4f7bf3276c3d9dab5d89d4c7a918452833bd5",
+   "note": "The passage reads “Capt. Feilden and Mr. Oates speak of it as common throughout Pegu” and “in the Irrawaddy delta”. It names Pegu on two observers' word and a river's delta, and names no country such as Burma for them.",
+   "rests_on": [
+    "range11"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In Tenasserim it is recorded as common”, and the map does not draw it: a province, as the passage itself calls it.",
+   "key_sha256": "f41e20fa325c966585f32deb34cc0c59a8df6e48010943cf67e0d1a4b8dcce37",
+   "note": "The passage says “there appear to be two races of it in that Province”, so it calls Tenasserim a province.",
+   "rests_on": [
+    "range12"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “Mr. Davison procured it at Acheen”, and the map does not draw it: the book says only that one collector procured it there.",
+   "key_sha256": "269a3acde56de8cee8f50ec701bc07ae569fa94e06fac63843d9b90cd2a69095",
+   "note": "It is right that the book says only “Mr. Davison procured it at Acheen”. But the map does fill Aceh as part of Sumatra (Wikipedia's sentence), so “the map does not draw it” can be read as saying Acheen is left unfilled.",
+   "rests_on": [
+    "range12"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sri Lanka and India are filled from a book of 1880, the Philippines and Sumatra for sentences of Wikipedia’s; Sumatra is drawn as its eight provinces. India is filled whole, though the book says the bird is not found in the Punjab or the Himalayas. The Indian subcontinent and Southeast Asia, named as regions in the first line below, are not filled as regions: of their lands the map fills only those that a source names, so it shows less than that line says. Pegu and Tenasserim, where the book calls the bird common, are not drawn; nor is Sindh, which it does not reach.",
+   "key_sha256": "381c0a12aa4cf0f13f42fea436f32a663e43876cab5ad0093ad0d440b152d8c2",
+   "note": "Sri Lanka rests on “diffused throughout all the dry region of Ceylon” and India on “In Central India and Bengal it is widely distributed”. The Philippines and Sumatra rest on the Taxonomy sentences, and the map lists eight Sumatran provinces. The book says “not found in the Punjab or the Himalayas”, calls Pegu and Tenasserim common, and says the bird does not reach Sindh, all as the note says.",
+   "rests_on": [
+    "range10",
+    "range8",
+    "range8",
+    "range11",
+    "range12",
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s6",
+    "wp:lead/p1/s2",
+    "range7",
+    "range8",
+    "range11",
+    "range12",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "range8"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “diffused throughout all the dry region of Ceylon”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "8c878c19ab4dfe7aa0436d7bbfd4650f64011f37bc7441327677e5731db5101f",
+   "note": "“diffused throughout all the dry region of Ceylon”: Ceylon is the older name of Sri Lanka, and the book says the bird is found there. It means only the dry region, which the rule allows.",
+   "rests_on": [
+    "range10"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Central India and Bengal it is widely distributed”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "eaf4546045683aecc23ba4d4cc3ce56a8a78837bd9ce084a0b060ddf964dfda7",
+   "note": "“In Central India and Bengal it is widely distributed” names India and says the bird is found there. It means only part of India, which the rule allows.",
+   "rests_on": [
+    "range8"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Philippines” is filled and listed under “Lives”, for these words of Wikipedia’s: “Philippines”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a324d1076f4e87111372ab1f38b2a5858886daad7e998c5aaedfe1d242d292df",
+   "note": "The sentence names the Philippines only in passing, as where the barbet behind the 1776 scientific name came from. It does not say the species lives there, so it does not carry a “Lives” fill.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the areas “Aceh”, “Sumatera Utara”, “Sumatera Barat”, “Riau”, “Jambi”, “Sumatera Selatan”, “Bengkulu” and “Lampung” are filled and listed under “Lives”, for these words of Wikipedia’s: “Sumatra”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "df691bcd12443fd1581e8a64eacaafd9400496546de1add8784bf295bdfa652b",
+   "note": "“four barbets from […]” names Sumatra only for where museum specimens came from, in a sentence about a proposed name. It does not say the bird lives there, so it carries no fill of the Sumatran provinces.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call, in Wikipedia’s words",
+   "key_sha256": "08d29821b027288617e6c077f01e2d6de80addebd0c122aa14daa27e4afbc303",
+   "note": "What stands under the title is Wikipedia’s own sentence on the call, “The call is […]”.",
+   "rests_on": [
+    "wp:Vocalisation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The coppersmith’s call",
+   "key_sha256": "002ba3e46c4f78b15a093794d0a11107a3b21aab0ba3840731f809fd428d2cef",
+   "note": "Most of what stands under the title is about the call. But “15–17 cm”, the bird’s length, also stands under it and is not about the call, so the title claims more than covers it.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "voice5",
+    "wp:Vocalisation/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Vocalisation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "342bbc54c96e88d6636dc99caec31751613eadcb982bb7f8694591b1f3a22c1a",
+   "note": "What stands under it is the weight, the colours (“green with a […]”), the worn plumage and Legge’s measures. All of these are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "size10",
+    "size10"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book says:",
+   "key_sha256": "14f71911bcb5464f3e46b0be6f8973e624dafce1e6eafc8620021d3d0c741355",
+   "note": "The quotation is from Legge, A History of the Birds of Ceylon, vol. 1, 1880, p. 220. That is a book of 1880.",
+   "rests_on": [
+    "size9"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints “nest: cavity”.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "0c4847df3956af9683a3632fa62e050c49f1317d78018bed06c3ef78cb40dcd7",
+   "note": "What stands under it is about calling (tempo, silence in winter), conduct when disturbed, group living and courtship. All of these are behaviour and voice.",
+   "rests_on": [
+    "wp:Vocalisation/p1/s2",
+    "wp:Vocalisation/p1/s2",
+    "wp:Vocalisation/p1/s3",
+    "voice2",
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "notes",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Notes it can go on for: up to 204 notes",
+   "key_sha256": "ccd7ae2ae800cf0c0f54a74edafafb19319c6ac3559b8af1b893ed179ab66bbb",
+   "note": "The source says the call \"can continue with […]\", and \"up to 204 notes\" keeps that as an upper bound.",
+   "rests_on": [
+    "wp:Vocalisation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "How long: 15–17 cm",
+   "key_sha256": "190d7a392aa75b3e28ae7298d42f5e368a7352b6d81e0c0888d92e46c3617074",
+   "note": "The source says \"It is 15 […]\": the same number, unit and span, under the right name.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "call2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Through the winter the birds stay silent.",
+   "key_sha256": "33064b59887ea0e6d22a68a687f2610a8979e5a7b86997fb3785595ff8a4f07d",
+   "note": "The source says \"They are silent […]\", which the line restates plainly.",
+   "rests_on": [
+    "wp:Vocalisation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Sri Lanka is filled whole, though the book gives the bird only the dry region of the island. India is filled whole, though the book names its centre and Bengal, and says the bird is not found in the Punjab or the Himalayas. Pegu, the Irrawaddy delta, Tenasserim and Acheen, which the book also names, are not drawn for its words.",
+   "key_sha256": "002b96a9dc56a6c96d055ee42a4841152c3bf62263055388acedc3c28a77beef",
+   "note": "The book gives \"all the dry region of Ceylon\", \"Central India and Bengal\", and \"nor is it found in the Punjab or the Himalayas\". The map fills Sri Lanka and India whole and lists Pegu, the Irrawaddy delta, Tenasserim and Acheen as not drawn, all as the line says.",
+   "rests_on": [
+    "range10",
+    "range8",
+    "range11",
+    "range12"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “Mr. Davison procured it at Acheen”, and the map does not draw it: the book says only that one collector procured it there.",
+   "key_sha256": "269a3acde56de8cee8f50ec701bc07ae569fa94e06fac63843d9b90cd2a69095",
+   "note": "The book says only \"Mr. Davison procured it at Acheen\", and the map's not-drawn list includes it, as the line says.",
+   "rests_on": [
+    "range12"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1880 alone: Sri Lanka and India. India is filled whole, though the book says the bird is not found in the Punjab or the Himalayas. The Indian subcontinent and Southeast Asia, named as regions in the first line below, are not filled as regions: of their lands the map fills only the two that the book names, so it shows less than that line says. Pegu, Tenasserim and Acheen, which the book also names, are not drawn; nor is Sindh, which the book says the bird does not reach. The Philippines, named under “Its names” as the land of a barbet that was given a scientific name, are not filled.",
+   "key_sha256": "ffc9290a0db426742d170efc4484a8da3ca25ff73ae6fba8b3b26dc078d35b9e",
+   "note": "The map fills only Sri Lanka and India from the 1880 book, and the book says \"nor is it found in the Punjab or the Himalayas\". Pegu, Tenasserim, Acheen and Sindh are among the not drawn, and the page line names \"the Indian subcontinent together with parts of Southeast Asia\"; the section title \"Its names\" over the Philippines line is not shown in the grounds and could not be checked.",
+   "rests_on": [
+    "range10",
+    "range8",
+    "range8",
+    "range11",
+    "range12",
+    "range12",
+    "wp:lead/p1/s2",
+    "range7",
+    "range8",
+    "range11",
+    "range12",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "range8",
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The coppersmith’s call",
+   "key_sha256": "fa5f5fda7ba8d9c78dfba9fc0795ae4c90495ff9b6aa46427dc846927a12fd8c",
+   "note": "Everything under the title is about the call: \"metronomic call\", \"metallic tuk…tuk…tuk\", \"as many as […]\", and the throat patch that swells with each tuk.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "voice5",
+    "wp:Vocalisation/p1/s1",
+    "wp:Vocalisation/p1/s2",
+    "wp:Vocalisation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "43f0e4f49c996b93236ea610dd1500887054d7e904eaa2861a35cdc14604b15a",
+   "note": "Under the title stand the length and weight (\"15–17 cm\", \"30–52.6 g\"), the plumage (\"green with a […]\") and the 1880 measures, which are all size and look.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "size10",
+    "size10"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "cb897c12da407274868262f3997e8024626f0d21c0ae71b56f1c0fb939b41e19",
+   "note": "Under the title stand the call pattern, \"silent ... in winter\", the behaviour of a disturbed bird, the group size and courtship, which are behaviour and voice.",
+   "rests_on": [
+    "wp:Vocalisation/p1/s2",
+    "wp:Vocalisation/p1/s3",
+    "voice2",
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psilopogon haemacephalus",
+   "fact": "months",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "Breeding goes on for much of the year, and the months differ from place to place. The season falls mainly in these months: February to April for India, December to September for Sri Lanka.",
+   "key_sha256": "0c5fd9be72bac866d01955a82b84eb022027173b6575c5f67174b1900303e91f",
+   "note": "The grounds say \"breeds through much […]\" and \"mainly February to […]\". The line keeps the hedge \"mainly\" and gives the same months for each land.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  }
+ ]
+}

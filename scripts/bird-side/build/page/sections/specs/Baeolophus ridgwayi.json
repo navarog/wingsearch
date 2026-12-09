@@ -1,0 +1,555 @@
+{
+ "bird": "Baeolophus ridgwayi",
+ "slug": "juniper-titmouse",
+ "name": "Juniper Titmouse",
+ "sources": {
+  "wikipedia": "Juniper_titmouse",
+  "wikidata": "Q2224815"
+ },
+ "why": [
+  "The article opens with a split: until 1996 this bird and the oak titmouse were one species, the plain titmouse. So the lead is the split and what still tells the two apart; the voice and the range come back to that pair further down.",
+  "The bird has no book and no picture: the page rests on a short article, the item’s status and the card’s nest. The article gives no measure of the bird itself, so the only figures are those of nesting, and the days stand on one ruler. It says nothing of threats or numbers, so Conservation is titled for people too: nest boxes, birdhouses and feeders."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "One bird became two",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Until 1996 this bird and the oak titmouse counted as one species, the plain titmouse.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "That year the American Ornithologists’ Union divided the species in two: the songs, the habitat each prefers and the genes all differ clearly.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "To look at, the two are almost the same. Voice and range set them apart.",
+      "on": [
+       "wp:lead/p8/s1"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "Of the two, the oak titmouse is browner on the back.",
+      "on": [
+       "wp:lead/p8/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "How it looks",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "A small grey bird of the tit family, the Paridae. It has a small tuft, or crest.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Males and females look much the same.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The tufted titmouse has black on its forehead, rusty flanks and a whiter belly.",
+      "on": [
+       "wp:lead/p8/s5"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Its range does not overlap the juniper titmouse’s.",
+      "on": [
+       "wp:lead/p8/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It prefers open woods that are warm and dry: pinyon with juniper, juniper alone, and riverside woods in the desert.",
+      "on": [
+       "wp:lead/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It will sleep in a cavity or in dense foliage.",
+      "on": [
+       "wp:lead/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:lead/p5/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "lorc/acorn",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:lead/p5/s2",
+        "from": "acorns"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:lead/p5/s2",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:lead/p5/s2",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Besides insects it eats spiders. Acorns, berries and some seeds are on its menu too.",
+      "on": [
+       "wp:lead/p5/s1",
+       "wp:lead/p5/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Sometimes one is seen to catch an insect in mid-air.",
+      "on": [
+       "wp:lead/p5/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It looks for food on trunks, branches, twigs and leaves, and now and then on the ground.",
+      "on": [
+       "wp:lead/p5/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–9",
+        "unit": "eggs",
+        "as": "3–9 eggs",
+        "on": [
+         "wp:lead/p7/s2"
+        ]
+       },
+       "whose": "Usually 4 to 7."
+      },
+      {
+       "kicker": "Days on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "14–16",
+        "unit": "days",
+        "as": "14–16 days",
+        "on": [
+         "wp:lead/p7/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the young stay in the nest",
+       "stat": {
+        "id": "nestdays",
+        "fig": "16–21",
+        "unit": "days",
+        "as": "16–21 days",
+        "on": [
+         "wp:lead/p7/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "Sitting on the eggs"
+       },
+       {
+        "of": "nestdays",
+        "label": "Young in the nest",
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It nests in a hole: one that a woodpecker made, a natural cavity or a nest box.",
+      "on": [
+       "wp:lead/p7/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The lining is of fur, feathers, hair, mud, moss and grass.",
+      "on": [
+       "wp:lead/p7/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Breeding lasts from March into July and is busiest in April and May. Mostly it is the female that sits on the eggs.",
+      "on": [
+       "wp:lead/p7/s2",
+       "wp:lead/p7/s3"
+      ]
+     },
+     "more": {
+      "id": "young1",
+      "say": "Both parents care for the young in the nest, and go on doing so for three to four weeks more once the young have left it.",
+      "on": [
+       "wp:lead/p7/s4",
+       "wp:lead/p7/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It goes about in pairs or in small groups, not in big flocks.",
+      "on": [
+       "wp:lead/p4/s3"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "When the breeding season is over it may join flocks of mixed species to look for food.",
+      "on": [
+       "wp:lead/p4/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "song1",
+      "say": "The song is a rolling run of notes that all keep one pitch.",
+      "on": [
+       "wp:lead/p6/s1"
+      ]
+     },
+     "more": {
+      "id": "song1b",
+      "say": "An oak titmouse’s song is a repeated string of between three and seven syllables, and every syllable has a low note and a high one.",
+      "on": [
+       "wp:lead/p8/s3"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:lead/p6/s2",
+      "from": "a raspy tschick-adee"
+     },
+     "lead_in": "Its call, in Wikipedia’s words"
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "US-OR",
+     "kind": "all-year",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p3/s1",
+      "from": "Oregon"
+     }
+    },
+    {
+     "area": "US-CO",
+     "kind": "all-year",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p3/s1",
+      "from": "Colorado"
+     }
+    },
+    {
+     "area": "US-CA",
+     "kind": "all-year",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p3/s1",
+      "from": "California"
+     }
+    },
+    {
+     "area": "US-AZ",
+     "kind": "all-year",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p3/s1",
+      "from": "Arizona"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Each of the four lands is filled whole, though the sentence names only a part: the south-east of Oregon, the middle of Colorado and of Arizona, and California’s share of the eastern Mojave Desert.",
+    "on": [
+     "wp:lead/p3/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for one sentence of Wikipedia’s. It runs from Oregon and Colorado south to California and Arizona, and these four are filled. It then goes on ‘as far as’ the west of Texas and the far north-east of Sonora, in Mexico: these two far ends are left plain. The Great Basin, where the first line below has the bird mainly living, is no area of the map’s set and has no fill of its own.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It stays all year, and lives mainly in the Great Basin.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "As a resident it is found from the south-east of Oregon and the middle of Colorado down to central Arizona and California’s part of the eastern Mojave Desert. It reaches the west of Texas and, in Mexico, the far north-east of Sonora.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Its range and the oak titmouse’s overlap in just one small area, in California.",
+      "on": [
+       "wp:lead/p8/s4",
+       "wp:lead/p8/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and people",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It makes use of what people put up: a nest box may hold its nest, and it will sleep in a birdhouse.",
+      "on": [
+       "wp:lead/p7/s1",
+       "wp:lead/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "It comes to feeders that offer seeds, suet and peanut butter.",
+      "on": [
+       "wp:lead/p5/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "When it roosts among leaves, it picks a twig closed in by dense foliage or by a heap of dead pine needles. That is like roosting in a hole.",
+      "on": [
+       "wp:lead/p4/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "To open a seed it sometimes hammers it against a branch.",
+      "on": [
+       "wp:lead/p5/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It can hang upside down to look for food: its legs and feet are strong.",
+      "on": [
+       "wp:lead/p5/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It is a passerine.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "a word that the article does not explain and a child of ten does not know; the page names the family"
+  },
+  {
+   "say": "The young are altricial.",
+   "on": [
+    "wp:lead/p7/s4"
+   ],
+   "why": "the article does not say what the word means, and the page cannot explain it from its sources; the line says that both parents care for the young"
+  },
+  {
+   "say": "In Mexico the sentence adds the name of the Madrean sky islands.",
+   "on": [
+    "wp:lead/p3/s1"
+   ],
+   "why": "the name stands in a bracket after Sonora and Mexico, and the sentence does not say what it is"
+  },
+  {
+   "say": "The juniper titmouse’s own song is a string of quick syllables that keep to one note.",
+   "on": [
+    "wp:lead/p8/s3"
+   ],
+   "why": "the line on the song says as much, from another sentence; the small line under it keeps the oak titmouse’s half"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "how much it weighs.",
+   "looked": "Wikipedia, “Juniper titmouse”, the revision of 17 October 2026: no sentence gives a weight. Wikidata, item Q2224815, as it stood on 3 November 2026: no mass."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Juniper titmouse”, the revision of 17 October 2026: no sentence gives one. Wikidata, item Q2224815, as it stood on 3 November 2026: no wingspan."
+  },
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Juniper titmouse”, the revision of 17 October 2026: no sentence speaks of either. Wikidata, item Q2224815, as it stood on 3 November 2026: the status alone."
+  }
+ ],
+ "doubts": [
+  "The lead: the split of 1996 is taken as what the bird is known for; the article’s second sentence tells it, and its last paragraph is given to telling the two birds apart.",
+  "No measure of the bird: the article gives no length, no weight and no wingspan, and Wikidata has no mass and no wingspan. The card prints a wingspan of 23 cm; a page shows only the nest from the card. So the part on size is titled for the look alone.",
+  "The clutch: Wikidata’s “litter size” of 6 cites the Handbook of the Birds of the World, a work this site links and never copies; it is not shown. The clutch is the article’s, 3 to 9 and usually 4 to 7, which holds the 6.",
+  "The spelling: the article writes gray, the page grey, as the site’s other pages do.",
+  "The woods: the article’s word for the third kind of wood is riparian; the page says riverside woods. Whether warm and dry is said of all three kinds or of the first alone the sentence leaves open; the page says it of the open woods as a whole.",
+  "The oak titmouse’s song: the sentence can be read as a group of syllables that is repeated or as syllables repeated in a group; the line keeps to the sentence’s own order of words as far as the measure lets it.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it. No sentence of the article speaks of a status, of a threat or of numbers; Conservation therefore has the status and one tile on what the bird takes from people (nest boxes, birdhouses, feeders), and the note on threats stands among the things looked for and not found.",
+  "The map rests on one sentence, which gives the range by its ends and names a part of each land. Filled as “All year” by the clause “part”: Oregon (its south-east), Colorado (its middle), California (its part of the eastern Mojave Desert) and Arizona (its middle). Four areas. Each is also an end of the range in that sentence; Oregon, California and Arizona lie side by side, so the clause “end” would fill them as well.",
+  "The map, Colorado: it meets Arizona at one corner only and touches no other fill. It is filled, since on the map it does not stand apart; whether a corner counts as joining is an open case.",
+  "The map, California: the part the sentence names is small beside the land, and the ruling of 7 Dec 2026 would let the land be left plain. It is filled as the guide says: it is what joins Oregon to Arizona, and without it Oregon would be an end standing apart. The line under the legend says which part is named. The page itself says that the oak titmouse shares only one small area of California with this bird, and the map fills the state whole.",
+  "The map, Texas: not filled. The sentence takes the range as far as its west, and Texas touches none of the fills; by the rule an end that would stand apart is not filled. A first form of the line under the map gave that reason; a second reader in round 601 would not pass it, since the grounds hold no geography. The line now keeps to the sentence’s own order: four lands from and to which it runs, and two far ends after them.",
+  "The map, Sonora: not filled. The sentence names only its far north-east, a small part beside the land, as the other far end; the ruling of 7 Dec 2026 lets such a land be left plain. It was filled in the first build (round 601 passed the place) and taken out with the new line under the map, so that the two far ends are treated alike. Sonora lies against Arizona, so the clause “end” would have filled it: an open case. Mexico, named with Sonora, is therefore not on the map at all.",
+  "The map, the rest: the Great Basin, where the bird mainly lives, is no area of the map’s set, and no sentence names the states inside it; so the heart of the range is plain on the map and the line under it says so. The United States are not named.",
+  "The food pictures: all four pairs of picture and word were read before for other pages (a beetle for insects as a stand-in; acorns, berries and seeds as fits). Spiders have no picture and stand in the line."
+ ],
+ "status_read": []
+}

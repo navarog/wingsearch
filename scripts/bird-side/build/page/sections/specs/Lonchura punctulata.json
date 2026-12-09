@@ -1,0 +1,889 @@
+{
+ "bird": "Lonchura punctulata",
+ "slug": "scaly-breasted-munia",
+ "name": "Scaly-Breasted Munia",
+ "sources": {
+  "wikipedia": "Scaly-breasted_munia",
+  "wikidata": "Q36197"
+ },
+ "why": [
+  "The article says in its opening where the bird’s name comes from: the markings of its breast and belly, which look like scales. That is what a child sees first, so the lead is the scaly breast, with the bird’s length on a ruler; the page has no picture, because the packet names no figure of the book.",
+  "The book is one of the birds of Sri Lanka, where it calls this the most numerous munia: the page tells its fields, its roost, its raids on the rice, its nest and its eggs as the book’s, gives the book’s measures in the book’s own inches, and fills Sri Lanka and India from the book’s words. The other lands of the map rest on the article’s sentences about the bird’s populations; the lands people carried it to are told in a line and not filled."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The scaly breast",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Look at its breast and belly: the feathers there are marked like scales, and the bird is named for them.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is a finch about the size of a sparrow, and its home is tropical Asia.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length",
+        "stat": {
+         "id": "len",
+         "fig": "11–12",
+         "unit": "cm",
+         "as": "about 11–12 centimetres",
+         "on": [
+          "wp:Description/p1/s1"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "A young bird looks different: pale brown above, without the grown bird’s dark head, and plain buff below. It can be mistaken for the young of other munias.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "12–16",
+        "unit": "g",
+        "as": "12–16 grams",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is brown above, with a head of darker brown; below it is white, and the scale marks are dark. Its dark bill is short and stubby, as is usual in birds that eat grain. Male and female look alike, though the male’s markings underneath are darker, and so is his throat.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size-book",
+      "say": "An 1880 book on the birds of Sri Lanka gives these measures of the grown male and female:",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "size-book-q",
+      "quote": "size1",
+      "from": "Length 5·1 inches",
+      "to": "bill at front 0·45"
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Many kinds of country suit it, though it usually stays near grassland and water.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Mostly it is a bird of the plains. It can be seen in the Himalayan foothills as well, where it may live at heights near 2,500 m; the Nilgiris have it as high as 2,100 m in summer.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In Sri Lanka, an 1880 book found it chiefly on open land: grass fields and pastures, gardens and the yards around villages, rice fields, and the “patna-hills” of the Central Province.",
+      "on": [
+       "habitat3"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "The same book says it roosts in companies among the branches of shrubs and low trees, and that lime and orange trees are favourites.",
+      "on": [
+       "habits2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_foraging/p1/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_foraging/p1/s1",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_foraging/p1/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Grass seeds are its main food. It also eats small berries, those of Lantana for one, and insects.",
+      "on": [
+       "wp:Food_and_foraging/p1/s1",
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Before the breeding season it may eat algae too, a food rich in protein; some other munias do the same.",
+      "on": [
+       "wp:Food_and_foraging/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1880 book on the birds of Sri Lanka says it feeds on the ground in large flocks, the birds close together, and calls it very destructive to the rice: it settles on the stalk and picks out the grain, in spite of shouting watch-boys, scarecrows and loud bamboo clappers.",
+      "on": [
+       "food1",
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–6",
+        "unit": "eggs",
+        "as": "usually contain four to six eggs",
+        "on": [
+         "wp:Breeding/p3/s1"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Days until the eggs hatch",
+       "stat": {
+        "id": "incub",
+        "fig": "10–16",
+        "unit": "days",
+        "as": "10 to 16 days",
+        "on": [
+         "wp:Breeding/p3/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a big dome with its door at the side, woven loosely out of grass blades or of leaves, bamboo leaves among them. It sits in a tree, or beneath a house’s eaves. Male and female build it together.",
+      "on": [
+       "wp:Breeding/p2/s8",
+       "wp:Breeding/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Male and female both sit on the eggs. A clutch can hold as many as ten. An 1880 book on the birds of Sri Lanka describes the eggs as oval, pure white and quite glossy.",
+      "on": [
+       "wp:Breeding/p3/s2",
+       "wp:Breeding/p3/s1",
+       "nest5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "season",
+      "say": "It breeds in the rainy season of summer; in India mainly from June to August, and in October as well. The time can vary.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "season-b",
+      "say": "In Sri Lanka, by an 1880 book, these birds breed nearly all the year round, with April to July perhaps the favourite season.",
+      "on": [
+       "nest19"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Sociality/p1/s2",
+      "from": "a short whistle",
+      "to": "alarm note"
+     },
+     "lead_in": "Its calls, in Wikipedia’s words"
+    },
+    {
+     "figs": [
+      {
+       "kicker": "A flock",
+       "stat": {
+        "id": "flock",
+        "fig": "100",
+        "unit": "birds",
+        "as": "as many as 100 birds",
+        "on": [
+         "wp:Sociality/p1/s1"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "roost",
+      "say": "At a shared roost they sit side by side, touching one another, and the bird on the outside often pushes in towards the middle. Birds of a flock sometimes preen one another, usually only about the face and neck.",
+      "on": [
+       "wp:Sociality/p2/s1",
+       "wp:Sociality/p2/s2",
+       "wp:Sociality/p2/s3",
+       "wp:Sociality/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "song",
+      "say": "The male’s song is very soft and can be heard only from close by; it is complex and it varies. He sings sitting upright, the feathers of his head raised.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "LKA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "the most numerous of the family of Munias inhabiting Ceylon",
+       "to": "the most numerous of the family of Munias inhabiting Ceylon"
+      }
+     },
+     {
+      "area": "IND",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range5",
+       "from": "In India it is very abundant",
+       "to": "In India it is very abundant"
+      }
+     }
+    ],
+    "not_drawn": []
+   },
+   "which": {
+    "id": "which",
+    "say": "Sri Lanka is filled whole: the book has the bird abundant in the island’s north and south and on both its coasts. India is filled whole, though the book says that in the continental part the bird ranges more towards the east than the west. The stretch the book gives from Lower Bengal to the country below the Himalayas gets no fill of its own.",
+    "on": [
+     "range1",
+     "range2",
+     "range5",
+     "range9"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "PAK",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Taxonomy/p2/s2",
+      "from": "Pakistan"
+     }
+    },
+    {
+     "area": "IRN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Taxonomy/p2/s2",
+      "from": "Iran"
+     }
+    },
+    {
+     "area": [
+      "NPL",
+      "BGD"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Taxonomy/p2/s2",
+      "from": "Nepal, Bangladesh"
+     }
+    },
+    {
+     "area": "THA",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Taxonomy/p2/s4",
+      "from": "Thailand"
+     }
+    },
+    {
+     "area": "PHL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Taxonomy/p2/s4",
+      "from": "Philippines"
+     }
+    },
+    {
+     "area": [
+      "SGP",
+      "ID-AC",
+      "ID-SU",
+      "ID-SB",
+      "ID-RI",
+      "ID-JA",
+      "ID-SS",
+      "ID-BE",
+      "ID-LA"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Taxonomy/p2/s4",
+      "from": "Singapore and Sumatra"
+     }
+    },
+    {
+     "area": [
+      "ID-BT",
+      "ID-JK",
+      "ID-JB",
+      "ID-JT",
+      "ID-YO",
+      "ID-JI",
+      "ID-BA"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Taxonomy/p2/s5",
+      "from": "Java, Bali"
+     }
+    },
+    {
+     "area": [
+      "ID-SA",
+      "ID-GO",
+      "ID-ST",
+      "ID-SR",
+      "ID-SN",
+      "ID-SG"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw8",
+      "wpw": "wp:Taxonomy/p2/s5",
+      "from": "Sulawesi"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Sri Lanka and India are filled from a book of 1880; the places marked “Wikipedia” from sentences of the article on the bird’s populations. Those sentences put the bird in Pakistan and Iran as well, west of India, where the first line below starts its range. Pakistan is filled whole, though the bird lives only in a narrow belt of it. Of Indonesia only Sumatra, Java, Bali and Sulawesi are filled; Lombok and Flores, named below, are not: the map has no area for either island by itself. Not filled either: Asia, tropical Asia and Southeast Asia as wholes; the eastern Himalayas, a range of mountains; China, of which only the south is named; Kashmir, where the bird has been seen only rarely. No fill is made for the lands people carried it to: the United States with Hawaii, Puerto Rico, Hispaniola, Japan and Australia.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "mapw8",
+     "lead2",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng3",
+     "con3",
+     "ff1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its natural home is Asia alone. The range begins with India and Sri Lanka and runs east as far as Indonesia and the Philippines.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Over its large range 11 subspecies are recognised. Among its populations are those of the eastern Himalayas, of southern China, of Thailand, of the Philippines, and of Singapore and Sumatra; island populations live on Java, Bali, Lombok, Sulawesi and Flores, among others.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Taxonomy/p2/s4",
+       "wp:Taxonomy/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In Pakistan it lives only in a narrow belt: Swat is its western end and Lahore the other, and it avoids the desert. In Kashmir it has been seen too, but rarely.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4",
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "An 1880 book calls it the most numerous munia of Sri Lanka, abundant in the island’s north and south and on both coasts, by the sea as much as inland; in India, it says, the bird is very abundant.",
+      "on": [
+       "range1",
+       "range2",
+       "range5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It is a popular cage bird, and people have taken it to other regions of the world. Birds that escaped now live wild there: in Puerto Rico since 1971 and in Hawaii since 1883, on Hispaniola, in Japan, in parts of Australia, and in the southern United States, mainly Florida and California.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2",
+       "wp:Distribution_and_habitat/p2/s4",
+       "wp:lead/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is an abundant bird with an extremely large range. Nobody has put a number on its population, but it is large and stable. Some populations have shrunk, however, as more birds are caught for cages.",
+      "on": [
+       "wp:Conservation/p1/s1",
+       "wp:Conservation/p1/s2",
+       "wp:Conservation/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It is looked on as a pest of farming in many areas: it feeds in big flocks on grain crops such as rice. In India’s rice fields, where it is especially common, it is held to be a minor pest, because it feeds on the grain.",
+      "on": [
+       "wp:Conservation/p2/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "For Buddhist rituals of setting living creatures free, great numbers of these munias are trapped in Southeast Asia. Most are let go in the end, yet up to 90 of every 100 may die after their release.",
+      "on": [
+       "wp:Conservation/p2/s2",
+       "wp:Conservation/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In Southern California it brings up another bird’s chicks as if they were its own. The pin-tailed whydah, a parasitic bird, uses it widely there as a host for its young. Both birds are feral in that place, and in their home ranges the two do not meet.",
+      "on": [
+       "wp:Breeding/p4/s1",
+       "wp:Breeding/p4/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1880 book tells how fast a nest goes up. Some large nests, it says, frequently measure more than a foot across, yet the birds build them in a few days, working without a stop and flying about with huge straws streaming behind them. The book passes on another writer’s word, Layard’s, of thirty or forty nests in one tree.",
+      "on": [
+       "nest4",
+       "nest6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Because it is easy to keep, this munia is popular with people who study behaviour. A feeding bird can search for food by itself, or watch for flock-mates with a find and join them; in such studies the finders are called producers, and scroungers are the ones that take food a producer has found.",
+      "on": [
+       "wp:Food_and_foraging/p2/s1",
+       "wp:Foraging_models/p1/s1",
+       "wp:Specialised_foraging/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "In 1743 George Edwards, an English naturalist, pictured and described it; the name he used for it in English was Gowry Bird. Carl Linnaeus gave it its scientific name in 1758: Loxia punctulata, for he grouped it with the crossbills.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Today its genus is Lonchura, a name made of two Ancient Greek words: lonkhē, a spear-head or lance, and oura, a tail. The species name comes from the Modern Latin punctulatus, which means spotted or dotted.",
+      "on": [
+       "wp:Taxonomy/p1/s7",
+       "wp:Taxonomy/p1/s8",
+       "wp:Taxonomy/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It is also called the spotted munia, and the pet trade knows it as spice finch or nutmeg mannikin. Its name in the Philippines is mayang pakíng.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "An 1880 book heads its account “Munia punctulata”, the Spotted Munia, and lists other English names: Cowry Grosbeak, with a plate of Edwards’s as its source, the Reddish Indian Finch, and the Barred Munia.",
+      "on": [
+       "H:s",
+       "name5"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "The same book gives its names in Sri Lanka: Wé-kurulla in Sinhalese, Tinna kuruvi among the Tamils, and Pastro de Neli among the Portuguese of the island.",
+      "on": [
+       "name6"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p3/s3",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "the same status as Wikidata’s (least concern), given as the Red List’s; no year"
+  },
+  {
+   "on": "wp:Conservation/p1/s3",
+   "why": "it says the bird is under no threat worldwide and common over most of the range: no other status, no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "While hopping about it sometimes flicks its tail and wings, up and down or sideways; the flick may have grown out of the first movement of setting off.",
+   "on": [
+    "wp:Sociality/p1/s3",
+    "wp:Sociality/p1/s4"
+   ],
+   "why": "left out for length; where the movement comes from is a guess of the article’s"
+  },
+  {
+   "say": "It may sometimes roost with munias of other kinds; it is rarely hostile, though birds will sometimes quarrel; a bird that wants to be preened usually shows its chin.",
+   "on": [
+    "wp:lead/p2/s3",
+    "wp:Sociality/p2/s5",
+    "wp:Sociality/p2/s3"
+   ],
+   "why": "cut to bring the page under 60 statements; Behaviour keeps the roost and the preening"
+  },
+  {
+   "say": "The song has been described as a jingle: high notes first, then a croaky rattle, and a slurred whistle to end.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "left out for length; the block of the article’s own words gives the calls"
+  },
+  {
+   "say": "Before mating, a bird plays with a piece of nest material and flies a zigzag with it; the male then bows to the female, wipes his bill and sings.",
+   "on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4",
+    "wp:Breeding/p2/s5",
+    "wp:Breeding/p2/s6"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "In the laboratory, long hours of light and damp air were found to bring the birds into breeding condition.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "a finding of laboratory studies, not what a child would repeat"
+  },
+  {
+   "say": "One study in southern India and one in northern India name the trees it liked best to nest in; the door of the nest faces away from the usual wind.",
+   "on": [
+    "wp:Breeding/p2/s9",
+    "wp:Breeding/p2/s10",
+    "wp:Breeding/p2/s11"
+   ],
+   "why": "the trees are those of single studies and their names mean little to a child; left out for length"
+  },
+  {
+   "say": "Its bill suits the crushing of small grains, yet it does not slide the lower jaw sideways to husk a seed, as a greenfinch does.",
+   "on": [
+    "wp:Food_and_foraging/p1/s2"
+   ],
+   "why": "cut to bring the page under 60 statements"
+  },
+  {
+   "say": "A bird alone is the most watchful, and watchfulness falls as the group grows to about four; in bigger groups the birds gather seeds faster.",
+   "on": [
+    "wp:Flock_size_tradeoffs/p1/s3",
+    "wp:Flock_size_tradeoffs/p1/s4"
+   ],
+   "why": "findings of studies that the article gives without place or year; the fun fact on finders and joiners is the plainer one"
+  },
+  {
+   "say": "On Oahu it has a rival in the tricoloured munia and tends to be rare where that bird lives.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "left out for length; a detail of one island the bird was carried to"
+  },
+  {
+   "say": "Linnaeus gave only Asia as the place it came from; in 1926 that was narrowed to Kolkata. The Indian birds once had a name of their own, lineoventer; a twelfth form, of south-east Borneo, is recognised by some.",
+   "on": [
+    "wp:Taxonomy/p1/s6",
+    "wp:Taxonomy/p2/s3",
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "matters of naming that a child would not repeat"
+  },
+  {
+   "say": "Wikidata has a “litter size” of 6.3.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "no whole number: by its look a mean, and the item does not say so; a page may not show it as a count. The article’s span stands as the clutch"
+  },
+  {
+   "say": "Wikidata has two weights: 14 gram for a grown bird and 1.15 gram at hatching, both from one work on the body sizes of birds.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "the grown bird’s 14 gram lies inside the article’s span, which stands as the figure; the hatching weight was left out for length"
+  },
+  {
+   "say": "The 1880 book calls it very tame at all times and without fear of people: put up from the ground, it flies a short way and settles again. Its ordinary note, the book says, is a plaintive whistle.",
+   "on": [
+    "habits1",
+    "voice9"
+   ],
+   "why": "cut to bring the page under 60 statements"
+  },
+  {
+   "say": "The 1880 book on the nest: massive and untidy, of whatever shape its place asks for, 5 to 30 feet up in a shady shrub or tree but mostly at about 10 feet, made of grass stalks and blades, straw, or strips of cane or palm leaf, the hollow lined with fine grass or sometimes feathers. Often several nests stand in one tree, and a new nest may be built on to an old one.",
+   "on": [
+    "size6",
+    "nest4"
+   ],
+   "why": "Nesting has its four tiles, and the fun fact tells the building; a height in feet would stand beside no figure of the article’s"
+  },
+  {
+   "say": "The 1880 book gives the eggs as four to six, and their average size as about 0·66 by 0·46 inch.",
+   "on": [
+    "nest5",
+    "size7"
+   ],
+   "why": "the count agrees with the article’s usual clutch and is not shown twice; the measure in inches was left out for length"
+  },
+  {
+   "say": "The 1880 book finds it singular that the bird should be so common in Sri Lanka when it is not abundant on the mainland next to the island.",
+   "on": [
+    "voice2"
+   ],
+   "why": "the same book calls the bird very abundant in India; the two do not sit well together on a page, see the doubts"
+  },
+  {
+   "say": "The 1880 book has names from India as well: Telia Munia, Sing-bay, Shubz Munia, Kakkara jinuwayi.",
+   "on": [
+    "name5"
+   ],
+   "why": "names without their meaning are no line for a child"
+  },
+  {
+   "say": "More islands are named for its forms: Sumbawa, Bawean, Sumba, Timor and Tanimbar.",
+   "on": [
+    "wp:Taxonomy/p2/s5"
+   ],
+   "why": "the line of Range names a few islands and says “among others”; none of these is an area of the map by itself"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Scaly-breasted munia”, the revision of 30 November 2026: no sentence gives one. Wikidata, item Q36197, revision 2570981814: no wingspan. Legge, 1880, vol. 2, p. 656: the only measure of a wing is “wing 2·1 to 2·25”; no spread of the wings is given."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler of one row (the length).",
+  "Length: the article has about 11–12 cm; the 1880 book’s 5·1 inches is a little more (close to 13 cm by the writer’s reckoning, which is not on the page). The article’s stands as the figure; the book’s stands in a line in its own words and unit, as the book’s measures of the grown male and female.",
+  "Weight: the article’s 12–16 g stands as the figure. Wikidata’s 14 gram for a grown bird lies inside that span and is not shown; its 1.15 gram at hatching is not shown either (see candidates).",
+  "Clutch: the article gives four to six as usual and up to ten as possible; the 1880 book gives four to six. They agree; the article’s stands as the figure, the ten is told in a line. Wikidata’s 6.3 is a mean by its look and may not be shown.",
+  "Breeding months: the article has the summer rains, in India chiefly June to August and October too; the 1880 book has Sri Lanka’s birds breeding nearly all year, with April to July perhaps favoured. Different places, so both are shown, each with its place.",
+  "The name Edwards used: the article has “Gowry Bird” for 1743; the 1880 book’s list of names has “Cowry Grosbeak” with Edwards’s plate 40 as its source. Both are on the page, each as its source’s. Nothing in hand settles which spelling Edwards printed.",
+  "The 1880 book against itself: it calls the bird very abundant in India, and in another place finds it singular that the bird is so common in Sri Lanka when it is not abundant on the mainland next to the island. The page gives the first (it names India) and leaves the second under candidates; probably the second is meant of the south of India only, but the passage does not say so.",
+  "The map, the book’s fills (Legge, 1880; both “Lives”): Sri Lanka for the words that call it the most numerous munia of Ceylon; India (IND) for “In India it is very abundant”, filled whole though the book has the bird ranging more to the east of the continental part than to the west. The book’s stretch from Lower Bengal to the district under the Himalayas, with Darjiling and the North-west Himalayas, is a limit told by a province, a town and a range of mountains inside India: no fill, no entry among the places not drawn; the line beside the map says it gets no fill of its own.",
+  "The map, the places from sentences (all “Lives”, all by the clause “named”): Pakistan; Iran; Nepal and Bangladesh (one sentence lists them for the form of the Indian subcontinent’s plains); Thailand; the Philippines; Singapore and Sumatra (the eight provinces on the island: Aceh, Sumatera Utara, Sumatera Barat, Riau, Jambi, Sumatera Selatan, Bengkulu, Lampung); Java (six provinces) and Bali; Sulawesi (six provinces).",
+  "Iran, a finding for the builder: the article lists Iran, between India and Nepal, among the lands of the form that lives on the subcontinent’s plains, without a hedge; by the rule a land so named is filled whole. The same article has the bird in Pakistan only in a narrow belt between Swat and Lahore, away from the desert, which leaves a wide gap to Iran; and by the writer’s own knowledge, not by any source in hand, Iran is not usually given in this bird’s natural range. If the builder knows the article to be wrong here, Iran should be left plain and the line under the map should say so. No line of the page says that the bird lives in Iran; the line under the map names Iran as filled for that sentence.",
+  "Pakistan is filled whole for the same sentence, though another sentence keeps the bird to a narrow belt of it; the set has no part of Pakistan to fill instead. The line under the map says so.",
+  "Between the rulings, Indonesia: the article’s opening names it whole as the eastern end of the range, and other sentences name islands. By the rule of parts it is filled in the named parts only. The set has no area called Sumatra, Java or Sulawesi, but provinces that together make up each island; they are filled as a name that holds several areas, as earlier pages of this half did for Java. Bali is an area by its own name.",
+  "Islands named by the article and not filled: Lombok and Sumbawa (no area has either name; by the writer’s own knowledge the province Nusa Tenggara Barat is those two islands, but its name is not theirs), Sumba and Flores (parts of a province named for neither), Timor (an island two lands share), Tanimbar and Bawean (small islands inside larger provinces), south-east Borneo (a part told by a direction, of an island three lands share, and a form recognised only by some). The page names Lombok and Flores, and the line under the map says they are not filled.",
+  "China: the article names only its south (the form yunnanensis). By the ruling on a part the set does not have, a small part may be left unfilled: China is not filled, and the line under the map says that only the south is named.",
+  "Not filled, each named under the map: the eastern Himalayas (a range of mountains); Kashmir (seen there, but rarely: a hedge; the set has Jammu and Kashmir as an area of its own, and on the map as built India’s fill does not reach into it); Asia, tropical Asia and Southeast Asia (regions named whole; Asia holds the book’s fills; Southeast Asia is named for the trapping and is filled only in the lands a sentence names: ruling B). The Indian subcontinent, which one sentence names with a list of its lands, is not named on the page; the lands of that list are filled.",
+  "Lands people carried the bird to are not filled (the rule on a cut-off population; the article calls them introduced, feral or escaped): Puerto Rico, Hispaniola (also an island two lands share), Hawaii, Japan, parts of Australia, the southern United States with Florida and California. They stand in one line of Range and, in few words, under the map. The West Indies, which the article names as the region of Puerto Rico, are not named on the page.",
+  "The first line of Range starts the range at India and Sri Lanka, as the article’s opening does; the map also fills Pakistan and Iran, to the west, for another sentence. The line under the map says so.",
+  "California: the article’s opening speaks of sightings there, a later sentence of established populations chiefly in Florida and California. The page follows the later, fuller sentence.",
+  "The Buddhist rituals: the article has a short name for them; the page says in its own words what they are (setting living creatures free), which the next sentence of the article bears out (most birds are released).",
+  "“patna-hills” is the book’s word and stands in quotation marks; the page does not say what it means, because the passage does not.",
+  "S3: three sentences of the article speak of a status (the opening and two of Conservation): the same status as Wikidata’s, no year. All three are named in status_read; the first line of Conservation also rests on one of them for the word abundant.",
+  "Wingspan: no source in hand gives one (the book has the folded wing only); the game card prints 22 cm, which is not shown, since only the card’s nest is. A not_found note says what was read.",
+  "Food pictures: the three pairs (wheat under “seeds”, blackcurrants under “berries”, a beetle as a stand-in under “insects”) were all read before; the page wants no new picture read.",
+  "A finding from the rounds: the reader of round 601 doubted the fun fact on nest building, which had made all large nests more than a foot across; the book says that of some large nests, and frequently. The line now keeps both words and was read true in round 602.",
+  "Length of the page: 58 statements and about 1,670 words on the face, above the 900 to 1,000 a page with a map usually has: the legend lists ten places, three of them with the provinces that make up an island, and the line under the map has to name the lands left out."
+ ]
+}

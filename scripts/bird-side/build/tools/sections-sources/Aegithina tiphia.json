@@ -1,0 +1,26 @@
+{
+ "bird": "Aegithina tiphia",
+ "files": {
+  "sections/wikipedia/Common_iora.html": {
+   "url": "https://en.wikipedia.org/wiki/Common_iora",
+   "fetched": "2026-12-07T12:32:17Z",
+   "bytes": 188131,
+   "sha256": "a4b5eee26f3a43e1804b98dd02a9d83b88ec581cb5ad70ac749b487a23a12adc",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q26537.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q26537.json",
+   "fetched": "2026-12-05T05:23:06Z",
+   "bytes": 130798,
+   "sha256": "d9a841bec27f633a180827762314ad18069dc97404b46015960c769d0b8179c1",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q26537.html": {
+   "url": "https://www.wikidata.org/wiki/Q26537",
+   "fetched": "2026-12-07T12:32:33Z",
+   "bytes": 459794,
+   "sha256": "b028b10ce98e1ff1736e435d94a226a806dee5b9eedc74882346cc7907642fe1",
+   "licence": "CC0 1.0"
+  }
+ }
+}

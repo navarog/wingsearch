@@ -1,0 +1,424 @@
+{
+ "bird": "Geospiza septentrionalis",
+ "slug": "vampire-ground-finch",
+ "name": "Vampire Ground-Finch",
+ "sources": {
+  "wikipedia": "Vampire_ground_finch",
+  "wikidata": "Q55118761"
+ },
+ "why": [
+  "The article says twice what this finch is known for: it drinks other birds’ blood. So the lead is the blood, how it is taken and when; Food then tells what the bird mostly eats, which is something else.",
+  "The bird has no book and no picture, and the article is short: the page rests on its sentences and on the item’s status. Look and voice stand as one part, there is no part on nesting, and the one number of the article, the count of grown birds, is drawn as a bar under Conservation."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The blood drinker",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This finch is known for an unusual habit: it drinks other birds’ blood.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Diet/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "With its sharp beak it pecks at a bird’s skin until the blood comes.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "The birds it bleeds are mostly boobies of two kinds: the Nazca booby and the blue-footed booby.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It does this now and then, when other food is scarce.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "In dry seasons, when it is short of seeds and other prey, it drinks more blood. Once the rainy season starts it eats all kinds of food again.",
+      "on": [
+       "wp:Diet/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "A booby will usually swat at a finch that pecks it. But one booby may have several finches feeding on it at once, and then it can hardly defend itself.",
+      "on": [
+       "wp:Diet/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Look and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "A small bird. Males are mostly black; females are grey with streaks of brown.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Such a difference between the sexes is usual in its genus.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "On Wolf Island its song is lilting; on Darwin Island the song is a buzz.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "On Wolf it also gives a long-drawn, buzzing call, and on both islands it has whistling calls.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Seeds and invertebrates are the main part of its food, as for other birds of its genus.",
+      "on": [
+       "wp:Diet/p3/s3"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p3/s3",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "lorc/egg-clutch",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s5",
+        "from": "eggs"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It eats the boobies’ eggs as well, and so the boobies are unwilling to get up from their nests and put a stop to the blood-taking.",
+      "on": [
+       "wp:Diet/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Guano, and fish that other predators have left, are food for it too.",
+      "on": [
+       "wp:Diet/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "On Wolf Island, at least, it also drinks nectar from the flowers of the Galápagos prickly pear.",
+      "on": [
+       "wp:Diet/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "For birds that is a more ordinary food, yet in its genus, Geospiza, it is still unusual.",
+      "on": [
+       "wp:Diet/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map_wikipedia": [
+    {
+     "area": "su-ECG",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Galápagos Islands"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "The whole of the Galápagos Islands is filled, for the sentence that calls the bird native to them. Another sentence says it lives only on Wolf and Darwin Island; these two are not drawn by themselves.",
+    "on": [
+     "wp:lead/p1/s1",
+     "wp:lead/p1/s3"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for a sentence of Wikipedia’s, which names the Galápagos Islands: the whole group is filled. The first line below says more exactly where the bird lives: on Wolf and Darwin alone.",
+    "of": [
+     "mapw1",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The Galápagos Islands are its home, and it lives on two islands alone: Wolf and Darwin.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Its home islands lack fresh water. That is the reason for its odd ways of feeding.",
+      "on": [
+       "wp:Diet/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Estimate of 2022, grown birds: fewer than",
+        "stat": {
+         "id": "pop",
+         "fig": "1,000",
+         "unit": "birds",
+         "as": "fewer than 1,000 mature individuals",
+         "on": [
+          "wp:Conservation/p2/s1"
+         ]
+        }
+       }
+      ],
+      "note": "The bar shows the upper limit: the estimate is of fewer birds than that."
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The IUCN’s reasons for this status: the bird’s range is very limited and its population small.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It is protected mainly by biosecurity measures and by limits on who may visit Darwin and Wolf. The aim is to stop disease and invasive species from spreading.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con3",
+      "say": "Its population is isolated, which leaves it open to possible threats. Among them are an invasive fly, the avian vampire fly, and viruses like avian pox. So far there is no report of either from Wolf or Darwin.",
+      "on": [
+       "wp:Conservation/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Its gut is rich in microbes named peptostreptococcaceae, and so is a vampire bat’s.",
+      "on": [
+       "wp:Diet/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "In the microbes of the gut, vampire ground finches stand clearly apart from other finches.",
+      "on": [
+       "wp:Diet/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The habit may have started as a help to both birds: the finches took parasites out of the boobies’ feathers. Over time it turned into living at the boobies’ cost.",
+      "on": [
+       "wp:Diet/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Another name for it is the vampire finch.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "It is one of the group of birds called Darwin’s finches.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Earlier it was held to be a subspecies, though a very distinct one, of another ground finch, the sharp-beaked one (Geospiza difficilis).",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "It is now a species of its own. The International Ornithologists’ Union split the two because strong genetic evidence shows they are not close relatives, and because they differ in form and in song.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The prickly pear whose flowers it visits has the scientific name Opuntia echios var. gigantea.",
+   "on": [
+    "wp:Diet/p3/s1"
+   ],
+   "why": "a plant’s Latin name is not worth a child’s while; the line on nectar names the plant in English"
+  },
+  {
+   "say": "The avian vampire fly is Philornis downsi.",
+   "on": [
+    "wp:Conservation/p2/s2"
+   ],
+   "why": "a fly’s Latin name; the line on threats names the fly in English"
+  },
+  {
+   "say": "The bird’s fame rests above all on what it eats.",
+   "on": [
+    "wp:Diet/p1/s1"
+   ],
+   "why": "the lead’s first line says it already, from the article’s opening"
+  },
+  {
+   "say": "Its scientific name is Geospiza septentrionalis.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the page’s head prints the scientific name from the card"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Vampire ground finch”, the revision of 11 November 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q55118761, as it stood on 24 November 2026: no mass."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Vampire ground finch”, the revision of 11 November 2026: no sentence, list, table, caption or box gives one. Wikidata, item Q55118761, as it stood on 24 November 2026: no wingspan."
+  },
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "how many eggs it lays.",
+   "looked": "Wikipedia, “Vampire ground finch”, the revision of 11 November 2026: the article says nothing of the bird’s own nest or eggs; the only eggs it names are the boobies’. Wikidata, item Q55118761, as it stood on 24 November 2026: no number of eggs."
+  }
+ ],
+ "doubts": [
+  "The name: the card writes Vampire Ground-Finch, the article vampire ground finch and vampire finch; the page’s head is the card’s, and Its names tells the shorter one.",
+  "How often it drinks blood: the article’s opening says the bird is known for feeding on blood and gives no hedge; the part on its diet says it does so occasionally, when other food is scarce, and that seeds and invertebrates are the mainstay. The lead’s first line says what it is known for, the third line carries the hedge, and Food says what it mostly eats.",
+  "Wolf and Darwin: no sentence says in so many words that these two islands belong to the Galápagos group. One sentence gives the Galápagos Islands as the bird’s native home, another says it is found on the islands Wolf and Darwin and nowhere else. The page’s lines keep the two statements side by side and do not say “two of the Galápagos Islands”.",
+  "The map rests on one sentence. Filled: the Galápagos Islands (the set’s area su-ECG, lives, clause “named”: the opening sentence names the group outright as the bird’s home). The set has no area for Wolf or Darwin, the only two islands the bird lives on, so the whole group is filled though the bird is on a small part of it; the line under the map and the line under the legend say so. Ecuador is not filled: no sentence names it. The ruling of 7 Dec 2026 on a part the set lacks lets a writer leave a land unfilled where the part is small beside it; the group is filled here because a sentence names it by itself as a place of the bird and it is the smallest area that holds the name. Put to the builder as a DECISION.",
+  "The count: fewer than 1,000 grown birds is an estimate, as of 2022, in the article’s words; the row’s name carries “fewer than” (a hedge the generator does not know), the estimate and its year, since a second reader in round 601 would not pass the figure without them. The bar is drawn to 1,000, the upper limit, and the note under it says so.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article says vulnerable too and names no year for the status. The year 2022 in the article belongs to the count of birds, not to the status.",
+  "No part on nesting: the article has no sentence on the bird’s own nest or eggs. So the card’s nest type (wild), which a page shows only under Nesting, is not shown, and the page rests on no statement of the card. The card’s wingspan (20 cm) is not shown either: of the card a page shows the nest alone.",
+  "No figure of size: the article calls the bird small and gives no length, weight or wingspan; the notes in the sources say so for weight and wingspan.",
+  "Wikidata’s range map of the bird has no source and is a file of someone else’s; nothing is read from it.",
+  "The food pictures: seeds under a picture of grain is a pair a reader has held (fits); eggs under a clutch of eggs is a new pair, which a reader of pictures has yet to hold. The build has no picture for invertebrates or for blood; both are said in lines.",
+  "The gut microbes: the article’s word for them is long and hard, and the page keeps it as written, since any plainer name would add what no sentence says.",
+  "A slip of grammar in the article (the bird’s beak is called “their sharp beaks” in a sentence about one finch) is read as the finch’s own beak."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "the same status as Wikidata’s (vulnerable); the sentence names no year"
+  }
+ ]
+}

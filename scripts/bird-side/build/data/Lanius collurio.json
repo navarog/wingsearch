@@ -1,0 +1,938 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Lanius collurio",
+ "common": "Red-Backed Shrike",
+ "card": {
+  "id": 197,
+  "common": "Red-Backed Shrike",
+  "set": "european",
+  "points": 5.0,
+  "wingspan_cm": 33,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "rodent": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "These “butcher birds” use thorns and barbed wire as food storage.",
+  "power": "Steal 1 [invertebrate] from another player's supply and cache it on this bird. They gain 1 [die] from the birdfeeder.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 307,
+   "page": "151",
+   "lines": [
+    [
+     307,
+     1
+    ],
+    [
+     307,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 307,
+     "page": "151",
+     "text_layer": "THE RED-BACKED SHRIKE. Lanius coLLURio, Linnaeus.",
+     "text": "THE RED-BACKED SHRIKE. Lanius collúrio, Linnæus.",
+     "differences": [
+      {
+       "text_layer": "Lanius coLLURio, Linnaeus",
+       "scan": "Lanius collúrio, Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Red-backed Shrike”, Lanius collurio, Linnæus",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n306/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 307,
+   "page": "151",
+   "lines": [
+    [
+     307,
+     3
+    ],
+    [
+     307,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 307,
+     "page": "151",
+     "text_layer": "This, by far the commonest of our British Shrikes, arrives in the south of England very early in May, and is irregularly distributed during the summer throughout the wooded districts of the southern and central portions, and in Wales.",
+     "text": "This, by far the commonest of our British Shrikes, arrives in the south of England very early in May, and is irregularly distributed during the summer throughout the wooded districts of the southern and central portions, and in Wales.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n306/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n306/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 307,
+   "page": "151",
+   "lines": [
+    [
+     307,
+     6
+    ],
+    [
+     307,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 307,
+     "page": "151",
+     "text_layer": "In Norfolk, however, it appears to be decreasing; in Lincolnshire and south-east Yorkshire it nests very sparingly; while northward it is of irregular occurrence, and is said to be rarer than in former years.",
+     "text": "In Norfolk, however, it appears to be decreasing; in Lincolnshire and south-east Yorkshire it nests very sparingly; while northward it is of irregular occurrence, and is said to be rarer than in former years.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n306/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n306/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 307,
+   "page": "151",
+   "lines": [
+    [
+     307,
+     9
+    ],
+    [
+     307,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 307,
+     "page": "151",
+     "text_layer": "In the south-east of Scotland it has occasionally been known to breed, as well as at Cambuslang, Lanarkshire, in 1893; but beyond the Forth it is rare, though migrants have been taken at Rattray Head, Dee, as well as on the Pentland Skerries.",
+     "text": "In the south-east of Scotland it has occasionally been known to breed, as well as at Cambuslang, Lanarkshire, in 1893; but beyond the Forth it is rare, though migrants have been taken at Rattray Head, Dee, as well as on the Pentland Skerries.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n306/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n306/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 307,
+   "page": "151",
+   "lines": [
+    [
+     307,
+     13
+    ],
+    [
+     307,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 307,
+     "page": "151",
+     "text_layer": "In the Shedands Saxby says that he shot a young male on October 5th 1866, and that on June 9th (probably a slip {ox July) 1870, he saw a female Red-backed Shrike followed by three young birds already tolerably strong on the wing. In Ireland the only example on record was shot on August loth 1878, near Belfast.",
+     "text": "In the Shetlands Saxby says that he shot a young male on October 5th 1866, and that on June 9th (probably a slip for July) 1870, he saw a female Red-backed Shrike followed by three young birds already tolerably strong on the wing. In Ireland the only example on record was shot on August 10th 1878, near Belfast.",
+     "differences": [
+      {
+       "text_layer": "Shedands",
+       "scan": "Shetlands"
+      },
+      {
+       "text_layer": "slip {ox July",
+       "scan": "slip for July"
+      },
+      {
+       "text_layer": "August loth",
+       "scan": "August 10th"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n306/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n306/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 308,
+   "page": "152",
+   "lines": [
+    [
+     308,
+     1
+    ],
+    [
+     308,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 308,
+     "page": "152",
+     "text_layer": "In summer the Red-backed Shrike is found in Scandinavia and Northern Europe as high as about 64° N. lat., and southward throughout the greater part of the Continent: but in the south-west it appears to be rare, for Mr. Tait only once obtained it, with its nest, in the north of Portugal; while one shot by Mr. Abel Chapman on April loth is the only specimen recorded from Southern Spain, though in the north the bird is found from Catalonia to Santander.",
+     "text": "In summer the Red-backed Shrike is found in Scandinavia and Northern Europe as high as about 64° N. lat., and southward throughout the greater part of the Continent; but in the south-west it appears to be rare, for Mr. Tait only once obtained it, with its nest, in the north of Portugal; while one shot by Mr. Abel Chapman on April 10th is the only specimen recorded from Southern Spain, though in the north the bird is found from Catalonia to Santander.",
+     "differences": [
+      {
+       "text_layer": "Continent: but",
+       "scan": "Continent; but"
+      },
+      {
+       "text_layer": "April loth",
+       "scan": "April 10th"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n307/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n307/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 308,
+   "page": "152",
+   "lines": [
+    [
+     308,
+     8
+    ],
+    [
+     308,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 308,
+     "page": "152",
+     "text_layer": "Comparatively few, in fact, remain to breed in the basin of the Mediterranean, although the species is common in some parts on passage; but eastward it is found nesting on the high grounds of Hermon, Lebanon, and the Altai Mountains.",
+     "text": "Comparatively few, in fact, remain to breed in the basin of the Mediterranean, although the species is common in some parts on passage; but eastward it is found nesting on the high grounds of Hermon, Lebanon, and the Altai Mountains.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n307/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n307/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 308,
+   "page": "152",
+   "lines": [
+    [
+     308,
+     11
+    ],
+    [
+     308,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 308,
+     "page": "152",
+     "text_layer": "In winter its migrations extend to Natal and Cape Colony.",
+     "text": "In winter its migrations extend to Natal and Cape Colony.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n307/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n307/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 308,
+   "page": "152",
+   "lines": [
+    [
+     308,
+     13
+    ],
+    [
+     308,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 308,
+     "page": "152",
+     "text_layer": "In the second half of ]May the nest, large for the size of the bird, is placed usually about five or six feet from the ground, in a thick thorn-bush or strong hedge, and is made of stalks of plants, moss, and roots, with a lining of bents, wool and hair.",
+     "text": "In the second half of May the nest, large for the size of the bird, is placed usually about five or six feet from the ground, in a thick thorn-bush or strong hedge, and is made of stalks of plants, moss, and roots, with a lining of bents, wool and hair.",
+     "differences": [
+      {
+       "text_layer": "]May",
+       "scan": "May"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n307/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n307/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 308,
+   "page": "152",
+   "lines": [
+    [
+     308,
+     16
+    ],
+    [
+     308,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 308,
+     "page": "152",
+     "text_layer": "The 4-6 eggs vary considerably, some having the ground-colour of a greenish-white, others of a yellowish-clay, and some of a salmon tint; they are spotted and zoned with brown, olive or lilac, or blotched with two shades of light red and violet-grey: measurements \"88 by '65 in.",
+     "text": "The 4–6 eggs vary considerably, some having the ground-colour of a greenish-white, others of a yellowish-clay, and some of a salmon tint; they are spotted and zoned with brown, olive or lilac, or blotched with two shades of light red and violet-grey: measurements ·88 by ·65 in.",
+     "differences": [
+      {
+       "text_layer": "\"88 by '65 in",
+       "scan": "·88 by ·65 in"
+      },
+      {
+       "text_layer": "4-6",
+       "scan": "4–6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n307/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n307/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 308,
+   "page": "152",
+   "lines": [
+    [
+     308,
+     21
+    ],
+    [
+     308,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 308,
+     "page": "152",
+     "text_layer": "Only one brood is reared in the season: the majority taking their departure in August in family parties, before their moult, though the capture of a young bird is recorded on November nth 1869, when in pursuit of a Wren.",
+     "text": "Only one brood is reared in the season; the majority taking their departure in August in family parties, before their moult, though the capture of a young bird is recorded on November 11th 1869, when in pursuit of a Wren.",
+     "differences": [
+      {
+       "text_layer": "season: the",
+       "scan": "season; the"
+      },
+      {
+       "text_layer": "November nth",
+       "scan": "November 11th"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n307/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n307/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 308,
+   "page": "152",
+   "lines": [
+    [
+     308,
+     24
+    ],
+    [
+     308,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 308,
+     "page": "152",
+     "text_layer": "This Shrike feeds on mice, lizards, beetles, humble-bees, wasps and other insects; it has been seen to strike down and carry off a Sand-Martin on the wing; while, like its congeners, it impales its prey on thorns, whence its trivial name of \" Flusher,\" i.e.^ Flesher.",
+     "text": "This Shrike feeds on mice, lizards, beetles, humble-bees, wasps and other insects; it has been seen to strike down and carry off a Sand-Martin on the wing; while, like its congeners, it impales its prey on thorns, whence its trivial name of “Flusher,” i.e., Flesher.",
+     "differences": [
+      {
+       "text_layer": "\" Flusher,\" i.e.^ Flesher",
+       "scan": "“Flusher,” i.e., Flesher"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n307/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n307/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 308,
+   "page": "152",
+   "lines": [
+    [
+     308,
+     28
+    ],
+    [
+     308,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 308,
+     "page": "152",
+     "text_layer": "The alarm-note is a harsh chack, but the male has a rather sweet song, and is also a good mimic.",
+     "text": "The alarm-note is a harsh chack, but the male has a rather sweet song, and is also a good mimic.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n307/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n307/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 308,
+   "page": "152",
+   "lines": [
+    [
+     308,
+     30
+    ],
+    [
+     308,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 308,
+     "page": "152",
+     "text_layer": "The adult male has the frontal band, lores and ear-coverts black; crown and nape grey; mantle chestnut-brown; wing-feathers brown edged with rufous; tail-coverts grey; tail-feathers (except the two central pairs, which are mostly black) white at their bases and black on the lower portion, with black shafts and narrow white tips; chin white; under parts rose-buff; bill, legs and feet black.",
+     "text": "The adult male has the frontal band, lores and ear-coverts black; crown and nape grey; mantle chestnut-brown; wing-feathers brown edged with rufous; tail-coverts grey; tail-feathers (except the two central pairs, which are mostly black) white at their bases and black on the lower portion, with black shafts and narrow white tips; chin white; under parts rose-buff; bill, legs and feet black.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n307/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n307/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 308,
+   "page": "152",
+   "lines": [
+    [
+     308,
+     36
+    ],
+    [
+     308,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 308,
+     "page": "152",
+     "text_layer": "Length 7 in.; wing 37 in.",
+     "text": "Length 7 in.; wing 3·7 in.",
+     "differences": [
+      {
+       "text_layer": "wing 37 in",
+       "scan": "wing 3·7 in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n307/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n307/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 308,
+   "page": "152",
+   "lines": [
+    [
+     308,
+     36
+    ],
+    [
+     308,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 308,
+     "page": "152",
+     "text_layer": "Length 7 in.",
+     "text": "Length 7 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n307/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n307/mode/1up"
+   ],
+   "label": "Length",
+   "value": "7",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "17.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 308,
+   "page": "152",
+   "lines": [
+    [
+     308,
+     36
+    ],
+    [
+     308,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 308,
+     "page": "152",
+     "text_layer": "wing 37 in.",
+     "text": "wing 3·7 in.",
+     "differences": [
+      {
+       "text_layer": "wing 37 in",
+       "scan": "wing 3·7 in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n307/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n307/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "3·7",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "9.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 308,
+   "page": "152",
+   "lines": [
+    [
+     308,
+     36
+    ],
+    [
+     308,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 308,
+     "page": "152",
+     "text_layer": "The female ordinarily has the upper parts and tail russet-brown with famt crescentic bars on the mantle, and the under parts bufifish-white with greyish-brown semilunar bars; but mature females lose the bars, and even assume a plumage like that of the male.",
+     "text": "The female ordinarily has the upper parts and tail russet-brown with faint crescentic bars on the mantle, and the under parts buffish-white with greyish-brown semilunar bars; but mature females lose the bars, and even assume a plumage like that of the male.",
+     "differences": [
+      {
+       "text_layer": "famt",
+       "scan": "faint"
+      },
+      {
+       "text_layer": "bufifish-white",
+       "scan": "buffish-white"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n307/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n307/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 308,
+   "page": "152",
+   "lines": [
+    [
+     308,
+     40
+    ],
+    [
+     308,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 308,
+     "page": "152",
+     "text_layer": "The young bird is whiter on the forehead, duller and less rufous-brown on the upper parts, more barred both above and below, and has iron-grey legs.",
+     "text": "The young bird is whiter on the forehead, duller and less rufous-brown on the upper parts, more barred both above and below, and has iron-grey legs.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n307/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n307/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "nest1",
+     "range1",
+     "range4",
+     "nest2",
+     "nest3",
+     "range3",
+     "size1",
+     "nest4",
+     "nest5",
+     "food1",
+     "voice1",
+     "size2",
+     "size3",
+     "number1",
+     "number2",
+     "size4",
+     "size5"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range2",
+   "leaf": 307,
+   "parts": [
+    [
+     "For details respecting",
+     "paper (Tr."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: it only points to another writer's paper, and the chooser cut it short at an abbreviation"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "nest1",
+  "range1",
+  "range4",
+  "nest2",
+  "nest3",
+  "range3",
+  "size1",
+  "nest4",
+  "nest5",
+  "food1",
+  "voice1",
+  "size2",
+  "size3",
+  "number1",
+  "number2",
+  "size4",
+  "size5"
+ ]
+}

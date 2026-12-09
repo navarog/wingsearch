@@ -1,0 +1,894 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds of this medium-sized parrot are mostly golden yellow. The belly and the face are orange, and there is red round the ears.",
+   "key_sha256": "8076ecdc6550e84e18b6f9e0e83cc76e5053c6cf9358db08e87d20daa0a8b085",
+   "note": "'medium-sized ... parrot', 'predominantly golden-yellow plumage' (of adults) and 'The face and […]' carry the line.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word solstitialis in its scientific name comes from Latin. It means “of the summer solstice”, so “sunny”, and points to the golden feathers.",
+   "key_sha256": "1d9eb6edf9e7ee335625e07276a81b515e8aa4d42128052c139168ebe8331149",
+   "note": "Matches 'derived from the […].'",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds are mostly green. The yellow, orange and reddish colours on head, back and belly come only when the bird is grown.",
+   "key_sha256": "4f3c7dd71b460abfb0b488f74e5251e545837b5b9f8b485e2289bc080884b677",
+   "note": "'Juvenile sun conures […] the colouration on 'back, abdomen, and […]' carry the line.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings and tail are green with blue tips, and the beak is black.",
+   "key_sha256": "d628145b315d53832434bd8ec0f3c00b42b37244df4d1c493d42e400eb69c230",
+   "note": "'black beaks' and 'green and […]' match.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long, on average: about 30 cm",
+   "key_sha256": "5fe0f4803606b3f4b064b1b4df9b7341641d7b932b6d3d005ee24299515a9a40",
+   "note": "'On average ... around 30 cm […]' matches the name, number and hedge.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, on average: about 110 g",
+   "key_sha256": "9e8e3f61a6a5fa673fef1fa4a89cae98f02dfaafc52cb464b85ae7c95ea21dd8",
+   "note": "'On average, sun […]' matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The grown male and the grown female look alike.",
+   "key_sha256": "4c8d860d6cbeea252c66d62b92c1598af3cfbcd26f75eede55d5b9cd8ee12eab",
+   "note": "'The adult male […]' carries it.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its legs are grey, and so is the bare ring round each eye; in captivity that ring often fades to white.",
+   "key_sha256": "97e0db42eb7fc8b5b8add77baaf6f78b4c63bb5f835c51e3d78945ef61d0fe36",
+   "note": "'The legs and […]' matches, hedge 'often' kept.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its lifespan: 25–30 years",
+   "key_sha256": "022ae089b0eecd7441caa57ee4b812687d45e6844ca7f46e6e67e56a5e5e04b9",
+   "note": "The sentence says 'Conures ... have a lifespan […]', which may speak of conures in general rather than this bird. It also sits beside a captive span of 15–30 years, so it is unclear the figure is this species' own.",
+   "rests_on": [
+    "wp:Reproduction/p1/s17"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "life-cap",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lifespans in captivity: 15–30 years",
+   "key_sha256": "2cac6f623851f9a69afcdea989454ee5e1888e35f59aa8042b0d4650e270e288",
+   "note": "'In captivity, their […]' matches.",
+   "rests_on": [
+    "wp:Aviculture/p1/s13"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found mostly in tropical places. What exactly it needs from its surroundings is still rather poorly known.",
+   "key_sha256": "ecd0c8c8a6b1e9f2a8f28decb83671af06de545ac83c72f2ffc4528856498cf8",
+   "note": "The line keeps both hedges of \"mostly found in […]\" and \"remain relatively poorly known\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many reports place it in dry savanna woodland and coastal forest. But recent sightings suggest it mainly keeps to the edge of humid forest in foothills of the Guiana Shield, below 1,200 m.",
+   "key_sha256": "d0f2a5d6902558dceaaa98a196d55d981fd2fde3e2983d4256fbe85a1c8e0421",
+   "note": "\"Widely reported ... dry savanna woodlands […]\" and \"recent sightings suggest […] ... edge of humid forests ... foothills in the […]\" are kept, with the hedges \"suggest\" and \"mainly\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It crosses more open savannah only on its way from one patch of forest to the next.",
+   "key_sha256": "419a3175e261e7d7652b376b005d506056afe7f7c10f0d5f9e207838afd09c3f",
+   "note": "The grounds give the savannah crossing as part of what \"recent sightings suggest\". Standing alone, the line states it as fact and drops that hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Palm groves and trees in fruit are where it usually lives.",
+   "key_sha256": "fd12a073107c51393f59376f3c9c3e1a4065f83be0e15dd9c46b30952d02c728",
+   "note": "This matches \"usually inhabit fruiting […]\", and the \"usually\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the wild it mainly eats fruits and berries, seeds and nuts, flowers and blossoms, and insects too.",
+   "key_sha256": "dc346f77d21114bc5c51caa2f61a7e79732dd854b5ad8c98f4b6c66b90db76c8",
+   "note": "This matches \"In the wild ... mainly feed on […]\". Only the order is changed.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats the seeds of fruits and of berries, whether they are ripe or only half-ripe.",
+   "key_sha256": "44f5c98f70ffbf77f499f9e0d5e6760b84bc22c728751b6625f7479e27f43a88",
+   "note": "This matches \"both ripe and […]\".",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At times it forages in farm crops, and it may then be seen as a pest.",
+   "key_sha256": "986eb1d79967cc83edf5b267b2efedc1b4ef3a9c0498c475af2522ffe9e6f6d6",
+   "note": "This matches \"At times, they […]\", and both hedges are kept.",
+   "rests_on": [
+    "wp:Diet/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch, typically: 3–4 eggs",
+   "key_sha256": "bad289c7f59612f6c75824147d38ca729cde1d80a61b7c1f81e04e8918c738ee",
+   "note": "This matches \"Typical clutch size […]\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s8"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the female sits on the eggs: 23–27 days",
+   "key_sha256": "1adcdaf6f315083315637a4795dcd3dbc1e2accd38a1c31d06948431cfdc7286",
+   "note": "This matches \"Females are responsible […]\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s10"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Known places for a nest are trees, and hollows in Mauritia flexuosa palms. The bird is reported to roost in tree holes too.",
+   "key_sha256": "eb9519f0a48ae3b3f99b0a12ab2adbd31e7c4a5bd83283730f53a5d1ee09a72c",
+   "note": "The first part matches \"known to nest […]\". The roosting part matches \"reported to nest […]\", and \"reported\" is kept.",
+   "rests_on": [
+    "wp:Reproduction/p1/s5",
+    "wp:Behavior/p1/s9"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the female sits on the eggs, leaving the nest just briefly to feed. The male guards it fiercely against possible predators.",
+   "key_sha256": "8a7e77b7d3349a0d06e4e5756ea2bdac1e00c0861e01d00d7787a53e9d6b36e8",
+   "note": "The line rests on 'Females are responsible […]' and 'Males aggressively protect […].' It drops the 23–27 days and adds nothing.",
+   "rests_on": [
+    "wp:Reproduction/p1/s10",
+    "wp:Reproduction/p1/s11"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white. Two to three days may pass between one and the next.",
+   "key_sha256": "be9d64ba065560d5cb43881371295bf3ba0471977ae75e9867533f8ddaaa96ea",
+   "note": "The grounds say 'three or four […].' The line keeps the hedge 'may'.",
+   "rests_on": [
+    "wp:Reproduction/p1/s8"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks hatch blind, naked and helpless; both parents feed them. Only after 10 days do the eyes begin to open and the feather quills come through.",
+   "key_sha256": "9d887f4722c7316a1ecd336ed452d09161cab4b68a2cd9636ebfe7c699a0ce24",
+   "note": "The grounds say 'born blind, naked […]', and 'Only after 10 […].' The line follows these closely.",
+   "rests_on": [
+    "wp:Reproduction/p1/s13",
+    "wp:Reproduction/p1/s15",
+    "wp:Reproduction/p1/s14"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "dep",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young need their parents: 7–8 weeks",
+   "key_sha256": "055cefbbc7fd3b9d712a5d7762fa79276af1d25ec85e6241a69ab4c8f01b0013",
+   "note": "The grounds say 'The young depend […].' The number, unit and span match, and the name fits the figure.",
+   "rests_on": [
+    "wp:Reproduction/p1/s16"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "indep",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Independent only after: 9–10 weeks",
+   "key_sha256": "4b2ad63ce4134aef99e7d19bee3e618632491478b75086b8787d1a813c1957f7",
+   "note": "The grounds say 'only become independent […].' The figure and its name match.",
+   "rests_on": [
+    "wp:Reproduction/p1/s16"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "flock",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds in a typical flock: 15–30 birds",
+   "key_sha256": "d689dcd3db0d88b439ce93d1846b2f18bb17cdb7df489d73bbb0bde6980c17a5",
+   "note": "The grounds say 'typically occurs in […].' The line's 'typical' keeps the hedge.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is very social and rarely leaves its flock. A bird that gets cut off squawks and screams in a high voice that can reach hundreds of yards, to call to the others and get back.",
+   "key_sha256": "fea03eb1e5c3ffa6eb264ff2abf7001a93cda1c92e969f8710731ef228206738",
+   "note": "The grounds say 'very social', 'rarely leave the flock', 'squawk and scream […]', and 'communicate with their […].' All of the line is carried.",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its squawks and screams are noted as very loud for a rather small bird: over 120 decibels have been recorded.",
+   "key_sha256": "dac877f19160b1fe75500fbfe1f1fcd8c4138d3f20e9eec91844bf86e4c317bf",
+   "note": "The grounds say 'noted for its […].' The line matches.",
+   "rests_on": [
+    "wp:Aviculture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A flock is fairly quiet while it eats. On the wing it is known to be loud and very vocal.",
+   "key_sha256": "802085b8c7a0c20de7ef88e9d562a113498a054b4308571b8ba4b35aadd84337",
+   "note": "The grounds say 'relatively quiet while […].' The line keeps 'known to be'.",
+   "rests_on": [
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It flies fast and straight, and can cover many miles in one day.",
+   "key_sha256": "363abcb28a52e257476c824d5e79fc21e6778eb56e1580bd06a34ef320a763fb",
+   "note": "The grounds say 'can travel many […] 'fast, direct flyers.' The line keeps 'can'.",
+   "rests_on": [
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All through the hours of daylight, the birds of a flock rest, preen, bathe and feed each other.",
+   "key_sha256": "f4aafc77fa5f69e0e228e84bce02f81be0380387e88bf3f76d490d2419ac292f",
+   "note": "The line matches \"Birds within a […].\"",
+   "rests_on": [
+    "wp:Behavior/p1/s6"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It climbs about in trees with its beak as an extra hold, and can use its feet like hands to hold things, look them over or eat them.",
+   "key_sha256": "3afc503683d7e4ba775b3b4b3bac63a88aeaee4a4eb9157549f824748dcfc69d",
+   "note": "\"Move through the […]\" carries \"climbs about … with its beak as an extra hold\". \"Use their feet […]\" carries the rest.",
+   "rests_on": [
+    "wp:Behavior/p1/s7",
+    "wp:Behavior/p1/s8"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Guyana, Suriname and French Guiana are each filled whole, though the sentence names only the south of Guyana and of French Guiana, and the extreme south of Suriname. Roraima is the one state of Brazil that is filled.",
+   "key_sha256": "29e7a2449f3794789e3b070dd85fe10c0f54ef7d513df9b8fdc0e6624d91d505",
+   "note": "The legend fills Guyana, Suriname and French Guiana whole, while the sentence says \"southern Guyana, extreme […]\". Roraima is the only Brazilian area filled.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is a rather small region in the north-east of South America: Roraima, a state in the north of Brazil, the south of Guyana, the far south of Suriname and the south of French Guiana.",
+   "key_sha256": "380cb6c11bd0ecaad5d6908060e9f1db0eb5b0abc70f5ccaf04cbd93e147cb2e",
+   "note": "The line keeps \"relatively small region […]\" and each of the four places, with its \"southern\" or \"extreme southern\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Whether it lives in Venezuela is unclear, though recent sightings are reported from that country’s south-east, close to Santa Elena de Uairén.",
+   "key_sha256": "e8e8027db6def5e1c5f3c1df2e5a0d00ad71ae38904c21364778a7963ab6140e",
+   "note": "\"Their status in […]\" is kept, hedge included.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Brazil, the birds that live beside the river Amazon are known today to be sulphur-breasted parakeets, not this species.",
+   "key_sha256": "eef6975cbe61399036ad2ee34d45a13ba365ea440570de464839b0e713a7d69b",
+   "note": "\"Populations found along […]\" carries the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the coast of French Guiana it turns up as a vagrant.",
+   "key_sha256": "ba14549881ff40ba7e860f843566c6d3ceea57617ff001b944313e288fe96e5e",
+   "note": "The line matches \"They also occur […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "wild",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Left in the wild, estimate of 2021: under 2,500 birds",
+   "key_sha256": "0d28d14c2a2f512b0623e4b622e1a5a2ec66d4ba2b31a792f30336ba4802c084",
+   "note": "\"Estimated to be […]\" gives the number, the hedge and the year.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "sing",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sent to Singapore alone as pets, 2005–2006 (an estimate): over 20,000 birds",
+   "key_sha256": "4c83adb01b3174edf32ee34481bd7b71e14bd9ac6b85ee5159aaf204befbb722",
+   "note": "\"It is estimated […]\" gives the estimate, \"alone\", the span and the figure.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers have fallen fast, because far too many birds were caught for the pet trade. Loss of habitat threatens it too, and so does trapping for its feathers.",
+   "key_sha256": "9f9b7e7fc2e290756b039ce64cb630598e364ee05ab14d06c3580974a2209af4",
+   "note": "\"Declined rapidly due […]\" carries the first sentence. \"Threatened by loss […]\" carries the second.",
+   "rests_on": [
+    "wp:Status/p1/s1",
+    "wp:lead/p1/s7"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Poaching of wild birds remains a serious threat, although the species is now bred regularly in captivity.",
+   "key_sha256": "93491420df6847a1d8d8ecbcd9037bdd3376cb37156f838e4b5e89241e65f033",
+   "note": "The grounds say \"regularly bred in […]\"; the line only reorders this.",
+   "rests_on": [
+    "wp:Status/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Across its range in Roraima it has declined by 50 to 79% in the last two decades. The small population left in Guyana shows signs of recovery, thanks to intense conservation work.",
+   "key_sha256": "4e5de9869eaac1efe9d1f4785f571e363a68b05641f5246f5f5c629df075ab88",
+   "note": "The grounds say \"declined between 50 […]\" and the \"small remaining population […]\". The figures, span and cause all match.",
+   "rests_on": [
+    "wp:Status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "More of these birds now live with people, in their homes, than fly free in the wild.",
+   "key_sha256": "a686c73dc905926b85f31cc8edd8dc6293374af11c88d141e49e6c30d6b48d1e",
+   "note": "The grounds say \"more sun conures […]\"; the line says the same.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Near Karasabai, flocks have often been watched feeding on monkey brush plants. Their bright colours hide them there, among flowers of yellow and red.",
+   "key_sha256": "d8c627d26b043f7e85e98fa7ab42598aa89d1a0cbed80b80a6a74880bf37386f",
+   "note": "\"Commonly been observed\" is kept as \"often been watched\". \"Plumage serving as […]\" is kept as the colours hiding them there, among the flowers.",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It and its close kin in Aratinga are the nearest living relatives of the Carolina parakeet, a bird that has died out. Its DNA has been read to help study the lost bird’s genome.",
+   "key_sha256": "92553104d7a11e082198a7ab1af8a0b75dc103c1f364c972a425698201c7548c",
+   "note": "The grounds say \"its congeners in […]\". They also say \"sun conure DNA […]\". The line adds nothing.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p3/s2"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has two common names in wide use. “Sun conure” is the name in aviculture and at the World Parrot Trust. “Sun parakeet” is what the American Ornithologists’ Union says; so, widely, do official bird lists, field guides and birders.",
+   "key_sha256": "9ad684616c02695d22564a3d066443327a23f03b9afa7280698aa056c30c042a",
+   "note": "The grounds say \"sun conure\" is \"used in aviculture […] \"sun parakeet\" is \"used by the […]\". Leaving out Arndt and Forshaw is an allowed omission.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus described it in 1758, in the 10th edition of his Systema Naturae. He placed it in the genus Psittacus; today it stands in Aratinga.",
+   "key_sha256": "4b93fd19f9f9c8d46ef66900ea05cb4150558b43ce8483bb70852f16025500ec",
+   "note": "The grounds say \"described by Carl […]\". They also say \"placed this species […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three more species from Brazil have all been counted as subspecies of this bird: the golden-capped, the sulphur-breasted and the jandaya parakeet. Most recent authorities keep them as species of their own.",
+   "key_sha256": "09156f53770823bf4ccbc665235bd83e5e62f0db785da99d91844534edce4491",
+   "note": "The grounds name \"three additional species […]\". They add \"These have all […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Sun conure”, the revision of 22 November 2026: no sentence, list, caption or box gives one. Wikidata, item Q225039, as it stood on 27 November 2026: no wingspan.",
+   "key_sha256": "90f09a2682975a9b1b3519c709c4c21a53002bc479885f43903c63c3fb257b06",
+   "note": "No sentence, caption, list or box row of the article gives a wingspan; the Description gives only weight (110 g) and length (30 cm). Wikidata has no P2050 statement."
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article gives both spans.",
+   "key_sha256": "e87245c2b47ab5df8fbc56fbb412b21b8b6fa3e882c9c5c75ce9165e82f35c56",
+   "note": "The article gives both spans: [Reproduction/p1/s17] \"a lifespan ranging […]\" and [Aviculture/p1/s13] \"In captivity, their […]\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s17",
+    "wp:Aviculture/p1/s13"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cherry stands for “fruits”, a beetle for “insects”.",
+   "key_sha256": "c7d4ab658e6659af42c58ac44636c2781699d1005e1cb952b94aa56b690afce8",
+   "note": "Both pictures are marked stand-ins: the cherry under “fruits” and the flying beetle under “insects”. The line says no more than that.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s, the one the first line below rests on. The coast of French Guiana is filled with the rest of that land, though the bird is only a vagrant there. Venezuela is left plain: it is unclear whether the bird lives there.",
+   "key_sha256": "99619cbb4485eaf710302df6217de1659d811a2f7fc66ff88f4d5f0a371c8c2b",
+   "note": "The map lists Roraima, Guyana, Suriname and French Guiana under Lives, all from the one sentence “Sun conures live in … southern French Guiana”. Coastal French Guiana is filled with the whole land though the grounds say only “They also occur […]”. Venezuela is left plain because “Their status in […]”.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both numbers are estimates.",
+   "key_sha256": "f840d84df0b11de9d1caf2714dc318d447ed97f189450662b6c413d7d6a26094",
+   "note": "The grounds hedge both figures: “is estimated to […]” and “It is estimated […]”.",
+   "rests_on": [
+    "wp:Status/p1/s3",
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Roraima” is filled and listed under “Lives”, for these words of Wikipedia’s: “Roraima”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3db52477d93bf591c9a45a5c4b66d90ecc48e03d38a00a7271a36f24bb5b0343",
+   "note": "“Sun conures live in … the north Brazilian […]” names Roraima as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Guyana” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern Guyana”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "d4d9c32c2ee2c519ba7c9c4a3a59154ab5d3f52e1eb436ebe46ef9c60a98c5b2",
+   "note": "“Sun conures live in … southern Guyana” says the bird lives there. The sentence means only the south of Guyana, and the page's rule fills the whole land from a part.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Suriname” is filled and listed under “Lives”, for these words of Wikipedia’s: “extreme southern Suriname”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "4e17a056ccbba268e9d3098069de15396d2533a96516b58ae065b5b4bb01bed3",
+   "note": "“Sun conures live in … extreme southern Suriname” says the bird lives there. The sentence means only the far south, and the rule fills the whole land from a part.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “French Guiana” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern French Guiana”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "6c0fb48fdd233f8cf9a968eb7ea41b195fe6488f195b614035e6feabb794ba2d",
+   "note": "“Sun conures live in … southern French Guiana” says the bird lives there. The sentence means only the south, and the rule fills the whole land from a part.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "dd1cd2ed4ec6de8c624fb2a810d78db5ff7d7286780bdf0f2cb3fa434fb67ff3",
+   "note": "“now listed as […]” gives the same status as Wikidata and no year.",
+   "rests_on": [
+    "wp:lead/p1/s8"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "1b419e350a088b615f91e0a3905e1702a72c1ac1fd2e0cb9ae54d48441aa1747",
+   "note": "“currently classified as […]” gives the same status as Wikidata and no newer year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The sunny parrot",
+   "key_sha256": "a23d9b805693b85405628f94b562f002544c23b94d17172f3816272a4c14d431",
+   "note": "The grounds give “a medium-sized […]” and solstitialis meaning “'sunny'” for its golden plumage. The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Taxonomy/p1/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size, look and lifespan",
+   "key_sha256": "3a2455cd23b4989e410b8792332e0e387c8196547d9c94f297a9d41a388d6a12",
+   "note": "The part holds size (around 30 cm, around 110 g), look (male and female similar; legs and eye ring grey) and lifespan (25 to 30 years; 15 to 30 in captivity). The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s9",
+    "wp:Reproduction/p1/s17",
+    "wp:Aviculture/p1/s13"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints 'nest: cavity', and the line only introduces that value.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "d5ed32e3af2b56cf9d68c3bf9e04672f80ce8edd518e9a996c7edea2fe255794",
+   "note": "The part holds social and flocking habits, loud squawks and screams, flight, daily activities and climbing, which fits 'Behaviour and voice'. The figure '15–30 birds' under it drops the source's 'typically', but the title itself claims nothing more.",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s2",
+    "wp:Aviculture/p1/s1",
+    "wp:Behavior/p1/s3",
+    "wp:Behavior/p1/s4",
+    "wp:Behavior/p1/s6",
+    "wp:Behavior/p1/s7",
+    "wp:Behavior/p1/s8"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Going by recent sightings, it crosses more open savannah only on its way from one patch of forest to the next.",
+   "key_sha256": "ecc76d94680d60af474c35a8ba601e998acd3eadecffa2c5e631f31150a7b692",
+   "note": "The grounds say \"recent sightings suggest they ... cross more open […]\". \"Going by recent sightings\" keeps the claim tied to those sightings, and the \"only\" is the source's own.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Aratinga solstitialis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size, look and lifespan",
+   "key_sha256": "41b49f436873d2320d6114f68be6152cf374d195c8fd14a6fe2198ef54c0596b",
+   "note": "Size (\"around 30 cm\", \"around 110 g\"), look (male and female \"similar in appearance\", grey legs and eye ring) and lifespan (\"lifespans range from […]\") all stand under the title. The lifespan is said only \"In captivity\", but the title names a topic and claims no more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s9",
+    "wp:Aviculture/p1/s13"
+   ]
+  }
+ ]
+}

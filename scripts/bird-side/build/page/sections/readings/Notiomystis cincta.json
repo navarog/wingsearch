@@ -1,0 +1,1054 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People believe the Stitchbird owes its common name to the call it gives most: a “tzit tzit” sound.",
+   "key_sha256": "76fb33a146cc3f7b5b36e4d80ab388472dd1dd5b8a3e55be0918278be7845f10",
+   "note": "'Their most common […]' keeps the hedge as 'People believe'.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book likens one of its sounds to two quartz stones struck together: a sharp click.",
+   "key_sha256": "7a02e2243fa389531d735453f2109b7314a5f9d39cd7701d6effc9cf6f90fe6d",
+   "note": "Buller's 1873 book: 'At other times he produces a sharp clicking sound like the striking of two quartz stones together'. The book and year match, and 'one of its sounds' fits 'at other times'.",
+   "rests_on": [
+    "name3"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is very active and calls often.",
+   "key_sha256": "d062a146b4e4e35d5c494f4282397bd1d069b5f7fa013c3665d77825df668ded",
+   "note": "'Stitchbirds are very […].'",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male has a velvety, dark cap and a black head. His body is grey, and a yellow band runs across his chest between the two. His short white ear-tufts can be lifted a little way off the head.",
+   "key_sha256": "7ceba585d9e1088590bc3af47928d0bd5b1015c2ac2b3456207c5e9722e7eb4e",
+   "note": "'Males have a […]' and 'A yellow band […]'. The black head is the male's, since females lack it.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females and young birds are duller: they lack the black head and the yellow band on the chest.",
+   "key_sha256": "4df766e44944e81e3a127e0714573f7041e42f656e7f33b453f21639e00a4a8e",
+   "note": "'Females and juveniles […].'",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has a fairly thin bill with a slight curve. Its long tongue has a brush at the tip, for gathering nectar.",
+   "key_sha256": "2f3fb8b9ad6cb94212390eb02ebad55179837f2b95cc032d46bc8c38cf7acdc2",
+   "note": "'The bill is […].'",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book found it in deep wooded gullies, and seldom on the summits of the ranges.",
+   "key_sha256": "f63d6558186f3ec2ba9aa63c534587ebcb629f3a5e573f5f2fd872f8f5dde922",
+   "note": "Buller 1873: 'It affects deep wooded gullies, and is seldom found on the summits of the ranges.' The book and year match, and 'seldom' is kept.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It seldom comes down to the ground, and it rarely goes to the flowers of the large canopy trees that tūī and bellbirds favour.",
+   "key_sha256": "d9f38b85c4fb92af76933cf151cbe3e61cf8436cc4e7b254abed4c90f23350eb",
+   "note": "'rarely lands on […]'. Both hedges are kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That may simply be because those two are larger and more aggressive birds, and compete with it.",
+   "key_sha256": "afca82e37e718ea7f2beabe049301a7fac650c6872c8bb181f2c0783f728b9f7",
+   "note": "'this may simply […]'. The 'may' is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nectar is its main food. Small insects add to its diet.",
+   "key_sha256": "646a98cb12226a4ff08f6e304090269902ed310d9c1a9727477e897cd8597876",
+   "note": "'Their main food […]' and 'also supplements its […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p3/s1"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book lists insects, the honey of various bush-flowers and the smaller kinds of berries.",
+   "key_sha256": "336ca6783138028d00c96267fa2c4d51b86ba63cd4b974baeca538e5f6b1e2e9",
+   "note": "Buller 1873, p. 99: 'Its food consists of insects, the honey of various bush-flowers, and the smaller kinds of berries.' The year and the kind of source match.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its diet takes in more than twenty kinds of native flowers, thirty kinds of fruit, and many kinds of introduced plants as well.",
+   "key_sha256": "b77b995938bcf4de7f7a01dad01f0627573cc6c7f8f18c9594cf3a5ce72fd9da",
+   "note": "'covers over twenty […]'. The line keeps 'over' on the flowers and the plain 'thirty' on the fruit.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Rātā, pūriri, haekaro, toropapa and matata are important natural sources of nectar. Among the fruits it prefers are tree fuchsia, raukawa, pate, five finger and Coprosma species.",
+   "key_sha256": "039ac65799937222cc41fbc32649e86e1613782367c278996b64850688829321",
+   "note": "'Important natural nectar […]' and 'Preferred fruits include […]'. The line has the same items in another order, and 'among' keeps 'include'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s2",
+    "wp:Behaviour_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It makes its nest in a hole, high in an old tree.",
+   "key_sha256": "3c87dfe23bb1896bb6d719c382503dbdd5151f4187e3da7ebabe5bded89c166e",
+   "note": "'nests in cavities […]'. 'A hole, high in an old tree' is the same claim stated of a single nest.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book describes one nest that had been assigned to this bird, correctly as its writer believed. It was found in the bush above the Kai-warawara stream, near Wellington, and kept in the Colonial Museum.",
+   "key_sha256": "34820ff3b73ddf4bd3c30051f708dfe7689b2cd288ad0ab82a820c92d2fa0388",
+   "note": "'A nest assigned to it, and I believe correctly, was discovered ... in the bush above the Kai-warawara stream, in the vicinity of Wellington, and is still preserved in the Colonial Museum' (Buller 1873). Leaving out 'about three years ago' is not a fault.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "nest2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It was a shallow structure with thin walls, built of sprays with fibres and dry rootlets of tree-fern laid above; the hollow was of fine grass, lined with cow-hair. Across the top it measured 4·75 inches.",
+   "key_sha256": "d4620ebc43973c9b3ce4b77cb8947b02b3b79c49aae8bc0c6f445b54bf4cbb90",
+   "note": "'a shallow structure, with thin walls, and measures 4·75 inches across the top ... built of sprays, above which are laid fibres and dry rootlets of tree-fern; and the cavity is formed of fine grass, lined with cow-hair'. The figure and unit match.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That nest, the one assigned to the bird, held a single egg: narrow, yellowish-white, thickly spotted and clouded with pale rufous.",
+   "key_sha256": "a7b48884272c1be9c87aa48d56e6937de3988b687dd11039e2b84b90348e28d7",
+   "note": "'This nest contained a single egg, of a narrow ovoid form ... of a yellowish-white colour, thickly spotted and clouded with pale rufous'. The nest is the one 'assigned to it'.",
+   "rests_on": [
+    "nest3",
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "notes",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Notes in the male’s whistle: 3 notes",
+   "key_sha256": "39e50b768a2f1c32589edf06e9ccb44aac9cef19c0c1b6ad0382dbae8e5f8a5f",
+   "note": "'Males give a […]'. The figure is said of the male's whistle, as the name says.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its alarm call is a nasal “pek”, much like a bellbird’s. It has a high-pitched whistle too.",
+   "key_sha256": "d27f5d07004eacbc6de0f822bd960c0db97dd2638a67017e315dee3e56a9baa6",
+   "note": "'a high-pitched […]'. 'Much like' only slightly strengthens 'like'.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book: when excited or alarmed, the male lifts his tail upright and spreads his ear-tufts. The female habitually carries her tail perfectly erect.",
+   "key_sha256": "774e765b0c0eae3dc0caabcd3ed8e2ec4c69d68596c8831a42e9839154601c33",
+   "note": "Buller 1873, p. 99: 'The male bird erects the tail and spreads the ear-tufts when excited or alarmed; but the female habitually carries the tail perfectly erect.'",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Research suggests that it has to compete with the tūī and the New Zealand bellbird, and that it feeds from poorer food sources when those birds are around.",
+   "key_sha256": "6a97d082f40a5758567819161e22a81b9c8ce35b2c1619f23cef0d397ae05633",
+   "note": "Matches \"Research has suggested […]\" in plainer words, with the hedge kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The North Island is filled whole. The 1873 book calls the bird comparatively common in its southern parts and extremely rare beyond the ranges between Waikato Heads and Raglan; north of Auckland it knew it only on the Barrier Islands. The South Island, where the writer had never heard of the bird, is not filled.",
+   "key_sha256": "41cc218334f5263c966621922728dfdbf7899d743119e4c2478a2309dd7e3b93",
+   "note": "The map grounds show \"Lives: North Island\" drawn whole, and the book means only its southern parts, which is no fault under the rule. The rest follows the book's words: \"comparatively common in the southern parts\", \"beyond which it is extremely rare\", \"never found ... north of Auckland, with the exception of ... the Barrier Islands\" and \"never heard of its occurrence anywhere in the South Island\".",
+   "rests_on": [
+    "habitat1",
+    "range2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives only in New Zealand: on the North Island and on islands close off its coast.",
+   "key_sha256": "ee9818fe87e6b4bb2b50412349fe03bed4dbfa074bf4aa449ec4525ff2ef423a",
+   "note": "\"endemic to the […]\" carries \"lives only in New Zealand: on the North Island and on islands close off its coast\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wd:P183"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book calls it comparatively common in the southern parts of the North Island, and extremely rare beyond the wooded ranges between Waikato Heads and Raglan.",
+   "key_sha256": "5acbfdf63ca517086d0bf4fe6a3c46833c53750fa36a7cb718553a35d0e0fc46",
+   "note": "The book (Buller, 1873) says \"comparatively common in the southern parts of the North Island\" and \"the wooded ranges between Waikato Heads and Raglan, beyond which it is extremely rare\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "North of Auckland the book knew it only from the Barrier Islands, and its writer had never heard of it in the South Island.",
+   "key_sha256": "7a6eb544d48b5eb7a90290375fc35b46f3468fa374ff57aa66b4b5caa14d1360",
+   "note": "The book says \"never found in the country north of Auckland, with the exception of one locality, the Barrier Islands\" and \"I have never heard of its occurrence anywhere in the South Island\".",
+   "rests_on": [
+    "range2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is rare. It died out everywhere but on Little Barrier Island; people have brought it back to four places on the mainland of the North Island and to two more island sanctuaries.",
+   "key_sha256": "70ea99d8cee4860fbd936029e19d1b5a382af7805a780d55f17c3e20fedf4d9a",
+   "note": "Matches \"It is rare […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Populations moved by people live on Kapiti Island and Tiritiri Matangi Island, and at Zealandia, Bushy Park, Maungatautari and Lake Rotokare.",
+   "key_sha256": "4d4d37ed7588b3cb07b6d8bd08f8eba1c36ab209936de9da4298978f09290dd6",
+   "note": "The six places match \"translocated populations on […]\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "pop-all",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds in the wild, as now estimated: 2,500–3,400 birds",
+   "key_sha256": "d32da40d00b6cb6518ca409ba4ddd31fce00761927105224e6225c86c4158017",
+   "note": "Matches \"Current population estimations […]\", with the hedge and the span kept.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "pop-hauturu",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Adult birds on Little Barrier Island, by estimates: 600–6,000 birds",
+   "key_sha256": "ec9406e5023aa575fcbe2686a51583ec2cbdc5abf099621e8aec48263c2f83cd",
+   "note": "Matches \"estimates for the […]\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "pop-tiri",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds on Tiritiri Matangi: about 150 birds",
+   "key_sha256": "aea034efac740436c35add179e5691579ef73b41a6d7dd7f3486deaf0bca6bae",
+   "note": "Matches \"now stable at […]\" for the Tiritiri Matangi population, with the hedge kept as \"about\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p3/s1"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Early in the European settlement of New Zealand it was fairly common. Afterwards it began to decline, fairly quickly: by 1885 it had died out on the mainland and on many of the islands offshore.",
+   "key_sha256": "9e234855d1932e7ca8353d39423ddfc59fee1fe486ee6c124dd6e462d6d2318f",
+   "note": "Matches \"relatively common early […]\" and \"extinct on the […]\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nobody knows exactly why. The thought is that species brought in from elsewhere, black rats above all, and bird diseases brought in too, put pressure on it.",
+   "key_sha256": "c9928bf6c05c6c96c595d7a1e1b3b8d3cf48d69c52adf76033c58b8661ca04c3",
+   "note": "Matches \"The exact cause […]\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From the 1980s on, numbers of birds were moved from Hauturu, which is Little Barrier Island, to sanctuaries on other islands, to found separate populations. The population of Little Barrier Island is the only one that keeps going with no help from people.",
+   "key_sha256": "123f2b219cf2e7e8a7cac04d2e0da9901544a71839b03be3154661c00cb9c0cc",
+   "note": "Matches \"Starting in the […]\", \"Hauturu (Little Barrier Island)\" and \"Only the Little […]\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s5",
+    "wp:Status_and_conservation/p2/s1",
+    "wp:Status_and_conservation/p3/s3"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The populations founded at the new sites are less varied in their genes, and inbreeding has followed. On Tiritiri Matangi about 30 in every 100 eggs do not hatch because of inbreeding.",
+   "key_sha256": "aaea0e3038e83bf682d55a0f05cf1a6fdce2bcd691ac085dc6088176d845a9c4",
+   "note": "Matches \"reduced genetic diversity […]\" and, for Tiritiri Matangi, \"around 30% of […]\" \"due to inbreeding\"; \"about\" keeps the source's \"around\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s4",
+    "wp:Status_and_conservation/p3/s1",
+    "wp:Status_and_conservation/p3/s2"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other kind of bird mates face to face.",
+   "key_sha256": "5dde8a023a795eacf169a8a10941326804018c77f1cbf3dc0a7c8ea5ce57a5b2",
+   "note": "Matches \"They are the […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three chicks hatched in October 2005 at Zealandia, a sanctuary for wildlife in Wellington, where 60 Stitchbirds had been set free that year.",
+   "key_sha256": "8953bfcfaf545c8dab4462901649dc4841354c1c2f148793cdd06b139d037963",
+   "note": "Matches \"In 2005, 60 […]\".",
+   "rests_on": [
+    "wp:Reintroduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Before that, the mainland had gone more than 120 years without a newly hatched Stitchbird chick.",
+   "key_sha256": "672d0e9587975f8719b50fe5b354e525fec80bdc510b7a427f21a330cf586f25",
+   "note": "Matches \"the first time […]\".",
+   "rests_on": [
+    "wp:Reintroduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book says male and female look so unlike that many of the native people took them for two species and gave them different names.",
+   "key_sha256": "32d13e04d8cb9623b255f4613f6ca6a318040f69b5bc965e11e207cbe459e446",
+   "note": "Buller's A History of the Birds of New Zealand, 1873, is a book of that year. It says \"The sexes vary so much in appearance that many of the natives regard them as distinct species, and call them by different names\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia lists Māori names for the male alone, such as hihi-paka, and for the female alone, such as mata-kiore.",
+   "key_sha256": "c0026119756d2a9d84c3fe29cf476eb355866c2267816d67e60b5e18a900b41d",
+   "note": "The list has \"hihi-paka (male only)\" and \"mata-kiore (female only)\".",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its other name, hihi, is Māori. Māori has a number of further names for it, among them kotihe, tihe, ihi, tihi and tiora.",
+   "key_sha256": "bf5adcc0505fc98836e56504b4f2987827a269816a9ce2661ca3c9aee6014b97",
+   "note": "Matches \"The stitchbird or hihi\" and \"In addition to hihi ... also known by […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book lists as native names Ihi, Hihi, Tihe, Kotihe and Kotihewera.",
+   "key_sha256": "4cd61a644610759977a97add30e017efd3240b6f85178223145886621b6ca63b",
+   "note": "The book gives \"Native names. Ihi, Hihi, Tihe, Kotihe, and Kotihewera\" (Buller, 1873, p. 98), which matches the line's names and year.",
+   "rests_on": [
+    "name4"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It was first described as one of the honeyeaters, a family mainly of Australia and New Guinea. A study of its genes shows that the honeyeaters are no close relatives of it, and in 2007 a new family, the Notiomystidae, was set up for it alone.",
+   "key_sha256": "37f618e344e50199e77e6ea659f38b73721bfd361004c95c86fe56f97c2a9d6b",
+   "note": "The grounds say \"primarily Australian and […]\" and \"not closely related […]\". They also say \"In 2007 a […]\" and \"the only member […]\", so \"for it alone\" is carried.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s3",
+    "wp:Taxonomy_and_systematics/p1/s4",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nearest living relatives belong to the Callaeidae, a group found only in New Zealand.",
+   "key_sha256": "7e9836cd7478c95f854376ecc2824422e03506cc41228e4ed3c6ad4d09a40798",
+   "note": "\"its closest living […]\" carries both \"nearest living relatives\" and \"found only in New Zealand\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book heads its account “Pogonornis cincta. (Stitch-bird.)”",
+   "key_sha256": "f180dc4f78d9696ff4e18bc07cb59d266792457b7cb7e0234ce824784fb1dd09",
+   "note": "The book prints \"POGONORNIS CINCTA. (STITCH-BIRD.)\" (Buller, 1873, p. 98). The line changes only the capitals.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight of the grown bird. Read for it: Wikipedia, “Stitchbird”, the revision of 25 November 2026: no sentence, list, table or caption gives a weight. Buller, 1873, pp. 98–100: none. Wikidata, item Q939459, as it stood on 1 December 2026, gives one mass: 3.1 gram, marked “birth weight”. This page does not show that figure.",
+   "key_sha256": "76a6abdeda4a32d9bb3ffdd672e682f511d9cf7aed74c730e846579e8f7e6d32",
+   "note": "No sentence, list, caption or box row of the article gives a weight, and no book passage does. Wikidata's only mass is \"3.1 gram\", marked \"birth weight\", as the line says."
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both are measures of an 1873 book, turned from inches into centimetres.",
+   "key_sha256": "bcc4748afb949345bef81feb9ea8ddded992c139817df88fd31417e990f73976",
+   "note": "\"Total length 8 inches\" is 20.3 cm. \"extent of wings 12·5\" inches is 31.75 cm, rounded to 31.8 cm, and \"extent of wings\" is the wingspan.",
+   "rests_on": [
+    "number1",
+    "number2"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are an 1873 book’s.",
+   "key_sha256": "9bcff5ea6f01c2c9b82bb5586f2d2ddd1f34c13540928aea0dbbbab73bf864e4",
+   "note": "The picture is described as \"a scarab beetle\", standing in for \"insects\". Both \"insects\" and \"berries\" stand in \"Its food consists of insects, … the smaller kinds of berries\" (1873).",
+   "rests_on": [
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as far north as the wooded ranges between Waikato Heads and Raglan”, and the map does not draw it: a limit (“as far north as”), set at ranges between two places; no area is filled for a limit.",
+   "key_sha256": "4bc67785299cb9dc85d6243b1afc0566ab73215a477c37bb9d7f0d1ea0ab9933",
+   "note": "The book says \"may be met with as far north as the wooded ranges between Waikato Heads and Raglan\". That is a limit set at ranges between two places, as the note says.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “never found in the country north of Auckland, with the exception of one locality, the Barrier Islands”, and the map does not draw it: a country told by a direction, where the book says the bird is never found; it is not taken out of the North Island, which is filled whole, and no area of the map’s set has the name of the islands.",
+   "key_sha256": "2390b3b0815a0dfc0b3c26ee48eca9cfdcdcead1a1c256c62284a8b152242d4a",
+   "note": "The book says \"never found in the country north of Auckland, with the exception of one locality, the Barrier Islands\", which the note reports correctly. But the note's claim that the North Island \"is filled whole\" rests on nothing in the grounds given.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “never heard of its occurrence anywhere in the South Island”, and the map does not draw it: the writer had never heard of the bird there, so the island is left plain.",
+   "key_sha256": "6ed30498c341d47dd0a34953cb95e1f463cb3e62a8232a054f82837faefffbeb",
+   "note": "The book says \"I have never heard of its occurrence anywhere in the South Island\", which matches \"the writer had never heard of the bird there\".",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “in the vicinity of Wellington”, and the map does not draw it: one nest, only assigned to the bird, was found near there; the place gets no fill of its own inside the North Island, which is filled whole.",
+   "key_sha256": "ecfdb67ca33151d0bdb4c6fcfaa608faf0a8a9b68978279c4b97790437fa0500",
+   "note": "The book says \"A nest assigned to it, and I believe correctly\". The line's \"only assigned\" casts doubt where Buller does not, so it weakens his confidence. The rest (not drawn, North Island filled whole) matches the map's description.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1873 and shows the whole North Island as “Lives”. It does not show what the last line below tells: the bird died out everywhere but on Little Barrier Island and was brought back to a few places.",
+   "key_sha256": "53b2fdc94ca0aa4549236e0d7aebc7d253687fae1cb3aa0c76bbb330964cf3ed",
+   "note": "The map is from Buller 1873 with \"Lives: North Island\". The article says \"extirpated everywhere except […]\", which \"a few places\" summarises plainly.",
+   "rests_on": [
+    "habitat1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The article gives both of the first two figures, and it also says that nobody knows the population of the whole world.",
+   "key_sha256": "6d04a875feb3c70e42e411c1bbcc9646897294015805ba64db946027924c361e",
+   "note": "The article gives \"2,500–3,400\" and \"range from 600 […]\". It also says \"The world population […]\".",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Status_and_conservation/p2/s1",
+    "wp:Status_and_conservation/p3/s1"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North Island” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “comparatively common in the southern parts of the North Island”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "cdffe3efb3c8ea6c467630672005913d0dc6d7b8cdec708347596430f800cd05",
+   "note": "The book says the bird is \"comparatively common in the southern parts of the North Island\", which names the area and says the bird is found there. It means only the southern part, which is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "6c7ffdb179b35be7a651aa6ab77c3105ceba758dc2d4225a0255c8301478ebf3",
+   "note": "The sentence \"It is rare […]...\" states no Red List status or year.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "80315a5975f6f9cb4d1b93d16eb84f9653bb5c3a224f77a27d9759e84a6eba82",
+   "note": "\"classified as Vulnerable […]\" is the same status as Wikidata's, and the sentence gives no year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p3/s4"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The “stitch” call",
+   "key_sha256": "3c41073c035e457f5c060bf20af3bbb672208b45c0fc92afd9e8ab89df4e49a4",
+   "note": "The article says the \"tzit tzit\" call \"is believed to […]\". Buller says the sound \"has a fanciful […]'\".",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "name3",
+    "name3",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long",
+   "key_sha256": "8f612515ac3f0e1e33c98f2dda333017838c8850b56d341b827fe9939ce3ac98",
+   "note": "\"Total length 8 inches\" is a length, and 20.3 cm is the right conversion.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book’s measure.",
+   "key_sha256": "7199667468e3231dfacee8eaebab0d796ac08e0f2d934805802db7f7d80d3066",
+   "note": "The figure is from Buller, A History of the Birds of New Zealand, 1873, p. 98: \"Total length 8 inches\".",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book, for a female:",
+   "key_sha256": "7b99e6cc88fc093fb2e8ad4a9f0d71f5adb18f45899f85d97c85da1242b9b16e",
+   "note": "The same book, p. 98, says \"Female. … Total length 7·25 inches\".",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "2c1ca5738451f9456ba5f086f7521b8c09745abfccabf098da7cbebb093ac1b5",
+   "note": "Buller gives \"extent of wings 12·5\" inches, which is the wingspan and is about 31.8 cm, so \"Wings spread\" fits.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book’s measure.",
+   "key_sha256": "e959c7f192edf2660c7ea62835d934c1d22e6838c2d4243d29e6f926dc36dda7",
+   "note": "The source is Buller's A History of the Birds of New Zealand, 1873, p. 98, a book of 1873 giving this measure.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "5d78b49dea10c9f2464f1c0e3827981e1061a5a1bb276e8d51f05404ca4bdd04",
+   "note": "\"Total length 8 inches\" is about 20.3 cm and is a length of the bird. The grounds do not mark this figure as the male's.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "fe458ce6c081d254ea37722c833d07faf50fdb90586931507050c5ea039c6352",
+   "note": "\"extent of wings 12·5\" inches is the spread of the wings, about 31.8 cm.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "9e9bc08101c8d401894d1bda2d9ad33f5748d6b53b9b2bbcdd5c2f4522b04098",
+   "note": "Everything under the title is the bird's size (total lengths, wing extent) or its look (cap, ear-tufts, yellow band, duller females, bill and tongue).",
+   "rests_on": [
+    "number1",
+    "size2",
+    "number2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "a13b6fa3aeeafede611025582c4da72ef0d0683b6ad1bb20744b807117329d54",
+   "note": "Wikidata gives \"litter size: 4\", and for a bird the litter size is its clutch of eggs.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "1a2bd9ea1052ee361a315f661f4fdfc932004ff46e1b1569946d7c8a06b5b75e",
+   "note": "The figure comes from Wikidata's item Q939459, \"litter size: 4\".",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "label-12",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "label-13",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1873 book:",
+   "key_sha256": "419c4c1ca272f647454b2194c5d55102889807dee8896f264246acc367892ae5",
+   "note": "The quotation is from Buller's A History of the Birds of New Zealand, 1873, p. 99.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "label-14",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "de15d5bb08c98d2e52423f800e91d2ad9ca240c80fab9209cf145c3941efe702",
+   "note": "Under the title stand the calls and whistles (voice), and the tail and ear-tuft display and feeding with competitors present (behaviour).",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "voice1",
+    "wp:Description/p2/s3",
+    "habits3",
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “never found in the country north of Auckland, with the exception of one locality, the Barrier Islands”, and the map does not draw it: a country told by a direction, where the book says the bird is never found; no area of the map’s set has the name of the islands it excepts.",
+   "key_sha256": "2ffd78eee05db28f2da0dfcd895fb32d212f992966297e0bf15c02f31545a4f1",
+   "note": "The book does say \"never found in the country north of Auckland, with the exception of one locality, the Barrier Islands\", so a direction-told country where the bird is not found is right. But the grounds do not give the map's set of names, so the claim that no area of it is named for the Barrier Islands cannot be checked.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “in the vicinity of Wellington”, and the map does not draw it: one nest assigned to the bird, correctly as the writer believes, was found near there; the place of a single nest gets no fill of its own.",
+   "key_sha256": "2d31274499568e64bd9f3c047d84ab2b39111835d905b4dcf5dd85998166df1f",
+   "note": "The book says \"A nest assigned to it, and I believe correctly, was discovered ... in the vicinity of Wellington\". The line keeps the single nest and the writer's belief, and leaving out \"about three years ago\" is no fault.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "The North Island is filled whole. The 1873 book calls the bird comparatively common in its southern parts and extremely rare beyond the ranges between Waikato Heads and Raglan; north of Auckland it knew it only on the Barrier Islands. The South Island, where the writer had never heard of the bird, is not filled.",
+   "key_sha256": "2b71e903221f768906966bb3868668cb8692e458920254fbdd169c7b4b1eb646",
+   "note": "The line matches the book: \"comparatively common in the southern parts of the North Island\", \"beyond which it is extremely rare\", \"never found in the country north of Auckland, with the exception of one locality, the Barrier Islands\" and \"never heard of its occurrence anywhere in the South Island\". The map grounds show \"Lives: North Island\" as filled; the Barrier Islands record is Hutton's, which the book reports and \"knew it only\" does not misstate.",
+   "rests_on": [
+    "habitat1",
+    "range2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "An 1873 book heads its account “Pogonornis cincta. (Stitch-bird.)” and lists as native names Ihi, Hihi, Tihe, Kotihe and Kotihewera.",
+   "key_sha256": "69b21b7cca96e045bfe3785c7c6f1241e673e73f3cf16eea50be0c17ed3802b3",
+   "note": "The heading \"POGONORNIS CINCTA. (STITCH-BIRD.)\" and \"Native names. Ihi, Hihi, Tihe, Kotihe, and Kotihewera\" stand on p. 98 of the 1873 book, as the line says.",
+   "rests_on": [
+    "H:s",
+    "name4"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “never found in the country north of Auckland”, and the map does not draw it: a country told by a direction, where the book says the bird is never found.",
+   "key_sha256": "61ebb84ed1d8ee9154d39900680f802c470d3af5d2fe0915e98143c7bf5b8d09",
+   "note": "The book says \"It is never found in the country north of Auckland\" (save the Barrier Islands), a place told by a direction from Auckland. The map grounds list it under \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The book names “the Barrier Islands”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "dac1f8202002d0bd54b03a1f2ee80211d409faf895d0b91724aa5f23b2c4558c",
+   "note": "The map grounds list \"the Barrier Islands\" under \"Named in the book, not drawn\", but the grounds do not give the map's set of area names. That \"no area of the map's set has that name\" cannot be checked from them.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1873 and shows the whole North Island as “Lives”. It does not show what the last line below tells: the bird died out everywhere but on Little Barrier Island and was brought back to a few places.",
+   "key_sha256": "19241b9515b671dd9ac88ea495a09c504bb6f2b116c646b9ebd2194b3db7a385",
+   "note": "The map shows \"Lives: North Island\", taken from the 1873 book. The article says \"extirpated everywhere except […]\", which \"a few places\" fairly sums up.",
+   "rests_on": [
+    "habitat1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Notiomystis cincta",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The book names “the Barrier Islands”, and the map does not draw it: the one locality the book excepts in a country where it says the bird is never found; a single locality set apart like this is not filled.",
+   "key_sha256": "269f0327fd2aab434742891c6c8c22d4769f73b722574cd57890e92a6a7b11bd",
+   "note": "The book says the bird is \"never found in the country north of Auckland, with the exception of one locality, the Barrier Islands\", which matches the line's \"one locality the book excepts\". The line's \"a country\" stands for the book's \"the country north of Auckland\", a region rather than a nation, which is a fair plainer wording.",
+   "rests_on": [
+    "range2"
+   ]
+  }
+ ]
+}

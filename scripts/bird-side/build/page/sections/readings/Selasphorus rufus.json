@@ -1,0 +1,894 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This small hummingbird, whose bill is slender, straight and long, is known as an extraordinary flier. On its migrations it flies 3,200 km.",
+   "key_sha256": "fe55ce281efff0896bbc8af051b0b8047d41bb0de00d96d4a31b3e8779079529",
+   "note": "Matches \"small hummingbird … long, straight and […]\" and \"known for their […] … during their migratory transits\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "km",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Overland to its winter woods: over 3,200 km",
+   "key_sha256": "4dbda70762231d0fb26f5ab823d06b78e22f67f43f69b6bde7464a96934e59eb",
+   "note": "The sentence says \"traveling over 3,200 km … by an overland route\" to winter \"in wooded areas\". Both the number and the hedge \"over\" are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "g34",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of the traveller: 3–4 g",
+   "key_sha256": "e25fc12e5af49c0154166b00cdf5801aae1a04bf2f204daf6f60e690d699cec1",
+   "note": "The sentence says \"a prodigious journey […]\". The figure is the travelling bird's weight as stated.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of these birds spend the winter in Guerrero, a state of Mexico, in wooded areas. They get there over land, starting from the nearest place where they spend the summer.",
+   "key_sha256": "dc580dcc4674aae0ab1a031056a46e0b676011d39367d1c46fe66cb8100b826f",
+   "note": "Matches \"Most individuals winter […]\". The hedge \"Most\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other hummingbird nests as far north as this one does, in Alaska.",
+   "key_sha256": "1f2da00cd107a113971d239b1721bc47221ddd8d9c22c408726bf269b797db38",
+   "note": "Matches \"nesting further north […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 7–9 cm",
+   "key_sha256": "5afaaa02f59979fa69806dfa8f818700328256580bac04f389c8ce1cd09146cc",
+   "note": "Matches \"measures 7–9 cm … long\".",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 11 cm",
+   "key_sha256": "17a362b3081bda209256b065f3e24c94d6c4c3b84161665ae11489cb5baee8cd",
+   "note": "Matches \"spans 11 cm … across the wings\". This is the wingspan, as the label says.",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 2–5 g",
+   "key_sha256": "b65d1f544cec66f9339175f6628d2c8a1de6af9bbb7f096324ad786438f0a4cd",
+   "note": "Matches \"It weighs 2 […]\".",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "look-m",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male is rufous on the face, the flanks and the tail, and white on the breast. His throat patch, or gorget, is an iridescent orange-red.",
+   "key_sha256": "e96ebb20a05b2b4363b797047f744192d61cdf3c6d03d1b2057e7957b3e732b9",
+   "note": "Matches \"The adult male […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "look-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of the 1840s saw the scale-like feathers of his throat as fire-red, purplish-red, yellowish-red, greenish-yellow or yellowish-green, “according to the light in which they are viewed”.",
+   "key_sha256": "efda5da69d899f6a17eb0013c67d97f10443877a1b6eabc4c4e88d40185d4563",
+   "note": "Audubon's Birds of America, vol. 4, 1840–44, is a book of the 1840s. It names the colours \"fire-red, purplish-red, yellowish-red, greenish-yellow or yellowish-green, according to the light in which they are viewed\" for the scale-like throat feathers of the adult male; the line leaving out \"sides of the neck\" is no fault.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "look-f",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is green and white, and in the middle of her throat she has some iridescent orange feathers. Her dark tail has a rufous base and white tips. She is slightly bigger than a male.",
+   "key_sha256": "4ce50a5a0325e9874f1a4e1aee2ac4d7558095e055897e8b667e9d0e0bcc46a2",
+   "note": "The grounds say \"green, white, and […]\". They also say \"slightly larger than […]\". The line keeps the hedge \"some\" and adds nothing.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "len-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of the 1840s measured a grown male: “Length to end of tail 3 7⁄12 inches”.",
+   "key_sha256": "78e7ab5268888a0011e9019d0c411125f7852921de820cd5cc0b9441d1e8308e",
+   "note": "Audubon's Birds of America vol. 4 (1840–44) gives \"Adult Male. … Length to end of tail 3 7⁄12 inches\". The line rightly calls it a book of the 1840s and quotes the figure exactly.",
+   "rests_on": [
+    "size7"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For breeding it mainly uses forest edges, mountainsides and open areas.",
+   "key_sha256": "8b5e37f827d7f3463f0d75e94d9bda6898f559b37d271b9b13013902373a6cba",
+   "note": "\"Their primary breeding […]\". \"Mainly\" fairly renders \"primary\", and the line leaves out the regions, which is no fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Western birds migrate by way of the Rocky Mountains, with the lowlands near them, between May and September. That is the season of wildflowers, and the birds make use of it.",
+   "key_sha256": "1f8e7c18b34b2fd2cee735caf1fae50207f62a47d00b245e5a3884de29e83a02",
+   "note": "\"Western rufous hummingbirds […]\". The span, the places and the reason all match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It drinks the nectar of flowers with a long tongue that it can stretch out, or it catches insects in flight.",
+   "key_sha256": "4fa0f5f3d3e7b857bda01650255a82ba2ba0cca79e8cd7329a1a5a31a9caa1d5",
+   "note": "\"feed on nectar […]\". The line is a plain restatement.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By day, while it is active, it has to feed often. At night it goes torpid, which saves energy.",
+   "key_sha256": "c3cd5fd49e320c3e930fdccd967d5b2d26b92431d9bc89d1a8b84dcaac2df927",
+   "note": "\"require frequent feeding […]\". The line matches.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bird that hovers while it is fasting burns fatty acids for its energy. Once it has fed on flower nectar it can switch rapidly, within 40 minutes, to burning carbohydrates.",
+   "key_sha256": "d3f44b38c450393dee3d54aff8c8aaee4b149413ed96e3acf2620d4737afae85",
+   "note": "\"When hovering during fasting … oxidize fatty acids … can rapidly switch […]\". The line keeps the figure and the condition.",
+   "rests_on": [
+    "wp:Hovering_and_sexual_dimorphism/p1/s2"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is the female’s work. She puts it in a sheltered spot, in a shrub or a conifer.",
+   "key_sha256": "d0e38ae1cc881cfe3c02d5eba6fc35ddf7a512173b780296109b0a5d2d6ad74a",
+   "note": "\"The female builds […].\" The line matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male mates with several females.",
+   "key_sha256": "4df99887e6fbe12981166f59c160cba509b6ac2b317df0b23974f058a7d163cb",
+   "note": "\"Males are promiscuous […].\" The line matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of the 1840s describes one nest: outside, mosses, lichens and a few feathers, with slender fibrous roots woven in; inside, a lining of fine cottony seed-down.",
+   "key_sha256": "6f0cced8e835ce02abcc590513ea49db0efbaff848f0fc54ab2640a896c99b58",
+   "note": "Audubon (1840–44) says the nest \"is composed externally of mosses, lichens, and a few feathers, with slender fibrous roots interwoven, and lined with fine cottony seed-down\". The line matches and omits only the measurements.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "nest2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By that book the nest “measures two inches and a quarter in height, and an inch and three quarters in breadth, at the upper part”.",
+   "key_sha256": "77bdff7592d8501742bd8232a4a00041c251b14d215e5287766f05b9263a4a27",
+   "note": "The quotation matches Audubon's words exactly: \"measures two inches and a quarter in height, and an inch and three quarters in breadth, at the upper part\".",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "down",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Lift from the downstrokes: 75%",
+   "key_sha256": "2c9c24387435003503be70cced4827974ef547df21d5bfe277761905b0677110",
+   "note": "The sentence gives 75% of lift from downstrokes only \"during hovering\". The figure's name drops hovering and can be read as true of all flight.",
+   "rests_on": [
+    "wp:Hovering_and_sexual_dimorphism/p1/s1"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "up",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Lift from the upstrokes: 25%",
+   "key_sha256": "d0e8af5da4f8435b21851def44fa01662e28aa9240bc4becc5d2894bdc6b5ed7",
+   "note": "The sentence gives 25% of lift from upstrokes only \"during hovering\". The figure's name drops hovering and can be read as true of all flight.",
+   "rests_on": [
+    "wp:Hovering_and_sexual_dimorphism/p1/s1"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males and females each hold a territory, but not of the same type. The males, which are more aggressive, fight for places thick with flowers and push the females out to where flowers grow more thinly.",
+   "key_sha256": "f40f02e034880f465c48fe28a9bdb138ea61e4dce95aa2409a774680c9837cf0",
+   "note": "This matches \"Both males and […]\" and \"more aggressive males […]\".",
+   "rests_on": [
+    "wp:Hovering_and_sexual_dimorphism/p2/s1",
+    "wp:Hovering_and_sexual_dimorphism/p2/s2"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "So a female’s territory is generally the larger one, and she is forced to fly farther from one source of food to the next.",
+   "key_sha256": "a57b1d07aa25f92f4dee399748cf42d674dca57102c71f7740561e37e2f914c4",
+   "note": "This matches \"females generally defend […]\", and the hedge \"generally\" is kept.",
+   "rests_on": [
+    "wp:Hovering_and_sexual_dimorphism/p2/s7"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s wings are generally shorter than a female’s. Hovering costs him more energy for that, but he can beat them at a high frequency, and so chase other birds and attack them when he defends his territory.",
+   "key_sha256": "6a7b2969e04009271d765a2e5ef9c66a30972ae319c4ed5758014a8f4ee10936",
+   "note": "This matches \"Males generally have […]\" and \"This allows males […]\".",
+   "rests_on": [
+    "wp:Hovering_and_sexual_dimorphism/p2/s3",
+    "wp:Hovering_and_sexual_dimorphism/p2/s4"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s longer wings give her a more efficient flight, which makes up for the cost of flying farther.",
+   "key_sha256": "07a12d4f1478897de0d7535dc22f69c2594f9d518deb89558b62c12002c8b408",
+   "note": "This matches \"The metabolic cost […]\".",
+   "rests_on": [
+    "wp:Hovering_and_sexual_dimorphism/p2/s8"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Migrants may stay in one area all summer long. If they do, they often take over feeding places and defend them aggressively, as breeding birds do.",
+   "key_sha256": "079478f985594643d06052e18e6b445be91f2992ff927fc0a1fea289763b5259",
+   "note": "This matches \"They may stay […]\", and the hedges \"may\" and \"often\" are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown males tend to make their migration slightly earlier than the females or the young.",
+   "key_sha256": "c1c37be6ade97a1870bd3de3a368213520257bb054c13517bb1f8b98852b9244",
+   "note": "This matches \"Adult male rufous […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Every place on the map is filled for a sentence of Wikipedia’s, and filled whole: Alaska though its sentence names the south, and Guerrero though its sentence speaks of wooded areas there. The book’s range is a stretch of coast between two ends, California and Nootka Sound; it is not drawn.",
+   "key_sha256": "c01608cf7f25f2d642c36b82c1beacd828886d821e157ef5ebfa28f955c78ce1",
+   "note": "The legend fills Alaska and British Columbia as Breeds and Guerrero as Winters, each from a Wikipedia sentence (\"southern Alaska\", \"wooded areas in … Guerrero\"). The map lists the book's \"From California along the north-west coast to Nootka Sound\" as named, not drawn.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in the west of North America. The range begins in southern Alaska, takes in British Columbia, then the Pacific Northwest, and goes on to California.",
+   "key_sha256": "2357651714e1f1db487d419a72d5f4109a9256179eeb63312ff64d32e9533935",
+   "note": "The grounds say \"breeding habitats are ... in western North […]\". The line follows them; \"primary\" qualifies the kind of habitat, not the region.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the winter most of the birds go to Guerrero, a state of Mexico.",
+   "key_sha256": "a32ba046632d5cb498911afccdbefe70997a4bdbd57ef1a8d942180a8f396378",
+   "note": "\"Most individuals winter […]\" carries the line, and its hedge \"most\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of the 1840s gives its range as “From California along the north-west coast to Nootka Sound”, and calls it abundant and migratory. By that book it was Captain Cook, the navigator, who discovered the bird, and he found it abundant at Nootka Sound.",
+   "key_sha256": "d4f60bcb0cd0f2cbc9f9fe7571044fc9b59693da8feaa7179cf9e9be67811c9b",
+   "note": "The quote, \"Abundant. Migratory.\", and \"discovered by the great navigator, Captain Cook, who found it abundant at Nootka Sound\" all come from Audubon's Birds of America, vol. 4, 1840–44, so \"a book of the 1840s\" is right.",
+   "rests_on": [
+    "range5",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book says it does not appear to have been seen by two naturalists, Dr. Richardson and Mr. Drummond, in the northern parts of America that they crossed.",
+   "key_sha256": "c7c658a5c067fc798569e8beb08821544f5217c7704f5b05956d439c4eadb21b",
+   "note": "\"It does not appear to have been seen by Dr. Richardson or Mr. Drummond in the northern parts of America, traversed by those ... naturalists\" carries the line, and the hedge \"does not appear\" is kept.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Near threatened since 2018, when the Red List moved it up from least concern.",
+   "key_sha256": "24e55ad3fd4dace5be14c4c54b548779f748265d92039c248a8717c5c8462950",
+   "note": "\"In 2018, the […]\" carries the line. The sentence names no later change.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The reason given for that step: in the winter season the bird relies on insects as prey, and insects are declining worldwide because of pesticides and more intensive farming. That decline will affect it heavily.",
+   "key_sha256": "304bd11f7a8290fe51248838a0b0711cf7835ea4641c89623b83f3cd2b344e80",
+   "note": "\"due to its […]\" carries the line.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Climate change has shifted many of the flowers it feeds on in the breeding season: they now start to bloom two weeks before the birds reach their breeding places. So the birds may come too late for those flowers.",
+   "key_sha256": "79d36c3c97100f5603bc755b2c7ec62a77e31240d2a515fdc5d0dee1045bf758",
+   "note": "\"many flowers ... have started blooming […]\" carries the line, and the hedges \"many\" and \"may\" are kept.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is so small that birds and animals which eat insects are a danger to it.",
+   "key_sha256": "e46273ecfe568e5ae19603dec5086f2092ba830bc527d8810050278a5b34238c",
+   "note": "\"Because of their […]\" carries the line.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females and young birds are essentially impossible to tell from Allen’s hummingbird. Unless someone has checked closely, a migrant in the east may be put down as a “rufous/Allen’s hummingbird”.",
+   "key_sha256": "44f079e0e5e625507417862298969231aacd1bf396556f59c3b840b9e0416199",
+   "note": "\"juveniles and females […]'\" carries the line, and the hedges \"essentially\" and \"may\" are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of a book of the 1840s had a nest of this bird as a present from a Mr. Nuttall, still on the twig to which the bird had fastened it. A Miss Martin pictured it for him, and the plant as well.",
+   "key_sha256": "8af62e96d8601393160f6a5a6c9e59b748ed49722ea4ac332d9c9d76d4811e7a",
+   "note": "\"Mr. Nuttall having presented me with the nest of this species attached to the twig to which the bird had fastened it, my amiable friend Miss Martin has figured it for me, as well as the plant\" comes from Audubon, 1840–44, so the line and its \"book of the 1840s\" are right.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a German naturalist, formally described it in 1788. The name he gave it was Trochilus rufus.",
+   "key_sha256": "c43546dacb9da2b189e00ca65a9a1cc4c0ad5043780d01a994539af7cf5bef84",
+   "note": "The grounds say it was \"formally described […]\" and that \"He coined the […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Latin, rufus means “red”.",
+   "key_sha256": "d6740652e127e8aae0e46bdcd54a0acbe34275fc1c4088c8a02ca87a4b83bb32",
+   "note": "The grounds say \"The specific epithet […]'.\"",
+   "rests_on": [
+    "wp:Taxonomy/p2/s5"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today it stands in the genus Selasphorus, which William Swainson, an English naturalist, introduced in 1832. The name joins two Ancient Greek parts: selas, “light” or “flame”, and -phoros, “-carrying”.",
+   "key_sha256": "768ac4e57bfbc35ab4eb587c537815626c2ba50dc350a0f5ad9b3d3a0925a18b",
+   "note": "The grounds say the genus Selasphorus \"was introduced in […]\" and that it combines \"selas meaning 'light […]'\". The line leaves out the eight other species, which is no fault.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s3",
+    "wp:Taxonomy/p2/s4"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of the 1840s calls it the Ruff-necked Humming-bird, and gives two more names: “Cinnamon or Nootka Humming-bird”.",
+   "key_sha256": "3dfba3b77f531c08927c2b2a95949d463e29afbd2ca20562c252dfa0f1d39bcb",
+   "note": "Audubon's Birds of America, vol. 4, 1840–44, heads p. 200 \"RUFF-NECKED HUMMING-BIRD\" and gives \"Cinnamon or Nootka Humming-bird\" on p. 201. \"A book of the 1840s\" fits the 1840–44 date.",
+   "rests_on": [
+    "H:s",
+    "name1"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Gmelin worked from two earlier accounts, John Latham’s ruff-necked hummingbird of 1782 and Thomas Pennant’s ruffed honeysucker of 1785. The place he named for it, its type locality, was Nootka Sound, which lies on Vancouver Island’s west coast.",
+   "key_sha256": "3c83794e37fb38611f99c99e6d9390c3a96d2629b44a3b836baf0a438749179f",
+   "note": "The grounds say \"ruff-necked hummingbird […]\" and \"type locality given […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a number of eggs in a clutch. Read for it: Wikipedia, “Rufous hummingbird”, the revision of 14 May 2026: no sentence gives one. Audubon, 1840–44, vol. 4, pp. 200–202, the passages this page holds: the nest is described and measured, the eggs are not. Wikidata, item Q1190038, as it stood on 2 October 2026: none.",
+   "key_sha256": "1bd6fb9a5a60399dde11056b6dda37998cf64277b48a0e9e27392cf17c983726",
+   "note": "No sentence, list, table, caption or box of the article gives a clutch size. Wikidata has no P7725 statement. The book passages measure the nest (size1) but give no eggs."
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "What carries the bird’s weight while it hovers, by a study of how its wings move.",
+   "key_sha256": "c44b3cddcca1b677d4fd051b84bca88781a8d8520348515287beefe1786b1037",
+   "note": "The study \"used digital imaging […]\" and found the bird \"supports its body […])\". The note claims no more than this.",
+   "rests_on": [
+    "wp:Hovering_and_sexual_dimorphism/p1/s1",
+    "wp:Hovering_and_sexual_dimorphism/p1/s1"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “From California along the north-west coast to Nootka Sound”, and the map does not draw it: a stretch of coast between two ends (“From … to …”): California is the end it starts from and Nootka Sound the end it reaches, and an end is not a place of its own; a coast is no area of the map’s set, and no area of the set is named Nootka Sound.",
+   "key_sha256": "f7bf39677d8226cbde647a14f4adf29dfe403274f00b73e16ab6b7e150cea924",
+   "note": "\"From California along the north-west coast to Nootka Sound\" gives a stretch between two limits, which the rules say do not carry a fill. The map's set is not among the grounds, so the note's claims about which areas the set holds cannot be checked here.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “abundant at Nootka Sound”, and the map does not draw it: a sound where a navigator found the bird; no area of the map’s set has that name.",
+   "key_sha256": "2533e1f75a9ca2a5c584796e5cc31097935095626913e65215d356739398b6a9",
+   "note": "The book says Captain Cook, \"the great navigator\", \"found it abundant at Nootka Sound\". A sound is no area of the map's set, as far as the grounds show.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the northern parts of America”, and the map does not draw it: the book says the bird does not appear to have been seen there by two naturalists who crossed those parts; and the words tell a direction, not an area of the map’s set.",
+   "key_sha256": "201485a2d8729169c91ffc74c798c164f272dcca2ef9d7ef2e55aa036a9e2c55",
+   "note": "The book says \"It does not appear to have been seen by Dr. Richardson or Mr. Drummond in the northern parts of America, traversed by those ... naturalists\". The words are a vague direction and do not name an area.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The map is filled for sentences of Wikipedia’s alone. Alaska is filled whole, though the first line below names only its south; no other part of the United States is filled. Not filled: the Pacific Northwest, for which the map’s set has no area, and California, where the breeding range ends: on the map it would stand apart from the other fills. Of Mexico only Guerrero is filled. A book of the 1840s gives a stretch of coast between two ends, California and Nootka Sound, which is not drawn.",
+   "key_sha256": "a6a2341f0b5cc6230785d87e0d430138318f5daae15b13acd40c933fb5514549",
+   "note": "Alaska, British Columbia and Guerrero being the only fills, and the book's coast left undrawn, match the map's own words. The grounds do not give the map's set of areas, so 'no area' for the Pacific Northwest cannot be checked. The sentence's 'to California' does not carry the reason given, that a fill there 'would stand apart from the other fills'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "range5",
+    "wp:Breeding/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "range5",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Breeds”, for these words of Wikipedia’s: “southern Alaska”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "69a8912c86c14b6dd13c23267c0c72532398009c5bfd345c9d73d17c96d980b0",
+   "note": "'breeding habitats … from southern Alaska' and 'nesting further north (Alaska)' carry Breeds for Alaska. The sentence names only the south, which the stated part-fills-whole clause allows.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “British Columbia” is filled and listed under “Breeds”, for these words of Wikipedia’s: “British Columbia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "329e91da18b39c1d4d1b71231c98f06f7689fb453c8237a8df88655c44c668cf",
+   "note": "'breeding habitats … through British Columbia' names the land as part of the breeding range, with no hedge.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Guerrero” is filled and listed under “Winters”, for these words of Wikipedia’s: “Guerrero”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "d7be8b89180d06f239a379827826086965cc599cdfa615c3f85e914facd6fb22",
+   "note": "'Most individuals winter […]' says the bird winters there. 'Most' hedges the share of birds, not the place.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The long journey",
+   "key_sha256": "bce1005d2ac3403dde4ae2c757b427e5f0a5b2dae6961ad304df4e5183a56c18",
+   "note": "The part rests on 'known for their […] … during their migratory transits' and 'a prodigious journey', which carry the title.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "ff8082caa636a0e558c8e8f0f0af221c1bc0fff0461789a5587ca0c71d401af3",
+   "note": "'measures 7–9 cm … long' is the length, as the row's name says.",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "ddbcf4e5861d8372678689bd694ac9adec0a2b403445204abc46d633f097b086",
+   "note": "'spans 11 cm … across the wings' is the wingspan, which 'Its wings, spread' names rightly.",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3a4878b1bf9ada81a801d9aaf543df0e8e92987ceef3757e38ea508a5e6048a8",
+   "note": "The part holds weight, length and wingspan figures and plumage descriptions ('white breast, rufous face', the female's colours). 'Size and look' claims nothing more.",
+   "rests_on": [
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s5",
+    "wp:Description/p1/s1",
+    "look1",
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s1",
+    "size7"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "'The game card: nest: bowl.' stands under the label as the card prints it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "down",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Hovering: lift from downstrokes: 75%",
+   "key_sha256": "56f724390c276f5e69d7e035cab226ea7226fb0defdeb376b22c863ee167e4ef",
+   "note": "The sentence says the bird supports its weight in hovering \"primarily by […])\". The name and the figure match.",
+   "rests_on": [
+    "wp:Hovering_and_sexual_dimorphism/p1/s1"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "up",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Hovering: lift from upstrokes: 25%",
+   "key_sha256": "4ef66b3a727c4d4f4ecdd69169472d703e28cfb647feae240835cf3500cfbf8f",
+   "note": "The sentence gives \"upstrokes (25% of lift)\" during hovering. The name and the figure match.",
+   "rests_on": [
+    "wp:Hovering_and_sexual_dimorphism/p1/s1"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "What carries the bird’s weight while it hovers, by a study of how its wings move.",
+   "key_sha256": "3f2fd2dcee38d6512a971de87aad9ea5a329d456bcb90161658013472bd3935d",
+   "note": "The grounds say a study \"used digital imaging […]\" and found how the bird \"supports its body […]\". The note says no more than that.",
+   "rests_on": [
+    "wp:Hovering_and_sexual_dimorphism/p1/s1",
+    "wp:Hovering_and_sexual_dimorphism/p1/s1"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled for sentences of Wikipedia’s alone. Alaska is filled whole, though the first line below names only its south; no other part of the United States is filled. Not filled: the Pacific Northwest and California, which that line names too; California is where the breeding range ends. So the map shows less land than the line gives the bird. Of Mexico only Guerrero is filled. A book of the 1840s gives a stretch of coast between two ends, California and Nootka Sound, which is not drawn.",
+   "key_sha256": "1b14803ce6e5b257ff288e2bd806e27850a88bf3f5182edb0f3160adf365968a",
+   "note": "The map rule lists Breeds: Alaska, British Columbia and Winters: Guerrero, with the book's range \"named in the book, not drawn\". This matches the note. The sentence's \"from southern Alaska … to California\" does name the Pacific Northwest and California, which are unfilled, and the book (1840–44) gives \"From California along the north-west coast to Nootka Sound\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "range5",
+    "wp:Breeding/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "range5",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "which",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "Every place on the map is filled for a sentence of Wikipedia’s, and filled whole: Alaska though its sentence names the south, and Guerrero though its sentence speaks of wooded areas there. The book’s range is a stretch of coast between two ends, California and Nootka Sound; it is not drawn.",
+   "key_sha256": "3e9b39046820bd436317be030b190da3addafa29986841b3c28952716abaff67",
+   "note": "The map gives \"Breeds: Alaska, British Columbia. Winters: Guerrero\", each from a Wikipedia sentence: \"from southern Alaska […]\". The book's \"From California along the north-west coast to Nootka Sound\" is a stretch between two ends, and the map does not draw it.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Selasphorus rufus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "623",
+   "verdict": "true",
+   "line": "The map is filled for sentences of Wikipedia’s alone. Alaska is filled whole, though the first line below names only its south; no other part of the United States is filled. Not filled: the Pacific Northwest and California, which that line names too; California is where the breeding range ends. So the map shows less land than the line gives the bird. Of Mexico only Guerrero is filled. A book of the 1840s gives a stretch of coast between two ends, California and Nootka Sound, which is not drawn.",
+   "key_sha256": "ec524408bde524aa0f2d7eaf146ce9a3de680be4b68abcd571b466ab02dacdaa",
+   "note": "The map fills only Alaska, British Columbia and Guerrero. The sentence also names \"the Pacific Northwest […]\", which is not filled, and the range ends \"to California\". The book is dated 1840–44 and gives \"From California along the north-west coast to Nootka Sound\"; the map does not draw it.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Breeding/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "range5",
+    "range1"
+   ]
+  }
+ ]
+}

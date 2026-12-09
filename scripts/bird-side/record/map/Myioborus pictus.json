@@ -1,0 +1,43 @@
+{
+ "bird": "Myioborus pictus",
+ "fills": [
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "Mountains of Mexico",
+   "fact": "map1"
+  },
+  {
+   "area": "US-AZ",
+   "kind": "lives",
+   "words": "common in summer in Santa Rita, Santa Catalina, and Huachuca Mts. of Arizona",
+   "fact": "map2"
+  },
+  {
+   "area": "US-NM",
+   "kind": "lives",
+   "words": "New Mexico",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-TX",
+   "kind": "lives",
+   "words": "Texas",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "N. to Arizona, New Mexico",
+   "why": "a limit (“N. to”): the book says how far north the range reaches",
+   "fact": "nd1"
+  },
+  {
+   "words": "doubtless also Texas",
+   "why": "the book supposes it (“doubtless”) and does not say the bird was found there",
+   "fact": "nd2"
+  }
+ ]
+}

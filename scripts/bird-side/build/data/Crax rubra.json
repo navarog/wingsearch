@@ -1,0 +1,49 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Crax rubra",
+ "common": "Great Curassow",
+ "card": {
+  "id": 629,
+  "common": "Great Curassow",
+  "set": "americas",
+  "points": 6.0,
+  "wingspan_cm": 127,
+  "egg_limit": 2.0,
+  "nest": "platform",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "fruit": 2,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "These birds make booming, low-pitched mating calls but high-pitched alarm whistles.",
+  "power": "Gain 1 [wild] from the supply. Then, all players who have fewer of the chosen food than you do gain 1 of that food from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Crax rubra.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 32,
+  "volumes_not_searched": 0,
+  "headings_found": 11,
+  "lines_to_read": 32,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, the leaves the look names. One entry is this bird’s: under the genus heading, Salvin and Godman’s Biologia Centrali-Americana, Aves, vol. 3, leaves 280 and 281, has “1. Crax globicera.”, with “Crax rubra, Linn.” among its older names. It is a catalogue’s entry: the older names with where each was printed, a Latin diagnosis, the places it was collected and where it is found; the held text is marked a catalogue. In the British Museum’s Catalogue, vol. 22, leaf 504, the line “Crax rubra, Steph. (nec Linn.)” stands among the older names of “5. Crax panamensis.” and says itself that it is not Linnaeus’s bird of that name; Gray’s Genera, vol. 3, leaf 477, has the name in a list. The other headings carry the species word under other genera and are other birds’ (“Casiornis rubra”, “Pyranga rubra”, “Porzana rubra”, “Ibis rubra” and others); the lines in lists are indexes; the other genus headings open other curassows’ entries. By the plan’s rule a catalogue’s entry is no account: the bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

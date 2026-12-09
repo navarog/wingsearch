@@ -1,0 +1,32 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The vernacular names are printed in capitals and small capitals (type style); their large initials agree with the capitals of the words. The stress mark in lu'nifrons is printed as a slanted prime-like stroke after the u; the words give it as a straight apostrophe in the same place (not counted as a difference).",
+   "words": "P. lu'nifrons. (Lat. luna, the moon, or a crescent; frons, forehead. Fig. 211.) Cliff Swallow. Eaves Swallow. Crescent Swallow. Mud Swallow."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "Length 5.00–5.50; extent 12.00 or more; wing 4.25–4.50; tail 2.25, nearly square."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "'dis-/tributed' is divided at a line end.",
+   "words": "N. Am. at large, abundantly but irregularly distributed, breeding in colonies wherever suitable sites may be found for its curious retort-shaped or bottle-nosed nests of mud."
+  },
+  "name1-1": {
+   "same": true,
+   "note": "SHARPE, VIEILL. and GM. are printed in capitals and small capitals (type style) and the volume number x is a small capital. Not read for certain: after VIEILL the print shows a full stop and a comma with what looks like a small speck or a second point between them; it reads as full stop and comma. 'pyr-/rhonota' is divided at a line end.",
+   "words": "According to Sharpe, Cat. B. Brit. Mus., x, 1885, p. 193, the proper name of our Cliff Swallow is P. pyrrhonota (Vieill., 1817), with a possibility of P. americana (Gm., 1788); both these names being based on the South American species."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "It has been traced N. to the limit of trees in Brit. Am., S. to Cent. and S. Am."
+  },
+  "look1-1": {
+   "same": true,
+   "words": "Adult ♂ ♀: Back and top of head, with spot on throat, deep lustrous steel-blue, that of crown and back separated by a grayish nuchal collar."
+  }
+ }
+}

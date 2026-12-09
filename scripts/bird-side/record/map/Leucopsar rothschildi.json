@@ -1,0 +1,13 @@
+{
+ "bird": "Leucopsar rothschildi",
+ "fills": [
+  {
+   "area": "ID-BA",
+   "kind": "lives",
+   "words": "northwest Bali",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

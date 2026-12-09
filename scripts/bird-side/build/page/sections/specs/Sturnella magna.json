@@ -1,0 +1,739 @@
+{
+ "bird": "Sturnella magna",
+ "slug": "eastern-meadowlark",
+ "name": "Eastern Meadowlark",
+ "sources": {
+  "wikipedia": "Eastern_meadowlark",
+  "wikidata": "Q1589550"
+ },
+ "why": [
+  "The lead is the song: the article has the bird looking very much like the Western Meadowlark and names the song as what often tells the two apart most easily; the 1903 book calls the bird an agreeable vocalist.",
+  "The book’s strength is its measures of male and female, which stand on one ruler under Size and look, and its nest and eggs, which carry much of Nesting (the article gives no clutch). The map is the book’s, with El Salvador from a sentence of the article; the page has no picture, because the packet names no figure."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Told apart by its song",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The Eastern Meadowlark looks very much like the Western Meadowlark, its sister species. Out in the field, often nothing tells the two apart as easily as their songs.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Its song is made of pure, sad whistles. That makes it simpler than the Western Meadowlark’s song, which is jumbled and flute-like.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "A 1903 book calls the bird “an agreeable vocalist”.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The two also differ in their feathers, in the pattern of the tail for one thing.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "19–28",
+        "unit": "cm",
+        "as": "19 to 28 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "35–40",
+        "unit": "cm",
+        "as": "35–40 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "76–150",
+        "unit": "g",
+        "as": "76 to 150 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s length in a 1903 book",
+        "stat": {
+         "id": "len-m-book",
+         "number": "lenm"
+        }
+       },
+       {
+        "label": "A female’s length in a 1903 book",
+        "stat": {
+         "id": "len-f-book",
+         "number": "lenf"
+        },
+        "other": true
+       },
+       {
+        "label": "A male’s wings, spread, in a 1903 book",
+        "stat": {
+         "id": "span-m-book",
+         "number": "extm"
+        }
+       },
+       {
+        "label": "A female’s wings, spread, in a 1903 book",
+        "stat": {
+         "id": "span-f-book",
+         "number": "extf"
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sex1",
+      "say": "Females are smaller than males in every measure of the body.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "var1",
+      "say": "A 1903 book says the bird varies greatly in size: those bred in the south are much smaller than northern ones.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is yellow below and wears a black V on its breast; its white sides are streaked with black. Above it is mostly brown, with black streaks.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "The head has stripes of light brown and black, and the bill is long and pointed.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in grassland and prairie, and in pastures and hay fields too.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Farmland suits it ideally, above all where tall grasses are left to grow.",
+      "on": [
+       "wp:Conservation_status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "A 1903 book found it abundant everywhere in open country, and calls it “strictly terrestrial”: a bird of the ground.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s4",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/cricket",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s4",
+        "from": "crickets"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding/p1/s5",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “beetles”, and an insect that could as well be a grasshopper for “crickets”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "About three quarters of its food is animal: beetles, crickets and grasshoppers, for example.",
+      "on": [
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Mainly it eats arthropods. Seeds, berries and grain are on its menu as well.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2",
+       "wp:Food_and_feeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It looks for food on the ground or among low plants, and sometimes probes with its bill.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch-book",
+        "word": "nest2",
+        "from": "3–7, usually 4–6, oftenest 5",
+        "to": "3–7, usually 4–6, oftenest 5"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest lies on the ground, roofed over with woven grass. Plant stems and dried grass are what it is built of.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book says the nest is usually domed or covered in some way inside a clump of grass; its walls are thick, and it usually measures 6 or 7 inches across on the outside.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "The nest is set in a dip in the ground, one to three inches deep, in a pasture, a meadow or a hay field, or at the edge of a marsh.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A 1903 book calls the eggs crystal white, speckled with reddish and purplish, and says the marks vary endlessly in size, number and shade.",
+      "on": [
+       "nest2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A 1903 book says two or three broods may be reared.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "In the territory of one male, more than one female may nest. Nesting goes on all through the summer months.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "In winter it often feeds in flocks.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "A 1903 book calls it “partially gregarious when not breeding”.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-USB",
+       "CAN"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "nest1",
+       "from": "Eastern U. S.",
+       "to": "British Provinces"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "size2",
+       "from": "Breeds throughout its range",
+       "to": "Breeds throughout its range"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "N. to about 54°",
+       "to": "edge of the Plains"
+      },
+      "why": "limits and a river valley: a line of latitude (“N. to”), the valley where it mixes with neglecta, and an edge that it reaches (“extending to”); no area of the map’s set has these names"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest1",
+       "from": "winters usually from the Middle States southward",
+       "to": "winters usually from the Middle States southward"
+      },
+      "why": "no area of the map’s set has the name “Middle States”, and “southward” is a direction"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The main part of the United States and Canada are each filled whole, more land than the book means: it has the bird north only to about 54° and only as far as the edge of the Plains. “About this map” lists what the book names that is not drawn.",
+    "on": [
+     "nest1",
+     "size2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "SLV",
+     "kind": "all-year",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s3",
+      "from": "El Salvador"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1903: for its “Eastern U. S. and British Provinces” a ruling of the map’s owner fills Canada and the main part of the United States, each whole. El Salvador is filled for a sentence of Wikipedia’s. The rest of Central America, of which a line below names only parts, and the north of South America, the range’s far end in the first line below, are not drawn.",
+    "of": [
+     "map1",
+     "mapw1",
+     "rng1",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range runs from the east of North America to the north of South America, and there too the east is where it is most widespread. Across the middle of North America it overlaps the range of the Western Meadowlark.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Over much of its range it stays all year round. Most of the birds of the north, though, fly south for the winter.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "A 1903 book says it usually winters from the Middle States southward, and calls it “imperfectly migratory”.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "El Salvador had its first record of the bird in 1993. In 2004 a pair was found breeding there, which confirmed that the bird is a resident of that country.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "In some parts of Central America its range is growing: it spreads toward the Pacific side, the west, in farm-like areas.",
+      "on": [
+       "wp:Conservation_status/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "When the forests in the east of North America were cleared, the number of these birds went up. Now it is shrinking, as there is less and less land that suits them.",
+      "on": [
+       "wp:Conservation_status/p1/s1",
+       "wp:Conservation_status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Where marginal parts of farm fields are left to seed with grass, all grassland birds, meadowlarks among them, can find a place to nest. Cutting the hay later can also help them survive: it gives young meadowlarks a chance to fledge.",
+      "on": [
+       "wp:Conservation_status/p2/s2",
+       "wp:Conservation_status/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "In Nova Scotia it is a species at risk, and a conservation programme for farms aims to cut deaths by changing practices.",
+      "on": [
+       "wp:Conservation_status/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Its nest may sit in a hoofprint that cattle have left in the ground.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Eastern and Western Meadowlarks avoid sharing a territory, and will only breed with each other when mates are scarce. Such mixing is thought to be rare.",
+      "on": [
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A 1903 book says the nest is occasionally found at the end of a long archway.",
+      "on": [
+       "size2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus described the bird in 1758 and named it Alauda magna: he placed it among the larks and pipits.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "He went by the large lark that Mark Catesby, an English naturalist, had described and pictured in 1729–1732.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A 1903 book explains magna as Latin for large, and gives the names Field Lark, Old-field Lark and Meadow Lark.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Today it stands in the genus Sturnella, together with the Western and the Chihuahuan Meadowlark. Sturnella is a small form of sturnus, the Latin word for starling.",
+      "on": [
+       "wp:Taxonomy/p1/s8",
+       "wp:Taxonomy/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "The Chihuahuan Meadowlark used to be counted as part of this species. A study of 2021 found significant differences in body form, voice and genes, and in 2022 the American Ornithological Society recognised it as a species of its own.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Taxonomy/p3/s2",
+       "wp:Taxonomy/p3/s3",
+       "wp:Description/p3/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Linnaeus gave the bird’s home as America and Africa, which the article calls confusing.",
+   "on": [
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "a child would take Africa for a home of the bird; the sources say no more than that the entry is confusing"
+  },
+  {
+   "say": "Catesby’s report names two of the southern colonies and most of the continent’s north as the home of the bird.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "a report of about 1730 inside a sentence on the name; the range has its own lines"
+  },
+  {
+   "say": "In 1931 the place the species is named from was fixed as South Carolina.",
+   "on": [
+    "wp:Taxonomy/p1/s7"
+   ],
+   "why": "a matter for specialists, not for a child of ten"
+  },
+  {
+   "say": "Vieillot, a French ornithologist, set up the genus Sturnella in 1816.",
+   "on": [
+    "wp:Taxonomy/p1/s8"
+   ],
+   "why": "Its names has four tiles already"
+  },
+  {
+   "say": "Fourteen subspecies are recognised.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "needs the word subspecies explained; the article lists them only in a list"
+  },
+  {
+   "say": "The wing bone, the tail, the top of the bill and the lower leg are each given a span in centimetres.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "four more figures in a part that already has seven; they would use up the few words of Wikipedia’s a page may show"
+  },
+  {
+   "say": "A 1903 book also gives the folded wing, the tail, the bill and the tarsus of the male, and the wing and tail of the female.",
+   "on": [
+    "size1"
+   ],
+   "why": "the passage names no unit for them and the data holds them as words, not as numbers"
+  },
+  {
+   "say": "Outside the breeding season the birds tend to be more yellow-brown on the sides and more clearly striped on the head.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "a detail for the field; the look has two lines already"
+  },
+  {
+   "say": "The colour beside the throat (the malar) is another difference between the two meadowlarks.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "the word malar cannot be explained from the sources; the tail’s pattern stands for the difference"
+  },
+  {
+   "say": "Horse hair and the needles of pines are among the things the nest is lined with.",
+   "on": [
+    "wp:Breeding/p1/s5"
+   ],
+   "why": "the sentence’s first lining is unclear as written (a grass and a clover-like plant run together); Nesting is full"
+  },
+  {
+   "say": "A 1903 book: the nest is 3 or 4 inches deep, and its hollow only about 3 by 2 inches.",
+   "on": [
+    "size2"
+   ],
+   "why": "the line on the nest keeps the book’s width alone; three measures in one line are too many"
+  },
+  {
+   "say": "A 1903 book gives the eggs’ sizes, from the smallest to the largest and the average.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the passage names no unit for them"
+  },
+  {
+   "say": "They also eat grain.",
+   "on": [
+    "wp:Food_and_feeding/p1/s5"
+   ],
+   "why": "said in a line of Food; a fifth picture would add little"
+  },
+  {
+   "say": "Wikidata lists the bird as active by day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "the page ran long; a fact true of most songbirds"
+  },
+  {
+   "say": "The pale Chihuahuan Meadowlark lives in northern Mexico and the south-west of the United States.",
+   "on": [
+    "wp:Description/p3/s1"
+   ],
+   "why": "lands of another bird; the line under Its names tells the split without them"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The wingspan: Wikipedia gives 35–40 cm. The 1903 book’s male is about 17 inches (about 43.2 cm), above Wikipedia’s span; its female, about 15 inches (38.1 cm), lies inside it. Wikipedia’s figure stands large, the book’s two on the ruler under it, each named for its sex. The card prints 38 cm.",
+  "The length: the book’s male (25.4–27.9 cm) and female (22.9–24.1 cm) both lie inside Wikipedia’s 19–28 cm. All three are shown.",
+  "The clutch: the article gives none. The 1903 book’s own words stand as the figure. The card’s egg limit is the game’s and is not shown.",
+  "The nest’s dip: the article gives its depth in inches only, so it stands in a line, in words, and not as a figure.",
+  "“Melancholy”, the article’s word for the whistles, is said as “sad” for a child of ten.",
+  "The status: Wikidata’s Near Threatened is of the Red List’s edition 2021.3. The article states no Red List status; its one sentence of the kind is about Nova Scotia’s own list, is told as an ordinary line of Conservation, and is named in status_read.",
+  "The map, the book’s fill: “Eastern U. S.” fills the main part of the United States and “British Provinces”, the book’s name for the lands of Canada, fills Canada, each whole, by the rule of names; the rulings of 7 Dec 2026 say the same of a region of North America named as a whole (their rows “Eastern N. Am.” and “Western U. S.”), and the line under the map names the ruling. The legend’s word “Breeds” rests on the book’s own words in another passage, shown as a quotation. A first form of that ground was a line of the page’s own that named the ruling; the reader of the two places is given the other passage only for a quotation, doubted “Breeds” in round 601, and passed both places in round 602. The book’s northern limit (about 54°), the Upper Mississippi valley, the edge of the Plains and the Middle States are not drawn.",
+  "The map, the species then and now: the 1903 book’s S. magna is older than the split of the Chihuahuan Meadowlark. The passage names no land of that bird, so nothing was left out for it; the filled United States do hold the south-west, where the article puts the Chihuahuan bird.",
+  "The map, El Salvador: filled as “All year” for the article’s sentence that calls the bird a resident there (clause “named”). It stands apart from the other fills; the sentence names it as a place of the bird, not as an end of the range.",
+  "The map, Central America: one sentence has the range growing in parts of it. The map’s set has “Central America” only as a region that holds Mexico too. By the ruling of 6 Dec 2026 on parts and whole lands, the land is filled in the part a sentence names and the set has, El Salvador, and not whole; the line under the map says so.",
+  "The map, South America: the article names its north as the far end of the range. It is a part of a continent told by a direction, and it would stand apart from the other fills (nothing between the United States and El Salvador, or beyond, is filled), so it is not drawn; the line under the map says so. Mexico is named by no sentence as a place of this bird.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s). “Diel cycle: diurnality” has a source and may be shown; it is among the candidates.",
+  "Length: 57 statements and about 1,150 words on the face, of which the Range with its map, legend and two lines takes over 300. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p2/s1",
+   "why": "a listing in one province of Canada (Nova Scotia), not the Red List; it names no Red List status and no year"
+  }
+ ]
+}

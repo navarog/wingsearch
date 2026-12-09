@@ -1,0 +1,38 @@
+{
+ "book": {
+  "item": "birdsnewguineaa1goul",
+  "server": "ia801404.us.archive.org",
+  "dir": "/35/items/birdsnewguineaa1goul",
+  "work": "gould1888",
+  "volume": "vol. 1",
+  "text_file": "birdsnewguineaa1goul/birdsnewguineaa1goul_djvu.xml",
+  "scandata_file": "birdsnewguineaa1goul/birdsnewguineaa1goul_scandata.xml",
+  "record_file": "birdsnewguineaa1goul/record.json"
+ },
+ "files": {
+  "birdsnewguineaa1goul/birdsnewguineaa1goul_djvu.xml": {
+   "url": "https://ia801404.us.archive.org/35/items/birdsnewguineaa1goul/birdsnewguineaa1goul_djvu.xml",
+   "sha256": "18d04e6745b607472685899aeb8997092332c56c038aaf949d21b622abc0c0a4",
+   "bytes": 3605129,
+   "fetched": "2026-12-07T00:12:31Z",
+   "kind": "text layer",
+   "log": "fetch-log line 7762 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "birdsnewguineaa1goul/birdsnewguineaa1goul_scandata.xml": {
+   "url": "https://ia801404.us.archive.org/35/items/birdsnewguineaa1goul/birdsnewguineaa1goul_scandata.xml",
+   "sha256": "acf3824a6238d934ed794fb15024857aab7464656a8d10a13f3115ab5ee949dd",
+   "bytes": 127171,
+   "fetched": "2026-12-07T00:12:37Z",
+   "kind": "scan data",
+   "log": "fetch-log line 7763 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "birdsnewguineaa1goul/record.json": {
+   "url": "https://archive.org/metadata/birdsnewguineaa1goul",
+   "sha256": "56f683bfd157976d196c7e88e7efbfb2cf3100950d7f5c29cf86caed7a64f002",
+   "bytes": 44737,
+   "fetched": "2026-12-05T18:17:48Z",
+   "kind": "record",
+   "log": "fetch-log line 6559 of an earlier log; taken from the fetch tool’s cache"
+  }
+ }
+}

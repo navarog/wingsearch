@@ -1,0 +1,744 @@
+{
+ "bird": "Lanius collurio",
+ "slug": "red-backed-shrike",
+ "name": "Red-Backed Shrike",
+ "sources": {
+  "wikipedia": "Red-backed_shrike",
+  "wikidata": "Q26671"
+ },
+ "why": [
+  "The lead is the larder: the article has the bird spiking what it kills on thorns and nicknamed the butcher bird for it, the 1899 book knew the habit and a country name that came of it, and the genus is named for a butcher. That is what a child would repeat first.",
+  "The article is short (28 sentences), and eleven of them tell how the bird was lost to Britain as a nesting bird and came back now and then, while the 1899 book still calls it by far the commonest British shrike. So Conservation carries that story, then and now. Nest, eggs and voice are the book’s. Habitat was too thin for a part of its own, and the voice stands with size and look. The map is the book’s for Britain and Spain, with two places from the article; what the second readers would not carry of it is told under the map and in the doubts."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf307",
+  "alt": "An old black-and-white engraving of two birds perched close together on a branch, with leaves behind them. The nearer bird sits upright and shows a dark band through the eye, a pale throat and breast and a long tail; the bird behind leans forward with its head lowered and has fine scale-like marks on its breast.",
+  "credit": "From Saunders, 1899, p. 151, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The butcher bird’s larder",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It hunts from perches that stand out, as other shrikes do. The bodies of its prey it spikes on thorns, or on barbed wire: that store is its “larder”.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "People have nicknamed it the “butcher bird” for this habit.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Lanius, the name of its genus, comes from a Latin word that means “butcher”.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size, look and voice",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "16–18",
+        "unit": "cm",
+        "as": "16–18 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The male is in the main reddish above. His head is grey, with a black stripe running through the eye, typical of a shrike. Below he is tinged with pink.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "The female and the young are brown above and buff below.",
+      "on": [
+       "wp:Description/p2/s4",
+       "wp:Description/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "An 1899 book: the alarm note is a harsh “chack”. The male has a rather sweet song, and is a good mimic as well.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "beetles",
+        "to": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Description/p1/s1",
+        "from": "rodents"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Description/p1/s1",
+        "from": "frogs"
+       }
+      }
+     ],
+     "tiles_note": "A flying beetle stands for “beetles” and a rat for “rodents”. “Beetles” is an 1899 book’s word; “rodents” and “frogs” are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is a carnivore. Lizards, rodents, frogs and small birds are all prey, and so are large insects.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "nest4",
+        "from": "4–6 eggs",
+        "to": "4–6 eggs"
+       },
+       "whose": "From an 1899 book."
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "wd": "P7770"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "An 1899 book: the nest, large for the bird’s size, is placed in the second half of May in a thick thorn-bush or a strong hedge, usually about five or six feet from the ground.",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The book has it made of stalks, moss and roots, lined with bents, wool and hair.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs vary a good deal, the book says: greenish-white, yellowish clay or salmon in ground colour, spotted with brown, olive or lilac, or blotched with light red and violet-grey.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "brood1",
+      "say": "Only one brood is raised in a season, by the same book.",
+      "on": [
+       "nest5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "su-ENG",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "arrives in the south of England very early in May",
+       "to": "arrives in the south of England very early in May"
+      }
+     },
+     {
+      "area": "su-WLS",
+      "kind": "lives",
+      "word": {
+       "id": "map6",
+       "word": "habitat1",
+       "from": "and in Wales",
+       "to": "and in Wales"
+      }
+     },
+     {
+      "area": "su-SCT",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "In the south-east of Scotland",
+       "to": "beyond the Forth it is rare"
+      },
+      "why": {
+       "id": "map2w",
+       "say": "the book has it breeding there now and then, and calls it rare beyond the Forth",
+       "on": [
+        "range1"
+       ]
+      }
+     },
+     {
+      "area": "su-ESX",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "nest2",
+       "from": "the only specimen recorded from Southern Spain",
+       "to": "from Catalonia to Santander"
+      }
+     },
+     {
+      "area": [
+       "su-NOR",
+       "SWE"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "nest2",
+       "from": "In summer the Red-backed Shrike is found in Scandinavia",
+       "to": "In summer the Red-backed Shrike is found in Scandinavia"
+      },
+      "why": {
+       "id": "map3w",
+       "say": "the book’s own words are “In summer the Red-backed Shrike is found in Scandinavia”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole",
+       "on": [
+        "nest2"
+       ]
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range4",
+       "from": "In the Shetlands Saxby says",
+       "to": "strong on the wing"
+      },
+      "why": "two dated records, of 1866 and of 1870; the book does not say that the bird lives there"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range4",
+       "from": "In Ireland the only example on record",
+       "to": "near Belfast"
+      },
+      "why": "the book knows of one bird there and no more"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest2",
+       "from": "Northern Europe as high as about 64° N. lat.",
+       "to": "the greater part of the Continent"
+      },
+      "why": "parts of a continent, told by a direction, a limit of latitude and “the greater part”; the book names no single lands here"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "nest2",
+       "from": "only once obtained it, with its nest, in the north of Portugal",
+       "to": "only once obtained it, with its nest, in the north of Portugal"
+      },
+      "why": "one find on record, in the south-west, where the book says the bird appears to be rare"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "nest3",
+       "from": "the basin of the Mediterranean",
+       "to": "the basin of the Mediterranean"
+      },
+      "why": "the lands round a sea, which no area of the map’s set names; the book says comparatively few stay to breed there"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "nest3",
+       "from": "the high grounds of Hermon",
+       "to": "the Altai Mountains"
+      },
+      "why": "high grounds: a mountain, a range of mountains, and between them a name that is most likely the range called Lebanon, not the land"
+     },
+     {
+      "word": {
+       "id": "nd7",
+       "word": "range3",
+       "from": "its migrations extend to Natal and Cape Colony",
+       "to": "its migrations extend to Natal and Cape Colony"
+      },
+      "why": "a limit (“extend to”): the book says how far its winter journeys reach"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "England and Spain are filled whole though the book means less: the south and centre of England, the north of Spain. Scotland is filled whole too, though the book says only that the bird has occasionally bred there and is rare beyond the Forth. Spain is drawn as its main part. Norway’s main part and Sweden stand for “Scandinavia”. “About this map” lists what the book names that is not drawn.",
+    "on": [
+     "habitat1",
+     "range1",
+     "nest2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "sub-western-europe",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Western Europe"
+     }
+    },
+    {
+     "area": "sub-southern-africa",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s3",
+      "from": "southern Africa"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The book’s fills are of 1899; Western Europe and Southern Africa are filled for Wikipedia’s sentences. For the book’s “Scandinavia” Sweden and the main part of Norway are filled. The book also has the bird through most of the Continent, and the first line below in most of Europe: those words fill nothing, so much of Europe stays plain. Central Russia, the eastern end of the range in that line, is not filled; nor are the high grounds of Hermon, Lebanon and the Altai Mountains, where the book has it nesting. Britain is drawn as in 1899: see Conservation. The lines below also name western Asia and tropical Africa; nothing is filled for those words.",
+    "of": [
+     "map1",
+     "map6",
+     "map2",
+     "map4",
+     "map3",
+     "nd3",
+     "nd6",
+     "mapw1",
+     "mapw3",
+     "rng1",
+     "rng2",
+     "con2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It nests over most of Europe and in western Asia. The breeding range begins in Western Europe and reaches east as far as central Russia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is a migrant. It winters in tropical Africa, one sentence of the article says; another says in the east of tropical Africa, and in southern Africa.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:lead/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation, and its story in Britain",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "It now counts in the UK as a ‘Red List’ species.",
+      "on": [
+       "wp:Great_Britain/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Numbers have dropped steeply in parts of the bird’s range, so in those places it can be less safe than it is worldwide.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "In 1899 a book still called it by far the commonest of Britain’s shrikes, yet found it apparently decreasing in Norfolk.",
+      "on": [
+       "habitat1",
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It used to be a common migrant visitor to Great Britain, but its numbers fell sharply in the 20th century. Breckland was its last stronghold: by 1988 only one pair remained, which raised young at Santon Downham. The year after, for the first time, the UK had no recorded nest at all.",
+      "on": [
+       "wp:Great_Britain/p1/s1",
+       "wp:Great_Britain/p1/s2",
+       "wp:Great_Britain/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Since then pairs have bred now and again, chiefly in Wales and Scotland. In 2010 the RSPB announced chicks raised by a pair at a secret place on Dartmoor, where the species had last bred in 1970; in 2011 two pairs there fledged seven young.",
+      "on": [
+       "wp:Great_Britain/p1/s4",
+       "wp:Great_Britain/p1/s5",
+       "wp:Great_Britain/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "con4",
+      "say": "Breeding was confirmed in Devon again in 2013, and since then just twice: in 2015 and 2020, both times in Shetland.",
+      "on": [
+       "wp:Great_Britain/p1/s9",
+       "wp:Great_Britain/p1/s11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "An 1899 book tells of one that was seen to strike down a Sand-Martin in flight and carry it off.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The same book says that mature females lose the bars of their plumage, and may even take on a plumage like the male’s.",
+      "on": [
+       "size4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "By the 1899 book most leave in August, in family parties. Yet one young bird was caught on 11 November 1869 while chasing a Wren.",
+      "on": [
+       "nest5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The word “shrike” goes back to an Old English word for a shriek. It refers to the shrill call of the bird.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1899 book gives it the name “Flusher”, that is, Flesher, for the way it impales its prey on thorns.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1899 book calls the male’s mantle chestnut-brown and his under parts rose-buff, with a white chin and black bill, legs and feet.",
+   "on": [
+    "size2"
+   ],
+   "why": "the page ran long; the article’s line gives his colours more plainly"
+  },
+  {
+   "say": "The male’s tail is black and white, patterned like a wheatear’s.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "a child of ten does not know a wheatear’s tail; the page ran long"
+  },
+  {
+   "say": "By the 1899 book its winter migrations extend to Natal and Cape Colony.",
+   "on": [
+    "range3"
+   ],
+   "why": "two names of 1899 that a child does not know; the words stand in the box “About this map”, and the line on the winter keeps to the article"
+  },
+  {
+   "say": "An 1899 book has it in summer as high as about 64° N. in Northern Europe, and rare, it appears, in the south-west of the Continent.",
+   "on": [
+    "nest2"
+   ],
+   "why": "the page ran long; the words stand in the box “About this map” as places not drawn"
+  },
+  {
+   "say": "An 1899 book lists mice, lizards, beetles, humble-bees, wasps and other insects as its food.",
+   "on": [
+    "food1"
+   ],
+   "why": "the page ran long; the article’s line names the same kinds of prey but for the bees and wasps, and “beetles” stands under a picture as the book’s word"
+  },
+  {
+   "say": "Collurio comes from kollurion, an Ancient Greek word for a bird that Aristotle mentions.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "the page ran long; Its names keeps the English names, and the lead has what Lanius means"
+  },
+  {
+   "say": "An 1899 book measures the wing at 3·7 in.",
+   "on": [
+    "number2"
+   ],
+   "why": "the folded wing; a child would mix it up with the spread of the wings, which the page shows as Wikidata’s figure"
+  },
+  {
+   "say": "An 1899 book gives the size of an egg as ·88 by ·65 in.",
+   "on": [
+    "nest4"
+   ],
+   "why": "a measure in inches that a child of ten has no use for; Nesting is full"
+  },
+  {
+   "say": "An 1899 book: the usual female has faint crescent-shaped bars on the mantle and greyish-brown half-moon bars below.",
+   "on": [
+    "size4"
+   ],
+   "why": "the fun fact keeps the surprising half of the passage, that mature females lose the bars"
+  },
+  {
+   "say": "An 1899 book: the young bird is whiter on the forehead, duller above, more barred above and below, and has iron-grey legs.",
+   "on": [
+    "size5"
+   ],
+   "why": "the page ran long; the look keeps the article’s short line on the female and the young"
+  },
+  {
+   "say": "An 1899 book: in the south-east of Scotland it had bred now and then, and at Cambuslang in 1893; migrants were taken at Rattray Head, on the Dee and on the Pentland Skerries.",
+   "on": [
+    "range1"
+   ],
+   "why": "single places and one year; the map’s legend quotes the book’s words on Scotland"
+  },
+  {
+   "say": "An 1899 book: in the Shetlands Saxby shot a young male in 1866 and saw a female with three young in 1870; in Ireland one bird was on record, shot near Belfast in 1878.",
+   "on": [
+    "range4"
+   ],
+   "why": "single dated records, which is all the book says of the bird there; they stand in the box “About this map” as places not drawn"
+  },
+  {
+   "say": "An 1899 book: it nests very sparingly in Lincolnshire and south-east Yorkshire, and further north is said to be rarer than in former years.",
+   "on": [
+    "nest1"
+   ],
+   "why": "counties of England in 1899; the line con1b keeps Norfolk, where the book saw it decreasing"
+  },
+  {
+   "say": "An 1899 book: few stay to breed round the Mediterranean, though it is common in some parts there on passage; eastward it nests on the high grounds of Hermon, Lebanon and the Altai Mountains.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the page ran long; the box “About this map” lists these places as not drawn, and the line under the map names the high grounds"
+  },
+  {
+   "say": "An 1899 book: like others of its genus it impales its prey on thorns.",
+   "on": [
+    "food1"
+   ],
+   "why": "the lead says the habit from the article, and the line on the name “Flusher” has the book’s words on it"
+  },
+  {
+   "say": "Linnaeus described it in 1758 under the name it still has.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "the page ran long; Its names keeps what the names mean"
+  },
+  {
+   "say": "On Dartmoor more pairs than the one bred; in 2012 a nesting attempt failed, probably because of a long wet spell.",
+   "on": [
+    "wp:Great_Britain/p1/s6",
+    "wp:Great_Britain/p1/s8"
+   ],
+   "why": "the first of the two sentences begins with a bare figure and does not say of which year it speaks; the story is long enough without the failed year"
+  },
+  {
+   "say": "The return to the south-west of England came as a surprise, and made people wonder whether a warmer climate could help the bird back.",
+   "on": [
+    "wp:Great_Britain/p1/s10"
+   ],
+   "why": "a guess about what may come; the line after it in the article says that breeding has since been confirmed only twice"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "how much a grown bird weighs.",
+   "looked": "Wikipedia, “Red-backed shrike”, the revision of 18 November 2026: no sentence gives a weight. Saunders, 1899, pp. 151–152: none. Wikidata, item Q26671, as it stood on 3 December 2026: one mass, 3.15 gram, marked “birth weight”; none of a grown bird."
+  }
+ ],
+ "doubts": [
+  "The length: Wikipedia’s 16–18 cm stands on the face; the 1899 book’s 7 inches (17.8 cm) lies inside that span and stands behind the “i”.",
+  "The wingspan: the article gives none. Wikidata’s 26 cm (its source is a page of the British Trust for Ornithology’s BirdFacts) is shown and named as Wikidata’s. The game card prints 33; a page shows only the card’s nest, so the two are not set side by side.",
+  "The clutch: the article gives none. The book’s “4–6 eggs” stands as the figure, in the book’s words. Wikidata’s “litter size” is 5.5, no whole number and by its look a mean; it is not shown.",
+  "Days on the eggs: the article gives none. Wikidata’s 14 days (its source: the British Trust for Ornithology) is shown and named as Wikidata’s.",
+  "Wikidata’s only mass is 3.15 gram, marked “birth weight”; it is not shown, and the note in the sources says that no weight of a grown bird was found.",
+  "Not used from Wikidata: the two range map images (one has no source of its own, the other is a file of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "Food: the book lists mice, lizards, beetles, humble-bees, wasps and other insects; the article adds frogs and small birds. The article’s list stands in a line, in another order than its sentence has; of the book’s list the page shows “beetles” under a picture, and the rest is among the candidates.",
+  "The winter range: the article’s opening can be read two ways, as the east of both tropical and southern Africa, or as the east of tropical Africa and, beside it, southern Africa. The page reads it the second way (the line rng2 and the fill of Southern Africa, clause “named”); another sentence of the article says tropical Africa alone.",
+  "“Lives” and “Breeds” on the map: the book has the bird in Britain and the north of Spain as a bird of the summer and does not say in those words that it nests in each of them, so they are drawn as “Lives”. “Breeds” stands only for the article’s Western Europe.",
+  "The map, a ruling (the table’s row “Scandinavia”): the book’s “In summer the Red-backed Shrike is found in Scandinavia” is drawn as the main part of Norway and Sweden, “Lives”. Its history: round 601 read the two fills true and doubted their ground, which named the ruling alone; the ground was then worded without the ruling, round 602 doubted both fills, and the fill was taken out after that one rewording. The review of the batch found that too early: a doubted line may be reworded three times. In the second pass the fill stands again, with the book’s own words first in its ground and the ruling after them, the form that was read true on the Rock Pigeon’s and the Eurasian Nutcracker’s pages.",
+  "The map, a ruling (the table’s row for a land the book calls rare): Scotland is filled as “Lives” for “In the south-east of Scotland it has occasionally been known to breed … but beyond the Forth it is rare”. The fill first named the ruling as its ground; in round 601 the fill was read true and the ground doubted (no ruling stands among its grounds). The ground now says only what the book says (it has bred there now and then; rare beyond the Forth) and was read true with the fill in round 602. The page no longer names the ruling; it is the reason why a land of rare birds is filled.",
+  "The map, a ruling (map question 1, and note 5 on a part that the set does not have): the book’s “in the north the bird is found from Catalonia to Santander”, said after “Southern Spain”, fills Spain as its main part, whole; the line under the legend says that the book means the north.",
+  "The map, Portugal left plain: the book says “in the south-west it appears to be rare, for Mr. Tait only once obtained it, with its nest, in the north of Portugal”. Rare is not a straggler by the ruling, but the land’s name stands only with one find on record, which the ruling’s own clause leaves plain; listed as not drawn.",
+  "The map, a DECISION for the owner: the book’s “Northern Europe as high as about 64° N. lat., and southward throughout the greater part of the Continent” is not drawn. The map’s set has a region named Northern Europe, but it holds Scandinavia (which the book names beside it), the United Kingdom, Ireland and Iceland; the book has one bird on record for Ireland. “The greater part of the Continent” lies between two rows of the table (“Throughout Europe …”, filled as Europe, and “Asia down to the Himalayas”, not drawn); the ruling was not widened. My recommendation: leave both undrawn, as here, unless the set gains an area for the mainland of Europe.",
+  "The map, the winter: the book’s “In winter its migrations extend to Natal and Cape Colony” is a limit of the winter range and not filled (the rule of names); map question 2 is not needed, for the article itself names southern Africa. Southern Africa is filled as “Winters” for the article’s words; the book’s two lands lie inside it, and the book’s words stand in the box “About this map”.",
+  "The map, Lebanon, a fill taken out: “it is found nesting on the high grounds of Hermon, Lebanon” was drawn as Lebanon, “Breeds” (the land of today has the name and holds the mountains, and it lies inside western Asia, which the article names, so map question 2 did not bar it). Round 601: doubted; named between Hermon and the Altai Mountains, the book’s Lebanon is most likely the range of mountains, which the rule of names does not fill. Taken out; the words are listed as not drawn (nd6), and the line under the map names the three high grounds.",
+  "The map, two places from the article: Western Europe (clause “end”: the range begins there, and the region joins the filled Spain; the set’s region of that name is narrower than common speech, without Britain and Spain) and southern Africa (clause “named”). A third was taken out: central Russia, drawn as Russia in Europe by the clause “end” (the set has no area for the centre of Russia; note 5 would have Russia whole, which reaches the Pacific). Round 601: doubted; the words give a limit of the range and do not say which part of Russia is meant. The line under the map says that central Russia is not filled. Not added: Europe as a whole for the sentence that says most of it (the generator refuses a fill that would cover the book’s fills whole), western Asia (the set’s region of that name reaches to Arabia), tropical Africa (no area), and the lands of the article’s British story (its words there are hedged, or name places the set does not have).",
+  "The map shows Britain as the book found it in 1899; the article says that nesting there had all but ended by 1989. The line under the map says so and points to Conservation.",
+  "The map, small places: the Shetlands, listed as not drawn, lie inside the filled Scotland, for the map’s set has no area for them. The counties and single places that the book names inside England, Scotland and Spain (Norfolk, Lincolnshire, Yorkshire, Cambuslang, Rattray Head, the Dee, the Pentland Skerries, Catalonia, Santander) are not listed in the box: the land around each is filled.",
+  "Names of other birds in the book (“Sand-Martin”, “Wren”) are kept as the book writes them; the page does not say which birds of today they are.",
+  "“Flusher, i.e., Flesher”: the book does not say what a flesher is, and neither does the page. “Bents”, in the line on the nest, is the book’s word and is not explained either.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same without a year. The article also names a list of the United Kingdom’s on which the bird stands today; that is shown beside the status as the article’s.",
+  "The book’s second Shetland record is dated “June 9th (probably a slip for July) 1870” by the book itself; the page does not show the record.",
+  "Length: 51 statements and 1000 words on the face; the map with its legend and its two lines takes about a third of the words. Cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Distribution_and_habitat/p1/s2",
+   "why": "the same status as Wikidata’s (Least Concern), and no year; what it adds, falling numbers in parts of the range, is told in the line con1"
+  }
+ ]
+}

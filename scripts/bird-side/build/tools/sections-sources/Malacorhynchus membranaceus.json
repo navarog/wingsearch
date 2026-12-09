@@ -1,0 +1,26 @@
+{
+ "bird": "Malacorhynchus membranaceus",
+ "files": {
+  "sections/wikipedia/Pink-eared_duck.html": {
+   "url": "https://en.wikipedia.org/wiki/Pink-eared_duck",
+   "fetched": "2026-12-07T12:53:18Z",
+   "bytes": 145404,
+   "sha256": "3cefae70d1c84abc35168c52158360cc87e1d3edb89b0f9f343295105a7e5b23",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q917578.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q917578.json",
+   "fetched": "2026-12-05T03:04:52Z",
+   "bytes": 134809,
+   "sha256": "b7f4fc4ad9f00ee495b05ecb4f6fd10b8a6263efe524997eaec456c98f153fd1",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q917578.html": {
+   "url": "https://www.wikidata.org/wiki/Q917578",
+   "fetched": "2026-12-07T12:53:55Z",
+   "bytes": 484411,
+   "sha256": "685c09f5d46db7e99d6b1b18ff025caaf4d14947dbdd17eb4355fd16c5bc1e80",
+   "licence": "CC0 1.0"
+  }
+ }
+}

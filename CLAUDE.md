@@ -741,6 +741,7 @@ on rings made up for the test,
 on the base's own rings,
 and on the edges the build's function finds with either.
 The four scripts are plain Python with no package to install and make no request; on a machine without `python3` their tests are skipped and say so, and in the workflow they are never skipped.
+In the workflow they run in a job of their own, `bird-pages`, and the build job's data step leaves them to it (see "Deployment").
 It also holds the folders to holding no pinned source,
 the first layout's generator to being gone,
 the app's lists of the markup it lets in to the check's,
@@ -757,6 +758,21 @@ And it holds the room the page keeps for a plate's credit above the part to the 
 the checks that need the pinned sources,
 and is skipped without `BIRD_SIDE_SOURCES`:
 the workflow has no pinned source and never runs it.
+`test/bird-side-books.test.mjs` holds the old books the part quotes to the two texts that name them:
+every book that a served page names in its Sources is in the front README's list,
+with its writer,
+its title,
+and its own town and years in the bracket that follows its title,
+so that in an item of the list that names two books the years of one do not pass for the other's,
+a later edition is named after its title by its words and its years,
+the list names no book that no page quotes,
+every such book has its record in the build,
+in `build/tools/works.json` or as a file of `build/tools/in/works/`,
+and the guide of `scripts/bird-side` names both places;
+it tries its reading on the list without each of its titles,
+with a book more,
+with the years of two books of one item exchanged,
+on a made-up item of two books and on a line of Sources that it cannot read.
 `tools/card-pages/bird-side.test.mjs`,
 part of `npm run test:pages`,
 holds the build to serving the repository's files of the part byte for byte,
@@ -1658,6 +1674,7 @@ builds and runs `test:pages` on the build (the `build` job),
 and then runs the browser smoke tests against that build in a job of their own,
 `browser-tests`;
 pull requests also get the visual comparison against their base.
+The checks of the part about the bird that run Python are a job of their own as well, `bird-pages`, which starts beside the build job (below).
 The browser tests run as shards,
 side by side:
 the job's `shard` list says how many,
@@ -1665,7 +1682,8 @@ each shard downloads the site the build job uploaded (the `wingsearch-site` arti
 and a red shard uploads its report as `playwright-report-shard-<n>`.
 They were one step of the build job until 4 Dec 2026, when that step had grown to 10 min 41 s and, with the tests of one more pull request, the job no longer ended inside its 20 minutes.
 They were six shards until 7 Dec 2026, when the slowest shard's job took 19 min 38 s of its 20 minutes on master and was cancelled at the limit on the next pull request.
-They are nineteen now, and a shard's limit is 40 minutes.
+They were nineteen until 8 Dec 2026, when the three slowest jobs took 12 min 14 s, 12 min 6 s and 11 min 22 s with the part about the bird on 193 birds.
+They are thirty-eight now, and a shard's limit is 40 minutes.
 `test/ci-browser-shards.test.mjs` holds the workflow to what makes the shards the whole suite:
 the list is 1 to its length with none left out,
 the command divides by that length,
@@ -1687,13 +1705,29 @@ Those nine are tests a language,
 a bird or a handful of birds now,
 and some go on from one look to the next inside an open page (`e2e/open-page.ts`),
 where that was measured to be the same look as a load.
-By the same runs' times the slowest of nineteen shards takes a little over 7 minutes of tests and most of the others under 5.
+By the same runs' times the slowest of nineteen shards took a little over 7 minutes of tests and most of the others under 5.
 That was with the part about the bird on twenty birds.
-The list grows with the birds that have the part: with 110 it was a quarter longer, and with 193 it is a fifth longer again.
-One machine's times laid on the lists make the slowest shard longer by a quarter and then by half on that machine.
+The list grows with the birds that have the part: with 110 it was a quarter longer, with 193 a fifth longer again, and with 392 it is a third longer again.
+One machine's times laid on the lists made the slowest of nineteen shards longer by a quarter and then by half on that machine.
 By the most the workflow's machines were measured to take over such tests,
-that is about 11 minutes of tests,
-with three more shards near it (`e2e/README.md` has that reckoning, which no run of the workflow has timed).
+that was about 11 minutes of tests with 193 birds,
+and the workflow's own run of that list was that most:
+its slowest job took 12 min 14 s.
+With 392 birds one machine's times of the list of 8 Dec 2026 made the slowest of nineteen shards about 19 minutes of tests by that most,
+and the slowest of thirty-eight about 12 and a half,
+with four more shards over 10.
+The list of 9 Dec 2026 is about a tenth longer again,
+by the tests of other changes,
+and its cuts fall another way:
+one of the thirty-eight shards holds every test of the maps on the phone,
+where the cuts of the day before had dealt them over two.
+By one machine's times of a run of that list that shard takes 12.8 minutes of tests on that machine and about 17 by that most,
+with three more shards over 10 (`e2e/README.md` has both reckonings, which no run of the workflow has timed).
+Three of those four hold short tests of `e2e/bird-side.spec.ts` and nothing else,
+the maps on either screen and the late credit in a language on the phone,
+so they are slow by the number of those tests and get shorter with more shards,
+as the cuts fall;
+the fourth holds the desktop tests of `e2e/plate-large.spec.ts` and of the files beside it in the list.
 **No browser test should take a minute or more in the workflow.**
 `e2e/README.md` ("How long a test may take") has that rule and the one about where a slow test stands in the list, for whoever writes a test with a loop in it.
 `node scripts/ci/slow-browser-tests.mjs <log of a run>` lists a run's slow tests from its log (`gh run view <run id> --log`);
@@ -1702,9 +1736,36 @@ after a pull request that adds such a test,
 and before the number of shards is changed.
 `test/slow-browser-tests.test.mjs` holds it to a log the test makes up.
 The shard that holds those files' tests gets shorter only when they do; the comment above the job has the numbers, what moves them and when to add shards.
-On master the `deploy` job runs as soon as the build job and every shard have passed,
-so **a push to master goes live some minutes later** (the build job, then the slowest shard, which is expected to take 10 to 12 minutes, then the deploy):
+The checks of `test/bird-side.test.mjs` that run Python (the pages against their record, the faults planted for that check, the way in and the measure of a map's pixels) run in the job `bird-pages`,
+which starts with the build job and needs nothing of it.
+They read every page of the part,
+so they take longer with every bird that has one:
+on one machine about 4 and a half minutes with 193 birds and 11 and a half with 392,
+which no run of the workflow has timed.
+They were part of the build job's data step until 8 Dec 2026, when that job, which every shard waits for, took 9 min 28 s with 193 birds.
+The build job's data step still runs the file with every other data test and sets `BIRD_SIDE_RECORD` to `in-its-own-job`,
+at which the file skips those checks and says where they run;
+the job `bird-pages` runs the file whole,
+with nothing set.
+`test/ci-bird-pages.test.mjs` holds the two to each other:
+one job runs the file by itself,
+the variable is set on the build job's data step and nowhere else,
+nothing lets that job pass red or skip its step,
+the deploy needs it,
+and the file reads the variable in one line and gives the skip to exactly its tests that run a script.
+**When that job takes longer than the slowest shard, the check is what to cut, by bird.**
+On master the `deploy` job runs as soon as the build job,
+the job `bird-pages` and every shard have passed,
+so **a push to master goes live some minutes later** (the build job, then the slowest shard, which is expected to take 11 to 18 minutes, then the deploy):
 nothing in the workflow waits for an approval.
+**Those times are for jobs that run side by side.**
+Once the build job has passed,
+the run of a pull request has 40 jobs that want a machine at once,
+the 38 shards,
+the job `bird-pages` and the visual comparison,
+where it had 20 with nineteen shards,
+and a push to master has 39.
+Whether GitHub gives this repository that many machines at once was not checked: where it gives fewer, shards wait for a machine and the deploy comes that much later.
 Each of the ten master pushes of 3 Dec 2026 was live two to four minutes after the push, when the build job, which then held the browser tests too, took at most 3 min 30 s.
 The `deploy` job deploys to the `github-pages` environment; a required reviewer on that environment would add a wait, but that is a repository setting the workflow cannot show (not checked).
 Every run also uploads the built site as a downloadable artifact for local inspection.
@@ -4024,11 +4085,12 @@ A bonus card keeps its dialog.
 
 ### The bird side of a bird's page
 
-Some birds' pages end with "The bird" (193 of the 707 on 8 December 2026; `src/assets/data/bird-side/index.json` says which):
+Some birds' pages end with "The bird",
+and some hummingbirds' pages too (`src/assets/data/bird-side/index.json` says which):
 the bird itself,
 after everything the card says,
 in ten sections in one order (a lead, size and look, habitat, food, nesting, behaviour, range with a map, conservation, fun facts, its names) and then the sources.
-Some have nine sections, because their sources say nothing for one (33 of the 193).
+Some have fewer, because their sources say nothing for a section: most of those have nine, and a few have eight or seven.
 Every statement has what it rests on behind a small "i".
 Every other card's page is as it was and asks for nothing of the part.
 A bird's page can also show a map of recorded sightings, in one frame with the range map of the part (the next section); no bird has one yet.
@@ -4071,6 +4133,9 @@ The pages come in batches, and nothing here is written for a number of them: a t
   and requires each refusal.
   **Never write a sentence about a bird into a template, a stylesheet, TypeScript, a bird's file or a language file**: it is changed in the build, where the sources are, read again, and taken in.
   [scripts/bird-side/README.md](scripts/bird-side/README.md) has the files, the tools and the licences.
+  **A batch whose pages quote a book that no page quoted before brings that book into the front README's list**,
+  which is written by hand and which a take-in does not write:
+  `test/bird-side-books.test.mjs` fails until the list names the book as the pages' Sources give it.
 - **Every statement has its record, and that is the rule of the part.**
   `scripts/bird-side/record/facts/<bird>.tsv` has a line for every statement and thing it rests on, and `record/texts/<bird>.tsv` one for every other text that is not a fixed word.
   `scripts/bird-side/check.py` reads what the site serves and fails on a statement without a line,
@@ -4086,7 +4151,8 @@ The pages come in batches, and nothing here is written for a number of them: a t
   `scripts/bird-side/test_take_in.py` holds the way in itself, on a hand-over it makes of the repository's own pages.
 - **Which checks run where.**
   In the workflow,
-  inside `npm run test:data`:
+  in the job `bird-pages`,
+  which runs `test/bird-side.test.mjs` by itself (the build job's `npm run test:data` leaves them to it; see "Deployment"):
   `check.py`,
   with the build's own tests of the map's rule,
   of every page's map and of the base's borders,
@@ -4122,11 +4188,11 @@ The pages come in batches, and nothing here is written for a number of them: a t
   `src/assets/data/bird-side/index.json` (scientific name to file name) is imported, so `BirdSideService.sideOf()` answers `null` at once for every other bird and no request is made.
   That list is the one thing of the part that every visitor downloads,
   and it grows with the pages:
-  at 193 birds it is 8.3 kB,
-  and the first load is 3.2 kB more than it was at 110 birds (1.3 kB gzipped),
+  at 392 birds it is 17.2 kB,
+  and the first load is 8.2 kB more than it was at 193 birds (3.1 kB gzipped),
   some 40 bytes a bird.
   Keyed by scientific name, like the species links, because ids are positional.
-  A bird's own file (57 to 120 kB, 9 to 20 kB gzipped) is fetched when its page opens,
+  A bird's own file (56 to 128 kB, 7 to 21 kB gzipped) is fetched when its page opens,
   and with the first of a visit the part's style sheet,
   `assets/bird-side/part.css` (34 kB, 6 kB gzipped),
   as a `<link>`.
@@ -4199,9 +4265,13 @@ The pages come in batches, and nothing here is written for a number of them: a t
   On the Eurasian Wryneck's page the box also holds the address of an archived copy of that source,
   a word that is longer than a box is wide on any screen:
   it scrolls sideways by 316px at 390px and by 124px in a window 1280px wide.
+  The Willow Tit's box holds such an address too, and scrolls by 327px and by 135px.
+  One box that scrolls is behind another statement:
+  on the Pheasant Coucal's page a habitat of Wikidata's has an address of the IUCN Red List as its source,
+  and its box scrolls sideways by 47px at 390px.
   That is the pages' own style,
   so it is not mended on the site:
-  `e2e/bird-side.spec.ts` pins each such box by name (`KNOWN_TO_SCROLL`, and `KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW` for the one that scrolls there too),
+  `e2e/bird-side.spec.ts` pins each such box by name (`KNOWN_TO_SCROLL`, and `KNOWN_TO_SCROLL_IN_A_WIDE_WINDOW` for the ones that scroll there too),
   fails on a box that is not pinned,
   and fails on a pin whose box no longer scrolls.
   **The CDK's overlay itself carries `popover`**, so a test that looks for a box asks for `app-bird-side [popover]`: `closest('[popover]')` is true of every element of a card's page.
@@ -4259,16 +4329,16 @@ The pages come in batches, and nothing here is written for a number of them: a t
   read to the end,
   258 to 334 kB,
   of which the lands are 243 kB and a book's picture up to 70 kB.
-  For all 193 birds of 8 December 2026,
+  For all 392 birds of 8 December 2026,
   by the sizes of the files gzipped as Pages serves them:
   opened and not scrolled,
-  15 to 26 kB;
+  13 to 26 kB;
   read to the end,
-  260 to 404 kB,
+  258 to 404 kB,
   with a book's picture of up to 134 kB.
   A second visit inside the browser's ten minutes asks the server for nothing, and after them every file is answered with a 304.
   The next bird of the same visit costs its own file.
-  A page without the part asks for no file of it, and for the same files with 193 birds as with 110: what it pays is the list in the bundle (above).
+  A page without the part asks for no file of it, and for the same files with 392 birds as with 193: what it pays is the list in the bundle (above).
   The bundle had become 26 kB smaller (4 kB gzipped) when the first layout went.
 - **Nothing of the part is fetched ahead of time.**
   No page of the build names one of its files,
@@ -4294,6 +4364,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   A bird's plate stands above the part below 1200px, for every visitor, and its credit arrives after the page is drawn (see "A bird's page").
   So on a sheet that has the part (`.sheet:has(> .bird-side)`) the page holds the credit's room below 1200px as well: the room of the plate's narrowest column, the 270px one, at every width.
   The number is that column's own for a bird's page, written a second time at the end of `bird-card-detail.component.scss`.
+  A hummingbird's page that has the part holds the same room, the bird's, which is more than a hummingbird's credit takes.
   `test/bird-side.test.mjs` fails when they differ, so **a plate import that raises the column's room raises the room there in the same commit**.
   `e2e/bird-side.spec.ts` holds the credit back,
   lets it go and requires every part of the sheet to begin where it began:
@@ -4376,7 +4447,7 @@ What is here is the tool that draws the maps, the one way they come in, the chec
   when the first card's page opens,
   and for a bird's file when its page opens.
   With every one of the 747 cards on it the list is 32.6 kB (11.3 kB gzipped).
-  In the bundle it would be about as much more for every first load, the list's as well, where the part's own list of 193 birds is 3.4 kB gzipped.
+  In the bundle it would be about as much more for every first load, the list's as well, where the part's own list of 392 birds is 6.6 kB gzipped.
   Today it is 215 bytes, and that request is the one thing a card's page asks for that it did not ask for before.
   A list or a file that cannot be had leaves the page as it is without the map, and the next page asks again.
 - **One frame, two views** (`MapFrame` in `map-frame.ts`).
@@ -6226,7 +6297,7 @@ Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
 
 Every bird's and every hummingbird's page has one part headed "Fan art",
 after the rulings and before the plate and,
-on the few birds that have it,
+on the birds that have it,
 the part about the bird itself:
 `app-fan-art`,
 in [src/app/fan-art/](src/app/fan-art/).
@@ -7650,7 +7721,8 @@ and `plates/plate-boxes.mjs` writes the heights of the plates' frames into `src/
 which is part of the bundle (see "A bird's page").
 `scripts/bird-side/` is of another kind:
 its check and the faults it plants are plain Python with no dependency and make no request,
-and CI runs both inside `npm run test:data`,
+and CI runs both,
+in a job of their own (`bird-pages`; on a machine of one's own they are part of `npm run test:data`),
 to hold a part of some birds' pages to its record (see "The bird side of a bird's page");
 the browser tests run its measure of a map's pixels on pictures they take;
 only the way in (`take-in.py`),

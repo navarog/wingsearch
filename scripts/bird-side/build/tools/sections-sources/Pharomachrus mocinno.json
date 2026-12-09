@@ -1,0 +1,26 @@
+{
+ "bird": "Pharomachrus mocinno",
+ "files": {
+  "sections/wikipedia/Resplendent_quetzal.html": {
+   "url": "https://en.wikipedia.org/wiki/Resplendent_quetzal",
+   "fetched": "2026-12-07T12:54:52Z",
+   "bytes": 341673,
+   "sha256": "69028200696ee885c0a9d276a46a6421fba3753556cfd14edb81a12a2896f08a",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q459267.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q459267.json",
+   "fetched": "2026-12-05T05:34:36Z",
+   "bytes": 133400,
+   "sha256": "e182bb08552f267f7a321f317eed5fd1c9572b5c7056b7fe4c499753b771c6b5",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q459267.html": {
+   "url": "https://www.wikidata.org/wiki/Q459267",
+   "fetched": "2026-12-07T12:55:28Z",
+   "bytes": 479220,
+   "sha256": "815808517ad924054230b06acb58cd6a27305a96cc2d94a32a3dbe698765e11c",
+   "licence": "CC0 1.0"
+  }
+ }
+}

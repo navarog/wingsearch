@@ -1,0 +1,690 @@
+{
+ "bird": "Campylopterus hemileucurus",
+ "slug": "violet-sabrewing",
+ "name": "Violet Sabrewing",
+ "sources": {
+  "wikipedia": "Violet_sabrewing",
+  "wikidata": "Q1130092"
+ },
+ "why": [
+  "The article’s description opens with the bird’s size: no hummingbird of Mexico or of Central America is larger. Together with the violet of the male, that is the lead: the big violet hummingbird, with its length and its weight right under the first line.",
+  "The bird has no book and no picture: the page rests on the article, on the item’s status and its one mass (a birth weight), and on the card’s nest. The article allows 33 of Wikipedia’s own words. They go to the figures first (length, weight, the clutch, the days on the eggs and the days to fledging), then to the nine places of the map. The heights in Mexico and in Costa Rica and the height of the nest are said in lines."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The big violet hummingbird",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "No hummingbird of Mexico or Central America is larger than the violet sabrewing.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "13–15",
+        "unit": "cm",
+        "as": "13 to 15 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "9–12",
+        "unit": "g",
+        "as": "9 to 12 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A male of the subspecies hemileucurus is metallic violet-blue on his face, on his nape and upper back, and on his underparts.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5",
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "On his belly the colour is a little bluer.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "In the other subspecies, mellitus, a male is almost wholly violet below, with no blue on his belly. Above he has more green than a male hemileucurus.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its weight",
+        "of": "weight"
+       },
+       {
+        "label": "Its weight at birth",
+        "other": true,
+        "stat": {
+         "id": "w-birth",
+         "wd": "P2067"
+        }
+       }
+      ],
+      "note": "The lower row is Wikidata’s figure, which is marked there as a birth weight."
+     }
+    },
+    {
+     "line": {
+      "id": "look-m",
+      "say": "On a male hemileucurus the crown is dusky and has a bluish-green gloss; the lower back is metallic green.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s6",
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look-m-b",
+      "say": "His tail feathers are blackish and end in wide white tips, all but the middle ones, whose colour lies between bluish green and bluish black.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look-f",
+      "say": "Above, a female is green, metallic to bronze, with a dusky crown; her rump is more bluish green.",
+      "on": [
+       "wp:Description/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "look-f-b",
+      "say": "Below she is mostly gray, and whiter on the belly, with a violet-blue throat; her sides have spots of metallic green.",
+      "on": [
+       "wp:Description/p1/s8",
+       "wp:Description/p1/s9",
+       "wp:Description/p1/s10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bill",
+      "say": "The bill is black in males and females alike. In the subspecies mellitus it is longer than in hemileucurus.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in humid evergreen mountain forest and in mature secondary forest, at the edges and inside.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "Banana plantations and gardens are home to it too.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In Mexico its elevation is generally 500 m to 2,000 m, but it occurs higher too, up to 2,500 m.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "In Costa Rica the span is 1,500 m to 2,400 m.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Nectar is its food, and besides nectar it eats arthropods.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Mostly it looks for food in the understory. It often feeds at Heliconia and at banana plants (Musa), and it visits other plants as well.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two eggs",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days on the eggs",
+        "stat": {
+         "id": "incub",
+         "fig": "19–22",
+         "unit": "days",
+         "as": "19 to 22 days",
+         "on": [
+          "wp:Breeding/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "From hatching to fledging",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "22–24",
+         "unit": "days",
+         "as": "22 to 24 days",
+         "on": [
+          "wp:Breeding/p1/s6"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is cup-shaped and built of moss. Spiderwebs bind the moss, and the lining is of fine fibers.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Often, in Costa Rica, the nest sits on a level branch over a stream or a ravine, 1 to 6 m off the ground.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "season",
+      "say": "It breeds when the rains come: in Mexico that is June to September, in Costa Rica May to November.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "eggs1",
+      "say": "The female sits on the eggs. In Costa Rica the birds may raise two broods.",
+      "on": [
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Over other hummingbirds, the males are dominant; now and then one defends a patch of flowers.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "To court the females, the males sing in leks. Typically they do so at the forest’s edge or in the understory.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Descriptions of its song call it piercing, high-pitched and ventriloquial, or loud and varied, made of warbles and sharp chipping.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "In flight it gives single sharp chips; other calls are a high, sharp chippering and a long, hard chipping.",
+      "on": [
+       "wp:Vocalization/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "MX-GRO",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Guerrero"
+     }
+    },
+    {
+     "area": "MX-VER",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Veracruz"
+     }
+    },
+    {
+     "area": "GTM",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Guatemala"
+     }
+    },
+    {
+     "area": "BLZ",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Belize"
+     }
+    },
+    {
+     "area": "HND",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Honduras"
+     }
+    },
+    {
+     "area": "SLV",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "El Salvador"
+     }
+    },
+    {
+     "area": "NIC",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Nicaragua"
+     }
+    },
+    {
+     "area": "CRI",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw8",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Costa Rica"
+     }
+    },
+    {
+     "area": "PAN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw9",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Panama"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Belize, Nicaragua, Costa Rica and Panama are each filled whole, though the sentences name the south of Belize, the north of Nicaragua, most of Costa Rica’s length and the west of Panama. Of Mexico, only the two states Guerrero and Veracruz are filled. Central America is not filled as a region: the sentence that names it is about the bird’s size.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1",
+     "wp:Distribution_and_habitat/p1/s2",
+     "wp:Description/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled only for two sentences of Wikipedia’s. Mexico is filled in its parts only: Guerrero and Veracruz, the two states that the second line below names; the rest of Mexico stays plain. Belize, Nicaragua, Costa Rica and Panama are each filled whole, though the lines below have the bird in the south of Belize, the north of Nicaragua, most of Costa Rica’s length and the west of Panama.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "mapw8",
+     "mapw9",
+     "rng1",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Mexico is one end of its range, Panama the other.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "One subspecies, hemileucurus, lives in two states of Mexico, Veracruz and Guerrero, and from there southwards, with gaps, through Guatemala, the south of Belize, El Salvador and Honduras, as far as the north of Nicaragua.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "The other subspecies, mellitus, is found through most of Costa Rica’s length and on into the west of Panama.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Mostly it stays put. But when the breeding season is over, birds frequently move down to lower elevations.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range is very large. There are at least 50,000 mature birds, but their number is believed to be falling.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "No particular threat has been identified.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Where its habitat is disturbed it can cope, provided some forest cover remains, or second growth that is tall.",
+      "on": [
+       "wp:Status/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Mostly it gets its nectar by trap-lining: it goes round a circuit of plants that are in flower.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It often comes to feeders filled with sugar water, and it chases other hummingbirds away from them.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The arthropods it eats are picked off leaves, and out of spiderwebs too.",
+      "on": [
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its scientific name is Campylopterus hemileucurus.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "It is one of the hummingbirds known as the “emeralds”.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Two subspecies are counted: hemileucurus and mellitus.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The female of mellitus is tinged coppery above, and violet on the throat.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "the lead tells the males of the two subspecies apart; a second pair of colours for the females is more than a child keeps"
+  },
+  {
+   "say": "In a female the middle feathers of the tail are a bluish green, the others blacker and tipped wide with white.",
+   "on": [
+    "wp:Description/p1/s11"
+   ],
+   "why": "the male’s tail is told under Size and look, and the female’s differs little from it"
+  },
+  {
+   "say": "The feathers that cover the tail are metallic green above in the male and green below in the female.",
+   "on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s10"
+   ],
+   "why": "the article’s words for these feathers are ones a child does not know, and to explain them would add what the sentences do not say"
+  },
+  {
+   "say": "The “emeralds” are the tribe Trochilini, in the subfamily Trochilinae.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "two Latin names more tell a child nothing"
+  },
+  {
+   "say": "One description of the song adds notes that are fairly shrill and slightly explosive.",
+   "on": [
+    "wp:Vocalization/p1/s1"
+   ],
+   "why": "left out for length; the line on the song already carries two descriptions"
+  },
+  {
+   "say": "Two more plants it often feeds at.",
+   "on": [
+    "wp:Feeding/p1/s3"
+   ],
+   "why": "their names stand in the article in spellings that look garbled; the page names the two plants whose names are sound and says that there are others"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Violet sabrewing”, the revision of 5 October 2025: no sentence, list, table or caption gives one. Wikidata, item Q1130092, as it stood on 14 October 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "“The subspecies hemileucurus” is this page’s wording for what the article calls the nominate subspecies; the male’s colours in the lead and under Size and look are that subspecies’, as the article’s description gives them. The sentences on the female say only “Females”; they follow those on the nominate male, and a later sentence gives the female of mellitus other colours. The page says them of “a female”, as the article does.",
+  "“Largest”: the article says it of Mexico and of Central America, and does not say by which measure. The lead says no more than that.",
+  "The weight: the article gives 9 to 12 g. Wikidata’s one mass, 1.23 gram, is marked there as a birth weight and cites a paper of its own; it stands on the ruler as that, under the article’s weight. Wikidata’s range map image has no source of its own and is a file of someone else’s: not shown, not read.",
+  "The heights: for Mexico the article hedges the span with a word that stands far before the figure, and adds a higher limit; both are said in one line, with the hedge. Costa Rica’s span is said in the small line under it. The words of Wikipedia’s that were left would not have carried a ruler of the three.",
+  "The plants: the sentence on feeding lists four. Two of them stand in the article in spellings that look garbled; the page names Heliconia and banana (Musa) alone and says that it visits other plants as well.",
+  "The song: the article gives two descriptions, each in quotation marks, as other works’ words. The page shows none of the written-out syllables (a block of them stood here until the second reading of the half); a line gives adjectives of both in this page’s own order. “Ventriloquial” and “trap-lining” are kept as the article’s words: the grounds do not explain the first, and for the second the page gives the article’s own gloss.",
+  "The nest in Costa Rica: the article’s “often” stands before the ravine or stream; the page’s line puts it before the whole of the sentence (the branch and the height too), which claims no more.",
+  "Two broods: the sentence says “the latter country”; that is Costa Rica by the sentence before it, which the line cites as well.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article states the same status in one sentence and names no year. The article’s count (50,000 mature individuals at the least) and its trend stand in a line; no sentence names a year for them.",
+  "The map rests on two sentences. Filled as “lives”: Guerrero and Veracruz (clause “named”), Guatemala, Honduras and El Salvador (“named”), Belize (“part”: its south), Nicaragua (“part”: its north), Costa Rica (“part”: most of its length) and Panama (“part”: its west). Nine areas in nine places: more than the guide’s “about six”, by the ruling that every named land is drawn.",
+  "Mexico is filled in its parts only, by the ruling of 6 Dec 2026 on parts and whole lands: one sentence names two states that the set has. Three more sentences name Mexico alone (the opening, as one end of the range; the heights; the breeding season); the whole land is not filled, and the line under the map says so.",
+  "Guerrero and Veracruz are also where their sentence has the range begin. The clause said is “named”, since the sentence has the bird found in the two states; the clause “end” would not be true of the map, for the two states touch neither each other nor Guatemala (the Mexican states that lie between are named by no sentence and stay plain; the sentence itself has the range run south with gaps). The other reading: an end of a range that stands apart is not filled, and Mexico would then be wholly plain, against three sentences that have the bird there.",
+  "Belize, Nicaragua and Panama: the sentences name a part of each that the set does not have (south, north, west). By the ruling of 7 Dec 2026 each is filled whole by the clause “part”, and both lines under the map say which part the source names. Costa Rica is filled by the same clause for most of its length. In the legend each stands under its bare name: the words of Wikipedia’s that the page may show did not reach for the part words too.",
+  "Central America is an area of the map’s set, and it holds Mexico too. One sentence names it, the one on the bird’s size: named in passing, not filled as a region. Its seven countries south of Mexico are all filled under their own names.",
+  "Costa Rica could be drawn as “breeds” for the sentence on the breeding season, and Mexico is named there too. The map keeps one kind, “lives”, from the two sentences that say where each subspecies is found; the season is told under Nesting.",
+  "No land that the map’s set has twice, whole and as its main part, is on this map.",
+  "Food pictures: none. The build holds no picture of nectar, the main food, and no pair of picture and word that a reader has held for arthropods; both are said in a line.",
+  "Wikipedia’s own words: the page may show 33. It shows 29: five figures as written (18 words) and the nine names in the map’s legend (11).",
+  "The card of this bird is of the hummingbirds’ kind: its nest reads “none”, and the page shows that as the card’s, beside the article’s cup of moss."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

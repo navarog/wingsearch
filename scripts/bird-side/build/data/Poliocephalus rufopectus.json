@@ -1,0 +1,752 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Poliocephalus rufopectus",
+ "common": "New Zealand Dabchick",
+ "card": {
+  "id": 529,
+  "common": "New Zealand Dabchick",
+  "set": "promoNZ",
+  "points": 3.0,
+  "wingspan_cm": 41,
+  "egg_limit": 3.0,
+  "nest": "wild",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "This grebe can change its buoyancy by adjusting the angle of its feathers against its body.",
+  "power": "Draw 3 [card] from the deck. Keep 1 of them, place 1 of them on the top of the deck, and discard the third.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "buller1873",
+   "leaf": 414,
+   "page": "350",
+   "lines": [
+    [
+     414,
+     1
+    ],
+    [
+     414,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 414,
+     "page": "350",
+     "text_layer": "PODICEPS RUFIPECTUS. (NEW-ZEALAND DABCHICK.)",
+     "text": "PODICEPS RUFIPECTUS. (NEW-ZEALAND DABCHICK.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Podiceps rufipectus, “New-Zealand Dabchick”: the card's bird under an older name",
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n413/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 414,
+   "page": "350",
+   "lines": [
+    [
+     414,
+     20
+    ],
+    [
+     414,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 414,
+     "page": "350",
+     "text_layer": "Total Jength 12 inches; extent of wings 19; wing, from flexure, 5; bill, along the ridge 1, along the edge of lower mandible 1:25; tarsus 1:5; longest toe and claw 2:1; I hind toe and claw ‘5.",
+     "text": "Total length 12 inches; extent of wings 19; wing, from flexure, 5; bill, along the ridge 1, along the edge of lower mandible 1·25; tarsus 1·5; longest toe and claw 2·1; hind toe and claw ·5.",
+     "differences": [
+      {
+       "text_layer": "Total Jength",
+       "scan": "Total length"
+      },
+      {
+       "text_layer": "1:25",
+       "scan": "1·25"
+      },
+      {
+       "text_layer": "1:5;",
+       "scan": "1·5;"
+      },
+      {
+       "text_layer": "2:1; I hind",
+       "scan": "2·1; hind"
+      },
+      {
+       "text_layer": "‘5.",
+       "scan": "·5."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n413/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n413/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size4",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 415,
+   "page": "351",
+   "lines": [
+    [
+     415,
+     11
+    ],
+    [
+     415,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 415,
+     "page": "351",
+     "text_layer": "place of a tail there is a tuft of black silky feathers about an inch in length.",
+     "text": "place of a tail there is a tuft of black silky feathers about an inch in length.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n414/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n414/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; corrected: looked at the place on the picture of the page, enlarged: the first character of the sentence has the flag of this type’s figure 1, a wrong or worn sort; by the rule of a misprint the passage now begins after that word; read again after the correction: the same",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "In place of a tail",
+        "picture_has": "1n place of a tail (first character looks like the figure 1, not a capital I)",
+        "class": "letter"
+       }
+      ],
+      "note": "Not certain. The first character of the sentence has a single flag at the upper left and no serif at the upper right, the shape of the figure 1 of this type (as in '12 inches' on the facing cut-outs), whereas the capital I of the same book ('I have') has serifs on both sides. It is either a wrong sort (figure 1 for I) or a worn capital I; the picture is small and I cannot decide. The rest of the sentence agrees.",
+      "words": "In place of a tail there is a tuft of black silky feathers about an inch in length.",
+      "then": "corrected: looked at the place on the picture of the page, enlarged: the first character of the sentence has the flag of this type’s figure 1, a wrong or worn sort; by the rule of a misprint the passage now begins after that word; read again after the correction: the same",
+      "read_again": {
+       "same": true,
+       "note": "Print reads 'In place of a tail there is a tuft of black silky feathers about an inch in length.' The words given begin at 'place'; the 'In' before it was not compared. The cut-out is small but every letter and the closing full stop can be read.",
+       "words": "place of a tail there is a tuft of black silky feathers about an inch in length."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 415,
+   "page": "351",
+   "lines": [
+    [
+     415,
+     16
+    ],
+    [
+     415,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 415,
+     "page": "351",
+     "text_layer": "The form inhabiting New Zealand, although readily distinguishable as a species, is very similar to Podiceps nestor of Australia; and its habits of life are precisely the same.",
+     "text": "The form inhabiting New Zealand, although readily distinguishable as a species, is very similar to Podiceps nestor of Australia; and its habits of life are precisely the same.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n414/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n414/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 415,
+   "page": "351",
+   "lines": [
+    [
+     415,
+     18
+    ],
+    [
+     415,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 415,
+     "page": "351",
+     "text_layer": "It is very abundant in all the freshwater lakes and lagoons of the South Island, and equally so in the southern portions of the North Island.",
+     "text": "It is very abundant in all the freshwater lakes and lagoons of the South Island, and equally so in the southern portions of the North Island.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n414/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n414/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 415,
+   "page": "351",
+   "lines": [
+    [
+     415,
+     19
+    ],
+    [
+     415,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 415,
+     "page": "351",
+     "text_layer": "Strange to say, however, although the physical conditions of the country are the same, it is rarely or never met with in the far north; indeed the only instance that has come to my knowledge of its occurrence in the district north of Auckland is that of a pair shot by Major Mair in the Hurupaki lake (Whangarei) as far back as 1852.",
+     "text": "Strange to say, however, although the physical conditions of the country are the same, it is rarely or never met with in the far north; indeed the only instance that has come to my knowledge of its occurrence in the district north of Auckland is that of a pair shot by Major Mair in the Hurupaki lake (Whangarei) as far back as 1852.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n414/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n414/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 415,
+   "page": "351",
+   "lines": [
+    [
+     415,
+     29
+    ],
+    [
+     415,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 415,
+     "page": "351",
+     "text_layer": "When hunting for its food, which consists of small mollusca, among the aquatic plants at the bottom of the lagoon, it usually remains under about 20 seconds, and then rises to the surface for an interval of 7 seconds, repeating these actions with the utmost regularity, as I have observed by timing them with my stop-watch.",
+     "text": "When hunting for its food, which consists of small mollusca, among the aquatic plants at the bottom of the lagoon, it usually remains under about 20 seconds, and then rises to the surface for an interval of 7 seconds, repeating these actions with the utmost regularity, as I have observed by timing them with my stop-watch.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n414/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n414/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 415,
+   "page": "351",
+   "lines": [
+    [
+     415,
+     32
+    ],
+    [
+     415,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 415,
+     "page": "351",
+     "text_layer": "It flies with difficulty, and only for a short distance, skimming the surface with a very laboured flapping of its little wings.",
+     "text": "It flies with difficulty, and only for a short distance, skimming the surface with a very laboured flapping of its little wings.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n414/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n414/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size5",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 415,
+   "page": "351",
+   "lines": [
+    [
+     415,
+     34
+    ],
+    [
+     415,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 415,
+     "page": "351",
+     "text_layer": "The form of its body and the laminated structure of its feet are admirably adapted to its subaqueous performances",
+     "text": "The form of its body and the laminated structure of its feet are admirably adapted to its subaqueous performances",
+     "differences": []
+    },
+    {
+     "leaf": 415,
+     "page": "351",
+     "text_layer": "with the neck stretched forward and moved from side to side, and the wings partially open, the feet being used as a means of progression.",
+     "text": "with the neck stretched forward and moved from side to side, and the wings partially open, the feet being used as a means of progression.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n414/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n414/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; corrected: looked at the place on the picture of the page, enlarged: the print has “boftom”, a wrong sort; by the rule of a misprint the fix that made it “bottom” is taken out, and the passage now ends before that word and begins again after it; read again after the correction: the same",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "along the gravelly bottom,",
+        "picture_has": "along the gravelly boftom, (third letter looks like f)",
+        "class": "letter"
+       }
+      ],
+      "note": "Not certain. In 'bottom' the first of the two t's stands taller than the second and has a hook to the right at its head, so that the word looks like 'boftom'; it may be a wrong or damaged sort in the print, or a t distorted in the scan. The picture is small and I cannot decide. Everything else in the passage agrees.",
+      "words": "The form of its body and the laminated structure of its feet are admirably adapted to its subaqueous performances; and in clear water I have watched the bird gliding easily along the gravelly bottom, with the neck stretched forward and moved from side to side, and the wings partially open, the feet being used as a means of progression.",
+      "then": "corrected: looked at the place on the picture of the page, enlarged: the print has “boftom”, a wrong sort; by the rule of a misprint the fix that made it “bottom” is taken out, and the passage now ends before that word and begins again after it; read again after the correction: the same",
+      "read_again": {
+       "same": true,
+       "note": "Print reads 'The form of its body and the laminated structure of its feet are admirably adapted to its subaqueous performances; and in'. The semicolon and 'and in' stand after the last word given and were not compared. 'subaqueous' is set with separate letters, no ligature.",
+       "words": "The form of its body and the laminated structure of its feet are admirably adapted to its subaqueous performances"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 416,
+   "page": "352",
+   "lines": [
+    [
+     416,
+     7
+    ],
+    [
+     416,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 416,
+     "page": "352",
+     "text_layer": "The eggs of the Dabchick, usually two in number, are of a perfect elliptical form, and greenish white when first laid, with a granulate surface, and often presenting round warty excrescences.",
+     "text": "The eggs of the Dabchick, usually two in number, are of a perfect elliptical form, and greenish white when first laid, with a granulate surface, and often presenting round warty excrescences.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n415/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n415/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size7",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 416,
+   "page": "352",
+   "lines": [
+    [
+     416,
+     9
+    ],
+    [
+     416,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 416,
+     "page": "352",
+     "text_layer": "Examples vary slightly as to size; but an average specimen measures 1°7 inch in length by 1 in breadth.",
+     "text": "Examples vary slightly as to size; but an average specimen measures 1·7 inch in length by 1 in breadth.",
+     "differences": [
+      {
+       "text_layer": "1°7",
+       "scan": "1·7"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n415/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n415/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "buller1873",
+   "leaf": 414,
+   "page": "350",
+   "lines": [
+    [
+     414,
+     20
+    ],
+    [
+     414,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 414,
+     "page": "350",
+     "text_layer": "Total Jength 12 inches",
+     "text": "Total length 12 inches",
+     "differences": [
+      {
+       "text_layer": "Total Jength",
+       "scan": "Total length"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n413/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n413/mode/1up"
+   ],
+   "label": "Total length, male",
+   "value": "12",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "30.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "buller1873",
+   "leaf": 414,
+   "page": "350",
+   "lines": [
+    [
+     414,
+     20
+    ],
+    [
+     414,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 414,
+     "page": "350",
+     "text_layer": "Total Jength 12 inches; extent of wings 19",
+     "text": "Total length 12 inches; extent of wings 19",
+     "differences": [
+      {
+       "text_layer": "Total Jength",
+       "scan": "Total length"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n413/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n413/mode/1up"
+   ],
+   "label": "Extent of wings, male",
+   "value": "19",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "48.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "size4",
+     "habits1",
+     "habitat1",
+     "habitat2",
+     "food1",
+     "habits2",
+     "size5",
+     "nest2",
+     "size7",
+     "len",
+     "ext"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 414,
+   "parts": [
+    "Ereb. and Terr., Birds, p. 17, pl. 16 (1844)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 414,
+   "parts": [
+    [
+     "Ivides silvery grey;",
+     "pale blue."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 414,
+   "parts": [
+    [
+     "The head is handsomely",
+     "grey margins."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 415,
+   "parts": [
+    [
+     "One of these",
+     "Colonial Museum."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 415,
+   "parts": [
+    [
+     "On the breeding-habits",
+     "* Trans."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 415,
+   "parts": [
+    "Instit. 1869, vol. ii. p. 73."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 416,
+   "parts": [
+    [
+     "Situated just within",
+     "water-level. . . . . . ."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "size4",
+  "habits1",
+  "habitat1",
+  "habitat2",
+  "food1",
+  "habits2",
+  "size5",
+  "nest2",
+  "size7",
+  "len",
+  "ext"
+ ]
+}

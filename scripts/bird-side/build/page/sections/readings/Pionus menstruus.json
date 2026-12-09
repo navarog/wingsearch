@@ -1,0 +1,940 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Pionus menstruus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of this parrot is green. Its head, its neck and the top of its breast are blue.",
+   "key_sha256": "6f4fc0c8ea85ac98bcaf069059c543b79cd8ab54101aaa20e25c653e9911b6fa",
+   "note": "The grounds say \"mostly green\" and \"mainly green with […]\", and the line keeps the hedge as \"Most\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird’s head is not so blue yet.",
+   "key_sha256": "7f122dde8c66e05ed3940be1ee1172ef0e16af3bf59cda930d3301748a7f8d39",
+   "note": "The grounds say \"juvenile birds have […]\". The \"yet\" is carried by \"it can take […]\".",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "moult",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown-up feathers come at: about 8 months",
+   "key_sha256": "f16e744c05661bda1ebbfa0676fb5a6ed21bea3b69e70a553dd478788aeb9731",
+   "note": "The grounds say \"moult into their […]\"; the number, unit and hedge match.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "hood",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The whole hood can take: up to 2 years",
+   "key_sha256": "29fbd372022960da4782223a68b615994cb67da5e75e04d22e3098950df5a55b",
+   "note": "The grounds say \"it can take […]\"; the \"up to\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 28 cm",
+   "key_sha256": "2f7d706dfcf44da32c51e39d08ed6c1ee692ce9406c568b885b7b4d0c1be9650",
+   "note": "The grounds say \"about 28 cm […]\"; the figure, unit and hedge match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 245 g",
+   "key_sha256": "9560c7ba4cd1ebf4da6251c57dc47aa8e4d247dc3b29c104f50ca0a95b25362c",
+   "note": "The grounds say \"weighs 245 g\" with no hedge, and the line adds none.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "mid",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a parrot it is of middle size.",
+   "key_sha256": "60da4cfba8fe62d0670ea454ff4526db900807d09953ab1dd071a9b0d2c36e75",
+   "note": "The grounds say \"a medium-sized parrot\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "len27",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The article’s first sentence gives about 27 cm for its length.",
+   "key_sha256": "9a0cc38f53754015868e4446f30c354740e88bbaaad05172b0b4494c0121c940",
+   "note": "The sentence does say \"of about 27 […]\". It reads like an opening sentence, but the grounds do not show that it is the article's first.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Under the tail its feathers are red, and the wings have some yellowish in them.",
+   "key_sha256": "a63e1f4052cd9c0be9d93b79cb6226b69abb5b5e69a58235128b01378a416e0c",
+   "note": "The grounds say \"red undertail coverts […]\"; the line uses plainer words and adds nothing.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The upper half of its bill is black, with a reddish patch on either side. By each ear it has a dark patch.",
+   "key_sha256": "f16a2d815a735ff5302df3ba92b934a18d3a09c12093ba2d29ccd90151b8fc70",
+   "note": "The grounds say \"The upper mandible […]\" and \"They have dark […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "same",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male and a female look the same.",
+   "key_sha256": "152c587a933da322ca69852196f12598f07a97ff6fac58e2fdb1ba957aff6259",
+   "note": "Grounds: \"In all subspecies […].\"",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "ssp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One subspecies, found in the Chocó and in southern Central America, is paler all over and typically has a pinkish patch on its throat.",
+   "key_sha256": "67b94fe6f3188208c258f4ff9962d3300d48b8c7d3840dea56c80d373d59b4c5",
+   "note": "Grounds: rubrigularis \"from southern […]\". The line keeps \"typically\" and drops only \"relatively distinct\".",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in forest and in half-open country. Farmed land is part of that.",
+   "key_sha256": "adb78fa27164e23b36607dfdd2c294f630b6b185cfff519ae8fa89d6b1ac75fd",
+   "note": "Grounds: \"Its habitat is […].\"",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it is found only where the land is humid, or half humid. In some places it also reaches drier country, at least along rivers.",
+   "key_sha256": "ea2593150bafdba5e96bb35a62141c4e317a55ab5f650d65c177f8ed0f0d736d",
+   "note": "Grounds: \"largely restricted to […]\". The line's \"Mostly\" and \"In some places\" keep the hedges.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fruit, seeds and flowers are its food. Now and then it eats grain as well.",
+   "key_sha256": "a918f2139906b8accee88290e343b901637236b2a05127ee63c8d80b031c045e",
+   "note": "Grounds: \"They eat fruit […].\" The line's \"Now and then\" matches \"sometimes\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: about 26 days",
+   "key_sha256": "cce7f7bd3ad13c530bd75b30beb16c8723238ecbcad76b116d27b9e8b5227e73",
+   "note": "Grounds: \"The female incubates […]\". The figure and the hedge match.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until chicks leave: about 70 days",
+   "key_sha256": "1758a9e8c4f22bad58a9ab1e9596166fbb6f721ad67115c304c337b73a8af86c",
+   "note": "Grounds: \"the chicks leave […]\". The figure and the hedge match.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white. The female is the one that sits on them.",
+   "key_sha256": "da08dfa85e3b6e8a36a0cc11b75d3c9ec5a3e184a5acb01e14c2336fdf267bb2",
+   "note": "Grounds: \"The eggs are […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is a hole in a tree.",
+   "key_sha256": "5f1f1951648ccfe72e51ce7030d4a150a017af4e62d17451009ba023a5e27239",
+   "note": "Grounds: \"nests in tree cavities\". \"A hole in a tree\" is a plainer word for that.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "These parrots are noisy. Their calls are light, high squeaks: sweenk.",
+   "key_sha256": "2fb056938ea8505d7fa3baf65fdbbf08276006e233f785d96e24c4921da9107a",
+   "note": "Grounds: \"noisy birds and […]\".",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They sleep in groups, in palms and other trees.",
+   "key_sha256": "766e465e995e5f5ff28dcb0c0eb7e1af7233bd5b4d0ba064aaafefeaea8fd5b9",
+   "note": "\"They roost communally […]\": sleeping in groups in palms and other trees is a plain rendering.",
+   "rests_on": [
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At dawn and at dusk, large numbers of them can be seen where they roost.",
+   "key_sha256": "98f5d21de613b4f536a97e718232fa875f8569953ff6c6c4dca841a349ece01c",
+   "note": "\"large numbers can […]\" is restated faithfully.",
+   "rests_on": [
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "day",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is active by day; Wikidata’s word for that is diurnality.",
+   "key_sha256": "0e03fa299fcbf9a5f6999e0975f26a58862caa4c5068515c619fbeae68ce4e87",
+   "note": "Wikidata's item gives \"diel cycle: diurnality\", which matches the line.",
+   "rests_on": [
+    "wd:P9566"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Colombia and Ecuador are filled whole, though their sentence names only the south of Ecuador and, in north-western Colombia, the areas by the Caribbean. Venezuela and Brazil are filled whole too, though in Venezuela the bird avoids an area in the middle of the land, and in Brazil it is mainly Amazonian.",
+   "key_sha256": "8ef3d149dd29df5db09298479a2e2bc12584890d56eb93927504b46dfa50288a",
+   "note": "The Ecuador, Colombia and Venezuela parts match \"southern Ecuador\", \"Caribbean areas of […] \"area of central Venezuela\". But \"mainly an Amazonian species\" is said \"In South America\" as a whole, not of Brazil, so \"in Brazil it is mainly Amazonian\" shifts the claim to another thing.",
+   "rests_on": [
+    "wp:Range/p1/s4",
+    "wp:Range/p1/s3",
+    "wp:Range/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It stays all year round. Its home is the tropical and subtropical parts of South America, and the south of Central America.",
+   "key_sha256": "20b5b6a64dbfa0994d87b8f887e5fc19ee8c4902ae57514676324a7c10d8c2dc",
+   "note": "\"It is a […]\": staying all year renders \"resident\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the north it reaches Venezuela, Costa Rica and the island of Trinidad; in the south, Brazil and Bolivia.",
+   "key_sha256": "db380d13250a9cee14bf3404ca3561ded601eb0c07a030aab40d7edb1a7e3e06",
+   "note": "\"from Costa Rica […]\" carries the northern and southern limits as given.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Within South America it is, in the main, an Amazonian bird.",
+   "key_sha256": "c1e086d6c92599c0e32356b6f57777f2ac63b70af7b0026ae04f211a789dadaf",
+   "note": "\"In South America […]\": the hedge \"mainly\" is kept as \"in the main\".",
+   "rests_on": [
+    "wp:Range/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the Atlantic coast of Brazil lives a population cut off from the rest. Its strip of coast runs about 1,500 km, from Pernambuco down to Espírito Santo.",
+   "key_sha256": "b5854c53e7237aa8dc82ae20dbd733296d5acc4aba78bdec0fd59e218f713dca",
+   "note": "\"a disjunct population lives ... on Brazil's South […] ... from Pernambuco ... to Espírito Santo ... about 1500 km long\": the hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Range/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A strip of Pacific coast is part of the range too: it begins in southern Ecuador and runs north, to the Caribbean parts of north-western Colombia and to western Venezuela. From the north-west of South America the range goes on through Panama, as far as Costa Rica.",
+   "key_sha256": "16324056c6847510988a2267f05c722d7ae0664fef3152f138ed4db4779b45c0",
+   "note": "\"A Pacific Ocean […]\" and \"continues into Central […]\" are both rendered faithfully.",
+   "rests_on": [
+    "wp:Range/p1/s4",
+    "wp:Range/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It keeps away from the spine of the northern Andes. It also avoids a smaller stretch of northern Colombia and central Venezuela.",
+   "key_sha256": "80750e1d1391406732d6012dd5b5d9aa079e9d998490f0552b93ac9af4ee95b4",
+   "note": "\"It avoids the […]\" is restated.",
+   "rests_on": [
+    "wp:Range/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three subspecies are told apart. One of them, reichenowi, is counted as a species of its own by BirdLife International and the IUCN: the blue-breasted parrot.",
+   "key_sha256": "6a554aac7e66c9b2396477f3c05ccac097ee0e29f755cf447b4cf49dc70b30bf",
+   "note": "Grounds: \"Three subspecies are recognised\" and \"Birdlife International and […]\". The line says no more than this.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That one lives in the Atlantic Forest of eastern Brazil. Its bill is paler, and most of its underside is blue.",
+   "key_sha256": "be0eac5c42ce41feb844c27c2d468feda5141a15cf902d2ff748928ff188fd4c",
+   "note": "Grounds: \"reichenowi from the […]\". The line matches.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a popular pet. Beside other parrots, such as amazons, it is very quiet.",
+   "key_sha256": "470ce660ddff35b6b9d1592d3d322b57bce885c4e9f740d7c2dd4138afbc05ca",
+   "note": "Grounds: \"popular as pets\" and \"Compared to other […]\". The line keeps the comparison.",
+   "rests_on": [
+    "wp:lead/p4/s1",
+    "wp:lead/p4/s2"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Though it is a loving bird, it is not known for being able to talk.",
+   "key_sha256": "ae97dcdef280f8ff3b67ee8b48813f0f0283747ea4ce40bdb88962947cacca46",
+   "note": "Grounds: \"They are affectionate […]\". \"Loving\" is a plainer word for \"affectionate\".",
+   "rests_on": [
+    "wp:lead/p4/s3"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1764 a book by George Edwards showed a live one of these parrots, in an etching coloured by hand.",
+   "key_sha256": "7707ec8bbbe27389184c7c23acee2727f652dba15b1956363ad9589044d7aaf1",
+   "note": "Grounds: \"In 1764 Edwards […]\". The line only leaves out the volume.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some people call it the blue-headed pionus instead.",
+   "key_sha256": "72b0dc8a88869fdc2b6cdb25be426ec99aa8e046575903a9f0bce422fd4b1a9e",
+   "note": "Grounds: \"also known as […]\". \"Some people call it\" is a fair plain rendering.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a naturalist from Sweden, described it for science in 1766. He named it Psittacus menstruus, in one genus with every other parrot.",
+   "key_sha256": "7c82a5f5948d10a14a7eff9422aa7d4145932289368eab18b774aaac250d48c8",
+   "note": "Grounds: \"formally described in […]\" and \"placed it with […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He worked from older accounts. One, of 1760, was by Mathurin Jacques Brisson: he described a preserved bird which someone had collected in French Guiana.",
+   "key_sha256": "1e5ea9c1ea9e8dae55a4bb63bae86877d63522e68dd6c73250cd24744719babd",
+   "note": "Grounds: \"based his description […] ... Brisson\" and \"In 1760 Brisson […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today it is one of the eight parrots of the genus Pionus. Johann Georg Wagler, a German naturalist, set that genus up in 1832.",
+   "key_sha256": "2659799e1f5fb81dcec3429c5afffdac6733a97b3c2aeae1484c597611504e28",
+   "note": "Grounds: \"now one of […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name Pionus goes back to an Ancient Greek word that means fat.",
+   "key_sha256": "25fdc1ac2860946b728453a51b537162a89dc25235eee1c2cd4a78450ed0a696",
+   "note": "Grounds: \"The genus name […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Blue-headed parrot”, the revision of 5 December 2026: no sentence gives one. Wikidata, item Q641947, revision 2576029522: no wingspan.",
+   "key_sha256": "05682738c5eda21c3bdd21340be2edeac68873ca2878420c5399dac864a2b80b",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan; the only figures are length (27 cm, 28 cm) and weight (245 g). The Wikidata tool reads P2050 (wingspan) and lists no statement for it."
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "nf-threats",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Blue-headed parrot”, the revision of 5 December 2026: no sentence names a threat or says how its numbers change; it says only that the bird is liked as a pet. Wikidata, item Q641947, revision 2576029522: a status, and no statement of a threat or of numbers.",
+   "key_sha256": "b22540a695185248e9ff7b44c0a1fb9c997f5b25ac60728b6a57d454e93832db",
+   "note": "The article names no threat and no population trend anywhere. It has 'popular as pets', a box status 'Least Concern (IUCN 3.1)' and a note on reichenowi's treatment, none of which is a threat or a trend. Wikidata gives only P141 'least concern'."
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cherry stands for fruit of any kind.",
+   "key_sha256": "adf7c32707a845401e5a7f2c0ba8ec26bddade50095abe49ae05e28562e59b49",
+   "note": "The picture under 'fruit' is the cherry, and the sentence says only 'They eat fruit…' without naming a kind, so the cherry standing for fruit in general claims nothing more.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The second count begins when the chicks hatch.",
+   "key_sha256": "4f1a1c520b524f7306f8f094576be502677ef5ac42011e32f53df543a7032997",
+   "note": "'the chicks leave […]' counts the second span from hatching.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s, land by land. South America and Central America are not filled as wholes: the first line below names only a part of each. Colombia and Ecuador are filled whole, though the sentence they are filled for names north-western Colombia and southern Ecuador; with Ecuador the map fills its Galapagos Islands too, which no line names. Venezuela and Brazil are filled whole: the lines tell which stretch of Venezuela the bird avoids, and that in Brazil it is mainly Amazonian. Pernambuco and Espírito Santo have no fill of their own; they lie inside Brazil. A land that no sentence names stays plain.",
+   "key_sha256": "0a3d9d2c0a9c78518e4f11a2f243b12dd46c1f928d4decc3b5fe3aa2779ac0d9",
+   "note": "The map lists Colombia, Ecuador, Venezuela and Brazil whole, while the sentences name 'northwestern Colombia', 'southern Ecuador', the avoided 'central Venezuela' and 'mainly an Amazonian species'. Ecuador appears whole, not as 'main part', and the picture reaches 99° W, which supports the Galápagos remark; no sentence names the Galápagos. Pernambuco and Espírito Santo lie within Brazil.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Range/p1/s2",
+    "wp:Range/p1/s4",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Range/p1/s4",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s4",
+    "wp:Range/p1/s2",
+    "wp:Range/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Costa Rica” is filled and listed under “Lives”, for these words of Wikipedia’s: “Costa Rica”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "829c746d480fedf92f20027c6c096c3e84ca172fa2716912627401903cd95964",
+   "note": "'It is a resident … from Costa Rica […]' names Costa Rica as an end of the resident range.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Panama” is filled and listed under “Lives”, for these words of Wikipedia’s: “Panama”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2b0c1539ed6030e61786fb8d5ee5517c875507c303b3d7df2f8446d77a25e7ba",
+   "note": "'the range continues […]' places the bird in Panama, with no hedge.",
+   "rests_on": [
+    "wp:Range/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “northwestern Colombia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "3e3522aab18ef60432197c39f955321b361dbbfec3b1fc4e1ed7087ce9dd48aa",
+   "note": "'A Pacific Ocean […]' says the bird lives in part of Colombia, which by the stated rule fills the land whole.",
+   "rests_on": [
+    "wp:Range/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Venezuela” is filled and listed under “Lives”, for these words of Wikipedia’s: “Venezuela”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "b43b2dc5bcff344dbc12ec67430a8b47ce931f059be6f3ed7425f214a5329076",
+   "note": "'resident … from Costa Rica […] …' names Venezuela as a northern end of the resident range.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Trinidad (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Trinidad”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "74b16650b8d4a95ec31eacb54c657bbed63abd4b03653ef9f8e0425c7e8c0bdb",
+   "note": "'resident … from … the Caribbean island […]' names the island of Trinidad, which matches the area 'Trinidad (main part)'.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ecuador” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern Ecuador”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "6ea3caa8fca163c368f3ccbdadb19068098f7267f200934ac22103435d8ba3eb",
+   "note": "\"A Pacific Ocean […]\" places the bird's range in part of Ecuador. Under the page's rule, a part fills the whole land.",
+   "rests_on": [
+    "wp:Range/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bolivia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "4cbd04c9fdb5a06c371a0c148614768ae1dcb23485f7ef747cde8f2e16e4fe9c",
+   "note": "\"It is a resident ... from Costa Rica ... south to Bolivia […]\" names Bolivia as the end of the range where it is resident. That carries the \"Lives\" fill.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “Brazil”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "c522b9d892254c0041eb8ce9cda25e077a2a53a8fd86c738ffb727c302c5eb2d",
+   "note": "\"It is a resident ... south to Bolivia […]\" names Brazil as the end of the range where it is resident. That carries the \"Lives\" fill.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "8e6b34c121d47a9efbc27a25abece01be70e94529396ab8700dbf7f59e5de558",
+   "note": "The sentence only says that BirdLife and the IUCN treat P. m. reichenowi […]. It states no Red List status and no year for this bird.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The blue hood",
+   "key_sha256": "c1e81c89560ad15b4b1176be3b270dc1d1bcb7813334448c9be87ec92617b1e1",
+   "note": "The grounds give a \"blue head […]\" and use the very words \"the full blue hood\". The title claims nothing beyond them.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "88c114cae5d67087ff5cec67e07884cc240411bb4409531e4fb93f66e332747a",
+   "note": "What stands under the title is length, weight and plumage: \"about 28 cm\", \"245 g\", green with blue head, black upper mandible. \"Size and look\" fits it.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "7bdee0b479e32c62b9d52c4d1df8cbfe20616faca74ce6fd4fc30e77afa65ab9",
+   "note": "\"there are usually […]\" is a count of eggs in a clutch, as the name says.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", and the label introduces exactly that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "len27",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "One sentence of the article gives about 27 cm for its length.",
+   "key_sha256": "75fd8dbc5a97b074551839f2c22356b6a11c75e78ef6950b8518e4115ce6127c",
+   "note": "The sentence says \"a medium-sized […]\". The line keeps the \"about\" and the figure.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Colombia and Ecuador are filled whole, though their sentence names only the south of Ecuador and, in north-western Colombia, the areas by the Caribbean. Venezuela is filled whole too, though the bird avoids an area in the middle of that land. So is Brazil, though within South America the bird is mainly Amazonian and has a population apart on Brazil’s Atlantic coast.",
+   "key_sha256": "e3ffc0960366b94ca042bfebd33b1e284c8a98d06908d6c70bfb492ec20913f4",
+   "note": "The legend fills Colombia, Ecuador, Venezuela and Brazil whole. The sentences name \"southern Ecuador\" and \"Caribbean areas of […]\", say \"It avoids ... a smaller contiguous […] call the bird \"mainly an Amazonian species\" with \"a disjunct population ... on Brazil's South […]\". The line says no more than this.",
+   "rests_on": [
+    "wp:Range/p1/s4",
+    "wp:Range/p1/s3",
+    "wp:Range/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Filled only for sentences of Wikipedia’s, land by land. South America and Central America are not filled as wholes: the first line below names only a part of each. Colombia and Ecuador are filled whole, though the sentence they are filled for names north-western Colombia and southern Ecuador; with Ecuador the map fills its Galapagos Islands too, which no line names. Venezuela and Brazil are filled whole: the lines tell which stretch of Venezuela the bird avoids, and that within South America it is mainly Amazonian. Pernambuco and Espírito Santo have no fill of their own; they lie inside Brazil. A land that no sentence names stays plain.",
+   "key_sha256": "fbd3ec6d23b83aa9ea448ba64fe3b8cf4ab99b2cf4238d5a4c8da1f63450fd0a",
+   "note": "The grounds show only that Ecuador is filled and that the picture spans 99° W to 17° W. Nothing in them shows that Ecuador's fill takes in the Galapagos Islands, so that claim is not carried. The rest agrees with the sentences on north-western Colombia, southern Ecuador, the avoided stretch of central Venezuela and the \"mainly an Amazonian species\" wording.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Range/p1/s2",
+    "wp:Range/p1/s4",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Range/p1/s4",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s4",
+    "wp:Range/p1/s2",
+    "wp:Range/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a5750fa9d8da55c05a158936adb371bf73e5fba83a766620fa29cad520851f55",
+   "note": "What stands under the title is length (\"about 28 cm\", \"about 27 cm\"), weight (\"245 g\"), \"medium-sized\", and plumage, bill and sex likeness. All of this is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s, land by land. South America and Central America are not filled as wholes: the first line below names only a part of each. Colombia and Ecuador are filled whole, though the sentence they are filled for names north-western Colombia and southern Ecuador. Venezuela and Brazil are filled whole: the lines tell which stretch of Venezuela the bird avoids, and that within South America it is mainly Amazonian. Pernambuco and Espírito Santo have no fill of their own; they lie inside Brazil. A land that no sentence names stays plain.",
+   "key_sha256": "b4f0b650a59383ef473e81d60dda71a045310305b6a0810683514e0d83363e4c",
+   "note": "The note matches the map and its grounds. The map fills only lands the sentences name (Costa Rica, Panama, Colombia, Venezuela, Trinidad, Ecuador, Bolivia, Brazil), and the first line gives only 'parts of South America, and the south of Central America'. The note openly admits that Colombia and Ecuador are filled whole although the sentence names only 'northwestern Colombia' and 'southern Ecuador'. The lines do give the avoided 'central Venezuela' stretch and 'mainly an Amazonian species', and Pernambuco and Espírito Santo are named only as the ends of Brazil's coastal strip.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Range/p1/s2",
+    "wp:Range/p1/s4",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Range/p1/s4",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s4",
+    "wp:Range/p1/s2",
+    "wp:Range/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s, land by land. South America and Central America are not filled as wholes: the first line below names only a part of each. Colombia and Ecuador are filled whole, though the sentence they are filled for names north-western Colombia and southern Ecuador. Venezuela and Brazil are filled whole: the lines tell which stretch of Venezuela the bird avoids, and that within South America it is mainly Amazonian. Pernambuco and Espírito Santo have no fill of their own; they lie inside Brazil. French Guiana is not filled: the page names it, under Its names, only as the land where a bird of an old account was collected. A land that no sentence names stays plain.",
+   "key_sha256": "dd517d4c2641aa043970b68d1a91c24c2232031cbf95e3abea072ddc0f6a7801",
+   "note": "The map lists Costa Rica, Panama, Colombia, Venezuela, Trinidad, Ecuador, Bolivia and Brazil, and not French Guiana, which the page names only as where Brisson's 1760 specimen 'had been collected'. The page lines carry the rest of the note: 'parts of South America, and the south of Central America', 'northwestern Colombia', 'southern Ecuador', the avoided 'area of central Venezuela', 'mainly an Amazonian species' and 'Brazil's South Atlantic coast… from Pernambuco… to Espírito Santo'. The grounds do not show the section heading 'Its names'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4",
+    "wp:lead/p1/s3",
+    "wp:Range/p1/s2",
+    "wp:Range/p1/s4",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Range/p1/s4",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s1",
+    "wp:Range/p1/s4",
+    "wp:Range/p1/s2",
+    "wp:Range/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pionus menstruus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "608",
+   "verdict": "true",
+   "line": "A cherry stands for fruit of any kind.",
+   "key_sha256": "45acdbe075a50e7b719146a6139abbe0e14e4ae18a27358ebca8b3e2861e618f",
+   "note": "The source says only \"They eat fruit\", naming no kind, and the picture under \"fruit\" is cherries. Saying the cherry stands for fruit of any kind does not claim the bird eats cherries, so it adds nothing to the grounds.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,895 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This duck has the look of a small goose. Grazing is how it mostly feeds, and it does that in flocks.",
+   "key_sha256": "8c169e309cf74ff0236c681f2bdc29121b6c8bfc7118ee6bc47e64a9e2e753b1",
+   "note": "The ground says it 'looks like a […]'. The line keeps 'mostly'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name says both: Chenonetta is built from the Greek words for “goose” and “duck”.",
+   "key_sha256": "77ef5ee4532a8de713cc91dd698f6c940701c1baa6407eb04e155f7c197582da",
+   "note": "The etymology gives Chenonetta from Greek khēn 'goose' and nētta 'duck', which is what the line says.",
+   "rests_on": [
+    "wp:Etymology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls it the Maned Goose, though its writer says it has but little relationship to the typical goose.",
+   "key_sha256": "a3b8b0d9ef2f67a2d46b19a072e6422780985215d5e3fe8c07a979d0900cd8be",
+   "note": "Gould's 1865 Handbook heads the entry 'Maned Goose' and says 'it has but little relationship to the typical member of the genus Anser'. 'The typical goose' is a fair plainer wording of that.",
+   "rests_on": [
+    "H:s",
+    "goose1"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 45–51 cm",
+   "key_sha256": "16659216be4688aabbeb096ab2e7cf3455361218866c6cbdcbacbfda3a6a4ac8",
+   "note": "The ground says 'This 45–51 […]'. The number, the unit and the span match, and a length is what the figure is.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s body is grey and his head dark brown. His breast is mottled, and very thin stripes of black and white run along his flanks.",
+   "key_sha256": "7f37fccea75db5cd265ec13b1d2807670fae8d75f23cd3024c9a1235d02b6755",
+   "note": "The ground says 'The male is […]'. The line says the same of the male only.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female has a white stripe over the eye and another under it; her underparts are mottled.",
+   "key_sha256": "51c29f1998697e159fa73c5e0fc5b2093507292ebe13d04a3832f79fa92f9a89",
+   "note": "The ground says 'white stripes above […]', which matches the line.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In flight it shows dark wingtips and white secondary feathers. No other duck has both.",
+   "key_sha256": "208e6a0427cc8d6c9c294532b83621ba9c53af7f1675734661f1ebbd029f780a",
+   "note": "The ground says 'When flying, ... the only duck […]'. 'No other duck has both' carries that 'only' and no more.",
+   "rests_on": [
+    "wp:Similar_species/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its homes are wetlands, grasslands and open woodlands, and pastures under flood. On the coast it uses bays and inlets.",
+   "key_sha256": "69c88ba20e5527ad56615d5315898c3858fb109245bee869d470bc5e9e501a64",
+   "note": "The ground says 'found in grasslands […]'. The line lists the same places.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is common, too, on farmland that has dams, at sewage ponds and rice fields, and in city parks.",
+   "key_sha256": "94a8b0ac483a60ac383f46b5f52b95f2540f39b46fa2b474ad5f8a62bb8e49af",
+   "note": "The ground says 'also common on […]', which matches the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Deeper lakes often have it, though they may not suit other water birds for feeding: this duck prefers to feed on land.",
+   "key_sha256": "34f948676a30bc6ef1801e02a2ac4125c137c5cc6b93132b9286d59226fe5c6c",
+   "note": "The ground says 'often is found […]'. The line keeps both 'often' and 'may'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Clover and other herbs, grains and grasses are what it eats. Insects it takes only occasionally.",
+   "key_sha256": "6201bbed839e4da991b092885b6363386f29024fc11eded977fb14a171f432f7",
+   "note": "The source has \"eats grasses, grains […]\". \"Only occasionally\" keeps the source's hedge on insects.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is seldom seen on open water: it prefers to dabble in the shallows, or to feed on grassland and among crops.",
+   "key_sha256": "51eeb46ba71145a9d8e37b2e182ebab2963caa4f92872a9dc66b23e33d535fe8",
+   "note": "The source has \"rarely seen on […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book lists grasses and water plants, snails and insects as its food.",
+   "key_sha256": "fc7fc4fc016ae67ab290055e235d0a614cd405ffee1e54c929118673b4d0bef5",
+   "note": "Gould's 1865 Handbook says \"The food consists of grasses and aquatic plants, snails, and insects\". The kind of source and the year match.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 9–11 eggs",
+   "key_sha256": "54e67eba25253d03f2fbc8dfdb08004c3384eb6c91426c9558d53a30b8e80ff7",
+   "note": "The source has \"This duck lays […]\". The span is the same, and the figure is the number of eggs laid.",
+   "rests_on": [
+    "wp:Reproduction/p2/s1"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is a tree hollow or a nest box, over water or near it, lined with a heap of down.",
+   "key_sha256": "dc5a4f0b836893ed610d003475215e0d4e68c09cb34f45330c9700e368d6ca74",
+   "note": "The source has \"nest in cavities […]\" and \"lined with a […]\". The line adds nothing.",
+   "rests_on": [
+    "wp:Reproduction/p1/s1",
+    "wp:Reproduction/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says it usually breeds in hollow parts of large trees, often far away from water.",
+   "key_sha256": "174e5671740fa56090a1a8bb3c8db2d8a333124f5d79147931ae2fc0e544d0ae",
+   "note": "Gould 1865 says \"usually breeds in the hollow parts of large trees... often situated in the bush far away from water\". The hedges \"usually\" and \"often\" are kept, and leaving out \"in the bush\" is no fault.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are cream-white. The female sits on them while her mate keeps guard.",
+   "key_sha256": "cca753bbe7a6ce8002f998f4e7943094ba183081139eafe339a948448e8bd7a0",
+   "note": "The source has \"cream-white eggs\" and \"The female incubates […]\".",
+   "rests_on": [
+    "wp:Reproduction/p2/s1",
+    "wp:Reproduction/p2/s2"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The call heard most is the female’s: a loud, croaky, rising “gnow”. A male’s call is the same, only higher, shorter and smoother.",
+   "key_sha256": "a6563982af3de4178b11f98e75cb30fd06c3a8a84ebd7b68077cee63e3ea45e0",
+   "note": "The source has \"most common call […]\".",
+   "rests_on": [
+    "wp:Call/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In flocks there is staccato chattering too.",
+   "key_sha256": "a56616ae089d05ef2607043123c82db1ee64562c05dbb5f2dd923eccd10b2177",
+   "note": "The source has \"Staccato chattering is […]\".",
+   "rests_on": [
+    "wp:Call/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says it frequently utters a loud barking note, unlike the voice of any other goose.",
+   "key_sha256": "36b2230e20ec296c074674759e3255a932a89fd71045cb955a453a39ee31c914",
+   "note": "Gould 1865 says \"frequently utters a loud barking note so unlike the voice of any other goose\". The line keeps \"frequently\", and the year and kind of source match.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book saw it fly up and down the brooks in flocks of six to thirty.",
+   "key_sha256": "78450fe8465100c77e1239da62721e52cb3935895ce2e7ca69ed90dfd9e4061d",
+   "note": "The book says it is seen \"flying up and down the brooks in flocks of from six to thirty in number\" (Gould, 1865).",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "South Australia and New South Wales are filled whole, though the book speaks of brooks and rivers there. For Wikipedia’s “Australia” the map fills the rest of the mainland.",
+   "key_sha256": "1c743e5bce3be6c248322c130aeb7e7f9be77d23786c27787b3a11d0552b767a",
+   "note": "The legend fills South Australia and New South Wales from the book's words, which speak of \"the brooks of the interior\" and \"the rivers near Sydney\". Wikipedia's \"Australia\" fills Western Australia, the Northern Territory, Queensland, Victoria, the ACT and Jervis Bay Territory, which is the rest of the mainland.",
+   "rests_on": [
+    "range2",
+    "early1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found through much of Australia and is widespread there. Tasmania is part of its range.",
+   "key_sha256": "722a5afda31ab77591a977fd44acebf60be789b7f0bb96718d60803d5549903f",
+   "note": "Wikipedia says it is \"found throughout much […]\" and \"widespread in Australia […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book tells it otherwise: the bird seldom, if ever, visited Tasmania, and no specimen was known from the north coast.",
+   "key_sha256": "1b047f278e2ff615e3a3838247b9faf2f75e52256411b32d3a5793ecb28d0978",
+   "note": "The book says \"it seldom, if ever, visits Tasmania\" and \"No specimen has yet been procured ... nor, as far as I am aware, on any part of the north coast\". The line's \"was known\" keeps that hedge well enough.",
+   "rests_on": [
+    "habitat2",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In New Zealand it counts as a vagrant, yet one pair bred there with success in 2015 and 2016.",
+   "key_sha256": "e01b271c3c720ce1683f071a35f2862363e06fb910067f3bc8c9d36346c725fb",
+   "note": "Wikipedia says \"recorded as a […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have brought it to western Europe, in particular to Belgium, Germany, the Netherlands and the United Kingdom.",
+   "key_sha256": "ba1b663a54b23cb274580b9dd60009446b831b57d12628885e0c168a74de37f9",
+   "note": "Wikipedia says \"introduced to western […]\"; the line only changes the order.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers are thought to be going up, because it adapts so well to its surroundings.",
+   "key_sha256": "05ee31689b311a05f4b6c3b087fe5896a4f4c7c8ead23df9a9024a33dea304c8",
+   "note": "Wikipedia says \"due to its […]\"; \"thought to be\" keeps the hedge of \"considered\".",
+   "rests_on": [
+    "wp:Protection/p7/s1"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Farms and towns have helped it: both bring plenty of fresh water.",
+   "key_sha256": "69dc45dd3aeda9309b87a5013a5c61963a918bcb2a022854d723a49dac9c1044",
+   "note": "Wikipedia says it \"has benefited from […]\".",
+   "rests_on": [
+    "wp:Protection/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It counts as a game bird wherever hunting for sport is allowed. Only in the Australian Capital Territory may licensed hunters not take it.",
+   "key_sha256": "5986efd480f4684e01e09ae82f248394560f07f6641eaeff2846d2052b82a56b",
+   "note": "Wikipedia says it is \"classified as […]\" may be harvested by licensed hunters. That exception carries the line's \"only\".",
+   "rests_on": [
+    "wp:Protection/p2/s1"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1865 book calls its flesh excellent: often a welcome meal for the settler and the weary traveller.",
+   "key_sha256": "aeebce6c9218239681fe01285bfd664df647c81516dbc5b71f4f97a4ca6ab4a6",
+   "note": "The book says \"not unfrequently forms an acceptable repast\". The line's \"often\" is stronger than the book's litotes.",
+   "rests_on": [
+    "flesh1"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Leaving the nest takes a jump. The mother flies to the ground first; then the ducklings leap down too, and follow their parents.",
+   "key_sha256": "ae11ac9b28bf47571301c2a12a09cd93b8955a983a7ca02deb38aefd9351ae4b",
+   "note": "The ground says \"the female flies […]\". The line's order and the jump are carried by those words.",
+   "rests_on": [
+    "wp:Reproduction/p2/s3"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other species of its genus, Chenonetta, is alive today. One that has died out, Finsch’s duck of New Zealand, could not fly.",
+   "key_sha256": "38473f244c7b906fc3e562657a3406e38946722f75f1233ea58e70e99cd03f72",
+   "note": "The grounds say \"the only living […]\" and \"The extinct, flightless […])\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A duck in the treetops: an 1865 book tells of small companies sitting on the topmost branches of high gum-trees.",
+   "key_sha256": "2a236653b80da1842732550f585dfcd2c69b88751cada88f165f8560d8bdc11d",
+   "note": "In Gould's sentence \"in small companies\" goes with \"perched ... on the branches of fallen trees\". The gum-tree clause (\"or when sitting on the topmost branches of the high gum-trees\") names no companies, so it is unclear the book carries \"small companies\" in the treetops.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It goes by three English names: maned duck, maned goose and Australian wood duck.",
+   "key_sha256": "580c9f66337bcea872f07717afd98a0b9885b0c050fa5a6950b2a0928dbf3543",
+   "note": "The ground gives \"The Australian wood […]\": three English names.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Jubata comes from a Latin word for “maned” or “crested”.",
+   "key_sha256": "e31135e7ad9877c28521a59fb3985f447690615c31a670ffdf3d24f3860d44de",
+   "note": "The ground gives \"jubata: Latin: iubatus […]'\".",
+   "rests_on": [
+    "wp:Etymology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book describes lengthened plumes, black ones, down the back of the male’s neck.",
+   "key_sha256": "33e3970d0dcb5dda55b88fac969f477f3344025e6a7ed49db6b4d454bab76fab",
+   "note": "The ground says \"The male has ... the lengthened plumes down the back of the neck black\", in Gould, 1865.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Latham, an English ornithologist, first described it in 1801, as Anas jubata.",
+   "key_sha256": "3f05799a46ea8a955b1e2e4e183aa8e8108a26ae19e463018498477e62e80cfa",
+   "note": "The ground says \"first described by […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book has it as Chlamydochen jubata, and says colonists called it the Wood Duck.",
+   "key_sha256": "bd4d9b0dc3c5db360edeedc0fbe5817a8589a025f46cf7c6884f4bbfd417ca5a",
+   "note": "The grounds give \"CHLAMYDOCHEN JUBATA\" and \"Wood Duck, Colonists of New South Wales and Swan River\", from Gould, 1865. The line leaves out which colonists, which is no fault.",
+   "rests_on": [
+    "H:s",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its name in the language Dja Dja Wurrung is ngawurk.",
+   "key_sha256": "438731725de9583bfb1fbe3ae89c2b547bacebc0a18ed3e259b7da3c3b01af9b",
+   "note": "The ground says \"the Australian wood […]\".",
+   "rests_on": [
+    "wp:Protection/p6/s1"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Australian wood duck”, the revision of 18 November 2026: no sentence gives one. Wikidata, item Q837402, revision 2569364863: its one wingspan names as its source a work that this site links and never copies, so it is not shown. Gould, 1865, vol. 2, pp. 354–356: the passages in hand give no spread of the wings.",
+   "key_sha256": "bd502b07048d4cfcbde37fc48d4dc76cb723be36beb45d7c4a1521ad682ea04c",
+   "note": "No sentence, list, table, caption or box row of the article gives a wingspan; it gives only \"45–51 cm\" length. Wikidata's P2050 \"wingspan: 79\" cites Handbook of the Birds of the World, and the Gould passages give no wing spread. That the site links that work and never copies it cannot be checked from the grounds."
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both weights are Wikidata’s figures.",
+   "key_sha256": "b9d1ce1f21bfc85fd23f8d7cd6b3191dabffa0c579b97a94571abe1eba8c7299",
+   "note": "Both 807 g (adult weight) and 54 g (birth weight) are Wikidata mass statements on Q837402.",
+   "rests_on": [
+    "wd:P2067:2",
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, which it eats only occasionally.",
+   "key_sha256": "2a1ec4ee5530443d7b87c703db480d7658844ad2c5a130625616c3387a5ec16c",
+   "note": "The source says it eats 'occasionally, insects', and the picture is judged a stand-in. 'Only occasionally' adds nothing beyond 'occasionally'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “any of the islands in Bass’s Straits”, and the map does not draw it: the book says the bird seldom, if ever, goes there, and no area of the map’s set has that name.",
+   "key_sha256": "9e89680481f36546492d4c74b02f3218938d49874f7f4c16df6b7e1bf2d9e4b6",
+   "note": "The book says 'it seldom, if ever, visits Tasmania or any of the islands in Bass's Straits'. The map's list holds no area by that name.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “at Swan River”, and the map does not draw it: a river; no area of the map’s set has that name.",
+   "key_sha256": "9cb37de93c87a0b352dd42430104eb6877636127009ace15878b119953335dcc",
+   "note": "'met with at Swan River' names a river, and no area of the map's set is called that.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “on the east coast generally”, and the map does not draw it: a coast told by a direction; no area of the map’s set has that name.",
+   "key_sha256": "1ec13a72e06ca6bf842cf0437c4cca955c422c4b39e9fae592084edc6a697391",
+   "note": "'on the east coast generally' is a coast told by direction, not an area of the set.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “between the 25th and 30th degrees of south latitude”, and the map does not draw it: two lines of latitude, given as the limits of a range that the book calls only probable.",
+   "key_sha256": "27ae7f54b56751f91fb2b9b19f608e2d72ce484f81071a6876116a8c8b1af76e",
+   "note": "The book says 'its probable range extends ... between the 25th and 30th degrees of south latitude', so the line keeps the hedge 'probable'.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “No specimen has yet been procured at Port Essington, nor, as far as I am aware, on any part of the north coast”, and the map does not draw it: the book says the bird had not been found there, and names a port and a coast, which are no areas of the map’s set.",
+   "key_sha256": "d08aa78a6e6c36448d3054368fb49e094354f8e0d541da262ee1fbe3a1bb7bfc",
+   "note": "The book says 'No specimen has yet been procured at Port Essington, nor ... on any part of the north coast', which names a port and a coast.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "South Australia and New South Wales are filled from a book of 1865; the rest of the mainland and Tasmania for a sentence of Wikipedia’s, though the book says otherwise of Tasmania and the north coast. Not filled: New Zealand (only a vagrant there); Belgium, Germany, the Netherlands and the United Kingdom (not native there: people brought the bird).",
+   "key_sha256": "c5d842535b909d5f6b2890a559a6f1cec8f6fef1e078599b7b25c15c62d4580c",
+   "note": "Wikipedia says 'recorded as a […]'. 'Only a vagrant there' drops that breeding record; the rest matches the grounds.",
+   "rests_on": [
+    "range2",
+    "early1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat2",
+    "range3",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Australia” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In South Australia it is one of the commonest of the water birds”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7af25b49bcf154880586f0b5f72941ac9bf1d4e7d313a1eb055bf92d8686f71f",
+   "note": "'In South Australia it is one of the commonest of the water birds' names the area and says the bird is found there. The book means the brooks of the interior, only part of the area, which the rule allows. The book's use of 'South Australia' elsewhere (Swan River) may be looser than the state.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New South Wales” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the colony of New South Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "53c05eb754086da45a9701e54e051ac99189c0895ee3a15f71a83315252d41ee",
+   "note": "'the colony of New South Wales ... it was very common on the rivers near Sydney ... is still numerous on the Hunter' says it is found there. The book speaks only of part of the colony, which the rule allows.",
+   "rests_on": [
+    "early1"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Western Australia”, “Northern Territory”, “Queensland”, “Victoria”, “Australian Capital Territory” and “Jervis Bay Territory” are filled and listed under “Lives”, for these words of Wikipedia’s: “Australia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3d327264ca4993a4ab1cd085146105234c1f243a2558a990a7dfc755ed531dfd",
+   "note": "\"widespread in Australia\" names Australia as where the bird lives, with no hedge, so each listed state or territory within it carries \"Lives\". That New South Wales and South Australia are not among the filled areas leaves something out but adds no claim.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tasmania” is filled and listed under “Lives”, for these words of Wikipedia’s: “Tasmania”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "896de51997d3b48deee089a1390cfe8a163c310bade411d304f269251dac5636",
+   "note": "\"widespread in Australia […]\" names Tasmania itself as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "0bb72a5dd7bafcb8a3033fb69d431de439770caafcc783ef9748159be05223f6",
+   "note": "\"not threatened ... numbers are considered […]\" names no Red List category and gives no year, so it states no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Protection/p7/s1"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The duck that looks like a goose",
+   "key_sha256": "a924fcfb9fab8bedb1ba0ee73b8bc80fc9023bae215b6b27b2272a6cd6a91f98",
+   "note": "\"duck looks like […] the name built from Greek \"goose\" and \"duck\", carry the title.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Etymology/p1/s1",
+    "H:s",
+    "goose1"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy",
+   "key_sha256": "96360b54ee1fefd76ab2c7f5d6c19d12aac5caa040a888aa2c511c9f650d932b",
+   "note": "Wikidata gives \"mass: 807 gram\" as \"adult weight\"; \"How heavy\" claims no more than that.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult’s weight",
+   "key_sha256": "17b081e688b30f0f670fb43aeb9952648fdb9f27f2dc1012379c247667c7d8b8",
+   "note": "Wikidata marks the 807 gram figure \"adult weight\", which is what the row's name says.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight at birth",
+   "key_sha256": "ec8dc21ba0dc7a359935ef0b825f348df1748fbfaed770fe9bd1b0e4337d9e12",
+   "note": "Wikidata marks the 54 gram figure \"birth weight\", the same thing the row's name says.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "2572226a06e620f221ec944be897c295a25f810c70c44b213f72dbda2a35fd7b",
+   "note": "Under the title stand the length (\"45–51 cm\"), the weights, and the plumage of male and female, which is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067:2",
+    "wd:P2067:1",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Similar_species/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", and the label only introduces it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "112d957a5f2ccb5e29b38f1e9b0a9d75ebf58c703851d9431b1907d4207018f8",
+   "note": "Under the title stand the calls (\"gnow\", \"staccato chattering\", \"loud barking note\") and flocks \"flying up and down the brooks\", which are voice and behaviour.",
+   "rests_on": [
+    "wp:Call/p1/s1",
+    "wp:Call/p1/s2",
+    "voice1",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and hunting",
+   "key_sha256": "ffeb2a3d0f418a8744d21a856052049c0df74872213ac11be178e26e2d75bba6",
+   "note": "The title fits what stands under it. 'Conservation' is carried by the Least Concern status and the lines on its numbers and on farms and towns, and 'hunting' by 'classified as a […]… can be harvested… by licensed hunters' and Gould's line on its flesh as a repast.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Protection/p7/s1",
+    "wp:Protection/p1/s2",
+    "wp:Protection/p2/s1",
+    "flesh1"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1865 book calls its flesh excellent: not rarely a welcome meal for the settler and the weary traveller.",
+   "key_sha256": "d98eb3ec7c82438c3cead23b392f1623bd22d671de06f57532081084bcbca070",
+   "note": "The book says \"Its flesh is excellent, and not unfrequently forms an acceptable repast for the settled colonist and the weary traveller.\" \"Not rarely\", \"welcome meal\" and \"settler\" are plainer words for the same thing, and the source is an 1865 book.",
+   "rests_on": [
+    "flesh1"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A duck in the treetops: an 1865 book tells of it sitting on the topmost branches of high gum-trees.",
+   "key_sha256": "0df56414e4ac4ef907ef5a0f299779e8da5d48f358ccf144a3aa4b3f96b24dc6",
+   "note": "The book speaks of the bird \"sitting on the topmost branches of the high gum-trees in the midst of the woods\". The heading \"A duck in the treetops\" claims no more than that.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "South Australia and New South Wales are filled from a book of 1865; the rest of the mainland and Tasmania for a sentence of Wikipedia’s, though the book says otherwise of Tasmania and the north coast. Not filled: New Zealand (a vagrant there, though one pair has bred); Belgium, Germany, the Netherlands and the United Kingdom (not native there: people brought the bird).",
+   "key_sha256": "52152134fd684df11c5db076376bbfd5a5b889650810032694fa0683d9d9f052",
+   "note": "South Australia rests on \"one of the commonest of the water birds\" and New South Wales on \"very common on the rivers near Sydney… still numerous on the Hunter\". The rest rests on \"widespread in Australia […]\", and the book's \"seldom, if ever, visits Tasmania\" and \"No specimen… on any part of the north coast\" are reported rightly; the New Zealand vagrant with a pair that bred, and the four introduced European countries, match their sentences.",
+   "rests_on": [
+    "range2",
+    "early1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat2",
+    "range3",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Chenonetta jubata",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Conservation and hunting",
+   "key_sha256": "e7395da4d0c37f7cf590ed2238b6ec7b1c0e4d5670003f0682a46d322507792a",
+   "note": "Under the title stand the Red List status (Least Concern), the rising numbers, the benefit from farms and towns, and the bird's classing as a game bird harvested by licensed hunters. These carry both \"Conservation\" and \"hunting\"; the book's note on its flesh sits beside them without claiming more.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Protection/p7/s1",
+    "wp:Protection/p1/s2",
+    "wp:Protection/p2/s1",
+    "flesh1"
+   ]
+  }
+ ]
+}

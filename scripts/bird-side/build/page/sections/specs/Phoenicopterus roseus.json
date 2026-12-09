@@ -1,0 +1,843 @@
+{
+ "bird": "Phoenicopterus roseus",
+ "slug": "greater-flamingo",
+ "name": "Greater Flamingo",
+ "sources": {
+  "wikipedia": "Greater_flamingo",
+  "wikidata": "Q179863"
+ },
+ "why": [
+  "The lead is the bird’s size: Wikipedia calls it the largest flamingo and the one found most widely, and gives a height and a weight; the 1899 book’s length, in inches, stands right under the height. The page has no picture: the packet names no figure of the book for this bird.",
+  "The life span is drawn as a ruler under Conservation, which is titled for it. Habitat was one sentence and stands with Range under “Where it lives”. The map is the 1899 book’s (Africa, Spain, Cape Verde) with the lands that Wikipedia’s sentences name. Those names take most of the words of Wikipedia’s that a page may show, so the food and the days on the egg are told in lines, not as pictures or figures."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The largest living flamingo",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "No kind of flamingo alive today is larger than this one, and none is more widespread.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How tall, on average",
+       "stat": {
+        "id": "tall",
+        "fig": "110–150",
+        "unit": "cm",
+        "as": "110–150 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book, its length to the tail’s tip:",
+        "stat": {
+         "id": "len-book",
+         "word": "size3",
+         "from": "50–60 in.",
+         "to": "50–60 in."
+        }
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "heavy",
+        "fig": "2–4",
+        "unit": "kg",
+        "as": "2–4 kg",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Its colour comes from pigments called carotenoids, which are in the living things of its feeding grounds.",
+      "on": [
+       "wp:Description/p3/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Its colours",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "Most of its feathers are pinkish-white. Some feathers of the wing, the coverts, are red, and its flight feathers, primaries and secondaries, are black. The legs are pink all over, and the pink bill has a black tip.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "An 1899 book gives the grown bird a general plumage of rosy-white, with scarlet wing-coverts and black quills. The iris of its eye, the book says, is yellow, and so is the bare skin next to the eye.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "A chick is covered in fluffy grey down. Birds not yet fully adult have dark legs and are paler. Adults that are feeding chicks turn paler too, but their legs stay bright pink.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s2",
+       "wp:Description/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "minute crustaceans",
+        "to": "minute crustaceans"
+       }
+      }
+     ],
+     "tiles_note": "A shrimp stands for “minute crustaceans”, which are an 1899 book’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It stirs the mud up with its feet. After that it sucks water in through its bill and strains its food out.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "What it strains out: seeds such as rice, shrimp and other crustaceans, algae, tiny living things such as diatoms, water insects and their larvae, molluscs and small fish, among other things.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "While feeding it holds its head down. The upper jaw can move and is not fixed stiffly to the skull.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1",
+        "unit": "egg",
+        "as": "one egg",
+        "on": [
+         "wp:Reproduction/p2/s3"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "2 in number",
+         "to": "2 in number"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Like every flamingo, it lays its egg on a mound of mud. An 1899 book says that flamingoes breed in colonies, and that a nest of mud may be raised anywhere from a few inches to about two feet high, according to how likely the ground is to be flooded.",
+      "on": [
+       "wp:Ecology/p1/s1",
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The egg is chalky-white. An 1899 book adds that under the very chalky surface the shell is greenish-blue, and gives the eggs’ measurements as 3·6 by 2·25 in.",
+      "on": [
+       "wp:Ecology/p1/s1",
+       "nest1"
+      ]
+     },
+     "more": {
+      "id": "eggs2",
+      "say": "An egg takes 26 to 32 days to hatch. If it is lost, another can be laid.",
+      "on": [
+       "wp:Reproduction/p2/s4",
+       "wp:Reproduction/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care1",
+      "say": "Male and female both care for their young. Observations of captive birds indicate that males do more of it than females, in sitting on the egg and guarding the nest, for example.",
+      "on": [
+       "wp:Reproduction/p2/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is well known for its courtship displays, which males and females perform together in large groups.",
+      "on": [
+       "wp:Reproduction/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "How complex a bird’s display is may show its age and its fitness. Displays grow more complex until a bird is around 20 years old, and less complex after that.",
+      "on": [
+       "wp:Reproduction/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A pair does not stay together from one breeding season to the next. In this it is unlike many other long-lived birds.",
+      "on": [
+       "wp:Reproduction/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its call is a honking, like that of a goose.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "grow1",
+      "say": "Most birds do not get their adult plumage until they are 4 years old; less commonly it can come as early as 30 months. A bird is able to breed by the age of 3, yet most females do not breed until they are 5 or 6.",
+      "on": [
+       "wp:Reproduction/p3/s1",
+       "wp:Reproduction/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "su-ESX",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habits2",
+       "from": "still larger communities are found at the mouth of the Guadalquivir in the south of Spain",
+       "to": "still larger communities are found at the mouth of the Guadalquivir in the south of Spain"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habits2",
+       "from": "the lagoons of the Rhone delta",
+       "to": "the étang de Valcarès"
+      },
+      "why": "the delta of a river and a lagoon: no area of the map’s set has either name, and the book does not name the land they lie in"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habits2",
+       "from": "at Tunis and other suitable places in North Africa",
+       "to": "at Tunis and other suitable places in North Africa"
+      },
+      "why": "the book’s words do not settle whether “Tunis” is the town or the land of that name, so no land is filled for it alone; North Africa is a part of a continent told by a direction"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat2",
+       "from": "inhabits Asia from the Caspian to Lake Baikal",
+       "to": "inhabits Asia from the Caspian to Lake Baikal"
+      },
+      "why": "the book means a part of Asia, told by two limits (“from … to …”), a sea and a lake, and names no land of it; that such words are not drawn and stay as a line under the map is the map’s own rule (a ruling of its owner, 7 Dec 2026), not something the book says"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat2",
+       "from": "also breeds in the Cape Verde Islands",
+       "to": "ranges over the whole of Africa"
+      },
+      "why": "nothing is filled for these words of the book’s: the continent is filled for a sentence of Wikipedia’s, and the Cape Verde Islands lie inside that fill, where the map cannot show a mark of the book’s; so they are not marked as a breeding land"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Spain is drawn as its main part and filled whole, though the book names only the mouth of a river in its south. Nothing else is filled for the book: the Rhone delta and the book’s Asia are not drawn, and its Africa, with Tunis, North Africa and the Cape Verde Islands, has no fill of the book’s.",
+    "on": [
+     "habits2",
+     "habitat2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "ALB",
+      "BGR",
+      "HRV"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Albania",
+      "to": "Croatia"
+     }
+    },
+    {
+     "area": "su-FXX",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "France"
+     }
+    },
+    {
+     "area": "su-FXC",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Corsica"
+     }
+    },
+    {
+     "area": [
+      "GRC",
+      "su-ITX",
+      "MLT",
+      "SVN",
+      "MNE",
+      "MCO",
+      "su-PRX",
+      "MKD"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Greece",
+      "to": "Portugal"
+     }
+    },
+    {
+     "area": [
+      "su-ESI",
+      "TUR"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Balearic Islands",
+      "to": "Turkey"
+     }
+    },
+    {
+     "area": "BGD",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Bangladesh"
+     }
+    },
+    {
+     "area": [
+      "IND",
+      "PAK"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "India",
+      "to": "Pakistan"
+     }
+    },
+    {
+     "area": "LKA",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw8",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Sri Lanka"
+     }
+    },
+    {
+     "area": "CYP",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw9",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Cyprus"
+     }
+    },
+    {
+     "area": "OMN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw10",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Oman"
+     }
+    },
+    {
+     "area": "KAZ",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw11",
+      "wpw": "wp:Distribution/p1/s2",
+      "from": "Kazakhstan"
+     }
+    },
+    {
+     "area": "ARE",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw12",
+      "wpw": "wp:Distribution/p2/s1",
+      "from": "United Arab Emirates"
+     }
+    },
+    {
+     "area": "con-africa",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw13",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Africa"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from a book of 1899 and from sentences of Wikipedia’s. Africa is filled whole for a sentence of Wikipedia’s, which names only its north, for the coasts, and its lands south of the Sahara; the 1899 book has the bird range over the whole of Africa. The map’s Africa takes in islands off its coasts, so the Canary Islands and Madeira are filled with it, though no source here names them. The Cape Verde Islands, where the book has the bird breed, lie inside that fill and are not marked as a breeding land. Spain is the book’s, drawn as its main part and filled whole, though the book names only a river’s mouth in its south. The book’s Rhone delta and its Asia from the Caspian to Lake Baikal are not drawn. Every other land is filled for Wikipedia’s words. France, Italy and Portugal are drawn as their main parts. France is filled though the sentence names only the Camargue there; Corsica, which it names too, is filled as an island of its own. Bangladesh is filled whole though the sentence says “coastal”, a word that may be meant of the three lands listed after it as well: Pakistan, India and Sri Lanka. Kazakhstan is filled whole though the sentence speaks of its centre, and the United Arab Emirates whole though the sentence names three places in one emirate. Southern Europe and the south and the west of Asia are not filled whole: only the lands that a sentence names there. Of Central Asia only Kazakhstan is filled. The Palestine region, which the long sentence lists too, is not drawn. Germany, where a small population that is presumed to come from escaped birds lives wild, is not filled.",
+    "of": [
+     "map1",
+     "nd1",
+     "nd2",
+     "nd3",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "mapw8",
+     "mapw9",
+     "mapw10",
+     "mapw11",
+     "mapw12",
+     "rng1",
+     "rng2",
+     "rng3",
+     "rng3b",
+     "ff3",
+     "mapw13",
+     "nd4"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is a common bird of the Old World. It lives in southern Europe, in the south and the west of Asia, and in parts of Africa, both north and south of the Sahara. Its home is mudflats and shallow lagoons of salt water by the coast.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution/p1/s1",
+       "wp:Diet_and_feeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "In Africa, Wikipedia’s article names ten lands that have it: Morocco, Algeria, Tunisia, Libya and Egypt in the north, and Uganda, Kenya, Rwanda, Tanzania and Madagascar south of the Sahara.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The breeding birds farthest north are in central Kazakhstan, by Lake Tengiz, at around 50 degrees north. Several thousand pairs breed there.",
+      "on": [
+       "wp:Distribution/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1899 book says that flocks still came to the lagoons of the Rhone delta, and bred on the étang de Valcarès in years with plenty of water. Still larger communities, it says, were found at the mouth of the Guadalquivir in the south of Spain, and at Tunis and other suitable places in North Africa.",
+      "on": [
+       "habits2"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "The same book has it breed in the Cape Verde Islands too, range over the whole of Africa, and live in Asia from the Caspian to Lake Baikal.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The main threats to flamingos are pollution, toxins and bacteria in water supplies, usually run-off from factories, and intrusion into the places where they live.",
+      "on": [
+       "wp:Conservation/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Grown birds have few natural enemies. Their eggs and chicks, though, may be eaten by gulls, crows, raptors and the marabou stork.",
+      "on": [
+       "wp:Ecology/p2/s1",
+       "wp:Ecology/p2/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Average, in the wild",
+        "stat": {
+         "id": "life-wild",
+         "fig": "30–40",
+         "unit": "years",
+         "as": "30–40 years",
+         "on": [
+          "wp:Lifespan/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Typical in captivity, says Basel Zoo",
+        "other": true,
+        "stat": {
+         "id": "life-zoo",
+         "fig": "60",
+         "unit": "years",
+         "as": "over 60 years",
+         "on": [
+          "wp:Lifespan/p1/s1"
+         ],
+         "q": "over"
+        }
+       },
+       {
+        "label": "Oldest known bird, at least",
+        "stat": {
+         "id": "life-old",
+         "fig": "83",
+         "unit": "years",
+         "as": "at least 83 years",
+         "on": [
+          "wp:Lifespan/p1/s3"
+         ]
+        }
+       }
+      ],
+      "note": "The record is held by a zoo bird, one at Adelaide Zoo."
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In the breeding season a flamingo touches up its colour. A gland, the uropygial gland, gives off secretions that hold carotenoids too; the bird then spreads them over its feathers more often, and so strengthens the colour. People have called this putting on “make-up”.",
+      "on": [
+       "wp:Description/p3/s5",
+       "wp:Description/p3/s6",
+       "wp:Description/p3/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "People commonly supposed, and pictures wrongly showed, that a flamingo stands astride its nest. An 1899 book says a Mr. Abel Chapman was the first to prove, from what he saw himself, that the birds sit with their long legs doubled under their bodies.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In western Germany, at a place called Zwillbrocker Venn, a small population lives wild. It is presumed to come from birds that escaped from zoos, and it breeds beside Chilean flamingos that escaped too.",
+      "on": [
+       "wp:Distribution/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Peter Simon Pallas described the bird in 1811. An 1899 book, which calls it simply “The Flamingo”, sets the name Pallas after its scientific name.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It was once thought to be one species with the American flamingo. Because bill, head, neck and body are coloured differently, the two now count as separate species.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In Gujarat, a state on India’s western coast, flamingos can be watched at four named sanctuaries, and they stay the whole winter.",
+   "on": [
+    "wp:Distribution/p2/s2",
+    "wp:Distribution/p2/s3"
+   ],
+   "why": "a second reader would not take the sentence for this species (it says flamingos, and that they can be watched there); so it is no line and no place of the map"
+  },
+  {
+   "say": "Breeding has been recorded at three places, all of them in one emirate, Abu Dhabi.",
+   "on": [
+    "wp:Distribution/p2/s1"
+   ],
+   "why": "Range is full; the map marks the United Arab Emirates as a breeding land"
+  },
+  {
+   "say": "When they pick a partner, both sexes seem to like older birds with more experience best, so a pair tends to be two birds close in age.",
+   "on": [
+    "wp:Reproduction/p1/s2",
+    "wp:Reproduction/p1/s3"
+   ],
+   "why": "the page ran long; Behaviour keeps the displays and the pairs that part"
+  },
+  {
+   "say": "Around the Mediterranean one kind of gull, the yellow-legged gull, is put down for about half of the eggs and chicks that predators take.",
+   "on": [
+    "wp:Ecology/p2/s2"
+   ],
+   "why": "the page ran long (60 statements); the line on the enemies names gulls"
+  },
+  {
+   "say": "A guess: the female may be off the nest more than the male so that she can eat and get over the laying.",
+   "on": [
+    "wp:Reproduction/p2/s2"
+   ],
+   "why": "told by the article as a guess; the line on the parents’ care is enough"
+  },
+  {
+   "say": "The oldest known bird had no known birthday: it was grown up already on reaching Adelaide in 1933, and it was put down in January 2014.",
+   "on": [
+    "wp:Lifespan/p1/s3",
+    "wp:Lifespan/p1/s4",
+    "wp:Lifespan/p1/s5"
+   ],
+   "why": "the ruler shows its age; three fun facts are chosen that tell what the bird does"
+  },
+  {
+   "say": "A zoo at Basel hatched the first chick on record in a zoo, in 1959, and has hatched more than 400 since.",
+   "on": [
+    "wp:In_captivity/p1/s1",
+    "wp:In_captivity/p1/s2"
+   ],
+   "why": "about a zoo more than about the bird"
+  },
+  {
+   "say": "It has no subspecies.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "needs “subspecies” explained; Its names has two full lines"
+  },
+  {
+   "say": "The small wild population in Germany lives near the Dutch border.",
+   "on": [
+    "wp:Distribution/p3/s1"
+   ],
+   "why": "a second land for the line under the map to name, and nothing a child needs"
+  },
+  {
+   "say": "An 1899 book: flamingoes feed by day and swim with ease; their cry, their formation in flight and their moult are “Anserine”.",
+   "on": [
+    "food2"
+   ],
+   "why": "“Anserine” needs a gloss that no source in hand gives; the article’s line on the call says goose-like in plain words"
+  },
+  {
+   "say": "An 1899 book: in the Camargue a Mr. W. Eagle Clarke found the food to be minute crustaceans (Artemia salina) and other things.",
+   "on": [
+    "food1"
+   ],
+   "why": "the book’s two words stand under the food picture; the page ran long"
+  },
+  {
+   "say": "An 1899 book: the eggs are laid about May 24th.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the passage does not say of which place the date is meant"
+  },
+  {
+   "say": "An 1899 book: the bill is rosy at the base and black at the tip; legs and feet are pinkish-red.",
+   "on": [
+    "size2"
+   ],
+   "why": "agrees with the article’s line on bill and legs, which stands on the face"
+  },
+  {
+   "say": "An 1899 book: wing 16–17 in.",
+   "on": [
+    "size3"
+   ],
+   "why": "one wing, not the spread of the two; the length beside it stands under the height"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Greater flamingo”, the revision of 7 December 2026: no sentence, list, table or caption gives one. Wikidata, item Q179863, revision 2576416269: its one figure for it names as its source a work that this site may link but never copies, so the figure is not shown. Saunders, 1899, pp. 395–396, the passages held for this bird: one wing only (“wing 16–17 in.”), not the spread of the two."
+  }
+ ],
+ "doubts": [
+  "The size: Wikipedia gives a height, 110–150 cm on average; the 1899 book a length to the tip of the tail, 50–60 inches, which is about 127 to 152 cm. They are two different measures and both are shown, the book’s in its own words and unit under Wikipedia’s. The book’s measures are no numbers of the proved data, so they are not drawn on a ruler.",
+  "Wikidata has a length (132.5 cm) and a wingspan (163.5 cm); both name as their source a work that this site links and never copies, so neither is shown. The card prints a wingspan of 152 cm. The article gives no wingspan; a note in the sources says so.",
+  "The clutch: Wikipedia has one egg (twice: a single egg, and only one, with another if it is lost); the 1899 book says the eggs are 2 in number. Wikipedia’s stands as the figure and the book’s words right under it.",
+  "The colours: the article has the legs pink all over and the bill pink with a black tip it calls restricted; the 1899 book has legs and feet pinkish-red and the bill rosy at the base and black at the tip. The page tells the article’s colours and, of the book’s, the plumage and the yellow of the eye. “Restricted” is left out of the line: it can mean a small tip or black at the tip only.",
+  "The colour’s source: the article says the pigments are in the organisms of the feeding grounds; it does not say outright that the bird eats them. The line keeps to the article’s words.",
+  "The range in Africa: the 1899 book has the bird range over the whole of Africa; the article names parts of the north (five lands) and of Africa south of the Sahara (five lands). The map fills the continent for the book, by the rule of names, and the line under the map says that the article names only parts. The set’s Africa holds Madagascar, the Canary Islands, Madeira and Cape Verde; a second reader doubted that the book’s Africa covers the Atlantic islands, so the fill now says beside it what the set’s Africa holds, and the line under the map names the Canary Islands and Madeira.",
+  "The range in Asia: the book’s Asia from the Caspian to Lake Baikal is not drawn (words of the kind of the ruled “Asia down to the Himalayas”, 7 Dec 2026). The article’s most northern breeding place, in central Kazakhstan, lies inside the book’s stretch; Kazakhstan is filled for the article.",
+  "Cape Verde: only the 1899 book names it, as a breeding place; the article does not. It lies off the west of Africa, inside the continent the book and the article both name, so it is filled as the guide says (not a far land in the sense of ruling 2 of 7 Dec 2026). A case between the two; named in the hand-back.",
+  "The map, India and Gujarat: one sentence lists India among the lands of southern Asia; another says that flamingos can be watched at four sanctuaries in Gujarat, a state the map’s set has. By the ruling of 6 Dec 2026 on parts, India was first filled in Gujarat only. A second reader doubted the place: the sentence does not say that this species lives there. So Gujarat is no place of the map, no sentence names a part of India for the bird, and India is filled whole for the sentence that lists it. Named in the hand-back.",
+  "The map, the row of southern Asia: the word for coastal stands before Bangladesh and may be meant of the three lands after it too. Bangladesh is filled by the clause “part”; the three after it (Pakistan, India, Sri Lanka) by “named”; all four are filled whole either way, and the line under the map says so. In the legend the three make two places, one of two lands and one for Sri Lanka by itself: as one place of five words, the item that a second reader is given ran along the article by one word more than the checker lets a record keep.",
+  "The map, Europe: by ruling 1 of 7 Dec 2026 Spain (the book’s), France, Italy and Portugal are drawn as their main parts. Sardinia and Sicily are therefore left plain, though they are no far parts of Italy in the usual sense. Corsica and the Balearic Islands are filled because the sentence names them. Cyprus is filled whole: the sentence lists it under western Asia, and the set has it in Asia.",
+  "The map, the United Arab Emirates: the sentence says breeding has been recorded there, at three places. That is read as a plain statement that the bird has bred there, not as a hedge, and the land is marked “Breeds”.",
+  "The map, Germany: the small population there is feral, presumed to come from escaped zoo birds: a cut-off population, not filled. The fun fact names Germany and the line under the map says it is not filled.",
+  "The map, Tunis and North Africa: neither is a fill of its own, and both lie inside the filled Africa. Twice a second reader noted that Tunis in a book of 1899 may be the land (the older name of Tunisia) as well as the town, and that the book’s words do not settle which. The reason behind “About this map” now says just that. North Africa is taken for a part of a continent told by a direction, as on earlier pages.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article’s text states a status; its one sentence under Conservation tells of threats.",
+  "The life span in captivity: the figure is one zoo’s (Basel Zoo, as the article says). A second reader would not pass the row without the zoo, so the row’s name carries it.",
+  "The threats: the article’s sentence speaks of flamingo populations in general, not of this species by name; the line says flamingos, as the sentence does.",
+  "Food pictures: one only, the shrimp under the book’s “minute crustaceans” (a pair a reader has held before). Seeds have a picture in hand too, but one more word of Wikipedia’s would pass the 5 % that a page may show of this short article (48 words); seeds are told in the line.",
+  "Length: 60 statements and about 1,450 words on the face, far above the guide’s aim; the legend with fourteen places and the line under the map, which the map rulings of 7 Dec 2026 make long, take about 400 of them. The cuts made for length are among the candidates.",
+  "The American flamingo is named under Its names as a bird; America is not named as a land of this bird and the line under the map does not speak of it."
+ ],
+ "status_read": []
+}

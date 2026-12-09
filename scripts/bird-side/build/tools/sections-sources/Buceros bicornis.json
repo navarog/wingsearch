@@ -1,0 +1,26 @@
+{
+ "bird": "Buceros bicornis",
+ "files": {
+  "sections/wikipedia/Great_hornbill.html": {
+   "url": "https://en.wikipedia.org/wiki/Great_hornbill",
+   "fetched": "2026-12-07T14:23:52Z",
+   "bytes": 319768,
+   "sha256": "542601c0c5fe3957dd015fb34e9ac61cee75ca1d7bc6f990b4a9171212df659a",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q232768.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q232768.json",
+   "fetched": "2026-12-05T05:25:05Z",
+   "bytes": 166756,
+   "sha256": "27f9555a5b11d1e5b2563204607ac98f5bbc3245999a03e22145c94a3b199ae8",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q232768.html": {
+   "url": "https://www.wikidata.org/wiki/Q232768",
+   "fetched": "2026-12-07T14:23:58Z",
+   "bytes": 587375,
+   "sha256": "f2c4e3b0c30d3c939a41106a7cca4b1b4183590347283d4bdf2f6e03704cf214",
+   "licence": "CC0 1.0"
+  }
+ }
+}

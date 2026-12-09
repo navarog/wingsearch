@@ -1,0 +1,964 @@
+{
+ "bird": "Acridotheres tristis",
+ "slug": "common-myna",
+ "name": "Common Myna",
+ "sources": {
+  "wikipedia": "Common_myna",
+  "wikidata": "Q116667"
+ },
+ "why": [
+  "The article’s opening says what this bird is known for: people carried it out of Asia, it spreads fast, and it stands on a list of the hundred worst invaders. So the lead is the invader, with the lengths of male and female on a ruler; the page has no picture, because the packet names no figure of the book.",
+  "The book is one of the birds of Sri Lanka and treats the island’s myna under a name of its own; every line from it is told as the book’s, of the island’s bird, with its measures in its own inches. The map shows the home range: three lands from the book’s words, the others from the article’s list; the lands the bird was carried to are named under the map and left plain."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The invader",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "People have carried this bird out of Asia to many lands around the world, and its range is growing so fast that in 2000 a commission of the IUCN named it one of the hundred worst invasive species in the world. Only three birds are on that list.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is a bird of open woodland that eats both plants and animals and has a strong instinct to hold a territory. To life in towns and cities it has adapted extremely well.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Males’ average length",
+        "stat": {
+         "id": "len-m",
+         "fig": "23.82",
+         "unit": "cm",
+         "as": "23.82cm",
+         "on": [
+          "wp:Characteristics/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Females’ average length",
+        "other": true,
+        "stat": {
+         "id": "len-f",
+         "fig": "22.97",
+         "unit": "cm",
+         "as": "22.97cm",
+         "on": [
+          "wp:Characteristics/p1/s2"
+         ]
+        }
+       }
+      ],
+      "note": "Males are the longer birds, though females are on average the heavier ones."
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "In Canberra, 110 mynas were set free between 1968 and 1971. By 1991 the city had on average 15 of them to the square kilometre; just three years on, a second study put the average at 75 in the same area.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s1",
+       "wp:Distribution_and_habitat/p4/s2",
+       "wp:Distribution_and_habitat/p4/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is readily told by its brown body, its black hood and, behind the eye, a yellow patch that is bare. The bill is bright yellow, and so are the legs; the tail has a white tip.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Males’ average weight",
+        "stat": {
+         "id": "wt-m",
+         "fig": "109.8",
+         "unit": "g",
+         "as": "109.8g",
+         "on": [
+          "wp:Characteristics/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Females’ weight",
+        "other": true,
+        "stat": {
+         "id": "wt-f",
+         "fig": "120–138",
+         "unit": "g",
+         "as": "120g-138g",
+         "on": [
+          "wp:Characteristics/p1/s1"
+         ]
+        }
+       }
+      ],
+      "note": "For males the article gives an average, for females a span."
+     }
+    },
+    {
+     "line": {
+      "id": "size-book",
+      "say": "An 1880 book on the birds of Sri Lanka gives these measures of the island’s myna, grown male and female:",
+      "on": [
+       "size7",
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "size-book-q",
+      "quote": "size7",
+      "from": "Length 9·2",
+      "to": "tarsus 1·5 to 1·7"
+     }
+    },
+    {
+     "line": {
+      "id": "span",
+      "say": "Wikidata gives the spread of its wings as 0.378 metre (37.8 cm), from a study of the risk of birds colliding at a wind farm in India’s Western Ghats.",
+      "on": [
+       "wd:P2050"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Open woodland, farmed land and the surroundings of people’s homes are where it is typically found, and it thrives in towns and suburbs. In the Himalayas it breeds from 0 up to 3,000 m.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1",
+       "wp:Distribution_and_habitat/p4/s1",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Its success in the cities of Sydney and Canberra likely goes back to its origins. Having evolved in India’s open woodlands, it is fitted in advance for places with tall upright structures and little or no plant cover on the ground: city streets are such places.",
+      "on": [
+       "wp:Distribution_and_habitat/p5/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "An 1880 book found Sri Lanka’s myna exceedingly abundant on the island’s cultivated land, at home in the rice fields among cattle and buffaloes. It adds that the island’s bird was not so familiar about houses and in towns as the myna of India.",
+      "on": [
+       "range3",
+       "food1",
+       "voice3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "grain"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "fruits"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A beetle stands for “insects”, cherries stand for “fruits”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Like most starlings it eats both animals and plants. Seeds, grain and fruits are among its foods, the nectar and petals of flowers, insects and grubs, earthworms, small mammals and reptiles, and the waste that people throw away.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1",
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "An 1880 book on Sri Lanka’s birds lists flies drawn to cattle, the ticks that live on them, caterpillars and worms, and grubs scratched out of cattle dung.",
+      "on": [
+       "food1",
+       "food2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It looks for insects among the grass, grasshoppers above all, and most of the many kinds of insect it eats are picked up from the ground. It also takes its chance with the insects that grazing cattle stir up, or a grass field set on fire.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3",
+       "wp:Food_and_feeding/p1/s4",
+       "wp:Food_and_feeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Sometimes mynas even wade into shallow water to catch fish. They take other birds’ eggs and young as prey, and near roads they may feed on animals killed by traffic.",
+      "on": [
+       "wp:Food_and_feeding/p1/s8",
+       "wp:Food_and_feeding/p1/s7",
+       "wp:Food_and_feeding/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch, normally",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–6",
+        "unit": "eggs",
+        "as": "4–6 eggs",
+        "on": [
+         "wp:Breeding/p2/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Sitting on the eggs",
+        "stat": {
+         "id": "incub",
+         "fig": "17–18",
+         "unit": "days",
+         "as": "17 to 18 days",
+         "on": [
+          "wp:Breeding/p2/s3"
+         ]
+        }
+       },
+       {
+        "label": "Young in the nest",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "22–24",
+         "unit": "days",
+         "as": "22 to 24 days",
+         "on": [
+          "wp:Breeding/p2/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "They build the nest in a hole of a tree or of a wall. Mynas also use nests made by woodpeckers and parakeets, and take easily to nest boxes.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1880 book on the birds of Sri Lanka says the island’s myna breeds from February until May, and often chooses a coconut palm that a woodpecker has hollowed out, where it makes a nest of grass, fibres and roots.",
+      "on": [
+       "nest1",
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An egg measures 30.8 by 21.99 mm on average. An 1880 book gives Sri Lanka’s myna from three to five eggs: broad ovals of one colour, without spots, pale bluish or green.",
+      "on": [
+       "wp:Breeding/p2/s2",
+       "nest4",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Vocalization/p1/s1",
+      "from": "croaks, squawks",
+      "to": "'growls'"
+     },
+     "lead_in": "Its calls, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "talk",
+      "say": "A singing myna often bobs its head, with its feathers fluffed. People keep mynas in cages for their singing and their “speaking”; an 1880 book on the birds of Sri Lanka calls the island’s myna a favourite cage bird, which people teach to speak.",
+      "on": [
+       "wp:Vocalization/p1/s1",
+       "wp:Vocalization/p1/s3",
+       "voice2",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "roost",
+      "say": "Mynas sleep together in roosts the whole year, by themselves or in flocks mixed with other birds such as crows, parakeets and cattle egrets. A roost may hold fewer than a hundred birds, or thousands. Before they sleep there, they all call at once.",
+      "on": [
+       "wp:Roosting_behaviour/p1/s1",
+       "wp:Roosting_behaviour/p1/s2",
+       "wp:Vocalization/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "roostb",
+      "say": "An 1880 book on the birds of Sri Lanka tells of one such roost, a large reed bed on the shore of a lake: little flocks came flying low and fast over the water from every side, and settled among the reeds with much chatter and squabbling.",
+      "on": [
+       "habitat2",
+       "habitat3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "pair",
+      "say": "One usually sees mynas in pairs, and a pair is believed to stay together for life. A breeding male will defend an area of up to 0.83 hectares. Where towns are crowded, males tend to defend only the space right around the nest.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Breeding/p1/s1",
+       "wp:Threat_to_native_birds/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "LKA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range3",
+       "from": "exceedingly abundant in the cultivated portions of Ceylon",
+       "to": "exceedingly abundant in the cultivated portions of Ceylon"
+      }
+     },
+     {
+      "area": [
+       "IND",
+       "MMR"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range5",
+       "from": "Its near ally in India",
+       "to": "extending into Burmah"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range6",
+       "from": "successfully acclimatized in Victoria",
+       "to": "into the Mauritius"
+      },
+      "why": "the book says the bird was acclimatized in the one and introduced into the other: people brought it to both"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Sri Lanka is filled whole, though the book speaks of the island’s cultivated parts, and India whole, though the book speaks of its low country. Tenasserim, which the book names after Burmah, gets no fill of its own. Victoria and Mauritius are not filled: the book says people brought the bird to both. Nor is Australia, which the book names for the Indian bird’s way of living about houses.",
+    "on": [
+     "range3",
+     "range5",
+     "range6",
+     "voice3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "IRN",
+      "PAK"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Iran, Pakistan"
+     }
+    },
+    {
+     "area": [
+      "NPL",
+      "BTN",
+      "BGD"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Nepal, Bhutan, Bangladesh"
+     }
+    },
+    {
+     "area": [
+      "AFG",
+      "UZB",
+      "TJK",
+      "TKM"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Afghanistan, Uzbekistan, Tajikistan, Turkmenistan"
+     }
+    },
+    {
+     "area": [
+      "MYS",
+      "SGP"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Malaysia, Singapore"
+     }
+    },
+    {
+     "area": "THA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Thailand"
+     }
+    },
+    {
+     "area": "JPN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw6",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Japan"
+     }
+    },
+    {
+     "area": "CHN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw7",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "China"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map shows the home range only. Sri Lanka is filled from a book of 1880 on the island’s myna; India and Myanmar from the same book’s words on its “near ally in India”, the Indian bird, which today counts as the same species. The places marked “Wikipedia” are filled from the article’s list of the first home range; Thailand whole, though the article names its peninsula. Indochina, a region in that list, is not filled. No fill is made for the lands people brought the bird to: Australia with Victoria, New Zealand, South Africa, Israel, Hawaii, Fiji and Mauritius.",
+    "of": [
+     "map1",
+     "map2",
+     "nd1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "mapw6",
+     "mapw7",
+     "rng1",
+     "rng2",
+     "rng3",
+     "rng4",
+     "con1b",
+     "ff3",
+     "nam3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Asia is its home. The article lists its first home range: Iran, Afghanistan, Turkmenistan, Tajikistan and Uzbekistan; Pakistan, India, Sri Lanka, Bangladesh, Bhutan and Nepal; Myanmar, Malaysia, the peninsula of Thailand, Singapore and Indochina; China; and Japan, the mainland as well as the Ryukyu Islands.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2",
+      "say": "People have since taken it to many other lands, among them Australia, New Zealand, South Africa, Israel, Hawaii, Fiji and Mauritius.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Australia got it between 1863 and 1872: first Victoria, where it was to keep insects down in Melbourne’s market gardens. An 1880 book already reports it at home on the housetops of Melbourne’s suburbs.",
+      "on": [
+       "wp:Australia/p2/s1",
+       "range6"
+      ]
+     },
+     "more": {
+      "id": "rng4",
+      "say": "In Israel it began late in the 1990s, when a few mynas escaped or were let out of captivity in Tel-Aviv. Their numbers exploded: in a bird survey of 2024, only one other bird of Israel was observed more often.",
+      "on": [
+       "wp:Israel/p1/s1",
+       "wp:Israel/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The myna nests in hollows, and compared with the native birds that do the same it is extremely aggressive. That has let it push many of their breeding pairs out, so that they raise fewer young.",
+      "on": [
+       "wp:Threat_to_native_birds/p1/s1",
+       "wp:Threat_to_native_birds/p1/s2",
+       "wp:Threat_to_native_birds/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "In Australia it has chased birds as big as galahs from their nests; in Hawaii many native birds lose out to it over food and places to nest.",
+      "on": [
+       "wp:Threat_to_native_birds/p2/s2",
+       "wp:United_States/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "To control it, people use cage traps, poison, shooting and devices that scare birds away. Whether killing works and is justified has been debated. For Australia, the article says, scientists have reached little agreement on how much the myna harms native species.",
+      "on": [
+       "wp:Control/p1/s3",
+       "wp:Control/p4/s1",
+       "wp:Australia/p1/s1",
+       "wp:Australia/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A myna’s nest holds twigs and roots, and rubbish too. The birds are known to have built with tin foil, tissue paper and the cast-off skin of a snake.",
+      "on": [
+       "wp:Breeding/p2/s5",
+       "wp:Breeding/p2/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1880 book tells of a nest in a hollow palm stem that was the cross beam of a swing at an orphan school. The children’s noisy play seemed not to trouble the birds in the least.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "When the French took it from Pondicherry in southern India to Mauritius during the 18th century, to keep insects in check, they even fined anyone who persecuted the bird.",
+      "on": [
+       "wp:Invasive_species/p1/s2",
+       "wp:Taxonomy/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its scientific name suits a hunter of grasshoppers: Acridotheres, the name of its genus, means “grasshopper hunter”. The second word, tristis, means “sad” or “gloomy” in Latin.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3",
+       "wp:Etymology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It is also called the Indian myna, and some spell the word mynah. In Singapore its local name is gembala kerbau, which means “buffalo shepherd”; a Sanskrit name for it says that it is fond of arguments, for its quarrelsome nature.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p3/s2",
+       "wp:In_culture/p1/s1",
+       "wp:In_culture/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1880 book on the birds of Sri Lanka gives the island’s myna a heading of its own, “the Ceylonese Myna”, Acridotheres melanosternus: a race darker than the Indian bird, with black in the middle of the breast. Today it is one of the two subspecies of the common myna. The book has Gon kawada as a Sinhalese name for it, and Field-Myna as the Europeans’ name.",
+      "on": [
+       "H:s",
+       "range1",
+       "wp:Subspecies/p1/s1",
+       "wp:Subspecies/p2/s1",
+       "name4",
+       "name5"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p2/s1",
+   "why": "it names the IUCN for a list of invasive species that a commission of it drew up in 2000, not for a Red List status of the bird"
+  },
+  {
+   "on": "wp:Distribution_and_habitat/p2/s2",
+   "why": "the same list of invasive species, year 2000; no Red List status is stated"
+  },
+  {
+   "on": "wp:Invasive_species/p1/s1",
+   "why": "the same list of invasive species again, with the two other birds on it; no Red List status and no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The two other birds on the list of a hundred invaders are the common starling and a bulbul, the red-vented one.",
+   "on": [
+    "wp:Invasive_species/p1/s1"
+   ],
+   "why": "left out to hold the page at 58 statements; the lead says that only three birds are on the list"
+  },
+  {
+   "say": "Brisson described it in 1760 from a specimen that he wrongly took to come from the Philippines; Linnaeus named it Paradisea tristis in 1766; the place of the first specimen was later set right to Pondicherry.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p2/s3",
+    "wp:Taxonomy/p2/s4"
+   ],
+   "why": "a good story, left out for length, and so that the page names no land for a mistake; what the scientific name means stands under Its names"
+  },
+  {
+   "say": "New Zealand got it in the 1870s on both main islands; cool summers held it back in the South Island, where it had largely gone by the 1890s; today it is common in the north of the North Island and seldom met south of Whanganui.",
+   "on": [
+    "wp:New_Zealand/p1/s1",
+    "wp:New_Zealand/p1/s2",
+    "wp:New_Zealand/p1/s6"
+   ],
+   "why": "left out for length: Range tells of Australia and Israel, and names New Zealand among the lands it was taken to"
+  },
+  {
+   "say": "In South Africa it got loose in 1902 and is now very common, more so where more people live.",
+   "on": [
+    "wp:South_Africa/p1/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "A programme on the Seychelles’ Denis Island took out 1,186 mynas in five years; traps with decoy birds caught the most.",
+   "on": [
+    "wp:Control/p3/s1",
+    "wp:Control/p3/s2"
+   ],
+   "why": "one programme’s count on one island; left out for length"
+  },
+  {
+   "say": "A popular vote of 2008 in Australia named it the worst pest or problem; nicknames there liken it to rats that fly and to the cane toad.",
+   "on": [
+    "wp:Australia/p1/s3",
+    "wp:Australia/p1/s4",
+    "wp:Australia/p1/s5"
+   ],
+   "why": "a vote and nicknames, not facts of the bird; the longer nickname could only be shown in the article’s own words, and the page has its one block already"
+  },
+  {
+   "say": "One study at Pune, April to June 1978, split the bird’s day in the breeding season: 42% nesting, 28% looking about, 12% moving, 4% feeding, 7% calling.",
+   "on": [
+    "wp:Breeding/p3/s1"
+   ],
+   "why": "figures of one study in one town and one season, not the bird’s habit"
+  },
+  {
+   "say": "It has been recorded carrying the chicks of other pairs out of nest boxes in its beak, and then sometimes leaving the box unused.",
+   "on": [
+    "wp:Breeding/p4/s1"
+   ],
+   "why": "left out for length; Conservation says that it pushes other hole-nesters out"
+  },
+  {
+   "say": "It is known to keep as many as two roosts at once: a summer one near the nests, where the local males sleep, and one used all year, where the female sits on the eggs at night.",
+   "on": [
+    "wp:Threat_to_native_birds/p3/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "It helps to spread the weed Lantana camara, whose seeds it carries; Hawaii got the bird to fight armyworms and cutworms in its sugar cane.",
+   "on": [
+    "wp:Threat_to_crops_and_pasture/p2/s1",
+    "wp:Threat_to_crops_and_pasture/p3/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Ripening fruit can suffer considerable damage, grapes most of all; maize, wheat and rice near towns are at risk too.",
+   "on": [
+    "wp:Threat_to_crops_and_pasture/p3/s1",
+    "wp:Threat_to_crops_and_pasture/p3/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The Asian koel sometimes lays its eggs in a myna’s nest.",
+   "on": [
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "It carries pollen from flower to flower, for Salmalia and Erythrina among others.",
+   "on": [
+    "wp:Food_and_feeding/p1/s5"
+   ],
+   "why": "left out for length; the two plant names would need explaining"
+  },
+  {
+   "say": "In India’s north-west the mynas tend to a paler colour than in its south.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The wing has a white patch on its outer primaries and a white lining below.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "left out for length; the line on its look keeps the white tip of the tail"
+  },
+  {
+   "say": "The 1880 book’s egg measures: 1·07 to 1·2 inch long, 0·85 to 0·92 inch broad.",
+   "on": [
+    "size6"
+   ],
+   "why": "a book’s measure stands only in the book’s own words, which would be one statement more; the article’s average in millimetres is on the page, and the two roughly agree"
+  },
+  {
+   "say": "Wikidata has a litter size of 2.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "a whole number, so the generator would let it stand, but it is far below the article’s 4 to 6 and the book’s three to five; see doubts"
+  },
+  {
+   "say": "Wikidata has a mass of 7.1 gram, marked as a birth weight.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "a hatchling’s weight, of which the item says no more; beside the weights of grown birds it would need a line of its own"
+  },
+  {
+   "say": "Wikidata has 15 days for the eggs.",
+   "on": [
+    "wd:P7770"
+   ],
+   "why": "its source is a work this site links and never copies; the article’s 17 to 18 days stand on the ruler"
+  },
+  {
+   "say": "Wikidata calls it a bird of the day (diurnality).",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "the bare label says less than the lines on its roosts"
+  },
+  {
+   "say": "The 1880 book: the myna takes the English Starling’s place in Sri Lanka; it talks less well than the birds the book calls Grackles, and its notes are less clear than the Glossy Mynas’.",
+   "on": [
+    "habits1",
+    "voice2"
+   ],
+   "why": "comparisons with birds the page does not tell of"
+  },
+  {
+   "say": "The 1880 book’s other names: The Paradise Grackle (Kelaart), Martintro among the Portuguese of the island, Na-canam patchy among the Tamils, Gon kowdichya among the Sinhalese.",
+   "on": [
+    "name4",
+    "name5"
+   ],
+   "why": "names without a meaning; two of the book’s names stand under Its names"
+  },
+  {
+   "say": "In Australia it keeps itself going where the warmest month’s mean high is 23.2 °C or more and the coldest month’s mean low −0.4 °C or more; so it could reach Cairns and Adelaide, but not Tasmania or Darwin.",
+   "on": [
+    "wp:Australia/p3/s2"
+   ],
+   "why": "a forecast from one model; left out for length"
+  },
+  {
+   "say": "The European Union counts it since 2019 among the alien species of concern to it; Spain and Portugal have established populations, and France has had it breed now and then.",
+   "on": [
+    "wp:Europe/p1/s1",
+    "wp:Europe/p1/s2"
+   ],
+   "why": "left out for length; none of these lands is named on the page"
+  },
+  {
+   "say": "Further Sanskrit names speak of its pretty eyes, of yellow eyes and of yellow legs.",
+   "on": [
+    "wp:In_culture/p1/s2"
+   ],
+   "why": "left out for length; one Sanskrit name with its meaning stands under Its names"
+  },
+  {
+   "say": "On buildings it is a nuisance: gutters and drainpipes get blocked by its nests, and water then damages the walls.",
+   "on": [
+    "wp:Distribution_and_habitat/p6/s1"
+   ],
+   "why": "left out for length"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler (the lengths of male and female).",
+  "Whose bird the book’s is: Legge heads his account Acridotheres melanosternus, the Ceylonese Myna, and calls it an island race close to the Indian bird; the article counts it as one of two subspecies of the card’s species. Every line of the page that rests on the book says that it is the 1880 book’s and, where it is of the bird, that it is of the island’s myna. Three of the book’s sentences speak of the Indian bird (India and Burmah; Victoria; Mauritius): they are used for the map, for the line under the legend and for one line of Range on Melbourne.",
+  "The map, the book’s fills (Legge, 1880; both “Lives”): Sri Lanka for the words that it is exceedingly abundant in the cultivated portions of Ceylon (filled whole); India and Myanmar for the words on its near ally in India, scattered over all the low country and extending into Burmah (India whole, by the rule of names; Burmah is the older name of Myanmar). Tenasserim, named after Burmah, is a province’s name that no area bears: no fill, said in the line under the legend.",
+  "The map, the places from sentences (all “Lives”, all from the one sentence that lists the first home range): Iran and Pakistan; Nepal, Bhutan and Bangladesh; Afghanistan, Uzbekistan, Tajikistan and Turkmenistan; Malaysia and Singapore; Japan; China: each by the clause “named”; Thailand by the clause “part” (the sentence names its peninsula). The lands are grouped as the sentence sets them side by side, so that the legend has seven places and not fourteen; no place shows more than four of the article’s words. India, Sri Lanka and Myanmar, which the sentence names too, stay the book’s.",
+  "Thailand, a finding from the rounds: the reader of round 601 doubted the fill where the legend showed the two words that name the peninsula, holding that a part fills the whole land only for a book. The place now shows the land’s name alone, still by the clause “part”, and was read true in round 602; the line under the map says that the article names the peninsula. The rule and the fill are unchanged.",
+  "The line under the map was worded three times. First it called the lands the bird was taken to “left plain”: its reader pointed out that they lie outside the map’s frame, so it now says that no fill is made for them. Then its reader doubted that the book’s words on the “near ally in India” are of this bird: the line now says that those words are of the Indian bird, which today counts as the same species as the island’s, and names the line of Its names among its grounds. Read true in round 604. The fill itself (India and Myanmar for the book’s words) was read true in round 601.",
+  "Japan, a finding for the builder: the article lists Japan, its mainland and the Ryukyu Islands, in the first home range, without a hedge, and its sentence on the lands the bird was taken to does not name Japan. By the rule the land is filled whole. By the writer’s own knowledge, and by no source in hand, the myna is elsewhere given as brought to Japan by people; if the builder knows the article to be wrong here, Japan should be left plain and the line under the map should say so. The set also has Japan’s main part and Nanseishoto apart; that Nanseishoto is the Ryukyu Islands is in no source in hand, so the whole land is filled.",
+  "Not filled, each named under the map: Indochina (a region in the home-range sentence; no area of the set has the name, and the sentence names none of its lands); the lands people took the bird to, as far as the page names them: Australia with Victoria, New Zealand, South Africa, Israel, Hawaii, Fiji, Mauritius. The article says of each that the bird was introduced there: populations cut off from the home range, which the rule does not fill. The book’s Victoria and Mauritius stand in the box of the map as named and not drawn, for the book’s own words that the bird was acclimatized and introduced there.",
+  "Not filled and not named on the page: Kazakhstan and Kyrgyzstan (the article has them among the lands the bird was taken to, though they lie beside Uzbekistan and Tajikistan); Canada, Turkey, New Caledonia, Florida, the Cayman Islands, the Seychelles, Reunion, the Maldives, Madagascar, Lakshadweep, the Andamans and the Nicobars, Ascension, Saint Helena, Cyprus, Argentina, Germany, Spain, Portugal, the United Kingdom, France (all introduced); Asia as a whole (a continent, named before the list of its lands; it holds the book’s fills); the Philippines (a mistake of 1760 about one specimen).",
+  "Malaysia and China are filled whole for their names: Malaysia with its part on Borneo, China as the set’s area of the People’s Republic. The article names no part of either.",
+  "Weight: the article gives an average for males (109.8 g) and a span for females (120 to 138 g); the whole female span lies above the male average, and the article says in the next sentence that females are on average the heavier and males the longer. Shown as the article has it, each row named for what it is, with a note under the ruler. No other source in hand has a weight of grown birds (the book none; Wikidata only a birth weight), so nothing checks it.",
+  "Length: the article’s averages (23.82 cm for males, 22.97 cm for females) stand on the ruler, each row named as an average of one sex. They are given to two decimals and so look like the means of one sample; the article names no study, and the page does not either. The book gives 9·2 to 10·75 inches for the island’s grown male and female, which by the writer’s reckoning is about 23.4 to 27.3 cm: the same size. The book’s measure stands in a line in its own inches, not as a figure.",
+  "Wingspan: the article has none. Wikidata’s 0.378 metre rests on a study of collision risk at one wind farm in India’s Western Ghats; the game card prints 35 cm. The page tells Wikidata’s figure in a line that names the study, not as a figure or a row of a ruler; the card’s is not shown.",
+  "Clutch: the article gives 4 to 6 as the normal clutch; the 1880 book gives three to five for the island’s myna; Wikidata has 2, from a study of clutch sizes worldwide. The article’s stands as the figure (the newest source that states it with its unit), the book’s beside it in a line as the book’s. Wikidata’s 2 is below both and is not shown: a finding, it may be another measure or a slip.",
+  "Days on the eggs: the article has 17 to 18; Wikidata’s 15 rests on a work the site only links and is not shown.",
+  "Egg size: the article’s average is 30.8 by 21.99 mm; the book’s span in inches (under candidates) comes to about 27 to 30 by 22 to 23 mm by the writer’s reckoning. They agree; only the article’s is on the page.",
+  "The book’s passage on the eggs has a word of the print left out (the packet shows the gap); the page’s line uses nothing of the words around the gap.",
+  "Canberra: the two densities are averages of two studies three years apart; they are told in a line of the lead and not as rows of a ruler.",
+  "The height in the Himalayas (0 to 3,000 m) is told in a line of Habitat, as a span of heights at which it breeds there.",
+  "The book’s word for the island’s people is not repeated: the page says “people”.",
+  "S3: three sentences of the article name the IUCN, all three for the list of invasive species of 2000, none for a Red List status; they are named in status_read. The lead tells that listing as what it is. The European Union’s list and South Africa’s declaration are not found by the generator’s words and speak of no Red List status; they are not on the page.",
+  "Conservation shows Least Concern beside lines on the harm the bird does to others: no source in hand names a threat to the myna itself, and the page does not say there is none.",
+  "Its names: the sentence with the Sanskrit names carries them in another script too; the page gives one name’s meaning in English and no name in that script. The meaning of the genus name rests on the sentence in Food and feeding, not on the one in Etymology, which carries Greek letters.",
+  "Food pictures: the three pairs (a beetle under “insects”, wheat under “grain”, cherries under “fruits”) were all read before; none is new.",
+  "Length of the page: 58 statements and about 1,750 words on the face; the legend lists nine places with their words, and the line under the map has to say whose bird the book’s words are of and to name eight lands that get no fill."
+ ]
+}

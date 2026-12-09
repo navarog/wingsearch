@@ -1,0 +1,26 @@
+{
+ "bird": "Locustella luscinioides",
+ "files": {
+  "sections/wikipedia/Savi%27s_warbler.html": {
+   "url": "https://en.wikipedia.org/wiki/Savi%27s_warbler",
+   "fetched": "2026-12-07T12:26:51Z",
+   "bytes": 161025,
+   "sha256": "e143b988f2865692ba7368da0583e735a472c36992e7fe07722e912657e0a2e4",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q321272.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q321272.json",
+   "fetched": "2026-12-05T02:56:44Z",
+   "bytes": 167494,
+   "sha256": "39cc8c65de26368f6c8b5eca857aef4e809a565faae2db14efc0f08b5b8c8d63",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q321272.html": {
+   "url": "https://www.wikidata.org/wiki/Q321272",
+   "fetched": "2026-12-07T12:27:01Z",
+   "bytes": 585866,
+   "sha256": "ddb92d27aee324df0f31a03562b4d24d638f73cd72e0672f2c1d2b9f6906fd8f",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,1011 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Corvus frugilegus",
+ "common": "Rook",
+ "card": {
+  "id": 423,
+  "common": "Rook",
+  "set": "asia",
+  "points": 1.0,
+  "wingspan_cm": 90,
+  "egg_limit": 3.0,
+  "nest": "platform",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "The word rookery comes from these birds, who nest in large colonies.",
+  "power": "Cache 1 [wild] from your supply on this bird or tuck 1 [card] from your hand behind this bird. If you do either, tuck 1 [card] from the deck behind this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 437,
+   "page": "247",
+   "lines": [
+    [
+     437,
+     2
+    ],
+    [
+     437,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 437,
+     "page": "247",
+     "text_layer": "THE ROOK. CoRVUS FRUGiLEGUS, Linnseus.",
+     "text": "THE ROOK. Corvus frúgilegus, Linnæus.",
+     "differences": [
+      {
+       "text_layer": "CoRVUS FRUGiLEGUS, Linnseus",
+       "scan": "Corvus frúgilegus, Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Rook”, Corvus frugilegus, Linnæus",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n436/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 437,
+   "page": "247",
+   "lines": [
+    [
+     437,
+     4
+    ],
+    [
+     437,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 437,
+     "page": "247",
+     "text_layer": "The Rook is even better known than the Jackdaw, owing to its custom of Hving in noisy flocks throughout the year, and its tendency to select the vicinity of human habitations for its breeding-places.",
+     "text": "The Rook is even better known than the Jackdaw, owing to its custom of living in noisy flocks throughout the year, and its tendency to select the vicinity of human habitations for its breeding-places.",
+     "differences": [
+      {
+       "text_layer": "Hving",
+       "scan": "living"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n436/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n436/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 437,
+   "page": "247",
+   "lines": [
+    [
+     437,
+     6
+    ],
+    [
+     437,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 437,
+     "page": "247",
+     "text_layer": "Few rookeries now exist in London, and the same may be said of other spreading cities; but as regards the country, the Rook is generally distributed throughout England and Wales, being especially numerous north of the Tees.",
+     "text": "Few rookeries now exist in London, and the same may be said of other spreading cities; but as regards the country, the Rook is generally distributed throughout England and Wales, being especially numerous north of the Tees.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n436/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n436/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 437,
+   "page": "247",
+   "lines": [
+    [
+     437,
+     10
+    ],
+    [
+     437,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 437,
+     "page": "247",
+     "text_layer": "In Scotland it has for some years been increasing in numbers and northward range, breeding in Caithness and Sutherland, the Outer Hebrides since 1895, ^\"<^ the Orkneys; while in Skye there are several rookeries.",
+     "text": "In Scotland it has for some years been increasing in numbers and northward range, breeding in Caithness and Sutherland, the Outer Hebrides since 1895, and the Orkneys; while in Skye there are several rookeries.",
+     "differences": [
+      {
+       "text_layer": "^\"<^ the",
+       "scan": "and the"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n436/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n436/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 437,
+   "page": "247",
+   "lines": [
+    [
+     437,
+     13
+    ],
+    [
+     437,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 437,
+     "page": "247",
+     "text_layer": "In the Shetlands, where trees are scarce, the Rook is at present only a visitor.",
+     "text": "In the Shetlands, where trees are scarce, the Rook is at present only a visitor.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n436/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n436/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 437,
+   "page": "247",
+   "lines": [
+    [
+     437,
+     14
+    ],
+    [
+     437,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 437,
+     "page": "247",
+     "text_layer": "The increase of this species is not regarded with favour in Scotland, for in default of other food it undoubtedly pilfers eggs, and in the small area of Renfrewshire it has been held responsible for 6,000 eggs in one year.",
+     "text": "The increase of this species is not regarded with favour in Scotland, for in default of other food it undoubtedly pilfers eggs, and in the small area of Renfrewshire it has been held responsible for 6,000 eggs in one year.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n436/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n436/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 437,
+   "page": "247",
+   "lines": [
+    [
+     437,
+     18
+    ],
+    [
+     437,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 437,
+     "page": "247",
+     "text_layer": "In Ireland it is common.",
+     "text": "In Ireland it is common.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n436/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n436/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 437,
+   "page": "247",
+   "lines": [
+    [
+     437,
+     18
+    ],
+    [
+     437,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 437,
+     "page": "247",
+     "text_layer": "Numbers from the Continent visit our east coast (regularly) and our south-west districts (irregularly) in October and November, and a considerable return migration has been observed early in the spring.",
+     "text": "Numbers from the Continent visit our east coast (regularly) and our south-west districts (irregularly) in October and November, and a considerable return migration has been observed early in the spring.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n436/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n436/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 438,
+   "page": "248",
+   "lines": [
+    [
+     438,
+     1
+    ],
+    [
+     438,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "248",
+     "text_layer": "Flocks of Rooks made iheir appearance towards the end of November 1880 in IceLind, and the Faeroes are sometimes visited.",
+     "text": "Flocks of Rooks made their appearance towards the end of November 1880 in Iceland, and the Færoes are sometimes visited.",
+     "differences": [
+      {
+       "text_layer": "iheir",
+       "scan": "their"
+      },
+      {
+       "text_layer": "IceLind",
+       "scan": "Iceland"
+      },
+      {
+       "text_layer": "Faeroes",
+       "scan": "Færoes"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n437/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n437/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 438,
+   "page": "248",
+   "lines": [
+    [
+     438,
+     3
+    ],
+    [
+     438,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "248",
+     "text_layer": "In Scandinavia — whence, as a rule, this species emigrates in winter — • it breeds below the line of the fells; it also nests in Finland on the frontier of the St. Petersburg district, and eastward, sparingly, as far as Archangel.",
+     "text": "In Scandinavia—whence, as a rule, this species emigrates in winter—it breeds below the line of the fells; it also nests in Finland on the frontier of the St. Petersburg district, and eastward, sparingly, as far as Archangel.",
+     "differences": [
+      {
+       "text_layer": "Scandinavia — whence",
+       "scan": "Scandinavia—whence"
+      },
+      {
+       "text_layer": "winter — • it",
+       "scan": "winter—it"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n437/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n437/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 438,
+   "page": "248",
+   "lines": [
+    [
+     438,
+     6
+    ],
+    [
+     438,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "248",
+     "text_layer": "During summer it is generally, though somewhat irregularly distributed throughout the rest of Northern and Central Europe; nesting southward down to the vicinity of Biarritz in France, Modena and Venetia in Italy, the Dobrudscha, and the Crimea; but it is only known as a winter-visitor to the Iberian Peninsula and the countries in the Mediterranean basin, where, during summer, the soil is usually too hard to be bored for grubs &c.",
+     "text": "During summer it is generally, though somewhat irregularly distributed throughout the rest of Northern and Central Europe; nesting southward down to the vicinity of Biarritz in France, Modena and Venetia in Italy, the Dobrudscha, and the Crimea; but it is only known as a winter-visitor to the Iberian Peninsula and the countries in the Mediterranean basin, where, during summer, the soil is usually too hard to be bored for grubs &c.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n437/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n437/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 438,
+   "page": "248",
+   "lines": [
+    [
+     438,
+     13
+    ],
+    [
+     438,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "248",
+     "text_layer": "It nests in the wooded districts of Northern Persia, Turkestan, and Siberia as far as the valley of the Irtish; visiting Afghanistan, Kashmir, North-western India, and Palestine in winter, at which season it is also found in Egypt as far south as Memphis, and occasionally in Algeria.",
+     "text": "It nests in the wooded districts of Northern Persia, Turkestan, and Siberia as far as the valley of the Irtish; visiting Afghanistan, Kashmir, North-western India, and Palestine in winter, at which season it is also found in Egypt as far south as Memphis, and occasionally in Algeria.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n437/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n437/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 438,
+   "page": "248",
+   "lines": [
+    [
+     438,
+     20
+    ],
+    [
+     438,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "248",
+     "text_layer": "The nest, usually built about the middle of March, and composed of twigs and turf, with a lining of roots and straw, but seldom — if ever — any wool, is generally placed in tall trees, but sometimes in pollard-willows, firs, laurustinus and holly-bushes; occasionally on chimney-tops and ornaments of church-spires, and exceptionally on the ground.",
+     "text": "The nest, usually built about the middle of March, and composed of twigs and turf, with a lining of roots and straw, but seldom—if ever—any wool, is generally placed in tall trees, but sometimes in pollard-willows, firs, laurustinus and holly-bushes; occasionally on chimney-tops and ornaments of church-spires, and exceptionally on the ground.",
+     "differences": [
+      {
+       "text_layer": "seldom — if ever — any",
+       "scan": "seldom—if ever—any"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n437/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n437/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 438,
+   "page": "248",
+   "lines": [
+    [
+     438,
+     26
+    ],
+    [
+     438,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "248",
+     "text_layer": "The 3-5 eggs are bluish-green, blotched and streaked with olive-brown, like those of the Carrion-Crow but rather smaller: measurements i'6 by 1-15 in.",
+     "text": "The 3–5 eggs are bluish-green, blotched and streaked with olive-brown, like those of the Carrion-Crow but rather smaller: measurements 1·6 by 1·15 in.",
+     "differences": [
+      {
+       "text_layer": "i'6 by 1-15 in",
+       "scan": "1·6 by 1·15 in"
+      },
+      {
+       "text_layer": "3-5",
+       "scan": "3–5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n437/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n437/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 438,
+   "page": "248",
+   "lines": [
+    [
+     438,
+     28
+    ],
+    [
+     438,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "248",
+     "text_layer": "The food consists chiefly of insects and their larvae, but practically the Rook will eat anything, and in dry seasons, when protective herbage is scanty, it not only takes eggs if occasion offers, but hunts for them regularly",
+     "text": "The food consists chiefly of insects and their larvæ, but practically the Rook will eat anything, and in dry seasons, when protective herbage is scanty, it not only takes eggs if occasion offers, but hunts for them regularly",
+     "differences": [
+      {
+       "text_layer": "larvae",
+       "scan": "larvæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n437/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n437/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 438,
+   "page": "248",
+   "lines": [
+    [
+     438,
+     32
+    ],
+    [
+     438,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "248",
+     "text_layer": "Its note is the well-known caw.",
+     "text": "Its note is the well-known caw.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n437/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n437/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 438,
+   "page": "248",
+   "lines": [
+    [
+     438,
+     33
+    ],
+    [
+     438,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "248",
+     "text_layer": "In the adult the general plumage is black with a blue gloss; the forehead, lores and throat are bare of feathers, and show a greyish warty skin; bill, legs and feet black; inside of mouth slate-coloured.",
+     "text": "In the adult the general plumage is black with a blue gloss; the forehead, lores and throat are bare of feathers, and show a greyish warty skin; bill, legs and feet black; inside of mouth slate-coloured.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n437/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n437/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 438,
+   "page": "248",
+   "lines": [
+    [
+     438,
+     36
+    ],
+    [
+     438,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "248",
+     "text_layer": "Length 19 in.; wing 12-65 i\"-",
+     "text": "Length 19 in.; wing 12·65 in.",
+     "differences": [
+      {
+       "text_layer": "wing 12-65 i\"-",
+       "scan": "wing 12·65 in."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n437/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n437/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 438,
+   "page": "248",
+   "lines": [
+    [
+     438,
+     36
+    ],
+    [
+     438,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "248",
+     "text_layer": "Length 19 in.",
+     "text": "Length 19 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n437/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n437/mode/1up"
+   ],
+   "label": "Length",
+   "value": "19",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "48.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 438,
+   "page": "248",
+   "lines": [
+    [
+     438,
+     36
+    ],
+    [
+     438,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "248",
+     "text_layer": "wing 12-65 i\"-",
+     "text": "wing 12·65 in.",
+     "differences": [
+      {
+       "text_layer": "wing 12-65 i\"-",
+       "scan": "wing 12·65 in."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n437/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n437/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "12·65",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "32.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 438,
+   "page": "248",
+   "lines": [
+    [
+     438,
+     36
+    ],
+    [
+     438,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 438,
+     "page": "248",
+     "text_layer": "In the young, until the second moult, the base of the bill is bristly, as in the Crow, but the bill itself is more slender, and the inside is deep flesh-colour; the feathers have greyer bases, and the plumage has a bluish tint.",
+     "text": "In the young, until the second moult, the base of the bill is bristly, as in the Crow, but the bill itself is more slender, and the inside is deep flesh-colour; the feathers have greyer bases, and the plumage has a bluish tint.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n437/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n437/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "nest1",
+     "range1",
+     "nest2",
+     "range2",
+     "food1",
+     "range4",
+     "range3",
+     "habits1",
+     "nest3",
+     "food2",
+     "nest4",
+     "nest5",
+     "nest6",
+     "food4",
+     "voice1",
+     "size1",
+     "size2",
+     "number1",
+     "number2",
+     "size3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "food3",
+   "leaf": 438,
+   "parts": [
+    [
+     "In the Orkneys",
+     "building material."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: a detail of the Orkneys that a page does not need; what the nest is made of stands in nest5"
+  }
+ ],
+ "uses": [
+  "nest1",
+  "range1",
+  "nest2",
+  "range2",
+  "food1",
+  "range4",
+  "range3",
+  "habits1",
+  "nest3",
+  "food2",
+  "nest4",
+  "nest5",
+  "nest6",
+  "food4",
+  "voice1",
+  "size1",
+  "size2",
+  "number1",
+  "number2",
+  "size3"
+ ]
+}

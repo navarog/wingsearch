@@ -1,0 +1,957 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird is a famous mimic: with its voice it copies other species, and does so excellently. It is famous too for its showy tail and its courting displays.",
+   "key_sha256": "18c4aba2c702c76172ab21bee8f5984c39486f21799241e4beb2bbc1a2e2dacf",
+   "note": "The grounds say it is 'renowned for […]' and that its vocalisations consist of 'imitations of […]'. The line keeps to this.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Vocalisation_and_mimicry/p1/s1"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Life of Birds, by David Attenborough, shows a male copying a car alarm, a chainsaw and camera shutters. Of the three lyrebirds it features, though, two were captive.",
+   "key_sha256": "8738c24e6d863dc658dfaf8cf9b49cc8cf510f66f40ff8610f2acd2e728d4f7b",
+   "note": "The grounds give 'David Attenborough's Life […]' and 'two of the […]'.",
+   "rests_on": [
+    "wp:Mimicry_of_anthropogenic_sounds/p1/s1",
+    "wp:Mimicry_of_anthropogenic_sounds/p1/s2",
+    "wp:Mimicry_of_anthropogenic_sounds/p1/s3"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "share",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Estimated part of a male’s sounds that is copied: 70–80%",
+   "key_sha256": "4633b0208cb94b35cd9e9edd5ab4bda23c436e1eeee811e6722b9524f52c635f",
+   "note": "The sentence gives 'an estimated 70 […]'. The hedge, the span and the male are all kept.",
+   "rests_on": [
+    "wp:Vocalisation_and_mimicry/p1/s1"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "exact",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its copies are highly exact. At times even the birds it copies cannot tell a copy from the real song.",
+   "key_sha256": "55db67461fd6fa7dce7a11024176f608ea07656e080ec063e25e115e8764b699",
+   "note": "The line follows 'highly accurate, with […]', and keeps 'at times'.",
+   "rests_on": [
+    "wp:Vocalisation_and_mimicry/p2/s1"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "oldname",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book calls this bird Menura superba, the Lyre-Bird. The accepted scientific name is a different one, Menura novaehollandiae.",
+   "key_sha256": "3510b34bb8d5aeab4f311161aff8920bc975389860505b586fb991fe944f5a0b",
+   "note": "Gould's 'The Birds of Australia', 1848, prints 'MENURA SUPERBA, Davies. Lyre-Bird.' Wikipedia says Menura novaehollandiae 'is the accepted name'.",
+   "rests_on": [
+    "H:s",
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "mock-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It says the male sometimes mocks the notes of other birds, and even the howling of the native dog, or Dingo.",
+   "key_sha256": "6a089d2ee14ba6ddbb5b404eac14461ad0fc1377e24732ca610d926c11aeb03d",
+   "note": "The book says 'sometimes pouring forth his natural notes, at others mocking those of other birds, and even the howling of the native dog or Dingo' of the male. The line keeps the hedge and drops only the hillock setting.",
+   "rests_on": [
+    "voice5"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "len-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length of a male: 1 m",
+   "key_sha256": "d9cb91305a884406a2c332680f097352b4bf9fd04d466b22de26ffe012b00aa3",
+   "note": "The sentence gives '1 m (39 […]' as a length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "len-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length of a female: 860 mm",
+   "key_sha256": "39c53f6a3bcecac702478dd6cd573229b47613be8bb0cf9beafe24faea76b409",
+   "note": "The sentence gives '860 mm (34 […]' as a length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of a male: about 1.1 kg",
+   "key_sha256": "fb92d36790af016f9d2b2df3cde55eda981679ba457189c15556b70e140c5d92",
+   "note": "The sentence says 'males weigh around […]'. 'About' keeps the hedge 'around'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of a female: about 0.9 kg",
+   "key_sha256": "c0d8ab3e6d18b53d20787c57e16e414f0da31eee84478045a257afe0ea538778",
+   "note": "The sentence says 'Females weigh around […]'. 'About' keeps the hedge 'around'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is one of the largest songbirds in the world, about the size of a pheasant. It is mainly dark brown above and greyish-brown below, with a red tinge on its flight feathers.",
+   "key_sha256": "fee863c7470c48fb890cc03572899239b8474c4b7f716e99eb02eaa823c20881",
+   "note": "Grounds say \"One of the […]\" and \"pheasant-sized\". They also say \"mainly dark brown […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "tail1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male’s tail can be up to 70 cm long and has sixteen feathers. The two outer ones, broad and S-shaped, are called lyrates because they look like a lyre. A female’s tail is plainer.",
+   "key_sha256": "59698f4a5b16beae570af34fbc727a88aa10b6c4734975af76c113eaf2139795",
+   "note": "Grounds say \"tails up to […]\" and \"outer two feathers […]\". \"Less ornate\" carries \"plainer\".",
+   "rests_on": [
+    "wp:Tail_feathers/p1/s1",
+    "wp:Tail_feathers/p1/s2",
+    "wp:Tail_feathers/p1/s6"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "tail1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book: new tail feathers appear in February or March, are perfect only in June and stay at their finest for four more months; then they are slowly shed.",
+   "key_sha256": "6578fd5833188477f2761a4e554d699987c47d59d6e91b8c4bdff746e8c015cb",
+   "note": "Gould 1848: feathers \"appear in February or March, but do not attain their full beauty and perfection until June\", are finest \"during this and the four succeeding months\", and are then \"gradually shed\". The source is an 1848 book.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in forests of several kinds. It likes rainforest and other wet forest best, where the open ground is shaded and covered with damp fallen leaves.",
+   "key_sha256": "d85457ccc1663da3354854536f2d59a6b50f7efbcf786ec43d9d9e49bb6deb1f",
+   "note": "Grounds say \"a variety of […]\". They also say \"preferred habitat ... wet forest and […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives on the ground, typically alone. Grown birds usually keep a territory each; young birds without one may form small groups.",
+   "key_sha256": "731b9cf57ebc040b751968db240517eb82410cb67cc50268e758bb14960edbc3",
+   "note": "Grounds say \"ground-dwelling birds […]\" and \"Adults usually live […]\". The hedges are kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "hab4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its short, round wings manage only weak flight. When alarmed it tends to run off, sometimes with a short glide to a lower perch or down a slope.",
+   "key_sha256": "6b2af373fbc662299d47508977769db1a1a59b04395a5b8d7c5cd69bb21971b1",
+   "note": "Grounds say \"short and round […]\" and \"when alarmed it […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Threats_and_predators/p2/s1"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "hab4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book’s writer calls it by far the shyest bird he ever met, and the hardest to get.",
+   "key_sha256": "f3f377994225d352e78865c004459fac587e9991a317cda412ad14514eae64e3",
+   "note": "Gould 1848: \"Of all the birds I have ever met with, the Menura is by far the most shy and difficult to procure.\"",
+   "rests_on": [
+    "habits4"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book says it probably keeps to the same brush, but is always crossing it, from the mountain top to the bottom of the gullies.",
+   "key_sha256": "8e6055e66f2499a9689f59d0a4d71e533f34f874f7213bc079cf3288977332a7",
+   "note": "Gould 1848: \"although it probably keeps to the same brush, it is constantly engaged in traversing it ... from mountain-top to the bottom of the gullies\". The hedge \"probably\" is kept.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "hab3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s writer had heard that it will spring ten feet straight up from the ground.",
+   "key_sha256": "607a0dec0642f11a8c3947c5504f9452c33337f5a15b7f5017ef2d186af03106",
+   "note": "Gould 1848: \"I have heard it stated that it will spring ten feet perpendicularly from the ground.\"",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its food is mainly invertebrates (animals without a backbone) from the forest floor, such as insects and earthworms. There are also signs that it eats fungi.",
+   "key_sha256": "f558e53df08d9d05cf2ee69ea4546daf317d20eda5b7d1f62c612b2f57dc42b0",
+   "note": "Grounds say \"consists primarily of […]\" and \"There is also […]\".",
+   "rests_on": [
+    "wp:Diet_and_foraging/p1/s1",
+    "wp:Diet_and_foraging/p1/s2"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book says its food appears to be mainly insects, above all centipedes and beetles (“coleoptera”). Its writer also found remains of shelled snails in its strong, muscular gizzard.",
+   "key_sha256": "0bac3d8d0c127d309712cad1c32cfe501d29bf2d23c7f68709c6d18fb80f8d2d",
+   "note": "Matches Gould 1848: 'appears to consist principally of insects, particularly centipedes and coleoptera' and 'remains of shelled snails in the gizzard, which is very strong and muscular'. The hedge 'appears' is kept.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It scratches hard in the top layers of the soil for food, stirring up earth and fallen leaves. Its strong feet can shift a branch as thick as 10 cm.",
+   "key_sha256": "7b61b74532f2dd51cb24605d1e1d4e5b7b112dee4ad8d1e5be8cc38c83192ef3",
+   "note": "Matches 'forage by scratching […]' and 'feet are strong […]'. 'As thick as 10 cm' keeps the upper limit.",
+   "rests_on": [
+    "wp:Diet_and_foraging/p2/s1",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 1 egg",
+   "key_sha256": "3f3e7f96e65b72c60aa9091fbe6e7ae98cd9f4dae6285f612715f6969d745493",
+   "note": "Matches 'usually laying a […]'. The hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Mating_and_breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weeks the female sits on it: up to 7 weeks",
+   "key_sha256": "b272714b54a918b3a06cb62e1b62610000ffc0c597bd48fa11fdb7405687b267",
+   "note": "Matches 'incubated by the […]'. The 'up to' and the unit are kept.",
+   "rests_on": [
+    "wp:Mating_and_breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds the nest: a large dome of sticks, set on a raised platform of earth.",
+   "key_sha256": "51c18b36f90c4d81f84cc082eac86d94aa952723086a20a441bba14777615241",
+   "note": "'Females are the […].' Here 'They' refers to the females.",
+   "rests_on": [
+    "wp:Mating_and_breeding/p2/s1",
+    "wp:Mating_and_breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The one nest an 1848 book’s writer found sat on a point of rock. It was large and deep like a basin, looked as if it had been roofed, and was made of sticks, lined with inner bark and fibrous roots.",
+   "key_sha256": "15bb9640286a88b24d8f949727935caf437e7afc8c8e7139e0fdf90e7e59902b",
+   "note": "Gould 'never found the nest but once'. He describes it as 'placed on the prominent point of a rock', 'deep and shaped like a basin', 'appearance of having been roofed', 'of a large size, formed outwardly of sticks, and lined with the inner bark of trees and fibrous roots'.",
+   "rests_on": [
+    "nest1",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "She breeds once a year, in winter. The egg is laid inside the nest, on a deep bed made of lyrebird feathers.",
+   "key_sha256": "2a75ebc524e9ed17502fa744e28f4f5d8604ccd039e31eaf575f8473f42b978e",
+   "note": "Matches 'breeds once per […]' and 'Eggs are laid […]'.",
+   "rests_on": [
+    "wp:Mating_and_breeding/p3/s1",
+    "wp:Mating_and_breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the female cares for the young, and her care goes on for several months after it has left the nest.",
+   "key_sha256": "5513403a5efff8537ab0363c79c6fbe58b8c5ad6e1c2a2e4df57c4065ad13d86",
+   "note": "Matches 'Females are the […]' and 'Post-fledging parental […]'.",
+   "rests_on": [
+    "wp:Mating_and_breeding/p2/s1",
+    "wp:Mating_and_breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "mat-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Years a male takes to mature: 7–9 years",
+   "key_sha256": "e6674388d45d11da022981003bdf48179676fb48eabe65f067e3395c2cc4bc85",
+   "note": "Matches 'The male superb […]'.",
+   "rests_on": [
+    "wp:Tail_feathers/p2/s3"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "mat-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Years a female takes: 6–7 years",
+   "key_sha256": "0d6c7b06dc3dff1e36fbbdeb687dd454fbfb596575e596e16c8d403807dfb2c4",
+   "note": "Matches 'and the female […]'.",
+   "rests_on": [
+    "wp:Tail_feathers/p2/s3"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In his territory a male makes several round mounds of bare earth to display on. He defends them fiercely against other males.",
+   "key_sha256": "3fc362ceb6b21e979eaaaa6c36ea4a655b2761ef42a7e1712d2f907f999be0cc",
+   "note": "The grounds say the male 'will […]' and that these 'are defended vigorously […]'. The line matches; leaving out 'on the forest floor' is no fault.",
+   "rests_on": [
+    "wp:Mating_and_breeding/p1/s3",
+    "wp:Mating_and_breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book tells of small round hillocks, visited constantly by day, on which the male keeps trampling while he raises and spreads his tail.",
+   "key_sha256": "1270cd1b67af5c0ba9f3b5e08db147dcd22559e6585db0c5ee02805b3b08ff08",
+   "note": "Gould 1848 says 'forming small round hillocks, which are constantly visited during the day, and upon which the male is continually trampling, at the same time erecting and spreading out its tail'. The line follows these words, and the source and year are right.",
+   "rests_on": [
+    "voice5"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When he meets a female he displays on the nearest mound, with song and dance. He spreads his tail flat over his whole body and head, makes its feathers quiver, strikes his body with his wings and struts round the mound.",
+   "key_sha256": "972973508b94a3cf2c94b0321cf36ca73bfdb175bc1a8e88032f2c9be3388221",
+   "note": "The grounds say 'performs an elaborate […]', and 'tail feathers are vibrated … beats his wings […]'. The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Mating_and_breeding/p1/s6",
+    "wp:Mating_and_breeding/p1/s7",
+    "wp:Mating_and_breeding/p1/s8",
+    "wp:Mating_and_breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book says its loud, full call may be heard at least a quarter of a mile off, over the gullies. Its varied inward song has low notes that can be heard only within a few yards of the singer.",
+   "key_sha256": "126cfdb9de1786b5726171869a506c1917d5f4e16575f055f10af6beee1a34ff",
+   "note": "Gould 1848 says the call 'may be heard reverberating over the gullies to the distance of at least a quarter of a mile'. He also says the lower notes 'can only be heard when you have successfully approached to within a few yards of the bird during the time it is singing'. The hedge 'may' and the figure are kept.",
+   "rests_on": [
+    "voice7"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females sing as well: they regularly give both the lyrebird’s own song and mimicry.",
+   "key_sha256": "112ee798a355b8285430e32f7e72227320b27378a12a22624ef89b7817fd965d",
+   "note": "The ground says 'Females also sing […]'. The line says exactly this.",
+   "rests_on": [
+    "wp:Vocalisation_and_mimicry/p1/s2"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a rule, young birds first learn their copies from older lyrebirds, not from the animals copied. In Sherbrooke Forest in Victoria, lyrebirds often copied the pilotbird’s song, though none had been recorded there for over 10 years.",
+   "key_sha256": "e60bff7d63025be879979798c28e7c70b0d6535a8130650f8715eadb5262a8af",
+   "note": "The hedge 'Generally … juveniles initially […]' is kept as 'As a rule'. The Sherbrooke words 'frequently mimic the […]' are rendered faithfully.",
+   "rests_on": [
+    "wp:Vocalisation_and_mimicry/p3/s1",
+    "wp:Vocalisation_and_mimicry/p3/s2"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "New South Wales is filled whole: the 1848 book calls that colony the bird’s great stronghold. Not drawn are the book’s other words: that the bird is found only in Australia, that as far as its writer could learn its range stops short of Moreton Bay, and that he could not trace it west of Port Philip.",
+   "key_sha256": "ff1efdebb69c51ac1a922c5d17c53bd2993f092ad70a86fc99364670968e6e37",
+   "note": "The legend fills New South Wales from 'the great stronghold of the Lyre-bird is the colony of New South Wales'. The book's words 'strictly peculiar to Australia', 'from what I could learn, its range does not extend so far … as Moreton Bay' and 'neither have I been able to trace it to the westward of Port Philip' are listed as not drawn, and the line states them fairly.",
+   "rests_on": [
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found nowhere but in Australia: in forests of the south-east, from the south of Victoria to the south-east of Queensland.",
+   "key_sha256": "23ba9e943cb2af5896988da67cec7b604a540345321c136b7467c2ef884d85de",
+   "note": "The grounds say 'endemic to Australia … found in forest […]' and 'ranging from southern […]'. The line matches.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "People brought it to southern Tasmania between 1934 and 1954, out of an ill-founded fear that the mainland birds were in danger of dying out. In Tasmania it thrives, and its numbers are even growing.",
+   "key_sha256": "4b8d5219ee4b2af113ec652680e64bfea2ca7b76b5f2258bf8a184f68d4a8820",
+   "note": "The ground says it was introduced 'amid ill-founded […]. The line's 'out of an ill-founded fear' makes the fear the reason, which 'amid' does not plainly state. The dates 1934–54 and 'thriving and even growing' are right.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book knew it, as yet, only from the colony of New South Wales. Its writer learned that it did not range as far as Moreton Bay, and he could not trace it west of Port Philip.",
+   "key_sha256": "5010ff6ed5ac28fcde25fccff9a181973ec05bf6627fe90f61f0a6d0b553e7f0",
+   "note": "Gould 1848 says 'as far as is yet known, to the colony of New South Wales', 'from what I could learn, its range does not extend so far to the eastward as Moreton Bay' and 'neither have I been able to trace it to the westward of Port Philip'. The line keeps the hedges 'as yet' and 'learned'.",
+   "rests_on": [
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is large. Outside Tasmania, across all the rest of it, the bird is common.",
+   "key_sha256": "41c3f3d4415f1bf2a435d45bd893924c8b3d729637d823b4758cfa9d49b94f5f",
+   "note": "Grounds: \"Across the rest […]\", set beside the Tasmania population. The line says the same.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Because it lives on the ground, vehicles are a special danger to it. Roads also bring domestic animals that disturb it, and introduced animals that prey on it, like the red fox.",
+   "key_sha256": "0e24d6e6b84ca815320b9aae6b0e31c48e0b2b982ecef2d0a475422ca9278f73",
+   "note": "Grounds: \"particularly threatened by […]. Roads \"pose edge effects\" such as \"disturbance from domestic […]\".",
+   "rests_on": [
+    "wp:Threats_and_predators/p3/s2",
+    "wp:Threats_and_predators/p3/s3"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Native birds that hunt are a danger to it, for example the collared sparrowhawk, the grey goshawk and currawongs. Nests are especially at risk.",
+   "key_sha256": "1a4e306cb499b9559db1e9fd85d6312a33e1ff78eccaea505b85a09cd6135314",
+   "note": "Grounds: \"vulnerable to native […]\" and \"Nests are particularly […]\".",
+   "rests_on": [
+    "wp:Threats_and_predators/p1/s1",
+    "wp:Threats_and_predators/p1/s2"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1848 book says that, were he asked to suggest a bird as an emblem for Australia, he would pick this one without the slightest hesitation.",
+   "key_sha256": "3889afe17ce79f287f44de8baf0abf4ef2594a7d058f0abc6963011632fc704c",
+   "note": "Gould, The Birds of Australia, 1848: \"Were I requested to suggest an emblem for Australia among its birds, I should without the slightest hesitation select the Menura\". The kind of source and the year match.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Australia’s 10-cent coin has a male lyrebird on its back.",
+   "key_sha256": "dd5176ae2437f7b53858616a1eaad91412b55576009ed960d6c1bcbad924818b",
+   "note": "Grounds: \"a male superb […]\".",
+   "rests_on": [
+    "wp:In_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A single lyrebird may move and bury as much as 200 tonnes of soil and fallen leaves on each hectare in a year. Hardly any other animal disturbs the soil so much.",
+   "key_sha256": "0008331d3035c91232badc9334ba71addff88979eec66e438130d8b382daf771",
+   "note": "Grounds: \"can move and […]\" and \"to a greater […]\". The hedges are kept as \"may\", \"as much as\" and \"hardly any\".",
+   "rests_on": [
+    "wp:Ecosystem_engineers/p1/s2"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Gould, who wrote the 1848 book quoted on this page, painted a pair of these birds with the male’s tail feathers set the wrong way.",
+   "key_sha256": "7b0949f04b83a4084f060cb9346cf586c71c1b27daaab2eb6f4fb801e88d5932",
+   "note": "Grounds: \"John Gould's historic […]\". The 1848 Gould book is among the grounds, and the line does not say the painting is in that book.",
+   "rests_on": [
+    "wp:Museum_specimens/p1/s1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He painted from a specimen prepared for the British Museum, whose taxidermist had never set eyes on a living lyrebird.",
+   "key_sha256": "c1b380a82d6f0f93e3455b78e36c6cf91894d6086c96b42d652d891cb7c32b82",
+   "note": "Grounds: the specimen was \"prepared […]\".",
+   "rests_on": [
+    "wp:Museum_specimens/p1/s2"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name Menura is built from Ancient Greek words for “moon” and “tail”: John Latham had described many transparent “lunules” on the outer tail feathers’ inner webs.",
+   "key_sha256": "0762791ded53b242798d2d981ac9d662c64daa61100c985de43909ffd006f1d0",
+   "note": "Grounds: Latham described \"numerous transparent lunules\" on the inner webs […] outer tail-feathers. Menura comes from Ancient Greek \"mēnē 'moon' and […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Latham named the bird Menura novaehollandiae in 1801. Thomas Davies had described it in 1800 as Menura superba, yet his account was printed only in 1802, so Latham’s name is the accepted one.",
+   "key_sha256": "d2d6569e66c1be88296caa8d4ae8eee36a70996b911f3f640f3dc581df9ebb7c",
+   "note": "Grounds: Davies described Menura superba \"in […]\". Latham named it Menura novaehollandiae \"in 1801\", the \"accepted name […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Superb lyrebird”, the revision of 14 October 2026: no sentence gives one, and no list, table, caption or box of the article does. Wikidata, item Q757013, as it stood on 15 November 2026: no wingspan. Gould, 1848, vol. 3 (unnumbered page): the passages held of the bird’s account give no measure of the bird.",
+   "key_sha256": "796d712059cb40f1d0ca42beb479c18cda67ad89c2c11ee1f951274da476f1de",
+   "note": "No sentence, list, table, caption or box of the article gives a wingspan. Wikidata has no P2050. Gould's passages give only a leap of 'ten feet' and a call heard at 'a quarter of a mile', which are not measures of the bird."
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, a word of an 1848 book’s.",
+   "key_sha256": "7a3cd2e871f5168480517e595a02dc94671b7534cd432864d78198a5b1969181",
+   "note": "Gould: 'consist principally of insects, particularly centipedes and coleoptera'. 'Insects' is the book's word, and the beetle picture is fairly called a stand-in for it.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “strictly peculiar to Australia”, and the map does not draw it: the book goes on at once to say that the bird is known only from one colony, New South Wales, and that colony is filled; the whole of Australia would be far more than the book says.",
+   "key_sha256": "575d60914fe7bc76a7d21061db4b9a992231549ca71f6d30e459067944b46e25",
+   "note": "Gould: 'not only strictly peculiar to Australia, but, as far as is yet known, to the colony of New South Wales'. The line's 'known only from' keeps the 'as far as is yet known' hedge, and New South Wales is the area filled.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “its range does not extend so far to the eastward as Moreton Bay”, and the map does not draw it: a limit: the place the book says the range does not reach; and no area of the map’s set has that name.",
+   "key_sha256": "46d7b2068c2f9a871e5b04cefce7d41dc22d5e83a84e38287149b3f8a8ea5e25",
+   "note": "'its range does not extend so far to the eastward as Moreton Bay' is a limit, the place the range does not reach, so it is rightly not drawn.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “neither have I been able to trace it to the westward of Port Philip on the southern coast”, and the map does not draw it: a limit: the writer could not trace the bird beyond that place; and no area of the map’s set has that name.",
+   "key_sha256": "3cbffdf865b2723be6d988ebce77960a139f45d4f63f5f262492dff3abe91f57",
+   "note": "'neither have I been able to trace it to the westward of Port Philip' is a limit of where the writer could trace the bird, so it is rightly not drawn.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "New South Wales is filled from a book of 1848, and Victoria for a sentence of Wikipedia’s that names only its south. Queensland is not filled: that sentence names only its south-east. Nor is Tasmania: people brought the bird to its south in 1934–54.",
+   "key_sha256": "9dc8d299fce8e74e2d960c81e1d44bad828ee35b79a703e4c3aa4fde5919b16b",
+   "note": "Each fact holds: 'ranging from southern […]', and 'introduced to southern […]'. But the reason given for leaving Queensland unfilled ('names only its south-east') is the same case by which Victoria is filled ('names only its south'), so the note's reasoning does not hold together.",
+   "rests_on": [
+    "range2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "range1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New South Wales” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the great stronghold of the Lyre-bird is the colony of New South Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "798a007f64f116e13ff71d4c3292f2d99403201e677b7cf2b4b19c5d8137f365",
+   "note": "'the great stronghold of the Lyre-bird is the colony of New South Wales' says the bird is found there, which carries 'Lives'. The 1848 colony is a wider land than the state, but it holds the state whole, so the book's words cover the area.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Victoria” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern Victoria”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "992a929d3317ef427eccc724946dd3c9cb029e15990182ffa55f8baee6eefb7c",
+   "note": "'is found in […] ... ranging from southern Victoria' places the bird in southern Victoria. Under the page's clause, that part fills Victoria whole under 'Lives'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "182529c10fe6c1d0292ba3e6f1025d611f6b869d5cc8b41c858475cb52a0b293",
+   "note": "The sentence states only 'least concern on […]' and gives no year, so it states no other status and no newer year.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly other birds are copied, now and then marsupials.",
+   "key_sha256": "1562c802793ec67c595d0f10200378b557096593e7eec995a144e669ce20d6ac",
+   "note": "The article says 'imitations of other […]'. The label keeps 'mostly', and 'now and then' renders 'occasionally'.",
+   "rests_on": [
+    "wp:Vocalisation_and_mimicry/p1/s1"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The mimic",
+   "key_sha256": "a4a1803710f3fc3afa29ec7f5630aab8b11e2f60c7e53aeaf2c3023603b83886",
+   "note": "The grounds call the bird renowned \"for its excellent mimicry\" and \"elaborate vocal mimicry\", so the title \"The mimic\" claims nothing beyond them. The part also covers the tail, the displays and the name, which the title may leave out.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Vocalisation_and_mimicry/p1/s1",
+    "wp:Mimicry_of_anthropogenic_sounds/p1/s1",
+    "wp:Mimicry_of_anthropogenic_sounds/p1/s2",
+    "wp:Mimicry_of_anthropogenic_sounds/p1/s3",
+    "wp:Vocalisation_and_mimicry/p1/s1",
+    "wp:Vocalisation_and_mimicry/p2/s1",
+    "H:s",
+    "wp:Taxonomy/p1/s1",
+    "voice5"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "e0d9e074ae513e29bbf8c450319e58fba92376b47294a17de5987cbbe7a77459",
+   "note": "Everything under the title concerns size or appearance: the lengths, the weights, \"pheasant-sized\", the plumage colour and the tail feathers. The title claims nothing more than that.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Tail_feathers/p1/s1",
+    "wp:Tail_feathers/p1/s2",
+    "wp:Tail_feathers/p1/s6",
+    "range3"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "In forest, on the ground",
+   "key_sha256": "8a2a728df575542b97d3043ea76a214a8a0829a9bb9fdaee578149b2eb7f6334",
+   "note": "The grounds say it \"is found in forest\" and that superb lyrebirds \"are […]\". The title says no more than those words.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Threats_and_predators/p2/s1",
+    "habits4",
+    "size3",
+    "size3"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The words simply introduce what the card prints, \"nest: wild\", and claim nothing else.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Song and dance",
+   "key_sha256": "15c226f3c0e89f5235782883ce89c751273efe8595eaf118c6b300545431a532",
+   "note": "The grounds say \"This display incorporates […]\", and the part also covers female song and how young birds learn their copies. The title claims nothing those words do not carry.",
+   "rests_on": [
+    "wp:Mating_and_breeding/p1/s3",
+    "wp:Mating_and_breeding/p1/s4",
+    "voice5",
+    "wp:Mating_and_breeding/p1/s6",
+    "wp:Mating_and_breeding/p1/s7",
+    "wp:Mating_and_breeding/p1/s8",
+    "wp:Mating_and_breeding/p1/s9",
+    "voice7",
+    "wp:Vocalisation_and_mimicry/p1/s2",
+    "wp:Vocalisation_and_mimicry/p3/s1",
+    "wp:Vocalisation_and_mimicry/p3/s2"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "People brought it to southern Tasmania between 1934 and 1954. At that time there were fears, ill-founded ones, that the mainland birds were coming into danger of dying out. In Tasmania it thrives, and its numbers are even growing.",
+   "key_sha256": "06c1e5996e04f8ba04c0afb96ef7d7d93875c13ce78a0f1d331a605e3e7567c2",
+   "note": "The grounds say \"introduced to southern […]\" and \"thriving and even growing\". The line restates this faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Menura novaehollandiae",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "New South Wales is filled from a book of 1848. Victoria is filled whole for a sentence of Wikipedia’s, though it names only the south of that land. Queensland, of which the same sentence names only the south-east, is left unfilled; so is Tasmania, to whose south people brought the bird in 1934–54.",
+   "key_sha256": "8b31a5d57ac1d03aba3d86c69106c51a309970278d35adde4c3f5445962e96e5",
+   "note": "The map lists \"Lives: New South Wales, Victoria\". New South Wales rests on Gould 1848, \"the great stronghold of the Lyre-bird is the colony of New South Wales\". Victoria rests on \"ranging from southern […]\", and Queensland and Tasmania are absent from the fill, so each claim of the note matches its grounds, including the 1934–54 introduction to southern Tasmania.",
+   "rests_on": [
+    "range2",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:lead/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2",
+    "range1",
+    "range2"
+   ]
+  }
+ ]
+}

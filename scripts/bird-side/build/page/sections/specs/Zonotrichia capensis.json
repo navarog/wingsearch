@@ -1,0 +1,925 @@
+{
+ "bird": "Zonotrichia capensis",
+ "slug": "rufous-collared-sparrow",
+ "name": "Rufous-Collared Sparrow",
+ "sources": {
+  "wikipedia": "Rufous-collared_sparrow",
+  "wikidata": "Q587505"
+ },
+ "why": [
+  "More than half of the article is about the song and how it differs from place to place, and the book of 1888–89 heard the same thing in its own day. So the lead is the song and its dialects, with a ruler of how many whistled notes a song has. The page has no picture, because the packet names no figure of the book.",
+  "The old book knew the bird at home, as the Chingolo of Argentina, so it stands beside the article wherever its writer watched for himself: the nest in the soil, the flocks at a hedge, the song by night. The map is South America, from the book’s one line of range, with one island added from a sentence of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The song with dialects",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its song is not the same everywhere: it varies a great deal from place to place. People have studied its many calls and songs intensely since the 1970s.",
+      "on": [
+       "wp:Vocalizations/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "song1",
+      "say": "Among Argentina’s subtropical and temperate birds a song typically has two parts: first a “theme”, two to four whistles of pure tone, then a trill, the same sound or nearly so repeated several to many times.",
+      "on": [
+       "wp:Vocalizations/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "song1b",
+      "say": "A book of 1888–89 heard “a chipping prelude and four long notes, three uttered in a clear thin voice, the last a trill”.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Two-note themes",
+        "stat": {
+         "id": "th2",
+         "fig": "27.6",
+         "unit": "%",
+         "as": "27.6%",
+         "on": [
+          "wp:Vocalizations/p3/s2"
+         ]
+        }
+       },
+       {
+        "label": "Three-note themes",
+        "stat": {
+         "id": "th3",
+         "fig": "58",
+         "unit": "%",
+         "as": "58%",
+         "on": [
+          "wp:Vocalizations/p3/s2"
+         ]
+        }
+       },
+       {
+        "label": "Four-note themes",
+        "stat": {
+         "id": "th4",
+         "fig": "13",
+         "unit": "%",
+         "as": "13%",
+         "on": [
+          "wp:Vocalizations/p3/s2"
+         ]
+        }
+       }
+      ],
+      "note": "Counted in 1,764 birds: the whistled notes in a song’s theme. A few birds had one, five or seven."
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Dialects go very closely with the kind of country. In general the trill is rapid in open grassland and has long gaps in woodland and forest.",
+      "on": [
+       "wp:Vocal_dialects/p1/s4",
+       "wp:Vocal_dialects/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "A book of 1888–89 noted that the song “varies greatly in different districts”; in Bahia Blanca it was without the long trill at the end.",
+      "on": [
+       "voice4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "13.5–15",
+        "unit": "cm",
+        "as": "13.5–15 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "20–25",
+        "unit": "g",
+        "as": "20–25 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird has a grey head. Broad black stripes run along the sides of its crown; thinner stripes cross the eye and run below the cheeks. Its bill is grey and stubby.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its nape and the sides of its breast are rufous. A book of 1888–89 calls the colour chestnut: a narrow ring round the neck that widens to a large patch on the sides of the chest.",
+      "on": [
+       "wp:Description/p1/s3",
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "Young birds have no rufous collar. Their head pattern is duller and blurred, with brown stripes, and their underparts are streaked.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "You can see it in nearly every kind of open or half-open country, such as farmland, parks and gardens, grassland and scrubby regrowth.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "It copes well with towns and suburbs, and is often found near people.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "A book of 1888–89 rarely saw it on the treeless desert pampas, “but wherever man builds a house and plants a tree there it comes to keep him company”.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Height above the sea, in the north and west of its range",
+       "stat": {
+        "id": "elev",
+        "fig": "600–4,000",
+        "unit": "m",
+        "as": "typically found at altitudes of 600–4,000 m",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s1"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "In the south and east of its range it is commonly found lower, down to near the level of the sea.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It feeds on the ground. Spiders and insects are on its list, with seeds and grain that has fallen.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "flock1",
+      "say": "A book of 1888–89: where food draws them, or a hedge gives shelter on a cold windy day, thousands are often seen gathered in one place.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–3",
+        "unit": "eggs",
+        "as": "two or three pale greenish-blue eggs",
+        "on": [
+         "wp:Breeding/p2/s1"
+        ]
+       },
+       "also": {
+        "label": "A book of 1888–89 says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "four or five",
+         "to": "four or five"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "12–14",
+        "unit": "days",
+        "as": "12–14 days",
+        "on": [
+         "wp:Breeding/p2/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "The bird"
+       },
+       {
+        "label": "One egg, approximately",
+        "other": true,
+        "stat": {
+         "id": "egg-w",
+         "fig": "2.6–2.8",
+         "unit": "g",
+         "as": "2.6–2.8 g",
+         "on": [
+          "wp:Breeding/p2/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is an open cup, made of plant material and lined with fine grass. It is built in matted plants at ground level, low down in a bush or tree, or in a niche of a wall: usually less than half a metre up, perhaps 2 metres at most.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A book of 1888–89 found it sunk in the soil under a thistle or a tuft of grass, its top level with the ground, and mostly made and lined with horse-hair.",
+      "on": [
+       "nest1",
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are pale greenish-blue, blotched with reddish-brown. The female sits on them; about two-thirds of her daytime goes to brooding or to other work at the nest.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "How it sings",
+   "tiles": [
+    {
+     "line": {
+      "id": "sing1",
+      "say": "The male’s singing perch is a low one: typically some raised spot where there is one, a big rock or a bush for example. A bird has favourite singing points and uses them again and again.",
+      "on": [
+       "wp:Vocalizations/p1/s2",
+       "wp:Vocalizations/p5/s4",
+       "wp:Vocalizations/p5/s5"
+      ]
+     },
+     "more": {
+      "id": "sing1b",
+      "say": "Females, it seems, do not sing; but this is not known for sure.",
+      "on": [
+       "wp:Variation/p2/s1"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Vocalizations/p1/s2",
+      "from": "slurred whistles",
+      "to": "teeeee"
+     },
+     "lead_in": "What the male’s song typically includes, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "time1",
+      "say": "Birds have been found singing for as long as 30 minutes in one go, but usually for 2–5 minutes. The rate is regular: usually 10–12 songs a minute.",
+      "on": [
+       "wp:Vocalizations/p5/s1",
+       "wp:Vocalizations/p5/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "night1",
+      "say": "Singing at night has been recorded, but it is rare and cannot be foreseen.",
+      "on": [
+       "wp:Vocalizations/p5/s7"
+      ]
+     },
+     "more": {
+      "id": "night1b",
+      "say": "A book of 1888–89 says they sing frequently at night, when “their little melody sounds strangely sweet and expressive”.",
+      "on": [
+       "voice3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-south-america",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "South America",
+       "to": "South America"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd0",
+       "word": "range1",
+       "from": "Central",
+       "to": "Central"
+      },
+      "why": "with the “America” that follows, Central America: a region of several lands, named as a whole; the book’s line names none of them by itself"
+     },
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat2",
+       "from": "about Buenos Ayres",
+       "to": "about Buenos Ayres"
+      },
+      "why": "the neighbourhood of one city (“about”): a district, and the map fills no district by itself"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "voice4",
+       "from": "in Bahia Blanca",
+       "to": "in Bahia Blanca"
+      },
+      "why": "one locality, as the book’s next words (“in other localities”) show; the book names it to say how the song sounds there, and the map fills no locality by itself"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat2",
+       "from": "On the treeless desert pampas",
+       "to": "rarely seen"
+      },
+      "why": "plains, which are no area of the map’s set; and the book says the bird is rarely seen there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Of the book’s “Central and South America” the map fills South America, whole, though the book speaks of “a large portion” of that continent. Central America is not drawn. “About this map” lists the places the book names that are not drawn.",
+    "on": [
+     "range1",
+     "habits1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "ABW",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p3/s3",
+      "from": "Aruba"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "South America is filled from a book of 1888–89, and Aruba for a sentence of Wikipedia’s; the other Caribbean islands of that sentence have no names there and are not drawn. Central America, which the book names too, is not drawn; nor is Mexico, where the first line below has the bird only in the extreme south-east; nor Hispaniola, where the birds were left stranded on the highest mountains. The thick forest of the Amazon Basin, where the bird is missing, is not taken out.",
+    "of": [
+     "map1",
+     "mapw1",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng2b",
+     "nd0"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range runs from Mexico’s extreme south-east all the way down to Tierra del Fuego. It also lives on Hispaniola, an island of the Caribbean.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "It is missing from the parts of the Amazon Basin that are densely forested, and on the Guiana Shield it is scarce.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It was probably more widespread in the Caribbean in the much cooler last ice age. Once warming began, it was left stranded on Hispaniola’s highest mountains, the highest of the Caribbean.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "The bird is known on Aruba as well, and on some other Caribbean islands.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is common all through its large range. It is tame, too, and lets people come close.",
+      "on": [
+       "wp:Diet/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Breeding very often fails while the eggs are being sat on, because of predators.",
+      "on": [
+       "wp:Breeding/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It has been seen picking termites out of spiders’ webs.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In the best-studied birds, of north-west Argentina, the great majority sing one single song. The evidence is good that a bird keeps it unchanged from year to year, at least once it has bred for the first time.",
+      "on": [
+       "wp:Variation/p3/s1",
+       "wp:Variation/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "In tropical Ecuador the evidence points another way: one bird may have as many as seven different kinds of song.",
+      "on": [
+       "wp:Variation/p3/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It has no salt gland, so its kidneys alone must deal with the salt it takes in. When it takes in more, its kidneys and heart can gain up to 20% in mass.",
+      "on": [
+       "wp:Osmoregulation/ionoregulation/p1/s1",
+       "wp:Osmoregulation/ionoregulation/p1/s2",
+       "wp:Osmoregulation/ionoregulation/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It is also called the Andean sparrow. Its local names include tico-tico and mariquinha in Portuguese; in Chile it is the chincol, in Costa Rica comemaíz, “corn eater”, and in the Dominican Republic Cigua de Constanza.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "In Colombia its Spanish name is copetón, “tufted”. A book of 1888–89 gives the bird a crest, which it lowers and raises “at all angles to express the various feelings affecting its busy little mind”.",
+      "on": [
+       "wp:lead/p1/s3",
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "A book of 1888–89 heads its account “Zonotrichia pileata” and gives the English name Chingolo Song-Sparrow.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Diet/p1/s4",
+   "why": "it says the IUCN does not count the bird as threatened, which agrees with Wikidata’s Least Concern; the sentence names no category and no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Its nests may suffer brood parasitism, for instance by the shiny cowbird. A book of 1888–89 noticed that very late nests, of April and May, “escape the infliction of parasitical eggs”.",
+   "on": [
+    "wp:Breeding/p2/s6",
+    "nest4"
+   ],
+   "why": "brood parasitism needs explaining, and no source in hand explains it; cut for length"
+  },
+  {
+   "say": "Sometimes it joins a feeding flock made up of several kinds of birds.",
+   "on": [
+    "wp:Diet/p1/s2"
+   ],
+   "why": "cut for length; the book’s flocks at a hedge are the livelier line"
+  },
+  {
+   "say": "By a book of 1888–89 the female is similar, but duller in colour and a trifle smaller.",
+   "on": [
+    "size3"
+   ],
+   "why": "the page passed 60 statements; the article does not tell the sexes apart"
+  },
+  {
+   "say": "For about two weeks more the chicks keep to the nest, and the male helps to feed them.",
+   "on": [
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "the page passed 60 statements; Nesting keeps the clutch, the days on the eggs and the egg’s weight"
+  },
+  {
+   "say": "The chicks are no greedy eaters: even shortly before they fledge, food comes only about every ten minutes.",
+   "on": [
+    "wp:Breeding/p2/s5"
+   ],
+   "why": "Nesting has its four tiles"
+  },
+  {
+   "say": "By a book of 1888–89 two broods are reared in a season: the first in October, the second in February or March.",
+   "on": [
+    "nest3"
+   ],
+   "why": "months of the seasons of Argentina, which the line would have to explain; the page passed 60 statements"
+  },
+  {
+   "say": "When it breeds depends on food and, in the end, on rain. In the yungas, in Argentina’s north-west, nest building starts about the end of October, with the wet season; high in the Andes of Ecuador eggs were sat on in December and nests were built in March and April.",
+   "on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "two places and five months; Nesting has its four tiles"
+  },
+  {
+   "say": "A book of 1888–89 calls it “a very constant singer”: in spring it begins with the dawn of day and goes on until evening.",
+   "on": [
+    "voice1"
+   ],
+   "why": "the page passed 60 statements; the book’s words on the song itself stand in the lead"
+  },
+  {
+   "say": "Singing is strongest near dawn, but in the main season, September to January, it goes on through the day unless midday is hotter than 30 °C.",
+   "on": [
+    "wp:Vocalizations/p6/s1"
+   ],
+   "why": "How it sings has its four tiles"
+  },
+  {
+   "say": "Usually one sees a pair, which holds a small territory, or a small flock.",
+   "on": [
+    "wp:Diet/p1/s3"
+   ],
+   "why": "the page passed 60 statements; the book’s flocks at a hedge are the livelier line"
+  },
+  {
+   "say": "A book of 1888–89 calls it the common, familiar, favourite sparrow over a large part of South America; around Buenos Ayres, it says, the bird “literally swarms in the fields and plantations”.",
+   "on": [
+    "habits1",
+    "habitat2"
+   ],
+   "why": "the line under the legend already tells of the book’s large portion of the continent; the page passed 60 statements"
+  },
+  {
+   "say": "A book of 1888–89 found it “excessively abundant” in cultivated and thickly settled districts.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "the page passed 60 statements; Habitat has the same passage’s house and tree"
+  },
+  {
+   "say": "Nestlings do not seem to be taken by predators more often than those of similar-sized Passeroidea.",
+   "on": [
+    "wp:Breeding/p2/s7"
+   ],
+   "why": "needs the name of a group of birds explained, which no source in hand does"
+  },
+  {
+   "say": "There are 27 subspecies. In general the smaller ones live in coastal mountains and middle-sized ones in the Andes; the tepuis have large and darker ones.",
+   "on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ],
+   "why": "needs “subspecies” and “tepui” explained; not for a child of ten"
+  },
+  {
+   "say": "The largest form of the tepuis has grey underparts and might be a species of its own, or just a very distinct population.",
+   "on": [
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s4"
+   ],
+   "why": "a question of classification, left open by the article itself"
+  },
+  {
+   "say": "An egg measures approximately 19–21 mm by 15–16 mm.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "the egg’s weight stands on a ruler against the bird’s; a second ruler would only lengthen the part"
+  },
+  {
+   "say": "A book of 1888–89 has the eggs pale blue, thickly spotted with dull brown.",
+   "on": [
+    "nest2"
+   ],
+   "why": "near the article’s colours, which stand on the face; told in the doubts"
+  },
+  {
+   "say": "A book of 1888–89: sometimes, though very rarely, a nest is found in a bush or on a stump several feet above the ground.",
+   "on": [
+    "size2"
+   ],
+   "why": "the article’s line on the nest says as much, with its heights"
+  },
+  {
+   "say": "A book of 1888–89: when the nest is approached or taken the birds utter no sound, but sit in dumb anxiety with the tail spread and the wings drooping.",
+   "on": [
+    "nest5"
+   ],
+   "why": "a good line, but Nesting has its four tiles and the part on behaviour is given to the song"
+  },
+  {
+   "say": "A book of 1888–89: they pair about the end of September, and fight often then, being very pugnacious.",
+   "on": [
+    "nest6"
+   ],
+   "why": "the part on behaviour is given to the song; the page passed 60 statements"
+  },
+  {
+   "say": "In some areas (dry parts of north-west Argentina, eastern Patagonia, some sites in Costa Rica) the song often or always has no trill at its end, only whistles.",
+   "on": [
+    "wp:Variation/p1/s1"
+   ],
+   "why": "the lead has the book’s Bahia Blanca for a song without the trill; a list of three regions more"
+  },
+  {
+   "say": "Some dialects are still sung long after farming removed the native plants of their habitat, which points to dialects that hold for centuries.",
+   "on": [
+    "wp:Vocal_dialects/p2/s3"
+   ],
+   "why": "the article gives it as something implied; hard to say shortly with that hedge, and the lead is full"
+  },
+  {
+   "say": "A song typically lasts about 2 to 2.5 seconds, and the whistles sound mostly at 4 to 6 kHz.",
+   "on": [
+    "wp:Vocalizations/p3/s1",
+    "wp:Vocalizations/p4/s4"
+   ],
+   "why": "measures a child cannot use; the build has no unit for seconds"
+  },
+  {
+   "say": "Songs sung at night are typically unlike those of the day: more complex, and longer. The songs recorded from groups on migration seem to be like them.",
+   "on": [
+    "wp:Vocalizations/p5/s6",
+    "wp:Vocalizations/p5/s9"
+   ],
+   "why": "the line on night song has the book’s words under it already"
+  },
+  {
+   "say": "In suburbs it sings from low branches, walls and sheds; where there is open scrub or grassland, from the tops of stems.",
+   "on": [
+    "wp:Vocalizations/p5/s4",
+    "wp:Vocalizations/p5/s5"
+   ],
+   "why": "cut for length from the line on the singing perch"
+  },
+  {
+   "say": "It tends not to live in salty places by the sea, such as salt marshes.",
+   "on": [
+    "wp:Osmoregulation/ionoregulation/p1/s3"
+   ],
+   "why": "the fun fact on salt is long enough"
+  },
+  {
+   "say": "Birds from high up bear cold better than birds from low down, though both answer thin air in a similar way.",
+   "on": [
+    "wp:High-altitude_adaptations/p1/s4"
+   ],
+   "why": "needs metabolism explained; not for a child of ten"
+  },
+  {
+   "say": "It has two white wing bars, a white throat and off-white underparts with a black patch on the breast.",
+   "on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ],
+   "why": "Size and look has its four tiles; the head and the collar are what tell the bird"
+  },
+  {
+   "say": "Wikidata has an adult’s weight of 20.35 g and a weight of 2.7 g marked as a birth weight.",
+   "on": [
+    "wd:P2067:2",
+    "wd:P2067:1"
+   ],
+   "why": "the adult’s lies inside Wikipedia’s span, which stands on the face; the article gives no weight at hatching to set beside the other"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The book’s year: its citation gives 1888–89, so the page says “a book of 1888–89”. The account stands there under the older name Zonotrichia pileata, “Chingolo Song-Sparrow”; the packet says it is the card’s bird.",
+  "The length: Wikipedia gives 13.5–15 cm; the book’s 5·7 inches is 14.5 cm and lies inside that span. Wikipedia’s stands on the face, the book’s behind the “i”.",
+  "The weight: Wikipedia’s 20–25 g stands. Wikidata’s adult weight of 20.35 g lies inside it and is not shown; nor is its 2.7 g marked as a birth weight.",
+  "The wingspan: the article gives none. Wikidata’s 0.22 metre (its source is a paper on the allometry of wings) is shown as Wikidata’s, in the unit the item has; the game card prints 19 cm. The book’s “wing 2·8” is one wing, not the spread, and is not used.",
+  "The clutch: Wikipedia has two or three eggs, the book of 1888–89 four or five. Both are shown. Wikidata’s “litter size” of 2.8 has a fraction, by its look a mean, and may not be shown.",
+  "The eggs’ colour: the article has pale greenish-blue with reddish-brown blotches, the book pale blue, thickly spotted with dull brown. The article’s stands on the face; the book’s is among the candidates.",
+  "Night song: the article calls it rare and unpredictable, the book of 1888–89 says they sing frequently at night. Both are shown, one under the other.",
+  "The crest: the book gives the bird a crest that it raises and lowers; the article’s description names none, but lists the Colombian name copetón with the meaning “tufted”. The two stand together under Its names, each as its source’s.",
+  "The throat: in its comparison with the English Sparrow the book calls the throat chestnut, while its own description and the article both call it white. The page uses neither.",
+  "Migration: one sentence of the article speaks of the bird as non-migratory, another of songs recorded from migrating groups. The page says neither.",
+  "The trill: the sentence on grassland and woodland gives the short gap as about 50 ms and the long one as “1–200 ms”, which by its look is garbled. The page gives no figure for the gaps, only short and long, and keeps the sentence’s “in general”.",
+  "The ruler of themes: the shares are of 1,764 birds of Argentina; the three rows drawn make up 98.6%, and the note under the ruler names the rest (one, five or seven notes).",
+  "The book’s song of “four long notes … the last a trill” is three clear notes and a trill, which agrees with the article’s commonest song (a theme of three notes, then a trill). The page shows the two side by side and does not say that they agree.",
+  "The map, Central America: the book says “Central and South America”. Two drawings of its Central America were tried, and a second reader refused both: the seven lands from Guatemala and Belize to Panama (as the Bobolink’s page has them for the same words), because the book’s words name none of those lands by itself; and the set’s own area named Central America, because it holds Mexico, which the book’s words do not cover. So the book’s Central America is listed as not drawn, the map fills South America alone for the book, and the two lines under the map say so. Put to the builder as a decision.",
+  "The map, Mexico: the article has the bird in Mexico’s extreme south-east, a part the map’s set does not have (it has the states, and the sentence names none). By the answer of 7 Dec 2026 on such a part, a small part may be left unfilled with the line under the map saying which; Mexico is left plain and the line says so. With Central America not drawn it would also be an end of the range that stands apart from the other fills.",
+  "The map, Hispaniola: the article’s opening names the island as a place of the bird, and a later sentence tells how the birds were left stranded on its highest mountains. The set has no area of that name; the island is shared by Haiti and the Dominican Republic. It is left plain as a cut-off population, and the line under the map says so. Put to the builder as a decision. The Dominican Republic is named once more, for a local name of the bird: a name, not a place.",
+  "The map, Aruba: filled for the article’s sentence that names it outright as a place of the bird (clause “named”). The other Caribbean islands of that sentence have no names there and are not drawn.",
+  "The map, Costa Rica: the article names it twice, for a song without the trill at certain sites and for a local name of the bird. Both name the land in passing, while speaking of something else, so it is not filled; filled alone it would stand apart from the other fills.",
+  "The map, South America: filled whole for the book’s line of range. The article has the bird missing from the densely forested Amazon Basin, which is no area of the set and cannot be taken out, and, on the Guiana Shield, scarce: that land stays filled (a land where the bird is scarce is not one where it is missing). Tierra del Fuego, the southern end, is no area of the set either and lies inside the fill.",
+  "Argentina, Ecuador, Colombia, Chile and Guyana, which the article names for a song, a nest, a local name or a mountain range, all lie inside the filled South America; no place is added for them.",
+  "Buenos Ayres is the book’s spelling; the page keeps it where it tells the book’s words.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. One sentence of the article speaks of the IUCN: it says the bird is not counted as threatened, names no category and no year, and is listed under status_read; the line on how common the bird is rests on the same sentence.",
+  "Salt: the article’s words for what the kidneys do are osmoregulation and ionoregulation; the fun fact says that the kidneys alone must deal with the salt, and gives the growth of kidney and heart with the article’s “can” and “up to”.",
+  "“The last ice age” stands for the article’s last glacial period, and “brood parasitism” is kept as the article’s term: the page cannot explain it from its sources, only set the book’s “parasitical eggs” beside it.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "Food pictures: “seeds” under the grain and “insects” under the beetle (a stand-in, named under the pictures) were both read before. The article’s fallen grain and spiders are said in the line; the build has no picture of a spider.",
+  "Length: the first build had 69 statements. Eleven were cut (nine moved to the candidates, the other English name merged into the line of local names, one food picture dropped) and one place that is not drawn was added: the page has 59. It has about 1,260 words on the face, more than the guide aims at: the book’s own words stand in nine lines, and the map with its legend and its two lines takes over 200."
+ ]
+}

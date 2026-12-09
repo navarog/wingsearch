@@ -1,0 +1,55 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Second line is set in small capitals with larger initials (CRESTED BRONZE-WING); taken as type style. A pencil tick crosses the lower part of the P of OCYPHAPS; the letter still reads P.",
+   "words": "Sp. 469. OCYPHAPS LOPHOTES. Crested Bronze-wing."
+  },
+  "name1-1": {
+   "same": true,
+   "note": "The apostrophe in Sturt's is curly in the print, as in the words.",
+   "words": "The Crested Pigeon of the Marshes, Sturt’s two Exp. to the interior of Southern Australia, vol. i. pl. in p. 24."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "The chasteness of its colouring, the extreme elegance of its form, and the graceful crest which flows from its occiput, all tend to render this Pigeon one of the most lovely members of its family, and it is therefore to be regretted that, owing to its being exclusively an inhabitant of the plains of the interior, it can never become an object of general observation."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "Curly double quotation marks round Blue Mountains, the semicolon inside the closing mark, as the words have. 'Morum-' / 'bidgee' is divided at a line end.",
+   "words": "As might be supposed, this bird has attracted the notice of all the travellers who have crossed the “Blue Mountains;” Captain Sturt mentions it as being numerous on the plains of Wellington valley, and in the neighbourhood of the Morumbidgee."
+  },
+  "habitat3-1": {
+   "same": true,
+   "note": "NOT CERTAIN at one mark: after 'South Australia' the print shows a comma with a small speck close above it. It is set tight against the word, whereas the semicolon after 'abundant' in the same line stands off with a space and is larger, so I read a comma; a semicolon cannot be fully excluded at this size. 'Liver-' / 'pool' is divided at a line end.",
+   "words": "The locality nearest the coast-line that I know it to inhabit is the country near the bend of the river Murray in South Australia, where it is tolerably abundant; it abounds on the banks of the Namoi, and is occasionally seen on the Liverpool Plains."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "It frequently assembles in very large flocks, and when it visits the lagoons or river-sides for water, during the"
+  },
+  "voice1-2": {
+   "same": true,
+   "words": "dry seasons, generally selects a single tree, or even a particular branch, on which to congregate before descending simultaneously to drink."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "Its flight is so rapid as to be unequalled by those of any member of the group to which it belongs; an impetus being acquired by a few quick flaps of the wings, it goes skimming off apparently without any further movement of the pinions."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "Upon alighting on a branch it elevates its tail and throws back its head, so as to bring them nearly together, at the same time erecting its crest and showing itself off to the utmost advantage."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "The last letter of 'tree' in the first line is weakly printed (looks like 'trec'); read as 'tree'.",
+   "words": "I met with the nest of this species in a low tree, on the great plain near Gundermein on the Lower Namoi, on the 23rd of December 1839; like that of the other species of Pigeon, it was a slight structure of small twigs, and contained two white eggs, which were one inch and a quarter long and nearly an inch broad, upon which the female was then sitting."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "The print goes on with a semicolon after the last word 'grey'; not compared.",
+   "words": "Head, face, throat, breast, and abdomen grey"
+  }
+ }
+}

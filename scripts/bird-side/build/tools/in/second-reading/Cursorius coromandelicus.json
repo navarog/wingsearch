@@ -1,0 +1,87 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Both lines in capitals as given. The mark after COROMANDELICUS stands at the very right edge of the cut-out and is partly clipped; it looks like a full stop but cannot be read for certain.",
+   "words": "CURSORIUS COROMANDELICUS. (THE INDIAN COURIER.)"
+  },
+  "range2-1": {
+   "same": true,
+   "words": "The European representative of this handsome Courser is C. gallicus; it inhabits the southern parts of that continent, Northern Africa, and extends through Western Asia to Sindh and Rajpootana."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "It is called the Cream-coloured Courser, and is larger in the bill and stouter in the leg than our bird."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "Distribution.—This interesting bird has a very limited range in Ceylon, being confined to the Jaffna peninsula and the north-west coast (including the island of Manaar) as far south as Pomp-Aripu."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Layard speaks of finding it on the Wally plains in the month of April; and Mr. Holdsworth saw it in almost every month in the year about Aripu, though it was more numerous in the winter season than at other times."
+  },
+  "range5-1": {
+   "same": true,
+   "words": "In India it would appear to inhabit the northern parts of the peninsula more than the southern; but it"
+  },
+  "range5-2": {
+   "same": true,
+   "words": "does not seem to extend into the far north-west, where it is replaced by the Cream-coloured Courser."
+  },
+  "habitat4-1": {
+   "same": true,
+   "words": "Captain Butler writes that it is common all over the plains of Guzerat in the cold weather, being apparently migratory, as it is not found there during the hot weather."
+  },
+  "habitat6-1": {
+   "same": true,
+   "words": "I have no data as to its occurrence in the extreme south; but I conclude that it inhabits the plains and open country in the Carnatic, although Jerdon states that it is unknown on the Malabar coast."
+  },
+  "habitat7-1": {
+   "same": true,
+   "words": "Habits.—In Ceylon the Indian Courser frequents bare pasturage, sandy plains dotted with herbage and bushes, dried-up paddy-fields near the sea-shore, and so forth."
+  },
+  "habitat9-1": {
+   "same": true,
+   "words": "In its actions and deportment it resembles the Bustards, or still more the Collared Plain-Wanderer of Australia, Pedionomus torquatus, Gould."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "It flies with a rolling movement, something like the Roller, taking rather slow flaps, and sometimes it mounts high in the air and descends to the ground with outstretched wings."
+  },
+  "habits2-1": {
+   "same": true,
+   "note": "The print goes on with a semicolon after 'running' (after the last word given, not compared).",
+   "words": "Jerdon writes that it nods the head when it stops running"
+  },
+  "food1-1": {
+   "same": true,
+   "words": "Its food consists of grasshoppers, Coleoptera, and various insects; the stomachs of some I shot at Aripu were filled with a large, flat, tick-like insect."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Nidification.—I was informed by natives on the north-west coast that this bird breeds there in the early part of the year; but I am not prepared to verify the statement, and am inclined to think it lays later on in the year."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "The print goes on with a semicolon after 'July' (after the last word given, not compared).",
+   "words": "In India it is stated to lay, as a rule, from March until July"
+  },
+  "size9-1": {
+   "same": true,
+   "note": "Both decimal points are raised points in print, as in the words.",
+   "words": "They average in size 1·19 by 0·97 inch."
+  },
+  "name5-1": {
+   "same": true,
+   "note": "Small italic type; read as Coure-vite, Nukri, Yerra chitawa, agreeing with the words.",
+   "words": "Coure-vite de Coromandel, Buffon, Pl. Enl. 892; Coromandel Plover, Latham; The Indian Courser, The Indian Courier-Plover. Nukri, Hind.; Yerra chitawa, Telugu."
+  },
+  "size10-1": {
+   "same": true,
+   "note": "All decimal points are raised points in print. The figures are small in the cut-out; each was read as the words give it and none looked otherwise.",
+   "words": "Adult male and female (Ceylon). Length 8·8 to 9·5 inches; wing 5·8 to 6·1; tail 2·3 to 2·5; tarsus 1·95 to 2·15; bare tibia 0·85 to 1·0; middle toe and claw 0·95 to 1·05; outer toe and claw 0·55; bill to gape 1·1 to 1·2."
+  }
+ }
+}

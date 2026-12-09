@@ -1,0 +1,26 @@
+{
+ "bird": "Pitangus sulphuratus",
+ "files": {
+  "sections/wikipedia/Great_kiskadee.html": {
+   "url": "https://en.wikipedia.org/wiki/Great_kiskadee",
+   "fetched": "2026-12-07T12:52:06Z",
+   "bytes": 367141,
+   "sha256": "f08269f96ea4b7577f694ddfdc69ce9f9325792185bd5b2b64a27fc251bf4ca0",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q202804.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q202804.json",
+   "fetched": "2026-12-05T05:31:51Z",
+   "bytes": 141249,
+   "sha256": "11cd589944fb47db730bc137d9f85e95374c728966183189209897dad8b973fc",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q202804.html": {
+   "url": "https://www.wikidata.org/wiki/Q202804",
+   "fetched": "2026-12-07T12:52:42Z",
+   "bytes": 521427,
+   "sha256": "cdcb5f5c0bc2d8a07e5a3998529e578a1d2d567f3d6d38ec8d0250170b95623c",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,865 @@
+{
+ "bird": "Dacelo novaeguineae",
+ "slug": "laughing-kookaburra",
+ "name": "Laughing Kookaburra",
+ "sources": {
+  "wikipedia": "Laughing_kookaburra",
+  "wikidata": "Q824974"
+ },
+ "why": [
+  "The bird is named for its laugh, and the article gives the call a long part of its own. So the lead is the laugh: what it is for, how a chorus starts (the one block of Wikipedia’s words) and that the young must be taught it, with the length of the lessons as a figure. The page has no picture, because the packet names no figure of the book.",
+  "The 1865 book (Gould, who has the bird under its older name Dacelo gigas) stands beside the article where its writer tells what he saw: the country it lived in, a snake borne off, the hole in a gum-tree, the nest defended. Numbers are drawn where the article has them: the weights of the sexes, the reporting rate then and now. The map fills New South Wales from the book and Queensland from a sentence; Australia is filled in these two parts only, and the line under the map says why the other lands are left plain."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The laugh",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This bird is named for its call: a laugh, with which family groups mark out their territories. Often several birds laugh at once.",
+      "on": [
+       "wp:lead/p1/s6",
+       "wp:Call/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Call/p3/s1",
+      "from": "One bird starts",
+      "to": "several others join in"
+     },
+     "lead_in": "How the laughing starts, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "learn1",
+      "say": "The laugh has to be learned: the breeding pair teach it to the young after these leave the nest.",
+      "on": [
+       "wp:Call/p2/s3",
+       "wp:Call/p2/s4"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How long the lessons tend to go on",
+       "stat": {
+        "id": "lessons",
+        "fig": "2",
+        "unit": "weeks",
+        "as": "two weeks",
+        "on": [
+         "wp:Call/p2/s6"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "41–47",
+        "unit": "cm",
+        "as": "41–47 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male, on average",
+        "stat": {
+         "id": "w-m",
+         "fig": "307",
+         "unit": "g",
+         "as": "mean 307 g",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "A female, on average",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "352",
+         "unit": "g",
+         "as": "mean 352 g",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A stout bird with a big head and a long, strong bill. Head and body are white or cream, each eye crossed by a dark brown stripe; back and wings are brown, the shoulders spotted sky blue.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "No kingfisher species is larger: it outweighs even the one called the giant kingfisher.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in dry eucalypt forest, in woodland, and in city parks and gardens.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "An 1865 book says it frequents every kind of country, from brush along the coast to belts of trees on parched plains, yet is thinly spread and nowhere very numerous.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/snake",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "snakes"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "small mammals"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "lorc/crab",
+       "word": {
+        "id": "eat4",
+        "word": "food1",
+        "from": "crabs",
+        "to": "crabs"
+       }
+      }
+     ],
+     "tiles_note": "A rat stands for “small mammals”, a beetle for “insects”. “Crabs” is an 1865 book’s word; the other three are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Snakes are its most famous prey. It also commonly takes lizards, frogs, small fish, snails, earthworms, insects, small birds and mice.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It prefers small prey, yet sometimes takes venomous snakes far longer than its own body.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "An 1865 book calls it no rare sight to see one carry off a snake in its bill.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:lead/p2/s7",
+        "from": "usual clutch is three"
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "24–26",
+        "unit": "days",
+        "as": "24–26 days",
+        "on": [
+         "wp:Breeding/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is generally a tree hole with no lining, or a hole dug into a termite nest up in a tree.",
+      "on": [
+       "wp:lead/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1865 book: generally a hole in a large gum-tree, the pearl-white eggs laid on the rotten wood at the bottom.",
+      "on": [
+       "eggs1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are white and measure 36 mm by 45 mm; they are laid about two days apart.",
+      "on": [
+       "wp:Breeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A pair stays together for life and keeps to one territory the whole year.",
+      "on": [
+       "wp:lead/p2/s3",
+       "wp:lead/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Up to five grown young of earlier years may stay on and help to defend the territory and raise new chicks.",
+      "on": [
+       "wp:lead/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "It typically hunts by waiting: perched on a branch, it watches the ground, then flies down to pounce.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "An 1865 book: once its young have hatched it defends the nest with great courage, darting down on anyone who climbs the tree.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "AU-NSW",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "voice1",
+       "from": "every resident and traveller in New South Wales",
+       "to": "New South Wales"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "captive1",
+       "from": "many examples have been brought alive to England",
+       "to": "Zoological Society of London"
+      },
+      "why": "these are birds carried there alive and kept in a society’s gardens; the book does not say the bird lives wild there"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "New South Wales is filled whole for the book’s words. England, which the book names for captive birds, is not drawn.",
+    "on": [
+     "voice1",
+     "captive1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "AU-QLD",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p6/s6",
+      "from": "eastern Queensland"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The 1865 book fills New South Wales and a sentence of Wikipedia’s fills Queensland, whole, though it names only eastern Queensland. Of Australia only these two states are filled. Not filled: Victoria and South Australia (the sentence names the one only as the start of a stretch of the range, and of the other only two places at its end); Western Australia, Tasmania and New Zealand (not native there: people brought it); New Guinea (it does not live there); England (the book’s birds were captives).",
+    "of": [
+     "map1",
+     "mapw1",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "nam3",
+     "nd1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is native to the east of mainland Australia. Southwards its range ends at Cape Otway, northwards at the Cape York Peninsula.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Its southern range runs west out of Victoria into South Australia, as far as the Flinders Ranges and the Yorke Peninsula.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "People also brought it to parts of Western Australia, Tasmania and New Zealand, probably for its fame as a snake-killer.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "There may be as many as 65 million, if on average 0.3 birds live on each hectare.",
+      "on": [
+       "wp:Conservation_status/p1/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Reporting rate in 2000",
+        "stat": {
+         "id": "rate00",
+         "fig": "25",
+         "unit": "%",
+         "as": "25%",
+         "on": [
+          "wp:Conservation_status/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "Reporting rate in 2019",
+        "other": true,
+        "stat": {
+         "id": "rate19",
+         "fig": "15",
+         "unit": "%",
+         "as": "15%",
+         "on": [
+          "wp:Conservation_status/p1/s3"
+         ]
+        }
+       }
+      ],
+      "note": "Birdata’s figures. The bird seems to be in marked decline, so the estimate of its numbers may be much too high."
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Its laugh is in wide use as a ready-made jungle sound. Hollywood has cut recordings of it into films for decades, first in the Tarzan series of the 1930s.",
+      "on": [
+       "wp:lead/p1/s6",
+       "wp:Relationship_with_humans/p3/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A chick has a hook on its upper bill, gone by the time it flies. Chicks short of food quarrel and use the hook as a weapon; the smallest may even be killed.",
+      "on": [
+       "wp:Breeding/p2/s5",
+       "wp:Breeding/p2/s6",
+       "wp:Breeding/p2/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It is so tame that it will often eat from a person’s hand. Not rarely one swoops in from afar and snatches food from a hand without warning.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s1",
+       "wp:Relationship_with_humans/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "An 1865 book calls it Dacelo gigas, the Great Brown Kingfisher, and gives “Laughing Jackass” as the colonists’ name.",
+      "on": [
+       "H:s",
+       "name7"
+      ]
+     },
+     "more": {
+      "id": "nam1c",
+      "say": "Science long used the name Dacelo gigas; in 1926 another description was shown to be the earlier one, and so to come first.",
+      "on": [
+       "wp:Taxonomy/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The name’s second word, novaeguineae, rests on a mistake: the specimen was wrongly believed to come from New Guinea. The bird does not live there.",
+      "on": [
+       "wp:Taxonomy/p2/s4",
+       "wp:Taxonomy/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Dacelo is an anagram: the letters of Alcedo, Latin for a kingfisher, in another order.",
+      "on": [
+       "wp:Taxonomy/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "“Kookaburra” comes from Gugubarra, a Wiradjuri term.",
+      "on": [
+       "wp:Taxonomy/p3/s6"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p4/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s5",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Males weigh from 196 to 450 g, females from 190 to 465 g.",
+   "on": [
+    "wp:Description/p1/s4"
+   ],
+   "why": "the two spans are nearly the same and tell a child little; the means stand on the ruler, and the page ran long"
+  },
+  {
+   "say": "The grown male sings a short piece of the call and the young bird copies it, usually without success.",
+   "on": [
+    "wp:Call/p2/s5"
+   ],
+   "why": "the lead has its four tiles, and the page ran long"
+  },
+  {
+   "say": "The laugh may be heard at any hour of the day, most of all at dawn and at dusk.",
+   "on": [
+    "wp:Call/p1/s2"
+   ],
+   "why": "the page ran long; the lead says what the laugh is for"
+  },
+  {
+   "say": "The two sexes look very much alike. Usually the female is the bigger one, with less blue on her rump.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "the ruler of the two weights shows who is heavier; the page ran long"
+  },
+  {
+   "say": "An 1865 book says the sexes can scarcely be told apart by their colours, and that a young bird of a month differs little from the old ones.",
+   "on": [
+    "sexes1"
+   ],
+   "why": "the article says the same of the sexes; the page ran long"
+  },
+  {
+   "say": "The tail is a rusty reddish orange, barred in dark brown, and its feathers end in white.",
+   "on": [
+    "wp:Description/p1/s7"
+   ],
+   "why": "the line on the look is long enough with head, body, back and wings"
+  },
+  {
+   "say": "It is also found near wetlands, and on farmland where trees line the roads and fences; it is commoner where little grows under the trees.",
+   "on": [
+    "wp:Distribution_and_habitat/p6/s4",
+    "wp:Distribution_and_habitat/p6/s2"
+   ],
+   "why": "the page ran long; Habitat keeps one line of today and the old book’s"
+  },
+  {
+   "say": "It is known to raid garden ponds for goldfish.",
+   "on": [
+    "wp:lead/p3/s2"
+   ],
+   "why": "the page ran long; the line on its prey names small fish"
+  },
+  {
+   "say": "An 1865 book says it eats animal food only, with reptiles, insects and crabs seemingly its favourites.",
+   "on": [
+    "food1"
+   ],
+   "why": "the book’s “crabs” stands under a food picture, and its snake in a line; the page ran long"
+  },
+  {
+   "say": "After a chick fledges, the group goes on feeding it for six weeks at least and ten at most.",
+   "on": [
+    "wp:lead/p2/s10"
+   ],
+   "why": "a third figure in Nesting; the page ran long"
+  },
+  {
+   "say": "The chicks fledge by day 32 to 40.",
+   "on": [
+    "wp:Breeding/p2/s3"
+   ],
+   "why": "the sentence counts days in a way a figure cannot hold (“by day”); Nesting has its figures"
+  },
+  {
+   "say": "Nest-building may begin in August, and egg-laying peaks between September and November; an 1865 book has it breed in August and September.",
+   "on": [
+    "wp:Breeding/p1/s5",
+    "eggs1"
+   ],
+   "why": "months of the southern year need a word of explanation for a child elsewhere; the page ran long"
+  },
+  {
+   "say": "The 1865 book gives the egg as “one inch and nine lines long by one inch and five lines broad”.",
+   "on": [
+    "eggs1"
+   ],
+   "why": "a measure in lines is hard for a child, and the article’s 36 mm by 45 mm stands in a line; the page ran long"
+  },
+  {
+   "say": "Parents and helpers alike sit on the eggs, and all of them feed the chicks.",
+   "on": [
+    "wp:lead/p2/s8",
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "the line on the helpers under Behaviour says that they help to raise the chicks"
+  },
+  {
+   "say": "When food is short the third egg is smaller, and so is the third chick.",
+   "on": [
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "the fun fact on the chicks’ hook tells the harsher half of the same story"
+  },
+  {
+   "say": "In courtship the female is said to beg like a young bird and the male to offer her his catch; some observers say it is the other way round.",
+   "on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "the article itself gives two tellings that contradict each other"
+  },
+  {
+   "say": "Its voice box can make two tones at once.",
+   "on": [
+    "wp:Call/p2/s1"
+   ],
+   "why": "the sentence is full of terms the page cannot explain from its sources"
+  },
+  {
+   "say": "The chorus is made of five kinds of sound, among them “Kooa”, a cackle, a rolling “oo-oo-oo” and a loud “Ha-ha”.",
+   "on": [
+    "wp:Call/p3/s2",
+    "wp:Call/p3/s3",
+    "wp:Call/p3/s4",
+    "wp:Call/p3/s5",
+    "wp:Call/p3/s6",
+    "wp:Call/p3/s7"
+   ],
+   "why": "the reading tool cuts the list into seven pieces; the block in the lead tells how a chorus starts"
+  },
+  {
+   "say": "Neighbouring groups take turns: one group’s chorus does not run into the other’s.",
+   "on": [
+    "wp:Call/p5/s3"
+   ],
+   "why": "Behaviour has its tiles, and the page ran long"
+  },
+  {
+   "say": "Neighbours defend their borders with flights to and fro between the trees along them, which can go on for up to half an hour.",
+   "on": [
+    "wp:Visual_displays/p1/s2",
+    "wp:Visual_displays/p1/s3",
+    "wp:Visual_displays/p1/s4"
+   ],
+   "why": "the sentences speak of kookaburras in general; the page ran long"
+  },
+  {
+   "say": "In Western Australia its range today is the south-west only; in New Zealand it now breeds in one small region.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s2",
+    "wp:Distribution_and_habitat/p5/s2",
+    "wp:Distribution_and_habitat/p5/s4"
+   ],
+   "why": "the map leaves both lands plain as lands the bird was brought to; where in them it lives would only make Range longer"
+  },
+  {
+   "say": "Between 1897 and 1912 hundreds were brought to Western Australia and set free, fifty of them in 1900 at the wish of a visiting duke.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s3"
+   ],
+   "why": "a story of people and years; Range keeps to where the bird is"
+  },
+  {
+   "say": "In Tasmania it was set free at several places from 1906 on, and today it is found mainly in the north-east.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s3",
+    "wp:Distribution_and_habitat/p4/s4"
+   ],
+   "why": "the map fills Tasmania and the second line of Range names it; the line that bounds its range joins four places a child would not know"
+  },
+  {
+   "say": "Kangaroo Island got it in 1926 and Flinders Island about 1940; on the second it is widespread now.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s5"
+   ],
+   "why": "two islands that are no areas of the map’s set; Range ran long"
+  },
+  {
+   "say": "A governor of New Zealand had some set free on Kawau Island in the 1860s; in 1916 birds were found on the mainland close by.",
+   "on": [
+    "wp:Distribution_and_habitat/p5/s1",
+    "wp:Distribution_and_habitat/p5/s3"
+   ],
+   "why": "a story of people and years; the line on New Zealand says where it breeds now"
+  },
+  {
+   "say": "New Zealand’s population is rather small: probably fewer than 500 birds.",
+   "on": [
+    "wp:Conservation_status/p1/s4"
+   ],
+   "why": "the page ran long; Range says that it breeds there in one small region"
+  },
+  {
+   "say": "One bird has been on record in Suffolk, in England, since 2015 or before, and others have been seen in Scotland: perhaps let loose.",
+   "on": [
+    "wp:Distribution_and_habitat/p7/s1",
+    "wp:Distribution_and_habitat/p7/s2"
+   ],
+   "why": "single stray birds; they are no part of its range and would only add two lands that the map leaves plain"
+  },
+  {
+   "say": "On a hectare of Australia there are between 0.04 and 0.8 of them, depending on the country.",
+   "on": [
+    "wp:Conservation_status/p1/s1"
+   ],
+   "why": "a fraction of a bird to a hectare is hard for a child; the line on the 65 million carries the assumed average"
+  },
+  {
+   "say": "The IUCN sees no widespread threats to it, and notes its large range and population.",
+   "on": [
+    "wp:lead/p4/s1"
+   ],
+   "why": "the status tile says as much in the Red List’s own term; beside the ruler of the decline it would read as a contradiction that the page cannot settle"
+  },
+  {
+   "say": "An 1865 book calls it one of the most amusing birds for an aviary: many had been brought alive to England, and several were then living in the Zoological Society’s gardens in London.",
+   "on": [
+    "captive1"
+   ],
+   "why": "the page ran long, and three fun facts are the most a page holds; the line under the legend tells why England is not drawn"
+  },
+  {
+   "say": "Marion Sinclair wrote a well-known Australian children’s song about it, “Kookaburra”, in 1934.",
+   "on": [
+    "wp:Relationship_with_humans/p2/s1"
+   ],
+   "why": "three fun facts are the most a page holds; the films are the more surprising"
+  },
+  {
+   "say": "The 1865 book lists “Gogo-bera” as the bird’s name among the Aboriginal people of New South Wales; other writers set down Go-gan-ne-gine in 1798 and Gogera or Gogobera in 1834.",
+   "on": [
+    "range1",
+    "wp:Taxonomy/p3/s4"
+   ],
+   "why": "the page ran long; Its names keeps the name’s Wiradjuri origin"
+  },
+  {
+   "say": "It can be told from the blue-winged kookaburra, a bird of like size, by its dark eye, the dark stripe through it and its shorter bill.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "a comparison with a bird the page does not otherwise show"
+  },
+  {
+   "say": "Wikidata has a grown male at 307.2 g, a grown female at 352.1 g and a weight at birth of 30.4 g; and 24 days on the eggs.",
+   "on": [
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "wd:P2067:1",
+    "wd:P7770"
+   ],
+   "why": "the two adult weights are the article’s means, which stand on the ruler; the 24 days lie inside the article’s span; the article gives no weight at hatching to set beside Wikidata’s"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Laughing kookaburra”, the revision of 16 October 2026: no sentence gives one. Wikidata, item Q824974, as it stood on 14 November 2026: no wingspan. Gould, 1865, vol. 1, pp. 122–124: the passages in hand give no spread of the wings."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead.",
+  "The name: the 1865 book has the bird as Dacelo gigas, the Great Brown Kingfisher. The article says that name was the one in use until 1926, when Hermann’s description of 1783 was shown to be the earlier; the book’s account is of this bird, and Its names tells both.",
+  "The numbers: one sentence reckons up to 65 million birds, the next calls that possibly a severe over-estimate and speaks of a marked decline (Birdata, 2000 to 2019), and the last sentence of the same part calls the population large and stable. The page shows the 65 million with its assumption and the decline on a ruler with the caution under it; it does not say “stable”, and the IUCN’s view (no widespread threats) is among the candidates.",
+  "“Reporting rate” is the article’s term and the article does not explain it; the ruler’s rows keep the term and the page cannot say more.",
+  "The clutch: the article’s opening gives three as the usual clutch, and the part on breeding says the female generally lays three. The opening’s word for the hedge (“usual”) is one the generator does not know, and a second reader would not pass a bare “3 eggs” (round 601); so the figure stands in Wikipedia’s own words, with the hedge in them. Wikidata’s “litter size” of 2.2 is no whole number and is not shown; the 1865 book gives no number of eggs.",
+  "Days on the eggs: the article’s 24–26 days stand; Wikidata’s 24 days (its source is a New Zealand bird site’s paper) lie inside the span and are not shown.",
+  "Weights: the article’s means (307 g, 352 g) are the ruler’s rows; its spans (196 to 450 g, 190 to 465 g) are among the candidates. Wikidata’s 307.2 g and 352.1 g are the same two figures and are not shown again.",
+  "The egg’s size: the article gives 36 mm by 45 mm, the 1865 book one inch and nine lines by one inch and five lines. A line is a twelfth of an inch, which makes about 44 by 36 mm by this writer’s own reckoning; the two agree. The book’s measure is held inside a quotation and not as a number, so it could stand only in the book’s own words; it is among the candidates.",
+  "The breeding months: the 1865 book says August and September; the article has nest-building from August and the peak of laying in the three months after it. Neither is on the face; both are among the candidates.",
+  "How common: the 1865 book calls it thinly spread and nowhere very numerous; the article calls it a common sight in gardens and reckons millions. The book’s words stand as the book’s.",
+  "Food: the article lists yabbies among the prey, the 1865 book crabs. The crab picture stands under the book’s word; the article’s list is in a line, without the yabbies and the nestlings, to keep it short.",
+  "The block of Wikipedia’s words: the reading tool takes two sentences of the article as one (the chorus, and what follows when a rival group answers); the block shows the first of the two.",
+  "The article often says “kookaburras” where it may mean the whole genus (the family groups, large prey, snatching food). The page uses such sentences only where the article’s part is plainly about this bird.",
+  "The map, the book: Gould’s words name New South Wales (every resident and traveller there knew the bird), and that state is filled as “Lives”; it lies inside eastern Australia, which the article names, so the ruling on a far land that only an old book names does not touch it. The book’s line “Gogo-bera, Aborigines of New South Wales” is a name, not a place. England is not drawn: the book speaks of birds brought alive and kept in the Zoological Society’s gardens, and England is far from every land of the bird’s range.",
+  "The map, the sentences: one place is filled for a sentence, Queensland (“eastern Queensland”, a part; the state is filled whole). Australia is named as a land (the bird is native to its eastern mainland) and is filled in its states only, by the ruling of 6 Dec 2026.",
+  "The map, Victoria: one sentence names it, as the land from which the southern range runs on westwards. It was filled first by the clause “end” (round 601) and then by the clause “named” (round 602); each time a second reader doubted that the sentence places the bird in Victoria and does not merely use it as a limit. No other sentence names the state, so the fill was dropped and the line under the map says so. The bird’s range plainly holds Victoria (Cape Otway, the southern end of the range, lies there, though no sentence says in which state).",
+  "The map, South Australia: the same sentence names two places in it, a peninsula and a range of hills, as the western end of the range. A reader passed the fill by the clause “part” in round 601. It was taken out again when Victoria fell: the two places are a small part of a very large state, which the ruling of 7 Dec 2026 on a small part lets a writer leave unfilled, and with Victoria plain a filled South Australia would show the bird in the desert and not in the land between. An open case: the guide’s default fills the state whole.",
+  "The map, the lands the bird was brought to: Western Australia (its range there is south-west of a line from Geraldton to Hopetoun), Tasmania (several places from 1906, now mainly the north-east) and New Zealand (one small region, probably under 500 birds) are left plain as populations cut off from the native range; the generator’s own list of hedging words has “introduced”. Tasmania was filled at first by the clause “part”, and a reader passed it in round 601; but in round 602 the reader of the line under the map would not have Western Australia left out for a reason that held for Tasmania too, so the three are treated alike. An open case for Tasmania and Western Australia: read as a part of a land, each would be filled whole.",
+  "The map, other lands: New Guinea is not filled (the article says the bird does not occur there). Suffolk and Scotland (single birds, perhaps released) are not on the page.",
+  "Queensland’s fill rests on a sentence that is about the overlap with the blue-winged kookaburra; it says that this bird’s range holds an area in the east of Queensland, and no other sentence names the state.",
+  "The wingspan: the card prints 60 cm; neither the article’s sentences, nor the item, nor the book’s passages give one. The note in the sources says so.",
+  "Food pictures: “snakes” under the snake and “crabs” under the crab are new pairs for this page, to be read by the reader of pictures; “small mammals” under the rat and “insects” under the beetle were read before as stand-ins.",
+  "Not used from Wikidata: “endemic to: Australia”, the habitats and all foods but one have no source; the range map is a file of someone else’s; “main food source: Mus” has a source but says less than the article’s list."
+ ]
+}

@@ -1,0 +1,360 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Petroica australis",
+ "common": "South Island Robin",
+ "card": {
+  "id": 341,
+  "common": "South Island Robin",
+  "set": "oceania",
+  "points": 1.0,
+  "wingspan_cm": 24,
+  "egg_limit": 5.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "These robins search for insects on the ground, then cache extras on branches and in crevices.",
+  "power": "If the player to your right has an [invertebrate] in their supply, cache 1 [invertebrate] from the general supply on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "buller1873",
+   "leaf": 156,
+   "page": "122",
+   "lines": [
+    [
+     156,
+     1
+    ],
+    [
+     156,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 156,
+     "page": "122",
+     "text_layer": "MIRO ALBIFRONS. (SOUTH-ISLAND ROBIN.)",
+     "text": "MIRO ALBIFRONS. (SOUTH-ISLAND ROBIN.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Miro albifrons”, “South-Island Robin”: the card’s bird by its English name, under an older scientific name",
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n155/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 156,
+   "page": "122",
+   "lines": [
+    [
+     156,
+     13
+    ],
+    [
+     156,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 156,
+     "page": "122",
+     "text_layer": "Adult male. Head, neck, sides of the body, and all the upper surface dark sooty grey, the base of the feathers plumbeous; at the root of the upper mandible a small spot of yellowish white",
+     "text": "Adult male. Head, neck, sides of the body, and all the upper surface dark sooty grey, the base of the feathers plumbeous; at the root of the upper mandible a small spot of yellowish white",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n155/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n155/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 156,
+   "page": "122",
+   "lines": [
+    [
+     156,
+     19
+    ],
+    [
+     156,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 156,
+     "page": "122",
+     "text_layer": "Total length 7:25 inches; wing, from flexure, 4; tail 3; bill, along the ridge ‘65, along the edge of lower mandible °85; tarsus 1°5; middle toe and claw 1:05; hind toe and claw °9.",
+     "text": "Total length 7·25 inches; wing, from flexure, 4; tail 3; bill, along the ridge ·65, along the edge of lower mandible ·85; tarsus 1·5; middle toe and claw 1·05; hind toe and claw ·9.",
+     "differences": [
+      {
+       "text_layer": "7:25",
+       "scan": "7·25"
+      },
+      {
+       "text_layer": "‘65",
+       "scan": "·65"
+      },
+      {
+       "text_layer": "°85",
+       "scan": "·85"
+      },
+      {
+       "text_layer": "1°5",
+       "scan": "1·5"
+      },
+      {
+       "text_layer": "1:05",
+       "scan": "1·05"
+      },
+      {
+       "text_layer": "°9",
+       "scan": "·9"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n155/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n155/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "buller1873",
+   "leaf": 156,
+   "page": "122",
+   "lines": [
+    [
+     156,
+     19
+    ],
+    [
+     156,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 156,
+     "page": "122",
+     "text_layer": "Total length 7:25 inches",
+     "text": "Total length 7·25 inches",
+     "differences": [
+      {
+       "text_layer": "7:25",
+       "scan": "7·25"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n155/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n155/mode/1up"
+   ],
+   "label": "Total length, male",
+   "value": "7·25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "18.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 156,
+   "page": "122",
+   "lines": [
+    [
+     156,
+     24
+    ],
+    [
+     156,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 156,
+     "page": "122",
+     "text_layer": "This species may readily be distinguished from M. longipes by its appreciably larger size, its darker coloration, and the more defined patch of yellowish-white on the under surface.",
+     "text": "This species may readily be distinguished from M. longipes by its appreciably larger size, its darker coloration, and the more defined patch of yellowish-white on the under surface.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n155/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n155/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 156,
+   "page": "122",
+   "lines": [
+    [
+     156,
+     31
+    ],
+    [
+     156,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 156,
+     "page": "122",
+     "text_layer": "THE habits of this bird differ in no respect from those of its near congener Miro longipes; and the account given in the foregoing pages may be considered equally applicable to both species.",
+     "text": "The habits of this bird differ in no respect from those of its near congener Miro longipes; and the account given in the foregoing pages may be considered equally applicable to both species.",
+     "differences": [
+      {
+       "text_layer": "THE habits",
+       "scan": "The habits"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n155/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n155/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "look1",
+     "size2",
+     "number1",
+     "look2",
+     "habits1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 156,
+   "parts": [
+    "Ereb. and Terror, p. 7, pl. 6. fig. 2 (1844)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 156,
+   "parts": [
+    "Muscicapa albifrons, Ellman, Zool. 1861, p. 7465."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 156,
+   "parts": [
+    [
+     "Irides black; bill",
+     "dull yellow."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "look1",
+  "size2",
+  "number1",
+  "look2",
+  "habits1"
+ ]
+}

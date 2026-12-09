@@ -1,0 +1,912 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male in his breeding feathers has a patch of bright rose-red on a white breast. His head, back, wings and tail are black.",
+   "key_sha256": "044b27c4490e5994afab5c203bb7b191afa98ee54e8ec898b87c18b0a0220ed2",
+   "note": "The first ground gives 'adult male in […] second gives 'bright rose colored […]'.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book greets it as a splendid bird.",
+   "key_sha256": "3455eccebc156c74afeacac895035e220a7eff2f20ce38f3b86f97a3ceac941a",
+   "note": "Coues, Key to North American Birds, 1903, is a 1903 book, and it says 'A splendid bird!'",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song is a quiet, mellow warble. It sounds like an American robin’s song, only sweeter and more refined.",
+   "key_sha256": "9516abdc71f37b008c9eb4a278d5150e8d84d6e0b1c4691c1c4586b5864c9dcf",
+   "note": "The ground says 'a subdued mellow […]'.",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 18–22 cm",
+   "key_sha256": "b4003ad8c87a99990cb272e4035b28fe45dcc930bb2278678af85bb11a2be307",
+   "note": "The ground says 'Adult birds are […] ... long'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 29–33 cm",
+   "key_sha256": "24682605de5e77adb54c7b1bf4e2632f01dd13ae90ed7cf0351f61a9dbbeefb8",
+   "note": "The ground says 'span 29–33 cm ... across the wings', which is the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 35–65 g",
+   "key_sha256": "617da9d934faadfb23a54d8cccfaffd54e78461d600eb3dcf501e900f3829d06",
+   "note": "The ground says 'weigh 35–65 g'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "look-f",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look clearly different. She is dark grey-brown above, with a white eyebrow stripe and a buff stripe over the top of her head. Below she is white with black streaks.",
+   "key_sha256": "a799494d9e36cbf57b084e52bcf6e69c97ba98740165a75b71786cab5b1ffebf",
+   "note": "The grounds give 'marked sexual dimorphism' and 'dark grey-brown upperparts ... a white supercilium […]'. Leaving out the buff tinge is only an omission.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in open woods of deciduous trees (trees that drop their leaves), in cool-temperate country.",
+   "key_sha256": "d98ea74395bff50b971331bad36a3ec6b09fd4547ff13e87e4f2df2e77e511d1",
+   "note": "The ground says 'Breeding habitat consists […]'. Leaving out the region is not a fault.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it prefers woodland that is more open, or similar places where the trees stand loosely, such as parks, gardens, plantations and the edges of forests.",
+   "key_sha256": "d480284104ddb0bc48e5c73e85be6636d7261632c47229b9c53cd846b8751b10",
+   "note": "The ground says 'In winter, they […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seeing one on the ground is rare. It usually stays up among the treetops.",
+   "key_sha256": "427803b5bff5f87c1931e9a6cbaaf69f701fba647a421de06d4077707e01ed25",
+   "note": "The ground says 'It usually keeps […]'. The line keeps the hedge 'usually'.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It gathers most of its food among the leaves of shrubs and trees. It also catches insects on the wing, and now and then takes nectar.",
+   "key_sha256": "e7ca1e43c4b5a1784f9371604a81749c3026dafd7bc0908088c49f846e0aa241",
+   "note": "\"primarily a foliage gleaner\" and \"forages in shrubs […]\" carry \"most of its food among the leaves\". \"also catching insects […]\" carries the rest, with the hedge kept as \"now and then\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "share-inv",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Invertebrates, mostly beetles: 52%",
+   "key_sha256": "851815dd15ddc57c5da7de9814972618bc87ad975802deaa00e5bbf6cb114718",
+   "note": "\"52% of the […]\" matches the figure and its name. The line leaves out the region of the study, which is allowed.",
+   "rests_on": [
+    "wp:Diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "share-fruit",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wild fruits: 19.3%",
+   "key_sha256": "3f65ea0c030fac770c9d5f77edd100af36c375d16cb3fa8a1bbdd232c3b98b2f",
+   "note": "\"19.3% was made […]\" matches.",
+   "rests_on": [
+    "wp:Diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "share-seed",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weed seeds: 15.7%",
+   "key_sha256": "fe0ebf597c7f345e2b7921535de07c26d96d1317e1c85ea27e93185ce66bda93",
+   "note": "\"15.7% by weed seeds\" matches.",
+   "rests_on": [
+    "wp:Diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1–5 eggs",
+   "key_sha256": "822babd49125d1209c9410aa962e4c01aac8594223662471bd64fb58bfec0872",
+   "note": "\"Clutches are from […]\" matches the figure and its name.",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 11–14 days",
+   "key_sha256": "d66f85157cee8eba2a79cc38d2644e8eb019787db63312fed3d453dbdbfe0580",
+   "note": "\"incubation can last […]\" matches the figure and its name.",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female both seem to help choose the place and build the nest. It sits on a tree’s branch, over vines, or on any raised woody growth.",
+   "key_sha256": "dc6650d507c5083d1ab3d36603a16aa52a019d17edc7c38b7da58cb3ed9a062e",
+   "note": "\"Both the male […]\": the hedge is kept as \"seem to\". \"on a tree […]\" matches the second sentence.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: a thin, flat nest in bushes and low trees, built chiefly of rootlets and other slender fibres.",
+   "key_sha256": "f0d5fe7368f2df3ad6c27c25851f0378ef1172404dbc2ec63e8836c98c9c8f44",
+   "note": "Coues, Key to North American Birds, 1903 says \"Nest in bushes and low trees, a thin, flat structure, chiefly composed of rootlets and other slender fibres\". The kind of source and the year are right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are pale blue to green; their spots are between purplish and brownish red. A clutch normally has 3 or 4.",
+   "key_sha256": "e56567328f3fb555d400a42a406a271c359eedafd205f2690442cd77d9d9a437",
+   "note": "\"pale blue to […]\" and \"normally being 3–4\" match.",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male does roughly a third of the sitting on the eggs, and the female the rest.",
+   "key_sha256": "99cbef5c23f557beaadfc82faa774af8448cbf97070e5222307df06199867e8b",
+   "note": "\"Males do a […]\" matches, with \"roughly\" kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "nest-h",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nest heights recorded: 0.8–16.7 m",
+   "key_sha256": "2f45341c0f2882422b035be3675fa7cf9bf1a696e055f2fb87e8fe96362628ca",
+   "note": "\"Nests have been […]\": the range, the unit and the word \"recorded\" all match the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "nest-avg",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Average nest height: 6 m",
+   "key_sha256": "0f3dcabf20d8f2de2de2d402ddfa76c4459841c7c81232ce7972b21d02e0eb4c",
+   "note": "\"averaging 6 m […]\" matches the line, and the figure is of nest height.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A breeding bird is fairly territorial. Things change in winter: then it usually moves about in little groups, and sometimes a dozen or more flock together.",
+   "key_sha256": "7f6832bba239f196932fd9a27f7c8f056453b1327e31f878338a132604a5f7b4",
+   "note": "\"fairly territorial\", \"typically travels in […]\" are kept, with \"usually\" standing fairly for \"typically\".",
+   "rests_on": [
+    "wp:Migration/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "call",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call is sharp and sounds like “pink” or “pick”; it is a little like a woodpecker’s call.",
+   "key_sha256": "533481c0879be81ce5f144ec5213449bbd587b8c3cc0b17b06dd1dd2110e43c0",
+   "note": "\"a sharp pink […]\": the line's \"a little like\" keeps the hedge \"somewhat\".",
+   "rests_on": [
+    "wp:Description/p4/s3"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The United States is filled whole, without Alaska and Hawaii, though the book says “Eastern” and has the bird breed only from the Middle States and Kansas northward, and in mountains south to the Carolinas. Cuba is filled as one of the book’s winter lands. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "867d423c4de48f65b861018c65f09a5544b5c4e23790266a043f551790504d5b",
+   "note": "The book says \"breeds from the Middle States, Kansas, etc., northward\", but the line drops the \"etc.\" and adds \"only\", making the book's breeding limit sound more exact than it is. The rest (\"Eastern U. S.\", Cuba as a winter land, the not-drawn list including Central Am. and northern S. Am.) matches the grounds.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in the north-eastern United States and over most of Canada.",
+   "key_sha256": "f7c2ec2d5aae9381719f37ff7a0285a34734e7c88d082c3c07d8c8d6c7ffba87",
+   "note": "\"breeding habitat is […]\" carries the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It spends the winter in tropical America: from the central-southern part of Mexico, by way of the Caribbean and Central America, down to Venezuela and Peru.",
+   "key_sha256": "61880bc7ab9916873f6f1590cbb55133930b33cbccb586ef325e6c0bed74a98f",
+   "note": "\"migration to tropical […]\" and \"to winter from […]\" carry the line; the changed order of the places is no fault.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a rule the journey south falls in October or late September, and the return in early May or late April.",
+   "key_sha256": "bae09faa02ad3932e8d417952a7a1b4bbf0207ce6ea2cbeb76e2b87ce8f12a02",
+   "note": "\"In general ... migrate south in […]\": \"As a rule\" keeps \"In general\".",
+   "rests_on": [
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Very rarely, one turns up in western Europe as a stray.",
+   "key_sha256": "b69d9b72ffb71f6aaf3eb562b7e7e0f5a85bfdf4ea2ca8231b77e48923eb013b",
+   "note": "\"occurs as a […]\" matches the line.",
+   "rests_on": [
+    "wp:Migration/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the east of its summer range, numbers have fallen by more than 1.5% a year since 1966. In western parts of that range they rose by more than 1.5% a year over the same time.",
+   "key_sha256": "deeb096b80b54352ac6b9518a272a1e76a8c5eca4125ab1ca3ba1d9735fb4c5f",
+   "note": "\"Since 1966 ... greater than 1.5 […]\" matches the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the whole it is far from rare. Still, it cannot breed without mature woodland, and now and then one is caught to be a cage bird.",
+   "key_sha256": "0a176cf72cc5bb0351cfb7e74efe3f5ac5d932d0eef099f1744ab79469a47f2d",
+   "note": "\"not at all rare\", \"requires mature woodland […]\" are all kept, with the hedge on caging rendered as \"now and then\".",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "life-wild",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wild birds: average maximum: 7.3 years",
+   "key_sha256": "e1ffb7deb9c5a96cde4dd57da1b6c80c23f352cb111a04d9fee8846ddc541d0f",
+   "note": "\"an average maximum […]\": the figure, unit and name match.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "life-cap",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In captivity: up to 24 years",
+   "key_sha256": "679196c0804da1ad594636d36e07433bcb502c51ef7bbab1076e7ef19adff063",
+   "note": "\"up to 24 […]\": the figure and the hedge \"up to\" are kept.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nests fail mainly because of predators. Blue jays, common grackles, raccoons, and grey and red squirrels are among those that take eggs and nestlings.",
+   "key_sha256": "29be02ade623aea01d283612fa43f647eb396be83d249b1dfd554ad85ed707fc",
+   "note": "\"the main cause […]\" and \"Natural predators of […]\" carry the line; \"among those\" keeps the list open.",
+   "rests_on": [
+    "wp:Longevity_and_mortality/p1/s7",
+    "wp:Longevity_and_mortality/p1/s8"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Brown-headed cowbirds often pick this bird’s nest to lay in. But the grosbeak seems able to recognise a cowbird’s egg, and it has been seen driving cowbirds fiercely away from near the nest.",
+   "key_sha256": "6b09f9137decd18279eed15366af380dd088a058def17118f713c26c7a9d58d6",
+   "note": "\"frequently targeted\" becomes \"often\", \"apparently able to recognize\" becomes \"seems able\", and \"aggressively displace cowbirds […]\" becomes \"driving cowbirds fiercely away from near the nest\". No hedge is lost.",
+   "rests_on": [
+    "wp:Longevity_and_mortality/p1/s3",
+    "wp:Longevity_and_mortality/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chick weighs 5 grams when it hatches. From an age of 3 to 6 days on, it gains at least 3 grams every day.",
+   "key_sha256": "8743309d95e748f089126322b4fefd2b9676de27971cf30985d9af16688c747b",
+   "note": "\"5 g at hatching and […] each day\": the figures, span and \"at least\" match.",
+   "rests_on": [
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males start singing early: now and then one sings even before it has left its winter quarters.",
+   "key_sha256": "c6b32664d130505f83639c3a0cd7c99a45e0a8edd0eb5865bb9132644ecef09e",
+   "note": "\"Males start singing […]\": \"occasionally\" is kept as \"now and then\".",
+   "rests_on": [
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People also call it the “cut-throat”, because of its colouring.",
+   "key_sha256": "61812f277497cf2bcc01bf988e13aa6d073f6b7dc0ed8d341e72464c84380a1c",
+   "note": "\"colloquially called 'cut […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mathurin Jacques Brisson, a zoologist from France, described it in 1760 from a bird collected in Louisiana.",
+   "key_sha256": "292b40f3408e1cfaeb7e262772db44bf4ba8b08ea7bd3f186e68a1ba70436aae",
+   "note": "\"In 1760 the […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pheucticus comes from an Ancient Greek word for “shy”. Ludovicianus points to Louisiana.",
+   "key_sha256": "1f4cdf0fbb99f788dcd7d577edc64c36387de7df9d3fe70f2bceb7f587a118e9",
+   "note": "\"Pheucticus is from […] φευκτικός... 'shy'\" and \"ludovicianus... refers to Louisiana\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it the Rose-breasted Song Grosbeak.",
+   "key_sha256": "30105a7e12f089404e1f402bd1778e958d53e6eaa7720b47e251a12fb86648ee",
+   "note": "The ground is Coues, Key to North American Birds, vol. 1, 1903, p. 448, which prints \"Rose-breasted Song Grosbeak.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. All three words are Wikipedia’s.",
+   "key_sha256": "f3008f557d338add5241f1cf48f34f91febc76a02e86e52b1cc4c89aa476b369",
+   "note": "The picture under \"insects\" is a scarab beetle judged a stand-in. \"insects, seeds and berries\" all stand in the Wikipedia sentence.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Shares of what was found in the stomachs of grosbeaks from southern Canada and the north-central part of the United States. Two smaller shares, 6.5% each, were cultivated fruits and plants and other plant material.",
+   "key_sha256": "eeb10238e2e332afc62b8538617d7cfb404b78e2ff8b69add5ce15d9a6abbab5",
+   "note": "The sentence gives the region as \"north-central United […]\" and gives \"6.5% by cultivated […]\".",
+   "rests_on": [
+    "wp:Diet/p1/s6",
+    "wp:Diet/p1/s6",
+    "wp:Diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Heights above the ground.",
+   "key_sha256": "03719f8cc23132cf292dc45fb08745049eb6457940ec22cc1f664e3ecf604113",
+   "note": "The sentence says \"recorded at 0.8 […]\", so these are heights above the ground.",
+   "rests_on": [
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “British Provinces”, and the map does not draw it: an old name for a group of provinces; no area of the map’s set has that name.",
+   "key_sha256": "69b185a73be1f9b581c1f9df80afc401d9fdf58babcb88ca135e96825f4231a7",
+   "note": "The book's words are \"Eastern U. S. and British Provinces\". The map's list in note-9 shows no area of that name; the map's Canada is filled from Wikipedia.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. to Labrador and region of the Saskatchewan; W. in U. S. to the Red River Valley, and edge of the Missouri River plains”, and the map does not draw it: limits (“N. to”, “W. … to”): the book says how far north and west the bird goes; a river valley and plains are no areas of the map’s set.",
+   "key_sha256": "d4abce5f82f21434f38db1c6fd2182aa3fbdb894161d28f5f2d332c58a2b4837",
+   "note": "\"N. to Labrador ...; W. in U. S. to the Red River Valley, and edge of the Missouri River plains\" are limits of the range, and the map does not draw them.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “Central Am.”, and the map does not draw it: the map’s area of that name takes in Mexico as well, which the book does not name; the lands from Belize to Panama are filled for a sentence of Wikipedia’s.",
+   "key_sha256": "f21db4dcfef97aee97f44a2b0e8ab4162afab824c0821c1a6ad8106ec9e27de1",
+   "note": "The grounds do not show that the map's area named \"Central America\" takes in Mexico; the map's set is not given. That Belize to Panama are filled for Wikipedia's \"through Central America\" is borne out by the map's list in note-9.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “northern S. Am.”, and the map does not draw it: a part of a continent, told by a direction; no area of the map’s set has that name.",
+   "key_sha256": "b30d2fb9e1e96b8fb80e7ad2a3245a5bb7966f494e34c7f8b6872dcf627cb7c5",
+   "note": "\"northern S. Am.\" names part of a continent by a direction, and the map's list shows no area of that name.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from the Middle States, Kansas, etc., northward, and in mountains S. to the Carolinas”, and the map does not draw it: limits (“from … northward”, “S. to”) and mountains: the book says where the breeding range begins; “the Middle States” is no area of the map’s set, and Kansas and the Carolinas lie inside the United States, already filled.",
+   "key_sha256": "49239ba2346324a143d4dcc9b171a5a42c6a63c2aeb718669a47b63b92df4295",
+   "note": "\"breeds from the Middle States, Kansas, etc., northward, and in mountains S. to the Carolinas\" gives limits. The map already fills \"United States (main part)\" as Breeds.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States and Cuba are filled from a 1903 book; Canada, Mexico and Central America from sentences of Wikipedia’s. Each is filled whole. South America is left plain: Venezuela and Peru, the far ends of the winter range in the second line below, would stand apart from the other fills. Of the Caribbean only Cuba is filled. Western Europe, where the bird is a very rare stray, is not filled.",
+   "key_sha256": "47710d4df67e35901994ad654ad4293aeebfd8756e03eba633c4d342f8d9c5a0",
+   "note": "The map's list fills the United States and Canada as Breeds and Cuba, Mexico and Belize–Panama as Winters; it fills no South American land and no other Caribbean land. The note itself says these are filled whole although Wikipedia says \"most of Canada\" and \"central-southern Mexico\"; Europe is left out as a \"very […]\".",
+   "rests_on": [
+    "range2",
+    "range2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Migration/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long a grosbeak lives.",
+   "key_sha256": "05cc8ce3fcc51c14d3133ab7b936206434b1484b6445982210c498ad1537c756",
+   "note": "The note only names the subject of the figures beside it ('average maximum lifespan […]'). It adds no claim of its own.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Eastern U. S.”. The legend’s word rests on: “breeds from the Middle States, Kansas, etc., northward”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "02a7b80a39ed146ea293fba9397363e185f1a4664ee2720ee792fd088df089b3",
+   "note": "The book says the bird is found in the 'Eastern U. S.' and 'breeds from the Middle States, Kansas, etc., northward, and in mountains S. to the Carolinas', all within the United States. The book means only the eastern part, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Cuba” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “winters extralimital in Cuba”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "b894a6266d82345f54777fb1fb781cfa86a2f2ef255888f5c713f98a0a858e36",
+   "note": "'winters extralimital in Cuba' names Cuba as a place where the bird spends the winter, matching the legend word Winters.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “most of Canada”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "0f0de01bf5ae2f40bd2648eda44b964729cd725348a2a5b56b20ee18ccab7e2b",
+   "note": "'breeding habitat is […]' says the bird breeds in Canada. It covers only most of the country, which the part clause allows.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Winters”, for these words of Wikipedia’s: “central-southern Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "6e81fb11a6f14cf21d75447168585a27a70eb53dff41cc2c0d7ecfce18c7b7b7",
+   "note": "'to winter from […]' says the bird winters in part of Mexico, which the part clause allows.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Belize”, “Guatemala”, “Honduras”, “El Salvador”, “Nicaragua”, “Costa Rica” and “Panama” are filled and listed under “Winters”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "dc914719a45607faafd3a94aca9d0fc58b0c55e7a0553ba409cbacff6eedcaa5",
+   "note": "'to winter from […]' names Central America as wintering ground with no hedge. By the 6 Dec 2026 ruling the name fills all seven Central American countries.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "f20bf051a99b1674ed374760ea6e73677f2f2e36c248435907c5d720dfdbd6f2",
+   "note": "'not considered a […]' states no other Red List category and no year, so it does not contradict 'least concern' (2021).",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The rose-red breast",
+   "key_sha256": "2c08f939a54ef51f399b0c56e4e3f8cc5ed03ad942d252ae9e8825f3383afd47",
+   "note": "The male's 'bright rose-red […]' heads what stands under the title. The title claims nothing more than that feature.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:lead/p1/s3",
+    "habits1",
+    "habits1",
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "afc6da74d5cab9911986b197095aa70e8c054d2c376d32d8ec283fddda4c705b",
+   "note": "'Adult birds are […]' is a length, as the row name says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "2099a7087455d1e10fc17ad9ce8d7b83b53a4994d1a60c9f05f9e5e734c650dc",
+   "note": "'span 29–33 […]' is the wingspan, which 'Its wings, spread' names correctly.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "41967d9604f3894badfd39b783aee4162ba3b79bec928ab5361484ece84d133d",
+   "note": "The title stands over the length (18–22 cm), wingspan (29–33 cm), weight (35–65 g) and the description of the sexes and the female's plumage, so 'Size and look' claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "d508f743e9b2fd1e3b2ed3436b20396253a5b3a05c1e7c9b9c26d5809bd852e3",
+   "note": "The ground is Elliott Coues, Key to North American Birds, vol. 1, 1903, p. 448. That is a book of 1903, and it gives 'eggs 3–5, rarely only 2'.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl', which is exactly what stands under the label.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "4cd374908df21eea8150344044977953859655a853711f94420412f16a27a44e",
+   "note": "Under the title stand the territorial and winter flocking behaviour and the call ('a sharp pink […]'), so 'Behaviour and voice' fits.",
+   "rests_on": [
+    "wp:Migration/p1/s5",
+    "wp:Description/p4/s3"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "e79301eb71bf94f1f4cba3f366e62070f3c17e7603f26e9ad8d26efbc9449cdf",
+   "note": "Under the title stand the IUCN status (Least Concern), population trends since 1966, threats (needs mature woodland, caught as a […]) and lifespans (7.3 years in […], up to 24 in captivity). The nest predators fit loosely under the broad title, which claims nothing more.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Status/p1/s5",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s2",
+    "wp:Longevity_and_mortality/p1/s7",
+    "wp:Longevity_and_mortality/p1/s8"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The United States is filled whole, without Alaska and Hawaii, though the book says “Eastern” and has the bird breed from the Middle States, Kansas and so on northward, and in mountains south to the Carolinas. Cuba is filled as one of the book’s winter lands. “About this map” lists what the book names and the map does not draw.",
+   "key_sha256": "c2302ea17897ac421baba8aca1c165a789564455fb8dcb2cafbbe8bb09caa593",
+   "note": "The legend fills \"United States (main part)\" under Breeds for the book's \"Eastern U. S.\" and Cuba under Winters for \"winters extralimital in Cuba\". The line openly says the fill covers more than the book's \"Eastern\" and \"breeds from the Middle States, Kansas, etc., northward\". The map's rule lists these words under \"Named in the book, not drawn\", as the line says.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Pheucticus ludovicianus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “Central Am.”, and the map does not draw it: these lands are filled for a sentence of Wikipedia’s that names Central America, and not for the book’s words.",
+   "key_sha256": "54bacf80049e5db284fbf7d9d4961040c231bf17eccef0bbd17413ca433039bf",
+   "note": "\"Central Am\" stands among \"Named in the book, not drawn\". The legend fills Belize through Panama under Winters for Wikipedia's words \"Central America\", so the lands rest on Wikipedia and not on the book.",
+   "rests_on": [
+    "range2"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,624 @@
+{
+ "bird": "Glaucis hirsutus",
+ "slug": "rufous-breasted-hermit",
+ "name": "Rufous-Breasted Hermit",
+ "sources": {
+  "wikipedia": "Rufous-breasted_hermit",
+  "wikidata": "Q1266303"
+ },
+ "why": [
+  "The longest part of the article is on how this bird feeds: it goes only to flowers that match its bill, and passes by even near relatives of its food plants. So the lead is the bill and its flowers, with the bird and its bill side by side on one ruler.",
+  "The bird has no book and no picture: the page rests on the article, the item’s status and the card’s nest. The article allows 38 of Wikipedia’s own words. They go to the figures (the length, the bill, the weight, the clutch, the days on the eggs) and to the four places of the map; the egg’s weight, the days to fledging and the height of the nest are said in lines, since none of the three can stand as a figure."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Flowers that fit the bill",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This hummingbird is very choosy about the flowers it feeds at.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1",
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A flower gets a visit only if its corolla is exactly as long as the bird’s bill, and curved exactly like it.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Most hummingbirds of other kinds are much more flexible.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The whole bird, on average",
+        "stat": {
+         "id": "len",
+         "fig": "10.7",
+         "unit": "cm",
+         "as": "10.7 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its bill",
+        "other": true,
+        "stat": {
+         "id": "bill",
+         "fig": "3.3",
+         "unit": "cm",
+         "as": "around 3.3 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "The bill is nearly a third as long as the whole bird."
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It even passes by plants of the same genus if their flowers differ slightly in length and curve.",
+      "on": [
+       "wp:Food_and_feeding/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How heavy, on average",
+       "stat": {
+        "id": "weight",
+        "fig": "7",
+        "unit": "g",
+        "as": "7 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its head is brownish. Above it is bronze-green, and underneath rufous.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "In the tail, the middle feathers are green and the outer ones rufous. All of them have white tips.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its bill is long and thin and bends strongly downward. Yet next to other hummingbirds’ bills it is fairly sturdy.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The upper half of the bill is black, the lower half yellow.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "Males and females look much alike. A male has yellow streaks on the upper half of his bill, and a female’s plumage may be a little duller.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "look3b",
+      "say": "For her size, a female’s bill is a bit shorter too, which can hardly be seen. It is also more curved, and that shows quite clearly when the two are compared directly.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It feeds on nectar, which it takes from understory flowers of various kinds, and on some small invertebrates.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Its food plants come from nearly the whole variety of flowering plants (angiosperms).",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "The Zingiberales are great favourites of this bird: Costus scaber, for example, or Heliconia stricta and Heliconia standleyi.",
+      "on": [
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "It is also fond of Cuphea melvilla, Sanchezia peruviana and Duroia hirsuta, among other plants.",
+      "on": [
+       "wp:Food_and_feeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "For some plants this bird seems to matter crucially as a pollinator: for Cuphea melvilla, for one, and for two kinds of Psychotria.",
+      "on": [
+       "wp:Food_and_feeding/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "Most of the plants it goes to have other pollinators too, species that are less choosy.",
+      "on": [
+       "wp:Food_and_feeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food4",
+      "say": "It looks likely that males and females, whose bills curve differently, go to different plants and so do not compete for the same food. This has been studied little in depth.",
+      "on": [
+       "wp:Food_and_feeding/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two eggs",
+        "on": [
+         "wp:Breeding/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Days on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "17",
+        "unit": "days",
+        "as": "17 days",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A clutch is always two eggs: never one more, never one fewer.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Each egg weighs 0.3 grams.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a small cup of rootlets with a tail. It is fixed under a leaf of a Heliconia, a fern or a palm, a metre or two above the ground or so.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Finding a nest is surprisingly easy. Often it is near a roadside, a waterfall or a stream.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "After the 17 days on the eggs, the young need 23 more until they fledge.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "male1",
+      "say": "The male does not sit on the eggs. But he helps with building the nest and with defending it.",
+      "on": [
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "This hummingbird is aggressive, and it is inquisitive too.",
+      "on": [
+       "wp:Breeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "call1",
+      "say": "It calls with a “sweet” that is high in pitch.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map_wikipedia": [
+    {
+     "area": "PAN",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Panama"
+     }
+    },
+    {
+     "area": "COL",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Breeding/p1/s8",
+      "from": "Colombia"
+     }
+    },
+    {
+     "area": "TTO",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Trinidad, Tobago"
+     }
+    },
+    {
+     "area": "GRD",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Grenada"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Panama, Colombia and Grenada are each filled whole, and Trinidad and Tobago as one country. Bolivia is named only as the southern end of the range and is not filled. Nor is Brazil: its north-east is named only as the type locality.",
+    "on": [
+     "wp:lead/p1/s1",
+     "wp:Breeding/p1/s8",
+     "wp:Taxonomy/p1/s7"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for two sentences of Wikipedia’s: the one behind the first line below, and the one behind the small line under it. Panama, where the breeding range begins, touches Colombia and is filled. Bolivia, where it ends, would stand apart from the other fills and is left plain; so is every land between Colombia and Bolivia, for neither sentence names one. Grenada is filled, and Trinidad and Tobago as one country.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng1b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding range begins in Panama and reaches south to Bolivia. It breeds on Grenada, Tobago and Trinidad as well.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "At least in some regions, Colombia for example, it breeds the whole year through.",
+      "on": [
+       "wp:Breeding/p1/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in the undergrowth of forests, and often close to running water.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The species is widespread, and in general it is common.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "In marginal habitat, though, the numbers of a local population may change, and the birds may vanish from there altogether.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Both eggs fit inside a man’s wedding ring. The photographer Jan Lindblad documented it.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In one season it may nest as many as four times.",
+      "on": [
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Another name for it is the hairy hermit. In its scientific name, hirsutus is Latin and means “hairy” or “bristled”.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Taxonomy/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Glaucis, the name of its genus, goes back to glaukos, an Ancient Greek word for “pale green”, “glaucous” or “blue-grey”.",
+      "on": [
+       "wp:Taxonomy/p1/s5",
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Johann Friedrich Gmelin, a German naturalist, formally described the bird in 1788. For him it belonged, like every other hummingbird, to the genus Trochilus; the name he coined was Trochilus hirsutus.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "He worked from an older description: Georg Marcgrave’s, in the Historia Naturalis Brasiliae of 1648, 140 years before.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Today its genus is Glaucis, which it shares with two other species. Friedrich Boie, a German zoologist, introduced that genus in 1831.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Two subspecies of it are recognised.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Males look somewhat like a barbthroat; people once took them for a species of their own, the “black barbthroat”.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ],
+   "why": "the sentence says it of males as such, while another sentence of the same part calls the two sexes similar; the page cannot settle which birds are meant, and leaves it out"
+  },
+  {
+   "say": "A subspecies named abrawayae was proposed; it seems to rest on differences between single grown birds and is not counted apart.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "a point for specialists"
+  },
+  {
+   "say": "The type locality is the north-east of Brazil.",
+   "on": [
+    "wp:Taxonomy/p1/s7"
+   ],
+   "why": "a term of the naming of species that a child would not know, and the grounds do not explain it; the line “which” under the map names it, since the map leaves Brazil plain"
+  },
+  {
+   "say": "Whether bird and food plants shaped each other over time is hard to tell; if they did, it seems to be rarer than one might suppose.",
+   "on": [
+    "wp:Food_and_feeding/p2/s2"
+   ],
+   "why": "hedged three times over and hard to say plainly; the line on the plants that seem to need this bird tells what is known"
+  },
+  {
+   "say": "More food plants by name: Palicourea lasiantha, Psychotria bahiensis, Psychotria platypoda, Drymonia semicordata.",
+   "on": [
+    "wp:Food_and_feeding/p1/s5"
+   ],
+   "why": "a list of scientific names; three stand on the page, and the rest are left out for length"
+  },
+  {
+   "say": "The height of the nest, the egg’s weight and the days to fledging, each as a figure.",
+   "on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s6"
+   ],
+   "why": "none can stand as a figure: the height’s hedge comes after the figure and a second measure, the weight’s unit is spelt in a way the build’s list of unit words does not have, and the days to fledging stand without their unit; each is said in a line"
+  },
+  {
+   "say": "As a fun fact: the strong ties that bind some food plants to this bird.",
+   "on": [
+    "wp:Food_and_feeding/p2/s4"
+   ],
+   "why": "Food already tells it; a fun fact is not said elsewhere on the page"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Rufous-breasted hermit”, the revision of 19 April 2026: no sentence, list, table or caption gives one. Wikidata, item Q1266303, as it stood on 2 October 2026: no wingspan."
+  },
+  {
+   "id": "nf-threats",
+   "what": "threats",
+   "none": "a threat to the bird.",
+   "looked": "Wikipedia, “Rufous-breasted hermit”, the revision of 19 April 2026: no sentence names a threat; one says that local numbers may change and that the bird may vanish from marginal habitat. Wikidata, item Q1266303, as it stood on 2 October 2026: no statement on a threat."
+  }
+ ],
+ "doubts": [
+  "The name: the card and the article agree (Rufous-Breasted Hermit); the article gives hairy hermit as a second name, told under Its names.",
+  "“On average” stands at the end of the sentence that gives the length and the weight. The first build read it of the weight alone; in round 601 a second reader held that it may be meant of the length too, so the name of the length’s row on the ruler now says it as well as the name over the weight.",
+  "The note under the ruler (the bill nearly a third as long as the bird) is reckoned from the two figures: 3.3 of 10.7 is 0.31. The article does not say whether the 10.7 cm count the bill in.",
+  "The days on the eggs: the article says 17. Wikidata has 18 days, with a handbook of the world’s birds (the HBW) as its source, a work this site links and never copies; that figure is not shown. The two sources differ by a day. Wikidata’s range map is a file of someone else’s without a source: not shown, not read.",
+  "The sentence on males that look like a barbthroat sits ill with the sentence before it, which calls the sexes similar; it may once have spoken of young males. The page shows neither that sentence nor the next (the “black barbthroat”); both are among the candidates.",
+  "“Flowering plants (angiosperms)”: the article’s word is the one in brackets; the page puts the everyday name before it. “Corolla”, “understory”, “rufous” and “marginal habitat” are kept as the article’s words, since the grounds do not explain them.",
+  "“Two kinds of Psychotria” stands for the two species of that genus which the sentence names beside Cuphea melvilla.",
+  "The eggs in the wedding ring: the sentence says “they”, which goes back two sentences to the two eggs; the fun fact cites both sentences. The article’s “male wedding ring” is told as a man’s wedding ring.",
+  "The map rests on two sentences. Filled as “breeds”: Panama (clause “end”: the opening has the breeding range run from there south, and Panama touches Colombia), Colombia (clause “named”: the sentence on breeding all year gives it as its example), Trinidad and Tobago (one place for the two island names of the opening, drawn as the country) and Grenada (“named”). Four places, four areas.",
+  "Trinidad and Tobago: the map’s set has the country (TTO) and each island (su-TTD, su-TTG). The opening names both islands in one row, so by the ruling the country is filled, as one place whose words are the two names. Named in the hand-back.",
+  "Not filled: Bolivia, the southern end of the range in the opening; between it and Colombia no land is named by any sentence, so it would stand apart from the other fills. Brazil: one sentence gives its north-east as the type locality, which is a sentence on the naming of the bird and not on its range (as on other pages of this batch); the line “which” says so. Had Brazil been filled, Bolivia would have joined the fills through it; the page keeps to the rule and leaves both plain. The list of subspecies in the article names more lands (Venezuela, the Guianas, Brazil, the north of Bolivia, the west of Colombia), but a list is no sentence and the page cannot cite it.",
+  "The map therefore shows far less than the bird’s range: two mainland countries at the northern end and two island countries. By the ruling that a map which shows less than the page’s words is no fault, it stays, with its line.",
+  "No land that the set has twice (whole and as its main part) is among the fills.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it. No sentence of the article states a status; the article’s box does (the same one), and a box is no sentence.",
+  "Food pictures: none. The build holds no picture of nectar, the main food, and no pair of picture and word that a reader has held for small invertebrates; both are said in a line.",
+  "The card of this bird is of the hummingbirds’ kind: its nest reads “none”, and the page shows that as the card’s, beside the article’s cup under a leaf.",
+  "Habitat has one sentence in the article; it stands as a line of Range, which is titled “Where it lives”. Behaviour has two short tiles: the article says little more of how the bird behaves.",
+  "Wikipedia’s own words: the page may show 38. It shows five figures as written (11 words) and four names in the map’s legend (5 words)."
+ ],
+ "status_read": []
+}

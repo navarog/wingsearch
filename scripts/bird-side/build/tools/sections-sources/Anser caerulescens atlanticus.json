@@ -1,0 +1,40 @@
+{
+ "bird": "Anser caerulescens atlanticus",
+ "files": {
+  "sections/wikipedia/Snow_goose.html": {
+   "url": "https://en.wikipedia.org/wiki/Snow_goose",
+   "fetched": "2026-12-07T20:29:36Z",
+   "bytes": 248651,
+   "sha256": "7c48f72ffbbfec0e821dc351f4d8037d7c0743fba08d34a3e6a831985f114ae0",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q27074540.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q27074540.json",
+   "fetched": "2026-12-05T06:09:59Z",
+   "bytes": 168251,
+   "sha256": "04bfc9f87941d8097c27232c556c7f3983b2ef86c220bfca2e897ca310b50fe7",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q27074540.html": {
+   "url": "https://www.wikidata.org/wiki/Q27074540",
+   "fetched": "2026-12-07T20:29:56Z",
+   "bytes": 620563,
+   "sha256": "eac0340125ece53a5e9cd7871e7a7f02aa03438357fc2b379b53cbfc22025aa2",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q21661383.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q21661383.json",
+   "fetched": "2026-12-05T05:46:53Z",
+   "bytes": 24267,
+   "sha256": "7f1d8b522c919d81460651d3e42ff4aac29b3888cbceb6fa09a3098d5067867b",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q21661383.html": {
+   "url": "https://www.wikidata.org/wiki/Q21661383",
+   "fetched": "2026-12-07T20:29:46Z",
+   "bytes": 134180,
+   "sha256": "61755ff03dbac45d4bf43dfae18e109ec5329657d7a4b16a095dd5f0ebeecae3",
+   "licence": "CC0 1.0"
+  }
+ }
+}

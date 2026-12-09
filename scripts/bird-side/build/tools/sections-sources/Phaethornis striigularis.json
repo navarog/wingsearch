@@ -1,0 +1,26 @@
+{
+ "bird": "Phaethornis striigularis",
+ "files": {
+  "sections/wikipedia/Stripe-throated_hermit.html": {
+   "url": "https://en.wikipedia.org/wiki/Stripe-throated_hermit",
+   "fetched": "2026-12-07T14:00:08Z",
+   "bytes": 150602,
+   "sha256": "b1b4272d19329a71da525bc6f870087dc41b9c276586e8281bf8d6294dcf0b0f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q875964.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q875964.json",
+   "fetched": "2026-12-05T05:40:52Z",
+   "bytes": 114805,
+   "sha256": "ee25ddb889dd1db326b41a7a5103297286e0479a73af509aef4d0ef0d640c2d2",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q875964.html": {
+   "url": "https://www.wikidata.org/wiki/Q875964",
+   "fetched": "2026-12-07T14:00:13Z",
+   "bytes": 419258,
+   "sha256": "49f5e75f5d7a3281339c4304b0ce674633999307c01be9dc3c80bf73557a7b25",
+   "licence": "CC0 1.0"
+  }
+ }
+}

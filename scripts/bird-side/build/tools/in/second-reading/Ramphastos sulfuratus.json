@@ -1,0 +1,56 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Name in full capitals with a comma, Swainson. in italic with its full stop, then Sharp-billed Toucan. on the second line, as given.",
+   "words": "RAMPHASTOS CARINATUS, Swainson. Sharp-billed Toucan."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "Total length, 20 inches; bill, 6."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Total length, 20 inches"
+  },
+  "range1-1": {
+   "same": true,
+   "words": "The Royal collection at Berlin, however, afforded the opportunity of examining a series of specimens at one view, the minute inspection of which convinced me that, like most other species, especially those whose beaks are characterized by a variety of delicate tints, the colours of the mandibles of the present species, as well as the naked skin round the eye, undergo considerable change after death; still it is easy to observe that the original colour is very different in different individuals, whence I am led to conclude that the colours of the beak are greatly influenced by the season of the year, and are doubtless in the finest and most brilliant state during the time of pairing."
+  },
+  "name2-1": {
+   "same": true,
+   "words": "It is certain that Edwards saw this bird in a living state in the year 1759, and described it under the name of the Yellow-breasted Toucan."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "His details and figure are characterized by the accuracy which is usually found in the writings of that talented naturalist: he states that it was brought to this country from Jamaica, where it was in all probability received from the adjacent continent."
+  },
+  "name3-1": {
+   "same": true,
+   "words": "In vol. 2, pl. 64, is another drawing and description of a Toucan, which he has called the Brazilian Pie."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "Apostrophe in Society's is a curly one in the print, as given.",
+   "words": "The specimens in the Zoological Society’s Museum and in the Berlin collection are from the southern provinces of Mexico, which may be considered its true and natural habitat."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "It is called Pito canoa by the inhabitants of Mexico."
+  },
+  "look1-1": {
+   "same": true,
+   "note": "tail-/coverts is divided at a line end, so the picture alone cannot show whether its hyphen belongs to the word; the words give tail-coverts. A brown speck over the k of black in the first line is dirt, not a mark.",
+   "words": "Beak very long and compressed laterally, with a narrow marginal band of black at the base; upper mandible green, with a spot of orange yellow on each side and a line of the same colour extending along the culmen throughout its whole length; lower mandible blue shaded with green; tips red; naked skin round the eye, tarsus, and toes violet; eyes light green; throat and breast delicate lemon yellow; pectoral band and under tail-coverts scarlet; uropygium white; the remainder of the plumage shining black, with a slight tinge of rufous on the back of the neck."
+  },
+  "drawing1-1": {
+   "same": true,
+   "words": "Speaking of its bill, he observes, that the drawing from life of one bird of this genus is worth ten from dead specimens, as the bills always lose, after death, their natural beautiful hues."
+  },
+  "keel1-1": {
+   "same": true,
+   "words": "In some examples the orange spot on the sides of the bill is almost wanting, and in others divided into a succession of small ones, or dilated into a broad band, occupying nearly the whole length of the mandible; but notwithstanding these variations, the present bird possesses specific characters which readily distinguish it; these consist of the carinated form of the upper mandible, the culmen of which is invariably yellow, bordered round its base by a narrow edging of black."
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Geopelia placida",
+ "files": {
+  "sections/wikipedia/Peaceful_dove.html": {
+   "url": "https://en.wikipedia.org/wiki/Peaceful_dove",
+   "fetched": "2026-12-07T14:21:12Z",
+   "bytes": 116400,
+   "sha256": "269ebb3f4ea2f8ce5b4e63b37d665d3c823c43767d5ceaf71c32535f90479a18",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q650277.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q650277.json",
+   "fetched": "2026-12-05T03:04:41Z",
+   "bytes": 115305,
+   "sha256": "ed0e202dfdb01319f19f3f4541356702e055746dff73ed054df3d8ef1bc5973c",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q650277.html": {
+   "url": "https://www.wikidata.org/wiki/Q650277",
+   "fetched": "2026-12-07T14:21:17Z",
+   "bytes": 418159,
+   "sha256": "b6742d0f6d04e7fa1d71583c9cf6a7ada4062e9bb29a03a517b0f4d1556be847",
+   "licence": "CC0 1.0"
+  }
+ }
+}

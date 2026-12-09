@@ -1,0 +1,26 @@
+{
+ "bird": "Thalurania colombica",
+ "files": {
+  "sections/wikipedia/Crowned_woodnymph.html": {
+   "url": "https://en.wikipedia.org/wiki/Crowned_woodnymph",
+   "fetched": "2026-12-07T13:57:00Z",
+   "bytes": 162805,
+   "sha256": "6fc83598ecb470c6a1fc8edc3cd768e092d346b610dde765e800844e172e7d35",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q15707884.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q15707884.json",
+   "fetched": "2026-12-05T05:38:43Z",
+   "bytes": 113171,
+   "sha256": "a643a618392ea9e4a180d29ff9025d598fc2503b9d84c26507848539ca6f6889",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q15707884.html": {
+   "url": "https://www.wikidata.org/wiki/Q15707884",
+   "fetched": "2026-12-07T13:57:06Z",
+   "bytes": 416756,
+   "sha256": "e53676c465bc5c15078f55988a4bdf85340b31b1bb8d48cf900005079121c1a7",
+   "licence": "CC0 1.0"
+  }
+ }
+}

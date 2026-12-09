@@ -1,0 +1,919 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Western Meadowlark sings a warbling song that sounds like a flute. Its calls have been described as flute-like too, or as watery.",
+   "key_sha256": "f84ac9e3eda611bc8d1fd0de7f4b9a922d79c62291d9ac973c9ee4e1ba35df32",
+   "note": "The grounds say \"a flute-like […]\" and \"calls described as […]\". The line keeps both and their wording.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:lead/p1/s7"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By its calls it can be told from a close relative, the Eastern Meadowlark, which has a simple, whistled call.",
+   "key_sha256": "d19a2d5c933516c5e699d8311a4d98f1910ae674fb62ef62b8358801668beb43",
+   "note": "The grounds say the calls \"distinguish it from […]\" and \"contrast with the […]\".",
+   "rests_on": [
+    "wp:lead/p1/s7",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls the song a fine melody and says numberless hearers have told of its peculiarities.",
+   "key_sha256": "47c028a6f980cbc116e9d70f549aa937bf7c82a4f02f5dcb30101682b5f4e669",
+   "note": "Coues, Key to North American Birds, 1903: \"the peculiarities of the song are attested by numberless hearers of this fine melody\". The kind of source and the year match.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The first hearers it names are Audubon, Sprague, Harris and Bell: the notes surprised them as they went up the Missouri together in 1843.",
+   "key_sha256": "9b9ac63bb063ae454c95dabbf53bf909736b3b3e8d6430ec4fa17cedecf77ddc",
+   "note": "The book's span runs \"from the time when the notes fell on the surprised ears of Audubon, Sprague, Harris, and Bell, in ascending the Missouri together in 1843\". These are the earliest hearers it names.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 20 cm",
+   "key_sha256": "9c2c2d9ff7d6bcebbaccf5644a309e207478c14658c1080818aa657ae5e48ac9",
+   "note": "The ground says \"about 20 cm […]\". The number, unit and hedge match, and the figure is the length.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Underneath, a grown bird is yellow, and its breast bears a black V. The flanks are white, streaked with black.",
+   "key_sha256": "e200709ed6b012bc17121886094b3d7f078174e141b56e412ff0ce94e20f21fe",
+   "note": "The ground gives adults \"yellow underparts with […]\". \"A grown bird\" renders \"adults\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above it is mostly brown, with black streaks as well. The bill is long and pointed, and bands of light brown and black stripe the head.",
+   "key_sha256": "7fb26cd15e6f3a8e7823aa086ddec32d90e58d672312d172079e2ed0aa72150e",
+   "note": "The grounds say \"upper parts are […]\" and \"long, pointed bills […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding grounds include grassland and prairie, pastures, and abandoned fields. Open grassland and shrubland are where it nests, on the ground.",
+   "key_sha256": "fa5cb1e6398846e5de381d4c26214907ab3d18aa68b0e24be544289dabaff8b2",
+   "note": "The grounds say \"breeding habitat includes […]\" and \"nests on the […]\". The line adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In regions that it shares with the Eastern Meadowlark, the western bird prefers plant cover that is thinner and drier.",
+   "key_sha256": "ff902f6ab69dcd7d5871884fdbafde6520cca017d131dafc4f68373c9094b788",
+   "note": "The ground says \"In regions where […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s7"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects are its main food, though it will eat seeds and berries too. Nestlings are fed almost nothing but insects.",
+   "key_sha256": "940fab6f3ed4b0fd2a3ca4cefc43dbaa86e7a3cb9bff5282d0d8749793c845e7",
+   "note": "The grounds say \"mainly eat insects […]\" and \"nestlings are almost […]\". Both hedges are kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3",
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food on the ground, or among low to semi-low plants, and sometimes probes with its bill. In winter it often feeds in flocks.",
+   "key_sha256": "1ca9197a8fb4d00fd56033032a09e5af6b6334412eaa9b22d831a71faaf22c16",
+   "note": "The grounds say 'forage on the […]' and 'In winter, these […]'. The hedges 'sometimes' and 'often' are kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 13–15 days",
+   "key_sha256": "a4b35186002654a452371b66ff9b882b66d79373e3bde52199ddb20a4ba6860e",
+   "note": "'incubated by the […]': the number, unit and span match, and the figure is the incubation period.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young fledge […]",
+   "key_sha256": "1ab56902bc6caeed94deab7fc12de361a101dda39cab57f3d2c5fb66d1f75f2d",
+   "note": "'The young fledge […]': the figure and its name match.",
+   "rests_on": [
+    "wp:Breeding/p1/s12"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "fly",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Able to keep flying at: about 21 days",
+   "key_sha256": "846cfba478e0baa4febe8f1dc1978b4d1d1b603a6a9a677bd11c95e5c148eea2",
+   "note": "'only capable of […]': 'about' keeps the hedge 'around', and 'keep flying' renders 'sustained flight'.",
+   "rests_on": [
+    "wp:Breeding/p1/s12"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds the nest soon after she reaches the breeding grounds, in a hidden spot on the ground.",
+   "key_sha256": "bd647efddf2a1b0c78bf3515672e02bbd0f32458d9279138a7e288f44c6c2593",
+   "note": "'built by the […]' and 'placed in a […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nests vary in form: one may be a simple cup, another partly roofed, with a runway that leads away from its entrance.",
+   "key_sha256": "ba465019368fb1070a42734eda2e26ce74912cbae346d4f55cedab82bca0f2f1",
+   "note": "'variable in form […]'. The line restates this faithfully.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One egg is laid each day, and sitting starts only once the last egg is there. The eggs then hatch over one or two days.",
+   "key_sha256": "1d1bdcb0073585bcaaa396b4b732727a5f72c26ff5f7c1556bae54a11983d726",
+   "note": "'laid at daily intervals', 'Incubation only begins […]' and 'hatch over a […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg is white, with spots and blotches of a brownish colour. On average it measures 28 mm by 21 mm.",
+   "key_sha256": "2ff06143214479c856c6c80069caa336aa5b1cdef8a17ad50aa9093661a28eea",
+   "note": "'measure on average […]' and 'brownish spots and […]'. The average is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female sits on the eggs, and only she broods the chicks. Food is brought to the nest by the male; usually the female then feeds it to the chicks.",
+   "key_sha256": "0a31a8d0a04c9fbf251ab944b788f0a5a7233c5a205af5d59b6e69bc578fb028",
+   "note": "'incubated by the female', 'Only the female […]' and 'The male brings […]'. 'Usually' is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s9",
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has both sexes share the labours of building the nest and sitting on the eggs, and calls the pair affectionate and faithful mates.",
+   "key_sha256": "44dbc4943be0caafe682a2d09d3cc0e43264d1a7e7c45083ca578253a8556450",
+   "note": "Coues, Key to North American Birds, 1903, says 'affectionate and faithful mates; both sexes share the labors of nidification and incubation'. The kind of source and the year are right.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The chicks hatch nearly naked. Not before the fourth day do their eyes open.",
+   "key_sha256": "85a76b0a2efe72cba3d89f31a608354d2715f1284b164c95001f8a922dd4dce5",
+   "note": "\"nearly naked; their […]\" carries both sentences; leaving out \"altricial\" is no fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "young2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once fledged, the young still get about two weeks of care from their parents. The birds try for a second brood too.",
+   "key_sha256": "bbf459da42465acd26fcdab68f996dd1cda31c88394415ffc13199d447c2f9bb",
+   "note": "\"around 2 weeks […]\" is kept as \"about two weeks\", and \"A second brood […]\" matches \"try for a second brood\".",
+   "rests_on": [
+    "wp:Breeding/p1/s13",
+    "wp:Breeding/p1/s14"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "east1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where both meadowlarks live, each defends its territory against the other, and the two generally do not interbreed.",
+   "key_sha256": "9b59ecc819cbadc6ed22bfb6984c0dd4b2cee7fd7dfc5975bfece4ae4c04b103",
+   "note": "\"In regions where […]\" carries the line, hedge kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s7"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "terr1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In one male’s territory, more than a single female may nest.",
+   "key_sha256": "c73d066bd525c38c74ceb127baedc563197e7998cf1a2e8f1d36d0b085533d68",
+   "note": "\"There may be […]\" matches, with \"may\" kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "the book’s words are “Western U. S.”; the map fills the main part of the United States whole for them, as the map’s owner ruled on 7 Dec 2026",
+   "key_sha256": "e20bf066778975ff48690ab7dd356979a56b76fc27ecfaf586ab92fc360f6b90",
+   "note": "The book's words \"Western U. S.\" are rightly quoted. The grounds show neither that the map fills the main part of the United States whole nor any ruling of 7 Dec 2026, so that part is not carried.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each of the three lands is filled whole, more than the book means: it has the bird north to five provinces, chiefly in their southern portions, east regularly to the edge of the Great Plains, and in some parts of Mexico. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "0a0b3c646ca695428f3074e6765232952f1ca19e58519f5b60691c12ecfd27b6",
+   "note": "The legend fills United States (main part), Canada and Mexico for \"Western U. S.\", \"British Provinces\" and \"some parts of Mexico\". The book narrows these with \"N. to … chiefly in southern portions\" and \"E. regularly to the edge of the Great Plains\", and the map lists \"Named in the book, not drawn\". The line matches all of this.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found across the west and the middle of North America. It breeds in the west of Canada, in the north of Mexico, and in the west of the United States, westward of the Great Lakes.",
+   "key_sha256": "8226d7dfaf45c280db02e0ffdba4308fbd0f54f2cbaff174b09d774b5213d29c",
+   "note": "\"found across western […]\" carries the line.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it go north to Manitoba, Assiniboia, Saskatchewan, Alberta and British Columbia, chiefly in the southern portions of these provinces, and east regularly to the edge of the Great Plains.",
+   "key_sha256": "52e4d993e860b38cca2812b1be53c902dac23bd14c071f78f4849a5139162ae3",
+   "note": "The grounds cite Coues, Key to North American Birds, 1903, which says \"N. to Manitoba, Assiniboia, Saskatchewan, Alberta, and British Columbia, chiefly in southern portions … E. regularly to the edge of the Great Plains\".",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a partial migrant. Birds that breed in the range’s northern half fly south for the winter; those farther south stay all year.",
+   "key_sha256": "0d00d4fea90c714db5ea0cd69a9b816bfbba54ffa515b0d67be14f978af215f0",
+   "note": "\"is a partial migrant\" and \"In the northern […]\" carry the line.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter the range grows: southward and to the south-east it then reaches central Mexico, and eastward the west of Florida.",
+   "key_sha256": "d63b6119683d3aef9eb35f390755f670b8440cd779cdf145e2ced2607f0c302f",
+   "note": "\"The winter range […]\" matches the line.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To control insects, people brought it to Hawaii as well; it now lives on Kauai, one of the islands.",
+   "key_sha256": "0db58d4fa27415467aec7e20f9cb86314765c9fd53787e2026d76e4d5c50ff1e",
+   "note": "Matches \"introduced to Hawaii […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On other islands the attempts failed, likely because the small Indian mongoose lives there, an animal that Kauai does not have.",
+   "key_sha256": "2f0eca09abf993387d8cb1f923d36092628a4ec5cd4dd20895882bc96a6cd599",
+   "note": "Keeps the hedge \"likely\" and matches \"due to the […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mowing sometimes destroys nests, with the eggs and young still in them.",
+   "key_sha256": "c5cf72c062c03687974944af139bc3ca81b2143179956c3a8fe5ca647a6c20e1",
+   "note": "Keeps \"sometimes\" and matches \"destroyed by mowing […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Brown-headed cowbirds are parasites of its nests.",
+   "key_sha256": "1e4ffaaeb255e11200e45a0f020752ed622c138a4feb1302986aece5b304bc72",
+   "note": "Restates \"The nests are […]\" in plainer words.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Six states have it as their state bird: Wyoming, Oregon, North Dakota, Nebraska, Montana and Kansas.",
+   "key_sha256": "5bc9bdb61bc90fa413b4afd15d9afcb4415f3284ed26726f4d909f52a14e03ab",
+   "note": "The same six states as \"state bird of […]\", in a different order.",
+   "rests_on": [
+    "wp:Relationship_to_humans/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Just one bird has more states than that: the northern cardinal, which stands for seven.",
+   "key_sha256": "65285dd382b708a503b355b00da2680670d1d4857a6d065c94f0705d3197102f",
+   "note": "Matches \"The northern cardinal […].\"",
+   "rests_on": [
+    "wp:Relationship_to_humans/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2017 the Oregon Legislature had a short-lived dispute over whether the state bird should be the meadowlark or the osprey. One member, Rich Vial, played the meadowlark’s song from his smartphone into the House microphone.",
+   "key_sha256": "2019baf63d1689f2c8a925553302a465b0e80d27084be65087b3fada6185ddfd",
+   "note": "Matches \"short-lived controversy […]\" and \"state representative Rich […].\"",
+   "rests_on": [
+    "wp:Relationship_to_humans/p2/s1",
+    "wp:Relationship_to_humans/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The compromise, passed on the session’s final day: the osprey is the state raptor, and the meadowlark the state songbird.",
+   "key_sha256": "50a75cb89fbb0688fc743270d39efceda2f348f2316f85b0bb9a65c7c6c5bf50",
+   "note": "Matches \"passed on the […].\"",
+   "rests_on": [
+    "wp:Relationship_to_humans/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says the young run about before they can fly, like young quails.",
+   "key_sha256": "a476b6cb65c33aa2a517ac7572527aa933161ce51fc5d60974b080993029cf9d",
+   "note": "The ground is Coues, Key to North American Birds, 1903, a book, which says the young \"run about before they can fly, like young quails.\"",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John James Audubon, an American ornithologist, formally described the bird in 1844. The scientific name he gave it, Sturnella neglecta, is still in use.",
+   "key_sha256": "26dde578580252454b3b022bd0ebebdf5e0765d39bec13ad15022cea53d51389",
+   "note": "Matches \"formally described in […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Neglecta comes from a Latin word for overlooked or ignored. Audubon explained that the expedition of Lewis and Clark, in 1803–1806, had told of yellow larks in its account, but that nobody had formally described them.",
+   "key_sha256": "1a661d1f4611b6faec2f178019b448a8af60a4f2f807ef5fa92f4156ebec9a11",
+   "note": "The grounds give \"neglectus meaning 'ignored', 'overlooked'\" and say the Lewis and Clark account of 1803–1806 […]\". The line follows both.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book explains neglecta as Latin for not selected, overlooked, “as the variety long was”, and writes the bird’s name as Western Meadow Lark.",
+   "key_sha256": "76c485ff9a2e31de2f76ac331c89882c74c4e425c994d1ffc7a5b715261192ab",
+   "note": "Coues 1903 p. 472 reads \"Lat. neglecta, not selected, overlooked; as the variety long was.) Western Meadow Lark\". The line matches these words and the kind and year of the source.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "These birds have “lark” in their name because of their melodic song. True larks they are not: their family is that of the New World blackbirds.",
+   "key_sha256": "1e2f02c005cc4eff7bf86ba7aec0b520e7f22a8b3fb7ddb3b3341ce1a5eae6d9",
+   "note": "The line restates \"having 'lark' in […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: the number of eggs in a clutch. Read for it: Wikipedia, “Western meadowlark”, the revision of 26 July 2026: no sentence, list, table or caption gives a number of eggs. Wikidata, item Q1368136, as it stood on 5 October 2026: one figure of the kind, 4.2, a number with a fraction and by its look a mean, which the item does not say; a page may not show it as a count. Coues, 1903, vol. 1, pp. 472–474, the passages held for this bird: the nest and eggs are said to be indistinguishable from those of “magna”, and no number of eggs is given.",
+   "key_sha256": "4538c007de4eebf67b0082037cd2920b31cca806849da31cc76dc74d66e0f4fe",
+   "note": "No sentence, list, table, caption or box of the article gives a number of eggs; it has only \"Eggs are laid […]\" and egg sizes. Wikidata's P7725 \"litter size: 4.2\" and Coues's \"nest and eggs are indistinguishable from those of magna\" are reported rightly."
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: a wingspan. Wikipedia gives it only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “Western meadowlark”, the revision of 26 July 2026: its section Description gives a wingspan in a list of measurements, not in a sentence; this page cites sentences alone, so the figure is not shown. Wikidata, item Q1368136, as it stood on 5 October 2026: no wingspan. Coues, 1903, vol. 1, pp. 472–474, the passages held for this bird: none.",
+   "key_sha256": "12c5de322a801d5693296bb6d6506352b8e9b07b71d7d68d8183d0bf172bb7d3",
+   "note": "The wingspan stands only in the list under Description (\"Wingspan: 41 cm\"), not in a sentence, as the line says. Wikidata has no P2050, and the Coues passages give none."
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. The words under the pictures are Wikipedia’s.",
+   "key_sha256": "99301fd38e4419fac379ba0f4fe0fd2409ac7044345ad7b7a5ab923dddb5f65d",
+   "note": "The picture under \"insects\" is a scarab beetle judged a \"stand-in\". The words insects, seeds and berries come from \"They mainly eat […].\"",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3",
+    "wp:Food_and_feeding/p1/s3",
+    "wp:Food_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. to Manitoba, Assiniboia, Saskatchewan, Alberta, and British Columbia”, and the map does not draw it: a limit (“N. to”): the book says how far north the bird goes, and adds that it is chiefly in the southern portions of these provinces.",
+   "key_sha256": "24ee57bd70eed47733988a17450113874a98c4278309f7a37ecc33686fb203b9",
+   "note": "\"N. to Manitoba, Assiniboia, Saskatchewan, Alberta, and British Columbia, chiefly in southern portions of these provinces\" is a northern limit with that hedge, as the note says.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “E. regularly to the edge of the Great Plains”, and the map does not draw it: a limit (“E. … to”): the book says how far east the bird regularly goes; no area of the map’s set has that name.",
+   "key_sha256": "a3b9dc7c9686aaefc80a3413d4ccb25b7f7d626ef4937d08d133c42e26052c7c",
+   "note": "\"E. regularly to the edge of the Great Plains\" is an eastward limit and names no area of the map's set.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in the Upper Mississippi valley at large”, and the map does not draw it: a river valley, not a land; no area of the map’s set has that name.",
+   "key_sha256": "46b876093f7a515a91569dc27b6ae0825f381ce4e947fd23bff29f2f211a5e99",
+   "note": "\"in the Upper Mississippi valley at large\" names a river valley, not an area of the map's set.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1903. For its “Western U. S.” a ruling of the map’s owner fills the main part of the United States whole. Canada and Mexico are filled whole as well; the first line below names the west of Canada and the north of Mexico. Hawaii, where a line below has the bird on one island, Kauai, is not drawn.",
+   "key_sha256": "e5cbd686b39ff4beaa335a81f78b09445696c0ee099c08e5354fe04209f04638",
+   "note": "The map's rule text reads \"Lives: United States (main part), Canada, Mexico\", with the 7 Dec 2026 ruling for \"Western U. S.\". The page line names \"west of Canada\" and \"north of Mexico\", and Wikipedia's \"now found on […]\" covers the Hawaii remark; the note describes all of this rightly.",
+   "rests_on": [
+    "habitat2",
+    "habitat2",
+    "habitat2",
+    "habitat2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Western U. S.”. The legend’s word rests on: the book’s words are “Western U. S.”; the map fills the main part of the United States whole for them, as the map’s owner ruled on 7 Dec 2026. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0c2046f1a609d8390eef108198ce6da2c2b904bf298595a774c2cf5e85fd6861",
+   "note": "The book says the bird is found in the \"Western U. S.\", and the owner's ruling of 7 Dec 2026 fills the main part of the United States for those words. The book means only the western part, which the rule allows.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “British Provinces”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d59ff6baec80364382473bae9fdbcb51da959204f04a30cada750d88ab3bce06",
+   "note": "\"British Provinces\" is an older name for the Canadian provinces, and the book says the bird is found there. It also says \"chiefly in southern portions\", so it means only part of Canada, which the rule allows.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Lower California and some parts of Mexico”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "760231d11b7f841ae5b67e5368bb00f688582d251f1f4fc69925f1037403da36",
+   "note": "\"S. in Lower California and some parts of Mexico\" says the bird is found in Mexico, not only that its range runs that way. It means only \"some parts\" of the country, which the rule allows.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A song like a flute",
+   "key_sha256": "905989836051ad9df1719cb8d50a33668b2a10977466e6a66f2cc15aa106f34a",
+   "note": "The article says \"These birds have […]\", and the title claims no more than that.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:lead/p1/s7",
+    "wp:lead/p1/s7",
+    "wp:Description/p3/s2",
+    "voice1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male’s weight, on Wikidata",
+   "key_sha256": "5c395aad881f06f6aa303a0436e2d673d858cc12182e5ce25ca5f5c1341ffeab",
+   "note": "Wikidata gives mass 106 gram, marked male organism and adult weight, which matches \"A grown male's weight, on Wikidata\".",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female’s weight, on Wikidata",
+   "key_sha256": "62a0b8feb3ba3d0b23d7d7b001417dd8757282827566cc0389e28c4ba39f9381",
+   "note": "Wikidata gives mass 89.4 gram, marked female organism and adult weight, which matches the row name.",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "f4a257117ca2dbc7afa6b2d9192b45be71ecff0a342c647af99e8d4fb5791464",
+   "note": "Under the title stand the length (about 20 cm), the weights and the plumage and bill description, so \"Size and look\" claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "bfefb71954cace3d7e0ca291685b6e11d1495a22d3776fee801ad672ce43e874",
+   "note": "The quotation is from Coues, Key to North American Birds, 1903, which gives the incubation period as \"15 or 16 days\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has them leave the nest",
+   "key_sha256": "115e404c1556f785b4650b459908a1160a71d38c1993a39c816de188f4cd7908",
+   "note": "Coues 1903 says \"the young leave the nest in two weeks or less\", which matches the label.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the eggs",
+   "key_sha256": "9ece1962639acac995b3712e253bc7ef221899a28dc6ce9925424cbfef302e3e",
+   "note": "The figure 13–15 days is how long the female incubates the eggs, so \"On the eggs\" names it fairly and claims nothing more.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Age at fledging",
+   "key_sha256": "dd91ce30b0b8b8506f6dd3446b7e46033c7255b7b4283aef434d31130bbc2781",
+   "note": "The sentence says \"The young fledge […]\", which the row name and its figure match.",
+   "rests_on": [
+    "wp:Breeding/p1/s12"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Age at sustained flight",
+   "key_sha256": "bdb3740c68ec8ae0e68d513b305588e6de5a5eabcee3dd62373b65d030c8d8b4",
+   "note": "The sentence says the young \"are only capable […]\". The row name and \"about 21 days\" keep the hedge.",
+   "rests_on": [
+    "wp:Breeding/p1/s12"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the words before it claim only that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "the book’s words are “Western U. S.”; for them this map fills the main part of the United States whole, which is the map’s own rule (its owner’s ruling of 7 Dec 2026) and not something the book says",
+   "key_sha256": "03e881d86b9f968aac0f3070aa2c6c63cb5c7bb85210e1261e7dd9e07b55db28",
+   "note": "The book's range begins \"Western U. S. and British Provinces\". The line quotes this rightly and says plainly that filling the whole main part of the United States is the map's own ruling of 7 Dec 2026, not the book's claim.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1903. For its “Western U. S.” a ruling of the map’s owner fills the main part of the United States whole. Canada and Mexico are filled whole as well; the first line below names the west of Canada and the north of Mexico. Hawaii, where a line below has the bird on one island, Kauai, is not drawn.",
+   "key_sha256": "331ecd0398bca370f3ce083dbc857d96501e05592e1cd07e7639536c64061431",
+   "note": "The 1903 book, \"Western U. S.\", the ruling, Canada and Mexico listed under Lives, the Wikipedia line \"breeding in western […] in northern Mexico\", and \"now found on […]\" all match the grounds. But the picture spans \"177° W to 2° W, 86° N to 4° N\", which takes in Hawaii, so \"is not drawn\" is unclear: it may only mean not filled.",
+   "rests_on": [
+    "habitat2",
+    "habitat2",
+    "habitat2",
+    "habitat2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Western U. S.”. The legend’s word rests on: the book’s words are “Western U. S.”; for them this map fills the main part of the United States whole, which is the map’s own rule (its owner’s ruling of 7 Dec 2026) and not something the book says. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9a37ebd38d294af7e343542ada0f40137849bfdbf8f6e926ff71900e2fb9f18b",
+   "note": "The book says the bird is found in \"Western U. S.\", which names the United States. By the named ruling of 7 Dec 2026 the main part is filled whole under Lives, though the book means only its western part.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Sturnella neglecta",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1903. For its “Western U. S.” a ruling of the map’s owner fills the main part of the United States whole. Canada and Mexico are filled whole as well; the first line below names the west of Canada and the north of Mexico. Hawaii, where a line below has the bird on one island, Kauai, is left unfilled.",
+   "key_sha256": "0e03d16dcf71d36a4b2fbfd61075c34658a9189e92d090a8c7746f878b5fe327",
+   "note": "The map's grounds show a 1903 Coues book, an owner's ruling of 7 Dec 2026 filling the main US for \"Western U. S.\", Canada and Mexico filled whole (from \"British Provinces\" and \"some parts of Mexico\"), and Hawaii left out. The first line does say \"the west of Canada\" and \"the north of Mexico\", and the Kauai line matches \"now found on […]\". The book means only parts of Canada (\"chiefly in southern portions\") and of Mexico, which is no fault under the rule.",
+   "rests_on": [
+    "habitat2",
+    "habitat2",
+    "habitat2",
+    "habitat2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  }
+ ]
+}

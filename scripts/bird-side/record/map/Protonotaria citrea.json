@@ -1,0 +1,84 @@
+{
+ "bird": "Protonotaria citrea",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "Eastern U. S., southerly",
+   "fact": "map1"
+  },
+  {
+   "area": "sub-caribbean",
+   "kind": "winters",
+   "words": "West Indies",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BLZ",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GTM",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SLV",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "HND",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NIC",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CRI",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PAN",
+   "kind": "winters",
+   "words": "Central America",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "N. to Virginia, southern Michigan, and S. E. Minnesota",
+   "why": "a limit (“N. to”): the book says how far north the bird goes",
+   "fact": "nd1"
+  },
+  {
+   "words": "casually to Maine and Ontario",
+   "why": "the book has the bird there only casually, and “to” names an end of its range",
+   "fact": "nd2"
+  },
+  {
+   "words": "W. to Kansas, Nebraska, Indian Territory, and Texas",
+   "why": "a limit (“W. to”): the book says how far west the bird goes",
+   "fact": "nd3"
+  }
+ ]
+}

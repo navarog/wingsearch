@@ -1,0 +1,1020 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its tail has a broad white tip. You see that best from below, or when the dove is flying.",
+   "key_sha256": "65e3f76b14f3c3f65c332c43e6daafbd81b0e0c24d92d66b6c77aa311cd034aa",
+   "note": "The source says 'broadly tipped with […]', which the line matches.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 on the birds of Argentina describes the dove of that country: the tail blackish, broadly tipped with white, and the feathers at the back of the neck edged with iridescent bronzy green.",
+   "key_sha256": "9da30d5dc611d34c37af8438e7c177ef552a2e7bf007ad465020d9ec74802e55",
+   "note": "The book is Sclater and Hudson, Argentine Ornithology, 1888–89, and it describes the form of Argentina. It gives 'tail blackish, broadly tipped with white' and 'back of neck with the feathers edged with iridescent bronzy green', as the line does.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The coverts under its wings are rufous.",
+   "key_sha256": "b8ee6323677925fab3d0a8156709b59042bae21142c8405fed969a6d6461ba8e",
+   "note": "The source says 'The underwing coverts […]', and the line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1888–89 book calls the under surface of the wings of Argentina’s dove bright chestnut.",
+   "key_sha256": "21892f8ac813353cc8a197afcca0f930c2b58564d39d8bf009427c38662eb23b",
+   "note": "The 1888–89 book on the Argentine form gives 'under surface of wings bright chestnut', as the line says.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the tropical doves of the New World it is a large one.",
+   "key_sha256": "c703ca438a9d5c7e6347461c14290ddbaef4d65379d0008cd4ad414251c91e1f",
+   "note": "The source calls it 'a large New […]', and the line rephrases this without adding anything.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 28 cm",
+   "key_sha256": "8ca1bcc955dcca05fa3ab91874c03d6e6b547dbaa18b73e0d0f822a968c71af2",
+   "note": "The source says 'about 28 cm […]'. The line keeps the figure, the unit and the hedge 'about'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 155 g",
+   "key_sha256": "c3c283b210678d3d1a48307a27b053e004e30ca5936d9132de981878c1cb4b29",
+   "note": "The source says 'weighs 155 g' with no hedge, and the line gives the same figure and unit.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above, wings included, it is grey-brown. Below it is whitish, and its chest shades to pinkish, buff or dull grey.",
+   "key_sha256": "3685040557a31b6927f923e23dca265428996de559159b68835be191242216bd",
+   "note": "The source says 'upperparts and wings […]'. The line matches this.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In most races a grown bird has a whitish throat, a forehead of pale grey or whitish, and a tinge of grey from crown to nape.",
+   "key_sha256": "e21a9b7d9331f1e2a4445e9b6330cde142c51ca91f4a31f1158e3bcf626f0e74",
+   "note": "The source says 'Adult birds of […]'. The line keeps 'most races'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Red legs, a black bill, and a yellow iris in the eye.",
+   "key_sha256": "e83d686f4745aa593a2f6457e51f444270e02b1ba0a3bb916499a0c119f72066",
+   "note": "The source says 'The bill is […]', which the line matches.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1888–89 book gives Argentina’s dove a black bill too, but yellowish feet.",
+   "key_sha256": "7ae2f79e0a860b9fedf047157db037849bf20b285973b6b59dcfa5f0eafba640",
+   "note": "The book's description of chalcauchenia reads \"bill black; feet yellowish\" (Argentine Ornithology, 1888–89). The \"too\" compares with another line, and these grounds cannot check that.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its homes are forest, scrub and woodland of various kinds.",
+   "key_sha256": "04f372ddb9fe6b25259efa59d64da8bd4697f9423709ec88d76a9ed94c2188b2",
+   "note": "\"It inhabits scrub […]\" and \"a variety of […]\" carry the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 found the dove of Argentina in the woods of the Plata district. It never goes out to feed in open country, the book says, as other pigeons do.",
+   "key_sha256": "18599fb721be2acd81abe6bebaa6c16ed9d9154ed3a41df0f5c6eca455b1bdc2",
+   "note": "The book says it \"inhabits the woods of the Plata district, and never, like other Pigeons, seeks the open country to feed\"; the source and year match.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The grey-fronted dove, a close relative that looks much like it, prefers humid forest.",
+   "key_sha256": "c314f8c3ae1818919316e01663265d1aaaf2c5fc13a98ae59ff750491917ac93",
+   "note": "The sentence says it \"resembles the closely […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "hab3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The best way to tell them apart: on this dove the crown and the forehead are greyer, and stand out less from the hindcrown than on the grey-fronted dove.",
+   "key_sha256": "e8f8ad67fa7c2dc74e05ad6940b94bef919488c8b6b2af5b988247c3bb287193",
+   "note": "\"The best distinctions […].\"",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it eats seeds, which it finds by searching on the ground. Insects are taken as well, moths and butterflies among them.",
+   "key_sha256": "ae9a514b9b49fe21728ca67158e43cb980e22dc21b69ad6716dea0e0906332d9",
+   "note": "The line keeps the hedge of \"mainly seeds obtained […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says the dove of Argentina spends a great deal of time on the ground, walking rather briskly under the trees in search of seeds and berries.",
+   "key_sha256": "43f955213257614dd6e0653dd823fc49cbbc315694ac625c5b3a7160dd71271c",
+   "note": "The book says \"spends a great deal of time on the ground, where it walks about under the trees rather briskly, searching for seeds and berries\".",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "abbf3ff410d088f61885afc9f607afb4753c6e4f6b76a0f1c360a7159a5a1f47",
+   "note": "The sentence says it \"lays two white eggs\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 14 days",
+   "key_sha256": "9d8eadc3061908a17c621f65df2b70cbbdf874f125ec676c1a9480e37b681eb9",
+   "note": "The sentence says \"Incubation is about […] the line keeps the hedge.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is large and made of sticks. It sits in a tree, close to the level of the ground.",
+   "key_sha256": "0b21b80cbd7cfbf0a4c3f24904a3ed739a741262ec6b88550a7bb6749f21996d",
+   "note": "The sentence says it \"builds a […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 calls the nest of Argentina’s dove a simple platform.",
+   "key_sha256": "bbbf0e62ca3425de05e7390f01d93de7f57d4e2ec147dc5326c97cb01d6324af",
+   "note": "The grounds say \"The nest is a simple platform\", from the 1888–89 Argentine Ornithology, of the Argentine form.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1888–89 book describes the eggs of Argentina’s dove as white, and more spherical than those of most other pigeons.",
+   "key_sha256": "5b47d6716d58f510c895ffbf559ab5aaf65e49b4ef7f27731495a3654e7bf648",
+   "note": "The grounds say \"the eggs are two and white, but more spherical in shape than those of most other Pigeons\". Leaving out the number two is no fault.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "fledge1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "After hatching, the young take another 15 days to fledge.",
+   "key_sha256": "2089f506ef9b69d1b6dd3ab74e169f7e6385007283034109b4f1d027ec5879cb",
+   "note": "The grounds say \"Incubation is about […]\". The \"about\" may well carry over to the 15, and the line gives a flat 15 days with no hedge.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "You usually see one bird by itself, or a pair. It is rather wary.",
+   "key_sha256": "9b9d297683050732b1acb4952879bcc1044f0a90f15d05c5af79f720462c2eeb",
+   "note": "The grounds say \"usually seen alone […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1888–89 book calls the dove of Argentina solitary, though where many live close together three or four may sometimes be seen in company.",
+   "key_sha256": "68308f6069f480c156ff472c7b4cf470284c0f2b804f9db12302f7a8a627b5c8",
+   "note": "The grounds say \"It is solitary, although, where many birds live in close proximity, three or four may be sometimes seen in company\". The hedges \"may\" and \"sometimes\" are kept.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It does not migrate: a dove stays in its territory.",
+   "key_sha256": "ea688929c437454b0045a4b8102f5ab6c0f42904ab3c64082d0310924ccfb769",
+   "note": "The grounds say \"They remain in […].\"",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It flies fast and straight, with the even beats and the clatter of wings that pigeons in general have.",
+   "key_sha256": "2eb73ca2e6ba274ffcd21a4d48575b57752b5e43b25a993c33bd9d609dbff839",
+   "note": "The grounds say \"flight is fast […]\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its signature call has two notes of one pitch: first a hoot, then a hollow note that is longer and easier to hear.",
+   "key_sha256": "4423a2871d45c1926374feafbaca15689436efe42acbe5f2a12f540708186e03",
+   "note": "The grounds say \"Two notes at […].\"",
+   "rests_on": [
+    "wp:Vocal/p2/s1"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Written down, that deep, hollow call is “ooo-wooooo”.",
+   "key_sha256": "074e40aba10937a21ca91f1ac665088be3a114bc2e4232aa9fd527d2a097baa7",
+   "note": "The grounds say \"The call is […].\" Tying it to the signature call with \"that\" adds nothing of weight.",
+   "rests_on": [
+    "wp:Behaviour/p1/s5"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Argentina, the 1888–89 book heard the song as a single note, uninflected and rather melodious, repeated at short intervals, especially in the evening during the warm season.",
+   "key_sha256": "cafd174e01c1bcd611833483debbe16d9677e9cb2e28bfdd7feff1db44df1275",
+   "note": "The grounds say \"a single uninflected and rather melodious note, which the bird repeats at short intervals, especially in the evening during the warm season\", from the 1888–89 book, of the Argentine form.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "voice2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Just before sunset, the book says, a wood becomes vocal with their curious far-sounding notes.",
+   "key_sha256": "715db04f6616e0129b5c4a66d05e11f16179f598d313e84e5d4918a96a3a9843",
+   "note": "The book says the wood becomes vocal \"where the birds are abundant\". The line drops that condition, so it can be read as true of any wood.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Argentina is filled whole for the book’s “Argentine Republic”. The book writes of the dove of Argentina alone, under a name of its own, and finds it in the woods of the Plata district; that district is not drawn by itself.",
+   "key_sha256": "ba1872c4ad34ef26122e67014b18f1ccae68e74937eba30fecd8b2be9179f1cb",
+   "note": "The book's heading \"Argentine Republic\", its own name \"Engyptila chalcauchenia\" and \"inhabits the woods of the Plata district\" match the line. The map text agrees that the Plata district is \"Named in the book, not drawn\".",
+   "rests_on": [
+    "range1",
+    "food1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range begins in the United States, in the southernmost part of Texas. From there it breeds, and stays all year, through Mexico, then Central America, as far south as the west of Peru and the middle of Argentina.",
+   "key_sha256": "0d132edee2c2dc813f82c35140ab132d104ee9b49cc466c5531e74f4e3f43f52",
+   "note": "\"resident breeder from […]\" carries every part of the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds on islands off the north of South America too, the Netherlands Antilles and Trinidad and Tobago among them.",
+   "key_sha256": "6521289c69caa986637b866b4096ee0228a0bcca78ee6530613825fc71b04b9a",
+   "note": "\"also breeds on […]\" matches the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 on the birds of Argentina writes of woods where these doves are abundant.",
+   "key_sha256": "16874336f3d4989699efd290d7afcdcf9e38411c5317903a694b2d3f825978d8",
+   "note": "The 1888–89 book \"Argentine Ornithology\" writes \"Where the birds are abundant the wood...\".",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The ring around its eye is blue in South America’s north and across most of the Amazon. Over most of the range it is typically red.",
+   "key_sha256": "422a71616efaae1c42bb09bace3258f01098d249c7722acbf9a10ba2e758220a",
+   "note": "The source says \"blue in most […]\", where \"most\" may cover northern South America too. The line says blue in South America's north without that hedge.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1888–89 book made a guess about the evening song of Argentina’s dove: since it is heard as long as the fine weather lasts, it is probably not about finding a mate.",
+   "key_sha256": "5a4628feec276d96a8fe5b41ceb7bbb3c7afdc828997feb1fe25d39538a940f2",
+   "note": "\"as this evening song is heard as long as the genial weather lasts, it is probably not related to the sexual instinct\" supports the guess as the line gives it.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its voice does several jobs, among them defending a territory, attracting a possible mate, pointing to food and keeping a group in contact.",
+   "key_sha256": "5806075ab87fe15f035c7a226b4634196b07a354641c98e3c1774c279b795579",
+   "note": "The tasks named all appear in \"defend territory, attract […] ... maintain group contact\". \"Among them\" allows leaving out \"alert predators\".",
+   "rests_on": [
+    "wp:Vocal/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The dove’s scientific name, Leptotila verreauxi, remembers Jules and Edouard Verreaux, two naturalists from France.",
+   "key_sha256": "69aade933c4bd469cb714c268dc0db152f000ae22c8e59709fc2cad008eef4f2",
+   "note": "\"Its scientific name […]\" and \"(Leptotila verreauxi)\" carry the line.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 on the birds of Argentina gives the dove of that country a name of its own: Engyptila chalcauchenia, the Solitary Pigeon.",
+   "key_sha256": "1373e11121561286a1bfe95416ab71050d03697c4cb6b93a7967922dd1b46dd9",
+   "note": "The book of 1888–89 heads its entry for the form of Argentina \"ENGYPTILA CHALCAUCHENIA ... (SOLITARY PIGEON.)\".",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book calls it a southern form of a widely distributed group of species, in a genus that was formerly called Leptoptila.",
+   "key_sha256": "f6c080a1f258d244b453d0aa4c3d6a2a7602603ba62d4b7f7c67437041f377cd",
+   "note": "The book says \"a southern form of a widely distributed group of species of the genus Engyptila, formerly called Leptoptila\". The line keeps this, leaving out the genus name Engyptila.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "One of today’s subspecies used to be called chalcauchenia, the name in the book’s heading. Its name is now chlorauchenia, found in 2023 to take precedence.",
+   "key_sha256": "9c304181e3c22dec27906269d4776af5968c741a51a3899d29ecc683ffcaefcb",
+   "note": "Wikipedia says \"chlorauchenia was formerly […]\". \"The former name\" can mean either chlorauchenia (named first in the sentence) or chalcauchenia (the name used before), so it is unclear that the grounds carry \"chlorauchenia, found in 2023 to take precedence\".",
+   "rests_on": [
+    "wp:Subspecies/p2/s1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “White-tipped dove”, the revision of 25 October 2026: no sentence, list, table or caption gives one. Wikidata, item Q1066498, as it stood on 21 August 2026: no wingspan. Sclater and Hudson, 1888–89, vol. 2, p. 144: the only measure of a wing is “wing 5·7”; no spread of the wings is given.",
+   "key_sha256": "e9657b9ae1ae1026ea054d00f93c1431b6a83499d9443ecc8faed40bfdc8ace6",
+   "note": "No sentence, list, table, caption or box of the article gives a wingspan, and Wikidata has no P2050 statement. The book gives only \"wing 5·7\"."
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “White-tipped dove”, the revision of 25 October 2026: no sentence speaks of either. Wikidata, item Q1066498, as it stood on 21 August 2026: the status, and nothing on either. Sclater and Hudson, 1888–89, vol. 2, pp. 144–145: nothing on either; the book speaks only of woods where the birds are abundant.",
+   "key_sha256": "9258e75f767b1fa6eb00559eb6bb58ef406ec22a1fa9bd8ebfd3c9842270c329",
+   "note": "The article names no threat or trend; the box gives only \"Least Concern (IUCN 3.1)\", and Wikidata gives only P141. The book's only related words are \"Where the birds are abundant the wood ... becomes vocal\" (p. 145)."
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s measure is the whole length of the dove of Argentina alone.",
+   "key_sha256": "80323ec7980f5e289a27481d200277bd2fd056565aed8207a9d3e8f11e9a810d",
+   "note": "The book's \"whole length 10·0 inches\" is given for the Argentine form (chalcauchenia), and 10.0 in is 25.4 cm, as the page shows.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "number1"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Seeds” and “insects” are Wikipedia’s words; “berries” is the word of a book of 1888–89 for a food of Argentina’s dove.",
+   "key_sha256": "445f1ec9ec1b6ee3c40dda162ae0ef0398b17f316ed2cc20b45e01b043fff2eb",
+   "note": "Wikipedia has \"mainly seeds ... also take insects\", and the book has \"searching for seeds and berries\" for the Argentine form. The beetle picture is judged a \"stand-in\" for insects, as the line says.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "food2",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “the woods of the Plata district”, and the map does not draw it: a district named for a river, the Plata; no area of the map’s set has that name.",
+   "key_sha256": "d733ed6ef52b0e4184e876d59021bc112f756318065cca65591369411ce31f94",
+   "note": "The book names \"the woods of the Plata district\", but no ground says the district is named for a river. The map's set of area names is not given for this item, so \"no area of the map's set has that name\" cannot be checked.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Argentina is filled from a book of 1888–89; Texas, Mexico with Central America, and Trinidad and Tobago for sentences of Wikipedia’s. Texas and Argentina are filled whole, though the first line below names only the southernmost part of Texas and the middle of Argentina; of the United States only Texas is filled. Peru is left plain: that line names it as an end of the range, and on the map it would stand apart from the other fills. The Netherlands Antilles of the second line are left plain too: the map has no area of that name.",
+   "key_sha256": "5356638c4d9608848be7121c4575dfb8d616587ce182fb8eae14377798aac763",
+   "note": "The map's own words list \"All year: Texas, Central America\" with no Mexico, so it is unclear that Mexico is filled as the line says. The map's set is not given, so the claim that it has no Netherlands Antilles area cannot be checked. Peru as an end of the range (\"south to western […] the other fills agree with the grounds.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Argentine Republic”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "56942643f982a019f744986dea6a545fdcf1cdb5ac97960faa90fe88002fa645",
+   "note": "The book's range line \"Argentine Republic.\" is the name of the area and says the bird is found there, which fits \"Lives\". The book elsewhere places it in \"the woods of the Plata district\", only a part of Argentina, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Texas” is filled and listed under “All year”, for these words of Wikipedia’s: “Texas”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "c02e6b2dcb1f2e8c7d4753b56b7e161432f01dffd3e5efa449beaf92808cc9c4",
+   "note": "\"A resident breeder […]\" says the bird lives and breeds the year round in a part of Texas, which fits \"All year\". The rule lets a part fill the whole land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central America” is filled and listed under “All year”, for these words of Wikipedia’s: “Mexico and Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2873dc146ffb657f3c47fca348c5ef6c343491e0313384d1e448636f29176b70",
+   "note": "\"a resident breeder […]\": resident breeder, with no hedge, carries All year for Central America.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Trinidad and Tobago” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Trinidad and Tobago”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f39e7cc4e61a139c024a24c01d8594ef1f98ecb6f55442319b19e8fe23af79ec",
+   "note": "\"It also breeds […] ... including Trinidad and Tobago\" names the land as a breeding place, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The white tail tip",
+   "key_sha256": "13fc66ae8f6fc779868d9153e6acf0daa9a166f0893198913d0bf1612c2f2e3f",
+   "note": "The title fits \"The tail is […]\". It does not cover \"The underwing coverts […]\" or \"a large New […]\", which also stand under it, so it claims a narrower part than it heads.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "size1",
+    "wp:Description/p1/s5",
+    "size1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "ea31b16e990468033507ac9d46a5fa464dac384862f05088424b8a08d99ba388",
+   "note": "\"about 28 cm […]\": the row is the bird's length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Argentina’s dove in a book of 1888–89",
+   "key_sha256": "110f544ca2e15a1e991172dce661a4b4dccbd1ffc288ead285361ada631ed13e",
+   "note": "\"whole length 10·0 inches\" is from Sclater and Hudson's Argentine Ornithology, 1888–89, of the Argentine form, so it is Argentina's dove in a book of that year.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "8f4d936cb5ec466d9fcb3fa8e1f1ab196231b221a65459b7e9c74881afcde474",
+   "note": "Everything under it is size (\"about 28 cm\", \"155 g\", \"whole length 10·0 inches\") or plumage and bare parts, which is what \"Size and look\" names.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "number1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s7",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89, of Argentina’s dove:",
+   "key_sha256": "083e04e8fca75a1a8ec83670f15161d5932d9a509b606fee1369922f2380ec6b",
+   "note": "\"the eggs are two\" comes from the 1888–89 Argentine Ornithology, p. 145, of the form of Argentina.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "\"The game card: nest: platform.\"",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "b8a07d4ae060405a6e0848d0de0ded35c5881fd4b7bf2f879aa6d2519f3144e0",
+   "note": "Under it stand habits (alone or in pairs, wary, does not migrate, flight) and calls and song, which is what \"Behaviour and voice\" names.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "habits1",
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s3",
+    "wp:Vocal/p2/s1",
+    "wp:Behaviour/p1/s5",
+    "voice1",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A book of 1888–89 on the birds of Argentina describes the tail of the dove of that country as blackish, broadly tipped with white.",
+   "key_sha256": "a1253c941ed5cdd4637f5ad488cbf75537038df2fceb794e64b7b31aed0f5f06",
+   "note": "The book, dated 1888–89 and about the birds of the Argentine Republic, gives \"tail blackish, broadly tipped with white\" for the form of Argentina.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "look1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Among the tropical doves of the New World it is a large one. Above, wings included, it is grey-brown; below it is whitish, with a chest that shades to pinkish, buff or dull grey.",
+   "key_sha256": "32263d47c01560d4ba5cd55a1f771b12aaedeb6eb3c1e58d6238d4002c4cfe87",
+   "note": "\"a large New […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "look2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Red legs, a black bill, a yellow iris in the eye, and rufous coverts under the wings.",
+   "key_sha256": "f92843c06052ab4c2a5ae0b0776103e891652067ac86151009882a538bd3e022",
+   "note": "\"The bill is […].\"",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "On Argentina’s dove the 1888–89 book notes a black bill too, but yellowish feet, bright chestnut under the wings, and feathers at the back of the neck edged with iridescent bronzy green.",
+   "key_sha256": "cd5aedb4ee18509dd4108000dd42e8a0db2ee1a890b1fab3141649dca140bca4",
+   "note": "\"bill black; feet yellowish\", \"under surface of wings bright chestnut\", \"back of neck with the feathers edged with iridescent bronzy green\", all of the form of Argentina.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "fledge1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "After hatching, the young need about another 15 days to fledge.",
+   "key_sha256": "3ed421063b5df3ecbaa9d92149f0f7c5ac707945032d0c9826d4a88b7eeebb17",
+   "note": "\"Incubation is about […]\". The line keeps the hedge and reads the 15 days as following the hatch, as the grounds do.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "voice2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where the birds are abundant, the book says, the wood becomes vocal just before sunset with their curious far-sounding notes.",
+   "key_sha256": "fc205a0456e64206500aaa4131d42ae4eed0bf0aa87b2fc2f0e8ab5121a6f16c",
+   "note": "\"Where the birds are abundant the wood, just before sunset, becomes vocal with their curious far-sounding notes\".",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In most of northern South America and the Amazon, the ring around its eye is blue. Over most of the range it is typically red.",
+   "key_sha256": "ad9c57c1539eaa98afaac6e40a6dad4067263d3e0fec971bfd074b2a1c1b1e42",
+   "note": "\"The eye-ring […].\"",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "One subspecies, chlorauchenia, used to be known as chalcauchenia: the name in the book’s heading. Which of the two names has precedence was settled in 2023.",
+   "key_sha256": "edb5517878a2bc5905fed400a41b5d7330b436c132b719005afee72dd3510536",
+   "note": "\"chlorauchenia was formerly […]\". The book's heading is \"ENGYPTILA CHALCAUCHENIA\".",
+   "rests_on": [
+    "wp:Subspecies/p2/s1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “the woods of the Plata district”, and the map does not draw it: a district; no area of the map’s set has that name.",
+   "key_sha256": "ebd7ecb0484d8dfa8bbe4b631725f49db00612a0d7fddd7444c2ab99ed0849ce",
+   "note": "The book says it \"inhabits the woods of the Plata district\", and the map lists that phrase as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Argentina is filled from a book of 1888–89; the places marked “Texas”, “Mexico and Central America” and “Trinidad and Tobago” for sentences of Wikipedia’s. Texas and Argentina are filled whole, though the first line below names only the southernmost part of Texas and the middle of Argentina; of the United States only Texas is filled. Peru is left plain: that line names it as an end of the range, and on the map it would stand apart from the other fills. The Netherlands Antilles of the second line are not drawn.",
+   "key_sha256": "83ec588aaa096e4438bbc29fc7e7cd715d2d853dc02d2d7e0987f8109102dfd4",
+   "note": "The map's own words are \"All year: Texas, Central America\", and Mexico is not among the fills. The note says the places marked \"Mexico and Central America\" are filled, which may claim more than the map does; the rest (Argentina from the book, Peru plain, Netherlands Antilles not drawn) matches the grounds.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The white tail tip",
+   "key_sha256": "b514a0d2cdfaf665772da6a59b7d388087962207321909cae6e4214d7d33eaab",
+   "note": "The title only names the tail's white tip. That is carried by \"The tail is […]\" and by the 1888–89 book's \"tail blackish, broadly tipped with white\".",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "b434cfc62ec782f9fb02b0645d7972c323fcf891a644ac5a08e4f47a6e2d9309",
+   "note": "Everything under the title is size or appearance: length \"about 28 cm\", weight \"155 g\" and the 1888–89 book's \"whole length 10·0 inches\", then plumage, bill, legs, iris and underwing. The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "number1",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s5",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "c4b3f6f00204fb4cdc1242c62a2966a59d5a96dbe9c26b9e07a0581522df421f",
+   "note": "Under the title stand behaviour (\"usually seen alone […]\", \"rather wary\", \"do not migrate\", flight \"fast and direct\") and voice (\"signature call\", \"ooo-wooooo\", the book's \"song is a single uninflected... note\"). The title fits these and adds nothing.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "habits1",
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s3",
+    "wp:Vocal/p2/s1",
+    "wp:Behaviour/p1/s5",
+    "voice1",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Argentina is filled from a book of 1888–89. Texas, Central America and Trinidad and Tobago are filled for sentences of Wikipedia’s; the area Central America is drawn for the words “Mexico and Central America”. Texas and Argentina are filled whole, though the first line below names only the southernmost part of Texas and the middle of Argentina; of the United States only Texas is filled. Peru is left plain: that line names it as an end of the range, and on the map it would stand apart from the other fills. The Netherlands Antilles of the second line are not drawn.",
+   "key_sha256": "cd5417a12b8a6808c42685c9ac89f476a09cb71ea2c699c8e82a42efed97ac8c",
+   "note": "The map record (\"Lives: Argentina. Breeds: Trinidad and Tobago. All year: Texas, Central America\") and the 1888–89 Sclater and Hudson citation match the note. The Wikipedia lines (\"from southernmost Texas … through Mexico and […]\") bear out its account of what is filled whole, what is left plain and what is not drawn.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Leptotila verreauxi",
+   "fact": "con1",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "A book of 1888–89 on the birds of Argentina writes of woods where the dove of that country is abundant.",
+   "key_sha256": "ff69876a806c10b0e1ff64b3d4513e8ad1b8d3db7a216cdd8dec00365e337883",
+   "note": "The book (Sclater and Hudson, Argentine Ornithology, 1888–89) says \"Where the birds are abundant the wood, just before sunset, becomes vocal\", and the ground marks it as said of the Argentine form (chalcauchenia). The line keeps the book's own \"where … abundant\" and only leaves out the evening song.",
+   "rests_on": [
+    "voice2"
+   ]
+  }
+ ]
+}

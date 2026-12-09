@@ -1,0 +1,26 @@
+{
+ "bird": "Florisuga mellivora",
+ "files": {
+  "sections/wikipedia/White-necked_jacobin.html": {
+   "url": "https://en.wikipedia.org/wiki/White-necked_jacobin",
+   "fetched": "2026-12-07T14:00:18Z",
+   "bytes": 180488,
+   "sha256": "60443c99c4f38dcd6a70c48813dbb32f64fb018f569b1d70d74df2f70decaf62",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1084570.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1084570.json",
+   "fetched": "2026-12-05T05:41:23Z",
+   "bytes": 142044,
+   "sha256": "ec50cbbc6c735eceddd3604c82de0ec4c0328d89e625cafedcafd2f8538c4725",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1084570.html": {
+   "url": "https://www.wikidata.org/wiki/Q1084570",
+   "fetched": "2026-12-07T14:00:23Z",
+   "bytes": 512292,
+   "sha256": "c9b1a5b3a3845af7cdb11af4bb8f34f75fdd8727e7baf15de3153204a62f599c",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Corvus corax",
+ "files": {
+  "sections/wikipedia/Common_raven.html": {
+   "url": "https://en.wikipedia.org/wiki/Common_raven",
+   "fetched": "2026-12-07T12:30:33Z",
+   "bytes": 717540,
+   "sha256": "b7c8a5c27295ecf0a3ebf9a8b5d5b5dedd1bbce61a580d167e63504a6c71956d",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25357.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25357.json",
+   "fetched": "2026-12-07T12:31:04Z",
+   "bytes": 321402,
+   "sha256": "18e258c9ccd1a79ff06a6d4c287716f4b2064bad98aa471d44d0e92a9a506a4e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25357.html": {
+   "url": "https://www.wikidata.org/wiki/Q25357",
+   "fetched": "2026-12-07T12:30:49Z",
+   "bytes": 1136972,
+   "sha256": "ceb48202e89853c4f694a6d8bcb255dd63148c81deae1eef8adfe28e34f053c8",
+   "licence": "CC0 1.0"
+  }
+ }
+}

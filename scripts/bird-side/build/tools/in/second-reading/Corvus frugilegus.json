@@ -1,0 +1,103 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals with its full stop; second line set in small capitals with a large C, the acute on the U and the ligature in Linnæus are both printed.",
+   "words": "THE ROOK. Corvus frúgilegus, Linnæus."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "The Rook is even better known than the Jackdaw, owing to its custom of living in noisy flocks throughout the year, and its tendency to select the vicinity of human habitations for its breeding-places."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Few rookeries now exist in London, and the same may be said of other spreading cities; but as regards the country, the Rook is generally distributed throughout England and Wales, being especially numerous north of the Tees."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Sutherland is divided at a line end (Suther-land); 1895 in old-style figures.",
+   "words": "In Scotland it has for some years been increasing in numbers and northward range, breeding in Caithness and Sutherland, the Outer Hebrides since 1895, and the Orkneys; while in Skye there are several rookeries."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "In the Shetlands, where trees are scarce, the Rook is at present only a visitor."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "6,000 in old-style figures with a comma.",
+   "words": "The increase of this species is not regarded with favour in Scotland, for in default of other food it undoubtedly pilfers eggs, and in the small area of Renfrewshire it has been held responsible for 6,000 eggs in one year."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "In Ireland it is common."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "The h of 'the' before 'spring' is broken and looks like 'tlie'; read as 'the'.",
+   "words": "Numbers from the Continent visit our east coast (regularly) and our south-west districts (irregularly) in October and November, and a considerable return migration has been observed early in the spring."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "Færoes printed with the ligature.",
+   "words": "Flocks of Rooks made their appearance towards the end of November 1880 in Iceland, and the Færoes are sometimes visited."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "Long dashes on both sides of 'whence ... winter'; the second stands at the line end.",
+   "words": "In Scandinavia—whence, as a rule, this species emigrates in winter—it breeds below the line of the fells; it also nests in Finland on the frontier of the St. Petersburg district, and eastward, sparingly, as far as Archangel."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "irregularly is divided at a line end (irreg-ularly); no comma after it in the print, as in the words.",
+   "words": "During summer it is generally, though somewhat irregularly distributed throughout the rest of Northern and Central Europe; nesting southward down to the vicinity of Biarritz in France, Modena and Venetia in Italy, the Dobrudscha, and the Crimea; but it is only known as a winter-visitor to the Iberian Peninsula and the countries in the Mediterranean basin, where, during summer, the soil is usually too hard to be bored for grubs &c."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "occasionally is divided at a line end. A small speck stands just above the full stop after 'Algeria'; read as a full stop, not a colon, but not quite certain.",
+   "words": "It nests in the wooded districts of Northern Persia, Turkestan, and Siberia as far as the valley of the Irtish; visiting Afghanistan, Kashmir, North-western India, and Palestine in winter, at which season it is also found in Egypt as far south as Memphis, and occasionally in Algeria."
+  },
+  "nest5-1": {
+   "same": true,
+   "note": "The hyphen in 'church-spires' is short and faint, looking almost like a raised point; read as a hyphen.",
+   "words": "The nest, usually built about the middle of March, and composed of twigs and turf, with a lining of roots and straw, but seldom—if ever—any wool, is generally placed in tall trees, but sometimes in pollard-willows, firs, laurustinus and holly-bushes; occasionally on chimney-tops and ornaments of church-spires, and exceptionally on the ground."
+  },
+  "nest6-1": {
+   "same": true,
+   "note": "Raised points in 1·6 and 1·15 as in the words. The dash between 3 and 5 is short; it cannot be told for certain from the print whether it is an en dash or a hyphen.",
+   "words": "The 3–5 eggs are bluish-green, blotched and streaked with olive-brown, like those of the Carrion-Crow but rather smaller: measurements 1·6 by 1·15 in."
+  },
+  "food4-1": {
+   "same": true,
+   "note": "The words end at 'regularly', the last word of the last line shown; the sentence goes on in the print on the next line.",
+   "words": "The food consists chiefly of insects and their larvæ, but practically the Rook will eat anything, and in dry seasons, when protective herbage is scanty, it not only takes eggs if occasion offers, but hunts for them regularly"
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "caw in italics.",
+   "words": "Its note is the well-known caw."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "In the adult the general plumage is black with a blue gloss; the forehead, lores and throat are bare of feathers, and show a greyish warty skin; bill, legs and feet black; inside of mouth slate-coloured."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Raised point in 12·65.",
+   "words": "Length 19 in.; wing 12·65 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length 19 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Raised point in 12·65.",
+   "words": "wing 12·65 in."
+  },
+  "size3-1": {
+   "same": true,
+   "words": "In the young, until the second moult, the base of the bill is bristly, as in the Crow, but the bill itself is more slender, and the inside is deep flesh-colour; the feathers have greyer bases, and the plumage has a bluish tint."
+  }
+ }
+}

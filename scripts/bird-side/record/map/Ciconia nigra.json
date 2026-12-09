@@ -1,0 +1,121 @@
+{
+ "bird": "Ciconia nigra",
+ "fills": [
+  {
+   "area": "SWE",
+   "kind": "breeds",
+   "words": "it breeds sparingly in the forests of the south of Sweden, Denmark, Brunswick, Hanover, Pomerania, East Prussia and some other parts of Germany; also in Poland, Central and Southern Russia, the Danubian Provinces, Turkey and Spain",
+   "fact": "map1"
+  },
+  {
+   "area": "su-DNK",
+   "kind": "breeds",
+   "words": "it breeds sparingly in the forests of the south of Sweden, Denmark, Brunswick, Hanover, Pomerania, East Prussia and some other parts of Germany; also in Poland, Central and Southern Russia, the Danubian Provinces, Turkey and Spain",
+   "fact": "map1"
+  },
+  {
+   "area": "DEU",
+   "kind": "breeds",
+   "words": "it breeds sparingly in the forests of the south of Sweden, Denmark, Brunswick, Hanover, Pomerania, East Prussia and some other parts of Germany; also in Poland, Central and Southern Russia, the Danubian Provinces, Turkey and Spain",
+   "fact": "map1"
+  },
+  {
+   "area": "POL",
+   "kind": "breeds",
+   "words": "it breeds sparingly in the forests of the south of Sweden, Denmark, Brunswick, Hanover, Pomerania, East Prussia and some other parts of Germany; also in Poland, Central and Southern Russia, the Danubian Provinces, Turkey and Spain",
+   "fact": "map1"
+  },
+  {
+   "area": "su-RUE",
+   "kind": "breeds",
+   "words": "it breeds sparingly in the forests of the south of Sweden, Denmark, Brunswick, Hanover, Pomerania, East Prussia and some other parts of Germany; also in Poland, Central and Southern Russia, the Danubian Provinces, Turkey and Spain",
+   "fact": "map1"
+  },
+  {
+   "area": "su-ESX",
+   "kind": "breeds",
+   "words": "it breeds sparingly in the forests of the south of Sweden, Denmark, Brunswick, Hanover, Pomerania, East Prussia and some other parts of Germany; also in Poland, Central and Southern Russia, the Danubian Provinces, Turkey and Spain",
+   "fact": "map1"
+  },
+  {
+   "area": "sub-northern-africa",
+   "kind": "lives",
+   "words": "It is found throughout Northern Africa",
+   "fact": "map2"
+  },
+  {
+   "area": "IRN",
+   "kind": "lives",
+   "words": "can be traced—through Persia, Turkestan, Siberia up to 55° N. lat., and Mongolia",
+   "fact": "map3",
+   "why": "the book traces the bird through “Siberia up to 55° N. lat.”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Siberia” Russia in Asia is filled, whole",
+   "why_fact": "map3w"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "lives",
+   "words": "can be traced—through Persia, Turkestan, Siberia up to 55° N. lat., and Mongolia",
+   "fact": "map3",
+   "why": "the book traces the bird through “Siberia up to 55° N. lat.”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Siberia” Russia in Asia is filled, whole",
+   "why_fact": "map3w"
+  },
+  {
+   "area": "CHN",
+   "kind": "breeds",
+   "words": "China, where it nests on cliffs in the mountains near Pekin",
+   "fact": "map4"
+  },
+  {
+   "area": "IND",
+   "kind": "winters",
+   "words": "flocks winter in India",
+   "fact": "map5"
+  },
+  {
+   "area": "su-PRX",
+   "kind": "breeds",
+   "words": "Portugal",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MNG",
+   "kind": "breeds",
+   "words": "Mongolia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "a far rarer visitor to England than its congener, and there is no authentic record of its occurrence in Scotland or Ireland",
+   "why": "the book has it in England only as a rare visitor, not as a bird that lives or breeds there, and it has no sure record from Scotland or Ireland",
+   "fact": "nd1"
+  },
+  {
+   "words": "only a straggler to Norway",
+   "why": "the book calls it only a straggler there",
+   "fact": "nd2"
+  },
+  {
+   "words": "In the rest of Europe it occurs as a migrant, and is even said to visit Madeira",
+   "why": "a migrant passes through, and the legend has no word for that; “the rest of Europe” is no one area of the map’s set; and the visit to Madeira is hearsay (“is even said”)",
+   "fact": "nd3"
+  },
+  {
+   "words": "Eastward it breeds in Palestine",
+   "why": "an old name of a region: no one area of today’s map is the Palestine of an 1899 book, and the map’s owner has ruled (7 Dec 2026) that the word is not drawn",
+   "fact": "nd4"
+  },
+  {
+   "words": "from Morocco to Egypt, Nubia and Abyssinia; and appears to be generally distributed during our cold season down to Cape Colony",
+   "why": "ends of the range, told with “from … to” and “down to”; the filled Northern Africa holds Morocco and Egypt",
+   "fact": "nd5"
+  },
+  {
+   "words": "the Danubian Provinces, Turkey",
+   "why": "no area of the map’s set is named the Danubian Provinces, and the Turkey of 1899, named here among lands of Europe, is not plainly the land the map calls Turkey today",
+   "fact": "nd6"
+  }
+ ]
+}

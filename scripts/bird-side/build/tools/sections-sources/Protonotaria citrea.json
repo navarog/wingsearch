@@ -1,0 +1,26 @@
+{
+ "bird": "Protonotaria citrea",
+ "files": {
+  "sections/wikipedia/Prothonotary_warbler.html": {
+   "url": "https://en.wikipedia.org/wiki/Prothonotary_warbler",
+   "fetched": "2026-12-07T12:35:39Z",
+   "bytes": 294145,
+   "sha256": "29d6c41a08d5bb8e3ffedce8ee6a42314881a52cae10dc7a70e9376477f67aac",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q206535.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q206535.json",
+   "fetched": "2026-12-07T12:36:15Z",
+   "bytes": 134346,
+   "sha256": "c288d7abf8428674dc57542d050a5687643f0522bcdf79cd62280eb1b15044bf",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q206535.html": {
+   "url": "https://www.wikidata.org/wiki/Q206535",
+   "fetched": "2026-12-07T12:35:55Z",
+   "bytes": 498957,
+   "sha256": "ce4c9ae07f028c09ff6226bbea567118b2d43f24b7947ddf8cf552cae03c47c8",
+   "licence": "CC0 1.0"
+  }
+ }
+}

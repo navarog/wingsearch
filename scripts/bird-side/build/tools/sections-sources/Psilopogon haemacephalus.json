@@ -1,0 +1,26 @@
+{
+ "bird": "Psilopogon haemacephalus",
+ "files": {
+  "sections/wikipedia/Coppersmith_barbet.html": {
+   "url": "https://en.wikipedia.org/wiki/Coppersmith_barbet",
+   "fetched": "2026-12-07T12:43:36Z",
+   "bytes": 205221,
+   "sha256": "d289cf7a39d4cbf478cbf87e47cb3a37675ef32968b4a731940e2809813d54e4",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q27074872.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q27074872.json",
+   "fetched": "2026-12-05T05:23:32Z",
+   "bytes": 132663,
+   "sha256": "0641d6e76f2c80b96d56981ce462b92c6456fc0a7d7040477751ddd180806625",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q27074872.html": {
+   "url": "https://www.wikidata.org/wiki/Q27074872",
+   "fetched": "2026-12-07T12:44:13Z",
+   "bytes": 471335,
+   "sha256": "a3a005ff5c60e35d6ac85f59ff2d4d2e1f82a6de3b635687f51e4351917b57cd",
+   "licence": "CC0 1.0"
+  }
+ }
+}

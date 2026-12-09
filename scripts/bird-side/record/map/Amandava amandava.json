@@ -1,0 +1,126 @@
+{
+ "bird": "Amandava amandava",
+ "fills": [
+  {
+   "area": "IND",
+   "kind": "lives",
+   "words": "it wanders about a good deal in India",
+   "fact": "map1"
+  },
+  {
+   "area": "PAK",
+   "kind": "lives",
+   "words": "Pakistan",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NPL",
+   "kind": "lives",
+   "words": "Nepal",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BGD",
+   "kind": "lives",
+   "words": "Bangladesh",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MMR",
+   "kind": "lives",
+   "words": "Burmese",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CHN",
+   "kind": "lives",
+   "words": "China",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "THA",
+   "kind": "lives",
+   "words": "Thailand",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "VNM",
+   "kind": "lives",
+   "words": "Vietnam",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "KHM",
+   "kind": "lives",
+   "words": "Cambodia",
+   "fact": "mapw8",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-BT",
+   "kind": "lives",
+   "words": "Java",
+   "fact": "mapw9",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-JK",
+   "kind": "lives",
+   "words": "Java",
+   "fact": "mapw9",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-JB",
+   "kind": "lives",
+   "words": "Java",
+   "fact": "mapw9",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-JT",
+   "kind": "lives",
+   "words": "Java",
+   "fact": "mapw9",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-YO",
+   "kind": "lives",
+   "words": "Java",
+   "fact": "mapw9",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-JI",
+   "kind": "lives",
+   "words": "Java",
+   "fact": "mapw9",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "do not give it a place in the Ceylonese avifauna as an ordinary straggler to the island",
+   "why": "the book holds that the birds it met there had escaped from confinement, and does not give the bird a place among the island’s birds as an ordinary straggler",
+   "fact": "nd1"
+  },
+  {
+   "words": "common in Sindh during the inundation",
+   "why": "a province, named as where the bird is common while the floods last",
+   "fact": "nd2"
+  },
+  {
+   "words": "caught in great numbers in Bengal",
+   "why": "a province, named as where the birds are caught to be sent abroad",
+   "fact": "nd3"
+  }
+ ]
+}

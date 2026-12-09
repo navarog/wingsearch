@@ -1,0 +1,462 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Antigone rubicunda",
+ "common": "Brolga",
+ "card": {
+  "id": 277,
+  "common": "Brolga",
+  "set": "oceania",
+  "points": 6.0,
+  "wingspan_cm": 215,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "Brolgas are famous for their elaborate mating dances.",
+  "power": "Choose 1 other player. They lay 1 [egg]; you draw 2 [card].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-2",
+   "leaf": 302,
+   "page": "290",
+   "lines": [
+    [
+     302,
+     12
+    ],
+    [
+     302,
+     14
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 302,
+     "page": "290",
+     "text_layer": "Sp. 543. GRUS AUSTRALASIANUS, Gould. AUSTRALIAN CRANE. Native Companion of the Colonists.",
+     "text": "Sp. 543. GRUS AUSTRALASIANUS, Gould. Australian Crane. Native Companion of the Colonists.",
+     "differences": [
+      {
+       "text_layer": "AUSTRALIAN CRANE.",
+       "scan": "Australian Crane."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Grus australasianus, “Australian Crane”, the “Native Companion” of the colonists: the card’s bird under an older name",
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n301/mode/1up",
+   "note": "The print sets the English name in capitals and small capitals; it is set here with small letters, as the heading of the same book’s other birds in this build is.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 302,
+   "page": "290",
+   "lines": [
+    [
+     302,
+     16
+    ],
+    [
+     302,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 302,
+     "page": "290",
+     "text_layer": "The Grus australasianus is abundantly distributed over the greater portion of Australia from New South Wales on the south to Port Essmgton on the north; but although it is thus widely diffused, it has not yet been observed in the colony of Swan River, and it does not inhabit Tasmania.",
+     "text": "The Grus australasianus is abundantly distributed over the greater portion of Australia from New South Wales on the south to Port Essington on the north; but although it is thus widely diffused, it has not yet been observed in the colony of Swan River, and it does not inhabit Tasmania.",
+     "differences": [
+      {
+       "text_layer": "Port Essmgton",
+       "scan": "Port Essington"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n301/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n301/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 302,
+   "page": "290",
+   "lines": [
+    [
+     302,
+     26
+    ],
+    [
+     302,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 302,
+     "page": "290",
+     "text_layer": "In these localities it might then have been seen at almost every season of the year, sometimes singly or in pairs, and at others in flocks of from thirty to forty in number.",
+     "text": "In these localities it might then have been seen at almost every season of the year, sometimes singly or in pairs, and at others in flocks of from thirty to forty in number.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n301/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n301/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 303,
+   "page": "291",
+   "lines": [
+    [
+     303,
+     2
+    ],
+    [
+     303,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 303,
+     "page": "291",
+     "text_layer": "It is not unfrequently captured, and is very easily tamed: when at Paramatta I saw a remarkably fine example walking about the streets in the midst of the inhabitants perfectly at its ease; and Mr. James M‘Arthur informed me that a pair which he had kept in the immediate neighbourhood of his house at Camden, and which had become perfectly domesticated, so far attracted the notice of a pair of wild birds as to induce them to settle and feed near the house, and becoming still tamer, to approach the yard, feed from his hand, and even to follow the domesticated birds into the kitchen, until unfortunately a servant imprudently seizing at one of the wild birds and tearing a handful of feathers from its back, the wildness of its disposition was roused, and darting forth followed by its companion it mounted in the air soaring higher and higher at every circle, at the same time uttering its hoarse call, which was responded to by the tame birds below; for several days did they return and perform the same evolutions without alighting, until the dormant impulses of the tame birds being aroused they also winged their way to some far distant part of the country, and never returned to the home where they had been so long fostered.",
+     "text": "It is not unfrequently captured, and is very easily tamed: when at Paramatta I saw a remarkably fine example walking about the streets in the midst of the inhabitants perfectly at its ease; and Mr. James M‘Arthur informed me that a pair which he had kept in the immediate neighbourhood of his house at Camden, and which had become perfectly domesticated, so far attracted the notice of a pair of wild birds as to induce them to settle and feed near the house, and becoming still tamer, to approach the yard, feed from his hand, and even to follow the domesticated birds into the kitchen, until unfortunately a servant imprudently seizing at one of the wild birds and tearing a handful of feathers from its back, the wildness of its disposition was roused, and darting forth followed by its companion it mounted in the air soaring higher and higher at every circle, at the same time uttering its hoarse call, which was responded to by the tame birds below; for several days did they return and perform the same evolutions without alighting, until the dormant impulses of the tame birds being aroused they also winged their way to some far distant part of the country, and never returned to the home where they had been so long fostered.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n302/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n302/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 303,
+   "page": "291",
+   "lines": [
+    [
+     303,
+     24
+    ],
+    [
+     303,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 303,
+     "page": "291",
+     "text_layer": "When near the ground the action of the wings is very laboured; but when soaring im a series of circles at such a height in the air as to be almost imperceptible to human vision, it appears to be altogether as easy and graceful; it is while performing these gyrations that it frequently utters its hoarse croaking cry.",
+     "text": "When near the ground the action of the wings is very laboured; but when soaring in a series of circles at such a height in the air as to be almost imperceptible to human vision, it appears to be altogether as easy and graceful; it is while performing these gyrations that it frequently utters its hoarse croaking cry.",
+     "differences": [
+      {
+       "text_layer": "soaring im a",
+       "scan": "soaring in a"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n302/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n302/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 303,
+   "page": "291",
+   "lines": [
+    [
+     303,
+     30
+    ],
+    [
+     303,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 303,
+     "page": "291",
+     "text_layer": "It breeds on the ground, usually depositing its two eggs in a slight depression on the bare plains; but occasionally the low swampy lands in the vicinity of the coast are resorted to for that purpose.",
+     "text": "It breeds on the ground, usually depositing its two eggs in a slight depression on the bare plains; but occasionally the low swampy lands in the vicinity of the coast are resorted to for that purpose.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n302/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n302/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 304,
+   "page": "292",
+   "lines": [
+    [
+     304,
+     3
+    ],
+    [
+     304,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 304,
+     "page": "292",
+     "text_layer": "Its food consists of insects, lizards, bulbous roots and various other vegetable substances, in search of which it tears up the earth with great facility with its powerful bill.",
+     "text": "Its food consists of insects, lizards, bulbous roots and various other vegetable substances, in search of which it tears up the earth with great facility with its powerful bill.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n303/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n303/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "gould1865-2",
+   "leaf": 304,
+   "page": "292",
+   "lines": [
+    [
+     304,
+     22
+    ],
+    [
+     304,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 304,
+     "page": "292",
+     "text_layer": "Total length 48 inches",
+     "text": "Total length 48 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n303/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n303/mode/1up"
+   ],
+   "label": "Total length",
+   "value": "48",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "121.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "voice1",
+     "food1",
+     "voice2",
+     "nest1",
+     "food2",
+     "number1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 302,
+   "parts": [
+    [
+     "Grus australasianus, Gould,",
+     "vi. pl. 48."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 302,
+   "parts": [
+    [
+     "It was frequently",
+     "the Hunter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 303,
+   "parts": [
+    [
+     "The eggs are",
+     "end, with U2"
+    ],
+    {
+     "leaf": 304,
+     "p": [
+      "chestnut and purplish",
+      "the shell."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 304,
+   "parts": [
+    [
+     "The sexes are",
+     "purplish black."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 304,
+   "parts": [
+    [
+     "Total length 48",
+     "tarsi 104."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "voice1",
+  "food1",
+  "voice2",
+  "nest1",
+  "food2",
+  "number1"
+ ]
+}

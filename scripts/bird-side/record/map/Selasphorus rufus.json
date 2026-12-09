@@ -1,0 +1,27 @@
+{
+ "bird": "Selasphorus rufus",
+ "fills": [
+  {
+   "area": "su-USK",
+   "kind": "breeds",
+   "words": "southern Alaska",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-BC",
+   "kind": "breeds",
+   "words": "British Columbia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MX-GRO",
+   "kind": "winters",
+   "words": "Guerrero",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

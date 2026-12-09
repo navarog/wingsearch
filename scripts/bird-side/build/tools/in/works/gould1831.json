@@ -1,0 +1,18 @@
+{
+ "cite": "Gould & Vigors",
+ "author": "John Gould (the descriptions by N. A. Vigors)",
+ "title": "A Century of Birds from the Himalaya Mountains",
+ "year": "1831",
+ "imprint": "London, 1831",
+ "year_from": "the title page as the scan’s text layer has it (leaf 6: “BY JOHN GOULD, A.L.S. LONDON: 1831.”)",
+ "scan_by": "Smithsonian Libraries (sponsor: Biodiversity Heritage Library)",
+ "author_id": "gould",
+ "author_ids": [
+  "gould",
+  "vigors"
+ ],
+ "published": 1831,
+ "place": "London",
+ "record_says": "possible-copyright-status: Public domain. The BHL considers that this work is no longer under copyright protection.",
+ "others": "the title page names John Gould alone. His Advertisement (leaf 10) says of N. A. Vigors, Esq. M.P.: “by him not only the nomenclature, but also the accompanying letter-press descriptions were liberally contributed”. The descriptions a page would quote are Vigors’s by the book’s own words: he is held as a writer here, so that the ground asks for both"
+}

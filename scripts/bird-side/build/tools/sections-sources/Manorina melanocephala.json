@@ -1,0 +1,26 @@
+{
+ "bird": "Manorina melanocephala",
+ "files": {
+  "sections/wikipedia/Noisy_miner.html": {
+   "url": "https://en.wikipedia.org/wiki/Noisy_miner",
+   "fetched": "2026-12-07T14:20:35Z",
+   "bytes": 451206,
+   "sha256": "089fcddb44ca2987dc8dd9ed20794b1d71c0132c9eed981675234db738d98e8f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q998616.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q998616.json",
+   "fetched": "2026-12-05T03:04:21Z",
+   "bytes": 123365,
+   "sha256": "3a8cef9063758472fd854def1747f74c3c4b043f9d0792e3a0559ab83414aa11",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q998616.html": {
+   "url": "https://www.wikidata.org/wiki/Q998616",
+   "fetched": "2026-12-07T14:20:40Z",
+   "bytes": 448468,
+   "sha256": "47771463747552a0250eaa7cd2056af38f6aab60fce83c124da1255c02517325",
+   "licence": "CC0 1.0"
+  }
+ }
+}

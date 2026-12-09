@@ -1,0 +1,74 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Scientific name in full capitals; English name in capitals and small capitals (type style). A small speck stands low between the A and the T of SPATULA; it is not a point of the print.",
+   "words": "Sp. 588. SPATULA RHYNCHOTIS. Australian Shoveller."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "Two marks stand over vowels: one over the a of 'Bar' and one over the second o of 'ngoo' (it sits a little to the left, towards the gap between the two o's). Each looks like two short slanting strokes, which agrees with the double acute the words have; the marks are small and I cannot rule out for certain another two-stroke form.",
+   "words": "Ba̋r-doo-ngoő-ba, Aborigines of the lowland districts of Western Australia."
+  },
+  "name2-1": {
+   "same": true,
+   "words": "Shovel-nosed Duck of the Colonists."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "In size and structure, and particularly in the conformation of the bill, the Spatula rhynchotis closely assimilates to the Spatula clypeata of Europe and the Spatula variegata of New Zealand; and the three species, whose distinctive characters are most plainly marked, are doubtless all characterized by a similarity of habits and actions."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "Although ranging widely from east to west, the habitat of this species, so far as is yet known, is confined to the southern portion of Australia."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "The apostrophe in Bass's is curly in the print, as in the words.",
+   "words": "It is, however, more abundant in Tasmania and the islands in Bass’s Straits."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "The mark after 'Wales' is worn: a clear dot with only a faint tail below it. It reads as a comma, but the tail is weak enough that it could be taken for a full stop. A pencil stroke stands between 'Australia,' and 'and'; it is not print.",
+   "words": "New South Wales, South Australia, and"
+  },
+  "habitat2-2": {
+   "same": true,
+   "words": "Swan River all come within the range of its habitat, but it is much more rare in Western Australia than in any other of the countries I have enumerated."
+  },
+  "habitat3-1": {
+   "same": true,
+   "note": "An ink blot stands under the w of 'Freshwater'; the word is clear and printed as one word.",
+   "words": "Freshwater rivers, creeks, marshes, lakes, and pools both near the coast and in the interior of the country are the situations in which the Australian Shoveller is to be found."
+  },
+  "habits2-1": {
+   "same": true,
+   "words": "I frequently met with it in company with other common ducks of the country, all united in one flock."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "It feeds on aquatic plants, shelled mollusks, and water insects."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "Its flesh as an article of food is little if at all inferior to that of the Australian Wild Duck (Anas superciliosa); consequently it is frequently shot and eaten by the settlers."
+  },
+  "look3-1": {
+   "same": true,
+   "words": "Like most of its tribe it assumes a richer dress at one season than at another, that of the spring or pairing-time being much the finest; at other times the male is so much like the female, which undergoes no change of plumage, as scarcely to be distinguishable from her."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "I did not succeed in finding the breeding-places of this species, consequently I am unable to give any account of its incubation, nest, or eggs."
+  },
+  "look1-1": {
+   "same": true,
+   "words": "The male has the crown of the head and the space surrounding the base of the bill brownish black; on either side of the face between the bill and the eye a broad lunar-shaped line of white"
+  },
+  "look2-1": {
+   "same": true,
+   "words": "The female has the head and neck buff, striated with dark brown"
+  }
+ }
+}

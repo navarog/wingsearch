@@ -1,0 +1,96 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "ACRIDOTHERES MELANOSTERNUS. (THE CEYLONESE MYNA.)"
+  },
+  "range1-1": {
+   "same": true,
+   "words": "The Ceylonese Myna forms a closely allied race or subspecies of the Indian bird (A. tristis), differing from the latter in its darker plumage, both as regards the back and flanks, and likewise in the black coloration of the centre of the breast and upper border of the white abdomen, on the strength of which latter character I have established its rank as an island race."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "Distribution.—This well-known bird is exceedingly abundant in the cultivated portions of Ceylon, frequenting both sides of the island alike, and being as numerous in the hot districts of the north as in the more humid region comprised in the south-west corner."
+  },
+  "range5-1": {
+   "same": true,
+   "words": "Its near ally in India is a very abundant bird and is scattered over all the low country of the empire, extending into Burmah and Tenasserim."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "Habits.—This Myna takes the place in Ceylon of the English Starling."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "It is one of the most familiar species in the island, taking up its abode in the native husbandman’s paddy-field and assiduously attending on his cattle and buffaloes, about which it obtains an abundance of food, in the way of flies attracted by the animals, ticks living on them, and other insects to be found about oxen."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "the surrounding cocoanut-trees, and at evening fly away towards the common roosting-place, where the Mynas, for many miles around, resort with common consent to pass the night."
+  },
+  "habitat3-1": {
+   "same": true,
+   "words": "Such a colony as this I once discovered on the shores of the Bolgodde Lake; here a large reed-bed was the nightly rendezvous, and from all points of the compass were to be seen little flocks flying low and swiftly across the broad expanse of water, and settling down with much chattering, fighting, and squabbling in the tall and sheltering reeds."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "It feeds on caterpillars and worms as much as any thing else, and scratches in the ordure of cattle for grubs; it may often be seen perched on the backs of cattle and scrutinizing their skins with as much audacity as the Crow!"
+  },
+  "voice2-1": {
+   "same": true,
+   "words": "It lives well in confinement, and is a favourite caged bird with the natives, who teach it to speak; but it is not so proficient a talker as the Grackles, nor are its ordinary notes and whistles to be compared, in point of clearness or power, with those of the Glossy Mynas."
+  },
+  "voice3-1": {
+   "same": true,
+   "note": "The words stop at 'Australia'; the print goes on with a comma and 'where it has been acclimatized', which is after the last word given and was not compared.",
+   "words": "It is noteworthy that in Ceylon it has not the same familiar habits in dwelling about houses and in towns as its Indian ally, whose domestic propensities are particularly noticeable in Australia"
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Nidification.—This species breeds in Ceylon from February until May, nesting perhaps more in the month of March than in any other."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "It builds in holes in trees, often choosing a cocoanut-palm which has been hollowed out by a Woodpecker, and in the cavity thus formed makes a nest of grass, fibres, and roots."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "I once found a nest in the end of a hollow areca-palm which was the cross beam of a swing used by the children of the Orphan School, Bonavista, and the noise of whose play and mirth seemed to be viewed by the birds with the utmost unconcern."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "All the words given agree with the print. But the words stop at 'towards the' and the next cut-out (nest4-2) starts at 'end,': in the print one word stands between them, 'small' (printed with a worn last letter, it looks like 'smali'): 'somewhat pointed towards the small end, and are uniform'. If the two parts are shown as one running quotation, the word 'small' is left out.",
+   "words": "The eggs are from three to five in number; they are broad ovals, somewhat pointed towards the"
+  },
+  "nest4-2": {
+   "same": true,
+   "note": "All the words given agree with the print. The printed word just before 'end,' is 'small' (looks like 'smali', last letter worn); it belongs to neither this entry nor nest4-1. See the note at nest4-1.",
+   "words": "end, and are uniform, unspotted, pale bluish or ethereal green."
+  },
+  "size6-1": {
+   "same": true,
+   "note": "All four decimal points are raised points in the print, as in the words.",
+   "words": "They vary in length from 1·07 to 1·2 inch, and in breadth from 0·85 to 0·92 inch."
+  },
+  "name4-1": {
+   "same": true,
+   "note": "The italic names are in thin, light type; 'Martintro' and 'Na-canam patchy' read as given, but the 'tr' of 'Martintro' is fine and close-set.",
+   "words": "The Paradise Grackle (Kelaart); Martintro, Portuguese in Ceylon; Field-Myna of Europeans. Na-canam patchy, Tamils, apud Layard."
+  },
+  "name5-1": {
+   "same": true,
+   "note": "Small cut-out in light italic; 'kawada' and 'kowdichya' read as given.",
+   "words": "Gon kawada, Gon kowdichya, Sinhalese."
+  },
+  "size7-1": {
+   "same": true,
+   "note": "Raised decimal points throughout, as in the words. The words stop at '1·7'; the print goes on with '; middle toe', not compared.",
+   "words": "Adult male and female. Length 9·2 to 10·75 inches; wing 5·4 to 5·8; tail 3·2 to 3·4; tarsus 1·5 to 1·7"
+  },
+  "range6-1": {
+   "same": true,
+   "words": "It may not be out of place to mention here that it has been successfully acclimatized in Victoria, where it may be seen in Melbourne frequenting the villas in the suburbs and everywhere making itself at home upon the housetops. It has also been introduced, with the same result, into the Mauritius."
+  }
+ }
+}

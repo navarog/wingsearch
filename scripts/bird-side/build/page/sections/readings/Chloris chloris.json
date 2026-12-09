@@ -1,0 +1,893 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Chloris chloris",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A greenfinch is about the size and shape of a house sparrow, but its colour is mainly green, and there is yellow in its wings and its tail.",
+   "key_sha256": "bc532ccef5b32dc0236578fb31b34de894b6b6fbd426dce52c8838c45e09399e",
+   "note": "Matches 'similar in size […]'; 'about' stands in for 'similar'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book describes the grown male: olive-green on crown, neck and mantle, turning to yellow on the rump, with a golden-yellow stripe over each eye and greenish-yellow under parts.",
+   "key_sha256": "93a0fbb9f708f7d255a59b5dd3dd300a191fd7e1de2659dad58d48bb7346bfa2",
+   "note": "Each detail is in Saunders 1899: 'crown, neck and mantle olive-green, turning to yellow on the rump', 'a golden-yellow stripe over each eye', 'under parts greenish-yellow'. The book and year are right.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That book of 1899 calls it a common and well-known bird of the farmed and wooded districts of Great Britain and Ireland, where it stays all year.",
+   "key_sha256": "03e5d80773edea74acd47f1d8eec4bbb7b8449671fa12809a98728375cfa45c2",
+   "note": "'a common and well-known resident species in the cultivated and wooded districts of Great Britain and Ireland'. 'Farmed' plainly renders 'cultivated' and 'stays all year' renders 'resident'.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 15 cm",
+   "key_sha256": "0c5834ad7e4bfa74a0cf07b7ad5f92f335e910fc89f014e6cc6cf057ef5badf1",
+   "note": "'is 15 cm […]' gives the same number, unit and name.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 24.5–27.5 cm",
+   "key_sha256": "1152b4c1dbbfece297b36a47aaf70c357f83355eda5d4863d0eae197e66674ed",
+   "note": "'a wingspan of […]' gives the same span and unit, and it is the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female is not so bright, and neither is a young bird; both show brown tones on their backs.",
+   "key_sha256": "771b8fbeed7704d22ff017f128582845b2153889052403a1a4976e0855d0df30",
+   "note": "'The female and […].'",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "bill1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill is thick and shaped like a cone.",
+   "key_sha256": "e7afb53d578b1d3e67dffd688956a5268de7c35187b2e7e0a00d8aa761198e89",
+   "note": "'The bill is […].'",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it breeds it favours the edges of woodland, hedges on farmland, and gardens whose plants grow fairly thick.",
+   "key_sha256": "ded8c0b9a89a336aed1bd53563f2575ee1b7be13e0f816c741203ef520814922",
+   "note": "'Woodland edges, farmland […]'; 'fairly thick' keeps 'relatively'.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats many different things: flowers and buds, fruit and berries, seeds, and some arthropods.",
+   "key_sha256": "3be03118ff61352bddc5bfded729363000aca3c44e527d377519372ee7411194",
+   "note": "'feeds on a […]'. The line keeps 'some' for arthropods and adds nothing.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the young are fed on caterpillars and other insects, and on soft seeds; later, berries of various kinds are eaten as well.",
+   "key_sha256": "d85defa5e582050cd62a7ce9a1ad230097ad9bfc12157b4ec5f282b848c08dce",
+   "note": "'The young are fed upon caterpillars and other insects, and soft seeds; later, berries of various kinds are also consumed' is Saunders 1899, the right book and year.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–6 eggs",
+   "key_sha256": "4ac1a0554abde5e80ba9947457329ddc7ed70b0125ce7e6fa5c192009c9da117",
+   "note": "The line matches \"The clutch consists […]\" in number, span and name.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "broods",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Broods in a year: 2–3 broods",
+   "key_sha256": "db9c5628640df761c3d3121b919c1665191b1f5c09667f231e0cf663abe03141",
+   "note": "The line matches \"produces two or […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s14"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the female sits on the eggs: 13–14 days",
+   "key_sha256": "3e2b80be9bbb1eaa6c54c5f783d5aed7b37714475c3f970f4b0835a043c53372",
+   "note": "The line matches \"incubated by the […]\", and the label correctly names the female.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "leave",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until the chicks leave the nest, not yet able to fly: about 13 days",
+   "key_sha256": "f582739687ad5dd40e78fc0dad6bba56c04ad6be61f6146bcd584cb4bcd89703",
+   "note": "The line matches \"They leave the […]\" and keeps the hedge \"about\".",
+   "rests_on": [
+    "wp:Breeding/p1/s12"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days after hatching until they fledge: usually 16–18 days",
+   "key_sha256": "f4c11f6ef53967ea01d82dfadcc8f394a069f9f37872bab0957c5220e5afd874",
+   "note": "The line matches \"They usually fledge […]\" and keeps the hedge \"usually\".",
+   "rests_on": [
+    "wp:Breeding/p1/s13"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "sit1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female sits on the eggs. While she does, her mate brings food to her at the nest.",
+   "key_sha256": "616abca186c3ff4a71186154ddaf13174d1e8020dd9fdbc4e2f2eb93152ded46",
+   "note": "The grounds say \"incubated by the female\" and \"During this period […]\", and the line says no more.",
+   "rests_on": [
+    "wp:Breeding/p1/s8",
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are beige, or white tinged with grey or blue, and carry reddish or brownish blotches or spots, mostly round the broader end.",
+   "key_sha256": "a1dabaaba9fffe2cd8ad1f1552da6c1cfa9ed03776a39657156881d79344b204",
+   "note": "The grounds say \"greyish-white, bluish […]\". The line's \"mostly round the broader end\" fairly renders \"concentrated\".",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds the nest, in a tree or a bush, and the male goes along with her.",
+   "key_sha256": "cb0db83bbdd4793f04ce8fa675c8965ed32523ab8a336a38a5c8f6aa1a95e460",
+   "note": "The grounds say \"placed in trees […]\" and \"built by the […]\". The line is a plain restatement.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is full of trills and twitters, with wheezes mixed in.",
+   "key_sha256": "7e9e45323ffc068241ebb242c4ca55c63fe652f4374b2717ce2221360c2db11b",
+   "note": "The grounds say \"a lot of […]\", which the line restates in plainer words.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls the song poor.",
+   "key_sha256": "7edd0ba9b0341b2eac34560982a44bb9ad39d16af974ee87115f9e47cecb7489",
+   "note": "The grounds say \"The song is poor\". The source is Saunders, An Illustrated Manual of British Birds, a book of 1899, so the line names the right kind of source and year.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "disp1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male has a display flight that is called a “butterfly” flight.",
+   "key_sha256": "7e0d73e374ce671cab45f9fc5a9f9e0240bc8986d712ebbbc848ca849bcf4e99",
+   "note": "The grounds say \"the male performs […]\", and the line says no more.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "season1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding season starts in the latter half of March and runs on to June. The young fledge early in July.",
+   "key_sha256": "6621e81465c6bf7935875ce38e700482878be60d05e315c5dd0e603003e06163",
+   "note": "The grounds say \"lasts from the […]\", which the line restates faithfully.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "flock1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1899 on British birds says large flocks arrive on “our east coast” every October.",
+   "key_sha256": "c9b5c6fe27a38f44dae7c6764f4947a833e970504733e7104637574e611b5c34",
+   "note": "The book is Saunders' Illustrated Manual of British Birds, 1899, so the source kind and year are right. \"Large flocks annually arrive on our east coast in October\" carries \"every October\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "a ruling of the map’s owner (7 Dec 2026): for a book’s “throughout Europe” Europe is filled whole, and the line under the map names the Faroe Islands, where the book has the bird only as a rare wanderer",
+   "key_sha256": "ce47882143e225da7f52db3105a66bf217a6c894230c2dbf797a25e1d59862c7",
+   "note": "The book's words do say \"To the Færoes the Greenfinch is only a rare wanderer\". The ruling of 7 Dec 2026, and what the line under the map names, do not appear in this item's grounds.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Europe is filled whole, also north of the lines the book gives for Norway and the Urals. Northern Africa is filled as the map’s set has it, down to Sudan, and Turkey whole for the book’s “Asia Minor”. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "e5253dc431ac537d54ec9d56f4158211b62c4f8218dfd7477a2c98cb38c4fd1d",
+   "note": "The legend and map grounds carry Europe filled whole, Turkey for \"Asia Minor\", and a list of places \"Named in the book, not drawn\". Nothing in the grounds says Northern Africa is filled \"down to Sudan\".",
+   "rests_on": [
+    "habitat1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found widely across Europe, and in Southwest Asia and North Africa too.",
+   "key_sha256": "6adfb3fcdfc45982eacfab246ae02398c40e36b9120d8d913dd902d805418832",
+   "note": "The grounds say \"widespread throughout Europe […]\".",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It mainly stays where it is all year, but some far-northern populations move farther south.",
+   "key_sha256": "92655ffc9d9b205a43763a4a728e5dce25af2ab83b4fb9d40549b657b3d181eb",
+   "note": "The grounds say \"mainly resident, but […]\", and the line keeps both hedges, \"mainly\" and \"some\".",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: in Spain, Northern Africa, Palestine and Asia Minor the comparatively large and dull-coloured bird is seen only in the winter months, and the race that breeds is distinctly smaller and more brightly coloured.",
+   "key_sha256": "011d8c775ab148aef7a9bd2c4d0ac73338908b2f6183d3c01cf7f6a44aa7bae8",
+   "note": "The 1899 book says \"only observed during the winter months\" and \"the race which breeds is distinctly smaller... more brightly coloured\". Leaving out the forehead detail is no fault.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have also taken it to new lands: New Zealand, Australia, Argentina and Uruguay.",
+   "key_sha256": "b68da65d0e32dcc46ea7d985178dbae25a21013bd869a2a592875a539e2b4b6a",
+   "note": "The grounds say \"introduced into Australia […]\".",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Great Britain, from 2005 on, a parasite called Trichomonas gallinae turned up in the bodies of dead greenfinches and common chaffinches. The parasite is known for infecting raptors and pigeons.",
+   "key_sha256": "12c38ab1aa08fdf9eea5917759d897a19be006b9efb31eea128ac14f6bf0fb84",
+   "note": "The grounds say \"beginning in Great […]\" and \"known to infect […]\".",
+   "rests_on": [
+    "wp:Predators_and_parasites/p1/s1",
+    "wp:Predators_and_parasites/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The number of greenfinches fell from about 4.3 million down to roughly 2.8 million, while common chaffinches, counted overall, showed no significant change.",
+   "key_sha256": "7e5016112a34fa5bb5341b0df8650ffab0f8db53c8a00c3d76f3c1d43d5eae88",
+   "note": "The line keeps the hedges of \"declined from around […]\" and \"no significant change […]\".",
+   "rests_on": [
+    "wp:Predators_and_parasites/p1/s6"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the nest is occasionally in an unusual place, such as a hollow at the top of a gate-post.",
+   "key_sha256": "07b23a82fe9b7c90f5b793a9caa6148437e0a55060450f30d32576f3b89c44cd",
+   "note": "The book (1899) says \"occasionally in such unusual situations as ... a hollow at the top of a gate-post\"; the line keeps \"occasionally\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says a greenfinch kept in a cage is easily tamed and shows a moderate gift for learning the songs of other birds.",
+   "key_sha256": "d698afc7f401e945f1faf87a8c69fe37bb2992d21ec3e452464d04e19d82eb87",
+   "note": "\"In confinement the Greenfinch is easily domesticated, and shows a moderate capacity for learning the songs of other birds\" carries \"kept in a cage\", \"easily tamed\" and \"moderate gift\".",
+   "rests_on": [
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1803 William Wordsworth, an English poet, made this bird the subject of a poem: The Green Linnet.",
+   "key_sha256": "7d7f912b4a316d75710a701dd0eb85dff0e891a1c6493b5c7447a1aac57b10e6",
+   "note": "\"The English poet […].\"",
+   "rests_on": [
+    "wp:In_literature/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the greenfinch is sometimes called the Green Linnet.",
+   "key_sha256": "d79f09b3cd9af53f124a98e39002d7e95ae1e4e6a04ddad6ed2e007fe522047b",
+   "note": "The 1899 book says \"The Greenfinch, sometimes called the Green Linnet\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus described the bird in 1758 and named it Loxia chloris. That was in the tenth edition of his Systema Naturae.",
+   "key_sha256": "20a172278c1937c6e4210c65e424b797fd2212678d1d800021979b724b94d1aa",
+   "note": "\"described by Carl […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word chloris goes back to khloris, which was the bird’s name in Ancient Greek and comes from khloros, “green”.",
+   "key_sha256": "b71e8a4430a7162ba67f6ecba67e480565139e67aa1dff4494c0126784528c44",
+   "note": "\"The specific epithet […]'\"; calling the epithet \"the word chloris\" is plainer wording.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book heads its account “The Greenfinch” and gives the scientific name as Ligurinus chloris.",
+   "key_sha256": "ff696d81602c69583e3eec2e194d5772dd16e9eaee2807d8d1c11e3687adabb2",
+   "note": "The 1899 book's heading reads \"THE GREENFINCH. Ligurínus chlóris (Linnæus).\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “even in some of the Orkneys it now breeds freely, although to the Shetlands, as well as to the Outer Hebrides, it is still a mere visitor, chiefly in autumn”, and the map does not draw it: no area of the map’s set has the name of the Orkneys, the Shetlands or the Outer Hebrides; in the last two the book has the bird only as a visitor.",
+   "key_sha256": "5fa2115ae831bc454bc2c62717a8235c765a3c864475f5b1f61d30d5ea029afe",
+   "note": "The note quotes the book rightly: it \"breeds freely\" in some of the Orkneys and is \"a mere visitor\" to the Shetlands and the Outer Hebrides. The map's set of names is not among the grounds, so the claim that no area has these names could not be checked.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “To the Færoes the Greenfinch is only a rare wanderer; but south of 65° N. lat. in Norway and 60° in the Ural Mountains”, and the map does not draw it: the Færoes have the bird only as a rare wanderer, so no fill is made for these words, though the fill of Europe colours the islands; the rest are limits told by lines of latitude, and the map draws no such line.",
+   "key_sha256": "48b117f372f91c494d8b09387f1f3b85b4e4dd481596c4f5533169a401f9de76",
+   "note": "The book says the Færoes have the bird \"only as a rare wanderer\", and \"south of 65° N. lat. in Norway and 60° in the Ural Mountains\" are limits of latitude. The note is right not to fill for these words, and it says openly that the Europe fill colours the islands.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Palestine”, and the map does not draw it: left undrawn by a ruling of the map’s owner (7 Dec 2026): a book’s “Palestine” is not drawn.",
+   "key_sha256": "36699baedb139ce90830fb0c6fd4f5c71add63fd06d5bd72a10f021ce944acff",
+   "note": "The book does name \"Palestine\" (\"In Spain, Northern Africa, Palestine and Asia Minor ... only observed during the winter months\"), and the page lists it as not drawn. The ruling of 7 Dec 2026 is known only from the line itself.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as far as the north-west of Persia and Turkestan; but in Eastern Siberia, China and Japan, the representative species is L. sinicus”, and the map does not draw it: a limit (“as far as”): the book says how far east the bird is found; the lands named after it are given to another species, not to this bird.",
+   "key_sha256": "48ff4e0cb969dd0e3e1d8ebdffd72c84ed23cf5e28b8b45a54201412d4996ae5",
+   "note": "\"Eastward, the Greenfinch is found as far as the north-west of Persia and Turkestan\" is a limit. \"In Eastern Siberia, China and Japan, the representative species is L. sinicus\" gives those lands to another species.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “As a straggler the Greenfinch has occurred in Madeira, and as an introduced species in the United States”, and the map does not draw it: Madeira has the bird only as a straggler; the United States is a far land that only the old book names, for birds brought there, and the page does not fill a far land for an old book’s words alone.",
+   "key_sha256": "45818f49c2d901a333228818339e7779e3b0d78279d12f79bbf6721dec26d2a8",
+   "note": "\"As a straggler the Greenfinch has occurred in Madeira\" and \"as an introduced species in the United States\" are rightly read. But the claim that \"only the old book names\" the United States rests on no ground given for this item.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899; four far lands are added for a sentence of Wikipedia’s, which has the bird introduced there. The fill of Europe takes in the Faroe Islands, where the book has the bird only as “a rare wanderer”. The book also names Palestine, and the United States “as an introduced species”: neither is filled. Of the Southwest Asia of the first line below, only Turkey is drawn.",
+   "key_sha256": "260b194633ccf2039487ff701f3c67898f18d9f0839c214c5cc979d38485d1ea",
+   "note": "The fill matches the map's statement. Wikipedia has \"introduced into Australia […]\", and the book has \"To the Færoes ... only a rare wanderer\". Palestine and the United States are listed as not drawn, and Turkey is the only Southwest Asian land filled.",
+   "rests_on": [
+    "habitat1",
+    "voice1",
+    "range2",
+    "range2",
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “throughout Europe”. The legend’s word rests on: a ruling of the map’s owner (7 Dec 2026): for a book’s “throughout Europe” Europe is filled whole, and the line under the map names the Faroe Islands, where the book has the bird only as a rare wanderer. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1da72a44962d735717e17851e704dc87ac3ec28013f42aa2de4dfc90d3786fb1",
+   "note": "The book has \"more or less sedentary in suitable localities throughout Europe\". Without the ruling, the Faroes (\"only a rare wanderer\") would be a set-apart land inside the fill. The ruling of 7 Dec 2026 allows the whole fill if the line under the map names the Faroes, which note-6 does.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United Kingdom” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “resident species in the cultivated and wooded districts of Great Britain and Ireland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4f37ea95a3669f515cabfa757e879117aee71433e9d94a3ea72a72d1d3d3b05e",
+   "note": "The book has \"resident species in the cultivated and wooded districts of Great Britain and Ireland\": resident carries All year. Great Britain plus Ireland covers the United Kingdom, though the book means only the cultivated and wooded districts.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ireland” (a country of the map’s set) is filled whole and listed under “All year”, for these words of the book: “resident species in the cultivated and wooded districts of Great Britain and Ireland”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "88d9c300b70a44590e8b3d947530b9a60a23bba6950b7c900a0b9e591de595cf",
+   "note": "The book has \"resident species ... of Great Britain and Ireland\": the island named holds the country Ireland, and resident carries All year. The book means only part of it (the cultivated and wooded districts).",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Northern Africa” (a subregion of the map’s set; it holds: Algeria, Egypt, Libya, Morocco, Western Sahara, Sudan, Tunisia) is filled whole and listed under “Lives”, for these words of the book: “Northern Africa”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e5fa334a02a6b6ef2622d84e18e6494fc1a4bca37dbf07914ddfe561d1cd7c64",
+   "note": "The book has \"In ... Northern Africa ... our ... bird is only observed during the winter months, and the race which breeds is distinctly smaller\": the bird is found there, so Lives holds. The book means only part of the area, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Turkey” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Asia Minor”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5bfc5f74a1f2d32fe7c3ae57a587fca4405aca31dc108a070180a700a156509a",
+   "note": "\"Asia Minor\" is an older name for the Asian part of Turkey, and the book says the bird is observed there in winter and a smaller race breeds. Lives holds, and Asia Minor covers only part of Turkey, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Australia”, “New Zealand” and “Uruguay” are filled and listed under “Lives”, for these words of Wikipedia’s: “Australia, New Zealand, Uruguay”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "d63989b86f1054a65171f726374a5bad2bccf53a955f110ae45107dc989b9651",
+   "note": "\"The greenfinch has […]\" names these lands as places of the bird, with no hedge.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” is filled and listed under “Lives”, for these words of Wikipedia’s: “Argentina”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "8350421e5987c9fdd17c3d8b71b56f90a347419b2bcecd68d17b3caf18897789",
+   "note": "The sentence says the greenfinch \"has […] ... Argentina\". That names Argentina plainly as a land where the bird now lives, with no hedge.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Green, with yellow",
+   "key_sha256": "a7d52ddfe81465859cc2b3f6d7e0cf24f8dd4febee182dd749ec4e191f5cb351",
+   "note": "The sources say it \"is mainly green […]\", and the 1899 book lists olive-green and yellow parts. A short title may drop \"mainly\" without claiming more.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "size1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "23e1ad31bec77f6c75668d8b2ef3c08984b83f432ebb57b049b3f8a25899c777",
+   "note": "The sentence says \"is 15 cm […]\", which is the length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "9039b20dfd030f5512fcc83ab8ca87cdb682f7ddfdcd9c7c147a7f84240b1e9e",
+   "note": "The sentence says \"a wingspan of […]\", and \"wings, spread\" is the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "One wing, in an 1899 book",
+   "key_sha256": "025165bb9e63c19e58ac4afb56bf84d73064382074b4529473bc05c0a74951a8",
+   "note": "Saunders's 1899 Manual gives \"wing 3·5 in\", which is about 8.9 cm for one wing. The book and year match.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "736b0205b5efbad66b38ded251dbe76ffd752d23d0148dafb15e834f8b6d2936",
+   "note": "What stands under the title is length, wingspan, wing, plumage of the female and young, and \"The bill is […]\". All of that is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "number1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Habitat and food",
+   "key_sha256": "66ff44589a7bce2c6030b9ba26702e1797da34e305a348a38480fd2d03cda2a1",
+   "note": "Under the title are the breeding habitat (\"Woodland edges, farmland […]\") and the food (\"seeds, berries, fruit […]\", plus the 1899 book on the young's food). The title claims nothing more.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "food1",
+    "food1",
+    "food1",
+    "wp:Food_and_feeding/p1/s1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", which is what this label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "0ee1742415e497980499bcf9ab1d932a921dc7013209bc9fef56384b65905cc2",
+   "note": "Under the title are the song, the \"butterfly\" display flight, the breeding season and the October flocks. These are voice and behaviour.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "voice2",
+    "wp:Description/p1/s5",
+    "wp:Breeding/p1/s1",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and a disease",
+   "key_sha256": "7fd5cdfe0972dbde890e5c620464e40fa9fab0fcb508a6ff553af0a879838399",
+   "note": "Under the title are the Least Concern status from Wikidata's IUCN source and the Trichomonas gallinae infection with the greenfinch decline. That is conservation and a disease.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Predators_and_parasites/p1/s1",
+    "wp:Predators_and_parasites/p1/s2",
+    "wp:Predators_and_parasites/p1/s6"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "the book has the bird “more or less sedentary in suitable localities throughout Europe”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “throughout Europe” Europe is filled whole, the Faroe Islands with it",
+   "key_sha256": "6925621018749964fba55da3a5de1cd02fa6df232489f9f0c981023f7da19e54",
+   "note": "The quoted words “more or less sedentary in suitable localities throughout Europe” are the book's own, but the line drops the limit that frames them: “south of 65° N. lat. in Norway and 60° in the Ural Mountains”. It also omits that the Færoes have the bird “only [as] a rare wanderer”. The ruling of 7 Dec 2026 is not among the grounds and is taken as stated.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Europe is filled whole, also north of the lines the book gives for Norway and the Urals. Northern Africa is filled whole, and Turkey whole for the book’s “Asia Minor”. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "5335c56d50c464eee70b794c8a2fac85ee37afccf3031f9ef96616506e374b61",
+   "note": "The map's description gives “Lives: Europe, Northern Africa, Turkey” for “throughout Europe”, “Northern Africa” and “Asia Minor”. It also lists “Named in the book, not drawn” the Norway and Ural lines, Palestine and the other places. So the line describes the map as the grounds show it.",
+   "rests_on": [
+    "habitat1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “As a straggler the Greenfinch has occurred in Madeira, and as an introduced species in the United States”, and the map does not draw it: Madeira has the bird only as a straggler; the United States is left undrawn by a ruling of the map’s owner (7 Dec 2026): a far land that an old book names is not filled for the book’s words alone.",
+   "key_sha256": "85924333fec5d96f79828864a011930117f50cdf8cda0becbf17a88274195912",
+   "note": "The book says “As a straggler the Greenfinch has occurred in Madeira, and as an introduced species in the United States”, which matches the note's account of both lands. The ruling about the United States is not in the grounds and is taken as stated.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “throughout Europe”. The legend’s word rests on: the book has the bird “more or less sedentary in suitable localities throughout Europe”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “throughout Europe” Europe is filled whole, the Faroe Islands with it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7141fb33d691087db5608b36cd0bd9b76e4fd153857138f0f06c572901f02104",
+   "note": "The book says the bird is “more or less sedentary … throughout Europe” but sets apart the Færoes (“only a rare wanderer”) and the land north of 65° N in Norway and 60° in the Urals. The latitude limit only makes the book mean part of the area, which the rule allows. The Faroe Islands are carried only by the named ruling of 7 Dec 2026, by which this item is judged.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "the book has the bird “more or less sedentary in suitable localities throughout Europe” south of 65° N. lat. in Norway and of 60° in the Ural Mountains, and on the Færoes “only a rare wanderer”; by a ruling of the map’s owner (7 Dec 2026) Europe is filled whole for a book’s “throughout Europe”, the Faroe Islands with it",
+   "key_sha256": "da4017bb9ce64a5b16dbb23c2bc1d68c8c04894e80cccd5cf9b4a5c5d156b80e",
+   "note": "The quotes match Saunders 1899: “more or less sedentary in suitable localities throughout Europe”, south of 65° N. lat. in Norway and 60° in the Ural Mountains, and on the Færoes “only a rare wanderer”. The ruling of 7 Dec 2026 is not in the grounds and is taken as the item gives it.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Chloris chloris",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “throughout Europe”. The legend’s word rests on: the book has the bird “more or less sedentary in suitable localities throughout Europe” south of 65° N. lat. in Norway and of 60° in the Ural Mountains, and on the Færoes “only a rare wanderer”; by a ruling of the map’s owner (7 Dec 2026) Europe is filled whole for a book’s “throughout Europe”, the Faroe Islands with it. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4108e1a86172fda98e13d1ec535d39e1441b3ab2dcf85b86a15375ac3755852c",
+   "note": "“throughout Europe” names the area, and “more or less sedentary” carries “Lives”; that the book means only Europe south of 65° N in Norway and 60° in the Urals is no fault under the rule. The Færoes, which the book sets apart as “only a rare wanderer”, would make the whole fill false, but the named ruling of 7 Dec 2026 fills them with Europe, so I judged by the ruling.",
+   "rests_on": [
+    "habitat1"
+   ]
+  }
+ ]
+}

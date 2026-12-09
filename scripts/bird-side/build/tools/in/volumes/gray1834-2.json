@@ -1,0 +1,38 @@
+{
+ "book": {
+  "item": "IllustrationsOfIndianZoology2",
+  "server": "ia800108.us.archive.org",
+  "dir": "/11/items/IllustrationsOfIndianZoology2",
+  "work": "gray1834",
+  "volume": "vol. 2",
+  "text_file": "IllustrationsOfIndianZoology2/IllustrationsOfIndianZoology2_djvu.xml",
+  "scandata_file": "IllustrationsOfIndianZoology2/IllustrationsOfIndianZoology2_scandata.xml",
+  "record_file": "IllustrationsOfIndianZoology2/record.json"
+ },
+ "files": {
+  "IllustrationsOfIndianZoology2/IllustrationsOfIndianZoology2_djvu.xml": {
+   "url": "https://ia800108.us.archive.org/11/items/IllustrationsOfIndianZoology2/Hardwicke2_djvu.xml",
+   "sha256": "fd684221390059aba5726912b86e9cb95006e02df56728bc34c75393d755cbed",
+   "bytes": 415349,
+   "fetched": "2026-12-04T17:57:31Z",
+   "kind": "text layer",
+   "log": "fetch-log line 4163 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "IllustrationsOfIndianZoology2/IllustrationsOfIndianZoology2_scandata.xml": {
+   "url": "https://ia800108.us.archive.org/11/items/IllustrationsOfIndianZoology2/Hardwicke2_scandata.xml",
+   "sha256": "d6a1a7378b79c1686ce8f86dc1d3b971d7e04084ddacc8bb4b7201763f9a8281",
+   "bytes": 96132,
+   "fetched": "2026-12-04T17:57:35Z",
+   "kind": "scan data",
+   "log": "fetch-log line 4164 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "IllustrationsOfIndianZoology2/record.json": {
+   "url": "https://archive.org/metadata/IllustrationsOfIndianZoology2",
+   "sha256": "4c38d41b20ec08290aa1d14d7076f2b8a1b9df3eeafcb57b624170a57f30f04e",
+   "bytes": 6359,
+   "fetched": "2026-12-04T17:57:24Z",
+   "kind": "record",
+   "log": "fetch-log line 4161 of an earlier log; taken from the fetch tool’s cache"
+  }
+ }
+}

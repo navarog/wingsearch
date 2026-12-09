@@ -1,0 +1,731 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Spatula rhynchotis",
+ "common": "Australasian Shoveler",
+ "card": {
+  "id": 265,
+  "common": "Australasian Shoveler",
+  "set": "oceania",
+  "points": 4.0,
+  "wingspan_cm": 75,
+  "egg_limit": 4.0,
+  "nest": "ground",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "This bird’s Māori name, kuruwhengi, means “snuffle.”",
+  "power": "Choose 1 other player. You both draw 1 [card] from the deck.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-2",
+   "leaf": 380,
+   "page": "368",
+   "lines": [
+    [
+     380,
+     11
+    ],
+    [
+     380,
+     12
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 380,
+     "page": "368",
+     "text_layer": "Sp. 588. SPATULA RHYNCHOTIS. AUSTRALIAN SHOVELLER.",
+     "text": "Sp. 588. SPATULA RHYNCHOTIS. Australian Shoveller.",
+     "differences": [
+      {
+       "text_layer": "AUSTRALIAN SHOVELLER.",
+       "scan": "Australian Shoveller."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Spatula rhynchotis, “Australian Shoveller”: the card's bird (the bird of Australia and Tasmania; the account names New Zealand's as another species, Spatula variegata)",
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n379/mode/1up",
+   "note": "The print sets the English name in capitals and small capitals; it is set here with small letters, as the heading of the same book’s other birds in this build is.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 380,
+   "page": "368",
+   "lines": [
+    [
+     380,
+     18
+    ],
+    [
+     380,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 380,
+     "page": "368",
+     "text_layer": "Bér-doo-ngoo-ba, Aborigines of the lowland districts of Western Australia.",
+     "text": "Ba̋r-doo-ngoő-ba, Aborigines of the lowland districts of Western Australia.",
+     "differences": [
+      {
+       "text_layer": "Bér-doo-ngoo-ba",
+       "scan": "Ba̋r-doo-ngoő-ba"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n379/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n379/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 380,
+   "page": "368",
+   "lines": [
+    [
+     380,
+     20
+    ],
+    [
+     380,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 380,
+     "page": "368",
+     "text_layer": "Shovel-nosed Duck of the Colonists.",
+     "text": "Shovel-nosed Duck of the Colonists.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n379/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n379/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 380,
+   "page": "368",
+   "lines": [
+    [
+     380,
+     22
+    ],
+    [
+     380,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 380,
+     "page": "368",
+     "text_layer": "In size and structure, and particularly in the conformation of the bill, the Spatula rhynchotis closely assimilates to the Spatula clypeata of Europe and the Spatula variegata of New Zealand; and the three species, whose distinctive characters are most plainly marked, are doubtless all characterized by a similarity of habits and actions.",
+     "text": "In size and structure, and particularly in the conformation of the bill, the Spatula rhynchotis closely assimilates to the Spatula clypeata of Europe and the Spatula variegata of New Zealand; and the three species, whose distinctive characters are most plainly marked, are doubtless all characterized by a similarity of habits and actions.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n379/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n379/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 380,
+   "page": "368",
+   "lines": [
+    [
+     380,
+     27
+    ],
+    [
+     380,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 380,
+     "page": "368",
+     "text_layer": "Although ranging widely from east to west, the habitat of this species, so far as is yet known, is confined to the southern portion of Australia.",
+     "text": "Although ranging widely from east to west, the habitat of this species, so far as is yet known, is confined to the southern portion of Australia.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n379/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n379/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 380,
+   "page": "368",
+   "lines": [
+    [
+     380,
+     29
+    ],
+    [
+     380,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 380,
+     "page": "368",
+     "text_layer": "It is, however, more abundant in Tasmania and the islands in Bass’s Straits.",
+     "text": "It is, however, more abundant in Tasmania and the islands in Bass’s Straits.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n379/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n379/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 380,
+   "page": "368",
+   "lines": [
+    [
+     380,
+     31
+    ],
+    [
+     381,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 380,
+     "page": "368",
+     "text_layer": "New South Wales. South Australia, / and",
+     "text": "New South Wales, South Australia, and",
+     "differences": [
+      {
+       "text_layer": "Wales. South",
+       "scan": "Wales, South"
+      },
+      {
+       "text_layer": "Australia, / and",
+       "scan": "Australia, and"
+      }
+     ]
+    },
+    {
+     "leaf": 381,
+     "page": "369",
+     "text_layer": "Swan River all come within the range of its habitat, but it is much more rare in Western Australia than in any other of the countries I have enumerated.",
+     "text": "Swan River all come within the range of its habitat, but it is much more rare in Western Australia than in any other of the countries I have enumerated.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n379/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n379/mode/1up",
+    "https://archive.org/details/handbooktobirdso02gou/page/n380/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 381,
+   "page": "369",
+   "lines": [
+    [
+     381,
+     3
+    ],
+    [
+     381,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 381,
+     "page": "369",
+     "text_layer": "Freshwater rivers, creeks, marshes, lakes, and pools both near the coast and in the interior of the country are the situations in which the Australian Shoveller is to be found.",
+     "text": "Freshwater rivers, creeks, marshes, lakes, and pools both near the coast and in the interior of the country are the situations in which the Australian Shoveller is to be found.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n380/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n380/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 381,
+   "page": "369",
+   "lines": [
+    [
+     381,
+     6
+    ],
+    [
+     381,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 381,
+     "page": "369",
+     "text_layer": "I frequently met with it im company with other common ducks of the country, all united in one flock.",
+     "text": "I frequently met with it in company with other common ducks of the country, all united in one flock.",
+     "differences": [
+      {
+       "text_layer": "it im company",
+       "scan": "it in company"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n380/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n380/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 381,
+   "page": "369",
+   "lines": [
+    [
+     381,
+     8
+    ],
+    [
+     381,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 381,
+     "page": "369",
+     "text_layer": "It feeds on aquatic plants, shelled mollusks, and water insects.",
+     "text": "It feeds on aquatic plants, shelled mollusks, and water insects.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n380/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n380/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 381,
+   "page": "369",
+   "lines": [
+    [
+     381,
+     9
+    ],
+    [
+     381,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 381,
+     "page": "369",
+     "text_layer": "Its flesh as an article of food is little if at all inferior to that of the Australian Wild Duck (Anas superciliosa); consequently it is frequently shot and eaten by the settlers.",
+     "text": "Its flesh as an article of food is little if at all inferior to that of the Australian Wild Duck (Anas superciliosa); consequently it is frequently shot and eaten by the settlers.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n380/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n380/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look3",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 381,
+   "page": "369",
+   "lines": [
+    [
+     381,
+     12
+    ],
+    [
+     381,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 381,
+     "page": "369",
+     "text_layer": "Like most of its tribe it assumes a richer dress at one season than at another, that of the spring or pairing-time being much the finest; at other times the male is so much like the female, which undergoes no change of plumage, as scarcely to be distinguishable from her.",
+     "text": "Like most of its tribe it assumes a richer dress at one season than at another, that of the spring or pairing-time being much the finest; at other times the male is so much like the female, which undergoes no change of plumage, as scarcely to be distinguishable from her.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n380/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n380/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 381,
+   "page": "369",
+   "lines": [
+    [
+     381,
+     17
+    ],
+    [
+     381,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 381,
+     "page": "369",
+     "text_layer": "I did not succeed in finding the breeding-places of this species, consequently I am unable to give any account of its incubation, nest, or eggs.",
+     "text": "I did not succeed in finding the breeding-places of this species, consequently I am unable to give any account of its incubation, nest, or eggs.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n380/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n380/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 381,
+   "page": "369",
+   "lines": [
+    [
+     381,
+     20
+    ],
+    [
+     381,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 381,
+     "page": "369",
+     "text_layer": "The male has the crown of the head and the space surrounding the base of the bill brownish black; on either side of the face between the bill and the eye a broad lunar-shaped line of white",
+     "text": "The male has the crown of the head and the space surrounding the base of the bill brownish black; on either side of the face between the bill and the eye a broad lunar-shaped line of white",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n380/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n380/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 382,
+   "page": "370",
+   "lines": [
+    [
+     382,
+     6
+    ],
+    [
+     382,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 382,
+     "page": "370",
+     "text_layer": "The female has the head and neck buff, striated with dark brown",
+     "text": "The female has the head and neck buff, striated with dark brown",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n381/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n381/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "name2",
+     "habitat1",
+     "habits1",
+     "range2",
+     "habitat2",
+     "habitat3",
+     "habits2",
+     "food1",
+     "food2",
+     "look3",
+     "nest1",
+     "look1",
+     "look2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 380,
+   "parts": [
+    [
+     "Spatula rhynchotis, Gould,",
+     "vii. pl. 12."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 381,
+   "parts": [
+    "II. 2B ~",
+    {
+     "leaf": 382,
+     "p": [
+      "* on either side",
+      "feet yellow."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "name2",
+  "habitat1",
+  "habits1",
+  "range2",
+  "habitat2",
+  "habitat3",
+  "habits2",
+  "food1",
+  "food2",
+  "look3",
+  "nest1",
+  "look1",
+  "look2"
+ ]
+}

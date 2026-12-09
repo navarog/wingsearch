@@ -1,0 +1,871 @@
+{
+ "bird": "Apteryx maxima",
+ "slug": "great-spotted-kiwi",
+ "name": "Great Spotted Kiwi",
+ "sources": {
+  "wikipedia": "Great_spotted_kiwi",
+  "wikidata": "Q730091"
+ },
+ "why": [
+  "The lead is its size: the article’s opening calls it the largest kiwi, and the second word of its scientific name means just that. The packet names no figure of the book, so the page has no picture; the lead opens with its line and a ruler of the two sexes’ weights.",
+  "Where the sources give numbers they are drawn: the bird’s height against its bill, the egg against the female, how high it lives, how many chicks survive with and without pest control. The 1888 book knew the bird from a few measures and from hearsay; its words stand as the book’s, in its own inches, and its hearsay is told as hearsay. The map is the book’s: the West Coast alone."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The biggest kiwi",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Of all the kiwi, this one is the largest. It is a ratite, and like every ratite it cannot fly.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s2",
+       "wp:Taxonomy_and_etymology/p2/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight",
+        "stat": {
+         "id": "wm",
+         "fig": "1.2–2.6",
+         "unit": "kg",
+         "as": "1.2 and 2.6 kg",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "A female’s weight",
+        "other": true,
+        "stat": {
+         "id": "wf",
+         "fig": "1.5–3.3",
+         "unit": "kg",
+         "as": "1.5 and 3.3 kg",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The second word of its scientific name, maxima, goes back to maximus, Latin for “largest” or “greatest”.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p4/s3",
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s height",
+        "stat": {
+         "id": "hm",
+         "fig": "45",
+         "unit": "cm",
+         "as": "45 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "A female’s height",
+        "other": true,
+        "stat": {
+         "id": "hf",
+         "fig": "50",
+         "unit": "cm",
+         "as": "50 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "The bill’s length",
+        "stat": {
+         "id": "bill",
+         "fig": "9–12",
+         "unit": "cm",
+         "as": "9 to 12 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its body is shaped like a pear, with a small head and neck and a long, slim bill the colour of ivory. The feathers are soft and hair-like; their colour can be anything between light brown and charcoal grey.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s7",
+       "wp:Description/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "Its nostrils sit at the very end of its bill; among birds, only kiwi have them there. Its small eyes do not see well, and it goes mostly by smell.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lookb1",
+      "say": "An 1888 book says it resembles another species, Apteryx oweni, in its general look, but is much larger, with darker plumage that has a strong tinge of chestnut, and sturdier, darker legs and feet.",
+      "on": [
+       "size3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lenb",
+      "say": "The 1888 book gives the total length in inches, and the bill along its ridge:",
+      "on": [
+       "size2"
+      ]
+     },
+     "more": {
+      "id": "len-book",
+      "quote": "size2",
+      "from": "Total length 25·5 inches",
+      "to": "along the ridge 4·75"
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Forest, scrubland, pasture and tussock grassland can all be its home.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s6"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Habitat’s upper limit",
+        "stat": {
+         "id": "top",
+         "fig": "1,500",
+         "unit": "m",
+         "as": "1,500 m",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s5"
+         ]
+        }
+       },
+       {
+        "label": "Where most live",
+        "other": true,
+        "stat": {
+         "id": "most",
+         "fig": "700–1,100",
+         "unit": "m",
+         "as": "700 to 1,100 m",
+         "on": [
+          "wp:Distribution_and_habitat/p2/s5"
+         ]
+        }
+       }
+      ],
+      "note": "The habitat begins at sea level."
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Part of its habitat is high alpine country, rugged and with a harsh climate. That makes it a hard place for a number of introduced mammal predators, among them stoats, cats, ferrets and dogs.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "It lives in burrows that it builds itself, tangled like a maze. A single bird’s territory can hold up to fifty of them, and the bird often stays in a different one each day.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2",
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "flies"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "caterpillars"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "berries"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Earthworms and grubs it digs out of the ground. On the surface it searches for snails, slugs, spiders, moths, crickets and beetles, among others.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Berries and seeds are on its menu as well.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "It tracks prey down by scent, or by feeling the vibrations the prey makes as it moves.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It does not come out to hunt until half an hour after sunset.",
+      "on": [
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a year, at most",
+       "stat": {
+        "id": "eggs-year",
+        "fig": "1",
+        "unit": "egg",
+        "as": "one egg a year",
+        "on": [
+         "wp:Breeding_and_nesting/p2/s11"
+        ]
+       }
+      },
+      {
+       "kicker": "Days until the egg hatches",
+       "stat": {
+        "id": "hatch",
+        "fig": "75–85",
+        "unit": "days",
+        "as": "75 to 85 days",
+        "on": [
+         "wp:Breeding_and_nesting/p2/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "An egg’s length",
+        "stat": {
+         "id": "egglen",
+         "fig": "12–13",
+         "unit": "cm",
+         "as": "12–13 cm",
+         "on": [
+          "wp:Breeding_and_nesting/p1/s10"
+         ]
+        }
+       },
+       {
+        "of": "hf",
+        "label": "A female’s height",
+        "other": true
+       }
+      ],
+      "note": "The egg is about a quarter as long as the female is tall."
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The egg grows inside the female for about a month. She does not eat in that time: an egg takes up a quarter of the body mass of a kiwi.",
+      "on": [
+       "wp:Breeding_and_nesting/p1/s8",
+       "wp:Breeding_and_nesting/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is in a burrow. Once the egg is laid the male sits on it, while his mate stands guard over the nest.",
+      "on": [
+       "wp:Breeding_and_nesting/p1/s2",
+       "wp:Breeding_and_nesting/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "He goes off to hunt for a few hours and no more; she takes over meanwhile.",
+      "on": [
+       "wp:Breeding_and_nesting/p2/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is a bird of the night: by day it sleeps in a burrow.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Where no predators live, it will come out in daylight too.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Males defend their territory fiercely. Intruders are called at, chased or fought until they are out.",
+      "on": [
+       "wp:Behaviour/p1/s5",
+       "wp:Behaviour/p1/s9"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Territory one pair can hold",
+       "stat": {
+        "id": "terr",
+        "fig": "25",
+        "unit": "ha",
+        "as": "25 hectares",
+        "on": [
+         "wp:Behaviour/p1/s7"
+        ]
+       }
+      },
+      {
+       "kicker": "At most, per square kilometre",
+       "stat": {
+        "id": "dens",
+        "fig": "4–5",
+        "unit": "birds",
+        "as": "four to five kiwis",
+        "on": [
+         "wp:Behaviour/p1/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "The male’s call is like a warbling whistle. The female’s warbles too, but sounds harsh and raspy. Other sounds it makes: hissing, growling and snapping its bill.",
+      "on": [
+       "wp:Behaviour/p1/s11",
+       "wp:Behaviour/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "NZ-WTC",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "the west coast of the South Island",
+       "to": "the west coast of the South Island"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "the high ranges above Okarita",
+       "to": "the high ranges above Okarita"
+      },
+      "why": "ranges of mountains above one place, and no area of the map’s set has the name Okarita; the coast the book sets them on is drawn"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The 1888 book speaks of the west coast of the South Island, and the map fills the area called West Coast whole. The rest of the South Island is left plain. The high ranges above Okarita, which the book names there, are not drawn by themselves.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1888 and shows the area West Coast alone: the South Island, which the first line below names, is filled in this one part only. The places of the second line (north-west Nelson, the north-west coast, the Southern Alps) are no areas of the map’s set, and none is drawn by itself.",
+    "of": [
+     "map1",
+     "rng1",
+     "rng2",
+     "rngb"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives nowhere but New Zealand, and there only in the South Island.",
+      "on": [
+       "wd:P183",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Once it lived in many parts of the island. Because invasive species prey on it, it is now left in only three areas.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Almost all live in mountain country: in the north-west of Nelson, on the north-west coast and in the Southern Alps. A smaller share live on islands kept as reserves.",
+      "on": [
+       "wp:lead/p1/s8",
+       "wp:lead/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rngb",
+      "say": "An 1888 book speaks of the high ranges above Okarita, on the west coast of the South Island: there, according to the native people living in the place, this kiwi was tolerably common.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "Its listing of 1988 was Least Concern. Today the IUCN classes it as vulnerable.",
+      "on": [
+       "wp:Status/p2/s2",
+       "wp:Status/p2/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Chicks that survive",
+        "stat": {
+         "id": "c5",
+         "fig": "5",
+         "unit": "%",
+         "as": "5%",
+         "on": [
+          "wp:Status/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "With pest control",
+        "other": true,
+        "stat": {
+         "id": "c60",
+         "fig": "60",
+         "unit": "%",
+         "as": "about 60%",
+         "on": [
+          "wp:Status/p2/s9"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "Intensive trapping and poisoning of pests raised the rate."
+     }
+    },
+    {
+     "line": {
+      "id": "con0",
+      "say": "Fewer than 16,000 of these kiwi are left. Since 1900 their numbers have dropped by 90%, and by 43% in the last 45 years alone.",
+      "on": [
+       "wp:Status/p2/s7",
+       "wp:Status/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Invasive stoats, ferrets, dogs and pigs often prey on it.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "A grown bird is large and powerful enough to fend off most of its attackers, but a dog can kill even an adult.",
+      "on": [
+       "wp:Survival/p1/s1",
+       "wp:Survival/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The egg is so large that the female finds carrying it uncomfortable. To ease the pain she dips her belly into puddles when she comes out of the burrow.",
+      "on": [
+       "wp:Breeding_and_nesting/p1/s13",
+       "wp:Breeding_and_nesting/p1/s14"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Just getting out of the egg takes a chick two to three days. Once it has hatched its parents abandon it, and after ten days it ventures from the burrow to hunt.",
+      "on": [
+       "wp:Breeding_and_nesting/p2/s4",
+       "wp:Breeding_and_nesting/p2/s5",
+       "wp:Breeding_and_nesting/p2/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A pair can stay together for a long time: sometimes twenty years.",
+      "on": [
+       "wp:Breeding_and_nesting/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "On average, one of these kiwi lives 30 to 40 years.",
+      "on": [
+       "wp:Description/p2/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Two more names for it are roroa and great grey kiwi. “Spotted” is for the black spots that mark its feathers.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1888 book heads its account “Large Grey Kiwi”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "An 1888 book tells what the Maori living there said on seeing the first examples that were brought in: that this was the young of the Roaroa, a kiwi said to be considerably bigger than the Tokoeka.",
+      "on": [
+       "range3"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "Before science knew this bird, several stories went round about a big kiwi known as the Maori roaroa.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p3/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An 1888 book gives it black irises, a bill the colour of white horn, and dark brown legs and feet.",
+   "on": [
+    "size1"
+   ],
+   "why": "the article’s line has the bill ivory, which says much the same; the page ran long, and the book’s comparison and its measure are shown"
+  },
+  {
+   "say": "An egg is 6.9–8.5 cm wide and weighs 400–470 g.",
+   "on": [
+    "wp:Breeding_and_nesting/p1/s10"
+   ],
+   "why": "the page ran long; the egg’s length is on a ruler beside the female, which tells more than two further figures"
+  },
+  {
+   "say": "The yolk fills 65% of the egg; in most birds it is 35 to 40%.",
+   "on": [
+    "wp:Breeding_and_nesting/p1/s11"
+   ],
+   "why": "a good figure, but Nesting is full and the page stood at 60 statements"
+  },
+  {
+   "say": "While the egg grows the female lives on fat stored over the five months before.",
+   "on": [
+    "wp:Breeding_and_nesting/p1/s12"
+   ],
+   "why": "the page ran long; the line on the egg says already that she does not eat"
+  },
+  {
+   "say": "Unlike most birds, the female has two ovaries.",
+   "on": [
+    "wp:Breeding_and_nesting/p2/s9",
+    "wp:Breeding_and_nesting/p2/s10"
+   ],
+   "why": "needs a word explained that is not for a child of ten; the three fun facts are things the bird does"
+  },
+  {
+   "say": "Before settlers came, about 12 million of these kiwi lived in New Zealand.",
+   "on": [
+    "wp:Status/p1/s2"
+   ],
+   "why": "one sentence with no source named in it, and far out of line with the article’s other counts; told in the doubts, not shown"
+  },
+  {
+   "say": "For the year 2000 the article gives an estimate of 22,000 adults; the numbers have been going down by about 5.8% a year.",
+   "on": [
+    "wp:Status/p2/s4",
+    "wp:Status/p2/s5"
+   ],
+   "why": "the yearly rate names no span of years; the page gives the count of today and the fall since 1900"
+  },
+  {
+   "say": "Predators kill most of the chicks in their first months.",
+   "on": [
+    "wp:Breeding_and_nesting/p2/s7",
+    "wp:Survival/p1/s3"
+   ],
+   "why": "the two sentences differ on the months (six, five); the ruler of the chicks that survive says it with a figure"
+  },
+  {
+   "say": "People have harmed it too: forests were logged and mines built where it lives; once it was hunted for feathers and food.",
+   "on": [
+    "wp:Status/p1/s6",
+    "wp:Status/p2/s1"
+   ],
+   "why": "Conservation has four tiles; predators are named as the main threat"
+  },
+  {
+   "say": "Its closest relative is the little spotted kiwi; five species of kiwi live in New Zealand.",
+   "on": [
+    "wp:Taxonomy_and_etymology/p1/s3",
+    "wp:Taxonomy_and_etymology/p1/s1"
+   ],
+   "why": "the page ran long; Its names keeps the names people gave it"
+  },
+  {
+   "say": "It has large whiskers round the mouth, short legs with three toes on each foot, and no tail.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p1/s6"
+   ],
+   "why": "the look has two lines already"
+  },
+  {
+   "say": "Its body is cooler than other birds’.",
+   "on": [
+    "wp:Description/p2/s5"
+   ],
+   "why": "no figure with it; the fun facts chosen tell more"
+  },
+  {
+   "say": "Now and then a fungus, Bird’s Nest Fungus by name, grows in its burrows.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "a fact about a fungus more than about the bird"
+  },
+  {
+   "say": "Breeding runs from June to March, when food is plentiful; eggs are laid between August and January.",
+   "on": [
+    "wp:Breeding_and_nesting/p1/s3",
+    "wp:Breeding_and_nesting/p1/s15"
+   ],
+   "why": "months without a figure to draw; Nesting is full"
+  },
+  {
+   "say": "In the wild both sexes are ready to breed at three to five years; the bird reaches its full size in its sixth year.",
+   "on": [
+    "wp:Breeding_and_nesting/p1/s5",
+    "wp:Breeding_and_nesting/p2/s8"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Small stones, which kiwis swallow too, help digestion.",
+   "on": [
+    "wp:Feeding/p1/s6"
+   ],
+   "why": "said of kiwis as a group; Food has four tiles"
+  },
+  {
+   "say": "Before mammals came, the article supposes, its natural enemies were birds of prey, two of them now extinct.",
+   "on": [
+    "wp:Survival/p1/s4"
+   ],
+   "why": "a guess about the past (“would have been”); not a fact a child would repeat"
+  },
+  {
+   "say": "It was first described in 1872 by Thomas Potts, from a specimen from Westland.",
+   "on": [
+    "wp:Taxonomy_and_etymology/p4/s1"
+   ],
+   "why": "the sentence is about scientific names, and the page writes of no scientific name but the card’s"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "the eggs of one clutch. Wikipedia counts this bird’s eggs by the year and not by the clutch; that figure stands under Nesting.",
+   "looked": "Wikipedia, “Great spotted kiwi”, the revision of 25 November 2026: the word “clutch” stands in no sentence, list, table, caption or box; one sentence of the section Breeding and nesting (paragraph 2, sentence 11) says how many eggs the bird can produce in a year, and the page shows that figure. Wikidata, item Q730091, as it stood on 2 November 2026: no clutch size. Buller, 1888, vol. 2, pp. 330–331, the passages of the bird’s account: nothing on eggs.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "The largest: the article’s opening calls it the largest kiwi outright; the first sentence of its Description says only that it is among the largest. The lead rests on the opening, which the meaning of maxima supports; the heights from the Description stand under Size and look. The 1888 book says its size equals that of a third species, which the lead does not cite.",
+  "The egg: by the opening no bird lays a larger one for its size; the Breeding section says among the largest. The page claims neither; it sets the egg’s length beside the female’s height.",
+  "Height and length: the article gives how tall the two sexes are (45 and 50 cm); the 1888 book gives a total length of 25·5 inches, another measure, which stands in the book’s own words and unit. The book’s measures are quotations in the proved data, not numbers, so none is turned into metric or drawn on a ruler.",
+  "The bill: the article has 9 to 12 cm; the book’s 4·75 along the ridge would be about 12 cm if it is inches, as its total length is. Both are shown, the book’s in its own words.",
+  "The clutch: no sentence uses the word clutch. The article says that the bird can produce only one egg in a year, and speaks of the egg in the singular. A first build showed that one egg under “Eggs in a clutch”; the second reader doubted it (a count of a year is no clutch size), so the figure now stands as the eggs of a year, and a note in the sources says that no clutch size is shown.",
+  "The counts of birds: the article has about 12 million before settlers came, an estimated 22,000 adults in 2000, and fewer than 16,000 today (twice). The first is far out of line with the others and is not shown; the page gives today’s count and the falls of 90% since 1900 and 43% in 45 years, which one sentence sets side by side.",
+  "Chicks: one sentence has most chicks killed in their first six months, another has most dying within five. Neither is shown; the ruler gives the 5% that survive and the about 60% where pests are controlled.",
+  "The predators: one sentence says adults can fend off stoats, ferrets, pigs and cats among others, another that stoats, ferrets, dogs and pigs often prey on the bird. Both are on the page, each in its own line; the second can be read of eggs and chicks.",
+  "The article gives the extent of its range as a length (km) where an area is meant; not shown.",
+  "The status: Wikidata’s Vulnerable is of the Red List’s edition 2021.3. The article says vulnerable twice and names no year for it, and gives Least Concern for 1988; that older listing is shown beside Wikidata’s, as Wikipedia’s.",
+  "The Maori name: the article’s opening writes Roroa, its Taxonomy section roaroa, the 1888 book Roaroa. Each line keeps its source’s spelling.",
+  "The book’s names: its heading is told for the English name alone (“Large Grey Kiwi”). The heading’s scientific name and the species it compares the bird with (Apteryx oweni, A. australis, Tokoeka) are the book’s; the page does not say which birds of today they are.",
+  "The map: the 1888 book’s only place is the west coast of the South Island. The map’s set has an area West Coast, which is that coast, and by the rule of the smallest area that holds the name it is filled, not the whole island. The article’s opening names the South Island as the bird’s only home; a fill of the island from that sentence would paint over the whole of the book’s fill, which the generator refuses, and by the rule of 6 Dec 2026 a land is filled in the parts that are named. So the island is filled in this one part, and the line under the map says so.",
+  "The map, what is not drawn: north-west Nelson (the set has only Nelson City, the town’s own small district; the article’s Nelson is the wider country to its north-west, and one of its two sentences names it as the end of a stretch that runs to a river), the Southern Alps and the north-west coast (no areas of the set), Westland (where the first described specimen came from: named in passing), the rivers, the pass, the range and the lake of the Distribution section. New Zealand is not filled whole: the sentences name its South Island.",
+  "Wikidata: “endemic to: New Zealand” (its source is the New Zealand Threat Classification System) stands behind the first Range line with the article’s sentence. Not used: the mass of 425 g marked “birth weight” (the page cannot tell whether an egg or a chick is meant; the article gives the egg 400–470 g), “diel cycle: nocturnal” (the article says it in two sentences), and the range map image (no source of its own, and a page reads nothing from a map of someone else’s).",
+  "No wingspan is looked for: the card prints none, and the bird cannot fly (the article gives it tiny wings). No note of “not found” is written for it.",
+  "The stones it swallows are said of kiwis as a group in the article, and the egg’s measures of “the kiwi egg”; the page takes the measures as this bird’s, since they stand in its own article’s account of its breeding, and leaves the stones out."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s7",
+   "why": "the same status as Wikidata’s (vulnerable); the sentence names no year"
+  }
+ ]
+}

@@ -1,0 +1,925 @@
+{
+ "bird": "Aramus guarauna",
+ "slug": "limpkin",
+ "name": "Limpkin",
+ "sources": {
+  "wikipedia": "Limpkin",
+  "wikidata": "Q725276"
+ },
+ "why": [
+  "The lead is the snail hunt: the article has apple snails as by far the bird’s main food and a bill that works like tweezers on them, and one study’s shares can be drawn on a ruler of a hundred. The voice, which gave the bird several of its names, stands under “Behaviour and voice” with the call as the article writes it.",
+  "The 1903 book’s length and extent stand beside the article’s on one ruler, and its dozen eggs under the article’s clutch. The map is the book’s Florida and West Indies, with five places from sentences of the article, which knows the bird far into South America. Habitat keeps two lines; the cuts made for length are among the candidates."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The snail eater",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The Limpkin feeds on molluscs, and apple snails dominate its diet.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Feeding/p2/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "Its long, heavy bill stays slightly open just short of the tip. That makes it work like tweezers when the bird takes a snail out of its shell.",
+      "on": [
+       "wp:Description/p1/s7",
+       "wp:Description/p1/s8"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Apple snails, among stomach contents",
+        "stat": {
+         "id": "share70",
+         "fig": "70",
+         "unit": "%",
+         "as": "70%",
+         "on": [
+          "wp:Feeding/p2/s8"
+         ]
+        }
+       },
+       {
+        "label": "Unidentified molluscs, probably apple snails",
+        "other": true,
+        "stat": {
+         "id": "share27",
+         "fig": "27",
+         "unit": "%",
+         "as": "27%",
+         "on": [
+          "wp:Feeding/p2/s8"
+         ]
+        }
+       }
+      ],
+      "note": "These shares are of what was found inside stomachs."
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An apple snail that it finds is carried away to land, or to water that is very shallow, and put down in mud so that the shell’s opening faces up.",
+      "on": [
+       "wp:Feeding/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Next it skilfully takes off the snail’s lid and pulls the animal out, and the shell seldom breaks. Getting it out needs 10 to 20 seconds.",
+      "on": [
+       "wp:Feeding/p3/s2",
+       "wp:Feeding/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "In many Limpkins the bill’s tip bends a little toward the right, the way an apple snail’s shell does. Heaps of empty shells are often left behind at the spots it favours.",
+      "on": [
+       "wp:Description/p1/s8",
+       "wp:Feeding/p3/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "64–73",
+        "unit": "cm",
+        "as": "64–73 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "101–107",
+        "unit": "cm",
+        "as": "101–107 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "900–1,300",
+        "unit": "g",
+        "as": "900 to 1,300 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Its length in a 1903 book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "len"
+        }
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "Its wings, spread, in a 1903 book",
+        "kind": "span",
+        "stat": {
+         "id": "ext-book",
+         "number": "ext"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its feathers are dull in colour: dark brown, and on the upper side glossed with olive. White marks on head, neck, and much of its back and underside make the body seem streaked, and head and neck seem light grey.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "It has a long neck, long dark-grey legs, a short tail, and wings that are rounded and broad. The male is slightly bigger than the female, but the two are feathered alike.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s10",
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in swamps and marshes of fresh water, often ones with tall reeds, and in mangroves too. In the Caribbean, dry brushland is one more of its homes.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "In Florida, knowing where apple snails live is the best way to tell where Limpkins are.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p2/s4",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p2/s4",
+        "from": "frogs"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding/p2/s4",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "These three are among the less important things it eats. A beetle stands for “insects”. The words are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its second food, after apple snails: freshwater mussels, and snails of other kinds.",
+      "on": [
+       "wp:Feeding/p2/s1",
+       "wp:Feeding/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Seeds, worms, lizards, frogs, insects, and crustaceans such as crayfish count for less. They may become important in a drought or a flood, when the birds may be driven to feeding places that are less than ideal.",
+      "on": [
+       "wp:Feeding/p2/s4",
+       "wp:Feeding/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Its feeding places are mainly shallow water and plants that float on it, such as water lettuce and water hyacinth.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–8",
+        "unit": "eggs",
+        "as": "three to eight eggs",
+        "on": [
+         "wp:Reproduction_and_breeding/p4/s1"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "about a dozen",
+         "to": "about a dozen"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "27",
+        "unit": "days",
+        "as": "about 27 days",
+        "on": [
+         "wp:Reproduction_and_breeding/p4/s8"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is bulky, built of sticks, rushes or other material. It may sit on the ground, among thick floating plants, in a bush, or in a tree, high or low.",
+      "on": [
+       "wp:Reproduction_and_breeding/p3/s1",
+       "wp:Reproduction_and_breeding/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book has the nest on the ground or near it, in masses of reeds, on grassy hummocks or in low thick bushes. It calls the eggs drab or buffy, spotted and splashed with brown.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "An egg measures 6.0 cm by 4.4 cm. The eggs differ a great deal in colour: the ground colour goes from grey-white by way of buff to a deep olive, with blotches and speckles of light brown and sometimes of purplish grey.",
+      "on": [
+       "wp:Reproduction_and_breeding/p4/s1",
+       "wp:Reproduction_and_breeding/p4/s2",
+       "wp:Reproduction_and_breeding/p4/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The whole clutch hatches inside 24 hours. The chicks come out covered in down and able to walk, run and swim.",
+      "on": [
+       "wp:Reproduction_and_breeding/p4/s8",
+       "wp:Reproduction_and_breeding/p5/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Age at which the young are as big as adults",
+        "stat": {
+         "id": "age-size",
+         "fig": "7",
+         "unit": "weeks",
+         "as": "7 weeks",
+         "on": [
+          "wp:Reproduction_and_breeding/p5/s3"
+         ]
+        }
+       },
+       {
+        "label": "Age at which they leave their parents",
+        "other": true,
+        "stat": {
+         "id": "age-leave",
+         "fig": "16",
+         "unit": "weeks",
+         "as": "about 16 weeks",
+         "on": [
+          "wp:Reproduction_and_breeding/p5/s3"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "Both parents feed the young."
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Description/p2/s2",
+      "from": "a loud wild wail",
+      "to": "klAAAar.\""
+     },
+     "lead_in": "Its usual call, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "The call is heard mostly at night, at dawn and at dusk. It is a bird more easily heard than seen.",
+      "on": [
+       "wp:Description/p2/s3",
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Limpkins are active in the daytime, and they look for food at night as well.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Where they are left in peace, they are very tame and easy to approach. Even so, they usually keep near cover.",
+      "on": [
+       "wp:Behavior_and_ecology/p1/s2",
+       "wp:Behavior_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its long toes let it stand on water plants that float. It can swim well, as a grown bird and as a newly hatched chick, but it seldom does.",
+      "on": [
+       "wp:Behavior_and_ecology/p2/s1",
+       "wp:Behavior_and_ecology/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "US-FL",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "Florida",
+       "to": "Florida"
+      }
+     },
+     {
+      "area": "sub-caribbean",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "some of the West Indies",
+       "to": "some of the West Indies"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "S. to Central America",
+       "to": "S. to Central America"
+      },
+      "why": "a limit (“S. to”): the book says how far south the bird goes, and names no land of Central America by itself"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Florida is filled for the book’s own word. For “some of the West Indies” the whole Caribbean is filled, though the book means only some of the islands. The book’s “S. to Central America” is a limit and is not drawn for the book; the lands of Central America are filled for a sentence of Wikipedia’s.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "US-GA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Georgia"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Mexico"
+     }
+    },
+    {
+     "area": [
+      "BLZ",
+      "GTM",
+      "HND",
+      "SLV",
+      "NIC",
+      "CRI",
+      "PAN"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Central America"
+     }
+    },
+    {
+     "area": "BRA",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p3/s3",
+      "from": "Brazil"
+     }
+    },
+    {
+     "area": "ARG",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Argentina"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Florida and the Caribbean are filled from a 1903 book, which says only “some of the West Indies”. Every other place is filled for a sentence of Wikipedia’s, each land whole: Georgia, though its sentence names only the Okefenokee Swamp, in the south of the state; Mexico, though the sentence says southern Mexico; Central America as its seven lands, from Belize and Guatemala to Panama; Brazil; and Argentina, though the bird reaches only its north. Of South America only Brazil and Argentina are filled, the two lands of it that a sentence names by themselves; the other lands east of the Andes, where the bird is found widely, are left plain, and the Andes are mountains, not an area of the map. Of the United States only Florida and Georgia are filled. The Amazon, named in a fun fact, is no area of the map either.",
+    "of": [
+     "map1",
+     "map2",
+     "nd1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "con1",
+     "ff2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range begins in the peninsula of Florida and in the south of Mexico. From there it runs on through Central America and the Caribbean, and ends in the north of Argentina. The Okefenokee Swamp, in the south of Georgia, belongs to it too.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "East of the Andes it is found widely in South America; on the western side of those mountains it goes no farther than the Equator.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It makes some local migrations, though how much of this goes on is not fully understood. In Brazil, birds that breed in some seasonal marshes go away in the dry season and come back with the rains.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1",
+       "wp:Distribution_and_habitat/p3/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How far one Florida study found tagged birds from their breeding place",
+       "stat": {
+        "id": "far",
+        "fig": "325",
+        "unit": "km",
+        "as": "up to 325 km",
+        "on": [
+         "wp:Distribution_and_habitat/p3/s5"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and enemies",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Since 2014 reports of Limpkins have kept growing all over the United States, and since 2022 they have grown faster. New populations have become established beyond Florida and the south of Georgia. Nobody is sure why; climate change is one likely cause that has been suggested.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s7",
+       "wp:Distribution_and_habitat/p3/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "American alligators are reported to attack and eat Limpkins. Their nests, it seems, are raided by crows, snakes, muskrats and raccoons.",
+      "on": [
+       "wp:Ecology/p1/s1",
+       "wp:Ecology/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Film makers have used its call: for the hippogriff in a Harry Potter film (the one with the Prisoner of Azkaban), and as a jungle sound in Tarzan films.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "People of the Amazon hold that once the Limpkin begins calling, the river will rise no further.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A 1903 book says the bird would be a giant if it were a rail, yet is a pygmy among cranes.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "It is related to both rails and cranes, and it is the only living species of its family.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The name Limpkin comes from the way it walks: it seems to limp.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Crying bird, courlan and carrao are other names it has gone by. Many of its names in the lands where it lives imitate its call: carau in Argentina, carão in Brazil, guareáo in Cuba.",
+      "on": [
+       "wp:lead/p1/s5",
+       "wp:Relationship_with_humans/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A 1903 book calls it A. giganteus, from the Latin for gigantic, and lists these names: Greater Courlan or Courliri, Crying-bird, Clucking-hen, Carau, Limpkin.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In Mexico and the north of Central America it lives as high as 1,500 m.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "the page ran long; a figure for two regions only, and no other height to set beside it"
+  },
+  {
+   "say": "From 1856 to 1934 it was split into two species, a southern and a northern one; today all are one species, which has four subspecies.",
+   "on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p1/s2"
+   ],
+   "why": "needs “species” and “subspecies” explained to a child of ten; told in the doubts, where it bears on the old book’s range"
+  },
+  {
+   "say": "A male holds a territory of his own, 0.15 to 4.0 ha in size, and defends it hard: he flies to its edge to face an intruder.",
+   "on": [
+    "wp:Reproduction_and_breeding/p1/s1",
+    "wp:Reproduction_and_breeding/p1/s3"
+   ],
+   "why": "the page ran long, and hectares say little to a child of ten"
+  },
+  {
+   "say": "The male begins the nest alone, in his territory, before he has a mate. Pairing can need some weeks, and he feeds the female a snail he has caught and made ready.",
+   "on": [
+    "wp:Reproduction_and_breeding/p3/s3",
+    "wp:Reproduction_and_breeding/p3/s6",
+    "wp:Reproduction_and_breeding/p3/s7"
+   ],
+   "why": "the page ran long; Nesting has its four tiles"
+  },
+  {
+   "say": "By day both parents sit on the eggs, the male for longer; by night the female alone.",
+   "on": [
+    "wp:Reproduction_and_breeding/p4/s5",
+    "wp:Reproduction_and_breeding/p4/s6"
+   ],
+   "why": "the page ran long; Nesting has its four tiles"
+  },
+  {
+   "say": "Five to seven eggs are the usual clutch, and the average is 5.5.",
+   "on": [
+    "wp:Reproduction_and_breeding/p4/s1"
+   ],
+   "why": "the whole span of the clutch is shown as the figure; the sentence’s words for the usual count name no eggs beside it, so it could stand only in a line"
+  },
+  {
+   "say": "On average the body weighs 1,080 g; Wikidata gives 1.085 kg as a grown bird’s weight.",
+   "on": [
+    "wp:Description/p1/s2",
+    "wd:P2067"
+   ],
+   "why": "the span of the weight is shown, and the two averages agree; the page ran long"
+  },
+  {
+   "say": "Single birds have been reported far to the north, in Wisconsin and in the south of Ontario.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "stray birds, not where it lives; Range is full, and the line under the map would have two more lands to name"
+  },
+  {
+   "say": "Limpkins may also travel between Florida and Cuba; birds seen on the Keys of Florida and on the Dry Tortugas may be such travellers, or strays.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ],
+   "why": "a guess of the article’s, hedged twice"
+  },
+  {
+   "say": "In some northern parts of the range the females, with a few males, go away when summer ends and come back as winter ends.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ],
+   "why": "the page ran long; the line on migrations keeps to Brazil, which the map fills for that sentence"
+  },
+  {
+   "say": "It walks slowly, and its walk has been described as high-stepping, as strolling, and as looking a little lame.",
+   "on": [
+    "wp:Feeding/p1/s3"
+   ],
+   "why": "the line on its name says that it seems to limp"
+  },
+  {
+   "say": "It keeps out of the mixed flocks in which some other wading birds feed, but may feed in a small group of its own kind.",
+   "on": [
+    "wp:Feeding/p1/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Wading, it seldom goes in deeper than half its body, and its back never goes under.",
+   "on": [
+    "wp:Feeding/p1/s2"
+   ],
+   "why": "the page ran long; Food keeps the feeding places"
+  },
+  {
+   "say": "Grown birds with badly hurt feet and legs have been reported; turtles may have attacked them as they stood on floating plants.",
+   "on": [
+    "wp:Ecology/p1/s2"
+   ],
+   "why": "a guess of the article’s; the line on its enemies keeps to what is reported"
+  },
+  {
+   "say": "In a drought, snail kites may rob Limpkins of the snails they catch; boat-tailed grackles have been seen trying the same.",
+   "on": [
+    "wp:Ecology/p1/s4"
+   ],
+   "why": "the page ran long; it would need a word on what a snail kite is"
+  },
+  {
+   "say": "It is a strong flier: neck stretched forward, legs behind, wingbeats shallow and stiff.",
+   "on": [
+    "wp:Behavior_and_ecology/p2/s3"
+   ],
+   "why": "the page ran long; Behaviour has its four tiles"
+  },
+  {
+   "say": "Its other calls are a wooden clicking, clucks, and a piercing call of alarm.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "the main call stands in the article’s own words; the 1903 book’s name Clucking-hen stands under Its names"
+  },
+  {
+   "say": "A 1903 book says the bird lives in marshes like a rail and is noted for its hoarse outcry.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the article says both with more detail; the book’s names for the voice stand under Its names"
+  },
+  {
+   "say": "A 1903 book gives the eggs as 2.30 by 1.70 on average, but varying much, and measures the wing at 12.00–14.00, the tail at 6.00–7.00, the bill and the tarsus at 3.50–5.00 each.",
+   "on": [
+    "nest1",
+    "size1"
+   ],
+   "why": "the passages name no unit beside these figures; the book’s length and extent, which the proved data holds in inches, are drawn on the ruler"
+  },
+  {
+   "say": "People often take it for a young American white ibis.",
+   "on": [
+    "wp:Description/p1/s11"
+   ],
+   "why": "says little to a child who knows neither bird"
+  },
+  {
+   "say": "Fossils of extinct birds of its family have been found in many parts of the Americas, the oldest of them in Colombia.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p2/s1",
+    "wp:Taxonomy_and_systematics/p2/s2"
+   ],
+   "why": "about other, extinct birds; it would bring a land onto the page that is no place of this bird"
+  },
+  {
+   "say": "Wikidata calls its daily rhythm cathemeral.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "a word no child knows; the article says in plain words that it is active by day and feeds at night too, and the statement’s source is given only as an item number"
+  },
+  {
+   "say": "A male may have one mate, or two or more females may join him one after the other.",
+   "on": [
+    "wp:Reproduction_and_breeding/p2/s1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "At one Florida site the foods that counted most were mussels and moon snails.",
+   "on": [
+    "wp:Feeding/p2/s6"
+   ],
+   "why": "one site only; the line on its second foods names mussels and other snails"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: the article gives 64–73 cm, the 1903 book 24.00–28.00 inches, which is 61.0–71.1 cm and lies a little lower at both ends. Both stand on one ruler, the article’s first (the newer source wins a figure of the living bird).",
+  "The wings: the article gives 101–107 cm for the wingspan, the book an extent of 40.00–44.00 inches (101.6–111.8 cm), a little wider at the upper end. The book’s “extent” is shown as the spread wings, as on the earlier pages. The card prints 104 cm, which is not shown.",
+  "The weight: the article’s span of 900 to 1,300 g is the figure. Its average of 1,080 g and Wikidata’s 1.085 kg (an adult’s weight, from a paper on the sizes of birds) agree and are among the candidates.",
+  "The clutch: the article has three to eight eggs, the 1903 book about a dozen, and calls the eggs indefinitely numerous. The article’s stands as the figure, the book’s words right under it; they do not agree, and the page does not settle it.",
+  "Days on the eggs: the article’s figure (about 27) is shown. Wikidata has 27 days too, but names as its source a handbook that this site links and never copies; it is not shown.",
+  "The nest: the article has it on the ground, in floating plants, in bushes or in trees; the 1903 book on the ground or near it; the card prints “platform”. Each is told as its source’s.",
+  "The old book’s bird: Coues heads the account A. giganteus and gives the range as Florida, some of the West Indies, and south to Central America. The article says that from 1856 to 1934 the bird was split into two species, a South American one and a northern one. The book was written in those years and its range is the northern bird’s; the book’s name for it is not the one the article gives for the northern bird. No line of the page says that the book’s species was the narrower one: no ground in hand says it in as many words. So the map draws the book’s two lands and takes South America from the article.",
+  "The map, the book: Florida is filled for the book’s word. For “some of the West Indies” the Caribbean is filled whole, by the rule of names (an older name of the same islands; a part fills the area), and the line under the legend says that the book means only some islands. “S. to Central America” is read as a limit and listed as not drawn; Central America is filled for a sentence of the article instead. The Caribbean of the map’s set holds the Bahamas, near which the article knows only stray birds out at sea; they stay filled with the rest, since no sentence says the bird is missing there.",
+  "The map, from the article (clauses in brackets): Georgia (part: one swamp in the state’s south), Mexico (part: its south; a second sentence names Mexico alone), the seven lands of Central America as one place (named; Mexico, which the set counts to that region, has its own place), Brazil (named: birds that breed in some of its seasonal marshes), Argentina (part: its north, which is also the end of the range and joins Brazil on the map). All are “Lives”: only Brazil’s sentence speaks of breeding, and it speaks of birds that leave for a season.",
+  "The map, Georgia: the sentence names one swamp in the south of the state, and another sentence takes southern Georgia with Florida as the bird’s old ground in the United States. By the ruling of 7 Dec 2026 on a part that the set does not have, the state is filled whole and the line under the map says which part is meant; the same ruling would have allowed leaving it plain as a small part. This is the writer’s choice inside the ruling.",
+  "The map, South America: two sentences name the continent as a place of the bird (one says where in it: east of the Andes widely, and on their western side only as far as the Equator). The continent is not filled whole. By the ruling of 6 Dec 2026 a land of which sentences name parts that the set has is filled in those parts only, and the narrower ruling holds: Brazil and Argentina are filled, and the line under the map says that the other lands east of the Andes are left plain. The map therefore shows a gap between Panama and Brazil that the bird’s range does not have. The other reading (the continent whole, clause “part”) would fill Chile and the far south, where the article does not place the bird; it is open to the owner.",
+  "The map, the United States: named as a whole only for stray birds and for growing reports; filled in Florida (the book) and Georgia (a sentence). Wisconsin and Ontario, where single birds were reported, are named in no line of the page. Cuba is named by the article with a “may” for birds that travel, and for a local name; it lies inside the filled Caribbean. Venezuela is named by the article only for a local name of the bird, which is a name and not a place; the page’s line on names leaves that example out, so that no land stands on the page that the map does not fill.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article has no sentence that speaks of a status, so nothing is named under status_read. It says nothing of threats to the bird either; Conservation tells what it says of growing reports in the United States and of the animals that eat the bird or rob its nests, under a title that says so.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s); the incubation period (a link-only source); the mass and the diel cycle (among the candidates).",
+  "The lead: the snails are taken as what the bird is known for; the article’s opening gives the diet before the name and the cry. The voice has its own tiles and two of the fun facts’ grounds.",
+  "The shares of the diet: the figures stand in a sentence that begins with “One”, which by the sentence before it is one of two studies made in Florida. A figure rests on one sentence, so the names of the rows say only what that sentence says (stomach contents), and neither “study” nor “Florida”. The third share, 3% of a snail the sentence names only by its genus, is not drawn.",
+  "The time it takes to get a snail out (10 to 20 seconds) stands in a line: the build has no unit “seconds” for a figure. A request is written.",
+  "The food pictures show three of the lesser foods, and the note under them says so: the build has no picture of a snail or a mussel, so the main foods are said in lines. “frogs” under the frog is a new pair, still to be read by a reader of pictures; “insects” under the beetle and “seeds” under the grain were read before.",
+  "The call: the article writes the call out, and the page shows those words as Wikipedia’s own, in a marked block (16 words).",
+  "“Lid” is the article’s plain word for the snail’s operculum; “living” stands for its “extant”.",
+  "Length: 60 statements; the words on the face are above the guide’s aim, because the line under the map has to name every land filled whole for less and every land left out (the map rulings of 7 Dec 2026). The cuts made for length are among the candidates."
+ ]
+}

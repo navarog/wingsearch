@@ -1,0 +1,47 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The e of haliaë'tus carries the two dots and is followed by the stress mark, printed as a short slanting stroke (a prime); the words give a straight apostrophe in that place, read as the same mark. Haliaëtus in the bracket also has the two dots. A faint speck stands between See and Haliaëtus; it looks like dirt, not a printed mark. Common names are in capitals and small capitals as type style.",
+   "words": "P. haliaë'tus carolinensis. (See Haliaëtus.) American Osprey. Fish Hawk."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length 2 feet or rather less"
+  },
+  "number2-1": {
+   "same": true,
+   "words": "extent about 5 feet"
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Entire temperate North America, over inland waters and especially along sea-coasts, migratory, abundant."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Breeds anywhere in its range; nest bulky, finally acquiring enormous dimensions by yearly repairs and additions, placed usually in a tree or stout bush, sometimes on rocks or the ground; sometimes hundreds together."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "The mark after depth has a faint speck above it and at a glance resembles a semicolon; it is set close to the word as the commas are, while the semicolons of this print stand off with a space, so it looks like a comma, but I could not read it for certain.",
+   "words": "Some nests grow to be 6 or 8 feet in diameter, and as much in depth, and smaller birds, such as Grackles, frequently build theirs in the interstices of the mass without molestation from the bird of prey."
+  },
+  "look1-1": {
+   "same": true,
+   "words": "Head, neck, and under parts white"
+  },
+  "food1-1": {
+   "same": true,
+   "words": "Few birds are better known than this industrious fisherman, so often purveyor perforce of the Bald Eagle."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "in May in most latitudes, through June in the North, and from February to April in the South, 2 or usually 3, seldom 4, in number, very variable in size, say 2.50 × 1.85 on an average"
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "This certainly proves the amiability of the Osprey"
+  }
+ }
+}

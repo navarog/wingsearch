@@ -1,0 +1,38 @@
+{
+ "book": {
+  "item": "Exoticornitholo00Scla",
+  "server": "ia600605.us.archive.org",
+  "dir": "/5/items/Exoticornitholo00Scla",
+  "work": "sclater1869",
+  "volume": "sclater1869",
+  "text_file": "Exoticornitholo00Scla/Exoticornitholo00Scla_djvu.xml",
+  "scandata_file": "Exoticornitholo00Scla/Exoticornitholo00Scla_scandata.xml",
+  "record_file": "Exoticornitholo00Scla/record.json"
+ },
+ "files": {
+  "Exoticornitholo00Scla/Exoticornitholo00Scla_djvu.xml": {
+   "url": "https://ia600605.us.archive.org/5/items/Exoticornitholo00Scla/Exoticornitholo00Scla_djvu.xml",
+   "sha256": "394374df3021d334b86f8a95348ba5621379aca4e02c496e46911323fe66862c",
+   "bytes": 5898154,
+   "fetched": "2026-12-07T00:06:20Z",
+   "kind": "text layer",
+   "log": "fetch-log line 7699 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "Exoticornitholo00Scla/Exoticornitholo00Scla_scandata.xml": {
+   "url": "https://ia600605.us.archive.org/5/items/Exoticornitholo00Scla/Exoticornitholo00Scla_scandata.xml",
+   "sha256": "519f6d53df63f23acc9196ae240cd079dc44fb92082a6af7e1ea52d35b5bac32",
+   "bytes": 219465,
+   "fetched": "2026-12-07T00:06:25Z",
+   "kind": "scan data",
+   "log": "fetch-log line 7700 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "Exoticornitholo00Scla/record.json": {
+   "url": "https://archive.org/metadata/Exoticornitholo00Scla",
+   "sha256": "056f5af668bfda3ff77c03dfbe05d804c9388c748cdddf2f6d59c9fbc65fe785",
+   "bytes": 75867,
+   "fetched": "2026-12-04T17:51:55Z",
+   "kind": "record",
+   "log": "fetch-log line 4062 of an earlier log; taken from the fetch tool’s cache"
+  }
+ }
+}

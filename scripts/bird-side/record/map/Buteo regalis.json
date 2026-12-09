@@ -1,0 +1,113 @@
+{
+ "bird": "Buteo regalis",
+ "fills": [
+  {
+   "area": "US-CA",
+   "kind": "lives",
+   "words": "only been observed in California",
+   "fact": "map1"
+  },
+  {
+   "area": "US-AZ",
+   "kind": "breeds",
+   "words": "Arizona",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-NM",
+   "kind": "breeds",
+   "words": "New Mexico",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-UT",
+   "kind": "breeds",
+   "words": "Utah",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-WA",
+   "kind": "breeds",
+   "words": "Washington",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-ID",
+   "kind": "breeds",
+   "words": "Idaho",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-ND",
+   "kind": "breeds",
+   "words": "North Dakota",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-AB",
+   "kind": "lives",
+   "words": "Alberta and Saskatchewan",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CA-SK",
+   "kind": "lives",
+   "words": "Alberta and Saskatchewan",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-SD",
+   "kind": "lives",
+   "words": "South Dakota",
+   "fact": "mapw8",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-CO",
+   "kind": "winters",
+   "words": "Colorado",
+   "fact": "mapw9",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "the northern regions of this continent",
+   "why": "a guess of the book’s about a part of the continent told by a direction: it says the bird had not yet been seen there",
+   "fact": "nd1"
+  },
+  {
+   "words": "Rapacious birds of North America",
+   "why": "the book names the continent for all the birds of prey it ranks this one among; these words do not say where this bird was seen",
+   "fact": "nd2"
+  },
+  {
+   "words": "exclusively a Western species",
+   "why": "a direction, not a land",
+   "fact": "nd3"
+  },
+  {
+   "words": "valley of the Sacramento river",
+   "why": "a river’s valley, not a land",
+   "fact": "nd4"
+  },
+  {
+   "words": "about sixty miles east of San Diego",
+   "why": "a distance from a town; no area of the map’s set has that name",
+   "fact": "nd5"
+  },
+  {
+   "words": "on the Consumnes river",
+   "why": "a river, not a land",
+   "fact": "nd6"
+  }
+ ]
+}

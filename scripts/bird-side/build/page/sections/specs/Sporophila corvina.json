@@ -1,0 +1,609 @@
+{
+ "bird": "Sporophila corvina",
+ "slug": "variable-seedeater",
+ "name": "Variable Seedeater",
+ "sources": {
+  "wikipedia": "Variable_seedeater",
+  "wikidata": "Q3121257"
+ },
+ "why": [
+  "The article’s own point about this bird is its name: the males of its subspecies look so unlike each other, and the subspecies blend so freely, that “variable” is earned. So the lead is the many looks, with the count of subspecies as its figure, and Its names tells how the bird was joined to another, split off again and given back its present scientific name.",
+  "The bird has no book and no picture: the page rests on a short article (37 sentences), the item’s status and the card’s nest. The article’s figures are shown where they stand (length, weight, altitude, clutch, days on the eggs), the nest’s height as the one ruler; the map is filled for the one sentence that tells the breeding range."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "One bird, many looks",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Males of this bird wear very different feathers from one subspecies to the next. The name “variable seedeater” is well earned.",
+      "on": [
+       "wp:Taxonomy/p3/s1",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Forms of this bird",
+       "stat": {
+        "id": "subsp",
+        "fig": "4",
+        "unit": "subspecies",
+        "as": "four subspecies",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is mainly the male’s feathers that tell the subspecies apart. Between their females the differences are minor.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Wherever subspecies meet, they breed with each other freely.",
+      "on": [
+       "wp:Taxonomy/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Across large parts of Panama and Costa Rica, a bird cannot be clearly put into one subspecies: most show some degree of blending between subspecies.",
+      "on": [
+       "wp:Taxonomy/p3/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "10.5",
+        "unit": "cm",
+        "as": "10.5 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "11",
+        "unit": "g",
+        "as": "11 g",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is small and sturdy, and its black bill is shaped like a cone.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "One subspecies is mainly black; the others are pied.",
+      "on": [
+       "wp:Taxonomy/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A female is olive-brown on her upper side and paler underneath. Like a male, she has white wing linings.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Young birds look like the grown females of their own subspecies.",
+      "on": [
+       "wp:Description/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in lowlands and foothills, in half-open places such as gardens, roadsides, low scrub and the edges of forest.",
+      "on": [
+       "wp:Ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How high it lives",
+       "stat": {
+        "id": "alt",
+        "fig": "1,500",
+        "unit": "m",
+        "as": "up to 1,500 m",
+        "on": [
+         "wp:Ecology/p1/s1"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Ecology/p2/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Ecology/p2/s1",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Ecology/p2/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Mostly it eats the seeds of grasses. Berries, some insects and other seeds are on its menu too.",
+      "on": [
+       "wp:Ecology/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–3",
+        "unit": "eggs",
+        "as": "two or three brown-speckled pale grey eggs",
+        "on": [
+         "wp:Ecology/p3/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Days until they hatch",
+       "stat": {
+        "id": "incub",
+        "fig": "12–14",
+        "unit": "days",
+        "as": "12–14 days",
+        "on": [
+         "wp:Ecology/p3/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female builds the nest: a flimsy cup of rough plant stuff, with a lining of a few finer fibres.",
+      "on": [
+       "wp:Ecology/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It sits in a tree, where a twig forks.",
+      "on": [
+       "wp:Ecology/p3/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The nest’s height; now and then higher",
+        "stat": {
+         "id": "nest-h",
+         "fig": "0.4–6",
+         "unit": "m",
+         "as": "0.4 to 6 m",
+         "on": [
+          "wp:Ecology/p3/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are pale grey with brown speckles. Only the female sits on them until they hatch.",
+      "on": [
+       "wp:Ecology/p3/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Its call is a harsh “chur”.",
+      "on": [
+       "wp:Ecology/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A male’s song mixes twitters, whistles and warbles.",
+      "on": [
+       "wp:Ecology/p4/s2"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Males on the Pacific slope sing a more elaborate song.",
+      "on": [
+       "wp:Ecology/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "In weedy fields, pasture and other grassland, it also gathers in flocks with seedeaters of other species.",
+      "on": [
+       "wp:Ecology/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": [
+      "BLZ",
+      "GTM",
+      "HND",
+      "SLV",
+      "NIC",
+      "CRI",
+      "PAN"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Central America"
+     }
+    },
+    {
+     "area": "MEX",
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s1",
+      "from": "southern Mexico"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Mexico is filled whole, though the sentence names only southern Mexico. “Central America” is drawn as seven lands, each filled whole: Belize, Guatemala, Honduras, El Salvador, Nicaragua, Costa Rica and Panama.",
+    "on": [
+     "wp:lead/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for one sentence of Wikipedia’s, the one the first line below rests on. Mexico is filled whole, though that line has the bird only in its south. Nothing in South America is filled: of that continent the sentence names only the Chocó, in its north-west.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding range starts in southern Mexico, goes on through Central America and ends in the Chocó, in the north-west of South America.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Its own group of forms is the one found west of the Andes. The relatives it was once joined with are found east of those mountains.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In the lowlands and foothills it is a common bird, even an abundant one.",
+      "on": [
+       "wp:Ecology/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In 2005 a male with odd colours was reported from a reserve in Ecuador’s El Oro Province. His white areas were bright tawny chestnut instead, all but those on his wings.",
+      "on": [
+       "wp:Description/p4/s1",
+       "wp:Description/p4/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "A similar bird had been collected in 1963 near Gamboa in Panama.",
+      "on": [
+       "wp:Description/p4/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A male may breed while he still looks partly like a young bird: in his first year he may not yet have his full adult feathers.",
+      "on": [
+       "wp:Description/p3/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Odd birds like those two seem to give a glimpse of how new species come about.",
+      "on": [
+       "wp:Description/p4/s4"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "In two groups of birds, Oryzoborus and Sporophila, several species differ to the eye in one thing only: one has white areas, and the other is coloured there as those two birds were.",
+      "on": [
+       "wp:Description/p4/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It used to be counted as one subspecies of another bird, Sporophila americana of north-eastern South America. The combined species then carried the name variable seedeater.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The split rests mainly on work by Stiles in 1996. Yet before 1952, when Meyer de Schauensee made one species of them, the birds on the two sides of the Andes had been held to be separate species.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It was widely thought that Sporophila aurita was its correct scientific name: Bonaparte’s name of 1850 is ten years older than S. corvina.",
+      "on": [
+       "wp:Taxonomy/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "But the specimen behind that name has disappeared, and the first description was very vague, so nobody can judge which birds it meant. That makes the older name invalid and S. corvina the correct one.",
+      "on": [
+       "wp:Taxonomy/p2/s3",
+       "wp:Taxonomy/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Some have held the mainly black subspecies, S. c. corvina, to be a species of its own, the black seedeater. Since every subspecies mixes freely with the others where they meet, that is generally no longer accepted.",
+      "on": [
+       "wp:Taxonomy/p3/s2",
+       "wp:Taxonomy/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Some of the mixed populations were once named as subspecies of their own: collaris, fortipes and semicollaris, for example, all three from Panama alone.",
+      "on": [
+       "wp:Taxonomy/p3/s5"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Females of three subspecies are generally less brown and paler than those of S. c. corvina, often faintly tinged with yellow underneath.",
+   "on": [
+    "wp:Description/p3/s2"
+   ],
+   "why": "a fine point between four kinds of female; the lead says in one line that the females differ little"
+  },
+  {
+   "say": "The difference between such pairs of species probably began as a change in one bird that became fixed in a small founding population, by chance.",
+   "on": [
+    "wp:Description/p4/s5"
+   ],
+   "why": "a hedged guess in words no child of ten knows; the third fun fact tells the glimpse and stops there"
+  },
+  {
+   "say": "A third bird, S. murallae of western Amazonia, was part of the combined species too.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "a third scientific name in a line that already carries two"
+  },
+  {
+   "say": "The odd male of 2005 had more of one pigment than usual.",
+   "on": [
+    "wp:Description/p4/s2"
+   ],
+   "why": "the sentence’s two words for it are a chemist’s; the fun fact says what could be seen"
+  },
+  {
+   "say": "The way its forms are sorted and named is highly confusing.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:lead/p1/s2"
+   ],
+   "why": "a judgement, not a fact a child would repeat; Its names shows the tangle itself"
+  },
+  {
+   "say": "More subspecies used to be recognized, for the mixed populations where the four meet.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "said once, in Its names, from the sentence that gives the three names from Panama"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Variable seedeater”, the revision of 6 December 2026: no sentence, list, caption or box gives one. Wikidata, item Q3121257, as it stood on 20 November 2026: no wingspan."
+  },
+  {
+   "id": "nf-threat",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Variable seedeater”, the revision of 6 December 2026: no sentence speaks of either; one calls the bird common to abundant. Wikidata, item Q3121257, as it stood on 20 November 2026: the status, and nothing on either."
+  }
+ ],
+ "doubts": [
+  "Wikidata’s days on the eggs (12) and its “litter size” (2) both cite the Handbook of the Birds of the World, a work this site links and never copies: neither is shown. The clutch and the days are the article’s (two or three eggs; 12–14 days).",
+  "The card prints a wingspan of 17 cm; a page shows only the card’s nest. Neither the article nor the item gives a wingspan, and the sources say so once.",
+  "What the article tells of each subspecies (where it is found, how its male looks) stands in a list, not in sentences, and a page cites sentences alone. So the page cannot say how the males differ beyond “mainly black” and “pied”, and the lands that only the list names (Belize, Colombia, Peru, western Ecuador) are no places of the map.",
+  "The status: the article’s box gives the same status as Wikidata’s; no sentence of the article speaks of a status, so nothing is listed as read for one. The status is of the Red List’s edition 2021.3, as Wikidata holds it.",
+  "One sentence of the part on names was cut in two by the reader of the article at an abbreviation; the line on the old joint species cites both halves.",
+  "The odd male: the sentence’s word for him is a learned one for a bird with too much dark pigment; the page says only what the next sentence tells could be seen (chestnut where white should be, the wings apart). He was “reported”, the 1963 bird “collected”: the two verbs are kept.",
+  "The map rests on one sentence, the article’s first: the breeding range from Mexico’s south as far as the Chocó, by way of Central America. Filled as “Breeds”: the seven lands from Belize and Guatemala to Panama for the name Central America (clause “named”; the set’s own area of that name would add Mexico, which the sentence names by itself), and Mexico, whole, for its south (clause “part”; it is also the range’s northern end and joins the other fills).",
+  "The map, Mexico: by the answer of 7 Dec 2026 on a part the set lacks, a land is filled whole by the clause “part”, and a small part may be left unfilled. The sentence does not say how much of Mexico its south is, so the guide’s rule is drawn: filled whole, and both lines under the map say that only the south is named. Put to the builder as a decision.",
+  "The map, South America: the range ends in the Chocó, which the sentence places in the continent’s north-west. The Chocó is no area of the set; the continent is one, but a whole continent for one corner of it is more than the guide lets a sentence fill, and the answer of 7 Dec 2026 lets a small part stay unfilled. It is left plain and the line under the map says which part is named.",
+  "The map, Costa Rica and Panama: a sentence of the part on names has birds of mixed looks in large parts of both. Both are already filled as “Breeds” inside Central America, so no place is added. The ruling that a land is filled only in the parts a sentence names was not applied to Central America: that ruling speaks of a land and its states, peninsulas or islands, and the first sentence has the bird breed through the whole region. Put to the builder as a decision.",
+  "The map, Ecuador: named once, for one odd male reported from a reserve in El Oro Province. A land named with “reported”, for a single bird, in a sentence about its colours, is no place of the map; filled, it would also stand apart from the other fills, since no sentence names Colombia. Left plain.",
+  "The map, the lands of the list: the article’s list of subspecies names north-western and south-western Colombia, western Ecuador and the far north-west of Peru as places of the bird. No sentence names them so, and a place of the map rests on a sentence: they stay plain, and the map shows less than the range. A request for a way to cite an item of a list is written.",
+  "The map set has the states of Mexico, but the sentence names none of them; “southern Mexico” is a part the set lacks, and no state is picked from outside knowledge.",
+  "The food pictures are three pairs a reader of pictures has already held: wheat for “seeds”, a blackcurrant for “berries”, a beetle as a stand-in for “insects”. Grass seeds, the main food, are said in the line beside them.",
+  "The nest’s height: the sentence adds that a nest is now and then higher than its 6 m. A second reader of round 601 doubted the figure without that, so the row’s name now carries it and the line that stood under the ruler was dropped. The ruler has one row: the only other figure in metres is the altitude, and 6 m beside 1,500 m would be no bar at all.",
+  "The three old names from Panama are the sentence’s examples: a first wording could be read as a full count (round 601, doubt) and now says “for example”.",
+  "The line under the map first said that the map does not draw the Chocó; its reader could not see that from what it was given (round 601, doubt). It now says only what the sentence names of South America.",
+  "Length: 48 statements and about 865 words on the face. The article is short (37 sentences, 762 words) and a third of it is on names; nothing was added to fill the page."
+ ],
+ "status_read": []
+}

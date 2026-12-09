@@ -1,0 +1,546 @@
+{
+ "bird": "Cephalopterus penduliger",
+ "slug": "long-wattled-umbrellabird",
+ "name": "Long-Wattled Umbrellabird",
+ "sources": {
+  "wikipedia": "Long-wattled_umbrellabird",
+  "wikidata": "Q908238"
+ },
+ "why": [
+  "The bird is named for the male’s wattle, and the article tells more of the wattle than of anything else in its look; so the lead is the wattle: what it is, who has it, and that its length can be changed.",
+  "The bird has no book and no picture: the page rests on a short article, on two statements of the item (the status and the clutch) and on the card’s nest. The map is filled for the one sentence that names the two lands as places of the bird; the two sexes stand on one ruler, and the gathering of the males is told under Behaviour."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The hanging wattle",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A big wattle of feathers hangs from the male’s throat.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Females and young birds have a much smaller one, or none at all.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "How long the wattle hangs can be controlled.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The male’s height",
+        "stat": {
+         "id": "h-m",
+         "fig": "40–42",
+         "unit": "cm",
+         "as": "40–42 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "The female’s height",
+        "other": true,
+        "stat": {
+         "id": "h-f",
+         "fig": "35–37",
+         "unit": "cm",
+         "as": "35–37 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ],
+      "note": "The female is slightly smaller."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Male and female both have a short tail, and a crest on the head that can be raised.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A male’s feathers generally have black shafts.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is forest that is humid to wet: premontane forest and cloud forest.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Height above the sea",
+       "stat": {
+        "id": "alt",
+        "fig": "1,500–1,800",
+        "unit": "m",
+        "as": "1,500-1,800 m",
+        "on": [
+         "wp:Distribution_and_habitat/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "At that height it lives in humid mountain forests. They grow on ridges of the Andes and on the mountains’ sides.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "hab3",
+      "say": "On the slopes that face the Pacific it is met with often; lower down, only now and then.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Most of what it eats is fruit, and the fruit is large.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Its favourite fruits grow on plants of three families: Arecaceae (the palms), Lauraceae (the laurels) and Myrtaceae (the myrtles).",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Besides fruit it takes invertebrates, and small vertebrates too.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wd": "P7725"
+       }
+      },
+      {
+       "kicker": "Days the egg is sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "27–28",
+        "unit": "days",
+        "as": "27 or 28 days",
+        "on": [
+         "wp:Reproduction/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is built in a tree or in a tree fern.",
+      "on": [
+       "wp:Reproduction/p1/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Height of nests found",
+       "stat": {
+        "id": "nest-h",
+        "fig": "4.5–5.0",
+        "unit": "m",
+        "as": "4.5–5.0 m",
+        "on": [
+         "wp:Reproduction/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "In its genus, Cephalopterus, clutches are generally small: one egg only at each nesting try.",
+      "on": [
+       "wp:Reproduction/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Only the female sits on the egg, and she alone cares for the chick.",
+      "on": [
+       "wp:Reproduction/p2/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "To breed, the males gather in shared places, called leks, and display there.",
+      "on": [
+       "wp:Reproduction/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "The females live alone, and come to the leks to visit.",
+      "on": [
+       "wp:Reproduction/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A female chooses a male in whom certain traits stand out, for example aggression, or territorial behaviour.",
+      "on": [
+       "wp:Reproduction/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "COL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s4",
+      "from": "Colombia"
+     }
+    },
+    {
+     "area": "ECU",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s4",
+      "from": "Ecuador"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Colombia and Ecuador are filled whole, though the sentence names only the south-west of Colombia and the west of Ecuador.",
+    "on": [
+     "wp:lead/p1/s4"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for one sentence of Wikipedia’s, the one the second line below rests on. Colombia and Ecuador are each filled whole, though the lines below place the bird in the south-west of Colombia and in western Ecuador alone, no further than El Oro, one of Ecuador’s provinces. El Oro, the Pacific slopes and the bioregion have no fill of their own.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range begins in the south-west of Colombia and ends in El Oro, a province of Ecuador.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is often found on slopes that face the Pacific, in south-west Colombia and in western Ecuador.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The whole range lies in one bioregion, called Tumbes–Chocó–Magdalena; the species is highly endemic.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In 2023 it was estimated that 7,500 to 15,000 grown birds were alive in all.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "It is considered a rare bird.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Two things are thought to put it under pressure: hunting, and the cutting down of forest, which destroys its home.",
+      "on": [
+       "wp:Conservation/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "The places where the males gather are easy to find. That makes trapping a particular danger for this bird.",
+      "on": [
+       "wp:Conservation/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Several protected areas have this bird living in them.",
+      "on": [
+       "wp:Conservation/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "Two steps could do it a great deal of good: bringing the scattered reserves together, and having several of the protected areas named biosphere reserves.",
+      "on": [
+       "wp:Conservation/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "When the bird flies, the wattle can be pulled in.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "On average, the mother brings her chick food once an hour.",
+      "on": [
+       "wp:Reproduction/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "The food is made up of invertebrates, vertebrates, and food she has brought back up.",
+      "on": [
+       "wp:Reproduction/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is an umbrellabird, and its family is called Cotingidae.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The second word of its scientific name, penduliger, comes from the Latin word pendulus, “hanging”. It points to the wattle.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Among its names in Spanish are pájaro toro, vaca del monte, dungali and pájaro bolsón.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Something of the male’s is a little longer than the female’s, at 20 to 30 cm.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the sentence does not make plain whether it means the crests or the tails, and 20 to 30 cm is hard to believe of a crest on a bird it gives as 40 to 42 cm in height; a second reader in round 601 would not pass a line that said it of the crest, so neither the figure nor the comparison is shown (see the doubts)"
+  },
+  {
+   "say": "Looking after the mix of trees in the forest, and planting forest anew, have been named as important ways to help.",
+   "on": [
+    "wp:Conservation/p2/s3"
+   ],
+   "why": "a third proposal, in words hard to put plainly for a child; Conservation has its four tiles"
+  },
+  {
+   "say": "It lives only in the Tumbes-Chocó-Magdalena region, by Wikidata.",
+   "on": [
+    "wd:P183"
+   ],
+   "why": "the statement has no reference of its own and may not be shown; the article’s sentence on the bioregion carries the line of Range"
+  },
+  {
+   "say": "The wings measure 68 cm from tip to tip, by the game card.",
+   "on": [
+    "card"
+   ],
+   "why": "of the card only the nest is shown on a page"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Long-wattled umbrellabird”, the revision of 17 October 2026: no sentence gives one. Wikidata, item Q908238, revision 2569432773: no mass among its statements."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Long-wattled umbrellabird”, the revision of 17 October 2026: no sentence gives one. Wikidata, item Q908238, revision 2569432773: no wingspan among its statements."
+  }
+ ],
+ "doubts": [
+  "The crest: one sentence says that something of the males is a little longer, at 20 to 30 cm, right after it names the short tail and the crest; it is not plain which of the two is meant, and the span is hard to believe of a crest beside a height of 40 to 42 cm for the whole male (the writer thinks it may be meant of the wattle; the article says nothing more). A line that said it of the crest was doubted in round 601 and was dropped. The page shows neither the figure nor the comparison; it says only that both sexes have a short tail and a crest that can be raised.",
+  "The lead’s title: “long” is carried by the bird’s name alone (the sentences call the wattle large, and say that its length can be controlled); a second reader doubted the first title in round 601, and the title now says hanging, which the sentence on the scientific name carries.",
+  "The size: the article gives the two sexes “in height”, not in length; the ruler’s rows are named heights.",
+  "Where it lives: the opening speaks of premontane forest and cloud forest and of birds now and then at lower altitudes; the part on distribution speaks of montane forest at 1,500 to 1,800 m. The page shows both, each with its sentence, and does not join them.",
+  "The clutch: Wikidata’s litter size of 1 has a reference of its own (a paper on clutch sizes of the world’s birds) and stands as the figure. The article’s sentence says it of the genus, with a hedge before it, and stands as a line.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article says vulnerable too, in one sentence, and names no year. The article’s count of grown birds is of 2023, newer than the status’s edition; it is a count, not a status.",
+  "The map rests on one sentence of the opening, which names the south-west of Colombia and the west of Ecuador as places where the bird is often found (clause “part” for both). Both lands are filled whole by the rule of 6 Dec 2026; the line under the map says which parts the sentences name. The other sentence that names the two lands gives the range from the one to a province of the other; El Oro is no area of the map’s set.",
+  "Ecuador: the map’s set has the land twice, whole and as its main part. The ruling of 7 Dec 2026 on main parts speaks of lands of Europe; Ecuador is none, so the whole land is the area filled, as the guide says, and the ruling is not widened. Whatever of the land lies far out in the Pacific belongs to that area though no sentence places the bird there; as the tool words the picture, it shows 84° W to 64° W, and the writer has not looked at the drawing to see whether anything far from the mainland is in it. The one who called the writer is asked whether the main part should be the area instead.",
+  "The voice and the colour: the article has no sentence on a call or a song, and none on the colour of the plumage beyond the black shafts of a male’s feathers. The page says nothing of either.",
+  "Food: no picture stands under a food word. The build’s one fruit picture is a cherry, a small fruit, and the article’s fruit is large; the build has no picture for invertebrates or small vertebrates as such. The foods are said in lines.",
+  "The plant families: the article gives their Latin names alone; the page adds the everyday names (palms, laurels, myrtles) in brackets.",
+  "Wikidata’s “endemic to” has no reference and is not shown; its range map is a file of someone else’s and is not read."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "the same status as Wikidata’s (vulnerable); the sentence names no year"
+  }
+ ]
+}

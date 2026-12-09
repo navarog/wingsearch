@@ -1,0 +1,852 @@
+{
+ "bird": "Ketupa blakistoni",
+ "slug": "giant-fish-owl",
+ "name": "Giant Fish Owl",
+ "sources": {
+  "wikipedia": "Blakiston%27s_fish_owl",
+  "wikidata": "Q1137288"
+ },
+ "why": [
+  "The article opens by calling the bird the largest owl alive, so the lead is its size: the wings, the length, and the two other owls that come near it. Under Size and look one ruler sets the wingspan beside the length, another the weights of the two sexes.",
+  "The bird has no book and no picture. The article in hand gives it Hokkaido and the Kuril Islands and counts the owls of the Asian mainland apart, so the page takes nothing from a sentence that is plainly of those birds, says in Range that they are counted apart, and fills Hokkaido alone on its map."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The largest owl alive",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "No kind of owl alive today is larger than this one.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Wings, tip to tip",
+       "stat": {
+        "id": "span",
+        "fig": "178–190",
+        "unit": "cm",
+        "as": "178 to 190 cm",
+        "on": [
+         "wp:Description/p1/s13"
+        ]
+       }
+      },
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "60–72",
+        "unit": "cm",
+        "as": "60 to 72 cm",
+        "on": [
+         "wp:Description/p1/s4"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The Eurasian eagle-owl is sometimes held to be the largest owl of all. But on average this owl is ahead of it in at least two main measures, weight and wingspan.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p1/s9"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "The great grey owl is slightly longer, on average and at its longest, yet it weighs a good deal less.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its whole length",
+        "of": "len"
+       },
+       {
+        "label": "Wings, tip to tip",
+        "other": true,
+        "of": "span"
+       },
+       {
+        "label": "Largest birds’ wingspan, possibly",
+        "other": true,
+        "stat": {
+         "id": "span-max",
+         "fig": "200",
+         "unit": "cm",
+         "as": "approximately 200 cm",
+         "on": [
+          "wp:Description/p1/s14"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "Spread out, the wings are more than twice as wide as the bird is long."
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A female’s weight",
+        "stat": {
+         "id": "w-f",
+         "fig": "2.95–4.6",
+         "unit": "kg",
+         "as": "up to 2.95 to 4.6 kg",
+         "on": [
+          "wp:Description/p1/s2"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "A male’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-m",
+         "fig": "2.95–3.6",
+         "unit": "kg",
+         "as": "2.95 to 3.6 kg",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ],
+      "note": "The female is the larger bird, by about 25%."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is buff-brown, with heavy streaks of darker brown above; below it is paler and less streaked. The throat is white, the iris yellow.",
+      "on": [
+       "wp:Description/p3/s3",
+       "wp:Description/p3/s4",
+       "wp:Description/p3/s5",
+       "wp:Description/p3/s6"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Its ear tufts are rather broad and ragged; they hang a little to one side and do not look upright.",
+      "on": [
+       "wp:Description/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its wing beats make no sound. Eagle-owls are like it in that; fish owls of the other kinds are not.",
+      "on": [
+       "wp:Description/p2/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is thick, very old forest that has been disturbed little or not at all, close to water: on a floodplain, say, or along a wooded coast.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "As a rule it needs lengths of productive river that stay at least partly free of ice through the winter.",
+      "on": [
+       "wp:Habitat/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "A slow stream is as likely to keep these owls going as a main river channel; a few metres of open water are all they need to live through a winter.",
+      "on": [
+       "wp:Habitat/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "In a bitter northern winter, water stays open only where the current runs fast enough or warm spring water wells up.",
+      "on": [
+       "wp:Habitat/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Above all it eats fish. Salmon and trout are among the kinds it commonly catches.",
+      "on": [
+       "wp:Feeding_and_behavior/p1/s2"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/duck",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding_and_behavior/p2/s5",
+        "from": "waterfowl"
+       }
+      },
+      {
+       "icon": "delapouite/rat",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding_and_behavior/p2/s2",
+        "from": "rodents"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Feeding_and_behavior/p3/s5",
+        "from": "frogs"
+       }
+      }
+     ],
+     "tiles_note": "A rat stands for “rodents”."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "From Japan, many different mammals are on record as its prey. They matter most in its food in winter.",
+      "on": [
+       "wp:Feeding_and_behavior/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Sometimes it takes large mammals: cats, small dogs, a fox, rabbits and hares.",
+      "on": [
+       "wp:Feeding_and_behavior/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "There are some signs that the two sexes choose different prey: males prefer frogs and smaller fish, females bigger fish.",
+      "on": [
+       "wp:Feeding_and_behavior/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "It is known to take crayfish and other crustaceans in some numbers. How much they matter in its food is not known.",
+      "on": [
+       "wp:Feeding_and_behavior/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p2/s2",
+        "from": "1 to 3, usually 2"
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "35",
+        "unit": "days",
+        "as": "about 35 days",
+        "on": [
+         "wp:Breeding/p2/s5"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "For a nest it needs a cavernous hollow in an old-growth tree. The hollow has to be quite big to take such birds.",
+      "on": [
+       "wp:Habitat/p1/s2",
+       "wp:Breeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Of all the birds in the world that use holes in trees, it is easily among the largest.",
+      "on": [
+       "wp:Habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How high nests are",
+        "stat": {
+         "id": "nest-h",
+         "fig": "2–18",
+         "unit": "m",
+         "as": "2–18 m",
+         "on": [
+          "wp:Breeding/p1/s7"
+         ]
+        }
+       },
+       {
+        "label": "Normally at least",
+        "other": true,
+        "stat": {
+         "id": "nest-n",
+         "fig": "12",
+         "unit": "m",
+         "as": "12 m",
+         "on": [
+          "wp:Breeding/p1/s7"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Egg-laying starts as early as the middle of March, while snow still covers the ground and the trees. An egg is 6.2 cm long and 4.9 cm wide.",
+      "on": [
+       "wp:Breeding/p1/s3",
+       "wp:Breeding/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Within 35 to 40 days the young are out of the nest, but their parents often feed and look after them for several months more.",
+      "on": [
+       "wp:Breeding/p2/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It hunts most often in two ways. It wades in the shallows of a river, or it sits on the bank and watches the water for something moving.",
+      "on": [
+       "wp:Feeding_and_behavior/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "When it sits and waits, an owl may go four hours before it spots prey.",
+      "on": [
+       "wp:Feeding_and_behavior/p3/s1",
+       "wp:Feeding_and_behavior/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "It is up and about mainly at dusk and at dawn. It spends an unusual lot of its time on the ground, for an owl.",
+      "on": [
+       "wp:Feeding_and_behavior/p4/s1",
+       "wp:Feeding_and_behavior/p4/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "Young birds stay on their parents’ ground for two years at the most. Then they leave to find a place of their own.",
+      "on": [
+       "wp:Breeding/p2/s8"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Description/p4/s10",
+      "from": "a characteristic shriek",
+      "to": "phee-phee-phee"
+     },
+     "lead_in": "A young bird’s cry, in Wikipedia’s words"
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "su-JPK",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Hokkaido"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Hokkaido is filled whole, as its sentence names it. The Kuril Islands, named beside it, have no fill of their own.",
+    "on": [
+     "wp:lead/p1/s2"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for a sentence of Wikipedia’s (first line below). Japan is filled in Hokkaido only, the part that sentence names. The Kuril Islands, named beside it, are not drawn. Russia is left plain: the article now names the Russian subspecies as another owl (third line below).",
+    "of": [
+     "mapw1",
+     "rng1",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its home is Japan’s island of Hokkaido, together with the Kuril Islands.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "On the rocky Kuril Islands it seems to share the coasts with two larger fish-eating birds of prey, Steller’s sea eagle and the white-tailed eagle.",
+      "on": [
+       "wp:Feeding_and_behavior/p1/s11"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "What used to be this bird’s Russian subspecies is now named the northern fish owl. It and the birds of Japan were found to have parted at least half a million years ago.",
+      "on": [
+       "wp:Subspecies/p1/s1",
+       "wp:Subspecies/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "The IUCN classes this owl as endangered. No year is given.",
+      "on": [
+       "wp:Status/p1/s1",
+       "wp:Status/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Japan’s birds, an estimate",
+       "stat": {
+        "id": "pop-jp",
+        "fig": "100–150",
+        "unit": "birds",
+        "as": "100–150 birds",
+        "on": [
+         "wp:Status/p1/s3"
+        ]
+       },
+       "whose": "That is 20 breeding pairs, plus birds without a mate."
+      },
+      {
+       "kicker": "Pairs recorded on Kunashir Island, 2016–2019",
+       "stat": {
+        "id": "pairs-kun",
+        "fig": "28",
+        "unit": "pairs",
+        "as": "28 pairs",
+        "on": [
+         "wp:Status/p1/s3"
+        ]
+       },
+       "whose": "The count comes from surveys in those years."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "What puts it in danger: riverside forest is lost far and wide, ever more land beside rivers is built on, and dams are built.",
+      "on": [
+       "wp:Status/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "In Japan it is unlikely to die by hunting, but cars have hit fish owls there and power lines have killed them.",
+      "on": [
+       "wp:Status/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "To help it, people in Japan teach about it, put up large nest boxes and set out extra food.",
+      "on": [
+       "wp:Status/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "There are signs that its numbers on Hokkaido are slowly coming back, though fit places for it to live are lacking.",
+      "on": [
+       "wp:Status/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The Ainu people of Hokkaido revere this owl as a divine being, a Kamuy. They call it Kotan koru Kamuy: the god who protects the village.",
+      "on": [
+       "wp:Importance_to_indigenous_peoples/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Before the breeding season a pair calls so exactly together that people who do not know the call often take it for one bird.",
+      "on": [
+       "wp:Description/p4/s8"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Among the birds of Japan, two calls from the male are answered by a single note from the female.",
+      "on": [
+       "wp:Description/p4/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Now and then one of these owls may even tread a regular footpath beside a river where it hunts.",
+      "on": [
+       "wp:Feeding_and_behavior/p4/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Wikipedia’s article calls the bird Blakiston’s fish owl. Henry Seebohm, who described it formally in 1884, named it for Thomas Blakiston, an English naturalist.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:lead/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Blakiston had collected the first specimen in 1883, at Hakodate on Hokkaido.",
+      "on": [
+       "wp:lead/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It is one of the typical owls, the family that holds most kinds of owl. With three other fish-eating owls and some eagle-owls it is placed in the genus Ketupa.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "One watcher reckoned that some fish it lands weigh two or three times what the owl does, and saw owls hold a tree root with one foot while they hauled a big fish out.",
+   "on": [
+    "wp:Feeding_and_behavior/p1/s4"
+   ],
+   "why": "the sentence names the watcher and no land, and the article does not say whether he watched this bird or the owls of the mainland, which it now counts apart; a story this good is not told of a bird it may not be true of"
+  },
+  {
+   "say": "In one river basin the fish it caught were reckoned at between 0.6 and 0.9 kg on average.",
+   "on": [
+    "wp:Feeding_and_behavior/p1/s6"
+   ],
+   "why": "the article does not say where that river runs, and it is neither Hokkaido nor the Kuril Islands by its name; the figure may be the mainland birds’"
+  },
+  {
+   "say": "Around February, seven Russian males averaged 3.1 kg and five Russian females 3.25 kg.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "said of Russian birds, and the article’s part on subspecies now names the Russian birds as another owl"
+  },
+  {
+   "say": "The mainland’s birds sing a duet of four notes; calls from Russia are written out, and the song there is likened to an eagle-owl’s.",
+   "on": [
+    "wp:Description/p4/s2",
+    "wp:Description/p4/s3",
+    "wp:Description/p4/s4"
+   ],
+   "why": "plainly of the mainland’s and Russia’s birds, which the article now counts apart; only the half of the first sentence that speaks of Japan is used"
+  },
+  {
+   "say": "In Russia it nests in elm, poplar, willow, oak, ash and birch.",
+   "on": [
+    "wp:Breeding/p1/s6"
+   ],
+   "why": "said of Russia alone; the article does not say whether the Kuril Islands or the mainland are meant, and its Russian birds are now another owl"
+  },
+  {
+   "say": "On the mainland of Asia there are more of them: several hundred, or perhaps thousands.",
+   "on": [
+    "wp:Status/p1/s3"
+   ],
+   "why": "the mainland’s birds are counted apart; the page shows the counts for Japan and for Kunashir Island from the same sentence"
+  },
+  {
+   "say": "Two peoples of Russia ate it, and one of them made fans of its wings and tails to drive off biting insects.",
+   "on": [
+    "wp:Importance_to_indigenous_peoples/p1/s2",
+    "wp:Importance_to_indigenous_peoples/p1/s3"
+   ],
+   "why": "the lands named are of the mainland (northern Siberia, the Russian Far East, Primorye), whose birds the article now counts apart"
+  },
+  {
+   "say": "Bats have turned up now and then in pellets it left in Russia’s Far East.",
+   "on": [
+    "wp:Feeding_and_behavior/p2/s3"
+   ],
+   "why": "the Russian Far East is where the article places the northern fish owl"
+  },
+  {
+   "say": "About 800 km lie between its range and the tawny fish owl’s, and about 2,000 km between it and the brown fish owl’s.",
+   "on": [
+    "wp:Description/p3/s9"
+   ],
+   "why": "the sentence does not say from which land the gaps are measured, and the article’s opening gives the bird less land than its other parts do; a distance that may be the mainland birds’ is not shown"
+  },
+  {
+   "say": "On Kunashir Island, over six years, 25 eggs gave six fledged young: a success of 24%.",
+   "on": [
+    "wp:Breeding/p2/s6"
+   ],
+   "why": "Nesting has its four tiles; the sentence itself calls such data scant"
+  },
+  {
+   "say": "Small prey, a frog or a crayfish, it eats at once on a favourite perch; a big fish or a water bird it drags up the bank and finishes off before it flies away with it.",
+   "on": [
+    "wp:Feeding_and_behavior/p3/s5"
+   ],
+   "why": "Behaviour has its four tiles; left out for length"
+  },
+  {
+   "say": "It skips some years of breeding: food and conditions go up and down.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "It can pair up in its second year and can breed by the age of three.",
+   "on": [
+    "wp:Breeding/p2/s10"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Where it lives, that is a good sign for the health of the forest and of the fish.",
+   "on": [
+    "wp:Status/p1/s8"
+   ],
+   "why": "Conservation has its four tiles; left out for length"
+  },
+  {
+   "say": "Lead has been found in these owls, at least in Japan, perhaps from bullets in dead animals they ate.",
+   "on": [
+    "wp:Status/p1/s5"
+   ],
+   "why": "the sentence is hedged twice over as to where the lead comes from; cars and power lines are told instead"
+  },
+  {
+   "say": "Very rarely it has nested on a cliff shelf, in an old nest of a black kite, or in a nest that Steller’s sea eagles had left for a time.",
+   "on": [
+    "wp:Breeding/p1/s9",
+    "wp:Breeding/p1/s10"
+   ],
+   "why": "rare exceptions; the nest line tells the rule"
+  },
+  {
+   "say": "Its closest kin: one part of the article says the Eurasian eagle-owl, another that newer tests put it nearer the other fish owls.",
+   "on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p5/s1"
+   ],
+   "why": "the article is at odds with itself, and the matter is not one for a reader of ten; Its names tells only where the bird is placed"
+  },
+  {
+   "say": "A male was once seen chasing a night heron in flight; the heron got away.",
+   "on": [
+    "wp:Feeding_and_behavior/p2/s6"
+   ],
+   "why": "one chase of one bird; three fun facts are the most a page holds"
+  },
+  {
+   "say": "It lives in mixed forest, and the trees it nests in are generally ones that shed their leaves, though the taiga is near.",
+   "on": [
+    "wp:Habitat/p1/s4"
+   ],
+   "why": "left out for length; Habitat tells the old forest by the water"
+  },
+  {
+   "say": "While it raises its young, it is seen by day more than at other times, hunting or brooding.",
+   "on": [
+    "wp:Feeding_and_behavior/p4/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The male feeds the female on the eggs, and later the chicks.",
+   "on": [
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "How it gets on with the two sea eagles of the Kuril Islands is not known; some have guessed that they are partly why its range is small.",
+   "on": [
+    "wp:Feeding_and_behavior/p1/s11"
+   ],
+   "why": "a guess that the article’s next sentences speak against; the line of Range tells only that they seem to live side by side"
+  },
+  {
+   "say": "Fish owls are a group among the eagle-owls whose speciality is hunting along riversides.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "left out for length; Its names says with which owls the bird is placed"
+  },
+  {
+   "say": "Among all owls, only for Africa’s fishing owls does fish count for more in the diet.",
+   "on": [
+    "wp:Feeding_and_behavior/p1/s10"
+   ],
+   "why": "a comparison with other owls; left out for length"
+  },
+  {
+   "say": "The young’s long stay may be why the owl is now and then reported as living in groups: parents gather with their young, but not with owls that are no kin.",
+   "on": [
+    "wp:Breeding/p2/s8",
+    "wp:Breeding/p2/s11"
+   ],
+   "why": "an explanation with a “may”; left out for length"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The name: the card calls the bird Giant Fish Owl, the article Blakiston’s fish owl. The page’s head is the card’s; Its names says what the article calls it and after whom.",
+  "The article is of two minds about where the bird lives. Its opening gives it Hokkaido and the Kuril Islands, and its part on subspecies accepts one subspecies and names the Russian one as another owl, the northern fish owl. Other sentences still speak of birds of Russia and of the Asian mainland as if they were this bird. What the page does: it takes nothing from a sentence that names Russia, the Russian Far East, the mainland, Siberia or Primorye as the place of what it tells (the winter weights, the mainland’s duet and the calls written out for Russia, the nest trees, the bats in pellets, the mainland’s numbers, the lack of variety in the genes of Russia’s birds, the two peoples of Russia). Of the sentence on the duets it uses only the half on Japan; of the sentence on numbers only Japan and Kunashir Island; the sentence on nesting in hollows, which names Japan and Russia together, is not used at all (a second reader in round 3101 would not pass the habit without its two lands, and the page does not name Russia as a place of this bird); the nest line rests on two sentences that name no land.",
+  "Sentences that name no land (the sizes, the habitat, the food, the hunt, the eggs) are said in the article of the bird as a whole, and the page takes them as such. The article does not say which of them were first written of mainland birds; some may have been. Three were left out for that doubt: the watcher who saw fish hauled out (he is named, his land is not), the fish of a river basin the article does not place, and the gaps to the ranges of two other fish owls.",
+  "Kunashir Island: two sentences name it (pairs counted, eggs and fledglings). The article does not say where the island lies; the page names it as the sentences do and does not call it one of the Kuril Islands.",
+  "The status: Wikidata’s item holds two, vulnerable from the Red List’s edition 2025.2 (the preferred one, which the page shows) and endangered from edition 2021.3. The article says endangered in two sentences and names no year; that stands beside the status as Wikipedia’s. The second of the two sentences is not found by the generator’s words for a status; it is named under the second line all the same, and the line on the threats rests on it too.",
+  "The weights: the sentence gives the male’s as a span and the female’s with “up to” before a span; the page shows both as written. The female’s lower end is the same as the male’s.",
+  "The wingspan: the article has 178 to 190 cm and, as a possibility, about 200 cm for the largest. The card prints 180 cm. Wikidata’s 184 cm cites the Handbook of the Birds of the World, a work this site links and never copies, and is not shown.",
+  "The largest owl: the article says so outright in two places, says that the Eurasian eagle-owl is sometimes held to be the largest, and that the longest great grey owl is longer. The lead tells all three.",
+  "The nest’s height: the sentence gives 2 to 18 m and, in brackets, 10 to 60 feet, which do not match at the lower end. The page shows the metres as written.",
+  "The map rests on one sentence and fills one area, Hokkaido (lives, named). Japan is filled in that part only: the opening names the part, and by the ruling of 6 Dec 2026 on parts and whole lands the part is filled, also where other sentences name Japan alone. Not filled: the Kuril Islands and Kunashir Island (no area of the set has those names; the set’s area Sakhalin, a state of Russia, is named by no sentence, and the page does not take the islands for a part of it); Russia (sentences name it, once beside Japan for the nesting in hollows, but the article’s part on subspecies and its sentence on calls name the Russian birds as the northern fish owl: a land the article names for birds it now counts apart is no place of this bird); Siberia, Primorye and Russia’s Far East (named for other owls, for the northern fish owl or for peoples of the mainland); Hakodate (a town, no area). None of the rulings of 7 Dec 2026 decided a fill here: there is no book, no land of Europe, and no land of which a sentence names only a part that the set lacks.",
+  "The food pictures: the build holds no picture of a fish, the main food, which is said in the first line of Food. The three pictures show lesser prey; the rat is a stand-in for rodents, and the frog under “frogs” has yet to be held against its word by a reader of pictures.",
+  "Its closest kin: the article says in one place that the eagle-owl of Eurasia is nearer kin to it than the fish owls are, in another that recent tests put it with the fish owls. Not shown; Its names says only that it is placed in Ketupa with three other fish-eating owls and some eagle-owls.",
+  "The describer: the opening says Blakiston collected the first specimen in 1883 at Hakodate, the part on taxonomy that Seebohm described the bird formally in 1884 from a specimen got near that town. The two fit; both are told."
+ ],
+ "status_read": []
+}

@@ -1,0 +1,816 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a cuckoo, yet it lays no eggs in the nests of other birds. It sits on its eggs itself and brings up its own young, which is unusual among the cuckoos of Australia.",
+   "key_sha256": "698a84ff9a876fdb28db3ee4dc4efea67055eb135ab45b92cc02fe1b20b0f67b",
+   "note": "The grounds say it is 'a species […]' and is 'unusual among […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: 15 days",
+   "key_sha256": "9f5c25c22788880daeaa34cf79a11fd20da9e8c9100708d134afb2dfc0434ed7",
+   "note": "The grounds say 'The incubation period […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "nestl",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Further days in nest: 13 days",
+   "key_sha256": "7f54b6d4eaaa6a944bee942b863e7b0558692592eb5551cade91c0af62268815",
+   "note": "The grounds say the 'young remaining in […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "male",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of the sitting on the eggs and most of the feeding of the young is done by the male. He builds the nest as well.",
+   "key_sha256": "f93ac38d8a40d34d04c50dabd86a3097b85bb176acd4d50b98405235306b7328",
+   "note": "The grounds say the male 'does most of […]'. The line keeps 'most'.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "oldname",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book has the bird under an old name: Centropus phasianus, the Pheasant Cuckoo.",
+   "key_sha256": "1327d324a599546911fe73d012a27b491ed558911837bf129f2e19a09da7c5c9",
+   "note": "Gould's 'The Birds of Australia', vol. 4, 1848, heads the bird 'CENTROPUS PHASIANUS. Pheasant Cuckoo.' This differs from today's name Centropus phasianinus, so 'old name' and the year 1848 are carried.",
+   "rests_on": [
+    "H:s",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 50–70 cm",
+   "key_sha256": "c156a6b692809d3775dba061251fdb29907811cb7035736c1917d83ab7b949c7",
+   "note": "The grounds give '50 to 70 […] number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A big, heavily built bird whose shape brings a pheasant to mind.",
+   "key_sha256": "f92548fdfcb4920eda993acf0ac32db1c66b6652e54120308632df81d47e0db7",
+   "note": "The grounds say 'a large heavy […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In its breeding plumage the head, neck, breast and belly are black. The wings are chestnut with bars; the long tail is barred black, brown and cream.",
+   "key_sha256": "9f6b8ee02697039c73109e4beff1fb93561d967d6773a628de159ab51e9bb8b2",
+   "note": "The grounds say 'breeding plumage have […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When the breeding season is over, the black of head and underparts gives way, by moult, to chestnut streaked with white.",
+   "key_sha256": "044a39dd8f096bc02c72214506eb7cbf23f4c5568e5044c31b6b35dc5014b0ac",
+   "note": "The grounds say 'Outside the breeding […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "sexes",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of the 1848 book cut birds open and learned that the males are always smaller than the females. Fully grown, it also appeared to him, the two sexes are alike in plumage.",
+   "key_sha256": "0b3c14b124ddcd728fa7e7e986d0cb1f00fd0e06621a43f86e6c7f5a248e71d9",
+   "note": "Gould (1848) writes 'By dissection I learn that the males are always smaller than the females; it also appears that when fully adult both sexes are alike in plumage'. The line keeps both 'always' and the hedge 'it also appears'.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "young",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of the young bird he says: its bill is horn-coloured, and the parts that are black in the grown bird are deep brown, with a tawny stripe down the middle of each feather.",
+   "key_sha256": "2697edd834dab1f9ba38434eecd0a3a5d982d5e2dca07a74379ebe118eb3fe41",
+   "note": "Gould: 'the young has the bill horn-colour, and the same parts which are black in the adult, of a deep brown with a tawny stripe down the centre of each feather.' The line follows this closely.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By nature it lives in moist lowland forest and in mangrove forest, in the tropics or the subtropics.",
+   "key_sha256": "e004aebd794c0877c3c3fcbb1294a6969d8fd19264c045646159235834d723ff",
+   "note": "'subtropical or tropical […]' is restated faithfully.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "hab4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata lists three kinds of home for it: forest, shrubland and wetland.",
+   "key_sha256": "74bc83112c938ee9b848a3b69be180c7b0f178112c5c47e2654bb57b4bdf125b",
+   "note": "Wikidata gives exactly three habitat statements: forest, shrubland and wetland.",
+   "rests_on": [
+    "wd:P2974:1",
+    "wd:P2974:2",
+    "wd:P2974:3"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "What it likes best is a place with thick growth low down: typically shrubs under forest trees, or tall grass in grassland or swampy places.",
+   "key_sha256": "67250987320829bea8dd8ec0317d3a087d28baff6a132c7d30d65cc11038c32c",
+   "note": "'preferred habitat has […]' is matched, including 'typically'. Leaving out the cane and weeds is an omission, not a fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The thick cover may also be sugar cane on a plantation, or a patch of weeds like blackberry or lantana.",
+   "key_sha256": "62e4f1ed2d88adf647974c1a808bbf209e98ec6d1e6bf6604262b40abcaf1d5b",
+   "note": "'as well as […].' The line's 'may also be' claims no more than the source.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1848 book speaks here of “Centropi”, the birds of this kind. It has them only where the place suits their habits: in swampy spots among the brushes, full of tall grasses and dense herbage.",
+   "key_sha256": "fc1d1b94debf65ef1d6ed230efce23860f3eabd7e42b187335126d9fd4a25d95",
+   "note": "The 1848 Gould book says 'tenanted by Centropi, but only in such situations as are favourable to their habits, namely swampy places among the brushes abounding with tall grasses and dense herbage.' The line matches, and it rightly marks that the book speaks of the genus.",
+   "rests_on": [
+    "habitat1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it eats other animals. Big insects and small mammals are on its list, and so are little reptiles and amphibians, and the eggs and young of birds.",
+   "key_sha256": "1be0af8fbf2c23bc61bf1df53a47d7e53cac4c8fa2666e134489e70fa429e1ea",
+   "note": "'Predominantly carnivorous … eats small reptiles […]' is rendered faithfully, with 'Mostly' for 'Predominantly'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a hunter that takes its chances: it is known to have attacked birds that were caught in mist nets.",
+   "key_sha256": "f2422cf88f3171085517a47747fc79bd0fe3ca85125390181d0dc68f9eea15da",
+   "note": "'opportunistic predators, and […]' is matched.",
+   "rests_on": [
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–6 eggs",
+   "key_sha256": "9f058470f4e05bf0fda32d59dff61414c2949016ed206e8b0fef2d787d00f975",
+   "note": "'Two to six […] … are laid' gives 2–6 eggs, and the name fits the figure.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It makes an untidy nest, shaped like a bowl, out of grasses and leaves. The nest sits in tall grass or in bushes, and often the stems above it are tied together as a roof.",
+   "key_sha256": "6651986742c1753867cf6a77ae970694aa5ca13ed7632a540186ecda43d47df3",
+   "note": "'untidy bowl-shaped […]' are all kept, with 'often' preserved.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest of the 1848 book is large, built of dried grasses in the middle of a tuft of grass, and domed.",
+   "key_sha256": "6b5bc88cad32e671129a7ceae4b2f20affe5ace50ec09b0783248a236d981d8d",
+   "note": "The book says the nest is 'placed in the midst of a tuft of grass, is of a large size, composed of dried grasses, and is of a domed form'. The line only leaves out the two openings.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are oval and white, 38 mm by 29 mm.",
+   "key_sha256": "c75bc26ccb7e710960857623c35352fa7a9f86876fdb03961c6e6c93ee6ab461",
+   "note": "The ground gives 'white oval eggs […]'. The line drops the clutch size, which is allowed.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1848 book has them nearly round and dirty white, in some cases stained with brown, with a rather rough surface, somewhat like that of a Cormorant’s eggs. Its measure: about one inch and four lines long by one inch and two lines broad.",
+   "key_sha256": "87a8760d68f72fe4c550751facc49e993470462607eaf23fd55e03ef07e6ef15",
+   "note": "The line follows the book's 'nearly round, and of a dirty white, in some instances stained with brown… rather rough surface, somewhat like that of the eggs of the Cormorant' and keeps the hedge 'about one inch and four lines long by one inch and two lines broad'.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At Port Essington, the 1848 book says, the nest is sometimes placed among the lower leaves of the Pandanus. That seems to be rare: most often a large tuft of long grass is chosen, as the better shelter.",
+   "key_sha256": "62fa06f3997cdf59ad4d7564e294308465483bcb36ff017f41c2e0d7f286b630",
+   "note": "The line keeps the book's hedges: 'sometimes placed among the lower leaves of the Pandanus', 'seems to be rare' and 'most frequently selected, as affording a better shelter'.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its build suits a life spent on the ground.",
+   "key_sha256": "8ba7e6abe3f6b79240679ea89d5c8a51a0a5a3dd5c61d938506e870a97a5fb12",
+   "note": "The ground says 'a large heavy […]'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1848 book says such birds run with ease among the tall grasses and thick herbage of their swampy places.",
+   "key_sha256": "f85cd96ceaa03bd386f07d694047c7db0e4be76618dc970fc408143e05c25684",
+   "note": "The book places the Centropi in 'swampy places among the brushes abounding with tall grasses and dense herbage, among which they run with facility'. 'Such birds' rightly renders the book's 'Centropi'.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When need drives them, the same book says, they fly to the lower branches of the trees. From there they go up by leap after leap, from branch to branch, until they are nearly at the top, and then fly off to a neighbouring tree.",
+   "key_sha256": "1e32759e75cba076fecfd0103c2e051017694c01f5de8a4a5223b5b544cfd1ec",
+   "note": "The line closely follows the book's 'when necessity prompts, fly to the lower branches of the trees, from which they ascend in a succession of leaps… until they nearly reach the top, and then they fly off to a neighbouring tree'.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "New South Wales is filled whole, though the 1848 book speaks only of the greater part of its coast. The book’s eastern, northern and north-western portions of Australia are not drawn: it names no state for them. Illawarra, Moreton Bay and Port Essington are not drawn either; no area of the map has those names.",
+   "key_sha256": "33594078c8f2d5466c599df345f5d4823841371a46f765859155bc1591fc1975",
+   "note": "The map grounds show 'Lives: New South Wales' filled from 'the coast-line of New South Wales'. They also list 'Named in the book, not drawn: the eastern, northern and north-western portions…; Illawarra; Moreton Bay; Port Essington', which matches the line.",
+   "rests_on": [
+    "habitat1",
+    "range3",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in the east and north of Australia, in the east of Timor and in the lowlands of New Guinea.",
+   "key_sha256": "30c2bd96f24711fa83bf56499276f7b0671e69e66280aec528d124ea56b51e68",
+   "note": "The ground says 'eastern and northern Australia… as well as […]'.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Australia its range runs from the south coast of New South Wales up to Cape York, then along the top of the land as far as the Pilbara.",
+   "key_sha256": "8df72852e759cf4a21851803b3f1e50b0872e870ec666b05636b588b8fd73233",
+   "note": "The ground says 'from the New […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The 1848 book has such birds along the greater part of the coast of New South Wales, and in the eastern, northern and north-western parts of Australia generally.",
+   "key_sha256": "5d0d47942d597625f072454e5fc84d90584dca12d8c9d362c304205aa9785b94",
+   "note": "Gould says these parts are 'tenanted by Centropi, but only in such situations as are favourable to their habits, namely swampy places…'. The line drops that 'only', so it can be read as the birds being found throughout those parts.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Illawarra, where they were rather rare, was the most westerly part of New South Wales in which its writer had heard of them. From there to Moreton Bay, he says, their numbers gradually grow.",
+   "key_sha256": "b6c3b5ad48620f0009105c1265498f33707e382737d07467d3d12568be6c0217",
+   "note": "'The most westerly part of New South Wales in which I have heard of their existence is Illawarra, where they are rather rare, and from whence to Moreton Bay they gradually increase in numbers.'",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird has six recognised subspecies. Australia has two of them, with a sharp line between the two: it runs through Central Queensland, near the Burdekin River, and the larger kind lives to its north. One more lives in the east of Timor; the other three are New Guinea’s.",
+   "key_sha256": "d147a54f7fdd82747ea44d3a0e68eb310c53d8e66137a0bfeb006944e30daf2e",
+   "note": "'Six subspecies are […]'. Also 'north is… melanurus, which is larger', 'mui is found […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the north of Australia it has taken well to the cane fields.",
+   "key_sha256": "a92fed0daad4947564e84e6b6a1157ad3946bb278ac978bacff10625a6b8fff7",
+   "note": "'It has adapted […].'",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest in the 1848 book has two openings. While the female sits, her head sticks out of one and her tail out of the other.",
+   "key_sha256": "8e8d3e2c1163a6ed03b7ae32ce19b58fc833223ca7df3fd81f7db4fc056ab201",
+   "note": "'of a domed form with two openings, through one of which the head of the female protrudes while sitting, and her tail through the other.'",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its voice changes with the season. In summer it calls a low “boop boop boop” that goes down; in winter it makes a sharp hissing sound.",
+   "key_sha256": "b69dfaeeb46b2fef7b01a2e706549861e350ad14d2cded6fe452353897d09ce5",
+   "note": "'summer voice is […]'' and 'Its winter voice […].'",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The birds of eastern Timor are a little-known kind. They stand out by the white plumage of their upperparts, head and breast.",
+   "key_sha256": "4f95cecc49cb1de9f994694a02c1b6b391918001bdea3fada42534e6e105a103",
+   "note": "'The little known […].' Calling the subspecies a 'kind' is plainer wording.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "John Latham, an ornithologist, described it in 1801 under the name Cuculus phasianinus. He went by a drawing that Thomas Watling had made.",
+   "key_sha256": "2102f6021e54a237e4d8dc300d9585b7bbc9b31bf88084d33be500e293e5a0fb",
+   "note": "'John Latham described […].'",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Indonesia’s Kai Islands have a coucal of their own, the Kai coucal. It was once counted as this same species; in 2021 the IOC split it off as a distinct one.",
+   "key_sha256": "644313609df0bc976d48be29edc3722590aff3a80d0a813ec2ceb12af3e2d5b1",
+   "note": "'The Kai coucal […].'",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Pheasant coucal”, the revision of 5 December 2026: no sentence gives one, and neither does the article’s box or its one caption. Wikidata, item Q369680, as it stood on 14 November 2026: no mass. Gould, 1848, vol. 4 (unnumbered page): the passages held of the bird’s account give no weight.",
+   "key_sha256": "6439dfb15d9cf1773b6050c5dcdf569fb0f32de89c780e3ae1811ef9d920dacf",
+   "note": "No weight is found in the article's sentences, its box, or its caption ('In Cape York, Queensland'). Wikidata has no P2067 mass statement, and the Gould passages give egg sizes but no body weight."
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Pheasant coucal”, the revision of 5 December 2026: no sentence gives one, and neither does the article’s box or its one caption. Wikidata, item Q369680, as it stood on 14 November 2026: no wingspan. Gould, 1848, vol. 4 (unnumbered page): the passages held of the bird’s account measure the egg, not the bird.",
+   "key_sha256": "9f237a5f6b909494d052de1c0f6cb99ec46034e334bfb3341a3bdac4b2129962",
+   "note": "No sentence of the article gives a wingspan, and neither do the box or the captions ('In Queensland, Australia'; 'In Cape York, Queensland'). Wikidata has no P2050. Gould's only measure is of the eggs ('about one inch and four lines long by one inch and two lines broad')."
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "nf-threats",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Pheasant coucal”, the revision of 5 December 2026: no sentence speaks of either. Wikidata, item Q369680, as it stood on 14 November 2026: the status alone. Gould, 1848, vol. 4 (unnumbered page): the passages held say how common the birds are from place to place, and nothing on either.",
+   "key_sha256": "eecf1906a4338f900974fd4d5a0270c9171cfbf63c4628cd02bf605c795f9813",
+   "note": "No sentence, box row or caption names a threat or a trend in numbers; 'adapted well to canefields' is neither. Wikidata has P141 'least concern' and no trend. Gould's 'rather rare … gradually increase in numbers' is spread from place to place, not change over time."
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each picture is a stand-in: a snake for “reptiles”, a frog for “amphibians”, a rat for “small mammals”, a flying beetle for “large insects”. The words are Wikipedia’s.",
+   "key_sha256": "5c4d616a02daf33d869e169df955ec69f104b41b2ac0aab745fcbd8edb2eb120",
+   "note": "'reptiles', 'amphibians', 'small mammals' and […]' all stand in the feeding sentence. The readers' descriptions agree with snake, frog, rat (or mouse) and a winged beetle, each held as a stand-in.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the eastern, northern and north-western portions of Australia generally”, and the map does not draw it: three parts of the land told by compass directions alone, with no state’s name; filling the whole land for them would also colour its south and its middle, of which the book says nothing.",
+   "key_sha256": "41cb9afbe73e2bd210a2f98928b8f4179253c1215d1b95dc176d29ca1a0dc3ad",
+   "note": "The book's words 'the eastern, northern and north-western portions of Australia generally' are compass directions only, with no state named, so the map rightly does not draw them.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Illawarra”, and the map does not draw it: a part of New South Wales by the book’s own words, and that state is filled; no area of the map’s set has that name.",
+   "key_sha256": "8c63c104cb3b1e3279b541bb9a53e340eb36c9dacceb7ef92dd0c00cd544e12a",
+   "note": "The book says 'The most westerly part of New South Wales … is Illawarra', so Illawarra is a part of New South Wales by the book's words, and New South Wales is filled.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Moreton Bay”, and the map does not draw it: a bay, named as the far end of a stretch (“from whence to …”); no area of the map’s set has that name.",
+   "key_sha256": "8f9562bb15579530178c3b7e268ac83b92af12ea641f20b3ae4a9e07dcb23e2b",
+   "note": "'from whence to Moreton Bay they gradually increase in numbers': Moreton Bay is named as the end point of a stretch.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Port Essington”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "34fd1fee5a67626cf37d609b4887d54e1f4266e40c45749fe341a13096a1cd2d",
+   "note": "'At Port Essington the nest is sometimes placed…' names a place, not an area of the map's set; the line claims only that no area has that name.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "New South Wales is filled from a book of 1848; Queensland, New Guinea and the east of Timor for sentences of Wikipedia’s. Each is filled whole, though the sources name less: the coast of New South Wales, the middle of Queensland, the lowlands of New Guinea. Nothing else of Australia is filled. Its north and north-west, where the lines below also place the bird, are left plain, because no source names a state there; Cape York and the Pilbara are not drawn as places of their own. The west of Timor is left plain as well.",
+   "key_sha256": "c2dcb33c1255d71a66bc54d22130b16b5661081152db67a3fb35e416f7c12c38",
+   "note": "The map lists New South Wales, Queensland, the New Guinea areas and East Timor (main part) only. The sources name parts ('coast-line of New South Wales', 'Central Queensland', 'lowland New Guinea', 'eastern Timor'). The north and north-west of Australia ('across the top […]'; 'northern and north-western portions') name no state.",
+   "rests_on": [
+    "habitat1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat1",
+    "range3",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New South Wales” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the coast-line of New South Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0960ed980e5675ee3c3bd85b3decfad030b30f810b6230fc38856f2f240b1248",
+   "note": "'The greater part then of the coast-line of New South Wales … are tenanted by Centropi' names the area and says the birds are found there, which is 'Lives'. The book means only the coast, which the rule allows. The book says 'Centropi', but in this bird's account.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Queensland” is filled and listed under “Lives”, for these words of Wikipedia’s: “Central Queensland”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "4d7846c2dd4fb967bee3f6feea52474e246f08dbe867f9eeed3c1cc9a286ade2",
+   "note": "The sentence names Central Queensland only as the place of 'an abrupt demarcation between' two subspecies, which is a boundary named in passing. It does not say the bird lives in Queensland, so it does not carry the fill.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Papua New Guinea (main part)”, “Papua” and “Papua Barat” are filled and listed under “Lives”, for these words of Wikipedia’s: “lowland New Guinea”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "9d8a568a81f32bf5329b0ba29439ae35ca5b6e9ad464c369267d0e6a7330daec",
+   "note": "The sentence says the bird \"is found in ... lowland New Guinea\". The three areas together make up New Guinea, and under the page's rule a named part (the lowlands) fills the land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “East Timor (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “eastern Timor”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3244cd26249dc59adc55d6e2afe9189ba59728c2da023fa385aa9422cde2f388",
+   "note": "The sentence says the bird \"is found in […]\", with no hedge. Eastern Timor is the land of East Timor, so \"Lives\" is carried, though the sentence uses a direction rather than the country's name.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The cuckoo that rears its own chicks",
+   "key_sha256": "014fbbcecece1c36cf14821de476fce40f74f888e0a747627ecb43fc2c31caa7",
+   "note": "The title is carried by \"a species of cuckoo\" and \"incubates and raises […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s5",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s5",
+    "H:s",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "18ea002845417c943ffdfc3cc700e45e98b93a6261ad7c9ed35e8f48b51dd31f",
+   "note": "Everything under the title is about length (\"50 to 70 cm\"), shape (\"heavy-set ... pheasant in shape\") and plumage, including Gould's notes on size and plumage. The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "size3",
+    "size3"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1848 book says:",
+   "key_sha256": "7cc32c7f43bd19fb8f9466f09dae2440378b56c4c5cd706a6564ff3e94f81dad",
+   "note": "The quotation comes from John Gould, The Birds of Australia, vol. 4, 1848, which is a book of that year.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The card prints \"nest: ground.\" and the label introduces exactly that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "New South Wales is filled whole, though the 1848 book speaks only of the greater part of its coast. The book’s eastern, northern and north-western portions of Australia are not drawn: it names no state for them. Illawarra, Moreton Bay and Port Essington are not drawn either; no area of the map has those names.",
+   "key_sha256": "b1c47de4052633c26f0e413fbe4860f2260eaa107a72d3c144bbd5aa8a5af366",
+   "note": "The book says \"the greater part then of the coast-line of New South Wales\" and \"the eastern, northern and north-western portions of Australia generally\", naming no state for the latter. The map's own words list Illawarra, Moreton Bay and Port Essington as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "habitat1",
+    "range3",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The 1848 book has such birds along the greater part of the coast of New South Wales, and in the eastern, northern and north-western parts of Australia generally, but only in spots that suit their habits.",
+   "key_sha256": "046cfdf28edf31028de61a5d448f4cbb1aa2b1ce6403da1cd1a231f2c29c5548",
+   "note": "This follows \"The greater part then of the coast-line of New South Wales, the eastern, northern and north-western portions of Australia generally are tenanted by Centropi, but only in such situations as are favourable to their habits\". The plain \"such birds\" fits the book's generic \"Centropi\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Centropus phasianinus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "New South Wales is filled from a book of 1848; New Guinea and the east of Timor for a sentence of Wikipedia’s. New South Wales and New Guinea are filled whole, though the sources name only the coast of the one and the lowlands of the other. Nothing else of Australia is filled. The lines below take the bird up to Cape York, then along the top of the land as far as the Pilbara, but they name no state there as a place of the bird; Queensland is named only for the line between two subspecies. The west of Timor is left plain as well. So are the Kai Islands: their coucal now counts as a species of its own.",
+   "key_sha256": "d7a8aca556c2a5d9b2ce2c72cbce9af3bd9a5eb81a37c62473b4814539957c3b",
+   "note": "The legend fills New South Wales from the book's \"coast-line of New South Wales\" and New Guinea and East Timor from \"eastern Timor and […]\". Queensland appears only in \"abrupt demarcation ... around the Burdekin […]\", and the Kai coucal \"was split as […]\".",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat1",
+    "range3",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p2/s1"
+   ]
+  }
+ ]
+}

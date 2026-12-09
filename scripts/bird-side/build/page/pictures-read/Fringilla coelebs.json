@@ -1,0 +1,25 @@
+{
+ "bird": "Fringilla coelebs",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf349",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of one small bird perched on a piece of rough wooden fencing, its body seen from the side and its head turned to the right. It has a short, thick bill, a dark patch on its forehead and a dark wing with a white patch and pale bars; twigs and leafy plants stand around the wood.",
+   "agrees": true,
+   "remark": "The figure is a wood engraving printed in black on cream paper: one finch-like bird in side view facing right, its back and folded wing toward the viewer, gripping the slanted stake and post of a rough split-wood fence, with bare and sparsely leaved twigs at upper left and fern-like and grassy plants around the post. The short conical bill, the black patch on the forehead just above the bill, and the dark wing with a white shoulder patch and pale bars below it are all there. The head is in profile pointing right, in line with the body rather than twisted away from it, which I take to be what 'turned to the right' means. Left out: the long dark tail slanting down to the lower left with a slightly notched tip, the plain unmarked pale breast and greyer back, the round dark eye, and that the cut is an unframed vignette with no lettering in it.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf349",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 183, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The printed number at the top right of the page is 183, beside the running head FRINGILLINÆ, and the figure fills the upper part of the page above the heading THE CHAFFINCH, so the page number and the place are right. I searched all four quarters and read no name, initials or monogram: the only letter-like marks are a tiny zigzag on the lower rail (lower left quarter) and a few squiggles in the stippled patch at the right edge (bottom right corner of the upper right quarter), and both read as wood grain and foliage texture, not as lettering. The author Saunders and the year 1899 cannot be seen on these pictures and are not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  }
+ ]
+}

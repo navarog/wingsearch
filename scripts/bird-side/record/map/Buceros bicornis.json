@@ -1,0 +1,60 @@
+{
+ "bird": "Buceros bicornis",
+ "fills": [
+  {
+   "area": "IN-AS",
+   "kind": "lives",
+   "words": "generally distributed in Assam",
+   "fact": "map1"
+  },
+  {
+   "area": "MMR",
+   "kind": "lives",
+   "words": "throughout Burma",
+   "fact": "map2"
+  },
+  {
+   "area": "IND",
+   "kind": "lives",
+   "words": "India, Bhutan, Nepal",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BTN",
+   "kind": "lives",
+   "words": "India, Bhutan, Nepal",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NPL",
+   "kind": "lives",
+   "words": "India, Bhutan, Nepal",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Along the Sahyádri or Western Gháts from the neighbourhood of Bombay to Cape Comorin; this bird is unknown elsewhere in the Indian Peninsula, and is wanting in Ceylon",
+   "why": "a range of mountains, told from one end to the other (“from … to …”), and after it two lands where the book says the bird is unknown or wanting",
+   "fact": "nd1"
+  },
+  {
+   "words": "throughout the Himalayas as far west as Kumaun",
+   "why": "a range of mountains, with a limit (“as far west as”)",
+   "fact": "nd2"
+  },
+  {
+   "words": "Cachar, Tipperah, and other countries between Assam and Burma",
+   "why": "no area of the map’s set is called Cachar; the book’s words do not settle which land of today its Tipperah is; and it does not name the other countries",
+   "fact": "nd3"
+  },
+  {
+   "words": "the Malay Peninsula, and Sumatra",
+   "why": "a peninsula and an island; no area of the map’s set has either name (it has the country Malaysia, which is not the peninsula)",
+   "fact": "nd4"
+  }
+ ]
+}

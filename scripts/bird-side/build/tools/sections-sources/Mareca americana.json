@@ -1,0 +1,26 @@
+{
+ "bird": "Mareca americana",
+ "files": {
+  "sections/wikipedia/American_wigeon.html": {
+   "url": "https://en.wikipedia.org/wiki/American_wigeon",
+   "fetched": "2026-12-07T14:22:14Z",
+   "bytes": 214818,
+   "sha256": "f95f11ad9d317a607322e515cc5af799a3a34e27119e4b66bb00696c99738d0a",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q28106685.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q28106685.json",
+   "fetched": "2026-12-05T05:41:48Z",
+   "bytes": 110430,
+   "sha256": "e5b11781a3abfd28d50673b7b397d03d40ac5692cd022f7bb020f8b118d1ebe6",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q28106685.html": {
+   "url": "https://www.wikidata.org/wiki/Q28106685",
+   "fetched": "2026-12-07T14:22:19Z",
+   "bytes": 425088,
+   "sha256": "4ab97f0f0ac071b92f79afecaa64d0372b71a0f83a6be4d3e0cdf6800168ded3",
+   "licence": "CC0 1.0"
+  }
+ }
+}

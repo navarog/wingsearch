@@ -1,0 +1,866 @@
+{
+ "bird": "Locustella luscinioides",
+ "slug": "savis-warbler",
+ "name": "Savi's Warbler",
+ "sources": {
+  "wikipedia": "Savi%27s_warbler",
+  "wikidata": "Q321272"
+ },
+ "why": [
+  "The lead is the song: the article opens its account of the voice with the reeling, and the 1899 book gives the names that fen-men, the Dutch and the Germans made from that sound. A child can hear it in the names.",
+  "The book’s own story is the bird of the drained fens, gone from England by 1899; it stands under “Where it lives” and under Conservation. The map takes 20 of the page’s statements, because the book names many places that cannot be drawn; the face is kept short for it, and Habitat, with one line left, stands with Range. Length, spread wings and the book’s wing stand on one ruler."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf227",
+  "alt": "An old black-and-white engraving of a slim bird standing on a low bank at the edge of water, with grass and leafy plants around it. It is seen from the side, facing right, with a thin pointed bill, a pale underside and a long tail.",
+  "credit": "From Saunders, 1899, p. 91, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The reeling song",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its song is a reeling sound that does not change, like an insect or a machine. It often sings at dusk.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1899 book says fen-men once called it the “reel-bird” and the “red craking reed-wren”, for its monotonous note. In Holland, it adds, the name is Sworr, and in Germany Schirrvogel.",
+      "on": [
+       "voice4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Other species of its group sing a similar song, but this one’s is generally deeper and faster. It strongly resembles the song of Roesel’s bush-cricket.",
+      "on": [
+       "wp:lead/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "It sings from high on the head of a reed, with its beak open and its throat trembling. Male and female both sing.",
+      "on": [
+       "wp:Description/p2/s3",
+       "wp:Description/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "14",
+        "unit": "cm",
+        "as": "around 14 cm",
+        "on": [
+         "wp:Description/p1/s7"
+        ],
+        "q": "about",
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread"
+       },
+       {
+        "label": "One wing, in an 1899 book",
+        "other": true,
+        "stat": {
+         "id": "wing",
+         "number": "number2"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "An 1899 book describes the adult: reddish-brown above, white on the throat and the middle of the belly, buff on the upper breast and flanks.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Male and female look the same; young birds are yellower underneath. The adult has no streaks on its throat, which tells it from the river warbler.",
+      "on": [
+       "wp:lead/p2/s4",
+       "wp:lead/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Behaviour/p1/s3",
+        "from": "flies"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, a word of an 1899 book. “Flies” is Wikipedia’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "An 1899 book says its food is insects and their larvae. Wikipedia’s article names damselflies, moths, beetles, flies and grubs, and says small worms are believed to be taken too.",
+      "on": [
+       "food1",
+       "wp:Behaviour/p1/s3",
+       "wp:Behaviour/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–6",
+        "unit": "eggs",
+        "as": "Three to six eggs",
+        "on": [
+         "wp:lead/p2/s2"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest4",
+         "from": "4–6 eggs",
+         "to": "4–6 eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "12",
+        "unit": "days",
+        "as": "about twelve days",
+        "on": [
+         "wp:Breeding/p1/s11"
+        ],
+        "q": "about"
+       },
+       "also": {
+        "label": "Wikidata says:",
+        "stat": {
+         "id": "incub-wd",
+         "wd": "P7770"
+        }
+       }
+      },
+      {
+       "kicker": "Days to fledging",
+       "stat": {
+        "id": "fledge",
+        "fig": "12",
+        "unit": "days",
+        "as": "about twelve days",
+        "on": [
+         "wp:Breeding/p1/s13"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nst1",
+      "say": "An 1899 book describes a deep, cup-shaped nest woven of sedge blades, set in sedges and reed-beds or in tufts of spiky rushes on wet ground.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "egg1",
+      "say": "An 1899 book: the eggs are white or pale buff, thickly freckled and generally girdled with spots of ashy-brown and violet-grey.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care1",
+      "say": "By Wikipedia’s article only the female sits on the eggs; she feeds the chicks at first, and the male joins in as they grow. An 1899 book says both sexes sit.",
+      "on": [
+       "wp:Breeding/p1/s11",
+       "wp:Breeding/p1/s12",
+       "nest5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Newly arrived birds flit about in the undergrowth and reeds of the wetlands, and people seldom see them. Once they hold territories they climb to reed tops and sing from places that stand out.",
+      "on": [
+       "wp:Behaviour/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "An 1899 book quotes Count Wodzicki: in the breeding season the male is excitable and quarrelsome, and curious when an intruder appears.",
+      "on": [
+       "nest6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "An 1899 book writes its call-note as a short “krr”.",
+      "on": [
+       "voice5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "su-NLD",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "In Holland, Savi’s Warbler has become rarer",
+       "to": "In Holland, Savi’s Warbler has become rarer"
+      }
+     },
+     {
+      "area": "su-ESX",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habitat2",
+       "from": "in some parts of Andalucía in Spain",
+       "to": "in some parts of Andalucía in Spain"
+      }
+     },
+     {
+      "area": [
+       "AUT",
+       "HUN"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "habitat2",
+       "from": "Austria-Hungary",
+       "to": "Austria-Hungary"
+      }
+     },
+     {
+      "area": "su-RUE",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "habitat2",
+       "from": "Southern Russia as far as the Caspian",
+       "to": "Southern Russia as far as the Caspian"
+      },
+      "why": {
+       "id": "map4w",
+       "say": "the book has the bird “in summer” in “Southern Russia”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Southern Russia” Russia in Europe is filled whole",
+       "on": [
+        "habitat2"
+       ]
+      }
+     },
+     {
+      "area": "DZA",
+      "kind": "breeds",
+      "word": {
+       "id": "map5",
+       "word": "nest2",
+       "from": "in Algeria, Mr. Salvin met with it breeding",
+       "to": "in Algeria, Mr. Salvin met with it breeding"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "voice1",
+       "from": "a regular (though never a very abundant) summer-visitant to England",
+       "to": "until the drainage of the fens and meres of the Eastern Counties"
+      },
+      "why": "told as a thing of the past: the book has the bird in England only until the fens were drained"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat2",
+       "from": "the Camargue, at the mouth of the Rhone",
+       "to": "the Camargue, at the mouth of the Rhone"
+      },
+      "why": "a district and the mouth of a river; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat2",
+       "from": "the swamps of Massaciuccoli in Tuscany",
+       "to": "the swamps of Massaciuccoli in Tuscany"
+      },
+      "why": "swamps in a district; no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat2",
+       "from": "the Balkan States",
+       "to": "the Balkan States"
+      },
+      "why": "a group of lands that the book does not name one by one; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "habitat2",
+       "from": "Western Turkestan",
+       "to": "Western Turkestan"
+      },
+      "why": "the western part of a region; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "range1",
+       "from": "It has been obtained in Cyprus, and once in Palestine",
+       "to": "It has been obtained in Cyprus, and once in Palestine"
+      },
+      "why": "the book’s words are “has been obtained” and “once”: birds that were taken there, not a bird that lives there"
+     },
+     {
+      "word": {
+       "id": "nd10",
+       "word": "range1",
+       "from": "it appears to pass the winter in Egypt",
+       "to": "it appears to pass the winter in Egypt"
+      },
+      "why": "the book hedges the season: the bird only “appears to” pass the winter there, and the map’s word “Winters” would say more"
+     },
+     {
+      "word": {
+       "id": "nd7",
+       "word": "nest2",
+       "from": "in the oases of the Sahara as far south as 32° N. lat.",
+       "to": "in the oases of the Sahara as far south as 32° N. lat."
+      },
+      "why": "oases of a desert, and a limit told by a line of latitude; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd8",
+       "word": "nest2",
+       "from": "it has occurred in Morocco",
+       "to": "it has occurred in Morocco"
+      },
+      "why": "the book’s words are “has occurred”: a straggler’s words, not those for a bird that lives there"
+     },
+     {
+      "word": {
+       "id": "nd9",
+       "word": "range2",
+       "from": "In the islands of the Mediterranean it appears to be rare",
+       "to": "In the islands of the Mediterranean it appears to be rare"
+      },
+      "why": "the islands of a sea, not named one by one; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The Netherlands, Spain and Russia in Europe are filled whole, though the book names only parts of them; Algeria is filled for one place, the marshes of Zana. For “Austria-Hungary” today’s Austria and Hungary are filled. “About this map” lists what is not drawn.",
+    "on": [
+     "habitat1",
+     "habitat2",
+     "nest2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-FXX",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "France"
+     }
+    },
+    {
+     "area": "su-ITX",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Italy"
+     }
+    },
+    {
+     "area": [
+      "SDN",
+      "ETH"
+     ],
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "Sudan and Ethiopia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1899; France, Italy, Sudan and Ethiopia are added for sentences of Wikipedia’s. The Netherlands, Spain, France and Italy are drawn as their main parts, and the book’s “Southern Russia” as Russia in Europe. The map shows less land than the second line below says. England, the Balkan States, Western Turkestan, Cyprus, Palestine, Egypt and Morocco, all named in the book, are not filled: “About this map” says why.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "map5",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "nd1",
+     "nd4",
+     "nd5",
+     "nd6",
+     "nd10",
+     "nd8",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its home is a reed bed, or a marsh or lagoon grown with sedges, reeds and other marsh plants, perhaps with bushes or sallows scattered about.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding lands are Europe and the west of the Palearctic. It migrates, and spends the winter in northern Africa and in Africa south of the Sahara.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1899 book has little doubt that it was a regular summer visitor to England, never a very abundant one, until the fens and meres of the Eastern Counties were drained; its last British bird dates from 1856. Wikipedia’s article counts the United Kingdom among the lands it visits occasionally, and says a few pairs breed there now and then.",
+      "on": [
+       "voice1",
+       "habits1",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The reason given is its large total population and wide range. Its numbers may be falling somewhat, but not enough to put it in a category of higher risk.",
+      "on": [
+       "wp:Status/p1/s2",
+       "wp:Status/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Europe’s breeding pairs are estimated at 530 to 800 thousand, which makes from 1.6 million to 2.4 million birds in all.",
+      "on": [
+       "wp:Status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "An 1899 book says drainage had made it rarer in Holland, where it appeared to be very local, almost restricted to the reed-beds of the Maas district.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Males that arrive first take over the best territories, judged by how dense the reeds and sedges are. Females, as they arrive, pair one after another with the males whose territories are best.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Late arrivals get poorer territories and breed less well.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1899 book likens its nest to a Crake’s in miniature. Wikipedia’s article likens it to the nest of a moorhen.",
+      "on": [
+       "nest3",
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is named after Paolo Savi, an Italian ornithologist. In 1821 he was handed specimens of a warbler new to science, and in 1824 he published his full account of it.",
+      "on": [
+       "voice3",
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Locustella, the name of its genus, is a Latin word for a little grasshopper; it points to the song of some birds of the genus. The second name, luscinioides, joins the Latin for “nightingale” to an Ancient Greek ending that means “resembling”.",
+      "on": [
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5",
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Not shy, yet hard to see among reeds unless, sometimes, it is singing.",
+   "on": [
+    "wp:lead/p2/s6"
+   ],
+   "why": "the first line of Behaviour says that the birds are seldom seen and where they sing"
+  },
+  {
+   "say": "In winter it keeps to places of much the same kind, and may also turn up in fens or marshy spots with open water and no reeds near.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "the page ran long; Habitat was left with one line and stands with Range"
+  },
+  {
+   "say": "An 1899 book: it appears to pass the winter in Egypt, where it was found in the most luxuriant growth of the cornfields as well as in the reedy marshes; the article, too, has wintering birds seen in cornfields.",
+   "on": [
+    "range1",
+    "wp:Behaviour/p1/s6"
+   ],
+   "why": "the page ran long; the line under the map names Egypt among the book’s lands that are not filled"
+  },
+  {
+   "say": "A run of low ticks often comes before the trill, and bit by bit the ticks merge into it.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "the page ran long; the lead has four lines on the song"
+  },
+  {
+   "say": "An 1899 book, after Count Wodzicki: the male sings all day in calm clear weather, but seldom at night, and generally at the top of some commanding reed.",
+   "on": [
+    "nest6"
+   ],
+   "why": "the page ran long; the lead says where and when it sings from the article"
+  },
+  {
+   "say": "An 1899 book: in the Eastern Counties it used to arrive about the middle of April, and at its first coming was not shy.",
+   "on": [
+    "habits1"
+   ],
+   "why": "a note on England in years long gone; the line on England is long enough"
+  },
+  {
+   "say": "Breeding begins in the middle of April in the south of the range and when May ends in Northern Europe; an 1899 book has nesting begin early in May in Andalucía, and not until the end of that month in Galizia and Holland.",
+   "on": [
+    "wp:Breeding/p1/s1",
+    "nest5"
+   ],
+   "why": "Nesting has four tiles; the two sources differ a little for the south, and the page would need both"
+  },
+  {
+   "say": "Two broods are the normal number.",
+   "on": [
+    "wp:Breeding/p1/s13"
+   ],
+   "why": "Nesting has four tiles and three figures already"
+  },
+  {
+   "say": "Glyceria leaves are a common building stuff; some nests have a neat lining of leaves and fine grasses instead. From above the nest is not usually to be seen.",
+   "on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7"
+   ],
+   "why": "a plant name that a child does not know; the book’s line on the nest stands"
+  },
+  {
+   "say": "An egg is about 19.5 mm by 14.5 mm; the 1899 book gives ·78 by ·57 in.",
+   "on": [
+    "wp:Breeding/p1/s10",
+    "nest4"
+   ],
+   "why": "two numbers in one figure; the book’s measure is no number of the packet and would stand only in its own inches"
+  },
+  {
+   "say": "Breeding over, the birds scatter somewhat into fens with thinner growth, change into winter plumage and leave on migration. They change into breeding plumage before they come back.",
+   "on": [
+    "wp:Behaviour/p1/s5",
+    "wp:Behaviour/p1/s1"
+   ],
+   "why": "the page ran long; “moult” and “plumage” need explaining"
+  },
+  {
+   "say": "In winter it may gather in small flocks to roost and to feed; not much is known of its habits then.",
+   "on": [
+    "wp:Behaviour/p1/s6"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "The trill is very like the grasshopper warbler’s, a little lower in pitch and not so long drawn out.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "says little to a child who does not know the other bird’s song; the lead compares it with an insect"
+  },
+  {
+   "say": "It has three subspecies, each with breeding lands and winter lands of its own.",
+   "on": [
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "needs “subspecies” explained; the lands of the three are many names for a child"
+  },
+  {
+   "say": "The river warbler is its partner in a species pair, and DNA work places the two near the lanceolated and the common grasshopper warblers.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "hard for a child of ten"
+  },
+  {
+   "say": "The world may hold something like 2.1 million to 4.8 million birds, Europe being roughly two thirds of the range.",
+   "on": [
+    "wp:Status/p1/s4"
+   ],
+   "why": "a guess built on the count for Europe, which is shown"
+  },
+  {
+   "say": "An 1899 book: the fan-shaped tail has 12 broad feathers and in certain lights shows some faint bars across it.",
+   "on": [
+    "size1"
+   ],
+   "why": "weighed as a fun fact; the two that stand are things a child would repeat sooner"
+  },
+  {
+   "say": "An 1899 book: the bill is brown above and paler below; legs and feet are pale brown.",
+   "on": [
+    "size1"
+   ],
+   "why": "the line on the colours is long enough"
+  },
+  {
+   "say": "Wikipedia’s description has the upper parts dark reddish-brown all over, at times tinged slightly green, and the eye-stripes buff and faint.",
+   "on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ],
+   "why": "the book’s colours stand on the face; the two agree on reddish-brown"
+  },
+  {
+   "say": "An 1899 book: in Norfolk about six birds and one or two nests were taken in after years, and more of both in the fens of Cambridgeshire and Huntingdonshire.",
+   "on": [
+    "nest1"
+   ],
+   "why": "a list of counties and of birds collected; the line on England has the last of them"
+  },
+  {
+   "say": "An 1899 book: the young are slightly paler on the under parts.",
+   "on": [
+    "size3"
+   ],
+   "why": "the article says yellower below; told in the doubts"
+  },
+  {
+   "say": "An 1899 book heads its account “Savi’s Warbler”, with the scientific name the card has.",
+   "on": [
+    "H:s"
+   ],
+   "why": "nothing new for a reader: the names are the page’s own"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "the weight of a grown bird.",
+   "looked": "Wikipedia’s article as it stood on 22 June 2026, its sentences and its box: no weight. Wikidata’s item gives one mass, 2.08 gram, marked as a birth weight. The 1899 book, pages 91 and 92, gives a length and a wing and no weight."
+  }
+ ],
+ "doubts": [
+  "The length: Wikipedia has around 14 cm, the 1899 book 5·7 inches, which the packet turns into 14.5 cm. Wikipedia’s stands on the face, the book’s behind the “i”; they do not disagree.",
+  "The spread of the wings: the article gives none. Wikidata’s 20 cm (its source is a page of the British Trust for Ornithology’s BirdFacts) is shown and named as Wikidata’s; the card prints 20 as well. The book’s “wing”, 2·6 inches or 6.6 cm, is one wing measured to the tip of the longest primary and no wingspan; its row on the ruler is named “One wing”.",
+  "The clutch: the article’s opening has three to six eggs, its section on breeding four to six and now and then three, the 1899 book 4–6. The figure is the opening’s plain span, with the book’s words under it. Wikidata’s “litter size” of 4.5 has a fraction and may not be shown.",
+  "Days on the eggs: the article has about twelve, Wikidata 10 days (its source: the British Trust for Ornithology). Both are shown, Wikidata’s under the article’s.",
+  "Who sits on the eggs: the article has the female alone, the 1899 book both sexes. One line says both, each with its source.",
+  "The young: the article has them yellower below, the 1899 book slightly paler on the under parts. The page says the article’s; the book’s is among the candidates.",
+  "The colour above: the article’s opening calls the back grey-brown, its description dark reddish-brown; the 1899 book says reddish-brown. The page gives the book’s colours and names no colour from the article’s opening.",
+  "When it sings: the article has the song often at dusk; Count Wodzicki in the 1899 book has the male singing all day in calm clear weather and seldom at night. The page says the article’s; the book’s is among the candidates. As worded they are not at odds.",
+  "The islands of the Mediterranean: the 1899 book finds the bird rare there, even on migration; the article has it breeding on Mallorca, Sicily and Crete. None of the three is filled and no line names them: the map keeps to France, Italy and the two winter lands for the article.",
+  "“Crake” and “fen-men”: the book likens the nest to that of a Crake and does not say which bird; the page keeps the book’s word. The book writes “our fen-men”; the page says “fen-men” and names no country for them.",
+  "The map, the Netherlands (the table’s row for a land that the book calls rare; map question 1): the book’s words are “In Holland, Savi’s Warbler has become rarer of late years, owing to drainage; so that at the present time it appears to be very local”. Rare is not a straggler: the land is filled, as its main part in Europe, under “Lives”.",
+  "The map, Spain (map question 1; the rule of names for a part): the book’s words are “in some parts of Andalucía in Spain”. Spain is filled whole as its main part, under “Lives”; the line under the legend says that the book names only parts. The guide also has a land named for one district left plain; the land is filled here because the book names Spain itself and the article names Spain as a breeding land.",
+  "The map, Austria-Hungary: an older name that holds two areas of the set. Austria and Hungary are filled; the other lands of the empire of 1899 are not, since the name does not hold theirs. The line under the legend says so. Not a ruled word: put for a decision.",
+  "The map, Russia (the table’s row “Southern Russia”): the book’s words are “Southern Russia as far as the Caspian”. Russia in Europe is filled whole, under “Lives”, and the fill names the ruling as its ground, the book’s words first. The Caspian is a limit and is not drawn.",
+  "The map, Algeria: the book’s words are “in Algeria, Mr. Salvin met with it breeding in the marshes of Zana”. Algeria is filled whole under “Breeds”, though the book has one observer at one place; the article names Algeria too, for breeding and for winter.",
+  "The map, Egypt (the table’s row for a visitor of a season; map question 2 looked at): the book’s words are “it appears to pass the winter in Egypt, where Capt. Shelley found it tolerably abundant and generally distributed”. Egypt was filled under “Winters” for the first of these words. The second reader doubted the fill in round 601: the legend’s word drops the hedge “appears to”. The fill was taken out and not argued for: the words are listed as not drawn, and the line under the map names Egypt among the lands not filled. (Map question 2 would not have barred the fill: no sentence of the article names Egypt, but the article has the bird wintering in northern Africa and names Sudan next to it.)",
+  "The map, lands of the book left plain: England (the bird had gone: “until the drainage of the fens”), the Camargue and Tuscany (districts; the book does not name France or Italy, which are filled for the article’s sentence), “the Balkan States” and “Western Turkestan” (no area has the name), Cyprus (“has been obtained”), Palestine (“once”; the table’s row “Palestine” has it not drawn as well), the oases of the Sahara (a limit of latitude), Morocco (“has occurred”), the islands of the Mediterranean. Galizia, Norfolk, Cambridgeshire and Huntingdonshire stand in passages on nesting and on birds collected and are not listed in the box.",
+  "The map, the article’s lands (S1): France and Italy as their main parts (map question 1) under “Breeds”, Sudan and Ethiopia under “Winters”, each by the clause “named”. Left plain though the article names them: Germany and Poland; Serbia, Slovenia, Croatia, Albania, Bulgaria and Romania; Turkey and Jordan; Morocco; the islands Crete, Sicily and Mallorca (to keep to about six areas; a map that shows less stays, with its line), and the lands the article gives only occasional visits, the United Kingdom among them.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article states the same and no year.",
+  "Not used from Wikidata: the “litter size” of 4.5, the mass of 2.08 gram marked as a birth weight, and the range map image, which names no source.",
+  "Length: the map takes 20 of the page’s statements (five fills of the book, one ground, ten places not drawn, the line under the legend, three places from the article), so the rest of the page is kept to under forty."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

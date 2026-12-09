@@ -1,0 +1,45 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Small cut-out. Capitals with a full stop, then 'Hunting Cissa.' with a full stop. A small dot stands raised just after the g of 'Hunting', above the line; it looks like a speck in the paper, not a printed mark.",
+   "words": "CISSA VENATORIA. Hunting Cissa."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "Small cut-out but legible. 'Dr. F. B. Hamilton' with three full stops; the mark after 'Sylhet' reads as a semicolon; 'Jay' and 'Magpie' with capitals.",
+   "words": "Dr. F. B. Hamilton informs us that it inhabits the hills of Tipperah and Sylhet; that it is said to be instructed to hunt like a hawk to catch small birds, and that, besides a kind of chattering like a Jay or Magpie, it has an agreeable note and becomes very tame."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "Small cut-out but legible. The mark after 'Europe' reads as a semicolon; 'Corvine' with a capital.",
+   "words": "A fine specimen of the Hunting Cissa lived for a considerable time in the Gardens of the Zoological Society of London, where it was a most attractive object, and it is to be regretted that it is not more frequently sent to Europe; for its transmission cannot be a matter of difficulty, as it bears confinement as well as any other of the Corvine birds, while at the same time it forms one of the most beautiful birds for the aviary that could be selected."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Small cut-out, long passage, legible. All marks between the clauses read as semicolons; hyphens in grass-green, wing-coverts, chestnut-red, bluish-grey, tail-feathers, jet-black all inside the lines. The print goes on after 'occiput' with a semicolon and 'bill bare ; skin', which is beyond the words given and not compared.",
+   "words": "Plumage of the head, crest, upper and under surface of the body pale grass-green, somewhat lighter beneath than above, and with a wash of yellow on the forehead; wing-coverts grass-green; remainder of the wings rich chestnut-red, except the apical portions of the innermost quills, which are first grey, then crossed by a broad irregular band of black, and finally tipped with bluish-grey; central tail-feathers light grass-green, fading into grey at the tip, and with dark brown shafts; lateral tail-feathers green at the base, the apical half being bluish-grey, crossed near the tip by a broad band of black; a broad stripe of jet-black commences at the nostrils, surrounds the eye and, passing backwards, unites at the occiput"
+  },
+  "range2-1": {
+   "same": true,
+   "note": "Small cut-out but legible. 'Nepaul', 'Himalayas' followed by a semicolon, 'Assam, Arakan and Tenasserim.'",
+   "words": "The native habitat of the Hunting Cissa is Nepaul, and the south-eastern parts of the Himalayas; it is also said to be found in Assam, Arakan and Tenasserim."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Small cut-out but legible. The words end at 'light'; the print goes on with a colon and 'on this point Mr. Blyth remarks', not compared. 'glaucous blue' without a hyphen in the print as in the words.",
+   "words": "The colouring of its plumage, both of the body and wings, seems to be very evanescent, the beautiful emerald-green of the body of newly-moulted birds giving place to glaucous blue, and the chestnut-red of the primaries to brown on exposure to light"
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Small cut-out but legible; 'newly-moulted' hyphen inside the line.",
+   "words": "The Plate represents a newly-moulted male, and a bird in the faded colouring above mentioned."
+  },
+  "size4-1": {
+   "same": true,
+   "note": "Small cut-out but legible. The words begin at 'skin', which in the print follows 'bill bare ;' (not compared). Semicolon after 'red', full stop after 'crimson'.",
+   "words": "skin round the eye, legs and feet fine red; irides crimson."
+  }
+ }
+}

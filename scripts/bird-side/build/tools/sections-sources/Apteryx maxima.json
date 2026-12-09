@@ -1,0 +1,40 @@
+{
+ "bird": "Apteryx maxima",
+ "files": {
+  "sections/wikipedia/Great_spotted_kiwi.html": {
+   "url": "https://en.wikipedia.org/wiki/Great_spotted_kiwi",
+   "fetched": "2026-12-07T20:30:07Z",
+   "bytes": 333607,
+   "sha256": "025c9f4313c73aedc397c75da86714bcf06d57481034c44da4ea9a5023a7b409",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q730091.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q730091.json",
+   "fetched": "2026-12-05T06:09:54Z",
+   "bytes": 130136,
+   "sha256": "1370a517950a80ad5f3a154861660a623acbd85ddde02a4130cc02508b184bfa",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q730091.html": {
+   "url": "https://www.wikidata.org/wiki/Q730091",
+   "fetched": "2026-12-07T20:30:28Z",
+   "bytes": 469480,
+   "sha256": "8d90364fe0102abef3a93cd50425aedcecdc84d55ccff034364ec69d3c1d794b",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q21365526.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q21365526.json",
+   "fetched": "2026-12-05T05:46:43Z",
+   "bytes": 6262,
+   "sha256": "c247526ba861bb8af242370314509455d1cbacc1eb66bbd9e1f56cc4b0f88acb",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q21365526.html": {
+   "url": "https://www.wikidata.org/wiki/Q21365526",
+   "fetched": "2026-12-07T20:30:17Z",
+   "bytes": 72187,
+   "sha256": "192271d492978a02a441b5877244b06b04216a6437358525cdb235fe7a8cd8bc",
+   "licence": "CC0 1.0"
+  }
+ }
+}

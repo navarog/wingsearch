@@ -1,0 +1,26 @@
+{
+ "bird": "Augastes scutatus",
+ "files": {
+  "sections/wikipedia/Hyacinth_visorbearer.html": {
+   "url": "https://en.wikipedia.org/wiki/Hyacinth_visorbearer",
+   "fetched": "2026-12-07T13:58:34Z",
+   "bytes": 126337,
+   "sha256": "fe3b5ac6360b5f26dc49a021521425a75651ac36b8e82a3d094fc1583971e6d4",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1039427.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1039427.json",
+   "fetched": "2026-12-05T05:39:03Z",
+   "bytes": 118607,
+   "sha256": "8b4f750146855538519b130003b90a108ef5cfde70e3d7040caa03d463d328fb",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1039427.html": {
+   "url": "https://www.wikidata.org/wiki/Q1039427",
+   "fetched": "2026-12-07T13:58:39Z",
+   "bytes": 431630,
+   "sha256": "21cd7f27186987a036c9628d50138196a5beabac59305fafd525735b5f7f06fc",
+   "licence": "CC0 1.0"
+  }
+ }
+}

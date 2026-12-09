@@ -1,0 +1,925 @@
+{
+ "bird": "Phylloscopus collybita",
+ "slug": "common-chiffchaff",
+ "name": "Common Chiffchaff",
+ "sources": {
+  "wikipedia": "Common_chiffchaff",
+  "wikidata": "Q185784"
+ },
+ "why": [
+  "The lead is the song: Wikipedia’s article has the bird named after its plain chiff-chaff and counts that song among the first signs of spring, and the 1899 book calls the bird the earliest of the spring migrants in Britain. The book’s picture shows the bird with its bill open.",
+  "Where the article gives numbers they are drawn: the bird’s length against its nest, the days on the eggs, the width of a territory, the years of a life. The two weights stand in a line, because the article spells their unit in a way the build’s figures do not know. The map is the 1899 book’s for Northern Europe, Ireland and Scotland, with four places added from sentences of the article."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf193",
+  "alt": "An old engraving in black ink of one small bird, seen from the side, standing on a rough, knobbly branch. Its head is lifted and its thin bill is a little open; it has a pale stripe over a dark eye, a darker back and wings, and pale underparts.",
+  "credit": "From Saunders, 1899, p. 67, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "It sings its own name",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The song is a simple, cheerful “chiff-chaff”, said over and over, and the bird’s English name is that very sound.",
+      "on": [
+       "wp:Description/p2/s1",
+       "wp:Etymology/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "When spring comes back, this song is among the first signs of it that birds give.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "An 1899 book on British birds calls it the earliest spring migrant there; its note is sometimes heard at the beginning of March.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The willow warbler, above all, and other leaf warblers that are greenish above and whitish below can be hard to tell from a chiffchaff that keeps silent.",
+      "on": [
+       "wp:Description/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "10–12",
+        "unit": "cm",
+        "as": "10–12 centimetres",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "weight1",
+      "say": "A male weighs 7 to 8 grams, a female 6 to 7.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "In spring a grown bird of the western form is dull green above with a wash of brown, and off-white below, turning yellowish on the flanks. It has a short whitish stripe over the eye, dark legs and a fine dark bill.",
+      "on": [
+       "wp:Description/p1/s3",
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "To breed it wants open woodland with some taller trees, at least 5 metres high as a rule, and cover on the ground to nest in: nettles, bracken, grasses and the like.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In winter it needs trees less and uses more kinds of places, scrub among them. Often it is found near water.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s6",
+       "wp:Distribution_and_habitat/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "flies"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, an 1899 book’s word. “Flies” is Wikipedia’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It is an insect eater, restless among the leaves or hovering briefly. Flies are its main prey; insects of more than 50 families have been recorded, and other small or middle-sized animals without backbones.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It is estimated to need about a third of its own weight in insects each day. In autumn it feeds almost without a stop, laying on fat for its long migration.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p2/s1",
+        "from": "two to seven (normally five or six)"
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "commonly 6 in number",
+         "to": "commonly 6 in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "13–14",
+        "unit": "days",
+        "as": "13–14 days",
+        "on": [
+         "wp:Breeding/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "The bird’s length"
+       },
+       {
+        "label": "The nest, top to bottom",
+        "stat": {
+         "id": "nest-h",
+         "fig": "12.5",
+         "unit": "cm",
+         "as": "typical nest is 12.5 centimetres",
+         "on": [
+          "wp:Breeding/p1/s6"
+         ],
+         "q": "usually"
+        }
+       },
+       {
+        "label": "A typical nest, side to side",
+        "other": true,
+        "stat": {
+         "id": "nest-w",
+         "fig": "11",
+         "unit": "cm",
+         "as": "11 centimetres",
+         "on": [
+          "wp:Breeding/p1/s6"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female builds the nest: a dome with its entrance in the side, on the ground or close to it, hidden among nettles, brambles or other thick low plants.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p1/s5",
+       "wp:lead/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are cream-coloured with tiny spots that are ruddy, purple or blackish. The female sits on them; once the chicks are out she feeds them and keeps brooding them until they fledge, 14 to 15 days later.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "In the breeding season a male is highly territorial. He fiercely defends the core of his territory against other males.",
+      "on": [
+       "wp:Territory/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "The core territory, across",
+       "stat": {
+        "id": "terr",
+        "fig": "20",
+        "unit": "m",
+        "as": "typically 20 metres",
+        "on": [
+         "wp:Territory/p1/s1"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "He is curious and fearless. If a stoat comes near the nest he attacks it, dangerous hunter though it is, and he goes for egg thieves such as the Eurasian jay.",
+      "on": [
+       "wp:Territory/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "call1",
+      "say": "It calls “hweet”. The willow warbler’s “hooeet” falls more clearly into two syllables.",
+      "on": [
+       "wp:Description/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "sub-northern-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range3",
+       "from": "In Northern Europe the Chiffchaff ranges in summer",
+       "to": "In Northern Europe the Chiffchaff ranges in summer"
+      }
+     },
+     {
+      "area": [
+       "IRL",
+       "su-NIR"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "habitat1",
+       "from": "In Ireland it breeds",
+       "to": "In Ireland it breeds"
+      }
+     },
+     {
+      "area": "su-SCT",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range2",
+       "from": "In Scotland it is everywhere much scarcer than the Willow-Wren",
+       "to": "In Scotland it is everywhere much scarcer than the Willow-Wren"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range2",
+       "from": "very rare to the north-west of the Great Glen",
+       "to": "merely a straggler to the Outer Hebrides and Orkneys"
+      },
+      "why": "a part of Scotland told by a glen and a direction, and two groups of islands where the book has the bird only as a straggler; no area of the map’s set has these names"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "voice1",
+       "from": "a few birds often pass the winter",
+       "to": "especially in Devon and Cornwall"
+      },
+      "why": "“our islands” is no name of an area, and Devon and Cornwall are counties, which the map’s set does not have; the book speaks of a few birds"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range3",
+       "from": "to a little above the Arctic circle",
+       "to": "replaced by the Siberian Chiffchaff"
+      },
+      "why": "two limits, a line round the globe and the valley of a river, and beyond them a bird that the book counts as another species"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat2",
+       "from": "as far as the shores and islands of the Mediterranean",
+       "to": "south of the Pyrenees and the Alps"
+      },
+      "why": "a limit (“as far as”), the shores of a sea and two ranges of mountains; the book names no land there"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "size1",
+       "from": "instances are on record in England",
+       "to": "nest having been found"
+      },
+      "why": "England is named for a few nests found unusually high, not as a part of the range by itself; it lies inside the Northern Europe that is filled"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "“Northern Europe” is filled whole, as the map’s own region of that name; the book has the bird reach only a little above the Arctic Circle there and does not name Iceland, the Faroe Islands, Svalbard or Jan Mayen. Scotland is filled, though the book calls the bird much scarcer there than the Willow-Wren. The list “Named in the book, not drawn” has the rest.",
+    "on": [
+     "range3",
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "sub-western-europe",
+      "sub-eastern-europe",
+      "ALB",
+      "AND",
+      "BIH",
+      "su-ESI",
+      "su-ESX",
+      "su-FXC",
+      "GRC",
+      "HRV",
+      "ITA",
+      "MKD",
+      "MLT",
+      "MNE",
+      "su-PRX",
+      "SMR",
+      "SRB",
+      "SVN",
+      "VAT"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Europe"
+     }
+    },
+    {
+     "area": "su-RUA",
+     "kind": "breeds",
+     "rule": "end",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "eastern Siberia"
+     }
+    },
+    {
+     "area": "sub-northern-africa",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p2/s1",
+      "from": "north Africa"
+     }
+    },
+    {
+     "area": "sub-southern-asia",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:lead/p2/s1",
+      "from": "southern Asia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "From a book of 1899: Northern Europe, Ireland and Scotland; Northern Europe is marked “Lives” because the book says only that the bird ranges there in summer. From sentences of Wikipedia’s: the rest of Europe, Russia in Asia, Northern Africa and Southern Asia. East of the Volga the map follows Wikipedia, not the book. Of Asia only Russia’s part is drawn as breeding land; no winter is drawn in Europe.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It nests from one side of Europe to the other and on through Asia as far as eastern Siberia. Northward it reaches about 70° north.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is a migrant. Winter finds it in the south and west of Europe, in southern Asia and in north Africa.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1899 book has it range in summer, in Northern Europe, as far east as the valley of the Volga; beyond that, it says, the Siberian Chiffchaff, Phylloscopus tristis, replaces it. Wikipedia’s article counts tristis as an eastern subspecies of this bird.",
+      "on": [
+       "range3",
+       "wp:Distribution_and_habitat/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range is enormous, an estimated 10 million square kilometres, and Europe alone has 60 to 120 million of the birds.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "People affect it mainly in indirect ways: cats catch it, it flies into windows, buildings and cars, and woods are cleared. Only the last could seriously affect its numbers.",
+      "on": [
+       "wp:Predators_and_threats/p3/s1",
+       "wp:Predators_and_threats/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Weasels, stoats and crows, the magpie for one, take fledglings, chicks and eggs of this ground nester; birds of prey, the sparrowhawk above all, hunt the grown birds.",
+      "on": [
+       "wp:Predators_and_threats/p1/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Ages regularly recorded",
+        "stat": {
+         "id": "life1",
+         "fig": "3–4",
+         "unit": "years",
+         "as": "three to four years",
+         "on": [
+          "wp:Predators_and_threats/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "The record",
+        "other": true,
+        "stat": {
+         "id": "life2",
+         "fig": "7",
+         "unit": "years",
+         "as": "more than seven years",
+         "on": [
+          "wp:Predators_and_threats/p1/s1"
+         ],
+         "q": "over"
+        }
+       }
+      ],
+      "note": "Like most small birds, many die before they are a year old."
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A chiffchaff dips its tail and then wags it sideways, which sets it apart from the other warblers of its genus. In India that has earned it the name “tailwagger”.",
+      "on": [
+       "wp:Description/p4/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Cuckoos, which get other birds to raise their young, now and then pick the chiffchaff as a host. They rarely succeed: it recognises an egg that does not mimic its own and rejects it.",
+      "on": [
+       "wp:Predators_and_threats/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "When a male has found a female, he courts her with a slow flight like a butterfly’s.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Some other languages of Europe have names much like it: Zilpzalp in German, tjiftjaf in Dutch, tiltaltti in Finnish, siff-saff in Welsh.",
+      "on": [
+       "wp:Etymology/p1/s1",
+       "wp:Etymology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The second word of its scientific name, collybita, goes back to a Greek word for a money changer: people heard coins jingle in its song.",
+      "on": [
+       "wp:Etymology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "An 1899 book calls it simply the Chiffchaff and gives it the scientific name Phylloscopus rufus, which Wikipedia’s article lists as an old synonym.",
+      "on": [
+       "H:s",
+       "wp:Taxonomy/p3/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The naturalist Gilbert White was among the first to tell the chiffchaff, the willow warbler and the wood warbler apart by their songs; he wrote of it in a book of 1789.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "a fact about a person; the lead keeps to the song and to the bird"
+  },
+  {
+   "say": "The willow warbler looks sleeker and brighter, and its legs are generally pale.",
+   "on": [
+    "wp:Description/p4/s2"
+   ],
+   "why": "the page ran long; the lead says that the two are hard to tell apart, and the look names the dark legs"
+  },
+  {
+   "say": "An 1899 book tells it from the bird it calls the Willow-Wren by its smaller size, duller hue, darker legs and more rounded wing.",
+   "on": [
+    "willow1"
+   ],
+   "why": "the page ran long; the article’s marks for telling the two apart are among the candidates too"
+  },
+  {
+   "say": "An 1899 book: male and female have the same plumage; the young are slightly greener, with a fainter streak over the eye.",
+   "on": [
+    "sexes1"
+   ],
+   "why": "the page ran long; Size and look has four tiles"
+  },
+  {
+   "say": "An 1899 book gives a wing of 2·35 inches and a full description of the spring plumage.",
+   "on": [
+    "number2",
+    "size2"
+   ],
+   "why": "the folded wing says little to a child; the look is told from the article"
+  },
+  {
+   "say": "An 1899 book has it in the branches of taller trees than the bird it calls the Willow-Wren, and drawn most of all to groves of tall elms and larches.",
+   "on": [
+    "voice2"
+   ],
+   "why": "the page ran long; Habitat keeps to what the article says of today"
+  },
+  {
+   "say": "Its near relatives choose other places to breed: the willow warbler younger trees, the wood warbler less undergrowth.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "about two other birds; the page ran long"
+  },
+  {
+   "say": "An 1899 book says the song stops in May and starts again in September.",
+   "on": [
+    "voice2"
+   ],
+   "why": "the article knows no such pause; told in the doubts and not shown"
+  },
+  {
+   "say": "An 1899 book says the few that stay in Britain till December or through the winter pay for the risk when hard weather sets in.",
+   "on": [
+    "autumn1",
+    "voice1"
+   ],
+   "why": "the page ran long; the line on the winter in England rests on the article"
+  },
+  {
+   "say": "The male arrives first, by a fortnight or three weeks, and sings at once.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "the page ran long; Behaviour has four tiles"
+  },
+  {
+   "say": "Once breeding is over it gives up its territory; before migrating it may go about in little flocks with other warblers.",
+   "on": [
+    "wp:Territory/p2/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Round the core territory lies a feeding range, typically ten times its area or more.",
+   "on": [
+    "wp:Territory/p2/s1"
+   ],
+   "why": "a ratio of areas is hard to picture; the core territory’s width is shown"
+  },
+  {
+   "say": "The male rarely helps to feed the chicks; he sometimes does, above all when bad weather leaves few insects or when the female is gone.",
+   "on": [
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "the page ran long; the line on the eggs says who sits and who feeds"
+  },
+  {
+   "say": "In the north there is time for one brood only; a second is common in the middle and the south of the range. An 1899 book has a second brood in June.",
+   "on": [
+    "wp:Breeding/p2/s6",
+    "nest3"
+   ],
+   "why": "the page ran long; Nesting has four tiles"
+  },
+  {
+   "say": "The eggs are about 1.5 centimetres long and 1.2 across; an 1899 book gives ·6 by ·45 inches on average.",
+   "on": [
+    "wp:Breeding/p2/s1",
+    "nest2"
+   ],
+   "why": "the ruler of the nest is the better picture of size; the book’s measure is no figure of the proved data and could stand only in its own words"
+  },
+  {
+   "say": "An 1899 book finds the nest usually a little above the ground, in rank plants or ferns, and now and then some feet up in a bush.",
+   "on": [
+    "size1"
+   ],
+   "why": "the book’s heights are in feet, in its own words only; the article’s line has the nest at ground level or close to it"
+  },
+  {
+   "say": "A pair that comes back to the same place the next year shows no sign of knowing each other.",
+   "on": [
+    "wp:Breeding/p3/s1"
+   ],
+   "why": "weighed as a fun fact; the three chosen are things a child can picture"
+  },
+  {
+   "say": "Once a pair has formed, other females are driven out of the territory.",
+   "on": [
+    "wp:Breeding/p1/s2"
+   ],
+   "why": "the page ran long; the fun fact keeps to the flight"
+  },
+  {
+   "say": "In Swedish it is called gransångare: gran is spruce, and sångare is both a singer and a warbler.",
+   "on": [
+    "wp:Etymology/p1/s5"
+   ],
+   "why": "Its names has three tiles; the names that copy the song matter more"
+  },
+  {
+   "say": "Louis Pierre Vieillot of France gave the first formal description in 1817, under the name Sylvia collybita; the type locality is in Normandy.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "a date and a name for grown-ups; the page ran long"
+  },
+  {
+   "say": "It has three subspecies that are still commonly accepted; the forms of the Caucasus, of the Canary Islands and of Iberia are now more often counted as species of their own, and one form, exsul, is probably extinct.",
+   "on": [
+    "wp:Taxonomy/p4/s1",
+    "wp:Status/p2/s1"
+   ],
+   "why": "needs “subspecies” explained; told in the doubts where it touches the map"
+  },
+  {
+   "say": "The Czech Republic has a slow increase in its numbers.",
+   "on": [
+    "wp:Status/p2/s2"
+   ],
+   "why": "one country more in a list; the line on the growing range names four lands already"
+  },
+  {
+   "say": "It can pick up nematode worms in its gut and ticks on its skin, like other birds of its order.",
+   "on": [
+    "wp:Predators_and_threats/p2/s2"
+   ],
+   "why": "true of many birds, and not for a child’s page"
+  },
+  {
+   "say": "Cut off from the rest, some live in north-west Africa, in the north and west of Turkey and in north-western Iran.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ],
+   "why": "the page ran long; such populations are not filled on the map, and the doubts say so"
+  },
+  {
+   "say": "The range seems to be growing, at least for the western form: northward in Sweden, Norway and Scotland, and Denmark has many more of the birds than before.",
+   "on": [
+    "wp:Status/p2/s3"
+   ],
+   "why": "the page ran long; Conservation keeps the numbers, the threats and the life span"
+  },
+  {
+   "say": "An 1899 book describes an oval, domed nest of dry grass, leaves and moss with plenty of feathers for a lining, its hole rather nearer the top than the middle.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the page ran long; the article’s line tells the dome and the side entrance"
+  },
+  {
+   "say": "Phylloscopus is put together from Greek words for a leaf and for looking: the birds of this genus feed in trees for much of their time.",
+   "on": [
+    "wp:Etymology/p1/s3"
+   ],
+   "why": "the page ran long; the money changer is the half of the name a child would repeat"
+  },
+  {
+   "say": "More and more now winter north of the old winter lands, above all on the coasts of southern England and in London, where the city air is mild.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s8"
+   ],
+   "why": "the page ran long; Range keeps the breeding lands, the winter lands and what the old book says of the east"
+  },
+  {
+   "say": "It will also eat the eggs and the young of moths and butterflies, the winter moth’s above all.",
+   "on": [
+    "wp:Feeding/p1/s3"
+   ],
+   "why": "the page ran long; the line before it names the main prey"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 10–12 cm, the 1899 book 4·6 inches, which is 11.7 cm and lies inside Wikipedia’s span. Wikipedia’s stands on the face; the book’s is behind the “i”.",
+  "The wingspan: the article gives none. Wikidata’s 18 cm (its source is a page of the British Trust for Ornithology’s BirdFacts, given as an address) is shown and named as Wikidata’s; the card prints 20.",
+  "The weights: the article spells the unit “grammes”, which the build’s figures do not know as a word for grams, so the two weights stand in a line and not on a ruler of male and female. A writer may change no list; the one who called this writer is told.",
+  "The clutch: the article has from two eggs to seven, five or six as a rule, shown in its own words because the hedge is not one the figures know; the 1899 book says commonly 6. Both are shown. Wikidata’s “litter size” of 5.5 is no whole number and is not shown.",
+  "Days on the eggs: the article’s 13–14 is shown. Wikidata’s 13 days (source: the British Trust for Ornithology) lies inside it and is not shown.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s) and “diel cycle: diurnality”, whose source is given only as an item number.",
+  "The nest’s place: the article has it on the ground or near it, the 1899 book usually a little above the ground and now and then some feet up in a bush; the card prints “ground”. The page tells the article’s and names the card’s as the card’s.",
+  "The song’s season: the 1899 book has the song end in May and begin again in September. The article says nothing of a pause; the book’s line is among the candidates and not on the face.",
+  "Which birds are this bird: the 1899 book ends its Chiffchaff at the valley of the Volga and counts the bird beyond it as a species of its own, the Siberian Chiffchaff, Phylloscopus tristis. The article counts tristis as a subspecies and has the range run to eastern Siberia. The page tells both in one line of Range, and the map follows the article east of the Volga (Russia in Asia, marked “Wikipedia”). The other way round, the article says that forms of the Caucasus, of the Canary Islands and of Iberia are now more often counted as species of their own; the book’s birds south of the Pyrenees may take in the Iberian one. Those words of the book are not drawn (they are told by mountains), and the Canary Islands, the Azores and Madeira are not among the lands filled for “Europe”.",
+  "The scientific name: the 1899 book has Phylloscopus rufus (Bechstein), which the article lists as an old synonym; the page says so under Its names. The book’s “Willow-Wren” is not said to be the willow warbler by any source in hand: the name stands on the page only in the book’s own words, in the map’s legend and in the line under it, and the book’s marks for telling the two apart are among the candidates.",
+  "The map, Northern Europe: the book’s words name “Northern Europe”, and the map’s set has a region of that name; it is filled whole by the rule of names. That region holds the United Kingdom, Ireland, Iceland, the Faroe Islands and Norway with Svalbard and Jan Mayen, which is more than the book means: its Northern Europe reaches a little above the Arctic Circle and east to the Volga, and it treats the British Islands apart. No sentence in hand takes Iceland or the far islands out. The line under the legend says that the region is filled whole and how far north the book goes, and, since a reviewer asked for the far islands to be named there, that the book does not name Iceland, the Faroe Islands, Svalbard or Jan Mayen (the second pass; read true in round 642 as a sentence of its own, and in round 644 joined to the first sentence, so that the line keeps to three sentences). It does not say outright that the region holds them: that sentence was doubted in round 641, because the reader of the line is given the book’s words, the legend and the map in words, not what the region holds. A sentence under the map that named Iceland and the Faroe Islands was read true twice and doubted in round 603 (the reader of that line is not given what the region holds), and was taken out. That the region is filled whole stays an open case for the one who rules on maps.",
+  "The map, the legend’s word for Northern Europe: the book says the bird ranges there in summer. By the ruling of 7 Dec 2026 on a land where a book has the bird as a visitor of a season, the place was first listed under “Breeds”, the legend’s word for the summer. A second reader in round 601 would not pass it: the book’s words do not say that the bird nests there. The place now stands under “Lives”, and the book’s own words in the legend carry the season. Beside the “Breeds” of the rest of Europe that looks like a difference between north and south; the line under the map says where it comes from.",
+  "The map, Scotland: the book calls the bird much scarcer there than the Willow-Wren, very rare in the north-west and a mere straggler on the Outer Hebrides and Orkneys. By the ruling of 7 Dec 2026 (scarce or rare is not a straggler) Scotland is filled, as “Lives”; the two island groups are no areas of the set.",
+  "The map, Ireland: the book’s Ireland of 1899 is the whole island, so the place is drawn as the set’s Ireland and Northern Ireland, both as “Breeds”; filled as the one country, the legend’s colours would trace a border that the book’s Ireland did not have. An open case. England is named in the book only for a few nests found high up and is not a fill of its own.",
+  "The map, the rest of Europe: the article’s sentence has the bird breed across Europe. The generator does not let a sentence paint over a book’s fill, so the continent whole cannot be marked for Wikipedia. The place marked “Europe” is therefore the set’s Europe less its Northern Europe: Western Europe, Eastern Europe and the seventeen southern lands, with Spain, Portugal and France as their main parts, as the set’s Europe has them (ruling of 7 Dec 2026 on a land of Europe). An open case: one name of the sentence stands for nineteen areas.",
+  "The map, Russia in Asia: filled as “Breeds” for the article’s “eastern Siberia”, an end of the range that joins the filled Russia in Europe (clause “end”; ruling of 7 Dec 2026: Siberia is drawn as Russia in Asia). The rest of Asia is not drawn for the breeding range: the sentence names Asia only as a whole.",
+  "The map, the winter: “north Africa” and “southern Asia” are each drawn as the set’s region of nearly that name (Northern Africa, Southern Asia), as an earlier page did for “Southeast Asia”. Southern Asia holds Iran, India’s main part, Sri Lanka and the Maldives, which may be more than the sentence means. An open case. The winter in the south and west of Europe is not drawn: those lands are filled as breeding land, and the set’s Western Europe is not the west the sentence means. Turkey and the cut-off birds of north-west Africa and Iran are not filled as breeding places (a cut-off population is not filled).",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year.",
+  "The picture: the figure of the book’s leaf 193 was opened once, as the guide asks; its description says only what is seen there. No lettering was read on it, so there is no caption.",
+  "The food pictures: a beetle stands for the book’s “insects”, and a fly is under the article’s “flies”; both pairs were read before this page. The page asks for no new pair.",
+  "Length: 55 statements and about 1,200 words on the face, above the guide’s aim. Range alone takes about 330 of them: the legend lists nineteen areas for the one place marked “Europe”, and the two lines about the map have much to say. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s2",
+   "why": "names the Red List only for its measure of decline, which the bird is not thought to come near; it states no status and no year"
+  },
+  {
+   "on": "wp:Status/p1/s3",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Ammodramus humeralis",
+ "common": "Grassland Sparrow",
+ "card": {
+  "id": 628,
+  "common": "Grassland Sparrow",
+  "set": "americas",
+  "points": 4.0,
+  "wingspan_cm": 21,
+  "egg_limit": 3.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "South America"
+  ],
+  "fact_line": "This ground-nesting sparrow avoids overgrazed areas where the grass is too short.",
+  "power": "Discard any number of [seed] to lay that many [egg] on this bird. Do not exceed its egg limit.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Ammodramus humeralis.json",
+  "result": "a heading carries the species word under another genus: read the leaf",
+  "volumes_searched": 27,
+  "volumes_not_searched": 0,
+  "headings_found": 4,
+  "lines_to_read": 6,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, the leaves the look names. No line has the bird’s name. The headings carry the species word under other genera and are other birds’: “14. Cossypha humeralis.”, “8. Hæmophila humeralis.” and a line of a dove’s older names in the British Museum’s Catalogue, and “Pitylus humeralis” in Sclater and Salvin’s Exotic Ornithology, leaf 347. The lines in lists are that book’s contents and an addition in Gray’s Genera. No held book has an account under a name the look tries: the bird is written without a book. Beside the look, Sclater and Hudson’s Argentine Ornithology, vol. 1, leaf 98, has “81. Coturniculus peruanus (Yellow-shouldered Song-Sparrow)”; no held file shows that it is this bird, and nothing of it is used."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

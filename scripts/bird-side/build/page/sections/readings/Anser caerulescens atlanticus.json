@@ -1,0 +1,901 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "Snow geese come as two subspecies, set apart by size and by where they live. The larger one is the greater snow goose.",
+   "key_sha256": "21740d79a579cfb455f42a42717114e4e2bdb5964ce8461a8dcdecbc513c3b17",
+   "note": "The line matches \"divided into two […]\" and \"The larger subspecies […]\".",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s5"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "w-avg",
+   "kind": "fig",
+   "round": "3181",
+   "verdict": "true",
+   "line": "Its own average weight: about 3.2 kg",
+   "key_sha256": "3a3287d8f311c80370cfad986b09da9138188021dd793ad4c29b078c39fbd64f",
+   "note": "\"It averages about […]\": the number, unit and hedge \"about\" are kept, and the name \"average weight\" fits. The sentence's \"It\" is the greater snow goose only by the order of sentences shown in size1's grounds.",
+   "rests_on": [
+    "wp:Description/p3/s6"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "w-max",
+   "kind": "fig",
+   "round": "3181",
+   "verdict": "true",
+   "line": "The most it can weigh: up […]",
+   "key_sha256": "2cd0dd22e448bbfd6898defc8768dd415c855708eb3cc9049222fae0407960ff",
+   "note": "\"but can weigh […]\": the number, unit and \"up to\" are kept.",
+   "rests_on": [
+    "wp:Description/p3/s6"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "w-lesser",
+   "kind": "fig",
+   "round": "3181",
+   "verdict": "true",
+   "line": "A lesser snow goose’s weight: 2.05–2.70 kg",
+   "key_sha256": "a0e8a67a593dfc925b56330321a8d1ef3d0746ee9562a873b1892569ca317441",
+   "note": "\"The lesser snow goose ... weighs 2.05 to […]\": the span and unit match and are said of the lesser […].",
+   "rests_on": [
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "The greater is slightly larger than the other subspecies. Their sizes overlap, which has led some to question the split.",
+   "key_sha256": "a72781b905432fb65c7eaf238c69643085cb83d9fe8bcb468c047b1a4e0039e3",
+   "note": "\"distinguished from the […]\" and \"Size overlap has […]\": the hedges \"slightly\" and \"some\" are kept.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "The greater is also the less numerous of the two.",
+   "key_sha256": "99eacda3e4e73529c8063737a263fc4db57785ef5ed68b420a9391adeaa6856d",
+   "note": "\"The larger and […]\" carries the line.",
+   "rests_on": [
+    "wp:Migration/p2/s1",
+    "wp:Migration/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "A 1903 book calls this goose “Large” and gives its weight in pounds:",
+   "key_sha256": "69523836771f862ebd7eb596eb2258c69893d50c8d11161c145f5e74e3ff5f27",
+   "note": "The Coues 1903 book prints \"Large: Length ...\" and \"Weight 5 or 6 lbs.\" The source kind and year match what the grounds show.",
+   "rests_on": [
+    "size3",
+    "weight1"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "span",
+   "kind": "fig",
+   "round": "3181",
+   "verdict": "true",
+   "line": "Wings spread: 135–165 cm",
+   "key_sha256": "19eb91a1c38d977c4145460d55a683d5f9be325334c04482ee147e0ad7406353",
+   "note": "\"The wingspan for […]\": it is the wingspan and holds for this subspecies too.",
+   "rests_on": [
+    "wp:Description/p3/s7"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "size1",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "On average a greater snow goose measures about 79 cm. A 1903 book prints the bird’s length and then its “extent”, without naming a unit:",
+   "key_sha256": "00e66f9b87a575c6db3fe985e09d0166b7cb804b4f46aa8e6520f4dfc804fb68",
+   "note": "\"It averages about […] ... and 79 cm\" follows the greater snow goose sentence. The 1903 Coues text prints \"Length 27.00–31.00 or more; extent 57.00–62.00\" with no unit named.",
+   "rests_on": [
+    "wp:Description/p3/s5",
+    "wp:Description/p3/s6",
+    "size3"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "A white snow goose is white all over, apart from black tips to its wings. Legs and feet are rose-red; the bill is pink, and its black cutting edges make a black “grin patch”.",
+   "key_sha256": "2c5f4a4bb710529a2004c383cabe1a3091cdbf8f0a81c8e07c25aee2ad750368",
+   "note": "\"White-morph birds […]\" and \"Both snow and […] ... black 'grin patch'\" carry the line.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "Snow geese come in two colours: white, and a bluish grey that is called “blue”. Among greater snow geese the blue colour is rarely seen.",
+   "key_sha256": "9a5f5e6a1324f8371f1dfb3c0a795708bad5daff4be5ec2774e3bc080b5283a1",
+   "note": "Grounds give 'white (snow) or […])' and 'bluish-gray plumage', and 'The greater snow […].'",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Taxonomy/p3/s4"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "doubt",
+   "line": "Snow geese nest on tundra in the Arctic, north of the timberline. They spend the winter on salt marshes.",
+   "key_sha256": "7a9c8d998f0da6ec65ef0827f1394c15a99d086a3534c305c08eba09d663eaa9",
+   "note": "Grounds speak of 'the saltmarsh wintering grounds' of snow geese […], not of salt marshes as their whole wintering habitat; they also say the birds feed in fields in winter. The line 'spend the winter on salt marshes' can be read as saying they winter only there. Tundra, Arctic and timberline are carried.",
+   "rests_on": [
+    "wp:Ecology/p2/s2",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "On migration snow geese travel in big flocks. Often they stop at traditional resting places, in spectacular numbers.",
+   "key_sha256": "a19527eae256dac7aa5aa8c0175d62950a7537d8a44d8b4eb981f786a34bc814",
+   "note": "'They migrate in […].' The line keeps the hedge 'often'.",
+   "rests_on": [
+    "wp:Ecology/p1/s2",
+    "wp:Ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "Grain left over in fields is what snow geese eat in winter.",
+   "key_sha256": "5c85df3ba1b1ad4e27c7f7356acedc3d7859456115f9365eeae1ea1922e5833a",
+   "note": "'In winter, snow […].' The line's wording is close to exclusive, but no more so than the source's.",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "When they are not nesting, snow geese usually eat together, in flocks.",
+   "key_sha256": "d822b1ae9514762d0125930faffcf4a2d286cffde0c91126e1ecb6c96b498e08",
+   "note": "'Outside of the […].' The line keeps the hedge 'usually'.",
+   "rests_on": [
+    "wp:Ecology/p1/s1",
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "Snow geese frequently keep company with greater white-fronted geese, on the move and at their food. The two tend to steer clear of Canada geese, a kind that is often heavier.",
+   "key_sha256": "6c705e010d1598fd5247b1a35ea5d895c9158712613a88414c71019c6c610086",
+   "note": "'frequently travel and […]' and 'tend to avoid ... Canada geese, which […]'. The hedges 'frequently', 'tend to' and 'often' are kept.",
+   "rests_on": [
+    "wp:Ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "3181",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–5 eggs",
+   "key_sha256": "213d26771b2f95f651a3e4ee637274ca0c64dd0ffb4318c975a97b324a28ceb5",
+   "note": "'the first of […]' matches 3–5 eggs.",
+   "rests_on": [
+    "wp:Breeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "3181",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 22–25 days",
+   "key_sha256": "725a5b56706e060fdc5fcf4832cb22c653b02516ed9f1fd2e5ffeae98318ceee",
+   "note": "'The female incubates […]' matches 22–25 days of incubation.",
+   "rests_on": [
+    "wp:Breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "The female picks the spot, on a piece of high ground, and builds the nest there. It is a shallow hollow with a lining of plant material, and it may be used again in another year.",
+   "key_sha256": "5af84f2cb8f2511a0cd83fb0391608a2f9222fac514b4eeac446bd96adc958f3",
+   "note": "'selects a nest […]'.",
+   "rests_on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "Snow geese often nest together, in colonies. Depending on the snow, nesting usually begins between May’s end and June’s first few days.",
+   "key_sha256": "7518e75e01eb7bc8b82847fadae5151332a4f3e0a10690c90f0103a9d9df4772",
+   "note": "'often nest in colonies'; 'usually begins at […]'. The hedges are kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "When her first egg is laid, the female adds down to the lining of the nest. It is the female that sits on the eggs.",
+   "key_sha256": "bb223dde114268a59b15a58aa4162a847a6b21398d6b51cdf68d37b0e6f18f3d",
+   "note": "\"After the female […]\" and \"The female incubates\" carry both sentences.",
+   "rests_on": [
+    "wp:Breeding/p2/s5",
+    "wp:Breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "young1",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "The young birds are out of the nest a few hours after they hatch, or sooner. They find their own food, and both parents guard them.",
+   "key_sha256": "e921610c6930957d10173d71e3c18e5d8be4f00df4b5f908d7a6264f656e5d53",
+   "note": "\"leave the nest […]\" allows sooner, and \"The young feed […]\" carries the rest.",
+   "rests_on": [
+    "wp:Breeding/p2/s7",
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "young1b",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "They can fly once 42 to 50 days have passed. The family keeps together until the young reach an age of 2 to 3 years.",
+   "key_sha256": "1d30581895dd17d50af216281c6d66168583f4052d2c2e018f77258d42921a09",
+   "note": "\"After 42 to […]\" is matched.",
+   "rests_on": [
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "Snow geese call a great deal: they are very vocal birds, whose voices often carry more than a mile.",
+   "key_sha256": "7bc6a4fc07329157eefc5e76f517dd1dfbc77bfb0545472720f0dfd72a81ad30",
+   "note": "\"They are very […]\" carries the line, and the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "On the spring journey snow geese travel in big flocks, very high up and many together, along narrow corridors. From the places where they traditionally winter, the tundra lies more than 4,800 km away.",
+   "key_sha256": "c41063b1792593b566cbd3085576c1f4839446b89ee5bdb0223cce36d43abcbe",
+   "note": "\"large flocks of […]\" is matched, with the source's own metric figure.",
+   "rests_on": [
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "Pairs usually form in a bird’s second year and last a long time. Breeding does not usually begin before the third year.",
+   "key_sha256": "4451fd34ee6b8c624514850e18c443aabdc9f1475217652d3d6908ffd0f801e2",
+   "note": "\"Long-term pair […]\" is matched, with both hedges kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "Females are strongly attached to the place where they hatched: they go back there to breed.",
+   "key_sha256": "0217de7a577aee45a12fa8c46566d2d6c527ea362d0b94d5aa4a64bbff347cb9",
+   "note": "\"Females are strongly […]\" is put in plainer words.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "Arctic foxes and skuas are among the major predators at the nest. They threaten the eggs and the young chicks; adults are generally safe.",
+   "key_sha256": "5b07b426337a24753484151678b96392174531954f8309e5489e79a27d059800",
+   "note": "\"Major nest predators […]\" and \"eggs and young […]... adults are generally safe\" are matched.",
+   "rests_on": [
+    "wp:Ecology/p3/s1",
+    "wp:Ecology/p3/s3"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "beh4b",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "Outside the nesting season few predators regularly go after snow geese. Bald eagles, though, readily attack geese in winter.",
+   "key_sha256": "980db06b4f01c047563cd0a0ee6d88bcb7d46afbe42168a7bf0283ea7cbc466d",
+   "note": "\"Few predators regularly […]\" is matched. Leaving out the golden eagles is no fault.",
+   "rests_on": [
+    "wp:Ecology/p3/s8"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "which",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "doubt",
+   "line": "North America is filled whole, though the book adds that the bird goes south to Cuba and keeps chiefly to the Atlantic coast. For the winter the United States is filled without Alaska and Hawaii. Canada is filled whole for a sentence that names only its north-east.",
+   "key_sha256": "df39fc7dc7f01ffaeb4a348cd439411543939114f7cebd567d48b7f588415c4e",
+   "note": "The fills it describes match the legend: North America; United States (main part) for \"wintering in the U. S.\"; Canada for \"northeastern Canada\". But in Coues (1903) \"chiefly along the Atlantic coast\" follows \"migrating and wintering in the U. S.; S. to Cuba\" and so seems to qualify migration and winter. Saying the bird \"keeps chiefly to the Atlantic coast\" without that limit can be read as more than the book says.",
+   "rests_on": [
+    "range2",
+    "wp:Description/p3/s5"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "The greater snow goose nests in the north-east of Canada: farther north and farther east than the other subspecies.",
+   "key_sha256": "86aa395b6fbd5a71b43f47153bd2f50a75ac51ce65876af0cd72bb0c52804da5",
+   "note": "The grounds give 'nests in northeastern Canada' and 'It nests farther […]', set against the nominate form. 'The larger subspecies' implies there are two subspecies, so 'the other subspecies' fits.",
+   "rests_on": [
+    "wp:Description/p3/s5",
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p3/s2"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "It migrates along the Atlantic Flyway. For the winter it keeps to the coastal plain of the Atlantic, and its range there is relatively more restricted.",
+   "key_sha256": "36c932011dfbf768b1bf4e1f7f5a0d28b13b9e9955a3cbab5a3346544943ffd0",
+   "note": "The grounds give 'travels through the […]'. The line keeps 'relatively' and adds nothing.",
+   "rests_on": [
+    "wp:Migration/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "A 1903 book has the greater snow goose breeding in high latitudes and wintering in the United States, chiefly along the Atlantic coast and south as far as Cuba.",
+   "key_sha256": "50147001a1510b4b5e02bea117a5dbd8bd96f947b45fbb6e056fabf05fa5dfd9",
+   "note": "Coues 1903, p. 901, for the 'Greater Snow Goose', reads 'breeds in high latitudes, migrating and wintering in the U. S.; S. to Cuba; chiefly along the Atlantic coast'. The line keeps 'chiefly' and the reach south to Cuba, and the book and year are right.",
+   "rests_on": [
+    "H:s",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "Greater snow geese were growing fewer when the 20th century began. Their numbers have since recovered to sustainable levels.",
+   "key_sha256": "36c9e0bed22fb1078afeee053343c01bb1339cc231c9e7cc82f2630f4e98ab2c",
+   "note": "'in decline at […]' is said plainly as 'growing fewer' and 'recovered to sustainable levels'.",
+   "rests_on": [
+    "wp:Ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "North America’s snow geese have grown so many that the Arctic tundra they breed on and the salt marshes they winter on are both being badly damaged. That affects other species living there too.",
+   "key_sha256": "b0a10d9d6dfba8941f9db79fbc77269be673033f15a37a290a3a6c311d1c2307",
+   "note": "'tundra breeding areas […]' is matched without additions.",
+   "rests_on": [
+    "wp:Ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "Hunters have been allowed more geese, longer seasons and new methods. This has not brought down the overall number of North America’s snow geese.",
+   "key_sha256": "77e023e62f5569a6f0e3518f1342cbb14e2a75b05e89164535de79dbfa87ed1a",
+   "note": "'Increasing hunter bag […]' is matched. Leaving out 'successfully implemented' is an omission, not a fault.",
+   "rests_on": [
+    "wp:Population/p2/s3"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "People have seen snow geese nest close to the nests of snowy owls: likely a way to keep predators off.",
+   "key_sha256": "ca9c7180aecd0f443545bc6692e7d59e5a13758d6091c3d1ee0b4db66b5371a2",
+   "note": "'They have been […]': the line keeps the hedge 'likely'.",
+   "rests_on": [
+    "wp:Ecology/p3/s4",
+    "wp:Ecology/p3/s6",
+    "wp:Ecology/p3/s8"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "With no snowy owls around, far fewer of their nests did well. Scientists believe the owls, being hunters themselves, could keep rival predators off the nests.",
+   "key_sha256": "56c3094c17eb1758d2459144a49c90de064e18fd1e9d8dba23739a4ad93aedbd",
+   "note": "'nesting success was […]' is matched, with 'believe' kept.",
+   "rests_on": [
+    "wp:Ecology/p3/s5"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "Where snow geese feed, the soil holds minerals that can stain their heads rusty brown.",
+   "key_sha256": "d7c250ca0b2b34b656f4ea91cb3bf549453f784e45b5d8275fd2f563aa02ab1d",
+   "note": "'The head can […]': the line keeps 'can'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "A 1903 book says the head is usually found washed or stained with rusty-brown, like a swan’s.",
+   "key_sha256": "f99ddbc09ccdb8ccfb159c65d411ba6fa89e0160521ce81639dcf48a6f7d16f3",
+   "note": "Coues 1903, p. 900 says 'the head usually found washed or stained with rusty-brown, like a Swan's'. The line quotes it with 'usually' kept, and the book and year are right.",
+   "rests_on": [
+    "plum1"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "Snow geese spend more than half of every year travelling between their nesting areas and warmer places for the winter.",
+   "key_sha256": "568b2e10933a450861b528e75adc10863bb5698a427884ebbaf2fbcabaced536",
+   "note": "The grounds say \"spend more than […]\". \"Every year\" is a plain restatement of that.",
+   "rests_on": [
+    "wp:Migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "The snow goose gets its name from its plumage, which is typically white.",
+   "key_sha256": "ee4549673c0cadc1e1d13447c0b4e9dd3c6b86b5866edb56f7635b85d958138e",
+   "note": "The grounds say \"Its name derives […]\", and the line keeps \"typically\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "There are dark snow geese too. They are often known as blue geese.",
+   "key_sha256": "d07918efdff8d4f12f3a4a8bb3336e48c76148a78452e6564ecf2b1c42d4e684",
+   "note": "The grounds say \"Both white and […]\", and the line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "In 1750 the English naturalist George Edwards pictured the snow goose in a book of his, and described it. His English name for it was “the blue-winged goose”.",
+   "key_sha256": "89e27821b0aa2431e408bce49f43015cbf3799924898aef0a50c621195bd4f75",
+   "note": "The grounds say \"In 1750, English […]\" and \"He used the […]'\". The line leaves out the volume, which is allowed.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "The scientific name of the snow goose is built from Latin words for “goose” and “bluish”.",
+   "key_sha256": "a80a1c65b691566f218e3415244a2469d9e35c40caf4c342882d0aeed0da72c5",
+   "note": "The grounds give \"Latin anser, 'goose […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s6",
+    "wp:Taxonomy/p1/s7"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "3181",
+   "verdict": "true",
+   "line": "A 1903 book lists it as the Greater Snow Goose and adds four more names: Red Goose, White Brant, Yellow Wavey and Common Wavey.",
+   "key_sha256": "2962b8f8e07440631f3aa0df5f12a3a385c272b3207b45addb244e75d87b1895",
+   "note": "Coues's Key to North American Birds (1903, p. 900) gives \"Greater Snow Goose. Red Goose. White Brant. Yellow Wavey. Common Wavey.\", which is the main name and the four others the line lists.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "3181",
+   "verdict": "true",
+   "line": "The average in the top row lies above the whole span given for the lesser snow goose.",
+   "key_sha256": "0895f5881632d241b8e6c98e701c9292a6af1d123bb7c681c4fd5e4e13f72e17",
+   "note": "The top row is \"about 3.2 kg\", and the grounds give the lesser snow goose as weighing \"2.05 to 2.70 kg\". 3.2 lies above that whole span.",
+   "rests_on": [
+    "wp:Description/p3/s6",
+    "wp:Description/p3/s6",
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "3181",
+   "verdict": "true",
+   "line": "“Grain” is Wikipedia’s word for what snow geese eat in winter.",
+   "key_sha256": "3db03a43eec0af5dab4a1dc01f7617829f6f50ebf4e11b631801af795759f733",
+   "note": "The grounds say \"In winter, snow […]\", and the picture's reading fits the word \"grain\".",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "3181",
+   "verdict": "true",
+   "line": "The book names “breeds in high latitudes”, and the map does not draw it: a direction, the far north, and not a land; no area of the map’s set has that name.",
+   "key_sha256": "8e3d167344e31cb3da9a5fc72223b7772594fde344e1b37e148eea5300bf5cca",
+   "note": "\"breeds in high latitudes\" names no land, only a direction or zone, so no area of the map's set matches it.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "3181",
+   "verdict": "true",
+   "line": "The book names “S. to Cuba”, and the map does not draw it: a limit (“S. to”): the book says how far south the bird goes, so Cuba gets no mark of its own.",
+   "key_sha256": "8128b7be2cb672eae842cc2d93b7cacd3344b48edbc2b52afe7a0a7215b32ffe",
+   "note": "\"S. to Cuba\" is a southern limit of the range, not a statement that the bird lives, breeds or winters in Cuba, so leaving Cuba unmarked is right.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "3181",
+   "verdict": "true",
+   "line": "The book names “chiefly along the Atlantic coast”, and the map does not draw it: a coast, not a land; no area of the map’s set has that name.",
+   "key_sha256": "5a7433f7bafdeb229559978fd5a5400c9faff5972707266cb200fc8e255a6531",
+   "note": "The book's words \"chiefly along the Atlantic coast\" name a coast, not a land, so the map's set has no area of that name and leaving it undrawn is right.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "3181",
+   "verdict": "true",
+   "line": "North America and, for the winter, the United States without Alaska and Hawaii are filled from a book of 1903. Canada is marked “Breeds” for a sentence of Wikipedia’s, which names only its north-east. The lines below name less land than the map fills: the north-east of Canada and the plain along the Atlantic coast.",
+   "key_sha256": "95213a52b5a5bb898d16dedbd6de80e3b31dba24556f35a0c8c56e0fe3b00414",
+   "note": "The map fills Lives: North America and Winters: United States (main part) from Coues 1903, and Breeds: Canada from \"nests in northeastern Canada\". The lines below name only \"northeastern Canada\" and \"the Atlantic coastal plain\", which is less land than the map fills.",
+   "rests_on": [
+    "range2",
+    "range2",
+    "wp:Description/p3/s5",
+    "wp:Description/p3/s5",
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p3/s2",
+    "wp:Migration/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "3181",
+   "verdict": "true",
+   "line": "On the map the area “North America” (a continent of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Belize, Bermuda, Barbados, Canada, Costa Rica, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Greenland, Guatemala, Honduras, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Mexico, Montserrat, Nicaragua, Caribbean Netherlands, Panama, Puerto Rico, El Salvador, Saint Pierre and Miquelon, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Alaska, United States (main part), Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “North America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f6ba7068da569a5230391c00b0c4d2a0fad3544e6cf5eb1665b4b1b71bbc7ce9",
+   "note": "The book opens its range with \"North America\" as where the bird is found, which names the area. Under the rule the whole continent is filled though the book means only part of it.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "3181",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “migrating and wintering in the U. S.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "00321ba0c776395d0d5b851fa91023bf7e85905a07c042410730baadf4fde9da",
+   "note": "\"migrating and wintering in the U. S.\" uses a shorter name of the United States and says the bird winters there, which carries Winters. The book likely means only part of it (\"chiefly along the Atlantic coast\"), which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "3181",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “northeastern Canada”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "f4ebfe04ceb560937029dc9b32cd1f0a9530e2097f20c14f5650f0b7a83e5f14",
+   "note": "\"nests in northeastern Canada\" says the bird breeds in part of Canada. By the stated clause, a part fills the whole land under Breeds.",
+   "rests_on": [
+    "wp:Description/p3/s5"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "3181",
+   "verdict": "true",
+   "line": "The larger snow goose",
+   "key_sha256": "d02f4dfdd6424166e33582d4843c7a7c28effbf0042ae48ce066b20e5710f805",
+   "note": "\"The larger subspecies […]\" and \"distinguished from the […]\" carry the title.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s5",
+    "wp:Description/p3/s6",
+    "wp:Description/p3/s6",
+    "wp:Description/p3/s4",
+    "wp:Taxonomy/p3/s1",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Migration/p2/s1",
+    "wp:Migration/p2/s2",
+    "size3",
+    "weight1",
+    "weight1"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "3181",
+   "verdict": "true",
+   "line": "The article gives one span for both subspecies.",
+   "key_sha256": "68a10676e5379e16e75a5a4c97ac5cc72ccdae0d80e15b21455049b40640e1a9",
+   "note": "\"The wingspan for […]\" is one span given for both subspecies.",
+   "rests_on": [
+    "wp:Description/p3/s7"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "3181",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "c05a6ef923d34ef2ae0c0762d5159b6cc3e85c9de7a94d172bb1e98e1e094bf8",
+   "note": "The part holds wingspan, length, the 1903 measures, and the plumage, legs and bill, which is size and look.",
+   "rests_on": [
+    "wp:Description/p3/s7",
+    "wp:Description/p3/s5",
+    "wp:Description/p3/s6",
+    "size3",
+    "size3",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Taxonomy/p3/s4"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "3181",
+   "verdict": "true",
+   "line": "Weight at birth",
+   "key_sha256": "7229cadec5d7799d3e188134c3fe871adcbc390c21d8fdf943e87fbc7686370a",
+   "note": "Wikidata marks the 127 gram mass with the role \"birth weight\". The figure is stated for the species Anser caerulescens, not for the subspecies alone, but the label claims nothing on that.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "3181",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "22e92febe616187919c1857f0c7b7e5bb799f6390c842a6892dd7e20853ce470",
+   "note": "The 127 g figure is Wikidata's (item Q27074540), so the line is true. It does not say that the item is the species Anser caerulescens rather than the greater snow goose.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "3181",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\" and the page shows \"ground\" under the label \"On the game card, the nest is:\", which claims nothing more than that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "3182",
+   "verdict": "true",
+   "line": "Snow geese nest on tundra in the Arctic, north of the timberline. They have wintering grounds on salt marshes.",
+   "key_sha256": "fa852e927fd6cf4adfeb35e678cc5a7932a7edb25fc8aa9d4b8b9de677ae9eed",
+   "note": "The grounds give \"tundra breeding areas […]\"; dropping \"in North America\" is an omission, not an addition.",
+   "rests_on": [
+    "wp:Ecology/p2/s2",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "which",
+   "kind": "say",
+   "round": "3182",
+   "verdict": "doubt",
+   "line": "North America is filled whole, though the book goes on with narrower words: wintering in the United States, south to Cuba, chiefly along the Atlantic coast. For the winter the United States is filled without Alaska and Hawaii. Canada is filled whole for a sentence that names only its north-east.",
+   "key_sha256": "4eca30419af382f76ac475c99f91ce718888eff70b6bec0cccaf4a98702e42af",
+   "note": "The book's words (\"migrating and wintering in the U. S.; S. to Cuba; chiefly along the Atlantic coast\") and Canada filled for \"northeastern Canada\" match the grounds. But the grounds say only \"United States (main part)\" and nowhere say that this leaves out Alaska and Hawaii.",
+   "rests_on": [
+    "range2",
+    "wp:Description/p3/s5"
+   ]
+  },
+  {
+   "bird": "Anser caerulescens atlanticus",
+   "fact": "which",
+   "kind": "say",
+   "round": "3183",
+   "verdict": "true",
+   "line": "North America is filled whole, though the book goes on with narrower words: wintering in the United States, south to Cuba, chiefly along the Atlantic coast. For the winter the main part of the United States is filled. Canada is filled whole for a sentence that names only its north-east.",
+   "key_sha256": "6769b92cf77efca5c29db8f64c3547a108f7abf9de2b3215ac57aa03636623bb",
+   "note": "The map grounds show Lives: North America, Winters: United States (main part) and Breeds: Canada. The book's words 'migrating and wintering in the U. S.; S. to Cuba; chiefly along the Atlantic coast' and the sentence 'nests in northeastern Canada' are rendered faithfully, so the line's account of what the map fills and what the words say holds.",
+   "rests_on": [
+    "range2",
+    "wp:Description/p3/s5"
+   ]
+  }
+ ]
+}

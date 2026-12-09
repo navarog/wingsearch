@@ -1,0 +1,1010 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Nucifraga caryocatactes",
+ "common": "Eurasian Nutcracker",
+ "card": {
+  "id": 114,
+  "common": "Eurasian Nutcracker",
+  "set": "european",
+  "points": 5.0,
+  "wingspan_cm": 55,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "Nutcrackers have been observed traveling as far as 32 km to cache seeds.",
+  "power": "Choose 1-5 birds in your [forest]. Cache 1 [seed] from your supply on each.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 421,
+   "page": "233",
+   "lines": [
+    [
+     421,
+     2
+    ],
+    [
+     421,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 421,
+     "page": "233",
+     "text_layer": "THE NUTCRACKER. NUCIFRAGA CARYOCATACTES (LilinEeUs).",
+     "text": "THE NUTCRACKER. Núcifraga caryocatáctes (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "NUCIFRAGA CARYOCATACTES (LilinEeUs)",
+       "scan": "Núcifraga caryocatáctes (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Nutcracker”, Nucifraga caryocatactes (Linnæus)",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n420/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 421,
+   "page": "233",
+   "lines": [
+    [
+     421,
+     4
+    ],
+    [
+     421,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 421,
+     "page": "233",
+     "text_layer": "The Nutcracker is an irregular visitor to England and Wales, but about thirty fairly authenticated occurrences are on record, principally in the southern half of our island, and all of them, so far as is known, in autumn.",
+     "text": "The Nutcracker is an irregular visitor to England and Wales, but about thirty fairly authenticated occurrences are on record, principally in the southern half of our island, and all of them, so far as is known, in autumn.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n420/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n420/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 421,
+   "page": "233",
+   "lines": [
+    [
+     421,
+     7
+    ],
+    [
+     421,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 421,
+     "page": "233",
+     "text_layer": "In Scotland one was shot at Invergarry and one in Orkney, both in October 1868; while Sir Herbert E. Maxwell has recorded an occurrence in Wigtownshire in 1891. As yet there is no evidence that the bird has visited Ireland.",
+     "text": "In Scotland one was shot at Invergarry and one in Orkney, both in October 1868; while Sir Herbert E. Maxwell has recorded an occurrence in Wigtownshire in 1891. As yet there is no evidence that the bird has visited Ireland.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n420/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n420/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 421,
+   "page": "233",
+   "lines": [
+    [
+     421,
+     12
+    ],
+    [
+     421,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 421,
+     "page": "233",
+     "text_layer": "A form with a stout bill (as in the engraving) breeds in the coniferous forests south of lat. 67° in Scandinavia, some of the islands of the Baltic, West Russia, East Prussia, the Hartz Mountains, the Jura, the Black Forest, the French, Swiss and Italian Alps, and eastward, by the Carpathians, to Transylvania.",
+     "text": "A form with a stout bill (as in the engraving) breeds in the coniferous forests south of lat. 67° in Scandinavia, some of the islands of the Baltic, West Russia, East Prussia, the Hartz Mountains, the Jura, the Black Forest, the French, Swiss and Italian Alps, and eastward, by the Carpathians, to Transylvania.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n420/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n420/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 421,
+   "page": "233",
+   "lines": [
+    [
+     421,
+     17
+    ],
+    [
+     421,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 421,
+     "page": "233",
+     "text_layer": "This form is said to be resident.",
+     "text": "This form is said to be resident.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n420/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n420/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range6",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 421,
+   "page": "233",
+   "lines": [
+    [
+     421,
+     17
+    ],
+    [
+     422,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 421,
+     "page": "233",
+     "text_layer": "In Siberia, from the Ob and the Yenesei eastward — -perhaps to portions of China — occurs a form with a slender bill and with a greater developement of white spots;",
+     "text": "In Siberia, from the Ob and the Yenesei eastward—perhaps to portions of China—occurs a form with a slender bill and with a greater developement of white spots;",
+     "differences": [
+      {
+       "text_layer": "eastward — -perhaps to portions of China — occurs",
+       "scan": "eastward—perhaps to portions of China—occurs"
+      }
+     ]
+    },
+    {
+     "leaf": 422,
+     "page": "234",
+     "text_layer": "while in birds from Manchuria, Corea, Japan and the Kuril Islands, the bill is moderate, though incHned to be thick.",
+     "text": "while in birds from Manchuria, Corea, Japan and the Kuril Islands, the bill is moderate, though inclined to be thick.",
+     "differences": [
+      {
+       "text_layer": "incHned",
+       "scan": "inclined"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n420/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n420/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n421/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 422,
+   "page": "234",
+   "lines": [
+    [
+     422,
+     3
+    ],
+    [
+     422,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 422,
+     "page": "234",
+     "text_layer": "The Siberian form, with slender bill, is known to wander westward in autumn, at irregular intervals and sometimes in large numbers; and there is evidence that this is the chief visitor to Western Europe, including Great Britain.",
+     "text": "The Siberian form, with slender bill, is known to wander westward in autumn, at irregular intervals and sometimes in large numbers; and there is evidence that this is the chief visitor to Western Europe, including Great Britain.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n421/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n421/mode/1up"
+   ],
+   "heading_note": "the line “NUTCRACKER.” at the head of leaf 422 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 422,
+   "page": "234",
+   "lines": [
+    [
+     422,
+     7
+    ],
+    [
+     422,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 422,
+     "page": "234",
+     "text_layer": "Some form of Nutcracker occurs in the Pyrenees and has been observed in Estremadura; it has also been found in Sicily and Sardinia; but not yet in Greece, Turkey, or the Caucasus.",
+     "text": "Some form of Nutcracker occurs in the Pyrenees and has been observed in Estremadura; it has also been found in Sicily and Sardinia; but not yet in Greece, Turkey, or the Caucasus.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n421/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n421/mode/1up"
+   ],
+   "heading_note": "the line “NUTCRACKER.” at the head of leaf 422 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 422,
+   "page": "234",
+   "lines": [
+    [
+     422,
+     12
+    ],
+    [
+     422,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 422,
+     "page": "234",
+     "text_layer": "The Nutcracker often begins to breed early in March, when the forests are still difficult of access owing to the snow; and although eggs were obtained in the French Alps by the late Abbe Caire as long ago as 1846, it was not until after 1862 that English ornithologists became acquainted with some specimens taken on the island of Bornholm, followed by others from Germany, Switzerland, &c.",
+     "text": "The Nutcracker often begins to breed early in March, when the forests are still difficult of access owing to the snow; and although eggs were obtained in the French Alps by the late Abbé Caire as long ago as 1846, it was not until after 1862 that English ornithologists became acquainted with some specimens taken on the island of Bornholm, followed by others from Germany, Switzerland, &c.",
+     "differences": [
+      {
+       "text_layer": "Abbe",
+       "scan": "Abbé"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n421/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n421/mode/1up"
+   ],
+   "heading_note": "the line “NUTCRACKER.” at the head of leaf 422 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 422,
+   "page": "234",
+   "lines": [
+    [
+     422,
+     18
+    ],
+    [
+     422,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 422,
+     "page": "234",
+     "text_layer": "The rather bulky nest, composed of twigs, with grass, roots, and a little moss and lichen for a lining, is placed from fifteen to thirty feet from the ground in a spruce fir, close to the stem.",
+     "text": "The rather bulky nest, composed of twigs, with grass, roots, and a little moss and lichen for a lining, is placed from fifteen to thirty feet from the ground in a spruce fir, close to the stem.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n421/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n421/mode/1up"
+   ],
+   "heading_note": "the line “NUTCRACKER.” at the head of leaf 422 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 422,
+   "page": "234",
+   "lines": [
+    [
+     422,
+     20
+    ],
+    [
+     422,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 422,
+     "page": "234",
+     "text_layer": "Sometimes the bird will sit upon only two eggs, but 3 are usual; they are pale bluish-green, spotted with ash-brown, like some light varieties of those of the Magpie: measurements v^, by '95 in.",
+     "text": "Sometimes the bird will sit upon only two eggs, but 3 are usual; they are pale bluish-green, spotted with ash-brown, like some light varieties of those of the Magpie: measurements 1·3 by ·95 in.",
+     "differences": [
+      {
+       "text_layer": "v^, by '95 in",
+       "scan": "1·3 by ·95 in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n421/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n421/mode/1up"
+   ],
+   "heading_note": "the line “NUTCRACKER.” at the head of leaf 422 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 422,
+   "page": "234",
+   "lines": [
+    [
+     422,
+     23
+    ],
+    [
+     422,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 422,
+     "page": "234",
+     "text_layer": "Seebohm was mistaken in supposing that the Nutcrackers on the Yenesei retired in June to breed; they disappeared because it was time to moult, and nearly all his specimens are immature birds.",
+     "text": "Seebohm was mistaken in supposing that the Nutcrackers on the Yenesei retired in June to breed; they disappeared because it was time to moult, and nearly all his specimens are immature birds.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n421/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n421/mode/1up"
+   ],
+   "heading_note": "the line “NUTCRACKER.” at the head of leaf 422 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 422,
+   "page": "234",
+   "lines": [
+    [
+     422,
+     26
+    ],
+    [
+     422,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 422,
+     "page": "234",
+     "text_layer": "The seeds of fir-cones are a favourite food, especially those of the arolla pine {Pitms cembra); also hazel-nuts, of which the bird can carry a dozen in its dilatable pouch and oesophagus; while scraps of meat and refuse are freely eaten.",
+     "text": "The seeds of fir-cones are a favourite food, especially those of the arolla pine (Pinus cembra); also hazel-nuts, of which the bird can carry a dozen in its dilatable pouch and œsophagus; while scraps of meat and refuse are freely eaten.",
+     "differences": [
+      {
+       "text_layer": "{Pitms cembra)",
+       "scan": "(Pinus cembra)"
+      },
+      {
+       "text_layer": "oesophagus",
+       "scan": "œsophagus"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n421/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n421/mode/1up"
+   ],
+   "heading_note": "the line “NUTCRACKER.” at the head of leaf 422 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 422,
+   "page": "234",
+   "lines": [
+    [
+     422,
+     30
+    ],
+    [
+     422,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 422,
+     "page": "234",
+     "text_layer": "Its flight is dipping, but less laboured than that of the Jay.",
+     "text": "Its flight is dipping, but less laboured than that of the Jay.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n421/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n421/mode/1up"
+   ],
+   "heading_note": "the line “NUTCRACKER.” at the head of leaf 422 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 422,
+   "page": "234",
+   "lines": [
+    [
+     422,
+     31
+    ],
+    [
+     422,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 422,
+     "page": "234",
+     "text_layer": "One of the notes is gurre, gurre, and another resembles the noise made by springing a rattle; but before nesting begins the birds become silent and very wary.",
+     "text": "One of the notes is gurre, gurre, and another resembles the noise made by springing a rattle; but before nesting begins the birds become silent and very wary.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n421/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n421/mode/1up"
+   ],
+   "heading_note": "the line “NUTCRACKER.” at the head of leaf 422 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 422,
+   "page": "234",
+   "lines": [
+    [
+     422,
+     34
+    ],
+    [
+     422,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 422,
+     "page": "234",
+     "text_layer": "The adult male is umber-brown above and below, profusely spotted with drop-shaped white markings on the back and breast, and more sparingly on the throat; quills glossy black; tail-feathers greenish-black, with broad white tips to all except the central pair; under tail-coverts white; bill and legs black.",
+     "text": "The adult male is umber-brown above and below, profusely spotted with drop-shaped white markings on the back and breast, and more sparingly on the throat; quills glossy black; tail-feathers greenish-black, with broad white tips to all except the central pair; under tail-coverts white; bill and legs black.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n421/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n421/mode/1up"
+   ],
+   "heading_note": "the line “NUTCRACKER.” at the head of leaf 422 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 422,
+   "page": "234",
+   "lines": [
+    [
+     422,
+     38
+    ],
+    [
+     422,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 422,
+     "page": "234",
+     "text_layer": "Length 12 \"5 in.; wing 7-3 in.",
+     "text": "Length 12·5 in.; wing 7·3 in.",
+     "differences": [
+      {
+       "text_layer": "12 \"5",
+       "scan": "12·5"
+      },
+      {
+       "text_layer": "7-3",
+       "scan": "7·3"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n421/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n421/mode/1up"
+   ],
+   "heading_note": "the line “NUTCRACKER.” at the head of leaf 422 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 422,
+   "page": "234",
+   "lines": [
+    [
+     422,
+     38
+    ],
+    [
+     422,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 422,
+     "page": "234",
+     "text_layer": "Length 12 \"5 in.",
+     "text": "Length 12·5 in.",
+     "differences": [
+      {
+       "text_layer": "12 \"5",
+       "scan": "12·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n421/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n421/mode/1up"
+   ],
+   "heading_note": "the line “NUTCRACKER.” at the head of leaf 422 is the account’s own name over its page (a running head), and no other heading",
+   "label": "Length",
+   "value": "12·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "31.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 422,
+   "page": "234",
+   "lines": [
+    [
+     422,
+     39
+    ],
+    [
+     422,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 422,
+     "page": "234",
+     "text_layer": "wing 7-3 in.",
+     "text": "wing 7·3 in.",
+     "differences": [
+      {
+       "text_layer": "7-3",
+       "scan": "7·3"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n421/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n421/mode/1up"
+   ],
+   "heading_note": "the line “NUTCRACKER.” at the head of leaf 422 is the account’s own name over its page (a running head), and no other heading",
+   "label": "Wing",
+   "value": "7·3",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "18.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 422,
+   "page": "234",
+   "lines": [
+    [
+     422,
+     39
+    ],
+    [
+     422,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 422,
+     "page": "234",
+     "text_layer": "The female generally shows a rather browner tint on the quills.",
+     "text": "The female generally shows a rather browner tint on the quills.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n421/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n421/mode/1up"
+   ],
+   "heading_note": "the line “NUTCRACKER.” at the head of leaf 422 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 422,
+   "page": "234",
+   "lines": [
+    [
+     422,
+     40
+    ],
+    [
+     422,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 422,
+     "page": "234",
+     "text_layer": "The fledgling is covered with filamentous hair-brown feathers with white streaks down their centres; but almost as soon as the quills are developed, the back and breast are covered with brown feathers spotted with white, as in the adult.",
+     "text": "The fledgling is covered with filamentous hair-brown feathers with white streaks down their centres; but almost as soon as the quills are developed, the back and breast are covered with brown feathers spotted with white, as in the adult.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n421/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n421/mode/1up"
+   ],
+   "heading_note": "the line “NUTCRACKER.” at the head of leaf 422 is the account’s own name over its page (a running head), and no other heading",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range5",
+     "habitat1",
+     "range2",
+     "range6",
+     "range3",
+     "range4",
+     "nest1",
+     "size1",
+     "nest2",
+     "habits2",
+     "food1",
+     "habits1",
+     "nest3",
+     "size3",
+     "size2",
+     "number2",
+     "number1",
+     "size4",
+     "size5"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "range1",
+  "range5",
+  "habitat1",
+  "range2",
+  "range6",
+  "range3",
+  "range4",
+  "nest1",
+  "size1",
+  "nest2",
+  "habits2",
+  "food1",
+  "habits1",
+  "nest3",
+  "size3",
+  "size2",
+  "number2",
+  "number1",
+  "size4",
+  "size5"
+ ]
+}

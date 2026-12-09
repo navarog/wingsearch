@@ -1,0 +1,434 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Centropus phasianinus",
+ "common": "Pheasant Coucal",
+ "card": {
+  "id": 323,
+  "common": "Pheasant Coucal",
+  "set": "oceania",
+  "points": 1.0,
+  "wingspan_cm": 74,
+  "egg_limit": 4.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia",
+   "Oceania"
+  ],
+  "fact_line": "Unlike most other cuckoos, the pheasant coucal is not a nest parasite.",
+  "power": "When another player takes the “lay eggs” action, lay 1 [egg] on this bird.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1848-4",
+   "leaf": 381,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     381,
+     0
+    ],
+    [
+     381,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 381,
+     "page": "unnumbered page",
+     "text_layer": "CENTROPUS PHASIANUS. Pheasant Cuckoo.",
+     "text": "CENTROPUS PHASIANUS. Pheasant Cuckoo.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Centropus phasianus, “Pheasant Cuckoo”: the name the book gives the card's bird, the Pheasant Coucal",
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n380/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 381,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     381,
+     21
+    ],
+    [
+     381,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 381,
+     "page": "unnumbered page",
+     "text_layer": "The greater part then of the coast-line of New South Wales, the eastern, northern and north-western portions of Australia generally are tenanted by Centropi, but only in such situations as are favourable to their habits, namely swampy places among the brushes abounding with tall grasses and dense herbage, among which they run with facility, and when necessity prompts, fly to the lower branches of the trees, from which they ascend in a succession of leaps from branch to branch until they nearly reach the top, and then they fly off to a neighbouring tree.",
+     "text": "The greater part then of the coast-line of New South Wales, the eastern, northern and north-western portions of Australia generally are tenanted by Centropi, but only in such situations as are favourable to their habits, namely swampy places among the brushes abounding with tall grasses and dense herbage, among which they run with facility, and when necessity prompts, fly to the lower branches of the trees, from which they ascend in a succession of leaps from branch to branch until they nearly reach the top, and then they fly off to a neighbouring tree.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n380/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n380/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 381,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     381,
+     26
+    ],
+    [
+     381,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 381,
+     "page": "unnumbered page",
+     "text_layer": "The most westerly part of New South Wales in which I have heard of their existence is Illawarra, where they are rather rare, and from whence to Moreton Bay they gradually increase in numbers.",
+     "text": "The most westerly part of New South Wales in which I have heard of their existence is Illawarra, where they are rather rare, and from whence to Moreton Bay they gradually increase in numbers.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n380/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n380/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 381,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     381,
+     29
+    ],
+    [
+     381,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 381,
+     "page": "unnumbered page",
+     "text_layer": "The nest, which is placed in the midst of a tuft of grass, is of a large size, composed of dried grasses, and is of a domed form with two openings, through one of which the head of the female protrudes while sitting, and her tail through the other.",
+     "text": "The nest, which is placed in the midst of a tuft of grass, is of a large size, composed of dried grasses, and is of a domed form with two openings, through one of which the head of the female protrudes while sitting, and her tail through the other.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n380/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n380/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 381,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     381,
+     31
+    ],
+    [
+     381,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 381,
+     "page": "unnumbered page",
+     "text_layer": "At Port Essington the nest is sometimes placed among the lower leaves of the Pandanus, but this occurrence seems to be rare; a large tuft of long grass being most frequently selected, as affording a better shelter.",
+     "text": "At Port Essington the nest is sometimes placed among the lower leaves of the Pandanus, but this occurrence seems to be rare; a large tuft of long grass being most frequently selected, as affording a better shelter.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n380/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n380/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 381,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     381,
+     33
+    ],
+    [
+     381,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 381,
+     "page": "unnumbered page",
+     "text_layer": "The eggs are from three to five in number, nearly round, and of a dirty white, in some instances stained with brown, and with a rather rough surface, somewhat like that of the eggs of the Cormorant; they are about one inch and four lines long by one inch and two lines broad.",
+     "text": "The eggs are from three to five in number, nearly round, and of a dirty white, in some instances stained with brown, and with a rather rough surface, somewhat like that of the eggs of the Cormorant; they are about one inch and four lines long by one inch and two lines broad.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n380/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n380/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "gould1848-4",
+   "leaf": 381,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     381,
+     36
+    ],
+    [
+     381,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 381,
+     "page": "unnumbered page",
+     "text_layer": "By dissection I learn that the males are always smaller than the females; it also appears that when fully adult both sexes are alike in plumage, and have the bill, head, neck and abdomen black, whereas the young has the bill horn-colour, and the same parts which are black in the adult, of a deep brown with a tawny stripe down the centre of each feather.",
+     "text": "By dissection I learn that the males are always smaller than the females; it also appears that when fully adult both sexes are alike in plumage, and have the bill, head, neck and abdomen black, whereas the young has the bill horn-colour, and the same parts which are black in the adult, of a deep brown with a tawny stripe down the centre of each feather.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav4Goul/page/n380/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav4Goul/page/n380/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "range3",
+     "nest1",
+     "nest2",
+     "size1",
+     "size3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 381,
+   "parts": [
+    "Zool., vol. ix. p. 48. pl. 11."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 381,
+   "parts": [
+    "Supp., vol. ii. p. 137.—Ib."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 381,
+   "parts": [
+    "Misc., vol. i. p. 177. pl. 52.—Shaw, Gen."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 381,
+   "parts": [
+    "Zool., vol. ix. p. 49. pl. 12."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 381,
+   "parts": [
+    "Misc., vol. i. pp. 116, 117. pl. 51.—Shaw, Gen."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name6",
+   "leaf": 381,
+   "parts": [
+    "Zool., vol. ix. p. 47. pl. 10."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 381,
+   "parts": [
+    [
+     "The Centropus inhabiting",
+     "of them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 381,
+   "parts": [
+    [
+     "The old term",
+     "be distinct."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 381,
+   "parts": [
+    [
+     "The adults have",
+     "scales lighter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 381,
+   "parts": [
+    [
+     "The eyes of the",
+     "are red."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "range3",
+  "nest1",
+  "nest2",
+  "size1",
+  "size3"
+ ]
+}

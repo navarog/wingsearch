@@ -1,0 +1,761 @@
+{
+ "bird": "Cacatua galerita",
+ "slug": "sulphur-crested-cockatoo",
+ "name": "Sulphur-Crested Cockatoo",
+ "sources": {
+  "wikipedia": "Sulphur-crested_cockatoo",
+  "wikidata": "Q207107"
+ },
+ "why": [
+  "Both sources begin with the colours: the article with a large white cockatoo whose crest is yellow, the 1865 book with plumage that is all white but for a crest of deep sulphur-yellow. So the lead is the look, with the book’s own words beside it; the page has no picture, because the packet names no figure of the book.",
+  "The article gives few figures, and each stands where it belongs: the length, the clutch, the days on the eggs, and the years of a captive bird against a wild one. What a child would repeat stands under Behaviour and Fun facts (the bins of Sydney, the guard in the tree, the bird that dances); the book of 1865 gives the food, the eggs and the cliffs where thousands nested. The map is the book’s, with four lands added from the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "White, with a yellow crest",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "It is a fairly large cockatoo. Its feathers are white on the whole, with a tinge of yellow under the wings and under the tail. The crest is yellow.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1865 book gives its colours in these words:",
+      "on": [
+       "look1"
+      ]
+     },
+     "more": {
+      "id": "lead2q",
+      "quote": "look1",
+      "from": "All the plumage white",
+      "to": "deep sulphur-yellow"
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "44–55",
+        "unit": "cm",
+        "as": "44–55 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its legs are grey and its bill is black. Round each eye runs a whitish ring.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sexes",
+      "say": "The eyes of a male are typically almost black; a female’s are more red or brown. To see the difference, the viewing conditions must be at their best.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives where there are trees. Rainforests, tropical and subtropical, are among its forest homes.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It has adapted very well to the settling of Australia by Europeans: many urban areas are home to it.",
+      "on": [
+       "wp:Behaviour/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "An 1865 book says it decidedly prefers open plains and cleared lands to the dense brushes near the coast.",
+      "on": [
+       "voice2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "word": "food3",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      },
+      {
+       "icon": "lorc/wheat",
+       "word": {
+        "id": "eat2",
+        "word": "food3",
+        "from": "grain",
+        "to": "grain"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are an 1865 book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "An 1865 book tells what the crops and stomachs of birds killed in Tasmania held: seeds, grain, native bread (a kind of fungus), small tuberous and bulbous roots and, in most instances, large stones.",
+      "on": [
+       "food3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "clay",
+      "say": "It has been known to eat clay, to take the poison out of its food.",
+      "on": [
+       "wp:Behaviour/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–3",
+        "unit": "eggs",
+        "as": "Two to three eggs",
+        "on": [
+         "wp:Behaviour/p4/s5"
+        ]
+       },
+       "also": {
+        "label": "An 1865 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size1",
+         "from": "two in number",
+         "to": "two in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "25–27",
+        "unit": "days",
+        "as": "between 25 and 27 days",
+        "on": [
+         "wp:Behaviour/p4/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nestline",
+      "say": "For a nest it takes a tree hollow, bedded with chips of wood.",
+      "on": [
+       "wp:Behaviour/p4/s3"
+      ]
+     },
+     "more": {
+      "id": "nestb",
+      "say": "An 1865 book says the eggs are pure white, and usually laid in the holes of trees, but also in fissures in the rocks, wherever these offer a convenient site.",
+      "on": [
+       "nest1",
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Both parents sit on the eggs, and both bring up the nestlings.",
+      "on": [
+       "wp:Behaviour/p4/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young",
+      "say": "The young are nestlings for 9 to 12 weeks. After fledging they stay on with their parents for some months.",
+      "on": [
+       "wp:Behaviour/p4/s7"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "clever",
+      "say": "It is curious by nature and very intelligent. Sydney’s birds have learned how garbage bins are opened, and find food in them. One bird imitates another, and so the habit spreads.",
+      "on": [
+       "wp:Behaviour/p1/s2",
+       "wp:Behaviour/p2/s1",
+       "wp:Behaviour/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "guard",
+      "say": "Whenever a flock is down on the ground, one bird or more keeps guard from high in a tree. Usually the tree is a dead one.",
+      "on": [
+       "wp:Behaviour/p6/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "loud",
+      "say": "Its calls are raucous, and they can be very loud. The article puts this down to an adaptation: the calls are made for travelling through the forests where the bird lives.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "loudb",
+      "say": "An 1865 book says a flock sometimes amounts to thousands, and that its screaming notes are certain to give it away, except when the birds are feeding or resting on the trees after a meal.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "powder",
+      "say": "Many other birds use oil to make themselves waterproof. This one makes a very fine powder for it instead.",
+      "on": [
+       "wp:Behaviour/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-AUS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range3",
+       "from": "specimens from different parts of Australia",
+       "to": "specimens from different parts of Australia"
+      }
+     },
+     {
+      "area": "AU-TAS",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "food3",
+       "from": "those killed in Tasmania",
+       "to": "those killed in Tasmania"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "the crevices of the white cliffs bordering the Murray",
+       "to": "in South Australia"
+      },
+      "why": "cliffs along one river; the state is named only to say where those cliffs lie, and no area of the map’s set is named for the cliffs or the river"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The mainland of Australia is filled whole, though the book speaks of specimens from different parts of it. Tasmania is filled for birds killed there. The cliffs along the Murray where the book has thousands nest are not drawn, and South Australia, which the book names only to place them, has no fill of its own.",
+    "on": [
+     "range3",
+     "food3",
+     "nest1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "IDN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Indonesia"
+     }
+    },
+    {
+     "area": "PNG",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Papua New Guinea"
+     }
+    },
+    {
+     "area": "SGP",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution/p1/s3",
+      "from": "Singapore"
+     }
+    },
+    {
+     "area": "NZL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution/p1/s5",
+      "from": "New Zealand"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Australia’s mainland and Tasmania are filled from a book of 1865. South Australia, which the book names only to place the cliffs of the last line below, has no fill of its own: it lies inside the mainland. Papua New Guinea and Indonesia are each filled whole for a sentence of Wikipedia’s that says “large parts”. People brought the bird to Singapore and to New Zealand: Singapore is filled for a sentence that gives an estimate of its numbers there, New Zealand for one that tells of its introduced populations. Perth, where people brought it too, lies inside the filled mainland, though far outside the natural range. Palau is not filled: the one sentence that names it says that the bird was brought there, and nothing of birds that live there now.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "By nature it belongs to large parts of Papua New Guinea, of Indonesia and of Australia.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "People have brought it to other places: to Perth, which lies far outside its natural range in Australia, and to Singapore, Palau and New Zealand.",
+      "on": [
+       "wp:Distribution/p1/s2",
+       "wp:Distribution/p1/s3",
+       "wp:Distribution/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1865 book tells of white cliffs along the Murray, in South Australia. Thousands of these birds came every year to nest in their crevices, and the cliffs were said to be completely honeycombed by them.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In Australia it can, in some parts, be very numerous. It may then harm cereal and fruit crops, tree seedlings that were just planted, and the soft timber of houses and of outdoor furniture.",
+      "on": [
+       "wp:Pest_status/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "So people sometimes shoot or poison the birds as pests. Yet the species is protected under Australian Commonwealth law, and no bird may be culled without a permit from the government.",
+      "on": [
+       "wp:Pest_status/p1/s2",
+       "wp:Pest_status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "An 1865 book says farmers did not look on it with favour, for the devastation it wrought in their fields of newly sown grain and ripening maize. So it was hunted and shot down wherever it was found, which, the book says, tends much to lessen its numbers.",
+      "on": [
+       "food4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Length of life in captivity, upwards of",
+        "stat": {
+         "id": "age-cap",
+         "fig": "70",
+         "unit": "years",
+         "as": "upwards of 70 years",
+         "on": [
+          "wp:Behaviour/p3/s1"
+         ]
+        }
+       },
+       {
+        "label": "Length of life in the wild, only",
+        "other": true,
+        "stat": {
+         "id": "age-wild",
+         "fig": "20–40",
+         "unit": "years",
+         "as": "about 20–40 years",
+         "on": [
+          "wp:Behaviour/p3/s1"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In Australian slang, “cockatoo” is a word for a person who keeps guard where people gamble against the law, in case the police suddenly raid the place. The short form is “cocky”.",
+      "on": [
+       "wp:Behaviour/p6/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Some captive birds will dance to music spontaneously, with a whole variety of moves, each unique. A study of 2009, with a cockatoo named Snowball, found that these birds are able to move in time with a musical beat.",
+      "on": [
+       "wp:Behaviour/p2/s3",
+       "wp:Behaviour/p5/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In 2014 a cockatoo named Fred had reached the age of 100, and was still living.",
+      "on": [
+       "wp:Aviculture/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "Cocky Bennett, a celebrated cockatoo of Sydney, also reached 100 years or more. His feathers were lost, and he went naked through much of his life.",
+      "on": [
+       "wp:Aviculture/p2/s2",
+       "wp:Aviculture/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "An 1865 book heads its account “Great Sulphur-crested Cockatoo”, under the scientific name Cacatua galerita.",
+      "on": [
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The same book gives two names used by the Aborigines of New South Wales: Car’away and Cur’riang.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Four subspecies are recognised.",
+      "on": [
+       "wp:Subspecies/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "A genetic study of 2024 found the Triton cockatoo to be distinct, by its genes, from both Australian forms of this bird. So it should count as a species of its own, Cacatua triton, the article says.",
+      "on": [
+       "wp:Subspecies/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Pest_status/p1/s3",
+   "why": "a protection under a law of Australia, not a Red List status, and no year; a line of Conservation tells it as the law’s"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Australia’s three kinds of corella look similar. But a corella is smaller, its bill is pale, and it has no prominent yellow crest.",
+   "on": [
+    "wp:Description/p2/s1"
+   ],
+   "why": "left out for length; it tells more of the corellas than of this bird"
+  },
+  {
+   "say": "The birds of Australia are larger than those of New Guinea and the islands near it; otherwise the subspecies differ only subtly.",
+   "on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s6"
+   ],
+   "why": "left out for length; the page gives one length for the species"
+  },
+  {
+   "say": "It uses its feathers to make faces that show good feelings.",
+   "on": [
+    "wp:Behaviour/p5/s3"
+   ],
+   "why": "Behaviour has its four tiles; the lead already has the crest"
+  },
+  {
+   "say": "Singapore’s numbers have been estimated at 500 to 2,000 birds. New Zealand may have fewer than 1,000.",
+   "on": [
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s5"
+   ],
+   "why": "counts of birds that people brought, not of the wild bird in its own range; left out for length"
+  },
+  {
+   "say": "It is unclear whether it has taken hold in Hawaii and on islands of Wallacea such as the Kai Islands and Ambon, where it has been recorded.",
+   "on": [
+    "wp:Distribution/p1/s6"
+   ],
+   "why": "a hedge in the sentence itself; the lands are not filled, and Range has its lines"
+  },
+  {
+   "say": "It breeds by season in Australia: in the south between August and January, in the north between May and September. Little is known of its breeding in New Guinea.",
+   "on": [
+    "wp:Behaviour/p4/s1",
+    "wp:Behaviour/p4/s2"
+   ],
+   "why": "left out for length; Nesting has its four tiles"
+  },
+  {
+   "say": "As with many parrots, it has to compete for a place to nest, with its own kind and with other species.",
+   "on": [
+    "wp:Behaviour/p4/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "An 1865 book gives the size of an egg as one inch and seven lines long by one inch two and a half lines broad.",
+   "on": [
+    "size1"
+   ],
+   "why": "the passage gives no metric figure, and a line is a measure a child of ten does not know"
+  },
+  {
+   "say": "A bird that feeds on the ground is very open to attack by predators; the guard in the tree is its protection.",
+   "on": [
+    "wp:Behaviour/p6/s1",
+    "wp:Behaviour/p6/s2"
+   ],
+   "why": "the line on the guard says what the bird does; the reason adds length"
+  },
+  {
+   "say": "The writer of the 1865 book thought an annoyance amply made up for by their sprightly actions, and by the life their snowy forms gave to the dense, never-varying green of the Australian forest.",
+   "on": [
+    "habits1"
+   ],
+   "why": "the passage as held does not say what the annoyance was; left out for length"
+  },
+  {
+   "say": "As a pet it is demanding: it wants company, it is loud, and it has a natural wish to chew on wood and on other hard things.",
+   "on": [
+    "wp:lead/p1/s3",
+    "wp:Aviculture/p1/s3",
+    "wp:Aviculture/p1/s4"
+   ],
+   "why": "advice for keepers, not a fact of the wild bird; left out for length"
+  },
+  {
+   "say": "The United States no longer lets it be imported, under a law on the conservation of wild birds.",
+   "on": [
+    "wp:Aviculture/p1/s1"
+   ],
+   "why": "a law on trade in one country; the United States is no place of the bird"
+  },
+  {
+   "say": "As with many parrots, it can catch a viral disease of beak and feathers: the bird loses its feathers and its beak grows misshapen. The disease occurs in the wild as well as in captivity.",
+   "on": [
+    "wp:Aviculture/p3/s1",
+    "wp:Aviculture/p3/s2"
+   ],
+   "why": "Conservation has its four tiles; a grim fact that a child need not carry away"
+  },
+  {
+   "say": "In some towns and national parks of Australia, rules forbid people to feed cockatoos by hand.",
+   "on": [
+    "wp:Pest_status/p2/s2"
+   ],
+   "why": "left out for length; the sentence before it gives the harm of feeding only as what many have assumed"
+  },
+  {
+   "say": "Another cockatoo, born in 1921, was 76 years old late in the 1990s.",
+   "on": [
+    "wp:Aviculture/p2/s5"
+   ],
+   "why": "two birds of 100 years are enough"
+  },
+  {
+   "say": "The writer of the 1865 book examined specimens from different parts of Australia, and saw a decided variation in the form of the bill, but thought it too trivial to make distinct species of them.",
+   "on": [
+    "range3"
+   ],
+   "why": "left out for length; the words on the specimens stand in the map’s legend"
+  },
+  {
+   "say": "An 1865 book says that the species has a very extensive range, if the white cockatoo of Tasmania and that of the continent beside it are mere varieties of each other.",
+   "on": [
+    "range2"
+   ],
+   "why": "a sentence with an “if”, which names no land but Tasmania; the map’s legend shows the book’s words for the mainland and for Tasmania"
+  },
+  {
+   "say": "In captivity it is easily taken for two other cockatoos: the yellow-crested, which is smaller, and the blue-eyed.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "said of cage birds; the corellas are the look-alikes of the wild"
+  },
+  {
+   "say": "Wikidata gives its daily cycle as diurnality: it is active by day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "no sentence of the article speaks of it, and the fact would stand alone"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Sulphur-crested cockatoo”, the revision of 30 November 2026: no sentence, list, table or caption gives one. Wikidata, item Q207107, as it stood on 14 November 2026: no mass. Gould, 1865, vol. 2, pp. 2–4: none."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Sulphur-crested cockatoo”, the revision of 30 November 2026: no sentence, list, table or caption gives one. Wikidata, item Q207107, as it stood on 14 November 2026: no wingspan. Gould, 1865, vol. 2, pp. 2–4: none."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead. The article gives a single length and no second figure in centimetres, so the length stands as a figure under Size and look, and no ruler of lengths is drawn.",
+  "The map, Australia and Tasmania: the book (Gould, 1865) names Tasmania as a place of the bird (the crops and stomachs of those killed there), so by this half’s own rule on Australia and Tasmania (the builder’s; not a ruling of the owner’s) the mainland is filled as the area “Australia (main part)” and the island as “Tasmania”, each for its own words. The mainland rests on the book’s specimens from different parts of Australia: its sentence on the range speaks only of “the adjacent continent”, which holds no name of an area. No sentence of the article names Tasmania; the article has it only in a table and under a photograph, which this page does not cite.",
+  "The map, South Australia: the book has thousands of the bird nesting every year in the cliffs that border the Murray, in South Australia. A first build filled South Australia for these words, with the legend’s word Breeds, as a colony that the map’s set has. The book names the state only to say where those cliffs lie: a land named for one district is not filled, and a state marked “Breeds” inside a mainland marked “Lives” would look as if the bird nested nowhere else. The fill was taken out; the cliffs, the river and the state’s name stand among the places not drawn, the state lies inside the filled mainland, and the line under the map says so.",
+  "The map, Wikipedia’s lands: Papua New Guinea and Indonesia are each filled whole, as Lives, for the sentence that gives large parts of them, and of Australia, as the bird’s native lands (clause: part). The opening’s sentence names New Guinea, an island that two lands share: the island is not filled for that name. Both of its lands are named outright by the other sentence and are filled for it, so the island is covered all the same. Indonesia is filled whole, though the opening speaks only of some of its islands and no sentence names, without a hedge, a part of it that the map’s set has.",
+  "The map, lands where people brought the bird (this half’s own rule on lands where people brought the bird (the builder’s; not a ruling of the owner’s)): Singapore is filled for the sentence that gives an estimate of its numbers there, and New Zealand for the sentence that speaks of its introduced populations (clause: named); the line under the map says that people brought the bird to both. Perth is a town, and Western Australia is not named: no fill of its own, and it lies inside the filled mainland, which the line under the map says. Palau is not filled: its sentence says only that the bird was introduced there, not that it lives there now; a reader may rule that “introduced” is enough. Hawaii and islands of Wallacea are named with a hedge (whether the bird is established is unclear): not filled, and not named on the page.",
+  "Far lands that only the old book names: none. The passages held name no land outside Australia; the scream of the bird in captivity is named without a place.",
+  "The Triton cockatoo: a genetic study of 2024 would count it as a species of its own. The article’s table of subspecies, which this page does not cite, gives it as the form of New Guinea and the islands round it. The article’s sentence on distribution still has the species native to Papua New Guinea and to Indonesia, and the page and its map follow that sentence; the line under Its names tells of the study. A reader may rule that the two lands should then stay plain.",
+  "The book’s line of names (Car’away and Cur’riang, of the Aborigines of New South Wales) is a name, not a statement of range, and is used under Its names only; New South Wales lies inside the mainland the map fills.",
+  "The clutch: the article says two to three eggs, the 1865 book two. The article’s stands as the figure, the book’s words under it.",
+  "Years of life: the article gives upwards of 70 years for captive birds and about 20–40 for wild ones, and tells of two birds that reached 100. The generator knows no hedge “upwards of”, so the row’s name carries it. The ruler stands under Conservation, as on the Galah’s page.",
+  "Food: the article names no natural food of the bird; it tells of clay, of crops damaged and of garbage bins. The 1865 book gives what was found in birds killed in Tasmania, and the pictures carry its words: “seeds” under the sack of grain and “grain” under the ear of wheat are pairs that were read before and held to fit.",
+  "S3: no sentence of the article names the Red List or the IUCN; its box gives the same status as Wikidata. One sentence says the bird is protected under a law of Australia: it is told in a line of Conservation and named in status_read. The sentence on the law of the United States against imports speaks of trade, not of a status.",
+  "Wikidata: “endemic to” Australia and New Guinea has no reference of its own, and the range map is a file of someone else’s; neither is shown. The daily cycle may be shown and stands under candidates.",
+  "The game card prints a wingspan of 103 cm; a page shows only the card’s nest, and no source in hand gives a wingspan or a weight.",
+  "Length: 53 statements, the four places of the map that rest on sentences and the one place not drawn among them. The words on the face are above the 500 to 800 aimed at, because the legend, the fixed lines of the status and the lines of the map are counted too. Nineteen further facts were weighed and stand under candidates."
+ ]
+}

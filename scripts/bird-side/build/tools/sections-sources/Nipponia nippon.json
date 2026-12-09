@@ -1,0 +1,26 @@
+{
+ "bird": "Nipponia nippon",
+ "files": {
+  "sections/wikipedia/Crested_ibis.html": {
+   "url": "https://en.wikipedia.org/wiki/Crested_ibis",
+   "fetched": "2026-12-07T12:32:48Z",
+   "bytes": 276623,
+   "sha256": "b29c281b79e247a1e26f11431fda36ebe370b9a02f0ff6d97cb800cda9b932d1",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q493173.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q493173.json",
+   "fetched": "2026-12-07T12:33:19Z",
+   "bytes": 144709,
+   "sha256": "81f285db490b329f7702a88864d642897e51c2d79eac8b8279dcd6245950f89e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q493173.html": {
+   "url": "https://www.wikidata.org/wiki/Q493173",
+   "fetched": "2026-12-07T12:33:04Z",
+   "bytes": 520976,
+   "sha256": "3e5721af2ff47ed83b4010e7a2f4c3af08abf2813dac1db6de94161e681acc50",
+   "licence": "CC0 1.0"
+  }
+ }
+}

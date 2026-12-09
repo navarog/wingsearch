@@ -1,0 +1,929 @@
+{
+ "bird": "Cygnus cygnus",
+ "slug": "whooper-swan",
+ "name": "Whooper Swan",
+ "sources": {
+  "wikipedia": "Whooper_swan",
+  "wikidata": "Q25612"
+ },
+ "why": [
+  "The lead is the call: the 1899 book says that the bird’s names come from its note and writes the note down, and Wikipedia calls the bird very noisy. A child can try the call aloud.",
+  "Where the sources give numbers they are drawn: the weights of males and females against the record, how often a flock follows a swan that signals, a usual life against the oldest bird. The old book’s measures stand in its own inches and pounds. Habitat was thin and has no part of its own; the map is the 1899 book’s, with one winter land from Wikipedia."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf661",
+  "alt": "An old black-and-white engraving of the head and long neck of a white swan, seen from the side and facing right. Its bill is pale near the eye and dark towards the tip; low bushes and a cloudy sky are drawn behind it.",
+  "credit": "From Saunders, 1899, p. 413, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The whooping call",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This swan is named for the sound it makes. An 1899 book knows it as the Whooper Swan and as the Whistling Swan, and says both names come from its peculiar note.",
+      "on": [
+       "H:s",
+       "voice1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The book of 1899 writes the call down, and says that in flight it often keeps time with the beat of the wings:",
+      "on": [
+       "voice2"
+      ]
+     },
+     "more": {
+      "id": "lead2q",
+      "quote": "voice2"
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Whoopers are very noisy. Their strident calls come three or four together, and are similar to the call of the trumpeter swan, this swan’s counterpart in North America.",
+      "on": [
+       "wp:Communication/p2/s1",
+       "wp:Description/p1/s8",
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "140–165",
+        "unit": "cm",
+        "as": "140–165 centimetres",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book, of a male:",
+        "stat": {
+         "id": "len-book",
+         "word": "size1"
+        }
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "205–275",
+        "unit": "cm",
+        "as": "205–275 cm",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "7.4–14.0",
+        "unit": "kg",
+        "as": "typically in the range of 7.4–14.0 kilograms",
+        "on": [
+         "wp:Description/p1/s3"
+        ],
+        "q": "usually"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Males, on average",
+        "stat": {
+         "id": "w-m",
+         "fig": "9.8–11.4",
+         "unit": "kg",
+         "as": "9.8–11.4 kg",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "Females, on average",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "8.2–9.2",
+         "unit": "kg",
+         "as": "8.2–9.2 kg",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "The verified record",
+        "stat": {
+         "id": "w-rec",
+         "fig": "15.5",
+         "unit": "kg",
+         "as": "15.5 kg",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       }
+      ],
+      "note": "On average a male is heavier than a female. The record is of a male from Denmark, a wintering bird."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown whooper is pure white, and its bill always has more yellow on it than black. Birds up to about one year old are greyish brown or pale grey instead, and their bills are pink where a grown bird’s is yellow.",
+      "on": [
+       "wp:Description/p1/s9",
+       "wp:Description/p1/s7",
+       "wp:Description/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "An 1899 book says it eats the roots and stems of water weeds, and grass.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Whoopers may feed with their heads under water. Where the water holds much tannin or iron, feeding in it often leaves rusty-yellow stains on an adult’s neck and head.",
+      "on": [
+       "wp:Description/p1/s11",
+       "wp:Description/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–7",
+        "unit": "eggs",
+        "as": "usually lay 2–7 eggs",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Days on the eggs, on average",
+       "stat": {
+        "id": "incub",
+        "fig": "35",
+        "unit": "days",
+        "as": "35 days",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is in the water or close to it, among thick cover. Mostly the female builds it, out of the plants growing round about.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book describes a large structure of coarse plants, generally set on an island in a lake and hidden among willow or other scrub where there is some.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The female sits on the eggs; her mate is normally near by, guarding the nest and the territory. In exceptional cases there are 12 eggs.",
+      "on": [
+       "wp:Breeding/p1/s7",
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1899 book calls the eggs pale yellowish-white and counts up to 7. Sitting, it says, often begins late in May, and it cites a Dr. Palmén: the young grow so slowly that they cannot fly until the end of August, or even later.",
+      "on": [
+       "nest5",
+       "range3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Before a flock takes off, the swans signal to each other: they bob their heads, shake their heads and flap their wings. These signals sway whether the flock flies, and which bird leads it.",
+      "on": [
+       "wp:Communication/p1/s1",
+       "wp:Communication/p1/s2"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The flock followed swans signalling in large groups",
+        "stat": {
+         "id": "sig-yes",
+         "fig": "61",
+         "unit": "%",
+         "as": "61%",
+         "on": [
+          "wp:Communication/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "The flock followed one without signals",
+        "other": true,
+        "stat": {
+         "id": "sig-no",
+         "fig": "35",
+         "unit": "%",
+         "as": "35%",
+         "on": [
+          "wp:Communication/p1/s4"
+         ]
+        }
+       }
+      ],
+      "note": "Each figure is a share of the time."
+     }
+    },
+    {
+     "line": {
+      "id": "pair1",
+      "say": "A pair stays together for life. The signals may also help two mates keep side by side in flight.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Communication/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "fly1",
+      "say": "For all its size it is a powerful flier, and it is counted among the heaviest birds that fly.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "fly1b",
+      "say": "It migrates over long distances, usually 50 to 200 m up but sometimes much higher; its speed can reach 100 km/h.",
+      "on": [
+       "wp:Migration/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "it visits the estuaries and inland waters of Europe",
+       "to": "it visits the estuaries and inland waters of Europe"
+      }
+     },
+     {
+      "area": "ISL",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "nest3",
+       "from": "generally distributed during the breeding-season in Iceland",
+       "to": "generally distributed during the breeding-season in Iceland"
+      }
+     },
+     {
+      "area": "su-NOR",
+      "kind": "breeds",
+      "word": {
+       "id": "map3",
+       "word": "range2",
+       "from": "In Norway it is seldom known to breed below the Arctic circle",
+       "to": "In Norway it is seldom known to breed below the Arctic circle"
+      }
+     },
+     {
+      "area": [
+       "SWE",
+       "FIN",
+       "su-RUE"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map8",
+       "word": "range2",
+       "from": "in Sweden, Finland, and Northern Russia it is found in summer",
+       "to": "in Sweden, Finland, and Northern Russia it is found in summer"
+      },
+      "why": {
+       "id": "map8w",
+       "say": "the book’s words are “Northern Russia”; the map fills Russia in Europe whole for them, as the map’s owner ruled on 7 Dec 2026",
+       "on": [
+        "range2"
+       ]
+      }
+     },
+     {
+      "area": "su-RUA",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range2",
+       "from": "up to 67°",
+       "to": "to Kamchatka and the Commander Islands"
+      },
+      "why": {
+       "id": "map4w",
+       "say": "the book’s word is “Siberia”; the map fills Russia in Asia whole for it, as the map’s owner ruled on 7 Dec 2026",
+       "on": [
+        "range2"
+       ]
+      }
+     },
+     {
+      "area": "GBR",
+      "kind": "winters",
+      "word": {
+       "id": "map5",
+       "word": "nest1",
+       "from": "it is only a migrant or winter-visitor to the British Islands",
+       "to": "it is only a migrant or winter-visitor to the British Islands"
+      }
+     },
+     {
+      "area": "IRL",
+      "kind": "winters",
+      "word": {
+       "id": "map6",
+       "word": "range1",
+       "from": "On the coasts of Ireland the Whooper is an irregular winter-visitor",
+       "to": "On the coasts of Ireland the Whooper is an irregular winter-visitor"
+      }
+     },
+     {
+      "area": [
+       "JPN",
+       "PRK",
+       "KOR",
+       "CHN"
+      ],
+      "kind": "winters",
+      "word": {
+       "id": "map7",
+       "word": "habitat1",
+       "from": "occurs in Japan, Corea and China during the cold season",
+       "to": "occurs in Japan, Corea and China during the cold season"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest1",
+       "from": "used to nest in the Orkneys",
+       "to": "used to nest in the Orkneys"
+      },
+      "why": "told as a thing of the past (“used to nest”), and no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "nest3",
+       "from": "wanders to South Greenland",
+       "to": "exterminated by the natives"
+      },
+      "why": "the book has the bird only wander there now and then, as a straggler, and tells its nesting there as a thing of the past"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat1",
+       "from": "as far south as the Mediterranean, Black and Caspian Seas",
+       "to": "as far south as the Mediterranean, Black and Caspian Seas"
+      },
+      "why": "a limit (“as far south as”), and the three names are seas, not lands"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "habitat1",
+       "from": "in severe winters it reaches the lakes of Algeria, Lower Egypt, and Palestine",
+       "to": "in severe winters it reaches the lakes of Algeria, Lower Egypt, and Palestine"
+      },
+      "why": "the book has the bird reach these lakes only in severe winters; and that such far lands are left unfilled, with the book’s words kept as a line under the map, is the map’s own rule (its owner’s ruling of 7 Dec 2026) and not something the book says"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "habitat1",
+       "from": "it has once been obtained in Nepal",
+       "to": "it has once been obtained in Nepal"
+      },
+      "why": "got there once only: a straggler"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe is filled whole, though the book speaks only of its estuaries and inland waters, visited on migration. Sweden, Finland and Russia in Europe are filled whole though the book finds the bird there down to latitude 62°. South Greenland, Algeria, Lower Egypt, Palestine and Nepal, which the book names too, are not filled, and the Orkneys, its old nesting place, have no fill of their own.",
+    "on": [
+     "habitat1",
+     "range2",
+     "range1",
+     "nest1",
+     "nest3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "sub-southern-europe",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s2",
+      "from": "wintering sites in southern Europe"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The fills are from a book of 1899; a sentence of Wikipedia’s adds Southern Europe, filled whole, as a winter land. That fill rests on the two words “southern Europe” alone: no source here names a single land of it, and none names the Canary Islands, Madeira or the Azores. Some lands are filled whole though the book says less: of Europe it names the estuaries and inland waters, of Ireland the coasts, and in Norway, drawn as its main part, the bird seldom breeds below the Arctic circle. Sweden, Finland and Russia in Europe are marked “Lives”, not “Breeds”: the book finds the bird there in summer and does not say that it nests. By rulings of the map’s owner, Russia in Europe stands for the book’s “Northern Russia” and Russia in Asia for its “Siberia”. Algeria, Lower Egypt and Palestine, which the book has the bird reach in severe winters, are left unfilled. Of eastern Asia and of Eurosiberia, named in the first line below, the map fills only lands the book names. The United Kingdom is shown as a winter land only: the few pairs that breed in Scotland are not marked. North America, named on this page for another swan, the trumpeter swan, is left plain.",
+    "of": [
+     "lead3",
+     "map1",
+     "map2",
+     "map3",
+     "map8",
+     "map8w",
+     "map4",
+     "map4w",
+     "map5",
+     "map6",
+     "map7",
+     "mapw1",
+     "nd5",
+     "rng1",
+     "rng2b",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in the subarctic lands of Eurosiberia, in the taiga zone. Its winter homes lie in eastern Asia and in southern Europe; the flight there can be hundreds of miles long, or even thousands.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "The whoopers that breed in Iceland spend the winter in Ireland and the United Kingdom.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "An 1899 book says it used to nest in the Orkneys not much more than a century before. Now a few pairs breed in the north of Scotland, Orkney above all: no more than five in recent years.",
+      "on": [
+       "nest1",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "In severe winters, an 1899 book says, it reaches the lakes of Algeria, Lower Egypt and Palestine.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and life span",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Two significant causes of death are lead poisoning and power lines.",
+      "on": [
+       "wp:Lifespan_and_Mortality/p1/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How long it lives",
+        "stat": {
+         "id": "life",
+         "fig": "10–15",
+         "unit": "years",
+         "as": "typically live for 10–15 years",
+         "on": [
+          "wp:Lifespan_and_Mortality/p1/s1"
+         ],
+         "q": "usually"
+        }
+       },
+       {
+        "label": "A captive bird lived more than",
+        "other": true,
+        "stat": {
+         "id": "oldest",
+         "fig": "25",
+         "unit": "years",
+         "as": "in excess of 25 years",
+         "on": [
+          "wp:Lifespan_and_Mortality/p1/s1"
+         ]
+        }
+       }
+      ],
+      "note": "The oldest whooper on record was that captive bird."
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In December 1967 radar picked up some 30 whoopers flying together 8,200 m up, to the west of Scotland. They were bound for Ireland and had set out from Iceland. No bird over Britain has been recorded flying higher.",
+      "on": [
+       "wp:Migration/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "A study of the weather concluded that the swans were riding a jet-stream wind from the north, blowing at 180 km/h. That shortened their flight over the 1,100 km to about 7 hours. Up there they had to bear a temperature of -48°C.",
+      "on": [
+       "wp:Migration/p1/s3",
+       "wp:Migration/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The legend of the swan song may go back to this bird: it has been suggested that it began with whoopers making musical sounds as they died.",
+      "on": [
+       "wp:Influence/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Since 1981 it has been Finland’s national bird, and Finland’s 1 euro coin shows it.",
+      "on": [
+       "wp:Influence/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "In their Ornithology of 1676, John Ray and Francis Willughby called this swan the Elk, the Hooper or the wild Swan.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "That old name “elk” has nothing to do with the deer of the same name. It comes from an Old Norse word and is related to the Latin for “white”.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1899 book gives its scientific name as Cygnus musicus, and adds that “Wild” is frequently put before the name, to tell this swan from its larger tame relative.",
+      "on": [
+       "H:s",
+       "voice1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Its head is more angular than a Bewick’s swan’s, and it is the larger bird: about as big as a mute swan.",
+   "on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s7"
+   ],
+   "why": "needs two other swans explained; the look keeps to the bill and the young"
+  },
+  {
+   "say": "Standard measurements: a wing chord of 56.2 to 63.5 cm, a tarsus of 10.4 to 13.0 cm, a bill of 9.2 to 11.6 cm.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "measures for a museum drawer, not for a child; the old book’s bill and wing stand in its own words under the length"
+  },
+  {
+   "say": "At any age its tail is shorter and rounder than a mute swan’s, which is long and pointed: handy when the birds have their heads under water.",
+   "on": [
+    "wp:Description/p1/s11"
+   ],
+   "why": "a mark for telling two swans apart; the page ran long"
+  },
+  {
+   "say": "Its young are paler and plainer than young mute swans, which are patterned brown and white.",
+   "on": [
+    "wp:Description/p1/s10"
+   ],
+   "why": "a mark for telling two swans apart; the page ran long"
+  },
+  {
+   "say": "The call has also been described as deep honking, like geese.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ],
+   "why": "the lead has three accounts of the call already"
+  },
+  {
+   "say": "The article writes the call out in syllables, three or four at a time.",
+   "on": [
+    "wp:Communication/p2/s1"
+   ],
+   "why": "the syllables would be Wikipedia’s own words in a block; the old book’s “whoop” is shown instead"
+  },
+  {
+   "say": "An average egg is 11.3 cm long and 7.3 cm wide and typically weighs 301 to 340 g; the 1899 book measures eggs at 4·5 by 2·9 inches.",
+   "on": [
+    "wp:Breeding/p1/s5",
+    "nest5"
+   ],
+   "why": "the page ran long; the two sources agree closely"
+  },
+  {
+   "say": "From its fifth day a cygnet grows fast: over half a kilogram on day 12, and more than 3 kg some six weeks after hatching.",
+   "on": [
+    "wp:Breeding/p1/s8"
+   ],
+   "why": "the page ran long; the old book’s word on the slow young is shown"
+  },
+  {
+   "say": "Young birds fledge at 78 to 96 days in Finland, and 90 to 105 days after hatching in China and Russia, weighing 6.5 to 7 kg there.",
+   "on": [
+    "wp:Breeding/p1/s9",
+    "wp:Breeding/p1/s10"
+   ],
+   "why": "a ruler of days was weighed; the page ran long, and the old book’s end of August says as much to a child"
+  },
+  {
+   "say": "Stray birds turn up now and then on the Indian subcontinent and in the west of North America.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "strays; two more lands that the line under the map would have to name as left plain"
+  },
+  {
+   "say": "Ireland too has had a few breeding pairs lately.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ],
+   "why": "the line on Scotland’s few pairs carries the point"
+  },
+  {
+   "say": "Iceland’s birds winter above all on the reserves of two British societies for birds and wetlands.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ],
+   "why": "two long names of societies; not for a child of ten"
+  },
+  {
+   "say": "Many stop on the way when they migrate.",
+   "on": [
+    "wp:Migration/p1/s5"
+   ],
+   "why": "says little"
+  },
+  {
+   "say": "The swan that bobs its head most is usually the one that starts the flock’s flight; it may be male or female, and is more often a parent than a young bird.",
+   "on": [
+    "wp:Communication/p1/s5"
+   ],
+   "why": "the page ran long; the ruler of the signals carries the finding"
+  },
+  {
+   "say": "A swan that signals for flight is less likely to go when its mate takes no notice.",
+   "on": [
+    "wp:Communication/p1/s7",
+    "wp:Communication/p1/s8"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Bird flu can kill many at once: an outbreak late in 2025 left 200 dead at one English wetland.",
+   "on": [
+    "wp:Lifespan_and_Mortality/p1/s2"
+   ],
+   "why": "the page ran long; Conservation keeps the two lasting causes of death"
+  },
+  {
+   "say": "In the north of Russia its chief natural enemies are a fox and two eagles.",
+   "on": [
+    "wp:Lifespan_and_Mortality/p1/s4"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "It is one of the birds that an agreement on the migratory waterbirds of Africa and Eurasia covers.",
+   "on": [
+    "wp:Influence/p1/s3"
+   ],
+   "why": "a treaty’s long name; not for a child of ten"
+  },
+  {
+   "say": "In April 2006 a dead whooper found in Scotland was the first sign that a bird flu spreading round the world had reached the United Kingdom.",
+   "on": [
+    "wp:Influence/p1/s5"
+   ],
+   "why": "about a disease more than about the bird"
+  },
+  {
+   "say": "Linnaeus described it in 1758 and named it Anas cygnus; cygnus is Latin for swan. It has no subspecies.",
+   "on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "Its names keeps the old English names, which a child can say aloud"
+  },
+  {
+   "say": "The old name lives on in Iceland’s word for the bird.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "the small line on the name “elk” is long enough"
+  },
+  {
+   "say": "An 1899 book: its windpipe runs into a hollow in the keel of the breastbone and makes a loop there, as in the other northern swans but not in the Mute Swan.",
+   "on": [
+    "habits1"
+   ],
+   "why": "surprising, but the book says it of nearly every northern swan, and the passage does not tie it to the call; three fun facts stand already"
+  },
+  {
+   "say": "An 1899 book has it wander now and then to South Greenland, where it once nested, and names one bird got in Nepal.",
+   "on": [
+    "nest3",
+    "habitat1"
+   ],
+   "why": "strays and a thing of the past; two more lands that the line under the map would have to name"
+  },
+  {
+   "say": "An 1899 book calls it far less common on the coasts of Ireland than the smaller Bewick’s Swan.",
+   "on": [
+    "range1"
+   ],
+   "why": "a comparison of 1899 with another swan; the passage fills Ireland on the map"
+  },
+  {
+   "say": "The 1899 book’s wing of 25·5 inches (64.8 cm), a folded wing.",
+   "on": [
+    "number1"
+   ],
+   "why": "the passage of the number does not say that it is a male’s; the measure stands inside the book’s own line under the length"
+  },
+  {
+   "say": "An 1899 book follows it across Siberia to Kamchatka and the Commander Islands, and has it in Japan, Corea and China during the cold season.",
+   "on": [
+    "range2",
+    "habitat1"
+   ],
+   "why": "stood in Range and was taken out for length: the legend of the map shows the book’s own words for these lands"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 140–165 cm; the 1899 book gives one male at 60 inches, which is about 152 cm and lies inside that span. Wikipedia’s stands on the face, the book’s own line right under it, in inches and pounds, named as a male’s.",
+  "The weight: Wikipedia gives 7.4–14.0 kg as the typical range, with averages (males 9.8–11.4 kg, females 8.2–9.2 kg) and a record of 15.5 kg. The 1899 book’s male weighs 22 lbs, about 10 kg. Wikidata has an adult male at 14 kg and an adult female at 8.75 kg (its source is a paper on body sizes), and 331 gram marked as a birth weight. Wikidata’s three are not shown: the item has three statements of mass, and the male’s lies at the very top of Wikipedia’s typical range, above its average for males.",
+  "The wingspan: Wikipedia’s 205–275 cm stands alone. Wikidata’s 2.29 metre (its source is a paper on flight speeds) lies inside it and is not shown; the card prints 220.",
+  "The wing: the book’s “wing 25·5 in.” is the one number of the proved data (64.8 cm). It is a folded wing, and it lies just above Wikipedia’s wing chord of 56.2–63.5 cm. It is not shown as a figure, because the number’s own passage does not carry the sex; it stands inside the book’s line of a male’s measures.",
+  "The clutch: Wikipedia has 2–7 eggs as the usual number and 12 as an exception; the 1899 book “up to 7”. They agree; Wikipedia’s is the figure, the book’s is told in the small line on the eggs. Wikidata’s “litter size” is 4.5, by its look a mean: not shown.",
+  "Days on the eggs: Wikipedia has an average of 35 days, Wikidata 36 days (its source: the British Trust for Ornithology). Wikipedia’s stands on the face; Wikidata’s is not shown, to keep the page short.",
+  "The young: the 1899 book, citing a Dr. Palmén, has them grow so slowly that they cannot fly until the end of August or later; the article has cygnets grow fast from their fifth day and fledge after about three months. The two agree on the time; the book’s is told as the book’s.",
+  "Breeding in Britain: the 1899 book knows the bird only as a migrant or winter visitor to the British Islands, with nesting in the Orkneys a thing of about a century before; the article has a few pairs breed in northern Scotland in recent years, Orkney above all. Both are told in one small line of Range.",
+  "The call: three sentences of the article liken it to three things (a Bewick’s swan’s call but lower, a trumpeter swan’s call, the honking of geese). The lead keeps the trumpeter swan and the old book’s “whoop”.",
+  "The scientific name: the 1899 book’s heading has Cygnus musicus, Bechstein; the article and the card have Cygnus cygnus. The page tells the book’s name as the book’s.",
+  "The food: the article has no sentence on what the bird eats. Food rests on the 1899 book’s one sentence and on what two sentences of the article’s description say in passing about feeding. No food picture is shown: the build has none that plainly shows water weeds, roots or grass.",
+  "The radar flock: the article gives the day, 9 December 1967. The fun fact says December 1967; with the day the line ran too close to the sentence by the measure.",
+  "Wikidata’s “endemic to: Namdapha National Park” has a reference of its own and yet cannot be meant of a bird that breeds from Iceland to Siberia. Not used. The range map image has no source and is a file of someone else’s. Not used.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article’s text states a status.",
+  "The map, Europe: the book has the bird visit the estuaries and inland waters of Europe on migration, as far south as three seas. By the rule of names the continent is filled where the book names it, as “Lives”. The set’s Europe holds Iceland, the Faroe Islands and Russia in Europe. The Færoes, where the book has the bird only as a visitor, lie inside it and have no fill of their own.",
+  "The map, the breeding lands: Iceland is “Breeds” for the book’s breeding-season, and Norway (its main part, ruling 1 of 7 Dec 2026) for the book’s words on where it breeds there. Sweden, Finland and Russia in Europe were first drawn as “Breeds” too, for the same stretch of the book; a second reader doubted that being found in summer is nesting, so they are “Lives”. The filled Europe gives them that word already: the fill changes nothing on the picture and keeps the book’s words in the legend. “Northern Russia” is read as words of the same kind as the ruled “Southern Russia” (Russia in Europe), since the book names Siberia apart; named in the hand-back.",
+  "The map, Siberia: Russia in Asia is filled whole as “Lives” for the book’s Siberia, by the ruling of 7 Dec 2026 on that word. The fill’s words run on to Kamchatka and the Commander Islands, the far ends of the stretch: a first form listed the two as not drawn, and a second reader doubted that they are no places of the bird. Kamchatka is an area of the set and lies inside the fill; the Commander Islands have no area. The Yenesei, a river, stands inside the fill’s words too.",
+  "The map, the British Islands: the United Kingdom is “Winters” for the book’s migrant or winter-visitor to the British Islands, and Ireland for its irregular winter-visitor on the coasts of Ireland (ruling 3 of 7 Dec 2026: a visitor of a season is filled with the season). A first form filled England, Wales and Scotland as three areas, and Northern Ireland with Ireland; a second reader would not take the name of the islands for Wales or for Scotland, nor Ireland’s name for Northern Ireland. The set’s United Kingdom is the land without far territories, so ruling 1 asks for nothing narrower. The article has Iceland’s birds winter in Ireland and the United Kingdom, which agrees and adds no fill.",
+  "The map, Scotland and Ireland as breeding lands: not marked. The article calls the bird a rare breeder there, with five pairs at most in Scotland and a few in Ireland. Ruling 3 fills a land that a book calls rare; these are a sentence’s words for a few pairs far from the breeding range, read here as a cut-off population. Named in the hand-back as a case between the two.",
+  "The map, Africa and Palestine: the book has the bird reach the lakes of Algeria, Lower Egypt and Palestine in severe winters. Algeria and Egypt lie in Africa, which the article does not name for the bird: by ruling 2 of 7 Dec 2026 they are not filled, and the book’s words stand as the last line under the map. Palestine is not drawn by the same day’s rulings. The reason behind “About this map” names the ruling. The line under the map says only that the three lands are left unfilled: twice a second reader would not pass a ruling there that no ground of the line shows.",
+  "The map, eastern Asia: Japan, both Koreas (one name, “Corea”, for two areas) and China are “Winters” for the book’s cold season. The article’s eastern Asia is an area of the set (Eastern Asia), but the generator refuses a fill from a sentence that would paint over the whole of a book’s fill, so the region is not filled for the sentence; a request is written.",
+  "The map, Southern Europe: the set has an area of that name, and the article names southern Europe as a place of the bird’s winter. It is filled as “Winters” for the sentence (clause “named”), inside the book’s Europe. The set’s area holds Spain and Portugal whole, so the Canary Islands, Madeira and the Azores take the winter colour, though no source names them: the ruling of 7 Dec 2026 that a European land is drawn as its main part is not met for these three island groups. The place was tried with the lands of the area listed one by one, Spain and Portugal as their main parts; two second readers doubted it (the sentence names a region, and a list of lands filled whole says more than it carries), so the set’s area stands. A sentence under the map that said outright that the three island groups are filled was doubted too (no ground shows a reader what the set’s area holds); the line there now says what the grounds bear out: the fill rests on two words alone, and no source names a single land of it or the three island groups.",
+  "The map, lands named in passing: Denmark (the record male) and Finland (the national bird) are named by lines about other things; both lie inside the filled Europe and neither has a fill for those lines. North America is named in the lead as the home of the trumpeter swan, another bird; it is left plain, and the line under the map says so. Britain and Scotland, in the fun fact of the radar flock, lie in the United Kingdom, which is filled.",
+  "Length: 59 statements; the words on the face are far above the guide’s aim, because the legend keeps the book’s words for eight fills and the line under the map has to name every land filled whole for less and every land left out (the map rulings of 7 Dec 2026). The cuts made for length are among the candidates."
+ ],
+ "status_read": []
+}

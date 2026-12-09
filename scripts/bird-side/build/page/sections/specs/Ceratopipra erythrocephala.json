@@ -1,0 +1,599 @@
+{
+ "bird": "Ceratopipra erythrocephala",
+ "slug": "golden-headed-manakin",
+ "name": "Golden-Headed Manakin",
+ "sources": {
+  "wikipedia": "Golden-headed_manakin",
+  "wikidata": "Q27075189"
+ },
+ "why": [
+  "What the article tells most about is the show the males put on together at breeding time, so that is the lead, with the two numbers the article gives for it (how high the perches are, how many birds may join).",
+  "The bird has no book and no picture: the page rests on a short article, on four statements of the item and on the card’s nest. The map is filled for the one sentence that names lands; the sounds stand under Behaviour, and the old drawing of 1743 and the meaning of the name are the fun facts."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The males’ show",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "When it is time to breed, the males put on a show together: they dart, slide and jump from one perch to the next.",
+      "on": [
+       "wp:lead/p1/s5"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "The perch’s height",
+       "stat": {
+        "id": "perch",
+        "fig": "6–12",
+        "unit": "m",
+        "as": "6–12 m",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ]
+       }
+      },
+      {
+       "kicker": "A group may hold",
+       "stat": {
+        "id": "group",
+        "fig": "12",
+        "unit": "birds",
+        "as": "up to 12 birds",
+        "on": [
+         "wp:Breeding/p1/s4"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The show is a courtship display. The place that the males share for it is called a lek.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Each male holds a level perch. From it he quickly darts, slides or jumps to others.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "9.4",
+        "unit": "cm",
+        "as": "about 9.4 centimetres",
+        "on": [
+         "wp:lead/p1/s2"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Wings, tip to tip",
+       "stat": {
+        "id": "span-wd",
+        "wd": "P2050"
+       }
+      }
+     ]
+    },
+    {
+     "figs": [
+      {
+       "kicker": "An adult’s weight",
+       "stat": {
+        "id": "weight-wd",
+        "wd": "P2067"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "Like other manakins, it is compact and has bright colours.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "weight-wp",
+      "say": "Wikipedia’s article gives 12.5 g as a typical weight.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The grown male is black, with a golden head. His thighs are red and white, his legs pink and his bill yellowish.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "The female is olive-green, and so are young males. They look like the females of the white-bearded manakin, but they are smaller, their tails are shorter, and their legs are pinkish instead of bright orange.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in tropical forests, in wet ones and in dry ones.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "This bird is common in forests, and also in plantations and in second growth.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its usual upper limit",
+        "stat": {
+         "id": "alt1",
+         "fig": "1,100",
+         "unit": "m",
+         "as": "about 1,100 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s4"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Now and then, up to about",
+        "other": true,
+        "stat": {
+         "id": "alt2",
+         "fig": "1,350",
+         "unit": "m",
+         "as": "c.1,350 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s4"
+         ]
+        }
+       }
+      ],
+      "note": "Both are heights above the sea."
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Distribution_and_habitat/p1/s5",
+        "from": "fruit"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Distribution_and_habitat/p1/s5",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for insects."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Fruit is its food, with some insects and spiders as well; other manakins eat the same.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two brown-mottled yellowish eggs",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ]
+       },
+       "also": {
+        "label": "Wikidata has:",
+        "stat": {
+         "id": "clutch-wd",
+         "wd": "P7725"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female makes the nest. It is cup-shaped and shallow, and sits low down in a tree.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are yellowish, mottled with brown.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "The female alone sits on them, for about 16 to 17 days.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "During the display the wings whirr, and there is a buzzing call: zit-zit.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Its display song buzzes, and it has several other calls too. One of them goes pir pir prrrrrt, with a buzz.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "PAN",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Panama"
+     }
+    },
+    {
+     "area": "COL",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Colombia"
+     }
+    },
+    {
+     "area": [
+      "GUY",
+      "SUR",
+      "su-GUF"
+     ],
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Guianas"
+     }
+    },
+    {
+     "area": "BRA",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Brazil"
+     }
+    },
+    {
+     "area": "PER",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Peru"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Peru is filled whole, though the sentence names only northern Peru. “The Guianas” are drawn as Guyana, Suriname and French Guiana. Brazil is filled whole.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for one sentence of Wikipedia’s, the one the first line below rests on. Trinidad is an island that the sentence names as one end of the range; it touches no other fill and is left plain. Brazil and Peru are filled whole, though of Peru the sentence names only the north, and south of the two rivers in the second line the bird is missing. Central America and South America, named in the third line, are filled only in the lands the legend lists. The two rivers have no fill of their own.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range starts in Panama, in Colombia and on Trinidad. To the south and east it reaches northern Peru, Brazil and the Guianas.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "To the south of two rivers, the Amazon and the Ucayali, the bird is missing.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It breeds in the tropical parts of Central America and South America.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is a fairly common bird, and its range is wide.",
+      "on": [
+       "wp:lead/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The IUCN counts it as a bird of least concern because its range is large.",
+      "on": [
+       "wp:Conservation_status/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The second word of its scientific name, erythrocephala, is built from Ancient Greek words for “red” and “-headed”. Yet the male’s head is golden.",
+      "on": [
+       "wp:Taxonomy/p1/s6",
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "In 1743 George Edwards, an English naturalist, drew the bird and described it in a book. His name for it was a “tit-mouse”: a black one, golden-headed.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "His sketch was made from a mounted bird that Charles Lennox owned, the second Duke of Richmond. The Duke thought it had come from Surinam, a Dutch colony in South America.",
+      "on": [
+       "wp:Taxonomy/p1/s3",
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus, a Swedish naturalist, formally described the bird in 1758 and named it Parus erythrocephalus.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "He went by the “tit-mouse” that Edwards had described.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The genus it now belongs to, Ceratopipra, holds five species. Charles Lucien Bonaparte, a naturalist from France, introduced the genus in 1854.",
+      "on": [
+       "wp:Taxonomy/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Two subspecies of it are recognised.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Linnaeus gave South America as the place the bird came from; this has since been narrowed down to Suriname.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "a matter for those who name birds, not one a child would ask about; the Duke’s belief about Surinam is in a fun fact"
+  },
+  {
+   "say": "The titles of the two men’s books, and which edition of his Linnaeus described it in.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "two book titles; the years and the names of the two men are on the page"
+  },
+  {
+   "say": "Females and young birds have pink legs.",
+   "on": [
+    "wp:lead/p1/s4"
+   ],
+   "why": "the fuller sentence on their look says pinkish, and that is what the page tells"
+  },
+  {
+   "say": "The eggs take 16 days to hatch, by Wikidata.",
+   "on": [
+    "wd:P7770"
+   ],
+   "why": "the statement’s source is a work this site links and never copies; the article’s own days are told in a line"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-threats",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Golden-headed manakin”, the revision of 23 November 2026: no sentence names a threat or says how the numbers change. Wikidata, item Q27075189: no statement on either."
+  }
+ ],
+ "doubts": [
+  "The weight: the article gives 12.5 g as typical, Wikidata 13.5 g, marked as an adult’s weight. Both are shown: Wikidata’s as the figure, the article’s in a line, because its hedge stands too far before the number for a figure.",
+  "The wingspan: the article gives none. Wikidata’s 0.185 metre rests on a paper about the wing shapes of five manakins and is shown as a figure; it cannot stand on one ruler with the length, which is in centimetres. The card prints 15 cm; of the card only the nest is shown.",
+  "The length: 9.4 cm stands twice in the article, once with “about” and once with “typically”; the figure keeps “about”.",
+  "The heights: one sentence gives a usual upper limit of about 1,100 m and says the bird is now and then found up to about 1,350 m. The two stand on one ruler; the second row’s name carries the “now and then” and the “about”, which the figure’s own words (a “c.” before the number) do not say in full.",
+  "Wikipedia’s own words: 5% of this article is 28 words, and the page shows exactly 28: six figures as written (21 words), two words under food pictures and five names in the legend.",
+  "The male’s head and bill: the opening says a golden head and a yellow bill, the description a golden cap and a yellowish bill. The page says head and yellowish, and cites both sentences.",
+  "Who is olive-green: the opening says females and juveniles, the description says females and the young males. The page follows the description.",
+  "The name: the article gives the Greek for red and for headed and does not say why a bird with a golden head is so named. The fun fact sets the two beside each other and explains nothing.",
+  "The clutch: the article says two eggs and Wikidata’s litter size is 2; they agree and both are shown. Wikidata’s 16 days on the eggs cite the Handbook of the Birds of the World, a work this site links and never copies, and are not shown; the article’s about 16 to 17 days stand in a line, not as a figure, to keep within the words of Wikipedia’s that a page of so short an article may show.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it; the article says least concern too, in two sentences, and names no year.",
+  "Spellings: the article writes Surinam for the old Dutch colony and Suriname for the land today; the fun fact keeps the first.",
+  "The map rests on one sentence, which gives the range as a span from three lands to three others. All six are taken as ends of the range (clause “end”), Peru by the clause “part” since only its north is named. Filled: Panama, Colombia, Guyana with Suriname and French Guiana (one place for the one name “the Guianas”), Brazil and Peru: seven areas that touch one another. Not filled: Trinidad, an island that is named as an end and would stand apart from the other fills (Venezuela, which lies between, is not named in the article). The legend writes “Guianas” and “Peru” without the word before each, again for the count of words; the line under the map and the first line of Range say the north of Peru.",
+  "Brazil is filled whole though the next sentence keeps the bird north of the Amazon: the sentences name no state of Brazil, only a river, so by the ruling of 6 Dec 2026 the land is filled whole and the line under the map says where the bird is missing. Peru is filled whole for its north in the same way.",
+  "French Guiana is filled as its own area and not as a part of France. Suriname is also named in the article as the place a specimen was thought to come from; that is no place of the map by itself, but the land lies inside the Guianas.",
+  "The continents named in the opening (the tropical part of Central and South America) are not filled: the sentence on the range names their lands, and the parts are filled.",
+  "The food pictures: the build has no picture of a spider; spiders are said in the line. The beetle under “insects” is a stand-in that a reader of pictures has held. The cherry under “fruit” is not yet read against that word: in round 601 a second reader would not pass a note that called it a cherry, so the note names the beetle alone until the picture is read; if it is then held to be a stand-in, the note has to name it too."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s6",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Nyctibius grandis",
+ "files": {
+  "sections/wikipedia/Great_potoo.html": {
+   "url": "https://en.wikipedia.org/wiki/Great_potoo",
+   "fetched": "2026-12-07T12:52:58Z",
+   "bytes": 173812,
+   "sha256": "d7ee6352e03ee24fc4b5f20670ac9e12cfd3465cd19a964c07ae85d1bacff141",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1262284.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1262284.json",
+   "fetched": "2026-12-05T05:31:56Z",
+   "bytes": 130270,
+   "sha256": "72910df39e94b3c400d5e0befae7fea0608407b0242385f05243ee4b52bf2650",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1262284.html": {
+   "url": "https://www.wikidata.org/wiki/Q1262284",
+   "fetched": "2026-12-07T12:53:34Z",
+   "bytes": 470400,
+   "sha256": "26668ddd0175b527689fe0133a71467718c9110d9c64aa9f00f88c39cc6de09e",
+   "licence": "CC0 1.0"
+  }
+ }
+}

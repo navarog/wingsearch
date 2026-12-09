@@ -1,0 +1,788 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is “fee-bee”, and the bird may get its name from that song. The call, though, is a sharp “chip”.",
+   "key_sha256": "7daae2188ae33383f6216c657130bb9c7d861bdb8c73a706b7205575c4ba52c2",
+   "note": "The source has \"call is a […]\". The line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls its ordinary note harsh and abrupt and says the name comes from it: probably a mere copy of a sound, like “pewit” and “pewee”.",
+   "key_sha256": "7bdd19299ba12fd3845062e4ed90eaf573c20d127699cd7d81ecb41d8ab18699",
+   "note": "Coues 1903: \"Its ordinary note is harsh and abrupt ... whence the name\" (p. 523), and \"probably a mere onomatopœia, like 'pewit' and 'pewee'\" (p. 522). The hedge and the year are kept.",
+   "rests_on": [
+    "voice1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above it is grey-brown. The throat is white and the breast a dirty grey; the underparts are buffish, and turn whiter in the breeding season.",
+   "key_sha256": "b741e1a03c223ac4d0348818093a5926c33780d4c8a84d8e0dcd790ec1dc232c",
+   "note": "The source has \"gray-brown above\", \"white throat, dirty […]\".",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its bill is all dark and it has no eye ring: two marks that tell it from North America’s other tyrant flycatchers.",
+   "key_sha256": "1aa341255c838adfefd88a6f0e75f72675b55245fe59cebf8cf7e943bfdbcb70",
+   "note": "The source says the \"all-dark bill […], which is three marks together. Calling bill and eye ring alone \"two marks that tell it\" from the others can be read as saying those two are enough.",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book makes it dull olive-brown, with a much darker, almost blackish head and a whitish ring round the eye.",
+   "key_sha256": "50ee0cc6c3a392ff30a79c081f03d71cfe149b68eeb8e1092a72e0cd7e199d0e",
+   "note": "Coues 1903 has \"Dull olivaceous-brown; head much darker fuscous brown, almost blackish\" and \"a whitish ring round eye\". Leaving out \"usually in marked contrast\" is only an omission.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says its shade varies greatly; fall birds, after the moult, are much brighter than spring ones.",
+   "key_sha256": "3e7df26a2da848553ba38ed27ac5a6dddb6b768413357810365f4ce75b8de2d9",
+   "note": "Coues 1903 has \"Varies greatly in shade\" and \"after moult, fall specimens are much brighter than in spring\".",
+   "rests_on": [
+    "season"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found mainly in wooded places, by streams above all, and on farmland. It breeds in open woodland, on farms and in suburbs, often near water.",
+   "key_sha256": "9852ffc36760c9a99824983038448faf5d662f3f039235277ed0d8f7602f16d9",
+   "note": "The source has \"primarily found in […]\" and \"breeding habitat is […]\". The hedges \"primarily\" and \"often\" are kept.",
+   "rests_on": [
+    "wp:Habitat/p1/s2",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It tends to keep out of open areas and to pick spots under trees, in brush or beneath overhangs.",
+   "key_sha256": "47fdfe9e8b30c71121d4496ef759bb43327e13a20497f61cfbfeb8e2a39a58e8",
+   "note": "The source has \"tend to avoid […]\".",
+   "rests_on": [
+    "wp:Habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book found it “very abundant in open places”, in fields and along streams.",
+   "key_sha256": "3db8056b5303d9f64a467ba8a0a68124e424abafe38944f4c35c5066cf8e97ae",
+   "note": "Coues 1903 has \"very abundant in open places, fields, along streams\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It adapts very well to towns and cities.",
+   "key_sha256": "3de5249a7246d8a27ff5764f4e3c97d3638a06691d58e0be7b2963ef297a3df1",
+   "note": "The source has \"highly adaptable to […]\".",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In summer, insects are by far the largest part of its food, among them flies, beetles, grasshoppers, true bugs, bees and many small wasps. Some millipedes, ticks and spiders are eaten as well.",
+   "key_sha256": "1fa666e6d31f678d5d1de9140d1ac6a9ad6f21042b729abbffd26dbaceee9445",
+   "note": "The grounds say 'Insects make up […]', naming many small wasps […], and 'some spiders, ticks […]'. 'By far the largest part' fairly renders 'great majority', and 'some' is kept.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the cooler months it often eats berries and small fruits too.",
+   "key_sha256": "ed07ac503b11ba3898cdc7cc8377b06a279cfdeb429b8879c946e31a4cee9571",
+   "note": "The grounds say 'Small fruits and […].' The line keeps 'often'.",
+   "rests_on": [
+    "wp:Diet/p1/s3",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–6 eggs",
+   "key_sha256": "9e9645ed1d6c298b244f23afb878ce4cce1a8c2fa1c4304ce962d1eac796ef3a",
+   "note": "The grounds say 'two to six […]', which matches the line's figure, unit and span.",
+   "rests_on": [
+    "wp:Description/p4/s3"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "broods",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Broods in a year: usually 2 broods",
+   "key_sha256": "3deadbcb38e321dc478c1ee0adb755e9070876a5a6b8f3b03473ac011797a818",
+   "note": "The grounds say 'usually raise two […]', and the line keeps the hedge 'usually'.",
+   "rests_on": [
+    "wp:Description/p4/s4"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a nest it builds an open cup on a base of mud, lined with grass and moss, in a crevice of a rock or at a site made by people.",
+   "key_sha256": "43e0da2acafd174a17d5c30b8d9b50329ddede4374965581a795d2f64db399b1",
+   "note": "The grounds say 'open cup with […]'. The line says the same.",
+   "rests_on": [
+    "wp:Description/p4/s3"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: the typical nest is fixed to the side of an upright rock over water, and made of mud, grass and above all moss.",
+   "key_sha256": "3d395eec232bcf67dba4dbda532aa9df82469372a1b83ebbefca479ff2acf317",
+   "note": "Coues 1903 says 'The typical nest is affixed to the side of a vertical rock over water ... composed of mud, grass, and especially moss'. The line names the right kind of source and year.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls the eggs normally pure white, and not seldom thinly dotted with reddish-brown.",
+   "key_sha256": "348008a4a6c6603428f18e1537bd306659ca90e046cebff00ce45a13898227ab",
+   "note": "Coues 1903 says the eggs are 'normally pure white, not seldom sparsely dotted with reddish-brown'. The line matches, with 'thinly' standing for 'sparsely'.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young are fed by both parents.",
+   "key_sha256": "c0ad03099b939cf094f61c284a6ddd3d13e7613cec297ddda7f804d6a6ef0a99",
+   "note": "The grounds say 'Both parents feed […]'.",
+   "rests_on": [
+    "wp:Description/p4/s4"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It often nests on things people have built, such as buildings and bridges. Nesting may begin as early as April’s first days.",
+   "key_sha256": "87bef4b28298f41eeaccdb2157164af58feed8a8b5654ab1adb87c2cb64fc6bb",
+   "note": "The grounds say it 'often nests on […]' and 'Nesting activity may […]'. The line keeps both hedges, 'often' and 'may'.",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it perches on a branch its tail pumps down and up, as with other phoebes.",
+   "key_sha256": "507a8291b3f8e0cea4a0b07549406e16d86811afac41eb867e516eff470b4abb",
+   "note": "The grounds say 'it pumps its […]'. The line says the same.",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eastern wood pewee looks extremely like it, but has no habit of bobbing its tail.",
+   "key_sha256": "b5f407977f15636fbf1da58fce66e7251b068111ccb204a7c42cca370a89e276",
+   "note": "The grounds say \"extremely similar in appearance\" and \"does not bob […] the line keeps both.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives on insects, and often perches in plain view while it looks for food.",
+   "key_sha256": "884e8f8fee4d93728e04fef5d7ae967a57de3bf6a51d3bf67f66977445d19236",
+   "note": "The grounds say \"insectivorous, and often […]\", and the line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The United States (main part) and Canada are filled whole for the book’s “Eastern U. S.” and “British Provinces”. The book takes the bird west only to the Dakotas, Nebraska, Kansas, Indian Territory and most of Texas, and only casually to Colorado and British Columbia.",
+   "key_sha256": "05a2df255e8b31fb02f50ab9f519b93ef0172e9f508bb8f4ff09cae234c19181",
+   "note": "The legend fills United States (main part) and Canada under Lives for \"Eastern U. S.\" and \"British Provinces\", and the line says plainly that it fills them whole. The book's \"W. to the Dakotas, Nebraska, Kansas, Indian Territory and most of Texas, casually to Colorado and British Columbia\" is given as the book states it.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in the east of North America, but not on the south-eastern coast of the United States. It winters in the far south of the United States and in Central America.",
+   "key_sha256": "42897061cd991e6406653010a88400da12c0a087b169c56cf934578a06631a6d",
+   "note": "The grounds say \"breeds in eastern […]\" and \"wintering in the […]\", and the line matches both.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Very rarely, one strays to western Europe.",
+   "key_sha256": "5bd581faa297c5a261d9544d566cbf0a45066d2ffca3f31a07b5297fe8c4f54c",
+   "note": "The grounds say \"a very rare […]\".",
+   "rests_on": [
+    "wp:Migration/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In spring it is among the first birds back on the breeding grounds, and in fall among the last to go: it comes in mid to late March and leaves in September and in early October.",
+   "key_sha256": "5ccef27c1ee3dddca468607f230b2576a14b1edd5cfe32424d18c17dbe921643",
+   "note": "The grounds say \"one of the […]\" and \"arrive… in mid-late March… in September and […]\", and the line matches both. The grounds themselves also say it leaves at about the […] other migrants, but the line adds nothing beyond them.",
+   "rests_on": [
+    "wp:Migration/p1/s3",
+    "wp:Migration/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over the past century more trees have grown across the Great Plains, because fires were kept down and trees planted. That helped the eastern phoebe spread its range westward, and many other kinds of birds spread theirs.",
+   "key_sha256": "ebceb2813ad709cf1edab41a77233dfd4db1eef5badeb65ebee244356df03acc",
+   "note": "The grounds say \"increase in trees […]\".",
+   "rests_on": [
+    "wp:Migration/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Robert Frost put phoebes into a poem published in 1923: they nest in the barn of a farm given up after its farmhouse had burned to the ground.",
+   "key_sha256": "ec39b729dfa523365e1ca6b17fc03427ad6ec28ce7043ce6f6ebc06f78aebc3d",
+   "note": "The grounds say \"published in 1923 […]\" and \"phoebes nesting inside […]\".",
+   "rests_on": [
+    "wp:In_literature/p1/s1",
+    "wp:In_literature/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: it is so attached to particular spots that it returns year after year, and often keeps nesting “under the most discouraging circumstances”.",
+   "key_sha256": "334ab87c4dd504aca335165e727c41e0db8db35aaefd098ae848162e4a82f601",
+   "note": "The source is Coues, Key to North American Birds, 1903, which says \"attachment to particular spots is so strong that it will return year after year, and often persist in nesting under the most discouraging circumstances\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has kept to the same times of migration for the last 100 years.",
+   "key_sha256": "05264bb230e6c889ac779c65040bf0c85f5edbcf9273783cb9aa7b6d6e6a7fa6",
+   "note": "The grounds say \"migration times have […]\".",
+   "rests_on": [
+    "wp:Migration/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Phoebe is also another name of Diana, the moon goddess of the Romans. But the name may have been picked to copy the bird’s call.",
+   "key_sha256": "e6336c23b87da437e210df29c2abc4d7b3877ac47cd22705277fc257ffaf066c",
+   "note": "The line matches \"Phoebe is an […]\". The hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives the name’s form in Greek and in Latin: Phœbe, a Titaness, daughter of Uranus and Gæa, and also a title of Diana as the Moon goddess.",
+   "key_sha256": "9bd9654c7e775303d72c764dc0a5ea3129dabdda959f3c1ab36b73cfd5797a85",
+   "note": "Coues 1903 gives \"Name in form Gr. φοίβη, Phoibe, Lat. Phœbe, a Titaness, daughter of Uranus and Gæa; also, a title or surname of Diana, as the Moon goddess\". The line drops the onomatopoeia remark, which is allowed.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sayornis, its genus name, joins “saya”, from Muscicapa saya, the name Charles Lucien Bonaparte gave to Say’s phoebe, with ornis, the Ancient Greek for “bird”.",
+   "key_sha256": "ec9e1b99fc23751efb2ba7183151723dbd6d09f77afb9f986d9f1f449056abf1",
+   "note": "The line matches \"constructed from the […]'\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book’s English names for it: Pewit Flycatcher, Water Pewee, Bridge Phœbe and Phœbe-bird.",
+   "key_sha256": "79f742c0fba5e0de1f582bc3c2350c201a4319a88dc5e855d358643b82efb570",
+   "note": "Coues 1903, p. 522 lists \"Pewit Flycatcher. Water Pewee. Bridge Phœbe. Phœbe-bird.\"",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says that its very early arrival in spring is the reason for Wilson’s name nunciola, “little messenger”.",
+   "key_sha256": "4e262410e5f12ef6d50e1c0f95ace8638e3b0565cd407678733713873f7d3999",
+   "note": "Coues 1903 says \"One of the very earliest arrivals in spring (whence Wilson's name of nunciola, 'little messenger')\"; \"whence\" carries the reason.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: how much it weighs. Wikipedia gives a weight only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “Eastern phoebe”, the revision of 17 October 2026: its section Description gives a weight in a list under the heading “Measurements”, not in a sentence; this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 1, pp. 522–523: none. Wikidata, item Q748192, as it stood on 1 December 2026: no mass.",
+   "key_sha256": "e8d16668a08b3fd8d92387c0187959bc1b48b1b98d25bc79bad1b3a34026a231",
+   "note": "The weight stands only in the list under Description after \"Measurements:\" (\"Weight: 0.6–0.7 oz (16–21 g)\"), not in a sentence. The Coues passages give no weight, and Wikidata has no P2067."
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: a wingspan under that name. Wikipedia gives one only in a list of measurements, which this page does not cite. Read for it: Wikipedia, “Eastern phoebe”, the revision of 17 October 2026: its section Description gives a wingspan in a list under the heading “Measurements”, not in a sentence; this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 1, p. 522: “extent 10.75–11.75”, which the page shows under the book’s own word, Extent; the passage does not say what an extent is. Wikidata, item Q748192, as it stood on 1 December 2026: no wingspan.",
+   "key_sha256": "c62b798b1f21eab73612f9dd81f9fc5473bbf054d76e7f7d9a28f04653c3735d",
+   "note": "The wingspan stands only in the Description list (\"Wingspan: 10.2–11.0 in (26–28 cm)\"). Coues gives only \"extent 10.75–11.75\" and does not define it, and Wikidata has no P2050."
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Both are a 1903 book’s measures, given there in inches; “Extent” is its own word.",
+   "key_sha256": "d6d1ebfb31b12aeb9245c2acef68bf3e7c323c1c67d67b6bc6e5824f6628343a",
+   "note": "The passages read only \"length 6.75–7.25\" and \"extent 10.75–11.75\" with no unit. The centimetre figures fit a conversion from inches, but the grounds do not show that the book gives them \"in inches\".",
+   "rests_on": [
+    "len",
+    "ext"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A scarab holding a ball stands for “beetles”. The three words are Wikipedia’s.",
+   "key_sha256": "884e7f35d6b5557c8555e2f1eed02fc532e3edd1e37817dc073dfbea69d6ffb6",
+   "note": "\"flies\" and \"beetles\" come from the Diet sentence and \"berries\" from \"Small fruits and […]\". The beetle picture is described as a scarab holding a ball and judged a stand-in.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. to the Fur Countries, W. to the Dakotas, Nebraska, Kansas, Indian Territory and most of Texas”, and the map does not draw it: limits (“N. to”, “W. to”): the book says how far north and how far west the bird goes, and a limit gets no fill of its own.",
+   "key_sha256": "5138aa5ecabc702d21153345513502cf7b15032d5ace6eef3dd34fc53ec58822",
+   "note": "In \"N. to the Fur Countries, W. to the Dakotas, Nebraska, Kansas, Indian Territory and most of Texas\", the words \"N. to\" and \"W. to\" set limits of the range, so the note rightly gives them no fill.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “casually to Colorado and British Columbia”, and the map does not draw it: the book says “casually”: a stray there, not a bird of the place; the two get no fill of their own.",
+   "key_sha256": "433d22407bed4e235c696d8ad28999033ea23a15c99179ab449f51db753e2fe3",
+   "note": "The book says \"casually to Colorado and British Columbia\", which marks strays. The map's own record shows they get no separate fill; both lie within areas filled for other words.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “winters abundantly in the Southern States”, and the map does not draw it: a part of the United States told by a direction; the United States is filled whole under “Lives”, and no part of it is marked for the winter.",
+   "key_sha256": "c40ba4a36cdd6b93bb3675a7e096427b9a44c64b0722827db5f56d88eccd867e",
+   "note": "\"winters abundantly in the Southern States\" names a part of the U.S. by direction. The map record lists the United States (main part) under Lives and nothing of it under Winters.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fills are a 1903 book’s, but for the seven lands south of Mexico: they are filled for the winter because a sentence of Wikipedia’s names Central America. The far south of the United States, where the first line below also has the bird in winter, is not marked apart; nor is the south-eastern coast, where that line says it does not breed.",
+   "key_sha256": "18b85012996b1645ea7ff6038936172ea6b7f79eee85cc55dc01f356ceb85e09",
+   "note": "The map record matches the note: book fills for the U.S., Canada, Cuba and Mexico, and the seven Central American lands under Winters from \"wintering in the […]\". The page line says \"winters in the far south of the United States\" and \"not on the south-eastern coast\"; neither is marked apart.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "wp:Migration/p1/s1",
+    "wp:Breeding/p1/s1",
+    "wp:Migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Eastern U. S.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a7ea2e54033cee7796bb1cb25cdf79c7d9af1ba13e745db1fd3b7e54a4a21344",
+   "note": "\"Eastern U. S.\" names the United States as where the bird is found. Under the rule the whole area is filled though the book means only the east.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “British Provinces”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6fb19529410a5b54b37d3308b5b378785016f35bf4322fe7ad88ff3e9d4e1118",
+   "note": "\"British Provinces\" is the older name for British North America, now Canada, and the book says the bird is found there. The book means only part of Canada, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Cuba” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Cuba”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f7c229fb164a56701a569577fe5cca109aa8b1c2ba86c651657e09967fd85e4b",
+   "note": "\"Cuba\" stands in the book's list of places where the bird is found, without a hedge. \"Lives\" (found there) is carried.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “S. into Mexico in winter”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "84e235d386aaa74479bfd74f4580f00ef62d7c3f54fba6a7eb7ed75fa7ef2ee0",
+   "note": "\"S. into Mexico in winter\" says the bird is in Mexico in winter, so \"Winters\" fits. The book means only part of Mexico, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Belize”, “Guatemala”, “El Salvador”, “Honduras”, “Nicaragua”, “Costa Rica” and “Panama” are filled and listed under “Winters”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "fb4688ea7d97d528e2ffc0326a0149d3418b51b7b44eeda651ae3bc789b0950a",
+   "note": "\"wintering in the […]\" names Central America as a wintering place with no hedge. The seven lands are those Central America holds.",
+   "rests_on": [
+    "wp:Migration/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its usual note, as a 1903 book writes it",
+   "key_sha256": "0676e02335ce62f307cb9cf330efba5e542947460c5a8f42561e5e95a07282f5",
+   "note": "The book's words \"Its ordinary note ... sounding like pĕ-wĭt' phĕ'-bĕ\" carry \"usual note\". The book is the 1903 Coues Key.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird that sings “fee-bee”",
+   "key_sha256": "4ff4fbf6477802320bc5e012f51ae7381e2f4a433a9799d6de788dcc2076e7fe",
+   "note": "The Wikipedia sentence \"the song, from […]\" carries the title; it claims nothing about the name.",
+   "rests_on": [
+    "wp:Description/p2/s6",
+    "voice1",
+    "voice1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length",
+   "key_sha256": "48822689a4f5c63a07c783ec773d03931946e81dbbd54a62ce23d35a2ace6aee",
+   "note": "The row stands over Coues's \"length 6.75–7.25\" (inches), which is 17.1–18.4 cm, so \"Length\" names what the book gives.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Extent",
+   "key_sha256": "a248122da987965b7f9497e2dae6ce437de5311e413ff4e8a16855fdf2bd1e46",
+   "note": "The row stands over Coues's \"extent 10.75–11.75\" (inches), which is 27.3–29.8 cm. \"Extent\" is the book's own word and claims nothing more.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "707d4aa1f84a34c8a34e84835955682b74e0e52eddab577d859963ffc03b7bc9",
+   "note": "The title stands over length and extent figures and over plumage, bill and eye-ring descriptions, all of which are size and look; it claims nothing beyond them.",
+   "rests_on": [
+    "len",
+    "ext",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s5",
+    "size1",
+    "season"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "db6f76dbfcd1523496ce2f2deab2cc61f2daeedfa6143f4b9fc499064ae6e11c",
+   "note": "The words stand over \"Eggs 3–8, usually 4–5–6\", whose ground is Coues, Key to North American Birds, vol. 1, 1903. \"A 1903 book\" is the right kind of source and the right year.",
+   "rests_on": [
+    "eggs"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\", and the label introduces exactly that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "look2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its bill is all dark and it has no eye ring. These are among the marks that tell it from North America’s other tyrant flycatchers.",
+   "key_sha256": "6e3eea472b5ac92f3ce5e23c69a25e8b2d4431cfc939fa871f26ab7a45554206",
+   "note": "The grounds say 'Its all-dark […]'. The line leaves out the wingbars and says 'among the marks', which is a fair narrowing.",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Both are a 1903 book’s measures. “Extent” is the book’s own word.",
+   "key_sha256": "b990f55688afe8a1dd5ed3edda660dfb3dffaf257d6d3666133ccd854f488106",
+   "note": "Both figures rest on Coues, Key to North American Birds, 1903, p. 522, which uses the word 'extent'. 6.75–7.25 in converts to 17.1–18.4 cm and 10.75–11.75 in to 27.3–29.8 cm.",
+   "rests_on": [
+    "len",
+    "ext"
+   ]
+  },
+  {
+   "bird": "Sayornis phoebe",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "4537f5b2bf2983a527861a37779fb4fc56bfaae2e73f9e7553a38c41c1d80037",
+   "note": "What stands under the title is the length and extent from Coues 1903 and plumage and bill marks from Wikipedia and Coues, all of size or appearance. The title claims nothing beyond them.",
+   "rests_on": [
+    "len",
+    "ext",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s5",
+    "size1",
+    "season"
+   ]
+  }
+ ]
+}

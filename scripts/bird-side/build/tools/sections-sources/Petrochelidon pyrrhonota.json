@@ -1,0 +1,26 @@
+{
+ "bird": "Petrochelidon pyrrhonota",
+ "files": {
+  "sections/wikipedia/Cliff_swallow.html": {
+   "url": "https://en.wikipedia.org/wiki/Cliff_swallow",
+   "fetched": "2026-12-07T12:45:10Z",
+   "bytes": 314746,
+   "sha256": "e3d0df6054bbb8a8c45e830d9565c0b34b4ef1368e3f3b741ebaa0be6c77ece8",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1591775.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1591775.json",
+   "fetched": "2026-12-05T05:41:43Z",
+   "bytes": 166900,
+   "sha256": "ee4a74a9121a4ebead68dca41223c5a3dcdb0c2719bc88409e2d68193ae1a95d",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1591775.html": {
+   "url": "https://www.wikidata.org/wiki/Q1591775",
+   "fetched": "2026-12-07T12:45:46Z",
+   "bytes": 601621,
+   "sha256": "2737f6dd7552dd12495dee7e00452db108a1edd7931c8397ba7f465c91036b7e",
+   "licence": "CC0 1.0"
+  }
+ }
+}

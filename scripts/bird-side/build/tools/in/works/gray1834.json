@@ -1,0 +1,18 @@
+{
+ "cite": "Gray",
+ "author": "John Edward Gray",
+ "title": "Illustrations of Indian Zoology, chiefly selected from the collection of Major-General Hardwicke, vol. II",
+ "year": "1833–34",
+ "imprint": "London: Adolphus Richter and Co., and Parbury, Allen and Co., 1833–1834",
+ "year_from": "the title page as the scan’s text layer has it (leaf 6: “VOL. II. LONDON. PUBLISHED BY ADOLPHUS RICHTER AND CO., SOHO SQUARE, AND PARBURY, ALLEN AND CO., 7, LEADENHALL STREET.” and the years in Roman numbers)",
+ "scan_by": "the record names no library",
+ "author_id": "jegray",
+ "author_ids": [
+  "jegray",
+  "hardwicke"
+ ],
+ "published": 1834,
+ "place": "London",
+ "record_says": null,
+ "others": "a book of plates with a list of them and no accounts; the record names Thomas Hardwicke (1755-1835) alone, the title page names John Edward Gray as the writer: both are asked for"
+}
