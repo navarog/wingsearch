@@ -13,7 +13,7 @@ in a build; `test/plates.test.mjs` runs the import in CI, to hold the pack to it
 | `check-fetched.py` | finds every file of that table, and every passage a record quotes, in a folder that holds the fetched files |
 | `import-plates.py` | checks every record and its picture, and writes the credits the site shows |
 | `cut-plate.py` | cuts a scan to the card: the cutter every picture of the pack was cut with. `--large` also writes the larger picture a card's page draws on a screen with more device pixels. `--check` cuts them all again and compares |
-| `style/` | the tool that edits a plate after the cut (a frame or a painted background taken away, a cut edge softened), its rules and the masks it reads: [style/README.md](style/README.md). `plate_style.py check` makes every edited picture again and compares |
+| `style/` | the tool that edits a plate after the cut (a frame or a painted background taken away, a cut edge softened), its rules and the masks it reads: [style/README.md](style/README.md). `plate_style.py check` makes every edited picture again and compares, and `plate_style.py large` writes the larger picture of an edited plate for a card's page |
 | `requirements.txt` | the three packages the cutter and `style/plate_style.py` need, pinned; nothing else in this folder needs a package, but for the one step that makes a mask (`style/requirements-mask.txt`) and the upscaler's script |
 | `upscale-plate.py` | enlarges the cut of a plate whose scan is too small for a card's page, with a network that is not in this repository, and holds what it made to its cut ("Where the scan is small: an upscaler" below) |
 | `requirements-upscale.txt` | what that script needs: the cutter's three packages and PyTorch for a CPU, pinned |
@@ -101,7 +101,7 @@ One entry per plate, by card id:
 | `scene` | `"removed"` where the plate's painted scene was left out of the cut, and only there. The credit then says "Edited for Wingsearch: painted scene removed." ("Painted scenes", below) |
 | `picture` | size and SHA-256 of the picture the cutter makes from the scan. Where the plate has no `edit`, that is `src/assets/cards/birds-plates/<id>.webp` |
 | `edit` | only where the plate was edited after the cut ("The edit", below): the outcome, one sentence on why, the operations, the masks with their hashes, the model the masks were made with and its prompts, the words the credit adds, and under `edit.picture` the size and SHA-256 of the edited picture, which is then the pack's file |
-| `large` | where the plate has a larger picture for a card's page: the size, the bytes and the SHA-256 of `src/assets/cards/birds-plates/large/<id>.webp`, the size of the bird in the scan (`scan`) and, where an upscaler enlarged it, the upscaler under `upscaled` ("The larger picture on a card's page", below). A plate with an `edit` has none |
+| `large` | where the plate has a larger picture for a card's page: the size, the bytes and the SHA-256 of `src/assets/cards/birds-plates/large/<id>.webp`, the size of the bird in the scan (`scan`) and, where an upscaler enlarged it, the upscaler under `upscaled` ("The larger picture on a card's page", below). Of a plate with an `edit` it is the larger picture of the edit, which `style/plate_style.py large` writes and pins, and never an upscaler's |
 | `grade`, `speciesCheck`, `plateFaces`, `printedFaces` | notes of the plate survey on the plates it picked; nothing reads them. A plate found later by the bird's name has a `grade` only, the note made when it was found, and a plate from a book has none of the four |
 
 ## Every value the site shows is quoted from a fetched page
@@ -603,9 +603,15 @@ its credit says what was done:
 scripts/plates/cut-plate.py <scan> <folder>/<id>.webp [--turn 90] [--box left,top,right,bottom]
 scripts/plates/import-plates.py --pictures <folder with <id>.webp>
 scripts/plates/style/plate_style.py pin --record <work>/<id>.json --scan <scan> --picture <work>/made/<id>.webp   # an edited plate only
+scripts/plates/style/plate_style.py large --id <id> --scan <scan> --pin   # an edited plate only, and only after a look at its larger picture
 scripts/plates/import-plates.py
 node scripts/plates/plate-boxes.mjs
 ```
+
+The larger picture of an edited plate is the edit tool's to make ("An edited plate has the larger
+picture of its edit", below): `large --out <folder>` writes it without pinning it, for the look
+that comes first, and `pin` takes the larger picture of the plate's edit before it out of the record
+and the pack, because it is no picture of the new edit.
 
 The last line measures the pack's pictures for the frame a card's page draws around the bird
 ("The frame on a card's page" below). It is run after every import that adds a picture, takes one
@@ -1320,13 +1326,15 @@ has, and the plate looked soft beside the text. So a plate can have a second fil
 `src/assets/cards/birds-plates/large/<id>.webp`, which only a card's page asks for, and only on a
 screen with one and a half device pixels to a CSS pixel or more.
 
-354 of the 509 plates have a larger picture: 354 from the scan's own pixels and none
-enlarged by an upscaler. 155 keep the card's picture: 9 because the scan has hardly more of the
+391 of the 509 plates have a larger picture: 391 from the scan's own pixels and none
+enlarged by an upscaler. 118 keep the card's picture: 9 because the scan has hardly more of the
 bird than the card's picture shows, and an enlarged picture of it did not pass the checks below,
-and 140 because the plate was edited after the cut ("An edited plate has none", below).
+and 103 that were edited after the cut and have no larger picture of their edit
+(37 of the 140 plates that were edited after the cut have the larger picture of their edit: "An
+edited plate has the larger picture of its edit", below).
 The other 6 came into the pack after the larger pictures were made and have none yet (cards
 65, 99, 627, 656, 665 and 673): their pages draw the card's picture on every screen.
-Together the larger pictures are 29.6 MB (the card's pictures are 14.6 MB); the mean is 84 kB and
+Together the larger pictures are 31.6 MB (the card's pictures are 14.6 MB); the mean is 81 kB and
 the largest 220 kB. A visitor is sent one only on the page of its bird.
 
 **What the file is.** The bird's box alone: the cut-out `cut-plate.py` makes for the card, from the
@@ -1345,15 +1353,57 @@ left out ("Painted scenes", above) is cut with the same settings for both files,
 left out of its larger picture as it is left out of its card's: the ten such plates of the pack have
 one.
 
-**An edited plate has none.** What the card shows of a plate that was edited after the cut ("The
-edit", above) is the edit's picture, `edit.picture`. The cutter's cut-out alone is that plate as it
-was before the edit, with its painted scene, its frame or the hard edge of its perch, so it is no
-larger picture of what the card shows, and the page of such a plate draws the card's picture on
-every screen. The import refuses a `large` beside an `edit`, and so does `cut-plate.py --check`.
-The edit is made at the scan's size and only its last step scales it to the card (`to_card()` in
-`style/plate_style.py`), so a larger picture of an edited plate would be that tool's to write, with
-a look of its own at what the larger size shows of a mask's edge; it writes none today. One hundred and forty plates
-are of this kind (cards 2, 4, 9, 12, 14, 30, 33, 34, 40, 47, 49, 64, 76, 77, 79, 81, 82, 83, 84, 87, 88, 89, 92, 93, 96, 117, 132, 135, 136, 140, 141, 144, 146, 148, 152, 157, 161, 166, 167, 172, 173, 179, 181, 188, 192, 194, 199, 200, 201, 203, 205, 206, 224, 232, 239, 242, 245, 248, 254, 255, 265, 271, 274, 277, 282, 292, 308, 310, 327, 334, 337, 347, 348, 357, 359, 362, 369, 371, 373, 375, 380, 383, 388, 393, 413, 417, 418, 422, 425, 426, 428, 434, 438, 443, 444, 453, 463, 466, 471, 473, 480, 486, 487, 488, 489, 492, 496, 497, 504, 507, 528, 539, 546, 551, 553, 554, 564, 567, 572, 574, 580, 582, 586, 592, 594, 599, 604, 615, 634, 639, 642, 667, 675, 681, 690, 703, 2010, 2012, 2015 and 2036).
+**An edited plate has the larger picture of its edit.** What the card shows of a plate that was
+edited after the cut ("The edit", above) is the edit's picture, `edit.picture`. The cutter's cut-out
+alone is that plate as it was before the edit, with its painted scene, its frame or the hard edge of
+its perch, so it is no larger picture of what the card shows, and `cut-plate.py --check` fails on a
+record that pins it. The larger picture of such a plate is written by the tool that made the edit
+(`style/plate_style.py large`; [style/README.md](style/README.md) has a section on it): from the
+same scan, with the same operations and the same pinned masks, as one edit at the scan's size, whose
+last step scales a part of the plate to the page's size where `to_card()` scales it to the card. No
+model runs, nothing is sharpened, nothing is painted, and a fade covers the same part of the plate
+in both files. **The picture holds exactly the part of the plate that the card's picture shows**,
+which is the box `plate-boxes.json` has for the card, because that box is where the page lays it:
+made as small as the card's picture and laid into that box, no larger picture of an edited plate is
+more than 0.229 of a card's pixel from the card's own at an edge. (Everything the edit keeps of
+the scan can be some rows or columns more than that, where the end of a fade or a faint edge leaves
+no pixel in the card's picture, and a picture of all of it would have lain up to 3.497 pixels of
+the card off.) Its size is the pack's
+rule, as for every plate (`PAGE_BOX`, a scale of 1 at the most, `WORTH`), and its quality is
+`quality()`'s. The record pins it under `large`, beside the `edit` and not in it.
+
+Of the 140 plates that were edited, 7 have a scan that gives no larger picture worth its file (cards
+157, 254, 310, 480, 492, 496 and 574), and they keep the card's picture. A larger picture shows a
+fault of a mask's edge two to three times as large as the card does, so **each of the other 133 was
+looked at before it came into the pack**, by a reader who had not made it (a fresh run of a language
+model that was given the pictures and the questions and nothing else): the larger picture as a phone
+with three device pixels to a CSS pixel draws it, on the frame's white and on a dark ground, beside
+the card's picture drawn the same way and beside the scan, and closer at the outermost points of
+what is kept, at every stretch where a mask's outline runs along its prompt box, at the seams
+between two masks and at every foot. The reader said of each whether the bird is whole, and whether
+there is a rim of the scene that was taken away, a step or a straight line along a mask, a
+see-through crack, paper of the scan left in a gap, or anything else the card's picture does not
+show. A picture with a fault that shows on white at that size is not in the pack, also where the
+card's picture has the same fault smaller, which is the usual case: the look kept 96 out (cards 2,
+4, 12, 14, 30, 33, 34, 40, 47, 49, 64, 77, 79, 81, 83, 89, 92, 93, 96, 132, 136, 141, 144, 146, 148,
+161, 167, 172, 173, 179, 188, 192, 194, 199, 201, 203, 205, 206, 239, 242, 245, 248, 255, 271, 277,
+282, 292, 308, 334, 337, 347, 348, 357, 359, 369, 371, 373, 380, 383, 393, 413, 418, 422, 425, 426, 428,
+434, 444, 453, 463, 466, 471, 473, 487, 488, 497, 507, 539, 546, 551, 553, 564, 567, 580, 582, 592,
+599, 615, 634, 642, 667, 675, 681, 2010, 2015 and 2036). Their pages draw the card's picture on
+every screen, as they did. No mask, no operation and no prompt was changed for a larger picture.
+`test/plates-large.test.mjs` names those plates and fails on a larger picture of one of them: such a
+picture comes back only by a change of that list, which is to say with a new look, after its edit
+was mended. A pass that its reader doubted was looked at once more by a second such reader, and a
+finding by either kept the picture out. Three of the 96 passed both looks and are out all the same
+(cards 144, 357 and 434): a look named a piece of the scene, or what is left of a part of the bird
+that the cut took for paper, that stands free on white beside what shows of the bird (under the
+Wrybill's tail, a row of cream dashes where the white of the tail's edge and of the underside is
+see-through). It is no ground to keep such a picture that the card's picture has the same piece
+smaller, or that the piece is the bird's own. In the larger pictures that are in the pack, what
+stands free on white is the plate's own drawing of a perch or of a scene that the edit kept (the
+petals round the Shining Sunbeam's flower, the needles of the Pine Grosbeak's pine, the twigs behind
+the Coal Tit), or lies inside the bird, with the bird on every side of it (the lines of the Black
+Swan's white wing feathers).
 
 A plate has a larger picture only where it is worth a second file: where it is at least a quarter
 wider (`WORTH`, 1.25) than the bird is in the card's picture.
@@ -1361,7 +1411,8 @@ wider (`WORTH`, 1.25) than the bird is in the card's picture.
 **Why these qualities.** The larger pictures were to stay under 40 MB together, and
 `test/plates-large.test.mjs` fails above that. Written at quality 80, as the card's pictures are,
 the 456 larger pictures that the scans' own pixels gave when this was weighed are 50.6 MB (fifteen
-plates came later and one hundred and seventeen were edited, and the pack has 354). Two ways lead under 40, fewer pixels or
+plates came later, one hundred and seventeen were edited and lost theirs, thirty-seven edited plates
+have the larger picture of their edit, and the pack has 391). Two ways lead under 40, fewer pixels or
 a lower quality, and at about the same bytes the lower quality is closer to the scan on a phone's
 screen. That was measured on the 23 plates whose scan has at least one and a half times the box:
 each file was drawn at the size a phone 390 wide draws it, at two and at three device pixels to a
@@ -1390,13 +1441,14 @@ colour than the card's picture is.
 
 45 and 70 is the pair that was taken, because it leaves room for later plates and for pictures an
 upscaler enlarges (below; sixteen such pictures, which the pack had for a time, added 1.1 MB);
-the pairs under 40 MB differ by little. With the fifteen plates that came later, and without the one hundred and seventeen
-that were edited after the cut, the pack's larger pictures are 29.6 MB. At these qualities no picture of the 456 is
+the pairs under 40 MB differ by little. With the fifteen plates that came later, without the cutter's
+pictures of the one hundred and seventeen that were edited after the cut, and with the thirty-seven larger
+pictures of edited plates, the pack's larger pictures are 31.6 MB. At these qualities no picture of the 456 is
 farther from the scan in brightness than the card's picture is, and the 27 that are farther in
 colour are so by 0.03 of 255 in the middle and 0.08 at the most. What staying under 40 MB gives up
 is the second row: 7.22 where the pack has 7.80, and at two device pixels 4.95 where it has 5.71.
 
-**When the 40 MB are full.** A larger picture is about 84 kB, so the pack has room for one hundred and twenty-four more.
+**When the 40 MB are full.** A larger picture is about 81 kB, so the pack has room for one hundred and four more.
 A plate needs no larger picture: without one its page draws the card's picture, as every page did
 before. So when a new plate's larger picture would take the pack past 40 MB, leave it out (no
 `--large`, no `large` in the record) until the bound is raised or the qualities are lowered for
@@ -1417,6 +1469,19 @@ larger picture again from its scan and compares it with the entry, as it does fo
 picture. `test/plates-large.test.mjs` holds all of it in `npm run test:data`. A plate that is held
 back has no larger picture in the pack and no `large` in its record; when it is brought back, it
 gets one as a new plate does.
+
+Of a plate that was edited after the cut, `scan` is the size of the part of the scan that the
+card's picture shows, and the entry is the edit tool's (`style/plate_style.py large --pin`). The
+import holds such an entry as it holds any other: the file, its bytes, its SHA-256, a scale of 1 at
+most and the size the rule gives for `scan`; it refuses an upscaler's name on it. It reads no scan,
+so it cannot tell whether the pinned picture is the edit's: an entry of the right size that pins
+other bytes passes it. `style/plate_style.py check --scans <folder>` is what holds that: it makes
+every larger picture of an edited plate again from the scan, the operations and the masks, byte for
+byte, and fails on one that differs, on a pinned size or `scan` that the rule does not give for the
+part the card shows, on a larger picture of a plate whose scan gives none worth its file, and on a
+file in `large/` that no record pins. `cut-plate.py --check` cuts no larger picture of an edited
+plate; it fails where such an entry pins the cutter's own cut-out, which is the plate before its
+edit, and where it names an upscaler.
 
 **How a later plate gets one**, shown on the American Oystercatcher (card 9), which was cut with
 no settings. The cutter writes it with the card's picture, from the same scan and with whatever
@@ -1533,7 +1598,7 @@ drew the fine parallel lines of a feather harder than the scan has them), 1 was 
 (card 236: 1.2), the first look kept 33 out (cards 40, 54, 63, 67, 72, 97, 115, 130, 134, 146, 157, 161, 175, 200, 201, 221, 225, 234, 246, 310, 328, 358, 369, 454, 473, 480, 506, 521, 550, 574, 580, 591 and 593),
 and the closer look the 16 that the first had passed (cards 7, 28, 44, 69, 73, 105, 123, 153, 183, 189, 254, 257, 279, 476, 496 and 518:
 thirteen by one reader at three places each, and cards 28, 476 and 518 by two more readers at twelve).
-Of the 52, 28 have a larger picture of the scan's own pixels and 24 keep the card's picture.
+Of the 52, 29 have a larger picture of the scan's own pixels and 23 keep the card's picture.
 `test/plates-large.test.mjs` names the 49 that a look kept out and fails on an enlarged picture of
 one of them: a picture of such a plate comes back only by a change of that list, with a new look.
 No plate whose scan is under a licence that asks for credit is enlarged, and the import refuses one that
