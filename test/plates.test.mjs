@@ -30,7 +30,7 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { execFile, spawnSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
-import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -2238,6 +2238,24 @@ test('a name that was first given to another bird is in the credit, and the reco
     const without = await runImport(changed(OTHERS_NAME, plate => delete plate.nameOfAnother))
     assert.equal(without.code, 0, without.stderr)
     assert.doesNotMatch(without.stdout, /first given to another bird/)
+})
+
+test('a script that the folder\'s README starts by its path can be started that way', { skip: process.platform === 'win32' && 'a file has no executable bit there' }, () => {
+    // The README's commands start some scripts by their path alone (scripts/plates/cut-plate.py <scan> ...). That
+    // takes a "#!" line and the executable bit, which git keeps with the file. A tool that writes a file anew can
+    // drop the bit without a word, and no other test sees it, because each starts the scripts through python.
+    const started = new Set()
+    for (const block of readFileSync(join(root, 'scripts/plates/README.md'), 'utf8').matchAll(/```bash\n(.*?)```/gs))
+        for (const line of block[1].split('\n')) {
+            const script = line.match(/^(scripts\/plates\/[\w/.-]+\.py)(?:\s|$)/)
+            if (script) started.add(script[1])
+        }
+    for (const script of ['scripts/plates/cut-plate.py', 'scripts/plates/import-plates.py', 'scripts/plates/check-fetched.py'])
+        assert.ok(started.has(script), `the README no longer starts ${script} by its path: this test reads the wrong lines`)
+    for (const script of started) {
+        assert.ok(readFileSync(join(root, script), 'utf8').startsWith('#!'), `${script}: no "#!" line`)
+        assert.ok(statSync(join(root, script)).mode & 0o100, `${script}: the README starts it by its path and it has no executable bit (git update-index --chmod=+x ${script})`)
+    }
 })
 
 // The picture of a plate from a book is cut by scripts/plates/cut-plate.py, which is the cutter the

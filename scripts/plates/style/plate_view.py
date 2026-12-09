@@ -26,6 +26,22 @@
     plate_view.py pair --record R.json --scan <scan> --after <picture> --box x0,y0,x1,y1 --out <folder>
         <id>-pair-<box>.png   any part of the plate (scan pixels), enlarged the same way: for a
                         place the closer look does not go to (--id as for verify)
+    plate_view.py large --id <card id> --scan <scan> [--larger <picture>] --out <folder> [--box x0,y0,x1,y1]
+        The larger picture of an edited plate, for whoever looks at it before it comes into the pack
+        (--larger: the picture as `plate_style.py large --out` wrote it; without it, the pack's file).
+        <id>-large.png        the whole: the larger picture as a phone with three device pixels
+                        to a CSS pixel draws it in the frame of a card's page, on the frame's white
+                        and on a dark ground, beside the card's picture drawn the same way and the
+                        part of the scan it comes from. Made smaller to fit one sheet.
+        <id>-large-white.png, <id>-large-dark.png   the larger picture in that frame at the phone's
+                        own device pixels, one to one (a frame that is very tall in two halves)
+        <id>-large-map.png    the scan with a grid in scan pixels, the masks' outlines, the prompt
+                        boxes and the places of the closer look, numbered
+        <id>-large-closer-<n>.png   the closer look at the larger picture's size: each place as the
+                        scan, the scan with the outlines, the larger picture on white and on dark,
+                        and the card's picture on white, over the same piece of the plate
+        With --box: <id>-large-pair-<box>.png, one part of the plate (scan pixels) drawn the same
+        way: for a foot, or any place the closer look does not go to.
     plate_view.py sheet --rows rows.json --out <folder> --name <name>
         one before/after sheet at card size and one at the page's size (rows.json: a list of
         {"bird", "before", "after", "words", "ops"})
@@ -404,10 +420,10 @@ class Closer:
     """A record's places, and each as four tiles over the same piece of the plate: the scan, the
     scan with the masks' outlines and the prompt boxes, the result on the card's paper and on dark."""
 
-    def __init__(self, record, folder, scan_path, after):
+    def __init__(self, record, folder, scan_path, after, state=None):
         from plate_style import edit, fit, load_masks
         from scipy import ndimage
-        state = edit(record, scan_path, folder)
+        state = state or edit(record, scan_path, folder)
         self.scan = scan = turned(scan_path, record)
         self.width, self.height = width, height = scan.size
         self.origin = state["base"]["origin"]
@@ -502,6 +518,190 @@ def closer(record, folder, scan_path, after, out, name):
         draw.text((x0 * s + 2, y0 * s + 1), str(number), fill=(0, 0, 0), font=face)
     labelled([("the places of the closer look, numbered: masks' outlines (bird pink, perch orange), prompt boxes (blue)", small)]).save(Path(out) / f"{name}-closer-map.png")
     return look.places, pages
+
+
+# ----------------------------------------------------------------------------------------------
+# The larger picture, looked at. A card's page draws it on a screen with more device pixels than CSS
+# pixels, so it is drawn here as such a screen draws it: a phone 390 CSS px wide, whose frame for
+# the plate is 358 CSS px wide, with three device pixels to a CSS pixel. The larger picture fills
+# the place of the bird's box in that frame; the card's picture, drawn the same way, is the 446 by
+# 684 picture scaled so that its bird's box fills the same place. A browser smooths a picture it
+# makes larger; these views use Pillow's bilinear filter for that.
+# ----------------------------------------------------------------------------------------------
+
+PHONE_FRAME = 358          # CSS px: the plate's frame on a phone 390 px wide
+PHONE_PIXELS = 3           # device pixels to a CSS pixel
+SHEET_LONGEST = 1500       # px: a sheet's longer side, so that it is seen as it is and not made smaller
+ONE_TO_ONE_TALLEST = 1250  # px: a frame taller than this at the phone's device pixels is shown in two halves
+
+
+def frame_place(card, width):
+    """The frame's height for a width, and where the bird's box lies in it (left, top, width, height), by the page's rule."""
+    left, top, bw, bh = frame_box(card)
+    steps = min(GREATEST, max(LEAST, math.ceil(((1 - 2 * MARGIN) * bh / bw + 2 * MARGIN) * STEPS - 1e-9)))
+    tall = steps / STEPS
+    scale = min((1 - 2 * MARGIN) / bw, (tall - 2 * MARGIN) / bh) * width          # px of the frame per pixel of the card's picture
+    height = round(width * tall)
+    w, h = bw * scale, bh * scale
+    return height, ((width - w) / 2, (height - h) / 2, w, h), scale
+
+
+def on_phone(card, larger=None, ground=FRAME_PAPER, width=PHONE_FRAME * PHONE_PIXELS):
+    """The plate's frame as the phone draws it, in device pixels: the larger picture in the place
+    of the bird's box, or, without one, the card's picture laid so that its bird's box is there."""
+    height, (x, y, w, h), scale = frame_place(card, width)
+    left, top, _, _ = frame_box(card)
+    frame = Image.new("RGBA", (width, height), ground + (255,))
+    layer = Image.new("RGBA", (width, height), (0, 0, 0, 0))
+    if larger is not None:
+        layer.paste(larger.resize((max(1, round(w)), max(1, round(h))), Image.BILINEAR), (round(x), round(y)))
+    else:
+        whole = card.resize((max(1, round(card.width * scale)), max(1, round(card.height * scale))), Image.BILINEAR)
+        layer.paste(whole, (round(x - left * scale), round(y - top * scale)))
+    frame.alpha_composite(layer)
+    return frame.convert("RGB")
+
+
+def fitted(tile, longest):
+    s = min(1.0, longest / max(tile.size))
+    return tile if s == 1.0 else tile.resize((max(1, round(tile.width * s)), max(1, round(tile.height * s))), Image.LANCZOS)
+
+
+class LargerLook(Closer):
+    """The closer look with the larger picture in it: each place as the scan, the scan with the
+    outlines, the larger picture on white and on dark, and the card's picture on white."""
+
+    def __init__(self, record, folder, scan_path, card, larger, plan, state):
+        super().__init__(record, folder, scan_path, card, state)
+        self.plan, self.larger = plan, larger
+        self.card_on_white = Image.new("RGBA", (card.width + 2 * self.room, card.height + 2 * self.room), FRAME_PAPER + (255,))
+        self.card_on_white.alpha_composite(card, (self.room, self.room))
+        self.card_on_white = self.card_on_white.convert("RGB")
+        # room round the larger picture in its own pixels, so that a window never leaves it
+        self.times = plan["size"][0] / plan["scan"][0]                  # pixels of the larger picture to a pixel of the scan
+        self.large_room = math.ceil(4 * self.side * self.times) + 2
+        self.large_grounds = []
+        for ground in (FRAME_PAPER, DARK):
+            sheet_ = Image.new("RGBA", (larger.width + 2 * self.large_room, larger.height + 2 * self.large_room), ground + (255,))
+            sheet_.alpha_composite(larger, (self.large_room, self.large_room))
+            self.large_grounds.append(sheet_.convert("RGB"))
+
+    def on_larger(self, x, y):
+        """Where a point of the turned scan lies in the larger picture."""
+        ox, oy = self.origin
+        px0, py0, px1, py1 = self.plan["box"]
+        return ((x - ox - px0) * self.plan["size"][0] / (px1 - px0), (y - oy - py0) * self.plan["size"][1] / (py1 - py0))
+
+    def tiles_at(self, window, longest=TILE):
+        x0, y0 = max(0, int(window[0])), max(0, int(window[1]))
+        x1, y1 = min(self.width, int(window[2])), min(self.height, int(window[3]))
+        (plain, lined, _, _), _ = super().tiles_at(window, longest)
+        size = plain.size
+        (lx0, ly0), (lx1, ly1) = self.on_larger(x0, y0), self.on_larger(x1, y1)
+        enlarged = size[0] / max(lx1 - lx0, 1e-6)
+        room = self.large_room
+        how = Image.NEAREST if enlarged >= 3 else Image.BILINEAR if enlarged > 1 else Image.LANCZOS
+        larger = [ground.resize(size, how, box=(lx0 + room, ly0 + room, lx1 + room, ly1 + room)) for ground in self.large_grounds]
+        (cx0, cy0), (cx1, cy1) = self.on_card(x0, y0), self.on_card(x1, y1)
+        card_enlarged = size[0] / max(cx1 - cx0, 1e-6)
+        card = self.card_on_white.resize(size, Image.NEAREST if card_enlarged >= 6 else Image.BILINEAR,
+                                         box=(cx0 + self.room, cy0 + self.room, cx1 + self.room, cy1 + self.room))
+        return [plain, lined] + larger + [card], enlarged
+
+
+LARGE_TILES = ("the scan", "the scan: masks' outlines, prompt boxes", "the larger picture, on white", "the larger picture, on dark", "the card's picture, on white")
+
+
+def large(args):
+    """The larger picture of an edited plate of the pack, drawn for a look."""
+    import plate_style
+    record, folder = record_of(args)
+    key = record["id"]
+    out = Path(args.out)
+    out.mkdir(parents=True, exist_ok=True)
+    made = plate_style.make(record, args.scan, folder)
+    if made[0] is None:
+        sys.exit(f"{key}: the plate was not edited after the cut")
+    data, plan, state = plate_style.make_large(record, args.scan, folder, made)
+    if data is None:
+        sys.exit(f"{key}: the pack's rule gives this plate no larger picture")
+    file = args.larger or plate_style.PACK / plate_style.LARGE / f"{key}.webp"
+    if not Path(file).exists():
+        sys.exit(f"{file}: no such picture (--larger <the picture plate_style.py large --out wrote>)")
+    if Path(file).read_bytes() != data:
+        print(f"{key}: the picture given as the larger one is not what the record makes: the views show the given picture")
+    card, larger = rgba(made[0]), rgba(file)
+    look = LargerLook(record, folder, args.scan, card, larger, plan, state)
+    if args.box:
+        box = [int(v) for v in args.box.split(",")]
+        tiles, enlarged = look.tiles_at(box, 2 * TILE)
+        title = (f"{key} {record['bird']}. Scan pixels {box[0]} to {box[2]} across, {box[1]} to {box[3]} down. "
+                 f"The larger picture is drawn {enlarged:.1f} times its own size.")
+        name = out / (f"{key}-large-pair-" + "-".join(str(v) for v in box) + ".png")
+        stack([labelled(list(zip(LARGE_TILES[:2], tiles[:2])), title), labelled(list(zip(LARGE_TILES[2:], tiles[2:])))]).save(name)
+        print(name)
+        return
+
+    # 1. the whole, on one sheet
+    width = PHONE_FRAME * PHONE_PIXELS
+    frames = [("the larger picture, on white", on_phone(card, larger)), ("the larger picture, on dark", on_phone(card, larger, DARK)),
+              ("the card's picture, on white", on_phone(card)), ("the card's picture, on dark", on_phone(card, ground=DARK))]
+    ox, oy = look.origin
+    px0, py0, px1, py1 = plan["box"]
+    part = look.scan.crop((px0 + ox, py0 + oy, px1 + ox, py1 + oy))
+    longest = (SHEET_LONGEST - 6 * 14) // 5
+    tall = max(frame.height for _, frame in frames) / width
+    each = min(longest, int(1000 / max(tall, 1e-6)))
+    small = [(label, frame.resize((each, round(each * frame.height / frame.width)), Image.LANCZOS)) for label, frame in frames]
+    title = (f"{key} {record['bird']}: {record.get('credit', '')}. The larger picture is {plan['size'][0]} by {plan['size'][1]}, from {plan['scan'][0]} by "
+             f"{plan['scan'][1]} px of the scan; the card's picture has that part at {plan['card'][0]} by {plan['card'][1]}. Each frame as a phone 390 CSS px wide "
+             f"with {PHONE_PIXELS} device pixels to a CSS pixel draws it ({width} device px wide), here made smaller to {each} px.")
+    labelled(small + [("the part of the scan", fitted(part, max(each, small[0][1].height)))], title).save(out / f"{key}-large.png")
+
+    # 2. the larger picture in the frame at the phone's device pixels, one to one, on white and on dark
+    files = [out / f"{key}-large.png"]
+    for name, (label, frame) in (("white", frames[0]), ("dark", frames[1])):
+        halves = [frame] if frame.height <= ONE_TO_ONE_TALLEST else \
+            [frame.crop((0, 0, width, frame.height // 2 + 40)), frame.crop((0, frame.height // 2 - 40, width, frame.height))]
+        for i, half in enumerate(halves):
+            file_ = out / (f"{key}-large-{name}" + (f"-{i + 1}" if len(halves) > 1 else "") + ".png")
+            said = f"{key} {record['bird']}: {label}, as the phone draws it, one device pixel to a pixel" + \
+                (f" ({('upper', 'lower')[i]} half)" if len(halves) > 1 else "")
+            labelled([(said, half)]).save(file_)
+            files.append(file_)
+
+    # 3. the map: the scan with a grid, the outlines, the prompt boxes and the numbered places
+    marks = {"masks": [], "boxes": [(box, BOX_LINE) for box in look.boxes], "points": []}
+    view, s = grid(look.marked, SHEET_LONGEST - 40, marks)
+    draw = ImageDraw.Draw(view)
+    face = font(14, True)
+    for number, place in enumerate(look.places, 1):
+        x0, y0, x1, y1 = look.window(place)
+        draw.rectangle((x0 * s, y0 * s, x1 * s, y1 * s), outline=(0, 0, 0))
+        area = draw.textbbox((x0 * s + 2, y0 * s + 1), str(number), font=face)
+        draw.rectangle((area[0] - 1, area[1] - 1, area[2] + 1, area[3] + 1), fill=(255, 255, 255))
+        draw.text((x0 * s + 2, y0 * s + 1), str(number), fill=(0, 0, 0), font=face)
+    labelled([(f"{key} {record['bird']}: the scan, with a grid in scan pixels, the masks' outlines (bird pink, perch orange), the prompt boxes (blue) "
+               "and the places of the closer look, numbered", view)]).save(out / f"{key}-large-map.png")
+    files.append(out / f"{key}-large-map.png")
+
+    # 4. the closer look, at the larger picture's size
+    rows = []
+    for number, place in enumerate(look.places, 1):
+        x0, y0, x1, y1 = look.window(place)
+        tiles, enlarged = look.tiles_at((x0, y0, x1, y1))
+        title = (f"{key}, place {number}. " + "; ".join(place["what"]) + f"\nScan pixels {x0} to {x1} across, {y0} to {y1} down. "
+                 f"The larger picture is drawn {enlarged:.1f} times its own size.")
+        rows.append(labelled(list(zip(LARGE_TILES, tiles)), title))
+    for i in range(0, len(rows), PLACES_A_PAGE):
+        file_ = out / f"{key}-large-closer-{i // PLACES_A_PAGE + 1}.png"
+        stack(rows[i:i + PLACES_A_PAGE]).save(file_)
+        files.append(file_)
+    kinds = {kind: sum(kind in place["kinds"] for place in look.places) for kind in ("outermost", "box", "seam")}
+    print(f"{key} {record['bird']}: {len(files)} pictures; {len(look.places)} places: {kinds['outermost']} at an outermost point, "
+          f"{kinds['box']} where a mask's outline runs along a prompt box, {kinds['seam']} on a seam between two masks")
+    for file_ in files:
+        print(f"  {file_}")
 
 
 def record_of(args):
@@ -648,12 +848,17 @@ def main():
     p.add_argument("--record", help="a work record")
     p.add_argument("--id", help="a plate of the pack, by its card id, in the place of --record")
     p.add_argument("--after", help="the picture after; with --id, the pack's file unless this is given")
+    p = sub.add_parser("large")
+    for name in ("id", "scan", "out"):
+        p.add_argument("--" + name, required=True)
+    p.add_argument("--larger", help="the larger picture, as plate_style.py large --out wrote it; without it, the pack's file")
+    p.add_argument("--box", help="x0,y0,x1,y1 in scan pixels: that part alone, for a foot or any other place")
     p = sub.add_parser("sheet")
     for name in ("rows", "out", "name"):
         p.add_argument("--" + name, required=True)
     args = parser.parse_args()
     sys.path.insert(0, str(Path(__file__).resolve().parent))
-    {"examine": examine, "prompts": prompts, "verify": verify, "pair": pair, "sheet": sheet}[args.command](args)
+    {"examine": examine, "prompts": prompts, "verify": verify, "pair": pair, "large": large, "sheet": sheet}[args.command](args)
 
 
 if __name__ == "__main__":
