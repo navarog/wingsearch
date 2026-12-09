@@ -1,0 +1,410 @@
+// The two issue forms a bird's page links to, and the files beside the app that they have to agree
+// with, which a spec in the browser cannot read:
+//
+// - .github/ISSUE_TEMPLATE/bird-page.yml proposes the part "The bird" for a bird that has none, and
+//   .github/ISSUE_TEMPLATE/bird-page-correction.yml corrects or adds to a part that is there. Each
+//   is read from its file with the repository's own reader of issue forms and held to what GitHub
+//   documents of a form.
+// - The site's links (src/app/bird-page-forms). A link fills in two fields of a form, by their ids,
+//   and names the form's file and the title of its issue.
+// - The format of a bird's page (scripts/bird-side/build/page/sections.py): its ten parts, in its
+//   order and under its names, are the proposing form's ten boxes and the first ten lines of the
+//   correcting form's list of parts. A change of the format fails here until the forms follow.
+// - The label. Both forms carry "bird page". No form but the "Bird art" form carries "bird art":
+//   issues with that label are read as pictures.
+// - CONTRIBUTING.md, which links each form and which each form links.
+// - The language files: every string of the two links is a row of the `Other` sheet in every language.
+// - The pages written at build time (tools/card-pages), which say what the app says of a bird
+//   without the part, with the app's address.
+// Run with `npm run test:data`.
+import { test } from 'node:test'
+import assert from 'node:assert/strict'
+import { existsSync, readFileSync, readdirSync } from 'node:fs'
+import { dirname, join } from 'node:path'
+import { fileURLToPath } from 'node:url'
+import {
+  CORRECT_TEMPLATE, CORRECT_TITLE, PAGE_FORMS, PROPOSE_TEMPLATE, PROPOSE_TITLE, correctPageUrl, proposePageUrl,
+} from '../src/app/bird-page-forms/bird-page-forms.ts'
+import { SUBMIT_FORM, SUBMIT_TEMPLATE } from '../src/app/fan-art/fan-art-words.ts'
+import { readYaml, schemaProblems } from '../scripts/bird-art/issue-form.mjs'
+import { birdPageFormStrings } from '../scripts/bird-page-forms/list-strings.mjs'
+import { wordsOf } from '../scripts/fan-art/list-strings.mjs'
+import * as pages from '../tools/card-pages/card-pages.mjs'
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..')
+const read = path => readFileSync(join(root, path), 'utf8')
+const FORMS = join('.github', 'ISSUE_TEMPLATE')
+const form = file => readYaml(read(join(FORMS, file)))
+const proposing = form(PROPOSE_TEMPLATE)
+const correcting = form(CORRECT_TEMPLATE)
+const BOTH = [[PROPOSE_TEMPLATE, proposing], [CORRECT_TEMPLATE, correcting]]
+
+const cards = pages.loadCards(join(root, 'src', 'assets', 'data'))
+const birds = cards.filter(card => card.CardType !== 'Bonus')
+const withPart = pages.loadBirdSides(join(root, 'src', 'assets', 'data'))
+const languages = readdirSync(join(root, 'src/assets/data/i18n')).filter(name => name.endsWith('.json'))
+
+/** The fields of a form that take an answer, in the form's order. */
+const fields = read => read.body.filter(element => element.type !== 'markdown')
+const field = (read, id) => fields(read).find(element => element.id === id)
+/** What a form says above its fields. */
+const above = read => read.body.filter(element => element.type === 'markdown').map(element => element.attributes.value).join('\n')
+
+// ---- the format ----
+
+// The parts of a bird's page, read from where the build of the pages holds them: `ORDER`, the ten
+// parts in the one order every page keeps, and `PARTS`, each part's usual title. Read by the
+// lines' own words; a file that is written another way gives nothing, and the test says so.
+function format() {
+  const source = read('scripts/bird-side/build/page/sections.py')
+  const order = source.match(/^ORDER = \[([^\]]*)\]$/m)?.[1].match(/'([a-z]+)'/g)?.map(quoted => quoted.slice(1, -1)) ?? []
+  const block = source.match(/^PARTS = \{\n([\s\S]*?)^\}$/m)?.[1] ?? ''
+  const titles = Object.fromEntries([...block.matchAll(/^\s+'([a-z]+)': \('([^']*)', [^)]*\),$/gm)].map(([, id, title]) => [id, title]))
+  return { order, titles }
+}
+
+test('the format of a bird\'s page is read: ten parts in their order, each with its title, and the sources after them', () => {
+  const { order, titles } = format()
+  assert.equal(order.length, 10, 'scripts/bird-side/build/page/sections.py: ORDER is not read as ten parts; this test reads the file another way than it is written')
+  assert.deepEqual(Object.keys(titles), [...order, 'sources'], 'PARTS: a title for each part of ORDER, and the sources')
+  // The lead is headed by the bird's own line on a page, so the format has no title for it.
+  assert.deepEqual(order.filter(id => !titles[id]), ['lead'])
+  assert.equal(titles.sources, 'Sources')
+})
+
+test('the proposing form has a box for each of the ten parts, in the format\'s order and under the format\'s names', () => {
+  const { order, titles } = format()
+  const boxes = fields(proposing)
+  // After the bird and the number of its page, which a link fills in.
+  assert.deepEqual(boxes.slice(0, 2).map(box => box.id), ['bird', 'card'])
+  const parts = boxes.slice(2, 2 + order.length)
+  assert.deepEqual(parts.map(box => box.id), order, 'the ten boxes have the format\'s ids, in the format\'s order')
+  for (const box of parts) {
+    assert.equal(box.type, 'textarea', box.id)
+    // A part the sender knows nothing of stays empty: none of the ten is required. GitHub cannot
+    // ask for "at least one of these", so the form's own text asks for it.
+    assert.notEqual(box.validations?.required, true, `${box.id}: a part is not required`)
+    if (titles[box.id]) assert.equal(box.attributes.label, titles[box.id], `${box.id}: the format's name`)
+  }
+  // The lead has no name in the format: the form's own, and its description says which part it is.
+  const lead = field(proposing, 'lead')
+  assert.ok(lead.attributes.label.trim())
+  assert.match(lead.attributes.description, /\blead\b/)
+  assert.match(above(proposing), /Fill in at least one of the ten/)
+  // No other box of the form is a part's: the parts are those ten.
+  assert.deepEqual(boxes.slice(2 + order.length).map(box => box.id), ['sources', 'licence', 'plate', 'statements'])
+})
+
+test('the correcting form lists the ten parts in the format\'s order, and after them the sources, the map and the picture', () => {
+  const { order, titles } = format()
+  const part = field(correcting, 'part')
+  assert.equal(part.type, 'dropdown')
+  assert.equal(part.validations?.required, true)
+  const { options } = part.attributes
+  assert.equal(options.length, order.length + 3)
+  order.forEach((id, place) => {
+    if (titles[id]) assert.equal(options[place], titles[id], `${id}: the format's name`)
+  })
+  // The lead, which has no name in the format, is the first of the list.
+  assert.equal(order[0], 'lead')
+  assert.match(options[0], /first lines/)
+  assert.deepEqual(options.slice(order.length), ['The sources', 'The map', 'The picture'])
+  // What the page says now, what it should say, and where that is from.
+  assert.deepEqual(fields(correcting).map(box => box.id), ['bird', 'card', 'part', 'now', 'should', 'source', 'licence', 'plate', 'statements'])
+  assert.notEqual(field(correcting, 'now').validations?.required, true, 'something that is added has nothing the page says now')
+  assert.equal(field(correcting, 'should').validations?.required, true)
+  assert.equal(field(correcting, 'source').validations?.required, true)
+})
+
+// ---- what GitHub takes ----
+
+test('each form is one GitHub takes, by what GitHub documents of issue forms', () => {
+  for (const [file, read] of BOTH) assert.deepEqual(schemaProblems(read), [], file)
+  assert.notEqual(proposing.name, correcting.name)
+  assert.notEqual(proposing.title, correcting.title)
+})
+
+// A label that reads as a request for a secret or for payment data: GitHub refuses a form for a
+// "forbidden word" in the label of a one-line field or a text box and documents only `password`.
+// The list is the repository's own caution, the one test/bird-art-form.test.mjs holds its form to.
+const READS_AS_A_REQUEST = /\b(?:pass(?:word|phrase|code)?s?|pwd|secrets?|tokens?|credentials?|keys?|pins?|log-?ins?|cards?|credit|debit|cvv|cvc|bank|iban|ssn|social security)\b/i
+
+test('no label of a one-line field or a text box reads as a request for a secret or for payment data', () => {
+  for (const [file, read] of BOTH) {
+    for (const box of fields(read).filter(one => ['input', 'textarea'].includes(one.type)))
+      assert.doesNotMatch(box.attributes.label, READS_AS_A_REQUEST, `${file}: ${box.id}`)
+  }
+})
+
+// ---- the label ----
+
+test('both forms carry the label "bird page", and no form but the "Bird art" form carries "bird art"', () => {
+  for (const [file, read] of BOTH) assert.deepEqual(read.labels, ['bird page'], file)
+  // Issues labelled "bird art" are read as pictures. Every other form of the folder is looked at
+  // as it is written, without its comments: a label is an item of a list or stands after `labels:`.
+  const others = readdirSync(join(root, FORMS)).filter(file => /\.ya?ml$/.test(file) && file !== SUBMIT_TEMPLATE)
+  assert.ok(others.includes(PROPOSE_TEMPLATE) && others.includes(CORRECT_TEMPLATE))
+  for (const file of others) {
+    const lines = read(join(FORMS, file)).split('\n').filter(line => !/^\s*#/.test(line))
+    const start = lines.findIndex(line => /^labels:/.test(line))
+    if (start < 0) continue
+    const end = lines.findIndex((line, place) => place > start && /^[A-Za-z_]/.test(line))
+    const labels = lines.slice(start, end < 0 ? lines.length : end).join('\n')
+    assert.doesNotMatch(labels, /bird[\s_-]*art/i, `${file} carries the label of the "Bird art" form`)
+  }
+  assert.deepEqual(form(SUBMIT_TEMPLATE).labels, ['bird art'], 'the "Bird art" form\'s own label')
+})
+
+// ---- what each form asks ----
+
+// The site's own rule about the Cornell Lab's sites, as the rules of a bird's page have it.
+test('each form says what can be used, in the words of the rules of a bird\'s page', () => {
+  const rules = read('scripts/bird-side/RULES-SECTIONS.md').replace(/\*\*/g, '')
+  assert.match(rules, /Nothing of the Cornell Lab's sites is on a page but links/, 'the rule is no longer in RULES-SECTIONS.md in these words')
+  for (const [file, read] of BOTH) {
+    const text = above(read)
+    assert.match(text, /Nothing of the Cornell Lab's sites \(eBird, All About Birds\) is on a page but links\./, file)
+    assert.match(text, /free and open sources only/, file)
+    assert.match(text, /in your own words/i, file)
+    assert.match(text, /Never copy a sentence/, file)
+    assert.match(text, /A page under another licence, or one that forbids copying, can be named as a link, and nothing of it is copied\./, file)
+  }
+})
+
+test('each form says what happens next, and no more than that', () => {
+  for (const [file, read] of BOTH) {
+    const text = above(read)
+    assert.match(text, /What happens next:/, file)
+    assert.match(text, /with the help of an AI assistant/, file)
+    assert.match(text, /checked against the source you name/, file)
+    assert.match(text, /You get an answer here, in this issue\./, file)
+    assert.match(text, /may be shortened, reworded or not used/, file)
+    assert.match(text, /This issue is public, and so is everything you put into it\./, file)
+    // Nothing is promised of when, and nothing of being shown.
+    assert.doesNotMatch(text, /\b(?:days?|weeks?|soon|will be (?:shown|published|added))\b/i, file)
+  }
+  assert.match(above(proposing), /Nothing is shown on Wingsearch before that\./)
+  assert.match(above(correcting), /Nothing on Wingsearch changes before that\./)
+})
+
+test('each form asks for the source of every fact and its kind, and for the licence of a source of another kind', () => {
+  for (const [file, read, id] of [[PROPOSE_TEMPLATE, proposing, 'sources'], [CORRECT_TEMPLATE, correcting, 'source']]) {
+    const sources = field(read, id)
+    assert.equal(sources.type, 'textarea', file)
+    assert.equal(sources.validations?.required, true, `${file}: the sources are required`)
+    const asked = sources.attributes.description
+    for (const kind of [/A Wikipedia article: its address\./, /A Wikidata item: its address\./,
+      /A book in the public domain: its title, its year, the page, and where its scan is\./, /Another page: its address and the licence that page states\./])
+      assert.match(asked, kind, file)
+    // The licence of a source that is none of the first three: a choice, and "I do not know" is one.
+    const licence = field(read, 'licence')
+    assert.equal(licence.type, 'dropdown', file)
+    assert.deepEqual(licence.attributes.options, ['Public domain', 'CC0', 'CC BY', 'CC BY-SA', 'I do not know'], file)
+    assert.notEqual(licence.validations?.required, true, `${file}: only where a source is another page`)
+    assert.match(licence.attributes.description, /something else than a Wikipedia article, a Wikidata item or a book in the public domain/, file)
+  }
+})
+
+test('each form asks, for an old plate or painting, where it is from and why it is free, and sends a picture of the sender\'s own to the "Bird art" form', () => {
+  for (const [file, read] of BOTH) {
+    const plate = field(read, 'plate')
+    assert.equal(plate.type, 'textarea', file)
+    assert.notEqual(plate.validations?.required, true, file)
+    const asked = plate.attributes.description
+    for (const what of [/the picture's address/, /who painted it/, /the work it is from and its year/, /where the scan is from/,
+      /the licence as that page states it/, /why the picture is free/, /in the public domain or under a free licence, as they are/])
+      assert.match(asked, what, file)
+    assert.ok(asked.includes(`${SUBMIT_FORM}?template=${SUBMIT_TEMPLATE}`), `${file}: the address of the "Bird art" form`)
+  }
+})
+
+test('each form has three statements to tick, and each is needed', () => {
+  for (const [file, read] of BOTH) {
+    const statements = field(read, 'statements')
+    assert.equal(statements.type, 'checkboxes', file)
+    assert.deepEqual(statements.attributes.options, [
+      { label: 'The facts are in my own words, and no sentence is copied', required: true },
+      { label: 'Each fact names where it is from', required: true },
+      { label: 'I know that this issue is public', required: true },
+    ], file)
+  }
+})
+
+// ---- the links ----
+
+// The parameters of a link that fill a field of a form in, and the field each is to fill.
+const FILLED = ['bird', 'card']
+// The parameters GitHub reads from the address of a new issue for itself: a field with one of these
+// ids would be filled in with them.
+const GITHUBS_OWN = ['title', 'body', 'labels', 'milestone', 'assignees', 'projects', 'template']
+
+const LINKS = [
+  ['proposes', proposePageUrl, pages.proposePageUrl, PROPOSE_TEMPLATE, PROPOSE_TITLE, proposing],
+  ['corrects', correctPageUrl, null, CORRECT_TEMPLATE, CORRECT_TITLE, correcting],
+]
+
+test('each link opens the site\'s own issue form, and names in it the bird and the card and nothing else', () => {
+  assert.equal(PAGE_FORMS, 'https://github.com/navarog/wingsearch/issues/new')
+  assert.equal(PAGE_FORMS, SUBMIT_FORM, 'where the "Fan art" part opens its own form')
+  for (const [what, url, , template, title] of LINKS) {
+    for (const card of birds) {
+      const written = url(card['Common name'], card.id)
+      const address = new URL(written)
+      assert.equal(address.origin + address.pathname, PAGE_FORMS)
+      // Nothing of the visitor: no language, no setting, no address of the page.
+      assert.deepEqual([...address.searchParams.keys()], ['template', 'title', ...FILLED], `${what}: ${card['Common name']}`)
+      assert.equal(address.searchParams.get('template'), template)
+      assert.equal(address.searchParams.get('title'), title + card['Common name'])
+      assert.equal(address.searchParams.get('bird'), card['Common name'])
+      assert.equal(address.searchParams.get('card'), String(card.id))
+      assert.equal(address.hash, '')
+      // Every character that is not a letter, a digit or one of `-._~` is escaped, an apostrophe too.
+      // Read in the address as the site writes it: `URL` escapes an apostrophe itself.
+      assert.match(written.slice(PAGE_FORMS.length), /^\?[A-Za-z0-9%=&._~-]+$/, `${what}: ${card['Common name']}`)
+    }
+  }
+})
+
+test('the links are written out for a name with an apostrophe, for one with a letter outside the plain Latin ones and for a hummingbird', () => {
+  const id = name => birds.find(card => card['Common name'] === name).id
+  const hummingbird = cards.find(card => card.CardType === 'Hummingbird' && card['Common name'] === 'Amethyst Woodstar')
+  assert.ok(hummingbird, 'the Amethyst Woodstar is a hummingbird card')
+  const from = 'https://github.com/navarog/wingsearch/issues/new?template='
+  assert.equal(proposePageUrl('Abbott\'s Booby', id('Abbott\'s Booby')),
+    `${from}bird-page.yml&title=Bird%20page%3A%20Abbott%27s%20Booby&bird=Abbott%27s%20Booby&card=263`)
+  assert.equal(proposePageUrl('Kererū', id('Kererū')), `${from}bird-page.yml&title=Bird%20page%3A%20Kerer%C5%AB&bird=Kerer%C5%AB&card=300`)
+  assert.equal(proposePageUrl('Amethyst Woodstar', hummingbird.id),
+    `${from}bird-page.yml&title=Bird%20page%3A%20Amethyst%20Woodstar&bird=Amethyst%20Woodstar&card=2000`)
+  assert.equal(correctPageUrl('Abbott\'s Booby', id('Abbott\'s Booby')),
+    `${from}bird-page-correction.yml&title=Bird%20page%20correction%3A%20Abbott%27s%20Booby&bird=Abbott%27s%20Booby&card=263`)
+  assert.equal(correctPageUrl('Kererū', id('Kererū')),
+    `${from}bird-page-correction.yml&title=Bird%20page%20correction%3A%20Kerer%C5%AB&bird=Kerer%C5%AB&card=300`)
+  assert.equal(correctPageUrl('Amethyst Woodstar', hummingbird.id),
+    `${from}bird-page-correction.yml&title=Bird%20page%20correction%3A%20Amethyst%20Woodstar&bird=Amethyst%20Woodstar&card=2000`)
+})
+
+test('each link opens a form the repository has, and fills in fields the form has', () => {
+  for (const [what, , , template, title, read] of LINKS) {
+    assert.ok(existsSync(join(root, FORMS, template)), `the link that ${what} opens "${template}", and the repository has no such form`)
+    // The title the link gives the issue begins as the form's own title does.
+    assert.equal(read.title, title, `${template}: the form's own title`)
+    for (const name of FILLED) {
+      const filled = field(read, name)
+      assert.ok(filled, `${template}: the link fills in "${name}", and the form has no field with that id`)
+      // GitHub fills in what can hold a text: a list of choices takes a text only if it is one of them.
+      assert.equal(filled.type, 'input', `${template}: the field "${name}" is a ${filled.type}`)
+    }
+    assert.equal(field(read, 'bird').validations?.required, true, template)
+    // The number may be left empty by somebody who opens the form without the site's link.
+    assert.notEqual(field(read, 'card').validations?.required, true, template)
+    for (const taken of GITHUBS_OWN) assert.ok(!field(read, taken), `${template} has a field with the id "${taken}", which GitHub reads for itself`)
+  }
+})
+
+// ---- the two places of the page ----
+
+const TEMPLATES = ['propose-page', 'correct-page'].map(name => read(`src/app/bird-page-forms/${name}.component.html`))
+const page = read('src/app/bird-card/bird-card-detail/bird-card-detail.component.html')
+
+test('each link leaves the site in a tab of its own, tells the other site nothing of the page, and is not counted', () => {
+  const links = TEMPLATES.flatMap(template => [...template.matchAll(/<a\b[^>]*>/g)].map(([tag]) => tag))
+  assert.equal(links.length, 2, 'the link that proposes a page and the link that corrects one')
+  for (const link of links) {
+    assert.match(link, /target="_blank"/, link)
+    const rel = link.match(/rel="([^"]*)"/)?.[1].split(' ') ?? []
+    assert.ok(rel.includes('noopener') && rel.includes('noreferrer'), link)
+    assert.match(link, /\[href\]="(proposeUrl|correctUrl)"/, link)
+    // A screen reader is told that the link opens another site in a new tab.
+    assert.match(link, /\[attr\.aria-label\]="words\('[^']+'\) \+ ' \(' \+ words\('opens GitHub in a new tab'\) \+ '\)'"/, link)
+  }
+  // No event and no parameter is counted: nothing here is handed to the analytics or to the count
+  // without cookies, nothing is kept in the browser, and nothing of the page's address is read.
+  for (const file of readdirSync(join(root, 'src/app/bird-page-forms')).filter(name => !name.endsWith('.spec.ts'))) {
+    assert.doesNotMatch(read(`src/app/bird-page-forms/${file}`),
+      /appAnalyticsEvent|Analytics|sendEvent|gtag|CountService|document\.cookie|localStorage|sessionStorage|location\.|navigator\.|HttpClient|fetch\(/, file)
+  }
+  for (const template of TEMPLATES) {
+    assert.doesNotMatch(template, /innerHTML|iconize|bypassSecurity/, 'nothing here is markup')
+    assert.doesNotMatch(template, /\|\s*translate\b/, 'the pipe is pure and does not run again when the language file arrives; use words()')
+  }
+})
+
+test('the page has the block for a bird without the part, before the plate, and hands the line to the frame of the part', () => {
+  const bare = page.replace(/<!--[\s\S]*?-->/g, '')
+  assert.match(bare, /<app-fan-art [^>]*><\/app-fan-art>\s*@if \(proposable\) \{\s*<app-propose-page [^>]*\[card\]="data\.card"><\/app-propose-page>\s*\}\s*@if \(plate\) \{/,
+    'after the fan art and before the plate, whose credit arrives after the page is drawn')
+  // Whether a bird has the part is known from the list in the bundle: nothing is asked for.
+  assert.match(read('src/app/bird-card/bird-card-detail/bird-card-detail.component.ts'),
+    /get proposable\(\): boolean \{\s*return !this\.birdSides\.has\(this\.data\.card\['Scientific name'\]\)\s*\}/)
+  // The line is not written into the part's markup: the frame is handed it, and puts it after the part.
+  assert.match(bare, /<app-bird-side [^>]*\[after\]="correct"><\/app-bird-side>/)
+  assert.match(bare, /<ng-template #correct>\s*<app-correct-page \[card\]="data\.card"><\/app-correct-page>\s*<\/ng-template>/)
+  assert.equal(bare.split('<app-correct-page').length - 1, 1)
+  assert.equal(bare.split('<app-propose-page').length - 1, 1)
+})
+
+// ---- the words ----
+
+// TranslatePipe reads a key with its no-break spaces as plain ones.
+const plain = key => key.replace(/[\u00A0\u1680\u180e\u2000-\u200a\u200b\u202f\u205f\u3000]/g, ' ')
+
+test('every string of the two places is a row of every language file', () => {
+  const strings = birdPageFormStrings()
+  assert.deepEqual(strings, [
+    'The bird', 'There is no page about this bird yet. Anyone can propose one.', 'Propose a page for this bird', 'opens GitHub in a new tab',
+    'You need a GitHub account. Write the facts in your own words and say where each is from.',
+    'Something wrong or missing here?', 'Correct or add to this page',
+  ])
+  assert.equal(languages.length, 11)
+  for (const language of languages) {
+    const other = new Set(Object.keys(JSON.parse(read(`src/assets/data/i18n/${language}`)).other).map(plain))
+    assert.deepEqual(strings.filter(string => !other.has(string)), [], `${language} has no row for these; run scripts/bird-page-forms/add-strings.py`)
+  }
+  // The block's heading is the word the part itself is headed by, a row the sheets had.
+  assert.ok(read('scripts/bird-side/build/page/sections/labels-approved.txt').split('\n').includes('The bird'))
+})
+
+// ---- the pages written at build time ----
+
+test('the page written at build time has the app\'s link and words for every bird without the part, and nothing for any other card', () => {
+  assert.deepEqual([pages.PAGE_FORMS, pages.PROPOSE_TEMPLATE, pages.PROPOSE_TITLE], [PAGE_FORMS, PROPOSE_TEMPLATE, PROPOSE_TITLE])
+  // The words are strings the app's block hands to the translation, letter for letter.
+  const app = wordsOf(TEMPLATES[0])
+  for (const [name, text] of Object.entries(pages.PROPOSE_WORDS)) assert.ok(app.includes(text), `${name}: the app does not say "${text}"`)
+  assert.ok(withPart.size > 0 && withPart.size < birds.length, 'some birds have the part and some do not')
+  for (const card of cards) {
+    const { propose } = pages.describeCard(card, undefined, withPart)
+    const summary = pages.renderSummary(pages.describeCard(card, undefined, withPart))
+    if (card.CardType === 'Bonus' || withPart.has(card['Scientific name'])) {
+      assert.equal(propose, null, card['Common name'] ?? card['Bonus card'])
+      assert.doesNotMatch(summary, /bird-page|Propose a page|no page about this bird/)
+      continue
+    }
+    assert.equal(pages.proposePageUrl(card['Common name'], card.id), proposePageUrl(card['Common name'], card.id), card['Common name'])
+    assert.equal(propose.propose, proposePageUrl(card['Common name'], card.id))
+    // The sentence, the link in a tab of its own and the line under it, before the fan art.
+    const [said, note] = pages.renderPropose(propose)
+    assert.equal(said, `<p>There is no page about this bird yet. Anyone can propose one. <a href="${propose.propose.replace(/&/g, '&amp;')}" `
+      + 'target="_blank" rel="noopener noreferrer">Propose a page for this bird</a> (opens GitHub in a new tab)</p>')
+    assert.equal(note, '<p class="card-summary-note">You need a GitHub account. Write the facts in your own words and say where each is from.</p>')
+    assert.ok(summary.includes(`${said}\n${note}\n<h2>Fan art</h2>`), card['Common name'])
+    // No link to the form that corrects a part: the page written here holds nothing of the part.
+    assert.ok(!summary.includes(CORRECT_TEMPLATE))
+  }
+  // Without the list of the birds that have the part nothing is said, of any card.
+  assert.equal(pages.describeCard(birds[0]).propose, null)
+})
+
+// ---- the guide ----
+
+test('CONTRIBUTING.md links each form, and each form links its section there', () => {
+  const guide = read('CONTRIBUTING.md')
+  for (const [file] of BOTH) assert.ok(guide.includes(`${PAGE_FORMS}?template=${file}`), `CONTRIBUTING.md does not link ${file}`)
+  // GitHub makes a heading's anchor of its words: small letters, a hyphen for each space, and no other sign.
+  const anchors = [...guide.matchAll(/^#{1,6} (.+)$/gm)].map(([, heading]) => heading.toLowerCase().replace(/[^a-z0-9 -]/g, '').replace(/ /g, '-'))
+  for (const [file, read] of BOTH) {
+    const linked = above(read).match(/https:\/\/github\.com\/navarog\/wingsearch\/blob\/master\/CONTRIBUTING\.md#([a-z0-9-]+)/)?.[1]
+    assert.ok(linked, `${file} does not link CONTRIBUTING.md`)
+    assert.ok(anchors.includes(linked), `${file} links #${linked}, and CONTRIBUTING.md has no such heading: ${anchors.join(', ')}`)
+  }
+})

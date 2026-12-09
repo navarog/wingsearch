@@ -1,0 +1,53 @@
+// The line after the part "The bird": a question and a link, small and in the page's soft brown,
+// like the note under the link that sends a picture. The part's own style sheet reaches everything
+// inside the part's element, so every rule here is one of a class of the line's own.
+$soft: #73675d;
+$link: #33627a;
+
+:host {
+    display: block;
+}
+
+.correct-page {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    column-gap: 0.5em;
+    margin: 18px 0 0;
+    padding: 0;
+    font-family: Jost, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.45;
+    letter-spacing: normal;
+    color: $soft;
+}
+
+.correct-link {
+    // Tall enough for a finger.
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: $link;
+    text-decoration: none;
+
+    &:hover,
+    &:focus-visible {
+        text-decoration: underline;
+    }
+
+    // The mark of a link that leaves the site, sized by the letters beside it.
+    mat-icon {
+        width: 0.75em;
+        height: 0.75em;
+        margin-left: 0.25em;
+        vertical-align: baseline;
+    }
+}
+
+// On paper a link to a form is of no use: the line is left out, like the part's other controls.
+@media print {
+    :host {
+        display: none;
+    }
+}

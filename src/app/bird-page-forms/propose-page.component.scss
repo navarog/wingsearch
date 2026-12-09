@@ -1,0 +1,92 @@
+// What a bird's page has in the place of the part "The bird" while the site has none for the bird:
+// a heading, a sentence and a link. It is set as the page's other parts are: the colours and the
+// faces are the page's (bird-card-detail.component.scss). No colour of its own, no picture, and
+// nothing that moves.
+$ink: #4a4139;
+$soft: #73675d;
+$link: #33627a;
+// The widest a block of running text gets on the page.
+$measure: 540px;
+
+// The element draws no box: its section is a part of the page's sheet itself, in the sheet's grid.
+:host {
+    display: contents;
+}
+
+// A part of the sheet like the fan art above it, as wide as the sheet and as far from it.
+.propose {
+    grid-column: 1 / -1;
+    min-width: 0;
+    padding-top: 38px;
+    font-family: Jost, sans-serif;
+    font-size: 17px;
+    font-weight: 300;
+    line-height: 1.58;
+    letter-spacing: normal;
+    color: $ink;
+}
+
+// The page's own heading of a part.
+h2 {
+    margin: 0 0 4px;
+    font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+    font-size: 27px;
+    font-weight: normal;
+    line-height: 1.15;
+    letter-spacing: 0.02em;
+    color: #666666;
+}
+
+.propose-none {
+    max-width: $measure;
+    margin: 0;
+}
+
+.propose-link {
+    margin: 6px 0 0;
+    font-weight: 400;
+
+    a {
+        // Tall enough for a finger.
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        color: $link;
+        text-decoration: none;
+
+        &:hover,
+        &:focus-visible {
+            text-decoration: underline;
+        }
+    }
+
+    // The mark of a link that leaves the site, sized by the letters beside it.
+    mat-icon {
+        width: 0.75em;
+        height: 0.75em;
+        margin-left: 0.25em;
+        vertical-align: baseline;
+    }
+}
+
+.propose-note {
+    max-width: $measure;
+    margin: 0;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.45;
+    color: $soft;
+}
+
+// ---- a phone ----
+
+@media (max-width: 760px) {
+    .propose {
+        padding-top: 24px;
+        font-size: 16px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+}
