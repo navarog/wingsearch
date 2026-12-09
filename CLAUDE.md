@@ -629,6 +629,7 @@ a plate's record that says the source states no rights passes while the fetched 
 and is refused when a copyright notice stands in the words of any of its fields,
 until the plate's record quotes it.
 It runs it again with a made-up file page of Wikimedia Commons: a record that says nothing of a second version of its file is refused when the page's file history lists two.
+And with the made-up page of a picture whose licence stands in the words "I, the copyright holder of this work": a record with a licence that does not quote those words is refused.
 With `PLATES_FETCHED=<folder>` it runs `check-fetched.py` on a folder that holds the fetched files and,
 where numpy,
 pillow and scipy are installed in the versions the cutter pins,
@@ -7157,6 +7158,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   and refuses a public-domain statement beside the licence and another source (`scan.by`).
   That is what keeps the Black Vulture's page (card 32) out, and what lets in an old plate that somebody scanned and offers as their own work with nothing else on its page.
   The import reads the record and no page, so that the page's author field names nobody else is for whoever writes the record.
+  That the holder's words are quoted wherever the page has them is held where the fetched files are: `check-fetched.py` refuses a record with a licence whose fetched page has them unquoted.
   `licence.title` and `licence.notice` hold the title the page gives the picture and the copyright notice it carries,
   each quoted (`read.licenceTitle`, `read.licenceNotice`) and left out where the page has none.
   **ShareAlike: under which licence this site's picture goes out.**

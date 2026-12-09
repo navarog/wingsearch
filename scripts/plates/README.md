@@ -652,9 +652,12 @@ comes from (no `scan.by`). A person's own picture is held to the last two as wel
 `ground`: a ground would say that the picture is old. This is what lets in an old plate that
 somebody scanned and put on Wikimedia Commons as their own work under a ShareAlike licence, with
 nothing else on its page, and what keeps the Black Vulture's page out (below). The import reads
-the record and no page: that the page's author field names nobody else, and that the words "I,
-the copyright holder of this work" are quoted wherever the page has them, is for whoever writes
-the record.
+the record and no page: that the page's author field names nobody else is for whoever writes the
+record. That the words "I, the copyright holder of this work" are quoted wherever the page has
+them is held where the fetched files are: `check-fetched.py` reads the fetched page of every
+record that has a licence and refuses one whose page has those words while the record does not
+quote them (`test/plates.test.mjs` shows it on a made-up page). No page of the 35 licensed plates
+has them.
 
 **A page with more than one offer.** Wikimedia Commons writes `CC-BY-SA-4.0,3.0,2.5,2.0,1.0` for
 a file that is offered under each of those versions, and in words "3.0 Unported, 2.5 Generic, 2.0

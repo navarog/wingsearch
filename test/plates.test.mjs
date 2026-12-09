@@ -3205,6 +3205,69 @@ test('a record that says nothing of a second version of its file is refused when
     }
 })
 
+// The import holds a record to whom a licence asks to be named where the record quotes the page's words "I, the
+// copyright holder of this work": the page's author field then has to name the author, or the record says that
+// the holder is the account that put the file there, and nothing else on the page may speak against that. The
+// import reads no page, so a record could leave those words out and quote the licence's name alone.
+// check-fetched.py reads the page: a record with a licence whose fetched page has those words has to quote them.
+// Shown on a folder the test makes, with the made-up page of a picture whose holder is an account.
+test('a record with a licence is refused when its fetched page states the licence in the copyright holder\'s own words and the record does not quote them', needsPython, () => {
+    const folder = mkdtempSync(join(tmpdir(), 'plates-holder-'))
+    try {
+        const id = LICENSED_ID
+        const record = { ...structuredClone(BY_ACCOUNT_RECORD), picture: { bytes: 1, sha256: '0'.repeat(64) } }
+        const HOLDER = 'I, the copyright holder of this work, hereby publish it under the following license:'
+        const NAMED = 'Creative Commons Attribution-Share Alike 4.0 International'
+        assert.deepEqual(record.read.licence.map(entry => entry.words), [`${HOLDER} ${NAMED}`], 'the made-up record quotes the holder\'s words')
+        const others = Object.entries(record.read).filter(([name]) => name !== 'licence').flatMap(([, entries]) => entries.map(entry => entry.words))
+        const pageOf = licensing => Buffer.from(`<!DOCTYPE html><html><body><p>${others.join('</p><p>')}</p><div class="licensing">${licensing}</div></body></html>`)
+        // As such a page writes it: the words broken over elements and lines.
+        const spoken = pageOf(`<p>I, the copyright holder\n of this work, hereby publish it under the following license:</p><p>${NAMED}</p>`)
+        const tagged = pageOf(`<p>This file is licensed under the ${NAMED} license.</p>`)
+        const rendition = Buffer.from('the rendition of a picture, for this test')
+        mkdirSync(join(folder, 'files'))
+        writeFileSync(join(folder, 'files/rendition'), rendition)
+        const check = (page, change = () => {}) => {
+            writeFileSync(join(folder, 'files/page'), page)
+            const changed = structuredClone(record)
+            changed.fetched.page.sha256 = sha256(page)
+            changed.fetched.rendition.sha256 = sha256(rendition)
+            change(changed)
+            const row = (what, file, data) => [id, what, changed.fetched[file].address, '2026-12-09T00:00:00Z', data.length, sha256(data)].join('\t')
+            writeFileSync(join(folder, 'fetched.tsv'), ['card_id\twhat\taddress\tlog_time_utc\tbytes\tsha256',
+                row('rendition', 'rendition', rendition), row('page', 'page', page), ''].join('\n'))
+            writeFileSync(join(folder, 'records.json'), JSON.stringify({ plates: { [id]: changed } }))
+            writeFileSync(join(folder, 'decisions.json'), JSON.stringify({ held: {} }))
+            return spawnSync(python, ['scripts/plates/check-fetched.py', join(folder, 'files'), '--records', join(folder, 'records.json'),
+                '--decisions', join(folder, 'decisions.json'), '--table', join(folder, 'fetched.tsv')], { cwd: root, encoding: 'utf8' })
+        }
+        const nameAlone = changed => { changed.read.licence = [{ field: 'Licensing', words: NAMED }] }
+
+        // The record quotes the holder's words, as the made-up record does: it passes, and the page was read for them.
+        const quoted = check(spoken)
+        assert.equal(quoted.status, 0, quoted.stderr)
+        assert.match(quoted.stdout, /1 pages of plates under a licence were read for the words of a copyright holder's own licence, and the 1 that have them are quoted with them\./)
+
+        // The page has the words and the record quotes the licence's name alone: refused, by the field's name.
+        const dodged = check(spoken, nameAlone)
+        assert.notEqual(dodged.status, 0, 'a licence in the holder\'s own words went unquoted')
+        assert.match(dodged.stderr, new RegExp(`^${id} read\\.licence: the fetched page states its licence in the words "I, the copyright holder of this work", `
+            + 'and the record does not quote them\\. .*\\n1 problem\\(s\\)\\.\\n$'))
+
+        // A page that states the licence without those words asks for no such quote.
+        const plain = check(tagged, changed => { changed.read.licence = [{ field: 'Licensing', words: `This file is licensed under the ${NAMED} license.` }] })
+        assert.equal(plain.status, 0, plain.stderr)
+        assert.match(plain.stdout, /1 pages of plates under a licence were read for the words of a copyright holder's own licence, and the 0 that have them are quoted with them\./)
+
+        // A record without a licence is not asked: its plate rests on a ground or is held back, as the Black Vulture's is.
+        const unlicensed = check(spoken, changed => { delete changed.licence; nameAlone(changed) })
+        assert.equal(unlicensed.status, 0, unlicensed.stderr)
+        assert.match(unlicensed.stdout, /0 pages of plates under a licence were read/)
+    } finally {
+        rmSync(folder, { recursive: true, force: true })
+    }
+})
+
 // The READMEs and the project notes say how many plates the pack holds and how many are held
 // back, and for which reason. Those numbers are typed there, so they are held to the records
 // here: a plate added, held back or brought back fails until the texts say so.
