@@ -233,13 +233,24 @@ describe('name suggestions', () => {
         it('shows a name the search does not index without calling it a guess', () => {
             // `osprey` is exactly Osprey's English name, which the German index does not hold.
             const english = searchIn('de', 'osprey')
-            // Japanese names are not found by the text search at all (FlexSearch 0.6's tokenizer drops
-            // them), so a correctly typed one is an exact name match here rather than a search hit.
-            const japanese = searchIn('ja', 'カワウ')
 
+            expect(resultIds(english)).toEqual([OSPREY])
             expect(english.suggestionsFor).toBeNull()
-            expect(resultIds(japanese)).toEqual([GREAT_CORMORANT])
-            expect(japanese.suggestionsFor).toBeNull()
+        })
+
+        it('leaves a Japanese name to the search, which finds it', () => {
+            // The index used to drop every Japanese letter, so a correctly typed name was shown as an
+            // exact name match and a part of one was not found at all. Both are search hits now
+            // (cards-search.spec.ts), and the names are only asked once the search has found nothing.
+            const whole = searchIn('ja', 'カワウ')
+            const part = searchIn('ja', 'カワ')
+
+            expect(resultIds(whole)).toEqual([GREAT_CORMORANT])
+            expect(whole.suggestionsFor).toBeNull()
+            expect(resultIds(part)).toContain(GREAT_CORMORANT)
+            expect(part.suggestionsFor).toBeNull()
+            expect(stateIn('ja').search.birdCards.search({ query: 'カワウ', field: 'Common name' }).map((card: { id: number }) => card.id))
+                .toEqual([GREAT_CORMORANT])
         })
 
         it('calls it a guess as soon as the name is not exact', () => {

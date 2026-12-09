@@ -1,6 +1,7 @@
 import { appReducer, initialState } from './app.reducer'
 import * as appActions from './app.actions'
 import { AppState, SearchQuery } from './app.interfaces'
+import { birdCardsSearch, removeDiacritics } from './cards-search'
 import Controls from './cards-search.controls.json'
 import DaJson from '../../assets/data/i18n/da.json'
 import DeJson from '../../assets/data/i18n/de.json'
@@ -15,8 +16,11 @@ import TrJson from '../../assets/data/i18n/tr.json'
 import UkJson from '../../assets/data/i18n/uk.json'
 
 /**
- * What the text search finds, held to what it found (cards-search.controls.json): English card for
- * card and in the same order, and five queries in every other language of the site.
+ * The text search in every script. The index used to cut a text at /\W+/, which knows the letters a to
+ * z and no others: a word in Japanese or in Cyrillic letters was no word, and the table of accents made
+ * a Latin o of the Cyrillic о, so a Ukrainian word with an о in it was searched as the letter o and
+ * found nearly every card. This spec holds what a word in another script finds now, and holds English,
+ * and every other language of the site, to what they found before (cards-search.controls.json).
  */
 
 type Card = { id: number, [field: string]: unknown }
@@ -62,8 +66,353 @@ const searchIn = (language: string, main: string, overrides: Partial<SearchQuery
 const shown = (state: AppState): Card[] => [...state.displayedCards, ...state.displayedCardsHidden] as unknown as Card[]
 const isRuling = (card: Card) => card.CardType === 'Ruling'
 const resultIds = (state: AppState): number[] => shown(state).filter(card => !isRuling(card)).map(card => card.id)
+const cardsOf = (language: string): Card[] => [...stateIn(language).birdCards, ...stateIn(language).bonusCards] as unknown as Card[]
+const nameOf = (card: Card): string => String(card['Common name'] || card['Bonus card'])
+const names = (state: AppState): string[] => shown(state).map(nameOf).sort()
+const sorted = (ids: number[]): number[] => [...ids].sort((a, b) => a - b)
 
-describe('the text search', () => {
+// What a card holds, as this spec reads it and not as the index does: small letters, no accents and no
+// marks, cut wherever something stands that is no letter and no digit.
+const NAMES = ['Common name', 'Scientific name', 'Bonus card']
+const TEXTS = ['Power text', 'Condition', 'VP']
+const UNSPACED = /[\p{scx=Han}\p{scx=Hiragana}\p{scx=Katakana}]/u
+const read = (value: unknown): string => removeDiacritics(String(value || '').toLowerCase().normalize('NFKC'))
+    .replace(/[\p{M}\p{Cf}]/gu, '').replace(/[^\p{L}\p{N}_]+/gu, ' ').trim()
+
+/**
+ * The rule of the index, said plainly. A name holds a query when each of its words is part of a word of
+ * the name. A text holds it when each of its words is the start or the end of a word of the text, and,
+ * for a word in a script that is written without spaces, when the word stands anywhere in the text.
+ */
+const holds = (card: Card, query: string): boolean => {
+    const asked = read(query).split(' ')
+    const inName = NAMES.some(field => card[field]
+        && asked.every(word => read(card[field]).split(' ').some(has => has.includes(word))))
+    const inText = TEXTS.some(field => {
+        if (!card[field]) return false
+        const text = read(card[field])
+        return asked.every(word => UNSPACED.test(word)
+            ? text.includes(word)
+            : text.split(' ').some(has => has.startsWith(word) || has.endsWith(word)))
+    })
+    return inName || inText
+}
+
+describe('the text search in every script', () => {
+    describe('a word in Cyrillic letters', () => {
+        const CYRILLIC_O = /[\u043e\u041e]/
+        const languages = ['en', ...Object.keys(payloads)]
+
+        // The cause of "a Ukrainian word finds 692 birds": the table of accents listed the Cyrillic о
+        // among the forms of the Latin o, and the index dropped every other Cyrillic letter. The word
+        // was searched as the letter o, in every language of the site.
+        it('is not searched as the Latin letter o, in any language', () => {
+            languages.forEach(language => {
+                const strangers = shown(searchIn(language, 'чорновола')).filter(card => !holds(card, 'чорновола'))
+
+                expect(strangers.length).withContext(`${language}: cards shown for чорновола that do not hold it`).toBe(0)
+            })
+        })
+
+        it('finds no card by the Cyrillic о alone unless the card has that letter', () => {
+            languages.forEach(language => {
+                const strangers = shown(searchIn(language, '\u043e'))
+                    .filter(card => ![...NAMES, ...TEXTS].some(field => CYRILLIC_O.test(String(card[field] || ''))))
+
+                expect(strangers.length).withContext(`${language}: cards without a Cyrillic о shown for it`).toBe(0)
+            })
+        })
+
+        it('finds nothing on the English site, whose cards have no Cyrillic letter', () => {
+            expect(resultIds(searchIn('en', 'чорновола'))).toEqual([])
+            expect(resultIds(searchIn('en', '\u043e'))).toEqual([])
+        })
+
+        it('leaves the Latin o what it was', () => {
+            expect(resultIds(searchIn('en', 'oy'))).toEqual(Controls.english.find(entry => entry.query === 'oy').ids)
+        })
+
+        it('still finds the one French name that is written with a Cyrillic о and a macron by its Latin letters', () => {
+            // Kākāpō, card 302: the French file writes its last letter as U+043E U+0304.
+            const kakapo = cardsOf('fr').find(card => /\u043e\u0304/.test(nameOf(card)))
+
+            expect(kakapo).toBeDefined()
+            expect(resultIds(searchIn('fr', 'kakapo'))).toContain(kakapo.id)
+        })
+    })
+
+    describe('in Ukrainian, with the site\'s own file', () => {
+        const withName = (part: string) =>
+            sorted(cardsOf('uk').filter(card => nameOf(card).toLowerCase().includes(part)).map(card => card.id))
+
+        it('finds the birds whose name starts with a word', () => {
+            expect(names(searchIn('uk', 'Гіла'))).toEqual(['Гіла каролінська', 'Гіла червоноголова', 'Гіла чорновола'])
+        })
+
+        it('finds the one bird by the second word of its name', () => {
+            expect(names(searchIn('uk', 'чорновола'))).toEqual(['Гіла чорновола'])
+        })
+
+        it('finds the birds that have four letters inside a word of their name, and no other', () => {
+            const found = searchIn('uk', 'орно')
+
+            expect(sorted(resultIds(found))).toEqual(withName('орно'))
+            expect(resultIds(found).length).toBeGreaterThan(1)
+            expect(found.suggestionsFor).toBeNull()
+        })
+
+        it('finds the one bird by both words of its name', () => {
+            expect(names(searchIn('uk', 'Гіла чорновола'))).toEqual(['Гіла чорновола'])
+            expect(names(searchIn('uk', 'чорновола гіла'))).toEqual(['Гіла чорновола'])
+        })
+
+        it('finds a word of a card\'s text', () => {
+            const found = shown(searchIn('uk', 'гравця'))
+
+            expect(found.length).toBeGreaterThan(0)
+            found.forEach(card => expect(String(card['Power text']).toLowerCase()).withContext(nameOf(card)).toContain('гравця'))
+        })
+
+        // Some Ukrainian names are printed with a stress mark (U+0301) over a vowel. Nobody types it, so
+        // the mark is left out of the index and of the query: the name is found either way, and as a
+        // find, where it used to be shown as a guess.
+        it('finds a name that is printed with a stress mark, typed with the mark and without it', () => {
+            const stressed = cardsOf('uk').filter(card => /\u0301/.test(nameOf(card)))
+
+            expect(stressed.length).toBeGreaterThan(0)
+            stressed.forEach(card => {
+                const withMark = searchIn('uk', nameOf(card))
+                const without = searchIn('uk', nameOf(card).replace(/\u0301/g, ''))
+
+                expect(resultIds(withMark)).withContext(nameOf(card)).toContain(card.id)
+                expect(resultIds(without)).withContext(nameOf(card)).toContain(card.id)
+                expect(without.suggestionsFor).withContext(nameOf(card)).toBeNull()
+            })
+        })
+
+        it('keeps й and ї the letters they are', () => {
+            // A letter of its own in the alphabet is no и or і with a mark left out.
+            const bird = cardsOf('uk').find(card => /ї/.test(nameOf(card)))
+            const word = nameOf(bird).toLowerCase().split(' ').find(part => part.includes('ї'))
+
+            expect(resultIds(searchIn('uk', word))).toContain(bird.id)
+            expect(stateIn('uk').search.birdCards.search({ query: word.replace(/ї/g, 'і'), field: 'Common name' })
+                .map((card: Card) => card.id)).not.toContain(bird.id)
+        })
+
+        it('finds no card for letters that no card has', () => {
+            ['Common name', 'Scientific name', 'Power text'].forEach(field =>
+                expect(stateIn('uk').search.birdCards.search({ query: 'щщщжжж', field })).toEqual([]))
+            expect(resultIds(searchIn('uk', 'щщщжжж'))).toEqual([])
+        })
+    })
+
+    describe('in Japanese, with the site\'s own file', () => {
+        const BAYA_WEAVER = 'キムネコウヨウジャク'
+        const textsWith = (part: string) => sorted(cardsOf('ja')
+            .filter(card => [...NAMES, ...TEXTS].some(field => read(card[field]).includes(read(part)))).map(card => card.id))
+
+        it('finds a bird by its whole name, by the start of it and by letters inside it', () => {
+            [BAYA_WEAVER, 'キムネ', 'コウヨウ', 'コウヨ', 'ジャク'].forEach(query => {
+                const found = searchIn('ja', query)
+
+                expect(sorted(resultIds(found))).withContext(query).toEqual(textsWith(query))
+                expect(names(found)).withContext(query).toContain(BAYA_WEAVER)
+                expect(found.suggestionsFor).withContext(query).toBeNull()
+            })
+            expect(names(searchIn('ja', 'キムネ'))).toEqual([BAYA_WEAVER])
+            expect(names(searchIn('ja', 'コウヨウ'))).toEqual([BAYA_WEAVER])
+        })
+
+        it('finds the cards whose text holds three characters, and no other', () => {
+            const found = searchIn('ja', 'この鳥')
+
+            expect(sorted(resultIds(found))).toEqual(textsWith('この鳥'))
+            expect(resultIds(found).length).toBeGreaterThan(1)
+        })
+
+        it('reads a full-width digit as the digit', () => {
+            // The Japanese texts print their numbers full-width: ３枚.
+            const found = resultIds(searchIn('ja', '３枚'))
+
+            expect(found.length).toBeGreaterThan(0)
+            expect(resultIds(searchIn('ja', '3枚'))).toEqual(found)
+        })
+
+        // A Japanese sentence is one run of letters, which the index of a text holds as pairs of
+        // neighbouring letters. Every run of one to four letters of every Japanese text is asked here,
+        // of the index itself: it answers with the cards whose text has the run, all of them and no other.
+        it('finds every run of letters of every text in the cards that have it and no other', () => {
+            const birds = stateIn('ja').birdCards as unknown as Card[]
+            const index = stateIn('ja').search.birdCards
+            const texts = birds.map(card => ({ id: card.id, text: read(card['Power text']) }))
+            const runs = new Set<string>()
+            texts.forEach(({ text }) => (text.match(/[\p{scx=Han}\p{scx=Hiragana}\p{scx=Katakana}]+/gu) || []).forEach(run => {
+                const letters = Array.from(run)
+                for (let length = 1; length <= 4; length++)
+                    for (let at = 0; at + length <= letters.length; at++) runs.add(letters.slice(at, at + length).join(''))
+            }))
+            const wrong: string[] = []
+            runs.forEach(run => {
+                const found = sorted(index.search({ query: run, field: 'Power text' }).map((card: Card) => card.id))
+                const holding = sorted(texts.filter(({ text }) => text.includes(run)).map(({ id }) => id))
+                if (found.join() !== holding.join()) wrong.push(`${run}: found ${found.length}, in ${holding.length} texts`)
+            })
+
+            expect(runs.size).toBeGreaterThan(1000)
+            expect(wrong).toEqual([])
+        })
+
+        it('finds no card for letters that no card has', () => {
+            expect(textsWith('ヌヌヌ')).toEqual([]);
+            ['Common name', 'Scientific name', 'Power text'].forEach(field =>
+                expect(stateIn('ja').search.birdCards.search({ query: 'ヌヌヌ', field })).toEqual([]))
+            expect(resultIds(searchIn('ja', 'ヌヌヌ'))).toEqual([])
+        })
+    })
+
+    /**
+     * Cards in scripts the site has no file for. Every name and text below is made up for this spec:
+     * none is a translation of a card, no translator has read one, and no file of the site has them.
+     * The first card of each list is the one that is looked for; the other two are there to be left out.
+     *
+     * `marks` says what the index does with the marks of the script, by what is typed:
+     * `finds` is found as well (a mark that people leave out when they type, or put in another form),
+     * `none` finds nothing (a mark that is part of the letter: without it, or with another, it is another word).
+     */
+    const MADE_UP: {
+        script: string
+        cards: [string, string][]
+        whole: string, start: string, inside: string, inText: string, none: string
+        finds: string[], findsNone: string[]
+    }[] = [
+        {
+            // Written without spaces. The vowels and tone marks above and below a letter are marks of
+            // the Thai script and part of the word: they are kept.
+            script: 'Thai',
+            cards: [
+                ['นกกระจาบธรรมดา', 'ซุกการ์ดไว้ใต้นกตัวนี้ได้ถึง 3 ใบ แล้ววางไข่ 1 ฟอง'],
+                ['เหยี่ยวออสเปร', 'ผู้เล่นทุกคนได้รับปลา 1 ตัวจากกองกลาง'],
+                ['นกแสกทุ่งหญ้า', 'ทอยลูกเต๋าทั้งหมดที่อยู่นอกรางอาหาร'],
+            ],
+            whole: 'นกกระจาบธรรมดา', start: 'นกกระ', inside: 'จาบ', inText: 'ไข่', none: 'ช้างน้ำ',
+            finds: [],
+            // The same two letters under another tone mark are another word (fever, not egg).
+            findsNone: ['ไข้'],
+        },
+        {
+            // Written without spaces, and without marks.
+            script: 'Simplified Chinese',
+            cards: [
+                ['黄胸织布鸟', '从手牌中将至多3张牌藏在这只鸟下面。如果至少藏了1张牌，就在这只鸟上放1枚蛋。'],
+                ['仓鸮', '掷出所有不在喂食器里的骰子。'],
+                ['普通翠鸟', '所有玩家从供应堆获得1条鱼。'],
+            ],
+            whole: '黄胸织布鸟', start: '黄胸', inside: '胸织布', inText: '藏在这', none: '企鹅',
+            // A full-width digit is the digit.
+            finds: ['黄胸织', '３张牌'],
+            findsNone: ['织胸'],
+        },
+        {
+            // Written with spaces. A syllable typed as its separate jamo is the syllable.
+            script: 'Korean',
+            cards: [
+                ['노랑가슴베짜기새', '손에 든 카드를 3장까지 이 새 밑에 끼워 넣고, 알 1개를 낳습니다.'],
+                ['물수리', '모든 플레이어가 공급처에서 물고기 1개를 얻습니다.'],
+                ['가면올빼미', '모이통 밖의 주사위를 모두 굴립니다.'],
+            ],
+            whole: '노랑가슴베짜기새', start: '노랑가슴', inside: '가슴베', inText: '끼워', none: '펭귄',
+            finds: ['노랑가슴'.normalize('NFD')],
+            findsNone: [],
+        },
+        {
+            // The vowel points and the doubling sign are written in a schoolbook and left out everywhere
+            // else, so they are left out of the index and of the query.
+            script: 'Arabic',
+            cards: [
+                ['الحَبَّاك الأصفر', 'ضع بيضة واحدة على هذا الطائر'],
+                ['العقاب النساري', 'يحصل كل لاعب على سمكة واحدة'],
+                ['بومة الحظائر', 'ارم كل النرد خارج المعلف'],
+            ],
+            whole: 'الحَبَّاك الأصفر', start: 'الحب', inside: 'حبا', inText: 'بيضة', none: 'بطريق',
+            finds: ['الحباك الأصفر', 'الحباك'],
+            findsNone: [],
+        },
+        {
+            // The points under and in the letters are left out by nearly everyone who types Hebrew, so
+            // they are left out of the index and of the query.
+            script: 'Hebrew',
+            cards: [
+                ['אוֹרֵג צָהֹב', 'הנח ביצה אחת על הציפור הזו'],
+                ['שלך דייג', 'כל שחקן מקבל דג אחד מהמאגר'],
+                ['תנשמת לבנה', 'הטל את כל הקוביות שמחוץ למתקן'],
+            ],
+            whole: 'אוֹרֵג צָהֹב', start: 'אור', inside: 'ורג', inText: 'ביצה', none: 'פינגווין',
+            finds: ['אורג צהב', 'אורג'],
+            findsNone: [],
+        },
+        {
+            // A Greek word in capitals has no accent and no final sigma, and many people type neither:
+            // the accent is left out, as it is for the Latin letters, and the final sigma is the sigma.
+            script: 'Greek',
+            cards: [
+                ['Υφάντρα της Ινδίας', 'Γέννησε 1 αυγό πάνω σε αυτό το πουλί.'],
+                ['Ψαραετός', 'Όλοι οι παίκτες παίρνουν 1 ψάρι από το απόθεμα.'],
+                ['Τυτώ η λευκή', 'Ρίξε όλα τα ζάρια εκτός ταΐστρας.'],
+            ],
+            whole: 'Υφάντρα της Ινδίας', start: 'Υφάν', inside: 'ντρ', inText: 'αυγό', none: 'πιγκουίνος',
+            finds: ['υφαντρα της ινδιας', 'ΥΦΑΝΤΡΑ ΤΗΣ ΙΝΔΙΑΣ', 'ινδιασ'],
+            findsNone: [],
+        },
+        {
+            // The vowel signs and the sign that joins two consonants are part of the word: they are kept.
+            script: 'Devanagari',
+            cards: [
+                ['बया पक्षी', 'इस पक्षी पर 1 अंडा रखें।'],
+                ['मछलीमार बाज', 'हर खिलाड़ी को 1 मछली मिलती है।'],
+                ['खलिहान उल्लू', 'सभी पासे फेंकें।'],
+            ],
+            whole: 'बया पक्षी', start: 'बया', inside: 'क्ष', inText: 'अंडा', none: 'पेंगुइन',
+            finds: [],
+            // The name's letters without their signs, and under another vowel sign.
+            findsNone: ['पकष', 'बयी'],
+        },
+        {
+            // As Devanagari: the vowel signs are part of the word and are kept.
+            script: 'Bengali',
+            cards: [
+                ['বাবুই পাখি', 'এই পাখির উপর ১টি ডিম রাখুন।'],
+                ['মাছমুরাল', 'প্রত্যেক খেলোয়াড় ১টি মাছ পায়।'],
+                ['লক্ষ্মীপেঁচা', 'সব পাশা ছুঁড়ুন।'],
+            ],
+            whole: 'বাবুই পাখি', start: 'বাবু', inside: 'বুই', inText: 'ডিম', none: 'পেঙ্গুইন',
+            finds: [],
+            findsNone: ['ববই', 'পখ'],
+        },
+    ]
+
+    MADE_UP.forEach(({ script, cards, whole, start, inside, inText, none, finds, findsNone }) => {
+        describe(`in ${script}, with made-up cards`, () => {
+            const index = birdCardsSearch(cards.map(([name, text], at) => ({
+                id: at + 1, 'Common name': name, 'Scientific name': `Avis ficta ${at + 1}`, 'Power text': text,
+            })) as any)
+            const found = (query: string, field: string): number[] => index.search({ query, field }).map((card: Card) => card.id)
+            const anywhere = (query: string): number[] =>
+                sorted(Array.from(new Set(['Common name', 'Scientific name', 'Power text'].flatMap(field => found(query, field)))))
+
+            it('finds a card by its whole name', () => expect(found(whole, 'Common name')).toEqual([1]))
+            it('finds it by the start of its name', () => expect(found(start, 'Common name')).toEqual([1]))
+            it('finds it by letters inside its name', () => expect(found(inside, 'Common name')).toEqual([1]))
+            it('finds it by a word, or three characters, inside its text', () => expect(found(inText, 'Power text')).toEqual([1]))
+            it('finds no card for a word that no card has', () => expect(anywhere(none)).toEqual([]))
+
+            finds.forEach(typed =>
+                it(`finds it as it is typed: ${typed}`, () => expect(anywhere(typed)).toEqual([1])))
+            findsNone.forEach(typed =>
+                it(`does not take another word for it: ${typed}`, () => expect(anywhere(typed)).toEqual([])))
+        })
+    })
+
     describe('in English', () => {
         // Taken before the index read any script but the Latin one: the same cards in the same order.
         Controls.english.forEach(({ query, ids }) =>
@@ -85,14 +434,52 @@ describe('the text search', () => {
     })
 
     describe('in every other language of the site', () => {
+        /**
+         * The lists that are no longer what they were, each with why. Every list that is not named here
+         * is the list from before the change, id for id and in its order. A list that is named is held to
+         * being no worse: no card that holds the query is lost, and every card that came holds it.
+         */
+        const BETTER: { [language: string]: { [query: string]: string } } = {
+            fr: {
+                réserve: 'one more card: its text writes the é as e and a mark of its own (U+0301), which used to cut the word in two',
+            },
+            ja: {
+                キムネ: 'found: the start of a name, where there was nothing',
+                コウヨ: 'found: letters inside a name, where there was nothing',
+                差し込む: 'found: a word of the texts, where there was nothing',
+                '３枚': 'found: a number and its counter in the texts, where there was nothing',
+            },
+            tr: {
+                İspinoz: 'the same cards in another order: the small İ is an i and a dot (U+0307), which used to cut the word in two',
+            },
+            uk: {
+                'Гіла чорновола': 'the one bird, where every card with a Latin o in it was shown',
+                орно: 'the birds with these letters in their name, where every card with a Latin o in it was shown',
+                гравця: 'found: a word of the texts, where there was nothing',
+                Бджолоїдка: 'the one bird, where every card with a Latin o in it was shown',
+            },
+        }
         const languages: { [language: string]: { kind: string, query: string, ids: number[] }[] } = Controls.languages
 
         Object.entries(languages).forEach(([language, entries]) => describe(language, () => {
-            entries.forEach(({ kind, query, ids }) =>
-                it(`finds what it found for ${kind}, "${query}"`, () => {
+            entries.forEach(({ kind, query, ids }) => {
+                const why = (BETTER[language] || {})[query]
+
+                it(`${why ? 'finds no worse than it did' : 'finds what it found'} for ${kind}, "${query}"`, () => {
                     expect(payloads[language]).withContext(`the language file of ${language}`).toBeDefined()
-                    expect(resultIds(searchIn(language, query))).toEqual(ids)
-                }))
+                    const found = resultIds(searchIn(language, query))
+                    if (!why) {
+                        expect(found).toEqual(ids)
+                        return
+                    }
+                    const byId = new Map(cardsOf(language).map(card => [card.id, card]))
+                    const lost = ids.filter(id => !found.includes(id)).filter(id => holds(byId.get(id), query))
+                    const strangers = found.filter(id => !ids.includes(id)).filter(id => !holds(byId.get(id), query))
+
+                    expect(lost).withContext('cards that hold the query and are no longer found').toEqual([])
+                    expect(strangers).withContext('cards that are found now and do not hold the query').toEqual([])
+                })
+            })
 
             it('has a query of each kind', () => {
                 expect(entries.map(entry => entry.kind)).toEqual([
