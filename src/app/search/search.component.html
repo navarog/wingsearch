@@ -1,6 +1,6 @@
 <div class="search-area" [class.expanded]="panel.expanded">
 <mat-expansion-panel #panel (window:resize)="onResize()">
-  <mat-expansion-panel-header collapsedHeight="84px" expandedHeight="84px">
+  <mat-expansion-panel-header collapsedHeight="84px" expandedHeight="84px" appCount="filters-opened">
     <mat-panel-title (keydown)="onKeyDown($event)">
       <mat-form-field appAnalyticsEvent="Main search" appearance="fill" (click)="$event.stopPropagation()">
         <mat-label>
@@ -8,7 +8,7 @@
             <img class="input-image" src="assets/icons/png/flocking.webp" appAlt="flocking" aria-hidden="true">
           </picture><span appWords="Search birds and bonus cards" before=" " after=" "></span>
         </mat-label>
-        <input matInput autocomplete="off" [(ngModel)]='query.main' (ngModelChange)="onQueryChange()">
+        <input matInput autocomplete="off" [(ngModel)]='query.main' (ngModelChange)="onQueryChange()" appCount="search-typed">
         @if (query.main) {
           <button mat-icon-button matSuffix appLabel="Clear"
             (click)="query.main=''; onQueryChange()">
@@ -59,7 +59,7 @@
         </button>
       }
     </mat-chip-grid>
-    <mat-autocomplete autoActiveFirstOption #auto="matAutocomplete"
+    <mat-autocomplete autoActiveFirstOption #auto="matAutocomplete" appCount="bonus-filter"
       (optionSelected)="addBonus($event); bonusInput.value = ''">
       @for (card of filteredBonusCards | async; track card) {
         <mat-option class="bonus-card-option"
@@ -89,7 +89,7 @@
     #powerTip="matTooltip">
     <div class="choices" role="group" [attr.aria-label]="words('Toggle birds with a specific power color')">
       @for (color of offeredPowers(); track color) {
-        <span appAnalyticsEvent="Toggle power" [eventLabel]="color" class="pointer shrink" role="button" tabindex="0"
+        <span appAnalyticsEvent="Toggle power" [eventLabel]="color" class="pointer shrink" role="button" tabindex="0" appCount="filter-power"
           [appLabel]="powerNames[color]" [attr.aria-pressed]="!!query.colors[color] && powerFilters()"
           [ngClass]="{inactive: !query.colors[color], chosen: query.colors[color] && powerFilters()}"
           (click)="togglePower(color)" (keydown.enter)="press($event)" (keydown.space)="press($event)">
@@ -112,7 +112,7 @@
     #foodTip="matTooltip">
     <div class="choices" role="group" [attr.aria-label]="words('Toggle birds with a specific food cost')">
       @for (button of offeredFoods(); track button.food) {
-        <span appAnalyticsEvent="Toggle food" [eventLabel]="button.eventLabel" class="pointer shrink" role="button" tabindex="0"
+        <span appAnalyticsEvent="Toggle food" [eventLabel]="button.eventLabel" class="pointer shrink" role="button" tabindex="0" appCount="filter-food"
           [appLabel]="query.food[button.food] === 2 ? '{food} excluded' : button.name" [fill]="{ food: words(button.name) }"
           [attr.aria-pressed]="query.food[button.food] !== 0"
           [ngClass]="{
@@ -141,7 +141,7 @@
         #nestTip="matTooltip">
         <div class="choices" role="group" [attr.aria-label]="words('Toggle birds with a specific nest type')">
           @for (button of nestButtons; track button.nest) {
-            <span appAnalyticsEvent="Toggle nest" [eventLabel]="button.nest" class="pointer shrink" role="button" tabindex="0"
+            <span appAnalyticsEvent="Toggle nest" [eventLabel]="button.nest" class="pointer shrink" role="button" tabindex="0" appCount="filter-nest"
               [appLabel]="button.name" [attr.aria-pressed]="!!query.nest[button.nest] && nestFilters()"
               [ngClass]="{
                 inactive: !query.nest[button.nest],
@@ -166,7 +166,7 @@
       <div class="flex-mgt10">
         <span appAnalyticsEvent="Slide eggs" class="slider-wrapper">
           <div class="custom-slider" style="max-width: 272px">
-            <ngx-slider [(value)]="eggs.min" [(highValue)]="eggs.max" [options]="eggOptions()"
+            <ngx-slider [(value)]="eggs.min" [(highValue)]="eggs.max" [options]="eggOptions()" appCount="filter-eggs"
             (userChangeEnd)="onEggsChange()"></ngx-slider>
           </div>
           <picture>
@@ -179,7 +179,7 @@
       <div class="flex-mgt10">
         <span appAnalyticsEvent="Slide points" class="slider-wrapper">
           <div class="custom-slider" style="max-width: 400px">
-            <ngx-slider [(value)]="points.min" [(highValue)]="points.max" [options]="pointOptions()"
+            <ngx-slider [(value)]="points.min" [(highValue)]="points.max" [options]="pointOptions()" appCount="filter-points"
             (userChangeEnd)="onPointsChange()"></ngx-slider>
           </div>
           <picture>
@@ -192,7 +192,7 @@
       <div class="flex-mgt10">
         <span appAnalyticsEvent="Slide wingspan" class="slider-wrapper">
           <div class="custom-slider" style="max-width: 400px">
-            <ngx-slider [(value)]="wingspan.min" [(highValue)]="wingspan.max" [options]="wingspanOptions()"
+            <ngx-slider [(value)]="wingspan.min" [(highValue)]="wingspan.max" [options]="wingspanOptions()" appCount="filter-wingspan"
             (userChangeEnd)="onWingspanChange()"></ngx-slider>
           </div>
           <picture>
@@ -205,7 +205,7 @@
       <div class="flex-mgt10">
         <span appAnalyticsEvent="Slide foodCost" class="slider-wrapper">
           <div class="custom-slider" style="max-width: 400px">
-            <ngx-slider [(value)]="foodCost.min" [(highValue)]="foodCost.max" [options]="foodCostOptions()"
+            <ngx-slider [(value)]="foodCost.min" [(highValue)]="foodCost.max" [options]="foodCostOptions()" appCount="filter-food-cost"
             (userChangeEnd)="onFoodCostChange()"></ngx-slider>
           </div>
           <img src="assets/icons/svg/food-cost.svg" appAlt="food cost" aria-hidden="false"
@@ -219,7 +219,7 @@
            where the stats bar's card toggles count in and filter out. It was in that bar until
            its 71px was what pushed the habitat column out of the 652px panel header. -->
       <div class="rulings-wrapper">
-        <span appAnalyticsEvent="Toggle rulings" class="pointer rulings-toggle"
+        <span appAnalyticsEvent="Toggle rulings" class="pointer rulings-toggle" appCount="filter-rulings"
           [ngClass]="{inactive: !query.stats.rulings}" (click)="toggleRulings()"
           [appTip]="query.stats.rulings ? 'Hide official rulings' : 'Show official rulings'">
           {{rulingCards | async}}
@@ -239,7 +239,7 @@
         <div class="flex-row choices" role="group" [attr.aria-label]="words('Toggle birds with a specific beak type')"
           appTip="Toggle birds with a specific beak type">
           @for (button of beakButtons; track button.beak) {
-            <span appAnalyticsEvent="Toggle beak" [eventLabel]="button.beak" class="pointer shrink" role="button" tabindex="0"
+            <span appAnalyticsEvent="Toggle beak" [eventLabel]="button.beak" class="pointer shrink" role="button" tabindex="0" appCount="filter-beak"
               [appLabel]="button.name" [attr.aria-pressed]="!!query.beak[button.beak] && beakFilters()"
               [ngClass]="{inactive: !query.beak[button.beak], chosen: query.beak[button.beak] && beakFilters()}"
               (click)="toggleBeak(button.beak)" (keydown.enter)="press($event)" (keydown.space)="press($event)">
@@ -257,7 +257,7 @@
         </div>
         <mat-form-field class="language-select">
           <mat-label appWords="Language"></mat-label>
-          <mat-select [(ngModel)]="language" (ngModelChange)="languageChange($event)" [panelWidth]="null">
+          <mat-select [(ngModel)]="language" (ngModelChange)="languageChange($event)" [panelWidth]="null" appCount="language-opened">
             <mat-select-trigger>
               <img src="assets/icons/i18n/{{language}}.webp" [alt]="currentLanguageDisplay()">
             </mat-select-trigger>
@@ -291,7 +291,7 @@
             </mat-select-trigger>
             @for (expansion of supportedExpansions; track expansion) {
               <mat-option class="expansion-option"
-                [value]="expansion.value" appAnalyticsEvent="Toggle expansion" [eventLabel]="expansion.value">
+                [value]="expansion.value" appAnalyticsEvent="Toggle expansion" [eventLabel]="expansion.value" appCount="filter-expansions">
                 <span class="option-content">
                   <span class="option-icon">
                     <picture>
@@ -306,7 +306,7 @@
       </div>
       <div class="flex-mgt10 justify-content-unset packs" role="group" [attr.aria-label]="words('Promo packs')">
         @for (button of packButtons; track button.pack) {
-          <span appAnalyticsEvent="Toggle pack" [eventLabel]="button.eventLabel" class="pointer shrink" role="button" tabindex="0"
+          <span appAnalyticsEvent="Toggle pack" [eventLabel]="button.eventLabel" class="pointer shrink" role="button" tabindex="0" appCount="filter-packs"
             appLabel="{pack} promo pack" [fill]="{ pack: words(button.name) }" [attr.aria-pressed]="!!query.promoPack[button.pack]"
             [ngClass]="{inactive: !query.promoPack[button.pack], chosen: query.promoPack[button.pack]}"
             appTip="{pack} promo pack"
@@ -357,7 +357,7 @@
           </mat-form-field>
         </div>
       }
-      <button appAnalyticsEvent="Reset filter" mat-raised-button color="primary" [attr.aria-label]="words('Reset all filters')"
+      <button appAnalyticsEvent="Reset filter" mat-raised-button color="primary" [attr.aria-label]="words('Reset all filters')" appCount="filter-reset"
         (click)="clearFilter(); bonusInput.value = ''" appTip="Reset all filters (except expansions)">
         <!-- MDC's button template projects icons *before* the label unless they carry
              `iconPositionEnd`, so the funnel jumped to the left of the word on upgrade. -->

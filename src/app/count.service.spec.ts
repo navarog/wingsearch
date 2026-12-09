@@ -1,6 +1,6 @@
 import { TestBed } from '@angular/core/testing'
 import {
-  COUNT_ADDRESSES, COUNT_WINDOW, COUNT_WORDS, CountService, GameEnd, LIVE_HOST, PageKind, countLines, pageKind,
+  CONTROL_NAMES, COUNT_ADDRESSES, COUNT_WINDOW, COUNT_WORDS, ControlName, CountService, GameEnd, LIVE_HOST, PageKind, countLines, pageKind,
 } from './count.service'
 import { GUESS_LIMIT } from './daily/daily-clues'
 import { DAILY_PATH } from './daily/daily-route'
@@ -154,7 +154,32 @@ const NUMBERS = Array.from({ length: GUESS_LIMIT }, (_, at) => at + 1)
  */
 const TRIES = NUMBERS.flatMap(number => [`birdle-try-${number}-unsuccessful`, `birdle-try-${number}-successful`])
 const ENDS = ['birdle-out-of-tries', 'birdle-gave-up']
-const EVERY_NAME = ['/', '/birdle', ...TRIES, ...ENDS]
+/**
+ * The names of the controls whose use is counted, written out: the service's list is held to this
+ * one, so that a name added there is a line changed here, in a file whose name says what it is.
+ */
+const CONTROLS = [
+  'search-typed', 'filters-opened', 'bonus-filter',
+  'filter-power', 'filter-food', 'filter-nest', 'filter-beak',
+  'filter-eggs', 'filter-points', 'filter-wingspan', 'filter-food-cost',
+  'filter-rulings', 'filter-expansions', 'filter-packs', 'filter-card-kinds', 'filter-habitats', 'filter-reset',
+  'language-opened',
+  'card-opened-bird', 'card-opened-hummingbird', 'card-opened-bonus',
+  'card-words-fold', 'related-rulings-fold', 'ruling-note',
+  'bird-part-jump', 'bird-part-box', 'bird-map-switched',
+  'link-species', 'link-source', 'fan-art-submit',
+  'rules-link', 'birdle-link', 'birdle-sheet', 'birdle-hint', 'birdle-share',
+]
+const EVERY_NAME = ['/', '/birdle', ...TRIES, ...ENDS, ...CONTROLS]
+/** What is no name of a control, each handed to the service as if it were one. */
+const NO_CONTROLS = [
+  WORD, '', ' ', 'filter', 'filter-', 'Filter-Nest', 'FILTER-NEST', 'filter-nest ', ' filter-nest', 'filter-nest-2', 'filter-nest-osprey',
+  'card-opened-bird-182', 'card-opened-182', 'card-opened', 'link-source-20201003', 'language-opened-de', 'search-typed-heron',
+  // The service's other names are not a control's to send.
+  '/', '/birdle', 'birdle-gave-up', 'birdle-out-of-tries', 'birdle-try-1-successful', 'wingsearch-view-card',
+  // Names every object answers to.
+  'constructor', 'toString', 'has', 'size', '__proto__', 'hasOwnProperty',
+]
 const EVERY_VIEW = ['list', 'card', 'rulings', 'birdle'].map(kind => `wingsearch-view-${kind}`)
 
 describe('CountService', () => {
@@ -761,10 +786,213 @@ describe('CountService', () => {
     })
   })
 
+  // A control that a visitor used: its name, one of the service's list, once for a page load.
+  describe('a control that is used', () => {
+    it('is named as an event at the visits address, with nothing beside the name', () => {
+      const { count, sent, said } = browse()
+      count.visit('list')
+
+      count.used('filter-nest')
+
+      expect(said()).toEqual([visit, told('filter-nest')])
+      expect(sent[1].url).toBe(`${VISITS}?p=filter-nest&e=true`)
+      expect(sent[1].init).toEqual(sent[0].init)
+    })
+
+    it('is named once for a page load, however often it is used', () => {
+      const { count, said, pass } = browse()
+      count.visit('list')
+
+      for (let press = 0; press < 30; press++) {
+        count.used('filter-nest')
+        pass(press * 100)
+      }
+      count.used('filter-food')
+      count.used('filter-nest')
+      count.used('filter-food')
+      pass(60000)
+      count.used('filter-nest')
+
+      expect(said()).toEqual([visit, told('filter-nest'), told('filter-food')])
+    })
+
+    it('is every name of the list once, in the order of their first use', () => {
+      const { count, said, pass } = browse()
+      count.visit('card')
+      const order = [...CONTROL_NAMES].reverse()
+
+      for (const turn of [1, 2, 3])
+        for (const control of order) {
+          count.used(control)
+          pass(turn * 400)
+        }
+
+      expect(said()).toEqual([visit, ...order.map(told)])
+    })
+
+    it('sends nothing for a string that is no name of the list', () => {
+      const { count, said, trespasses, pass } = browse({ views: VIEWS })
+      count.visit('list')
+
+      for (const name of NO_CONTROLS) {
+        count.used(name as ControlName)
+        pass(300)
+      }
+      for (const other of [182, null, undefined, {}, ['filter-nest'], true, () => 'filter-nest'])
+        count.used(other as unknown as ControlName)
+
+      expect(said()).toEqual([visit, view('list')])
+      expect(trespasses).toEqual([])
+      // The control: a name of the list, handed over the same way, is sent.
+      count.used('filter-nest')
+      expect(said()).toEqual([visit, view('list'), told('filter-nest')])
+    })
+
+    it('is told nothing of while the page has not been seen, and is counted at its first use once it has', () => {
+      const { count, said, show } = browse({ visible: false })
+      count.visit('list')
+
+      count.used('filter-nest')
+      count.used('card-opened-bird')
+      expect(said()).toEqual([])
+
+      show()
+      expect(said()).toEqual([visit])
+      // What was pressed out of sight is not sent late, and is not held against the control.
+      count.used('filter-nest')
+      count.used('filter-nest')
+      expect(said()).toEqual([visit, told('filter-nest')])
+    })
+
+    it('is told nothing of before the page has loaded: there is no visit to go with', () => {
+      const { count, said } = browse()
+
+      count.used('filter-nest')
+      expect(said()).toEqual([])
+
+      count.visit('list')
+      count.used('filter-nest')
+      expect(said()).toEqual([visit, told('filter-nest')])
+    })
+
+    for (const host of ['localhost', '127.0.0.1', 'navarog.github.io.example.com', 'somebody.github.io'])
+      it(`sends nothing from a build shown under another name (${host})`, () => {
+        const { count, sent } = browse({ host, views: VIEWS })
+        count.visit('list')
+
+        for (const control of CONTROL_NAMES)
+          count.used(control)
+
+        expect(sent).toEqual([])
+      })
+
+    it('sends nothing from inside a frame, and nothing where no visits are counted', () => {
+      for (const visitor of [{ framed: true }, { visits: '' }, { visits: '', views: VIEWS }]) {
+        const { count, sent } = browse(visitor)
+        count.visit('list')
+
+        for (const control of CONTROL_NAMES)
+          count.used(control)
+
+        expect(sent).withContext(JSON.stringify(visitor)).toEqual([])
+      }
+    })
+
+    it('goes to the visits address with a views address set too, and nothing of it to the views address', () => {
+      const { count, sent, pass } = browse({ views: VIEWS })
+      count.visit('list')
+      pass(2000)
+
+      for (const control of CONTROL_NAMES) {
+        count.used(control)
+        pass(2000)
+      }
+
+      expect(sent.filter(({ to }) => to === VIEWS).map(({ fields }) => fields.p)).toEqual(['wingsearch-view-list'])
+      expect(sent.filter(({ to }) => to === VISITS).map(({ fields }) => fields.p)).toEqual(['/', ...CONTROLS])
+    })
+
+    it('names no site, and carries the fields p and e alone, and b from an automated browser', () => {
+      for (const webdriver of [false, true]) {
+        const { count, sent, pass } = browse({ referrer: `https://www.example.com/${WORD}`, address: WORDY, webdriver })
+        count.visit('list')
+        pass(2000)
+        for (const control of CONTROL_NAMES) {
+          count.used(control)
+          pass(2000)
+        }
+
+        for (const { fields, url } of sent.slice(1)) {
+          expect(fields).toEqual(webdriver ? { p: fields.p, e: 'true', b: '153' } : { p: fields.p, e: 'true' })
+          expect(url).not.toContain(WORD)
+        }
+        expect(sent.length).toBe(1 + CONTROL_NAMES.length)
+      }
+    })
+
+    it('knows nothing of a game: a guess or an end does not stand in a control\'s way, nor the other way round', () => {
+      const { count, said, pass } = browse()
+      count.visit('birdle')
+      pass(2000)
+
+      count.used('birdle-hint')
+      count.guessed(1, false)
+      count.used('birdle-hint')
+      pass(2000)
+      count.guessed(2, false)
+      count.used('birdle-share')
+      count.ended('gave')
+
+      expect(said().slice(2)).toEqual([
+        told('birdle-hint'), told('birdle-try-1-unsuccessful'), told('birdle-try-2-unsuccessful'), told('birdle-share'), told('birdle-gave-up'),
+      ])
+    })
+
+    // Twenty controls pressed in one moment: four names leave at once and the rest in their turn,
+    // four in a second and a tenth, and none is lost.
+    it('leaves in turn when twenty are used at once: four a second, all twenty', () => {
+      const { count, sent, pass } = browse()
+      count.visit('list')
+      pass(5000)
+      const twenty = CONTROL_NAMES.slice(0, 20)
+
+      for (const control of twenty)
+        count.used(control)
+      expect(sent.slice(1).map(({ fields }) => fields.p)).toEqual(twenty.slice(0, 4))
+
+      pass(60000)
+      expect(sent.slice(1).map(({ fields }) => fields.p)).toEqual(twenty)
+      for (let first = 1; first + 4 < sent.length; first++)
+        expect(sent[first + 4].at - sent[first].at).withContext(`requests ${first} to ${first + 4}`).toBeGreaterThanOrEqual(1100)
+      // Sixteen waited, the last of them four turns: 4.4 seconds after the press.
+      expect(sent[sent.length - 1].at - sent[1].at).toBe(4400)
+    })
+
+    it('counts at its next use a control whose name found no room to wait: nothing is held against it', () => {
+      const { count, sent, pass } = browse()
+      count.visit('list')
+      pass(5000)
+      const [late, ...rest] = [...CONTROL_NAMES].reverse()
+
+      // Four leave at once and sixteen wait: the twenty-first finds no room.
+      for (const control of rest.slice(0, 20))
+        count.used(control)
+      count.used(late)
+      pass(60000)
+      expect(sent.map(({ fields }) => fields.p)).not.toContain(late)
+
+      count.used(late)
+      count.used(late)
+      pass(60000)
+      expect(sent.map(({ fields }) => fields.p).filter(name => name === late)).toEqual([late])
+      expect(new Set(sent.map(({ fields }) => fields.p)).size).toBe(sent.length)
+    })
+  })
+
   // The complete list. Whatever the service is handed, by the page or by anything else, a name it
-  // sends is one of these: the two paths, two names for each number of a guess, the two ends. The
-  // list is made from the game's limit, so a game of more guesses has more names and a test that
-  // still holds.
+  // sends is one of these: the two paths, two names for each number of a guess, the two ends and
+  // the names of the controls. The names of a game are made from the game's limit, so a game of
+  // more guesses has more names and a test that still holds.
   describe('everything that can ever be sent', () => {
     /** Hands the service everything, sensible and not, and returns what left. */
     function everything(views: string) {
@@ -788,19 +1016,38 @@ describe('CountService', () => {
             count.ended(how as GameEnd)
             pass(2000)
           }
+          for (const control of [...CONTROL_NAMES, ...NO_CONTROLS, ...CONTROL_NAMES]) {
+            count.used(control as ControlName)
+            pass(2000)
+          }
+          for (const other of [182, null, undefined, {}, ['filter-nest'], true])
+            count.used(other as unknown as ControlName)
           all.push(...sent)
         }
       return all
     }
 
-    it('is the two paths, two names for each number of a guess and the two ends, at the visits address', () => {
+    it('is the two paths, two names for each number of a guess, the two ends and the names of the controls, at the visits address', () => {
       for (const views of ['', VIEWS]) {
         const names = everything(views).filter(({ to }) => to === VISITS).map(({ fields }) => fields.p)
 
         expect([...new Set(names)].sort()).withContext(views).toEqual([...EVERY_NAME].sort())
       }
-      expect(EVERY_NAME.length).toBe(2 + 2 * GUESS_LIMIT + 2)
+      expect(EVERY_NAME.length).toBe(2 + 2 * GUESS_LIMIT + 2 + CONTROLS.length)
       expect(new Set(EVERY_NAME).size).toBe(EVERY_NAME.length)
+    })
+
+    it('has the names of the controls in one list, which is the list written out here', () => {
+      expect([...CONTROL_NAMES] as string[]).toEqual(CONTROLS)
+      expect(new Set(CONTROLS).size).toBe(CONTROLS.length)
+      // Small letters in words joined by hyphens, as Birdle's names are, and no digit.
+      for (const name of CONTROL_NAMES)
+        expect(name).toMatch(/^[a-z]+(-[a-z]+)+$/)
+      // Fewer than sixty names of controls; and with a game of eight guesses, fewer than sixty of
+      // everything the service can send, the four views among them.
+      expect(CONTROL_NAMES.length).toBeLessThan(60)
+      if (GUESS_LIMIT === 8)
+        expect(EVERY_NAME.length + EVERY_VIEW.length).toBeLessThan(60)
     })
 
     it('is one of four views at the views address, and nothing at all there without one', () => {
@@ -925,6 +1172,10 @@ describe('CountService', () => {
       count.ended('lost')
       count.ended('gave')
       pass(10000)
+      for (const control of [...CONTROL_NAMES, ...NO_CONTROLS]) {
+        count.used(control as ControlName)
+        pass(2000)
+      }
 
       // No cookie, no storage, no title, no path, search or fragment of the address: none was asked for, and nothing was set.
       expect(trespasses).toEqual([])
@@ -1059,23 +1310,25 @@ describe('what the pages say about the count', () => {
     expect(said(false, true)).toEqual([])
   })
 
-  it('is the sentence about visits and the sentence about Birdle where visits are counted, each through the translation', () => {
-    expect(texts(true, false)).toEqual([`<${COUNT_WORDS.visits}>`, `<${puzzleLine}>`])
+  it('is the sentence about visits, the sentence about Birdle and the sentence about the controls where visits are counted, each through the translation', () => {
+    expect(texts(true, false)).toEqual([`<${COUNT_WORDS.visits}>`, `<${puzzleLine}>`, `<${COUNT_WORDS.controls}>`])
   })
 
-  it('adds the sentence about kinds of pages only where views are counted, between the two', () => {
-    expect(texts(true, true)).toEqual([`<${COUNT_WORDS.visits}>`, `<${COUNT_WORDS.views}>`, `<${puzzleLine}>`])
+  it('adds the sentence about kinds of pages only where views are counted, after the sentence about visits', () => {
+    expect(texts(true, true)).toEqual([`<${COUNT_WORDS.visits}>`, `<${COUNT_WORDS.views}>`, `<${puzzleLine}>`, `<${COUNT_WORDS.controls}>`])
   })
 
   // Birdle is a name: no row of the sheets spells it, and the sentence has a place for it.
   it('puts the puzzle\'s name in after the translation', () => {
     const german = (text: string) => text === COUNT_WORDS.puzzle ? 'Ein Besuch bei {name} wird eigens gezählt.' : text
-    expect(texts(true, false, german)).toEqual([COUNT_WORDS.visits, 'Ein Besuch bei Birdle wird eigens gezählt.'])
+    expect(texts(true, false, german)).toEqual([COUNT_WORDS.visits, 'Ein Besuch bei Birdle wird eigens gezählt.', COUNT_WORDS.controls])
   })
 
   it('does not use a translation that has lost the place of the name: it would not say whose games are counted', () => {
     const lost = (text: string) => text === COUNT_WORDS.puzzle ? 'Ein Besuch wird eigens gezählt.' : text
-    expect(said(true, false, lost)).toEqual([{ text: COUNT_WORDS.visits, english: true }, { text: puzzleLine, english: true }])
+    expect(said(true, false, lost)).toEqual([
+      { text: COUNT_WORDS.visits, english: true }, { text: puzzleLine, english: true }, { text: COUNT_WORDS.controls, english: true },
+    ])
   })
 
   it('says of each sentence whether it is the English one: a language can have one and lack another', () => {
@@ -1084,9 +1337,10 @@ describe('what the pages say about the count', () => {
       { text: 'Jeder Besuch wird gezählt.', english: false },
       { text: COUNT_WORDS.views, english: true },
       { text: puzzleLine, english: true },
+      { text: COUNT_WORDS.controls, english: true },
     ])
     const all = (text: string) => `${text.replace('{name}', '«{name}»')} (übersetzt)`
-    expect(said(true, true, all).map(({ english }) => english)).toEqual([false, false, false])
+    expect(said(true, true, all).map(({ english }) => english)).toEqual([false, false, false, false])
     expect(texts(true, false, all)[1]).toContain('«Birdle»')
   })
 
@@ -1096,7 +1350,18 @@ describe('what the pages say about the count', () => {
       visits: 'Every visit is counted without cookies by GoatCounter: the site you came from and your country.',
       views: 'It also counts the kind of page you open.',
       puzzle: 'A visit to {name}, a game\'s guesses and how it ends are counted too.',
+      controls: 'Which buttons, filters and links get used is counted, never what you type or which card you open.',
     })
+  })
+
+  // The names of the controls say which control was used, once for a page load. So the sentence
+  // says which ones get used, and what no name holds: nothing typed and no card. It does not say
+  // that every button is counted, or how often.
+  it('says of the controls which get used and what is never counted, and promises no count of every one', () => {
+    expect(COUNT_WORDS.controls).toMatch(/buttons, filters and links/)
+    expect(COUNT_WORDS.controls).toMatch(/never what you type or which card you open/)
+    expect(COUNT_WORDS.controls).not.toMatch(/\b(every|each|all|how often|how many)\b/i)
+    expect(COUNT_WORDS.controls).not.toContain('{')
   })
 
   // What the counter makes of a name it is sent twice by one visitor is the counter's: a page

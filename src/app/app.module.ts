@@ -48,6 +48,7 @@ import { UnderstoodComponent } from './search/understood/understood.component'
 import { LanguageDialogComponent } from './search/language-dialog/language-dialog.component'
 import { AssetPackDialogComponent } from './search/asset-pack-dialog/asset-pack-dialog.component'
 import { AnalyticsEventDirective } from './analytics-event.directive'
+import { CountDirective } from './count.directive'
 import { ApplinkDirective } from './applink.directive'
 import { PageLanguage } from './page-language'
 import { PressToOpenDirective } from './press-to-open.directive'
@@ -130,6 +131,7 @@ import { SitePlatformLocation } from './browser-history'
     NgxSliderModule,
     ReactiveFormsModule,
     WordsModule,
+    CountDirective,
     StoreModule.forRoot({ app: appReducer, router: routerReducer }, {}),
     StoreRouterConnectingModule.forRoot(),
     StoreDevtoolsModule.instrument({ maxAge: 25, logOnly: environment.production }),

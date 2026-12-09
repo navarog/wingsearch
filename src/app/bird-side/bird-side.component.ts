@@ -4,6 +4,7 @@ import { DEFAULT_LANGUAGE } from '../store/languages'
 import { TranslatePipe } from '../translate.pipe'
 import { BirdSightings } from '../bird-sightings/bird-sightings.service'
 import { FRAME_WORDS, MapFrame, View } from '../bird-sightings/map-frame'
+import { CountService } from '../count.service'
 import { BASE_FROM, BASE_TO, readBase, readPart } from './bird-side-markup'
 import { BirdSide, BirdSideService } from './bird-side.service'
 
@@ -26,7 +27,9 @@ const A_FIGURE = /^[a-z0-9-]+$/
  *   - the site's own words in it (the ones its file names under `labels`) go through the translation;
  *   - a link to another place of the part scrolls the page there, under the page's bar, and changes
  *     nothing in the address; a link that leaves the site opens a tab of its own;
- *   - Escape closes an open box and not the page with it.
+ *   - Escape closes an open box and not the page with it;
+ *   - the count without cookies is told which kind of control of the part a visitor pressed (`pressed`,
+ *     `turned`). The part's markup is a file's, so no element of it can say so itself.
  *
  * A bird can also have a map of recorded sightings (`seen`, see `BirdSightingsService`), a piece that
  * is read and held to the same lists. Where the page has both, the two maps share one frame in the
@@ -45,6 +48,7 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
   private host = inject<ElementRef<HTMLElement>>(ElementRef).nativeElement
   private translate = inject(TranslatePipe)
   private sides = inject(BirdSideService)
+  private count = inject(CountService)
 
   @Input() side: BirdSide | null
   /** The bird's map of recorded sightings, where it has one. */
@@ -246,6 +250,8 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
    * from the map that had them into the map that is shown, and lands that arrive later go there too.
    */
   private turned(to: View) {
+    // Only a visitor turns the frame: by a chip, an arrow or a finger that goes sideways.
+    this.count.used('bird-map-switched')
     const [from, next] = [this.map, this.maps[to] ?? null]
     this.map = next
     const [out, into] = [from && this.marksOf(from), next && this.marksOf(next)]
@@ -377,6 +383,7 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
   // keyboard, as the place of a followed link does: Tab goes on from there.
   @HostListener('click', ['$event'])
   onClick(event: MouseEvent): void {
+    this.pressed(event.target as Element)
     const link = (event.target as Element).closest?.('a')
     const id = link && this.jumps.get(link)
     if (!id || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey)
@@ -397,6 +404,23 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
       place.addEventListener('blur', () => place.removeAttribute('tabindex'), { once: true })
     }
     place.focus({ preventScroll: true })
+  }
+
+  /**
+   * What the count without cookies is told of a press in the part: which kind of control it was,
+   * and nothing of the control itself. A link to another place of the part, a small "i" (and
+   * "About this map", which opens a box as an "i" does), and a link that leaves the site: one of
+   * the row to the bird's pages elsewhere, or a source, a scan or a licence. A box's "Close" and
+   * the texts are nothing.
+   */
+  private pressed(on: Element) {
+    const link = on.closest?.('a[href]')
+    if (link && this.jumps.has(link))
+      this.count.used('bird-part-jump')
+    else if (link)
+      this.count.used(link.closest('nav.sx-links') ? 'link-species' : 'link-source')
+    else if (on.closest?.('button[popovertarget]:not([popovertargetaction="hide"])'))
+      this.count.used('bird-part-box')
   }
 
   // ---- a box behind a small "i" ----

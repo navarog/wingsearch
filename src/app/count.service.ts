@@ -34,9 +34,9 @@ export const pageKind = (url: string): PageKind =>
  *
  * `visits` is a GoatCounter site with "Sessions" on, where the same browser name behind the same
  * internet address is one visit in eight hours, and one for each name it is sent in that time:
- * the visit, Birdle's own line and what is told of a game of Birdle. `views` is a second one with
- * "Sessions" off, where every request is counted: page views by kind. Without a visits address
- * there is no count at all, whatever the views address says.
+ * the visit, Birdle's own line, what is told of a game of Birdle and the controls that were
+ * used. `views` is a second one with "Sessions" off, where every request is counted: page views
+ * by kind. Without a visits address there is no count at all, whatever the views address says.
  */
 export interface CountAddresses {
   visits: string
@@ -77,6 +77,62 @@ const END_NAMES = { lost: 'birdle-out-of-tries', gave: 'birdle-gave-up' }
 export type GameEnd = keyof typeof END_NAMES
 
 /**
+ * The controls of the site whose use is counted, each by a name of its own. This is the one list
+ * of them, and its type is what a template or a component can hand the service: no other string
+ * is sent for a control. A name says which control was used and nothing more: nothing that was
+ * typed, no card and no card's number, no ruling, no value a slider or a field was set to, no
+ * language, no bird and no day. Small letters and hyphens, and no digit.
+ *
+ * What each name is sent by is the table of the guide ("The count without cookies"), which
+ * test/count.test.mjs holds to this list, name for name.
+ */
+export const CONTROL_NAMES = [
+  // The search and the filter panel.
+  'search-typed',
+  'filters-opened',
+  'bonus-filter',
+  'filter-power',
+  'filter-food',
+  'filter-nest',
+  'filter-beak',
+  'filter-eggs',
+  'filter-points',
+  'filter-wingspan',
+  'filter-food-cost',
+  'filter-rulings',
+  'filter-expansions',
+  'filter-packs',
+  'filter-card-kinds',
+  'filter-habitats',
+  'filter-reset',
+  'language-opened',
+  // The list of cards.
+  'card-opened-bird',
+  'card-opened-hummingbird',
+  'card-opened-bonus',
+  // A card's page.
+  'card-words-fold',
+  'related-rulings-fold',
+  'ruling-note',
+  // The part about the bird at the end of a bird's page.
+  'bird-part-jump',
+  'bird-part-box',
+  'bird-map-switched',
+  // Links that leave the site, by their kind, and the link to the form for a picture by a player.
+  'link-species',
+  'link-source',
+  'fan-art-submit',
+  // The two links under the search panel, and Birdle's own controls.
+  'rules-link',
+  'birdle-link',
+  'birdle-sheet',
+  'birdle-hint',
+  'birdle-share',
+] as const
+export type ControlName = typeof CONTROL_NAMES[number]
+const CONTROLS: ReadonlySet<string> = new Set(CONTROL_NAMES)
+
+/**
  * Counts visits without cookies, for every visitor, whatever they answered about Google Analytics.
  *
  * One small request to GoatCounter's `/count` address when a page is first seen: the path `/`,
@@ -84,15 +140,18 @@ export type GameEnd = keyof typeof END_NAMES
  * Birdle is in sight after a page has loaded. And of a game of Birdle one for a guess, by its
  * number in the game and by whether it solved the puzzle (`birdle-try-3-unsuccessful`,
  * `birdle-try-4-successful`), and one for a game that ends unsolved (`birdle-out-of-tries`,
- * `birdle-gave-up`). No name holds a bird, a puzzle's number, a day or anything typed. With a
- * views address set, one more for each page that is opened (`wingsearch-view-list`, `-card`,
- * `-rulings`, `-birdle`), which goes to that address and is all that does.
+ * `birdle-gave-up`). And one for a control of the site the first time a visitor uses it after a
+ * page has loaded, by the control's name (`filter-nest`, `card-opened-bird`): the names are the
+ * list `CONTROL_NAMES`. No name holds a bird, a card, a puzzle's number, a day or anything typed.
+ * With a views address set, one more for each page that is opened (`wingsearch-view-list`,
+ * `-card`, `-rulings`, `-birdle`), which goes to that address and is all that does.
  *
  * Every word that is sent is written here. The service is never handed an address, a title or a
- * card: of a page it is handed its kind, and of a game the number of a guess, whether it solved
- * the puzzle and how a game ended otherwise. Of the page's own address it reads the host name and
- * the origin, to tell the published site from a build somewhere else, and of the page the visitor
- * came from it keeps the host. It sets no cookie and writes nothing in the browser, and the
+ * card: of a page it is handed its kind, of a game the number of a guess, whether it solved the
+ * puzzle and how a game ended otherwise, and of a control its name, one of the list's. Of the
+ * page's own address it reads the host name and the origin, to tell the published site from a
+ * build somewhere else, and of the page the visitor came from it keeps the host. It sets no
+ * cookie and writes nothing in the browser, and the
  * request is made so that the browser sends no cookie with it, keeps none from the answer, and
  * names no page in a `Referer` header. What the browser adds by itself is the internet address
  * it connects from, its own name (`User-Agent`), its languages and the header `Origin`, which
@@ -111,7 +170,8 @@ export class CountService {
   private views = this.visits ? this.addresses.views : ''
 
   /**
-   * Whether this build counts visits, and with them Birdle's own line and what is told of a game.
+   * Whether this build counts visits, and with them Birdle's own line, what is told of a game and
+   * the controls that are used.
    * What a page says about counting goes by this and by `countsViews`.
    */
   readonly countsVisits = !!this.visits
@@ -129,6 +189,9 @@ export class CountService {
   /** The kind of page that is shown, and the kind that is under a card. */
   private shown: PageKind = 'list'
   private under: PageKind = 'list'
+
+  /** The controls that were counted since the page loaded: each is counted once for a page load. */
+  private counted = new Set<ControlName>()
 
   /** When the last requests left, the ones that wait for their turn, and the timer that will send them. */
   private left: number[] = []
@@ -214,6 +277,23 @@ export class CountService {
   }
 
   /**
+   * A visitor used a control: a click, a tap or a key on it, never something the page does by
+   * itself. Its name is sent once for a page load, the first time, and a string that is no name
+   * of the list sends nothing. The counter counts a name once for a visitor in eight hours, so
+   * a second request would add nothing. Nothing is kept for "once" but the names in memory.
+   * A page that was never in sight has no visit, and tells of no control either.
+   * (`CountDirective` is how a template says it: `appCount="filter-nest"`.)
+   */
+  used(control: ControlName) {
+    if (!CONTROLS.has(control) || this.counted.has(control))
+      return
+    // A name that could not be sent (the page was not seen yet, or too many wait for their turn)
+    // is not held against the control: its next use is counted.
+    if (this.event(control))
+      this.counted.add(control)
+  }
+
+  /**
    * Birdle's own line: once for each page load, when Birdle is first in sight. It names the site
    * the visitor came from, as the visit does, only where the page loaded on Birdle: a visitor who
    * went there from the list came to Birdle from this site.
@@ -226,10 +306,9 @@ export class CountService {
     this.send(this.visits, from ? { p: PUZZLE_PATH, r: from } : { p: PUZZLE_PATH })
   }
 
-  /** What is told of a game goes where the visit went, and not before it: a page that was never in sight has no visit. */
-  private event(name: string) {
-    if (this.seen)
-      this.send(this.visits, { p: name, e: 'true' })
+  /** What is told of a game or of a control goes where the visit went, and not before it: a page that was never in sight has no visit. */
+  private event(name: string): boolean {
+    return this.seen && this.send(this.visits, { p: name, e: 'true' })
   }
 
   private view(kind: PageKind) {
@@ -258,17 +337,18 @@ export class CountService {
     return SITES.includes(first) ? `${from.origin}/${first}/` : from.origin
   }
 
-  private send(address: string, fields: Record<string, string>) {
+  /** Sends a request in its turn, and says whether it will be sent: not from another host or a frame, and not behind too many others. */
+  private send(address: string, fields: Record<string, string>): boolean {
     const w = this.window
     if (w.location.hostname !== LIVE_HOST)
-      return
+      return false
     if (w !== w.parent)
-      return
+      return false
     const query = new URLSearchParams(fields)
     // An automated browser says so, and the counter then counts nothing.
     if (w.navigator.webdriver)
       query.set('b', '153')
-    this.inTurn(() => {
+    return this.inTurn(() => {
       try {
         w.fetch(`${address}?${query}`, {
           method: 'POST', mode: 'no-cors', keepalive: true, cache: 'no-store',
@@ -289,10 +369,12 @@ export class CountService {
    * four requests leave in any second and a tenth. A visitor who opens five cards in a second
    * would otherwise have the fifth view refused. Nothing is kept for this but the times in memory.
    */
-  private inTurn(go: () => void) {
-    if (this.waiting.length < WAITING)
+  private inTurn(go: () => void): boolean {
+    const taken = this.waiting.length < WAITING
+    if (taken)
       this.waiting.push(go)
     this.drain()
+    return taken
   }
 
   private drain() {
@@ -318,7 +400,8 @@ export class CountService {
  * `puzzle` is said wherever `visits` is: Birdle's own line and what is told of a game go where the
  * visit goes. `{name}` in it is the place of the puzzle's name, which is a name and no row of the
  * sheets. The sheets of the puzzle's own page say what is told of a game in a sentence of their
- * own (`countedAll` in daily-words.ts).
+ * own (`countedAll` in daily-words.ts). `controls` is said wherever `visits` is too, last: the
+ * names of the controls go where the visit goes.
  * A change to what is sent makes one of these untrue; change the two together.
  */
 export const COUNT_WORDS = {
@@ -326,6 +409,7 @@ export const COUNT_WORDS = {
   visits: 'Every visit is counted without cookies by GoatCounter: the site you came from and your country.',
   views: 'It also counts the kind of page you open.',
   puzzle: 'A visit to {name}, a game\'s guesses and how it ends are counted too.',
+  controls: 'Which buttons, filters and links get used is counted, never what you type or which card you open.',
 }
 
 /** The place of the puzzle's name in a sentence. */
@@ -353,5 +437,6 @@ export function countLines(count: CountService, translate: (text: string) => str
   if (count.countsViews)
     lines.push(said(COUNT_WORDS.views, translate(COUNT_WORDS.views)))
   lines.push(said(COUNT_WORDS.puzzle, translate(COUNT_WORDS.puzzle)))
+  lines.push(said(COUNT_WORDS.controls, translate(COUNT_WORDS.controls)))
   return lines
 }

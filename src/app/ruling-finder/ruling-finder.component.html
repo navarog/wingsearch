@@ -82,7 +82,7 @@ as leaving it too. -->
                 <!-- The source as the card's dialog gives it: a link out, or a note where it is a
                 rulebook, with the name the dialog gives it. -->
                 @if (entry.source.startsWith('http')) {
-                  <a class="source" appAnalyticsEvent="Ruling source" [eventLabel]="entry.id"
+                  <a class="source" appAnalyticsEvent="Ruling source" [eventLabel]="entry.id" appCount="link-source"
                     [href]="entry.source" target="_blank" rel="noopener noreferrer"
                     appLabel="Ruling source: {source}" [fill]="{ source: entry.source | rulingSource }">
                     <mat-icon svgIcon="externalLink"></mat-icon>
