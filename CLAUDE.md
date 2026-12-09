@@ -5612,19 +5612,22 @@ The cards' title fonts (Cardenio Modern, Amatic SC, Yellowtail) were always the 
   whole,
   with its bar over it,
   in another face than the letters beside it.
-  That is the visit after a new version of the site came in,
-  if it is without a connection,
+  That is a visitor whose worker has not kept the file,
+  one who has read no page that asks for it while there was a connection,
   on the texts the bundle holds:
   a ruling that names the Tūī,
   the native names,
   the names in the daily puzzle's list of birds.
   Before, Jost drew the letter there as it did with a connection, in parts, with the bar after it.
-  A worker that a visit with a connection has handed the file, because a page with such a letter was read (`src/app/offline-files.ts`), draws the letter in Jost.
+  A worker that has kept the file draws the letter in Jost.
+  It keeps it once a page that asks for it was read with a connection (a first visit hands it over, `src/app/offline-files.ts`),
+  and takes it along to the next version of the site (measured from a build before the mend to a build with it).
   `e2e/offline-fonts.spec.ts` holds the first of the two to what it is: the letter whole, from a font of the device, and the file asked for in vain.
   Naming the file in the group would have every visitor's worker download 17 kB more,
   and would change what that spec takes the group to be (the fonts of the first screen and of the first card, no more and no fewer);
   that is the site owner's to decide,
   and the test's message says what to turn round then.
+  Tried on a copy of the build whose list names the file: that worker draws the letter in Jost.
   **What it does not mend**: a letter and a mark that Unicode has no single character for, which is how some Ukrainian names are printed with their stress (`а` and U+0301).
   No file can hold such a letter whole, so Jost draws the stress after its letter, as it drew the bar; Open Sans and Pangolin place it.
   That needs a file of Jost that places marks, which is a changed font.

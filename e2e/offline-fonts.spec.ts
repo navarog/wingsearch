@@ -177,7 +177,10 @@ test('without a connection, a letter whose file the worker did not fetch by itse
   const card = (data('master.json') as { id: number, rulings?: { text: string }[] }[])
     .map(({ id, rulings }) => ({ id, letters: [...new Set((rulings || []).flatMap(ruling => lettersWithMarks(ruling.text)))].filter(notFetched) }))
     .find(({ letters }) => letters.length)
-  expect(card, `no card has a ruling of its own with a letter that a file of ${TEXT_FAMILY} is for and none of the worker's own files: this test needs another text to read`).toBeTruthy()
+  expect(card, `no card has a ruling of its own with a letter that a file of ${TEXT_FAMILY} is for and none of the worker's own files is. `
+    + 'Either no ruling holds such a letter any more, and this test needs another text to read, or the first-screen-fonts group of '
+    + 'ngsw-config.json names the file of such letters now. Then the worker has it without a connection, and this test is turned round: '
+    + `${TEXT_FAMILY} draws such a letter, no font of the device does, and no font is asked for in vain`).toBeTruthy()
 
   // The worker with what it fetched by itself and nothing else (as in the first test).
   await page.goto('robots.txt')
@@ -208,8 +211,9 @@ test('without a connection, a letter whose file the worker did not fetch by itse
   await page.goto(`card/${card.id}`)
   await expect(page.locator('.card-page')).not.toHaveClass(/arriving/)
   const rulings = '.card-page .rulings'
-  const known = `known, and left as it is: the worker does not fetch the file of ${TEXT_FAMILY} that has this letter by itself. `
-    + 'If the first-screen-fonts group of ngsw-config.json names that file now, this test expects the other: no font of the device, and no font asked for in vain'
+  const known = `known, and left as it is: the worker does not fetch the file of ${TEXT_FAMILY} that has this letter by itself, so the page asks for it `
+    + 'in vain and a font of the device draws the letter. If the page has the letter in the site\'s own face without a connection now, '
+    + 'that is the better page: turn this expectation round'
   for (const letter of card.letters) {
     await expect(page.locator(rulings)).toContainText(letter)
     await page.evaluate(() => document.fonts.ready)
