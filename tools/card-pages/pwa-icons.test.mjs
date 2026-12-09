@@ -82,7 +82,6 @@ test('the service worker fetches the manifest with every version, and no icon of
 })
 
 test('the tab\'s icon is the source\'s file, and no file of the build is one of the logo the site had before or the drawing itself', () => {
-  assert.ok(readFileSync(join(dist, 'favicon.ico')).equals(readFileSync(join(root, 'src', 'favicon.ico'))), 'favicon.ico is not the source\'s file')
   const sha256 = bytes => createHash('sha256').update(bytes).digest('hex')
   const before = JSON.parse(readFileSync(join(root, 'scripts', 'images', 'logo-before.json'), 'utf8')).files
   // The drawing is a file of the tools: the build holds the pictures made of it, and not the drawing.
@@ -92,6 +91,7 @@ test('the tab\'s icon is the source\'s file, and no file of the build is one of 
   const all = files('')
   assert.ok(all.length > 3000, `only ${all.length} files found in the build`)
   const wrong = []
+  if (!readFileSync(join(dist, 'favicon.ico')).equals(readFileSync(join(root, 'src', 'favicon.ico')))) wrong.push('favicon.ico is not the source\'s file')
   for (const file of all) {
     const hash = sha256(readFileSync(join(dist, file)))
     if (before[hash]) wrong.push(`${file} is a file of the logo the site had until December 2026, ${before[hash]}`)
