@@ -14,8 +14,9 @@
 // - A browser lays a `maskable` icon that has transparent pixels "onto a solid fill (e.g., white)
 //   of the user agent's choice" (W3C, Web Application Manifest, "Icon masks and safe zone",
 //   https://www.w3.org/TR/appmanifest/). The logo is black: on a fill that is black it is gone.
-// - A launcher may cut a `maskable` icon down to a circle of 40% of its width about its middle
-//   (the same section), so there the logo is made small enough to lie inside that circle.
+// - A `maskable` icon may be cut down to its safe zone, a circle about its middle with a radius
+//   of two fifths of its width (the same section), so there the logo is made small enough to lie
+//   inside that circle.
 //   An icon for `any` purpose is shown as it is, so there the logo is larger.
 // - iOS takes the page's `apple-touch-icon`, and "The background of the icon is not transparent"
 //   is what it should be ("Does not provide a valid apple-touch-icon",
@@ -40,7 +41,7 @@ export const MANIFEST = 'src/manifest.webmanifest'
  * A name has to begin with a digit, or angular.json does not copy the file into the build.
  * In the logo's picture the farthest drawn pixel is 0.638 of the width from the middle.
  * At three quarters it is 0.479 from the middle, inside the circle that touches the edges;
- * at 19/32 it is 0.379 from the middle, inside the safe zone of a maskable icon (0.40).
+ * at 19/32 it is 0.379 from the middle, inside the safe zone of a maskable icon (a radius of 0.40).
  */
 export const ICONS = [
   { name: '192-any.png', size: 192, logo: 144 },

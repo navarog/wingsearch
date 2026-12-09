@@ -105,7 +105,7 @@ function iconFaults(what, bytes, size, ground, { masked }) {
   }
   if (clear) faults.push(`${what}: ${clear} pixel(s) are not opaque. A platform puts a colour of its own behind them, and the logo is black`)
   if (masked && pastZone) {
-    faults.push(`${what}: ${pastZone} pixel(s) outside the safe zone (a circle of ${SAFE} of the width about the middle) are not the ground's colour: a mask may cut the logo there`)
+    faults.push(`${what}: ${pastZone} pixel(s) outside the safe zone (a circle about the middle with a radius of ${SAFE} of the width) are not the ground's colour: a mask may cut the logo there`)
   }
   // The logo has to be seen on its ground: a black logo on a dark ground is the fault this is about.
   if (seen < size * size / 20) {
@@ -238,7 +238,7 @@ test('a fault of each kind is found', () => {
   says(faults(withFile(state, maskable, PNG.sync.write(PNG.sync.read(readFileSync(join(root, LOGO)))))), [maskable, 'not opaque'])
   // A logo that reaches past the safe zone: one dark pixel in a corner of a maskable file, and the same in a plain one, which may have it.
   const corner = data => { data[0] = data[1] = data[2] = 0 }
-  says(faults(withFile(state, maskable, changed(state.file(maskable), corner))), [maskable, 'outside the safe zone'])
+  says(faults(withFile(state, maskable, changed(state.file(maskable), corner))), [maskable, 'outside the safe zone', 'with a radius of 0.4 of the width'])
   assert.ok(!faults(withFile(state, plain, changed(state.file(plain), corner))).some(fault => fault.includes('safe zone')))
   // A ground that is not the manifest's, and a ground as dark as the logo: opaque, inside the zone, and nothing to see.
   says(faults(manifest(m => { m.background_color = '#000000' })), ['not the ground\'s colour'])
