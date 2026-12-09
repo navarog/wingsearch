@@ -1,0 +1,46 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Adelomyia melanogenys",
+ "common": "Speckled Hummingbird",
+ "card": {
+  "id": 2013,
+  "common": "Speckled Hummingbird",
+  "set": "americas",
+  "points": 0,
+  "wingspan_cm": 0,
+  "egg_limit": 0,
+  "nest": "none",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {},
+  "food_or": false,
+  "food_alt": false,
+  "continents": [],
+  "fact_line": null,
+  "power": null,
+  "color": "white",
+  "predator": false,
+  "card_type": "Hummingbird",
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/hummingbirds.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Adelomyia melanogenys.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 98,
+  "volumes_not_searched": 0,
+  "headings_found": 8,
+  "lines_to_read": 8,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026: every line the look prints, and the leaf of each line that carries the bird’s own genus, its name or its group name. No line is this bird’s. Seven headings carry the species word under another genus: a falcon, “Falco melanogenys” (Gould’s Handbook, vol. 1, leaf 40; Gould’s Birds of Australia, vol. 1, leaves 168 and 169; McGregor, leaf 263; the British Museum’s Catalogue, vol. 1, leaf 405) and a warbler, “Basileuterus melanogenys” (the Catalogue, vol. 10, leaf 416). The eighth, read on its leaf: “(? Type of A. melanogenys, Gray.)” stands in a list of skins under the page head of the gull family (the Catalogue, vol. 25, leaf 168). “Hummingbird.” (Coues’s Key, vol. 2, leaf 30, line 33) is the end of the English name of a North American hummingbird, Allen’s. No heading and no account of the Speckled Hummingbird was found. The bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

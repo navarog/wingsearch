@@ -1,0 +1,26 @@
+{
+ "bird": "Atlapetes blancae",
+ "files": {
+  "sections/wikipedia/Antioquia_brushfinch.html": {
+   "url": "https://en.wikipedia.org/wiki/Antioquia_brushfinch",
+   "fetched": "2026-12-07T12:41:53Z",
+   "bytes": 194538,
+   "sha256": "99fd220064670dd4f74291116a5a3cccc40a37b6d5f8256ddff4d0979f3f2944",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q580894.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q580894.json",
+   "fetched": "2026-12-05T05:29:48Z",
+   "bytes": 86192,
+   "sha256": "b6c69b4ae23f63053e21a2366904a0be6edd0ef8d9d4aa151583303b025a1b34",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q580894.html": {
+   "url": "https://www.wikidata.org/wiki/Q580894",
+   "fetched": "2026-12-07T12:42:29Z",
+   "bytes": 324949,
+   "sha256": "d5926038c5be68722d0a1d1fa780e802fb3092cecbbc3698cf63e7fcfd949cf5",
+   "licence": "CC0 1.0"
+  }
+ }
+}

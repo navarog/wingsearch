@@ -1,0 +1,49 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Nannopsittaca dachilleae",
+ "common": "Amazonian Parrotlet",
+ "card": {
+  "id": 600,
+  "common": "Amazonian Parrotlet",
+  "set": "americas",
+  "points": 3.0,
+  "wingspan_cm": 25,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "wetland"
+  ],
+  "food": {
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "South America"
+  ],
+  "fact_line": "This bird, first described by ornithologists in the 1970s, likes the seeds of bamboo.",
+  "power": "Draw 2 [card] from the deck. You may tuck either or both of them behind this bird.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Nannopsittaca dachilleae.json",
+  "result": "a heading carries the bird’s genus: read the species under it",
+  "volumes_searched": 27,
+  "volumes_not_searched": 0,
+  "headings_found": 0,
+  "lines_to_read": 4,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, the leaves the look names. The look found no line with the bird’s name, only headings under the genus Bolborhynchus, an older genus name it tries, in Sclater and Hudson’s Argentine Ornithology, vol. 2, leaves 77 to 80. They are other birds’: “280. Bolborhynchus monachus”, the Green Parrakeet of Argentina, and “281. Bolborhynchus aymara”. No held book has an account of this bird: it is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

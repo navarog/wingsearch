@@ -1,0 +1,48 @@
+{
+ "bird": "Heliornis fulica",
+ "fills": [
+  {
+   "area": "MX-TAM",
+   "kind": "lives",
+   "words": "Tamaulipas",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MX-VER",
+   "kind": "lives",
+   "words": "Veracruz",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MX-SLP",
+   "kind": "lives",
+   "words": "San Luis Potosí",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PAN",
+   "kind": "lives",
+   "words": "Panama",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TTO",
+   "kind": "lives",
+   "words": "Trinidad and Tobago",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BRA",
+   "kind": "lives",
+   "words": "Brazilian Atlantic Rainforests",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

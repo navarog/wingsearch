@@ -1,0 +1,1099 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Thalurania colombica",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male of this hummingbird’s subspecies colombica is violet on forehead and crown, on the upper back and on the belly.",
+   "key_sha256": "cdb9e42b199ac6dc2e5197d5f841bd472d6df1777f3617f7c0a7ff0bf5009ae8",
+   "note": "Matches \"Adult males of […]\"; nominate is colombica, as the name T. c. colombica shows.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the subspecies fannyae the male has glittering green in place of the violet on forehead and crown. Otherwise he looks very similar.",
+   "key_sha256": "b96847678229a7ca4d4f073d7e0e0934575a0be5ff4a796f6fdcd3ba55bf2108",
+   "note": "Matches \"T. c. fannyae […].\"",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fannyae was counted as a species of its own, the green-crowned woodnymph, from about 1992; that ended in 2012 or 2013.",
+   "key_sha256": "c3c699d4c6e85599d303630ca407317f882f18e0fcf33ec9cfd7d13b51ffa36f",
+   "note": "Matches \"From about 1992 […]\"; the hedges \"about\" and \"2012 or 2013\" are kept, and leaving out the subspecies is no fault.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p3/s1"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "len-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s length: 9.5–11.5 cm",
+   "key_sha256": "ea18f1edbdc73b95657b18f4818fd81b026699e9f88cda7235049e48618c3adf",
+   "note": "\"Male crowned woodnymphs […] ... long\": the number, unit, span and sex all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "len-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s length: 8.5–9.2 cm",
+   "key_sha256": "c2e02b8558d437cb863ca6c44eb3811d862c86dc4caebb9034996fa83e6d528d",
+   "note": "\"Females are 8.5 […] ... long\": the number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight: 4–5.5 g",
+   "key_sha256": "5cf3091695339d051413e0162c25ce1cf143e7753e259173068e3585c70ac154",
+   "note": "Males \"weigh 4 to […]\": this matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight: 3.5–4.2 g",
+   "key_sha256": "aa9c1cca3d0049fdaf8be1c761d2ed0c372cf9ee25d9c3c6ae6b04101e43e3f4",
+   "note": "Females \"weigh 3.5 to […]\": this matches.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "look-m",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male of the subspecies colombica has a glittering green throat and chest. His tail is blue-black and deeply forked.",
+   "key_sha256": "c1a85e9d97a33b5ebc03c8c7f5358dc0ac7b5041eb64de97b7fb3157516b1f4b",
+   "note": "\"Their throat and […]\" and \"Their deeply forked […]\" both follow the sentence on adult males of T. c. colombica.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "look-f",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female is bright green above. Her throat and chest are pale gray, her belly a darker gray.",
+   "key_sha256": "50dc69b01257557a77044e21c9886b770b92e854613b1453a2bb6854bc516435",
+   "note": "Matches \"Adult females have […].\"",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "look-f-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Her blue-black tail has white tips on three pairs of feathers, the outer ones.",
+   "key_sha256": "5e6ef7e5a4246b63ee2374309f17984f845d156a249ad6806b0eaa0234223011",
+   "note": "\"The tail is […]\" follows the sentence on adult females; the line restates the same thing.",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in humid forest, both primary forest and mature forest that has grown back: inside it, at its edges and in its clearings.",
+   "key_sha256": "d1d8ffbacd6e3c383d6da84a7939d77e1e652e426fe1d12bffdf5b8d337758da",
+   "note": "Grounds: 'inhabits the interior […]'. 'Mature forest that has grown back' is a plain rendering of 'mature secondary forest'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also lives in half-open country, like plantations of cacao or coffee, and gardens.",
+   "key_sha256": "ad7507f168df370198108b69f4b503f8ba0433e9c8f60fe4d52bd02577ae5e7d",
+   "note": "Grounds: 'as well as […]'. 'Half-open country' renders 'semi-open landscapes'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It avoids open scrubland.",
+   "key_sha256": "30dd809adbaaf8b702425ef21a5920bd11e5df0072a4368af30e420e19f0ccc9",
+   "note": "Grounds: 'It shuns open scrublands.' 'Avoids' is a plainer word for 'shuns'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "alt-pan",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding in Panama: up to 130 m",
+   "key_sha256": "b4a795896ef6e041ee8d03b3052fa2919ed17f1ca2cdcfdb06ff7e9d9e135c01",
+   "note": "Grounds: 'breeds up to […]'. The figure, unit and hedge match.",
+   "rests_on": [
+    "wp:Movement/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "alt-cri",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding in Costa Rica: up to 900 m",
+   "key_sha256": "fd094a0a5a9edce2a8f1ea229b66bb6299f4585f63b0dae9602430dadd5e3786",
+   "note": "Grounds: 'breeds between sea […]'. 'Up to 900 m' keeps the upper limit and the unit.",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "alt-per",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding in Peru: up to 950 m",
+   "key_sha256": "5860f455578f757857f513ccad11555e7430be365a2c3acbbce7393ec6ff096f",
+   "note": "Grounds: 'only as high […]'. 'Up to 950 m' says the same.",
+   "rests_on": [
+    "wp:Movement/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "alt-col",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding, Colombia and Venezuela: 1,600–2,000 m",
+   "key_sha256": "8151789d9a1810b75a6451bbfd294f4d40b9f3634ba68685452931e43239d3c6",
+   "note": "Grounds: 'between 1,600 and […]'. The span and both countries match.",
+   "rests_on": [
+    "wp:Movement/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After breeding, Costa Rica’s birds move to heights of up to 1,200 m.",
+   "key_sha256": "8eb674d791ffbda778b2216323da7666f9524034764a25627345eecffe99f375",
+   "note": "Grounds: 'In Costa Rica ... breeds ... and moves as […]'. 'After breeding' renders 'afterwards'.",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its food is nectar, which it takes from various flowering plants.",
+   "key_sha256": "5525090d5cb4ec4d7107a76f9526cb92d943f513c083c97c16d6055cb698e1e9",
+   "note": "Grounds: 'feeds on nectar […]'. 'Its food is nectar' can be read as nectar only, while another sentence says it also eats small arthropods.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Besides nectar it eats small arthropods.",
+   "key_sha256": "a3b0e57c0126ffbf30316ec80dd8c745a57b3fecc7efdc6adc36352faa771584",
+   "note": "Grounds: 'In addition to […].' The line says the same.",
+   "rests_on": [
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food at small trees, shrubs, large herbs and epiphytes, and seldom at large trees.",
+   "key_sha256": "40ef23dcfd7c33843dfeb820aa982942df0b23c875530ec090c698af8c7630bf",
+   "note": "Matches 'forages at epiphytes […]'.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It tends to feed under cover or in half-open places, not in open ones.",
+   "key_sha256": "feb6c499b39dc8600fd5561e80b8fe27c670a6886902c2ab522bca2224080f1b",
+   "note": "Keeps the hedge of 'tends to feed […]'.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males and females alike catch arthropods by hawking: they start from a perch, usually along gaps and edges or in the canopy.",
+   "key_sha256": "400cc55f89f2137716c107b0fb4e22b872c9455ee162011354f1715f97a0b671",
+   "note": "'Both sexes capture […]'. Dropping 'small' from 'small arthropods' only leaves a detail out.",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each sex also picks prey off leaves; the females do it more than the males.",
+   "key_sha256": "53cb35229a091a217aba320f9208a3002bc1ef0ffff6a782a74121fa5b432bfa",
+   "note": "Matches 'Both also glean […]'.",
+   "rests_on": [
+    "wp:Feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "e3328b0c93d3dd195f3ff2f21573a0d5f35a8fab82987e26495152c1affc3a6d",
+   "note": "Matches 'The clutch size […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Spiderweb holds the nest together: a cup built of plant down and treefern scales. On its outside are moss and lichen.",
+   "key_sha256": "028331c3af8a9517a5ee39587058dfe1cf4f0bb8da407cb00fcdaf4093a9909b",
+   "note": "Matches 'a cup of […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It typically sits under a leaf on a level twig, usually no more than 5 m above the ground, though sometimes higher.",
+   "key_sha256": "83b109d3289539a83d61347fd1acd71328c5fca027daacf0018fb51ed2790a42",
+   "note": "Matches 'typically placed on […]', with the hedges kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is not known how long the eggs are incubated, nor how long the young take to fledge.",
+   "key_sha256": "ef25838a8491251e0bc76ec5848cc6df4428ea3950b05d2707090e9bc3db3b6d",
+   "note": "Matches 'The incubation length […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "season",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The breeding season differs from place to place. In Costa Rica it is February to June; in Panama, March.",
+   "key_sha256": "a4e650cdcf77d7c4b51b5f7f555ddafd98ca0bebc31eeeb4140ec904e902bb74",
+   "note": "Matches 'breeding seasons vary […]'. Leaving out the Colombian seasons is no fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males and females both defend rich sources of nectar.",
+   "key_sha256": "203f8881949009850f2a3c31fff81326004b394b86e2e95c7b9c102794ede1eb",
+   "note": "Matches 'Both sexes defend […]'. Leaving out the territorial differences is no fault.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "What people take for its song is a single chip, squeaky and plaintive, repeated monotonously.",
+   "key_sha256": "56fb9e14f75689bcd4429f7a492a8d7e096213eda7d59ce05faf2ace080dabe8",
+   "note": "The grounds say \"What is thought […]'\". The line keeps the hedge as \"What people take for its song\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its other sounds are short dry chips; at times they come as a dry trill, or as chatter.",
+   "key_sha256": "6d908572945b30fe9ffa8bcf905e919af556916d20103f1fc7be904d8303493f",
+   "note": "The grounds say \"short dry chips […]\". The line's \"at times\" keeps the hedge \"sometimes\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While they breed, males tend to look for food in the canopy; females, in the understory. The rest of the year, both do so at all levels.",
+   "key_sha256": "b753e801937f8902f3a2b903d892990d804ed72909f93039d9e5d5046068bbaa",
+   "note": "The grounds say \"During the breeding […].\" The line keeps \"tend to\".",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "For “Central America” the map fills five lands: Belize, Guatemala, Honduras, El Salvador and Nicaragua, and not Mexico. Colombia and Peru are filled whole, though sentences name parts of them: the opening has the bird reach only the far north of Peru.",
+   "key_sha256": "aaf8b5b047d371d598664415d311546243d48689bc4d0b52587398a1755ab654",
+   "note": "The legend does fill \"Central America\" as Belize, Guatemala, Honduras, El Salvador and Nicaragua, without Mexico, and fills Colombia and Peru whole while the sentences say \"northern Colombia\" and \"far-northern Peru\". But nothing in the grounds shows that \"It is found […]\" is the article's opening, so \"the opening\" is not carried.",
+   "rests_on": [
+    "wp:Status/p1/s5",
+    "wp:lead/p1/s2",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Belize and Guatemala are one end of its range; the far north of Peru is the other.",
+   "key_sha256": "8dbf133d3651d9f7c03203b6c34dd0a6a136291ee32bb965f0b8592b4b5509c0",
+   "note": "The grounds say \"It is found […].\"",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in Costa Rica and Panama, in Venezuela and Colombia, and in Peru.",
+   "key_sha256": "34c55a7d72e85d2d07a78f8a9e466bee4ce3cfb2b0133189d8bae014542918c8",
+   "note": "The grounds say \"In Costa Rica […]…\" and \"breeds up to […] in Panama, … in Colombia and […] in Peru\". That names breeding in all five lands.",
+   "rests_on": [
+    "wp:Movement/p1/s1",
+    "wp:Movement/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is among the commonest hummingbirds of the forest in most of its range, but uncommon in Peru.",
+   "key_sha256": "9448205d35784e5b25fe209e70278347a10a8c149f7910d0bc760600acb970ed",
+   "note": "The grounds say \"[o]ne of […]. The line keeps \"most of its range\".",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is very large. How many birds there are is unknown; their number is believed to be going down.",
+   "key_sha256": "dc727cfac2af8ff23ec7e2feac318f434c16d502440ab1e36842cd43abbdfaba",
+   "note": "The grounds say \"very large range […]\". The line keeps the hedge \"believed\".",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No threat that is pressing right now has been identified.",
+   "key_sha256": "50d295635faa344b8f763dde80db8f0d75b4b0110fcb31ba4bfdd02ecb5d9c6b",
+   "note": "The grounds say \"No immediate threats […].\" The line's \"pressing right now\" renders \"immediate\".",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Central America and in northern Colombia, much of its habitat has lost its forest. It seems able, though, to use forest broken into fragments.",
+   "key_sha256": "9a9025dcb2c42ef62f435d5b8d5527253477a9d10d6bc4a2608c52a044e6d15e",
+   "note": "The grounds say \"Much of its […].\" The line's \"seems\" keeps the hedge \"appears\".",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Females are the fiercer sex: they defend their territory more aggressively than males do.",
+   "key_sha256": "bc0ad6363334dd5e78484aa6ba2c864b90f4787cd640de926eaf39070dd70f2c",
+   "note": "The ground says only \"Females are more […].\" The second half matches, but the title \"the fiercer sex\" can be read as a general claim about aggression beyond territory defence.",
+   "rests_on": [
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Territories held by females were also entered by more intruders, and they yielded more nectar on average than those of males.",
+   "key_sha256": "be1483a801032be137cee6b94ab2f72b89a738592b8a6aa08ce4bdffa8dd6563",
+   "note": "Matches \"Females' territories also […]\"; \"more nectar on average\" is a plain rendering of \"higher mean nectar volume\".",
+   "rests_on": [
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It follows the flowers: in Costa Rica it also moves about locally to be where plants are flowering.",
+   "key_sha256": "01ea83f5ac2f0e8da13a79fb359e8c9aef59c73fa165b6987235325e8cab90d9",
+   "note": "Matches \"In Costa Rica ... it also moves […].\"",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the southwest of Colombia it breeds at nearly any time of year.",
+   "key_sha256": "6fc091907ec3b1d84022637c2fa9e2db1171c695fbcab8c935868d7fc0b43b60",
+   "note": "Matches \"almost any part […]\"; \"nearly any time\" keeps the hedge.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another name for it is the violet-crowned woodnymph.",
+   "key_sha256": "8f6e264007ef7b1e8bd6819bbfbd0738dbea6672a5b76a47de5e932836be279c",
+   "note": "The ground gives \"The crowned woodnymph […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is one of the hummingbirds called the “emeralds”.",
+   "key_sha256": "9cb36e7927cd479f484c68027d6f4dd8d51b004dba23d57aa98689eead535aac",
+   "note": "The ground calls it \"a species of […]\\\"\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A French ornithologist, Jules Bourcier, formally described it in 1843. His specimen had been collected in Colombia, and he named the bird Ornismya colombica.",
+   "key_sha256": "4a4740131a8889211a9f2d38f99a36dbb1c61ed764a76434703a0b6ed8d12fb0",
+   "note": "Matches \"formally described in […]\" and \"He coined the […].\"",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus today is Thalurania, a genus that John Gould introduced in 1848.",
+   "key_sha256": "9fad19fe6b5a71a90a8c0b857d37b4094e5354cda1dbbd03dcdc3d2e3f7261a3",
+   "note": "Matches \"now placed in […].\"",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The subspecies hypochlora, too, was treated by some authors as a bird apart: the emerald-bellied woodnymph.",
+   "key_sha256": "ab007fc637db6607679285d9af0f9dcd2392cb30efb9304f01369c04bddcf638",
+   "note": "Matches \"Some authors also […]\"; the hedge \"some authors\" is kept.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p3/s2"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Crowned woodnymph”, the revision of 16 August 2026: no sentence, list, table or caption gives one. Wikidata, item Q15707884, as it stood on 20 October 2026: no wingspan.",
+   "key_sha256": "2edd8246c5af9d9b36bda5f16b218c2209f2274440a9d5f80dbb39091d9c5d6f",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan; it gives only lengths and weights. The Wikidata statements read have no P2050 (wingspan)."
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males are the longer birds.",
+   "key_sha256": "bf60ad93410efd639ac8915944faf615725d61d5af6863b2d4b82c56421162af",
+   "note": "Males are 9.5 to […] long and females 8.5 to 9.2 cm, so males are the longer birds.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each row is the height at which it breeds in that land. In Costa Rica the span starts at sea level.",
+   "key_sha256": "0633701c57a43d0a4f0229c86cef69f80d775be02c15be8cfff42d763334eb94",
+   "note": "Each row gives the breeding height for that land. 'In Costa Rica […]' carries the sea-level start.",
+   "rests_on": [
+    "wp:Movement/p1/s2",
+    "wp:Movement/p1/s1",
+    "wp:Movement/p1/s2",
+    "wp:Movement/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. “Central America” is drawn as five lands; Belize and Guatemala, one end of the range in the first line below, are two of them. Costa Rica, Panama, Colombia, Venezuela and Peru are filled as lands where it breeds. Peru is filled whole, though the first line below has the bird only in its far north. Ecuador is left plain: none of these sentences names it.",
+   "key_sha256": "bf6f645364b1fd5b8ee7995be79794969364162c442eb631c0026f5fd9a3f4ef",
+   "note": "The note matches the map's own words: Lives covers Belize, Guatemala, Honduras, El Salvador and Nicaragua, and Breeds covers Costa Rica, Panama, Colombia, Venezuela and Peru. It matches 'from Belize and […]', and no ground sentence names Ecuador.",
+   "rests_on": [
+    "wp:Status/p1/s5",
+    "wp:Movement/p1/s1",
+    "wp:Movement/p1/s2",
+    "wp:Movement/p1/s2",
+    "wp:Movement/p1/s2",
+    "wp:Movement/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Movement/p1/s1",
+    "wp:Movement/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the areas “Belize”, “Guatemala”, “Honduras”, “El Salvador” and “Nicaragua” are filled and listed under “Lives”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "56bead4c01295a9c254ae44375defbe9f51ada6f8bb47c0b7dbea6e1b8c08925",
+   "note": "'Much of its […]' speaks of deforestation and names Central America only as a whole region. It does not say the bird lives in each of the five lands filled, such as Honduras, El Salvador or Nicaragua.",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Costa Rica” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Costa Rica”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "dbafc7c3e7a1acc42b633e7834e30afe58d1738fafd277ecf9983417637ae004",
+   "note": "'In Costa Rica […]' says it breeds there.",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Panama” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Panama”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "932cb49ec17fcb4ef508b1d2f0d12c9f4ca09810f06b472d509271a6fbb115e5",
+   "note": "'The species breeds […] in Panama' says it breeds there.",
+   "rests_on": [
+    "wp:Movement/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Colombia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "fc5aa66ed13e6367be325267764584bdd4abcbbed2f5ce9ab024fe3d03f625d5",
+   "note": "'breeds ... between 1,600 and […] in Colombia and Venezuela' says it breeds in Colombia.",
+   "rests_on": [
+    "wp:Movement/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Venezuela” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Venezuela”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "213850c9bae602f40d0ec2ac3b1205bae55c72d27100aeafff58c2b366e47315",
+   "note": "'breeds ... between 1,600 and […] in Colombia and Venezuela' says it breeds in Venezuela.",
+   "rests_on": [
+    "wp:Movement/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "d393422753bc8ef7d7709b94e89fc1d1d94a9cde52de4315784c82453047d7d4",
+   "note": "'breeds ... only as high […] in Peru' says it breeds in Peru.",
+   "rests_on": [
+    "wp:Movement/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "8f78459a013290d8c5dce60d23219c8040675918496cb8b8ac78575d8b273c43",
+   "note": "'The IUCN has […]' states the same status and gives no year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A crown of violet, or of green",
+   "key_sha256": "8125f00b2b2dc87a8ab3bbaf0c60b64b41f246b626da7a844dc71b434a0d94f7",
+   "note": "Grounds say nominate colombica males have a 'violet […]' and fannyae males 'replace […]', so the title says nothing beyond them.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p3/s1",
+    "wp:Taxonomy_and_systematics/p3/s1"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "32bcdfd972fad260350b15ba399d73f07b11155a4198a5c97bcfe39b01b2e8dc",
+   "note": "The title stands over the lengths, the weights and the plumage of males and females, all from the article's description sentences, and claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "The words only introduce what the card prints, 'nest: none', and the page shows 'none'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Thought to be its song, in Wikipedia’s letters",
+   "key_sha256": "8ea21b388b1db361c73b26374f41019d77315110b4e331b6df95a944ea0eb148",
+   "note": "The article says 'What is thought […] ... ksit...ksit...ksit..', which keeps the hedge 'thought to be'. The quoted letters are Wikipedia's own.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "food1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It feeds on nectar, taking it from various flowering plants.",
+   "key_sha256": "03481a0fb19450a2ef2c0206cd52d5929f4195323261447a2598460e257366d2",
+   "note": "The grounds say it \"feeds on nectar […]\", and the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Colombia and Peru are filled whole, though sentences name parts of them: one has the bird reach only the far north of Peru. Central America is not filled: the sentence that names it is about forest that has been lost there.",
+   "key_sha256": "f75f04154f459757f5b8f65984f3f560ab3bb502fe3e7e41bd58caf21c988325",
+   "note": "Colombia and Peru are filled whole, and the sentences do name only parts of them (\"far-northern Peru\"; \"northwestern\", \"northern and central\", \"southwestern Colombia\"). But \"Central America is not filled\" sits badly with the map, which fills Costa Rica and Panama, both Central American lands named in the breeding sentence.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Breeding/p1/s1",
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Females defend their territory more aggressively than the males do.",
+   "key_sha256": "8be86fc372cab7ce2cd73c16ef787685026784ce4154c5a20e36da4c596cde76",
+   "note": "The grounds say \"Females are more […]\", and the line says the same.",
+   "rests_on": [
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Filled only for sentences of Wikipedia’s: five lands where a sentence has it breed. Peru is filled whole, though the first line below has the bird only in its far north. Belize and Guatemala, the range’s other end in that line, are not filled: on the map they would stand apart from the other fills. Ecuador is left plain as well: none of these sentences names it.",
+   "key_sha256": "1b6949572aac18b1e1402c3e12ae2d864ee9b7315cf1e2ce111156ecd0555760",
+   "note": "The five breeding lands, Peru's \"far-northern\" limit and Ecuador's absence from the sentences all hold. But the reason given for leaving Belize and Guatemala plain (\"they would stand apart from the other fills\") is not carried by the grounds, which name them only as where it is \"found\", not where it breeds; and which line is \"the first line below\" is unclear.",
+   "rests_on": [
+    "wp:Movement/p1/s1",
+    "wp:Movement/p1/s2",
+    "wp:Movement/p1/s2",
+    "wp:Movement/p1/s2",
+    "wp:Movement/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Movement/p1/s1",
+    "wp:Movement/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Colombia and Peru are filled whole, though sentences name parts of them: one has the bird reach only the far north of Peru. Central America as a region is not filled: the sentence that names it is about forest that has been lost there. Costa Rica and Panama are filled under their own names.",
+   "key_sha256": "cb3da43acfdfd21cec7458d7bef1af9b6a3b6ec4fd4a86be14b999c46a980c4c",
+   "note": "The grounds carry each part: 'far-northern Peru' and 'northwestern/northern and central/southwestern Colombia' name parts of those lands. 'Central America' appears only in 'Much of its […] ... has been deforested', and the legend fills Costa Rica and Panama under their own names.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Breeding/p1/s1",
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "Filled only for sentences of Wikipedia’s: five lands where a sentence has it breed. Peru is filled whole, though the line on the two ends of the range has the bird only in Peru’s far north. Belize and Guatemala are named in that line only as the range’s other end. This site fills an end of a range only where it joins the map’s other fills; these two would stand apart, and are left plain. Ecuador is left plain as well: none of these sentences names it.",
+   "key_sha256": "3c95f78555aeab64c1ebb07dcb94788031a58525c22b016efb6e10f9051f4d69",
+   "note": "The grounds carry the five breeding lands, the Peru caveat ('far-northern Peru'), Belize and Guatemala only as a range end, and the absence of Ecuador from these sentences. They do not show the site's rule that a range end is filled only where it joins other fills, nor that Belize and Guatemala would stand apart from them.",
+   "rests_on": [
+    "wp:Movement/p1/s1",
+    "wp:Movement/p1/s2",
+    "wp:Movement/p1/s2",
+    "wp:Movement/p1/s2",
+    "wp:Movement/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Movement/p1/s1",
+    "wp:Movement/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s: five lands where a sentence has it breed. Peru is filled whole, though the line on the two ends of the range has the bird only in Peru’s far north. Belize and Guatemala are not filled: that line names them only as the range’s other end. Ecuador is left plain as well: none of these sentences names it.",
+   "key_sha256": "055090057fb40d7f62569b0b2f9b381cd8b2dbbfc4b14fddf7ecc03fc146710a",
+   "note": "The grounds say the bird breeds in Costa Rica, Panama, Colombia, Venezuela and Peru, the five lands the map fills. 'From Belize and […]' names those lands only as the range's ends, so the note's reasons for filling Peru whole and leaving Belize and Guatemala plain are accurate, and Ecuador is named in none of the sentences.",
+   "rests_on": [
+    "wp:Movement/p1/s1",
+    "wp:Movement/p1/s2",
+    "wp:Movement/p1/s2",
+    "wp:Movement/p1/s2",
+    "wp:Movement/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Movement/p1/s1",
+    "wp:Movement/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "which",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "Belize and Guatemala are filled as the two lands where one sentence has the range begin. Colombia and Peru are filled whole, though sentences name parts of them: that same sentence has the bird reach only the far north of Peru. Central America as a region is not filled, for the sentence that names it is about forest that has been lost there; Belize, Guatemala, Costa Rica and Panama are filled under their own names.",
+   "key_sha256": "efdff0c974b9c142231fc0fdfc3c86764ebf7c55899e3321c9f8d30db51f9d6d",
+   "note": "\"from Belize and […]\" gives the range's start and its Peru limit. The breeding sentence names only parts of Colombia, and the Central America sentence is about deforestation. The legend fills Belize, Guatemala, Costa Rica, Panama, Colombia and Peru under their own names, as the line says.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Breeding/p1/s1",
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s: Belize and Guatemala, where the line on the two ends of the range has that range begin, and five lands where a sentence has the bird breed. Whatever lies between those two and Costa Rica stays plain, so the map has a gap there: none of these sentences names a land in between. Peru is filled whole, though the line on the two ends has the bird only in Peru’s far north. Ecuador is left plain as well: none of these sentences names it.",
+   "key_sha256": "940fcae69a9dea4d079959a87b54377ae28e79cf606f8294c10379db26ad5888",
+   "note": "The map fills Belize and Guatemala from \"found from Belize […]\", and five breeding lands (Costa Rica, Panama, Colombia, Venezuela, Peru) from the breeding sentences. None of the given sentences names a land between Guatemala and Costa Rica, or Ecuador, so the gap and the plain Ecuador are described rightly.",
+   "rests_on": [
+    "wp:Movement/p1/s1",
+    "wp:Movement/p1/s2",
+    "wp:Movement/p1/s2",
+    "wp:Movement/p1/s2",
+    "wp:Movement/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Movement/p1/s1",
+    "wp:Movement/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "605",
+   "verdict": "true",
+   "line": "On the map the area “Belize” is filled and listed under “Lives”, for these words of Wikipedia’s: “Belize”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1b9b45202f6481bae8dd220de658391063219290eeaacc43d69c2b9fe76d5303",
+   "note": "\"It is found […]\" names Belize, without a hedge, as the place where the range begins, so the bird is found there and \"Lives\" fits.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "605",
+   "verdict": "true",
+   "line": "On the map the area “Guatemala” is filled and listed under “Lives”, for these words of Wikipedia’s: “Guatemala”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4136111aad80c7fc9860e8fec2540af5abfd8aeb7ee33f9d090e8c98f822bdce",
+   "note": "\"It is found […]\" names Guatemala, without a hedge, as the place where the range begins, so the bird is found there and \"Lives\" fits.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "look-f",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "A grown female of the subspecies colombica is bright green above. Her throat and chest are pale gray, her belly a darker gray.",
+   "key_sha256": "ffce59bf671ea2860b10f521f3d4c28f1df5afded0dd4e21a502eca877b6f516",
+   "note": "The line matches \"Adult females have […].\" This sentence follows the one on males of \"the […]\", and the other subspecies' females are compared to \"the nominate\", so tying it to colombica is carried.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s7",
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "con1",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "Across the greater part of its range it is among the commonest hummingbirds of the forest; in Peru it is uncommon.",
+   "key_sha256": "3c9dc92d09bde8cf80c360c31466563e26b9c8e96840934aa5543be40e39deec",
+   "note": "\"One of the commonest […]\": the line only rewords this, and \"most of\" is kept as \"the greater part of\".",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Thalurania colombica",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "620",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a4660c33f8f9f62b213b3d242754198c447984be8302a7288450a86bdd7db6fe",
+   "note": "Under the title stand the lengths and weights of males and females and lines on their plumage and tail, so \"Size and look\" claims nothing more than what stands under it.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s7",
+    "wp:Description/p3/s2",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8"
+   ]
+  }
+ ]
+}

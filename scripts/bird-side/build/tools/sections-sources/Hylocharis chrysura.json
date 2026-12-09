@@ -1,0 +1,26 @@
+{
+ "bird": "Hylocharis chrysura",
+ "files": {
+  "sections/wikipedia/Gilded_sapphire.html": {
+   "url": "https://en.wikipedia.org/wiki/Gilded_sapphire",
+   "fetched": "2026-12-07T13:57:11Z",
+   "bytes": 134542,
+   "sha256": "f4fdadf993223ffa6ae170ed8d59597b4e5aca53560e0ea50dd972b1ae60d8a5",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1273179.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1273179.json",
+   "fetched": "2026-12-05T05:38:53Z",
+   "bytes": 115775,
+   "sha256": "ee82c69f6a4c5b76a92a9f0c0f37af76330b049a8c1d50c8fe741ae83f261346",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1273179.html": {
+   "url": "https://www.wikidata.org/wiki/Q1273179",
+   "fetched": "2026-12-07T13:57:16Z",
+   "bytes": 425685,
+   "sha256": "4df618873924d4c2fcab213cf08426cf92e17ff3603deef64c5eac700e79f686",
+   "licence": "CC0 1.0"
+  }
+ }
+}

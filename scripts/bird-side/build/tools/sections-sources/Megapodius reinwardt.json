@@ -1,0 +1,26 @@
+{
+ "bird": "Megapodius reinwardt",
+ "files": {
+  "sections/wikipedia/Orange-footed_scrubfowl.html": {
+   "url": "https://en.wikipedia.org/wiki/Orange-footed_scrubfowl",
+   "fetched": "2026-12-07T14:20:45Z",
+   "bytes": 125793,
+   "sha256": "bc756ca293b9f13ba48b85ffe296cfc48e196b09746c702cb5a040f809e4df60",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1047217.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1047217.json",
+   "fetched": "2026-12-05T03:04:31Z",
+   "bytes": 130887,
+   "sha256": "350e5c892a6cb797f71c6707b82425325da84c95d10856c35922f655316bd714",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1047217.html": {
+   "url": "https://www.wikidata.org/wiki/Q1047217",
+   "fetched": "2026-12-07T14:20:50Z",
+   "bytes": 466066,
+   "sha256": "a8b914b301647189539df371b3b04bd5ba2299108e425c429791561efc094200",
+   "licence": "CC0 1.0"
+  }
+ }
+}

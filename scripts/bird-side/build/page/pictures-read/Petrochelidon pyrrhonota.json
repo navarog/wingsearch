@@ -1,0 +1,25 @@
+{
+ "bird": "Petrochelidon pyrrhonota",
+ "readings": [
+  {
+   "figure": "coues1903-1-leaf411",
+   "kind": "alt",
+   "text": "An old black-and-white drawing of the head of a small bird, seen from the side and facing left: a short pointed bill, a pale forehead, a dark crown and a dark patch on the throat.",
+   "agrees": true,
+   "remark": "The figure is a black-and-white engraving of a bird's head and neck in side view, facing left, with a short pointed bill, a pale patch on the forehead above the bill base, a dark crown and a dark blotched patch on the lower throat; all of that is in the description and nothing in it is absent from the picture. It leaves out the large round eye set in a ring of small dots within a dark eye region, the nostril slit on the bill, the lighter finely stippled chin and cheek above the dark throat patch, and the pale band of feathers sweeping back across the side of the neck. It also does not say that the drawing stops at the neck, which ends in a point at the lower right, with no body, perch or background. That the bird is small is not shown by the cut figure alone; the caption on the page says natural size and the head is small on the page.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  },
+  {
+   "figure": "coues1903-1-leaf411",
+   "kind": "credit",
+   "text": "From Coues, 1903, vol. 1, p. 355. The caption says “Ad. nat. del. E. C.”: drawn from nature by E. C. These letters match the initials of the book’s writer, Elliott Coues; the caption does not give a name.",
+   "agrees": true,
+   "remark": "The printed page number at the top of the page is 355, as the credit says, under the running head HIRUNDINIDAE: SWALLOWS. The caption under the figure reads 'Fig. 211. - Cliff Swallow, nat. size. (Ad. nat. del. E. C.)', so the quoted words and the initials E. C. are there and no full name is given; I searched the four quarters and found no lettering, initials or monogram on the figure itself. The credit names no place on the page (the figure stands at the upper right, set into the text), so there is nothing wrong on that point. The author's name Elliott Coues, the year 1903 and volume 1 cannot be seen on these pictures, so the statement that the initials match the writer's could not be checked here; the rest holds.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  }
+ ]
+}

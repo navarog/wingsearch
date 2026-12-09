@@ -1,0 +1,26 @@
+{
+ "bird": "Cacatua galerita",
+ "files": {
+  "sections/wikipedia/Sulphur-crested_cockatoo.html": {
+   "url": "https://en.wikipedia.org/wiki/Sulphur-crested_cockatoo",
+   "fetched": "2026-12-07T12:37:13Z",
+   "bytes": 260341,
+   "sha256": "14472e5be00063d1a0adeb702d43556a97d5b39ee12acdca04eba5633aaaffe4",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q207107.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q207107.json",
+   "fetched": "2026-12-05T03:06:50Z",
+   "bytes": 158224,
+   "sha256": "f064fb798699cdebe8c0f79cf794fe24f507d6c3b595a8d42168479176f2cf7d",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q207107.html": {
+   "url": "https://www.wikidata.org/wiki/Q207107",
+   "fetched": "2026-12-07T12:37:49Z",
+   "bytes": 556681,
+   "sha256": "df3d3e5d4e88e34df9ce10980a26d45ff192d4d8cb547aed78d7286a4bcbab3a",
+   "licence": "CC0 1.0"
+  }
+ }
+}

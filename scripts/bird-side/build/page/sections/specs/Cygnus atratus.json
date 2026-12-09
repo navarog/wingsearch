@@ -1,0 +1,887 @@
+{
+ "bird": "Cygnus atratus",
+ "slug": "black-swan",
+ "name": "Black Swan",
+ "sources": {
+  "wikipedia": "Black_swan",
+  "wikidata": "Q131044"
+ },
+ "why": [
+  "The lead is the colour: a swan that is black, which Europe used as a figure of myth before anyone there had seen one; the 1865 book adds how the white of the wings shows in flight. The page has no picture: the leaves of the book’s account hold no figure.",
+  "Where the sources give numbers they are drawn: male against female on one ruler of weight, the egg’s length and weight as figures, the months with the parents. The moult stands under Habitat, because it decides which waters the bird keeps to; the lands people took the bird to stand under Range, with the map. Food has no pictures: the build holds none that shows a water plant."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The swan that is black",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A large swan with black feathers and a red bill. Its flight feathers are white.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Description/p1/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "In flight, an 1865 book says, the white of the wings stands out strongly against the black of the body.",
+      "on": [
+       "habits3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Before people elsewhere knew that this bird existed, a “black swan” was a creature of myth in Europe. It was used in writing and art as a symbol, the opposite of the well-known mute swan, which is white.",
+      "on": [
+       "wp:Non-indigenous_cultures/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "In 1697 the expedition of Willem de Vlamingh, a Dutch explorer, explored the Swan River in Western Australia. That was when Europeans first saw black swans.",
+      "on": [
+       "wp:Distribution_and_habitat/p6/s1",
+       "wp:Non-indigenous_cultures/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "No other swan has so long a neck for the size of its body.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long a grown bird is",
+       "stat": {
+        "id": "len",
+        "fig": "110–142",
+        "unit": "cm",
+        "as": "between 110 and 142 centimetres",
+        "on": [
+         "wp:Description/p2/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "1.6–2",
+        "unit": "m",
+        "as": "between 1.6 and 2 metres",
+        "on": [
+         "wp:Description/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "What a male can weigh",
+        "stat": {
+         "id": "w-m",
+         "fig": "3.8–8.75",
+         "unit": "kg",
+         "as": "3.8–8.75 kg",
+         "on": [
+          "wp:Description/p2/s2"
+         ]
+        }
+       },
+       {
+        "label": "What a female weighs",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "3.7–7.2",
+         "unit": "kg",
+         "as": "3.7–7.2 kg",
+         "on": [
+          "wp:Description/p2/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The male, called a cob, is a little larger than the female, the pen. His bill is longer and straighter than hers.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Young swans are called cygnets. They are greyish brown, and their feathers have pale edges.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "The waters it likes best are lakes, swamps and rivers, whether salt, brackish or fresh, where plants grow under the water and up out of it. The plants give it food and material for its nest.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Across the southern part of Australia, the islands in Bass’s Straits and Tasmania, an 1865 book found it wherever there were rivers, estuaries, lagoons or pools of water of any size, in some places in flocks of many hundreds.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "After breeding it moults and, like many other waterfowl, sheds every flight feather at the same time. For about a month it cannot fly. During those weeks it usually settles on large, open waters, where it is safer.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s1",
+       "wp:Distribution_and_habitat/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats almost nothing but plants. Mostly they are plants of the water and the marsh, though the menu changes somewhat with the region and the season.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In the wetlands of New South Wales, reedmace leaves are its most important food. After them come algae that grow under water and water plants such as Vallisneria.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Feeding in the shallows, it dips neck and head below the surface. It is able to hold its head flat on the bottom and still keep its body level. Where the water is deeper it up-ends to reach farther down.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s6",
+       "wp:Diet_and_feeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food4",
+      "say": "When a flood puts its usual food out of reach, it feeds on pasture plants on the shore.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch, typically",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–8",
+        "unit": "eggs",
+        "as": "four to eight greenish-white eggs",
+        "on": [
+         "wp:Nesting_and_reproduction/p2/s5"
+        ]
+       },
+       "also": {
+        "label": "An 1865 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size1",
+         "from": "from five to eight in number",
+         "to": "from five to eight in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "35–40",
+        "unit": "days",
+        "as": "about 35–40 days",
+        "on": [
+         "wp:Incubation_and_parental_care/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is basically a big heap of weeds, grasses and reeds, 1 to 1.5 metres across and at most 1 metre high. It stands on an island or in shallow water.",
+      "on": [
+       "wp:Nesting_and_reproduction/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1865 book: a large nest of flags and other plants, generally placed on an isolated island.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How long an egg is",
+       "stat": {
+        "id": "egg-l",
+        "fig": "9.8–11.82",
+        "unit": "cm",
+        "as": "9.8 to 11.82 cm",
+        "on": [
+         "wp:Egg_Size/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "What an egg weighs",
+       "stat": {
+        "id": "egg-g",
+        "fig": "262–347",
+        "unit": "g",
+        "as": "262–347 g",
+        "on": [
+         "wp:Egg_Size/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Wikipedia’s article calls the eggs greenish white. An 1865 book has them pale green, stained all over with buffy brown.",
+      "on": [
+       "wp:Nesting_and_reproduction/p2/s5",
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "When it nests: in the Southern hemisphere generally in the wetter months of winter, from February to September, says Wikipedia’s article. The 1865 book has the breeding season start in October and last to the middle of January.",
+      "on": [
+       "wp:Nesting_and_reproduction/p2/s1",
+       "nest1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Like other swans it mostly keeps one partner, and the pair stays together for life. About 6% of pairs split up.",
+      "on": [
+       "wp:Nesting_and_reproduction/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Of all pairings, an estimated quarter are of two birds of the same sex, mostly two males.",
+      "on": [
+       "wp:Nesting_and_reproduction/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Male and female take turns sitting on the eggs, the female at night, and both rear the cygnets. They start sitting only once the last egg is laid, so that the chicks hatch at the same time.",
+      "on": [
+       "wp:Incubation_and_parental_care/p1/s4",
+       "wp:lead/p1/s4",
+       "wp:Incubation_and_parental_care/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Months the parents tend the cygnets",
+       "stat": {
+        "id": "tend",
+        "fig": "9",
+        "unit": "months",
+        "as": "about nine months",
+        "on": [
+         "wp:Incubation_and_parental_care/p1/s8"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its call sounds like a bugle, musical and carrying far. It calls on the water and in flight, and it has softer, crooning notes as well. It can whistle too, above all when disturbed at breeding and nesting time.",
+      "on": [
+       "wp:Description/p3/s1",
+       "wp:Description/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-AUS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "generally distributed over the whole of the southern portion of Australia",
+       "to": "generally distributed over the whole of the southern portion of Australia"
+      }
+     },
+     {
+      "area": "AU-TAS",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "habitat1",
+       "from": "the still more southern country of Tasmania",
+       "to": "the still more southern country of Tasmania"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "the islands in Bass’s Straits",
+       "to": "the islands in Bass’s Straits"
+      },
+      "why": "islands named only by the strait they lie in; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range3",
+       "from": "so exclusively an inhabitant of the southern and western districts",
+       "to": "any part of the north coast"
+      },
+      "why": "districts told only by a direction, then a strait and a coast where the book says the bird had not been seen; no area of the map’s set has any of these names"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range4",
+       "from": "on the west coast of Australia, near Dirk Hartog’s Bay",
+       "to": "on the west coast of Australia, near Dirk Hartog’s Bay"
+      },
+      "why": "a stretch of coast and a bay, where two birds had been got; the map’s set has no area for a coast or a bay"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "nest1",
+       "from": "at South Port River",
+       "to": "in Bass’s Straits"
+      },
+      "why": "a river and an island in a strait, where the writer got young birds and eggs; no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "habits2",
+       "from": "there are few aviaries in Europe",
+       "to": "adorned with its presence"
+      },
+      "why": "the book speaks of birds kept in aviaries there, not of birds living wild"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The mainland of Australia is filled whole, though the book speaks of its southern portion and says the bird had not been seen on the north coast. The islands in Bass’s Straits, which it also names, are not drawn. Nor is Europe, where the book speaks of the bird in aviaries.",
+    "on": [
+     "habitat1",
+     "range3",
+     "habits2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "NZL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:New_Zealand/p1/s2",
+      "from": "New Zealand"
+     }
+    },
+    {
+     "area": "JPN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Japan/p1/s1",
+      "from": "Japan"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The mainland of Australia and Tasmania are filled from a book of 1865, the mainland whole, though the first line below calls the bird uncommon in its centre and north. New Zealand and Japan are filled for sentences of Wikipedia’s; people brought the bird to both. Britain, Florida, California, North Carolina and China, named in the last line below, are not filled: the article tells there of a small population, of reports, of birds no longer there, or says only that the bird can be found.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng3",
+     "rng4"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is common in wetlands of the south-west and the east of Australia, and on islands off those coasts. In the centre and the north it is uncommon.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Inside Australia it is a nomad. It has no set pattern of migration: it moves in answer to rain or drought.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p3/s1",
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "When rain falls in the dry centre, swans move there to nest. If it dries out again before the young are raised, the adults abandon nests, eggs or cygnets for wetter areas.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s4",
+       "wp:Distribution_and_habitat/p3/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "People brought it to New Zealand in 1864 as an ornamental bird, and it is now common there on larger lakes and on the Chatham Islands. Japan has wild populations too, from birds first imported in 1950–1960.",
+      "on": [
+       "wp:New_Zealand/p1/s2",
+       "wp:Japan/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng4",
+      "say": "In Britain a small population lives in a few places, but it is not counted as able to keep itself going. Florida and California have reports of black swans, some used to live near a large lake in North Carolina, and in mainland China, too, the bird can be found.",
+      "on": [
+       "wp:Europe/p1/s2",
+       "wp:Europe/p1/s3",
+       "wp:United_States/p1/s1",
+       "wp:United_States/p1/s2",
+       "wp:United_States/p1/s4",
+       "wp:Mainland_China/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Estimated number in the world",
+       "stat": {
+        "id": "pop",
+        "fig": "500,000",
+        "unit": "birds",
+        "as": "up to 500,000 individuals",
+        "on": [
+         "wp:Distribution_and_habitat/p5/s2"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "No threat that it might die out has been found for this numerous, widespread bird, and no big fall in its numbers.",
+      "on": [
+       "wp:Distribution_and_habitat/p5/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Every state and territory of Australia protects it fully. It must not be shot.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "If an egg rolls out of the nest by accident, the male as well as the female will fetch it back with the neck. Among other swans only the female does this.",
+      "on": [
+       "wp:Incubation_and_parental_care/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "There are white black swans. Such birds are leucistic, and they are believed to be rare in the wild.",
+      "on": [
+       "wp:Description/p6/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "From 1854 to 1902 Western Australia used just one postage stamp. Its design showed this swan, and people knew it as the “Black Swan”.",
+      "on": [
+       "wp:Non-indigenous_cultures/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "From 1870 the swan stood out on Western Australia’s flag. Later it became the state’s emblem and its official bird.",
+      "on": [
+       "wp:Non-indigenous_cultures/p4/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "John Latham, an English naturalist, described it for science in 1790 under the name Anas atrata. Later it was moved to the genus Chenopis, and in 1997 to the genus Cygnus, with Chenopis as its subgenus. An 1865 book still heads its account Chenopis atrata.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2",
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Noongar is spoken across the south of Western Australia. In that language the swan is kuljak, kooldjak (South West and Swan River regions) or, on the south coast, gooldjak.",
+      "on": [
+       "wp:Indigenous_Australians/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "In Tasmania, the Teen Toomele Menennye people’s name for it is pickerdar.",
+      "on": [
+       "wp:Indigenous_Australians/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1865 book gives Mul-go as the name used by the Aborigines of New South Wales.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "On the bright red bill there is a pale bar, and the tip is pale as well; feet and legs are greyish black.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the page ran long; the lead names the red bill"
+  },
+  {
+   "say": "It also likes wetlands that never dry up, and may be met on tidal mudflats, on flooded pastures and now and then at sea, close to an island or the shore.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ],
+   "why": "the page ran long; Habitat keeps the waters it prefers and the 1865 book’s"
+  },
+  {
+   "say": "In Queensland the main foods are algae, stoneworts and water plants such as Potamogeton.",
+   "on": [
+    "wp:Diet_and_feeding/p1/s3"
+   ],
+   "why": "a second list of plant names; one region’s list is enough for a child"
+  },
+  {
+   "say": "It can also filter food from the surface of the water.",
+   "on": [
+    "wp:Diet_and_feeding/p1/s8"
+   ],
+   "why": "the page ran long; Food keeps the two ways of reaching down"
+  },
+  {
+   "say": "The same nest serves again each year, mended or built anew when that is called for.",
+   "on": [
+    "wp:Nesting_and_reproduction/p2/s3"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "An 1865 book measured the eggs at four and a half inches long by two and three-quarters broad.",
+   "on": [
+    "size1"
+   ],
+   "why": "the measure lies inside the article’s spans, and a book’s measure in inches may stand only in the book’s own words; the newer figures are shown"
+  },
+  {
+   "say": "An egg’s width: 6.52 to 7.92 cm, in the same sample of 201 eggs.",
+   "on": [
+    "wp:Egg_Size/p1/s1"
+   ],
+   "why": "the page ran long; the length and the weight say how big an egg is"
+  },
+  {
+   "say": "The biggest of a sample of 2,000 eggs weighed 496 g.",
+   "on": [
+    "wp:Egg_Size/p1/s3"
+   ],
+   "why": "an extreme of one sample"
+  },
+  {
+   "say": "Recent studies found that about one brood in three holds young fathered outside the pair.",
+   "on": [
+    "wp:Nesting_and_reproduction/p1/s2"
+   ],
+   "why": "hard to say plainly for a child of ten"
+  },
+  {
+   "say": "Nests are stolen, or a female is joined for a while and driven off once she has laid.",
+   "on": [
+    "wp:Nesting_and_reproduction/p1/s4"
+   ],
+   "why": "the sentence says “they” and does not name who; the line on pairings of one sex stands without it"
+  },
+  {
+   "say": "Cygnets may ride on a parent’s back when a trip leads far out over deep water, though less often than the young of black-necked and mute swans.",
+   "on": [
+    "wp:Incubation_and_parental_care/p1/s9"
+   ],
+   "why": "the sentence says it is less usual in this swan than in two others"
+  },
+  {
+   "say": "A flock on the wing strings out in a row or makes a V; the wings whistle and the birds call.",
+   "on": [
+    "wp:Description/p4/s2"
+   ],
+   "why": "the page ran long; the voice has its line"
+  },
+  {
+   "say": "It defends its nest hard, with wings and beak, as all swans do.",
+   "on": [
+    "wp:Incubation_and_parental_care/p1/s7"
+   ],
+   "why": "true of all swans, the sentence says"
+  },
+  {
+   "say": "It may be met alone, or in loose flocks of hundreds, even thousands.",
+   "on": [
+    "wp:lead/p2/s1"
+   ],
+   "why": "the page ran long; the 1865 book’s flocks of many hundreds stand under Habitat"
+  },
+  {
+   "say": "Dawlish, a town in England where people brought the bird in, has had it as its emblem for forty years.",
+   "on": [
+    "wp:lead/p3/s1",
+    "wp:Europe/p1/s4"
+   ],
+   "why": "about a town more than about the bird, and the sentence names no year to count the forty from"
+  },
+  {
+   "say": "Britain: at most nine breeding pairs in 2001, and in 2003–2004 an estimated 43 birds living wild.",
+   "on": [
+    "wp:Europe/p1/s2"
+   ],
+   "why": "counts of twenty years ago; the last line of Range says the population is small"
+  },
+  {
+   "say": "In 1726, an 1865 book tells, two were brought alive to Batavia from the west coast of Australia.",
+   "on": [
+    "range4"
+   ],
+   "why": "a date of the bird’s history among Europeans; the lead has the first sighting, of 1697"
+  },
+  {
+   "say": "An 1865 book: unless it is molested it is tame, gentle and harmless, and it takes so readily to being kept that few aviaries of Europe were without it.",
+   "on": [
+    "habits2"
+   ],
+   "why": "said of birds in keeping; the page ran long"
+  },
+  {
+   "say": "An 1865 book calls it this “rara avis in terris”.",
+   "on": [
+    "range3"
+   ],
+   "why": "Latin that the page cannot translate from its sources"
+  },
+  {
+   "say": "Language schools sometimes use another Noongar name, maali.",
+   "on": [
+    "wp:Indigenous_Australians/p1/s1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "New South Wales protects it by its 1974 Act on national parks and wildlife.",
+   "on": [
+    "wp:Conservation/p1/s1"
+   ],
+   "why": "the line on every state and territory says as much"
+  },
+  {
+   "say": "The extent of its range is put at 1 to 10 million km.",
+   "on": [
+    "wp:Distribution_and_habitat/p5/s1"
+   ],
+   "why": "the sentence writes km where an area would be in square km; the figure cannot be shown as it stands"
+  },
+  {
+   "say": "In years of much rain, swans leave the south-east and the south-west for the interior; in drier years they go back.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ],
+   "why": "the page ran long; the line on rain and drought says it in short"
+  },
+  {
+   "say": "In 2018 one group was put on a made lake at Shenzhen University, in Guangdong.",
+   "on": [
+    "wp:Mainland_China/p1/s2"
+   ],
+   "why": "one group on one campus; the last line of Range tells of the bird on China’s mainland"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The clutch: Wikipedia’s article gives four to eight for a clutch it calls typical, the 1865 book five to eight. Both are shown. The name over the figure carries the article’s hedge (“typically”); a first wording without it was read “false”. Wikidata’s “litter size” is 5.5: a number with a fraction, by its look a mean, which a page may not show as a count.",
+  "When it nests: the article has the wetter months of winter (February through September); the 1865 book has the breeding season begin in October and run to the middle of January. The two do not agree and cannot be ranked from the sources in hand; both stand in one small line, each with its source.",
+  "The eggs’ colour: greenish white in the article, pale green stained with buffy brown in the 1865 book. Both are shown in one line.",
+  "The eggs’ size: the article’s spans come from 201 eggs that were measured. The 1865 book’s four and a half by two and three-quarter inches lies inside them; it is among the candidates, since a book’s measure that is no number of the proved data may stand only in the book’s own words.",
+  "The weight: Wikipedia’s spans for male and female stand on the ruler; “can weigh” is said of the male only, and the row’s name keeps it. Wikidata gives 6.2 kg for an adult male and 5.1 kg for an adult female (its source: a paper on avian body sizes); both lie inside the spans and are not shown, to keep the page short. Wikidata’s 258 gram is marked as a weight at birth and is not shown.",
+  "The wingspan: Wikipedia’s 1.6 to 2 metres stands alone. Wikidata’s 180 cm names the Handbook of the Birds of the World as its source, a work this site links and never copies, and may not be shown; the card prints 180 too.",
+  "Days on the eggs: Wikipedia’s about 35–40 days is shown. Wikidata’s 38 days has the same link-only source and may not be shown.",
+  "Wikidata’s “endemic to: Australia” names no source and is not shown; the article has the bird living in New Zealand and Japan as well, where people brought it.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article’s one sentence on the status says the same and names no year.",
+  "The map, the book’s fills: “the whole of the southern portion of Australia” holds the name Australia and fills the mainland whole (the area “Australia (main part)”, since the book names Tasmania by itself), though the same book says the bird had not been seen on the north coast; the line under the legend says so. Tasmania is filled for the book’s own words. Not drawn, each with its reason in “About this map”: the islands in Bass’s Straits, the districts told by a direction with Torres Straits and the north coast, the west coast near Dirk Hartog’s Bay, the river and the island where the writer collected, and Europe’s aviaries. Batavia, where two birds were taken alive in 1726, is no place of the bird and is not listed. “Mul-go, Aborigines of New South Wales” is a name, not a statement of range; New South Wales lies inside the filled mainland.",
+  "The map, Wikipedia’s fills: New Zealand is filled as “Lives” by the clause “named”: its sentence says people introduced the bird there in 1864 and that it is common now. The same sentence goes on to single out three lakes and the Chatham Islands; the set has the Chatham Islands as an area of their own, but the sentence names the land itself as the bird’s place and the islands only after “especially”, so the whole land is filled, which holds those islands. Japan is filled as “Lives” by the clause “named”: its sentence says wild populations exist there, from imported birds. I was not sure whether a population that people set down far from the range counts as cut off under the rule; the page fills both lands as an earlier page of this build filled the Philippines for the tree sparrow, and the line under the map says people brought the bird to both.",
+  "The map, lands named and not filled: Britain (the article calls the population small and not self-sustaining, and counts escapes); Florida and California (reports only, no proof of breeding in Florida); North Carolina (birds that lived near one lake in the past); mainland China (the sentence says only that the bird “can” be found, which is a hedge, and the next tells of one group set on a campus lake). The line under the map names them. Western Australia, New South Wales and Queensland, which sentences name for an emblem, a law or a food, lie inside the filled mainland and get no fill of their own.",
+  "“Aborigines” in the last line of Its names is the 1865 book’s word and is kept as the book’s.",
+  "“Leucistic” (the white black swans) is the article’s word; no source in hand explains it, so the page does not either.",
+  "Not used from Wikidata: the range map image (a file of someone else’s; a page reads nothing from a map it did not draw).",
+  "The card’s own line on New Zealand is not shown: a page shows of the card only the nest."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s3",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  }
+ ]
+}

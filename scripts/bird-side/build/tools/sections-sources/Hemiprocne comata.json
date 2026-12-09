@@ -1,0 +1,26 @@
+{
+ "bird": "Hemiprocne comata",
+ "files": {
+  "sections/wikipedia/Whiskered_treeswift.html": {
+   "url": "https://en.wikipedia.org/wiki/Whiskered_treeswift",
+   "fetched": "2026-12-07T12:49:03Z",
+   "bytes": 114579,
+   "sha256": "593bd7f032c7d8f7153b6e064ebb1adc1cc2e6d2aad70356b4830aee3a96380d",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1006422.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1006422.json",
+   "fetched": "2026-12-05T05:53:19Z",
+   "bytes": 122573,
+   "sha256": "590d673c84d80de3bea79b06c2fed2dd7ffa22b9520fbf0dd53211775b4867ae",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1006422.html": {
+   "url": "https://www.wikidata.org/wiki/Q1006422",
+   "fetched": "2026-12-07T12:49:34Z",
+   "bytes": 428954,
+   "sha256": "398d985b17d7dd99ceb91ca44877e7c8a70241a0d0331eb68caa88876b463e35",
+   "licence": "CC0 1.0"
+  }
+ }
+}

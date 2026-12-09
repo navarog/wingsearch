@@ -1,0 +1,26 @@
+{
+ "bird": "Puffinus puffinus",
+ "files": {
+  "sections/wikipedia/Manx_shearwater.html": {
+   "url": "https://en.wikipedia.org/wiki/Manx_shearwater",
+   "fetched": "2026-12-07T14:23:32Z",
+   "bytes": 314626,
+   "sha256": "3390f9c7e4262345f2ff6b74adce3c1b220927a6b6912ca7d1a534b1552b77ea",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q208405.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q208405.json",
+   "fetched": "2026-12-05T05:48:15Z",
+   "bytes": 178847,
+   "sha256": "5c0642e9653010801e3cbbbd4521516fd4a29a89c860828de1c089dcdfd7648a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q208405.html": {
+   "url": "https://www.wikidata.org/wiki/Q208405",
+   "fetched": "2026-12-07T14:23:37Z",
+   "bytes": 644347,
+   "sha256": "506cc14cce01e13881fdce82691850bbf5805509f0ed46eb687cdeacadc80bfb",
+   "licence": "CC0 1.0"
+  }
+ }
+}

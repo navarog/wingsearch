@@ -1,0 +1,874 @@
+{
+ "bird": "Gulosus aristotelis",
+ "slug": "european-shag",
+ "name": "European Shag",
+ "sources": {
+  "wikipedia": "European_shag",
+  "wikidata": "Q83020448"
+ },
+ "why": [
+  "The lead is the dive: Wikipedia counts the shag among the deepest divers of the cormorants and gives a depth measured with gauges, and the 1899 book has its own proof, a bird taken in a crab-pot far down. The book is first used there, so that is where the page says what the book calls the bird.",
+  "The build holds no picture of a fish, so Food has lines and no pictures. The numbers the sources give are drawn: the length against the spread wings, and the pairs of Britain against one large colony in Spain. The map is the 1899 book’s, with three lands from one sentence of Wikipedia’s."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf591",
+  "alt": "An old black-and-white engraving of a dark bird standing upright on a rock by the sea, seen from the side, with a long neck, a long thin bill hooked at the tip and webbed feet. Behind it waves break on rocks and three small birds swim on the water.",
+  "credit": "From Saunders, 1899, p. 363, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The deep dive",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Among all the cormorants, the shag is one of those that dive deepest. It hunts mostly on the sea bottom.",
+      "on": [
+       "wp:Biology/p1/s3",
+       "wp:Biology/p1/s5"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How deep it dives",
+       "stat": {
+        "id": "depth",
+        "fig": "61",
+        "unit": "m",
+        "as": "up to 61 m",
+        "on": [
+         "wp:Biology/p1/s4"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "old1",
+      "say": "An 1899 book calls this bird “The Shag, or Green Cormorant” (Phalacrocorax graculus). It says the shag can go down to a considerable depth:",
+      "on": [
+       "H:s",
+       "food2"
+      ]
+     },
+     "more": {
+      "id": "pot",
+      "quote": "food2",
+      "from": "it has been caught in a crab-pot",
+      "to": "below the surface."
+     }
+    },
+    {
+     "line": {
+      "id": "jump",
+      "say": "A dive starts with a jump: first the shag springs clear of the water, which gives the dive more force.",
+      "on": [
+       "wp:Biology/p2/s3",
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "68–78",
+        "unit": "cm",
+        "as": "68 to 78 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book measured:",
+        "stat": {
+         "id": "len-book",
+         "word": "size1",
+         "from": "Length 27 in.; wing 10·75 in.",
+         "to": "Length 27 in.; wing 10·75 in."
+        }
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "95–110",
+        "unit": "cm",
+        "as": "95-to-110-centimetre",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A black bird, medium-large, with a yellow patch on its throat and a longish tail. In the breeding season the grown birds wear a small crest.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "Next to a great cormorant the shag is smaller and more lightly built, and its bill is thinner. Breeding adults also show a metallic shine, tinged with green, on their feathers.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "crest",
+      "say": "An 1899 book says the crest is put on very early in spring and kept for only a few months; it is a tuft that curves forward. The book’s own picture was made from a bird in autumn plumage.",
+      "on": [
+       "look1"
+      ]
+     },
+     "more": {
+      "id": "sexes",
+      "say": "An 1899 book says male and female are alike in plumage, but the male is the larger.",
+      "on": [
+       "sexes1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "The shag is a seabird and feeds at sea. Unlike the great cormorant, it is rare inland.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Biology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1899 book says it seldom wanders inland or to fresh water. Its favourite places are rugged coasts, above all those riddled with caves, and shores edged with fallen rocks and big boulders.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "For the winter it will take any coast that has plenty of fish.",
+      "on": [
+       "wp:Biology/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats many kinds of fish. The prey it takes most often is the sand eel.",
+      "on": [
+       "wp:Biology/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "To feed, shags will go many kilometres from the places where they roost.",
+      "on": [
+       "wp:Biology/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3",
+        "unit": "eggs",
+        "as": "Three eggs",
+        "on": [
+         "wp:Biology/p3/s4"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest3",
+         "from": "3–4 eggs",
+         "to": "3–4 eggs"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a messy heap of twigs or of seaweed that is rotting, glued together with the bird’s own droppings.",
+      "on": [
+       "wp:Biology/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book describes sea-weed and grass, matted and plastered together, and a horrible smell.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "place",
+      "say": "It nests on the coast: on ledges of rock, in cracks or in small caves.",
+      "on": [
+       "wp:Biology/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "place-b",
+      "say": "An 1899 book says the nest is frequently on a ledge near the roof of a cave, so far in that the sitting bird can hardly be made out in the gloom and the spray.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "season",
+      "say": "The time of nesting is long: it begins in late February, yet some nests are not begun before May, or later still.",
+      "on": [
+       "wp:Biology/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs1",
+      "say": "An 1899 book on British birds has the eggs laid in April on “our south-west coasts”; in the north, it says, the birds sit on them later.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "dive1",
+      "say": "In the coastal waters of the United Kingdom a dive typically takes about 20 to 45 seconds. Then the bird rests for about 15 seconds before it goes down again.",
+      "on": [
+       "wp:Biology/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice",
+      "say": "An 1899 book writes its call down as “kroak, kraik, kroak”.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "su-SCT",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "the west coast of Scotland",
+       "to": "the west coast of Scotland"
+      }
+     },
+     {
+      "area": [
+       "IRL",
+       "su-NIR",
+       "su-WLS",
+       "su-ENG"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range1",
+       "from": "to a great extent along Ireland",
+       "to": "in England"
+      },
+      "why": {
+       "id": "map2w",
+       "say": "in this book of 1899 Ireland is the whole island, which is two lands on this map, Ireland and Northern Ireland; a name that holds several lands fills each of them",
+       "on": [
+        "range1"
+       ]
+      }
+     },
+     {
+      "area": [
+       "FRO",
+       "su-NOR"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "habitat1",
+       "from": "common in the Færoes",
+       "to": "on the coast of Norway"
+      }
+     },
+     {
+      "area": "DEU",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "habitat1",
+       "from": "rare on the German shores of the North Sea",
+       "to": "rare on the German shores of the North Sea"
+      },
+      "why": {
+       "id": "map4w",
+       "say": "rare there, the book says: few, yet found",
+       "on": [
+        "habitat1"
+       ]
+      }
+     },
+     {
+      "area": [
+       "GGY",
+       "JEY",
+       "su-FXX",
+       "su-ESX",
+       "su-PRX",
+       "MAR"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map5",
+       "word": "name2",
+       "from": "It breeds in the Channel Islands",
+       "to": "Morocco"
+      },
+      "why": {
+       "id": "map5w",
+       "say": "the Channel Islands are two lands on this map, Guernsey and Jersey; a name that holds several lands fills each of them",
+       "on": [
+        "name2"
+       ]
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "its islands up to the Shetlands",
+       "to": "its islands up to the Shetlands"
+      },
+      "why": "a limit (“up to”): how far north among Scotland’s islands; no area of the map’s set has the name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "from the Isle of Wight westward",
+       "to": "from the Isle of Wight westward"
+      },
+      "why": "a limit and a direction (“from … westward”); England, which the book names with it, is filled"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat1",
+       "from": "Westward of Iceland the Shag has not yet been found",
+       "to": "Westward of Iceland the Shag has not yet been found"
+      },
+      "why": "a direction, and a place where the book says the bird is missing; the book does not say that it is found in Iceland itself"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat1",
+       "from": "on the islands along the Murman coast of Russian Lapland",
+       "to": "on the islands along the Murman coast of Russian Lapland"
+      },
+      "why": "islands off the coast of one district; no area of the map’s set has the name"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "habitat1",
+       "from": "it is scarcely known to enter the Baltic",
+       "to": "it is scarcely known to enter the Baltic"
+      },
+      "why": "a sea, and the book says the bird is all but missing from it"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "name2",
+       "from": "found throughout the Mediterranean",
+       "to": "found throughout the Mediterranean"
+      },
+      "why": "a sea, not a land; no area of the map’s set has the name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Ten lands are filled though the book names only their coasts or a part of them: Scotland, Ireland, Wales, England, Norway, Germany (where it calls the bird rare), France, Spain, Portugal and Morocco; of Norway, France, Spain and Portugal the main part is filled. The book’s Ireland is drawn as Ireland and Northern Ireland, and its Channel Islands as Guernsey and Jersey. “About this map” lists what the book names and the map does not draw.",
+    "on": [
+     "range1",
+     "habitat1",
+     "name2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "ISL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Iceland"
+     }
+    },
+    {
+     "area": "su-DNK",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Denmark"
+     }
+    },
+    {
+     "area": "HRV",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "Dalmatia and Istria, Croatia"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Filled from a book of 1899; Iceland, Denmark and Croatia are added for a sentence of Wikipedia’s, which names Dalmatia and Istria in Croatia. Of Europe’s west and south, named in the first line below, only the lands that the book or that sentence names are filled. South-west Asia, North Africa beyond Morocco and the Mediterranean, which is a sea, are not drawn.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "map5",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds on rocky coasts: in the west and south of Europe, in south-west Asia and in North Africa.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Most shags spend the winter where they breed. The birds that live farthest north are the exception.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1899 book says a somewhat brighter form is found all over the Mediterranean; its writer took it for the same species.",
+      "on": [
+       "name2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Britain, in 2015",
+        "stat": {
+         "id": "pairs-gb",
+         "fig": "18,000",
+         "unit": "pairs",
+         "as": "18,000 pairs",
+         "on": [
+          "wp:Distribution/p2/s1"
+         ]
+        }
+       },
+       {
+        "label": "The Cíes Islands colony",
+        "other": true,
+        "stat": {
+         "id": "pairs-cies",
+         "fig": "2,500",
+         "unit": "pairs",
+         "as": "2,500 pairs",
+         "on": [
+          "wp:Distribution/p2/s2"
+         ]
+        }
+       }
+      ],
+      "note": "The Cíes Islands belong to Spain; Wikipedia calls the colony there a large one."
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A shag chick hatches with no down at all. For warmth it depends wholly on its parents, often for two months, until it can fly.",
+      "on": [
+       "wp:Biology/p3/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A young shag can be told by counting its tail feathers: an 1899 book says this species has only twelve, and Wikipedia’s article gives it 12 as well.",
+      "on": [
+       "tail1",
+       "wp:Description/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Its scientific name, Gulosus aristotelis, joins a Latin word for glutton to the name of Aristotle, the Greek philosopher.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s5",
+       "wp:lead/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "People in Britain usually call this seabird simply “the shag”. Another of its names is the common shag.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its green sheen has sometimes earned it the name green cormorant.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "An 1899 book lists more names: the Scart, the Scarf and the Crested Cormorant.",
+      "on": [
+       "name1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It used to be placed in the genus Phalacrocorax. A study of 2014 found it different enough for a genus of its own, Gulosus, in which it is the only species.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Evidence from one colony, on Scotland’s Isle of May, suggests that between 1985 and 2014 the chicks’ food grew more varied as the ocean warmed.",
+   "on": [
+    "wp:Diet/p1/s3"
+   ],
+   "why": "a hedged finding from one colony, long to tell to a child; Food keeps to what the bird eats and where it goes for it"
+  },
+  {
+   "say": "At that colony the grown birds once lived almost wholly on sand eels; over some thirty years their prey has become more and more mixed.",
+   "on": [
+    "wp:Diet/p1/s5"
+   ],
+   "why": "it hangs on the candidate before it, and the page was at its sixty statements"
+  },
+  {
+   "say": "When it is windy the shags there eat fewer sand eels, presumably because wind acts strongly on how this bird flies.",
+   "on": [
+    "wp:Diet/p1/s4"
+   ],
+   "why": "the sentence gives a guess for its reason and belongs to the one colony; left out with the two before it"
+  },
+  {
+   "say": "What shags eat has been studied a great deal: samples are easy to come by, and cormorants are seen as rivals of the fisheries.",
+   "on": [
+    "wp:Diet/p1/s2"
+   ],
+   "why": "about the people who study the bird more than about the bird"
+  },
+  {
+   "say": "There are three subspecies, which differ a little in the bill’s size and in the colours of young birds; the birds of the Atlantic coast of south-west Europe may be a fourth.",
+   "on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p2/s1",
+    "wp:Subspecies/p2/s2"
+   ],
+   "why": "needs “subspecies” explained; not for a child of ten. The list of the three is no sentence of the article"
+  },
+  {
+   "say": "The shag’s line is thought to have parted from its nearest relatives some 9 to 11 million years ago.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "a figure hard to picture, and it needs the names of other genera"
+  },
+  {
+   "say": "The list of the world’s birds kept by the IOC took up the new genus in 2021.",
+   "on": [
+    "wp:Taxonomy/p1/s2"
+   ],
+   "why": "a detail of the naming; Its names has four tiles already"
+  },
+  {
+   "say": "Young birds may leave the nest at any time between early June and late August, a few as late as the middle of October.",
+   "on": [
+    "wp:Biology/p3/s6"
+   ],
+   "why": "Nesting has its four tiles; the long season is told there already"
+  },
+  {
+   "say": "In April 2017 Monaco had eight newly hatched shags.",
+   "on": [
+    "wp:Distribution/p1/s2"
+   ],
+   "why": "one event in a land the size of a town; not a fact a child would repeat. The map does not fill Monaco for it (see the doubts)"
+  },
+  {
+   "say": "The article lists places to watch the bird while it breeds, from late April to the middle of July, in Ireland, England, Scotland, Norway, Iceland, Denmark, the Faroes, Spain and Croatia.",
+   "on": [
+    "wp:Distribution/p1/s1"
+   ],
+   "why": "a list of colonies; the map takes Iceland, Denmark and Croatia from it"
+  },
+  {
+   "say": "An 1899 book: a Mr. Ussher found young birds as early as the 14th of May.",
+   "on": [
+    "nest3"
+   ],
+   "why": "one man’s find in one year; the page tells the month of laying"
+  },
+  {
+   "say": "An 1899 book: the eggs are like the Cormorant’s in colour and texture, but smaller and more variable in shape.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the book does not say what colour that is, so the line would tell a child nothing"
+  },
+  {
+   "say": "An 1899 book: on the rugged coasts it likes, the Shag is on the whole more abundant than the Cormorant.",
+   "on": [
+    "range1"
+   ],
+   "why": "a count of Britain in the 1890s; the map’s legend shows the book’s words for those coasts"
+  },
+  {
+   "say": "An 1899 book: the young are not so easily recognised on the wing.",
+   "on": [
+    "tail1"
+   ],
+   "why": "the fun fact keeps the part a child can use: the twelve tail feathers"
+  },
+  {
+   "say": "A young shag is darker below than a young great cormorant.",
+   "on": [
+    "wp:Description/p1/s5"
+   ],
+   "why": "the sentence does not say outright which bird it compares with; the look has its two lines"
+  },
+  {
+   "say": "The great cormorant’s tail has 14 feathers.",
+   "on": [
+    "wp:Description/p1/s6"
+   ],
+   "why": "the sentence is not clearly worded on the cormorant’s count; only the shag’s 12 is used"
+  },
+  {
+   "say": "It catches its prey by chasing it under water.",
+   "on": [
+    "wp:Diet/p1/s1"
+   ],
+   "why": "the lead already tells the dive and the sea bottom"
+  },
+  {
+   "say": "An 1899 book: length 27 inches, which is 68.6 cm.",
+   "on": [
+    "number1"
+   ],
+   "why": "the book’s measure stands under “How long” in the book’s own words and units, with the wing; the metric figure on the face is Wikipedia’s span"
+  },
+  {
+   "say": "Such times fit a bird that dives on the oxygen held in its lungs and its blood.",
+   "on": [
+    "wp:Biology/p2/s2"
+   ],
+   "why": "the page stood at its sixty statements; that a diving bird lives on the air it took down says little to a child"
+  },
+  {
+   "say": "In the Southern Hemisphere several other kinds of cormorant are called shags too.",
+   "on": [
+    "wp:Subspecies/p3/s1"
+   ],
+   "why": "about other birds that share the name; the page stood at its sixty statements"
+  },
+  {
+   "say": "An 1899 book says it lives mainly on sea-fish, and dives for them.",
+   "on": [
+    "food2"
+   ],
+   "why": "the page stood at its sixty statements when Northern Ireland, Guernsey and Jersey were filled with their lines in brackets; the line above it says the same of its food"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “European shag”, the revision of 20 November 2026: no sentence gives one, and no list, table, caption or box. Wikidata, item Q83020448, as it stood on 12 October 2026: the statements read from it are a conservation status and a range map image; no mass. Saunders, 1899, pp. 363–364: the only measures are “Length 27 in.; wing 10·75 in.”"
+  }
+ ],
+ "doubts": [
+  "The old name: the 1899 book heads its account “The Shag, or Green Cormorant” and uses the scientific name Phalacrocorax graculus; the heading sets accents on the two words, which the page’s line leaves off. It is said once, in the lead, where the book is first used; Its names tells only the book’s three other names and how the genus changed.",
+  "The length: Wikipedia gives 68 to 78 cm; the book’s 27 inches are 68.6 cm, at the low end of that span. Wikipedia’s stands as the figure, the book’s measure under it in its own words and units, together with the wing (10·75 in., the folded wing, not the spread).",
+  "The depth: Wikipedia has dives of up to 61 m, measured with gauges; the book has a bird taken in a crab-pot at twenty fathoms. The passage is a quotation and no number, so the fathoms stand in the book’s words and are not turned into metres, and a child is not told what a fathom is.",
+  "The dive’s times (about 20 to 45 seconds, about 15 between dives) stand in a line: the build knows no unit “seconds”. A request is written. The sentence says “UK”; the line says “United Kingdom”.",
+  "The clutch: Wikipedia says three eggs, the 1899 book 3–4. Both are shown, the book’s under the figure.",
+  "The time of nesting: Wikipedia has it begin in late February; the book has the eggs laid in April on the south-west coasts of Britain. Both are told, each as its source’s.",
+  "The tail: both sources give the shag 12 tail feathers. The article’s sentence goes on to the great cormorant’s 14 in words that do not read clearly; the 14 is not used.",
+  "Food has no pictures: the build holds no picture of a fish, and no other picture stands for one. The foods are said in lines.",
+  "The picture: the book says its illustration was taken from a bird in autumn plumage, which is why it shows no crest; the page says so in a line under Size and look, as the book’s. The description says only what can be seen.",
+  "The map, Ireland: the book’s “Ireland” of 1899 is the whole island, which the map’s set has as two areas, Ireland and Northern Ireland. Both are filled for the book’s word, by the guide’s rule that a name that holds several areas fills each of them; the legend says so in a small line in brackets, and the line under the legend says it too. At first only the area named Ireland was filled and Northern Ireland was left plain between filled lands, with no line on the page that said why; the second reader found it, and it was mended in the second pass. The guide also says that an island that two lands share is not filled; here the two areas together are the island and no more, so nothing beyond the book’s word is coloured. The builder puts this as a question.",
+  "The map, Germany: filled as “Lives” for the book’s “rare on the German shores of the North Sea”, by the ruling of 7 Dec 2026 that a land the book calls rare is filled (rare is not a straggler). The book names the land by its adjective, and only its North Sea shores. A second reader first doubted the fill (rare might mean a straggler); the legend now carries a small line in brackets that says how the page reads the word, and both were then read true.",
+  "The map, the Channel Islands: the book says the bird breeds there. They are drawn as Guernsey and Jersey, the two areas of the map’s set that the name holds (a name that holds several areas fills each); the legend names the rule in a small line in brackets. In the first rounds a second reader doubted both places, because the item named no rule for a group’s name, and they were left undrawn with a reason that was not the guide’s; the second reader found it, and it was mended in the second pass.",
+  "The map, Morocco: only the book names it. It is filled all the same: the ruling of 7 Dec 2026 on a far land that only an old book names does not reach it, since the article’s opening gives North Africa as a part of the breeding range and Morocco lies inside that region.",
+  "The map, Russian Lapland: the book’s islands along the Murman coast are not drawn. No area of the set has the name, and islands off the coast of one district are not of the kind of the ruled words “Southern Russia” (a part of the land told by a direction); drawn as the guide says, which is not at all. The builder may want to put this as a question.",
+  "The map, Iceland: the book says only that the bird is not found west of Iceland, which is no statement that it is in Iceland; not filled for the book. It is filled as “Lives” for the article’s sentence that lists it among the places where the bird is readily seen while breeding (clause “named”). “Lives”, not “Breeds”: the sentence says seen in the breeding season, not that it nests in each place.",
+  "The map, Denmark and Croatia: added from the same sentence, Denmark as its main part (a land of Europe), Croatia whole by the clause “part” (the sentence names Dalmatia and Istria, which the set does not have). The book says the bird is scarcely known to enter the Baltic; Denmark lies at its mouth, and both stand on the page, each as its source’s.",
+  "The map, not added: Monaco (one event of April 2017 in a very small land; no line of the page names it); the United Kingdom, which the sentence on the dive’s times names in passing (England, Scotland, Wales and Northern Ireland are filled for the book); the subregions Western Europe and Southern Europe of the map’s set, for the opening’s words on the west and south of Europe (a part of a continent told by a direction, not a land named outright; they would fill lands without a coast).",
+  "The map’s line: the first line under the map names the west and south of Europe, south-west Asia and North Africa; of these the map draws only what the book or the one sentence names. The Mediterranean, where the book places a brighter form, is a sea and is not drawn.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status, the Red List or a threat by name; there is no second line and no status_read.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "The card prints a wingspan of 95 cm, the low end of Wikipedia’s span; a page shows only the card’s nest.",
+  "Length: 60 statements and about 1,180 words on the face, above the guide’s aim. The map takes some 360 of them: its legend is in the book’s own words, it carries three small lines in brackets (Germany, Ireland, the Channel Islands), and its two lines must name what is filled though the book says less and what is left out. To stay at sixty, the line on the oxygen of a dive and the line on the shags of the Southern Hemisphere went to the candidates, and in the second pass the book’s line on its food as well."
+ ]
+}

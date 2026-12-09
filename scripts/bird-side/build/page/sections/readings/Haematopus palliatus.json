@@ -1,0 +1,1007 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A long, thick orange bill marks this bird. It is large and heavy, and the bird uses it to lever bivalve mollusks open.",
+   "key_sha256": "f73c17d80e5270ddf91b580bf91bc39b9fcb6f8c2bf1d806f50762cebac12afd",
+   "note": "Grounds: \"long, thick orange beak\" marks the bird, and \"The large, heavy […].\" Leaving out the black and white body is only an omission.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives the bill as 3 or 4 inches long. Its shape, the book says, varies with almost every specimen, through the wear and tear of rough use.",
+   "key_sha256": "60d35c4a187ffaa2f8ac428a671d180774611d0499fe94f48ad236f7c16c5590",
+   "note": "Coues 1903, p. 789: \"Bill 3 or 4 inches long, varying in shape with almost every specimen, with wear and tear under the rough usage\". The source kind and year match.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bills worn thinnest, most like a knife-blade toward the end, are often bent sideways, the book adds: as if from the habit of using them in one particular direction.",
+   "key_sha256": "c24bae9eb643780a02e7225a52c36a286a72f19c5deb69390a273cfa4d52b96d",
+   "note": "Coues 1903: \"Bills worn thinnest and most like a knife-blade toward the end are often bent sideways, as if from habitual use of them in a particular direction.\" The hedges \"often\" and \"as if\" are kept.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Walking over a bed of shellfish, it looks for a mollusk whose shell stands partly open. It jabs its bill inside and cuts through the muscle that clamps the shell shut.",
+   "key_sha256": "09a13c6d06f182c4c86019da598a154cc446bbc9d5cc5acccaadcb155fbd8242",
+   "note": "Grounds: \"walk across a […].\"",
+   "rests_on": [
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "strong",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Time a chick’s bill needs to grow strong enough: up to 60 days",
+   "key_sha256": "cb8c373f8ec196eab4e08712afb145cb06fd917a2e8669005584a81906e56f4a",
+   "note": "Grounds: \"it takes up […].\" The hedge \"up to\" and the figure are kept; the name leaves out \"to pry open mollusks\" but claims nothing more.",
+   "rests_on": [
+    "wp:Chicks/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 42–52 cm",
+   "key_sha256": "f9752d32e786d14de38f6a0481c55ba2a887537788dd50f3dc49d54d0c4a9e07",
+   "note": "Grounds: \"Adults are between […].\"",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its head and its breast are black; back, wings and tail are greyish-black. It is white below, and white feathers of the inner wing show when it flies.",
+   "key_sha256": "9813de0b3ba233699d4b7e34ab6176ea48e982865b1427411b5949bdea33e76f",
+   "note": "Grounds: \"head and breast […].\"",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls the back and wing-coverts smoky-brown, in decided contrast with the glossy-black head and neck.",
+   "key_sha256": "bcb46b9553f1745b8be54c81a0e845f93e5b86699e1f3ad57d9dca34e01f2601",
+   "note": "Coues 1903, p. 788: \"Back and wing-coverts smoky-brown — the contrast with head and neck decided\", and \"head and neck all around glossy-black\".",
+   "rests_on": [
+    "plumage2"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eyes have yellow irises and orange rings round them. Its legs are pink.",
+   "key_sha256": "d82ab8ac49738cbb96bdef386ee2ae22948903dd78ce1569ff64ea7dc827d321",
+   "note": "Grounds: \"The irises are […].\" and \"The legs are pink.\"",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has the bill vermilion or coral-red, changing to yellow at the end.",
+   "key_sha256": "81632b3f25d14a7371ffd0fa0c4b9c10c886bd2b30ab06cb18d5b9c8cb9119cb",
+   "note": "Coues 1903, p. 788: \"Adult ♂ ♀: Bill vermilion or coral-red, changing to yellow at end.\" Leaving out \"adult\" is only an omission.",
+   "rests_on": [
+    "plumage1"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Oystercatchers are tied closely to the coast and its habitats. A 1903 book has this one “almost entirely coastwise”.",
+   "key_sha256": "351122d4af0740f524150d34ddfee4fc01d1d0a37b0c3dbe31090b3aa045e98e",
+   "note": "\"Oystercatchers are closely […]\" carries the first sentence. The 1903 Coues Key quote \"almost entirely coastwise\" is quoted exactly, and the source and year are given right.",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season it can be found on beaches of sand or shell, in dunes and salt marshes, on mudflats and marsh islands, and on dredge-spoil islands made from gravel or sand.",
+   "key_sha256": "d20b15487eb3b688a931edd2805263b046797036b8bb40202ffd387e98a1541b",
+   "note": "Every habitat listed matches the source: \"sand or shell […]\". The season, \"During the breeding season\", is kept.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On migration and in winter it feeds on mud flats or salt flats that the tide has laid bare. At that time it is found on shellfish beaches as well.",
+   "key_sha256": "0d411bf9da0c6fafb2cb2c60d79350a2d5a9c0033609c0697d564ac3e0d04a8e",
+   "note": "\"During migration and […]\" and \"also found on […]\" are rendered faithfully.",
+   "rests_on": [
+    "wp:Habitat/p1/s2",
+    "wp:Habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Almost all it eats is shellfish and other sea animals without a backbone.",
+   "key_sha256": "ddbe7d4ff459d8cf8c70a557f791a13e1b2d9b9528af680c0f1757c48f8c60ec",
+   "note": "\"feeds almost exclusively […]\": the hedge \"almost\" is kept, and \"sea animals without a backbone\" is a plain rendering of \"marine invertebrates\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Oysters are a staple, as its name suggests. It also eats crabs and worms, starfish and sea urchins, limpets, clams and mussels.",
+   "key_sha256": "d89f9978fc8a90499ee64dfddff6f645baecb5b4523d8b3e4f78d707d18c3cfd",
+   "note": "\"Oysters are a […]\" is kept, and the list of mussels, clams, limpets […] is complete with nothing added.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Loose shellfish it carries from the water and hammers at the shell. It also probes the sand for razor clams or soft-shell clams.",
+   "key_sha256": "f0c37207748935dbffb5e175f1584c6d9fc4ff5d37dc274b7b5e1a56f903a684",
+   "note": "\"carrying loose shellfish […]\" is rendered faithfully.",
+   "rests_on": [
+    "wp:Feeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–3 eggs",
+   "key_sha256": "3455dadeed0bbfa8feff638a1a69b5463f972071983322e157691f5ef8878b5d",
+   "note": "\"raise a clutch […]\" gives 2–3, and the name \"Eggs in a clutch\" fits.",
+   "rests_on": [
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "pernest",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs a female lays in a nest: 2–4 eggs",
+   "key_sha256": "43d359b6753044f465d7174d87fe681db193043e708a760ef09f6757b84ae1bd",
+   "note": "\"A female oystercatcher […]\" matches both the span and the name.",
+   "rests_on": [
+    "wp:Nests/p1/s5"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 25–27 days",
+   "key_sha256": "166e93b1b53c23f3677284259bdbe199924d72c405fbec6a681a514314ecdebf",
+   "note": "\"alternate incubating the […]\" gives the span, and \"sat on\" is a plain rendering of \"incubating\".",
+   "rests_on": [
+    "wp:Nests/p4/s1"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until a chick fledges: about 35 days",
+   "key_sha256": "7f40ed3a65c6e3427ea2505a6f63983fe51f809c0fba931a69404c2cc0908f95",
+   "note": "\"Chicks will fledge […]\": the figure and the hedge \"about\" are both kept.",
+   "rests_on": [
+    "wp:Chicks/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a shallow hollow that an adult scrapes into the sand, about 20 cm across and 6.4 cm deep.",
+   "key_sha256": "dac3bac22c97dce125f15ad99feb0a38f694e3d024ee843ff90513fd8263caaa",
+   "note": "Grounds: 'shallow depressions scraped […]'. The line's 'about' covers both figures, as the source's does.",
+   "rests_on": [
+    "wp:Nests/p1/s2",
+    "wp:Nests/p1/s4"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds between April and July, and nests on beaches of coastal islands.",
+   "key_sha256": "95990d46a8fcf12387a2951dd9a50346d8054a0f1d2bc5842de86cd48eefcbbc",
+   "note": "Grounds: 'breed between April […]' and 'nest on beaches […]'.",
+   "rests_on": [
+    "wp:Nests/p1/s1",
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its gray eggs are speckled with dark brown. They are well camouflaged, yet skunks, coyotes, raccoons, foxes, rats, crows and gulls may prey on them.",
+   "key_sha256": "40dbceeb601b699c49ac824c5cc3faea9495f2ee475476d387cb933d9cae5cd2",
+   "note": "Grounds: 'gray and speckled […]' and 'well camouflaged, they […]'. 'May prey on them' keeps the sense of 'vulnerable'.",
+   "rests_on": [
+    "wp:Nests/p1/s7",
+    "wp:Nests/p2/s1"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls the eggs buff of varying shade, spotted irregularly with blackish, dark brown and neutral tints.",
+   "key_sha256": "abad2d815fff9a38f3f36fe57e92de1432a7167c4fca52ed0f06deca70035d8a",
+   "note": "Coues, Key to North American Birds, 1903: 'buff of varying shade, spotted irregularly with blackish, dark brown, and neutral tints'. The book and the year are right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Courting birds walk together and give a single piping note. Next they lean towards each other, stretch out and lower their necks, and run side by side, calling.",
+   "key_sha256": "aa41be1b4b27e7540e23ef7b488c3e46e55efd08ffd4b39f4ba5d8eb0395cca0",
+   "note": "Grounds: 'walk together and […]' and 'leaning towards each […]'.",
+   "rests_on": [
+    "wp:Mating/p2/s1",
+    "wp:Mating/p2/s2"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After that the pair may burst into the air and fly round their territory in tight formation.",
+   "key_sha256": "40e1463a4b629879114d7076a56382114b210429b3f62d9e256bf7e1b092c00f",
+   "note": "Grounds: 'The pair may […]'. The hedge 'may' is kept.",
+   "rests_on": [
+    "wp:Mating/p2/s3"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents take turns sitting on the eggs. While the fledged chicks still rely on them for food, the two share the care of the chicks evenly.",
+   "key_sha256": "75cae5f12e9c50afb3a060c16a66dadb8e73c46530ce11a9f0167d2662ef92ff",
+   "note": "Grounds: 'Both parents will […]' is followed by 'During this time […]'.",
+   "rests_on": [
+    "wp:Nests/p4/s1",
+    "wp:Chicks/p1/s3",
+    "wp:Chicks/p1/s4"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chick hatches covered in tan down. Soon afterwards it can leave the nest, though it still depends on its parents for food.",
+   "key_sha256": "655bcf779f554af12ac77e718fec5227f0e4bc05dcb243290cf978e364a8bcdc",
+   "note": "Grounds: 'covered in tan […]'.",
+   "rests_on": [
+    "wp:Chicks/p1/s1",
+    "wp:Chicks/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "firstbreed",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Age when it first breeds: 3–4 years",
+   "key_sha256": "6665b8381ba3efa4b2629a2da34da5da690327a1a28b2ba32bef64a83f9ebc90",
+   "note": "Grounds: 'first breed at […]'. The figure, the unit and the name match.",
+   "rests_on": [
+    "wp:Mating/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names North, Central and South America, and says the bird is almost entirely on the coasts, chiefly on the Atlantic side. The map fills the continents of North America and South America whole, inland as well; the map’s North America holds Central America too.",
+   "key_sha256": "2b52e60a3cf6fcae24d0e44202fbd8b843aff5a77e09592c146c5d55b04bf7a9",
+   "note": "The book's words are 'North, Central, and South America, almost entirely coastwise, and chiefly along Atlantic side'. The legend's 'Lives: North America, South America' for the book's 'North, Central, and South America' shows that the map's North America holds Central America, and that the whole areas are filled.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its Atlantic range runs along North America’s coast, from the coast of Massachusetts down to the north of Florida, where it is on the Gulf coast as well. It goes on to the Caribbean and, farther south, as far as Argentina, Uruguay and Brazil.",
+   "key_sha256": "a3ff7bae3bac396b6156d96cf501d7f9bf978ec209f6f1089c2743ef65840772",
+   "note": "Matches 'from coastal Massachusetts […]'.",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Along the United States’ Atlantic and Gulf coasts there are an estimated 1,500 breeding pairs.",
+   "key_sha256": "410bf2a71a3e0b6fd21d17e01708f8376928838b7d4dd6d0b0f454598556026c",
+   "note": "The line keeps the hedge of 'estimated to be […]'.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the Pacific side it is found on the coasts of Chile and Peru, of Central America and Mexico, and of California.",
+   "key_sha256": "ad2c6b904107508cc6e710127f3a87aff26139acba9c06072b5f63d54903715a",
+   "note": "Same lands as 'Pacific coast of […]', given in another order.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it breeds, its range takes in the Gulf and Atlantic coasts and stretches from Massachusetts southward to Chile and Argentina. In winter, flocks are found on the coast between central New Jersey and the Gulf of Mexico.",
+   "key_sha256": "95f07078556d52f698e380c6cc823608ada060e995db6798ffa6d653ea1749bc",
+   "note": "Restates 'during the breeding season … from Massachusetts south […]' and 'in winter … in flocks along […]'.",
+   "rests_on": [
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p2/s2"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it migratory all along, wintering southerly; northward it came regularly only to the Middle States, and casually to Massachusetts and Maine.",
+   "key_sha256": "629bae783e8a3215a9440860d0b39dfb370c5908cc4ad0c8071a14750d6f1379",
+   "note": "The ground is Coues, Key to North American Birds, 1903, so the line names the right kind of source and year. The content matches 'Migratory all along, wintering southerly, N. regularly only to the Middle States, casually to Mass. and Maine'.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "pop-abc",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Estimated in 2018: 43,000 birds",
+   "key_sha256": "59015fc7773f82b2ccf7f76601c8ed8f98c6caaf5af71cafa79f961ab5d09aca",
+   "note": "'In 2018, the […] year, the number and the hedge are kept.",
+   "rests_on": [
+    "wp:Status/p1/s9"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "pop-iucn",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The IUCN’s estimate, mature birds: 50,000–99,999 birds",
+   "key_sha256": "cbf90ec53884390903d9fb0cb250fd99892604c12efac6e300008605d89f7810",
+   "note": "'the most recent […]'. The span, the hedge and the 'mature' qualifier are kept.",
+   "rests_on": [
+    "wp:Status/p1/s9"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the nineteenth century it was hunted almost to extinction, for plumage and eggs. Since the 1918 Migratory Bird Treaty Act was passed it has recovered significantly.",
+   "key_sha256": "d92cd70e1b82f0da8220bc62cddbc7be6c3800942f92b0d2cf9139701abdc430",
+   "note": "Matches 'hunted to near […]' and 'recovered significantly since […]'.",
+   "rests_on": [
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hunting for the market and the taking of eggs made it die out locally, in the nineteenth century, in the lower part of the northeastern United States. Protected by that Act, its range grew northward again and it took back old habitat on the Northeast’s coast.",
+   "key_sha256": "f85e291544eb6a69c7ffdb1bc7e5881763dcb5137a0f69f7e325a8c97a007e43",
+   "note": "Matches 'locally extinct in […]' and 'range extended northward […]'.",
+   "rests_on": [
+    "wp:Distribution/p1/s3",
+    "wp:Distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It is vulnerable to losing habitat, through building on the coasts and the rise of the sea level. Invasive species, pollution and disease threaten it too; these can affect the supply of food.",
+   "key_sha256": "450dd489c9cdaff476013cb858373a22da6a943840ef9f191c235c8c7d7e5262",
+   "note": "The source says 'pollution, disease, and […]', where the 'which' may refer to invasive species alone. The line's 'these can affect the supply of food' says it of all three threats.",
+   "rests_on": [
+    "wp:Status/p1/s7",
+    "wp:Status/p1/s8"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The reasons given for its status: its range is very wide, and its numbers as a whole are thought to be stable, and in the United States actually to be growing.",
+   "key_sha256": "edb6a6974ce380127f653021b7c7e07bcf84db63bee76a0b3486e74ee534b6cc",
+   "note": "Matches \"has a very […]\"; \"thought\" keeps the hedge of \"believed\".",
+   "rests_on": [
+    "wp:Status/p1/s3",
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Opening shells can be dangerous. When the bird does not cut the muscle right through, the shell snaps shut on its bill, and oystercatchers are sometimes drowned that way.",
+   "key_sha256": "40105cfebe82cf74d79a235834ac56da814eb5011c48e0ffd5d264dd74c2212a",
+   "note": "The source says birds \"are sometimes drowned […]\". It names two conditions together. The line's \"When the bird does not cut the muscle right through, the shell snaps shut\" can be read as saying the shell always shuts when the cut is incomplete.",
+   "rests_on": [
+    "wp:Feeding/p1/s5",
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A mollusk that is strong and firmly rooted can keep the bird held till the tide comes in.",
+   "key_sha256": "14fa71c8216925099901b0ecd6b610b563a11ee92fb4388acf39ac54f8c0d3b7",
+   "note": "Restates \"A strong, tightly […]\", keeping the \"can\".",
+   "rests_on": [
+    "wp:Feeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding adults scrape five or more hollows in the sand, then choose one of them to line with shells, pebbles or both.",
+   "key_sha256": "570716552fd7d5b2238974e654f8e8a2b0895f3b5d69497f72525adf6e5d7c88",
+   "note": "Matches \"Breeding adults will […]\" and \"scraped into the sand\".",
+   "rests_on": [
+    "wp:Nests/p1/s2",
+    "wp:Nests/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Before it is two hours old, a chick can run.",
+   "key_sha256": "2d79a582d479f0a6002487a478aa048f856ab1939adb0909c5a9711edd80537d",
+   "note": "\"can run within […]\" carries \"Before it is two hours old, a chick can run\".",
+   "rests_on": [
+    "wp:Chicks/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At first it was called the “sea pie”. The new name came in 1731, when Mark Catesby, a naturalist, claimed he had seen the bird eating oysters.",
+   "key_sha256": "197ccbf5fe03a60b3613237c54f28eab1fdee836ae0e4e2d91134ac347715f67",
+   "note": "Matches \"Originally called the […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Occasionally it goes by the name American pied oystercatcher.",
+   "key_sha256": "68c1fba1ef6e22ca05ce01376bda90d652bb109411cf8e49df0e00887e454b09",
+   "note": "Matches \"occasionally called the […]\", and the hedge \"occasionally\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book also calls it the Mantled Oyster-catcher and the Brown-backed Oyster-catcher. Its Latin name palliatus, the book explains, means wearing a cloak.",
+   "key_sha256": "08dda758727181a33919948fda3150dcde39d79982969309b7fd3eb9fd274d1d",
+   "note": "Coues, Key to North American Birds, 1903, p. 788, gives \"Mantled Oyster-catcher. Brown-backed Oyster-catcher\" and \"Lat. palliatus, wearing the pallium, a cloak\". A book of 1903 is the right kind of source and year.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “American oystercatcher”, the revision of 11 June 2026: no sentence gives one. Wikidata, item Q692644, as it stood on 14 November 2026: no mass. Coues, 1903, vol. 2, pp. 788–789: none in the passages held.",
+   "key_sha256": "7e0b07935bb0f3b590cccb6d2345d46b98227c688863f7d13d68a7b2ccb85954",
+   "note": "No sentence, list, table, caption or box row of the article gives a weight. Wikidata has only P141, P2050 (wingspan) and P181, with no P2067 mass. The Coues passages from pp. 788–789 give bill, length, extent and egg sizes, but no weight."
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The source does not say from which day the bill’s 60 days are counted.",
+   "key_sha256": "186475cb9d5287052ad79daa146a2f0ca6478b98f929b05dd848a9a774ef86b6",
+   "note": "\"Chicks will fledge […]\" does not say whether the 60 days count from hatching or from fledging.",
+   "rests_on": [
+    "wp:Nests/p4/s1",
+    "wp:Chicks/p1/s3",
+    "wp:Chicks/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “chiefly along Atlantic side”, and the map does not draw it: a side of the land, told by its ocean; no area of the map’s set has that name.",
+   "key_sha256": "0a3f448c8662b2a26af41c5ef34f14895cfc3876a637d078cec9fc45a5b0744f",
+   "note": "“chiefly along Atlantic side” names a side by its ocean, not an area of the map’s set, so it is rightly left undrawn.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “also on Pacific to Mexico”, and the map does not draw it: a coast told by its ocean, and a limit (“to”): the book says how far along the Pacific the bird goes, not that it is found all through Mexico.",
+   "key_sha256": "ecb6a33aa0d6e28d4c7fbf9efc87a6dc2dc7468da3856bc00ba10b0860f3c45d",
+   "note": "“also on Pacific to Mexico” is a Pacific coast with a limit (“to Mexico”). It does not say the bird is found all through Mexico.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. regularly only to the Middle States”, and the map does not draw it: a limit (“N. … to”): the book says how far north the bird comes regularly; and no area of the map’s set has the name “Middle States”.",
+   "key_sha256": "58ed1b71ef09816c6ba9a4956da6d9dae7bfbcbe3d338aa3e18e7f0657643337",
+   "note": "“N. regularly only to the Middle States” is a northward limit, and “Middle States” is not an area of the map’s set.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “casually to Mass. and Maine”, and the map does not draw it: the book says the bird comes to these two states only casually, as a straggler: no place of its own on the map.",
+   "key_sha256": "5e86b709562ef1ef12215e131326a4c9d79f5badd72eef9f1d842debcba0e465",
+   "note": "“casually to Mass. and Maine” marks casual, straggler occurrence at the northern edge. That is fairly called a straggler and not filled.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “along the S. Atlantic coast”, and the map does not draw it: a coast named by its sea; no area of the map’s set has that name.",
+   "key_sha256": "04cd2513c179ea43b2fd8780293edb97868a0884868085c56d9493a3e527d3e7",
+   "note": "“along the S. Atlantic coast” names a coast by its sea, which is no area of the map’s set.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a 1903 book that names North, Central and South America: North America and South America are each filled whole. The book has the bird almost entirely on the coasts, and the lines below speak of coasts, but the map fills whole areas, not coasts. So the inland and the far north are filled too, where no line below places the bird.",
+   "key_sha256": "1b5b0ec1b6900c1923e94e14724f61091fbb66015bfad09dbe68390ac0ea0481",
+   "note": "The map rule lists “Lives: North America, South America” from “North, Central, and South America”, while the book says “almost entirely coastwise”. The line rightly warns that inland and far-north parts (e.g. Canada, Greenland in the area) are filled though no line places the bird there.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p1/s2",
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p2/s2",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two estimates do not agree. The one of 2018 is the American Bird Conservancy’s; the IUCN’s counts mature birds only and is called the most recent.",
+   "key_sha256": "13e69da778dd65313a1a7ad4969d706be380d4e4bced04ff10ff8a308c335e27",
+   "note": "The ground has “In 2018, the […] … 43,000 individuals” and “the most recent […]”. The figures differ as the line says.",
+   "rests_on": [
+    "wp:Status/p1/s9",
+    "wp:Status/p1/s9"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North America” (a continent of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Belize, Bermuda, Barbados, Canada, Costa Rica, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Greenland, Guatemala, Honduras, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Mexico, Montserrat, Nicaragua, Caribbean Netherlands, Panama, Puerto Rico, El Salvador, Saint Pierre and Miquelon, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Alaska, United States (main part), Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “North, Central, and South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0dda3be35a05116d706aa1438bd50b7af5a05be10b3c9951a89975fde1c7786b",
+   "note": "“North, Central, and South America” names North America as where the bird is, and Central America lies within this area. The book means only coasts (“almost entirely coastwise”), so only a part is meant, which is no fault under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” (a continent of the map’s set; it holds: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Peru, Paraguay, Suriname, Uruguay, Venezuela) is filled whole and listed under “Lives”, for these words of the book: “North, Central, and South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3dd49d1bc82297af9117435bcdeae75857a36aa64c9115e367dbe60b22d8389a",
+   "note": "“North, Central, and South America” names South America as where the bird is found. The book means only its coasts, which is a part of the area and allowed under the rule.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "3dbcca8ced2923003c96fec84b0cc89ca50ee061a5de603dbe5c108ecff8a9dd",
+   "note": "“The IUCN lists […]\"” states no other Red List status and no year.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "33fb82b60aad3205d1d0978b8f0bc9f462938c4660651a5afa043718bb2d419c",
+   "note": "The sentence says only that 'in some states' the bird is 'listed as a […]'. That is a state listing, not a Red List status, and it gives no year.",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c61044f3fd780cd47db52c10a9e9827cde4aa965af0a8441f0079e403f977f94",
+   "note": "The '2014 State […]' is not the IUCN Red List, so the sentence states no other Red List status and no newer year for one.",
+   "rests_on": [
+    "wp:Status/p1/s6"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "31bb8e65b338bd58d94a2bc19a5104d63c69674ccc645c27eb8d963bc3897f89",
+   "note": "'Not listed as […]' speaks of a national listing, not a Red List status.",
+   "rests_on": [
+    "wp:Status/p1/s7"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "status-read-5",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "636438f17bf1918bff792e02541eae83c873aec6dd34d5ca2d91b3d0c233f0d8",
+   "note": "The sentence gives an IUCN population estimate ('between 50,000 – 99,999') but states no Red List status category and no year for one.",
+   "rests_on": [
+    "wp:Status/p1/s9"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A bill for opening shells",
+   "key_sha256": "68e1bdc24c35f3082e176c40f0fc434bf783f035e5d6695a761509a0879975fa",
+   "note": "The grounds carry the title: 'The large, heavy […]' and 'jab their bill […]'.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:Behavior/p1/s3",
+    "size3",
+    "habits1",
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s5",
+    "wp:Chicks/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "4fa1ccfa92bee094502f43f9af3601c0e51a816354316dc22784f0f578cd4eb5",
+   "note": "The figure is Wikidata's 'wingspan: 0.87 metre', and 'Wings spread' is a fair plain name for a wingspan.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "8c33f82c0a0ea81ff3447079547170a1aaed8e8dde82ac44ecddf1acc46d5cc4",
+   "note": "What stands under it is length ('42–52 cm'), wingspan and the colours of plumage, eyes, legs and bill, which are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wd:P2050",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "plumage2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "plumage1"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "93af8e7dbb597099d4ce1fcaf0188eeb7faab989f3c27d5697513ee6ebfc4668",
+   "note": "The quotation is from Coues, Key to North American Birds, vol. 2, 1903, a book of 1903, so the source kind and year are right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs",
+   "key_sha256": "b06d4aed6a0a72512daee475276654f155e79f339886ea38dc16bb5cb15b99e2",
+   "note": "'Both parents will […]' supports 'Days on the eggs'.",
+   "rests_on": [
+    "wp:Nests/p4/s1"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Days until its bill is strong enough",
+   "key_sha256": "56cc80adf4c358072da9dd10dadbcbfb13d487c2f5531655c8d1fafbe4636a28",
+   "note": "The source says 'After fledging ... it takes up […]'. It is unclear whether the 60 days count from hatching or from fledging, and on a ruler the row can be read as an age, which the grounds may not carry.",
+   "rests_on": [
+    "wp:Chicks/p1/s3"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The label \"On the game card, the nest is:\" stands over \"ground\", and the card prints \"nest: ground\". The label claims nothing beyond that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It is vulnerable to losing habitat, through building on the coasts and the rise of the sea level. It is also threatened by disease, by pollution and by invasive species which can affect the supply of food.",
+   "key_sha256": "22dbf7759fab7adb55e90ab109b6ffca858be0ede0ef755861c6d241b8364316",
+   "note": "The line matches \"vulnerable to loss […]\" and \"threatened by pollution […]\". Leaving out the federal listing clause is an allowed omission.",
+   "rests_on": [
+    "wp:Status/p1/s7",
+    "wp:Status/p1/s8"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Opening shells can be dangerous. Birds are sometimes drowned, when the muscle is not cut right through and the shell snaps shut on the bill.",
+   "key_sha256": "689600b94d7851fb45064883073207204dc4d9660b7f265fe8314c3a4b13a175",
+   "note": "The line keeps the hedge of \"This can be […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s5",
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Haematopus palliatus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Days its bill needs to grow strong enough",
+   "key_sha256": "17c8bd085470814ed39653c3f88c383c0031ce1b5c2bcd28bf106b68f66c081b",
+   "note": "The row matches \"it takes up […]\". The value keeps the hedge \"up to\", and the title claims no starting point or purpose beyond the source.",
+   "rests_on": [
+    "wp:Chicks/p1/s3"
+   ]
+  }
+ ]
+}

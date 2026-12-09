@@ -1,0 +1,26 @@
+{
+ "bird": "Puffinus yelkouan",
+ "files": {
+  "sections/wikipedia/Yelkouan_shearwater.html": {
+   "url": "https://en.wikipedia.org/wiki/Yelkouan_shearwater",
+   "fetched": "2026-12-07T14:21:22Z",
+   "bytes": 165816,
+   "sha256": "7192ed5b54547a4f5aa471efbaeb01f71b9fddcd5f4b25dde07ce54626f34879",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q511566.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q511566.json",
+   "fetched": "2026-12-05T05:48:36Z",
+   "bytes": 145512,
+   "sha256": "51cada0456402bb23406a64727f1d4d319ab1da5da015d58ff6a1e5e251d3749",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q511566.html": {
+   "url": "https://www.wikidata.org/wiki/Q511566",
+   "fetched": "2026-12-07T14:21:27Z",
+   "bytes": 510060,
+   "sha256": "d1876b74759a49ada06db14cabfbef5f52ac0d1e0ed22a560971cb33a69c2237",
+   "licence": "CC0 1.0"
+  }
+ }
+}

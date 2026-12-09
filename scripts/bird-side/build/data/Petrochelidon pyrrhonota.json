@@ -1,0 +1,323 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Petrochelidon pyrrhonota",
+ "common": "American Cliff Swallow",
+ "card": {
+  "id": 574,
+  "common": "American Cliff Swallow",
+  "set": "promoUS",
+  "points": 1.0,
+  "wingspan_cm": 31,
+  "egg_limit": 3.0,
+  "nest": "wild",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "Female cliff swallows distribute some of their eggs among other nests in their large colonies.",
+  "power": "Lay 1 [egg] on each bird in this bird’s row and column.",
+  "color": "yellow",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 410,
+   "page": "354",
+   "lines": [
+    [
+     410,
+     45
+    ],
+    [
+     410,
+     46
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 410,
+     "page": "354",
+     "text_layer": "P. lu'nifrons. (Lat. luna, the moon, or a crescent; frons, forehead. Fig. 211.) Cliff Swallow. Eaves Swallow. Crescent Savallow. Mud Swallow.",
+     "text": "P. lu'nifrons. (Lat. luna, the moon, or a crescent; frons, forehead. Fig. 211.) Cliff Swallow. Eaves Swallow. Crescent Swallow. Mud Swallow.",
+     "differences": [
+      {
+       "text_layer": "Savallow",
+       "scan": "Swallow"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "P. lunifrons, “Cliff Swallow”, “Eaves Swallow”: the card’s bird, the American Cliff Swallow, under its older species name; the same account says that its proper name is P. pyrrhonota",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n407/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 411,
+   "page": "355",
+   "lines": [
+    [
+     411,
+     5
+    ],
+    [
+     411,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 411,
+     "page": "355",
+     "text_layer": "Length 5.00-5.50; extent 12.00 or more; wing 4.25-4.50; tail 2.25, nearly square.",
+     "text": "Length 5.00–5.50; extent 12.00 or more; wing 4.25–4.50; tail 2.25, nearly square.",
+     "differences": [
+      {
+       "text_layer": "5.00-5.50",
+       "scan": "5.00–5.50"
+      },
+      {
+       "text_layer": "4.25-4.50",
+       "scan": "4.25–4.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n408/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n408/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 411,
+   "page": "355",
+   "lines": [
+    [
+     411,
+     12
+    ],
+    [
+     411,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 411,
+     "page": "355",
+     "text_layer": "N. Am. at large, abundantly but irregularly distributed, breeding in colonies wherever suitable sites may be found for its curious retort-shaped or bottle-nosed nests of mud.",
+     "text": "N. Am. at large, abundantly but irregularly distributed, breeding in colonies wherever suitable sites may be found for its curious retort-shaped or bottle-nosed nests of mud.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n408/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n408/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 411,
+   "page": "355",
+   "lines": [
+    [
+     411,
+     16
+    ],
+    [
+     411,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 411,
+     "page": "355",
+     "text_layer": "According to Sharpe, Cat. B. Brit. Mus., x, 1885, p. 193, the proper name of our Cliff Swallow is P. pyr- ®'^® rhonota (Vieill., 1817), with a possibility of P. americana (Gm., 1788); both these names being based on the South American species.",
+     "text": "According to Sharpe, Cat. B. Brit. Mus., x, 1885, p. 193, the proper name of our Cliff Swallow is P. pyrrhonota (Vieill., 1817), with a possibility of P. americana (Gm., 1788); both these names being based on the South American species.",
+     "differences": [
+      {
+       "text_layer": "P. pyr- ®'^® rhonota",
+       "scan": "P. pyrrhonota"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n408/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n408/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 411,
+   "page": "355",
+   "lines": [
+    [
+     411,
+     15
+    ],
+    [
+     411,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 411,
+     "page": "355",
+     "text_layer": "It has been traced N. to the limit of trees in Brit. Am., S. to Cent, and S. Am.",
+     "text": "It has been traced N. to the limit of trees in Brit. Am., S. to Cent. and S. Am.",
+     "differences": [
+      {
+       "text_layer": "Cent, and",
+       "scan": "Cent. and"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n408/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n408/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 410,
+   "page": "354",
+   "lines": [
+    [
+     410,
+     46
+    ],
+    [
+     410,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 410,
+     "page": "354",
+     "text_layer": "Adult ^ 9 '■ Back and top of head, with spot on throat, deep lustrous steel-blue, that of crown and back separated by a grayish nuchal collar.",
+     "text": "Adult ♂ ♀: Back and top of head, with spot on throat, deep lustrous steel-blue, that of crown and back separated by a grayish nuchal collar.",
+     "differences": [
+      {
+       "text_layer": "Adult ^ 9 '■",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n407/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n407/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "nest1",
+     "name1",
+     "range2",
+     "look1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "size1",
+  "nest1",
+  "name1",
+  "range2",
+  "look1"
+ ]
+}

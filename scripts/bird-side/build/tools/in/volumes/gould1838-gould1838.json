@@ -1,0 +1,38 @@
+{
+ "book": {
+  "item": "monographtrogon00goul",
+  "server": "ia601606.us.archive.org",
+  "dir": "/12/items/monographtrogon00goul",
+  "work": "gould1838",
+  "volume": "gould1838",
+  "text_file": "monographtrogon00goul/monographtrogon00goul_djvu.xml",
+  "scandata_file": "monographtrogon00goul/monographtrogon00goul_scandata.xml",
+  "record_file": "monographtrogon00goul/record.json"
+ },
+ "files": {
+  "monographtrogon00goul/monographtrogon00goul_djvu.xml": {
+   "url": "https://ia601606.us.archive.org/12/items/monographtrogon00goul/monographtrogon00goul_djvu.xml",
+   "sha256": "01781a955606da1c6dba33032996d219a9c9fb5ff283469921f7cf478f091e31",
+   "bytes": 2700328,
+   "fetched": "2026-12-07T00:13:17Z",
+   "kind": "text layer",
+   "log": "fetch-log line 7770 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "monographtrogon00goul/monographtrogon00goul_scandata.xml": {
+   "url": "https://ia601606.us.archive.org/12/items/monographtrogon00goul/monographtrogon00goul_scandata.xml",
+   "sha256": "f255fd301e907fd6fd82362472080805f0864e4042ae4c07fee68410943c80b8",
+   "bytes": 78936,
+   "fetched": "2026-12-07T00:13:23Z",
+   "kind": "scan data",
+   "log": "fetch-log line 7771 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "monographtrogon00goul/record.json": {
+   "url": "https://archive.org/metadata/monographtrogon00goul",
+   "sha256": "b9fae2cabceedb197447e4f6d645e9f37a7e57c7422047b06a0c8198acec15a9",
+   "bytes": 35704,
+   "fetched": "2026-12-04T17:55:02Z",
+   "kind": "record",
+   "log": "fetch-log line 4107 of an earlier log; taken from the fetch tool’s cache"
+  }
+ }
+}

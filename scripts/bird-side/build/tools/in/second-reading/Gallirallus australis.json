@@ -1,0 +1,61 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two heading lines in capitals: OCYDROMUS AUSTRALIS. and (SOUTH-ISLAND WOODHEN.), both with their full stops.",
+   "words": "OCYDROMUS AUSTRALIS. (SOUTH-ISLAND WOODHEN.)"
+  },
+  "name2-1": {
+   "same": true,
+   "words": "Native name.—Weka."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "All decimal points are raised points in the print (1·75, 2·75, 3·25, 1·25), as in the words.",
+   "words": "Total length 24 inches; extent of wings 24; wing, from flexure, 8; tail 7; bill, along the ridge 1·75, along the edge of lower mandible 2; tarsus 2·75; middle toe and claw 3·25; hind toe and claw 1·25."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Total length 24 inches"
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Raised points in the print (5·5, 1·75, 2·25, 2·75), as in the words; the last figure is 1 followed by a full stop.",
+   "words": "Female. Smaller than the male, with darker plumage and duller-coloured legs. Total length 21 inches; extent of wings 21; wing, from flexure, 7; tail 5·5; bill, along the ridge 1·75, along the edge of lower mandible 2; tarsus 2·25; middle toe and claw 2·75; hind toe and claw 1."
+  },
+  "number2-1": {
+   "same": true,
+   "words": "Total length 21 inches"
+  },
+  "look1-1": {
+   "same": true,
+   "note": "The print has the italic side-heading 'Varieties.' before the first word given; not compared.",
+   "words": "Examples from different localities exhibit so much variety in size and plumage as to suggest the existence of another, closely allied species."
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "'moun-tains' is divided at a line end. The quotation marks round cream-coloured are curly double marks in the print.",
+   "words": "Dr. Hector informs me that on all the high mountains of the Otago Province he met with a “cream-coloured” variety, very readily distinguishable from the common bird."
+  },
+  "size3-1": {
+   "same": true,
+   "words": "Mr. Buchanan confirms this observation, and states that on the Black Peak, at an elevation of 6000 feet, he found this light variety very abundant, but none of the other birds; the former, indeed, were so numerous as to prevent his getting any sleep."
+  },
+  "habitat4-1": {
+   "same": true,
+   "note": "The first word is set as a capital M with small capitals (MUCH) as opening type style; read as 'Much'.",
+   "words": "Much of what I have said in treating of the North-Island Woodhen is equally applicable to the present species, which is spread all over the South Island, being extremely plentiful in certain localities."
+  },
+  "nest5-1": {
+   "same": true,
+   "note": "'North-' stands at a line end and 'Island' begins the next line; the same compound is printed 'North-Island' within a line on p. 171, so the hyphen is kept. A small speck stands below the T of 'There' at the start of the third line; it is a blemish on the paper, not a mark of the type.",
+   "words": "The breeding habits of this species are in no respect different from those of the North-Island Woodhen; but the eggs, which are from five to seven in number, are more richly coloured. There is a fine series of these in the Canterbury Museum, all of which were collected between the 20th of October and 25th of November."
+  },
+  "size5-1": {
+   "same": true,
+   "note": "Raised points in the print (2·4, 1·6), as in the words.",
+   "words": "Ordinary examples measure 2·4 inches in length by 1·6 in breadth; and are white, sometimes with a yellowish tinge, marked over the entire surface, but particularly at the larger end, with irregular spots and blotches of pale reddish brown, among which are spots of purplish grey having the appearance of markings under the surface."
+  }
+ }
+}

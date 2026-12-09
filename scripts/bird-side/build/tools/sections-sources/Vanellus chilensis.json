@@ -1,0 +1,26 @@
+{
+ "bird": "Vanellus chilensis",
+ "files": {
+  "sections/wikipedia/Southern_lapwing.html": {
+   "url": "https://en.wikipedia.org/wiki/Southern_lapwing",
+   "fetched": "2026-12-07T12:58:40Z",
+   "bytes": 219454,
+   "sha256": "bd488f93a9cc222d484a1e40b329eb7e0b36a76abaaee1a1acb663e0897ea8fd",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q855348.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q855348.json",
+   "fetched": "2026-12-05T05:35:43Z",
+   "bytes": 138386,
+   "sha256": "9a968c91e5568e4e3c3ff917c2a373ed2413e82804b96d718ffc0fc51f2744a7",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q855348.html": {
+   "url": "https://www.wikidata.org/wiki/Q855348",
+   "fetched": "2026-12-07T12:58:55Z",
+   "bytes": 497230,
+   "sha256": "273cfa357e69e7583798c73a25783f6adfdc06e4969242585f06a52d6513398c",
+   "licence": "CC0 1.0"
+  }
+ }
+}

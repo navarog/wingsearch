@@ -1,0 +1,26 @@
+{
+ "bird": "Gallirallus australis",
+ "files": {
+  "sections/wikipedia/Weka.html": {
+   "url": "https://en.wikipedia.org/wiki/Weka",
+   "fetched": "2026-12-07T12:56:41Z",
+   "bytes": 271732,
+   "sha256": "5d72b6a2c90b82467fcc73d4016c265e4e664ff6bd49e3bce3244528fb5175fc",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q756714.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q756714.json",
+   "fetched": "2026-12-07T12:57:53Z",
+   "bytes": 129263,
+   "sha256": "aa52d9e4eab6646e03e3687c86acb9f0ec18c2f6dfb4e02bb3aeb18b439a7463",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q756714.html": {
+   "url": "https://www.wikidata.org/wiki/Q756714",
+   "fetched": "2026-12-07T12:57:17Z",
+   "bytes": 473576,
+   "sha256": "e261832c346aa95c093af75890de52a23859d05165b6e26cd8e4f7e93641c92b",
+   "licence": "CC0 1.0"
+  }
+ }
+}

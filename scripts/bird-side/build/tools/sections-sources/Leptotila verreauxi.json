@@ -1,0 +1,26 @@
+{
+ "bird": "Leptotila verreauxi",
+ "files": {
+  "sections/wikipedia/White-tipped_dove.html": {
+   "url": "https://en.wikipedia.org/wiki/White-tipped_dove",
+   "fetched": "2026-12-07T13:00:49Z",
+   "bytes": 144696,
+   "sha256": "61183f43c5c556499192ab0056d583b76fb360d48e895e0da3744ad351d2c88b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1066498.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1066498.json",
+   "fetched": "2026-12-05T05:37:57Z",
+   "bytes": 142151,
+   "sha256": "5cef52c66457fee4bdd834539cb2f1749feda214dfa731b789e7c9efa5d4e35e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1066498.html": {
+   "url": "https://www.wikidata.org/wiki/Q1066498",
+   "fetched": "2026-12-07T13:00:55Z",
+   "bytes": 509888,
+   "sha256": "849a7426c7c77e02f9c460bbb9d640dd4a54b220a88ed216f3582847dcc0f974",
+   "licence": "CC0 1.0"
+  }
+ }
+}

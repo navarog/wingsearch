@@ -1,0 +1,1247 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Orthotomus sutorius",
+ "common": "Common Tailorbird",
+ "card": {
+  "id": 374,
+  "common": "Common Tailorbird",
+  "set": "asia",
+  "points": 2.0,
+  "wingspan_cm": 13,
+  "egg_limit": 2.0,
+  "nest": "wild",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "To support and camouflage their nests, tailorbirds stitch leaves together with plant fibers.",
+  "power": "Find a contiguous group of birds in your preserve that all have the same nest type. Lay 1 [egg] on each of them. [star] nests count as any nest type.",
+  "color": "yellow",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "legge1880-1",
+   "leaf": 625,
+   "page": "517",
+   "lines": [
+    [
+     625,
+     7
+    ],
+    [
+     625,
+     8
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 625,
+     "page": "517",
+     "text_layer": "ORTHOTOMUS SUTORIUS. (THE INDIAN TAILOR-BIRD.)",
+     "text": "ORTHOTOMUS SUTORIUS. (THE INDIAN TAILOR-BIRD.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Indian Tailor-bird”, Orthotomus sutorius: the card’s bird under the name it has today",
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n624/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 625,
+   "page": "517",
+   "lines": [
+    [
+     625,
+     24
+    ],
+    [
+     625,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 625,
+     "page": "517",
+     "text_layer": "Tavik, Sinhalese, from the note.",
+     "text": "Tavik, Sinhalese, from the note.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n624/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n624/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 626,
+   "page": "518",
+   "lines": [
+    [
+     626,
+     18
+    ],
+    [
+     626,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 626,
+     "page": "518",
+     "text_layer": "Distribution —The Tailor-bird is ubiquitous in Ceylon, inhabiting the whole island, without regard to the nature of the locality, from the sea-coast to the highest parts of the upper hills.",
+     "text": "Distribution.—The Tailor-bird is ubiquitous in Ceylon, inhabiting the whole island, without regard to the nature of the locality, from the sea-coast to the highest parts of the upper hills.",
+     "differences": [
+      {
+       "text_layer": "Distribution —The",
+       "scan": "Distribution.—The"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n625/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n625/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range6",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 626,
+   "page": "518",
+   "lines": [
+    [
+     626,
+     26
+    ],
+    [
+     626,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 626,
+     "page": "518",
+     "text_layer": "It ranges into the hills of the southern part of the peninsula, but not to so great an altitude as in Ceylon.",
+     "text": "It ranges into the hills of the southern part of the peninsula, but not to so great an altitude as in Ceylon.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n625/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n625/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 626,
+   "page": "518",
+   "lines": [
+    [
+     626,
+     32
+    ],
+    [
+     626,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 626,
+     "page": "518",
+     "text_layer": "Habits.—This interesting little bird, which is a great favourite among Europeans in Ceylon, appears to have no choice of situation, frequenting gardens, cultivated districts, and open country, as well as thick jungle and the depths of the forest.",
+     "text": "Habits.—This interesting little bird, which is a great favourite among Europeans in Ceylon, appears to have no choice of situation, frequenting gardens, cultivated districts, and open country, as well as thick jungle and the depths of the forest.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n625/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n625/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 626,
+   "page": "518",
+   "lines": [
+    [
+     626,
+     34
+    ],
+    [
+     626,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 626,
+     "page": "518",
+     "text_layer": "In the vicinity of habitations, however, it is particularly at home, occupying the grounds of European and native houses, and therein delighting in the broad foliage of the “ Lettuce ”-tree and other umbrageous shrubs, about which it hops during the heat of the day, swaying its tail to and fro and repeating its continued and rather tiresome notes.",
+     "text": "In the vicinity of habitations, however, it is particularly at home, occupying the grounds of European and native houses, and therein delighting in the broad foliage of the “ Lettuce ”-tree and other umbrageous shrubs, about which it hops during the heat of the day, swaying its tail to and fro and repeating its continued and rather tiresome notes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n625/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n625/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 626,
+   "page": "518",
+   "lines": [
+    [
+     626,
+     37
+    ],
+    [
+     626,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 626,
+     "page": "518",
+     "text_layer": "The male during the breeding-season is most persistent in giving forth his sharp ¢e-wike, twike, and his well-known metallic-sounding call somewhat like the sharpening of a saw, which he reiterates close to one’s verandah in some adjacent tree till it becomes deafening.",
+     "text": "The male during the breeding-season is most persistent in giving forth his sharp te-wike, twike, and his well-known metallic-sounding call somewhat like the sharpening of a saw, which he reiterates close to one’s verandah in some adjacent tree till it becomes deafening.",
+     "differences": [
+      {
+       "text_layer": "¢e-wike",
+       "scan": "te-wike"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n625/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n625/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 626,
+   "page": "518",
+   "lines": [
+    [
+     626,
+     44
+    ],
+    [
+     626,
+     46
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 626,
+     "page": "518",
+     "text_layer": "After rearing its young brood, however, the little family go about in company for some months, flitting actively around and feeding on larvee and insects which they secure among the leaves of trees.",
+     "text": "After rearing its young brood, however, the little family go about in company for some months, flitting actively around and feeding on larvæ and insects which they secure among the leaves of trees.",
+     "differences": [
+      {
+       "text_layer": "larvee",
+       "scan": "larvæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n625/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n625/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 626,
+   "page": "518",
+   "lines": [
+    [
+     626,
+     48
+    ],
+    [
+     626,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 626,
+     "page": "518",
+     "text_layer": "Nidification—The breeding-season in the west and south of the island lasts from about March until November, during which period probably more than one brood is reared; in the Central Province it commences somewhat later, and in the north it is during the cool season or north-east monsoon.",
+     "text": "Nidification.—The breeding-season in the west and south of the island lasts from about March until November, during which period probably more than one brood is reared; in the Central Province it commences somewhat later, and in the north it is during the cool season or north-east monsoon.",
+     "differences": [
+      {
+       "text_layer": "Nidification—The",
+       "scan": "Nidification.—The"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n625/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n625/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 626,
+   "page": "518",
+   "lines": [
+    [
+     626,
+     50
+    ],
+    [
+     627,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 626,
+     "page": "518",
+     "text_layer": "In the low",
+     "text": "In the low",
+     "differences": []
+    },
+    {
+     "leaf": 627,
+     "page": "519",
+     "text_layer": "country an umbrageous tree with large leaves, more especially its favourite habitation the “ Lettuce ”-tree, is usually chosen in which to construct its ingenious nest, while in the Central Province it frequently builds in a coffee-bush, sewing four or five leaves together.",
+     "text": "country an umbrageous tree with large leaves, more especially its favourite habitation the “ Lettuce ”-tree, is usually chosen in which to construct its ingenious nest, while in the Central Province it frequently builds in a coffee-bush, sewing four or five leaves together.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n625/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n625/mode/1up",
+    "https://archive.org/details/historyofbirdsof01legg/page/n626/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size9",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 627,
+   "page": "519",
+   "lines": [
+    [
+     627,
+     7
+    ],
+    [
+     627,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 627,
+     "page": "519",
+     "text_layer": "Two, or perhaps three, adjacent leaves, about 4 or 5 feet from the ground, are selected and their ends brought together and so formed as to make a cavity for the nest, which is built inside it and consists of fine grass, bits of cotton, thread, coir-fibre, wool, small roots, and such like, some of which ingredients are passed through the holes perforated in the leaf casing and then incorporated with the body of the structure, the whole forming a very solid and substantial piece of workmanship.",
+     "text": "Two, or perhaps three, adjacent leaves, about 4 or 5 feet from the ground, are selected and their ends brought together and so formed as to make a cavity for the nest, which is built inside it and consists of fine grass, bits of cotton, thread, coir-fibre, wool, small roots, and such like, some of which ingredients are passed through the holes perforated in the leaf casing and then incorporated with the body of the structure, the whole forming a very solid and substantial piece of workmanship.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n626/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n626/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 627,
+   "page": "519",
+   "lines": [
+    [
+     627,
+     11
+    ],
+    [
+     627,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 627,
+     "page": "519",
+     "text_layer": "The coir used is mostly pulled from the mats in the verandahs of houses near which the nest is often built.",
+     "text": "The coir used is mostly pulled from the mats in the verandahs of houses near which the nest is often built.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n626/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n626/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest7",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 627,
+   "page": "519",
+   "lines": [
+    [
+     627,
+     14
+    ],
+    [
+     627,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 627,
+     "page": "519",
+     "text_layer": "The eggs are generally three, sometimes four, in number, of a whitish or greenish-white groundcolour, spotted openly throughout, but chiefly at the large end, with one or two shades of rather light brown and brownish red.",
+     "text": "The eggs are generally three, sometimes four, in number, of a whitish or greenish-white ground-colour, spotted openly throughout, but chiefly at the large end, with one or two shades of rather light brown and brownish red.",
+     "differences": [
+      {
+       "text_layer": "groundcolour",
+       "scan": "ground-colour"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n626/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n626/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size11",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 627,
+   "page": "519",
+   "lines": [
+    [
+     627,
+     16
+    ],
+    [
+     627,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 627,
+     "page": "519",
+     "text_layer": "In shape they are rather pointed ovals, with but little gloss, and measure about 0°65 inch in length by 0:45 inch in breadth.",
+     "text": "In shape they are rather pointed ovals, with but little gloss, and measure about 0·65 inch in length by 0·45 inch in breadth.",
+     "differences": [
+      {
+       "text_layer": "about 0°65",
+       "scan": "about 0·65"
+      },
+      {
+       "text_layer": "by 0:45",
+       "scan": "by 0·45"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n626/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n626/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name11",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 625,
+   "page": "517",
+   "lines": [
+    [
+     625,
+     21
+    ],
+    [
+     625,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 625,
+     "page": "517",
+     "text_layer": "Le petit Fiquier & longue queue de la Chine, Sonn. Voy. Ind. ii. p. 206; Long-tailed Warbler, Lath.; The Rufous-headed Tailor-bird, Kelaart.",
+     "text": "Le petit Figuier à longue queue de la Chine, Sonn. Voy. Ind. ii. p. 206; Long-tailed Warbler, Lath.; The Rufous-headed Tailor-bird, Kelaart.",
+     "differences": [
+      {
+       "text_layer": "Fiquier",
+       "scan": "Figuier"
+      },
+      {
+       "text_layer": "& longue",
+       "scan": "à longue"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n624/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n624/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name12",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 625,
+   "page": "517",
+   "lines": [
+    [
+     625,
+     22
+    ],
+    [
+     625,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 625,
+     "page": "517",
+     "text_layer": "Phutki, Hind.; Tuntuni, Beng.; Patia, lit. “ Leaf-bird,” Nepal.; Likku jitta, Telugu.",
+     "text": "Phutki, Hind.; Tuntuni, Beng.; Patia, lit. “ Leaf-bird,” Nepal.; Likku jitta, Telugu.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n624/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n624/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size13",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 625,
+   "page": "517",
+   "lines": [
+    [
+     625,
+     25
+    ],
+    [
+     625,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 625,
+     "page": "517",
+     "text_layer": "Adult male. Length 4-2 to 5-Oinches (according to length of tail in breeding-season), average normal length 4:3; wing 1:8 to 1-9; tail 2-0 to 2-5, centre feathers 0°75 to 0-8 longer than the rest; tarsus 0°75; middle toe and claw 0°55; bill to gape 0°65 to 0-7. Adult female. Smaller than male; length 4:1 to 4-2 inches; wing NOTE",
+     "text": "Adult male. Length 4·2 to 5·0 inches (according to length of tail in breeding-season), average normal length 4·3; wing 1·8 to 1·9; tail 2·0 to 2·5, centre feathers 0·75 to 0·8 longer than the rest; tarsus 0·75; middle toe and claw 0·55; bill to gape 0·65 to 0·7. Adult female. Smaller than male; length 4·1 to 4·2 inches; wing 1·7.",
+     "differences": [
+      {
+       "text_layer": "4-2 to 5-Oinches",
+       "scan": "4·2 to 5·0 inches"
+      },
+      {
+       "text_layer": "length 4:3",
+       "scan": "length 4·3"
+      },
+      {
+       "text_layer": "wing 1:8 to 1-9",
+       "scan": "wing 1·8 to 1·9"
+      },
+      {
+       "text_layer": "tail 2-0 to 2-5",
+       "scan": "tail 2·0 to 2·5"
+      },
+      {
+       "text_layer": "feathers 0°75 to 0-8",
+       "scan": "feathers 0·75 to 0·8"
+      },
+      {
+       "text_layer": "tarsus 0°75",
+       "scan": "tarsus 0·75"
+      },
+      {
+       "text_layer": "claw 0°55",
+       "scan": "claw 0·55"
+      },
+      {
+       "text_layer": "gape 0°65 to 0-7",
+       "scan": "gape 0·65 to 0·7"
+      },
+      {
+       "text_layer": "length 4:1 to 4-2",
+       "scan": "length 4·1 to 4·2"
+      },
+      {
+       "text_layer": "wing NOTE",
+       "scan": "wing 1·7."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n624/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n624/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 10 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range7",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 626,
+   "page": "518",
+   "lines": [
+    [
+     626,
+     24
+    ],
+    [
+     626,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 626,
+     "page": "518",
+     "text_layer": "In India this little bird is spread throughout the whole country to the Himalayas and thence into Burmah and Tenasserim, in which latter province Messrs. Hume and Davison say that it is generally distributed where the country is cultivated; they procured it as far south as Mergui.",
+     "text": "In India this little bird is spread throughout the whole country to the Himalayas and thence into Burmah and Tenasserim, in which latter province Messrs. Hume and Davison say that it is generally distributed where the country is cultivated; they procured it as far south as Mergui.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n625/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n625/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range8",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 626,
+   "page": "518",
+   "lines": [
+    [
+     626,
+     30
+    ],
+    [
+     626,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 626,
+     "page": "518",
+     "text_layer": "In the Himalayas it breeds up to 4000 feet. In Guzerat and the Mount-Aboo district it is common, and in Sindh it has likewise been procured.",
+     "text": "In the Himalayas it breeds up to 4000 feet. In Guzerat and the Mount-Aboo district it is common, and in Sindh it has likewise been procured.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n625/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n625/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "voice1",
+     "range3",
+     "range6",
+     "habitat2",
+     "voice2",
+     "nest1",
+     "food1",
+     "nest3",
+     "nest4",
+     "size9",
+     "nest6",
+     "nest7",
+     "size11",
+     "name11",
+     "name12",
+     "size13",
+     "range7",
+     "range8"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 625,
+   "parts": [
+    "Zool. p. 17, pl. 8 (1790)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 625,
+   "parts": [
+    "Hist. 1844, xiii. p. 35; Blyth, Cat."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 625,
+   "parts": [
+    [
+     "A. S. B. p. 144",
+     "Ann. & Mag."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 625,
+   "parts": [
+    [
+     "Hist. 1853, xii.",
+     "Moore, Cat."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 625,
+   "parts": [
+    [
+     "E. I. Co. i.",
+     "(1863); Holdsw."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name6",
+   "leaf": 625,
+   "parts": [
+    [
+     "P.Z.S. 1872, p.",
+     "Oates, Str."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name7",
+   "leaf": 625,
+   "parts": [
+    "Feath. 1875, p. 155; Butler & Hume, t. ¢. p. 479."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name8",
+   "leaf": 625,
+   "parts": [
+    [
+     "Misc. p. 82 (1844);",
+     "Fairbank, Str."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name9",
+   "leaf": 625,
+   "parts": [
+    "Feath. 1877, p. 406; Davison & Hume, ibid. 1878, p. 345."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name10",
+   "leaf": 625,
+   "parts": [
+    [
+     "Ind. ii. p. 206;",
+     "Tailor-bird, Kelaart."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 626,
+   "parts": [
+    [
+     "A comparison of",
+     "more forward."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 626,
+   "parts": [
+    [
+     "A Malabar example",
+     "gape 0°65."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 626,
+   "parts": [
+    [
+     "A Deccan specimen",
+     "the rest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 626,
+   "parts": [
+    [
+     "In the Darjiling",
+     "considerably so."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 626,
+   "parts": [
+    [
+     "O. edela, Temm.,",
+     "1-7 inch."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 626,
+   "parts": [
+    [
+     "It is uniformly",
+     "the south."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 626,
+   "parts": [
+    [
+     "I found it in",
+     "have explored."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 626,
+   "parts": [
+    [
+     "Hume and Davison",
+     "as Mergui."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 626,
+   "parts": [
+    [
+     "Miss Cockburn, in",
+     "4000 feet."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 626,
+   "parts": [
+    [
+     "Mr. Fairbank, however,",
+     "the Palanis."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 626,
+   "parts": [
+    "In the Himalayas it breeds up to 4000 feet."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 626,
+   "parts": [
+    [
+     "Jerdon likened its",
+     "to-wee, to-wee."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 626,
+   "parts": [
+    [
+     "Although it usually",
+     "is hailed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 626,
+   "parts": [
+    [
+     "It is a bird",
+     "thick foliage."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 627,
+   "parts": [
+    [
+     "I haye found",
+     "rare exceptions."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size10",
+   "leaf": 627,
+   "parts": [
+    [
+     "The egg-cavity formed",
+     "the nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 627,
+   "parts": [
+    [
+     "Naturalists in India",
+     "its nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 627,
+   "parts": [
+    [
+     "The most likely",
+     "afterwards withered."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest10",
+   "leaf": 627,
+   "parts": [
+    [
+     "Mr. Anderson speaks",
+     "eight leaves."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size12",
+   "leaf": 627,
+   "parts": [
+    [
+     "Mr. Hume gives",
+     "0°46 inch."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "voice1",
+  "range3",
+  "range6",
+  "habitat2",
+  "voice2",
+  "nest1",
+  "food1",
+  "nest3",
+  "nest4",
+  "size9",
+  "nest6",
+  "nest7",
+  "size11",
+  "name11",
+  "name12",
+  "size13",
+  "range7",
+  "range8"
+ ]
+}

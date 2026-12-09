@@ -1,0 +1,642 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Paroaria coronata",
+ "common": "Red-Crested Cardinal",
+ "card": {
+  "id": 663,
+  "common": "Red-Crested Cardinal",
+  "set": "americas",
+  "points": 2.0,
+  "wingspan_cm": 28,
+  "egg_limit": 4.0,
+  "nest": "bowl",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "South America"
+  ],
+  "fact_line": "This genus was grouped with finches and cardinals until DNA tests found it belongs with the tanagers.",
+  "power": "Play another bird in this column, leaving no empty spaces to its left. Pay its normal cost.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "sclater1888-1",
+   "leaf": 85,
+   "page": "47",
+   "lines": [
+    [
+     85,
+     3
+    ],
+    [
+     85,
+     4
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "47",
+     "text_layer": "54. PAROARIA CUCULLATA (Lath.). (CARDINAL FINCH.)",
+     "text": "54. PAROARIA CUCULLATA (Lath.). (CARDINAL FINCH.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Paroaria cucullata (Lath.), “Cardinal Finch”: the card's bird under its older name",
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n84/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 85,
+   "page": "47",
+   "lines": [
+    [
+     85,
+     9
+    ],
+    [
+     85,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "47",
+     "text_layer": "Description. — Above grey; wing- and tail-feathers blackish grey; head all round, crest, and throat brilliant scarlet, the scarlet extending downwards to the chest; below white, the white colour extending up the sides of the neck; nape spotted with white: total length 8-0 inches, wing 4-0, tail 3-5.",
+     "text": "Description.—Above grey; wing- and tail-feathers blackish grey; head all round, crest, and throat brilliant scarlet, the scarlet extending downwards to the chest; below white, the white colour extending up the sides of the neck; nape spotted with white: total length 8·0 inches, wing 4·0, tail 3·5.",
+     "differences": [
+      {
+       "text_layer": "Description. — Above",
+       "scan": "Description.—Above"
+      },
+      {
+       "text_layer": "8-0",
+       "scan": "8·0"
+      },
+      {
+       "text_layer": "4-0",
+       "scan": "4·0"
+      },
+      {
+       "text_layer": "3-5",
+       "scan": "3·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n84/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n84/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "sclater1888-1",
+   "leaf": 85,
+   "page": "47",
+   "lines": [
+    [
+     85,
+     12
+    ],
+    [
+     85,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "47",
+     "text_layer": "total length 8-0 inches",
+     "text": "total length 8·0 inches",
+     "differences": [
+      {
+       "text_layer": "8-0",
+       "scan": "8·0"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n84/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n84/mode/1up"
+   ],
+   "label": "Total length",
+   "value": "8·0",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "20.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 85,
+   "page": "47",
+   "lines": [
+    [
+     85,
+     18
+    ],
+    [
+     85,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "47",
+     "text_layer": "The song has little variety, but is remarkably loud, and has that cheerful ring which most people admire in their caged pets, possibly because it produces the idea in the listener's mind that the songster is glad to be a prisoner.",
+     "text": "The song has little variety, but is remarkably loud, and has that cheerful ring which most people admire in their caged pets, possibly because it produces the idea in the listener’s mind that the songster is glad to be a prisoner.",
+     "differences": [
+      {
+       "text_layer": "listener's",
+       "scan": "listener’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n84/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n84/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 85,
+   "page": "47",
+   "lines": [
+    [
+     85,
+     26
+    ],
+    [
+     85,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "47",
+     "text_layer": "This large supply of caged birds comes from South Brazil, Paraguay, and the north-eastern part of the Argentine country, where the Cardinals are most abundant and unite in large flocks.",
+     "text": "This large supply of caged birds comes from South Brazil, Paraguay, and the north-eastern part of the Argentine country, where the Cardinals are most abundant and unite in large flocks.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n84/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n84/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 85,
+   "page": "47",
+   "lines": [
+    [
+     85,
+     29
+    ],
+    [
+     85,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "47",
+     "text_layer": "Probably they are not snared, but taken when young from the nest, as most of the birds exposed for sale are in immature plumage.",
+     "text": "Probably they are not snared, but taken when young from the nest, as most of the birds exposed for sale are in immature plumage.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n84/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n84/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 85,
+   "page": "47",
+   "lines": [
+    [
+     85,
+     31
+    ],
+    [
+     85,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "47",
+     "text_layer": "The Cardinal in a wild state is found as far south as the province of Buenos Ayres, but it is there a scarce bird.",
+     "text": "The Cardinal in a wild state is found as far south as the province of Buenos Ayres, but it is there a scarce bird.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n84/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n84/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 85,
+   "page": "47",
+   "lines": [
+    [
+     85,
+     32
+    ],
+    [
+     85,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "47",
+     "text_layer": "It breeds, Mr. Gibson writes, at the end of October, and makes a shallow nest of twigs, vinetendrils, and horse-hair.",
+     "text": "It breeds, Mr. Gibson writes, at the end of October, and makes a shallow nest of twigs, vine-tendrils, and horse-hair.",
+     "differences": [
+      {
+       "text_layer": "vinetendrils",
+       "scan": "vine-tendrils"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n84/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n84/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 85,
+   "page": "47",
+   "lines": [
+    [
+     85,
+     34
+    ],
+    [
+     85,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "47",
+     "text_layer": "The eggs are four; ground-colour white or tinged with faint brown or greenish, and spotted with brown, more densely at the large end.",
+     "text": "The eggs are four; ground-colour white or tinged with faint brown or greenish, and spotted with brown, more densely at the large end.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n84/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n84/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 85,
+   "page": "47",
+   "lines": [
+    [
+     85,
+     14
+    ],
+    [
+     85,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "47",
+     "text_layer": "Bolivia, Paraguay, and Argentina.",
+     "text": "Bolivia, Paraguay, and Argentina.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n84/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n84/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 85,
+   "page": "47",
+   "lines": [
+    [
+     85,
+     15
+    ],
+    [
+     85,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "47",
+     "text_layer": "This well-known species is perhaps the finest Finch the Argentines have.",
+     "text": "This well-known species is perhaps the finest Finch the Argentines have.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n84/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n84/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 85,
+   "page": "47",
+   "lines": [
+    [
+     85,
+     16
+    ],
+    [
+     85,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "47",
+     "text_layer": "The entire upper plumage is clear grey, the under surface pure white; but its chief glory is its crest, which, with the anterior part of the head and the throat, is of the most vivid scarlet.",
+     "text": "The entire upper plumage is clear grey, the under surface pure white; but its chief glory is its crest, which, with the anterior part of the head and the throat, is of the most vivid scarlet.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n84/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n84/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 85,
+   "page": "47",
+   "lines": [
+    [
+     85,
+     21
+    ],
+    [
+     85,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "47",
+     "text_layer": "As a cage-bird this Finch enjoys an extraordinary popularity; and a stranger in Buenos Ayres, seeing the numbers that are exposed for sale by the bird-dealers in the markets of that city, might fancy that a Cardinal in a cage is considered a necessary part of the menage of every house in the country.",
+     "text": "As a cage-bird this Finch enjoys an extraordinary popularity; and a stranger in Buenos Ayres, seeing the numbers that are exposed for sale by the bird-dealers in the markets of that city, might fancy that a Cardinal in a cage is considered a necessary part of the ménage of every house in the country.",
+     "differences": [
+      {
+       "text_layer": "menage",
+       "scan": "ménage"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n84/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n84/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "number1",
+     "voice1",
+     "habits1",
+     "nest1",
+     "range1",
+     "nest2",
+     "nest3",
+     "range2",
+     "habits2",
+     "size2",
+     "habits3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 85,
+   "parts": [
+    [
+     "Nomencl p. 30;",
+     "Barrows, Bull."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "number1",
+  "voice1",
+  "habits1",
+  "nest1",
+  "range1",
+  "nest2",
+  "nest3",
+  "range2",
+  "habits2",
+  "size2",
+  "habits3"
+ ]
+}

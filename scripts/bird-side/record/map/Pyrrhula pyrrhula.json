@@ -1,0 +1,81 @@
+{
+ "bird": "Pyrrhula pyrrhula",
+ "fills": [
+  {
+   "area": "su-ENG",
+   "kind": "lives",
+   "words": "Throughout suitable localities in England and Wales the Bullfinch is generally distributed, especially on dry, sandy soils; and, although rather more local in Scotland",
+   "fact": "map1"
+  },
+  {
+   "area": "su-WLS",
+   "kind": "lives",
+   "words": "Throughout suitable localities in England and Wales the Bullfinch is generally distributed, especially on dry, sandy soils; and, although rather more local in Scotland",
+   "fact": "map1"
+  },
+  {
+   "area": "su-SCT",
+   "kind": "lives",
+   "words": "Throughout suitable localities in England and Wales the Bullfinch is generally distributed, especially on dry, sandy soils; and, although rather more local in Scotland",
+   "fact": "map1"
+  },
+  {
+   "area": "IRL",
+   "kind": "lives",
+   "words": "In Ireland it is common",
+   "fact": "map2"
+  },
+  {
+   "area": "su-NIR",
+   "kind": "lives",
+   "words": "In Ireland it is common",
+   "fact": "map2"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "lives",
+   "words": "in Siberia",
+   "fact": "map4",
+   "why": "the book’s word is “Siberia”; the map fills Russia in Asia whole for it, as the map’s owner ruled on 7 Dec 2026",
+   "why_fact": "map4w"
+  },
+  {
+   "area": "su-ITX",
+   "kind": "lives",
+   "words": "in Italy",
+   "fact": "map5"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "some of the Hebrides—especially to the south-eastern part of Skye, but to the Orkneys and Shetlands it is a rare visitor",
+   "why": "no area of the map’s set has any of these names; to the Orkneys and Shetlands the book has the bird come only as a rare visitor",
+   "fact": "nd1"
+  },
+  {
+   "words": "In Northern and Eastern Europe",
+   "why": "two parts of a continent, told by directions; the book does not name the lands it means by them",
+   "fact": "nd6"
+  },
+  {
+   "words": "has been taken in Yorkshire",
+   "why": "no area of the map’s set has that name; the book says only that the large race, freely imported, has been taken there",
+   "fact": "nd2"
+  },
+  {
+   "words": "the countries south of the Baltic and west of Central Russia, as far as the northern portions of the Spanish Peninsula",
+   "why": "directions and a limit (“south of”, “west of”, “as far as”): the book names these countries only by where they lie, and the Spanish Peninsula only as the far end of the range",
+   "fact": "nd3"
+  },
+  {
+   "words": "Naples and Sicily",
+   "why": "limits (“reaches”): the book says how far the bird goes in Italy; Naples is a city, and Sicily is named only as a far end",
+   "fact": "nd4"
+  },
+  {
+   "words": "wandering occasionally to several islands in the Mediterranean, and even to Algeria",
+   "why": "the book has the bird only wander there occasionally: a straggler’s places are not filled",
+   "fact": "nd5"
+  }
+ ]
+}

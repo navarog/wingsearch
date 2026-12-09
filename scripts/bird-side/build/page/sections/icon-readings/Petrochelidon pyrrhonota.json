@@ -1,0 +1,14 @@
+{
+ "bird": "Petrochelidon pyrrhonota",
+ "readings": [
+  {
+   "icon": "delapouite/cricket",
+   "word": "grasshoppers",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "an insect seen from the side, drawn in angular strokes: head with an eye at the right, long folded wings on the back, a big bent jumping hind leg at the left, thin front legs; a grasshopper or locust (could also be: a cricket, or a fly or mosquito; grasshopper is likelier because of the big bent hind leg)",
+   "verdict": "fits",
+   "note": "I read it unprompted as a grasshopper or locust seen from the side, the big bent jumping hind leg making it that rather than a fly, though the angular drawing is only fairly clear.",
+   "round": "icons-06b"
+  }
+ ]
+}

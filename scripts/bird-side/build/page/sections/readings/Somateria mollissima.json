@@ -1,0 +1,1013 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Somateria mollissima",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eider lines its nest with eiderdown: down that the female plucks from her own breast. The nest stands close to the sea.",
+   "key_sha256": "87e416445d1ea61d772a1c5b212176b86aa378adb49e2196987a601af70a5937",
+   "note": "Grounds: \"nest is built […]\". The line says nothing more.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This lining is soft and warm. People have long gathered it to fill pillows and quilts, though in recent years goose down from farms and man-made fillings have largely taken its place.",
+   "key_sha256": "8da0f156b1558abbe42c45176f5de603260921a27db8328d17367c81bd213996",
+   "note": "Grounds: \"soft and warm […]\". The hedge \"largely\" is kept.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The down is still gathered today. Once the ducklings are out of the nest, it can be taken without harming the birds.",
+   "key_sha256": "35c529fa686ca4729362ee17c1659f37b10442f73611c8cfea75963891bde41a",
+   "note": "Grounds: \"eiderdown harvesting continues ... can be done […]\". The line leaves out only the word \"sustainable\".",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls the down “celebrated”: it is added to the nest little by little while the eggs are sat on.",
+   "key_sha256": "28d878dc85503b64f919c5206c28fa6d0e3dc69feb68ba0d7474dd73f944a0d8",
+   "note": "Grounds: \"during incubation ... the celebrated down is gradually added\". The source is Saunders' Illustrated Manual of British Birds, 1899, so the book and year are right.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 50–71 cm",
+   "key_sha256": "7230fe91ab3efb8306801d6a77cf445c09ee63238ce9e3dbd0b82099da848d65",
+   "note": "Grounds: \"measuring 50 to […] ... in length\". The number, unit and name match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 80–110 cm",
+   "key_sha256": "f9c67101266678176925272364a5efd4bfb22cc6e82d56a1cfdb64699ee5ebe7",
+   "note": "Grounds: \"spans 80–110 cm ... across the wings\". This is the wingspan, not the wing, so the name matches.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 0.81–3.04 kg",
+   "key_sha256": "a7809f44b2aa7d852c3850c2f7e180239b4298cb41a43d0c4a005b47c9359507",
+   "note": "Grounds: \"weighs 0.81 to […]\". The figure and unit match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eider has a bulky shape and a large bill shaped like a wedge. The male stands out: black and white, with a green nape.",
+   "key_sha256": "4abd1013fb75c72f22107e9bf4da4af05fb57e0d57df088b57c2bd8cd87f38de",
+   "note": "Grounds: \"bulky shape and […]\" and \"The male is […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: in summer the male sheds his white feathers, and his back turns nearly black.",
+   "key_sha256": "41bf7a19168b2239d59c480880a5f8a78212a420f66d5227c06a9d645f4e5acc",
+   "note": "Grounds: Saunders 1899 says, in the passage on the adult male, \"In summer the white feathers are shed, and the back becomes nearly black\".",
+   "rests_on": [
+    "size3",
+    "size4"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is brown. Even so, her size and the shape of her head tell her apart from all ducks but the other eiders.",
+   "key_sha256": "f055b22ede919cf343f555674e6d3a410082c7ae102db0658b8c2548b61f729c",
+   "note": "Grounds: \"The female is […]\".",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It finds its food by diving: molluscs and crustaceans. Mussels are a favourite.",
+   "key_sha256": "06f8e4337c968e2fa22393399f9b4a8742b1d1d824c8b6987ed67734d0d16959",
+   "note": "\"dives for crustaceans […]\" carries every part of the line.",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A mussel is swallowed whole. The gizzard then crushes the shell, and what is left passes out of the bird.",
+   "key_sha256": "646ec113d918036199837e9ba101f3e3e6e1f9ce57b4eabc80f742c1c57dad34",
+   "note": "\"swallowing them whole […]\" matches the line, which says it in plainer words.",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "With a crab, the eider first takes off every claw and leg. Then it eats the body, much as it eats a mussel.",
+   "key_sha256": "eb3c6b21d5305ea0193733d1d760d74f9c0d92bc5aae8b091bcbb97ca57aa22f",
+   "note": "\"remove all of […]\" is carried. Read with the mussel sentence given among the grounds, \"similar fashion\" means as it eats mussels.",
+   "rests_on": [
+    "wp:Ecology/p1/s3",
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book lists sea-weed among its food too. Some of the mussels it swallows entire, the book says, are 2½ inches long.",
+   "key_sha256": "95b6fb79b1b29e0e2881b67f9f2ad62caf0750faea07dae90bfd8d1cca5c7c98",
+   "note": "Saunders 1899 lists \"crustaceans, and sea-weed\" with mussels, \"some of which, swallowed entire, are 2½ in. in length\". The source kind and year are right.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–8 eggs",
+   "key_sha256": "8fafa76494a424548ade9dba2ab2fa61d5469d8f5bd3747206b20fe29d1475e8",
+   "note": "\"The clutch consists […]\" gives the same span and the same thing.",
+   "rests_on": [
+    "wp:Ecology/p7/s1"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 24–26 days",
+   "key_sha256": "864a4db24c960dfad937c72358fccca419ecfc716dba847f64d1d9c91c8173f2",
+   "note": "\"The eggs are […]\" gives the same span and unit.",
+   "rests_on": [
+    "wp:Ecology/p7/s2"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "egg-len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg, end to end: 7.55–7.84 cm",
+   "key_sha256": "9c97fbe2776d1e16611cc35e88f1d8833f8fc0ce55888b82d14c7ef86d5b6034",
+   "note": "\"7.55–7.84 cm […]\" is given for each egg, so \"end to end\" is right.",
+   "rests_on": [
+    "wp:Ecology/p7/s1"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "egg-wid",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg, across: 4.92–5.28 cm",
+   "key_sha256": "6bf45a4a5397ff06368b338eb323574a8e001d643f6bf2c32bd7063f6a51abdf",
+   "note": "\"4.92–5.28 cm ... width\" is given for each egg, so \"across\" is right.",
+   "rests_on": [
+    "wp:Ecology/p7/s1"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: the eggs vary from greenish-grey to bright green, and measure 3 inches by 2.",
+   "key_sha256": "bf016101d506ab59fddb4b236c310fffdcf237f6c6948bd23ab9a0010bb4c87b",
+   "note": "Saunders 1899 says \"vary from greenish-grey to bright green: measurements 3 in. by 2 in.\", which the line keeps.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book finds the nest usually among coarse herbage on low islands, not far from water. It is made of grasses, fine sea-weed and sometimes heather.",
+   "key_sha256": "03cec1d6c7ae77afcb73da91a4e1365ae1d3bcd2ceb068b19cf6cd03051cff19",
+   "note": "\"usually among coarse herbage on low islands at no great distance from water\" keeps its hedge \"usually\". \"grasses, fine sea-weed, and sometimes heather\" keeps \"sometimes\". \"The book\" refers back to the 1899 Saunders book named in the lines before.",
+   "rests_on": [
+    "size1",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "speed",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flying speed: up to 113 […]",
+   "key_sha256": "050b62d2fb057f72f98580241f26736f5006924f9c41d520f65def61f6f84336",
+   "note": "\"It can fly […]\": the figure, the unit and the hedge \"up to\" are all kept.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eiders breed in colonies, on islands by the coast. A colony may hold fewer than 100 birds, or more than 15,000.",
+   "key_sha256": "5354d28f4f89bbc237e5763e60f5b95fd4a9431958c6074fa73b1f5490c8d9f1",
+   "note": "\"colonial breeders\", \"nest on coastal […]\": the line matches.",
+   "rests_on": [
+    "wp:Social_behaviour/p1/s1",
+    "wp:Social_behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females team up and bring up the ducklings together; this is called crèching. A female may also lay eggs in the nest of a relative.",
+   "key_sha256": "802486307b1bd32d2b0f830092d2eec8f82aaf5ebcae24915ca3d0a661bfb992",
+   "note": "\"laying eggs in […]\": the line matches, with \"may\" for an example of a behaviour.",
+   "rests_on": [
+    "wp:Social_behaviour/p1/s6"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: towards the end of May, when the ducks start to sit, the drakes leave them and gather in small parties.",
+   "key_sha256": "87fc94c073bc69ea95daf56fc5ebe6c517e4c6ff0bf877f83555e32a39456f5d",
+   "note": "Saunders 1899, p. 460: \"Towards the end of May, when the ducks begin to sit, the drakes leave them and form small parties.\" The source kind and year are right.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When he displays, the drake calls “ah-ooo”: a strange sound, almost like a human voice. The duck gives hoarse quacks.",
+   "key_sha256": "83b1231c55775153963cbf030fe1fff77005a0ef6e61de2b7edf57fb44c71a01",
+   "note": "\"The drake's display […].\"",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s words fill Wales, England, Scotland, Iceland, the Faroe Islands and Norway (its main part), each whole; in England and Scotland the book has the bird only in places. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "6f96a9dac9f215a2f0d3ac78337a95011e41c46eb02ab75972ab3a4f9544df4e",
+   "note": "The legend and the map fill Wales, England, Scotland, Iceland, the Faroes and Norway (main part) from the 1899 book's words, and list the undrawn names. The book has the bird only on some coasts of England and \"in suitable localities\" in Scotland. Canada, from Wikipedia, is left out of the line, which is no fault.",
+   "rests_on": [
+    "nest1",
+    "nest2",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is the coasts of the north: in Europe, in North America and in eastern Siberia.",
+   "key_sha256": "9f1b87348bad08172f8b310952f4f3c52d6ae212b61c7ea4a37db7bb3070925b",
+   "note": "\"distributed over the […].\"",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding grounds are in the Arctic and in some temperate regions of the north. In winter it is found somewhat farther south, where large flocks can form on coastal waters.",
+   "key_sha256": "35600bf3686872478e3cb8af13da63d221cb875ac540b7ee0eb28e4dde65dd19",
+   "note": "\"It breeds in […].\" The hedges \"some\", \"somewhat\" and \"can\" are kept.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book knew it only as a winter visitor, in rather small numbers, in Wales and on England’s west and south coasts. On the Farne Islands of Northumberland it had been known for centuries as a breeding bird.",
+   "key_sha256": "d398b0f9e5084d32b38457dbc00ce4bc6b212a8657003a523a0d584c1e86acb5",
+   "note": "Saunders 1899, p. 459: \"only a winter-visitor in somewhat small numbers to Wales and the western and southern coasts of England\" and \"on the Farne Islands, it has been known for centuries as a breeding bird.\" The \"only\" is the book's own, and the source kind and year are right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Farne colony is especially famous, and roughly 1,000 pairs go on nesting there each year.",
+   "key_sha256": "93a4542c7b0895c9965fc1128bd1589dcbc96fe60c0d895d1c8784a4d9045c54",
+   "note": "\"A particularly famous colony ... on the Farne Islands\" and \"About 1,000 pairs […]\": \"roughly\" keeps the hedge \"about\".",
+   "rests_on": [
+    "wp:Ecology/p3/s1",
+    "wp:Ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This is an abundant bird. North America and Europe alike have about 1.5 to 2 million of them, and eastern Siberia has large numbers too, though how large is not known.",
+   "key_sha256": "88d9b22ef2a97c1df9a85d667c7798cdaca371980940cf098ab94cc4a771dea1",
+   "note": "The source says \"abundant, with populations […]\"; the line keeps the \"about\" and the unknown numbers.",
+   "rests_on": [
+    "wp:Ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some of its populations, though, are small and falling. The isolated one of Crimea, in the Black Sea, has only around 700 to 1,100 pairs.",
+   "key_sha256": "d8ba508f3336a7c07d6c1e0c50f20e23e74e67369617d7956ee13df3c51b0ab4",
+   "note": "The source says \"Some populations are […]\" and gives the isolated Crimean […]\"; the line matches.",
+   "rests_on": [
+    "wp:Ecology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the 1990s local people saw many eiders die in Hudson Bay, in Canada, when the ice changed its patterns quickly. First results of work by the Canadian Wildlife Service seem to point to a recovery.",
+   "key_sha256": "6bda1e169d2170ee369fdf2dd0f3a2a53d1212387b1c4e272d1c4331ad287353",
+   "note": "The source says \"important eider die […]\"; the line keeps the hedge \"seem\".",
+   "rests_on": [
+    "wp:Ecology/p5/s1",
+    "wp:Ecology/p5/s2"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Switzerland has no sea coast. Yet since 1988 this duck of the sea has made a home on some of its bigger lakes: a small population, of around five pairs.",
+   "key_sha256": "11f612e3ed7a112805e28c9b7a952a7cee4fd5275837c099ba65aa99c8224737",
+   "note": "The source says \"land-locked Switzerland\", \"around five pairs\", \"normally strictly marine species\" and \"colonised some of […]\"; the line matches.",
+   "rests_on": [
+    "wp:Ecology/p4/s1"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The zebra mussel, an invasive mussel of fresh water found there in large numbers, is enough like their natural food to let them breed so far inland.",
+   "key_sha256": "f919cadc2da3f7197cd87af5e5dae0ee6cbfb840c70dead0ade8dac160adddb0",
+   "note": "The source says \"large numbers of […]\"; the line matches.",
+   "rests_on": [
+    "wp:Ecology/p4/s1"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says that the duck, when she is disturbed, squirts a stinking liquid over her eggs.",
+   "key_sha256": "4e88282c1046f71235a7eb5e33d12a5b70bac64f7141c677e7fd0f28718ff778",
+   "note": "Saunders, An Illustrated Manual of British Birds, 1899, says \"The duck, when disturbed, squirts a stinking liquid over her eggs\"; the source kind and year are right.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Somateria, its genus today, is a name made from Ancient Greek words for “body” and “wool”; mollissima comes from the Latin mollissimus, “very soft”. Both point to its down feathers.",
+   "key_sha256": "0de379be53cc94b5f1618dd2cd3e876f3340b9758082a5ce5d574846151017c8",
+   "note": "The sources say \"now placed ... in the genus Somateria\", give σῶμα 'body' and ἔριον 'wool', say mollissimus is Latin for 'very soft', and say \"Both parts of […]\"; the line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two more names for it are Cuddy’s duck and St. Cuthbert’s duck; “Cuddy” is Cuthbert in its familiar form. Northumberland has Saint Cuthbert as its patron saint and chose the eider for its emblem bird.",
+   "key_sha256": "a09d11c8cb11cadb95750c834d84f69f037c687d8b31b346cf56ab173c431edd",
+   "note": "The sources say \"also called St […]\" and \"St. Cuthbert is […] line matches.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Ecology/p3/s6"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A shrimp stands for “crustaceans”, an 1899 book’s word; “crab” is Wikipedia’s word.",
+   "key_sha256": "44f1bae389414c901e595763c92d7d171705b6a7713ce3fc19560cd4c0179417",
+   "note": "The 1899 Saunders book has the word \"crustaceans\" and the picture under it is delapouite/shrimp. Wikipedia has the word \"crab\" (\"When eating a […] picture readings are marked unread, but the line does not claim them.",
+   "rests_on": [
+    "food1",
+    "wp:Ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “On the Irish coast only about thirty-six examples have been obtained”, and the map does not draw it: the book knows of only about thirty-six birds ever got there, too few to make it a bird of that coast; and two lands of the map share the island.",
+   "key_sha256": "55e00b617d83988041579cdbc7d6d4215ee9b5ce993a3a149ce2a774aba47cca",
+   "note": "The book says \"only about thirty-six examples have been obtained, chiefly in cold weather\", which supports \"too few\". The claim that \"two lands of the map share the island\" stands on nothing in the grounds given.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “thence northward it can be traced to Jan Mayen, Spitsbergen and Franz Josef Land”, and the map does not draw it: ends of the range, told with a direction (“thence northward … to”); and no area of the map’s set is named Franz Josef Land.",
+   "key_sha256": "f6ee1ae4d45b793f743623cc306ba77b4e47aeefab12ee5fb8bddfcf4064b486",
+   "note": "The book says \"thence northward it can be traced to Jan Mayen, Spitsbergen and Franz Josef Land\", which is a direction and the far end of the range, as the note says. The grounds do not list the map's set, so the claim that no area is named Franz Josef Land cannot be checked from them.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “both islands of Novaya Zemlya, but it is rare at the mouth of the Yenesei”, and the map does not draw it: no area of the map’s set has the name of these islands, and the mouth of a river is no land of the set.",
+   "key_sha256": "3a756014fa4bcf64632e2b3955826ea081e2d385955d414037c34af60c3bc181",
+   "note": "The book says \"breeds on both islands of Novaya Zemlya, but it is rare at the mouth of the Yenesei\". A river mouth is no land, and the note rightly gives the missing area name as the reason Novaya Zemlya is not drawn. The set itself is not among the grounds.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “eastward it is not known to extend beyond Cape Chelyuskin, and has not been found by recent travellers at the mouth of the Lena or in Kamchatka”, and the map does not draw it: a limit (“not known to extend beyond”), and two places where the book says the bird has not been found.",
+   "key_sha256": "0d01033986157522f51fd70bb686a695c6e527f7e905872a6db23532d4a926df",
+   "note": "The book's \"not known to extend beyond Cape Chelyuskin\" is a limit, and \"has not been found by recent travellers at the mouth of the Lena or in Kamchatka\" names two places where the bird has not been found. The note leaves out \"by recent travellers\" but claims nothing against the book.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “occurs irregularly on the coasts of Europe, and exceptionally as far south as the Adriatic and other portions of the Mediterranean”, and the map does not draw it: coasts and seas, not lands of the map’s set, where the book has the bird in winter only irregularly or exceptionally; “as far south as” is a limit.",
+   "key_sha256": "f13a7640e720c9dfdfa003ba1542292fdc19998fa80da48bb432ca9fc25dbbc6",
+   "note": "The book says \"In winter our Eider occurs irregularly on the coasts of Europe, and exceptionally as far south as the Adriatic and other portions of the Mediterranean\". These are coasts and seas, in winter only, irregularly or exceptionally, and \"as far south as\" is a limit, as the note says.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Canada is filled whole for a sentence of Wikipedia’s about Hudson Bay; every other fill is from a book of 1899. Jan Mayen, Spitsbergen, Franz Josef Land and Novaya Zemlya, which the book names too, are not drawn. Nor are the other northern coasts of the first line below.",
+   "key_sha256": "7b79a08e39b7ddc4ca3d19de655e59e507ca504bab465128aa8f8d0a146f0eb7",
+   "note": "The map summary shows Canada under Lives, and its only ground is the Hudson Bay die-off sentence; all other fills come from Saunders 1899. Jan Mayen, Spitsbergen, Franz Josef Land and Novaya Zemlya are listed as not drawn, and the line's \"coasts of Europe […]\" are not drawn beyond Canada.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "nest2",
+    "range2",
+    "wp:Ecology/p5/s1",
+    "range2",
+    "range4",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Wales” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “only a winter-visitor in somewhat small numbers to Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "fc486aeea243489c45356b3719ad21fc6207dd96cd18c1087f3c9788f0c69ba8",
+   "note": "The book says the bird is \"only a winter-visitor in somewhat small numbers to Wales\", which names Wales and says the bird spends the winter there. That carries the Winters fill.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “England” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the western and southern coasts of England, but along the east side it gradually becomes more abundant northward”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "40939116f5e0ffa65f6bbcb630815532b8cf2926edbfd1665131e50d7cacf0b9",
+   "note": "The book has the bird on \"the western and southern coasts of England\" and more abundant along the east side, so it is found in England and the Lives fill holds. The book means only those coasts, which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Scotland” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “In Scotland it nests in suitable localities”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "77cee45b4bb10e4b8e69c3eb1b9a2bbc985ce18b6ebdae59f30568d049992f5c",
+   "note": "The book says \"In Scotland it nests in suitable localities\", which names Scotland and says the bird nests there. That carries the Breeds fill, though only in suitable localities.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iceland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “abundant in Iceland, the Færoes, and Norway”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "cc7a0d190bae8ca8cd2f8842b1041339f0be269e2860db0a4516dcc21dc40535",
+   "note": "The book says \"This species is abundant in Iceland\", so the bird is found there and the Lives fill holds.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Faroe Islands” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “abundant in Iceland, the Færoes, and Norway”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2ec7006d67bddfcd55917e03033dfed4a2776c98780a3612f3a6696911b77e60",
+   "note": "The book's \"abundant in ... the Færoes\" is an older spelling of the Faroe Islands and says the bird is found there. That carries the Lives fill.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “abundant in Iceland, the Færoes, and Norway”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f9ad88a0e33130e338c06e83f603a4663453f335d0ceeb8165b91ee25e269c96",
+   "note": "The book says the bird is \"abundant in Iceland, the Færoes, and Norway\", which names Norway as a place where it is found and fits \"Lives\". Spitsbergen and Jan Mayen are named separately, as a northward reach, so filling only the main part of Norway is right.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Canada” is filled and listed under “Lives”, for these words of Wikipedia’s: “Canada”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "ed4bc36745e05d10536f6f70b7023a961b3922d41dd95abb08ac97f17a1e1c02",
+   "note": "The sentence \"In Canada's Hudson […]\" speaks of die-offs in a bay. It names Canada only in passing and does not say the bird lives there, so it does not carry the \"Lives\" fill.",
+   "rests_on": [
+    "wp:Ecology/p5/s1"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eiderdown",
+   "key_sha256": "219ef94633fb82e5e82c39c141ef074aa972487818fd27f65e08fc647d13cedb",
+   "note": "Everything under the title is about eiderdown: the nest \"lined with eiderdown\", its harvesting for \"pillows and quilts\", and the \"celebrated down\". The title claims nothing more.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "8b54b33e40eeae15676d399c4b365df3d6ddb9255bd5bfa6b9cc4c4ea60343bd",
+   "note": "The title stands over the length, wingspan and weight figures (\"measuring 50 to […]… spans 80–110 cm\") and over the plumage and shape descriptions. It claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "size3",
+    "size4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "fad8045111d171b49e2a92dd859640684caf4fae35ba4d362895287b3116bba0",
+   "note": "The ground is Howard Saunders' \"An Illustrated Manual of British Birds, 1899\", which says the eggs are \"5–8 in number\". So \"An 1899 book\" is the right kind of source and year.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "ce9cecf10286fb464d71fa05b0464f8fd6d9c454a5b90e554ddd28593469d916",
+   "note": "The same 1899 book says \"incubation, which lasts about 28 days\", so the source and year are correctly named.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\", and the page shows \"wild\" under this label.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "b17890ddb06aa38cd7e8fc919d0051baa63a88e80f8b53ae989d78becf74fb58",
+   "note": "The items under the title are flight speed, colonial breeding, crèching, the drakes forming parties and the display calls \"ah-ooo\" and \"hoarse quacks\". All are behaviour or voice.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Social_behaviour/p1/s1",
+    "wp:Social_behaviour/p1/s2",
+    "wp:Social_behaviour/p1/s6",
+    "habits1",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "41a28d6cf5bce370df25de3efe1bdb897a94f31d02b5831ee0c3451bbc60899d",
+   "note": "Everything under the title is about range: \"distributed over the […]\", where it breeds and winters, and the 1899 book's localities. The title is general and claims nothing more; the wrong Canada fill is judged under map-7.",
+   "rests_on": [
+    "nest1",
+    "range2",
+    "wp:Ecology/p5/s1",
+    "nest2",
+    "nest1",
+    "range1",
+    "range2",
+    "range4",
+    "range4",
+    "range3",
+    "nest1",
+    "nest2",
+    "range2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "nest1",
+    "wp:Ecology/p3/s1",
+    "wp:Ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book’s words fill Wales, England, Scotland, Iceland, the Faroe Islands and Norway (its main part), each whole; in England and Scotland the book has the bird only in places. “About this map” lists what the book names that is not drawn.",
+   "key_sha256": "638cfb6bd9c9d6fad4a09cd5c2416c701352fffbec2a14fcbc1f192e41b61ff5",
+   "note": "The map's rule lists Wales (Winters), England, Iceland, Faroe Islands and Norway (main part) (Lives), and Scotland (Breeds), each filled whole. The book does give England only by coasts and Northumberland, and Scotland only 'in suitable localities', so 'only in places' matches its words.",
+   "rests_on": [
+    "nest1",
+    "nest2",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “On the Irish coast only about thirty-six examples have been obtained”, and the map does not draw it: the book knows of only about thirty-six birds ever got there, too few to make it a bird of that coast.",
+   "key_sha256": "6622e8f0fa8989e460319fda73c04d0effba5d691d10d9a1b4715d955bebd2a5",
+   "note": "The book says only 'On the Irish coast only about thirty-six examples have been obtained, chiefly in cold weather'. The line's reason, 'too few to make it a bird of that coast', is the page's own judgment and not the book's, and 'ever got there' leans past 'have been obtained'.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Every fill is from a book of 1899. Jan Mayen, Spitsbergen, Franz Josef Land and Novaya Zemlya, which the book names too, are not drawn. Eastern Siberia and North America, named in the first line below, are not filled; nor is Canada, though a line under Conservation has eiders in its Hudson Bay.",
+   "key_sha256": "0a6c597d3265fe4e3ddb4a4ed2a766b6bc1904a221b5d7275a9ddae671316151",
+   "note": "The map lists only fills from Saunders 1899 and names Jan Mayen, Spitsbergen, Franz Josef Land and Novaya Zemlya as not drawn. The article names 'Europe, North America […]' and 'Canada's Hudson Bay […]', and none of these is filled.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "nest2",
+    "range2",
+    "range2",
+    "range4",
+    "wp:lead/p1/s1",
+    "wp:Ecology/p5/s1",
+    "wp:Ecology/p5/s2"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "f8534bc32a33a9585605c6ad39226075e5e6de0b8a3afd21c8bd6ab15ae79da9",
+   "note": "The title stands over the range sentence ('distributed over the […]'), the breeding and wintering lines, and the book's distribution with its map. As a section title on where the bird is found, it claims nothing beyond them.",
+   "rests_on": [
+    "nest1",
+    "range2",
+    "nest2",
+    "nest1",
+    "range1",
+    "range2",
+    "range4",
+    "range4",
+    "range3",
+    "nest1",
+    "nest2",
+    "range2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "nest1",
+    "wp:Ecology/p3/s1",
+    "wp:Ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “On the Irish coast only about thirty-six examples have been obtained”, and the map does not draw it: the book only counts the examples obtained there: about thirty-six, chiefly in cold weather.",
+   "key_sha256": "d8158a81593e45099fbd95c1dec22cfce1a58a55395343712c0638a4f718ec94",
+   "note": "The book says \"On the Irish coast only about thirty-six examples have been obtained, chiefly in cold weather\" (Saunders, 1899, p. 459). The line keeps \"about thirty-six\" and \"chiefly in cold weather\", and rightly calls it only a count of examples obtained, not a range to map.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "In Northumberland people still often call the birds Cuddy’s ducks or St Cuthbert’s ducks; “Cuddy” is Cuthbert in its familiar form. The saint is the county’s patron, and the county chose the eider for its emblem bird.",
+   "key_sha256": "d21a4fcd960b0e4d44d1e780a3d7af326dcfd6dd48b4dc43dd0d21ef857f4626",
+   "note": "The grounds say the birds \"are […])\". They also say St. Cuthbert is Northumberland's patron saint and the eider was \"chosen as the […] line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Ecology/p3/s6"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "606",
+   "verdict": "doubt",
+   "line": "Every fill is from a book of 1899. Jan Mayen, Spitsbergen, Franz Josef Land and Novaya Zemlya, which the book names too, are not drawn. Eastern Siberia and North America, where a line under Conservation has the bird in large numbers, are not filled; nor is Canada, though another line there has eiders in its Hudson Bay.",
+   "key_sha256": "b2be52cf12558d284c6e585d82d690dbb3eb24d8f08a6b0822636b2cd3d94014",
+   "note": "The grounds carry the 1899 fills, the undrawn Jan Mayen, Spitsbergen, Franz Josef Land and Novaya Zemlya, the 1.5–2 million in North America with \"large but unknown […]\", and the Hudson Bay die-offs. Nothing in the grounds shows that these lines stand under a heading \"Conservation\".",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "nest2",
+    "range2",
+    "range2",
+    "range4",
+    "wp:Ecology/p2/s1",
+    "wp:Ecology/p5/s1",
+    "wp:Ecology/p5/s2"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "606",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "f938b47466f9bb724af9f8a847a2cbf893110b1a34c558a95e4f5602014261c7",
+   "note": "The title stands over the book's range sentences, the map and the article's lines on breeding and winter range (\"It breeds in […]…\"). All of these say where the bird lives, so the general title claims nothing beyond them.",
+   "rests_on": [
+    "nest1",
+    "range2",
+    "nest2",
+    "nest1",
+    "range1",
+    "range2",
+    "range4",
+    "range4",
+    "range3",
+    "nest1",
+    "nest2",
+    "range2",
+    "wp:lead/p1/s2",
+    "nest1",
+    "wp:Ecology/p3/s1",
+    "wp:Ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "607",
+   "verdict": "true",
+   "line": "Every fill is from a book of 1899. Jan Mayen, Spitsbergen, Franz Josef Land and Novaya Zemlya, which the book names too, are not drawn. Eastern Siberia and North America, where the bird is found in large numbers too, are not filled; nor is Canada, though eiders were seen dying in its Hudson Bay in the 1990s.",
+   "key_sha256": "ef3455c9a2065e2df75aaa7525b0c87b878cdc4ee0586de20b78d89d0faa0f01",
+   "note": "Every fill (England, Iceland, Faroe Islands, Norway, Scotland, Wales) rests on Saunders' 1899 Manual, and the map lists Jan Mayen, Spitsbergen, Franz Josef Land and Novaya Zemlya as 'Named in the book, not drawn'. 'Large numbers' plainly renders 'populations of about […]', and 'important eider die […]' in 'Canada's Hudson Bay' carries the Canada clause.",
+   "rests_on": [
+    "nest1",
+    "nest1",
+    "nest2",
+    "range2",
+    "range2",
+    "range4",
+    "wp:Ecology/p2/s1",
+    "wp:Ecology/p5/s1",
+    "wp:Ecology/p5/s2"
+   ]
+  },
+  {
+   "bird": "Somateria mollissima",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "703",
+   "verdict": "true",
+   "line": "A shrimp stands for “crustaceans”, an 1899 book’s word; “crab” is Wikipedia’s word.",
+   "key_sha256": "a492a6fd5b8ade24ef0201f10fe0cfecb03b0e529b58854d8fde73c8238c6aa4",
+   "note": "The 1899 Saunders manual says the food 'consists of mussels… crustaceans, and sea-weed', and the Wikipedia sentence says 'When eating a […] shrimp picture shows one kind of crustacean and fits the word, so the note claims nothing beyond its grounds.",
+   "rests_on": [
+    "food1",
+    "wp:Ecology/p1/s3"
+   ]
+  }
+ ]
+}

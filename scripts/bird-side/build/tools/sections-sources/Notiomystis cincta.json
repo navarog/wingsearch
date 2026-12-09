@@ -1,0 +1,26 @@
+{
+ "bird": "Notiomystis cincta",
+ "files": {
+  "sections/wikipedia/Stitchbird.html": {
+   "url": "https://en.wikipedia.org/wiki/Stitchbird",
+   "fetched": "2026-12-07T12:39:07Z",
+   "bytes": 327175,
+   "sha256": "db96254a63b35c879df303f305d24a76519b4c7319161886efa9fc2bb4445080",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q939459.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q939459.json",
+   "fetched": "2026-12-05T05:51:57Z",
+   "bytes": 127898,
+   "sha256": "a4a30c86075ba6f493e652bea2cf1ffe8fccbee60502ef4aa037c4885fb53c52",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q939459.html": {
+   "url": "https://www.wikidata.org/wiki/Q939459",
+   "fetched": "2026-12-07T12:39:53Z",
+   "bytes": 461738,
+   "sha256": "227c807cd8a24831b4ff73e502a4e6066052025fc71bfc963201a565e4b8c582",
+   "licence": "CC0 1.0"
+  }
+ }
+}

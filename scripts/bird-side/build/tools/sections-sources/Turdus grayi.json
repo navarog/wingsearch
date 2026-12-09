@@ -1,0 +1,26 @@
+{
+ "bird": "Turdus grayi",
+ "files": {
+  "sections/wikipedia/Clay-colored_thrush.html": {
+   "url": "https://en.wikipedia.org/wiki/Clay-colored_thrush",
+   "fetched": "2026-12-07T14:12:24Z",
+   "bytes": 136505,
+   "sha256": "7438a9f17309e1aa5567a9a0acd21b1c97060edd1ef5cebb70beabff1871067c",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q551736.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q551736.json",
+   "fetched": "2026-12-05T05:30:55Z",
+   "bytes": 125626,
+   "sha256": "00e34cb89980c9eda9d2c9cd9c74658c246993a9306b7d1e35de415532dbb404",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q551736.html": {
+   "url": "https://www.wikidata.org/wiki/Q551736",
+   "fetched": "2026-12-07T14:12:29Z",
+   "bytes": 456116,
+   "sha256": "bd747ec1d1a65658dbda66a5a9fbeeddbdfe9decec10c835601a0309237243ff",
+   "licence": "CC0 1.0"
+  }
+ }
+}

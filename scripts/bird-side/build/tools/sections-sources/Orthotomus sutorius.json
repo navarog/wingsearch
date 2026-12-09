@@ -1,0 +1,26 @@
+{
+ "bird": "Orthotomus sutorius",
+ "files": {
+  "sections/wikipedia/Common_tailorbird.html": {
+   "url": "https://en.wikipedia.org/wiki/Common_tailorbird",
+   "fetched": "2026-12-07T12:42:45Z",
+   "bytes": 192187,
+   "sha256": "f08926b9e98d647fde45d7e1ff5f99f791b27b9e0e021f2fcdd1a149ecbb0c7b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q795556.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q795556.json",
+   "fetched": "2026-12-05T05:23:21Z",
+   "bytes": 134826,
+   "sha256": "e76268f2966e5a2df18c3931c076b32caf86399b866b4eef5fb45aff75e63ce5",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q795556.html": {
+   "url": "https://www.wikidata.org/wiki/Q795556",
+   "fetched": "2026-12-07T12:43:21Z",
+   "bytes": 469049,
+   "sha256": "a3e0af9bebd53cd9630803eea2c00927b4a4a73043adaf0dd0820f05a5ac6188",
+   "licence": "CC0 1.0"
+  }
+ }
+}

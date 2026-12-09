@@ -1,0 +1,42 @@
+{
+ "bird": "Sturnella neglecta",
+ "fills": [
+  {
+   "area": "su-USB",
+   "kind": "lives",
+   "words": "Western U. S.",
+   "fact": "map1",
+   "why": "the book’s words are “Western U. S.”; for them this map fills the main part of the United States whole, which is the map’s own rule (its owner’s ruling of 7 Dec 2026) and not something the book says",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "CAN",
+   "kind": "lives",
+   "words": "British Provinces",
+   "fact": "map2"
+  },
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "in Lower California and some parts of Mexico",
+   "fact": "map3"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "N. to Manitoba, Assiniboia, Saskatchewan, Alberta, and British Columbia",
+   "why": "a limit (“N. to”): the book says how far north the bird goes, and adds that it is chiefly in the southern portions of these provinces",
+   "fact": "nd1"
+  },
+  {
+   "words": "E. regularly to the edge of the Great Plains",
+   "why": "a limit (“E. … to”): the book says how far east the bird regularly goes; no area of the map’s set has that name",
+   "fact": "nd2"
+  },
+  {
+   "words": "in the Upper Mississippi valley at large",
+   "why": "a river valley, not a land; no area of the map’s set has that name",
+   "fact": "nd3"
+  }
+ ]
+}

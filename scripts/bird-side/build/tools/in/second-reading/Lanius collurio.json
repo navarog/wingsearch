@@ -1,0 +1,90 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line set in capitals, as the words have it. The Latin name is set in capitals and small capitals (type style only), with the stress mark on the U of COLLÚRIO and the æ ligature in Linnæus, both as in the words.",
+   "words": "THE RED-BACKED SHRIKE. Lanius collúrio, Linnæus."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "This, by far the commonest of our British Shrikes, arrives in the south of England very early in May, and is irregularly distributed during the summer throughout the wooded districts of the southern and central portions, and in Wales."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "In Norfolk, however, it appears to be decreasing; in Lincolnshire and south-east Yorkshire it nests very sparingly; while northward it is of irregular occurrence, and is said to be rarer than in former years."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "In the south-east of Scotland it has occasionally been known to breed, as well as at Cambuslang, Lanarkshire, in 1893; but beyond the Forth it is rare, though migrants have been taken at Rattray Head, Dee, as well as on the Pentland Skerries."
+  },
+  "range4-1": {
+   "same": true,
+   "note": "The u of 'young' in 'three young birds' is weakly printed and looks like two short strokes; read as u. June and July are in italics (type style, not counted).",
+   "words": "In the Shetlands Saxby says that he shot a young male on October 5th 1866, and that on June 9th (probably a slip for July) 1870, he saw a female Red-backed Shrike followed by three young birds already tolerably strong on the wing. In Ireland the only example on record was shot on August 10th 1878, near Belfast."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "'Chapman' is divided at a line end (Chap-man); taken as one word.",
+   "words": "In summer the Red-backed Shrike is found in Scandinavia and Northern Europe as high as about 64° N. lat., and southward throughout the greater part of the Continent; but in the south-west it appears to be rare, for Mr. Tait only once obtained it, with its nest, in the north of Portugal; while one shot by Mr. Abel Chapman on April 10th is the only specimen recorded from Southern Spain, though in the north the bird is found from Catalonia to Santander."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "A small faint speck stands after 'parts' on the third line, at the foot of the letters; it is smaller and paler than the full stops on the same cut-out and no wide space or capital follows, so it looks like dirt and not a printed point, but it cannot be ruled out for certain. The last letters of 'Mediterranean' are worn (the final n looks like two strokes) but readable.",
+   "words": "Comparatively few, in fact, remain to breed in the basin of the Mediterranean, although the species is common in some parts on passage; but eastward it is found nesting on the high grounds of Hermon, Lebanon, and the Altai Mountains."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "In winter its migrations extend to Natal and Cape Colony."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "In the second half of May the nest, large for the size of the bird, is placed usually about five or six feet from the ground, in a thick thorn-bush or strong hedge, and is made of stalks of plants, moss, and roots, with a lining of bents, wool and hair."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "Both decimal points are raised points standing before the figures (·88, ·65), as in the words; the mark between 4 and 6 is a short dash.",
+   "words": "The 4–6 eggs vary considerably, some having the ground-colour of a greenish-white, others of a yellowish-clay, and some of a salmon tint; they are spotted and zoned with brown, olive or lilac, or blotched with two shades of light red and violet-grey: measurements ·88 by ·65 in."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "Only one brood is reared in the season; the majority taking their departure in August in family parties, before their moult, though the capture of a young bird is recorded on November 11th 1869, when in pursuit of a Wren."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "Print has curly double quotation marks round Flusher with the comma inside the closing mark, as in the words; i.e. is in italics.",
+   "words": "This Shrike feeds on mice, lizards, beetles, humble-bees, wasps and other insects; it has been seen to strike down and carry off a Sand-Martin on the wing; while, like its congeners, it impales its prey on thorns, whence its trivial name of “Flusher,” i.e., Flesher."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "The first letter of 'chack' is broken at the top (it looks like a c with a detached dot above); read as c. The word is in italics.",
+   "words": "The alarm-note is a harsh chack, but the male has a rather sweet song, and is also a good mimic."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "The adult male has the frontal band, lores and ear-coverts black; crown and nape grey; mantle chestnut-brown; wing-feathers brown edged with rufous; tail-coverts grey; tail-feathers (except the two central pairs, which are mostly black) white at their bases and black on the lower portion, with black shafts and narrow white tips; chin white; under parts rose-buff; bill, legs and feet black."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "Raised point in 3·7, as in the words.",
+   "words": "Length 7 in.; wing 3·7 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length 7 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Raised point in 3·7, as in the words.",
+   "words": "wing 3·7 in."
+  },
+  "size4-1": {
+   "same": true,
+   "words": "The female ordinarily has the upper parts and tail russet-brown with faint crescentic bars on the mantle, and the under parts buffish-white with greyish-brown semilunar bars; but mature females lose the bars, and even assume a plumage like that of the male."
+  },
+  "size5-1": {
+   "same": true,
+   "words": "The young bird is whiter on the forehead, duller and less rufous-brown on the upper parts, more barred both above and below, and has iron-grey legs."
+  }
+ }
+}

@@ -28,6 +28,27 @@
    "words": "Hokkaidō",
    "fact": "mapw4",
    "source": "wikipedia"
+  },
+  {
+   "area": "CHN",
+   "kind": "winters",
+   "words": "China",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PRK",
+   "kind": "winters",
+   "words": "Korea",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "KOR",
+   "kind": "winters",
+   "words": "Korea",
+   "fact": "mapw6",
+   "source": "wikipedia"
   }
  ],
  "not_drawn": []

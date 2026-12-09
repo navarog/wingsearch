@@ -1,0 +1,26 @@
+{
+ "bird": "Melopsittacus undulatus",
+ "files": {
+  "sections/wikipedia/Budgerigar.html": {
+   "url": "https://en.wikipedia.org/wiki/Budgerigar",
+   "fetched": "2026-12-07T12:30:43Z",
+   "bytes": 495639,
+   "sha256": "2f2e5b1b367c27e5f9b21cef136ac18c8e8d803a277e133d4c6e2ef4a2bdbf30",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q121221.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q121221.json",
+   "fetched": "2026-12-05T03:01:15Z",
+   "bytes": 201290,
+   "sha256": "7bae7c8a556a67e44f5abedb8fddfbb4c8f9cd1a6be2e3cba3b2bdf0b765627b",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q121221.html": {
+   "url": "https://www.wikidata.org/wiki/Q121221",
+   "fetched": "2026-12-07T12:30:59Z",
+   "bytes": 736727,
+   "sha256": "085312eec7bcea6a9577e489dd414628368113f0f693e30190b5891bf62ff9d9",
+   "licence": "CC0 1.0"
+  }
+ }
+}

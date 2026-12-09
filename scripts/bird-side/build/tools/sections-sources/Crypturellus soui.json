@@ -1,0 +1,26 @@
+{
+ "bird": "Crypturellus soui",
+ "files": {
+  "sections/wikipedia/Little_tinamou.html": {
+   "url": "https://en.wikipedia.org/wiki/Little_tinamou",
+   "fetched": "2026-12-07T12:56:10Z",
+   "bytes": 186021,
+   "sha256": "591701f3b525fdb80adade3955f10811557edca7ffd8f92a22d5b4d8fc5ae561",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q609761.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q609761.json",
+   "fetched": "2026-12-05T05:33:08Z",
+   "bytes": 130517,
+   "sha256": "81ca7957b8413d0dedbc4f804853e041db84d66d072b869eafdcd89dfaf9f1a4",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q609761.html": {
+   "url": "https://www.wikidata.org/wiki/Q609761",
+   "fetched": "2026-12-07T12:56:46Z",
+   "bytes": 471774,
+   "sha256": "b9decfab643c54c704250e732d867d5d7a3257de8f35e7f0e35cece5f4c52030",
+   "licence": "CC0 1.0"
+  }
+ }
+}

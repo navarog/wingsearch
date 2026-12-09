@@ -1,0 +1,879 @@
+{
+ "bird": "Haliaeetus leucocephalus",
+ "slug": "bald-eagle",
+ "name": "Bald Eagle",
+ "sources": {
+  "wikipedia": "Bald_eagle",
+  "wikidata": "Q127216"
+ },
+ "why": [
+  "The lead is what the article’s opening ends on: this eagle is the bird and the emblem that the United States chose for itself, an emblem since 1782, and “bald” in its name means white-headed. The picture is the book’s own figure, a head drawn by L. A. Fuertes, which the book’s caption gives to the Alaskan eagle.",
+  "The article is very long (397 sentences), so the page is a choice of what a child would repeat: rulers where it gives numbers (what nesting eagles eat, the huge nest, flying speeds, the pairs then and later), the 1903 book beside it where it speaks in its own voice, and a map filled from the book’s “North America anywhere”, with the lands where a sentence says it nests marked as Wikipedia’s."
+ ],
+ "hero": {
+  "figure": "coues1903-2-leaf177",
+  "alt": "An old black-and-white drawing of the head and neck of a bird of prey, seen from the side and facing right. Its large hooked bill is wide open, and the feathers of its head and neck are long and pointed.",
+  "caption": {
+   "id": "cap",
+   "quote": "cap475"
+  },
+  "credit": "From Coues, 1903, vol. 2, p. 697, in the lower part of the page. The caption names L. A. Fuertes; the cut has a monogram of joined letters, “LAF”, at its lower left.",
+  "note": "The book’s caption calls the eagle in the picture the “Alaskan White-headed Eagle”."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The white-headed national bird",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The United States has this eagle for its national bird and its symbol, and the country’s seal shows it.",
+      "on": [
+       "wp:lead/p4/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "A 1903 book calls it “notorious as the emblem of the republic”.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "It is not bald. “Bald” once also meant “white-headed”, and from that sense comes its name.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "As the country’s symbol it stands out on seals and logos, on coins and on postage stamps, and on other things of the federal government.",
+      "on": [
+       "wp:Cultural_significance/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "Some North American cultures hold it sacred, and its feathers are at the heart of many spiritual and religious customs of Native Americans.",
+      "on": [
+       "wp:Role_in_Native_American_culture/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "70–102",
+        "unit": "cm",
+        "as": "70–102 cm",
+        "on": [
+         "wp:Description/p4/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "1.8–2.3",
+        "unit": "m",
+        "as": "Typical wingspan is between 1.8 and 2.3 m",
+        "on": [
+         "wp:Description/p4/s2"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Its weight, normally",
+       "stat": {
+        "id": "weight",
+        "fig": "3–6.3",
+        "unit": "kg",
+        "as": "normally between 3 and 6.3 kg",
+        "on": [
+         "wp:Description/p4/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Male and female wear the same plumage, but the female is about 25% bigger. A grown bird is dark brown except for its white head and tail.",
+      "on": [
+       "wp:lead/p3/s3",
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "alaska",
+      "say": "Alaska has the largest: big females there may be heavier than 7 kg, with wings that span 2.44 m.",
+      "on": [
+       "wp:Description/p6/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "A young bird is dark brown with untidy white streaks until its fifth year, rarely its fourth and very rarely its third.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "young1b",
+      "say": "A 1903 book says three years are needed “to perfect the white head and tail”.",
+      "on": [
+       "plumage1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It is found near big stretches of open water with plenty of food and old trees to nest in.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Most nests found stood within 200 m of open water. The farthest on record, in Florida, was more than 3 km from it.",
+      "on": [
+       "wp:Habitat/p2/s10",
+       "wp:Habitat/p2/s11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Fish, of what nesting eagles eat",
+        "stat": {
+         "id": "eat-fish",
+         "fig": "56",
+         "unit": "%",
+         "as": "fish comprised 56%",
+         "on": [
+          "wp:Diet_and_feeding/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "Birds, of what nesting eagles eat",
+        "stat": {
+         "id": "eat-birds",
+         "fig": "28",
+         "unit": "%",
+         "as": "birds 28%",
+         "on": [
+          "wp:Diet_and_feeding/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "Mammals, of what nesting eagles eat",
+        "stat": {
+         "id": "eat-mammals",
+         "fig": "14",
+         "unit": "%",
+         "as": "mammals 14%",
+         "on": [
+          "wp:Diet_and_feeding/p1/s3"
+         ]
+        }
+       }
+      ],
+      "note": "From 20 studies of what nesting eagles ate, across the range. Other prey made up the last 2%."
+     }
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It lives mainly on fish. Swooping down, it grabs one from the water in its talons.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Much of its food is carrion, or prey that it steals from other predators.",
+      "on": [
+       "wp:Behavior_2/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Its prey takes in over 400 species. Of fish alone, at least 100 kinds have been recorded in what it eats.",
+      "on": [
+       "wp:Diet_and_feeding/p1/s4",
+       "wp:Fish/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "word": "nest1",
+        "from": "eggs usually two",
+        "to": "eggs usually two"
+       },
+       "whose": "A 1903 book’s words."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How deep an old nest may get",
+        "stat": {
+         "id": "nest-deep",
+         "fig": "4",
+         "unit": "m",
+         "as": "as large as 4 m",
+         "on": [
+          "wp:Reproduction/p3/s3"
+         ],
+         "q": "up to"
+        }
+       },
+       {
+        "label": "The largest nest on record: deep",
+        "other": true,
+        "stat": {
+         "id": "rec-deep",
+         "fig": "6.1",
+         "unit": "m",
+         "as": "6.1 m",
+         "on": [
+          "wp:Habitat/p3/s2"
+         ]
+        }
+       },
+       {
+        "label": "The largest nest on record: wide",
+        "other": true,
+        "stat": {
+         "id": "rec-wide",
+         "fig": "2.9",
+         "unit": "m",
+         "as": "2.9 m",
+         "on": [
+          "wp:Habitat/p3/s2"
+         ]
+        }
+       }
+      ],
+      "note": "That record nest was a find of 1963, in Florida."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "No bird in North America builds a larger nest. Used and added to over many years, it may end up as much as 2.5 m across and a metric ton in weight.",
+      "on": [
+       "wp:Reproduction/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book: “generally placed high in a tall tree, often also on a cliff, bluff, or cutbank, rarely on level ground”.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A year brings one to three eggs, typically two. Both parents take turns sitting on them, the female most of the time.",
+      "on": [
+       "wp:Reproduction/p4/s6",
+       "wp:Reproduction/p4/s13"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Speeds it reaches gliding and flapping",
+        "stat": {
+         "id": "fly",
+         "fig": "56–70",
+         "unit": "km/h",
+         "as": "56–70 km/h",
+         "on": [
+          "wp:Behavior/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Speed of its dive",
+        "other": true,
+        "stat": {
+         "id": "dive",
+         "fig": "120–160",
+         "unit": "km/h",
+         "as": "between 120–160 km/h",
+         "on": [
+          "wp:Behavior/p1/s3"
+         ]
+        }
+       }
+      ],
+      "note": "A dive is seldom straight down."
+     }
+    },
+    {
+     "line": {
+      "id": "steal1",
+      "say": "Many steal by habit, above all in winter, when fish are less easy to get. Otters, herons and ospreys have all been recorded losing fish to them.",
+      "on": [
+       "wp:Interspecific_predatory_relationships/p3/s6",
+       "wp:Interspecific_predatory_relationships/p3/s7"
+      ]
+     },
+     "more": {
+      "id": "steal1b",
+      "say": "A 1903 book calls it “a piratical parasite of the Osprey”.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "pair1",
+      "say": "A pair is highly faithful: bald eagles generally mate for life.",
+      "on": [
+       "wp:Reproduction/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "pair1b",
+      "say": "In courtship flights the birds cartwheel: they fly high, lock their talons and fall freely, and let go just before they would hit the ground.",
+      "on": [
+       "wp:Reproduction/p1/s6",
+       "wp:Reproduction/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "con-north-america",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "North America anywhere",
+       "to": "North America anywhere"
+      }
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book’s words name the whole continent, so the whole of North America is filled, as the map’s set draws it. Canada and the United States with Alaska are listed apart, under “Breeds”, for a sentence of Wikipedia’s.",
+    "on": [
+     "range2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "su-USB",
+      "su-USK",
+      "CAN"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Range/p1/s5",
+      "from": "the United States and Canada"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The whole continent is filled from a 1903 book that says “North America anywhere”; Canada and the United States with Alaska are marked “Breeds” for a sentence of Wikipedia’s. The first line below names less land: only most of Canada and of Alaska, of Mexico only the north, and nothing of Greenland, Central America or the Caribbean.",
+    "of": [
+     "map1",
+     "mapw1",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Most of Canada and of Alaska, the north of Mexico and all the contiguous United States lie within its range.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Northern birds migrate. Southern birds stay all year on the territory where they breed.",
+      "on": [
+       "wp:Range/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Most of Canada’s live along the coast of British Columbia. One to two thousand spend November to February at Squamish there, drawn by spawning salmon.",
+      "on": [
+       "wp:Range/p2/s1",
+       "wp:Range/p2/s3",
+       "wp:Range/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Nesting pairs, 48 contiguous states, 1950s",
+        "stat": {
+         "id": "pairs-then",
+         "fig": "412",
+         "unit": "pairs",
+         "as": "only 412 nesting pairs",
+         "on": [
+          "wp:Population_decline_and_recovery/p1/s4"
+         ]
+        }
+       },
+       {
+        "label": "Breeding pairs the states reported, 2006",
+        "other": true,
+        "stat": {
+         "id": "pairs-2006",
+         "fig": "9,789",
+         "unit": "pairs",
+         "as": "9789 breeding pairs",
+         "on": [
+          "wp:Population_decline_and_recovery/p3/s5"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Around the middle of the 20th century several things hit it hard, among them thin eggshells put down to the pesticide DDT. The loss of places to live and shooting also cut its numbers.",
+      "on": [
+       "wp:Population_decline_and_recovery/p1/s1",
+       "wp:Population_decline_and_recovery/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The United States banned DDT in 1972, and the eagles came back. Declared endangered there in 1967, the bird became “threatened” in 1995 and left the list in 2007.",
+      "on": [
+       "wp:Population_decline_and_recovery/p2/s4",
+       "wp:Population_decline_and_recovery/p3/s1",
+       "wp:Population_decline_and_recovery/p2/s3",
+       "wp:lead/p4/s3"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "In a 2022 study over half of the grown eagles in 38 U.S. states had lead poisoning, mainly from carcasses of animals that hunters shot.",
+      "on": [
+       "wp:Population_decline_and_recovery/p1/s9",
+       "wp:Population_decline_and_recovery/p1/s10"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In films and on television its call is often swapped for a Red-tailed Hawk’s, which is much louder and stronger.",
+      "on": [
+       "wp:Popular_culture/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Its own call is a string of weak, chirping whistles, a little like a gull’s call in rhythm.",
+      "on": [
+       "wp:Description/p7/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "The arms of the Philippines show it as well: there it stands for that country’s past as a territory under the United States. The eagle is not a native bird there.",
+      "on": [
+       "wp:Cultural_significance/p2/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "It guards its nest fiercely, even from bears: a black bear that tried to climb to the nestlings is on record as knocked out of the tree.",
+      "on": [
+       "wp:Longevity_and_mortality/p2/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Carl Linnaeus described it in the 18th century in his work Systema Naturae, and named it Falco leucocephalus.",
+      "on": [
+       "wp:Taxonomy/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A 1903 book heads its account “White-headed Sea Eagle”. It adds “Bald Eagle” in quotation marks and, for the young, “Bird of Washington”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Population_decline_and_recovery/p4/s4",
+   "why": "names the Red List category that Wikidata gives too, and no year"
+  },
+  {
+   "on": "wp:lead/p4/s3",
+   "why": "a list of the United States, not the Red List: the bird went from endangered to threatened there in 1995 and left the list in 2007; a listing that has ended, told in a line of Conservation (con2)"
+  },
+  {
+   "on": "wp:Population_decline_and_recovery/p2/s3",
+   "why": "the United States’ own listing of 1967, which has ended; not a Red List status; told in the same line (con2)"
+  },
+  {
+   "on": "wp:Population_decline_and_recovery/p4/s1",
+   "why": "the United States’ own list once more, with the day in 1995 when the bird was moved to threatened; not the Red List"
+  },
+  {
+   "on": "wp:Population_decline_and_recovery/p4/s2",
+   "why": "a proposal of 1999 about the United States’ own list for the lower 48 states; not the Red List"
+  },
+  {
+   "on": "wp:Population_decline_and_recovery/p4/s3",
+   "why": "the day in 2007 when the bird left the United States’ own list; not the Red List"
+  },
+  {
+   "on": "wp:Longevity_and_mortality/p2/s8",
+   "why": "not about this bird’s status: the word is said of Arctic foxes that are gone from one island"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "While nesting it is usually quite shy of people, yet in 2010 a family of eagles moved into Harlem, in New York City.",
+   "on": [
+    "wp:Habitat/p5/s1",
+    "wp:Habitat/p5/s4"
+   ],
+   "why": "a good story, but the page was over its length"
+  },
+  {
+   "say": "North America is estimated to hold at least 150,000 of them, roughly double the number of its golden eagles.",
+   "on": [
+    "wp:Interspecific_predatory_relationships/p3/s1"
+   ],
+   "why": "Conservation has its four tiles; the pairs of the 1950s and of 2006 stand there on a ruler"
+  },
+  {
+   "say": "In the wild it lives around 20 years on average; the oldest confirmed bird was 38.",
+   "on": [
+    "wp:Longevity_and_mortality/p1/s1"
+   ],
+   "why": "a record by itself; left out for length"
+  },
+  {
+   "say": "An eaglet can put on up to 170 g in a day, faster growth than any other bird of North America shows.",
+   "on": [
+    "wp:Reproduction/p5/s1"
+   ],
+   "why": "a good fourth fun fact; three are on the page"
+  },
+  {
+   "say": "Its grip has been estimated at ten times a person’s.",
+   "on": [
+    "wp:Behavior_2/p1/s6"
+   ],
+   "why": "an estimate, and the sentence leaves unclear what exactly was measured"
+  },
+  {
+   "say": "It can swim; a fish too heavy to lift may pull it into the water.",
+   "on": [
+    "wp:Behavior_2/p1/s7",
+    "wp:Behavior_2/p1/s8"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "In 2017 a pair in British Columbia took a young Red-tailed Hawk home, it is thought for food, and then raised it with their own three nestlings.",
+   "on": [
+    "wp:Reproduction/p7/s1",
+    "wp:Reproduction/p7/s2"
+   ],
+   "why": "a rare case, long to tell truly; three fun facts are on the page"
+  },
+  {
+   "say": "A Common Loon can stab an eagle with its bill; one death in Maine is put down to that.",
+   "on": [
+    "wp:Interspecific_predatory_relationships/p2/s1",
+    "wp:Interspecific_predatory_relationships/p2/s2"
+   ],
+   "why": "presumed, not seen; left out"
+  },
+  {
+   "say": "Wikidata has a wingspan of 2.3 metre, from a leaflet of Alaska’s Department of Fish and Game.",
+   "on": [
+    "wd:P2050"
+   ],
+   "why": "the same as the upper end of Wikipedia’s span, which stands on the face"
+  },
+  {
+   "say": "Wikidata has a grown male at 4.13 kg, a grown female at 5.35 kg and a weight at birth of 117 g.",
+   "on": [
+    "wd:P2067:1",
+    "wd:P2067:2",
+    "wd:P2067:3"
+   ],
+   "why": "the two adult weights lie inside Wikipedia’s span, which stands on the face; the article gives no weight at hatching to set beside the third"
+  },
+  {
+   "say": "Females average up to 5.6 kg, males 4.1 kg.",
+   "on": [
+    "wp:Description/p4/s3"
+   ],
+   "why": "a ruler of the sexes was weighed; the line on the look says that the female is about a quarter bigger, and the page has four rulers already"
+  },
+  {
+   "say": "A 1903 book gives the length as about 3 feet or more and the spread of the wings as 6 or 7 feet.",
+   "on": [
+    "size2"
+   ],
+   "why": "it agrees with Wikipedia’s figures, which stand on the face; the passage is words, not a measure the page can set on a ruler"
+  },
+  {
+   "say": "A 1903 book calls the birds of the first year “black” Eagles, very dark, with fleecy white showing here and there.",
+   "on": [
+    "size3"
+   ],
+   "why": "the line on the young bird and the book’s three years tell it; left out for length"
+  },
+  {
+   "say": "A 1903 book has the eggs laid from November through the winter on the southern border, through the spring in most latitudes, and not till early summer in the far North.",
+   "on": [
+    "range1"
+   ],
+   "why": "Nesting has its four tiles; the article’s own months (nest building by the middle of February, laying late in that month) would need a line beside it"
+  },
+  {
+   "say": "A 1903 book calls the eggs white, normally unmarked, rarely with a few spots, and says that of two one is the larger.",
+   "on": [
+    "nest1"
+   ],
+   "why": "left out for length; the article gives no colour of the eggs"
+  },
+  {
+   "say": "A 1903 book says it sometimes fishes for itself, at other times stoops to carrion like a vulture, and also preys on water fowl and on mammals of considerable size.",
+   "on": [
+    "food1"
+   ],
+   "why": "the ruler of shares and the two lines of Food say the same from the article, with numbers; left out for length"
+  },
+  {
+   "say": "A 1903 book jokes about the patriot who fancies that the bird is heard round the world when it rumples its feathers and screeches.",
+   "on": [
+    "habits2"
+   ],
+   "why": "a joke about people, not a fact about the bird"
+  },
+  {
+   "say": "The young fly at 8 to 14 weeks old, and their parents go on looking after them near the nest for six more weeks.",
+   "on": [
+    "wp:Reproduction/p5/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Where the water of its territory freezes in winter it leaves for the coast or the south; where the water stays open it remains all year.",
+   "on": [
+    "wp:Behavior/p1/s7"
+   ],
+   "why": "the line on northern and southern birds says the gist"
+  },
+  {
+   "say": "With a fish in its talons it flies at about 48 km/h.",
+   "on": [
+    "wp:Behavior/p1/s2"
+   ],
+   "why": "a third row for the ruler of speeds; left out for length"
+  },
+  {
+   "say": "It will eat from carcasses as large as a whale’s, though those of hoofed animals and big fish seem to be liked better.",
+   "on": [
+    "wp:Behavior_2/p2/s5"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Many of the eggs were so brittle that a brooding bird’s weight was too much for them.",
+   "on": [
+    "wp:Population_decline_and_recovery/p1/s3"
+   ],
+   "why": "the line on the fall names the thin shells; left out for length"
+  },
+  {
+   "say": "It became an emblem of the nation in 1782, when the Continental Congress settled on the Great Seal’s design: a bald eagle whose talons hold an olive branch of 13 leaves and 13 arrows.",
+   "on": [
+    "wp:National_symbol_of_the_United_States/p1/s2",
+    "wp:National_symbol_of_the_United_States/p2/s2"
+   ],
+   "why": "its sentence stands in a section of the article whose title is itself six words in a row of one of the article’s sentences, so the place of the sentence cannot be named on the page; left out"
+  },
+  {
+   "say": "Long counted as the national bird unofficially, it became so by an act of Congress signed on 23 December 2024.",
+   "on": [
+    "wp:National_symbol_of_the_United_States/p1/s3"
+   ],
+   "why": "its sentence stands in a section of the article whose title is itself six words in a row of one of the article’s sentences, so the place of the sentence cannot be named on the page; left out"
+  },
+  {
+   "say": "Benjamin Franklin disliked its ways: in 1784 he wrote to his daughter that he wished it had not been chosen to stand for the country, and that its moral character was bad.",
+   "on": [
+    "wp:National_symbol_of_the_United_States/p4/s2",
+    "wp:National_symbol_of_the_United_States/p4/s3",
+    "wp:National_symbol_of_the_United_States/p5/s2",
+    "wp:National_symbol_of_the_United_States/p5/s3"
+   ],
+   "why": "its sentence stands in a section of the article whose title is itself six words in a row of one of the article’s sentences, so the place of the sentence cannot be named on the page; left out"
+  },
+  {
+   "say": "A popular legend has him backing the wild turkey instead; nothing shows he ever did so in public.",
+   "on": [
+    "wp:National_symbol_of_the_United_States/p4/s1"
+   ],
+   "why": "its sentence stands in a section of the article whose title is itself six words in a row of one of the article’s sentences, so the place of the sentence cannot be named on the page; left out"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture is the book’s Fig. 475, whose caption reads “Alaskan White-headed Eagle”: the book’s figure of the eagle it names as Alaskan, drawn by L. A. Fuertes. The page says so only in the caption’s own words (the note under the picture); the heading of the account names another figure, Fig. 474, which is not held. The article says that the largest eagles are those of Alaska, and the line “alaska” tells it.",
+  "The white head: Wikipedia has the young bird streaked until its fifth year (rarely the fourth, very rarely the third); the 1903 book says three years are needed. Both are shown, the book’s in a small line under Wikipedia’s.",
+  "The wingspan: Wikipedia’s typical 1.8 to 2.3 m stands on the face; Wikidata has 2.3 metre (a leaflet of Alaska’s Department of Fish and Game), the game card 203 cm, the 1903 book “6 or 7 feet”, and the article 2.44 m for large females of Alaska. Only Wikipedia’s two are shown.",
+  "The weight: the article’s span (normally 3 to 6.3 kg) stands on the face, with the word “normally” in the figure’s name, since the generator does not know it as a hedge. The averages by sex (up to 5.6 kg for females, 4.1 kg for males) and Wikidata’s 4.13 and 5.35 kg are not shown.",
+  "The clutch: the article’s sentence gives one to three eggs a year, with two as the usual number, and does not say “clutch”; the 1903 book has “eggs usually two”, sometimes 3, or only one. The figure named “Eggs in a clutch” is the book’s (its words, as printed); Wikipedia’s span is told in the line on the eggs, as eggs in a year.",
+  "The book’s passage on the nest (nest1) begins inside a sentence and does not itself hold the word “nest”. The small line under the nest’s line gives the book’s own words in quotation marks and adds nothing to them.",
+  "The largest nest: one sentence (under Habitat) calls a Florida nest of 1963 the largest recorded, 2.9 m wide and 6.1 m deep; another (under Reproduction) gives the same measures for one nest in Florida, with a weight in short tons, and the next calls it the largest tree nest recorded for any animal. The ruler’s rows rest on the first, which says all of it in one sentence; the weight is not shown.",
+  "An old nest: the sentence has “as large as” before three measures (4 m deep, 2.5 m across, 1 metric ton). The depth is a figure with “up to”; the width and the weight are told in the line, with “may” and “as much as”.",
+  "The pairs: 412 pairs nesting by the 1950s in the 48 states that touch, and 9789 breeding pairs reported by the states in 2006. The second sentence does not say which states reported, so each row of the ruler is named for what its own sentence says and no line calls the two one count.",
+  "The United States’ own listing (endangered 1967, threatened 1995, off the list 2007) has ended: it is an ordinary line of Conservation and named in status_read. The article’s opening and its later section agree on the years. S3: the article names the same Red List category as Wikidata and no year, so nothing stands beside Wikidata’s status.",
+  "The map: the 1903 book’s only words of range are “North America anywhere”. They name the continent, so the continent is filled as the map’s set has it, which is far more land than the article’s range (Canada and Alaska for the most part, the contiguous United States, northern Mexico): Greenland, Central America and the Caribbean are filled too. No sentence says the bird is missing from one of those lands, so none is taken out; the line under the map says where the map shows more than the first line of Range, and that the article names only the north of Mexico, and of Canada and of Alaska only the greater part (those lands are filled whole through the book’s continent).",
+  "S1: one place is added from the sentence wp:Range/p1/s5, which has the bird nesting in every state and province of the continent in the two countries: Canada, Alaska and the United States’ main part are marked “Breeds”. Alaska is taken in because it is a state on the continent (Hawaii is not, and is no part of the fill); a reader may rule that the sentence’s word for those states leaves Alaska open. One sentence has eagles seen nesting in Sonora, in Mexico, on tall cactuses; Sonora was weighed as a second place under “Breeds” and left out, since the sentence is about an unusual place for a nest and the page does not name the state.",
+  "The book’s passage on the laying season (range1) speaks of “our southern border” and “the far North”. They are directions inside the continent that is filled whole, said of when the eggs are laid; they are not listed under “not drawn”, and the passage is not used on the page.",
+  "Ireland (two stray birds) and the United Kingdom (one disputed record) are named in the article only for vagrants: no line of the page names them and the map does not fill them.",
+  "Franklin: the article gives his letter of 1784 in his own words over several sentences. The fun fact says in this site’s words what three of them tell, and cites the sentence that introduces the quotation.",
+  "The dive: the article gives 120 to 160 km/h and adds that the bird seldom dives vertically; the note under the ruler says so.",
+  "Length: the article would carry twice as many lines. Twenty-three further facts were weighed and stand under candidates."
+ ]
+}

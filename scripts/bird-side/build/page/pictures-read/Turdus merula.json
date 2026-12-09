@@ -1,0 +1,25 @@
+{
+ "bird": "Turdus merula",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf119",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a dark bird standing on the ground, seen from its left side, with a pale bill, a pale ring round its eye and a long tail held out behind. Leafy plants grow beside it, and a large house with pointed roofs stands far off in the background.",
+   "agrees": true,
+   "remark": "The figure is a black-ink engraving on cream paper of a dark bird with both feet on bare ground, head to the left so its left side is shown, with an uninked pale bill, a pale ring round the eye and a long tail stretched out behind; bramble-like leafy stems grow at its left and a building with gables and a cone-roofed turret stands small in the right distance. Everything the line says can be seen and it adds nothing that is not there. It leaves out that the bird faces left with the tail slanting upward to the right, that its legs are set apart as in mid-stride, that a tall feathery spray of a shrub or tree rises behind its back, and that a small low plant sits in the right foreground.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf119",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 13, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page carries the running head TURDINAE. and the printed number 13 at the right, and the figure fills the upper part of the page above the heading THE BLACKBIRD, so page number and place are right. I searched all four quarters and read no name, initials or monogram; the only small marks, at the lower right near a low plant and along the lower edge, are short slanted strokes of grass and not letters. The author Saunders and the year 1899 are not printed on any of these pictures and cannot be judged from them.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  }
+ ]
+}

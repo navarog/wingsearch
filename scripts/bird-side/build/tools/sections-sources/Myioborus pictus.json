@@ -1,0 +1,26 @@
+{
+ "bird": "Myioborus pictus",
+ "files": {
+  "sections/wikipedia/Painted_redstart.html": {
+   "url": "https://en.wikipedia.org/wiki/Painted_redstart",
+   "fetched": "2026-12-07T12:34:58Z",
+   "bytes": 158557,
+   "sha256": "587cb4addeb6043f6eedacecda793badd6c5eeb3dec4fee0f85de15a6b528008",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q251316.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q251316.json",
+   "fetched": "2026-12-05T02:44:34Z",
+   "bytes": 120055,
+   "sha256": "598faa75e77f8641b71242e94c2a022a334e48d5092b953554ece703eb840e81",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q251316.html": {
+   "url": "https://www.wikidata.org/wiki/Q251316",
+   "fetched": "2026-12-07T12:35:13Z",
+   "bytes": 437417,
+   "sha256": "cf1c76051186fb35fad7f0a46b60c64a7cce28130d26358ff9a96f5fd4164795",
+   "licence": "CC0 1.0"
+  }
+ }
+}

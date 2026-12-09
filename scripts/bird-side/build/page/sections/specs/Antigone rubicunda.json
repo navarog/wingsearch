@@ -1,0 +1,913 @@
+{
+ "bird": "Antigone rubicunda",
+ "slug": "brolga",
+ "name": "Brolga",
+ "sources": {
+  "wikipedia": "Brolga",
+  "wikidata": "Q926178"
+ },
+ "why": [
+  "The article calls the mating dances the thing this crane is well known for, and tells one dance step by step. So the lead is the dance, and under it the dancer is measured: how tall it can stand against its spread wings, on one ruler. The page has no picture, because the packet names no figure of the book.",
+  "Where the article gives numbers they are drawn: the weights of male and female, and the estimated numbers of birds in the north and in the south of Australia, which lie far apart. The 1865 book stands beside the article where its writer tells what he saw (a flock, the soaring flight, a tame pair that flew off after wild birds). The map is filled from sentences of the article, state by state: the book’s one sentence on the range sets a colony of the mainland apart, so its words stand as a line under the map."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The dancing crane",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The brolga is a crane, and a well-known dancer. Its mating dances are intricate rituals.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Mating_and_breeding/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "To begin, a dancer plucks up some grass, flings it upward and catches it again with its bill.",
+      "on": [
+       "wp:Mating_and_breeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Next comes a leap of a metre, wings spread wide. After that the dancer bows, struts about, calls, stretches out its neck and bobs its head.",
+      "on": [
+       "wp:Mating_and_breeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Often two dance as a pair; sometimes one dances alone for its mate, or about a dozen dance as a group.",
+      "on": [
+       "wp:Mating_and_breeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Height a grown bird can reach",
+        "stat": {
+         "id": "tall",
+         "fig": "0.7–1.4",
+         "unit": "m",
+         "as": "0.7 to 1.4 m",
+         "on": [
+          "wp:Description/p1/s12"
+         ]
+        }
+       },
+       {
+        "label": "Its wings, spread",
+        "kind": "span",
+        "stat": {
+         "id": "span",
+         "fig": "1.7–2.4",
+         "unit": "m",
+         "as": "1.7 to 2.4 m",
+         "on": [
+          "wp:Description/p1/s12"
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Adult males, on average",
+        "stat": {
+         "id": "w-m",
+         "fig": "6.8",
+         "unit": "kg",
+         "as": "6.8 kg",
+         "on": [
+          "wp:Description/p1/s13"
+         ]
+        }
+       },
+       {
+        "label": "Females, on average",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "5.66",
+         "unit": "kg",
+         "as": "5.66 kg",
+         "on": [
+          "wp:Description/p1/s13"
+         ]
+        }
+       },
+       {
+        "label": "How far weights can range",
+        "stat": {
+         "id": "w-range",
+         "fig": "3.6–8.7",
+         "unit": "kg",
+         "as": "3.6 to 8.7 kg",
+         "on": [
+          "wp:Description/p1/s14"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Total length, in an 1865 book",
+       "stat": {
+        "id": "len-book",
+        "number": "number1"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its feathers are mostly grey and its wing tips black. On its head it wears a band of orange-red.",
+      "on": [
+       "wp:lead/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "No flying bird regularly found on the mainland of Australia is heavier than the brolga.",
+      "on": [
+       "wp:Description/p1/s16"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "The brolga is a bird of wetlands, common and fond of company.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "From December to May, the driest time of year in New South Wales and Victoria, the southern brolgas flock together inland: at upland marshes, lake and reservoir shores, pastures and farmland.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1",
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Birds in a flock, sometimes",
+       "stat": {
+        "id": "flock",
+        "fig": "1,000",
+        "unit": "birds",
+        "as": "over 1,000 individuals",
+        "on": [
+         "wp:Distribution_and_habitat/p4/s1"
+        ],
+        "q": "over"
+       },
+       "also": {
+        "label": "An 1865 book tells of flocks",
+        "stat": {
+         "id": "flock-book",
+         "word": "voice1",
+         "from": "from thirty to forty in number",
+         "to": "from thirty to forty in number"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food2",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "lorc/frog",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s4",
+        "from": "frogs"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Diet/p1/s4",
+        "from": "seeds"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, a word of an 1865 book’s. “frogs” and “seeds” are Wikipedia’s words."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It eats plants and animals alike, and seeks its food in wetlands, in saltwater marshes and on farmland.",
+      "on": [
+       "wp:Diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "To reach bulbs and roots that are good to eat, it rips the ground open with its strong beak.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Also on its menu: leaves and shoots of plants, seeds and cereal grains, and animals: insects, molluscs, crustaceans, lizards and frogs.",
+      "on": [
+       "wp:Diet/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "usually two eggs",
+        "on": [
+         "wp:lead/p2/s5"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "32",
+        "unit": "days",
+        "as": "about 32 days",
+        "on": [
+         "wp:Mating_and_breeding/p4/s6"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Male and female both build the nest: a raised heap of torn-up grass and other plants on a little island in the shallows, or occasionally afloat. Sometimes they just lay on bare ground, or in a swan’s nest no longer in use.",
+      "on": [
+       "wp:Mating_and_breeding/p3/s5",
+       "wp:Mating_and_breeding/p3/s6"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1865 book says it usually lays in a slight hollow on the bare plains, and occasionally on low swampy land near the coast.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are dull white, thinly marked with reddish-brown spots or blotches; the marks are denser at the big end.",
+      "on": [
+       "wp:Mating_and_breeding/p4/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "chick1",
+      "say": "A chick hatches in grey down, and no more than a day or two later it can leave the nest.",
+      "on": [
+       "wp:Mating_and_breeding/p4/s7",
+       "wp:Mating_and_breeding/p4/s8"
+      ]
+     },
+     "more": {
+      "id": "chick1b",
+      "say": "The young are fed and guarded by both parents, who go on protecting them for as long as 11 months, or close to 2 years when they do not nest again in between.",
+      "on": [
+       "wp:Mating_and_breeding/p4/s9",
+       "wp:Mating_and_breeding/p4/s12"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "pair1",
+      "say": "A brolga has one mate, and the two usually stay together for life. If one dies, the other may pair again.",
+      "on": [
+       "wp:Mating_and_breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "duet1",
+      "say": "A bonded pair calls in time together; usually the female starts. She stands with folded wings and beak pointed skyward, trumpeting a series of calls.",
+      "on": [
+       "wp:Mating_and_breeding/p1/s2",
+       "wp:Mating_and_breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "duet1b",
+      "say": "For every two calls of hers, the male beside her gives a single, longer one; his wings are flared.",
+      "on": [
+       "wp:Mating_and_breeding/p1/s4",
+       "wp:Mating_and_breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "fly1",
+      "say": "Taking off, it looks clumsy and flaps a great deal. Once it has speed it flies far more gracefully, and it often climbs very high.",
+      "on": [
+       "wp:Ecology_and_behaviour/p2/s1",
+       "wp:Ecology_and_behaviour/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "fly1b",
+      "say": "An 1865 book tells of it soaring in circles almost too high to be seen, often giving its hoarse, croaking cry.",
+      "on": [
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "guard1",
+      "say": "In danger the chicks hide and keep quiet, while the parents act as if a wing were broken to distract the hunter.",
+      "on": [
+       "wp:Mating_and_breeding/p4/s10",
+       "wp:Mating_and_breeding/p4/s11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "AU-QLD",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p4/s1",
+      "from": "Queensland"
+     }
+    },
+    {
+     "area": "AU-VIC",
+     "kind": "lives",
+     "rule": "end",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Victoria"
+     }
+    },
+    {
+     "area": "AU-NT",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Taxonomy/p4/s1",
+      "from": "Northern Territory"
+     }
+    },
+    {
+     "area": "AU-NSW",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Taxonomy/p4/s1",
+      "from": "New South Wales"
+     }
+    },
+    {
+     "area": "AU-SA",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Taxonomy/p4/s1",
+      "from": "South Australia"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Victoria is filled whole: its sentence has the bird common that far south. Australia is filled only in the five parts the legend lists, not as a whole.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1",
+     "wp:Distribution_and_habitat/p4/s1",
+     "wp:Taxonomy/p4/s1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled only for sentences of Wikipedia’s, and Australia only in the five parts the legend lists. Western Australia is left plain, though one sentence names it too: the first line below has the bird in its north as a rare vagrant. Southern New Guinea and New Zealand, both named in that line, are not filled.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Brolgas are found widely, often in plenty, across Australia’s north and north-east, above all in north-east Queensland; they are common south to Victoria. Southern New Guinea has them too. As rare vagrants they reach New Zealand and the north of Western Australia.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rngb",
+      "say": "An 1865 book found it abundant over the greater portion of Australia, from New South Wales in the south to Port Essington in the north, but not yet seen in the colony of Swan River, and absent from Tasmania.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Until 1961 people believed the brolga was Australia’s only crane. Then the sarus crane was found in Queensland as well.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "The two are easily confused, but a sarus crane’s red runs partly down its neck and a brolga’s stays on the head.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It breeds throughout its range. Rain, more than the calendar, largely decides when: September to December in the south of Australia, and February to May in the monsoon lands, once the rainy season is over.",
+      "on": [
+       "wp:Mating_and_breeding/p3/s1",
+       "wp:Mating_and_breeding/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Northern Australia, estimated",
+        "stat": {
+         "id": "pop-n",
+         "fig": "20,000–100,000",
+         "unit": "birds",
+         "as": "between 20,000 and 100,000 birds",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "Southern Australia, estimated",
+        "other": true,
+        "stat": {
+         "id": "pop-s",
+         "fig": "1,000",
+         "unit": "birds",
+         "as": "1,000 birds",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Over most of its range the brolga is not thought to be endangered, but populations show some decline, above all in southern Australia; some areas have local plans to act.",
+      "on": [
+       "wp:lead/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "As of 2024 its numbers were judged stable.",
+      "on": [
+       "wp:Conservation_status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Among the suspected chief dangers, mainly in the south of its range: lost habitat, drained wetlands, power lines to crash into, invading species and the taking of eggs. Wind farms are a newer threat.",
+      "on": [
+       "wp:Conservation_status/p2/s1",
+       "wp:Conservation_status/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In a salt marsh a brolga may drink the salty water. Glands close to its eyes let it get rid of the extra salt.",
+      "on": [
+       "wp:Diet/p1/s5"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Since 1977 Queensland’s coat of arms has shown a brolga. The state formally named it its bird emblem in 1986.",
+      "on": [
+       "wp:lead/p3/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1865 book tells of a wild pair that joined a tame pair at a house, fed from the owner’s hand and even followed the tame birds into the kitchen.",
+      "on": [
+       "food1"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "A servant tore feathers from one, and the wild pair flew off. For days they came back to circle overhead; then the tame pair flew away too, and never returned.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "“Brolga” is a popular name from the Gamilaraay word burralga. It was made the bird’s official name in 1926 by a union of ornithologists.",
+      "on": [
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its old name was “native companion”. The name Australian crane was coined in 1865 by John Gould, a well-known ornithologist.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "An 1865 book of Gould’s heads its account with both: “Australian Crane” and “Native Companion of the Colonists”, under the scientific name Grus australasianus.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p3/s1",
+   "why": "says the bird is not counted as endangered over most of its range: no Red List status is named, and no year; the first line of the part tells it"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s1",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s3",
+   "why": "a law of Australia’s, not the Red List: the bird is not on its list of threatened species; 1999 is the year of the Act"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s4",
+   "why": "says only that the bird’s standing differs between the states of Australia: no Red List status, no year"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s5",
+   "why": "a listing under a law of the state of Victoria, not the Red List; 1988 is the year of the Act"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s7",
+   "why": "an advisory list of the state of Victoria, of 2007, which has the bird as vulnerable: a state’s list, not the Red List"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Other cranes court with a dance much like the brolga’s.",
+   "on": [
+    "wp:lead/p2/s4"
+   ],
+   "why": "the lead keeps to this bird’s own dance; left out for length"
+  },
+  {
+   "say": "Males as tall as 1.8 m have been reported, but the reports presumably still need confirming.",
+   "on": [
+    "wp:Description/p1/s15"
+   ],
+   "why": "a report the article itself does not trust; the ruler keeps to the span it gives plainly"
+  },
+  {
+   "say": "A young bird has no red band: its head is feathered all over and its irises are dark.",
+   "on": [
+    "wp:Description/p1/s11"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "It probably rivals the black-necked stork and the sarus crane as the tallest bird that flies in Australia.",
+   "on": [
+    "wp:Description/p1/s18"
+   ],
+   "why": "a “probably” beside the plain statement about its weight; left out for length"
+  },
+  {
+   "say": "Wikidata has a grown male at 6.838 kg and a grown female at 5.663 kg.",
+   "on": [
+    "wd:P2067:2",
+    "wd:P2067:3"
+   ],
+   "why": "the article gives the same two, rounded, as averages, and they stand on the ruler; Wikidata does not say they are averages"
+  },
+  {
+   "say": "By the article a chick just out of the egg weighs about 100 g; Wikidata has 181 g, marked as a birth weight.",
+   "on": [
+    "wp:Mating_and_breeding/p4/s7",
+    "wd:P2067:1"
+   ],
+   "why": "the two disagree and nothing in hand settles it; neither is shown, and the doubts say so"
+  },
+  {
+   "say": "The most brolgas were counted on floodplains where grassland was the main habitat; the biggest flocks were in grassland too.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s5"
+   ],
+   "why": "the sentence does not say where, only the ones before it do (floodplains on the Gulf of Carpentaria); left out for length"
+  },
+  {
+   "say": "Some groups on the coast are suspected of moving as much as 500 km inland; little is understood of how brolgas travel within Australia.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ],
+   "why": "a suspicion, and Habitat has its tiles"
+  },
+  {
+   "say": "In the north the diet is very mixed, and plants are only a small part of it.",
+   "on": [
+    "wp:Diet/p1/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "An 1865 book lists its food as insects, lizards, bulbous roots and other plant matter, dug up with its powerful bill.",
+   "on": [
+    "food2"
+   ],
+   "why": "the book’s word “insects” stands under a food picture, and the article’s line tells of the digging"
+  },
+  {
+   "say": "Most clutches have two eggs, a few one or three; the eggs come some two days apart, and both parents sit, the female by night.",
+   "on": [
+    "wp:Mating_and_breeding/p4/s2",
+    "wp:Mating_and_breeding/p4/s5"
+   ],
+   "why": "Nesting has its four tiles; the usual two stand as the figure"
+  },
+  {
+   "say": "The article gives an egg as 95 by 61 mm, and says a clutch of three held larger ones.",
+   "on": [
+    "wp:Mating_and_breeding/p4/s4"
+   ],
+   "why": "two numbers of one egg are no figure the page can draw, and the sentence does not say which of them is the length"
+  },
+  {
+   "say": "Chicks fledge within four or five weeks, have all their feathers within three months and can fly some two weeks after that.",
+   "on": [
+    "wp:Mating_and_breeding/p4/s10"
+   ],
+   "why": "the sentence has the chicks fledged long before it has them able to fly; the page does not untangle it"
+  },
+  {
+   "say": "Outside the breeding season brolgas gather in big flocks, which seem to be many groups that keep to themselves.",
+   "on": [
+    "wp:Ecology_and_behaviour/p1/s4"
+   ],
+   "why": "left out for length; Habitat shows the flocks as figures"
+  },
+  {
+   "say": "In Victoria a pair’s territory covered 70 to 523 hectares, farmland and wetland mixed.",
+   "on": [
+    "wp:Mating_and_breeding/p4/s14"
+   ],
+   "why": "one study’s figures; left out for length"
+  },
+  {
+   "say": "By its DNA its nearest relative is the white-naped crane, not the sarus crane that looks more like it.",
+   "on": [
+    "wp:Taxonomy/p2/s3"
+   ],
+   "why": "needs kinship by DNA explained; not for a child of ten"
+  },
+  {
+   "say": "George Perry, a naturalist, was the first to describe it, in 1810, and wrongly took it for a kind of heron.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "left out for length; Its names keeps the English names"
+  },
+  {
+   "say": "Of the pairs with a territory in two river basins, 59% and 46% raised at least one chick to fledging.",
+   "on": [
+    "wp:Mating_and_breeding/p4/s17"
+   ],
+   "why": "a study’s figures that need their method explained"
+  },
+  {
+   "say": "The male can be told from the female reliably only during the duet, by his flared wings and drooping wing feathers.",
+   "on": [
+    "wp:Mating_and_breeding/p1/s4"
+   ],
+   "why": "the line on the duet has the flared wings; left out for length"
+  },
+  {
+   "say": "In the wild it breeds well; in captivity that has turned out far more difficult.",
+   "on": [
+    "wp:Conservation_status/p3/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "An 1865 book calls it very easily tamed, and tells of a fine one walking the streets of Paramatta among the people, perfectly at its ease.",
+   "on": [
+    "food1"
+   ],
+   "why": "the story of the tame pair among the fun facts is from the same passage"
+  },
+  {
+   "say": "An 1865 book says it could be seen at almost every season, sometimes singly or in pairs.",
+   "on": [
+    "voice1"
+   ],
+   "why": "the passage begins “In these localities” and, as held, does not name them; its flocks stand under the flock figure"
+  },
+  {
+   "say": "When the rain comes, in June and July, the southern birds scatter to breed: to wet meadows, shallow lakes, freshwater marshes by the coast and wetlands of other kinds.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s3"
+   ],
+   "why": "a first wording made the rain the cause and a second reader doubted it; the page stood at its 60 statements, so the line was dropped and not reworded"
+  },
+  {
+   "say": "Australia’s national law for the protection of nature does not list the brolga as threatened; a law of the state of Victoria does.",
+   "on": [
+    "wp:Conservation_status/p1/s3",
+    "wp:Conservation_status/p1/s4",
+    "wp:Conservation_status/p1/s5"
+   ],
+   "why": "a state’s listing is at most a line of the part; left out for length when the map took more statements"
+  },
+  {
+   "say": "An 1865 book’s words “abundantly distributed over the greater portion of Australia”, as a fill of the mainland of Australia on the map.",
+   "on": [
+    "habitat1"
+   ],
+   "why": "read false by a second reader: the same sentence sets the colony of Swan River apart, and the area holds it; the words are told in a small line under the map"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler.",
+  "The map, the book: the first build filled the area “Australia (main part)” for the 1865 book’s “the greater portion of Australia”, with Tasmania and the colony of Swan River among the places not drawn. A second reader read that fill false: the book’s sentence sets the colony of Swan River apart, and the mainland as an area holds it. The set has no area for the mainland without that colony, so no place of the map rests on the book; its words are told in a small line under the map.",
+  "New Guinea is not filled. The article names it in four sentences, once as southern New Guinea; the map’s set has no area of that name (it has Papua New Guinea and two provinces of Indonesia), and the guide does not fill an island that two lands share. The Wedge-Tailed Eagle’s page leaves southern New Guinea out in the same way. The ruling of 7 Dec 2026 on a land of which a sentence names only a part speaks of a land the set has; here the set has not, so this lies between the rulings and is drawn as the guide says. The line under the map names southern New Guinea.",
+  "The map, the sentences: Australia is filled in its parts only, as the rule of 6 Dec 2026 says for a land of which sentences name parts that the set has. Queensland rests on the sentence that gives it the greatest numbers (clause “named”); a first fill for the sentence that speaks of the state’s north-east (clause “part”) was doubted by a second reader, who took that clause for a book’s. Victoria rests on the sentence that has the bird common that far south (clause “end”; it joins New South Wales and South Australia). The Northern Territory, New South Wales and South Australia rest on the one sentence that says where two suspected subspecies are found; the doubt it voices is about the subspecies, not about the birds being there. No other sentence names those three as a place of the bird (one names New South Wales for its rainfall).",
+  "Western Australia is left plain, and the article is at odds with itself there. One sentence has the bird in the north of that state, and in New Zealand, as a rare vagrant; another names that state first among three lands where a suspected subspecies is found (the same sentence fills the Northern Territory, New South Wales and South Australia, of which no sentence speaks with a hedge); the 1865 book had not yet seen the bird in the colony of Swan River. A land named with a hedge is not filled, and a map that shows less than the page’s words is no fault: the line under the map says that the state is plain and why. Read by the other sentence alone the state would be filled; a reader of the owner’s side may rule so. New Zealand, a land of vagrants, is not filled.",
+  "Height and length: the article gives a height (0.7 to 1.4 m), the 1865 book a total length of 48 inches (121.9 cm). They are two measures and stand apart: the height on the lead’s ruler, the book’s length as a figure of its own.",
+  "The wingspan: the article’s 1.7 to 2.4 m stands. The game card prints 215 cm; Wikidata’s 215 cm cites the Handbook of the Birds of the World, a work this site links and never copies, and is not shown.",
+  "Weights: the article’s averages (6.8 kg and 5.66 kg) and its range stand on a ruler. Wikidata’s 6.838 kg and 5.663 kg are the same two with more digits, not marked as averages; they are among the candidates.",
+  "The chick’s weight: the article says about 100 g, Wikidata 181 g (marked as a birth weight, from a paper on body sizes). They disagree; neither is shown.",
+  "The clutch: the article has usually two (in another sentence: occasionally one or three), the 1865 book speaks of its two eggs, and Wikidata’s count is 2. They agree; the article’s figure stands alone.",
+  "Days on the eggs: the article’s opening says 32 days flatly, its section on breeding about 32 days; the hedged one is shown. Wikidata’s 29 days cites the Handbook of the Birds of the World and is not shown.",
+  "Numbers: the article’s opening says populations show some decline, above all in southern Australia; its section on conservation has an estimate, as of 2024, by which the numbers were stable. Both stand in Conservation, one under the other.",
+  "S3: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article names the same status and no year, so the status tile has no second line. Five more sentences speak of a standing or a listing (not endangered over most of the range; Australia’s national Act; the states; Victoria’s Act; Victoria’s advisory list): all are named in status_read. A small line on the two Acts was written, read true and then left out for length.",
+  "The names: the article says John Gould coined “Australian crane” in 1865 in a work it calls Birds of Australia; the book in hand is Gould’s Handbook to the Birds of Australia of 1865, whose heading has that name and “Native Companion of the Colonists”. The page tells each as its source has it and does not say that the two are one book.",
+  "Food pictures: “frogs” under the frog is a new pair, to be read by the reader of pictures; “insects” under the beetle (a stand-in) and “seeds” under the grain were read before. Bulbs and roots, which the article and the book both name, have no picture and are said in a line.",
+  "The sentence on fledging has the chicks fledged within weeks and able to fly only after months; it is not used.",
+  "The story of the tame pair is one long sentence of the 1865 book; it is told in the page’s own words as the book’s story, and the place the book names for it (Camden) is left out.",
+  "The two lines under the map were each written three times for the map as it is now drawn. A second reader would not have “five states” (the sentences name a sixth land, and one of the five is a territory), nor Victoria as “the southern end of the range” (the sentence has the bird common that far south), nor “only as a rare vagrant”, nor “not drawn” for a land the picture may show plain. The third wordings were read true.",
+  "Wikidata: beside the status, none of the item’s statements is shown (the weights and the count of eggs agree with the article; the birth weight does not, and is not shown).",
+  "Length: 60 statements and about 1,280 words on the face, above the guide’s aim; the legend with its five places and the lines under the map take over 150 of them. Two small lines were taken out when the map changed, and are among the candidates."
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Somateria mollissima",
+ "files": {
+  "sections/wikipedia/Common_eider.html": {
+   "url": "https://en.wikipedia.org/wiki/Common_eider",
+   "fetched": "2026-12-07T12:32:59Z",
+   "bytes": 246321,
+   "sha256": "223a316463d165798c6e01bee5c9339ef067af502fab95378dd6fb8ff8cc085b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q26696.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q26696.json",
+   "fetched": "2026-12-05T05:43:47Z",
+   "bytes": 191073,
+   "sha256": "ba2d774d5f928aa144eb06241c78f01e46c400afff5a34e328c8a0c286fcf53a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q26696.html": {
+   "url": "https://www.wikidata.org/wiki/Q26696",
+   "fetched": "2026-12-07T12:33:14Z",
+   "bytes": 700839,
+   "sha256": "940ce1299ade02a3f68f94fb1104878d42ffb6f61367d27a0555dc71e439d526",
+   "licence": "CC0 1.0"
+  }
+ }
+}

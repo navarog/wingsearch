@@ -1,0 +1,996 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Crax rubra",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other bird of its family, the cracids, is as heavy and bulky as the great curassow.",
+   "key_sha256": "ff18b71080ba6dee68eee2979d839c32c0e859a9ab43dd33097b6a8b1a11ddc6",
+   "note": "\"the most massive […]\" carries the claim that no other cracid is as heavy and bulky.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 3.1–4.8 kg",
+   "key_sha256": "aa48793fb0c4b50af8a4566fa9e46dc2493388fe8cc713142e4412b42293cff8",
+   "note": "\"3.1–4.8 kg […]\" matches the number, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 78–100 cm",
+   "key_sha256": "93899b89f4accbff63d3563f348675911906a34be7207964532b39ee10b023cb",
+   "note": "\"78–100 cm […]\" matches the number, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "In shape it is rather like a pheasant.",
+   "key_sha256": "057f242b0fcf430e92c69d9d9d3103271e5ca9dc8f7860633b14cea154836f8b",
+   "note": "The ground says only \"a large, pheasant […]\"; it does not say that the likeness lies in its shape, which the line adds.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In length it has rivals: three other curassows are, on average, about as long.",
+   "key_sha256": "d4611c08f1911ee764702627d8b9106a2e603112518728de0d34db3678690fe0",
+   "note": "\"Three other species […]\" carries the line.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "tail",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its tail: 29–38 cm",
+   "key_sha256": "212b8fd397b6f79fc84bf31ebcabed52bb6994d7ccbedf5824bc3de8f396c511",
+   "note": "\"the tail is […]\" matches the number, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s feathers are black, but his belly is white. His crest is curly, and his bill carries a yellow knob.",
+   "key_sha256": "375281a364f2fcd1b19720110004193742cbaaaf056960d6227160d1037e81da",
+   "note": "\"The male is […]\" carries every part of the line.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female is a little smaller than a male.",
+   "key_sha256": "a9183c095641e83f4c8fa192df7b762369e143acf349f68206cccbe84163428b",
+   "note": "\"Females are somewhat […]\" is fairly rendered as \"a little smaller\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female may be one of three colourings (morphs): barred, rufous or dark.",
+   "key_sha256": "e5554d14b1f80e4f18122a74ebacb7fd989a5a10ee707892cd3e42abc68d92c5",
+   "note": "\"There are three […] ... rufous ... and dark morph\" carries the line.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The rufous kind is reddish brown all over, with a barred tail. The barred kind has bars on neck, wings and tail. The dark kind has a blackish neck and tail, and some bars on the wings.",
+   "key_sha256": "672e16516e323949f496a2b1f5a03806024ec61d7acc4c251bb0f6bb77c3f79f",
+   "note": "The line follows the morph descriptions: rufous is \"overall reddish brown\" with \"a barred tail\"; barred has \"barred neck, mantle […]\"; dark has \"a blackish neck […]\". It only leaves out the mantle, which is allowed.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Which morphs turn up depends on the region: mostly it is just one or two of them. In-between females are known too.",
+   "key_sha256": "95dc2bebabe19b6824b4d717dfb3867d99b9e4c59e28b32e4153bae8a930f9ec",
+   "note": "The grounds say \"In most regions […] that \"females showing a […]\" are known. The line keeps the hedge \"mostly\".",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Rainforest is its home.",
+   "key_sha256": "fda31f34260731779a8b5aad2686b92420035e29b4e647f77039b18bf96bbff2",
+   "note": "The grounds say \"a large, pheasant […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It finds most of its food on the ground.",
+   "key_sha256": "f51bf717066b54458d76b6d200454d3449a9d292dfaee2226c36b55e7325db04",
+   "note": "The grounds say \"foraging mainly on […]\", and the line's \"most of its food\" keeps that hedge.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For sleeping and for nesting it goes up into the trees.",
+   "key_sha256": "0346c7e09fddf277162f21a6a4db76ecf0ca728e940ae6bf91d0b33b802a8597",
+   "note": "The grounds say \"they roost and […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of what it eats is fruit, figs and arthropods.",
+   "key_sha256": "06c7dfa8f3cf83bc07ad11b78dbdf68d430ef967a92e45aeb6415d5863cdaec8",
+   "note": "The grounds say \"Its diet consists […]\", and \"Most of\" keeps \"mainly\".",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once in a while it may also eat a small animal with a backbone, a rodent for example.",
+   "key_sha256": "f60c3e0d5cda00d398f877d11d43201efbd9d306c911971d3bd0e1f6cfda300e",
+   "note": "The grounds say \"Small vertebrates may […])\". The line keeps both \"may\" and \"on occasion\".",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other birds of its family, guans for one, pluck fruit straight off the trees. The great curassow mostly eats fruit that has fallen.",
+   "key_sha256": "69ed6b6ebffeb1818a43514e809ad988012574f1a9fe3b53cc1ce048811fa62a",
+   "note": "The grounds say \"Unlike other cracids […]\", and the line's \"mostly\" keeps \"largely\". The grounds say \"cracids\" without the word \"family\"; the line's \"its family\" is a plain rewording of that group, not an added claim.",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Spondias mombin is the fruit it mostly eats in Tamaulipas.",
+   "key_sha256": "1581a279760e781d64ec0d33ed662964aa3f15d5a40085699942b24320a3674c",
+   "note": "The grounds say \"In Tamaulipas, it […]\", and \"mostly\" keeps \"largely\".",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In other places, red berries from Chione trees may be its favourite.",
+   "key_sha256": "9a605ad76016531013fdb984c611dc3af070f564e9f9cf99eae93586576dbf1b",
+   "note": "The grounds say \"Elsewhere, it may […]\". The line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Diet/p1/s5"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 2 eggs",
+   "key_sha256": "5031540984a15c92eb5119af6151955d0de743840a8c905616d13ac8bdf8b5b7",
+   "note": "The grounds say \"Two eggs are […]\", and \"usually 2 eggs\" keeps both the number and the hedge.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "hatch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chick, just hatched: 123 g",
+   "key_sha256": "02925d33ffbfd1625fc8efa4d0540fa68c26eb95e6d3ea6ac2722476f2d5e180",
+   "note": "The source says \"weighs 123 g […]\". The figure and its name match.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "egg-l",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg, the long way: 9.1 cm",
+   "key_sha256": "c5fc92a74e7820f2474617f99aa1bd3e544a4d5a2f5ffd2a5478d53df12b961b",
+   "note": "The source gives \"each egg measuring […]\". The first and larger figure is the long axis.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "egg-w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An egg, the short way: 6.7 cm",
+   "key_sha256": "0902c0171e72203d166b8ca2e68813be1b200b0f5abb3b8c221bbd4cf39e84b4",
+   "note": "The source gives \"each egg measuring […]\". The second figure, 6.7 cm, is the short axis.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Up in a tree, a rather small nest holds the eggs. Leaves usually make up most of it.",
+   "key_sha256": "494fd8d6ba9a6de7642814b73a5a20a6064a57ce79069d3665f3d52b5ae27268",
+   "note": "The sources say the nest is \"relatively small\" and \"usually made largely […]\", and that the birds \"roost and nest […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The builder may be the male, who then draws a female’s eye to his work. In other cases both birds of a pair build.",
+   "key_sha256": "0fce146ec76d4db873c124afc953c58efd3472085c5c8ea4a6998281a9cf04c7",
+   "note": "The source says \"the male great […] hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "egg-g",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "One egg: 200 g",
+   "key_sha256": "e248b24c66d9a3590970317635410bbd7f465392b864f9dceaf6e33d98bdb442",
+   "note": "The source says each egg is \"weighing 200 g […])\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "half",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Half a year old: 2,760 g",
+   "key_sha256": "fe5cef661984b36a05cb9b0642a048a51314b3ec788847493d1c6c9dce9ed6d7",
+   "note": "The source says \"2,760 g (6.08 […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "year",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "One year old: 3,600 g",
+   "key_sha256": "22a6ebb76e3a974ee4318f4202704578552c2aaf705408956a476704cb9ed5ff",
+   "note": "The source says \"by a year […] ... at 3,600 g\". Its \"about\" qualifies the three-quarters fraction, not the 3,600 g figure.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "These birds go about in small groups.",
+   "key_sha256": "79e38520356fdd66b55d0a0ec24f4287ed6493661fdf2d4e6d4c09cf8fb35e42",
+   "note": "The source says \"These birds form […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male and a female form a pair: the species is monogamous.",
+   "key_sha256": "418dfa1bd62c8ea017bef7aff91605ec515e594c27559f360d50fb3355bfc7a2",
+   "note": "The sources say \"This species is monogamous\" and speak of \"both members of […]\".",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call is a drawn-out whistle that has been described as “peculiar”. Several other curassows sound much like it.",
+   "key_sha256": "e2d4470ec92cebd79cc07c3b94a8c355532c9d4fdc004ffcd3a35ed0592f5c6b",
+   "note": "\"similar voice to […]\" and \"a 'peculiar' lingering whistle\" carry both sentences; \"drawn-out\" is a plain word for \"lingering\".",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is known to be rather aggressive, and birds kept in captivity have regularly turned on people.",
+   "key_sha256": "9b13a092945abb1fd9ce32e65d737b929107f5f7dbe49c9f23494d6cdc9436e5",
+   "note": "\"rather aggressive temperament […]\" carries the line, hedge \"rather\" kept.",
+   "rests_on": [
+    "wp:Behavior_and_predators/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A captive bird can reach 24 years of age, or more.",
+   "key_sha256": "cdfadb16eab5ef08b43f3ab8603e0c48979ad0fdbc61e035ca0eb22d80d177ff",
+   "note": "\"lifespan in captivity […]\" carries \"can reach 24 years of age, or more\" for a captive bird.",
+   "rests_on": [
+    "wp:Behavior_and_predators/p1/s6"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ornate hawk-eagles and ocelots are known to prey on it. Its eggs and chicks probably have more enemies still.",
+   "key_sha256": "8dcc576873f4d4d7bfe35fc709b2ee71a1a86a5588bef4a50b7ee7becc1e3975",
+   "note": "\"Known natural predators ... ocelots and ornate […]\" and \"chicks and eggs […]\"; the hedge \"likely\" is kept as \"probably\".",
+   "rests_on": [
+    "wp:Behavior_and_predators/p1/s3"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "beh4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its temper is surely there to drive off such enemies, from itself and from its young.",
+   "key_sha256": "89d6b7697e80f93793019eb633daa9d022e045875c534cbe1eb7f9625f25e391",
+   "note": "\"Undoubtedly, they have […]\"; \"surely\" matches \"Undoubtedly\".",
+   "rests_on": [
+    "wp:Behavior_and_predators/p1/s2"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mexico, Colombia and Ecuador are filled whole, though the sentence names only the east of Mexico, the west of Colombia and the north-west of Ecuador.",
+   "key_sha256": "bdcfaf536d5df91905b6b4a52fe54bd2bfa14485ec539daf7c33e913f6f2e61d",
+   "note": "The legend fills Mexico, Colombia and Ecuador whole for \"eastern Mexico\", \"western Colombia\" and […]\", as the note says.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range begins in the east of Mexico, goes on through Central America and ends in the west of Colombia and the north-west of Ecuador.",
+   "key_sha256": "98bdfb330ffed1037f84475a8cdaa30ea8d238bd5a05dd75819b84b5f56bbd3f",
+   "note": "\"its range extending […]\" says the same.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other Crax species lives so far north.",
+   "key_sha256": "493b9eeb8df0651a8f84e34e17014e26e217c59bec371011f906e84f9ce3ecfa",
+   "note": "\"the most northerly […]\" means no other Crax species lives so far north.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Crax is the first word of its scientific name, Crax rubra.",
+   "key_sha256": "094dd88d51db60a4ec71843caf9017668872661aa40f83c070ba7d057553c551",
+   "note": "The ground gives the name as \"Crax rubra\", so Crax is its first word.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two things threaten it: it keeps losing its living space, and in some areas people hunt it too much.",
+   "key_sha256": "52114a9ee7d937011395a9983a7b9307986947b7c6e8f3005be863ae646a9f93",
+   "note": "\"ongoing habitat loss […]\" and \"threatened by loss […]\" carry the two threats, with the hedge \"in some areas\" kept.",
+   "rests_on": [
+    "wp:Status/p1/s1",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The birds of Cozumel Island are a subspecies, C. r. griscomi, and they are smaller. Only a few hundred of them are left.",
+   "key_sha256": "a4f847a424d9047324b6e87153fd8668c05d4aec5bae48277430177fc4a9d7b3",
+   "note": "Grounds: \"the smaller subspecies […]\". The line keeps the subspecies, the island, \"smaller\" and \"a few hundred\".",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Since the 1980s their numbers seem to have grown slowly, or else to go up and down while staying low. Hurricanes can do them harm.",
+   "key_sha256": "c612ea417219b9762e18427f507a297c9571cb6468e24dd3da6435685423162a",
+   "note": "Grounds: \"seems either to […]\". The hedge \"seems\" and both possibilities are kept.",
+   "rests_on": [
+    "wp:Status/p1/s4",
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Mexico, great curassows are bred in captivity by wildlife-conservation units known as UMAs.",
+   "key_sha256": "7af46211b427738191296cb64d57f5b46a62885b634007d89d80cb357062b61b",
+   "note": "Grounds: \"In Mexico, there are ... (UMAs) who are […]\". The line matches.",
+   "rests_on": [
+    "wp:Status/p3/s1"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "With a possible enemy close to its young, a curassow has been seen to play hurt, to distract it.",
+   "key_sha256": "5f210a90a81ae05e3a931cfbd87abe559332868f77f4b61d9816a563f1262c3e",
+   "note": "Grounds: \"When a potential […]\". \"Possible enemy\" and \"has been seen\" keep the hedges.",
+   "rests_on": [
+    "wp:Behavior_and_predators/p1/s4"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it goes for a person, it leaps up into a fluttering flight and scratches at the head, aiming for the eyes.",
+   "key_sha256": "380d9df416ab79df333d695be4c0d8abead73fe00e90ee0aa6210625b7567d4a",
+   "note": "Grounds: \"When attacking humans […]\". The line matches.",
+   "rests_on": [
+    "wp:Behavior_and_predators/p1/s5"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has had young with the blue-billed curassow, the nearest relative it has alive today, and also with the black curassow, a much more distant one. These mixed young can have young themselves.",
+   "key_sha256": "2729f58e1b10bf75968a7219d77614339c6b8ec6bd4c953dcc6d2b7cd38f2077",
+   "note": "Grounds: \"fertile hybrids with […]\". \"Can have young themselves\" renders \"fertile\".",
+   "rests_on": [
+    "wp:Status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For about 9 million years, northern South America has been home to its branch of the bird family tree.",
+   "key_sha256": "672bc517aa75e984e5482f7b15ccf23432f2bf01c5d100a9933e7455a915719f",
+   "note": "Grounds: \"part of a […]\". The hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "About 6 million years ago the Andes of Colombia rose and cut its forebears off from their kin to the south-east.",
+   "key_sha256": "c54ed5e3b6aa0ffa773ab29ad93a2afe583207669340b35f8f674d4c4d2cbe8a",
+   "note": "Grounds: \"As the Colombian […]\". The line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Out of those kin the blue-billed curassow slowly arose.",
+   "key_sha256": "ef4679c7c5ff21d1ec7ca18cdbfdbd21524f8c413700abdee7a80f701a4c8ede",
+   "note": "Grounds: \"The latter would […]\". \"The latter\" is the south-eastern population, and \"slowly arose\" renders \"in time evolve\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Later the great curassow’s forebears moved along the Pacific flank of the Andes and reached Central America.",
+   "key_sha256": "68c8286e0bfa92f520b085ce3d9cdae76516433dec5ed3b1d3403bdd5db83e7d",
+   "note": "Grounds: \"spread along the […]\". The line leaves out the epochs, which is allowed.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Great curassow”, the revision of 23 November 2026: it gives the length of a folded wing, and no span of the two. Wikidata, item Q572638, revision 2568955910: no wingspan.",
+   "key_sha256": "198a1882bac72c07fd4d32b1d6a610a2e46ba70317efe7629e752b90dbc7dd21",
+   "note": "The article gives only 'the wing chord […]', a folded-wing length, and no wingspan in its text, box or lists. The Wikidata statements include no P2050 wingspan, and the revision dates match."
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A cherry stands for “fruits” and a rat for “rodents”. Rodents are only an extra, once in a while.",
+   "key_sha256": "08065206883fc624d281455cf1c45cbb03f73e3e01987079e7bc5297fe8fe43f",
+   "note": "The source says 'Small vertebrates may […])'. The line drops the hedge 'may' and states it flatly, with an 'only' the words do not quite carry. The rat picture is a fair stand-in.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "At one year a young bird is fully fledged and looks after itself. It then has about three-quarters of a grown bird’s weight.",
+   "key_sha256": "ba438078bbe38420fab6e839681f8a1a4829738815f34e2f3181fe481cc39cb1",
+   "note": "The source says 'by a year […]', and the line keeps the hedge 'about'.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The map is filled only from one sentence of Wikipedia’s, the one the first line below rests on. Mexico, Colombia and Ecuador are filled whole, though that sentence names only a part of each: the east, the west and the north-west. Tamaulipas, named under Food, lies inside Mexico’s fill. Cozumel Island, named under Conservation, has no fill of its own. South America as a whole, named under the bird’s past, is not filled.",
+   "key_sha256": "0a8e2307fbcee74384983572d48a2ac7303c9a5d0f4c07d230cf111284a19a6d",
+   "note": "The fill (Mexico, Central America, Colombia, Ecuador) matches the lead sentence's 'eastern Mexico… western Colombia and […]'. But the grounds do not say that Tamaulipas or Cozumel lie in Mexico. The past sentence names only 'the north of […]', not South America as a whole.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Diet/p1/s4",
+    "wp:Status/p1/s3",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “eastern Mexico”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "50d1774c83b10ce5d44026699079eb6e20f3c8af74e6b0f5ebc2acfd1baa1700",
+   "note": "'its range extending […]' names a part of Mexico as range, and under the page's rule a part fills the whole land.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central America” is filled and listed under “Lives”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "fc598cb13c516dfec0dfb310e348e68b86519dc005040e891678857febf5316a",
+   "note": "'through Central America' names it plainly as range, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “western Colombia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "a28c145adc8529e2e921a7c909fcb70de5a0cf16eaee7ae4ec37328b4b4bf69e",
+   "note": "'to western Colombia' names a part of Colombia as range, and the part fills the land whole by the rule.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ecuador” is filled and listed under “Lives”, for these words of Wikipedia’s: “northwestern Ecuador”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "c3deb2ee60fcaadbe886d7d8a9478ba7cf97a9987860d8f22093a04cf9257910",
+   "note": "'northwestern Ecuador' names a part of Ecuador as range, and the part fills the land whole by the rule.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "59fae4f3129971152346aa13137dec1a676f6f01ad592443614f645676674cc0",
+   "note": "The sentence says the IUCN 'has rated its […]\"', which is the same status, and it gives no year.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c9745de3a253a5d90ad6d5d3699e358bacdb380d594a334f4de7e5311a9a0b26",
+   "note": "The sentence says 'evaluated as Vulnerable […]', which is the same status, and it gives no year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The heaviest of its family",
+   "key_sha256": "769bf6be80d1c9c39ac4af61ae8ada85dfbf49576be700b1587f98d87151d5e1",
+   "note": "The grounds say \"It is the […]\", which carries \"The heaviest of its family\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The whole bird",
+   "key_sha256": "516ab12ea72dc161832ce6aaa434151b471fa21389398ca24375f293d18cea58",
+   "note": "The row stands beside \"78–100 cm ... in length\", the length of the whole bird. Nothing more is claimed.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "d6d0e2d5cdd6be60028fd0374edb64ce352a413b58111e24c29db861b3a63472",
+   "note": "The part under it gives standard measurements (tail 29–38 cm), the male's plumage, the size of females against males and the female morphs. That is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p2/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s2",
+    "wp:lead/p1/s2",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has, as weight at birth:",
+   "key_sha256": "9273c85df81fec06066aec5b6e1c80c66e0dcabdc0bcb7e19e8a51ddcd3991c8",
+   "note": "Wikidata states \"mass: 218 gram; ... object of statement has role: birth weight\", which is exactly what the label names. That it differs from the article's 123 g is no fault of the label.",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Just hatched",
+   "key_sha256": "5ee79002194778e94a06e60e013f2f2fe5fec2d19e688e6f881fe49b78a22551",
+   "note": "The ground says \"The young curassow […]\", which carries \"Just hatched\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its past",
+   "key_sha256": "c7aeb5ebc60b6fe6524152f418523b362001b04e70aa4c597080412d216ba255",
+   "note": "The part under it tells the clade's history since about 9 mya, the Andes uplift around 6 mya and the spread into Central America. All of that is the bird's past.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It is a large bird, and rather like a pheasant.",
+   "key_sha256": "9321118dba173619ceaf08a06c3f2fca68747ddf0b5eb9c68a9821aafc3dce7a",
+   "note": "The ground says \"a large, pheasant […]\". \"Rather like a pheasant\" is a plainer wording of \"pheasant-like\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "A cherry stands for “fruits” and a rat for “rodents”.",
+   "key_sha256": "80eb52f32e331016da13a9fb6878c95c49acd048fbe81fb5b73aa3aecba9a307",
+   "note": "Both pictures are held against their words as \"stand-in\". The rodents picture is the delapouite \"rat\" icon, and the reader saw it as a mouse or a rat, so \"a rat\" standing for \"rodents\" holds.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled only from one sentence of Wikipedia’s, the one the first line below rests on. Mexico, Colombia and Ecuador are filled whole, though that sentence names only a part of each: the east, the west and the north-west. Tamaulipas, named under Food, and Cozumel Island, named under Conservation, have no fill of their own. Nor has northern South America, named under the bird’s past.",
+   "key_sha256": "ae0a958883989d73f30ca1bb944cd0e4b2b660861f7358f855e286d68233861a",
+   "note": "The map's rule gives \"Lives: Mexico, Central America, Colombia, Ecuador\", all from the lead sentence, which names only \"eastern Mexico\", \"western Colombia\" and […]\". Tamaulipas, Cozumel Island and northern South America have no fill of their own in that list, as the line says.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Diet/p1/s4",
+    "wp:Status/p1/s3",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The heaviest of its family",
+   "key_sha256": "f2fe6185bb1786ed656496d8d6d5ea7d167eea978acbe22fb000114cf7ceea55",
+   "note": "The source says \"the most massive […]\", which carries \"The heaviest of its family\". The title claims nothing about length, which the source says is matched by others.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Crax rubra",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The map is filled only from one sentence of Wikipedia’s, the one the first line below rests on. Mexico, Colombia and Ecuador are filled whole, though that sentence names only a part of each: the east, the west and the north-west. Tamaulipas, named under Food, and Cozumel Island, named under Conservation, have no fill of their own. Nor have northern South America and the Andes, named under the bird’s past.",
+   "key_sha256": "a15f2eff933601b17c248d45f6bd1c836b6bb0926ffaa9e20e7e89d46a1a7771",
+   "note": "The map legend reads 'Lives: Mexico, Central America, Colombia, Ecuador', which matches the range sentence 'from eastern Mexico […]'. The note rightly says that Mexico, Colombia and Ecuador are filled whole though the sentence names only part of each, and that Tamaulipas, Cozumel Island, northern South America and the Andes, named in other sentences, have no fill of their own.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Diet/p1/s4",
+    "wp:Status/p1/s3",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s5"
+   ]
+  }
+ ]
+}

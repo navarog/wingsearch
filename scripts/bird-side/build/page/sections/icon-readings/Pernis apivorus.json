@@ -1,0 +1,14 @@
+{
+ "bird": "Pernis apivorus",
+ "readings": [
+  {
+   "icon": "lorc/maggot",
+   "word": "larvæ",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a fat grub (an insect larva, such as a beetle grub) curled into a C and seen from the side: a bumpy, ringed back, short legs on the inner side, and a round head with jaws at the right (could also be: a caterpillar; at a quick glance also a cloud, a curly wig or a head of broccoli; a curled grub is likelier)",
+   "verdict": "fits",
+   "note": "On a closer look the picture shows a fat curled grub with ringed back, short legs and a head with jaws, which is an insect larva, though at a quick glance the bumpy shape is not read at once.",
+   "round": "702"
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": false,
+   "differences": [
+    {
+     "words_have": "SPLENDENS.",
+     "picture_has": "SPLENDENS,",
+     "class": "punctuation"
+    }
+   ],
+   "note": "Not certain. The mark after SPLENDENS sits on the very right edge of the cut-out and is partly cut by it; what is left looks like a comma (a point with a small tail), not a clean full stop. It may be a full stop clipped by the edge; I could not read it for certain and did not decide in favour of the words. All letters and the second line (THE COMMON GREY CROW.) agree.",
+   "words": "CORONE SPLENDENS. (THE COMMON GREY CROW.)",
+   "then": "kept: cut again with the margin beside it and enlarged to 600 %, the mark after “SPLENDENS” is a round point on the line of the same size and place as the full stop that closes the heading “LOBIVANELLUS INDICUS.” of the second volume, set beside it; it has no tail; it is a full stop, cut by the edge of the first cut-out, and the first reading stands"
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Distribution.—This Crow, which is very abundant in Ceylon within its limits, is localized in a curious manner round the coast."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "It is chiefly confined to towns and their immediate environs, being found in the interior only as a straggler, and even then is not met with many miles from the coast."
+  },
+  "range5-1": {
+   "same": true,
+   "words": "This well-known bird inhabits the whole of India from the south to the Himalayas; it is found in Nepal, but does not extend as far into the range as the interior of Sikhim; it is obtained at Darjiling, however, whence there are specimens in the national collection."
+  },
+  "range6-1": {
+   "same": true,
+   "words": "To the eastward of the Bay of Bengal the dark race, Corvus insolens of Hume, replaces it, but it reappears, whether as a migrant or resident is still uncertain, in Malacca."
+  },
+  "range7-1": {
+   "same": true,
+   "words": "As regards the peninsula of India it extends as far to the north-west as Sindh, where it is plentiful."
+  },
+  "habits3-1": {
+   "same": true,
+   "note": "Curly quotation marks and apostrophes in the print as in the words; the print sets a space inside the quotation marks (“ tats,” and “ master’s ”), which is spacing only.",
+   "words": "In the bungalow verandah the Crow proves himself a terrible nuisance; seated on the tops of the green “tats,” or slyly perched on the window-sill with his head awry, he does not scruple to pounce down, and in the momentary absence of the Ayah snatch the bread from the children’s hands, or dart into the nursery and upset the milk-jug on the table; or he will glide noiselessly through the breakfast-room window and in an instant pounce upon the sideboard or table, and having from afar selected the most tempting-looking cutlet or the best viand is off again before the Appu, who is laying “ master’s” breakfast, can, with a well-aimed blow, effectually stop the thief."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "A striking instance of the Crow’s love of mischief and his innate impudence was exemplified at Colombo in his habit of annoying the unoffending little Grebes which frequented the lake; apparently for the sake of seeing them disappear under the water, he would dart down on them over and over again."
+  },
+  "size7-1": {
+   "same": true,
+   "words": "They are placed in the fork of a tree and made of sticks lined with coir-fibre, small roots, wool, hair, or any substance which will suit the purpose; the interior is very shallow in some and moderately deep in others, and usually measures about 6 inches across."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "The eggs are from three to four in number and vary much in shape, although typically they are slightly pointed ovals."
+  },
+  "size8-1": {
+   "same": true,
+   "note": "Raised points in 1·4, 1·06, 1·6, 1·08.",
+   "words": "They vary considerably in length, but not in general bulk, averaging about 1·4 by 1·06 inch, the largest that I have measured not exceeding 1·6 by 1·08 inch."
+  },
+  "nest5-1": {
+   "same": true,
+   "note": "'soda-' stands at a line end before 'water'; the hyphen of the words cannot be told from a line-end division here.",
+   "words": "Miscellaneous material is used for the construction of the nests, particularly in the matter of lining; and Blyth speaks of some nests being exclusively composed of wires taken from soda-water bottles, which had been purloined from heaps set aside by native servants for sale."
+  },
+  "name8-1": {
+   "same": true,
+   "words": "The Indian Hooded Crow, Kelaart; The Common Indian Crow, Jerdon."
+  },
+  "name9-1": {
+   "same": true,
+   "words": "Kowa, Patti-kowa, Desi-kowa, Hind., in various districts; Kag or Kak, Beng.; Manchi-kaki, Telugu; Nalla-kaka, Tam. (Jerdon)."
+  },
+  "name10-1": {
+   "same": true,
+   "note": "Acute accent on the first a of Gráya is in the print.",
+   "words": "Karavi-kaka, lit. “ Low-caste Crow,” Sinhalese; Kakum, Ceylonese Tamils; Gráya, Portuguese in Ceylon."
+  },
+  "size11-1": {
+   "same": true,
+   "note": "All figures read with raised points.",
+   "words": "Adult male and female. Length 15·75 to 17·0 inches; wing 10·0 to 11·0; tail 6·0 to 6·5; tarsus 1·9 to 2·0; mid toe 1·4 to 1·5, claw (straight) 0·5; bill to gape 1·9 to 2·0. This species is as variable as the last in size, but females average smaller than males."
+  },
+  "range11-1": {
+   "same": true,
+   "words": "It extends across to the Laccadive Islands, in which group Mr. Hume found it at Amini, and heard of it at one or two of the islands nearest Cannanore."
+  },
+  "habits6-1": {
+   "same": true,
+   "words": "He is gifted with as much as, if not more intelligence than any member of his sagacious family; and annoying as he is, on account of his large share of brains, he is nevertheless a most useful adjunct to the sanitary regulations of Indian towns. He thrives to a marvellous degree in all these, his prosperous condition depending mainly on his utter audacity, his entire disregard of man, his thieving propensities, and his accurate powers of observation."
+  },
+  "food6-1": {
+   "same": true,
+   "note": "'every thing' is two words in the print, as in the words.",
+   "words": "I question, however, whether his absence from the towns would not in the end lead to much harm, for he is a most useful scavenger, and clears the streets and back premises of every thing thrown out from the houses, which would otherwise speedily decompose in the rays of the tropical sun."
+  }
+ }
+}

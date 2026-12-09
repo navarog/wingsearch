@@ -1,0 +1,55 @@
+{
+ "bird": "Meleagris ocellata",
+ "fills": [
+  {
+   "area": "MX-CAM",
+   "kind": "lives",
+   "words": "Quintana Roo, Campeche, Yucatán, Tabasco, and Chiapas",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MX-CHP",
+   "kind": "lives",
+   "words": "Quintana Roo, Campeche, Yucatán, Tabasco, and Chiapas",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MX-ROO",
+   "kind": "lives",
+   "words": "Quintana Roo, Campeche, Yucatán, Tabasco, and Chiapas",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MX-TAB",
+   "kind": "lives",
+   "words": "Quintana Roo, Campeche, Yucatán, Tabasco, and Chiapas",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MX-YUC",
+   "kind": "lives",
+   "words": "Quintana Roo, Campeche, Yucatán, Tabasco, and Chiapas",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BLZ",
+   "kind": "lives",
+   "words": "Belize",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GTM",
+   "kind": "lives",
+   "words": "northern Guatemala",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

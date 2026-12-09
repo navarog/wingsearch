@@ -1,0 +1,20 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals: Sp. 12. STRIGOPS HABROPTILUS, G. R. Gray. (author in italics). Second line in capitals and small capitals as type style: Kakapo.",
+   "words": "Sp. 12. STRIGOPS HABROPTILUS, G. R. Gray. Kakapo."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "evi-dence is divided at a line end; Maories as in the words.",
+   "words": "Long before 1845, when a skin of this extraordinary Parrot was for the first time sent to Europe, we had conclusive evidence of the existence of the species, from the circumstance of plumes made of its feathers being worn by the Maories."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "pro-bably, extirpa-tion and doubt-less are divided at line ends; colon after causes and the semicolons agree.",
+   "words": "At no very distant date it doubtless inhabited alike all the islands of the New Zealand group; but it probably no longer exists in the northern island, its extirpation thence being doubtless attributable to a variety of causes: it is that portion of the country in which the natives have chiefly resided, and the introduction since the visit of the celebrated navigator Cook, of the Pig, the Dog, the Cat, and that universal pest the brown or Norway Rat, has doubtless tended greatly to produce such a result; for these animals having now become wild, we may reasonably infer that they have played no inconsiderable part in the destruction, not only of this comparatively helpless bird, but of many others; the time is probably not far distant when these marauders will obtain a footing in the middle and southern islands, the result of which may be anticipated by what has already occurred."
+  }
+ }
+}

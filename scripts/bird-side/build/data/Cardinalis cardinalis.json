@@ -1,0 +1,796 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Cardinalis cardinalis",
+ "common": "Northern Cardinal",
+ "card": {
+  "id": 175,
+  "common": "Northern Cardinal",
+  "set": "core",
+  "points": 3.0,
+  "wingspan_cm": 30,
+  "egg_limit": 5.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America"
+  ],
+  "fact_line": "In most North American species, only males sing, but female cardinals break this rule.",
+  "power": "Gain 1 [fruit] from the supply.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 511,
+   "page": "455",
+   "lines": [
+    [
+     511,
+     4
+    ],
+    [
+     511,
+     5
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 511,
+     "page": "455",
+     "text_layer": "C. cardina'lis. (Figs. 310, 311.) Cardinal Grosbeak. Cardinal Redbird. Crested Redbird. Virginia Redbird. Virginia Nightingale.",
+     "text": "C. cardina'lis. (Figs. 310, 311.) Cardinal Grosbeak. Cardinal Redbird. Crested Redbird. Virginia Redbird. Virginia Nightingale.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "C. cardinalis, “Cardinal Grosbeak”: the card's bird under an older English name",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n508/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 511,
+   "page": "455",
+   "lines": [
+    [
+     511,
+     5
+    ],
+    [
+     511,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 511,
+     "page": "455",
+     "text_layer": "Adult $: Rich red, usually vermilion, sometimes rosy; pure and intense on crest and under parts, darker on back, where obscured with ashy-gray, as it is also on upper surfaces of wings and tail; feathers of wings",
+     "text": "Adult ♂: Rich red, usually vermilion, sometimes rosy; pure and intense on crest and under parts, darker on back, where obscured with ashy-gray, as it is also on upper surfaces of wings and tail; feathers of wings",
+     "differences": [
+      {
+       "text_layer": "Adult $:",
+       "scan": "Adult ♂:"
+      }
+     ]
+    },
+    {
+     "leaf": 511,
+     "page": "455",
+     "text_layer": "fuscous on inner webs. A jet-black mask on face, entirely surrounding l)ill, extending on throat. Bill coral-red; feet brown.",
+     "text": "fuscous on inner webs. A jet-black mask on face, entirely surrounding bill, extending on throat. Bill coral-red; feet brown.",
+     "differences": [
+      {
+       "text_layer": "l)ill",
+       "scan": "bill"
+      }
+     ],
+     "joins": "runs on; the text layer has other lines between"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n508/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n508/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 511,
+   "page": "455",
+   "lines": [
+    [
+     511,
+     11
+    ],
+    [
+     511,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 511,
+     "page": "455",
+     "text_layer": "Length 8.00-9.00",
+     "text": "Length 8.00–9.00",
+     "differences": [
+      {
+       "text_layer": "8.00-9.00",
+       "scan": "8.00–9.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n508/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n508/mode/1up"
+   ],
+   "label": "Length, male",
+   "value": "8.00–9.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "20.3–22.9",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 511,
+   "page": "455",
+   "lines": [
+    [
+     511,
+     11
+    ],
+    [
+     511,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 511,
+     "page": "455",
+     "text_layer": "extent 11. OO-l^'.OO",
+     "text": "extent 11.00–12.00",
+     "differences": [
+      {
+       "text_layer": "11. OO-l^'.OO",
+       "scan": "11.00-12.00"
+      },
+      {
+       "text_layer": "11.00-12.00",
+       "scan": "11.00–12.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n508/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n508/mode/1up"
+   ],
+   "label": "Extent, male",
+   "value": "11.00–12.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "27.9–30.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: written by the builder's hand, after the place was looked at on the page's picture: the line of the measures cut whole and enlarged to 250 %, and the figure alone to 500 %: the stroke between 11.00 and 12.00 is as long as the strokes of 8.00–9.00 and 3.50–4.00 on the same line and stands at their height; it is thinner, lightly inked; an en dash, as the book sets between two figures, and the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "11.00–12.00 (en dash)",
+        "picture_has": "11.00-12.00 (a short, light dash, hyphen length)",
+        "class": "punctuation"
+       }
+      ],
+      "note": "Letters and figures agree. The dash between 11.00 and 12.00 is visibly shorter and lighter than the dashes in 8.00–9.00 and 3.50–4.00 on the same line and about the length of the hyphen in 'coral-red'; it looks like a hyphen, not an en dash. The mark is small and I could not tell for certain, so I did not decide in favour of the words.",
+      "words": "extent 11.00–12.00",
+      "then": "kept: written by the builder's hand, after the place was looked at on the page's picture: the line of the measures cut whole and enlarged to 250 %, and the figure alone to 500 %: the stroke between 11.00 and 12.00 is as long as the strokes of 8.00–9.00 and 3.50–4.00 on the same line and stands at their height; it is thinner, lightly inked; an en dash, as the book sets between two figures, and the first reading stands"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hen",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 511,
+   "page": "455",
+   "lines": [
+    [
+     511,
+     12
+    ],
+    [
+     511,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 511,
+     "page": "455",
+     "text_layer": "9 ratlier less: Ashy-bmwn, i>aler and somewhat ycUowisli-brown below, witli traces of red; reddening much as in J on crest, wings, and tail.",
+     "text": "♀ rather less: Ashy-brown, paler and somewhat yellowish-brown below, with traces of red; reddening much as in ♂ on crest, wings, and tail.",
+     "differences": [
+      {
+       "text_layer": "9 ratlier less: Ashy-bmwn, i>aler",
+       "scan": "♀ rather less: Ashy-brown, paler"
+      },
+      {
+       "text_layer": "ycUowisli-brown",
+       "scan": "yellowish-brown"
+      },
+      {
+       "text_layer": "witli",
+       "scan": "with"
+      },
+      {
+       "text_layer": "as in J on",
+       "scan": "as in ♂ on"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n508/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n508/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "young",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 511,
+   "page": "455",
+   "lines": [
+    [
+     511,
+     14
+    ],
+    [
+     511,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 511,
+     "page": "455",
+     "text_layer": "Young ,$■. At first like 9? 1^>'t soon reddening; at an early age, bill dark.",
+     "text": "Young ♂: At first like ♀, but soon reddening; at an early age, bill dark.",
+     "differences": [
+      {
+       "text_layer": "Young ,$■. At first like 9? 1^>'t soon",
+       "scan": "Young ♂: At first like ♀, but soon"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n508/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n508/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 511,
+   "page": "455",
+   "lines": [
+    [
+     511,
+     14
+    ],
+    [
+     512,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 511,
+     "page": "455",
+     "text_layer": "Eastern U. S. southerly, seldom N. to the Connecticut Valley",
+     "text": "Eastern U. S. southerly, seldom N. to the Connecticut Valley;",
+     "differences": [
+      {
+       "text_layer": "the Connecticut Valley",
+       "scan": "the Connecticut Valley;"
+      }
+     ]
+    },
+    {
+     "leaf": 511,
+     "page": "455",
+     "text_layer": "lower Hudson Valley, and Great",
+     "text": "lower Hudson Valley, and Great",
+     "differences": [],
+     "joins": "runs on; the text layer has other lines between"
+    },
+    {
+     "leaf": 511,
+     "page": "455",
+     "text_layer": "Lakes region, and only casually finther N.; W. to th",
+     "text": "Lakes region, and only casually further N.; W. to the",
+     "differences": [
+      {
+       "text_layer": "finther",
+       "scan": "further"
+      },
+      {
+       "text_layer": "W. to th",
+       "scan": "W. to the"
+      }
+     ],
+     "joins": "runs on; the text layer has the lines out of order"
+    },
+    {
+     "leaf": 511,
+     "page": "455",
+     "text_layer": "Great Plains; resident in the Hermu-",
+     "text": "Great Plains; resident in the Bermu",
+     "differences": [
+      {
+       "text_layer": "the Hermu-",
+       "scan": "the Bermu"
+      }
+     ],
+     "joins": "runs on; the text layer has other lines between"
+    },
+    {
+     "leaf": 512,
+     "page": "456",
+     "text_layer": "das; along the Mexican border shading into other varieties.",
+     "text": "das; along the Mexican border shading into other varieties.",
+     "differences": [],
+     "joins": "continues; the word is divided between the pages"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n508/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n508/mode/1up",
+    "https://archive.org/details/keytonorthameric01coue/page/n509/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: written by the builder's hand, after the place was looked at on the page's picture: the reader's cut-out ends inside the last word. On the whole lines of the page (leaf 511, enlarged to 150 %) the line reads “Lakes region, and only casually further N.; W. to the Great Plains; resident in the Bermu-”: the word is “the”, whole, and the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "to the",
+        "picture_has": "to th + the left part of a round letter, cut by the right edge of the picture",
+        "class": "missing from the picture"
+       }
+      ],
+      "note": "All words agree up to 'to th'. The last letter of 'the' is cut by the right edge of the cut-out: only the left curve of a round letter shows (it fits e, but also c or o), so it cannot be read for certain.",
+      "words": "Lakes region, and only casually further N.; W. to the",
+      "then": "kept: written by the builder's hand, after the place was looked at on the page's picture: the reader's cut-out ends inside the last word. On the whole lines of the page (leaf 511, enlarged to 150 %) the line reads “Lakes region, and only casually further N.; W. to the Great Plains; resident in the Bermu-”: the word is “the”, whole, and the first reading stands"
+     }
+    ]
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 512,
+   "page": "456",
+   "lines": [
+    [
+     512,
+     1
+    ],
+    [
+     512,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 512,
+     "page": "456",
+     "text_layer": "A bird uf striking appearance and brilliant vocal powers, resident and abundant from the Middle States southward; inhabits thickets, tangle, and undergrowth of all kinds, whence issue its rich rolling whistling notes, while the performer, brightly clad as he is, often eludes observation by his shyness, vigilance, and activity.",
+     "text": "A bird of striking appearance and brilliant vocal powers, resident and abundant from the Middle States southward; inhabits thickets, tangle, and undergrowth of all kinds, whence issue its rich rolling whistling notes, while the performer, brightly clad as he is, often eludes observation by his shyness, vigilance, and activity.",
+     "differences": [
+      {
+       "text_layer": "bird uf",
+       "scan": "bird of"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n509/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n509/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 512,
+   "page": "456",
+   "lines": [
+    [
+     512,
+     5
+    ],
+    [
+     512,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 512,
+     "page": "456",
+     "text_layer": "The nest, built loosely of bark-strips, twigs, leaves, and grasses, is placed in a bush, vine, or low thick tree; eggs 1.00-1.10 X 0.70-0.80, profusely marked with browns, from reddish to dark chocolate, with neutral tint in the shell, usually in fine dotting or marbling pattern.",
+     "text": "The nest, built loosely of bark-strips, twigs, leaves, and grasses, is placed in a bush, vine, or low thick tree; eggs 1.00–1.10 × 0.70–0.80, profusely marked with browns, from reddish to dark chocolate, with neutral tint in the shell, usually in fine dotting or marbling pattern.",
+     "differences": [
+      {
+       "text_layer": "1.00-1.10 X 0.70-0.80",
+       "scan": "1.00-1.10 × 0.70-0.80"
+      },
+      {
+       "text_layer": "1.00-1.10",
+       "scan": "1.00–1.10"
+      },
+      {
+       "text_layer": "0.70-0.80",
+       "scan": "0.70–0.80"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n509/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n509/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: written by the builder's hand, after the place was looked at on the page's picture: the egg's measures enlarged to 400 %: the stroke between 0.70 and 0.80 is as long as the one between 1.00 and 1.10 just before it and stands at its height; it is thinner, lightly inked; an en dash, and the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "0.70–0.80 (en dash)",
+        "picture_has": "0.70-0.80 (a short, light dash, hyphen length)",
+        "class": "punctuation"
+       }
+      ],
+      "note": "Letters, figures, the × signs and all other marks agree; 'marbling' is divided at a line end. The dash between 0.70 and 0.80 is visibly shorter and lighter than the dash in 1.00–1.10 just before it; it looks like a hyphen, not an en dash. Small mark, not certain; I did not decide in favour of the words.",
+      "words": "The nest, built loosely of bark-strips, twigs, leaves, and grasses, is placed in a bush, vine, or low thick tree; eggs 1.00–1.10 × 0.70–0.80, profusely marked with browns, from reddish to dark chocolate, with neutral tint in the shell, usually in fine dotting or marbling pattern.",
+      "then": "kept: written by the builder's hand, after the place was looked at on the page's picture: the egg's measures enlarged to 400 %: the stroke between 0.70 and 0.80 is as long as the one between 1.00 and 1.10 just before it and stands at its height; it is thinner, lightly inked; an en dash, and the first reading stands"
+     }
+    ]
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 512,
+   "page": "456",
+   "lines": [
+    [
+     512,
+     8
+    ],
+    [
+     512,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 512,
+     "page": "456",
+     "text_layer": "Two or three broods are reared in the South.",
+     "text": "Two or three broods are reared in the South.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n509/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n509/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cage",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 512,
+   "page": "456",
+   "lines": [
+    [
+     512,
+     8
+    ],
+    [
+     512,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 512,
+     "page": "456",
+     "text_layer": "Like the Rose-breasted Grosbeak, the Cardinal is a fiivorite cage-bird.",
+     "text": "Like the Rose-breasted Grosbeak, the Cardinal is a favorite cage-bird.",
+     "differences": [
+      {
+       "text_layer": "fiivorite",
+       "scan": "favorite"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n509/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n509/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: written by the builder's hand, after the place was looked at on the page's picture: the reader's cut-out lacks the first word of its second line. On the whole lines of the page (leaf 512) one line ends “Like the Rose-breasted Gros-” and the next begins “beak, the Cardinal is a favorite cage-bird.”: “Grosbeak,” is whole in the print, and the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "Grosbeak,",
+        "picture_has": "Gros- (end of the first line; the second line of the cut-out begins at 'the Cardinal', 'beak,' is cut off at the left edge)",
+        "class": "missing from the picture"
+       }
+      ],
+      "note": "The cut-out is trimmed at its left edge, so the continuation 'beak,' of the divided word 'Gros-beak,' does not show. All that is in the picture agrees: 'Like the Rose-breasted Gros-' and 'the Cardinal is a favorite cage-bird.'",
+      "words": "Like the Rose-breasted Grosbeak, the Cardinal is a favorite cage-bird.",
+      "then": "kept: written by the builder's hand, after the place was looked at on the page's picture: the reader's cut-out lacks the first word of its second line. On the whole lines of the page (leaf 512) one line ends “Like the Rose-breasted Gros-” and the next begins “beak, the Cardinal is a favorite cage-bird.”: “Grosbeak,” is whole in the print, and the first reading stands"
+     }
+    ]
+   }
+  },
+  {
+   "id": "name",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 512,
+   "page": "456",
+   "lines": [
+    [
+     512,
+     9
+    ],
+    [
+     512,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 512,
+     "page": "456",
+     "text_layer": "(C. virginianus of all former eds. of the Key; but by the canons of the A. 0. U., in tlie formulation of which I took part, I am obliged to use the miserable tautonymy of Cardinalis cardinalis, so offensive to literaiy good taste.)",
+     "text": "(C. virginianus of all former eds. of the Key; but by the canons of the A. O. U., in the formulation of which I took part, I am obliged to use the miserable tautonymy of Cardinalis cardinalis, so offensive to literary good taste.)",
+     "differences": [
+      {
+       "text_layer": "A. 0. U.",
+       "scan": "A. O. U."
+      },
+      {
+       "text_layer": "tlie",
+       "scan": "the"
+      },
+      {
+       "text_layer": "literaiy",
+       "scan": "literary"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n509/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n509/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "len",
+     "ext",
+     "hen",
+     "young",
+     "habitat1",
+     "voice1",
+     "nest1",
+     "nest2",
+     "cage",
+     "name"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size2",
+   "leaf": 511,
+   "parts": [
+    "Bill coral-red; feet brown."
+   ],
+   "why": "proposed by the chooser and not kept: it stands in the male's plumage, which is kept whole"
+  },
+  {
+   "item": "size3",
+   "leaf": 511,
+   "parts": [
+    "Length 8.00-9.00; extent 11."
+   ],
+   "why": "proposed by the chooser and not kept: the length and the extent are kept as numbers"
+  },
+  {
+   "item": "size4",
+   "leaf": 511,
+   "parts": [
+    [
+     "OO-l^'.OO; wing .•3.50-4.00;",
+     "and tail."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: the length and the extent are kept as numbers; the female's and the young's sentences are kept by themselves"
+  },
+  {
+   "item": "range1",
+   "leaf": 512,
+   "parts": [
+    [
+     "Resident birds of",
+     "by Ridgw."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: it speaks of the birds of Florida, which the book counts apart as C. c. floridanus"
+  }
+ ],
+ "uses": [
+  "size1",
+  "len",
+  "ext",
+  "hen",
+  "young",
+  "habitat1",
+  "voice1",
+  "nest1",
+  "nest2",
+  "cage",
+  "name"
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Calliphlox amethystina",
+ "common": "Amethyst Woodstar",
+ "card": {
+  "id": 2000,
+  "common": "Amethyst Woodstar",
+  "set": "americas",
+  "points": 0,
+  "wingspan_cm": 0,
+  "egg_limit": 0,
+  "nest": "none",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {},
+  "food_or": false,
+  "food_alt": false,
+  "continents": [],
+  "fact_line": null,
+  "power": null,
+  "color": "white",
+  "predator": false,
+  "card_type": "Hummingbird",
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/hummingbirds.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Calliphlox amethystina.json",
+  "result": "a heading carries the species word under another genus: read the leaf",
+  "volumes_searched": 98,
+  "volumes_not_searched": 0,
+  "headings_found": 6,
+  "lines_to_read": 9,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, every leaf the look names. None is this bird’s: the headings are of brown doves of the Philippines (“PHAPITRERON AMETHYSTINA Bonaparte” and two more, McGregor 1909, leaves 52 to 55; “1. Phabotreron amethystina”, the British Museum’s Catalogue of Birds, vol. 21, leaf 90) and of a sunbird of Africa (“52. Cinnyris amethystina”, the Catalogue, vol. 9, leaves 112 and 113; lines of lists in Gray’s Genera of Birds, vol. 3, leaves 486 and 490). A list of names in Gray’s Genera, vol. 3, leaf 480, has the line “Mellisuga amethystina.”, a bare name with nothing under it. No account of this bird in a held book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

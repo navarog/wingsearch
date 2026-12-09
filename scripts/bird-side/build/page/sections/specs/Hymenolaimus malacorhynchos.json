@@ -1,0 +1,901 @@
+{
+ "bird": "Hymenolaimus malacorhynchos",
+ "slug": "blue-duck",
+ "name": "Blue Duck",
+ "sources": {
+  "wikipedia": "Blue_duck",
+  "wikidata": "Q420499"
+ },
+ "why": [
+  "The lead is the fast water: the 1873 book has the duck perfectly at home in a mountain torrent, and the article has it feeding in cold, fast streams on feet made for the current. The page has no picture: the leaves of the book’s account hold no figure.",
+  "The article is long, so the page chooses: the river, the food taken from stones, the pair and its territory, the stoats. Where a source gives numbers they are drawn: the length against the spread wings, male against female, the days on the eggs against the days to fledging, and two shares that tell of the stoats. The map is the 1873 book’s, New Zealand whole."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "At home in the rapids",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This duck finds its food in mountain streams that are cold, fast and clean. Webbed feet give it the power to swim in a fast-flowing current.",
+      "on": [
+       "wp:Foraging/p1/s1",
+       "wp:Description/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1873 book sets the scene far up a mountain gorge, where a foaming torrent rushes over its shingle bed and surges round huge boulders.",
+      "on": [
+       "voice1"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "quote": "voice1",
+      "from": "there the Blue Duck is perfectly at home",
+      "to": "amidst the noise of the rushing waters"
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1873 book says it can turn itself round in the water without losing ground, however rapid the stream, as though its body were worked on a pivot.",
+      "on": [
+       "habits2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "An 1873 book has it climbing the slippery face of the rocks with ease, helped by its wings, which carry a hard knob at the bend.",
+      "on": [
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "50–55",
+        "unit": "cm",
+        "as": "50–55 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "number1"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread, in an 1873 book",
+       "stat": {
+        "id": "span",
+        "number": "number2"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight",
+        "stat": {
+         "id": "w-m",
+         "fig": "820–970",
+         "unit": "g",
+         "as": "820–970 grams",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "A female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "680–870",
+         "unit": "g",
+         "as": "680–870 g",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its feathers are a dark grey, like slate. The head has a greenish shine, and the breast is flecked with chestnut.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Male and female wear mostly the same plumage; she has slightly less chestnut on the chest. The iris of a grown bird’s eye is yellow, a young one’s grey.",
+      "on": [
+       "wp:Description/p1/s5",
+       "wp:Description/p2/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It depends heavily on rivers that are clean and stable. Today it is found on rivers of medium to steep slope, with forest partly covering them overhead and plants along the banks.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s1",
+       "wp:Distribution_and_habitat/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It rests close to a stable undercut in the river bank, made by the roots of trees, or among heaps of logs.",
+      "on": [
+       "wp:Distribution_and_habitat/p4/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "The writer of an 1873 book believed that this duck was to be found at the sources of all the mountain streams of his country.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "lorc/maggot",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Diet/p1/s1",
+        "from": "larvae"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet/p1/s5",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "The first picture is a curled grub; it stands for “larvae”. Both words under the pictures are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It lives almost wholly on the larvae of water animals without backbones. It also takes silt, and berries off the plants of the riverside.",
+      "on": [
+       "wp:Diet/p1/s1",
+       "wp:Diet/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "A study on the Manganuioteao, a river in the middle of the North Island, found midge larvae and cased caddisfly larvae to be the commonest prey.",
+      "on": [
+       "wp:Diet/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1873 book: the crops of the Blue Ducks its writer opened were filled with a kind of “caddis-worm”. He assumed that this insect is the duck’s chief food, if not its only food.",
+      "on": [
+       "food1",
+       "size5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It dabbles and it dives for food. When it dabbles, it scours rocks more than it works the top of the water; diving is the way it uses less often.",
+      "on": [
+       "wp:lead/p4/s4",
+       "wp:Foraging/p1/s2",
+       "wp:Foraging/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "The upper bill has a soft flap, shaped like a half circle, that guards it against wear while the duck dabbles.",
+      "on": [
+       "wp:Description/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–9",
+        "unit": "eggs",
+        "as": "4–9 white eggs",
+        "on": [
+         "wp:Breeding/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "The article also says:",
+        "stat": {
+         "id": "clutch-usual",
+         "fig": "6",
+         "unit": "eggs",
+         "as": "usually lay six eggs",
+         "on": [
+          "wp:Breeding/p2/s4"
+         ],
+         "q": "usually"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "35",
+        "unit": "days",
+        "as": "35 days",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "Days on the eggs"
+       },
+       {
+        "label": "Days until a chick is fully fledged",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "70",
+         "unit": "days",
+         "as": "after 70 days",
+         "on": [
+          "wp:Breeding/p1/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is built of sticks and grasses and lies hidden: under rocks or logs, in a cave, or in thick plants by the river. Nests are also found in hollow logs.",
+      "on": [
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The nesting period runs from August to December. The female sits on the eggs; her mate meanwhile keeps intruders out of the territory.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Its eggs are white, shiny and elliptical in shape.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1873 book tells of several eggs of this bird in the Canterbury Museum and gives their measure as “2·6 inches in length by 1·7 in breadth”. It calls them narrower than the eggs of most other ducks, and pale cream-coloured with a slight tinge of green.",
+      "on": [
+       "size7"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "A pair holds a territory along a river all year round. Male and female defend it together and bring up their broods as they do so.",
+      "on": [
+       "wp:Behaviour/p1/s1",
+       "wp:Mating/p1/s1",
+       "wp:Territoriality/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "A male whistles on a high pitch; a female growls with a rattle, or gives grating notes that are low in pitch. The male calls much more than the female; usually his call is a “whio”, given in the morning.",
+      "on": [
+       "wp:Song/p1/s1",
+       "wp:Song/p1/s2",
+       "wp:Territoriality/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "An 1873 book calls it a very tame bird. It often stays perfectly quiet on a boulder until a person comes within a few feet; then it sidles off into the water, swims into the nearest rapid and lets the current hurry it down.",
+      "on": [
+       "size4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "Ducks that hold a territory feed more early in the morning and late in the evening. Those without one tend to feed more around midday.",
+      "on": [
+       "wp:Foraging/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "NZL",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "It does not, however, occur out of New Zealand",
+       "to": "It does not, however, occur out of New Zealand"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat2",
+       "from": "at the far north",
+       "to": "at the far north"
+      },
+      "why": "a direction, not the name of a land; and the writer never got a specimen there"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "size7",
+       "from": "in the Canterbury Museum",
+       "to": "in the Canterbury Museum"
+      },
+      "why": "the name of a museum that keeps eggs of the bird; the book does not say there that the bird lives in Canterbury"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "New Zealand is filled whole: an 1873 book says that the duck does not occur out of New Zealand, and these words of it name no smaller land. The far north, where the book’s writer never got a specimen, has no fill of its own.",
+    "on": [
+     "range2",
+     "habitat2"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1873, which names New Zealand as a whole; so the whole land is filled. The first line below says more exactly where the duck lives: on the North Island and on the South Island.",
+    "of": [
+     "map1",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "New Zealand is the only land where this duck lives. It has two subspecies: one on the North Island, the other on the South Island.",
+      "on": [
+       "wd:P183",
+       "wp:lead/p1/s1",
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In the 1700s, when voyages from Europe to New Zealand grew important, the duck was widespread and plentiful there. The 1950s were the last years in which people commonly saw it.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Evidence from the past suggests that it once lived on islands off New Zealand’s coast as well, not only on the North Island and the South Island.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Exploring the Waiatoto River in 1891, Charlie Douglas was surprised: on an earlier visit the blue ducks had been there in hundreds, and now he had seen only one.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Distribution_and_habitat/p2/s3",
+       "wp:Distribution_and_habitat/p2/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "The IUCN calls the duck endangered because its population is shrinking and badly broken up. The NZTCS, New Zealand’s system for classifying threats, lists it as Nationally Endangered.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "All Blue Ducks, as a census of 2010 estimated",
+       "stat": {
+        "id": "pop",
+        "fig": "2,500–3,000",
+        "unit": "birds",
+        "as": "2,500–3,000 individuals",
+        "on": [
+         "wp:Status/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Females lost to stoats in the moulting season, in a 2022 study",
+        "stat": {
+         "id": "stoat",
+         "fig": "57",
+         "unit": "%",
+         "as": "57 percent",
+         "on": [
+          "wp:Status/p2/s2"
+         ]
+        }
+       },
+       {
+        "label": "Males, in some populations now",
+        "other": true,
+        "stat": {
+         "id": "males",
+         "fig": "70",
+         "unit": "%",
+         "as": "70 percent",
+         "on": [
+          "wp:Status/p2/s6"
+         ]
+        }
+       }
+      ],
+      "note": "Stoats are a special danger to a female while she nests."
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its threats include predators: the stoat, which was introduced, and the weka, a natural one. Poaching, accidents, hydroelectric dams, floods, avalanches and slips are threats as well.",
+      "on": [
+       "wp:Status/p2/s1",
+       "wp:Status/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "In 2009 New Zealand’s Department of Conservation began a ten-year programme to protect the duck at eight sites by controlling predators, and then to bring it back all over its former range.",
+      "on": [
+       "wp:Status/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "When the duck is frightened, or in a fight, its pale grey bill turns a clear pink.",
+      "on": [
+       "wp:Description/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "A duckling’s bill is green when it hatches and takes on its lasting colour eight hours afterwards.",
+      "on": [
+       "wp:Description/p2/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A Blue Duck is pictured on the back of New Zealand’s 10-dollar banknote.",
+      "on": [
+       "wp:Status/p4/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Dogs with specially trained noses help people to find its nests.",
+      "on": [
+       "wp:Captivity/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Whio is its Māori name. The male’s high-pitched whistle gave the duck that name.",
+      "on": [
+       "wp:lead/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1873 book gives the native name as Wio, and says the duck gets that name from its peculiar whistling note.",
+      "on": [
+       "name3",
+       "voice2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Its scientific name is made of Ancient Greek words. Hymenolaimus, the name of its genus, joins “skin” or “membrane” with “throat”; malacorhynchos joins “soft” with “bill”.",
+      "on": [
+       "wp:Taxonomy/p1/s7",
+       "wp:Taxonomy/p1/s8",
+       "wp:Taxonomy/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Captain Cook saw this duck in Dusky Sound, on the South Island, on the second voyage he made to the South Pacific. In 1777 Cook and Georg Forster, a naturalist, each told of it in his own account of the voyage.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Two more names for it: blue mountain duck, or just mountain duck.",
+      "on": [
+       "wp:Taxonomy/p3/s2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In the English of New Zealand the duck commonly goes by its Māori name, and the article tells how to say it: FEE-oh.",
+   "on": [
+    "wp:Taxonomy/p3/s1"
+   ],
+   "why": "the checker refuses a line on this sentence: it does not stand in the pinned bytes as plain words (the way to say the name is set in marks of its own). The name and the whistle rest on a sentence of the opening instead"
+  },
+  {
+   "say": "A young Blue Duck has outsized feet and legs. They help it to swim in fast water too, and to jump onto big rocks and logs.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "the page ran long; the lead keeps the grown bird’s feet"
+  },
+  {
+   "say": "For resting, breeding and moulting it also uses a wider area, with side streams and small separate streams.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s4"
+   ],
+   "why": "the page ran long; Habitat keeps the river and the resting place"
+  },
+  {
+   "say": "He never managed to get a specimen in the far north; yet the native people of that part knew its name perfectly well.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "said under the map, in the line on what is filled"
+  },
+  {
+   "say": "To him, the troublesome task of getting the insect out of its stone-covered cell seemed to explain what the fleshy membrane that fringes the duck’s bill is for.",
+   "on": [
+    "size5"
+   ],
+   "why": "a guess of 1873 on top of an assumption; the page ran long"
+  },
+  {
+   "say": "Young ducks try to set up their own territories close to the catchment they were born in. The species rarely settles beyond it.",
+   "on": [
+    "wp:Behaviour/p1/s4",
+    "wp:Behaviour/p1/s5"
+   ],
+   "why": "the page ran long, and “catchment” is a hard word"
+  },
+  {
+   "say": "A Mr. Travers, an 1873 book reports, suggested why: the bird seems to have been given this singular note because it lives in places so full of the noise of rushing water.",
+   "on": [
+    "voice1"
+   ],
+   "why": "a guess of 1873; the book’s own words in the lead say that the note carries over the noise of the water"
+  },
+  {
+   "say": "The South Island birds are the larger ones. The two were named separate subspecies in 2022, for strong differences in their genes and some in their plumage.",
+   "on": [
+    "wp:Taxonomy/p5/s2",
+    "wp:Taxonomy/p5/s3"
+   ],
+   "why": "the page ran long; the line above names the two subspecies and their islands"
+  },
+  {
+   "say": "The eggs are then taken away. The ducklings hatch and grow up in captivity and are later made ready to be set free.",
+   "on": [
+    "wp:Captivity/p1/s5",
+    "wp:Captivity/p1/s6"
+   ],
+   "why": "the page ran long; the dogs are the fact a child would repeat"
+  },
+  {
+   "say": "John Latham, an English ornithologist who described a specimen in 1785, called it the “soft-billed duck”.",
+   "on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "the page ran long; the Greek words for a soft bill are shown"
+  },
+  {
+   "say": "The census of 2010 put the pairs at 1,200 at the most.",
+   "on": [
+    "wp:Status/p1/s2"
+   ],
+   "why": "the page ran long; the count of all birds is shown"
+  },
+  {
+   "say": "It can live up to 12 years, less where predators take it; the oldest wild one on record passed 13.",
+   "on": [
+    "wp:Description/p2/s9",
+    "wp:Description/p2/s10"
+   ],
+   "why": "a record by itself is no fun fact, and the page ran long"
+  },
+  {
+   "say": "Grown females in moult have been seen 3.5 km away from their territory, in small streams 500 m above the sea.",
+   "on": [
+    "wp:Distribution_and_habitat/p4/s5"
+   ],
+   "why": "a detail of one sighting; Habitat keeps to the river and the resting places"
+  },
+  {
+   "say": "Its nearest relatives are the ducks of the genus Sarkidiornis; it is the only species of its own genus.",
+   "on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ],
+   "why": "needs “genus” explained; not for a child of ten"
+  },
+  {
+   "say": "Blue Ducks were kept in the United Kingdom from the 1970s until at least 2012; the breeding there failed in the end.",
+   "on": [
+    "wp:Captivity/p2/s1",
+    "wp:Captivity/p2/s2"
+   ],
+   "why": "about a zoo project abroad, not about the wild bird; the page ran long"
+  },
+  {
+   "say": "On the Manganuioteao River the groups keep about 1 km between their territories.",
+   "on": [
+    "wp:Territoriality/p1/s1"
+   ],
+   "why": "the sentence is hard to read with certainty, and Behaviour is full"
+  },
+  {
+   "say": "Its eyes face forward, which goes with hunting by sight, as in diving ducks.",
+   "on": [
+    "wp:Foraging/p3/s3"
+   ],
+   "why": "the page ran long; Food keeps to dabbling, diving and the flap of the bill"
+  },
+  {
+   "say": "Tiny structures like combs, round the bill’s edge, help when it dives for food.",
+   "on": [
+    "wp:Description/p2/s5"
+   ],
+   "why": "the page ran long; the soft flap is the more telling part of the bill"
+  },
+  {
+   "say": "Its ways of defending a territory include a flight with the head held low, head-bobbing and calls.",
+   "on": [
+    "wp:Territoriality/p1/s5"
+   ],
+   "why": "a list of terms the article does not explain"
+  },
+  {
+   "say": "When ducklings can fly they usually lose touch with the adults, which in most cases moult and become flightless after that.",
+   "on": [
+    "wp:Mating/p2/s1",
+    "wp:Mating/p2/s2"
+   ],
+   "why": "hard to say plainly from the two sentences; Behaviour is full"
+  },
+  {
+   "say": "In one study area, stoats destroyed clutches after nine days on average, and the single brood to hatch died the day after.",
+   "on": [
+    "wp:Status/p2/s7"
+   ],
+   "why": "grim for a child of ten; the two shares on the ruler tell of the stoats"
+  },
+  {
+   "say": "The Whio Forever Project, begun in 2011 with an energy company, was a five-year programme for the duck.",
+   "on": [
+    "wp:Status/p3/s1"
+   ],
+   "why": "a list of bodies and programmes; Conservation keeps one line on the recovery work"
+  },
+  {
+   "say": "Poison is dropped from the air against pests, which also helps to keep predators away from the duck.",
+   "on": [
+    "wp:Status/p3/s4",
+    "wp:Status/p3/s5"
+   ],
+   "why": "needs much explaining, and the page ran long"
+  },
+  {
+   "say": "A specimen’s folded wing, tail, bill and leg are measured in the 1873 book.",
+   "on": [
+    "size2"
+   ],
+   "why": "measures of one skin; the length and the spread wings are shown"
+  },
+  {
+   "say": "The 1873 book says the duck has no known ally.",
+   "on": [
+    "range2"
+   ],
+   "why": "the article of today names its nearest relatives; told in the doubts"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives 50–55 cm, the 1873 book 22 inches for a male, which is 55.9 cm and lies just above Wikipedia’s span. Wikipedia’s stands on the face (the newer source wins a figure of the living bird); the book’s is behind the “i”.",
+  "The wingspan: the article gives none; the 1873 book’s extent of wings, 29 inches (73.7 cm), stands on the face as the book’s. The data file labels the book’s two measures as a male’s; the passage itself does not say so, and the page says only “in an 1873 book”. The card prints 73.",
+  "The weights: Wikipedia’s spans stand on the ruler. Wikidata gives 897 gram for a grown male and 768 gram for a grown female, from a paper on body sizes; both lie inside Wikipedia’s spans and are not shown.",
+  "The clutch: one sentence of the article has 4–9, another says usually six, and two more give six; the page shows the span and, under it, the usual six. Wikidata’s “litter size” is 5, from a paper on clutch sizes; it lies inside the span and is not shown.",
+  "The eggs’ colour: the article calls them white, the 1873 book pale cream with a slight tinge of green. Both are shown, each with its source.",
+  "When the eggs are laid: one sentence of the article has them laid from August to October, another sets the nesting period between August and December. The page gives the second.",
+  "The food: the 1873 book assumed that a caddis-worm is the chief food, if not the only one. The article’s study on one river found midge larvae as common as the cased caddisflies, and the caddisflies less liked. The page shows the study’s commonest prey and the book’s assumption, each with its source.",
+  "The name: the article writes whio (in its opening, Whio), the 1873 book Wio. The page gives both, each with its source. How the name is said (the article has FEE-oh) is not shown: the checker refuses a line on that sentence, which does not stand in the pinned bytes as plain words. The book’s heading spells the scientific name Hymenolæmus malacorhynchus; the page uses the card’s spelling.",
+  "Relatives: the 1873 book says the duck has no known ally; the article of today names the genus Sarkidiornis as its closest. Neither is on the face.",
+  "The sexes’ size: one sentence calls females smaller, another calls males much larger; the weights on the ruler overlap between 820 and 870 g.",
+  "The map: the 1873 book says only that the duck does not occur out of New Zealand. By the rule of names that fills the land whole (the set’s NZL), with the Chatham Islands and the far southern islands, where no source in hand places the duck; the picture is cut to the frame of the main islands. The article says the duck is now on the North Island and the South Island alone; a fill of the two islands for those sentences would only name again what the book’s fill shows, and the generator takes no such fill. The line under the map says that the land is filled whole and where the duck lives.",
+  "The map, not drawn: “the far north” (a direction; the writer got no specimen there) and “the Canterbury Museum” (a museum’s name, though Canterbury is an area of the set).",
+  "The status: Wikidata’s Endangered is of the Red List’s edition 2021.3. The article says the same of the IUCN and names no year; it adds New Zealand’s own class, Nationally Endangered, which stands beside the status as the article’s.",
+  "The food pictures: the grub under “larvae” is a pair no reader of pictures has held yet; the raspberry under “berries” has been read as fitting.",
+  "The 1873 book’s words “a very tame or stupid bird” are told as “very tame”; the second word is left to the box behind the “i”.",
+  "Charlie Douglas’s note of 1891 is told in the page’s own words; its last clause, with an old nickname for the devil, is left out.",
+  "Not used from Wikidata: the range map image (no source of its own, and a page reads nothing from a map of someone else’s)."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s3",
+   "why": "it speaks of New Zealand’s own class, Nationally Endangered, and of a study of 2021 on how far such species may decline; it states no Red List status and no year of one"
+  }
+ ]
+}

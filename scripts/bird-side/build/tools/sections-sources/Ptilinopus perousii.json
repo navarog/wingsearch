@@ -1,0 +1,26 @@
+{
+ "bird": "Ptilinopus perousii",
+ "files": {
+  "sections/wikipedia/Many-coloured_fruit_dove.html": {
+   "url": "https://en.wikipedia.org/wiki/Many-coloured_fruit_dove",
+   "fetched": "2026-12-07T14:20:09Z",
+   "bytes": 353928,
+   "sha256": "c6556b04131de77c558ef43d2c008214cdf1ea97482c5388e75a3f0c3d38afff",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q540195.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q540195.json",
+   "fetched": "2026-12-07T14:20:19Z",
+   "bytes": 116928,
+   "sha256": "6d3228de04ff27cb3f3d62338c3db2c3d3bb6d3526abc40b07978c230356ce40",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q540195.html": {
+   "url": "https://www.wikidata.org/wiki/Q540195",
+   "fetched": "2026-12-07T14:20:14Z",
+   "bytes": 418579,
+   "sha256": "735666061093825c43348e59a6aa2a940fd58c8c430258b98250fec2068eb26f",
+   "licence": "CC0 1.0"
+  }
+ }
+}

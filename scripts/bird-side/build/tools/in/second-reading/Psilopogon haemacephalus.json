@@ -1,0 +1,92 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Both Æ ligatures are in the print, as in the words.",
+   "words": "XANTHOLÆMA HÆMACEPHALA. (THE CRIMSON-BREASTED BARBET.)"
+  },
+  "habitat2-1": {
+   "same": true,
+   "note": "Small italic type; 'Barbut' reads with a final t and 'à' has its grave accent, as in the words.",
+   "words": "Le Barbut des Philippines, Brisson; Le Cabezon à gorge jaune, Vieill.; The Crimson-gorgeted Barbet, Marshall; Copper-smith, Europeans in Ceylon; Kat-khora, Hind., or Tambayat, lit. “ Copper-smith”; Chota bassant bairi, or Chota Benebo, Beng.; Tokoji, Telegu."
+  },
+  "range7-1": {
+   "same": true,
+   "words": "Beyond the confines of Ceylon the Crimson-breasted Barbet has a wide range."
+  },
+  "size5-1": {
+   "same": true,
+   "words": "In Southern India I find that Mr. Bourdillon does not state it to be an inhabitant of the Travancore Hills; but Mr. Fairbank found it common up to 4000 feet in the Palanis, which form an eastern spur of the former range, and are, I have no doubt, much drier."
+  },
+  "range8-1": {
+   "same": true,
+   "words": "In Central India and Bengal it is widely distributed, extending westwards into the Guzerat district, but not as far as Sindh, nor is it found in the Punjab or the Himalayas."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "Habits.—This quaint little bird, being an inveterate fruit-eater, is found in all localities where trees affording it its favourite food are to be found."
+  },
+  "habitat5-1": {
+   "same": true,
+   "words": "In the hills it affects scanty jungle and wooded ravines and hollows; but in the low country it is found, in addition to jungle, woods, groves, &c., in the gardens of the natives and the grounds surrounding the bungalows of the Europeans."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "It appears not to indulge much in its powers of wing, but is a quiet retiring little bird, taking up its abode in the shady banyan or other such fruit-bearing monarch of the forest, and flying from branch to branch as it gorges itself with the ripe berry."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "'wonk-wonk-' stands at a line end followed by 'wonk.'; read as wonk-wonk-wonk, as in the words.",
+   "words": "If disturbed it flies off a short distance, and sits on the top of a neighbouring tree, twisting its head about and looking intensely stupid, until it suddenly remembers that its mate must be somewhere near, and it then commences its singular metallic-sounding call, resembling the syllable wonk-wonk-wonk."
+  },
+  "food3-1": {
+   "same": true,
+   "note": "'Palu-' stands at a line end followed by 'trees'; read as Palu-trees, as in the words.",
+   "words": "It congregates in large flocks, in company with Pigeons, to feed on the fruit of the Banyan-, Bo-, and Palu-trees, and quickly returns to the feast after being frightened away."
+  },
+  "range9-1": {
+   "same": true,
+   "words": "Nidification.—This species breeds from January until June, April being, I imagine, the month in which most young are reared."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "It generally nests in small decayed branches, boring them on the lower side when they happen to be slanting."
+  },
+  "size9-1": {
+   "same": true,
+   "note": "Decimal points in 0·99 and 0·69 are raised in the print, as in the words.",
+   "words": "The eggs are usually three in number and are of an elongated shape; they are pure white, and have a pinkish tinge before being blown; they average 0·99 by 0·69 inch (Hume)."
+  },
+  "name6-1": {
+   "same": true,
+   "words": "Kotoruwa, Mal-kotoruwa, Sinhalese; Kokoorupan, Tamil (Layard)."
+  },
+  "size10-1": {
+   "same": true,
+   "note": "The print is pale and small here; all figures read as given and the decimal points are raised.",
+   "words": "Adult male and female. Length 6·0 to 6·1 inches; wing 3·0 to 3·15; tail 1·5; tarsus 0·8; outer anterior toe and claw 0·75; bill to gape 0·9 to 0·97."
+  },
+  "range10-1": {
+   "same": true,
+   "words": "Distribution.—The little “ Copper-smith ” is diffused throughout all the dry region of Ceylon, commencing"
+  },
+  "range10-2": {
+   "same": true,
+   "words": "in the south a few miles west of Tangalla, and extending round the east side of the island (including the interior from the coast to the eastern slopes of Madulsima) to the extreme north."
+  },
+  "range11-1": {
+   "same": true,
+   "note": "'Irra-waddy' is divided at a line end; one word.",
+   "words": "Capt. Feilden and Mr. Oates speak of it as common throughout Pegu, and Dr. Armstrong found it in abundance in thin forest-jungle in the Irrawaddy delta."
+  },
+  "range12-1": {
+   "same": true,
+   "words": "In Tenasserim it is recorded as common; and Col. Tickell states that there appear to be two races of it in that Province, one of which inhabits the dense lofty forests, and the other the open country and villages, the two differing somewhat in voice. Mr. Davison procured it at Acheen."
+  },
+  "voice5-1": {
+   "same": true,
+   "words": "This is slowly repeated, and sounds like the striking of a hollow copper vessel; it is very distinct from the quicker sharper wok-wok-wok of the Ceylonese Barbet."
+  }
+ }
+}

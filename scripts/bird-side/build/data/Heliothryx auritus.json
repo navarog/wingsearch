@@ -1,0 +1,46 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Heliothryx auritus",
+ "common": "Black-Eared Fairy",
+ "card": {
+  "id": 2024,
+  "common": "Black-Eared Fairy",
+  "set": "americas",
+  "points": 0,
+  "wingspan_cm": 0,
+  "egg_limit": 0,
+  "nest": "none",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {},
+  "food_or": false,
+  "food_alt": false,
+  "continents": [],
+  "fact_line": null,
+  "power": null,
+  "color": "white",
+  "predator": false,
+  "card_type": "Hummingbird",
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/hummingbirds.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Heliothryx auritus.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 98,
+  "volumes_not_searched": 0,
+  "headings_found": 28,
+  "lines_to_read": 40,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026: every line the look prints, and the leaf of each line that carries the bird’s own genus, its name or its group name. No line is this bird’s. The headings carry the species word under other genera: grebes (Podiceps or Podicipes auritus: Saunders, leaf 1083; Gould’s Birds of Europe, vol. 5, leaf 195; Gould’s Birds of Great Britain, vol. 5, leaf 169; the British Museum’s Catalogue, vol. 26, leaf 551; Fisher, leaf 291), and birds of the genera Saxicola, Turtur, Iyngipicus, Crossoptilon, Sypheotides, Heteropygia, Picus, Spermophila, Zenaida, Phalacrocorax, Nettopus and Otis (Gould’s Birds of Europe, vol. 2; Birds of Great Britain, vol. 4; Birds of Asia, vols. 6 and 7; McGregor, leaf 160; Audubon, vol. 7; the Catalogue, vols. 12, 21, 22, 23, 26 and 27; Ridgway’s volume of 1901, leaf 608; Hume and Marshall, vol. 1; Gray’s Genera, vol. 3, leaf 39; Jerdon, leaf 237). The two headings with “Fairy” are the Black-mantled Fairy Bluebird’s (McGregor, leaf 525; Gould’s Birds of Asia, vol. 3, leaf 100). In the Biologia Centrali-Americana, Aves vol. 2, leaves 260 and 261, the name “Heliothrix auritus” stands twice in the running text of the genus and of another species, H. barroti (that its record from Panama needs confirming; that it alone is found in the valley of the Amazons and Guiana): no heading and no account of it. The bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

@@ -1,0 +1,862 @@
+{
+ "bird": "Gallirallus australis",
+ "slug": "weka",
+ "name": "Weka",
+ "sources": {
+  "wikipedia": "Weka",
+  "wikidata": "Q756714"
+ },
+ "why": [
+  "The lead is the weka as people meet it: a bird that cannot fly and that pokes round houses and camps and carries things off. The article is at its best there, and a child will remember it.",
+  "The book (Buller, 1873) gives an account of the South Island’s woodhen alone, so every fact from it is told as of that island’s bird and the book fills only the South Island on the map. Where the sources give numbers they are drawn: male against female in length and in weight, the plant share of the food against the animal share."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Flightless and curious",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "The weka is a bird that cannot fly: a sturdy brown rail about as big as a chicken.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p2/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Where weka are fairly common, a furtive curiosity sends them round houses and camps, searching for scraps of food or for anything strange that they can carry away.",
+      "on": [
+       "wp:Habitat_and_diet/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Shiny things above all: weka are known to have taken them.",
+      "on": [
+       "wp:Habitat_and_diet/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "To some iwi (tribes) of the Māori the weka matters; they admire how curious, bold and feisty it is. Those very traits made weka fairly easy to catch.",
+      "on": [
+       "wp:Human_interaction/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long, a male",
+       "stat": {
+        "id": "len-m",
+        "fig": "50–60",
+        "unit": "cm",
+        "as": "50–60 cm",
+        "on": [
+         "wp:Description/p1/s3"
+        ]
+       },
+       "also": {
+        "label": "An 1873 book:",
+        "stat": {
+         "id": "len-m-book",
+         "number": "number1"
+        }
+       }
+      },
+      {
+       "kicker": "How long, a female",
+       "stat": {
+        "id": "len-f",
+        "fig": "46–50",
+        "unit": "cm",
+        "as": "46–50 cm",
+        "on": [
+         "wp:Description/p1/s4"
+        ]
+       },
+       "also": {
+        "label": "An 1873 book:",
+        "stat": {
+         "id": "len-f-book",
+         "number": "number2"
+        }
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "50–60",
+        "unit": "cm",
+        "as": "50 to 60 cm",
+        "on": [
+         "wp:Description/p1/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len-m",
+        "label": "A male’s length"
+       },
+       {
+        "of": "len-f",
+        "label": "A female’s length",
+        "other": true
+       },
+       {
+        "of": "span",
+        "label": "The wings, spread",
+        "kind": "span"
+       },
+       {
+        "label": "The beak’s length",
+        "stat": {
+         "id": "bill",
+         "fig": "5",
+         "unit": "cm",
+         "as": "about 5 cm",
+         "on": [
+          "wp:Description/p2/s1"
+         ],
+         "q": "about"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight",
+        "stat": {
+         "id": "wt-m",
+         "fig": "532–1,605",
+         "unit": "g",
+         "as": "532–1,605 g",
+         "on": [
+          "wp:Description/p1/s3"
+         ]
+        }
+       },
+       {
+        "label": "A female’s weight",
+        "other": true,
+        "stat": {
+         "id": "wt-f",
+         "fig": "350–1,035",
+         "unit": "g",
+         "as": "350–1,035 g",
+         "on": [
+          "wp:Description/p1/s4"
+         ]
+        }
+       }
+      ],
+      "note": "Males are the bigger sex, but the two spans of weight overlap."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The weka is mostly a rich brown, mottled with grey and black. How pale or dark the brown is depends on the subspecies.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look2",
+      "say": "An 1873 book says of the South Island’s bird that the female is smaller than the male, with darker plumage and duller-coloured legs.",
+      "on": [
+       "size2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Weka live in such places as rocky shores, sand dunes, forests and sub-alpine grassland, and in partly built-up places that people have changed.",
+      "on": [
+       "wp:Habitat_and_diet/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1873 book tells of a “cream-coloured” variety of the South Island’s bird, which a Dr. Hector met with on all the high mountains of the Otago Province.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Habitat_and_diet/p2/s1",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Habitat_and_diet/p2/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Habitat_and_diet/p1/s3",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Habitat_and_diet/p1/s3",
+        "from": "ants"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “beetles”."
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Plant foods",
+        "stat": {
+         "id": "share-plant",
+         "fig": "70",
+         "unit": "%",
+         "as": "70%",
+         "on": [
+          "wp:Habitat_and_diet/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Animal foods",
+        "other": true,
+        "stat": {
+         "id": "share-animal",
+         "fig": "30",
+         "unit": "%",
+         "as": "30%",
+         "on": [
+          "wp:Habitat_and_diet/p1/s2"
+         ]
+        }
+       }
+      ],
+      "note": "The weka eats both plants and animals, and more of its diet is plants."
+     }
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Among its animal foods are earthworms, spiders, slugs and snails, but also frogs, mice, rats and small birds.",
+      "on": [
+       "wp:Habitat_and_diet/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "Weka of Stewart Island have been seen preying on the eggs and chicks of sooty shearwaters.",
+      "on": [
+       "wp:Habitat_and_diet/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In the bush weka matter as spreaders of seeds: they carry seeds that are too big for the smaller birds that eat berries.",
+      "on": [
+       "wp:Habitat_and_diet/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch, on average",
+       "stat": {
+        "id": "clutch",
+        "fig": "3",
+        "unit": "eggs",
+        "as": "three creamy or pinkish eggs",
+        "on": [
+         "wp:Breeding_and_Nesting/p1/s4"
+        ]
+       },
+       "also": {
+        "label": "An 1873 book, of the eggs of the South Island’s bird:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest5",
+         "from": "from five to seven in number",
+         "to": "from five to seven in number"
+        }
+       }
+      },
+      {
+       "kicker": "Broods in a year, with plenty of food",
+       "stat": {
+        "id": "broods",
+        "fig": "4",
+        "unit": "broods",
+        "as": "up to four broods",
+        "on": [
+         "wp:Breeding_and_Nesting/p1/s1"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest lies on the ground, hidden under thick plants. It is a bowl shaped out of grass or something like it, with room for some four eggs.",
+      "on": [
+       "wp:Breeding_and_Nesting/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are creamy or pinkish, with blotches of brown and mauve.",
+      "on": [
+       "wp:Breeding_and_Nesting/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "Male and female both sit on the eggs. After a month the chicks hatch, and both parents feed them until they are fully grown, at six to ten weeks.",
+      "on": [
+       "wp:Breeding_and_Nesting/p1/s5",
+       "wp:Breeding_and_Nesting/p1/s6"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It flicks its pointed tail almost without a pause. In the rail family that is a typical sign of unease.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "The beak is fairly large, stout and tapered, and reddish-brown. The weka uses it as a weapon.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-NZS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat4",
+       "from": "spread all over the South Island",
+       "to": "spread all over the South Island"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat4",
+       "from": "the North-Island Woodhen",
+       "to": "the North-Island Woodhen"
+      },
+      "why": "the name of another bird of the book, which it treats apart; the book places the present bird on the South Island"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat2",
+       "from": "on all the high mountains of the Otago Province",
+       "to": "on all the high mountains of the Otago Province"
+      },
+      "why": "the mountains of a province, where the book tells of a pale variety of the bird; mountains get no fill"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "size3",
+       "from": "on the Black Peak",
+       "to": "on the Black Peak"
+      },
+      "why": "a mountain peak, not a land"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The South Island is filled whole: an 1873 book says that its “South-Island Woodhen” is spread all over that island. The book treats the woodhen of the North Island as another bird, so nothing on the North Island is filled for the book. The high mountains of Otago and the Black Peak, where it tells of a pale variety, have no fill of their own.",
+    "on": [
+     "habitat4",
+     "H:s",
+     "habitat2",
+     "size3"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "NZ-NTL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Taxonomy_and_distribution/p3/s3",
+      "from": "Northland"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The South Island is filled whole from a book of 1873, whose account is of that island’s birds. Northland is filled for a sentence of Wikipedia’s. Poverty Bay, and Pitt Island and Chatham Island, where people brought the buff weka, are named in the lines below and not drawn. The fill of the South Island does not show that the western weka lives mainly in its north and west, nor that the buff weka no longer lives in its east.",
+    "of": [
+     "map1",
+     "mapw1",
+     "rng2",
+     "rng2b",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "New Zealand is the only land where the weka lives. Four subspecies are recognised, but genetic evidence backs only two: a northern and a southern.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1873 book says the woodhen of the South Island is spread all over that island, and extremely plentiful in certain localities.",
+      "on": [
+       "habitat4"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "From Nelson to Fiordland, in the north and west of the South Island: that is mainly where the western weka lives.",
+      "on": [
+       "wp:Taxonomy_and_distribution/p4/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The North Island weka has original populations in Poverty Bay and Northland; birds of that stock have been set free elsewhere.",
+      "on": [
+       "wp:Taxonomy_and_distribution/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "The buff weka once lived in the South Island’s eastern districts. Now it is found only on Pitt Island and Chatham Island, where people brought it early in the 1900s.",
+      "on": [
+       "wp:Taxonomy_and_distribution/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Weka face eight main threats, by the count of the Department of Conservation.",
+      "on": [
+       "wp:Threats/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Ferrets, cats and dogs prey on grown weka. Stoats and ferrets threaten the chicks, rats and stoats the eggs.",
+      "on": [
+       "wp:Threats/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Forests and wetlands have been changed and spoiled. Motor vehicles kill a significant number of weka in some regions, and the poison baits and traps of pest control sometimes kill weka too.",
+      "on": [
+       "wp:Threats/p1/s4",
+       "wp:Threats/p1/s7",
+       "wp:Threats/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "con3",
+      "say": "Weka populations can hold on where people have greatly changed the land, yet weka are gone from huge parts of the range they once had.",
+      "on": [
+       "wp:Conservation_status/p2/s5"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Young in one year",
+        "stat": {
+         "id": "young",
+         "fig": "14",
+         "unit": "young",
+         "as": "up to 14 young",
+         "on": [
+          "wp:Conservation_status/p2/s4"
+         ],
+         "q": "up to"
+        }
+       }
+      ],
+      "note": "Recorded at several sites where weka bred the whole year through."
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "An 1873 book tells of a Mr. Buchanan on the Black Peak, 6000 feet up: the pale woodhens there were so many that he could not get any sleep.",
+      "on": [
+       "size3",
+       "habitat2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Māori used weka as lures to catch dogs. Weka also gave them food, perfume, feathers for clothing and an oil to treat inflammations.",
+      "on": [
+       "wp:Human_interaction/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Some subspecies of the weka are threatened. Yet weka have themselves been a problem for threatened wildlife of other kinds on offshore islands, above all on an island they were brought to and would not naturally live on.",
+      "on": [
+       "wp:Conservation_status/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "“Weka” is a word of the Māori language. Other names for the bird are Māori hen and woodhen.",
+      "on": [
+       "wp:Taxonomy_and_distribution/p1/s1",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "“Bush hens” was the name that early settlers and explorers from Europe had for weka.",
+      "on": [
+       "wp:Human_interaction/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Anders Erikson Sparrman named the species Rallus australis in 1789. He worked from specimens collected between 1772 and 1775, on a voyage with Captain James Cook.",
+      "on": [
+       "wp:Taxonomy_and_distribution/p1/s2",
+       "wp:Taxonomy_and_distribution/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "In Latin, australis means “southern”.",
+      "on": [
+       "wp:Taxonomy_and_distribution/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1873 book heads its account of the South Island’s bird “Ocydromus australis” and “South-Island Woodhen”, and gives Weka as the native name.",
+      "on": [
+       "H:s",
+       "name2"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Ocydromus was a genus that Johann Georg Wagler suggested in 1830, with each kind of weka counted as a species; this was generally adopted. Later all weka were put into one species with four subspecies, in the genus Gallirallus.",
+      "on": [
+       "wp:Taxonomy_and_distribution/p1/s5",
+       "wp:Taxonomy_and_distribution/p1/s6"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In October 2023 a team of two was put out of a reality show after one of them had killed a weka and eaten it, knowing that the bird is protected.",
+   "on": [
+    "wp:Incidents/p1/s1"
+   ],
+   "why": "about people more than about the bird, and grim for a page that children read"
+  },
+  {
+   "say": "A recovery plan for weka was approved in 1999; one of its aims is to bring all weka back to their old ranges in the end.",
+   "on": [
+    "wp:Conservation_status/p1/s2"
+   ],
+   "why": "a plan and its aims, not a thing the bird does; Conservation has four tiles"
+  },
+  {
+   "say": "Two kinds of feather lice live on weka, and the lice show the same split into north and south as the birds.",
+   "on": [
+    "wp:Taxonomy_and_distribution/p4/s5"
+   ],
+   "why": "hard for a child of ten without a word on what such a split means; three fun facts stand"
+  },
+  {
+   "say": "On the two islands of the Chatham group people hunt the buff weka widely in autumn and eat it, since it is not native there.",
+   "on": [
+    "wp:Taxonomy_and_distribution/p2/s1"
+   ],
+   "why": "Range has its lines; the line on the buff weka says where it lives now and that people brought it"
+  },
+  {
+   "say": "Putting the buff weka back into Canterbury has not worked so far; on islands in two lakes it went much better.",
+   "on": [
+    "wp:Taxonomy_and_distribution/p3/s1"
+   ],
+   "why": "a list of small islands and years; it also sits oddly beside the sentence that has the buff weka on two Chatham islands only (see the doubts)"
+  },
+  {
+   "say": "The Stewart Island weka is smaller than the others and comes in a chestnut and a black form.",
+   "on": [
+    "wp:Taxonomy_and_distribution/p4/s3"
+   ],
+   "why": "a detail of one subspecies; the look has its lines"
+  },
+  {
+   "say": "The North Island weka has greyer underparts, and legs that are brown and not reddish.",
+   "on": [
+    "wp:Taxonomy_and_distribution/p3/s4"
+   ],
+   "why": "a detail of one subspecies; the look has its lines"
+  },
+  {
+   "say": "A few birds seen round Dunedin suggest that several weka may live in the south-east of the South Island.",
+   "on": [
+    "wp:Taxonomy_and_distribution/p3/s5"
+   ],
+   "why": "a guess of the article’s about a handful of birds"
+  },
+  {
+   "say": "The eggs measure 57.7 mm by 39.9 mm in the mean; the 1873 book gives ordinary eggs of the South Island’s bird as 2·4 inches by 1·6.",
+   "on": [
+    "wp:Breeding_and_Nesting/p1/s3",
+    "size5"
+   ],
+   "why": "two pairs of measures say little to a child; the colour of the eggs and their number are shown"
+  },
+  {
+   "say": "The 1873 book says a museum’s series of eggs of the South Island’s bird was all collected between the 20th of October and the 25th of November.",
+   "on": [
+    "nest5"
+   ],
+   "why": "the dates of one collection; the article’s laying time is shown"
+  },
+  {
+   "say": "The 1873 book’s other measures of the South Island’s bird: extent of wings 24 inches, the bill along the ridge 1·75, the tail 7.",
+   "on": [
+    "size1"
+   ],
+   "why": "a row of measures of one specimen; the two lengths stand under the article’s"
+  },
+  {
+   "say": "Drought has been linked to weka vanishing from some areas; disease and parasites to declines, though little is known.",
+   "on": [
+    "wp:Threats/p1/s6",
+    "wp:Threats/p1/s5"
+   ],
+   "why": "Conservation ran long; the threats shown are those the article tells most plainly"
+  },
+  {
+   "say": "Weka look for their food on the ground.",
+   "on": [
+    "wp:Threats/p1/s8"
+   ],
+   "why": "the page ran long; the same sentence stands behind the line on poison baits and traps"
+  },
+  {
+   "say": "Wētā, slaters, grass grubs and the eggs of insects are animal foods of the weka too.",
+   "on": [
+    "wp:Habitat_and_diet/p1/s3"
+   ],
+   "why": "the page ran long; the line on animal foods names eight already"
+  },
+  {
+   "say": "Some count the weka as the only living member of its genus.",
+   "on": [
+    "wp:lead/p1/s3"
+   ],
+   "why": "needs the word genus explained; Its names is full"
+  },
+  {
+   "say": "An 1873 book describes the eggs of the South Island’s bird as white, sometimes with a yellowish tinge, with spots and blotches of pale reddish brown.",
+   "on": [
+    "size5"
+   ],
+   "why": "the page ran past 60 statements; the article’s line on the egg colour stands"
+  },
+  {
+   "say": "Birds from different places varied so much in size and plumage, the 1873 book says of the South Island’s woodhen, that they suggested another, closely allied species.",
+   "on": [
+    "look1"
+   ],
+   "why": "the page ran past 60 statements; Its names tells how the kinds of weka were counted then and are counted now"
+  },
+  {
+   "say": "The usual laying time runs from August to January.",
+   "on": [
+    "wp:lead/p2/s3"
+   ],
+   "why": "the page ran past 60 statements; the broods of a year are shown as a figure"
+  },
+  {
+   "say": "The pale variety was very easy to tell from the common bird, the 1873 book says.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "the page ran past 60 statements"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The book: Buller (1873) heads this account “Ocydromus australis. (South-Island Woodhen.)” and treats the woodhen of the North Island under another name, which is not in hand. Every line that rests on the book says that it is of the South Island’s bird, and the box behind each “i” says so too.",
+  "The length: the article gives 50–60 cm for the male and 46–50 cm for the female. The book’s male of the South Island is 24 inches (61.0 cm) and its female 21 inches (53.3 cm): both lie above the article’s spans. The article’s figures stand on the face (the newer source wins a figure of the living bird) and the book’s stand right under them.",
+  "The clutch: the article has a nest with room for some four eggs, and three eggs as a female’s average; the book says five to seven of the South Island’s bird. Since the second pass of 7 Dec 2026 the figure is the average of three, from the sentence that is about the clutch, under the name “Eggs in a clutch, on average”, with the book’s words under it; the four eggs of the nest’s bowl are told in the line on the nest. Before, the figure was the bowl’s four under the name “Eggs in a clutch”, which the second reader faulted; a figure named for the bowl alone was tried and failed the checker, which wants a figure whose name begins “Eggs in a clutch”. Wikidata’s “litter size” of 2.8 is a number with a fraction, by its look a mean, and is not shown.",
+  "Wikidata gives an incubation of 27 days and names as its source a handbook that this site links and never copies; it is not shown. The article has the chicks out of the egg after a month.",
+  "The buff weka: one sentence of the article has it confined now to two islands of the Chatham group; the next paragraph tells of birds put on islands in two lakes of the South Island with much more success. The page keeps to the first sentence for its line and for the map, and names the second among the candidates.",
+  "The map, the book’s fill: the South Island (the area “South Island”, a main part of New Zealand in the map’s set) is filled whole as “Lives” for the book’s words. Nothing else is filled for the book: its account is of the South Island’s birds alone. The article says that the western weka lives mainly in the island’s north and west and that the buff weka once lived in its east; the fill is the book’s and is not cut back, and the line under the map says that the map does not show this. Canterbury was not marked “not here”: the sentence that names it speaks of one subspecies put back without success so far, not of the bird as missing.",
+  "The map, not drawn for the book: the North-Island Woodhen (the name of another bird of the book), the high mountains of the Otago Province and the Black Peak (mountains, where the book tells of a pale variety; Otago lies inside the filled island), the Canterbury Museum (a museum’s name).",
+  "The map, the article’s fill: Northland is filled as “Lives” by the clause “named”, for the sentence that gives the North Island weka original populations there. The Chatham group is not filled: its sentence has the buff weka on two islands of the group only because people brought it there early in the 1900s, a population set down far from the bird’s own range, which the page takes for a cut-off population under the rule; the line under the map names the two islands as not drawn. A fill of the group would also have widened the picture from New Zealand to Australia with Melanesia (the map’s set counts the group under Melanesia). I was not sure that a subspecies living only where people brought it is cut off in the rule’s sense: earlier pages of this build filled lands that people brought a bird to.",
+  "The map, lands named and not filled: New Zealand as a whole and the North Island as a whole (sentences name parts of them that the set has, so the parts are filled and not the whole); Poverty Bay (no area of the map’s set has that name; the set has a Gisborne District, which the sentence does not name); the two Chatham islands (see above); Stewart Island and Kapiti Island (no areas of the set); Nelson and Fiordland (ends of a stretch inside the filled South Island); Canterbury and Dunedin (a subspecies put back without success so far; a guess about a few birds).",
+  "The status: Wikidata’s “vulnerable” is of the Red List’s edition 2021.3; the article says the same and names no year.",
+  "Not used from Wikidata: “endemic to” (no source), the range map image (a file of someone else’s, no source of its own).",
+  "The lead: the article’s own first words are of a flightless rail; the page sets beside that the curiosity that the article tells of twice (round houses and camps; admired by some Māori iwi).",
+  "Length: 60 statements and about 1,200 words on the face; the map with its legend, its two lines and the places not drawn, and three rulers, take many of them. What was cut to come down to 60 statements is among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p1/s1",
+   "why": "the same status as Wikidata’s (vulnerable); the sentence names no year"
+  },
+  {
+   "on": "wp:Conservation_status/p1/s2",
+   "why": "it tells of a recovery plan of 1999 and its aims for weka that are threatened, little known or not threatened; it states no Red List status of the bird and no year of one"
+  }
+ ]
+}

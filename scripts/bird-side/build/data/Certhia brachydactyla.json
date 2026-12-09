@@ -1,0 +1,48 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Certhia brachydactyla",
+ "common": "Short-Toed Treecreeper",
+ "card": {
+  "id": 221,
+  "common": "Short-Toed Treecreeper",
+  "set": "european",
+  "points": 2.0,
+  "wingspan_cm": 20,
+  "egg_limit": 5.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe"
+  ],
+  "fact_line": "This bird uses its long beak to feed on insects hidden in tree bark crevices.",
+  "power": "Discard 1 [egg] from any bird. If you do, play another bird in your [forest]. Pay its normal food and egg cost.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Certhia brachydactyla.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 32,
+  "volumes_not_searched": 0,
+  "headings_found": 13,
+  "lines_to_read": 26,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, every leaf the look names. No heading is this bird’s. “THE TREE-CREEPER. Certhia familiaris, Linnæus.” (Saunders 1899, leaves 261 and 262) is the account of another bird, the Tree-Creeper of the British Islands, and does not name the short-toed bird; so are the Tree-Creeper’s headings in Gould’s Birds of Europe (vol. 3, leaves 362 and 363) and Birds of Great Britain (vol. 2, leaves 260 and 261). The species word stands under other genera: the Short-toed Lark (Saunders, leaf 447; Gould’s Birds of Europe, vol. 3, leaves 66 and 67; Gould’s Birds of Great Britain, vol. 3, leaf 91; Irby’s Ornithology of the Straits of Gibraltar, leaf 141), the Short-toed Eagle and a grouse in volumes of Gould’s Birds of Europe that the build does not hold, and a sparrow and a courser in the British Museum’s Catalogue of Birds, a catalogue. The bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

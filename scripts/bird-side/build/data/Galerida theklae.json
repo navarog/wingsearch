@@ -1,0 +1,49 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Galerida theklae",
+ "common": "Thekla's Lark",
+ "card": {
+  "id": 233,
+  "common": "Thekla's Lark",
+  "set": "european",
+  "points": 4.0,
+  "wingspan_cm": 34,
+  "egg_limit": 3.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 2,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Africa"
+  ],
+  "fact_line": "Thekla’s lark was named by German zoologist Alfred Brehm after his sister.",
+  "power": "Discard 1 [seed] from your supply. If you do, lay 2 [egg] on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Galerida theklae.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 36,
+  "volumes_not_searched": 0,
+  "headings_found": 30,
+  "lines_to_read": 33,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, every leaf the look names. Every line that names this bird stands in Whitaker’s Birds of Tunisia (1905), vol. 1 (leaves 42, 312, 313 and 323 to 336): accounts of four forms of it in Tunisia. That book is out: the year of its writer’s death was not read in a held file, so no passage of it is chosen. “Lark.” in Irby’s Ornithology of the Straits of Gibraltar (leaf 141) is the end of the heading of the Andalucian Short-toed Lark, another bird; the leaf holds the Short-toed Lark and that bird, and no Thekla’s Lark. The bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

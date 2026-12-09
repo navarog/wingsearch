@@ -1,0 +1,26 @@
+{
+ "bird": "Sitta pygmaea",
+ "files": {
+  "sections/wikipedia/Pygmy_nuthatch.html": {
+   "url": "https://en.wikipedia.org/wiki/Pygmy_nuthatch",
+   "fetched": "2026-12-07T12:47:40Z",
+   "bytes": 131842,
+   "sha256": "a96e8ed54dfd7a82eb6645398581dea8394218ee7e9d2e6e238560f84c9967e6",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q244199.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q244199.json",
+   "fetched": "2026-12-05T02:45:10Z",
+   "bytes": 118454,
+   "sha256": "f857afcad58d6f05d8b9796632357743aa44dad4b2dc5d462e868df6e03c84a5",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q244199.html": {
+   "url": "https://www.wikidata.org/wiki/Q244199",
+   "fetched": "2026-12-07T12:48:06Z",
+   "bytes": 435369,
+   "sha256": "de40f344599512ebebf422b08791daa1594923cfd3f763486792e20e155f5445",
+   "licence": "CC0 1.0"
+  }
+ }
+}

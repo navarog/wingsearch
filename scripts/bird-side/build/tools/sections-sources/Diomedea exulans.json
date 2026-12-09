@@ -1,0 +1,26 @@
+{
+ "bird": "Diomedea exulans",
+ "files": {
+  "sections/wikipedia/Snowy_albatross.html": {
+   "url": "https://en.wikipedia.org/wiki/Snowy_albatross",
+   "fetched": "2026-12-07T14:21:53Z",
+   "bytes": 322736,
+   "sha256": "1d112aecb759035f5b951f8936b162b6196b7f8e301db2eb6008ad33e466d641",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q208682.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q208682.json",
+   "fetched": "2026-12-05T05:35:38Z",
+   "bytes": 182712,
+   "sha256": "4cee32ad3d8ed9bc4b1b5df83e13c2fc3f1d6894de6ceb6f22f33777b52acbb1",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q208682.html": {
+   "url": "https://www.wikidata.org/wiki/Q208682",
+   "fetched": "2026-12-07T14:21:58Z",
+   "bytes": 656396,
+   "sha256": "78b13556d264ddf277220b95e1e7c2ebc2c1d92e6dfddd9a55fb1b945edcc3c9",
+   "licence": "CC0 1.0"
+  }
+ }
+}

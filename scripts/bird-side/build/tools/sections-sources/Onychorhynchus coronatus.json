@@ -1,0 +1,26 @@
+{
+ "bird": "Onychorhynchus coronatus",
+ "files": {
+  "sections/wikipedia/Tropical_royal_flycatcher.html": {
+   "url": "https://en.wikipedia.org/wiki/Tropical_royal_flycatcher",
+   "fetched": "2026-12-07T12:59:37Z",
+   "bytes": 197294,
+   "sha256": "7e9ae42f54343d6058349c3c010e0eea95c385518eda18fbbf53d246f3f5caf1",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q81901857.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q81901857.json",
+   "fetched": "2026-12-05T05:37:00Z",
+   "bytes": 84995,
+   "sha256": "c373e1492244186e28638aecf2bf083a11a94d7b648e15da6ba1c7cdd1d36e5d",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q81901857.html": {
+   "url": "https://www.wikidata.org/wiki/Q81901857",
+   "fetched": "2026-12-07T12:59:42Z",
+   "bytes": 327710,
+   "sha256": "4664f9482729a121fcf0fe011b5308af9d0b26d55ca779ab866990cdcb3fd58f",
+   "licence": "CC0 1.0"
+  }
+ }
+}

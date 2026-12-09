@@ -1,0 +1,902 @@
+{
+ "bird": "Podiceps nigricollis",
+ "slug": "black-necked-grebe",
+ "name": "Black-Necked Grebe",
+ "sources": {
+  "wikipedia": "Black-necked_grebe",
+  "wikidata": "Q185183"
+ },
+ "why": [
+  "The lead is the flier that would rather not fly: the article is at its best on a bird that shuns flight, yet migrates a very long way, cannot fly at all for weeks of its moult and fattens to twice its weight. The two figures of that story stand large in the lead.",
+  "The look that gave the bird both of its names stands under Size and look and under Its names, where the 1899 book’s heading is set beside the article’s date for the newer name. The map is the book’s Europe and Denmark, with the lands that a sentence of the article names; the book’s nest, eggs, food and call are told as the book’s."
+ ],
+ "hero": {
+  "figure": "saunders1899-leaf1085",
+  "alt": "An old black-and-white engraving of one bird standing upright on a grassy bank beside water, with reeds and a bush behind it. Its neck and back are dark and its underside is white; the head, turned to the right, has a thin pointed bill and a pale patch of feathers behind the eye.",
+  "credit": "From Saunders, 1899, p. 723, in the upper part of the page. No maker’s name was read on the picture."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A poor flier that travels far",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Few birds fly as inefficiently as this grebe. It generally avoids flying at any cost, and saves long flights for migration alone.",
+      "on": [
+       "wp:Movement/p1/s1",
+       "wp:Movement/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How far it may migrate",
+       "stat": {
+        "id": "far",
+        "fig": "6,000",
+        "unit": "km",
+        "as": "as much as 6,000 kilometres",
+        "on": [
+         "wp:Movement/p1/s4"
+        ],
+        "q": "up to"
+       }
+      },
+      {
+       "kicker": "Days it cannot fly while moulting",
+       "stat": {
+        "id": "noflight",
+        "fig": "35–40",
+        "unit": "days",
+        "as": "35–40 days",
+        "on": [
+         "wp:Movement/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "When breeding is over, it migrates to salt lakes to moult. There, between August and September, it renews its flight feathers, and that leaves it unable to fly.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Moult_and_migration/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "lead3b",
+      "say": "Once the moult is done it goes on putting on weight, and often ends up more than twice as heavy as it was. The fat is fuel for its overnight autumn flight to its winter home.",
+      "on": [
+       "wp:Moult_and_migration/p2/s4",
+       "wp:Moult_and_migration/p2/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "28–34",
+        "unit": "cm",
+        "as": "usually measures between 28 and 34 centimetres",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "usually"
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "len-book",
+         "word": "size1",
+         "from": "Length 12 in.; wing 5 in.",
+         "to": "Length 12 in.; wing 5 in."
+        }
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "215–450",
+        "unit": "g",
+        "as": "215 to 450 grams",
+        "on": [
+         "wp:Description/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "label": "Wings spread, nigricollis",
+        "kind": "span",
+        "stat": {
+         "id": "span-n",
+         "fig": "56–60",
+         "unit": "cm",
+         "as": "56–60 centimetres",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Wings spread, californicus",
+        "kind": "span",
+        "stat": {
+         "id": "span-c",
+         "fig": "52–55",
+         "unit": "cm",
+         "as": "52–55 centimetres",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ],
+      "note": "Wikipedia gives the spread of the wings twice, for P. n. nigricollis and for P. n. californicus."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "In breeding plumage it is black to blackish brown on the neck, head, breast and upper parts. Ochre feathers stretch from behind the eye across the ear, and the eye itself is a bright, vivid red.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:lead/p1/s4",
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Out of the breeding season its upper parts are greyish-black and the rest of its body is white or whitish; the bill is then much greyer. Male and female are similar.",
+      "on": [
+       "wp:lead/p1/s6",
+       "wp:lead/p1/s8",
+       "wp:Description/p2/s7",
+       "wp:Description/p1/s11"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds on freshwater lakes, in the parts where plants grow.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "When it is not breeding it lives mainly on salt lakes, on sheltered seas close to the shore and in estuaries on the coast.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p2/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat2",
+        "word": "food1",
+        "from": "crustaceans",
+        "to": "crustaceans"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, which is Wikipedia’s word, and a shrimp for “crustaceans”, an 1899 book’s word. The book names fish as well."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Insects, grown ones and larvae alike, make up most of what it eats. It also takes molluscs, crustaceans, tadpoles, and small fish and frogs. While it moults on very salty lakes, though, its food is mostly brine shrimp.",
+      "on": [
+       "wp:Feeding/p2/s1",
+       "wp:Feeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It finds its food mainly by diving. A dive usually lasts less than 30 seconds, and between dives the bird rests for 15 seconds on average.",
+      "on": [
+       "wp:Feeding/p1/s1",
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–4",
+        "unit": "eggs",
+        "as": "three to four eggs",
+        "on": [
+         "wp:lead/p2/s8"
+        ]
+       },
+       "also": {
+        "label": "An 1899 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest9",
+         "from": "up to 5 in number",
+         "to": "up to 5 in number",
+         "also": [
+          "nest4"
+         ]
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "21",
+        "unit": "days",
+        "as": "about 21 days",
+        "on": [
+         "wp:Breeding/p5/s4"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest floats, usually in the shallow water of an open lake, and plants hold it in place. Male and female build it together, out of plant matter.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1899 book tells of nests seen in Denmark that did not float among the reeds: they sat on tussocks at the lake’s edge, where the water was deep and clear.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are chalky and greenish or bluish, without marks at first; later the plants that the nest is made of stain them. An egg measures 45 by 30 millimetres on average.",
+      "on": [
+       "wp:Breeding/p5/s1",
+       "wp:Breeding/p5/s3",
+       "wp:Breeding/p5/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1899 book calls the eggs yellowish-white when laid and brown afterwards, owing to stains. It measures them, in inches, at 1·65 by 1·15.",
+      "on": [
+       "nest4",
+       "nest9"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It is a very sociable bird: when breeding it usually forms large colonies, and at other times large flocks.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Breeding birds call a quiet “ooeek”, which starts high in pitch and rises. Outside the breeding season the bird is silent, as it is when it feeds or rests.",
+      "on": [
+       "wp:Vocalisations/p1/s1",
+       "wp:Vocalisations/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "An 1899 book, after Naumann, gives the note as a soft “beeb”, and in the pairing season a repeated “bidder”.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "dive1",
+      "say": "A dive begins with the head drawn back; then the head curves forward into the water and the body follows, with a little spring. Only under water do the legs start to move.",
+      "on": [
+       "wp:Movement/p2/s1",
+       "wp:Movement/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map": {
+    "fills": [
+     {
+      "area": "con-europe",
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "range4",
+       "from": "it breeds in suitable localities throughout the greater part of Europe",
+       "to": "it breeds in suitable localities throughout the greater part of Europe"
+      },
+      "why": {
+       "id": "map1w",
+       "say": "the map fills Europe whole for the book’s “the greater part of Europe” and names under it the lands the book sets apart, as the map’s owner ruled on 7 Dec 2026 for a book’s “Throughout Europe …” and words of that kind",
+       "on": [
+        "range4"
+       ]
+      }
+     },
+     {
+      "area": "su-DNK",
+      "kind": "breeds",
+      "word": {
+       "id": "map2",
+       "word": "nest4",
+       "from": "in Denmark the nests he saw",
+       "to": "in Denmark the nests he saw"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "as far to the north-west as the British Islands",
+       "to": "as far to the north-west as the British Islands"
+      },
+      "why": "a limit (“as far … as”): the book says how far to the north-west the bird’s migrations reach in spring and summer"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "fairly common on the coast of Northumberland",
+       "to": "but not to the Shetlands"
+      },
+      "why": "a county’s coast, a river and two groups of islands: no area of the map’s set has any of these names, and the book says the bird cannot be traced to the Shetlands"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest2",
+       "from": "merely a wanderer to the southern portions of Scandinavia",
+       "to": "merely a wanderer to the southern portions of Scandinavia"
+      },
+      "why": "no fill of its own: the book has the bird there merely as a wanderer, and by the page’s rule a straggler’s place fills nothing"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range4",
+       "from": "the countries bordering the Mediterranean and Black Seas",
+       "to": "southward to the Cape"
+      },
+      "why": "countries told only by the two seas they lie on, a part of Africa told by a direction, and a limit (“southward to”): the book names none of the lands it means by them"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range5",
+       "from": "In Asia it is widely distributed over the temperate regions",
+       "to": "in winter"
+      },
+      "why": "the book means a part of Asia, told by its climate and by limits (“as far east as”, “down to”), and names no land of it; that such words are not drawn and stay as a line under the map is the map’s own rule (a ruling of its owner, 7 Dec 2026), not something the book says"
+     },
+     {
+      "word": {
+       "id": "nd6",
+       "word": "range6",
+       "from": "In North America it is represented by the closely-allied P. californicus",
+       "to": "In North America it is represented by the closely-allied P. californicus"
+      },
+      "why": "the book puts a closely allied bird there in this one’s place; it does not say that the bird itself is found in North America"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Europe is filled whole, though the book says “the greater part” of it, and Denmark is drawn as its main part. The book’s North Africa is not drawn. Its Asia and its Cape lie in lands that are filled for a sentence of Wikipedia’s, not for the book’s words.",
+    "on": [
+     "range4",
+     "nest4",
+     "range5"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "con-asia",
+      "sub-eastern-africa",
+      "sub-southern-africa"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Asia",
+      "to": "southern Africa"
+     }
+    },
+    {
+     "area": [
+      "CAN",
+      "su-USB"
+     ],
+     "kind": "breeds",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Canada",
+      "to": "United States"
+     }
+    },
+    {
+     "area": "MX-BCN",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s5",
+      "from": "Baja California"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The map is filled from a book of 1899 and from sentences of Wikipedia’s. Europe is the book’s and is filled whole, though the book says “the greater part” of it. Inside the fill lie the British Islands, which the book has the bird reach on its migrations, and the southern parts of Scandinavia, where it calls the bird merely a wanderer. Denmark is drawn as its main part. For Wikipedia’s sentence Asia and Canada are each filled whole and the United States as its main part. The sentence says less: it names only the inland south-west of Canada and the west and south-west of the United States, and its word “temperate” may be meant of Asia as well as of Europe; the book, too, names only the temperate regions of Asia. Africa is filled in its eastern and southern parts alone: North Africa, named in the book’s line below, is not drawn, and the Cape, where the book ends the range, lies inside the southern fill. Winter lands are not marked apart, but for Baja California. Guatemala and the rest of Central America, named in a line below as the far end of the winter range and as an occasional winter land beyond it, are not filled. North America, named on this page for a name and for a bird of the book’s, is not filled as a continent.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "nd1",
+     "nd3",
+     "nd4",
+     "nd5",
+     "nd6",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng3",
+     "rng3b",
+     "nam1b",
+     "nam3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its breeding lands are temperate Europe, Asia, the east and the south of Africa, the inland south-west of Canada, and the west and south-west of the United States.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "For the winter it migrates to places such as the east of Africa and of Asia. In southern Africa it both breeds and spends the winter.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In the Americas its winter range reaches south as far as Guatemala, and occasionally beyond it in Central America. The larger winter populations there keep mainly to a few places; Baja California is one of them.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1899 book calls it chiefly a southern bird: abundant in the countries around the Mediterranean and Black Seas, and even more plentiful in North Africa, from where it ranges south to the Cape.",
+      "on": [
+       "range1",
+       "range4"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "To the British Islands, the book says, it came at intervals in spring and summer, and more rarely in autumn and winter. In Asia it found the bird widely spread over the temperate regions.",
+      "on": [
+       "range1",
+       "range5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "The IUCN’s class for it, as of 2016: Least Concern.",
+      "on": [
+       "wp:Status/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Probably no grebe in the world is more numerous. An estimate puts its population at around 3.9–4.2 million birds.",
+      "on": [
+       "wp:Status/p1/s4",
+       "wp:Status/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Its usual winter home is the coast, which leaves it open to harm from oil pollution. Widespread disease, avian cholera for one, could become a threat to the species.",
+      "on": [
+       "wp:Status/p2/s2",
+       "wp:Status/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "For their first four days the chicks ride on their parents’ backs. They can already swim and dive, but they rarely do.",
+      "on": [
+       "wp:Breeding/p6/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It is common for a female to put her eggs into another black-necked grebe’s nest. Nearly 40% of the nests, on average, are used this way, and such a nest ends up, on average, with two eggs more.",
+      "on": [
+       "wp:Breeding/p4/s2",
+       "wp:Breeding/p5/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "On very salty lakes, where it eats brine shrimp, it likely blocks its mouth with its big tongue. It has been suggested that it then squeezes the prey against the roof of its mouth to get rid of extra water.",
+      "on": [
+       "wp:Feeding/p1/s4",
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its two English names both point to its breeding plumage, when the neck is all black and golden plumes spray out on both sides of the head.",
+      "on": [
+       "wp:Etymology/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Wikipedia’s article calls “eared grebe” the older of the two names, by nearly a century. North America still uses it.",
+      "on": [
+       "wp:Etymology/p2/s3",
+       "wp:Etymology/p2/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Wikipedia’s article says that Ernst Hartert was the first to use “black-necked grebe” as a name, in 1912. As it tells it, he wanted the English name to match the scientific one, or to end a long confusion between the word “eared” and the horned grebe’s scientific name, auritus (Latin for “eared”), or both. In Latin, nigricollis means “black-necked”.",
+      "on": [
+       "wp:Etymology/p2/s3",
+       "wp:Etymology/p2/s4",
+       "wp:Etymology/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "An 1899 book, thirteen years earlier, heads its account “The Black-necked or Eared Grebe”.",
+      "on": [
+       "H:s",
+       "wp:Etymology/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It has three subspecies; one is called californicus, after California. An 1899 book says that in North America a closely allied bird, P. californicus, takes its place.",
+      "on": [
+       "wp:Subspecies/p1/s1",
+       "wp:Etymology/p1/s4",
+       "range6"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Oil spills and other possible threats are unlikely to put the whole population at major risk.",
+   "on": [
+    "wp:lead/p3/s7"
+   ],
+   "why": "the page passed 60 statements; the status tile already says that the species is not threatened"
+  },
+  {
+   "say": "A nest that stands alone is 28 cm across on average; one in a colony about 25.5 cm.",
+   "on": [
+    "wp:Breeding/p1/s10",
+    "wp:Breeding/p1/s11"
+   ],
+   "why": "a ruler of its own was weighed; the page passed 60 statements and Nesting was full"
+  },
+  {
+   "say": "Some 10 days on, the parents divide the chicks between them; about 10 days later the young are on their own, and at about three weeks they fledge.",
+   "on": [
+    "wp:Breeding/p6/s4",
+    "wp:Breeding/p6/s5"
+   ],
+   "why": "the page ran long; the ride on the parents’ backs is the fact a child keeps"
+  },
+  {
+   "say": "The flight to the moulting lakes is dangerous: snowstorms have killed hundreds of birds, sometimes thousands, on the way to Mono Lake and lakes like it.",
+   "on": [
+    "wp:Moult_and_migration/p1/s3"
+   ],
+   "why": "the lead was full, and the page ran long"
+  },
+  {
+   "say": "Disease has killed very many at once: in 1992, for one, 150,000 birds at the Salton Sea.",
+   "on": [
+    "wp:Disease/p1/s1"
+   ],
+   "why": "a grim figure of one place and one year; Conservation keeps to what threatens the species today"
+  },
+  {
+   "say": "Podiceps is put together from two Latin words for “vent” and “foot”: the legs are joined to the body at its very back end.",
+   "on": [
+    "wp:Etymology/p1/s1",
+    "wp:Etymology/p1/s2"
+   ],
+   "why": "true of every bird of the genus, not of this species alone; Its names keeps to the two English names"
+  },
+  {
+   "say": "In North America hunting for the hat trade, and egg collectors, once threatened it; in Iran’s Gilan Province it is still hunted.",
+   "on": [
+    "wp:Status/p2/s5",
+    "wp:Status/p2/s6"
+   ],
+   "why": "the page ran long; the article itself says that these threats do not weigh on the species as a whole"
+  },
+  {
+   "say": "In flight it has a loon’s shape: neck straight, legs trailing, wings beating often.",
+   "on": [
+    "wp:Movement/p1/s5"
+   ],
+   "why": "needs a loon explained; the lead says enough of its flying"
+  },
+  {
+   "say": "North of the equator its breeding months are April to August; in southern Africa, October to April.",
+   "on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s2"
+   ],
+   "why": "the page ran long; Nesting keeps the nest and the eggs"
+  },
+  {
+   "say": "An 1899 book has the female cover her eggs with “moss” when she leaves them.",
+   "on": [
+    "nest4"
+   ],
+   "why": "the article says this bird covers its eggs only in part and less than half the time, where other grebes do cover theirs; the disagreement is told in the doubts and neither is shown"
+  },
+  {
+   "say": "An 1899 book found it fairly common on the coast of Northumberland and scarcer beyond the Tweed; it could be traced to the Orkneys, not to the Shetlands.",
+   "on": [
+    "range2"
+   ],
+   "why": "British counties and islands of 1899 that the map cannot show; the book’s line on the British Islands stands under the map"
+  },
+  {
+   "say": "An 1899 book: merely a wanderer to the south of Scandinavia, but it bred regularly in the north-west of Jutland and nested freely in East Prussia.",
+   "on": [
+    "nest2"
+   ],
+   "why": "Range has its three tiles. The book’s words on Scandinavia stand in the box “About this map”; those on Jutland and East Prussia stood there too and were taken out, since a second reader would not pass the reason given for them"
+  },
+  {
+   "say": "It often nests in colonies mixed with ducks, black-headed gulls and other waterbirds, the nests often only a metre or two apart.",
+   "on": [
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s8"
+   ],
+   "why": "the page passed 60 statements; Behaviour says that it breeds in colonies"
+  },
+  {
+   "say": "The parents feed the young one at a time: one carries the chick, the other feeds it.",
+   "on": [
+    "wp:Feeding/p3/s1"
+   ],
+   "why": "the page ran long"
+  },
+  {
+   "say": "Its sides run from tawny rufous to a maroon chestnut, its belly is white, and its thin black bill turns upward.",
+   "on": [
+    "wp:lead/p1/s5",
+    "wp:Description/p1/s5"
+   ],
+   "why": "the page ran long; the line on the breeding plumage keeps the neck, the ear feathers and the eye"
+  },
+  {
+   "say": "The African subspecies, gurneyi, is smaller than the other two and greyer on head and upper parts.",
+   "on": [
+    "wp:Description/p4/s3"
+   ],
+   "why": "a detail of one subspecies; the page names the subspecies only to explain the two wingspans"
+  },
+  {
+   "say": "Where a lake holds more brine shrimp there are more grebes on it.",
+   "on": [
+    "wp:Feeding/p2/s3"
+   ],
+   "why": "the page ran long; Food says that brine shrimp are its main food while it moults"
+  },
+  {
+   "say": "It was first described in 1783, under a name that was later set aside; the name in use was given by C. L. Brehm in 1831.",
+   "on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "a story of rules for names, hard for a child of ten"
+  },
+  {
+   "say": "An 1899 book calls it rather smaller than the species it treats just before.",
+   "on": [
+    "range1"
+   ],
+   "why": "says nothing without the other bird, which the passage does not name"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: Wikipedia gives a span, usually 28 to 34 cm; the 1899 book 12 inches, which is 30.5 cm and lies inside it. Wikipedia’s stands on the face, the book’s words right under it, in the book’s own units.",
+  "The wingspan: Wikipedia gives two spans, one for P. n. nigricollis and one for P. n. californicus, and both are drawn. Its sentence does not call the two subspecies in so many words, so the rows carry the names alone and the last line of Its names says that the bird has three subspecies. Wikidata’s 58 cm (its source is the British Trust for Ornithology’s BirdFacts) lies inside the first span and is not shown; the card prints 58.",
+  "The word “usually” stands before the length in Wikipedia’s sentence, far ahead of the two wingspans; the page reads it of the length alone.",
+  "The clutch: Wikipedia has three to four eggs, the 1899 book “up to 5”. Both are shown. Wikidata’s “litter size” is 3.5, a number with a fraction and by its look a mean: not shown.",
+  "The eggs’ colour: chalky greenish or bluish and later stained (Wikipedia); yellowish-white, then brown from stains (the 1899 book). Both are told, each as its source’s. Their size: 45 by 30 mm on average (Wikipedia); 1·65 by 1·15 inches in the book, which is about 42 by 29 mm.",
+  "The nest: Wikipedia’s floats and is anchored by plants; the 1899 book tells of Danish nests that did not float but sat on tussocks at the edge of the lake. Both are shown.",
+  "Covering the eggs: the 1899 book has the female cover them with “moss” on leaving; Wikipedia says this grebe covers them only partly, in somewhat under half of the cases, and sets it against other grebes, which do cover theirs. Neither is on the face; the book’s words are among the candidates.",
+  "The name: Wikipedia has “black-necked grebe” first used by Hartert in 1912; the heading of the 1899 book already reads “The Black-necked or Eared Grebe”. Both stand under Its names, one under the other. The first use in 1912, and that “eared grebe” is the older name, are told as what the article says, not in the page’s own voice; the page does not say which is right.",
+  "North America: the 1899 book counts the American bird as a closely allied bird of its own, P. californicus; for Wikipedia it is a subspecies of this bird. The map’s fills in North America rest on Wikipedia’s sentence alone, and the book’s words are listed as not drawn.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article’s Status section gives the same status with a year, 2016, which is older; it is shown as the second line of the status tile. The article’s opening states the same status without a year.",
+  "The map, Europe: the book’s breeding range, the greater part of Europe, fills the continent whole as “Breeds”. A first reader called that false, because the book sets lands of Europe apart: the British Islands (in 1899 a land the bird reached on its migrations and in some winters) and Scandinavia (a wanderer to its southern parts). The fill now names its ground, the ruled row for a book’s “Throughout Europe …” (7 Dec 2026): Europe filled, the lands set apart named under the map. It was then read true, and the line under the map names both. The British Islands are not filled apart: the book names them after “as far … as”, which the rule of names reads as a limit; the ruling for a land that a book gives as a visitor’s was weighed and not used, since the words name no single season.",
+  "The map, Denmark: filled as its main part for the nests the book’s witness saw there (ruling 1 of 7 Dec 2026); it lies inside the filled Europe and changes nothing on the map but the legend. The book’s other breeding places of the north, near Thy in Jutland and East Prussia, are names the set does not have. They stood in the list of places not drawn; a second reader doubted the reason three times (the last time because the grounds do not show the set’s names), and the entry now holds the words on Scandinavia alone.",
+  "The map, North Africa and the Cape: no fill is made for the book’s words, as on the other pages made from this book: a part of a continent told by a direction, and a limit. The set has an area “Northern Africa”; on another page of this batch a reader doubted that a book’s North Africa covers every land it holds. The Cape lies inside Southern Africa, which is filled for Wikipedia’s sentence.",
+  "The map, Asia: the book’s temperate regions of Asia, with their limits east and south, are not drawn for the book (the ruled row for a book’s Asia told by a limit). Asia is filled whole as “Breeds” for Wikipedia’s sentence, which names it in a list after temperate Europe; the clause chosen is “named”.",
+  "The map, Africa: filled in the two parts the sentence names, which the set has (Eastern Africa, Southern Africa), and not whole.",
+  "The map, Canada and the United States: each filled whole for a part the set does not have (clause “part”); the United States as its main part, as the earlier pages drew it.",
+  "The map, Baja California: the sentence names it among the places of the larger winter populations; the state of that name is filled, not Baja California Sur. Guatemala is an end of the winter range that would stand apart (Mexico lies between and is not named); Central America is named with a hedge. The winter lands in the east of Africa and of Asia lie inside lands filled as “Breeds” and are not marked apart: a finer winter fill would hide the breeding fill there.",
+  "Not used from Wikidata: the range map image (no source of its own, and a file of someone else’s) and six statements “endemic to” that name single reserves and lakes in India, which cannot be true of a bird of several continents; three of them rest on a site that this page only links.",
+  "The lead: the flight story is taken as what the bird is known for; the black neck and the golden ear feathers, which gave it both names, stand under Size and look and Its names.",
+  "Dives: the article gives their length in seconds, a unit the build has no word for; the figure is said in a line (a request is written).",
+  "The line under the map was read five times. It was true at first, then changed with the map’s list; readers then doubted “the Cape … not drawn” (it lies in the filled south of Africa), a reason for leaving Guatemala plain that no ground carries, and the silence on “temperate” before Asia in the article’s sentence. It now says each of these plainly and gives no reason for Guatemala; the reason (an end of a range that would stand apart) is in the hand-back.",
+  "Length: 60 statements and about 1,550 words on the face; the Range part takes about 550 of them, with the legend, the ground of the fill of Europe and the long line under the map that the map rulings ask for. The cuts made for length are among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p3/s5",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Disease/p1/s5",
+   "why": "no status of the bird: the sentence tells how two diseases may spread among grebes, and its words on risk are said of birds whose feathers let water in"
+  }
+ ]
+}

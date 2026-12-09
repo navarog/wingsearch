@@ -1,0 +1,880 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Falco rufigularis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts mostly in the half-light, at dusk or at dawn, and often carries on well after the sun has set.",
+   "key_sha256": "18e2206dd7b89d901c05e77b61e8eeea8807d42c8616ae5b37d5b1d4192ae1df",
+   "note": "\"Most hunting is […]\" carries \"mostly … at dusk or at dawn\" and \"often carries on well after the sun has set\"; both hedges are kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bats are among its prey. As a rule they make up less than 14% of what it catches, by weight. Some pairs, though, seem to go for bats above all.",
+   "key_sha256": "508bd47f02144a77eb3859d46f9f33052dc43b95cf3febf04632a7abda0892c1",
+   "note": "\"they hunt bats\" carries \"among its prey\". \"Bats generally contribute […]\" carries the rest, with \"generally\" kept as \"as a rule\" and \"seem\" kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It sits where it is easy to see, on a high, open perch, and from there it launches itself through the air at its prey.",
+   "key_sha256": "8deb524fad5dd174fe8524508f5a1aed91903a4a9bca0489e503075eac041a71",
+   "note": "\"perch conspicuously on […]\" carries the line; \"perch\" for \"snags\" is only a plainer word.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts in long, steady flight as well.",
+   "key_sha256": "baea4cd3009c04becee653d60c758905020ed509180a9ea8984d55f8a22aecdf",
+   "note": "\"They also hunt […]\" carries \"long, steady flight as well\".",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 23–30 cm",
+   "key_sha256": "115172cfe611cd71a787f6dd297e0756d2b272a31c1233cc84d799abeeb4e27b",
+   "note": "\"23 to 30 cm … long\": the number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight: 177–242 g",
+   "key_sha256": "ce67d2c5f33437f0131af34a43d497d5d18400c1d61fa9f3099cd4fe84ef75fe",
+   "note": "\"Females weigh 177 […]\": the figure, unit and sex match.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight: 108–150 g",
+   "key_sha256": "069913a4bc93d29e6aad8a8d7a3f2e519b4921d406fb73ade549e97eef4bbfae",
+   "note": "\"Males weigh 108 […]\": the figure, unit and sex match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "span-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wingspan of a female: 65–67 cm",
+   "key_sha256": "87dd1484ac8bb941e2b1b550339adf46f88f9ef061cdbf4e3fdbcf1343323aad",
+   "note": "\"Females … have a wingspan […]\": the figure is given as a wingspan and for the female, as in the sentence.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "span-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wingspan of a male: 51–58 cm",
+   "key_sha256": "73cec971c31d426af4d6eeae3db2dcf6387aaf6821f167dce765cbadb53c8a96",
+   "note": "\"Males … have a wingspan […]\": the figure is given as a wingspan and for the male, as in the sentence.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird is blue-black on its head and upper side. Throat and upper breast are white to buff; lower down the breast is black with narrow white bars, and the belly and thighs are a reddish chestnut.",
+   "key_sha256": "da20970181594937f580bfacc8238b46c86983d6d5656edee7b2657c05865437",
+   "note": "\"blue-black head […]\", \"throat, upper breast … white to buff\", \"rest of their […]\" and \"belly, thighs … chestnut-rufous\" carry every part. The cinnamon tinge is left out, which is no fault.",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings are long, and its fairly long tail ends square. Male and female have much the same colours; young birds are duller and browner.",
+   "key_sha256": "a70107afdf3668001aaf3921163acd3508b5160041a3f2832e8f134ee8b73399",
+   "note": "Matches \"long wings and […]\", \"sexes have similar plumage\" and \"Juveniles are duller […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s12"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a bird of tropical forest. What it likes best is old forest that has not been broken up.",
+   "key_sha256": "16458b5bb05c1a36f0d6da54fe6e1d46f300785c60e73e7936bdae95cf3ac93d",
+   "note": "Matches \"inhabits tropical forest\" and \"favors unbroken mature forest\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s1",
+    "wp:Distribution_and_habitat/p4/s2"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Even towns and suburbs have it. So do cleared land where some trees still stand, savanna with trees, gallery forest and the forest’s edge.",
+   "key_sha256": "d09a2a9e2c25bfef4a601c5121de31322fb4423d3ff4f2898522f0a917e9e40f",
+   "note": "Every place named is in \"also occurs at […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s2"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it lives between sea level and roughly 1,700 m. Once, a bird was recorded about 3,250 m up, in Bolivia.",
+   "key_sha256": "e3d488ad0e81dea84a8cacd19745c50c88aff9444f75e7bbf21f5607af110f91",
+   "note": "\"mostly\", \"about 1,700 m\", and the \"single record in […]\" are all kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s3"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its menu is mixed. It hunts bats and birds; among the birds are small water birds, tanagers, parakeets, hummingbirds, swallows and swifts.",
+   "key_sha256": "9e55f090a68f887a7d741ca068785d11e3a0e3f75b523c4d5f243a3ea550c5d2",
+   "note": "\"diet is eclectic […])\". Leaving out the other prey is allowed.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By weight, animals with backbones are the biggest part of its food in most places: 66% to 96% of it, studies found. Birds were 32% to 85% of those animals.",
+   "key_sha256": "e6046793c44489ca4b6f2d15e46fd102f80b8d3c8b8b6f8b6a503137777917d9",
+   "note": "Keeps \"In most areas\", \"biomass\", \"66% to 96 […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By number, though, animals without backbones come first, and the young are fed a great many of them.",
+   "key_sha256": "03e755486f74628472eea162ca9d0de666d569281c18992ce40273d807bffe4b",
+   "note": "Matches \"Invertebrates dominate numerically […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–4 eggs",
+   "key_sha256": "5b137f70a99e38896adf89ee679e5a3e1b0e7834ab53eeeaf70c65c8cf34a8ad",
+   "note": "Matches \"The clutch size […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs, it is thought: about 30 days",
+   "key_sha256": "4cab9a2c20a27ebcf2c1ef3b66cbcd550d48dcb22a107f7e973a70fbeb8b1af0",
+   "note": "The hedges are kept: \"The incubation period […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most nests are in holes in trees, 10 to 50 m above the ground. Some holes are natural; others were dug out by parrots.",
+   "key_sha256": "0bcb1e0d87d2a57ded273336d96bc3cfdfccf70c6ce98b30c83b08bc53031082",
+   "note": "Matches \"Most nests are […] ... above the ground\".",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents sit on the eggs. The female does three quarters of the sitting or more, and in some places she does it all.",
+   "key_sha256": "a66e4da75f2969cc26888c32b235a692c71326a50eda0f4515f8019504809b6c",
+   "note": "The grounds say \"Both sexes incubate […]\". \"Three quarters or more\" matches \"at least 75%\".",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young fledge roughly 35 to 40 days from hatching. They then depend on their parents at least 12 weeks longer.",
+   "key_sha256": "3034befe944873917d6d638567b0497630677b785272ce46d09ff168c2661e21",
+   "note": "The grounds say \"fledging occurs about […]\". \"Roughly\" keeps the hedge \"about\".",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "young1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While the female sits, the male feeds her; the chicks, too, get most of their food from him.",
+   "key_sha256": "49953e062c3c9eeb8eee99e8c5c39bcdc0cfaac7e450bd0f21a8186138fbf5f9",
+   "note": "The grounds say \"Males provide food […]\". The line says the same.",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "season1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nesting time changes with the place. In Mexico and the north of Central America the season runs from February until June; in Argentina it is probably October to February.",
+   "key_sha256": "a6a73c92afa786b62c8be8aefea430b239ab99c3822e3277a3029e43d020ec15",
+   "note": "The grounds say the season \"varies geographically\", runs \"from February to […]\", and is \"probably between October […]\". The hedge is kept; leaving out Trinidad is no fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The call it gives most is a fast, shrill scream; a male’s is pitched higher than a female’s.",
+   "key_sha256": "ea26b1085dfcb607945b42d4f22fa6d016fa58be5a4ec990e656be1b65e35fa7",
+   "note": "The grounds say \"Its main call […]'\" and \"the male's is […]\". \"The call it gives most\" is a plain reading of \"main call\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It calls in the breeding season, most of all near the nest. It also calls when it meets other birds of prey, and even while it attacks its prey.",
+   "key_sha256": "b2072a837dc6869fb6804a76408a96663c9a2d0f1aa9f0aae56a36cd746dd2de",
+   "note": "The grounds say the bird is vocal \"in […]\". The line follows this closely.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "move1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It seems to stay mostly in one area the whole year. But the records from Texas, Tobago and other places show that birds do wander.",
+   "key_sha256": "812e2ae9c771919a64da7a183ea7d9ce8501efd09cedcfeba627b4ee75e0db16",
+   "note": "The grounds say it is \"apparently mostly sedentary\" and that records in Texas, on Tobago and elsewhere \"show a pattern […]\". The hedges \"apparently\" and \"mostly\" are kept as \"seems\" and \"mostly\".",
+   "rests_on": [
+    "wp:Movement/p1/s1",
+    "wp:Movement/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Each land is filled whole, though the sentence says only that the bird is found there, not in which parts of it.",
+   "key_sha256": "aebc2f78758c478e1527f5bbf6b7fc6173888db51261ddf12281860efb47d60b",
+   "note": "The map fills \"Trinidad (main part)\" and \"Ecuador (main part)\", not those lands whole, so \"Each land is filled whole\" is not quite what the grounds show. That the sentence says only \"It is found in\" without naming parts is right.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found in every country of mainland South America but two, Chile and Uruguay. It also lives on Trinidad, in Central America and in Mexico.",
+   "key_sha256": "997820fc521e9966d881a38dc153b369d69fb3d6c91394efff1b3156393ce6fe",
+   "note": "The grounds say the bird is found in […]\". The line restates this.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On Trinidad it lives all year; on Tobago it has turned up as a stray.",
+   "key_sha256": "edd34c97e62d31c68d7cff715f31406ffb62d7350af1676a448607506c56ef65",
+   "note": "The grounds say \"F. r. rufigularis […]\". \"Lives all year\" and \"stray\" are fair plain words for \"resident\" and \"vagrant\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In December 2021 a young male wandered to a wildlife refuge in Texas. No other bat falcon is on record in the United States.",
+   "key_sha256": "3abe29d1895e61bec1c5d01a470887ff5a4a02643af47c218149fc355cf6eaff",
+   "note": "The grounds say \"A juvenile male … wandered to Santa […]\", which carries the date, the young male, the refuge and \"no other\" record.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He stayed around until early March.",
+   "key_sha256": "903d6b58a35221c95fc21750a252000b0a6358486803bf1cdb0d0cd87e0bb259",
+   "note": "\"It stayed in […]\" matches \"stayed around until early March\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is extremely large, and nobody has found a threat that presses on it right now.",
+   "key_sha256": "27cd3cffab5066d98b43e5b0b42fd42ecce4850c9ed319ee9cb2296a72679da2",
+   "note": "\"It has an […]\" carry both halves of the line.",
+   "rests_on": [
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People reckon there are at least half a million grown birds, but believe that the number is going down.",
+   "key_sha256": "1975b1efbb35114006de8fa77e2d5fc1eeb7c0f5d69d210276861c10a1193bb4",
+   "note": "\"an estimated population […]\": the line keeps both the estimate and the belief.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is widespread, and in the right habitat it is mostly not uncommon. Among the falcons of the New World it is one of those spread most widely.",
+   "key_sha256": "ba6ceec992d297f4ba6d553cad12321f36452081a1d7e8af38a92d376b4bf9bf",
+   "note": "\"Widespread and generally not […]\" and \"one of the […]\": \"mostly\" keeps the hedge \"generally\".",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "But where forest has been widely turned into farmland, it has stopped breeding in several areas. And in Central America and Mexico, pesticides have without question affected how well it breeds.",
+   "key_sha256": "c92b9b6ad5482f1887ae754d896c00f40382226d59023f0782a080c7fc7cf260",
+   "note": "\"no longer breeds […] are rendered faithfully.",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nests have also been found on cliffs, on ruins from before the time of Columbus, and in left-behind nest holes of trogons inside termite nests up in trees.",
+   "key_sha256": "4d373e7462785a7414f5bd81bc79ee3c5f4a1f60a67611368b113a4adaa08218",
+   "note": "\"abandoned trogon nest […]\" matches the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks like the orange-breasted falcon made small. The two are close relatives, and people have often mistaken the one for the other.",
+   "key_sha256": "94a07a513aac56c661c41a98f8ce57197f851013d342f72d7da75c5dfc903463",
+   "note": "\"closely related to […]\" carries the line, and the line keeps \"often\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p4/s1"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two are sister species, alike in feathers and in voice.",
+   "key_sha256": "37739d1896a0dd0d28d09f21889309f3f5d47a582cbd383fe91aa523286f1656",
+   "note": "\"They share plumage […]\" matches the line.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p4/s2"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "These two were once held to be close kin of the aplomado falcon. Newer evidence from genes shows that the hobbies of the Old World are nearer kin to them than any other falcon of the New World is.",
+   "key_sha256": "5b4b8ab8a29c6d51d2a1fac4866e6cdee3691fbc776a202ba3c93ae796e1fd05",
+   "note": "\"had been thought […]\" says the same as the line.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p4/s3"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "nam0",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its family is Falconidae, the birds of prey known as falcons and caracaras.",
+   "key_sha256": "b8fdaaee24603bd05ab5bc6628fe7cfa90b8758b634e11742d9ffac4eb8234c4",
+   "note": "The grounds say \"a bird of […]\", and the line restates exactly that.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a long time its scientific name was Falco albigularis.",
+   "key_sha256": "05fd9efd8123cb41c5d49313abf61179210cfdcd43160e620102ecef4f32dd51",
+   "note": "The grounds say \"The bat falcon […]\", which carries \"for a long time its scientific name\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The article counts three subspecies. Some authors count only two, and others add a fourth.",
+   "key_sha256": "aaa98b07a37978d3ead73a4eb3ec60a33fd2768b9bf4e2d407e9cf84eaf46d80",
+   "note": "The grounds say \"these three subspecies\", \"Others add a […]\" and \"Yet others assign […] line says no more than these three.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s1",
+    "wp:Taxonomy_and_systematics/p3/s2",
+    "wp:Taxonomy_and_systematics/p3/s3"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "What sets the three apart is mainly the shade of their feathers; otherwise they are alike.",
+   "key_sha256": "d775c2b5bdeb2186ad401bb4d4386c361cfc894129e2a2204569460fc8a0d56e",
+   "note": "The grounds say \"similar, differing mainly […]\"; the line keeps the hedge \"mainly\".",
+   "rests_on": [
+    "wp:Description/p1/s13"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The females are the heavier birds.",
+   "key_sha256": "f63b4f259e24fd8303128dc4eef8948cb7413e8d734d2cdca0e7687b15d72784",
+   "note": "Females weigh \"177 […]\" and males \"108 to 150 g\", so the female ranges are higher throughout.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “large insects”: moths, butterflies, beetles, grasshoppers and dragonflies are among them. It also hunts lizards and small rodents.",
+   "key_sha256": "15ee555753b51564598d487da8709de7519182a716d040b6b626a2f19513e4e3",
+   "note": "The diet sentence lists \"large insects such […] ... beetles\" as well as \"small rodents\" and \"lizards\". The beetle picture was judged a stand-in, which the line says plainly.",
+   "rests_on": [
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s. It names the countries of mainland South America as a group, all but Chile and Uruguay; each country of the group is filled, and those two are left plain. Tobago and Texas, where the lines below tell of strays, are not filled either.",
+   "key_sha256": "59e7bbb81c2c27d5f683eb48e77440f11af6fde0d0c67b6fb22c58d7a86a376d",
+   "note": "The map's Lives list holds every mainland South […] but Chile and Uruguay (Ecuador as its main part), plus Mexico, Central America and Trinidad, all from the one \"It is found in...\" sentence. Tobago and Texas, named only as a vagrant record and a stray, are not filled.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Mexico” is filled and listed under “Lives”, for these words of Wikipedia’s: “Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "68bb30f74fcc7863db7a031c9dc8f68f947f53f7648e30a9ebaa19c155bb0547",
+   "note": "\"It is found […]\" names the land as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central America” is filled and listed under “Lives”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "95b7bc7b55d3802ec5f2bf54dc0a76aa2423323ac3a2e781b6456bbb08f86961",
+   "note": "\"It is found in ... Central America\" names the land as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Trinidad (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Trinidad”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a70c32461ab0a2c2b261826febbbde2eec00965dc4433fafa12d143706dd960c",
+   "note": "\"It is found in ... Trinidad\" names the land as a place of the bird, with no hedge; filling only the main part of the area is no fault.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Argentina”, “Bolivia”, “Brazil”, “Colombia”, “Ecuador (main part)”, “Guyana”, “Paraguay”, “Peru”, “Suriname” and “Venezuela” are filled and listed under “Lives”, for these words of Wikipedia’s: “every mainland South American country”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "0134b34c653594cd82e17bda54a27ce343c637ec009efb87c1ada543eddbf411",
+   "note": "\"every mainland South […]\" covers Argentina, Bolivia, Brazil, Colombia, Ecuador, Guyana, Paraguay, Peru, Suriname and Venezuela as places where it \"is found\". Limiting Ecuador to its main part keeps the fill to the mainland.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "024b8fae48354efbfad2ccc63e946baa84e43705a20c4be1d0549493d18d341c",
+   "note": "The sentence states only \"Least Concern\" and gives no year, so it names no other status and no newer year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The hunter at dusk and dawn",
+   "key_sha256": "9920f802b5d26c10c88243d97ae97da4495b9a4c57c85d8fe27a89155870f660",
+   "note": "\"Most hunting is […]\" carries a title naming it a hunter at dusk and dawn. The title does not say \"only\", and the text under it keeps the hedge \"mostly\".",
+   "rests_on": [
+    "wp:Feeding/p1/s3",
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s7",
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Length of the bird",
+   "key_sha256": "4da140aab98b452d9b8498948dd89a30c48369d84883c9148ba73e821b2426db",
+   "note": "\"The bat falcon […] ... long\" is the bird's length, matching the row's name and figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3a27f59010bbfb634670885cb2b51e3c1354f06b71574a10c3f2ba028f8bf8b7",
+   "note": "The part gives length, weights, wingspans and plumage, which is size and look, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s12"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", which matches the lead-in.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main call, as Wikipedia writes it",
+   "key_sha256": "3b82b4c81c223dc90a756f0e86f5ac3f9a2009feac0db7334b851bfe74515a9e",
+   "note": "\"Its main call […]..\" shows the block is Wikipedia's rendering of its main call.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The lands are filled whole, but for two: Trinidad is filled without Tobago, and Ecuador in its main part. The sentence says only that the bird is found in these lands, not in which parts of them.",
+   "key_sha256": "b8da48d532e35844f9de418d8844abc8fb721c73103510bf2be91cdf67c17329",
+   "note": "The legend shows \"Trinidad (main part)\" and \"Ecuador (main part)\", and the sentence names only the lands, so most of the line holds. But the grounds never name Tobago, so \"filled without Tobago\" reads more into \"(main part)\" than they say.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "The lands are filled whole, but for two that are filled in their main parts: Trinidad and Ecuador. The sentence says only that the bird is found in these lands, not in which parts of them.",
+   "key_sha256": "5c511ec7e3708f8e1fceabf5f16b99d489dd168ff056d2c5ff03cb82c933ed11",
+   "note": "The legend marks only Trinidad and Ecuador as \"(main part)\" and every other land whole, so the line matches it. The sentence \"It is found […]\" names whole lands and no parts of them.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Most often the nest is a hole in a tree, 10 to 50 m above the ground. Some holes are natural; others were dug out by parrots.",
+   "key_sha256": "2fccf430b3365e279092ce1eda18b92646123cb54f9a0606cabfbd70fb78e72d",
+   "note": "The ground says \"Most nests are […] … above the ground.\" The line keeps the hedge \"most\" and the 10–50 m span, and its split into natural holes and holes dug by parrots matches \"either natural or […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "608",
+   "verdict": "true",
+   "line": "A beetle stands for “large insects”: moths, butterflies, beetles, grasshoppers and dragonflies are among them. It also hunts lizards and small rodents.",
+   "key_sha256": "7f31cd0c7b94b06af726480ee9c127a0f33be0e0983c6ed56e710a91cde067b8",
+   "note": "The grounds say they hunt \"large insects such […]\", and \"small rodents\" and \"lizards\" stand in the same list. The beetle picture is judged a stand-in for \"large insects\", and the line names it so.",
+   "rests_on": [
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "which",
+   "kind": "say",
+   "round": "612",
+   "verdict": "true",
+   "line": "The lands are filled whole, but for two that are filled in their main parts: Trinidad and Ecuador. The sentence says only that the bird is found in these lands, not in which parts of them.",
+   "key_sha256": "67182dd38252b4cb946ab6e244a71d3c6396d512018200bfba7185e02ef706d7",
+   "note": "The legend shows only \"Trinidad (main part)\" and \"Ecuador (main part)\" as partial fills. The sentence \"It is found […]…\" names no parts of these lands, though \"mainland\" agrees with leaving out Ecuador's islands.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "612",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s. It names the countries of mainland South America as a group, all but Chile and Uruguay; each country of the group is filled, and those two are left plain. Tobago and Texas, where the lines below tell of strays, are not filled either.",
+   "key_sha256": "cb63f7ca584faff734743ce4646ad0280093b34ef7c53cda6eab31d1e9c724cb",
+   "note": "The map rests on the one sentence \"every mainland South […]\". All ten other mainland countries are filled (Ecuador in its main part), and Chile, Uruguay, Tobago and Texas are absent from the map's list, where the grounds give Tobago as \"vagrant\" and Texas as a wandering juvenile.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Falco rufigularis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "612",
+   "verdict": "true",
+   "line": "On the map the areas “Argentina”, “Bolivia”, “Brazil”, “Colombia”, “Ecuador (main part)”, “Guyana”, “Paraguay”, “Peru”, “Suriname” and “Venezuela” are filled and listed under “Lives”, for these words of Wikipedia’s: “every mainland South American country except Chile and Uruguay”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "29a9d9758cf36afb9aaa3d7c0543bd3f66917978cae66dc869c457891522b4bf",
+   "note": "\"It is found in … every mainland South […]\" names these ten countries as places where the bird is found, with no hedge. Filling only Ecuador's main part fits \"mainland\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  }
+ ]
+}

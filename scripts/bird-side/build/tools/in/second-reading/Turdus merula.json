@@ -1,0 +1,106 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals 'THE BLACKBIRD.'; second line 'Turdus mérula' in capitals and small capitals (type style) with the acute on the E, then a comma and 'Linnæus.' with the æ ligature. The print is pale and the foot of the L of Linnæus is weak, so the letter looks nearly like an I; read as L.",
+   "words": "THE BLACKBIRD. Turdus mérula, Linnæus."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Curly double quotation marks in the print, as in the words. 'breeding-' / 'species' falls on a line end, so the print cannot show by itself whether the hyphen belongs to the word; the words keep it.",
+   "words": "The Blackbird, “the Ouzel-cock so black of hue” of Shakespeare, is of general distribution throughout the British Islands, where it may be considered as a resident, excepting in some of the bleaker islands; but even in the Outer Hebrides it is increasing as a breeding-species, and it now nests in Orkney, and is said to have done so in Shetland, to which it is chiefly an autumn and winter visitor."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Like the Mistle-Thrush, and probably for the same reasons, the Blackbird has spread northward and westward of late years; in several places supplanting the Ring-Ouzel; while in addition to our native-bred birds, some of which are partially migratory, large numbers visit us in autumn and winter."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "Not certain: the mark after 'spring' is weak. Its lower, comma-shaped part is clear; the upper dot is very faint. It stands off from the word with a space, as the semicolons of this book do and the commas do not, so it reads as a semicolon, but from the picture alone a comma cannot be ruled out. Færoes with the æ ligature; 'un-doubtedly' is divided at a line end; 1877 in old-style figures.",
+   "words": "In the Færoes the Blackbird has occurred in spring; it undoubtedly wandered to Iceland in the winter of 1877, and it has been recorded from the island of Jan Mayen."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "'67°' with a degree sign, 'N. lat.' with both points; Ghôr with a circumflex on the o.",
+   "words": "About 67° N. lat. in Norway appears to be its highest breeding-range; south of which it is found nesting down to the Azores, Madeira, the Canaries, both sides of the Mediterranean, Asia Minor, and even in the sultry depths of the Ghôr in Palestine."
+  },
+  "name1-1": {
+   "same": true,
+   "words": "In Russia it does not appear to"
+  },
+  "name1-2": {
+   "same": true,
+   "words": "range further north or east than the valley of the Volga; being represented in Turkestan, Afghanistan, and Kashmir by a larger resident species or form, which Seebohm named Merula maxima."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "In winter its numbers in southern countries are considerably increased by migrants from the north."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "The usual nesting-places selected by the Blackbird are bushes, especially evergreens and hedge-rows; occasionally the ground; but the nest differs from that of the Thrush in being lined with dry grasses."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "A short dash between 4 and 6, longer than the hyphens of the line; raised points in '1·1' and '·85'; colon after reddish-brown.",
+   "words": "The 4–6 eggs are of a greenish-blue, spotted and streaked with reddish-brown: measurements 1·1 by ·85 in."
+  },
+  "nest6-1": {
+   "same": true,
+   "words": "Several broods are hatched during the season, the first often by the end of March."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "'breeding-' / 'season' and 'pairing-' / 'time' both fall on line ends, so the print cannot show by itself whether the hyphens belong to the words; the words keep them.",
+   "words": "The old birds are much more shy during the breeding-season than is the Song-Thrush, but the cock, especially at pairing-time, is very quarrelsome."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "larvæ with the æ ligature; 'hawthorn-' with its hanging hyphen before 'and other berries'.",
+   "words": "The food consists of worms, insects and their larvæ, slugs and snails, with seeds, hawthorn- and other berries in winter, and fruit in summer."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "Curly apostrophe in 'Blackbird’s' in the print, as in the words; both long dashes are there; 'every one' as two words.",
+   "words": "The Blackbird’s powerful song—heard at its best after an April shower—makes it a favourite for the cage, and it is further gifted with a considerable power of mimicry; while its noisy, rattling alarm-note, as it flits from the hedge-rows or copses to which it is partial, must be familiar to every one."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "'recognized' with z.",
+   "words": "A peculiarity by which the Blackbird may be recognized, even in a bad light, is its habit of sharply raising its tail the moment it perches."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "'some-times' is divided at a line end.",
+   "words": "As in the case of the Song-Thrush, the young of this species sometimes assist the parents in feeding the second brood."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "The adult male has the entire plumage glossy-black; bill and edges of the eyelids orange-yellow; legs and feet brownish-black."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Raised point in '10·1'; the print has 'in. ;' with the abbreviation point and then the semicolon.",
+   "words": "Length 10·1 in.; wing 5 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Raised point in '10·1'; a semicolon follows 'in.' in the print, after the last word given.",
+   "words": "Length 10·1 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "wing 5 in."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "The female is umber-brown, paler and more rufous on the throat and breast, with darker streaks—some mountain forms being exceptionally light-coloured; bill and legs brownish."
+  },
+  "nest7-1": {
+   "same": true,
+   "note": "Not certain: a thin slanting stroke stands over the second i of 'distinguished', running up to the right from its dot, so that the letter looks a little like 'í'. It is thinner and longer than the acute accents of this type and looks like a scratch or a hair on the page, not print; read as plain i, but named here because it cannot be settled from the picture alone.",
+   "words": "The young male can be distinguished in the nest by its stouter bill and darker hue, especially along the carpal joint; and if a few of the first brown feathers of the breast be pulled out, these will be reproduced of a black colour."
+  }
+ }
+}

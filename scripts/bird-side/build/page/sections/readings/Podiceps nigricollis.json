@@ -1,0 +1,1423 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Few birds fly as inefficiently as this grebe. It generally avoids flying at any cost, and saves long flights for migration alone.",
+   "key_sha256": "4e70abd9bfb754b428d25e31fb6232983dedf3e4f7141ad87ac97911c09ed30c",
+   "note": "'one of the […]' carries 'Few birds fly as inefficiently'. 'Generally, it avoids […]' is kept, hedge included.",
+   "rests_on": [
+    "wp:Movement/p1/s1",
+    "wp:Movement/p1/s2"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "far",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How far it may migrate: up to 6,000 km",
+   "key_sha256": "0fb832dda0f55ba74e5e1ca574267ca86d7c0677e5d0b8f440b6ab660b6ab83a",
+   "note": "'travels as much […]' when migrating matches 'up to 6,000 km', and the name 'How far it may migrate' fits.",
+   "rests_on": [
+    "wp:Movement/p1/s4"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "noflight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days it cannot fly while moulting: 35–40 days",
+   "key_sha256": "2742a8a28f36cafbaa7bc63efc096fbce6f50cff2dbbb59ac5b935075ad3b60f",
+   "note": "'flightless for 35 […]' gives the same span, unit and meaning.",
+   "rests_on": [
+    "wp:Movement/p1/s3"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When breeding is over, it migrates to salt lakes to moult. There, between August and September, it renews its flight feathers, and that leaves it unable to fly.",
+   "key_sha256": "e25bc6b08da0c1d7b96547b0ae149e9d2fc75b8ee82434b0141d175e74a976f6",
+   "note": "'After breeding, this […]' and 'moult their remiges […]' carry the line. 'There' follows from 'After the moult migration'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Moult_and_migration/p2/s1"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once the moult is done it goes on putting on weight, and often ends up more than twice as heavy as it was. The fat is fuel for its overnight autumn flight to its winter home.",
+   "key_sha256": "f285837e8a520661bd5932f20febad0461cca12c1204ef1f17a67e8a6a553500",
+   "note": "'continue to gain […]' keeps the hedge 'often'. 'overnight fall migration […]' is rendered as 'overnight autumn flight to its winter home'.",
+   "rests_on": [
+    "wp:Moult_and_migration/p2/s4",
+    "wp:Moult_and_migration/p2/s5"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: usually 28–34 cm",
+   "key_sha256": "aee9c399e13fa42d1c3df2282d2382814fc566f8aa7af908c1cda1ab88c3286a",
+   "note": "'usually measures between […] ... in length' keeps the number, the unit and the hedge 'usually'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 215–450 g",
+   "key_sha256": "a5acc8d72b6cc3b3bd258d8a391f4bb14198250735cd7527b09123c23932de28",
+   "note": "'It weighs 215 […]' is said of the bird, not of one sex, and the span is the same.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "span-n",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread, nigricollis: 56–60 cm",
+   "key_sha256": "e859f81712f57fbcdf386d61b646dfd4ee30689696663eebfe6277fec9e64716",
+   "note": "'wingspan range of […] ... in P. n. nigricollis' is the same figure for the same subspecies.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "span-c",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread, californicus: 52–55 cm",
+   "key_sha256": "d2b7552ee1654f4cd557299746dbb44d17b9a9b7b3169181372e4b82d1d11d73",
+   "note": "'52–55 centimetres ... in P. n. californicus' is the same figure for the same subspecies.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In breeding plumage it is black to blackish brown on the neck, head, breast and upper parts. Ochre feathers stretch from behind the eye across the ear, and the eye itself is a bright, vivid red.",
+   "key_sha256": "791e32fe7b75d00f1bb7a0a32050642a6cd9c328db9cc2ae996242f0b6c6f45e",
+   "note": "'ochre-coloured feathers […]' carries the ochre feathers. 'upper parts, including […]' and 'The eye is […]' carry the rest, all in the context of the breeding plumage.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Out of the breeding season its upper parts are greyish-black and the rest of its body is white or whitish; the bill is then much greyer. Male and female are similar.",
+   "key_sha256": "98ce5fef27c75149463e1c6696ca66afc69055c0aaba6bc9db4dbe2bff387262",
+   "note": "The grounds say 'non-breeding plumage… greyish-black upper parts', 'rest of the […]', bill 'significantly more grey' and 'The sexes are similar.'",
+   "rests_on": [
+    "wp:lead/p1/s6",
+    "wp:lead/p1/s8",
+    "wp:Description/p2/s7",
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds on freshwater lakes, in the parts where plants grow.",
+   "key_sha256": "5f70fc5358bb8b4bf950f63c436b37528e6ac9bef17997bd74bcb925758ba360",
+   "note": "The grounds say it 'breeds in vegetated […]'. The line leaves out the regions, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it is not breeding it lives mainly on salt lakes, on sheltered seas close to the shore and in estuaries on the coast.",
+   "key_sha256": "cc87bbe5fa9ff8b7ce1209fd33ea0fa7bf601cfcfec0127dd9c55912f2e8206b",
+   "note": "The grounds say 'primarily saline lakes […]'. The line keeps 'primarily' as 'mainly'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects, grown ones and larvae alike, make up most of what it eats. It also takes molluscs, crustaceans, tadpoles, and small fish and frogs.",
+   "key_sha256": "3d6c0c13687cbacc9bd870e03099059e200438ec43680ff87511557a4b614ff0",
+   "note": "The grounds say 'eats mostly insects […].'",
+   "rests_on": [
+    "wp:Feeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While it moults on very salty lakes, its food is mostly brine shrimp.",
+   "key_sha256": "48085603066b3e67356c5b87da1395dedc533f00551e8a14722a74e4826ed8ed",
+   "note": "The grounds say 'When moulting at […]'. 'Very salty' is a plain rendering of 'high salinity'.",
+   "rests_on": [
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It finds its food mainly by diving. A dive usually lasts less than 30 seconds, and between dives the bird rests for 15 seconds on average.",
+   "key_sha256": "c00b0d1811c291a150cce7e00a987fd28043705cbd0f3418376ecdd9d75f1bc9",
+   "note": "The grounds say 'forages mainly by diving', 'dives usually lasting […]' and 'rests for an […]'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–4 eggs",
+   "key_sha256": "2ee199cedae1ae4765b360ad62f0c866dfef2356a92b4f5d62c21980cbceeef2",
+   "note": "The grounds say 'clutch of three […]'. The figure and the name match.",
+   "rests_on": [
+    "wp:lead/p2/s8"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 21 days",
+   "key_sha256": "49d3c626b645cd5ffd42254dd18ac2d27af14fdd39d5d818c5d90d46030c1f18",
+   "note": "The grounds say 'incubated by both […]'. The figure and the hedge 'about' are kept.",
+   "rests_on": [
+    "wp:Breeding/p5/s4"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest floats, usually in the shallow water of an open lake, and plants hold it in place. Male and female build it together, out of plant matter.",
+   "key_sha256": "1b7f47b2818cf204fabf248faca71f034ecd47a74c499c4580f1ebf3aefb03ca",
+   "note": "The grounds say 'floating nest in […]' and 'built by both […]… plant matter'. The line's 'usually' spans slightly more than the source's, but that only weakens the claim.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book tells of nests seen in Denmark that did not float among the reeds: they sat on tussocks at the lake’s edge, where the water was deep and clear.",
+   "key_sha256": "28e30cfab80ca5586bea9fbcc92ab322729d7b07e3edfd94109cadfd6eb84918",
+   "note": "The grounds are Saunders' 1899 Manual, which says the nests in Denmark 'were not floating amongst the reeds, but were on tussocks at the edge of the lake, though in places where the water was deep and clear'. The kind of source and the year match.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are chalky and greenish or bluish, without marks at first; later the plants that the nest is made of stain them. An egg measures 45 by 30 millimetres on average.",
+   "key_sha256": "75d5bbf98c42abb7d19798bedb6272031542f0ac2d8470a2e769d2856f152a9e",
+   "note": "The grounds say 'chalky greenish or […]' and '45 by 30 millimetres … on average'. The line says the same.",
+   "rests_on": [
+    "wp:Breeding/p5/s1",
+    "wp:Breeding/p5/s3",
+    "wp:Breeding/p5/s4"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls the eggs yellowish-white when laid and brown afterwards, owing to stains. It measures them, in inches, at 1·65 by 1·15.",
+   "key_sha256": "50c72a21d2cb2c4af36699039ec8d2e16ac5aebddfd86d61d937ce4c60ceb9fe",
+   "note": "Saunders' Illustrated Manual of British Birds, 1899, says 'yellowish-white when laid, but afterwards become brown, owing to stains: measurements 1·65 by 1·15 in.' The line names the source and year rightly.",
+   "rests_on": [
+    "nest4",
+    "nest9"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a very sociable bird: when breeding it usually forms large colonies, and at other times large flocks.",
+   "key_sha256": "6b56c6a3232cce24bce1466df82bd5b65fcc1e4e36a27aa2cbf107a447b58cf9",
+   "note": "The grounds say 'highly gregarious, usually […]'. The hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding birds call a quiet “ooeek”, which starts high in pitch and rises. Outside the breeding season the bird is silent, as it is when it feeds or rests.",
+   "key_sha256": "d581c9fc9cb9a5dc878c4cd4a5cd9a025ded972f548c2ebe4ebbf1e034387dea",
+   "note": "The grounds say 'a quiet \"ooeek […]' and 'silent when it […]'.",
+   "rests_on": [
+    "wp:Vocalisations/p1/s1",
+    "wp:Vocalisations/p1/s4"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book, after Naumann, gives the note as a soft “beeb”, and in the pairing season a repeated “bidder”.",
+   "key_sha256": "0458bfe5e94a333665cf97d9ce4c6dae9dd88985556462d38aceccf504b7106a",
+   "note": "The 1899 book says 'described by Naumann as a soft beeb or—in the pairing season—a reiterated bidder'. 'Repeated' is a plainer word for 'reiterated'.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "dive1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A dive begins with the head drawn back; then the head curves forward into the water and the body follows, with a little spring. Only under water do the legs start to move.",
+   "key_sha256": "433e41939d199ce5e764b3b226650810c4bc36d369d7bc26a5067e3f09d6e39e",
+   "note": "The grounds say 'pulls its head […]' and 'The legs start […].'",
+   "rests_on": [
+    "wp:Movement/p2/s1",
+    "wp:Movement/p2/s2"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe is filled whole, though the book says “the greater part” of it, and Denmark is drawn as its main part. North Africa and the Cape, which the book names too, are not drawn; Asia is filled for a sentence of Wikipedia’s, not for the book’s words.",
+   "key_sha256": "6f209f8225cd3dd1e76c4b5220586d13e6c7397dfa95e31dabe7b6fd39a9cd01",
+   "note": "The legend fills Europe and 'Denmark (main part)' for the book's words, and Asia for Wikipedia's words. The map's own text lists North Africa and the Cape under 'Named in the book, not drawn'. The line also admits the book's hedge 'the greater part of Europe'.",
+   "rests_on": [
+    "range4",
+    "nest4",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding lands are temperate Europe, Asia, the east and the south of Africa, the inland south-west of Canada, and the west and south-west of the United States.",
+   "key_sha256": "5f6a34162c282e961142c975d67d0dc62c35cfcb6bc1b6c68e185620cb8648e7",
+   "note": "The grounds say 'breeds … across temperate Europe […]'. 'Inland' is a plainer word for 'interior'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the winter it migrates to places such as the east of Africa and of Asia. In southern Africa it both breeds and spends the winter.",
+   "key_sha256": "d1018a9f9d67bbe934da9263a8cd4815ebf6b4f2df4e0a14383aef08c4141a72",
+   "note": "The grounds say 'migrates to winter […]' and 'also winters in […]'. The hedge 'such as' is kept, and leaving out the Palearctic is only an omission.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the Americas its winter range reaches south as far as Guatemala, and occasionally beyond it in Central America. The larger winter populations there keep mainly to a few places; Baja California is one of them.",
+   "key_sha256": "2713fa5c39b2f2ee70d78b33f57a43d4103b1a14c9f97b72d6ddfaf0ec81edab",
+   "note": "The grounds say 'winters as far […]' and 'larger wintering populations […]'. The hedge 'mainly' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls it chiefly a southern bird: abundant in the countries around the Mediterranean and Black Seas, and even more plentiful in North Africa, from where it ranges south to the Cape.",
+   "key_sha256": "b0312870a6be5159e03d59800664caef31a37058b655326c06038657b4dbd9b1",
+   "note": "Saunders 1899 says it 'is chiefly a southern bird', is 'abundant in the countries bordering the Mediterranean and Black Seas', and is 'even more plentiful in North Africa, whence it ranges southward to the Cape'. The line carries all of this and adds nothing.",
+   "rests_on": [
+    "range1",
+    "range4"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To the British Islands, the book says, it came at intervals in spring and summer, and more rarely in autumn and winter. In Asia it found the bird widely spread over the temperate regions.",
+   "key_sha256": "c9f8fd42bb2afe1f1a81d26ecb6a35934fadf723fdb3257e07991f3f79f51bf9",
+   "note": "The book says it 'at intervals pushes its migrations in spring and summer as far to the north-west as the British Islands' and 'also visits us—though more rarely—in autumn and winter'. It also says 'In Asia it is widely distributed over the temperate regions'.",
+   "rests_on": [
+    "range1",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The IUCN’s class for it, as of 2016: Least Concern.",
+   "key_sha256": "4bf47e549ef018a1669d6ef90805e7375a3b85dd8d00d71b087f4cb7ca32727c",
+   "note": "The ground reads 'As of 2016 […])', which is exactly what the line says.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Probably no grebe in the world is more numerous. An estimate puts its population at around 3.9–4.2 million birds.",
+   "key_sha256": "9fcaa78f66d051260d452f969f0101b37244de22bff574d959d533776d87437b",
+   "note": "The hedge 'probably the most […]' is kept, and so is 'estimated around 3.9 […]'.",
+   "rests_on": [
+    "wp:Status/p1/s4",
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its usual winter home is the coast, which leaves it open to harm from oil pollution. Widespread disease, avian cholera for one, could become a threat to the species.",
+   "key_sha256": "989b03b050e45b8daa8d8849e18b6b69c0a2574109d815b8efeae33cc4e3a83a",
+   "note": "The line matches 'usually winters on […]'. It also matches 'Large-scale disease […]', with the hedge 'could' kept.",
+   "rests_on": [
+    "wp:Status/p2/s2",
+    "wp:Status/p2/s3"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For their first four days the chicks ride on their parents’ backs. They can already swim and dive, but they rarely do.",
+   "key_sha256": "5c5b13a521a965a1812edf1467164bb865873a78bfbb70488beb5969aefcddcc",
+   "note": "The ground says 'the young can […]'.",
+   "rests_on": [
+    "wp:Breeding/p6/s2"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is common for a female to put her eggs into another black-necked grebe’s nest. Nearly 40% of the nests, on average, are used this way, and such a nest ends up, on average, with two eggs more.",
+   "key_sha256": "09d63d7f565175bdb366a8752b098668499157ec499c68110aaf75f2318b521e",
+   "note": "The ground says dump-nesting 'is common with […]'. It also says such nests 'will have two […]'.",
+   "rests_on": [
+    "wp:Breeding/p4/s2",
+    "wp:Breeding/p5/s2"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On very salty lakes, where it eats brine shrimp, it likely blocks its mouth with its big tongue. It has been suggested that it then squeezes the prey against the roof of its mouth to get rid of extra water.",
+   "key_sha256": "7c27ccaf917473c17b9c4d09aa73e314719adaa6f0d4d48d1611d23b043c444b",
+   "note": "The hedges in 'it likely uses […]' and 'It is suggested […]' are both kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s4",
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its two English names both point to its breeding plumage, when the neck is all black and golden plumes spray out on both sides of the head.",
+   "key_sha256": "eab345436086dc2647e31d51830a0bc58fac22179fceea6cf98f3a57dea77563",
+   "note": "The ground says 'Both common names ... refer to features […]', namely 'an all-black […]'.",
+   "rests_on": [
+    "wp:Etymology/p2/s2"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Eared grebe” is the older name by nearly a century, and North America still uses it.",
+   "key_sha256": "a7d03377e89c0df429c5b33830457012b56a44e93103834c47466e96c3263f1e",
+   "note": "The ground says 'eared grebe' 'is […]\"' and 'is still used […]'.",
+   "rests_on": [
+    "wp:Etymology/p2/s3",
+    "wp:Etymology/p2/s5"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Ernst Hartert was the first to use “black-necked grebe” as a name, in 1912. He wanted the English name to match the scientific one, or to end a long confusion with the horned grebe, or both. In Latin, nigricollis means “black-necked”.",
+   "key_sha256": "3bea52434220975ed4d3c517d7dedc9d861381f4118dcd08b4cf11b48d6ec9c4",
+   "note": "The ground's \"The latter was […]\" does not show what \"the latter\" refers to, so it does not show that it was \"black-necked grebe\". The line also shortens \"confusion between the […]\" to a general \"confusion with the horned grebe\".",
+   "rests_on": [
+    "wp:Etymology/p2/s4",
+    "wp:Etymology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book, thirteen years earlier, heads its account “The Black-necked or Eared Grebe”.",
+   "key_sha256": "858eb48b7742d142a90c72728a9a0fc066441f8cb9eefebed83f963622697172",
+   "note": "The book (Saunders, 1899) heads its account \"THE BLACK-NECKED OR EARED GREBE\", and 1912 − 1899 is thirteen years.",
+   "rests_on": [
+    "H:s",
+    "wp:Etymology/p2/s4"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has three subspecies; one is called californicus, after California. An 1899 book says that in North America a closely allied bird, P. californicus, takes its place.",
+   "key_sha256": "8b65a421b53ea149f30993aa910555baee4d69d08d4f2abe423688f14689793f",
+   "note": "The grounds give \"currently three accepted subspecies\" and \"californicus comes from 'California'\". The 1899 book says \"In North America it is represented by the closely-allied P. californicus\".",
+   "rests_on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Etymology/p1/s4",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia gives the spread of the wings twice, for P. n. nigricollis and for P. n. californicus.",
+   "key_sha256": "1774081c290dc06af218f35918e18c72480a4a50e0790dd2c2b7bae81fad1bef",
+   "note": "The sentence gives the wingspan as \"56–60 centimetres ... in P. n […] ... in P. n. californicus\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, which is Wikipedia’s word, and a shrimp for “crustaceans”, an 1899 book’s word. The book names fish as well.",
+   "key_sha256": "8e2f4f1fc90aa4ec055da39c70e3b6aacc8abd617903250082814fbe2908ded2",
+   "note": "Wikipedia says \"eats mostly insects\"; the 1899 book says \"the food consists of fish, crustaceans, coleopterous insects\", so it names fish too. The line claims nothing about what the pictures show.",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “as far to the north-west as the British Islands”, and the map does not draw it: a limit (“as far … as”): the book says how far to the north-west the bird’s migrations reach in spring and summer.",
+   "key_sha256": "c0c95a4fd5fe0c8440376797197cceaee24576c9d8c62ed277297798bdf7cfde",
+   "note": "The book says the bird \"at intervals pushes its migrations in spring and summer as far to the north-west as the British Islands\". This is a limit of the migrations, as the line says.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “fairly common on the coast of Northumberland; beyond the Tweed, however, it becomes scarcer, though it can be traced to the Orkneys, but not to the Shetlands”, and the map does not draw it: a county’s coast, a river and two groups of islands: no area of the map’s set has any of these names, and the book says the bird cannot be traced to the Shetlands.",
+   "key_sha256": "f0a885fa222b11e6d9fa55d6982e23aad223033e825be78f82208967cd01036c",
+   "note": "The words are \"coast of Northumberland\", \"beyond the Tweed\", \"traced to the Orkneys, but not to the Shetlands\": a coast, a river and two island groups, as stated. The map's set is not given among the grounds, so I could not check those names against it.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "false",
+   "line": "The book names “merely a wanderer to the southern portions of Scandinavia; but Benzon assured Mr. Dresser that it bred regularly near Thy, in the north-west of Jutland, and Mr. Hartert says that it nests freely in East Prussia”, and the map does not draw it: to the south of Scandinavia the book has the bird come merely as a wanderer, and a straggler’s place is not filled; Thy, Jutland and East Prussia are names that no area of the map’s set has.",
+   "key_sha256": "61a4e33cef03c3b51f5d5f1b6781161ef6ecf78c1fc9e3963eff9ed9cb0b78bb",
+   "note": "The book says \"merely a wanderer to the southern portions of Scandinavia\", which is a part of Scandinavia. The line's \"to the south of Scandinavia\" places the wanderer outside Scandinavia, which the book does not say.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the countries bordering the Mediterranean and Black Seas; while it is even more plentiful in North Africa, whence it ranges southward to the Cape”, and the map does not draw it: countries told only by the two seas they lie on, a part of Africa told by a direction, and a limit (“southward to”): the book names none of the lands it means by them.",
+   "key_sha256": "b25485aed1ea1f82cea2b2feb35b51ae02c8d2c5808e12899a3437c582683dbc",
+   "note": "The book has \"the countries bordering the Mediterranean and Black Seas\", \"North Africa\" and \"ranges southward to the Cape\". It names no single land by these words.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In Asia it is widely distributed over the temperate regions, as far east as the Pacific and down to about 22° N. lat. in winter”, and the map does not draw it: the book means a part of Asia, told by its climate and by limits (“as far east as”, “down to”), and names no land of it; that such words are not drawn and stay as a line under the map is the map’s own rule (a ruling of its owner, 7 Dec 2026), not something the book says.",
+   "key_sha256": "2f922a845f5e018e582bcde22625a8a2ea6ca66e8395f2748acfa8af70eb638e",
+   "note": "The book says \"widely distributed over the temperate regions, as far east as the Pacific and down to about 22° N. lat. in winter\": a climate and limits, with no land named. The line credits the map ruling to the map's owner, not to the book.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In North America it is represented by the closely-allied P. californicus”, and the map does not draw it: the book puts a closely allied bird there in this one’s place; it does not say that the bird itself is found in North America.",
+   "key_sha256": "05d659127cb71dbecbea6bc4284f3e4d657865b3868e9023fa533ee6e6072044",
+   "note": "The book says only \"In North America it is represented by the closely-allied P. californicus\". That puts another bird there in this one's place and does not say this bird is found in North America, as the line says.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899 and from sentences of Wikipedia’s. Europe is the book’s and is filled whole, though the book says “the greater part” of it: the British Islands and the south of Scandinavia, where it has the bird only visit or wander, lie inside the fill. Denmark is drawn as its main part. Asia, Canada and the main part of the United States are each filled whole for Wikipedia’s sentence, which names only the inland south-west of Canada and the west and south-west of the United States; of Asia the book names the temperate regions. Africa is filled in its eastern and southern parts alone; North Africa and the Cape, named in the book’s line below, are not drawn. Winter lands are not marked apart, but for Baja California. Guatemala, the far end of the winter range, would stand apart from the other fills and is left plain, as is the rest of Central America, where the bird winters only occasionally. North America, named on this page for a name and for a bird of the book’s, is not filled as a continent.",
+   "key_sha256": "0fc2b702f386bf4915293b195cd20cfc25c4d06a5c48a40d1b61e137907cf0e4",
+   "note": "Each claim matches the grounds and the map's listing. Europe is filled whole against the book's \"greater part of Europe\"; the British Islands (visits \"at intervals\") and southern Scandinavia (\"merely a wanderer\") lie inside the fill; Denmark is drawn as its main part. Canada and the United States are filled whole for \"interior southwestern Canada […]\"; Guatemala is a limit (\"as far south as\"); and \"occasionally further […]\" is right.",
+   "rests_on": [
+    "range4",
+    "nest4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "range1",
+    "nest2",
+    "range4",
+    "range5",
+    "range6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "range1",
+    "range4",
+    "range1",
+    "range5",
+    "wp:Etymology/p2/s3",
+    "wp:Etymology/p2/s5",
+    "wp:Subspecies/p1/s1",
+    "wp:Etymology/p1/s4",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Breeds”, for these words of the book: “it breeds in suitable localities throughout the greater part of Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0625f7d54291d912f345a3b9063d4884d733ca039af42e07c26b8ae259d51b19",
+   "note": "The book says \"the greater part of Europe\" and sets parts apart: it calls the bird \"merely a wanderer to the southern portions of Scandinavia\" and has it only push its migrations \"as far to the north-west as the British Islands\". The area as given still holds Norway, Sweden, the United Kingdom and Ireland, lands the book sets apart, so filling it whole under Breeds is not carried.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Denmark (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “in Denmark the nests he saw”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "cea0dc3ed918b4382c9d75e9c63e9d7bc3ba62d6c6c2bde18346a9c409983ad2",
+   "note": "\"in Denmark the nests he saw\" says the bird nests in Denmark, which carries Breeds. The book also says it \"bred regularly near Thy, in the north-west of Jutland\", so it may mean only part of Denmark; that is no fault under the rule.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Asia”, “Eastern Africa” and “Southern Africa” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Asia, eastern and southern Africa”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "08b184ae5107aeb57c59b04c68afee38e6a48a97281b6ccc8c0771dc8b9c466b",
+   "note": "\"This species breeds ... across temperate Europe […]\" names these lands as breeding places with no hedge. \"Temperate\" may narrow Asia to part of it, but it is not a hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Canada” and “United States (main part)” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Canada, and the southwest and western United States”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "052e6656a1ed0511ac76786a3cfd730f93216e71f4b96bc2db541ac0799bd2f9",
+   "note": "\"breeds ... interior southwestern Canada […]\" names only parts of both lands. The page's clause says a part fills the land whole, and the item says so.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Baja California” is filled and listed under “Winters”, for these words of Wikipedia’s: “Baja California”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3b5cdd3e9323928e75cb28a4054a181d7dcc5dbf1a987678773d92f6d18da824",
+   "note": "\"larger wintering populations […] ... Baja California\" says the bird winters in Baja California. \"mainly\" qualifies how restricted the populations are, not whether the bird is there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "bb54557862102ad8b0e43e303c187ecac20920be0aa54507f44c4ee32bf4c4c9",
+   "note": "\"it is classified […])\" states the same status as the line and gives no year.",
+   "rests_on": [
+    "wp:lead/p3/s5"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "43d56e97bacf6eae21de02d644f206f069ed496e2f40b9e5b77ba1fd0169248b",
+   "note": "The sentence speaks of West Nile virus and avian cholera only. It states no Red List status and no year.",
+   "rests_on": [
+    "wp:Disease/p1/s5"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A poor flier that travels far",
+   "key_sha256": "b77ba63d2f720b294315bcd71eb13ac761948fa654242eb6b1d61819f34e9b4a",
+   "note": "\"one of the […]\" carries \"poor flier\". \"it travels as […]\" when migrating carries \"travels far\".",
+   "rests_on": [
+    "wp:Movement/p1/s1",
+    "wp:Movement/p1/s2",
+    "wp:Movement/p1/s4",
+    "wp:Movement/p1/s3",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Moult_and_migration/p2/s1",
+    "wp:Moult_and_migration/p2/s4",
+    "wp:Moult_and_migration/p2/s5"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "acd417e63e5e8070f72d591fbdf332fb8429f9993dd5f7bdfe1414ee69c4de64",
+   "note": "The quotation 'Length 12 in.; wing 5 in.' comes from Howard Saunders, An Illustrated Manual of British Birds, 1899. The label names the right kind of source and the right year.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "725e1b20ebe0b34c97043b8d60bac25639fabe2c67057219586add5590f6b81d",
+   "note": "The sentence 'usually measures between […] … in length' makes the figure a length. The row name claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "4690df14d564224c89bc3915095ad25de68676c613d182e40de9e5ba5cae02ab",
+   "note": "Everything under the title is size (length, wing, weight, wingspan) or look (breeding and non-breeding plumage, bill, eye, 'The sexes are similar'). The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "size1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:lead/p1/s6",
+    "wp:lead/p1/s8",
+    "wp:Description/p2/s7",
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "b2aed3c19a313f1c31606745a719de7149c228cfda39c54a7000c4d4dd14a876",
+   "note": "'These, up to 5 in number' is quoted from Saunders, An Illustrated Manual of British Birds, 1899. The label gives the right kind of source and year.",
+   "rests_on": [
+    "nest9",
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints 'nest: wild', which is what stands under the label.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "305d46153dbd4dee9f373925233583e1e37934ea8b59235bc7eb005659d93980",
+   "note": "Under the title stand gregarious habits, diving and calls ('ooeek', silent outside breeding, Naumann's 'beeb'/'bidder'). That is behaviour and voice, and the title claims no more.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Vocalisations/p1/s1",
+    "wp:Vocalisations/p1/s4",
+    "food1",
+    "wp:Movement/p2/s1",
+    "wp:Movement/p2/s2"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "b36082d6a9176fbdea586e03ba43febd86bd725461ddc90541ee830300681331",
+   "note": "What stands under the title is range: breeding lands, wintering places, the 1899 book's distribution and the map. 'Where it lives' is a general heading that these grounds carry.",
+   "rests_on": [
+    "range4",
+    "nest4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "range1",
+    "range2",
+    "nest2",
+    "range4",
+    "range5",
+    "range6",
+    "range4",
+    "nest4",
+    "range5",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "range1",
+    "range4",
+    "range1",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Insects, grown ones and larvae alike, make up most of what it eats. It also takes molluscs, crustaceans, tadpoles, and small fish and frogs. While it moults on very salty lakes, though, its food is mostly brine shrimp.",
+   "key_sha256": "353fe010f93f12aa5c564f27e3aed85757ab1780d2e331edb9f0f41b13c85b02",
+   "note": "The grounds say \"eats mostly insects […]\". They also say \"When moulting at […]\". The line keeps both \"mostly\" hedges; \"very salty\" is a plain wording of \"high salinity\".",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "the map fills Europe whole for the book’s “the greater part of Europe” and names under it the lands the book sets apart, as the map’s owner ruled on 7 Dec 2026 for a book’s “Throughout Europe …” and words of that kind",
+   "key_sha256": "9110ec8b772a960a36bcbdd292756dba8ecebde7ca4183212bd84b84c24dc6b5",
+   "note": "The book says \"breeds in suitable localities throughout the greater part of Europe\". The line names the ruling of 7 Dec 2026 for \"Throughout Europe …\" and words of that kind, and \"throughout the greater part of Europe\" is of that kind, so I judged by the ruling.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Ernst Hartert was the first to use “black-necked grebe” as a name, in 1912. He wanted the English name to match the scientific one, or to end a long confusion between the word “eared” and the horned grebe’s scientific name, auritus (Latin for “eared”), or both. In Latin, nigricollis means “black-necked”.",
+   "key_sha256": "9a2da7aebc22e8cc826caa01e94d05f7c0ce42a3bbbd4586893329ac4544c97a",
+   "note": "The grounds say \"first used in […]\", give the two aims joined by \"and/or\", and give \"nigricollis is Latin […]'\". The line's \"or … or both\" renders \"and/or\" faithfully.",
+   "rests_on": [
+    "wp:Etymology/p2/s3",
+    "wp:Etymology/p2/s4",
+    "wp:Etymology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “merely a wanderer to the southern portions of Scandinavia; but Benzon assured Mr. Dresser that it bred regularly near Thy, in the north-west of Jutland, and Mr. Hartert says that it nests freely in East Prussia”, and the map does not draw it: the book has the bird come to the southern parts of Scandinavia merely as a wanderer, and a straggler’s place is not filled; Thy, Jutland and East Prussia are names that no area of the map’s set has.",
+   "key_sha256": "edecf246f68ae3c534803e785cf76f70ec53a561a6e5b7b56a4a847aa0bca9f8",
+   "note": "The note says \"a straggler's place is not filled\" for \"merely a wanderer to the southern portions of Scandinavia\". Yet the same map fills Europe whole under Breeds, and Europe holds Sweden and Norway, so the reader may take the wanderer's lands to be unfilled when they are drawn. Thy and Jutland lie in Denmark, which the map does fill (main part) from another sentence, and East Prussia overlaps Kaliningrad and Poland; the note's \"does not draw it\" is true only of these words.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Breeds”, for these words of the book: “it breeds in suitable localities throughout the greater part of Europe”. The legend’s word rests on: the map fills Europe whole for the book’s “the greater part of Europe” and names under it the lands the book sets apart, as the map’s owner ruled on 7 Dec 2026 for a book’s “Throughout Europe …” and words of that kind. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2e1c15ca6b75c3dcfaa127b36428b0c69d697e0bacba231243285af1c8ec341e",
+   "note": "The book says \"it breeds in suitable localities throughout the greater part of Europe\", which carries \"Breeds\". The rule allows a whole-area fill where the book means only a part of it, and by the ruling of 7 Dec 2026 \"the greater part of Europe\" fills Europe whole with the lands set apart (Scandinavia as a wanderer, the Shetlands) named under it.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "896326ec53adc36afdabc5941002f76c1a7c6b06a4768b27b19b351be59f7051",
+   "note": "The title \"Where it lives\" stands over the breeding lands (\"This species breeds … temperate Europe, Asia […] …\") and the wintering lands (\"winters in places such as …\", \"Baja California\"). It also stands over the book's range words; it is a general heading and claims nothing more than they say.",
+   "rests_on": [
+    "range4",
+    "range4",
+    "nest4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "range1",
+    "range2",
+    "nest2",
+    "range4",
+    "range5",
+    "range6",
+    "range4",
+    "nest4",
+    "range5",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "range1",
+    "range4",
+    "range1",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The book names “merely a wanderer to the southern portions of Scandinavia; but Benzon assured Mr. Dresser that it bred regularly near Thy, in the north-west of Jutland, and Mr. Hartert says that it nests freely in East Prussia”, and the map does not draw it: no fill is made for these words themselves: the book has the bird come to the southern parts of Scandinavia merely as a wanderer, and by the page’s rule a straggler’s place fills nothing; Thy, Jutland and East Prussia are names that no area of the map’s set has.",
+   "key_sha256": "ffde31d35bb6c36ca9164f19cb98e6ccbbeb21e92f0cadc967f22093f08b524e",
+   "note": "The quote matches Saunders 1899, and 'merely a wanderer to the southern portions of Scandinavia' does make that a straggler's place. But the grounds do not give the map's set of names, so I cannot confirm that 'Thy, Jutland and East Prussia are names that no area of the map's set has'. The book does say the bird 'bred regularly near Thy, in the north-west of Jutland', and Jutland lies in a land the set may hold under another name.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "Europe is filled whole, though the book says “the greater part” of it, and Denmark is drawn as its main part. North Africa and the Cape, which the book names too, are not drawn; Asia is filled for a sentence of Wikipedia’s, not for the book’s words.",
+   "key_sha256": "68edefb1b344bb81c4cd2f800453d855ada9560aa009d590d9f74a969f1648ff",
+   "note": "The legend does show Europe filled whole for the book's 'the greater part of Europe', Denmark as 'main part', and Asia for Wikipedia's words. But the line says 'the Cape … not drawn' while the legend fills Southern Africa, which holds the Cape. Only the book's line for it goes undrawn.",
+   "rests_on": [
+    "range4",
+    "nest4",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The book names “merely a wanderer to the southern portions of Scandinavia”, and the map does not draw it: no fill of its own: the book has the bird there merely as a wanderer, and by the page’s rule a straggler’s place fills nothing.",
+   "key_sha256": "d8ce5537790e0b832c85273c0c2ed0dc7026d02eaf42aa5eb5ba98611303aef6",
+   "note": "The book's words are 'merely a wanderer to the southern portions of Scandinavia', and the map lists this phrase as named but not drawn. 'No fill of its own' fairly allows that the area lies inside the Europe fill.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1899 and from sentences of Wikipedia’s. Europe is the book’s and is filled whole, though the book says “the greater part” of it: the British Islands and the south of Scandinavia, where it has the bird only visit or wander, lie inside the fill. Denmark is drawn as its main part. Asia, Canada and the main part of the United States are each filled whole for Wikipedia’s sentence, which names only the inland south-west of Canada and the west and south-west of the United States; of Asia the book names the temperate regions. Africa is filled in its eastern and southern parts alone; North Africa and the Cape, named in the book’s line below, are not drawn. Winter lands are not marked apart, but for Baja California. Guatemala, the far end of the winter range, would stand apart from the other fills and is left plain, as is the rest of Central America, where the bird winters only occasionally. North America, named on this page for a name and for a bird of the book’s, is not filled as a continent.",
+   "key_sha256": "acf76114e0c693bd96630ab7d0ab813705f302d094cb45744cd740ed95664e72",
+   "note": "Most of it matches the grounds: Europe for 'the greater part', the British Islands visited 'at intervals', 'interior southwestern Canada', Guatemala and 'occasionally […]', and only Baja California as a winter fill. But it says 'the Cape … not drawn' while Southern Africa, which holds the Cape, is filled. It also calls the main part of the United States 'filled whole'.",
+   "rests_on": [
+    "range4",
+    "nest4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "range1",
+    "nest2",
+    "range4",
+    "range5",
+    "range6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "range1",
+    "range4",
+    "range1",
+    "range5",
+    "wp:Etymology/p2/s3",
+    "wp:Etymology/p2/s5",
+    "wp:Subspecies/p1/s1",
+    "wp:Etymology/p1/s4",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "94332b01e0e58268eccca46b96a718c248cf1d1457ed6f9dfcbd400bfe1114dd",
+   "note": "'Where it lives' stands over the breeding and wintering lands from Wikipedia and the book, and over the map. It claims nothing beyond them.",
+   "rests_on": [
+    "range4",
+    "range4",
+    "nest4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "range1",
+    "range2",
+    "nest2",
+    "range4",
+    "range5",
+    "range6",
+    "range4",
+    "nest4",
+    "range5",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "range1",
+    "range4",
+    "range1",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "which",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "Europe is filled whole, though the book says “the greater part” of it, and Denmark is drawn as its main part. The book’s North Africa is not drawn. Its Asia and its Cape lie in lands that are filled for a sentence of Wikipedia’s, not for the book’s words.",
+   "key_sha256": "573126fd2616f8968d4070693664046a147c9664f1c56709426614487ada78b1",
+   "note": "The legend fills Europe whole for the book's \"the greater part of Europe\" and Denmark as \"(main part)\". It lists North Africa as named in the book, not drawn. Asia and Southern Africa, where the Cape lies, are filled for Wikipedia's words \"Asia, eastern and […]\", not the book's.",
+   "rests_on": [
+    "range4",
+    "nest4",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "605",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1899 and from sentences of Wikipedia’s. Europe is the book’s and is filled whole, though the book says “the greater part” of it: the British Islands and the south of Scandinavia, where it has the bird only visit or wander, lie inside the fill. Denmark is drawn as its main part. For Wikipedia’s sentence Asia and Canada are each filled whole and the United States as its main part, though the sentence names only the inland south-west of Canada and the west and south-west of the United States; of Asia the book names the temperate regions. Africa is filled in its eastern and southern parts alone: North Africa, named in the book’s line below, is not drawn, and the Cape, where the book ends the range, lies inside the southern fill. Winter lands are not marked apart, but for Baja California. Guatemala, the far end of the winter range, would stand apart from the other fills and is left plain, as is the rest of Central America, where the bird winters only occasionally. North America, named on this page for a name and for a bird of the book’s, is not filled as a continent.",
+   "key_sha256": "4703c5ddc534e67c8e1f8017b1bb4a91b767a075c9e1065c7169d44479d4aec2",
+   "note": "Most of the note matches the legend and the sentences, e.g. \"interior southwestern Canada\", \"occasionally further south […]\", the book's \"temperate regions\" and the Europe and Denmark fills. But the reason that Guatemala \"would stand apart from the other fills\" is not given by any ground. Also, the book says the bird is \"fairly common\" in Northumberland, so \"only visit or wander\" for the British Islands is a stretch.",
+   "rests_on": [
+    "range4",
+    "nest4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "range1",
+    "nest2",
+    "range4",
+    "range5",
+    "range6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "range1",
+    "range4",
+    "range1",
+    "range5",
+    "wp:Etymology/p2/s3",
+    "wp:Etymology/p2/s5",
+    "wp:Subspecies/p1/s1",
+    "wp:Etymology/p1/s4",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "605",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "216214a2c72baa23eadca817c49364cd14b683279cf7a398f895f6eefe0f2a53",
+   "note": "The title stands over the bird's breeding and wintering ranges from the book and Wikipedia's sentences, together with the map. \"Where it lives\" claims nothing beyond those.",
+   "rests_on": [
+    "range4",
+    "range4",
+    "nest4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "range1",
+    "range2",
+    "nest2",
+    "range4",
+    "range5",
+    "range6",
+    "range4",
+    "nest4",
+    "range5",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "range1",
+    "range4",
+    "range1",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "606",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1899 and from sentences of Wikipedia’s. Europe is the book’s and is filled whole, though the book says “the greater part” of it. Inside the fill lie the British Islands, which the book has the bird reach on its migrations, and the southern parts of Scandinavia, where it calls the bird merely a wanderer. Denmark is drawn as its main part. For Wikipedia’s sentence Asia and Canada are each filled whole and the United States as its main part, though the sentence names only the inland south-west of Canada and the west and south-west of the United States; of Asia the book names the temperate regions. Africa is filled in its eastern and southern parts alone: North Africa, named in the book’s line below, is not drawn, and the Cape, where the book ends the range, lies inside the southern fill. Winter lands are not marked apart, but for Baja California. Guatemala, the far end of the winter range, is left plain: by the page’s rule an end of a range is filled only where it joins another fill, and Guatemala joins none. The rest of Central America, where the bird winters only occasionally, is left plain too. North America, named on this page for a name and for a bird of the book’s, is not filled as a continent.",
+   "key_sha256": "02030bf7b6966335ac355948354491218a5d0cf422485d2214f7577682e2b8ae",
+   "note": "Most of the note matches its grounds: \"greater part of Europe\", \"merely a wanderer to the southern portions of Scandinavia\", \"pushes its migrations ... as far to the north-west as the British Islands\", \"winters as far […]\", and the map list (Breeds ... Denmark (main part) ... Winters: Baja California; North Africa named, not drawn). But the reason given for leaving Guatemala plain (\"by the page's rule an end of a range is filled only where it joins another fill, and Guatemala joins none\") rests on no ground given, and \"temperate\" in Wikipedia's \"temperate Europe, Asia\" may also limit Asia, which is filled whole without that being said.",
+   "rests_on": [
+    "range4",
+    "nest4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "range1",
+    "nest2",
+    "range4",
+    "range5",
+    "range6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "range1",
+    "range4",
+    "range1",
+    "range5",
+    "wp:Etymology/p2/s3",
+    "wp:Etymology/p2/s5",
+    "wp:Subspecies/p1/s1",
+    "wp:Etymology/p1/s4",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "607",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899 and from sentences of Wikipedia’s. Europe is the book’s and is filled whole, though the book says “the greater part” of it. Inside the fill lie the British Islands, which the book has the bird reach on its migrations, and the southern parts of Scandinavia, where it calls the bird merely a wanderer. Denmark is drawn as its main part. For Wikipedia’s sentence Asia and Canada are each filled whole and the United States as its main part. The sentence says less: it names only the inland south-west of Canada and the west and south-west of the United States, and its word “temperate” may be meant of Asia as well as of Europe; the book, too, names only the temperate regions of Asia. Africa is filled in its eastern and southern parts alone: North Africa, named in the book’s line below, is not drawn, and the Cape, where the book ends the range, lies inside the southern fill. Winter lands are not marked apart, but for Baja California. Guatemala and the rest of Central America, named in a line below as the far end of the winter range and as an occasional winter land beyond it, are not filled. North America, named on this page for a name and for a bird of the book’s, is not filled as a continent.",
+   "key_sha256": "f2fc886a1ff3935686728d804f98dccdd5027084a1e6519f6b91ba9d7fcb5430",
+   "note": "Each claim matches the grounds. The map's fills (Europe, Denmark main part, Asia, Eastern and […], Canada, United States main part; Winters: Baja California) and its unfilled North Africa, Central America and North America agree with the book's words (\"greater part of Europe\", \"British Islands\", \"merely a wanderer to the southern portions of Scandinavia\", \"temperate regions\" of Asia, \"to the Cape\") and with Wikipedia's \"interior southwestern Canada […]\" and \"as far south […]\".",
+   "rests_on": [
+    "range4",
+    "nest4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "range1",
+    "nest2",
+    "range4",
+    "range5",
+    "range6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "range1",
+    "range4",
+    "range1",
+    "range5",
+    "wp:Etymology/p2/s3",
+    "wp:Etymology/p2/s5",
+    "wp:Subspecies/p1/s1",
+    "wp:Etymology/p1/s4",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, which is Wikipedia’s word, and a shrimp for “crustaceans”, an 1899 book’s word. The book names fish as well.",
+   "key_sha256": "50c7f6032a4f2707ce98396e34b2cecd50c70f727eb983bf35bbb58abc98d996",
+   "note": "Wikipedia says \"eats mostly insects … as well as crustaceans\". Saunders' 1899 Manual says \"the food consists of fish, crustaceans, coleopterous insects\", so it does name crustaceans and fish. Wikipedia also has \"crustaceans\", so crediting the word to the book is not wrong.",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Wikipedia’s article calls “eared grebe” the older of the two names, by nearly a century. North America still uses it.",
+   "key_sha256": "7fc965918c11423a8f51d6949bf1dc0c326fedf675056991d40d0c6824e5d9d4",
+   "note": "The grounds say \"eared grebe\" is […] \"black-necked grebe\" and is \"still used […]\". The line says no more than that.",
+   "rests_on": [
+    "wp:Etymology/p2/s3",
+    "wp:Etymology/p2/s5"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "801",
+   "verdict": "true",
+   "line": "Wikipedia’s article says that Ernst Hartert was the first to use “black-necked grebe” as a name, in 1912. As it tells it, he wanted the English name to match the scientific one, or to end a long confusion between the word “eared” and the horned grebe’s scientific name, auritus (Latin for “eared”), or both. In Latin, nigricollis means “black-necked”.",
+   "key_sha256": "3abf066de290d39ef06e346e4cb1453c7b49ba5a5ad3fc2d75ec630a431d6492",
+   "note": "The grounds say \"first used in […]\", give both aims joined by \"and/or\" (which the line keeps as \"or both\"), name the confusion with auritus, 'eared', and say nigricollis is Latin […]'.",
+   "rests_on": [
+    "wp:Etymology/p2/s3",
+    "wp:Etymology/p2/s4",
+    "wp:Etymology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Podiceps nigricollis",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "801",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899 and from sentences of Wikipedia’s. Europe is the book’s and is filled whole, though the book says “the greater part” of it. Inside the fill lie the British Islands, which the book has the bird reach on its migrations, and the southern parts of Scandinavia, where it calls the bird merely a wanderer. Denmark is drawn as its main part. For Wikipedia’s sentence Asia and Canada are each filled whole and the United States as its main part. The sentence says less: it names only the inland south-west of Canada and the west and south-west of the United States, and its word “temperate” may be meant of Asia as well as of Europe; the book, too, names only the temperate regions of Asia. Africa is filled in its eastern and southern parts alone: North Africa, named in the book’s line below, is not drawn, and the Cape, where the book ends the range, lies inside the southern fill. Winter lands are not marked apart, but for Baja California. Guatemala and the rest of Central America, named in a line below as the far end of the winter range and as an occasional winter land beyond it, are not filled. North America, named on this page for a name and for a bird of the book’s, is not filled as a continent.",
+   "key_sha256": "a38de9b7fb77deb30d46ad5ec1b795e3bfd7604981918558a6097338e42c4271",
+   "note": "The map's own words list Breeds: Europe, Denmark (main part), Asia, Eastern and […], Canada, United States (main part); Winters: Baja California only; and North Africa among the lands named but not drawn. The note discloses the book's \"greater part of Europe\", its \"temperate regions\" of Asia, Wikipedia's \"interior southwestern Canada\" and \"southwest and western […]\", and that Guatemala and Central America are left unfilled, so it claims nothing the grounds do not show.",
+   "rests_on": [
+    "range4",
+    "nest4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s5",
+    "range1",
+    "nest2",
+    "range4",
+    "range5",
+    "range6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "range1",
+    "range4",
+    "range1",
+    "range5",
+    "wp:Etymology/p2/s3",
+    "wp:Etymology/p2/s5",
+    "wp:Subspecies/p1/s1",
+    "wp:Etymology/p1/s4",
+    "range6"
+   ]
+  }
+ ]
+}

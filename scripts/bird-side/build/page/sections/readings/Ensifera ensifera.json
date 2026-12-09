@@ -1,0 +1,890 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Leave out the tail, and this bird’s bill is longer than its body. No other bird is known to be built like that.",
+   "key_sha256": "1e51cd15ebd45d8d78302236f4afa914f724b1f234403431225bfa93c1873d02",
+   "note": "The line matches 'the only known […]'. It keeps the hedge 'known'.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bill alone: 8–12 cm",
+   "key_sha256": "103226caecacb066c14b9c304c2515e19ac0f6d17d64c894226a58b707801929",
+   "note": "The ground says 'the enormous bill […] … long'. The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No hummingbird has a bigger bill. And set against the length of the body, no bird of any kind has.",
+   "key_sha256": "77be5b08b67aded4e49762366ab6dcefe0d1787f72541061df7569e1c8e4f08c",
+   "note": "The ground says 'the largest of […]'. The line restates both claims faithfully.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bill is black and heavy, and bends upward a little.",
+   "key_sha256": "e817510b15384f2254ea4f71cf6c7388ac42efc602954d25d8ce655c6e7699d6",
+   "note": "The ground says 'It is black […]'. 'Bends upward a little' is a plain rendering of 'slightly upturned'.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The long bill helps it feed at flowers with corollas so long that other species cannot get in.",
+   "key_sha256": "81723f95c301d13357aa6529a6c59d32fb7e304b2c537293994e58fe073ec779",
+   "note": "The ground says 'flowers with long […]'. 'So long that other species cannot get in' reads the relative clause closely and adds nothing material.",
+   "rests_on": [
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult without its bill: 13–14 cm",
+   "key_sha256": "8fe58bd4ba337e41b5f301dd0aa35687ffe019901b76f10c661ec34ffaf27db0",
+   "note": "The ground says 'Adults are 13 […] … long excluding the bill'. The figure and its name match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "An adult’s weight: 10–15 g",
+   "key_sha256": "43c7707f52e5dee9e53e9fd6eb85513d2f1a92e13754931b591f5f4e907819b2",
+   "note": "The ground says adults 'weigh 10–15 g'. The figure and unit match.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is one of the largest hummingbirds of all.",
+   "key_sha256": "71bc0d4fdf204da2d5d6038b0f7d9cbd711feaedbfa0121b6e653a43ebefa678",
+   "note": "The ground says 'among the largest […]', and 'one of the largest hummingbirds' says the same.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "size1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On average a male is slightly the larger. His bill is shorter than a female’s, but his wings and tail are longer.",
+   "key_sha256": "61e3de4683ecf594f3e8070cd763bfadde777c33b46e7d59ddf9448779f4d012",
+   "note": "The grounds say 'males being slightly […]' and 'Males have shorter […]'. The line keeps 'on average' and 'slightly'.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male is bronze-green above and metallic green below. His head is coppery-bronze, his throat dusky, his belly dark grey; behind the eye sits a discreet white spot, and the tail is forked.",
+   "key_sha256": "9190f2d428ab488f7737f372ab8e18eb95a435f49aae55690e414aca2e8b0796",
+   "note": "Every trait in the line appears in the ground: 'bronze-green upperparts', 'coppery-bronze heads', 'discreet white spot […]', 'dark gray belly' and 'forked … tail'. The line omits the tail colour, which is allowed.",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female is like him above but white below; her greyish throat and belly are speckled with green. Young birds look much like females.",
+   "key_sha256": "4b0c94eef203c91fa446e969bb62f2584d76248928945c20bcc2e013b8f0d052",
+   "note": "\"Females have similar […]\" and \"Juveniles look similar […]\" carry the line.",
+   "rests_on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s7"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in wet, humid mountain forest and at its edges, in shrubland and gardens, and in patches of páramo.",
+   "key_sha256": "c44e707250c19a9bd4bd76cb15f113c7df8c7939e05f9387fe4f8d46bf9c2add",
+   "note": "\"humid and wet […]\" matches the line; leaving out the elevations is no fault.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "elev",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives at heights of: 1,700–3,500 m",
+   "key_sha256": "1cb18f15381fbd8a79f0bc9d77f43020dac5ac9b463bf9daf66e2e2a72b5758f",
+   "note": "\"at elevations of […]\" gives the same number, unit and span.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "elev-most",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is commonest at: 2,400–3,100 m",
+   "key_sha256": "a5727d5601964faa1a4ea00e68437cc9e81c9331e91be4d603d4517f1804d6c2",
+   "note": "\"but is most […]\" gives the same figure, named as where it is commonest.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In some places it has taken to habitats made by people.",
+   "key_sha256": "55e3a6d826bb4b9243e34b3e14814f36b94b1badfe064953420dde756542285a",
+   "note": "\"It has adapted […]\" keeps the hedge \"some\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It is a specialist. Nectar is its main food, and the flowers it drinks from have long corollas.",
+   "key_sha256": "08a681398fd55d73570cebe0693acc7445e1e1d8a9110b92456c9ca392716e2f",
+   "note": "The source says \"feeding mainly on […]\". The line keeps \"main\" for nectar but says plainly that the flowers it drinks from have long corollas, which can be read as all of them.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above all it takes nectar from passionflowers: Passiflora mixta and others. Datura stramonium, Brugmansia sanguinea and flowers of the genus Fuchsia are on its list too.",
+   "key_sha256": "a298f29cadb9d7d93daf360f54323e921bf19aa1df93eb5586466e9dea07c117",
+   "note": "\"especially from Passiflora […]\" carries \"above all\". Brugmansia sanguinea, Datura stramonium and the genus Fuchsia all stand in the list of the second sentence.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Diet_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It probes a flower from underneath. As a trap-line feeder it has a set round of flowers, and visits them in an order that is regular and does not change.",
+   "key_sha256": "63023ff6b5fb5a9262e70b13733e20077c76da24e502e15365fb9a6ca0d950fc",
+   "note": "\"probes flowers from below\" and \"visiting a specific […]\" carry the line.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird and one passionflower, Passiflora mixta, evolved together: an extreme case of coevolution.",
+   "key_sha256": "52e5e01b56d0875bc5137e8f36457253e40c1950bce547dee7f7dc419210d028",
+   "note": "\"displays extreme coevolution […]\" and \"The two species […]\" carry the line.",
+   "rests_on": [
+    "wp:Co-evolution_with_Passiflora_mixta/p1/s1",
+    "wp:Co-evolution_with_Passiflora_mixta/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This flower depends on the bird to pollinate it. The bird, for its part, gets food of high quality.",
+   "key_sha256": "ae5320ecbe6841f6fbe3e00a5825bf79fa3ac6c7412cd33e27a3dfc4809c0ef3",
+   "note": "\"lets P. mixta […]\" carries the line.",
+   "rests_on": [
+    "wp:Co-evolution_with_Passiflora_mixta/p1/s1",
+    "wp:Co-evolution_with_Passiflora_mixta/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is a cup made of moss. Usually it hangs high above the ground, among the fibres of roots.",
+   "key_sha256": "5fe5eb42a2abc29b75a67f9c5f0188fa0f9810c198c73c8dd8dde99fa2889ea0",
+   "note": "Matches \"cup-shaped and […]\". The hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Reproduction/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "nest2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "February to March is when it breeds.",
+   "key_sha256": "3151ec7cd35cda14ddc1e68eb4e86860ac875f8426fa21f9d4d673d3b723766f",
+   "note": "Matches \"Breeding occurs from […].\"",
+   "rests_on": [
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it perches it tilts its bill upward. The heavy bill then strains it less, and it balances better.",
+   "key_sha256": "a84f830ab7875c13e76350e0c00b5df7f85e3bc7bb0cdcda0ce9f94de393d1b4",
+   "note": "Matches \"perches with its […]\".",
+   "rests_on": [
+    "wp:Perching_and_preening/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As hummingbirds typically can, it is able to hover in the air and to fly backwards.",
+   "key_sha256": "6cfb56db919e92465267e4250aeafcf6f60e6c4b65cbd64ecc0ac416db1091bb",
+   "note": "Matches \"As is characteristic […]\".",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To get nectar it pushes its long bill down a flower’s tube and drinks. Then it backs out, hovers for a few seconds, and does it all again.",
+   "key_sha256": "836ce0b68b0d9d90c7c0c4cc62e3e1301326da7c0cb967d05e6ea8c79d7de378",
+   "note": "Matches \"stick its long […]\". The line only leaves the length remark out.",
+   "rests_on": [
+    "wp:Co-evolution_with_Passiflora_mixta/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each of the five countries is filled whole, though the sentence places the bird in their Andes. Of Venezuela it names the west alone.",
+   "key_sha256": "fc033325b444a7ce17d043390515e58713df5728c8db07f85568bbc44321e361",
+   "note": "The legend and map fill all five countries whole, while the sentence says \"in the Andes […]\". So the note's account of this is right.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in the Andes of South America: in Bolivia, Peru, Ecuador and Colombia, and in the west of Venezuela.",
+   "key_sha256": "6ff7a19d8dceddc731197fee9d62b9e9c6a0fb440c6482975a470cd44fe55b18",
+   "note": "Matches \"found in the […]\" and \"Andean regions of […]\".",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a rule it does not migrate. In Colombia and north-western Venezuela, though, it moves about locally: higher up early in the wet season, and back down in the dry season.",
+   "key_sha256": "795e19f37d3f034c5a660d74a521c87c075fc1ed020eec707043dd492a6182e1",
+   "note": "\"As a rule\" keeps \"generally non-migratory\". The localized movements in […], up in the early […] down in the dry season, match the sentence.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range goes hand in hand with that of one group of plants: the subgenus Tacsonia, within the genus Passiflora. The cause is its highly specialised bill and way of feeding.",
+   "key_sha256": "66a5525a34fc04ed0398635e0885aea93cf55c76f0689ca5a9d7bdc2f1c5943d",
+   "note": "\"Goes hand in hand\" renders \"correlates with the […]\". The cause, \"due to its […]\", is kept.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird and the passionflower Passiflora mixta share one range along the mountains of the Andes.",
+   "key_sha256": "1c3fea729870650afe988ec9920d6e920a3d17d528c71c01a5d507e45b49bfb4",
+   "note": "Matches \"both species also […]\", where the two species are the bird and Passiflora mixta.",
+   "rests_on": [
+    "wp:Co-evolution_with_Passiflora_mixta/p1/s1",
+    "wp:Co-evolution_with_Passiflora_mixta/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its two most likely threats are the changing climate and the cutting down of forests. Both may cost it habitat and sources of food, Passiflora mixta above all.",
+   "key_sha256": "df7be19bbcdfb4c640e925714b3e8e3cef73ea10980e86a6deb8378eaddae2c8",
+   "note": "The grounds say \"two most probable threats\", that they \"may lead […]\" and \"especially of Passiflora mixta\". The line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nobody has counted how many there are in the world, because the range is large and sightings are uncommon.",
+   "key_sha256": "ead9f3b3933395c2ab58f430b5560f82ba2871f325ceebc5db865dad4c0cdf8a",
+   "note": "The grounds say \"no census on […]\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three reasons are given for its status: a large range, no significant fall in numbers, and no major threats.",
+   "key_sha256": "fc4e1c3dabbd928582da99a2e5df5bd5b38f2cd83938ee68231470087293b7ed",
+   "note": "The grounds give the IUCN listing \"due to its […]\". These are the three reasons.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Several protected areas are among the places where it is known to live.",
+   "key_sha256": "cf15ce04a6fd1724cddbfae9928c761117e622d28f2765be64f5d6a9daef7402",
+   "note": "The grounds say it \"is also known […]\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "con3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "If the birds became fewer, the flowers of Passiflora mixta would most likely become fewer too: the two are so closely tied by their coevolution.",
+   "key_sha256": "9599b4cc5169b06ac272cf6e6ce39d84592cb10e241fc07c760b9c0d107667fe",
+   "note": "The grounds say a decline \"would most likely\" have \"a negative impact […]\". The hedge is kept.",
+   "rests_on": [
+    "wp:Co-evolution_with_Passiflora_mixta/p1/s8",
+    "wp:Co-evolution_with_Passiflora_mixta/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most hummingbirds preen with their bills. This one’s bill is so long that it scratches and preens with its feet instead.",
+   "key_sha256": "5d7309ebe94ca0564efcfafd9c8d08a19533cd01688c2e0c12d6f79559238ff8",
+   "note": "The grounds say \"most hummingbirds preen […]\" and this bird \"uses its feet […]\".",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grooming with the feet takes longer than the usual way, with the beak.",
+   "key_sha256": "fc929bea77ad5423e21943537dae60f1ca94fa7b22e3cc769a593a0c238cab94",
+   "note": "The grounds say foot grooming \"takes longer than […]\".",
+   "rests_on": [
+    "wp:Perching_and_preening/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill and the flower tube it pushes the bill down are almost exactly equal in length.",
+   "key_sha256": "61fe7a669dd188aeb8d33fab5628641a97a8d697fd63365bb5cb7551cdc9fbf4",
+   "note": "The grounds say the bill and the corolla tube are \"almost exactly […]\".",
+   "rests_on": [
+    "wp:Co-evolution_with_Passiflora_mixta/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other species, insects for one, may get at the flower’s nectar too. But they pierce the base and feed through the hole, not down the tube.",
+   "key_sha256": "bf62cb83e437bec53b36e4b1055dceca99c568789826d2835149140a198f39ba",
+   "note": "The grounds say \"Other species, such […]\" and do so \"by […]\".",
+   "rests_on": [
+    "wp:Co-evolution_with_Passiflora_mixta/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the “Jungles” episode of Planet Earth II, a documentary series of the BBC, it is seen flying through the forest.",
+   "key_sha256": "d606057379b8679a112610b6e9244f46c95f613c77b600fa5e43200144883573",
+   "note": "The grounds say \"The BBC's documentary […]'\".",
+   "rests_on": [
+    "wp:In_art_and_media/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ensifera, the word that is both halves of its scientific name, means sword-wielder. It joins two Latin words: ferre, to carry, and ensis, a sword. The name points to the large bill.",
+   "key_sha256": "8a20712c041357355d7de4cee4bbc8bfdc64c447f773e2a6758b1af2986d1dd3",
+   "note": "The grounds say \"The generic and […].\" The line matches this.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Auguste Boissonneau was the first to describe it, in 1839, under the name Ornismya ensifera. He worked from specimens that came from Santa Fé, Bogotá, in Colombia.",
+   "key_sha256": "d6214cb8c00bd7f6c51ed648f9ef596dba62a3e9cc61a9324f6f362c6d743edc",
+   "note": "The grounds say \"first described as […].\" Name, year, plural specimens and place all match.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1843 René Lesson moved it into the genus Ensifera.",
+   "key_sha256": "3d08501861b0c7a866e48626a397e9c21cd15ceb55fb454571dfea7d6966270e",
+   "note": "The grounds say \"moved to the […].\"",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The International Ornithologists’ Union has made sword-billed hummingbird its official common name. People also call it the swordbill, or the swordbill hummingbird.",
+   "key_sha256": "cb767a6a895154a11fcc45fef60f4df3b0ab408be476fef2167bc5411413cccc",
+   "note": "The grounds say \"official common name […]\" and other names \"include ... swordbill, and swordbill hummingbird\". The line leaves some out, which is allowed.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s4",
+    "wp:Taxonomy_and_systematics/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus, Ensifera, holds no other species.",
+   "key_sha256": "6d6409c620cc4c572a19d9b77682cb4b85a70aec3257800f7ccb1c361728ce84",
+   "note": "The grounds say \"the only species […].\"",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1939 Willoughby Lowe described a subspecies from one museum specimen. It has since been merged again: that specimen had likely been discoloured, or had plumage that was not normal.",
+   "key_sha256": "b8149f02fba79f5724a974c26f226585a73779102c0083695a1c31b4dacef8b8",
+   "note": "The grounds say \"described as a […]\" and \"lumped with the […]\". The hedge \"likely\" is kept, and \"merged again\" fairly renders \"lumped\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s2",
+    "wp:Taxonomy_and_systematics/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: how many eggs it lays. Read for it: Wikipedia, “Sword-billed hummingbird”, the revision of 22 October 2026: its part on reproduction has two sentences, one on the breeding months and one on the nest; nothing in the article gives a number of eggs. Wikidata, item Q385548, as it stood on 14 November 2026: no clutch size.",
+   "key_sha256": "4ece8becf558a975d6d3318ef5d46273ce109449701274b9c5dc3fcd3463dd35",
+   "note": "The Reproduction section has two sentences, one on breeding months (February to March) and one on the moss cup nest. No part of the article gives an egg count, and Wikidata lists no litter size (P7725)."
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Sword-billed hummingbird”, the revision of 22 October 2026: no sentence, list, table or caption gives one. Wikidata, item Q385548, as it stood on 14 November 2026: no wingspan.",
+   "key_sha256": "42829e7a9f0d77341953d71035234f022d61c43a23249aecd391ea3e05397847",
+   "note": "No sentence, caption or box row of the article gives a wingspan; \"wing-disk loading\" is not one. Wikidata has no P2050 statement."
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. The bird also hunts them: it catches flying ones with its bill held open.",
+   "key_sha256": "8535909b76f1cb0993c96b648329b910211aa96d6626f0da953402a73414b239",
+   "note": "The grounds say \"It also hawks […].\" The picture is a beetle, used as a stand-in for \"insects\", and the line says so.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled only from a sentence of Wikipedia’s. Of South America it fills the five countries which that sentence names, each one whole; of Venezuela the sentence names only the west. The Andes, where the sentence places the bird, are a mountain range and no area of the map.",
+   "key_sha256": "a86311f857cd23f22de9f085c8cc76d2d1e728bba573f9bd04b5e9b7c3bd1620",
+   "note": "The sentence reads \"found in the […]\", and the map lists those five as Lives. The line openly says each country is filled whole while the sentence names only the west of Venezuela, and that the Andes are a mountain range, not a map area.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:Habitat_and_distribution/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Venezuela” is filled and listed under “Lives”, for these words of Wikipedia’s: “western Venezuela”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "3c575ec02b9853a0aeed45d4e8da2cce34d3831c43ed92b4a82bd71f138c3601",
+   "note": "\"found in the […]\" says the bird lives in Venezuela. It names only the western part, and the page fills the whole land by its part clause.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5f3ad77e597a947ea9d16a1a1d4b02a711928223faf97b873182ad91f30682b1",
+   "note": "\"found in the […]\" names Colombia as a land where the bird is found, with no hedge.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ecuador” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ecuador”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "63be62e69e6d6ee2c1127abe11d7dea9b367b450f6541cc4b9ec4e7cf294f339",
+   "note": "\"through Colombia, Ecuador […]\" names Ecuador as a land where the bird is found, with no hedge.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Lives”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "fa64a21ba2efaeab9ba0fb7b8a1cc74436cf8bfb34e135dde7bca2efb88f8bae",
+   "note": "\"through Colombia, Ecuador […]\" names Peru as a land where the bird is found, with no hedge.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bolivia”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "3989628bf593a5c5ef7816956cb07fa23d46c6ac24b16ca3fd71d0a73c88ae9e",
+   "note": "\"found in the Andes ... to Bolivia\" names Bolivia as the end of the range where the bird is found, so the fill under Lives is carried.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "68d62d5855dac20a1e099e684b33744c80bffc78a181d4b72433b43a3237086f",
+   "note": "The sentence states only \"least concern\" on the IUCN […] and gives no year. \"Threatened by climate […]\" names threats, not another Red List status.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "5cfca463b8b37670142e8630b158b5cb3a59e3bcd0c30701bd9ae8f1fe475c69",
+   "note": "The sentence states only \"least concern\" on the IUCN […], with reasons and no year, so it gives no other status and no newer year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The sword bill",
+   "key_sha256": "da068d55244ff8bda86a35a72d43baf7db1914c67cceee43e3e1651f408cddce",
+   "note": "Everything under the title is about the bill (\"enormous bill\", \"bill is longer […]\"), so \"The sword bill\" claims nothing beyond its grounds.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p3/s1",
+    "wp:Description/p3/s2",
+    "wp:Description/p3/s3",
+    "wp:Description/p3/s3"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill",
+   "key_sha256": "7f3268d9c3c8cca229e5b52f45559c479b490df0b269eb95b6b627a05fab1115",
+   "note": "The figure 8–12 cm is the length in \"the enormous bill […]\", so the row name \"Its bill\" fits it.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "deae0bf65614dce392f1e76bd78ea51a84694fd565ece07cf760e900f568a799",
+   "note": "The part gives length, weight and size rank (\"13–14 centimetres\", \"10–15 g\", \"among the largest\") and plumage and bill differences, so \"Size and look\" claims nothing beyond its grounds.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s7"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "The game card prints \"nest: none\". The label only introduces what the card prints and claims nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The sound it makes, in Wikipedia’s words",
+   "key_sha256": "b49de3bc276c9df2ad988d136011b8f0324db68aaa975d0ece3dca0dc280db03",
+   "note": "Wikipedia says \"The sword-billed […]\", and the page quotes those words. So the label \"The sound it makes, in Wikipedia's words\" is accurate.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "food1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It is a specialist. Mainly it feeds on nectar from flowers whose corollas are long.",
+   "key_sha256": "e3e4677074abe8afdd1369092bfa1462df80eeca25c0fdb5cdfcfa9cb8a0fe00",
+   "note": "The grounds say \"a specialist feeder […]\"; the line keeps \"mainly\" and adds nothing.",
+   "rests_on": [
+    "wp:Diet_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "366b5240d6e7e2b6fca6b5f958c4989a3a78fc09acf2333ad87ee1a8adce3f6f",
+   "note": "\"found in the […]\" says the bird is found in Colombia, which carries the Lives fill. The sentence means only Colombia's Andean part, and under the page's rule a part fills the whole land.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the area “Ecuador” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ecuador”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "70805b12b5754b4a7305aa840cd369bad6f94cfc134d3e784c3105ba2fc938ea",
+   "note": "\"found in the Andes ... through Colombia, Ecuador\" says the bird is found in Ecuador, which carries the Lives fill. The sentence means only the Andean part, which the rule lets fill the whole land.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ensifera ensifera",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "620",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Lives”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "865539532299f92f76fda01cc5cd29b8a6fda80e1777864e4ac4f7ff373f1d52",
+   "note": "\"found in the Andes ... through Colombia, Ecuador […]\" says the bird is found in Peru, which carries the Lives fill. The sentence means only the Andean part, which the rule lets fill the whole land.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1"
+   ]
+  }
+ ]
+}

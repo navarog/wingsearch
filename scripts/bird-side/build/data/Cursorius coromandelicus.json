@@ -1,0 +1,1154 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Cursorius coromandelicus",
+ "common": "Indian Courser",
+ "card": {
+  "id": 462,
+  "common": "Indian Courser",
+  "set": "promoAsia",
+  "points": 3.0,
+  "wingspan_cm": 54,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "Coursers are ground birds that assemble into small groups in dry, open terrain.",
+  "power": "When another player takes the “draw cards” action, draw 1 [card] from the tray at the end of their turn. If there are no cards in the tray then, refill the tray first.",
+  "color": "pink",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "legge1880-2",
+   "leaf": 361,
+   "page": "977",
+   "lines": [
+    [
+     361,
+     13
+    ],
+    [
+     361,
+     14
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 361,
+     "page": "977",
+     "text_layer": "CURSORIUS COROMANDELICUS, (THE INDIAN COURIER.)",
+     "text": "CURSORIUS COROMANDELICUS. (THE INDIAN COURIER.)",
+     "differences": [
+      {
+       "text_layer": "COROMANDELICUS,",
+       "scan": "COROMANDELICUS."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Indian Courier”, Cursorius coromandelicus: the card’s bird under the name it has today",
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n360/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 362,
+   "page": "978",
+   "lines": [
+    [
+     362,
+     23
+    ],
+    [
+     362,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 362,
+     "page": "978",
+     "text_layer": "The European representative of this handsome Courser is C. gallicus; it inhabits the southern parts of that continent, Northern Africa, and extends through Western Asia to Sindh and Rajpootana.",
+     "text": "The European representative of this handsome Courser is C. gallicus; it inhabits the southern parts of that continent, Northern Africa, and extends through Western Asia to Sindh and Rajpootana.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n361/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n361/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 362,
+   "page": "978",
+   "lines": [
+    [
+     362,
+     24
+    ],
+    [
+     362,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 362,
+     "page": "978",
+     "text_layer": "It is called the Cream-coloured Courser, and is larger in the bill and stouter in the leg than our bird.",
+     "text": "It is called the Cream-coloured Courser, and is larger in the bill and stouter in the leg than our bird.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n361/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n361/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 362,
+   "page": "978",
+   "lines": [
+    [
+     362,
+     38
+    ],
+    [
+     362,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 362,
+     "page": "978",
+     "text_layer": "Distribution.—This interesting bird has avery limited range in Ceylon, being confined to the Jaffna peninsula and the north-west coast (including the island of Manaar) as far south as Pomp-Aripu.",
+     "text": "Distribution.—This interesting bird has a very limited range in Ceylon, being confined to the Jaffna peninsula and the north-west coast (including the island of Manaar) as far south as Pomp-Aripu.",
+     "differences": [
+      {
+       "text_layer": "avery limited",
+       "scan": "a very limited"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n361/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n361/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 362,
+   "page": "978",
+   "lines": [
+    [
+     362,
+     42
+    ],
+    [
+     362,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 362,
+     "page": "978",
+     "text_layer": "Layard speaks of finding it on the Wally plains in the month of April; and Mr. Holdsworth saw it in almost every month in the year about Aripu, though it was more numerous in the winter season than at other times.",
+     "text": "Layard speaks of finding it on the Wally plains in the month of April; and Mr. Holdsworth saw it in almost every month in the year about Aripu, though it was more numerous in the winter season than at other times.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n361/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n361/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 362,
+   "page": "978",
+   "lines": [
+    [
+     362,
+     50
+    ],
+    [
+     363,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 362,
+     "page": "978",
+     "text_layer": "Tn India it would appear to inhabit the northern parts of the peninsula more than the southern; but it",
+     "text": "In India it would appear to inhabit the northern parts of the peninsula more than the southern; but it",
+     "differences": [
+      {
+       "text_layer": "Tn India",
+       "scan": "In India"
+      }
+     ]
+    },
+    {
+     "leaf": 363,
+     "page": "979",
+     "text_layer": "does not seem to extend into the far north-west, where it is replaced by the Cream-colowred Courser.",
+     "text": "does not seem to extend into the far north-west, where it is replaced by the Cream-coloured Courser.",
+     "differences": [
+      {
+       "text_layer": "Cream-colowred",
+       "scan": "Cream-coloured"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n361/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n361/mode/1up",
+    "https://archive.org/details/historyofbirdsof02legg/page/n362/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 363,
+   "page": "979",
+   "lines": [
+    [
+     363,
+     1
+    ],
+    [
+     363,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 363,
+     "page": "979",
+     "text_layer": "Captain Butler writes that it is common all over the plains of Guzerat in the cold weather, being apparently migratory, as it is not found there during the hot weather.",
+     "text": "Captain Butler writes that it is common all over the plains of Guzerat in the cold weather, being apparently migratory, as it is not found there during the hot weather.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n362/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n362/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat6",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 363,
+   "page": "979",
+   "lines": [
+    [
+     363,
+     12
+    ],
+    [
+     363,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 363,
+     "page": "979",
+     "text_layer": "I have no data as to its occurrence in the extreme south; but I conclude that it inhabits the plains and open country in the Carnatic, although Jerdon states that it is unknown on the Malabar coast.",
+     "text": "I have no data as to its occurrence in the extreme south; but I conclude that it inhabits the plains and open country in the Carnatic, although Jerdon states that it is unknown on the Malabar coast.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n362/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n362/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat7",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 363,
+   "page": "979",
+   "lines": [
+    [
+     363,
+     15
+    ],
+    [
+     363,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 363,
+     "page": "979",
+     "text_layer": "Habits —In Ceylon the Indian Courser frequents bare pasturage, sandy plains dotted with herbage and bushes, dried-up paddy-fields near the sea-shore, and so forth.",
+     "text": "Habits.—In Ceylon the Indian Courser frequents bare pasturage, sandy plains dotted with herbage and bushes, dried-up paddy-fields near the sea-shore, and so forth.",
+     "differences": [
+      {
+       "text_layer": "Habits —In",
+       "scan": "Habits.—In"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n362/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n362/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat9",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 363,
+   "page": "979",
+   "lines": [
+    [
+     363,
+     17
+    ],
+    [
+     363,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 363,
+     "page": "979",
+     "text_layer": "In its actions and deportment it resembles the Bustards, or still more the Collared Plain-Wanderer of Australia, Pedionomus torquatus, Gould.",
+     "text": "In its actions and deportment it resembles the Bustards, or still more the Collared Plain-Wanderer of Australia, Pedionomus torquatus, Gould.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n362/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n362/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 363,
+   "page": "979",
+   "lines": [
+    [
+     363,
+     26
+    ],
+    [
+     363,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 363,
+     "page": "979",
+     "text_layer": "It flies with a rolling movement, something like the Roller, taking rather slow flaps, and sometimes it mounts high in the air and descends to the ground with outstretched wings.",
+     "text": "It flies with a rolling movement, something like the Roller, taking rather slow flaps, and sometimes it mounts high in the air and descends to the ground with outstretched wings.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n362/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n362/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 363,
+   "page": "979",
+   "lines": [
+    [
+     363,
+     34
+    ],
+    [
+     363,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 363,
+     "page": "979",
+     "text_layer": "Jerdon writes that it nods the head when it stops running",
+     "text": "Jerdon writes that it nods the head when it stops running",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n362/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n362/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 363,
+   "page": "979",
+   "lines": [
+    [
+     363,
+     38
+    ],
+    [
+     363,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 363,
+     "page": "979",
+     "text_layer": "Its food consists of grasshoppers, Coleoptera, and various insects; the stomachs of some I shot at Aripu were filled with a large, flat, tick-lhke insect.",
+     "text": "Its food consists of grasshoppers, Coleoptera, and various insects; the stomachs of some I shot at Aripu were filled with a large, flat, tick-like insect.",
+     "differences": [
+      {
+       "text_layer": "tick-lhke",
+       "scan": "tick-like"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n362/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n362/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 363,
+   "page": "979",
+   "lines": [
+    [
+     363,
+     40
+    ],
+    [
+     363,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 363,
+     "page": "979",
+     "text_layer": "Nidification.—1 was informed by natives on the north-west coast that this bird breeds there in the early part of the year; but I am not prepared to verify the statement, and am inclined to think it lays later on in the year.",
+     "text": "Nidification.—I was informed by natives on the north-west coast that this bird breeds there in the early part of the year; but I am not prepared to verify the statement, and am inclined to think it lays later on in the year.",
+     "differences": [
+      {
+       "text_layer": "Nidification.—1 was",
+       "scan": "Nidification.—I was"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n362/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n362/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 363,
+   "page": "979",
+   "lines": [
+    [
+     363,
+     43
+    ],
+    [
+     363,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 363,
+     "page": "979",
+     "text_layer": "In India it is stated to lay, as a rule, from March until July",
+     "text": "In India it is stated to lay, as a rule, from March until July",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n362/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n362/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size9",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 363,
+   "page": "979",
+   "lines": [
+    [
+     363,
+     49
+    ],
+    [
+     363,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 363,
+     "page": "979",
+     "text_layer": "They average in size 1:19 by 0-97 inch.",
+     "text": "They average in size 1·19 by 0·97 inch.",
+     "differences": [
+      {
+       "text_layer": "1:19 by 0-97",
+       "scan": "1·19 by 0·97"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n362/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n362/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name5",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 361,
+   "page": "977",
+   "lines": [
+    [
+     361,
+     24
+    ],
+    [
+     361,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 361,
+     "page": "977",
+     "text_layer": "Coure-vite de Coromandel, Buffon, Pl. Enl. 892; Coromandel Plover, Latham; The Indian Courser, The Indian Courier-Plover. Nukri, Wind.; Yerra chitawa, Telugu.",
+     "text": "Coure-vite de Coromandel, Buffon, Pl. Enl. 892; Coromandel Plover, Latham; The Indian Courser, The Indian Courier-Plover. Nukri, Hind.; Yerra chitawa, Telugu.",
+     "differences": [
+      {
+       "text_layer": "Nukri, Wind.",
+       "scan": "Nukri, Hind."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n360/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n360/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size10",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 361,
+   "page": "977",
+   "lines": [
+    [
+     361,
+     26
+    ],
+    [
+     361,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 361,
+     "page": "977",
+     "text_layer": "Adult male and female (Ceylon). Length 8°8 to 9:5 inches; wing 5:8 to 61; tail 2°3 to 2°5; tarsus 1:95 to 2-15; bare tibia 0°85 to 1:0; middle toe and claw 0°95 to 1:05; outer toe and claw 0°55; bill to gape 1-1 to 1-2.",
+     "text": "Adult male and female (Ceylon). Length 8·8 to 9·5 inches; wing 5·8 to 6·1; tail 2·3 to 2·5; tarsus 1·95 to 2·15; bare tibia 0·85 to 1·0; middle toe and claw 0·95 to 1·05; outer toe and claw 0·55; bill to gape 1·1 to 1·2.",
+     "differences": [
+      {
+       "text_layer": "8°8 to 9:5",
+       "scan": "8·8 to 9·5"
+      },
+      {
+       "text_layer": "5:8 to 61",
+       "scan": "5·8 to 6·1"
+      },
+      {
+       "text_layer": "2°3 to 2°5",
+       "scan": "2·3 to 2·5"
+      },
+      {
+       "text_layer": "1:95 to 2-15",
+       "scan": "1·95 to 2·15"
+      },
+      {
+       "text_layer": "0°85 to 1:0",
+       "scan": "0·85 to 1·0"
+      },
+      {
+       "text_layer": "0°95 to 1:05",
+       "scan": "0·95 to 1·05"
+      },
+      {
+       "text_layer": "0°55",
+       "scan": "0·55"
+      },
+      {
+       "text_layer": "1-1 to 1-2",
+       "scan": "1·1 to 1·2"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n360/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n360/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 8 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range2",
+     "voice1",
+     "range3",
+     "habitat1",
+     "range5",
+     "habitat4",
+     "habitat6",
+     "habitat7",
+     "habitat9",
+     "habits1",
+     "habits2",
+     "food1",
+     "nest1",
+     "nest2",
+     "size9",
+     "name5",
+     "size10"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 361,
+   "parts": [
+    [
+     "B. p. 259 (1849);",
+     "Ann. & Mag."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 361,
+   "parts": [
+    [
+     "Hist. 1854, xiv.",
+     "388; Holdsw."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 361,
+   "parts": [
+    [
+     "Feath. 1873, p.",
+     "Hume, Str."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 361,
+   "parts": [
+    [
+     "Feath. 1876, p.",
+     "Ind.), p. 111."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 361,
+   "parts": [
+    [
+     "Length 8°8 to",
+     "1-1 to 1-2."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 361,
+   "parts": [
+    [
+     "Tris dark brown;",
+     "are alike."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 362,
+   "parts": [
+    [
+     "I am unable to",
+     "from Ceylon."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 362,
+   "parts": [
+    [
+     "An immature bird",
+     "of black."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 362,
+   "parts": [
+    [
+     "A small series",
+     "2-1 to 2-2."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 362,
+   "parts": [
+    [
+     "Captain Beavan’s measurements",
+     "to 1-25."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 362,
+   "parts": [
+    [
+     "Wing of a Sambhur-Lake",
+     "gape 1:4."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 362,
+   "parts": [
+    [
+     "It is interesting",
+     "of coloration."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 362,
+   "parts": [
+    "A Natal specimen measures 5-2 inches in the wing."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 362,
+   "parts": [
+    [
+     "Beyond this place",
+     "the south."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 362,
+   "parts": [
+    [
+     "I did not meet",
+     "anywhere else."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 362,
+   "parts": [
+    [
+     "Mr. Simpson, who",
+     "with inland."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 363,
+   "parts": [
+    [
+     "It does not occur",
+     "by Messrs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 363,
+   "parts": [
+    [
+     "About the Sambhur",
+     "C. gallicus."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range7",
+   "leaf": 363,
+   "parts": [
+    [
+     "Captain Beavan procured",
+     "at Morar."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 363,
+   "parts": [
+    [
+     "Mr. Ball writes",
+     "of Suri."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range8",
+   "leaf": 363,
+   "parts": [
+    [
+     "He records it",
+     "Godaveri valley."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range9",
+   "leaf": 363,
+   "parts": [
+    [
+     "In the Deccan",
+     "while Messrs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat8",
+   "leaf": 363,
+   "parts": [
+    [
+     "In India it is",
+     "ploughed fields.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat10",
+   "leaf": 363,
+   "parts": [
+    [
+     "Mr. Holdsworth remarks",
+     "black primaries.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 363,
+   "parts": [
+    [
+     "I have never",
+     "inky purple.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range2",
+  "voice1",
+  "range3",
+  "habitat1",
+  "range5",
+  "habitat4",
+  "habitat6",
+  "habitat7",
+  "habitat9",
+  "habits1",
+  "habits2",
+  "food1",
+  "nest1",
+  "nest2",
+  "size9",
+  "name5",
+  "size10"
+ ]
+}

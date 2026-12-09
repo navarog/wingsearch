@@ -1,0 +1,898 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Across the back of the male’s neck runs a white band. It parts his blue head from his bright green back.",
+   "key_sha256": "a6405a41e855b25fa7c0b9957340e993f54ac07ac920e864f2a33a522421e72d",
+   "note": "\"A white band […]\" comes straight after the male's description, so reading it as the male's is fair; nape = back of the neck.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nobody could mistake the male: his head and chest are dark blue, his belly and tail white, and each tail feather has a black tip.",
+   "key_sha256": "f1cd8ead098afbc83bce3cb82fa62054f2541d8824bdbf37f8b4ec3a457c3e1e",
+   "note": "\"The male is […]\" carries every part of the line.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Females vary greatly. A female may look like a grown male, or like a young male.",
+   "key_sha256": "6769a768b8b6d79d3aa480ce20381b3d1fc550ad9855d5603df13aa06e669ab1",
+   "note": "\"Females are highly […]\"; the line keeps the hedge \"may\".",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 11–12 cm",
+   "key_sha256": "360173027dfd0db5da9bc8272e22d8aeefd5080358d2033f7ae42a2db3d74dfe",
+   "note": "\"11 to 12 […]\" matches the figure, its unit and its name.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight: 7.4–9.0 g",
+   "key_sha256": "6887d73164023c1473030a8c8acb79f08053414ce2ffe8123054cc2be07fc8f9",
+   "note": "\"Males weigh 7.4 […]\" matches the figure and the name.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight: 6.0–9.2 g",
+   "key_sha256": "435d2d0f8db7e805f540263581c29f2afad025b4647d7863e5129ab0570c60a6",
+   "note": "\"females 6.0 to […]\" matches the figure and the name.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "look-f",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most females are green above. Throat and breast are blue-green with white “scales”, the belly is white, and the tail is mostly green and ends in blue.",
+   "key_sha256": "173e4c47a6b6a59c548c805387100f014e3650fe3570580c8e11ff01a61b2768",
+   "note": "\"Most females have […]\"; the line keeps \"most\" and \"mostly\".",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "look-y",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young males vary as well: from female-like birds with whiter tails to male-like ones whose tails have more black.",
+   "key_sha256": "16ba7e19e9b95d021439638f1c53bba2681374161ce4ded1bf0f2a89e9dc3b4f",
+   "note": "\"Immature males vary […]\"; \"whiter tails\" is a plain rewording of \"more white in […]\".",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in humid forest: in its canopy and at its edges. It also lives in half-open country such as gallery forest, tall secondary forest, and plantations of cacao and coffee.",
+   "key_sha256": "fed998cf484c664a62cc2b5cc2cca64053fe11653e9f8b0340e57be8e282c0ee",
+   "note": "\"inhabits the canopy […]\"; \"half-open\" is a plain word for \"semiopen\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In clearings and at edges it comes lower down. Usually, though, it is seen high in the trees.",
+   "key_sha256": "e2197db7035128ffcbf8040b493dfb46639698f5c7cca29ccfc17b0a10cd9eba",
+   "note": "\"It is usually […]\"; the line keeps \"usually\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "alt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually lives no higher than: about 900 m",
+   "key_sha256": "980f4abf7dd8032a3a67b7ba77ac1d07d47f340c96dc91dd2e9dfc2115bb6e54",
+   "note": "The sentence says \"usually ranges from […]\". The name keeps \"usually\" and the figure keeps \"about 900 m\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On rare occasions it has been seen higher, up to 1,500 m.",
+   "key_sha256": "81e8b4a7eebb061d48e9c8360034eef15076230ec14449f4e1d295ae50d9255c",
+   "note": "The sentence says \"rarely has also […]\". The line keeps the hedge \"rarely\" and the figure.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds on nectar. It gets it at the flowers of Heliconia plants, of shrubs, of epiphytes and of tall trees.",
+   "key_sha256": "4a6e79a61eeb53d15560e72c18c70f051b2fee651c2f3a10552346ae4b7fb01d",
+   "note": "The ground says \"feeds on nectar […]\". The line gives the same four sources in another order.",
+   "rests_on": [
+    "wp:Behavior/p2/s1"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males and females both hawk small insects. Mostly they hover, dart, or sally out from a perch to do it.",
+   "key_sha256": "1727c21dac61c5ed60a7b30a050bd846cec5f0c35657c8b7a73d85da4a1d8716",
+   "note": "The ground says \"Both sexes hawk […]\". \"Mostly\" is kept.",
+   "rests_on": [
+    "wp:Behavior/p2/s3"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Cobweb and plant down make up its nest, which is a shallow cup.",
+   "key_sha256": "515c4a82d615ce254279ef734bc86827e92ba58612ddf348beb5b37567d93123",
+   "note": "The ground says \"a shallow cup […]\". The line leaves out where the nest is placed, which is allowed.",
+   "rests_on": [
+    "wp:Behavior/p3/s2"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Typically the nest is placed 1 to 3 m above the ground, and sometimes there is a stream nearby.",
+   "key_sha256": "c6e08f6fb094dddc1a6b31a18d338125a6d499bbbbfb2ec19b214768440da78f",
+   "note": "The ground says \"typically 1 to […]\". Both hedges and the figures are kept.",
+   "rests_on": [
+    "wp:Behavior/p3/s2",
+    "wp:Behavior/p3/s3"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "season",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds from the dry season into the early part of the wet season. When those seasons come differs from one part of its range to another.",
+   "key_sha256": "3f5e3e1d678761c2a4a80e543526929382a2b2c5886f8395f86751e982561f02",
+   "note": "The ground says \"breeds in the […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Behavior/p3/s1"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "disp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the season when they breed, males put on displays and give chase, along edges and up in the canopy.",
+   "key_sha256": "e05e7d67b2f00acd1a65b2099ef4bc327eafa5bd7b2904d43804fbfe88ffe554",
+   "note": "The ground says \"Males display and […]\". The line matches it.",
+   "rests_on": [
+    "wp:Behavior/p3/s4"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A single tree may have several of them feeding in it, and then they are aggressive towards each other. Apart from that they are seldom territorial.",
+   "key_sha256": "e8b33db732f3950b9f9a892bc876c1b2f71fcc8dce787f60d6b6834a7ccb494a",
+   "note": "The ground says \"Several may feed […]\". The hedges \"may\" and \"seldom\" are kept.",
+   "rests_on": [
+    "wp:Behavior/p2/s2"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is not a very vocal bird. When it sings, it repeats single high-pitched notes in a long series, around 0.7 to 1.0 notes each second.",
+   "key_sha256": "78a79d407029205aa5c99d80539b80a89e6e4b412c569f3bd5e886aa1e03b3fd",
+   "note": "The grounds say \"not highly vocal\" and \"a long series […]\". The line matches, with \"around\" kept.",
+   "rests_on": [
+    "wp:Behavior/p4/s1",
+    "wp:Behavior/p4/s2"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "How it moves about is not well understood. It apparently moves with the seasons, as flowers become more or less plentiful, but the details are lacking.",
+   "key_sha256": "be8391435eda0135ea89990a1575a3186d8e31520c4435f71812dc65e3ab6efb",
+   "note": "Matches \"movement pattern is […]\" and \"apparently moves seasonally […]\"; the hedge \"apparently\" is kept.",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Thirteen places are filled whole though the sentences name only a part of each: the south of Veracruz, the north of Oaxaca, the south of Belize, the north of Guatemala, the east of Honduras and Nicaragua, the east and west of Costa Rica, much of Ecuador and Colombia, the east of Peru, the north of Bolivia, most of Venezuela, and Brazil’s northwestern half.",
+   "key_sha256": "fc459ba13db20524081ee6266141b34320701f49d73cc183dbaa9caff261cd98",
+   "note": "The sentences name only parts of these thirteen: southern Veracruz, northern Oaxaca, southern Belize, northern […] and the northwestern half […]. The map fills all thirteen whole under Lives.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range starts in Mexico and runs south across Central America and the north of South America, into Bolivia, Peru and Brazil. It is found on Trinidad and Tobago too.",
+   "key_sha256": "a133b55642cbf5f974db7ace889e49fdcdacc1e3c492dc22944a79b0e79e35cb",
+   "note": "Matches \"ranges from Mexico […]\" and \"also found in […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two subspecies are recognised. Tobago is the only home of one of them, F. m. flabellifera.",
+   "key_sha256": "19cc3b0635c10886494ddd9cd09ba6938d598c21ed3a122e51a5fcd0fafc1160",
+   "note": "Matches \"Two subspecies are recognised\" and \"F. m. flabellifera […]\".",
+   "rests_on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Strays (vagrants) are on record from Argentina, from the islands Aruba and Curaçao, and from Isla Contoy off the Yucatan Peninsula’s coast.",
+   "key_sha256": "5c8ca5134bbfe6cfbaa863d8e94efec739b07277553cedfc4286087b08e3d731",
+   "note": "Matches \"recorded as a […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is extremely large. How many birds there are has not been worked out, and nobody knows whether their number is rising or falling.",
+   "key_sha256": "b4a131e369c3f8690ed2f5ebefcaa4053149eab006b8c39d2be30022e7e5b884",
+   "note": "Matches \"extremely large range […]\".",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Across the greater part of its range it is judged to be anything from uncommon to common.",
+   "key_sha256": "24f4dc5de8877e26b94ba018572f5846938cb028b45697668a8382661b299441",
+   "note": "Matches \"deemed uncommon to […]\".",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in many protected areas. It also seems able to use land that people have changed, tree plantations for example.",
+   "key_sha256": "f8581df7c2f0b102d88d353d64bbc7d972d0dac633a53327e22928a3f9c4d9b9",
+   "note": "Matches \"occurs in many […]\"; the hedge \"appears\" is kept as \"seems\".",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest sits on top of a leaf, in a place where another leaf makes a “roof” for it.",
+   "key_sha256": "045462efd2cabfcb540aa298b209833655b57048c2a423ca29b6bd3be2b819bb",
+   "note": "Matches \"placed on the […]'\"; leaving out the nest material is no fault.",
+   "rests_on": [
+    "wp:Behavior/p3/s2"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To distract predators, a female flies in a fluttering way.",
+   "key_sha256": "2733426aee220710d11190822894ae7e60cd9b0460cfef71b3ac9b8f0342449f",
+   "note": "Matches \"Females use a […]\".",
+   "rests_on": [
+    "wp:Behavior/p3/s5"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The second word of its scientific name, mellivora, means “honey eating”: it joins two pieces of Latin, mel and -vorus.",
+   "key_sha256": "5b392145e9f6edf25f93c13821a0b809e6e933bb337e15819e0a420fa44355d5",
+   "note": "The source says \"The specific epithet […]'\". The epithet of Florisuga mellivora is mellivora.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People also call it the great jacobin or the collared hummingbird.",
+   "key_sha256": "c1608f4b3bb425a3d7f559a6f1ca50064fc601d483a7e5ce1ead291b9d180938",
+   "note": "The source says \"Its other common […].\"",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1743 George Edwards, an English naturalist, pictured and described the bird in a book of his on uncommon birds. In English he called it the “white-belly’d huming bird”.",
+   "key_sha256": "7389863df7d80abedf30433a4ff51fceebacc7f6f5d22d4c8705dfb7f778dde7",
+   "note": "The source says \"In 1743, English […]\" and \"He used the […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "His etching was made from a specimen collected in Suriname, which the Duke of Richmond owned.",
+   "key_sha256": "fbb158aad98b413b9a06884ec016e9a4951962441598d8468ae3f14eec41c398",
+   "note": "The source says \"Edwards based his […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, a Swedish naturalist, gave it the scientific name Trochilus mellivorus in 1758 and put it in one genus with the other hummingbirds.",
+   "key_sha256": "46b3b071e446118817c0b61e21f92c9edee0a11a15528b579069cebc4ddd1475",
+   "note": "The source says that in 1758 Linnaeus \"placed the white […]\" and \"coined the binomial […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus today is Florisuga, a genus that Charles Bonaparte introduced in 1850.",
+   "key_sha256": "bf389dcc1da8b1c582d0519f1894560c5e62e12606c79f6304a0748f20febea5",
+   "note": "The source says \"now placed in […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s8"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “White-necked jacobin”, the revision of 23 November 2026: no sentence, list, table or caption gives one. Wikidata, item Q1084570, as it stood on 30 September 2026: no wingspan.",
+   "key_sha256": "0b6105ef3a4383fea7dffbdb1fef6271d8127c2ed6ca73515335b10dae769276",
+   "note": "No sentence, list, table, caption or box row of the article gives a wingspan; the only figures are the length (11 to 12 cm) and the weights. The Wikidata statements have no P2050 (wingspan)."
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: how many eggs it lays. Read for it: Wikipedia, “White-necked jacobin”, the revision of 23 November 2026: its paragraph on breeding tells of the season, the nest, the males’ displays and the females’ flight; nothing in the article gives a number of eggs. Wikidata, item Q1084570, as it stood on 30 September 2026: no clutch size.",
+   "key_sha256": "84d977ccda311d1b227c6c052a6d58f0636c8ed0a3687cecad708ba5deeb835b",
+   "note": "The breeding paragraph (Behavior/p3) gives the season, the nest and its height, the males' displays and the females' fluttering flight, and no number of eggs; nothing elsewhere in the article does either. Wikidata has no P7725 (clutch size)."
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The lowest row is Wikidata’s figure; the item marks it as a birth weight.",
+   "key_sha256": "0f1ef402a2fc59d2c5d0b8b0ea0187d5f8fe448f5a6bb3101de18d32250ca1f7",
+   "note": "The lowest row, \"Its weight at birth: 0.82 g\", is Wikidata's \"mass: 0.82 gram; marked: object of statement has role: birth weight\"; the two rows above it come from the article.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”: the ones this bird catches are small.",
+   "key_sha256": "8794c8326c9bd58ee0114adcfdd2828adea4221b142e28cfce7e0cef4c2cb134",
+   "note": "The source says \"Both sexes hawk […]\", which carries \"the ones this bird catches are small\". The picture is a scarab beetle held as a stand-in for the word \"insects\".",
+   "rests_on": [
+    "wp:Behavior/p2/s3"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Mexico is filled in two of its states only, Veracruz and Oaxaca. Central America and South America, named in the first line below, are filled only in the lands the legend lists. “The Guianas” is drawn as Guyana, Suriname and French Guiana; Trinidad and Tobago are filled as two islands, each for a sentence of its own. Left plain: Argentina, Aruba and Curaçao, where the bird is on record as a vagrant. Isla Contoy is no area of the map.",
+   "key_sha256": "a8e0b7080d137a5dfd9bf76006633a6a9cacf5a00da212b9e5d9e9cfab9c493b",
+   "note": "Each claim matches the grounds. The map fills Veracruz and Oaxaca for Mexico. It fills the Central and South American lands the sentences name. The Guianas are drawn as Guyana, Suriname and French Guiana. Trinidad ('the island of Trinidad') and Tobago ('found only on […]') are filled for separate sentences. Argentina, Aruba and Curaçao appear only as 'recorded as a vagrant' and are left plain.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Subspecies/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Veracruz” is filled and listed under “Lives”, for these words of Wikipedia’s: “Veracruz”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "c54327b5982a0201b6420acd4ebb56eb77b5b7a0b43fe89c068ef110b3730c4b",
+   "note": "'is found from […]': the bird lives in a part of Veracruz. The page's rule fills the whole area for a part; the sentence names only the southern part.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Oaxaca” is filled and listed under “Lives”, for these words of Wikipedia’s: “Oaxaca”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "3f86d730613ee71d40c8856449d0bbead6c91254798a57424dac3a0ec5c8727b",
+   "note": "'northern Oaxaca, Mexico': the bird is found in a part of Oaxaca. The rule fills the whole area for the northern part.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Belize” is filled and listed under “Lives”, for these words of Wikipedia’s: “Belize”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "d806ee2a553e6d3aedbe9425dff29f30313adbdd271ecd43ad3b71f0856bb14e",
+   "note": "'through southern Belize': the bird is found in the south of Belize. A part fills the whole under the rule.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Guatemala” is filled and listed under “Lives”, for these words of Wikipedia’s: “Guatemala”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "8ac9b79299ffc1c5ebe59a45880aee08af7a145c4cc904352491c7d318c202ec",
+   "note": "'northern Guatemala': the bird is found in the north of Guatemala. A part fills the whole under the rule.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Honduras” is filled and listed under “Lives”, for these words of Wikipedia’s: “Honduras”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "7e885eeaf1439ee86471fa58381a105c605f37812d8d8a5ac8874291bca942e3",
+   "note": "'eastern Honduras': the bird is found in the east of Honduras. A part fills the whole under the rule.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Nicaragua” is filled and listed under “Lives”, for these words of Wikipedia’s: “Nicaragua”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "d754a71e2913acd7f2e466da967e50cc810f58e1244e5acd1c72f3acd087adc0",
+   "note": "'eastern Honduras and Nicaragua': it is unclear whether 'eastern' covers Nicaragua too. Either way the sentence says the bird is found there, and a part would fill the whole under the rule.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Costa Rica” is filled and listed under “Lives”, for these words of Wikipedia’s: “Costa Rica”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "d982ca80ca201868411cf36c9bc02392ddbf83cad8fc32776ed5e37a85d40b67",
+   "note": "'eastern and western […]': the bird is found in parts of Costa Rica. A part fills the whole under the rule.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Panama” is filled and listed under “Lives”, for these words of Wikipedia’s: “Panama”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "d21974172f4d319b6794aa93a399b543f4646da9396441ffcb86573bc56823ae",
+   "note": "'and Panama into […]': the sentence names Panama whole in the range, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "a917c54f76843a3a607c44c0b8ca6bd4e9d1234d17a83686e03005fd1deaf8b0",
+   "note": "'it is found […]': the bird lives in most of Colombia. A part fills the whole under the rule.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ecuador” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ecuador”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "415f40d760dd43d949a92e05b96f9e382dcac9fb6245c7eaa2224c5260a2b645",
+   "note": "\"it is found […]\" says the bird lives in a large part of Ecuador. Under the part clause that part fills the land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Lives”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "405f62a937d2b357596703a642ad90d419c73287fa89bd1ff008c4183b07e738",
+   "note": "\"eastern Peru\" names a part of Peru where the bird is found. The part clause fills the land whole; the sentence means only the east.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bolivia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "4e13089faa471c104984888d32fe9e65217ef961918d4e6e52d397bd0de0d7d4",
+   "note": "\"northern Bolivia\" names a part of Bolivia where the bird is found. The part clause fills the land whole; the sentence means only the north.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Venezuela” is filled and listed under “Lives”, for these words of Wikipedia’s: “Venezuela”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "0192e0c4928feefccba41ffb54cdd85443c84b412539e426d05a6effe091d452",
+   "note": "\"most of Venezuela\" says the bird is found over most of Venezuela. Under the part clause that fills the land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "map-14",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Guyana”, “Suriname” and “French Guiana” are filled and listed under “Lives”, for these words of Wikipedia’s: “the Guianas”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "617e2625b7e016bbcf2d5f9cbc5ebda159d58b7aee2f5b65fa41c9ee28ae9b0c",
+   "note": "\"the Guianas\" are named without a hedge as a place where the bird is found. By the ruling of 6 Dec 2026, a name holding several areas fills each of them: Guyana, Suriname and French Guiana.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "map-15",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “Brazil”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "ea2d9555ba939179b75f115ed375b18c45bb7e76a0783adebda963f1e9853bef",
+   "note": "\"the northwestern half […]\" names a part of Brazil where the bird is found. The part clause fills the land whole; the sentence means only the northwest.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "map-16",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Trinidad (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Trinidad”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f2a3bfc2dd8f1a2d91652c5d6fefe0051a3e0e5954691d2b7016a7a65381a87f",
+   "note": "\"and the island […]\" is named without a hedge as a place where the bird is found.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "map-17",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tobago” is filled and listed under “Lives”, for these words of Wikipedia’s: “Tobago”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6c008a84e00c7048af66d5b66840ac573399bcec5902043c06baa1fdec839f36",
+   "note": "\"F. m. flabellifera […]\" says a subspecies of this bird lives on Tobago, so the bird lives there. The sentence gives no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "5e57a780542efa81e07c657c15228ae494f71434810a8c2683810f386a305160",
+   "note": "\"The IUCN has […]\" states the same status as Wikidata's. It gives no other status and no year at all.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s white neck band",
+   "key_sha256": "61fcd0c348cadaf5e726865a7a06319cae6fde28b177b2a82f16f049e7b67e30",
+   "note": "\"A white band […]\" comes within the male's description. \"Neck band\" is a fair plain word for a band on the nape, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight at birth",
+   "key_sha256": "c9b47460fb5359594357df86e7b9258acfa2d6b0924bbc2c6fe1bdba92aa1006",
+   "note": "Wikidata gives mass 0.82 gram with the role \"birth weight\", which the label \"Its weight at birth\" names.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "b787e591783dad4f6e71ab0799890e76945b55af6d4a052fdab818991ae639eb",
+   "note": "The rows give length (\"11 to 12 cm long\"), weights, birth weight and plumage descriptions. \"Size and look\" claims nothing more than these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wd:P2067",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its usual range begins at sea level.",
+   "key_sha256": "9291be262b014be3b04149ffbe17d7b7c1e680d004f672a1e0e0e3fe11a335cf",
+   "note": "The sentence says \"it usually ranges […]\", so the usual range begins at sea level.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "The game card prints \"nest: none\", which the label simply introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song, in Wikipedia’s letters",
+   "key_sha256": "33cd996a50eeb7353a32b0ffa0e02e8b6a6b0fb792489dfd12a3c3ab01565d4c",
+   "note": "Wikipedia's sentence gives the song as \"'tseee....tseee....tseee....tseee....'\" (quoted within the article), and the page shows these letters.",
+   "rests_on": [
+    "wp:Behavior/p4/s2"
+   ]
+  },
+  {
+   "bird": "Florisuga mellivora",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "612",
+   "verdict": "true",
+   "line": "Its song, in Wikipedia’s letters",
+   "key_sha256": "ed8ffd550a819f8b68f01029679690c8666a17b2dc3264b053d0852dfce4964f",
+   "note": "Wikipedia says \"Its song is ... 'tseee....tseee....tseee....tseee....'\", so the block \"tseee....tseee\" is the song in Wikipedia's own letters. It is shortened, which leaves things out but adds nothing.",
+   "rests_on": [
+    "wp:Behavior/p4/s2"
+   ]
+  }
+ ]
+}

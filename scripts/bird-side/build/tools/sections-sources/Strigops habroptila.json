@@ -1,0 +1,26 @@
+{
+ "bird": "Strigops habroptila",
+ "files": {
+  "sections/wikipedia/K%C4%81k%C4%81p%C5%8D.html": {
+   "url": "https://en.wikipedia.org/wiki/K%C4%81k%C4%81p%C5%8D",
+   "fetched": "2026-12-05T19:32:00Z",
+   "bytes": 879258,
+   "sha256": "f449d7c8c4b73165727a7ef7764d085025452fb6d7d9d3017ea5cedf76a3c354",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q179959.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q179959.json",
+   "fetched": "2026-12-07T14:22:09Z",
+   "bytes": 137293,
+   "sha256": "3c4c9cbc72946d5e42da4df68d71b37e22814d9deeeabb4618d34fe95c8948bd",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q179959.html": {
+   "url": "https://www.wikidata.org/wiki/Q179959",
+   "fetched": "2026-12-07T14:22:04Z",
+   "bytes": 518915,
+   "sha256": "3693219bf6c94b360488d428e2c2442885c14a619b1804cbd681cbd8bdd8f37c",
+   "licence": "CC0 1.0"
+  }
+ }
+}

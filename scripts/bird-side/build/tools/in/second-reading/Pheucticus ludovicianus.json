@@ -1,0 +1,34 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The vernacular name is printed in capitals and small capitals (type style); its large initials agree with the capitals of the words (small b in ROSE-BREASTED). 'GROS-/BEAK' is divided at a line end and compared as one word. The stress mark in ludovicia'na is printed as a slanted prime-like stroke after the a; the words give it as a straight apostrophe in the same place (not counted as a difference).",
+   "words": "Z. ludovicia'na. (Lat. of Louisiana. Figs. 303, 304, 311.) Rose-breasted Song Grosbeak."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Not read for certain: the point in '13.00' is weak, a small faint dot between 13 and 00; the semicolon after '3.25' is misshapen but shows an upper dot and a tail. '3.90-' ends one line with the range dash and '4.25' begins the next.",
+   "words": "Length 7.75–8.50; extent 12.00–13.00; wing 3.90–4.25; tail 3.25; tarsus 0.90."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Not read for certain: the mark after 'low trees' is weak; it looks like a comma whose tail is short or detached and could be taken for a full stop (a small-letter 'a' follows it). 'struc-/ture' is divided at a line end.",
+   "words": "Nest in bushes and low trees, a thin, flat structure, chiefly composed of rootlets and other slender fibres; eggs 3–5, rarely only 2, 1.00 × 0.75, dull greenish, fully splashed and dotted with various dark browns, laid in June."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "Not read for certain: the mark after 'Cuba' is misshapen; it looks like a comma with a heavy head and could be taken for a full stop with a speck beside it ('Central Am.' follows in a list). 'Mid-/dle' is divided at a line end.",
+   "words": "Eastern U. S. and British Provinces, N. to Labrador and region of the Saskatchewan; W. in U. S. to the Red River Valley, and edge of the Missouri River plains; winters extralimital in Cuba, Central Am., and northern S. Am.; breeds from the Middle States, Kansas, etc., northward, and in mountains S. to the Carolinas."
+  },
+  "habits1-1": {
+   "same": true,
+   "note": "The print has a space before the exclamation mark (spacing only).",
+   "words": "A splendid bird! Few combine such attractions for eye and ear."
+  },
+  "look1-1": {
+   "same": true,
+   "words": "Adult ♂: Head and neck all around, and most of upper parts, black; rump, upper tail-coverts, and under parts white; breast and under wing-coverts exquisite carmine or rose-red; wings and tail black, variegated with white; bill white; feet grayish-blue; iris brown."
+  }
+ }
+}

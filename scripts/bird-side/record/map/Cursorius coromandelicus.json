@@ -1,0 +1,34 @@
+{
+ "bird": "Cursorius coromandelicus",
+ "fills": [
+  {
+   "area": "IND",
+   "kind": "lives",
+   "words": "In India it would appear to inhabit the northern parts of the peninsula more than the southern",
+   "fact": "map1"
+  },
+  {
+   "area": "LKA",
+   "kind": "lives",
+   "words": "a very limited range in Ceylon",
+   "fact": "map2"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "it does not seem to extend into the far north-west",
+   "why": "a direction, and the book says the bird does not seem to reach it",
+   "fact": "nd1"
+  },
+  {
+   "words": "it is unknown on the Malabar coast",
+   "why": "a coast, and the book has it from another writer that the bird is unknown there",
+   "fact": "nd2"
+  },
+  {
+   "words": "the plains of Guzerat in the cold weather",
+   "why": "plains named for one season: by the observer the book quotes, the bird is not found there during the hot weather",
+   "fact": "nd3"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Print: S. hirun′do. in bold, then (Lat. hirundo, a swallow. Fig. 695.), then the three English names in capitals and small capitals as type style. The stress mark after hirun is a short straight slanting stroke, not a curly apostrophe; the words give it as a straight apostrophe, which is the same place and the nearest form. The apostrophe of Wilson’s is curly in the print and in the words.",
+   "words": "S. hirun'do. (Lat. hirundo, a swallow. Fig. 695.) Common Tern. Wilson’s Tern. Sea Swallow."
+  },
+  "size4-1": {
+   "same": true,
+   "note": "All twenty numbers agree figure for figure; decimal points are full stops on the line; tibiæ with the ligature; short dash in 0.80–0.85.",
+   "words": "Length (average) 14.50; extent 31.00; wing 10.50; tail 6.00, forked 3.50; bill along culmen 1.35; height at base 0.33; from feathers on side of lower mandible to tip 1.60; gonys 0.80; gape 2.10; tibiæ bare 0.50; tarsus 0.80–0.85; middle toe 0.75, its claw 0.30; outer 0.70, its claw 0.18; inner 0.48, its claw 0.14; hallux with its claw 0.28; whole foot about 1.75."
+  },
+  "size5-1": {
+   "same": true,
+   "note": "Six ranges agree figure for figure; the female and male signs stand as in the words.",
+   "words": "Extremes: Length 13.00–16.00; extent 29.00–32.00; wing 9.75–11.75; tail 5.00–7.00; tarsus 0.66–0.87; bill 1.25–1.50; ♀ averages a little less than ♂."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "The multiplication sign stands at the line end after 1.55–1.65; figures agree.",
+   "words": "Eggs 2–3, rarely 4, 1.55–1.65 × 1.20–1.25, buff or pale brown with variable olivaceous shade, fully spotted with dark brown or"
+  },
+  "nest3-2": {
+   "same": true,
+   "words": "blackish, indistinguishable with certainty from those of several related species, with some of which the present species often breeds in colonies; they are laid on the bare sand or shingle of the seashore or large inland waters; but (together with those of dougalli) on pasture sward at Penikese Island."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "A very common species, wide-ranging in many parts of the world; Europe, Asia, Africa, and South America; in North America throughout, both coastwise and inland, but most numerous east of the Great Plains; breeding irregularly from Arctic regions to Gulf of Mexico, and wintering from the Southern States southward."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length (average) 14.50"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "Length (average) 14.50; extent 31.00"
+  }
+ }
+}

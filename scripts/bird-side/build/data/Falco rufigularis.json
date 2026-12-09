@@ -1,0 +1,49 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Falco rufigularis",
+ "common": "Bat Falcon",
+ "card": {
+  "id": 608,
+  "common": "Bat Falcon",
+  "set": "americas",
+  "points": 5.0,
+  "wingspan_cm": 55,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "These falcons often eat more birds and insects than bats.",
+  "power": "Look at 2 hummingbirds from the deck. If either are a type of hummingbird you have, tuck 1 behind this bird. Discard the rest.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Falco rufigularis.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 32,
+  "volumes_not_searched": 0,
+  "headings_found": 8,
+  "lines_to_read": 23,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, the leaves the look names. Two entries are this bird’s, and both are catalogue entries. “3. Falco rufigularis.” in Salvin and Godman’s Biologia Centrali-Americana, Aves, vol. 3, leaves 125 and 126: the older names with where each was printed, a Latin diagnosis, the places it was collected, where it is found, and a few lines on its hunting from a dead tree and on its food; it says that the nest and eggs are unknown. “20. Falco albigularis.” in the British Museum’s Catalogue, vol. 1, leaf 421, has “Falco rufigularis, Daud.” among its older names. The headings with the species word under another genus are other birds’ (the British Museum’s Catalogue, vols. 7, 9 and 12); the genus headings open other falcons’ entries. Both texts are catalogues, and by the plan’s rule a catalogue’s entry is no account: the bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

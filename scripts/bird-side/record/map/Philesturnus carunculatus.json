@@ -1,0 +1,29 @@
+{
+ "bird": "Philesturnus carunculatus",
+ "fills": [
+  {
+   "area": "su-NZS",
+   "kind": "lives",
+   "words": "in many parts of the South Island",
+   "fact": "map1"
+  },
+  {
+   "area": "NZ-OTA",
+   "kind": "lives",
+   "words": "as observed by him in Otago",
+   "fact": "map2"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "in the North Island, I have obtained fully coloured examples of C. carunculatus all the year round",
+   "why": "the passage tells the birds of this island apart from those seen in Otago and near Collingwood: here the book’s writer got fully coloured ones all the year round, there others saw birds in another plumage",
+   "fact": "nd1"
+  },
+  {
+   "words": "near Collingwood",
+   "why": "named only for four birds that one man saw near it, in one month",
+   "fact": "nd2"
+  }
+ ]
+}

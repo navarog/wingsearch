@@ -1,0 +1,37 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The stress mark after autumna is printed as a short slanting stroke (a prime); the words give a straight apostrophe in that place, read as the same mark. The last letter of CORN-FIELD is broken and looks like an I followed by a round bracket; read as D. Common names are in capitals and small capitals as type style.",
+   "words": "D. autumna'lis. (Lat. autumnalis or auctumnalis, of the period of increase, of harvest; auctus, increased, augmented. Fig. 635.) Autumnal Tree Duck. Black-bellied Tree Duck. Corn-field Duck (Texas)."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "pinkish-white is letter-spaced in the print beside the figure; the same letters.",
+   "words": "Adult ♂ ♀: Bill coral-red, with orange above, and bluish nail; feet pinkish-white; iris brown."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "36.00– stands at a line end with its dash, 38.00 on the next line.",
+   "words": "Length about 20.00; extent 36.00–38.00; wing 9.50–10.50; tail 3.00; bill along gape 2.00; tarsus 2.25."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "South and Central America and Mexico to Texas, abundant from April to October on the Rio Grande; a common market-bird in some places."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Nest in hollows of trees, often at a great distance from water, to which the young are transported by the parents in the bill."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "Eggs 12–16, 2.10 × 1.50, of usual shape, buffy-white."
+  },
+  "look2-1": {
+   "same": true,
+   "note": "yellow-ish-brown: the first hyphen is a division at a line end, the second is printed within the line.",
+   "words": "Head and neck reddish-chocolate, paler on cheeks and chin, with black stripe down nape and hind-neck, passing through more yellowish-brown on fore parts of body to black on lower back, rump, tail, belly, sides of body and lining of wings"
+  }
+ }
+}

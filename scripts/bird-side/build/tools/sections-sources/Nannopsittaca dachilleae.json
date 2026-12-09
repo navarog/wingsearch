@@ -1,0 +1,26 @@
+{
+ "bird": "Nannopsittaca dachilleae",
+ "files": {
+  "sections/wikipedia/Manu_parrotlet.html": {
+   "url": "https://en.wikipedia.org/wiki/Manu_parrotlet",
+   "fetched": "2026-12-07T12:40:50Z",
+   "bytes": 120324,
+   "sha256": "3bbfb7beb1ab836bcd2896378f1bdc966d2a969dbfa7adb7ea0bd13d869b2593",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1269126.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1269126.json",
+   "fetched": "2026-12-05T05:29:27Z",
+   "bytes": 125347,
+   "sha256": "db5501241bfb4db748e344ed6da92e352a0972c19c5711f61b349669c624c9f7",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1269126.html": {
+   "url": "https://www.wikidata.org/wiki/Q1269126",
+   "fetched": "2026-12-07T12:41:27Z",
+   "bytes": 448018,
+   "sha256": "bf87a464bb53f3fedf0f282a1a1ac8a71e8c4b596f9f04ae7192d9e2c1fc00c2",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,842 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pagodarum, the second word of its scientific name, is Modern Latin. It means “of the pagodas”, or “of the temples”.",
+   "key_sha256": "c8db6415e85429d33b8656383c58612113903a6216b9822c99955beeab1121f3",
+   "note": "Matches \"The specific epithet […]'\"; the second word is pagodarum in Sturnia pagodarum.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is thought to have got the name because, in southern India, it occurs on temple pagodas and on buildings.",
+   "key_sha256": "7c7863e4de07899552c8b6a96dae89193b39660355d5be08c98f90d68fb5b3fc",
+   "note": "Keeps the hedge \"is thought to […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka says that on the mainland it occurs throughout the Indian peninsula, particularly where there are temples and other large buildings. Two of the names the book lists are the Pagoda Starling and the Pagoda Myna.",
+   "key_sha256": "72b3291a5475bf5f7de99e8f574d451cf126d8c3d7fb551bbf38805cb884223d",
+   "note": "Legge, A History of the Birds of Ceylon, 1880, says \"occurring throughout the Indian peninsula, particularly where there are temples and other large buildings\" and lists \"The Pagoda Starling, Pagoda Myna (Kelaart)\".",
+   "rests_on": [
+    "range9",
+    "name8"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It belongs to the starling family, and brahminy myna is its other name. Usually it is seen as a pair or a small flock, out in open country on the Indian subcontinent’s plains.",
+   "key_sha256": "94b614dd4591c03717db423733f8e9378d976eff812ec1b78fecfd4641e081ca",
+   "note": "Matches \"brahminy starling or […]\" and \"usually seen in […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a pale, creamy buff, with a loose crest and a cap of black.",
+   "key_sha256": "cea40995b2c4ac7c8fe025a0e27eaf958f73c9809e43c9dcbb2736c88bbb8dd5",
+   "note": "Matches \"pale buff creamy […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The yellow bill has a bluish base. The iris is pale, with a patch of bluish skin round the eye.",
+   "key_sha256": "b75c9e1602d01dbba6ab88eee74ad09c39d3630c57d491a0551d79a57efbd613",
+   "note": "Matches \"The bill is […]\" and \"The iris is […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The grown male’s crest stands out more than the female’s, and the hackles on his neck are longer. Young birds are duller, with a browner cap.",
+   "key_sha256": "472d6ad451ed1c6fb8abadb200e1f3d1d1902e42e78198e452d6e10ca23281c5",
+   "note": "Matches \"The adult male […]\" and \"Juveniles are duller […]\".",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka gives these measures of the grown male and female, in inches:",
+   "key_sha256": "2d81a618e100b485ba3b1b170d46024a0f390af2278baeddb91991f14ba79874",
+   "note": "The 1880 Ceylon book gives \"Adult male and female. Length 8·0 to 8·3 inches; wing 4·1 to 4·3...\", which are inches throughout.",
+   "rests_on": [
+    "size10"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Scrub jungle, dry forest and cultivated land are its typical places, and it is often found near where people live. Marshy or waterlogged land is especially to its liking.",
+   "key_sha256": "1d689f4676126aa614ec1be1e6b114fd55d33dae63973d483f345772401f400e",
+   "note": "Keeps \"typically\" and \"often\" from \"typically found in […]\", and matches \"especially favour areas […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The plains are where it is mainly seen. Yet a few records exist from higher than 3,000 m; Ladakh is the main place of those.",
+   "key_sha256": "1547477a45ed1a7bed3cd3a18a9cb9e5bce1bf26f375607e0cf1620ca00faa2f",
+   "note": "Keeps both hedges of \"mainly seen on […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka says it frequents open bushy plains, bare fields, low scrub and clearings in the jungle.",
+   "key_sha256": "04ff1f96547020e0419d667efda921686ed0b31ab83151afd08770d408fcc30a",
+   "note": "Legge's 1880 'A History of the Birds of Ceylon' says it 'frequents open bushy plains, bare fields, low scrubs, clearings in the jungle, &c.' Ceylon is Sri Lanka, and dropping the '&c.' adds nothing.",
+   "rests_on": [
+    "habitat5"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "hab3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its author had never met with it many miles from the sea-shore, and was not aware of it living in the interior.",
+   "key_sha256": "2aa70e9230e1b86dad5c444131cfc7e9b7525acae2b87a4cdbf7139dfd450ae0",
+   "note": "The book says 'I am not aware that it inhabits the interior, as I have never met with it many miles from the sea-shore.' The line keeps both parts and the author's hedge.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As most starlings do, it eats both plants and animals: fruit and insects are its food.",
+   "key_sha256": "7f6d49e83c4a2fd3a8bbcc184d571318076e6e19e24241e6fc8586d647b79930",
+   "note": "'Like most starlings […].' 'Eats both plants and animals' is a plain rendering of 'omnivorous'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book found its food to be chiefly insects and beetles of various kinds (the book says Coleoptera); it adds seeds, buds and small fruits.",
+   "key_sha256": "17421053cf9a95023ffffaf4e722e8e2c98b5ae5ff5c93979c4b680573170ade",
+   "note": "The book says 'its food to consist chiefly of insects and Coleoptera of various kinds; but it also feeds on seeds, buds, and small fruits.' 'Chiefly' is kept, and the line gives the book's own word, Coleoptera, as beetles.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It goes to flowers for nectar as well, particularly Erythrina, Salmalia and Butea monosperma.",
+   "key_sha256": "6fa7dbe87f7a612ae5f7d9452ce320f9b95ce8c7bc53ac4a569c8519c3ff8b7b",
+   "note": "'They also visit […].' The line names the same three in another order.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young are fed insects at first, and grains when they are older.",
+   "key_sha256": "87abfaff6c6f16fcdfb0d9527d54e81b9f2d5c4cf345ddbca40f7a4329d2b01a",
+   "note": "'The young are […].' The line matches.",
+   "rests_on": [
+    "wp:Breeding/p1/s13"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It keeps less to the trees than the grey-headed myna does. Small flocks gather on grassy ground, mixed in with other mynas, and sometimes feed beside grazing cattle.",
+   "key_sha256": "f13900222f31b8f6ecf787fca25cd46fc3466fdc3391d68e381c984d0724a2fc",
+   "note": "The grounds say 'not as arboreal […]' and 'They sometimes forage […]'. The line keeps 'sometimes'.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s3",
+    "wp:Food_and_feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book says it feeds on the ground in moderately sized flocks, which settle on the tops of bushes or small trees when disturbed. In India, the book adds, it is said to go about cattle in company with “the Acridotheres”; in Sri Lanka its author never saw it do so.",
+   "key_sha256": "fbb65715c781a0f82b261e9f800dd856169ecf664ba4c8752f0f8d0e01f7b065",
+   "note": "The book says 'feeds on the ground, associating in moderately sized flocks, which alight on the tops of bushes or small trees when disturbed'. It also says 'In Ceylon I never saw it in company with the Acridotheres about cattle; but in India it is said to have this habit.' The line keeps 'is said'.",
+   "rests_on": [
+    "food1",
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch, normally: 3–4 eggs",
+   "key_sha256": "41a569f29b44547e3231a3d2e492032d1d26e9f400b8b25fa15d420feb906060",
+   "note": "'The normal clutch […] matches 'normally: 3–4 eggs'.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days to hatching: about 12–14 days",
+   "key_sha256": "c79868780d66f70e8a46d0757fe12669616424499831f7cc2ec034212e954748",
+   "note": "'The eggs hatch […].' The number, the span and the hedge 'about' are all kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests in a hole in a tree or in a man-made cavity. The male picks the nest, and sometimes has to compete for it with other hole-nesting birds, barbets and sparrows for example.",
+   "key_sha256": "64165c0e3672c0d30263d547d2b0bbd9eb9c81bb678bb1c8768f522629624093",
+   "note": "Grounds say \"builds its nest […]\" and \"The male selects […]\". The hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female both take a share in the building; rags, feathers and grass make the lining of the nest. An 1880 book tells of the nest being found in mango, tamarind and jamun trees, with feathers, grass and sometimes an odd piece of rag placed loosely at the bottom of the hole.",
+   "key_sha256": "72584535d5089a296dab20cb668203b129614a06f9f6f4912370b19f1ac03278",
+   "note": "Grounds say \"Both sexes take […]\" and \"lined with grass […]\". Legge's 1880 book has the nest \"in mango-, tamarind-, and jamun-trees\" with \"feathers, grass, and sometimes an odd piece of rag ... loosely placed on the bottom of the hole\". Leaving out the months is no fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are pale bluish green. The birds begin to sit only after the second egg is laid; the female broods at night, and the male’s share is only brief spells during the day.",
+   "key_sha256": "b245ef1b157689fd659e79d63334b5a691d28308666476ab006122a4fd50181f",
+   "note": "Grounds say \"pale bluish green\" and \"Incubation begins only […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s8",
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young leave the nest at three weeks old. There may be two or three broods, one raised after another.",
+   "key_sha256": "783ea43af884b4baa97a3bf1364dd5f9568da38ed8767373be568403837b032e",
+   "note": "Grounds say \"fledge and leave […]\" and \"Two or three […]\". The hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s12",
+    "wp:Breeding/p1/s15"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "season",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding lasts from March to September, earlier in southern India: the months vary from place to place. It falls when many plants are in fruit, and the rains start just as the young hatch.",
+   "key_sha256": "a13bda57e962c75724fa61fa1813e1f82ba42e7cd3a94577ad2540df541e3a10",
+   "note": "Grounds say \"March to September […]\" and \"coincides with the […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "season-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book has it breeding in July and August in the northern parts of Sri Lanka and nesting there, as its author was told, in holes of trees. In Madras, it says on another writer’s word, the bird builds about large buildings, pagodas and houses, though some others reported that it prefers trees.",
+   "key_sha256": "b12ec30bef7bcb539c031aa832797894d9abc1c7bef5fdb542bc28c0457e4077",
+   "note": "Legge 1880 says \"In the northern parts of Ceylon this Myna breeds in July and August, and nests, I am informed, in holes of trees\". It also says \"in Madras it is said by Jerdon to build about large buildings, pagodas, houses\" and that \"some correspondents of Mr. Hume testify to its preferring trees\". The line renders Ceylon as Sri Lanka, which is the same land.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "call",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call notes are musical and long: slurred notes in a series, which stops abruptly.",
+   "key_sha256": "166e35ea868c7dcfa113a5b60d088c6e4535ef4f70e8bf5e846285f3d3e6e199",
+   "note": "Grounds say \"musical call notes […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "mimic",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book calls its ordinary note a rather mellow whistling call, given both on the wing and when it feeds in company. It repeats another writer, Jerdon: the bird has a variety of calls and a rather pleasing song, is frequently caged, and imitates any other bird placed near it.",
+   "key_sha256": "b22bd58cd1f68465c6ed68ef02ef75d44d60f916fedf864e4f4be4f0901db9ff",
+   "note": "Legge 1880 gives \"ordinary note is a rather mellow whistling call, which it utters both on the wing and when feeding in company\". It quotes Jerdon: \"a variety of calls and a rather pleasing song ... frequently caged and domesticated, imitating any other bird placed near it\".",
+   "rests_on": [
+    "food3",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "roost",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They roost together in leafy trees, a large number of birds at once, often alongside parakeets and other mynas.",
+   "key_sha256": "a967672858baa8662b8bbd9c44d9f9998dae21c2e9d602fd2519a6105a127924",
+   "note": "Grounds say \"roost communally in […]\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "display",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To display, the male puffs his feathers up, fans his tail, raises his crest and lifts his bill.",
+   "key_sha256": "f62831a08c88766b94023e6330f44ac921ada5206997b1d39d14613cc9c41d2b",
+   "note": "Grounds say \"The male displays […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "India is filled whole for the book’s words on Northern India, and Nepal for its lower regions. Sri Lanka is filled whole, though the book confines the bird to the island’s dry parts. Cashmere, Sindh, Assam with Arrakan, Lower Bengal and Burmah, which the book also names, get no fill of their own.",
+   "key_sha256": "3efa2717db1df731ca3e327d40dde62e970c900fadbe4999c669c3b54c6686d8",
+   "note": "The legend fills India for \"the same is the case in Northern India\", Nepal for \"In the lower regions of Nepal\" and Sri Lanka for \"confined to the dry parts of the island\". Each covers only part of its area, which the rule allows. The map lists Cashmere, Sindh, Assam and Arrakan, Burmah and Lower Bengal as \"Named in the book, not drawn\", so none gets a fill of its own; Pakistan's fill rests on Wikipedia's words.",
+   "rests_on": [
+    "nest1",
+    "range7",
+    "range2",
+    "habitat3",
+    "range8",
+    "range10"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The article has it breeding and living all year in India and Nepal, visiting Sri Lanka in winter, and visiting parts of the Himalayas, in the west and the north-east, in summer. On the plains of Pakistan it is seen too.",
+   "key_sha256": "dd61622f769a676273982ace9c4f3f078eda71e717ece1025ce9822272749c9d",
+   "note": "\"a resident breeder […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka calls it not very well known on the island: confined to the dry parts, and somewhat local there. Unlike the article, the book has it breeding in the northern parts of the island, in July and August.",
+   "key_sha256": "0ec543a7bae395da64857bf2131b86ae69a5831a6eb5e28dcf761d27d06adb22",
+   "note": "Legge's 1880 History of the Birds of Ceylon: \"not very well known in Ceylon, being confined to the dry parts of the island, in which it is somewhat local\"; \"In the northern parts of Ceylon this Myna breeds in July and August\". This differs from the article's \"winter visitor to […]\".",
+   "rests_on": [
+    "range2",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1880 book says its range extends far towards the north-west and, on another writer’s word, that it is found in the lower regions of Nepal. In Burma (“Burmah” in the book), it says, two other birds, S. burmanica and S. nemoricola, replace it.",
+   "key_sha256": "720439364f264fb0cc31e4113629017ef1ed0d339ed1e64c06d55d7787e78ab0",
+   "note": "\"Its range extends far towards the north-west\"; \"In the lower regions of Nepal ... according to Jerdon, found\"; \"In Burmah it is replaced by S. burmanica and S. nemoricola\".",
+   "rests_on": [
+    "habitat3",
+    "range7",
+    "range8"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book repeats two other writers on the bird and people: by one it is frequently caged and tamed; by the other it could often be had from the bird-catchers of Calcutta.",
+   "key_sha256": "ae8f3a75b60e3b4bf88323e3486be563673c523a09038817e684a7bfb89b6eb9",
+   "note": "Jerdon: \"frequently caged and domesticated\"; Blyth: \"often procurable from Calcutta bird-catchers\", both in the 1880 book.",
+   "rests_on": [
+    "voice1",
+    "range10"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Thevetia peruviana is a plant whose fruits are poisonous to many vertebrates. This starling has been known to eat them.",
+   "key_sha256": "b82e1c977ff5218c088aa1666d52406fa2d1ba5a920d97af63995b923b0245f4",
+   "note": "\"known to feed […]\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After a feed the parents wait until the young pass their droppings, then carefully carry these off and drop them about 20 metres from the nest.",
+   "key_sha256": "dc060d187760736b181dc70c937c2a1f0b615df190a5aa406e1a74ecc6d1e16d",
+   "note": "\"After feeding the […] ... away from the nest.\"",
+   "rests_on": [
+    "wp:Breeding/p1/s14"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Take eggs out of the nest, and the female lays no extra ones to replace them. Put one in artificially, and she does not stop laying.",
+   "key_sha256": "58c972e0f96797bba4df8a2bfe8388c218efb1852b17b73530b711eb34e8f5e4",
+   "note": "\"do not add […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Friedrich Gmelin, a German naturalist, formally described it in 1789. He set it with the thrushes, coining the name Turdus pagodarum for it.",
+   "key_sha256": "91049d5af6d09fdb2916b42e0471995a60e63d2c20f72b68bedf970a6a103630",
+   "note": "\"formally described in […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "His account rested on “Le Martin Brame”, a bird that Pierre Sonnerat, a naturalist from France, had described in 1782. Sonnerat had mentioned India’s Malabar and Coromandel coasts as places where it was found.",
+   "key_sha256": "e73f1df3365463f37b8cf02b4909ed9007208dde30d95f795d96ac977c828e5d",
+   "note": "\"based his account […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus used to be Sturnus. A study that came out in 2008 found Sturnus to be polyphyletic. In the reorganization, five starlings, this one among them, went to Sturnia: a genus René Lesson had introduced in 1837, now resurrected. No subspecies of the bird are recognised.",
+   "key_sha256": "899e6ae24f18c54781e0bc6c65698745771526dbddec89e0e4c82aeefb70a36c",
+   "note": "Each part matches the grounds: 'formerly placed in […]', 'study published in 2008 … polyphyletic', 'one of five […]' and 'no subspecies are recognised'. Leaving out 'to create monotypic genera' is an omission, not a fault.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2",
+    "wp:Taxonomy/p2/s3",
+    "wp:Taxonomy/p2/s4"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka heads its account “Sturnia pagodarum” and, in brackets, “The Brahminy Myna”. It also lists the names Black-headed Myna and Martintro, the second from the Portuguese in Ceylon, today’s Sri Lanka.",
+   "key_sha256": "18194b502aba8e37f04323a3f24ee16a9b8bff376da1e7bcd40ba4104183db8f",
+   "note": "The heading 'STURNIA PAGODARUM. (THE BRAHMINY MYNA.)' and the names 'The Black-headed Myna' and 'Martintro, Portuguese in Ceylon' stand in Legge 1880, A History of the Birds of Ceylon. 'Today's Sri Lanka' is a plain gloss of Ceylon.",
+   "rests_on": [
+    "H:s",
+    "name8"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Brahminy starling”, the revision of 28 September 2025: no sentence gives one. Wikidata, item Q1076571, revision 2533993724: no wingspan. Legge, 1880, vol. 2, p. 677: the only measure of a wing is “wing 4·1 to 4·3”, of the grown male and female; no spread of the wings is given.",
+   "key_sha256": "8639777078298c8ba7d5d6f17bf71a1051eb7f3803d891aec54d3e3914a5bfb0",
+   "note": "No sentence, box row or caption of the article gives a wingspan, and Wikidata has no P2050. The book gives only 'wing 4·1 to 4·3' for 'Adult male and female'."
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Brahminy starling”, the revision of 28 September 2025: no sentence speaks of either. Wikidata, item Q1076571, revision 2533993724: the status alone. Legge, 1880, vol. 2, pp. 677–679, the passages kept: the bird is caged and can be had from bird-catchers, which the book does not call a threat; nothing on its numbers.",
+   "key_sha256": "6e71060ee4e684e424c6436620767a77c5f9adfd1f2df0d563d31b9c37f602ea",
+   "note": "The article and its box give only 'Least Concern (IUCN 3.1)', and Wikidata gives the status alone. The book does speak of how many birds there are ('abundant', 'a common resident', 'scarce'), so 'nothing on its numbers' can be read to say more than 'nothing on whether they rise or fall'."
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are an 1880 book’s. A beetle stands for “insects”.",
+   "key_sha256": "f7d4df09d71e8ffaf9d5aac211fae7d8504128b7d1fe4b9670ffa10c18bd0620",
+   "note": "'insects' and 'seeds' are words of Legge 1880 p. 678: 'chiefly of insects and Coleoptera … also feeds on seeds'. The beetle picture was judged a stand-in for 'insects'.",
+   "rests_on": [
+    "food2",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Cashmere, and also in the lesser ranges of the latter province”, and the map does not draw it: the book calls it a province, and has the bird there on another writer’s word.",
+   "key_sha256": "2d6935c542b8ffce3c58eaecdcbffe1e56b38c33eb70fdd19a221911a88030ff",
+   "note": "'the lesser ranges of the latter province' makes Cashmere a province, and 'according to Jerdon' puts the bird there on another writer's word.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “has lately been procured at Trainhee in Sindh”, and the map does not draw it: named for one record: the book says only that the bird has lately been procured at one place there.",
+   "key_sha256": "a4dcf2de7b330ae6a129f05932bef588702eb5fb5664e9d19c9c25b57ea9834c",
+   "note": "The book says only 'has lately been procured at Trainhee in Sindh', a single place and record.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In Burmah it is replaced by S. burmanica and S. nemoricola; but Jerdon states that it is found in Assam and Arrakan, whether correctly or not I am unable to say”, and the map does not draw it: in Burmah, the book says, two other birds take its place; Assam and Arrakan it has from another writer and cannot say whether he is right.",
+   "key_sha256": "2aaa10ec3b012b019d6d412b66e733a5cf6f7edba09c1ee78580f35a07effaba",
+   "note": "'In Burmah it is replaced by S. burmanica and S. nemoricola' and 'Jerdon states … Assam and Arrakan, whether correctly or not I am unable to say' match the note's summary.",
+   "rests_on": [
+    "range8"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to Lower Bengal it is a casual visitor at the end of the hot season”, and the map does not draw it: the book calls the bird a casual visitor there.",
+   "key_sha256": "c9394623e3bb3a1b6327cdf2f2fa3da38754149f34a1b189fd7a68d423749171",
+   "note": "The book says 'to Lower Bengal it is a casual visitor at the end of the hot season'.",
+   "rests_on": [
+    "range10"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sri Lanka, India and Nepal are filled from a book of 1880, each whole, though the book speaks of the island’s dry parts, of Northern India and of Nepal’s lower regions. Pakistan, marked “Wikipedia”, is filled whole for the article’s words on its plains. In Sri Lanka the book has the bird living; the first line below has it there only as a winter visitor. The Indian subcontinent, named in the lead, is not filled as a region; nor are the Himalayas, a range of mountains. Ladakh, with a few records, has no mark of its own. Of the book’s other places, Sindh (one record), Cashmere (a province), Assam and Arrakan (the book is not sure), Lower Bengal (a casual visitor) and Burma (other birds take its place) get no fill of their own.",
+   "key_sha256": "29356d96647687abf24889f11b8f4d07cdff44507c8c3bf18e3595453a05b0bd",
+   "note": "The note matches the map's words ('Lives: Sri Lanka, India, Nepal, Pakistan') and the book's 'dry parts of the island', 'Northern India' and 'lower regions of Nepal'. It also matches the article's 'winter visitor to […]', 'plains of Pakistan' and 'a few records … mainly from Ladakh', and its reasons for the unfilled places agree with the book's passages.",
+   "rests_on": [
+    "range2",
+    "nest1",
+    "range7",
+    "range7",
+    "habitat3",
+    "range8",
+    "range10",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range2",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "habitat3",
+    "range7",
+    "range8",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “not very well known in Ceylon, being confined to the dry parts of the island”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "98da6cc9b243399c93db371776f67b25628c90278051bbbdce74584060a80990",
+   "note": "The book says the bird is \"confined to the dry parts of the island\" of Ceylon, so it is found there; Ceylon is an older name for Sri Lanka. The book means only part of the island, which the rule allows.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “nests, I am informed, in holes of trees; the same is the case in Northern India”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3e4413449993530a37d1600dbd44884e0b54e9515c1619eeabed6158c0a6b4c1",
+   "note": "\"Nests ... in holes of trees; the same is the case in Northern India\" says the bird nests, and so is found, in India. Madras is also named. The book means only parts of India, which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Nepal” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In the lower regions of Nepal”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3eaae99d009aa7a5cffe6cf45f67818f26345e73282284f55127363e49f86ac3",
+   "note": "\"In the lower regions of Nepal ... it is likewise ... found\" says the bird is found in Nepal. The book means only part of Nepal, which the rule allows.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Pakistan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Pakistan”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "528087dafb7b34323204bb2a6caaadbcda7683e61d106ca213d444bcc08c9017",
+   "note": "\"They are spotted […]\" names Pakistan as a place where the bird is seen. The plains are a part of the land, and the page's clause lets a part fill it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of a grown bird, by Wikidata",
+   "key_sha256": "1abec54bf6cc0b33351ba1bf2cf397c139b02e95501e2c48d0fa56a8517feb76",
+   "note": "Wikidata gives \"mass: 49 gram\" with the role \"adult weight\", so \"Weight of a grown bird, by Wikidata\" is carried.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of the pagodas",
+   "key_sha256": "284c0e633438d2705485e0c6f5891e9183afcd0257a26a72f231658e76f8b524",
+   "note": "The epithet pagodarum is said to mean \"of the temples […]\", and the lines beneath speak of the name and the temple pagodas. The title claims nothing more.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3",
+    "wp:lead/p1/s1",
+    "wp:Description/p2/s1",
+    "range9",
+    "name8",
+    "wd:P2067",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a1ae3e26a6eaaabaa3d4d8616273fd25dfad3d14d4923d263fc749d56217e568",
+   "note": "Under the title stand the bird's colours, crest, bill, iris and sex and age differences, and the 1880 book's measures. That is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "size10",
+    "size10"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", and the label only introduces it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "nf-threat",
+   "kind": "none",
+   "round": "602",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Brahminy starling”, the revision of 28 September 2025: no sentence speaks of either. Wikidata, item Q1076571, revision 2533993724: the status alone. Legge, 1880, vol. 2, pp. 677–679, the passages kept: the bird is caged and can be had from bird-catchers, which the book does not call a threat; it says where the bird is abundant, common or scarce, and nothing on whether its numbers rise or fall.",
+   "key_sha256": "d407613714da6f0d021cfd4899f17d4828b32ec612fb2f3cc91b8e97cd9e6c3c",
+   "note": "No sentence, list, caption or box row of the article names a threat or a population trend; the box gives only \"Least Concern (IUCN 3.1)\". Wikidata gives only P141 least concern. Legge's passages say the bird is \"frequently caged and domesticated\" and \"often procurable from Calcutta bird-catchers\" without calling either a threat, and say where it is abundant, rare, scarce or a common resident, never whether numbers rise or fall."
+  },
+  {
+   "bird": "Sturnia pagodarum",
+   "fact": "hab3b",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "In Sri Lanka, its author had never met with it many miles from the sea-shore, and was not aware of it living in the island’s interior.",
+   "key_sha256": "d7c4c2c8aad2a9bb2b17cf7bd6f0bd489f77997d4e2cc213275b30e6ee63c1de",
+   "note": "Legge's 1880 Ceylon book says \"I am not aware that it inhabits the interior, as I have never met with it many miles from the sea-shore.\" The line says the same, with Sri Lanka standing for Ceylon, and keeps the hedge \"not aware\".",
+   "rests_on": [
+    "habitat2",
+    "range2",
+    "range9"
+   ]
+  }
+ ]
+}

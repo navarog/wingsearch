@@ -1,0 +1,998 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call is a lively BEE-tee-WEE. In different countries and languages, the bird’s name copies that sound.",
+   "key_sha256": "24fd086e52bc1897f35ccbefd512a2c0a6e7dc2fd25e85d07a2d6a2038a34912",
+   "note": "Matches \"The call is […]\"; \"lively\" is a fair plainer word for \"exuberant\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Spanish speakers often say bien-te-veo, which means “I see you well”. In Brazil people call it bem-te-vi, meaning “I saw you well”.",
+   "key_sha256": "b49069318ccf1ccf98cc7b22bb2347c06de4dcad969d52d0b752c87897088df4",
+   "note": "Matches \"in Spanish-speaking […]\\\")\", with the hedge \"often\" kept, and \"In Brazil its […]\\\")\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A book of 1888–89 on the birds of Argentina calls this bird Pitangus bolivianus, the Bienteveo Tyrant. What it tells, it tells of the Great Kiskadee as it lives in Argentina.",
+   "key_sha256": "4396a3d883bd940c9e45779b149e9b5e0727fdb09b6a9ddd3566fd214a06fa87",
+   "note": "The name \"158. PITANGUS BOLIVIANUS (Lafr.). (BIENTEVEO TYRANT.)\" and the 1888–89 catalogue of Argentine birds are carried. But no ground says that P. bolivianus is the Great Kiskadee, and the book also speaks of \"a wide range in South America\", so \"what it tells, it tells of ... Argentina\" claims more than the grounds show.",
+   "rests_on": [
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 25–28 cm",
+   "key_sha256": "3cd10384a3f44c7136e33666e988d90c485e553756be96b9fbfe4064b9f1716e",
+   "note": "\"It is 25 […] ... in length\": the number, unit and span are the sentence's.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 53–71.5 g",
+   "key_sha256": "09f39918d739f271a18a44d4e31feb82cc85782ea21036ac3e076445e21651e3",
+   "note": "\"weighs 53 to […]\": the number, unit and span are the sentence's.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "size1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the tyrant flycatchers, its family, a grown great kiskadee ranks with the largest.",
+   "key_sha256": "c96d844c9944da6e2400caa5fc014ffd4fc908a257efb07a69144152d9817146",
+   "note": "\"The adult great […]\" and \"tyrant flycatcher family Tyrannidae\"; \"ranks with the largest\" keeps the \"one of\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 makes it nine and a half inches long with the beak. Its wings, spread, measure fourteen inches.",
+   "key_sha256": "1a0ba59e08b9495e736945502ece038cf673ba8614919e98be42a9fdba747ce2",
+   "note": "\"the length being nine and a half inches, including the beak\" and \"measuring, when spread, fourteen inches\" (said of the wings); the 1888–89 date matches the source.",
+   "rests_on": [
+    "size2",
+    "size3"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its black head has a strong white eyebrow stripe, and a yellow stripe on the crown that stays hidden.",
+   "key_sha256": "3127f5cb4a670b9fac6c9f54495ea97f9caf869a9cdcca3dbdae35a0d7d15200",
+   "note": "\"The head is […].\"",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89: the brilliant yellow crest shows only when the bird is excited.",
+   "key_sha256": "4c91ecd38249ebc0373bae724603ea7b81e25a1b7182c57de2288394d0c3bba7",
+   "note": "\"a brilliant yellow crest, which shows only when the bird is excited\": the \"only\" is the book's own, and the 1888–89 date matches.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is brown above; tail and wings usually have strong reddish-brown (rufous) edges.",
+   "key_sha256": "d39e00ee9d579786029533edb3e873d7b1519b5938dda0d869b65e181fa2a599",
+   "note": "\"The upperparts are […]\"; the hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Underneath it is sulphur-yellow all over, a book of 1888–89 says.",
+   "key_sha256": "51479f1ae4a70950e65fe3e384f1777ec08d917fccc0520d09314d312eec1e71",
+   "note": "The book says \"the entire under surface sulphur-yellow\". The source is Sclater and Hudson, 1888–89, which matches the line.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It makes its home in many kinds of country, from open grassland dotted with trees to towns and cities.",
+   "key_sha256": "3842b09b48f1da95cc4bc0c00208b3a6f137d26511ba64902cd814c85dc693cb",
+   "note": "The source says \"occupies a wide […]\"; the line rewords this faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For breeding it chooses open woodland that has some tall trees. Farmland and the surroundings of people’s homes count too.",
+   "key_sha256": "b139ae0ca81f9486b7ebdf8f2d5d9e21e14417968f6cdb2cfdf5b302ad9cbc56",
+   "note": "The source says \"breeds in open […]\". \"Farmland\" is a fair plain word for \"cultivation\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says it is found in every orchard and plantation in Buenos Ayres.",
+   "key_sha256": "23a042ef85f462d1319623a754f9e8041e1b9655a276ec9d368bd55a1bcba3c6",
+   "note": "The book says \"In Buenos Ayres the Bienteveo is found in every orchard and plantation\", and the book and its year are named correctly.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats animals and plants alike. From a perch in the open, high in a tree, it darts out to catch insects on the wing, or drops on rodents and other small backboned animals.",
+   "key_sha256": "e89722a8931551bf44a77fa6bf253857c3b9ef21b8ebf379623ff5e0c9f763fb",
+   "note": "The source says \"omnivorous\", \"waiting on an […]\". The line matches.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then it dives into shallow water for fish, tadpoles or freshwater snails: it is one of the few passerines (perching birds) that fish.",
+   "key_sha256": "40402c4dde813c4534e3a5bdee539a00b6b98fc5115afed255c966684f178a62",
+   "note": "The source says \"occasionally dives for […]\". \"Now and then\" keeps the hedge.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89: it may be seen perched by the hour beside a stream, watching the water like a kingfisher.",
+   "key_sha256": "a852277537bd9a5bc15e071e7961332d0b4dd4d8801b35cddc172f7329ff32bb",
+   "note": "The book says \"may be seen perched by the hour on a bank or overhanging branch beside a stream, watching the water like a Kingfisher\". The hedge \"may\" is kept.",
+   "rests_on": [
+    "habits5"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says that with a small snake, frog, mouse or lizard it always flies to the nearest stone or branch and beats it to death there.",
+   "key_sha256": "04c9eedd7b99f721a7d3497eba93d394423a91c74c5824245713f74cf136a874",
+   "note": "The book says \"with a capture of this kind it invariably flies to the nearest stone or branch, against which it beats the life of its victim out\". \"Always\" renders \"invariably\".",
+   "rests_on": [
+    "habits7"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–4 eggs",
+   "key_sha256": "c6ef6e81ecb70f5921ba08972107c29c0ee17b3885531afdefdfd370c66c9c0d",
+   "note": "The source says \"The clutch is […]\", so the number, unit and span all match.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "hatch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until eggs hatch: 16–17 days",
+   "key_sha256": "a2383c626e8285df88513d6b43c6273a910a7c0224423b0bf76c8c24289cf7f2",
+   "note": "The source says \"The eggs hatch […]\", so the figure and its name match.",
+   "rests_on": [
+    "wp:Breeding/p1/s11"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until chicks fledge: 17–18 days",
+   "key_sha256": "1a1762ecf2b23154f923951a929ad1db06ae9ed67403f27495e555734297da6b",
+   "note": "The line matches \"fledge after 17 […]\" in number, unit and span.",
+   "rests_on": [
+    "wp:Breeding/p1/s12"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female build the nest together: a big one with a domed roof and its doorway in the side.",
+   "key_sha256": "2966415035acd3290851d14730a69cedf66a8c51a75eac0b418a374be6be8502",
+   "note": "The line matches \"Both sexes build […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is mostly grass and small twigs, and the pair will rob other nests for material.",
+   "key_sha256": "19164bcc758da9af3b97aeca2cfba7ffefc1015d368ad07251bbb2386a05556c",
+   "note": "\"Chiefly composed of […]\" carries \"mostly\", and \"The birds will […]\" carries the robbing. The line only leaves out the lichen, string and plastic.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are a light yellowish cream, spotted with purplish brown and purplish black.",
+   "key_sha256": "b74069483b8cacdc2e2870c3ca664473bbf5409f5eee80da92641674bf40312b",
+   "note": "The line matches \"light yellowish cream […]\". It only leaves out \"moderately glossy\".",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the female sits on the eggs. While she is away feeding, her mate stands guard at the nest.",
+   "key_sha256": "347297b9047b555229563c879d738c3d536e3ac7769cb9143e7d58c0f9c0b5a4",
+   "note": "The line matches \"Only the female […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This is a common bird, a noisy one, and easy to notice.",
+   "key_sha256": "0471de938f52bb4947dc85e9313d605981596fd213132a142d003765d54940ce",
+   "note": "The line matches \"a common, noisy […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Great kiskadees have one mate each (they are monogamous), and they defend a territory.",
+   "key_sha256": "04164240931b5eb7f5b100802aa2a31de8e53396cca7ff3d6fef3e2d19105c60",
+   "note": "The line matches \"monogamous and defend […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 tells how a pair call to each other: one gives a very long, clear call, and its mate, perhaps a quarter of a mile away, answers with one just as strong.",
+   "key_sha256": "d02393958973dca5101b76d67307aced4b2729b9daa5e2d3186a364bdb2a48ad",
+   "note": "The grounds name Sclater and Hudson's Argentine Ornithology, 1888–89, which carries the book and its year. They also give \"a very long, clear call-note\" and \"perhaps a quarter of a mile away … responds with one of equal power\", which the line keeps with its hedge.",
+   "rests_on": [
+    "voice3",
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Back together, the book goes on, the two perch close, raise their crests, beat the branch with their wings and scream their loudest notes together.",
+   "key_sha256": "8ca1738c98d23384940146f17f05dda2afe89dbbcc72f4d07b70c778a6388777",
+   "note": "\"At length he returns; then the two birds, perched close together … crests elevated, and beating the branch with their wings, scream their loudest notes in concert\" carries every part of the line.",
+   "rests_on": [
+    "voice6"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It attacks birds of prey that annoy it, even ones much bigger than itself, usually by diving at them or flying straight at them in the air.",
+   "key_sha256": "544a1b35b6907cfc40b0c56d027ea8362cfdb9a2a44c98ca4cfc256dc718201c",
+   "note": "The grounds say only that it uses its flight \"to good effect […]\" and that \"even much larger […]\", without saying those larger birds are raptors. The line makes the much bigger birds birds of prey, and it states outright that it attacks raptors where the grounds only imply it.",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "South America is filled whole, though the book says only that the bird has a wide range in it. “About this map” says what is not drawn.",
+   "key_sha256": "cf27c7598aa895a76e0c3a7ae562effc8d5deebcc843e323d79f5c81ccc7083b",
+   "note": "The legend fills South America but also lists Chile as \"Not here\", so \"filled whole\" does not match it. \"Says only … a wide range\" also leaves out the book's \"inhabits the whole of the Argentine country\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home stretches from the far south of the United States, where it starts in the south of Texas, through Central America and on to the south of Argentina.",
+   "key_sha256": "a516ba555fb4ca87b0eabf78f0aaf186dcc308e1c730a426fb00e9a7347e276a",
+   "note": "Matches \"from the Lower […]\" and \"extreme southern United States\".",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Chile it does not turn up regularly.",
+   "key_sha256": "95b2ff4d662d1505f8ade54ba95e01778aa0396e197344f953d0c808b827e977",
+   "note": "Matches \"It does not […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People brought it to Tobago about 1970 and, earlier, to Bermuda, in 1957.",
+   "key_sha256": "0376efec4b1ddc95f90bc002f999b6b6d838c7eb2bbd9d69ae6884e03e594271",
+   "note": "Matches \"introduced to Bermuda […]\"; the hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 lists Bolivia, the south of Brazil, Uruguay and Argentina as its home, and calls it very common at Buenos Ayres.",
+   "key_sha256": "6bfddaa96cb177db52f7243de4622eb1878bfe5220967d9c67233e9f754ea1e6",
+   "note": "Matches \"Hab. Bolivia, S. Brazil, Uruguay, and Argentina\" and \"down to Buenos Ayres, where it is very common\" in the 1888–89 book.",
+   "rests_on": [
+    "hab1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People do not prize its song, so it is not usually kept in a cage. That has spared it from being poached for the pet trade.",
+   "key_sha256": "3c7383006a528e7f107290f937281cc98f97858de2482b088dbc1666545ec025",
+   "note": "Matches \"Not being appreciated […]\".",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1957 two hundred kiskadees were brought from Trinidad to Bermuda to keep down the lizards there. By 1976 there were around 60,000 of the birds, and they have failed to keep the lizards down.",
+   "key_sha256": "a507d270137c5fda485bf539446816d525007b30cb94841db319a3d65f440c42",
+   "note": "Matches \"Two hundred birds […]\", \"by 1976 … around 60,000\" and \"has failed […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A writer of a book of 1888–89 once saw one carry a little wriggling snake, about eight inches long, to a gate. At the first blow on the wood the snake flew into two pieces.",
+   "key_sha256": "0944bad73a7dc04253e84feb1273fda040976d891437f2f9f7d73d7401386e1c",
+   "note": "Matches the book's first-person \"I once saw one … little wriggling snake … about eight inches long\", \"Alighting on a gate\" and \"at the first blow on the wood the snake flew into two pieces\".",
+   "rests_on": [
+    "size4",
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It comes to feeding stations too, for bananas, bread, dog food and a mix of peanut butter and seed.",
+   "key_sha256": "c122a9c10984c9692b0b80f29ef1c2d04688aebe0588fbe9892fe4433ed4f671",
+   "note": "Matches \"visits feeding stations […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Venezuelans call it cristofué, “Christ did it”. In some regions of Argentina it goes by bichofeo, “ugly bug”.",
+   "key_sha256": "692d69d576fa59bd374aca111348dc4c9adffa5e26ecc66d01c1f35db5050679",
+   "note": "Matches \"In certain regions […]'\".",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A German naturalist, Georg Marcgrave, described the bird in 1648, with a picture. He called it Pitangua-guaçu, which in the Tupi language means a large flycatcher.",
+   "key_sha256": "9ee1a33edaa93abe48a05d403cf693b7711308d723ee1652871cf35656603dca",
+   "note": "The grounds give \"described and illustrated […]\" and \"Pitangua-guaçu, the […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sulphuratus, in its scientific name, is Latin for “sulphur”. Brisson, a French zoologist, had used the word for the yellow of the bird’s underparts.",
+   "key_sha256": "88cbdba5cf65d6e047e1c12ef91ac44e8526215ee0b3eef2453001ed72343bdc",
+   "note": "The grounds give \"sulphuratus is Latin […]'\", that \"the word had […]\", and \"the French zoologist […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s4",
+    "wp:Taxonomy/p2/s5",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “large insects”. Those words and “frogs” are from a book of 1888–89; “small snakes” are Wikipedia’s words.",
+   "key_sha256": "aab05b59f375cab68ae49d780f6be3fe370f40145a4c1c311c162d19987b2eb1",
+   "note": "The beetle picture is held as a stand-in for \"large insects\". \"Large insects\" and \"frogs\" stand in the 1888–89 Argentine Ornithology, and \"small snakes\" on the page rests on the Wikipedia sentence. The line says nothing of the unread frog picture.",
+   "rests_on": [
+    "food2",
+    "wp:Behaviour_and_ecology/p1/s3",
+    "habits7"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents feed the chicks.",
+   "key_sha256": "808fc3e070cf155e0e0c3376e758e0ddb18b5be77da6a43563f3985ec48fda24",
+   "note": "The grounds say \"The chicks are […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s11",
+    "wp:Breeding/p1/s12"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “down to Buenos Ayres”, and the map does not draw it: a limit (“down to”), and no area of the map’s set has that name.",
+   "key_sha256": "4855f7ee1cac4b18f23c5137d9b6d3a4f192add10b691e64d229c18f32c5b648",
+   "note": "\"down to Buenos Ayres\" is a limit, so leaving it undrawn is right under the rule. But the map's set of names is not among the grounds, so the claim that \"no area of the map's set has that name\" cannot be checked.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "South America is filled from a book of 1888–89. For sentences of Wikipedia’s, Central America and Texas are filled (Wikipedia names only the south of Texas) and Chile is left plain. No other part of the United States is filled, nor are Bermuda and Tobago, where people brought the bird.",
+   "key_sha256": "a5369205db313eea5da58f9b14f3ed708229bf4dce29b7c164747d2f50529354",
+   "note": "This matches the map summary (\"Lives: South America, Texas, Central America. Not here: Chile\"), \"Lower Rio Grande […]\", and \"introduced to Bermuda […]\".",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South America” (a continent of the map’s set; it holds: Argentina, Bolivia, Brazil, Chile (main part), Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Peru, Paraguay, Suriname, Uruguay, Venezuela) is filled whole and listed under “Lives”, for these words of the book: “a wide range in South America”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "dee87a6f8f648bc9aa8482655dcafbf20ef96cc6f587ecd9be6d1ead6fed87f0",
+   "note": "The book says \"The Bienteveo has a wide range in South America\", which names the area and says the bird is found there. Under the rule the whole area is filled although the book does not mean all of it.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Texas” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern Texas”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "480154ec4cc20f33bdd5f228b8786d4c69257774fb113f961a4f7c5e3c866796",
+   "note": "\"Its range extends […]\" names a part of Texas as range, and under the page's clause that part fills the whole area.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Central America” is filled and listed under “Lives”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6c0a8a3309133443902dde57fdd69f8eb2fc9200af3c10806d48f50bdd08aa5a",
+   "note": "\"south through Central […]\" names Central America as part of the range, without a hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Chile” is left unfilled and listed under “Not here” (the bird is missing there), for these words of Wikipedia’s: “Chile”.",
+   "key_sha256": "8503f70ada1d402e58383d844beb248fba34457e05dbc36153d2848df484c696",
+   "note": "The sentence says \"does not regularly […]\", which leaves room for irregular visits. \"Missing there\" is stronger than the source's hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "53979d2a68f4e44949aa79d31bbd6831854f33271378b50041b386c8a74c77d9",
+   "note": "The sentence says only \"It is not […].\" That fits least concern, and it names no other Red List status and no year.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A name from its call",
+   "key_sha256": "e58134598dd4472430146d5fa43848124654d3b54d115a71156b9f31d74ce158",
+   "note": "The grounds say \"the bird has […]\" (bem-te-vi, bien-te-veo). The 1888–89 book links the cry to the words Bien-te-veo, so the title is carried.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "H:s",
+    "range1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "4d8430c72bc4170abf9d58821d61b9272dd362a5c3337c37487ae1ed137358c5",
+   "note": "Under the title stand the length (25–28 cm), the weight, \"one of the […]\", the book's measures and the plumage descriptions. All of these are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1",
+    "size2",
+    "size3",
+    "wp:Description/p1/s3",
+    "range2",
+    "wp:Description/p1/s4",
+    "look1"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "\"The game card: nest: wild.\" The words only introduce what the card prints and claim nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "4bb467c8a0d6abb46c9a38ad3ad23f1476eb4701a68718e544a9ec3338c7ef47",
+   "note": "Under the title stand \"common, noisy, and conspicuous\", \"monogamous and defend […]\", the book's calls between a pair, and the attacks on raptors. These are behaviour and voice.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Breeding/p1/s1",
+    "voice3",
+    "voice4",
+    "voice6",
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A book of 1888–89 on the birds of Argentina calls this bird Pitangus bolivianus, the Bienteveo Tyrant. That book tells of the bird as it lives in Argentina.",
+   "key_sha256": "4f55ddf30c5d94b86088fd8a891f5006f9488b6edda6b33cecc4dd69a5a637d8",
+   "note": "The heading reads \"PITANGUS BOLIVIANUS (Lafr.). (BIENTEVEO TYRANT.)\" in Argentine Ornithology, 1888–89. The book says the bird \"inhabits the whole of the Argentine country\", which carries the line about the bird in Argentina.",
+   "rests_on": [
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its flight is strong and nimble, and it uses it well when birds of prey annoy it. It attacks even birds much larger than itself, usually by diving at them or flying straight at them in mid-air.",
+   "key_sha256": "c98c7e16bf8b67304567cda513a342a357238484d67767582167325f94039bd5",
+   "note": "The source gives \"strong and maneuverable […]\" and \"usually by diving […]\". The line keeps the hedge \"usually\".",
+   "rests_on": [
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Each of the four lands is filled whole, though the book names only the south of Brazil and has the bird in the Argentine country down to Buenos Ayres. “About this map” says what is not drawn.",
+   "key_sha256": "dd8832a5fb02a874cac023d8f9b03d115aa1ef08f5ab12f31f219b4617e57aaf",
+   "note": "The book names \"S. Brazil\" and says \"the whole of the Argentine country down to Buenos Ayres\". The legend fills Bolivia, Brazil, Uruguay and Argentina whole, and the map's words list \"Named in the book, not drawn\", so the line states both truly.",
+   "rests_on": [
+    "hab1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A book of 1888–89 gives it a wide range in South America, lists Bolivia, the south of Brazil, Uruguay and Argentina as its home, and calls it very common at Buenos Ayres.",
+   "key_sha256": "aded284d5e254485c45eb155843845f596c219521792b9d54ed29580de3cc47e",
+   "note": "The book gives \"a wide range in South America\", \"Hab. Bolivia, S. Brazil, Uruguay, and Argentina\" and \"down to Buenos Ayres, where it is very common\". The line matches these words.",
+   "rests_on": [
+    "range1",
+    "hab1"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “a wide range in South America”, and the map does not draw it: the words give the bird a wide range in a continent, not the whole of it, and name no land of their own.",
+   "key_sha256": "c68d5ec5427c764e35be9c4d2f36bdc06e7e4ef67732e98fcd321fb8d1ec2bf8",
+   "note": "The words \"a wide range in South America\" name only a continent and give the bird a wide range in it, not the whole of it. The map does not draw them.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “down to Buenos Ayres”, and the map does not draw it: a limit (“down to”): it tells how far the bird goes in the Argentine country.",
+   "key_sha256": "c9ce2944414bcb77878d0608a6a3010f99f90e3fc4d581782d0178877006a2ab",
+   "note": "\"inhabits the whole of the Argentine country down to Buenos Ayres\": here \"down to\" is a limit within Argentina. The map does not draw it.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Four lands of South America are filled from a book of 1888–89; the book’s wider words, “a wide range in South America”, are not drawn. Central America and Texas (Wikipedia names only its south) are filled for a sentence of Wikipedia’s. The rest of the United States is plain, and so are Chile, Bermuda and Tobago, which the lines below name.",
+   "key_sha256": "33de9cec532d279b022cc723e52aa9ca4cddf8f55ae5ec7db63830b06edb6785",
+   "note": "The map's words read \"Lives: Bolivia, Brazil, Uruguay, Argentina, Texas, Central America\". Wikipedia says \"southern Texas\" and \"through Central America\". Chile (\"does not regularly occur\"), Bermuda and Tobago (introduced) are not in the filled list, and no other part of the United States is filled.",
+   "rests_on": [
+    "hab1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s5",
+    "range1",
+    "hab1"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Bolivia, S. Brazil, Uruguay, and Argentina”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "98cf84ce68e45cb9fde9a47e4d53480b00c51b1d09a11fac3ce5aa1ce4017fe0",
+   "note": "\"Hab. Bolivia, ...\" names Bolivia as a land where the bird is found, which carries \"Lives\".",
+   "rests_on": [
+    "hab1"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Bolivia, S. Brazil, Uruguay, and Argentina”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d6d7d2b3d5c7d9c906fe90b6bb7605feb5e5202fb3937979273c905fc25005c6",
+   "note": "\"Hab. ... S. Brazil\" says the bird is found in Brazil. The book means only the south of it, which the page's rule allows, so the whole country is filled.",
+   "rests_on": [
+    "hab1"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Uruguay” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Bolivia, S. Brazil, Uruguay, and Argentina”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5bc3d6b145814632809858b54d8d4ff6457d9d760d626ffc3f6a034502511c22",
+   "note": "\"Hab. ... Uruguay\" names Uruguay as a land where the bird is found, which carries \"Lives\".",
+   "rests_on": [
+    "hab1"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Bolivia, S. Brazil, Uruguay, and Argentina”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "95a578768c7b56504972012807f8a8b6123d80869b84a775c4ea4951bd2c8a91",
+   "note": "The book's 'Hab. Bolivia, S. Brazil, Uruguay, and Argentina' names Argentina, unqualified, as part of the bird's range. That carries 'Lives'.",
+   "rests_on": [
+    "hab1"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "A name from its call",
+   "key_sha256": "b9a6c07a473a4048762ff765364b3ae44a71315a86fd01fe1d26aa3fabbb5690",
+   "note": "Under the title the grounds say 'the bird has […]' (bem-te-vi, bien-te-veo). The 1888–89 book likewise likens its 'three-syllabled cry' to 'Bien-te-veo'.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s1",
+    "H:s",
+    "range1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "ec06c259ee268361074fb3da41682959f3f51ec924883e705700a76ae0878acc",
+   "note": "The part covers behaviour ('monogamous and defend […]', attacks on raptors and much larger birds) and voice ('noisy', the pair's 'very long, clear call-note', 'scream their loudest notes in concert'). The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Breeding/p1/s1",
+    "voice3",
+    "voice4",
+    "voice6",
+    "wp:Food_and_feeding/p1/s1",
+    "wp:Food_and_feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "Four lands of South America are filled from a book of 1888–89; the book’s wider words, “a wide range in South America”, are not drawn. Central America and Texas (Wikipedia names only its south) are filled for a sentence of Wikipedia’s. The rest of the United States is plain, and so are Chile, Bermuda, Tobago, Trinidad and Venezuela, which lines of this page name.",
+   "key_sha256": "520bb1b87fc17df127e2d9602e6fa2925ea92195c3841f0d9888596bdfffba19",
+   "note": "The map's rule lists 'Lives: Bolivia, Brazil, Uruguay, Argentina, Texas, Central America', with 'a wide range in South America' named but not drawn. The 1888–89 book gives 'Bolivia, S. Brazil, Uruguay, and Argentina', and Wikipedia names 'southern Texas' and 'Central America'. Chile, Bermuda, Tobago, Trinidad and Venezuela are named in the page's lines and are not among the filled lands; the book's 'S. Brazil' covering only part of Brazil is no fault under the rule.",
+   "rests_on": [
+    "hab1",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p1/s5",
+    "range1",
+    "hab1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pitangus sulphuratus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "608",
+   "verdict": "true",
+   "line": "A beetle stands for “large insects”. Those words and “frogs” are from a book of 1888–89; “small snakes” are Wikipedia’s words.",
+   "key_sha256": "2e61453b514e03016df9e3de7fff4108aa1724773bdc31c49497d99bc9540570",
+   "note": "The book of 1888–89 has \"preys a great deal on large insects\" and \"Small snakes, frogs, mice, and lizards\". Wikipedia has \"such as small […]\". The beetle picture is held as a stand-in for \"large insects\", which matches \"stands for\".",
+   "rests_on": [
+    "food2",
+    "wp:Behaviour_and_ecology/p1/s3",
+    "habits7"
+   ]
+  }
+ ]
+}

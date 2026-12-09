@@ -1,0 +1,740 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Haliaeetus leucocephalus",
+ "common": "Bald Eagle",
+ "card": {
+  "id": 20,
+  "common": "Bald Eagle",
+  "set": "core",
+  "points": 9.0,
+  "wingspan_cm": 203,
+  "egg_limit": 1.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 2,
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "Bald eagles steal fish. Benjamin Franklin thought this was a bad choice for the US national bird.",
+  "power": "Gain all [fish] that are in the birdfeeder.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 176,
+   "page": "696",
+   "lines": [
+    [
+     176,
+     51
+    ],
+    [
+     176,
+     52
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 176,
+     "page": "696",
+     "text_layer": "H. leucoceph'alus. (Gr. XfVKos, leucos, white; K€(f)a\\fi, Tcephale, head. Fig. 474.) Whiteheaded Sea Eagle. \"Bald Eagle.\" \"Bird of Washington \" (the young).",
+     "text": "H. leucoceph'alus. (Gr. λευκός, leucos, white; κεφαλή, kephale, head. Fig. 474.) White-headed Sea Eagle. “Bald Eagle.” “Bird of Washington” (the young).",
+     "differences": [
+      {
+       "text_layer": "XfVKos",
+       "scan": "λευκός"
+      },
+      {
+       "text_layer": "K€(f)a\\fi",
+       "scan": "κεφαλή"
+      },
+      {
+       "text_layer": "Tcephale",
+       "scan": "kephale"
+      },
+      {
+       "text_layer": "Whiteheaded",
+       "scan": "White-headed"
+      },
+      {
+       "text_layer": "\"Bald Eagle.\" \"Bird of Washington \"",
+       "scan": "“Bald Eagle.” “Bird of Washington”"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "H. leucocephalus, “White-headed Sea Eagle”, “Bald Eagle”: the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n175/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 400 %, the mark after “leucoceph” is the book’s stress mark, a short slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "leucoceph'alus",
+        "picture_has": "leucoceph′alus",
+        "class": "accent"
+       }
+      ],
+      "note": "The stress mark after 'ceph' is printed as a thin slanting stroke (the form of an acute accent or prime), where the words give a straight typewriter apostrophe. The mark stands at the same place; only its form differs. At this size I cannot be fully certain of the shape of the stroke, but it is not a comma-shaped apostrophe. All else agrees: the Greek with its accents, the names set in capitals and small capitals, the curly double quotation marks, and 'WHITE-/HEADED' broken at the line end after its hyphen.",
+      "words": "H. leucoceph'alus. (Gr. λευκός, leucos, white; κεφαλή, kephale, head. Fig. 474.) White-headed Sea Eagle. “Bald Eagle.” “Bird of Washington” (the young).",
+      "then": "kept: enlarged to 400 %, the mark after “leucoceph” is the book’s stress mark, a short slanted stroke after the stressed syllable; it is set as ' here as in every heading of this book, and the first reading stands"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 176,
+   "page": "696",
+   "lines": [
+    [
+     176,
+     52
+    ],
+    [
+     176,
+     53
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 176,
+     "page": "696",
+     "text_layer": "Adult ^9: Dark brown: quills black; head and tail white",
+     "text": "Adult ♂ ♀: Dark brown; quills black; head and tail white",
+     "differences": [
+      {
+       "text_layer": "Adult ^9:",
+       "scan": "Adult ♂ ♀:"
+      },
+      {
+       "text_layer": "Dark brown:",
+       "scan": "Dark brown;"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n175/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n175/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; corrected: enlarged to 400 %, the fourth letter of “bill” is short, a stem with a dot over it like an i (a broken l, or a wrong letter of the print); the passage now ends before that word; read again after the correction: the same",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "bill, eyes, and feet yellow",
+        "picture_has": "bili, eyes, and feet yellow",
+        "class": "letter"
+       }
+      ],
+      "note": "The fourth letter of the word is plainly shorter than the l before it and looks like an i (a short stem with a dot). It may be a broken l, but I cannot read it as l. In cut-out size3-1 of the same book 'bill black' has two tall l. The signs for male and female stand in the order of the words.",
+      "words": "Adult ♂ ♀: Dark brown; quills black; head and tail white; bill, eyes, and feet yellow.",
+      "then": "corrected: enlarged to 400 %, the fourth letter of “bill” is short, a stem with a dot over it like an i (a broken l, or a wrong letter of the print); the passage now ends before that word; read again after the correction: the same",
+      "read_again": {
+       "same": true,
+       "note": "'Adult' ends the first line of the cut-out, the two sex signs and the colon begin the second. The print goes on with a semicolon after 'white'; not compared.",
+       "words": "Adult ♂ ♀: Dark brown; quills black; head and tail white"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 176,
+   "page": "696",
+   "lines": [
+    [
+     176,
+     53
+    ],
+    [
+     177,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 176,
+     "page": "696",
+     "text_layer": "Length",
+     "text": "Length",
+     "differences": []
+    },
+    {
+     "leaf": 177,
+     "page": "697",
+     "text_layer": "about 3 feet (or more); extent 6 or 7 feet; wing 2 feet ( 9 ) or less {$); tail a foot, more ( 9 ) or less {$).",
+     "text": "about 3 feet (or more); extent 6 or 7 feet; wing 2 feet (♀) or less (♂); tail a foot, more (♀) or less (♂).",
+     "differences": [
+      {
+       "text_layer": "feet ( 9 ) or less {$); tail",
+       "scan": "feet (♀) or less (♂); tail"
+      },
+      {
+       "text_layer": "more ( 9 ) or less {$).",
+       "scan": "more (♀) or less (♂)."
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n175/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n175/mode/1up",
+    "https://archive.org/details/keytonorthameric02coue/page/n176/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 177,
+   "page": "697",
+   "lines": [
+    [
+     177,
+     5
+    ],
+    [
+     177,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 177,
+     "page": "697",
+     "text_layer": "The fii'st year, tlie young are \"black\" Eagles: very dark colored, with fleecy white bases of the feathers showing here and there; bill black; iris brown; feet yellow.",
+     "text": "The first year, the young are “black” Eagles: very dark colored, with fleecy white bases of the feathers showing here and there; bill black; iris brown; feet yellow.",
+     "differences": [
+      {
+       "text_layer": "fii'st",
+       "scan": "first"
+      },
+      {
+       "text_layer": "tlie",
+       "scan": "the"
+      },
+      {
+       "text_layer": "\"black\"",
+       "scan": "“black”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n176/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n176/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 178,
+   "page": "698",
+   "lines": [
+    [
+     178,
+     4
+    ],
+    [
+     178,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 178,
+     "page": "698",
+     "text_layer": "It sometimes fishes for itself, at others stoops to carrion like a vulture, and also preys upon water fowl and mammals of considerable size.",
+     "text": "It sometimes fishes for itself, at others stoops to carrion like a vulture, and also preys upon water fowl and mammals of considerable size.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n177/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n177/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 178,
+   "page": "698",
+   "lines": [
+    [
+     178,
+     6
+    ],
+    [
+     178,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 178,
+     "page": "698",
+     "text_layer": "finally acquiring huge dimension by annual accretions, generally placed high in a tail tree, often also on a clifi\", bluff, or cutbank, rarely on level ground; eggs usually two, of whicli one is larger than the other, probably hatching opposite sexes, sometimes 3, or only one; average size 2.90 X 2.25, with extremes of 3.05 X 2.35 and 2.45 X 2.00; color white, normally unmarked, rarely with a few spots.",
+     "text": "finally acquiring huge dimension by annual accretions, generally placed high in a tall tree, often also on a cliff, bluff, or cutbank, rarely on level ground; eggs usually two, of which one is larger than the other, probably hatching opposite sexes, sometimes 3, or only one; average size 2.90 × 2.25, with extremes of 3.05 × 2.35 and 2.45 × 2.00; color white, normally unmarked, rarely with a few spots.",
+     "differences": [
+      {
+       "text_layer": "tail tree",
+       "scan": "tall tree"
+      },
+      {
+       "text_layer": "clifi\",",
+       "scan": "cliff,"
+      },
+      {
+       "text_layer": "whicli",
+       "scan": "which"
+      },
+      {
+       "text_layer": "2.90 X 2.25",
+       "scan": "2.90 × 2.25"
+      },
+      {
+       "text_layer": "3.05 X 2.35",
+       "scan": "3.05 × 2.35"
+      },
+      {
+       "text_layer": "2.45 X 2.00",
+       "scan": "2.45 × 2.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n177/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n177/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; corrected: enlarged to 400 %, the third letter of “bulky” is short, a stem with a dot over it like an i (a broken l, or a wrong letter of the print), and the passage now begins after that word; in “on a cliff” and “one is larger” the letter stands on two feet, each with its own serif, joined at the top by a thin arch that is worn faint: an n in both; read again after the correction: the same",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "The nest is bulky,",
+        "picture_has": "The nest is buiky,",
+        "class": "letter"
+       },
+       {
+        "words_have": "often also on a cliff",
+        "picture_has": "often also ou a cliff",
+        "class": "letter"
+       },
+       {
+        "words_have": "of which one is larger",
+        "picture_has": "of which oue is larger",
+        "class": "letter"
+       }
+      ],
+      "note": "In 'bulky' the third letter is short and looks like an i, not like the tall l of 'finally' on the same line; it may be a broken l. In 'on a cliff' and 'one is larger' the second letter looks open at the top like a u, unlike the n of 'on level' and 'only one' in the same cut-out; the type is small and the hairlines are thin, so these two are less certain than 'buiky' and may be an n with a faint top. Further places not read for certain: the mark after 'two' is small and faint, I read a comma; 'cut-/bank' is divided at the line end, so the cut-out cannot show whether the book means 'cutbank' or 'cut-bank'; the t of 'tall' is heavy but reads t. The decimal points stand on the line and the figures agree.",
+      "words": "The nest is bulky, finally acquiring huge dimension by annual accretions, generally placed high in a tall tree, often also on a cliff, bluff, or cutbank, rarely on level ground; eggs usually two, of which one is larger than the other, probably hatching opposite sexes, sometimes 3, or only one; average size 2.90 × 2.25, with extremes of 3.05 × 2.35 and 2.45 × 2.00; color white, normally unmarked, rarely with a few spots.",
+      "then": "corrected: enlarged to 400 %, the third letter of “bulky” is short, a stem with a dot over it like an i (a broken l, or a wrong letter of the print), and the passage now begins after that word; in “on a cliff” and “one is larger” the letter stands on two feet, each with its own serif, joined at the top by a thin arch that is worn faint: an n in both; read again after the correction: the same",
+      "read_again": {
+       "same": true,
+       "note": "NOT CERTAIN at one mark: after 'eggs usually two' the print shows a comma with a small faint speck close above it; it is smaller and lighter than the semicolons in the same lines and I read a comma, but a semicolon cannot be fully excluded at this size. Also: the print divides 'cut-' / 'bank' at a line end, so the print cannot show whether the word carries a hyphen of its own; taken as one word as the words have it. The decimal points stand on the line, as in the words.",
+       "words": "finally acquiring huge dimension by annual accretions, generally placed high in a tall tree, often also on a cliff, bluff, or cutbank, rarely on level ground; eggs usually two, of which one is larger than the other, probably hatching opposite sexes, sometimes 3, or only one; average size 2.90 × 2.25, with extremes of 3.05 × 2.35 and 2.45 × 2.00; color white, normally unmarked, rarely with a few spots."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 178,
+   "page": "698",
+   "lines": [
+    [
+     178,
+     11
+    ],
+    [
+     178,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 178,
+     "page": "698",
+     "text_layer": "Tliey are laid from November all through the winter on our southern border, all through the spring in most latitudes, ov not till early summer in the far North.",
+     "text": "They are laid from November all through the winter on our southern border, all through the spring in most latitudes, or not till early summer in the far North.",
+     "differences": [
+      {
+       "text_layer": "Tliey",
+       "scan": "They"
+      },
+      {
+       "text_layer": "ov not",
+       "scan": "or not"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n177/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n177/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "plumage1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 177,
+   "page": "697",
+   "lines": [
+    [
+     177,
+     3
+    ],
+    [
+     177,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 177,
+     "page": "697",
+     "text_layer": "Three years are required to perfect the white head and tail of the \" hald \" Eagle.",
+     "text": "Three years are required to perfect the white head and tail of the “bald” Eagle.",
+     "differences": [
+      {
+       "text_layer": "\" hald \"",
+       "scan": "“bald”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n176/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n176/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 177,
+   "page": "697",
+   "lines": [
+    [
+     177,
+     9
+    ],
+    [
+     177,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 177,
+     "page": "697",
+     "text_layer": "Nortii Anicrica anywhere, eonunon — for an Eagle",
+     "text": "North America anywhere, common — for an Eagle",
+     "differences": [
+      {
+       "text_layer": "Nortii Anicrica",
+       "scan": "North America"
+      },
+      {
+       "text_layer": "eonunon",
+       "scan": "common"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n176/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n176/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 178,
+   "page": "698",
+   "lines": [
+    [
+     178,
+     1
+    ],
+    [
+     178,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 178,
+     "page": "698",
+     "text_layer": "a piratical parasite of the Osprey: otherwise notorious as the emblem of the republic.",
+     "text": "a piratical parasite of the Osprey: otherwise notorious as the emblem of the republic.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n177/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n177/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 178,
+   "page": "698",
+   "lines": [
+    [
+     178,
+     2
+    ],
+    [
+     178,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 178,
+     "page": "698",
+     "text_layer": "There is a sort of jingoism about this bird which tickles the fancy of the average American patriot, who imagines that it can be heard around the world when it rumples up its feathers and screeches, making as much noise as a liritish lion with its tail twisted.",
+     "text": "There is a sort of jingoism about this bird which tickles the fancy of the average American patriot, who imagines that it can be heard around the world when it rumples up its feathers and screeches, making as much noise as a British lion with its tail twisted.",
+     "differences": [
+      {
+       "text_layer": "liritish",
+       "scan": "British"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n177/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n177/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 400 %, the last letter of “lion” stands on two feet, each with its own serif, and its two stems are joined at the top by a thin arch that is worn faint; a u of this type is joined at the foot; it is an n, and the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "a British lion with",
+        "picture_has": "a British liou with",
+        "class": "letter"
+       }
+      ],
+      "note": "Not certain. The last letter of the word looks open at the top and closed at the foot, like a u; the type is small and the hairlines are thin, so it may be an n whose top is faint. I do not read it in favour of the words. The n of 'making' on the same line has a thin top as well but reads n.",
+      "words": "There is a sort of jingoism about this bird which tickles the fancy of the average American patriot, who imagines that it can be heard around the world when it rumples up its feathers and screeches, making as much noise as a British lion with its tail twisted.",
+      "then": "kept: enlarged to 400 %, the last letter of “lion” stands on two feet, each with its own serif, and its two stems are joined at the top by a thin arch that is worn faint; a u of this type is joined at the foot; it is an n, and the first reading stands"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cap475",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 177,
+   "page": "697",
+   "lines": [
+    [
+     177,
+     7
+    ],
+    [
+     177,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 177,
+     "page": "697",
+     "text_layer": "Fio. 47.''>. — Alaskan Wliito-lipa.U>>l EacU'. (L A. Fiiprtes.)",
+     "text": "Fig. 475. — Alaskan White-headed Eagle. (L. A. Fuertes.)",
+     "differences": [
+      {
+       "text_layer": "Fio. 47.''>. — Alaskan Wliito-lipa.U>>l EacU'. (L A. Fiiprtes.)",
+       "scan": "Fig. 475. — Alaskan White-headed Eagle. (L. A. Fuertes.)"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n176/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n176/mode/1up"
+   ],
+   "role": "caption",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "size2",
+     "size3",
+     "food1",
+     "nest1",
+     "range1",
+     "plumage1",
+     "range2",
+     "habits1",
+     "habits2",
+     "cap475"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "size1",
+  "size2",
+  "size3",
+  "food1",
+  "nest1",
+  "range1",
+  "plumage1",
+  "range2",
+  "habits1",
+  "habits2",
+  "cap475"
+ ]
+}

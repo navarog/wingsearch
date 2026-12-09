@@ -1,0 +1,647 @@
+{
+ "bird": "Ocreatus underwoodii",
+ "slug": "white-booted-racket-tail",
+ "name": "White-Booted Racket-Tail",
+ "sources": {
+  "wikipedia": "White-booted_racket-tail",
+  "wikidata": "Q1077059"
+ },
+ "why": [
+  "What the article tells of this bird before all else is the male’s tail: long outer feathers on bare shafts, each ending in an oval flag, which the female lacks. So the lead is the tail, with the length of those feathers as its one large figure, and Size and look sets the male, his tail feathers and the female on one ruler and the two weights on another.",
+  "The bird has no book and no picture: the page rests on a short article, the item’s status and the card’s nest. The article allows 31 of Wikipedia’s own words; they go to the lengths, the weights, the clutch, the days on the eggs, the three countries of the map and one food word. The heights it lives at, the days to fledging and the call are said in lines."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The racket tail",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Only the male’s outer tail feathers are drawn out long. Their shafts are bare and end in long oval flags.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "The male’s long tail feathers",
+       "stat": {
+        "id": "tail",
+        "fig": "7–8",
+        "unit": "cm",
+        "as": "7 to 8 cm",
+        "on": [
+         "wp:Description/p1/s7"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "The feathers are straight. They do not cross, though the flags overlap a little. That is so in all five subspecies.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Male and female alike have white puffs on their legs.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s length, tail and all",
+        "stat": {
+         "id": "len-m",
+         "fig": "11–15",
+         "unit": "cm",
+         "as": "11 to 15 cm",
+         "on": [
+          "wp:Description/p1/s7"
+         ]
+        }
+       },
+       {
+        "label": "His long tail feathers alone",
+        "of": "tail"
+       },
+       {
+        "label": "A female’s length",
+        "other": true,
+        "stat": {
+         "id": "len-f",
+         "fig": "7.6–9",
+         "unit": "cm",
+         "as": "7.6 to 9 cm",
+         "on": [
+          "wp:Description/p1/s8"
+         ]
+        }
+       }
+      ],
+      "note": "The male’s length counts his long tail feathers in."
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A male’s weight",
+        "stat": {
+         "id": "w-m",
+         "fig": "2.5–2.7",
+         "unit": "g",
+         "as": "2.5 to 2.7 g",
+         "on": [
+          "wp:Description/p1/s7"
+         ]
+        }
+       },
+       {
+        "label": "A female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "fig": "2.6–3.2",
+         "unit": "g",
+         "as": "2.6 to 3.2 g",
+         "on": [
+          "wp:Description/p1/s8"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Male and female differ clearly, as in all racket-tails.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Both are greenish above, with no glitter on the forehead.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A male’s belly is solid green and his throat a greenish gray.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "A female has green spots on a white throat and belly. Their pattern differs between the subspecies, as do the colour and shape of the males’ tail flags.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab0",
+      "say": "It lives in the temperate and subtropical parts of the Andes.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It prefers the edge of forest that is humid to wet. It is found inside such forest too, and in secondary forest that is more open.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "The greatest numbers live at heights of 1,600 to 2,200 m.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "It drinks nectar from various plants. Among them are plants of four genera: Cavendishia, Inga, Clusia and Palicourea.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s4",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Besides nectar the bird takes small insects, which it hawks from a perch."
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Typically it looks for its food 6 to 18 m above the ground.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2",
+        "unit": "eggs",
+        "as": "two eggs",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the female sits on the eggs",
+       "stat": {
+        "id": "incub",
+        "fig": "16–17",
+        "unit": "days",
+        "as": "16 to 17 days",
+        "on": [
+         "wp:Breeding/p1/s3"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a tiny cup of lichen and plant fibre. Typically it rests 6 to 8 m above the ground, on a twig that is horizontal.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "It is the female who sits on the eggs.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Once hatched, the young take 19 to 22 days to fledge.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Often, several of these birds feed close to one another.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Male and female both give a thin, sweet trill that falls in pitch, and single notes as well.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "By that trill the bird can be told.",
+      "on": [
+       "wp:Vocalization/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "COL",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Colombia"
+     }
+    },
+    {
+     "area": "ECU",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Ecuador"
+     }
+    },
+    {
+     "area": "VEN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s2",
+      "from": "Venezuela"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Each of the three countries is filled whole, though another sentence places the bird in the Andes.",
+    "on": [
+     "wp:lead/p1/s2",
+     "wp:Distribution_and_habitat/p2/s1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled only from a sentence of Wikipedia’s. It fills the three countries which that sentence names, each one whole. The Andes, where another sentence places the bird, are a mountain range and no area of the map.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Three countries are its home: Venezuela, Colombia and Ecuador. There it lives in the Andes.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Once breeding is over, it moves higher or lower with the seasons.",
+      "on": [
+       "wp:Movement/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "The IUCN follows the taxonomy of BirdLife International’s handbook. For it, Ocreatus has a single species, the booted racket-tail, and its status is given to that species.",
+      "on": [
+       "wp:Status/p1/s1",
+       "wp:Status/p1/s2",
+       "wp:Taxonomy_and_systematics/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "The range of the species, as the IUCN counts it, is large. Nobody knows how many there are, but the number is believed to be steady.",
+      "on": [
+       "wp:Status/p1/s1",
+       "wp:Status/p1/s2",
+       "wp:Status/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Of immediate threats, none is known.",
+      "on": [
+       "wp:Status/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "The species so counted is very common, and several protected areas are among the places where it lives.",
+      "on": [
+       "wp:Status/p1/s1",
+       "wp:Status/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The lowest place it is found lies 600 m up; the highest, 4,000 m.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Probably it breeds all through the year. In Colombia it breeds from January to April at least.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A female is shorter than a male with his tail, yet she can be the heavier bird: her weight goes up to 3.2 g, his to 2.7 g.",
+      "on": [
+       "wp:Description/p1/s7",
+       "wp:Description/p1/s8"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It is a hummingbird, one of the group known as the brilliants.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "That group is the tribe Heliantheini, which belongs to the subfamily Lesbiinae.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The Clements taxonomy counts five subspecies of it, and so does the International Ornithological Committee.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Both place two more species beside it in the genus Ocreatus: a Peruvian racket-tail, and one named rufous-booted racket-tail.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "BirdLife International’s handbook does it another way. It calls Ocreatus underwoodii the booted racket-tail, and counts those two other birds among its subspecies.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "That handbook also has a subspecies named O. u. annae, its eighth.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s4",
+       "wp:Taxonomy_and_systematics/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "The American Ornithological Society’s committee for South America keeps to the eight subspecies. But it has asked for a proposal to raise three of them to the rank of species.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s5"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Wikidata gives a clutch of 2, from a study of clutch sizes.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "it agrees with the article’s clutch, which stands on the face as the figure of the living bird; nothing is added by showing it twice"
+  },
+  {
+   "say": "Wikidata has one mass, 0.58 gram, marked “birth weight”.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "not a grown bird’s weight, and nothing read says whether an egg or a hatchling was weighed; the adults’ weights are the article’s"
+  },
+  {
+   "say": "The article writes the trill and the two single notes out in letters.",
+   "on": [
+    "wp:Vocalization/p1/s1"
+   ],
+   "why": "the article gives them inside quotation marks, as another writer’s words; a block would take the page past its 31 words of Wikipedia’s, so the call is told in the page’s own words"
+  },
+  {
+   "say": "The heights could stand on a ruler: where it is most numerous, the lowest and the highest.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ],
+   "why": "three figures as written would cost eleven of the 31 words; the lengths and the weights matter more, so the heights are said in a line and in a fun fact"
+  },
+  {
+   "say": "The days from hatching to fledging could stand as a figure beside the days on the eggs.",
+   "on": [
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "four more of Wikipedia’s words than the page may show; said in a line under the eggs"
+  },
+  {
+   "say": "The article lists, subspecies by subspecies, the colour of a male’s flags and how heavily a female is spotted.",
+   "on": [
+    "wp:Description/p2/s2"
+   ],
+   "why": "the list is no sentence and cannot be cited; the page says only that flags and spots differ between the subspecies"
+  },
+  {
+   "say": "The article lists where each of the five subspecies lives.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ],
+   "why": "the list is no sentence and cannot be cited; the map and the Range rest on the sentences"
+  },
+  {
+   "say": "The three taxa the committee would see raised are named in the article.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s5"
+   ],
+   "why": "the sentence spells one of the three names otherwise than the sentence that introduces it; the page says “three of them” and names none"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “White-booted racket-tail”, the revision of 14 October 2026: no sentence, list, table or caption gives one. Wikidata, item Q1077059, as it stood on 1 November 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "Wikipedia’s own words: the article is short (36 sentences, 625 words), so the page may show 31 of them. It shows 30: five figures of four words each (the male, his tail feathers, the female, the two weights), the days on the eggs (four), the clutch (two), the three countries in the map’s legend (one each) and one food word. The heights (1,600 to 2,200 m, 600 m, 4,000 m), the feeding height, the nest’s height and the days to fledging are said in lines, and the call is told in the page’s own words and not as a block.",
+  "The status is Wikidata’s, of the Red List’s edition 2021.3. The article states the same status and names no year; it adds that the IUCN goes by a taxonomy in which the genus has a single species, so the assessment is of a wider bird than this page’s (with the Peruvian and the rufous-booted birds inside it). The page says so in a line of Conservation, which rests on the two sentences and on the one that tells what the handbook’s species holds, and shows no second status.",
+  "The name: the card and the article call the bird white-booted; the handbook the IUCN follows gives the species the shorter name without “white”. Its names tells both. The handbook’s full title is not written on the page: it is the printed forerunner of a work this site links and never copies, and the page names it by its publisher only.",
+  "Whose subspecies: two world lists give the bird five subspecies; the handbook and the South American committee work with eight. The page tells both and takes no side. One sentence spells a taxon “puruanus” that the sentence before it calls “peruanus”; the page names neither.",
+  "The fun fact on the heavier female is the page’s own comparison of two spans that the article gives in two sentences (2.5 to 2.7 g for males, 2.6 to 3.2 g for females); no sentence makes the comparison itself. The line says “can be”, since the spans overlap.",
+  "The map rests on one sentence, the second of the article’s opening, which names three countries as where the bird is found. Filled as “lives”, each by the clause “named”: Colombia (COL), Ecuador (ECU) and Venezuela (VEN). Another sentence gives the bird’s home as the Andes, in their subtropical and temperate parts: a mountain range that the set does not have, so every fill is wider than the range.",
+  "Ecuador is filled as the whole land (ECU), which in the map’s set holds the Galapagos Islands too; the set also has Ecuador’s main part (su-ECD). The guide asks for the whole land where no sentence names a far part by itself, and the ruling of 7 Dec 2026 on main parts speaks of lands of Europe and is not widened; so the whole land is drawn, and the case is named in the hand-back.",
+  "Colombia is named once more, for the months in which the bird is known to breed there. The map keeps “lives” for all three lands: “breeds” on Colombia alone would read as if the bird did not breed in the other two, which no sentence says.",
+  "The article’s list of where each subspecies lives names smaller places (a coastal range between two states of Venezuela, the three Andean chains of Colombia, a department of Colombia, the south-west of Ecuador). A list is no sentence: the page cannot cite it, and by the guide a map without a book is filled from sentences alone. So the three lands are filled whole, and none in parts.",
+  "South America, a continent of the map’s set, is not named in any sentence of the article, and the page does not name it as the bird’s home either.",
+  "Food pictures: the build holds no picture of nectar, the main food, which is said in a line. The one picture is a beetle for “insects”, a pair a reader of pictures has already held as a stand-in; the sentence says small insects, and the line under the picture says so.",
+  "“Hawking” is the article’s word for how the insects are caught and is not explained there; the page keeps the word (“hawks from a perch”) and adds no account of it.",
+  "Wikidata’s 16 days on the eggs cite a handbook this site links and never copies and are not shown; the days are the article’s (16 to 17). Wikidata’s “litter size” of 2 agrees with the article’s clutch and is kept among the candidates; its mass of 0.58 gram is marked as a birth weight and is not shown; its range map image has no source and is a file of someone else’s.",
+  "The card of this bird is of the hummingbirds’ kind: its nest reads “none”, and the page shows that as the card’s, beside the article’s tiny cup.",
+  "“By that trill the bird can be told” stands for the article’s one word “diagnostic”.",
+  "The three sentences that follow the assessment (the range and the number, the threats, how common the bird is) are read as told of the species that the IUCN assessed, the wider one; the lines say so and stand below the line on that species."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "it states no status: it says whose taxonomy the IUCN goes by and how many species of the genus it counts"
+  },
+  {
+   "on": "wp:Status/p1/s2",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

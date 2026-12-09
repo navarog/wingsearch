@@ -1,0 +1,26 @@
+{
+ "bird": "Passer italiae",
+ "files": {
+  "sections/wikipedia/Italian_sparrow.html": {
+   "url": "https://en.wikipedia.org/wiki/Italian_sparrow",
+   "fetched": "2026-12-07T12:44:59Z",
+   "bytes": 298115,
+   "sha256": "e81bbbdd8281f1da42445e9b9b190301e8283f3b8d666665d014bf72a9559f69",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q937933.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q937933.json",
+   "fetched": "2026-12-05T05:47:29Z",
+   "bytes": 123277,
+   "sha256": "b9449b8896e7cfee3ef9fbe65a77b951cc08581a8c142c7d231047ff4960bd26",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q937933.html": {
+   "url": "https://www.wikidata.org/wiki/Q937933",
+   "fetched": "2026-12-07T12:45:36Z",
+   "bytes": 439555,
+   "sha256": "743f2f08a1abd170f83790fcdda5f44638449b2375d87f23b47db2fddca28a2b",
+   "licence": "CC0 1.0"
+  }
+ }
+}

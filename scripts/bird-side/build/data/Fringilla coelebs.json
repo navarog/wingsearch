@@ -1,0 +1,1017 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Fringilla coelebs",
+ "common": "Common Chaffinch",
+ "card": {
+  "id": 79,
+  "common": "Common Chaffinch",
+  "set": "european",
+  "points": 4.0,
+  "wingspan_cm": 23,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia"
+  ],
+  "fact_line": "All-male chaffinch flocks are common in winter; they're nicknamed bachelor birds.",
+  "power": "Choose 1-5 birds in this habitat. Tuck 1 [card] from your hand behind each.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 349,
+   "page": "183",
+   "lines": [
+    [
+     349,
+     1
+    ],
+    [
+     349,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 349,
+     "page": "183",
+     "text_layer": "THE CHAFFINCH. Fringilla ccelebs, Linnaeus.",
+     "text": "THE CHAFFINCH. Fringílla cœ́lebs, Linnæus.",
+     "differences": [
+      {
+       "text_layer": "Fringilla ccelebs, Linnaeus",
+       "scan": "Fringílla cœ́lebs, Linnæus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Chaffinch”, Fringilla cœlebs, Linnæus",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n348/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: written by the builder's hand, after the place was looked at on the page's picture enlarged to 1000 % (the word alone, nothing else done to it): a short slanting stroke stands above the Œ of CŒLEBS, over the join of its two halves, of the same slant and weight as the stroke over the Í of FRINGÍLLA; it is the stress mark, and the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "cœ́lebs",
+        "picture_has": "cœlebs",
+        "class": "accent"
+       }
+      ],
+      "note": "The second line is set in small capitals as FRINGÍLLA CŒLEBS, Linnæus. The stress mark over the Í of FRINGÍLLA is plain; over the Œ of CŒLEBS I see no stress mark at the size the cut-out shows. A very faint mark lost in the scan cannot be ruled out, but none is readable. All else agrees: THE CHAFFINCH. in capitals with its full stop, the comma, Linnæus with the æ ligature and full stop.",
+      "words": "THE CHAFFINCH. Fringílla cœ́lebs, Linnæus.",
+      "then": "kept: written by the builder's hand, after the place was looked at on the page's picture enlarged to 1000 % (the word alone, nothing else done to it): a short slanting stroke stands above the Œ of CŒLEBS, over the join of its two halves, of the same slant and weight as the stroke over the Í of FRINGÍLLA; it is the stress mark, and the first reading stands"
+     }
+    ]
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 349,
+   "page": "183",
+   "lines": [
+    [
+     349,
+     3
+    ],
+    [
+     349,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 349,
+     "page": "183",
+     "text_layer": "The Chafifinch is a common and generally distributed species throughout the cultivated or wooded portions of the British Islands, especially in the north of England; it may even be found nesting in low bushes in some of the treeless Outer Hebrides, as well as the Orkneys, and also at a considerable elevat'ion on the mountains of Scotland, where it is undoubtedly increasing.",
+     "text": "The Chaffinch is a common and generally distributed species throughout the cultivated or wooded portions of the British Islands, especially in the north of England; it may even be found nesting in low bushes in some of the treeless Outer Hebrides, as well as the Orkneys, and also at a considerable elevation on the mountains of Scotland, where it is undoubtedly increasing.",
+     "differences": [
+      {
+       "text_layer": "Chafifinch",
+       "scan": "Chaffinch"
+      },
+      {
+       "text_layer": "elevat'ion",
+       "scan": "elevation"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n348/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n348/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 349,
+   "page": "183",
+   "lines": [
+    [
+     349,
+     10
+    ],
+    [
+     349,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 349,
+     "page": "183",
+     "text_layer": "At that season large flocks arrive from the Continent on our east coast, while other bands, from the north of our island, spread themselves over the inland provinces.",
+     "text": "At that season large flocks arrive from the Continent on our east coast, while other bands, from the north of our island, spread themselves over the inland provinces.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n348/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n348/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 349,
+   "page": "183",
+   "lines": [
+    [
+     349,
+     13
+    ],
+    [
+     349,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 349,
+     "page": "183",
+     "text_layer": "Owing to a partial and temporary separation of the sexes at this time, the name ccelebs, or bachelor, was used by Linnaeus in reference to the deserted males.",
+     "text": "Owing to a partial and temporary separation of the sexes at this time, the name cœlebs, or bachelor, was used by Linnæus in reference to the deserted males.",
+     "differences": [
+      {
+       "text_layer": "ccelebs",
+       "scan": "cœlebs"
+      },
+      {
+       "text_layer": "Linnaeus",
+       "scan": "Linnæus"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n348/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n348/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 349,
+   "page": "183",
+   "lines": [
+    [
+     349,
+     17
+    ],
+    [
+     350,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 349,
+     "page": "183",
+     "text_layer": "As a wanderer the Chaffinch has been obtained in the Faeroes, and in summer it occurs, in comparatively small numbers, nearly up to the North Cape; while south of the Arctic circle it is generally",
+     "text": "As a wanderer the Chaffinch has been obtained in the Færoes, and in summer it occurs, in comparatively small numbers, nearly up to the North Cape; while south of the Arctic circle it is generally",
+     "differences": [
+      {
+       "text_layer": "Faeroes",
+       "scan": "Færoes"
+      }
+     ]
+    },
+    {
+     "leaf": 350,
+     "page": "184",
+     "text_layer": "distributed during the breeding-season throughout the temperate regions of Europe down to the Mediterranean.",
+     "text": "distributed during the breeding-season throughout the temperate regions of Europe down to the Mediterranean.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n348/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n348/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n349/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 350,
+   "page": "184",
+   "lines": [
+    [
+     350,
+     2
+    ],
+    [
+     350,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 350,
+     "page": "184",
+     "text_layer": "Colonel Irby found it breeding near Gibraltar, but in the south of Spain it must be very local in summer, though common in winter.",
+     "text": "Colonel Irby found it breeding near Gibraltar, but in the south of Spain it must be very local in summer, though common in winter.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n349/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n349/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 350,
+   "page": "184",
+   "lines": [
+    [
+     350,
+     4
+    ],
+    [
+     350,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 350,
+     "page": "184",
+     "text_layer": "At that season it visits Egypt as well as the coast of Morocco, Algeria and Tunisia, but inland, the representative species is F. spodiogenys, the male of which has a bluish-grey head and nape, greenish back, and under parts of a vinaceous white, while the female is much greyer than our bird.",
+     "text": "At that season it visits Egypt as well as the coast of Morocco, Algeria and Tunisia, but inland, the representative species is F. spodiogenys, the male of which has a bluish-grey head and nape, greenish back, and under parts of a vinaceous white, while the female is much greyer than our bird.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n349/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n349/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 350,
+   "page": "184",
+   "lines": [
+    [
+     350,
+     12
+    ],
+    [
+     350,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 350,
+     "page": "184",
+     "text_layer": "Our Chaffinch breeds on Hermon, Lebanon, and in the forest region of Persia; and has been found as far east as Omsk in Siberia.",
+     "text": "Our Chaffinch breeds on Hermon, Lebanon, and in the forest region of Persia; and has been found as far east as Omsk in Siberia.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n349/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n349/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 350,
+   "page": "184",
+   "lines": [
+    [
+     350,
+     15
+    ],
+    [
+     350,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 350,
+     "page": "184",
+     "text_layer": "About the middle of April, the nest, almost too well known to need description, may be found at a moderate height from the ground, in a fork of the lower branches of a tree or in a bush, and is artfully composed of wool, green moss, lichens and other substances felted together, with a lining of hair and feathers.",
+     "text": "About the middle of April, the nest, almost too well known to need description, may be found at a moderate height from the ground, in a fork of the lower branches of a tree or in a bush, and is artfully composed of wool, green moss, lichens and other substances felted together, with a lining of hair and feathers.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n349/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n349/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 350,
+   "page": "184",
+   "lines": [
+    [
+     350,
+     19
+    ],
+    [
+     350,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 350,
+     "page": "184",
+     "text_layer": "The eggs, 4-6 in number, are usually of a pale greenish-blue, clouded with reddish- and spotted with purplish-brown, but occasionally they are unspotted blue: measurements '8 by \"57 in.",
+     "text": "The eggs, 4–6 in number, are usually of a pale greenish-blue, clouded with reddish- and spotted with purplish-brown, but occasionally they are unspotted blue: measurements ·8 by ·57 in.",
+     "differences": [
+      {
+       "text_layer": "'8 by \"57 in",
+       "scan": "·8 by ·57 in"
+      },
+      {
+       "text_layer": "4-6",
+       "scan": "4–6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n349/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n349/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest7",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 350,
+   "page": "184",
+   "lines": [
+    [
+     350,
+     22
+    ],
+    [
+     350,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 350,
+     "page": "184",
+     "text_layer": "Two broods are generally reared in the- season.",
+     "text": "Two broods are generally reared in the season.",
+     "differences": [
+      {
+       "text_layer": "the- season",
+       "scan": "the season"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n349/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n349/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 350,
+   "page": "184",
+   "lines": [
+    [
+     350,
+     23
+    ],
+    [
+     350,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 350,
+     "page": "184",
+     "text_layer": "The call-note is chissick.",
+     "text": "The call-note is chissick.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n349/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n349/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 350,
+   "page": "184",
+   "lines": [
+    [
+     350,
+     23
+    ],
+    [
+     350,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 350,
+     "page": "184",
+     "text_layer": "The alarmnote or challenge is the familiar spink, spink, spiuk, to which the bird owes one of its many local names; the song varies much in different localities, one of the commonest renderings being toll-toll, prettylittle de-dr.",
+     "text": "The alarm-note or challenge is the familiar spink, spink, spink, to which the bird owes one of its many local names; the song varies much in different localities, one of the commonest renderings being toll-toll, pretty-little dé-ár.",
+     "differences": [
+      {
+       "text_layer": "alarmnote",
+       "scan": "alarm-note"
+      },
+      {
+       "text_layer": "spiuk",
+       "scan": "spink"
+      },
+      {
+       "text_layer": "prettylittle de-dr",
+       "scan": "pretty-little dé-ár"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n349/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n349/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 350,
+   "page": "184",
+   "lines": [
+    [
+     350,
+     27
+    ],
+    [
+     350,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 350,
+     "page": "184",
+     "text_layer": "Both young and old feed largely on insects and the seeds of weeds, so that in spite of pilfering of fruit, vegetables and newly-sown seeds, the Chaffinch may be considered as one of the gardener's best friends.",
+     "text": "Both young and old feed largely on insects and the seeds of weeds, so that in spite of pilfering of fruit, vegetables and newly-sown seeds, the Chaffinch may be considered as one of the gardener’s best friends.",
+     "differences": [
+      {
+       "text_layer": "gardener's",
+       "scan": "gardener’s"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n349/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n349/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 350,
+   "page": "184",
+   "lines": [
+    [
+     350,
+     31
+    ],
+    [
+     350,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 350,
+     "page": "184",
+     "text_layer": "Adult male in spring: forehead black; crown and nape bluishgrey; back reddish-brown; rump yellowish-green; upper wingcoverts white, greater coverts black, tipped with yellowish-white, forming two conspicuous bars; quills dull brown, slightly fringed with greenish-white; central tail-feathers dark grey, the rest black, with broad white patches on the two exterior pairs; cheeks, throat and under parts rich reddish-brown, paler on the belly: bill bluishlead; legs dull brown.",
+     "text": "Adult male in spring: forehead black; crown and nape bluish-grey; back reddish-brown; rump yellowish-green; upper wing-coverts white, greater coverts black, tipped with yellowish-white, forming two conspicuous bars; quills dull brown, slightly fringed with greenish-white; central tail-feathers dark grey, the rest black, with broad white patches on the two exterior pairs; cheeks, throat and under parts rich reddish-brown, paler on the belly; bill bluish-lead; legs dull brown.",
+     "differences": [
+      {
+       "text_layer": "bluishgrey",
+       "scan": "bluish-grey"
+      },
+      {
+       "text_layer": "wingcoverts",
+       "scan": "wing-coverts"
+      },
+      {
+       "text_layer": "belly: bill bluishlead",
+       "scan": "belly; bill bluish-lead"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n349/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n349/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 350,
+   "page": "184",
+   "lines": [
+    [
+     350,
+     38
+    ],
+    [
+     350,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 350,
+     "page": "184",
+     "text_layer": "Length 6 in.; wing 3 '4 in.",
+     "text": "Length 6 in.; wing 3·4 in.",
+     "differences": [
+      {
+       "text_layer": "3 '4",
+       "scan": "3·4"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n349/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n349/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 350,
+   "page": "184",
+   "lines": [
+    [
+     350,
+     38
+    ],
+    [
+     350,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 350,
+     "page": "184",
+     "text_layer": "Length 6 in.",
+     "text": "Length 6 in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n349/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n349/mode/1up"
+   ],
+   "label": "Length",
+   "value": "6",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "15.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 350,
+   "page": "184",
+   "lines": [
+    [
+     350,
+     38
+    ],
+    [
+     350,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 350,
+     "page": "184",
+     "text_layer": "wing 3 '4 in.",
+     "text": "wing 3·4 in.",
+     "differences": [
+      {
+       "text_layer": "3 '4",
+       "scan": "3·4"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n349/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n349/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "3·4",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "8.6",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 350,
+   "page": "184",
+   "lines": [
+    [
+     350,
+     39
+    ],
+    [
+     350,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 350,
+     "page": "184",
+     "text_layer": "Female: head and back light yellowish-brown: breast pale yellowish-grey.",
+     "text": "Female: head and back light yellowish-brown; breast pale yellowish-grey.",
+     "differences": [
+      {
+       "text_layer": "yellowish-brown: breast",
+       "scan": "yellowish-brown; breast"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n349/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n349/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 350,
+   "page": "184",
+   "lines": [
+    [
+     350,
+     40
+    ],
+    [
+     350,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 350,
+     "page": "184",
+     "text_layer": "Young: similar to the female, but with paler tints at first; the males, however, begin to show brighter colours within a fortnight.",
+     "text": "Young: similar to the female, but with paler tints at first; the males, however, begin to show brighter colours within a fortnight.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n349/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n349/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "nest1",
+     "habits1",
+     "name2",
+     "nest3",
+     "nest4",
+     "range1",
+     "habitat1",
+     "nest5",
+     "nest6",
+     "nest7",
+     "voice1",
+     "voice2",
+     "food1",
+     "habits2",
+     "size1",
+     "number1",
+     "number2",
+     "size2",
+     "size3"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "nest2",
+   "leaf": 349,
+   "parts": [
+    [
+     "As yet it has",
+     "the winter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: a detail of the Shetlands that a page does not need"
+  }
+ ],
+ "uses": [
+  "nest1",
+  "habits1",
+  "name2",
+  "nest3",
+  "nest4",
+  "range1",
+  "habitat1",
+  "nest5",
+  "nest6",
+  "nest7",
+  "voice1",
+  "voice2",
+  "food1",
+  "habits2",
+  "size1",
+  "number1",
+  "number2",
+  "size2",
+  "size3"
+ ]
+}

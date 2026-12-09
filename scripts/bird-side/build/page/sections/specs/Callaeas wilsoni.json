@@ -1,0 +1,677 @@
+{
+ "bird": "Callaeas wilsoni",
+ "slug": "north-island-k-kako",
+ "name": "North Island Kōkako",
+ "sources": {
+  "wikipedia": "North_Island_k%C5%8Dkako",
+  "wikidata": "Q12255595"
+ },
+ "why": [
+  "The lead is the pair of blue wattles: the article names them as what is most notable about the bird, the 1873 book as what distinguishes it, and both give the blue. The page has no picture (the packet names no figure of the book), so the wattles are told in words: their colour, how a young bird’s differ, what they are thought to be for.",
+  "The book’s measures stand in the book’s own words and inches under Wikipedia’s length, and not on the ruler: the data file calls them a male’s, and the proved passage has no word for the sex. Nesting is thin (no source has the eggs) and rests on the one sentence about the female’s long nesting period. The map is the book’s North Island, with a line under it for the places the newer lines name."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The blue wattles",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Nothing about this bird stands out more than its wattles: two fleshy flaps of vivid blue. They hang loose at the root of the bill, one on each side of its lower half.",
+      "on": [
+       "wp:Physical_features/p3/s1",
+       "wp:Physical_features/p1/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "As a rule they are a deep blue, cobalt or ultramarine, with a slight touch of purple. From bird to bird their shape and size can differ a little.",
+      "on": [
+       "wp:Physical_features/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead-book",
+      "say": "An 1873 book calls the wattles a distinguishing feature of this bird. In the living bird, it says, they are a bright ultramarine-blue.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A young bird’s wattles are pink or lilac. They turn bluer and bluer as it grows up.",
+      "on": [
+       "wp:Physical_features/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "People think the wattles play a part when kōkako signal to each other and when they court. They can also tell how healthy a bird is.",
+      "on": [
+       "wp:Physical_features/p3/s3",
+       "wp:Physical_features/p3/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "38–40",
+        "unit": "cm",
+        "as": "about 38 to 40 centimetres",
+        "on": [
+         "wp:Physical_features/p5/s1"
+        ],
+        "q": "about"
+       },
+       "also": {
+        "label": "An 1873 book’s measures:",
+        "stat": {
+         "id": "len-book",
+         "word": "size2",
+         "from": "Total length 16·5 inches",
+         "to": "extent of wings 20·5"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its whole body is a soft grey, somewhere between slate-grey and smoky blue; the wings and tail are a little darker. The feathers are silky.",
+      "on": [
+       "wp:Physical_features/p1/s2",
+       "wp:Physical_features/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "On its face it wears a small black mask, which lies round the eyes and reaches as far as the root of the bill.",
+      "on": [
+       "wp:Physical_features/p2/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its sturdy bill is black, rather short, and bent down a little. Its strong feet and legs, bluish-grey to black in colour, are made for moving nimbly among the branches of trees.",
+      "on": [
+       "wp:Physical_features/p2/s1",
+       "wp:Physical_features/p2/s2",
+       "wp:Physical_features/p4/s1"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Male and female differ very little; males tend to be a little bigger.",
+      "on": [
+       "wp:Physical_features/p6/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "The kōkako is a forest bird. Small numbers of them live on in several of the North Island’s native forests.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Threats_and_conservation/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1873 book says it is met with more often in the wooded hills than in the low-timbered bottoms.",
+      "on": [
+       "habitat1"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "An 1873 book also calls it thinly spread over the North Island and very local, with a range too irregular to be described exactly.",
+      "on": [
+       "voice5",
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "berries",
+        "to": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Physical_features/p2/s2",
+        "from": "fruits"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for “fruits”, which is Wikipedia’s word. “Berries” is an 1873 book’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its diet is mixed: fruits, leaves, and animals without a backbone. The sturdy bill is suited to it.",
+      "on": [
+       "wp:Physical_features/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1873 book says it lives chiefly on small fruits and berries.",
+      "on": [
+       "food1"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Its writer sometimes found a bird’s crop swollen with the ripe, pulpy seed of the tataramoa, or with berries of the kaiwiria.",
+      "on": [
+       "food2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "An 1873 book adds that it is said to feed on the leaves of the thistle and of wild cabbage too.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "The nesting period",
+       "stat": {
+        "id": "nest-days",
+        "fig": "50",
+        "unit": "days",
+        "as": "50-day",
+        "on": [
+         "wp:Threats_and_conservation/p2/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Only the female sits on the nest: she does all the warming of the eggs and all the brooding, right through a long nesting period.",
+      "on": [
+       "wp:Threats_and_conservation/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "Studies have found that this leaves the females more likely to be killed by predators.",
+      "on": [
+       "wp:Threats_and_conservation/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "After years of such losses, populations are mostly male, and for that reason they produce few young.",
+      "on": [
+       "wp:Threats_and_conservation/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest3",
+      "say": "An 1873 book says that nothing was yet known for certain about how this bird breeds.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Kōkako do not fly strongly. Instead they are built to climb and leap through the treetops, pushing through the thick leaves on powerful claws and legs.",
+      "on": [
+       "wp:Physical_features/p4/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "An 1873 book: the wings are small and rounded, so its flight is feeble and generally goes only a very short way.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "An 1873 book says it usually moves through the forest by a run of hops, wings and tail partly spread, and that the Huia moves in precisely the same way.",
+      "on": [
+       "habitat4"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "Its long, rounded tail helps it to keep its balance and to move nimbly. The dark, broad tail feathers are often fanned out a little while the bird climbs or displays.",
+      "on": [
+       "wp:Physical_features/p5/s1",
+       "wp:Physical_features/p5/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "By nature it is very shy and crafty, says an 1873 book.",
+      "on": [
+       "habits2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "An 1873 book calls the male’s notes loud and varied. The one most noticed, it says, is a long-drawn organ-note of surpassing depth and richness.",
+      "on": [
+       "voice6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-NZN",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "voice5",
+       "from": "the North Island",
+       "to": "the North Island"
+      }
+     }
+    ],
+    "not_drawn": []
+   },
+   "which": {
+    "id": "which",
+    "say": "The North Island is filled whole, though the book calls the bird thinly spread there and very local.",
+    "on": [
+     "voice5"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1873, for its words “the North Island”. The island is filled whole, though the book calls the bird thinly spread and very local there, and though the lines below tell of single forests and of islands off the coast. Of New Zealand only the North Island is filled. Northland, Waikato and the Bay of Plenty, which lines of this page name, are not marked by themselves, and neither are the islands Tiritiri Matangi and Kapiti.",
+    "of": [
+     "map1",
+     "rng1",
+     "rng2",
+     "rng3",
+     "rng3b",
+     "con3",
+     "con3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "New Zealand’s North Island is its only home in the world.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wd:P183"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "As of 2010 the kōkako was living in ten named places. Pureora Forest Park is one of them, the Hunua Ranges another, and in Northland there is Waipoua Forest.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Visitors can easily see kōkako on several island sanctuaries off the coast that are open to the public, Kapiti Island and Tiritiri Matangi among them. The forest there is growing back and is still low enough for a close view.",
+      "on": [
+       "wp:Distribution/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "New populations are being started as well, by setting birds free on islands off the coast that have no predators.",
+      "on": [
+       "wp:Threats_and_conservation/p3/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     },
+     "also": {
+      "id": "status-wp",
+      "say": "it says that as of 2022 the IUCN no longer counts the kōkako as threatened and gives it the status Least Concern. In New Zealand the authorities think that it could yet be at risk, because its survival leans heavily on conservation work.",
+      "on": [
+       "wp:Threats_and_conservation/p4/s2",
+       "wp:Threats_and_conservation/p4/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Early in the 1900s the kōkako was a common bird of the forests, all over the North Island and on the islands off its shores.",
+      "on": [
+       "wp:Threats_and_conservation/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Two things above all sped up its decline: settlers cleared the forests, and predators such as stoats, rats and possums were brought in.",
+      "on": [
+       "wp:Threats_and_conservation/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "To keep up its numbers on the mainland, two things are vital: pest control paid for by the government, and breeding programmes in captivity.",
+      "on": [
+       "wp:Threats_and_conservation/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "A poison known as 1080, which breaks down in nature, has helped especially well: it cuts down the predators, and that has turned the decline round.",
+      "on": [
+       "wp:Threats_and_conservation/p3/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "In Mapara Wildlife Reserve, in Waikato, the number of breeding kōkako grew tenfold from 1991 to 1999, thanks to a run of four 1080 operations from the air.",
+      "on": [
+       "wp:Threats_and_conservation/p3/s5"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "The Bay of Plenty has a forest, Otanewainuku, where kōkako have been brought back too: a population lives there again.",
+      "on": [
+       "wp:Threats_and_conservation/p3/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The wattles help the bird to stay cool. When it gets warm, more blood flows into them and the heat can get away.",
+      "on": [
+       "wp:Physical_features/p3/s4",
+       "wp:Physical_features/p3/s5"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "In the cold, less blood flows there, and that helps the body to keep its warmth.",
+      "on": [
+       "wp:Physical_features/p3/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Now and then a grown kōkako has orange wattles.",
+      "on": [
+       "wp:Physical_features/p3/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "The blue does not last. An 1873 book says the wattles fade soon after the bird’s death, and are almost black once they have dried.",
+      "on": [
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its name, “kōkako”, was taken from the sounds the bird makes.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:lead/p1/s4",
+      "from": "slow, rich",
+      "to": "at the end"
+     },
+     "lead_in": "Its main call, put into words"
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The blue wattles of the grown birds earned it another name, the blue-wattled crow. Yet it is no member of the crow family.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "An 1873 book heads its account Glaucopis wilsoni, the Blue-wattled Crow. It speaks of the bird as a member of the Crow family, and it uses the name Kokako too.",
+      "on": [
+       "H:s",
+       "voice5",
+       "habits2"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A way of working that joins research with management has shown that the fall in numbers can be turned round, and that mainland forests can keep their kōkako when the habitat is managed.",
+   "on": [
+    "wp:Threats_and_conservation/p3/s2"
+   ],
+   "why": "abstract for a child of ten; the example of Mapara, which is shown, says the same with numbers"
+  },
+  {
+   "say": "Research today tries to make the management work better, so that the kōkako lasts.",
+   "on": [
+    "wp:Threats_and_conservation/p3/s3"
+   ],
+   "why": "says little about the bird"
+  },
+  {
+   "say": "With such methods, people who work for the bird hope that it will last.",
+   "on": [
+    "wp:Threats_and_conservation/p4/s1"
+   ],
+   "why": "a hope, not a fact about the bird; Conservation has four tiles"
+  },
+  {
+   "say": "The South Island’s kōkako, too, now and then has orange wattles when grown.",
+   "on": [
+    "wp:Physical_features/p3/s3"
+   ],
+   "why": "a fact about another bird; it would also bring another island’s name onto a page whose map shows the North Island alone"
+  },
+  {
+   "say": "The other seven places of 2010, each by its name: two more parks, a wildlife reserve, two more forests, another range of hills, and Ngapukeriki.",
+   "on": [
+    "wp:Distribution/p1/s1"
+   ],
+   "why": "a list of names; the line gives their number and three of them, and Mapara stands under Conservation"
+  },
+  {
+   "say": "An 1873 book’s other measures, in inches: wing from the flexure 7·25, tail 7·75, bill along the ridge 1·25, tarsus 2·5.",
+   "on": [
+    "size2"
+   ],
+   "why": "many small figures; the two a child can picture, the total length and the extent of the wings, are shown in the book’s words"
+  },
+  {
+   "say": "The length and the extent of the wings as figures in centimetres (41.9 and 52.1) on a ruler beside Wikipedia’s length.",
+   "on": [
+    "len",
+    "ext"
+   ],
+   "why": "the data file names both a male’s, and the words of the two numbers carry no sex: a reader given those words could not hold “a male’s”, and a measure of one sex is not shown unnamed. Told in the doubts"
+  },
+  {
+   "say": "An 1873 book finds in the bird’s shy and crafty ways what the Crow family is like.",
+   "on": [
+    "habits2"
+   ],
+   "why": "the shyness stands under Behaviour and the Crow family under Its names; the link between the two is the old writer’s view"
+  },
+  {
+   "say": "The wattles as a first mark to know the bird by, with the silky grey plumage.",
+   "on": [
+    "wp:Physical_features/p1/s1"
+   ],
+   "why": "said by the lead and by the first line of the look"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “North Island kōkako”, the revision of 13 September 2026: no sentence, list, table or caption gives one. Wikidata, item Q12255595, as it stood on 13 September 2026: no mass. Buller, 1873, pp. 152–154, the passages held for this bird: none."
+  },
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "the number of eggs in a clutch.",
+   "looked": "Wikipedia, “North Island kōkako”, the revision of 13 September 2026: no sentence, list, table or caption gives a number of eggs. Wikidata, item Q12255595, as it stood on 13 September 2026: no clutch size. Buller, 1873, pp. 152–154, the passages held for this bird: the book says that nothing was yet positively known of the breeding-habits of this species."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead. No picture file was opened.",
+  "The book’s measures: the data file labels its two numbers “Total length, male” and “Extent of wings, male”, but the proved words of both (and of the passage they are cut from) hold no word for the sex. A second reader given those words could not hold “a male’s”, and a measure of one sex may not stand unnamed as a figure. So neither number is shown as a figure or on the ruler; the book’s own words stand under Wikipedia’s length, in inches, and the page names no sex for them.",
+  "The length: Wikipedia has about 38 to 40 cm; the 1873 book’s 16·5 inches are 41.9 cm, a little above that span. Wikipedia’s stands on the face, the book’s words right under it.",
+  "The wingspan: only the book has one (extent of wings 20·5, in inches, which is 52.1 cm); the game card prints 51 cm. It stands in the book’s words; the article gives none.",
+  "No weight and no number of eggs in any source in hand: two notes in the sources say so. The article has no sentence on the nest or the eggs; the Nesting part rests on its one sentence about the female’s long nesting period and on the book’s own admission that the breeding was unknown in 1873.",
+  "The crow: the article says the bird is no corvid, though it has been called the blue-wattled crow; the 1873 book heads its account with that name and counts the bird in the Crow family. Both are told under Its names, each as its source’s.",
+  "The food: the article names fruits, leaves and invertebrates; the 1873 book has it live chiefly on small fruits and berries, and gives the leaves only as hearsay. Both are shown; the hearsay keeps its hedge.",
+  "The voice: the article writes the main call out in syllables (shown as the one marked block, 13 words); the 1873 book speaks of a long-drawn organ-note of the male. Each stands as its source’s; nothing in hand says that the two are the same call.",
+  "The article’s sentence on the young bird’s wattles (Physical features, third paragraph, third sentence) is two sentences run together in the pinned text, with a stray letter between them; it is cited as the one sentence the reader tool cuts.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article gives the same status with the year 2022, and adds that New Zealand’s authorities think the bird may yet be in danger; both stand in the second line of the status tile. The article’s box also names a New Zealand listing (Nationally Increasing); it is in the box, not in a sentence, and is not shown.",
+  "The map: one fill, the North Island as “Lives”, for the 1873 book’s words. The article’s first sentence names the same island, and the generator lets no sentence name again what the book’s map already shows, so there is no place marked “Wikipedia”. Three sentences name parts of the island that the map’s set has (Waikato, the Bay of Plenty, Northland): by the ruling of 6 Dec 2026 a map from sentences alone would fill those three and not the island whole. Here the book’s words fill the island by the rule of names, the three lie inside it and have the same kind, and the line under the map says that they are not marked by themselves. Not added: Waikato as “Breeds” for the sentence on Mapara’s breeding population; it would single out one region as the breeding land.",
+  "The map, today against 1873: the island is filled whole, while the lines tell of a few forests and of islands off the coast. The line under the map says so. The small islands (Tiritiri Matangi, Kapiti Island) have no area in the map’s set.",
+  "The count of ten places for 2010 is this page’s own count of the names in the article’s sentence.",
+  "“Few young” stands for the article’s low productivity of the mostly male populations; “animals without a backbone” for its invertebrates.",
+  "Not used from the card: its line on the call and its wingspan; a page shows only the card’s nest."
+ ],
+ "status_read": []
+}

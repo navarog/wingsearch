@@ -1,0 +1,26 @@
+{
+ "bird": "Gerygone igata",
+ "files": {
+  "sections/wikipedia/Grey_warbler.html": {
+   "url": "https://en.wikipedia.org/wiki/Grey_warbler",
+   "fetched": "2026-12-07T14:22:55Z",
+   "bytes": 266180,
+   "sha256": "fac0bd9b98b1e06c59aea44651236a694f961f5642eaac42ba2649b69a32d4be",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q313390.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q313390.json",
+   "fetched": "2026-12-07T14:23:06Z",
+   "bytes": 120053,
+   "sha256": "bb5f23fcf285f854a51b92121b952acbef93fc1bc48b3687a2e8948f8922f769",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q313390.html": {
+   "url": "https://www.wikidata.org/wiki/Q313390",
+   "fetched": "2026-12-07T14:23:00Z",
+   "bytes": 437584,
+   "sha256": "9986b8ffe9ff1273676445891581d7257b362b1e1ff71d56866722605e7084d8",
+   "licence": "CC0 1.0"
+  }
+ }
+}

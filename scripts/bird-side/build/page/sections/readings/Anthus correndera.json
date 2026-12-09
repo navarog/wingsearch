@@ -1,0 +1,966 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Anthus correndera",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It sings on the wing. In his display flight a male climbs as much as 40 m into the air and hovers there; then he glides down, and often goes up again several times.",
+   "key_sha256": "6c9adbbe3c56744668ef700e41ea4470c643adfee1b658255f4aaf18f03e1b68",
+   "note": "Grounds: \"sings during the […]\" and \"rises as high […]\". The line keeps \"as high as\" and \"often\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "climb",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high he climbs: up to 40 m",
+   "key_sha256": "271257569aa4b24b75144355339c724a6070303d9ce8663725a517a68a2dc50e",
+   "note": "\"rises as high […]\" in the male's flight display matches \"up to 40 m\"; the name says what the figure is.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 tells how: to sing, the bird mounts almost straight up, stopping now and then to flutter and give a few hurried notes.",
+   "key_sha256": "2575290eb0e9bdd90f7ac1035835e46adf33b96b6675f99c4fc82e9bd35b571a",
+   "note": "\"mounts upwards almost vertically, making at intervals a fluttering pause, accompanied with a few hurried notes\" is from Sclater and Hudson, Argentine Ornithology, 1888–89, which the line names rightly as a book of 1888–89.",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book cannot help thinking of the Sky-Lark: in its manners, its looks and its habit of soaring to a great height to sing, this bird seems a small copy of it. The song itself, though, is utterly unlike the Sky-Lark’s.",
+   "key_sha256": "5a6d7621bb5127a67b829d3398e320d6bafc96825c5e9fd5bc33b03d7b0586bc",
+   "note": "\"impossible not to think of the Sky-Lark … in its manners, appearance, and in its habit of soaring to a great height when singing, seems so like a small copy\" and \"utterly unlike the song of the Sky-Lark\" are rendered faithfully.",
+   "rests_on": [
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 14–16 cm",
+   "key_sha256": "b61d85203db52f338ceef0cb62cb0cfc3be262390a87809be52853e7a8c59fce",
+   "note": "\"14 to 16 cm … long\" matches the figure and its name.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: about 15–26 g",
+   "key_sha256": "d1b236b700138d5fe4a68ae29480603909c5ec01424de297e15f08ba92c5d9ea",
+   "note": "\"weighs about 15 […]\" matches, and the hedge \"about\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female wear the same plumage. Grown birds of the subspecies correndera (the “nominate” one) are dusky above, streaked heavily with cinnamon-buff, and each shoulder has a white streak.",
+   "key_sha256": "eb151f84f3b0c46c4b6ed1f1eb44712414f57200f892197e562b99db50bbb67b",
+   "note": "Grounds: \"The sexes have […]\" and \"upperparts are dusky […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Taxonomy_and_systematics/p3/s1"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Their throat and underside are whitish or buffy white; big dark spots cross the breast, and the flanks are streaked with black.",
+   "key_sha256": "3fc516ec5d0428245a759db2e30ad3869c470a9ccce3cb94efc0742643fcd3db",
+   "note": "\"throat and underparts […]\", said of the nominate adults that the line's \"Their\" refers to.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The legs and feet of every subspecies are brown to pinkish brown. A book of 1888–89 speaks of “their little pink feet”.",
+   "key_sha256": "27e9bb8e261e3001f7d442571fc0ec0460ac6d58ceb0bec4beffa66299997b55",
+   "note": "\"All subspecies have … brown to pinkish […]\" and the book's \"their little pink feet\" (Argentine Ornithology, 1888–89) are both carried.",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "size3"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its subspecies live in different kinds of country. Two of them are found mainly on rather dry puna grassland, mostly between 2,500 and 4,450 m up; pastures, farmland, bogs and wet lake shores have them too.",
+   "key_sha256": "e710e6b1d3e57ce8027801b52f0d741f0fcb7c415c08c08ec7736d3bd541eaa1",
+   "note": "Grounds: \"inhabit different landscapes\", \"The nominate and […]\" and \"mostly range from […]\". The hedges \"mainly\" and \"mostly\" are kept; leaving out the Peru figure is no fault.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two others live on the steppe of Patagonia, on grassland and at the edge of wetlands.",
+   "key_sha256": "ac3beba6f3e3503cb021464a597287373ae1d5eab1844f2aa07746c3ba14f1eb",
+   "note": "The grounds say 'A. c. catamarcae […]', which matches two subspecies on steppe, grassland and wetland edges.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s5"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "elev-peru",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Subspecies calcaratus, in Peru: up to 4,600 m",
+   "key_sha256": "ce8f426f6b6fc36ea623982807157baa1242e3421fb521a8e4a168367e7224c9",
+   "note": "The grounds say 'in Peru A […]', so 'up to 4,600 m' for calcaratus in Peru matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "elev-steppe",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Steppe subspecies, sea level up to: about 1,250 m",
+   "key_sha256": "1d887c55d9fa9061dd8cc34d538164c5050cbef18408c709ce6917a4de806d4d",
+   "note": "The grounds say 'from sea level […]' for the steppe subspecies; the hedge 'about' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s5"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 calls it a very common bird of the pampas, spread widely and plentifully, on marshy ground and on dry alike, but rare where the giant grasses grow.",
+   "key_sha256": "12ff82dd21584184b0b5aa589611accab719987a848d43ce268b5ec80263d12e",
+   "note": "The grounds say 'very common bird, widely and plentifully distributed over the pampas, found alike on marshy and dry grounds, but rare in the region of giant grasses'. The book is Sclater and Hudson, 1888–89, as the line says.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where its writer watched it, the bird lived on the ground, on open plains with short grass and herbage, and never perched on a tree.",
+   "key_sha256": "cb1014bca0c9ca492700ce60759a22be280469b3ca6946f351afa3665cd1c11b",
+   "note": "The grounds say 'where I have observed it … lives on the ground on open plains, where the herbage and grass is short, and never perches on trees'. The writer's hedge is kept in 'where its writer watched it'.",
+   "rests_on": [
+    "habitat5"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its diet has not been worked out in detail. Insects, as larvae and as adults, are known to be in it, with other invertebrates; seeds probably are too.",
+   "key_sha256": "6d5bbee31ebe9afc6626ace2dd905b7b9429b29d8972e3310f8b9866bc2164ec",
+   "note": "The grounds say 'diet has not […]'. The hedge 'probably' is kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It finds its food on the ground, walking and running as it searches.",
+   "key_sha256": "37088af69323fda1bfd2a3d7779905a2ad6917f00833aba1db8fb99e12851021",
+   "note": "The grounds say 'It forages while […].'",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–4 eggs",
+   "key_sha256": "3501fa6053c39a981cb007ff7d8594610f0a38b93b6449aa2567e5782925be31",
+   "note": "The grounds say 'The clutch is […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a grass cup with a lining of hair and of finer plant fibres. Usually it lies hidden in a dip in the ground.",
+   "key_sha256": "6caef1db13c8061a8ad598875ba45e5f2090f9dbae89c4afba5dc8d0a56f1d69",
+   "note": "The grounds say 'cup made from […]'. The hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A book of 1888–89 found it in a slight hollow under a tussock of grass: sometimes elaborately made and lined with horsehair and fine grass, sometimes only a few materials loosely put together.",
+   "key_sha256": "226a32bc331b0e1c43173bb112ae8c4a93b65cceae138198384a824a68cdb078",
+   "note": "The grounds say 'sometimes with a few materials loosely put together'. The line adds 'only', which the book's words do not carry, though it fits the contrast with 'elaborately made'. The rest, 'slight hollow … under a tussock of grass … lined with horsehair and fine grass', and the 1888–89 book match.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book describes the eggs: elongated, dirty white or sometimes dull bluish, and thickly spotted with dusky brown and drab.",
+   "key_sha256": "cf91ffe82689ca2d054c8675a094f883e40d60acd94255fd3ff035b07c845619",
+   "note": "The book says \"elongated, with a dirty white and sometimes a dull bluish ground, thickly spotted with dusky brown and drab\". Leaving out \"four\" is no fault.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has the bird rear two broods in the year. The first hatches about the middle of August, one to three months before the laying season of other passerine birds.",
+   "key_sha256": "e697f3a43e0bb0f8584ede8a224a98b0a735387a8f2979a17af7f792b625b5e8",
+   "note": "The book says \"rears two broods in the year; the first is hatched about the middle of August, that is, one to three months before the laying-season of other Passerine species\". The hedge \"about\" is kept.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "season",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On most of the mainland the breeding season lasts from June into December. On the Falklands it is September to December; in Peru the bird possibly breeds all year round.",
+   "key_sha256": "dd11ccedda06aa2663bc47bbcc8a022f8091ec8fa050167ee2162d1c7bcc042b",
+   "note": "The grounds say \"in most of […]\", \"On the Falklands ... between September and December\" and \"possibly breeds year […]\". The hedges are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 calls them, as a rule, the tamest of feathered creatures: when someone comes close they usually just creep away, and reluctantly.",
+   "key_sha256": "02b60a2d87466ae12c708d44d398024384b1f0f28df8a2aa09d5e7b856fe866f",
+   "note": "The book says \"as a rule, the Cachilas are the tamest of feathered creatures, and usually creep reluctantly away ... when approached\". The hedges \"as a rule\" and \"usually\" are kept, and the book's year matches.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "pairs",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By the same book they are resident and live in couples all the year round, each bird faithful to its mate.",
+   "key_sha256": "8d24f4b533393be020656754c0fa9c6e173f584b8e206132de1f49f798d26a4a",
+   "note": "The book says \"resident, living in couples all the year round, the sexes being faithful\". \"Each bird faithful to its mate\" is a plainer rewording of that.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song has been described as cheerful twittering in no set order, and as a rich, changing run of gurgles, warbles and trills. The call is a buzzy note that rises.",
+   "key_sha256": "e3ca3df928f505cf7b32ece473c7eb7f9d0221755b5c543efb89d3b7ea1b8635",
+   "note": "The grounds give \"cheerful, unstructured series […]\" and \"a rising, buzzy tjzee?\". Both song descriptions are framed as descriptions, as in the source.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2",
+    "wp:Vocalization/p1/s3",
+    "wp:Vocalization/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book of 1888–89 calls the song a very charming melody, always heard on the treeless plains when there is no other bird music, apart from the trilling, grasshopper-like notes of a few other species.",
+   "key_sha256": "908ce1818368382e783ff7298ca3fe3d6dbfcab97498df2e6283939659d92862",
+   "note": "The book says \"a very charming melody, and heard always on the treeless plains when there is no other bird-music, with the exception of the trilling and grasshopper-like notes of a few Synallaxine species\". Saying \"other species\" in place of \"Synallaxine\" only leaves a detail out.",
+   "rests_on": [
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Argentina and Chile (the book’s “Chili”) are each filled whole. Paraguay, which the book names first, is left plain for a sentence of Wikipedia’s. Patagonia, a region the book also names, is not drawn by itself.",
+   "key_sha256": "5a34f47c8a140c9aa4758e2e158a73a0e597cf26fb50a939438d8e1a89e1facc",
+   "note": "The map's own words list Paraguay both under \"Lives: Paraguay\" (the book's) and under \"Not here: Paraguay\" (Wikipedia's). It is therefore unclear that Paraguay is actually left plain. The lines on Argentina, Chile and Patagonia (\"Named in the book, not drawn\") match the grounds.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seven lands have it: Peru, Bolivia, Chile, Argentina, Uruguay, Brazil and the Falkland Islands. In Paraguay it is counted only as a vagrant that does not live there.",
+   "key_sha256": "068d10bd373a14747f7688fd3ea60c2dfc186cd48c58b3367ed5aa635c7548b0",
+   "note": "The grounds say \"found in Argentina […]\", and the SACC lists it \"as a non […]\". That is seven lands, as the line says.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 gives its home as Paraguay, Argentina, Patagonia and Chili, the book’s spelling of Chile.",
+   "key_sha256": "04d335ce4ed93e473a75006aabb4fe22a7885345dde5c116627bc88980198b8e",
+   "note": "The book says \"Hab. Paraguay, Argentina, Patagonia, and Chili\". The book and its year, 1888–89, are named rightly.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most populations stay all year, but the species is a partial migrant. The southernmost birds of one subspecies move north for the southern winter, and so do some birds of the north-east, which then go beyond the range where the bird lives all year.",
+   "key_sha256": "ef955b6230d4d6faef187fc8f9d653556ae370e1d79492a123c004cde4464c9a",
+   "note": "Matches \"a partial migrant […]\" and \"some individuals in […]\".",
+   "rests_on": [
+    "wp:Movement/p1/s1",
+    "wp:Movement/p1/s2",
+    "wp:Movement/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is very large. Nobody knows how many birds there are, but the number is thought to hold steady, and no immediate threat has been found.",
+   "key_sha256": "060edb2b438279f5c1f46437c3bda8c780472785193e789ca11a5faa4f95a721",
+   "note": "Matches \"very large range […]\" and \"No immediate threats […]\".",
+   "rests_on": [
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Overall it counts as widespread, and as common to fairly common. On the Falklands it is common.",
+   "key_sha256": "dca4549811d9c26d296c41c74ab860adf069dc53992c56ee3f252df4feb9fe08",
+   "note": "Matches \"considered common to […]\".",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the heat of midsummer, the writer of a book of 1888–89 often found nests with a frail shade of sticks and grass built over them: the short, withered grass gave too little shelter from the midday sun.",
+   "key_sha256": "ea487de7424fb66981331688f67036676b4f455081fdcada65cdcdbb5b5e63db",
+   "note": "Matches \"During the solstitial heats I have frequently found nests with frail shades, built of sticks and grass ... insufficient protection from the meridian sun\". The book (Sclater and Hudson, 1888–89) is rightly named.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says they fear people so little that a walker who does not know their ways is easily fooled into trying to catch one with his hat.",
+   "key_sha256": "089c7b14ebd861a084b8c33c3e1d114ae4235e8771e1a4bdc4f77de2983be0a4",
+   "note": "Matches \"If the pedestrian is a stranger to their habits they easily delude him into attempting their capture with his hat, so little is their fear of man\".",
+   "rests_on": [
+    "habits3"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the evening, whatever the season, just after the sun has set, they all rise to a considerable height and fly wildly about, chirping, for a few minutes; after that they go to roost. So says the book of 1888–89.",
+   "key_sha256": "569ecbfb1358e00aab797323ffa5ccf87cd72299d056ad3078fa2a2039cda52f",
+   "note": "Matches \"In the evening, at all seasons, immediately after the sun has set, the Cachilas all rise to a considerable height ... fly wildly about, chirping for a few minutes, after which they retire to roost\".",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Louis Pierre Vieillot first described the bird, in 1818, and the scientific name he gave it, Anthus correndera, is still its name. Wagtails and pipits make up its family.",
+   "key_sha256": "c894578acc55d94d7fa3d185ee756f034d4acb73cea2ccd0d0b1c7eb8f101c07",
+   "note": "Matches \"originally described by […]\" and \"family Motacillidae, the […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says where the name comes from: Azara called the bird La Correndera only because he thought it resembled a Tit-Lark known by that name in his own country, which he remembered only confusedly.",
+   "key_sha256": "7379974a6130faa385ed3fea9d94cd56241480a01438a2a148f3219438484a2e",
+   "note": "Matches \"Azara’s only reason for calling this bird La Correndera was because he thought it resembled a Tit-Lark ... but of which he merely had a confused recollection\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book heads its account “Cachila Pipit”. Cachila, it says, is the everyday name of the bird, familiar to everyone in the Argentine country, and it regrets that naturalists took correndera for the species’ name instead.",
+   "key_sha256": "74d1ef85a6152c4dea72ba71678b21a07654b7d3ccb7b042336c1609a36c997b",
+   "note": "Matches the heading \"(CACHILA PIPIT.)\" and \"to be regretted ... that correndera has been adopted as a specific name ... instead of “Cachila,” the vernacular name of the bird, familiar to every one in the Argentine country\".",
+   "rests_on": [
+    "H:s",
+    "name3"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Five subspecies are counted. Two of them, some authors suggest, could be split off as one separate species, or as two. Others propose to count the South Georgia pipit as a sixth subspecies.",
+   "key_sha256": "917355f4cbbdd41a88bcdc58f4f60c8e892adfa63c3b2c745aeff5711f95b47a",
+   "note": "Matches \"these five subspecies\", \"Some authors have suggested ... could form a […]\" and \"Others have proposed […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s1",
+    "wp:Taxonomy_and_systematics/p3/s1",
+    "wp:Taxonomy_and_systematics/p3/s2"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Correndera pipit”, the revision of 27 September 2026: no sentence gives one. Wikidata, item Q1589993, revision 2565554940: no wingspan. Sclater and Hudson, 1888–89, vol. 1, p. 17: the only measure of a wing is “wing 2·9”; no spread of the wings is given.",
+   "key_sha256": "1c7fbfefcbe078c6dc807ed57386081fe83b23c0c758b6c33d3438b43babf4ce",
+   "note": "No sentence, list, table or box of the article gives a wingspan. Wikidata has no P2050 statement, and the book gives only \"total length 6·0 inches, wing 2·9\". The article's revision was last edited on 27 September 2026, as the line says."
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high above the sea the birds live.",
+   "key_sha256": "2b635b34cd9f506fe500ee4543c025681cfdbc9d73ad979bb3c7cf284f3339d4",
+   "note": "The line only says what the ruler shows. The grounds give elevations: \"mostly range from […]\" and \"from sea level […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s4",
+    "wp:Distribution_and_habitat/p3/s5"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word under the picture is Wikipedia’s. A beetle stands for “insects”.",
+   "key_sha256": "19ffd5e17e8daabf9be9faa1189adaf1685899b2f0c4b86d7953eb252822c39c",
+   "note": "The word \"insects\" is in the article's sentence \"known to include […]\". The beetle picture is recorded as a stand-in for that word.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Patagonia”, and the map does not draw it: the name of a region, not of a country; the book lists it beside Argentina and Chili.",
+   "key_sha256": "5c35b069bdc0af4cddad524ac2d8564f1e3a9356bab69e87d4bacb8ab11e1a72",
+   "note": "The book reads \"Hab. Paraguay, Argentina, Patagonia, and Chili\", naming Patagonia beside Argentina and Chili. The map record lists \"Named in the book, not drawn: Patagonia\".",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "false",
+   "line": "The map is filled from a book of 1888–89 and, for the lands marked “Wikipedia”, from the article’s sentences; each land is filled whole. Paraguay, a home of the bird in the book, is left plain: the article counts the bird there only as a vagrant. Patagonia, a region the book also names, has no fill of its own. South Georgia stands under “Its names” only in the name of another pipit; it is no place of this bird and is not filled.",
+   "key_sha256": "ab90b598f004c2ce54a7071d8b72c0eddc55900ec26a0097ac35b533a50a1fee",
+   "note": "The line says Paraguay is left plain. But the map's own words read \"Lives: Argentina, Chile, Paraguay, …\", and map-3 says Paraguay is filled under \"Lives\" for the book's \"Paraguay\", so the note contradicts the map it describes.",
+   "rests_on": [
+    "range3",
+    "range3",
+    "range3",
+    "range3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "range3",
+    "wp:Taxonomy_and_systematics/p2/s1",
+    "wp:Taxonomy_and_systematics/p3/s1",
+    "wp:Taxonomy_and_systematics/p3/s2"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Argentina”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "2df9d1831eba142c129397c7cc0d06587b3963f42aa7f4df830997e6510bb5db",
+   "note": "The book's \"Hab. … Argentina\" names the area and says the bird is found there. Lives fits.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Chile” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Chili”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3e9d30dc55ed1b706fc568014f854c2f15494ba368dded5dcb3b66c996c7e1c1",
+   "note": "The book's \"Hab. … Chili\" is an older spelling of Chile and says the bird is found there. Lives fits.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Paraguay” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Paraguay”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "bd5c7fb0554c86019de75dfa0a7b0684750631b0b9846f06ca6f45718a74af3d",
+   "note": "The book's \"Hab. Paraguay\" says the bird is found there and calls it no straggler. Judged by the book's words alone the fill holds, though the article calls the bird only a vagrant in Paraguay.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bolivia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ca2d3ed2c1f4ca47db35063498a02dd8de35b5ab7b0190d8a311c033cbfd8595",
+   "note": "\"It is found […], …\" names Bolivia as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “Brazil”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6a81f98bce95dd0ab50e3a42b6780ca89acce33f1b880c93fc683a225c220ef1",
+   "note": "\"It is found in … Brazil …\" names Brazil as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Falkland Islands (Malvinas)” is filled and listed under “Lives”, for these words of Wikipedia’s: “Falkland Islands”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a70b87f6ba78ee95078e89e70aec739e18ef59f9c2e62b2a3a07b9ba6214c0ee",
+   "note": "The sentence \"It is found in ... the Falkland Islands ...\" names the land as a place of the bird, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Lives”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "564cbdae8c21d9ab268ea4065a68e7f8a8a2ca23d97ff21d661dd52970d08941",
+   "note": "The sentence \"It is found in ... Peru ...\" names it plainly as a place of the bird.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Uruguay” is filled and listed under “Lives”, for these words of Wikipedia’s: “Uruguay”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "15389c500db3001036d88c9a3b467ab6b48d20157cfdaabcc85559328d4d2f2c",
+   "note": "The sentence \"It is found in ... Uruguay ...\" names it plainly as a place of the bird.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Paraguay” is left unfilled and listed under “Not here” (the bird is missing there), for these words of Wikipedia’s: “Paraguay”.",
+   "key_sha256": "f83c38e3f52d04829fe10388b2cdbe4826f3f439fe2cb264f7ea82e8b43f5eef",
+   "note": "The sentence calls the bird \"a non-resident […]\": it does not live there, but strays do occur. It is unclear that this carries \"the bird is missing there\" rather than leaving the land unfilled without that claim.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "a774ca0b9e267f1be0dbb9e3945ad60558eab75d85c4b0cac2e53fa56e52b8f5",
+   "note": "\"The IUCN has […]\" states the same status and gives no year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The song flight",
+   "key_sha256": "cbd639acd1d02574959fb20f0b44ac270db328a40dce24f6f34fa094addcdc91",
+   "note": "The part tells of the male's display flight, \"sings during the […]\", and the 1888–89 book's \"To sing, the Cachila mounts upwards\", so \"The song flight\" claims no more than its grounds.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Vocalization/p1/s1",
+    "wp:Breeding/p1/s4",
+    "voice2",
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "4760dc8ad4e27ddb2162f27319370f4afd83f6af2ff79a8966989d89dfe1136c",
+   "note": "The figure under it, 21 g, is Wikidata's \"mass: 21 gram\" (adult weight).",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "54ee729af9e9cb09a22679aa90148a73639dc2d5b508e72c6656f135ee0c4bac",
+   "note": "\"14 to 16 cm ... long\" is the bird's length, as the row name says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "One wing, in a book of 1888–89",
+   "key_sha256": "2a4352a32535bdac73ebca9a689a12c3ca07f1691061dbecde1b556adacf4fb6",
+   "note": "The book gives \"wing 2·9\" inches, which is about 7.4 cm. It is one wing, not the wingspan, from Argentine Ornithology, 1888–89.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "b641b650fd19ba201ae0a7d267ac8b65a9deefb7067ccc085fd1d13bb9f1ff89",
+   "note": "Under the title stand length, weight, wing and plumage descriptions, all of which are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2067",
+    "number2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Taxonomy_and_systematics/p3/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "size3"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says:",
+   "key_sha256": "73cfa2c3dd5acb23dca940203bcdf79e5aeeea208e27d0ec072e6337c5108dab",
+   "note": "The ground is Sclater and Hudson's book Argentine Ornithology, vol. 1, dated 1888–89, and it says \"The eggs are four\". The label names the right kind of source and year.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", which is exactly what the label introduces and the page shows.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A book of 1888–89 found it in a slight hollow under a tussock of grass: sometimes elaborately made and lined with horsehair and fine grass, sometimes with a few materials loosely put together.",
+   "key_sha256": "6f12bbd692eb0ba0295364bae50edd0c64ec25026983af1cbc5d9d4cb6f97735",
+   "note": "The book's words carry every part: \"placed in a slight hollow in the ground, under a tussock of grass\", \"sometimes elaborately made and lined with horsehair and fine grass, and sometimes with a few materials loosely put together\". The source is a book of 1888–89, as the line says.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Argentina, Chile (the book’s “Chili”) and Paraguay are each filled whole. Patagonia, a region the book also names, is not drawn by itself.",
+   "key_sha256": "87d515a769b5d7ad04e4820928fd0524b7d875c61c3f2d204a85e8784bbcf4ed",
+   "note": "The book's words are \"Hab. Paraguay, Argentina, Patagonia, and Chili\", and the map fills Argentina, Chile and Paraguay. The map lists \"Named in the book, not drawn: Patagonia\". The book likely means parts of these lands, which is no fault under the rule.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1888–89 and, for the lands marked “Wikipedia”, from the article’s sentences; each land is filled whole. Paraguay is filled for the book, which names it as a home of the bird; the article counts the bird there only as a vagrant. Patagonia, a region the book also names, has no fill of its own. South Georgia stands under “Its names” only in the name of another pipit; it is no place of this bird and is not filled.",
+   "key_sha256": "168ea092a85fa5a2de37f1117f9cb2402583df02ccba88b004ec487233889f8e",
+   "note": "The book (\"Hab. Paraguay, Argentina, Patagonia, and Chili\") and the article (\"as a vagrant […]\") carry the Paraguay and Patagonia claims. But the grounds show the South Georgia pipit only in the subspecies line, under no heading named, so that it stands under \"Its names\" is not shown.",
+   "rests_on": [
+    "range3",
+    "range3",
+    "range3",
+    "range3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "range3",
+    "wp:Taxonomy_and_systematics/p2/s1",
+    "wp:Taxonomy_and_systematics/p3/s1",
+    "wp:Taxonomy_and_systematics/p3/s2"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1888–89 and, for the lands marked “Wikipedia”, from the article’s sentences; each land is filled whole. Paraguay is filled for the book, which names it as a home of the bird; the article counts the bird there only as a vagrant. Patagonia, a region the book also names, has no fill of its own. South Georgia is named on this page only as part of another pipit’s name; it is no place of this bird and is not filled.",
+   "key_sha256": "eae173471cd96c4e1de3562461d0152fd9a79485e5a2558bffe22507926734c4",
+   "note": "The grounds carry the Paraguay claim (\"Hab. Paraguay, Argentina, Patagonia, and Chili\" against \"as a vagrant […]\") and the Patagonia claim (\"Named in the book, not drawn: Patagonia\"). But \"it is no place of this bird\" says more than the grounds: they say only that \"Others have proposed […]\", which, under that proposal, would make South Georgia a place of this bird.",
+   "rests_on": [
+    "range3",
+    "range3",
+    "range3",
+    "range3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "range3",
+    "wp:Taxonomy_and_systematics/p2/s1",
+    "wp:Taxonomy_and_systematics/p3/s1",
+    "wp:Taxonomy_and_systematics/p3/s2"
+   ]
+  },
+  {
+   "bird": "Anthus correndera",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1888–89 and, for the lands marked “Wikipedia”, from the article’s sentences; each land is filled whole. Paraguay is filled for the book, which names it as a home of the bird; the article counts the bird there only as a vagrant. Patagonia, a region the book also names, has no fill of its own. South Georgia is named on this page only in the name of another pipit, which some have proposed to count as a subspecies of this bird; it is not filled.",
+   "key_sha256": "35fa0dd99ad6b86c6f8ab99bd6ff627be7baafd3d710c502eb4462863d10cd31",
+   "note": "The book's \"Hab. Paraguay, Argentina, Patagonia, and Chili\" supports Paraguay as a home, and the article's \"as a vagrant […]\" supports the vagrant contrast. The map's \"Named in the book, not drawn: Patagonia\" and the absence of South Georgia from its Lives list match the note, as does \"Others have proposed […]\".",
+   "rests_on": [
+    "range3",
+    "range3",
+    "range3",
+    "range3",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "range3",
+    "wp:Taxonomy_and_systematics/p2/s1",
+    "wp:Taxonomy_and_systematics/p3/s1",
+    "wp:Taxonomy_and_systematics/p3/s2"
+   ]
+  }
+ ]
+}

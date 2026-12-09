@@ -1,0 +1,1074 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Scientists described this bird in 2007 from three museum specimens. Then, in January 2018, a man in Colombia noticed it while heading to mass one Sunday.",
+   "key_sha256": "edc131ad0061ca4998e60e0be7f0101b7acdb5d46df5e0efb7dc509a79211a0c",
+   "note": "The grounds say 'a Colombian resident […] it 'on his way […]', but they do not say where he saw it. 'A man in Colombia' places the sighting in Colombia, which the grounds do not state outright; the 2007 description from three museum specimens is carried.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Rediscovery/p1/s1"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The three specimens came from Antioquia in Colombia. Until then they had been wrongly labelled as slaty brushfinches.",
+   "key_sha256": "f6a20ee98a5509817bd82fca557cc725a9249b456327370c4b8edb2e663fdbf0",
+   "note": "'three museum specimens […]' carries the line.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All three were gathered in the twentieth century. A date stands on one label alone: 1971.",
+   "key_sha256": "b5ad6fbff7be2c5eda68ff7dd9af1a7fb7ab4d38a80b6cf8836fbfa41f6d3b83",
+   "note": "'All three museum […].'",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Later searches in Antioquia failed many times before the bird was found again.",
+   "key_sha256": "6a65ffc143a29c4020494f796ac26f3e4f91543fbb3a03be1db6e9a795ec422a",
+   "note": "The source says 'multiple failed attempts', and the line strengthens this to 'many times'. The source also does not clearly place the failed attempts in Antioquia; only the 'subsequent fieldwork in Antioquia' is placed there.",
+   "rests_on": [
+    "wp:Rediscovery/p1/s2"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "lead5",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Researchers have been at work lately, but much of what they know about it is still preliminary.",
+   "key_sha256": "50aa39500fff954e39c7a74c5d668173b0580b9028164f04ed33b13be282392a",
+   "note": "'Despite recent research […].'",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy, on average: 27.91 g",
+   "key_sha256": "9b33409391b15bbba187bc763c0aa7accc64517e9fed2ca278b409664184ae00",
+   "note": "'reported to weigh […]' matches the figure, the unit and 'on average'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "wing",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wing length: about 71.75 mm",
+   "key_sha256": "d2e64251272747dd7d8eefde137530bb578b8c4004942df0780105089bba2dbb",
+   "note": "'a wing length […]': 'about' keeps the hedge 'around'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "tail",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tail length: 77.75 mm",
+   "key_sha256": "9d27ad690e08abc33ce9f08eba72ea75f9379f853a15143d5321efc129321d07",
+   "note": "'a tail length […]', given with no hedge in the sentence itself.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a finch it is large, and its feathers are grey: dark grey on tail and back, whitish grey on the throat, the breast and the belly.",
+   "key_sha256": "55c1f9af43764b18df1446d726c8cc8afb0c8e580a952bb17a3ca44785fe5ae1",
+   "note": "'a large finch […].'",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The top of its head is reddish-brown, and it has a black mask. A thin, pale stripe on the side of the face is called the moustache stripe.",
+   "key_sha256": "ffcdc0a44ca6840efe92bce593aa9a678887eb8fb21a90bc4ffba42a078550c9",
+   "note": "'a reddish-brown […].'",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males are generally bigger than females, with larger wings and tails and longer beaks. Their crowns are redder, their throats and chests whiter.",
+   "key_sha256": "0eac50486b4ec8ae7d84ada921f57086a1ccc9dc48c53fbf2cb890e8b75faaff",
+   "note": "The grounds say 'whiter chests and […]' and 'larger wings and […]'. The line keeps the hedge 'generally'.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "look4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird is browner than an adult above and below. Its mask is greyer, its crown browner and its lower bill yellowish.",
+   "key_sha256": "ddf85ea69deafb1fb6d57c9e44531a2fc591252179d518730db61e415c0dd653",
+   "note": "The grounds say 'juveniles have a […]'. The line matches this point for point.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It mainly lives where the land has been disturbed or is growing back: among weedy grasses, native shrubs, low trees, and overgrown pasture mixed with shrubs.",
+   "key_sha256": "8ca4dbd56ca9bba618833bb827a87b896c0ed574c7109d09e6084bdf88d58b40",
+   "note": "The grounds say 'mainly inhabits disturbed […]'. The line keeps 'mainly'.",
+   "rests_on": [
+    "wp:Habitat_and_Distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It prefers ground that shrubs and herbs cover only in part.",
+   "key_sha256": "a9e8bd40781c137a18407210d8fef9607ed2ec065d350393f54ff4fef51e82bd",
+   "note": "The grounds say 'prefer when the […]'. 'Cover only in part' says the same thing in plainer words.",
+   "rests_on": [
+    "wp:Habitat_and_Distribution/p2/s3"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "alt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high up it has been found: about 2,400–2,900 m",
+   "key_sha256": "0dda98038dfdb2e427a787a8ee23eec3dfe9deb5a99a64841c0af55e3cece209",
+   "note": "The grounds say 'found at altitudes […]'. The line's 'about' keeps the hedge 'roughly', and the span and unit match.",
+   "rests_on": [
+    "wp:Habitat_and_Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "cover",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ground cover it prefers: 25–75%",
+   "key_sha256": "f1f312edd772d377293717cf9b9986d72eaea217de8087738d5cf34464df18bb",
+   "note": "The grounds say 'prefer ... (25%-75% groundcover)'. The figure, the unit and the name 'ground cover it prefers' all match.",
+   "rests_on": [
+    "wp:Habitat_and_Distribution/p2/s3"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "These places often lie on acid, rocky soil, open to strong sun and to winds and temperatures that keep changing, or at small wetlands that form in hollows of the land.",
+   "key_sha256": "689836f832dff3dc9ae01ee946818ddfbeabb4ccc356e2a497d6fd1cdcc0e354",
+   "note": "The grounds say 'often found on […]'. The line keeps 'often' and adds nothing.",
+   "rests_on": [
+    "wp:Habitat_and_Distribution/p2/s2"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats both plant and animal food, and a mix of it: insects, nectar, seeds and fruits.",
+   "key_sha256": "5dce54afd045458be2024214791b8b8605fda6a4c39f421cdf3cedf764ade1b1",
+   "note": "The grounds say 'an omnivore that […]'. The line's 'both plant and animal food' renders 'omnivore', and its list matches.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has been seen pulling insects, young and grown, off plants, and pecking into wood to find them.",
+   "key_sha256": "22786cfe1ed208d31e6914b6869c145f43a94d24f6672eeab26e350ca90dbe87",
+   "note": "The grounds say 'observed foraging ... by stripping both […]'. 'Has been seen' keeps the sense of 'observed'.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "af49a4109ffbfc463586e7bf91ca3e8475bd9b495e693db694d16912ecbd8ecb",
+   "note": "The grounds say only that 'The observed nest ... contained two eggs', which is one nest. A figure named 'Eggs in a clutch' reads as the species' usual clutch, which is more than one nest can carry.",
+   "rests_on": [
+    "wp:Reproduction/p2/s2"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Few nests have been watched. The bird is known to build a cup-shaped nest of dry plant material, low down near the ground.",
+   "key_sha256": "bcc7a55709a084e8a7d47346254fdbf424ca8ec620a72147cb242e3e72aaf518",
+   "note": "'Observations of nesting […]' is carried by 'Few nests have been watched'. 'Documented to build […]' is restated faithfully.",
+   "rests_on": [
+    "wp:Reproduction/p2/s1"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs in the nest that was observed were spotted with reddish-brown and white, most thickly towards the base.",
+   "key_sha256": "a95fc026fa31ec3565148bb7cf5b1e85ccc66da9e3b5a0e85b1cd1b5ba6a36bc",
+   "note": "The ground says 'the observed nest… contained two eggs […]'. 'Most thickly towards the base' renders 'concentrated towards the base'.",
+   "rests_on": [
+    "wp:Reproduction/p2/s2"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "nest-w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest’s width: 10 cm",
+   "key_sha256": "f0b24e42c34d34f49cf68b0f1f4d369eb9d8b20d4db26f53c0b1fef1f1648210",
+   "note": "The ground says 'The observed nest […]'.",
+   "rests_on": [
+    "wp:Reproduction/p2/s2"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "nest-l",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest’s length: 9.5 cm",
+   "key_sha256": "3f8bd57a97b33c5b1f3ad8ff00611e30f6e4bc75864b3efc88c2390ba979dd76",
+   "note": "The ground says '9.5 cm long'.",
+   "rests_on": [
+    "wp:Reproduction/p2/s2"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "nest-h",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest’s height: 8 cm",
+   "key_sha256": "06845edbe1c7ae57e84dbbf88db0ec615991a499f90125564d81ea90dcd33f56",
+   "note": "The ground says '8 cm high'.",
+   "rests_on": [
+    "wp:Reproduction/p2/s2"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "nest-d",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest’s depth: 5 cm",
+   "key_sha256": "5a5738a711086b0eaf3c44cf1d5b151e7bde82ab266285cbca5144c024a7ab27",
+   "note": "The ground says '5 cm deep'.",
+   "rests_on": [
+    "wp:Reproduction/p2/s2"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "season1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "May is the busiest month for breeding. In general the season lasts from late February into early August.",
+   "key_sha256": "d6cea86bbebe01ef3e0f96eea30d18f2ecee517283e19fe9bd38e2a533a152e0",
+   "note": "The ground says 'Reproductive activity… is at its […]' and 'breeding season generally […]'. The line keeps the hedge with 'In general'.",
+   "rests_on": [
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "season2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The region gets two rainy seasons a year, yet only the first one sets breeding off.",
+   "key_sha256": "52e382dea0ae99d7acea88b8089d87a30669504d97f099c5ec58b20b304f8dfe",
+   "note": "The ground says 'two rainy seasons […]'.",
+   "rests_on": [
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Researchers have made out two kinds of call and one song among its notes and phrases.",
+   "key_sha256": "84c5c30290b954cff3445b264dfdc548012ccc342c6b8ac9c7ed0b532e3d4684",
+   "note": "The ground says researchers described 'a variety […]'.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "What these calls and songs are for is not yet understood.",
+   "key_sha256": "6b6f0d2ff4536e66c6994f9a9d4277d651eac620f19f3c5c780979e6f16f9894",
+   "note": "The ground says 'the purposes of […]'.",
+   "rests_on": [
+    "wp:Vocalizations/p2/s1"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pairs that are breeding have been heard to call as a cue for a spell of feeding; the female then leaves off sitting on the eggs for a short while.",
+   "key_sha256": "2898b373b6194060f262f2c8f371f9459238fdb3973ee3362122a5675418ceec",
+   "note": "Matches \"breeding pairs have […].\"",
+   "rests_on": [
+    "wp:Vocalizations/p2/s3"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Most of the calling and singing happens in the morning.",
+   "key_sha256": "48b29b4d6d6d7855f445c3043a80b792966b6bf478e7841b9ff1d6d7bf903724",
+   "note": "\"Vocal activity occurs […]\" says the morning is the most frequent time. \"Most of the calling\" can be read as a majority, which the grounds do not state.",
+   "rests_on": [
+    "wp:Vocalizations/p2/s4"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It seems the male and the female have different jobs at breeding time: he guards the nest and gives territory calls, she sits on the eggs.",
+   "key_sha256": "ba9f7e3b21a69ebb3d72311e5b3fac39c24839fe0667d2ef594d3346a43fed78",
+   "note": "\"It seems\" keeps the hedge \"appear to have […]\". The roles match \"males guard the […].\"",
+   "rests_on": [
+    "wp:Reproduction/p3/s1"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Colombia is filled whole, though the sentence places the bird on one high plateau of Antioquia, which is one of Colombia’s departments.",
+   "key_sha256": "5912aab2650b0deed2dc7e5a4e4a37d0bba77cfeaca77a02d9184aaff3cc8b57",
+   "note": "The legend fills Colombia under Lives. The sentence names \"the Altiplano de […]\", so the line describes both correctly.",
+   "rests_on": [
+    "wp:Habitat_and_Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives nowhere but on one high plateau, that of Santa Rosa de Osos in Antioquia, a department of Colombia.",
+   "key_sha256": "63fdb740bbd8fec44681a6cad2baa28eaab40afe58449ebf4f86e26ff80adce6",
+   "note": "\"Endemic to the […]\" carries \"lives nowhere but\".",
+   "rests_on": [
+    "wp:Habitat_and_Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Records of sightings suggest the birds are split between two areas that do not join: one group in the plateau’s north, and a smaller one in the south.",
+   "key_sha256": "9a2f629aa481e79207274a2947a55d32bb2e8409d6ab4bd2f4e80d163e38207a",
+   "note": "Matches \"Observation records suggest […]\". The hedge \"suggest\" is kept.",
+   "rests_on": [
+    "wp:Habitat_and_Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Being spread over two cut-off patches raises the risk of inbreeding.",
+   "key_sha256": "fe2935e2d36ed44b0cf2ddaf9e65d976daf7c0dd9e1e387971e8aaf936305870",
+   "note": "Matches \"distributed in two […].\"",
+   "rests_on": [
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Since it was found again, many studies have come upon it in and around several municipalities close by.",
+   "key_sha256": "2e5c873d7d83566d63c38b5ab7ef9bb022a70b693fe6b0a7a54646714e28ef0d",
+   "note": "Matches \"managed to find […]\" and \"numerous studies have […].\"",
+   "rests_on": [
+    "wp:Rediscovery/p1/s2",
+    "wp:Rediscovery/p1/s4"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Yet its numbers and the area it lives in turned out to be small.",
+   "key_sha256": "e87b2d92ac1eedb911e6b81f3a31d397e425a4f7897eea3b852b7aa878bc283f",
+   "note": "Matches \"its population size […].\"",
+   "rests_on": [
+    "wp:Rediscovery/p1/s5"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only this many birds live: 405 birds",
+   "key_sha256": "79306ec686e947adf8863a09ad58a6e4f64c4f7ff3769d9f75e81a957b7a8a17",
+   "note": "The sentence says \"with only 405 […]\" with no hedge. The figure and the name \"Only this many birds live\" match it.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "area",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The area they live in: 322 ha",
+   "key_sha256": "766cc12ace5bbde56b5efc069e9e5ebe7f69bdac94aee9aeee438af09d1f79ca",
+   "note": "The source says the birds live in 'a small […]'. The figure, unit and name match.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers are falling mainly because farms and pastures spread and it loses its habitat.",
+   "key_sha256": "a8d683015105c0ba5fc8212ae596de2456525a06a11ad342d36f7eb94f797553",
+   "note": "'primarily attributed to […]' is kept as 'mainly because farms and pastures spread'.",
+   "rests_on": [
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The region’s protected areas hardly overlap, or do not overlap at all, with where it lives, and they lack the habitats it prefers.",
+   "key_sha256": "fbaf34df5cc9829ccdfce6b8e22669a017bfc62f49c0790340df71cfb83ed4b4",
+   "note": "This matches 'little to no […]'.",
+   "rests_on": [
+    "wp:Conservation/p1/s5"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Researchers say low shrubs and thickets need more protection, though people do not usually think them important to protect.",
+   "key_sha256": "f9ed06ceccac8ca05bd59a3cbf3efa07299e16c09eb733efb7c38faa00fadd44",
+   "note": "Researchers highlighted 'increasing protection for […]'. The hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Conservation/p2/s1",
+    "wp:Conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pastures should have strips of low trees and shrubs for wildlife, so that the bird’s patches of habitat are better linked.",
+   "key_sha256": "e136b1b84160a11d4bb72927105f3b28a3bbb2dae57ed35de063ff17e9a049b4",
+   "note": "This matches 'Pastures should incorporate […]'. 'Strips' is a plainer word for corridors.",
+   "rests_on": [
+    "wp:Conservation/p2/s4"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It had been overlooked, though it lives fairly close to Medellín, a city where 3.7 million people live.",
+   "key_sha256": "68056680f7c7ac6e73fe229c382c7abe26f4ee2f1f839cc7c540d497f32476f3",
+   "note": "This matches 'previously overlooked despite […]'.",
+   "rests_on": [
+    "wp:Rediscovery/p1/s3"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To get at the nectar more easily, it has been seen tearing the flowers right off.",
+   "key_sha256": "2a7e4a1c6747c7ed6baf85f2db6b2ae5ec7505eff160fb8548e3454b7986e1f3",
+   "note": "This matches 'have been observed […]'.",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It is believed that males have a great many territory calls, and that they often mimic other birds in them.",
+   "key_sha256": "7d333cfc5f3092c84c8c4f82a0fcaac44e572bf4b99606ff4c596865080d054a",
+   "note": "The source says males 'emit many different […]'. 'A great many' makes the number stronger than 'many' and drops 'different'. 'Believed' and 'often' are kept.",
+   "rests_on": [
+    "wp:Vocalizations/p2/s2"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The second half of its scientific name, blancae, points to its whitish underparts.",
+   "key_sha256": "c84bbd97d938aa9435da2a8b8b12ab1ed44520376cbbfdb3a34cd408d7421d37",
+   "note": "This matches 'The specific epithet […]'.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also honours Blanca Huertas, a Colombian scientist of butterflies and moths. Her husband, Thomas M. Donegan, described the bird.",
+   "key_sha256": "49b731ad0faef1a7858cc105ae9de24e3cb9fdeee705715647f6dc96580fc9e6",
+   "note": "This matches 'commemorating the Colombian […])'. 'A scientist of butterflies and moths' is a plain rendering of lepidopterologist.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "First gene tests hint that its closest relative may be the slaty brushfinch.",
+   "key_sha256": "84a391a7e336091dcb4eba3fee75da7e298c840cf635f62b99948660a7a53423",
+   "note": "The grounds say \"initial genetic testing […]\". The line keeps both hedges (\"hint\", \"may\").",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That is the very bird the three museum specimens were once labelled as.",
+   "key_sha256": "af103b646aed8cc7fc6a98ddeeea93ade00d3ef8149f60b4ce9f151271e70148",
+   "note": "The grounds say the three museum specimens \"were previously mislabelled […]\". The line refers back to the slaty brushfinch of the previous line, so it says the same.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Antioquia brushfinch”, the revision of 25 November 2026: no sentence gives one; it gives a wing length only. Wikidata, item Q580894, revision 2569075544: no wingspan.",
+   "key_sha256": "0a018d2baafb4681ee825c58731ae14967356ad95d256d00d11dee3b6b4a3a6d",
+   "note": "The only figure near it in the article is \"a wing length […]\"; no sentence, list, table or box row gives a wingspan. The Wikidata file holds only P141 and P181, with no P2050."
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tail is the longer of the two.",
+   "key_sha256": "81b7a0825490002611493883b76c99c3cbaea59aacfc24275dd09a81b4c81114",
+   "note": "The grounds give \"a wing length […]\". The tail is the longer, even allowing for the wing's \"around\".",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cherry stands for “fruits”, and a beetle for “insects”.",
+   "key_sha256": "6eea7ac1983fce6b8496ff6b7b28be57af7d2a4728de6fccc31c16881962108e",
+   "note": "The picture under \"fruits\" shows cherries, and the one under \"insects\" shows a scarab beetle. Both are marked \"stand-in\", which is what the line says.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "These are the measures of the one nest that was observed.",
+   "key_sha256": "4b36b1be3f74c0862689d1f4e04918f50e0641a9a34e88f80dfe535b5934b159",
+   "note": "The grounds say \"The observed nest […]…\" and elsewhere \"Observations of nesting […]\". That one nest's measures are given does not plainly say only one nest was observed, so \"the one nest\" may claim more than the grounds.",
+   "rests_on": [
+    "wp:Reproduction/p2/s2",
+    "wp:Reproduction/p2/s2",
+    "wp:Reproduction/p2/s2",
+    "wp:Reproduction/p2/s2"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The map is filled only for a sentence of Wikipedia’s. Colombia is filled whole, but the bird lives on just one high plateau in Antioquia, one of Colombia’s departments. The map’s set has no area for Antioquia or for the plateau of Santa Rosa de Osos, so neither is drawn by itself.",
+   "key_sha256": "2f610398f4175faa4cb4199e6d945ca5516eb1b9654cfa339e5c0a99156f57de",
+   "note": "The grounds carry that Colombia is filled (\"Lives: Colombia\") and that the bird is \"endemic to […]\". But the map's set of area names is not among the grounds, so the claim that it has no area for Antioquia or the plateau cannot be checked.",
+   "rests_on": [
+    "wp:Habitat_and_Distribution/p1/s1",
+    "wp:Habitat_and_Distribution/p1/s1",
+    "wp:Habitat_and_Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "8dd2651e2b64e1b99fa8c130f4f36832721c4eade317738827e1a701e1dddef2",
+   "note": "The sentence says the bird is \"endemic to […] … Antioquia, Colombia\". That plateau is a part of Colombia where it lives, which carries a \"Lives\" fill of Colombia.",
+   "rests_on": [
+    "wp:Habitat_and_Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “critically endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "0ba5a84b444abc4293415f7cb92298d19c9733c0a54931d839cf276bfe28f552",
+   "note": "The sentence says \"considered critically endangered […]\". It gives no other status and no year.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Found on the way to mass",
+   "key_sha256": "45d0b4f510c456efac821336310737696b65a958008bd0e694574419d284ab21",
+   "note": "The grounds say \"In January 2018 […]\". The title fits this sighting, which the part's own text tells of, and claims nothing beyond it.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Rediscovery/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s4",
+    "wp:Rediscovery/p1/s2",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "28ee7494b6570769ebe0625be3a9021af8469f9e36b24af6e5a62ca5006ac6a9",
+   "note": "Everything under the title is size or plumage: weight, wing length, tail length, 'large finch with […]', crown and mask, how the sexes differ, and how juveniles look. The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Counted in the one nest that was observed.",
+   "key_sha256": "b6b7021fce87b8f6222fa1fa365478647108a435526f8c683bdb80fe46170750",
+   "note": "The ground says 'The observed nest ... contained two eggs', so the count is from an observed nest. But 'the one nest that was observed' adds an 'only one nest' that the singular 'The observed nest' does not clearly carry.",
+   "rests_on": [
+    "wp:Reproduction/p2/s2"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs, as reported",
+   "key_sha256": "dc53913bf7d3c46d04696806365c891fd7079be5aa8c407debaa25fc5967422e",
+   "note": "'This incubation was […]' supports 'Days on the eggs, as reported', and the line keeps the source's 'reported'.",
+   "rests_on": [
+    "wp:Reproduction/p3/s2"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints 'nest: bowl', and the line only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Voice and behaviour",
+   "key_sha256": "87900c513d4128b442cface5094ffd3de937d172efaa63ab1a19ae46e31bb01b",
+   "note": "What stands under the title is calls, song, vocal timing and breeding roles, which are voice and behaviour.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p2/s1",
+    "wp:Vocalizations/p2/s3",
+    "wp:Vocalizations/p2/s4",
+    "wp:Reproduction/p3/s1"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is small and broken into many pieces.",
+   "key_sha256": "f2f411cb724b403692671a8ecdab4802f74b39c87c5b251ec80d430195b1fb83",
+   "note": "'A small, highly […]' supports 'small and broken into many pieces' in plainer words.",
+   "rests_on": [
+    "wp:Conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Scientists described this bird in 2007 from three museum specimens. Then a Colombian man noticed it while heading to mass one Sunday, in January 2018.",
+   "key_sha256": "bd8ffb75483f3115741662e0804e77170814f405b58ae78e1dd3f659963eb140",
+   "note": "The grounds say \"scientifically described in […]\" and \"In January 2018 […]\". \"His\" carries \"man\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Rediscovery/p1/s1"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "After several tries had failed, later fieldwork in Antioquia did find the bird again.",
+   "key_sha256": "5651d362b3c2c6feb31b6d76961837e6cd35b06e451f80af15727405729224e1",
+   "note": "\"After multiple failed […].\" The line keeps all of this.",
+   "rests_on": [
+    "wp:Rediscovery/p1/s2"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The nest that was observed held two eggs, spotted with reddish-brown and white, most thickly towards the base.",
+   "key_sha256": "ac39fe514a37f2b35cd8eac81a3940b06740b9820ea3d24e148055326544427a",
+   "note": "\"The observed nest ... contained two eggs […].\" \"Most thickly towards the base\" renders \"concentrated\".",
+   "rests_on": [
+    "wp:Reproduction/p2/s2"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Morning is the time of day when they call and sing most often.",
+   "key_sha256": "dd791c78e78479d877a40fee75f5e2d15e854fbdc65c75cbd44f8d51a060b3e9",
+   "note": "\"Vocal activity occurs […].\" \"Call and sing\" is a plain rendering of \"vocal activity\".",
+   "rests_on": [
+    "wp:Vocalizations/p2/s4"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It is believed that males have many different territory calls, and that they often mimic other birds in them.",
+   "key_sha256": "0c62181fd016c13dc805d7f4726561a53cfd8ee89c2ab913e053b01038313172",
+   "note": "\"Males are believed […].\" Both the hedge \"believed\" and \"often\" are kept.",
+   "rests_on": [
+    "wp:Vocalizations/p2/s2"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "nf-clutch",
+   "kind": "none",
+   "round": "602",
+   "verdict": "true",
+   "line": "Not shown: a clutch size as a figure. Wikipedia tells only what one observed nest held; the page says that in a line of Nesting. Read for it: Wikipedia, “Antioquia brushfinch”, the revision of 25 November 2026: the part on reproduction says how many eggs the observed nest held and gives no clutch size for the species. Wikidata, item Q580894, revision 2569075544: no clutch size.",
+   "key_sha256": "38e21065d09d997b3d8e4da4ffa53413c2f7e3009ae7c6ed2f7f63edc2f2b33d",
+   "note": "The article gives only that \"The observed nest ... contained two eggs\" (Reproduction/p2/s2), and no list, table or box gives a clutch size. Wikidata has no P7725 statement."
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "These are the measures of the nest that was observed.",
+   "key_sha256": "0c2f2057ed283f2afd22df90270d44e6ae5dab44354239610fb72d2090d03ed4",
+   "note": "The four figures, \"10 cm wide […]\", are said of \"The observed nest\", so the note is right.",
+   "rests_on": [
+    "wp:Reproduction/p2/s2",
+    "wp:Reproduction/p2/s2",
+    "wp:Reproduction/p2/s2",
+    "wp:Reproduction/p2/s2"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled only for a sentence of Wikipedia’s. Colombia is filled whole, but the bird lives on just one high plateau in Antioquia, one of Colombia’s departments. Antioquia and the plateau of Santa Rosa de Osos are not drawn by themselves.",
+   "key_sha256": "1846cd6fed1dcba612970bd6b986bcef97670ad02f42d5229090face42b1c89b",
+   "note": "The map reads \"Lives: Colombia\" and shows only Colombia. The article says the bird is \"endemic to […]\".",
+   "rests_on": [
+    "wp:Habitat_and_Distribution/p1/s1",
+    "wp:Habitat_and_Distribution/p1/s1",
+    "wp:Habitat_and_Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Found on the way to mass",
+   "key_sha256": "d03bae84bc2c10311eec2c1cd7411b4b963f87afe8365bf13dd414fb42185c7e",
+   "note": "\"Noticed this bird […]\" carries \"Found on the way to mass\". The part under the title tells of the bird's description and its rediscovery.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Rediscovery/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s4",
+    "wp:Rediscovery/p1/s2",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Voice and behaviour",
+   "key_sha256": "0b9a0289c6c3d93963816c67135b26c156672177f3e339e74f8eefbae7cc242d",
+   "note": "The lines under the title are on calls, songs and vocal activity, and on behaviour (foraging cues, breeding roles), all from the cited sentences.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1",
+    "wp:Vocalizations/p2/s1",
+    "wp:Vocalizations/p2/s3",
+    "wp:Vocalizations/p2/s4",
+    "wp:Reproduction/p3/s1"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Its genus, Atlapetes, belongs to the family Passerellidae. Many of the genus’s species live in the Andes.",
+   "key_sha256": "fc0f7103ea388812e2ded2f3cab028286f57d1eaf9bc747b5b4d834b4faca650",
+   "note": "The grounds say \"placed in the […]\" and \"many species being […]\". The line keeps \"many\" and adds nothing.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Since it was found again, it has been approved as a species of its own, by a body named South American Classification Committee.",
+   "key_sha256": "96420a9fd16e58c3229d4eb62063736f4b6cbe55cf6f39a1c352c9ed2e6e1cc0",
+   "note": "The grounds say \"Since its rediscovery […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Atlapetes blancae",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "Its relatives",
+   "key_sha256": "d226c0be6e89bb4359db8674b6244b0c1bb0b93c8b4cdd2c3daa7ca013ae56a8",
+   "note": "The lines under the title speak of the genus, the family, the possible closest relative (\"may be most […]\") and its standing as a distinct species. \"Its relatives\" is a fair, general name for this and claims no fact of its own.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3",
+    "wp:Taxonomy/p1/s5",
+    "wp:lead/p1/s2",
+    "wp:Taxonomy/p1/s1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "bird": "Puffinus puffinus",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf1109",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of a seabird standing on a low rocky shore, seen from the side and facing left, with the sea behind it. The bird is dark above and white below, with a slender bill hooked at the tip and webbed feet, and a few small birds fly in the distance.",
+   "agrees": true,
+   "remark": "The figure is a black line engraving on cream paper of one seabird standing in side view with its head to the left, on pale ground with low dark rocks, the sea behind it up to a horizon; it is dark above and white below, the slender bill is hooked at the tip, both webbed feet are shown, and four small V-shaped birds fly in the sky at upper left. Everything the line says can be seen and it says nothing that is not there. It leaves out the cloud in the sky at upper right, the level carriage of the body with long folded wings reaching to the end of the tail, the grey mottling on the cheek and side of the neck between the dark crown and white throat, and that the book prints the name THE MANX SHEARWATER under the figure.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf1109",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 741, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The number printed at the top right of the page is 741, beside the running head PUFFINIDÆ, and the figure stands in the upper part of the page above the heading THE MANX SHEARWATER, so the page number and the place are right. I searched the four quarters and read no name, initials or monogram; the only letter-like marks are short zigzag strokes along the lower edge of the ground in the lower left quarter, which read as grass or ground strokes and spell nothing. The author Saunders and the year 1899 cannot be seen on these pictures, so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  }
+ ]
+}

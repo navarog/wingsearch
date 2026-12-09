@@ -1,0 +1,1334 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Pelargopsis capensis",
+ "common": "Stork-Billed Kingfisher",
+ "card": {
+  "id": 436,
+  "common": "Stork-Billed Kingfisher",
+  "set": "asia",
+  "points": 6.0,
+  "wingspan_cm": 56,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "Kingfishers use their strong bills to dig burrows in river banks, dead trees, or termite nests.",
+  "power": "Choose any 1 [die]. Roll it one for each of your [wetland] birds. If you roll at least 1 [fish], gain 1 from the supply. You may cache it on this bird.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "legge1880-1",
+   "leaf": 383,
+   "page": "295",
+   "lines": [
+    [
+     383,
+     16
+    ],
+    [
+     383,
+     17
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 383,
+     "page": "295",
+     "text_layer": "PELARGOPSIS GURIAL (THE INDIAN STORK-BILLED KINGFISHER.)",
+     "text": "PELARGOPSIS GURIAL. (THE INDIAN STORK-BILLED KINGFISHER.)",
+     "differences": [
+      {
+       "text_layer": "GURIAL (THE",
+       "scan": "GURIAL. (THE"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Indian Stork-billed Kingfisher”, Pelargopsis gurial: the form of India and Ceylon of the card’s species, which the book of 1880 counts as a species of its own; “Halcyon capensis, Jerd.” stands among the names under the heading",
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n382/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 384,
+   "page": "296",
+   "lines": [
+    [
+     384,
+     38
+    ],
+    [
+     384,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 384,
+     "page": "296",
+     "text_layer": "Distribution.—This large and noisy Kingfisher is found more or less on all the rivers and wild streams throughout the island, frequenting likewise the brackish lagoons and backwaters round the eastern and northern coasts, and the large sea-board lakes of the Western Province; in the latter district it is found in large jungle-begirt paddy-fields, and on the Gindurah, Kaluganga, Kelaniganga, and Maha-oya rivers.",
+     "text": "Distribution.—This large and noisy Kingfisher is found more or less on all the rivers and wild streams throughout the island, frequenting likewise the brackish lagoons and backwaters round the eastern and northern coasts, and the large sea-board lakes of the Western Province; in the latter district it is found in large jungle-begirt paddy-fields, and on the Gindurah, Kaluganga, Kelaniganga, and Maha-oya rivers.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n383/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n383/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 384,
+   "page": "296",
+   "lines": [
+    [
+     384,
+     50
+    ],
+    [
+     384,
+     52
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 384,
+     "page": "296",
+     "text_layer": "Jerdon remarks of this Kingfisher that it is found over all India, from the extreme south to Bengal, chiefly where there is much jungle or forest or where the banks of rivers are well wooded—precisely the same conditions which regulate its habitat in Ceylon.",
+     "text": "Jerdon remarks of this Kingfisher that it is found over all India, from the extreme south to Bengal, chiefly where there is much jungle or forest or where the banks of rivers are well wooded—precisely the same conditions which regulate its habitat in Ceylon.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n383/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n383/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 385,
+   "page": "297",
+   "lines": [
+    [
+     385,
+     2
+    ],
+    [
+     385,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 385,
+     "page": "297",
+     "text_layer": "It is common in Bengal, but has been met but rarely in the north-west.",
+     "text": "It is common in Bengal, but has been met but rarely in the north-west.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n384/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n384/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat5",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 385,
+   "page": "297",
+   "lines": [
+    [
+     385,
+     2
+    ],
+    [
+     385,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 385,
+     "page": "297",
+     "text_layer": "At the Sambhur Lake and in Sindh it does not appear to be found.",
+     "text": "At the Sambhur Lake and in Sindh it does not appear to be found.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n384/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n384/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 385,
+   "page": "297",
+   "lines": [
+    [
+     385,
+     8
+    ],
+    [
+     385,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 385,
+     "page": "297",
+     "text_layer": "Habits —The Stork-billed Kingfisher always frequents the vicinity of water, and, as far as my experience goes, feeds entirely on fish and frogs.",
+     "text": "Habits.—The Stork-billed Kingfisher always frequents the vicinity of water, and, as far as my experience goes, feeds entirely on fish and frogs.",
+     "differences": [
+      {
+       "text_layer": "Habits —The",
+       "scan": "Habits.—The"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n384/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n384/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 385,
+   "page": "297",
+   "lines": [
+    [
+     385,
+     9
+    ],
+    [
+     385,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 385,
+     "page": "297",
+     "text_layer": "It is solitary in habit and rather sluggish, taking up its post on the branches of forest-trees overhanging water, or in the mangroves lining brackish lagoons, and at long intervals plunges headlong down on its prey, splashing up the water in its descent.",
+     "text": "It is solitary in habit and rather sluggish, taking up its post on the branches of forest-trees overhanging water, or in the mangroves lining brackish lagoons, and at long intervals plunges headlong down on its prey, splashing up the water in its descent.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n384/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n384/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 385,
+   "page": "297",
+   "lines": [
+    [
+     385,
+     11
+    ],
+    [
+     385,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 385,
+     "page": "297",
+     "text_layer": "Every now and then it gives out its loud discordant cries, and generally moves on to some other likely spot with a straight-on-end and powerful flight.",
+     "text": "Every now and then it gives out its loud discordant cries, and generally moves on to some other likely spot with a straight-on-end and powerful flight.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n384/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n384/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat6",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 385,
+   "page": "297",
+   "lines": [
+    [
+     385,
+     13
+    ],
+    [
+     385,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 385,
+     "page": "297",
+     "text_layer": "It is very early astir in the morning, awakening with its far-sounding laugh the traveller who has halted for the night on the borders of the forest-lined river, or welcoming the sportsman on the termination of his long and early morning drive to some lonely Snipe-ground.",
+     "text": "It is very early astir in the morning, awakening with its far-sounding laugh the traveller who has halted for the night on the borders of the forest-lined river, or welcoming the sportsman on the termination of his long and early morning drive to some lonely Snipe-ground.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n384/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n384/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat7",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 385,
+   "page": "297",
+   "lines": [
+    [
+     385,
+     15
+    ],
+    [
+     385,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 385,
+     "page": "297",
+     "text_layer": "I have seen it, when disturbed by gun-shots, take long flights across extensive paddy-fields, and after reaching a place of safety shout vociferously for a quarter of an hour.",
+     "text": "I have seen it, when disturbed by gun-shots, take long flights across extensive paddy-fields, and after reaching a place of safety shout vociferously for a quarter of an hour.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n384/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n384/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food5",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 385,
+   "page": "297",
+   "lines": [
+    [
+     385,
+     22
+    ],
+    [
+     385,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 385,
+     "page": "297",
+     "text_layer": "I have been more fortunate than this; for I have seen it several times in the act of seizing its prey; but it certainly is a far less active fisher than other members of its family that have come under my notice.",
+     "text": "I have been more fortunate than this; for I have seen it several times in the act of seizing its prey; but it certainly is a far less active fisher than other members of its family that have come under my notice.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n384/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n384/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food6",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 385,
+   "page": "297",
+   "lines": [
+    [
+     385,
+     24
+    ],
+    [
+     385,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 385,
+     "page": "297",
+     "text_layer": "Layard found this bird feeding on crabs and small Mollusca, as well as on fish.",
+     "text": "Layard found this bird feeding on crabs and small Mollusca, as well as on fish.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n384/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n384/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 385,
+   "page": "297",
+   "lines": [
+    [
+     385,
+     25
+    ],
+    [
+     385,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 385,
+     "page": "297",
+     "text_layer": "Nidification— Breeds in secluded spots, excavating a deep hole in the side of a river-bank or in the bund of a tank beneath shady trees.",
+     "text": "Nidification.—Breeds in secluded spots, excavating a deep hole in the side of a river-bank or in the bund of a tank beneath shady trees.",
+     "differences": [
+      {
+       "text_layer": "Nidification— Breeds",
+       "scan": "Nidification.—Breeds"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n384/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n384/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 385,
+   "page": "297",
+   "lines": [
+    [
+     385,
+     26
+    ],
+    [
+     385,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 385,
+     "page": "297",
+     "text_layer": "The nesting-time in Ceylon is during the first three or four months im the year.",
+     "text": "The nesting-time in Ceylon is during the first three or four months in the year.",
+     "differences": [
+      {
+       "text_layer": "im the year",
+       "scan": "in the year"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n384/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n384/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size8",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 385,
+   "page": "297",
+   "lines": [
+    [
+     385,
+     27
+    ],
+    [
+     385,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 385,
+     "page": "297",
+     "text_layer": "Mr. Edward Creasey, Ceylon Survey Dept., found a nest in the Jaffna district which was situated 7 feet from the entrance to the hole; it contained two eggs, which were spherical in shape, pure white, and measured 1:45 by 1:23 inch.",
+     "text": "Mr. Edward Creasey, Ceylon Survey Dept., found a nest in the Jaffna district which was situated 7 feet from the entrance to the hole; it contained two eggs, which were spherical in shape, pure white, and measured 1·45 by 1·23 inch.",
+     "differences": [
+      {
+       "text_layer": "1:45 by 1:23",
+       "scan": "1·45 by 1·23"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n384/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n384/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 385,
+   "page": "297",
+   "lines": [
+    [
+     385,
+     29
+    ],
+    [
+     385,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 385,
+     "page": "297",
+     "text_layer": "Mr. Thompson found it breeding in May on the streams debouching from the Himalayas, and speaks of a nest containing five young ones, near which there were some deserted habitations, each having the appearance of having served its turn as a breeding-place in former years.",
+     "text": "Mr. Thompson found it breeding in May on the streams debouching from the Himalayas, and speaks of a nest containing five young ones, near which there were some deserted habitations, each having the appearance of having served its turn as a breeding-place in former years.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n384/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n384/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name9",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 383,
+   "page": "295",
+   "lines": [
+    [
+     383,
+     29
+    ],
+    [
+     383,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 383,
+     "page": "295",
+     "text_layer": "The Gurial Kingfisher, Latham, Hist. iv. p. 12; The Cape Kingfisher, Kelaart; Brownheaded Kingfisher, Jerdon; Gurial, Beng.; Alcyone, Portuguese in Ceylon.",
+     "text": "The Gurial Kingfisher, Latham, Hist. iv. p. 12; The Cape Kingfisher, Kelaart; Brown-headed Kingfisher, Jerdon; Gurial, Beng.; Alcyone, Portuguese in Ceylon.",
+     "differences": [
+      {
+       "text_layer": "Brownheaded",
+       "scan": "Brown-headed"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n382/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n382/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name10",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 383,
+   "page": "295",
+   "lines": [
+    [
+     383,
+     31
+    ],
+    [
+     383,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 383,
+     "page": "295",
+     "text_layer": "Maha pelihuduwa, lit. “« Great Kingfisher,” also Waturanuwa, Sinhalese.",
+     "text": "Maha pelihuduwa, lit. “Great Kingfisher,” also Waturanuwa, Sinhalese.",
+     "differences": [
+      {
+       "text_layer": "“« Great",
+       "scan": "“Great"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n382/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n382/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size9",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 383,
+   "page": "295",
+   "lines": [
+    [
+     383,
+     32
+    ],
+    [
+     383,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 383,
+     "page": "295",
+     "text_layer": "Adult male. Length 14°75 to 15:3 inches; wing 5°75 to 5:9; tail 3°75 to 40; tarsus 0°7; middle toe 1-0, its claw (straight) 0°42; outer toe 1-0, its claw (straight) 0°3; bill to gape 3:6 to 3°75, depth at gonys-angle 0°S.",
+     "text": "Adult male. Length 14·75 to 15·3 inches; wing 5·75 to 5·9; tail 3·75 to 4·0; tarsus 0·7; middle toe 1·0, its claw (straight) 0·42; outer toe 1·0, its claw (straight) 0·3; bill to gape 3·6 to 3·75, depth at gonys-angle 0·8.",
+     "differences": [
+      {
+       "text_layer": "14°75 to 15:3",
+       "scan": "14·75 to 15·3"
+      },
+      {
+       "text_layer": "5°75 to 5:9",
+       "scan": "5·75 to 5·9"
+      },
+      {
+       "text_layer": "3°75 to 40",
+       "scan": "3·75 to 4·0"
+      },
+      {
+       "text_layer": "tarsus 0°7",
+       "scan": "tarsus 0·7"
+      },
+      {
+       "text_layer": "middle toe 1-0",
+       "scan": "middle toe 1·0"
+      },
+      {
+       "text_layer": "0°42",
+       "scan": "0·42"
+      },
+      {
+       "text_layer": "outer toe 1-0",
+       "scan": "outer toe 1·0"
+      },
+      {
+       "text_layer": "(straight) 0°3",
+       "scan": "(straight) 0·3"
+      },
+      {
+       "text_layer": "3:6 to 3°75",
+       "scan": "3·6 to 3·75"
+      },
+      {
+       "text_layer": "0°S.",
+       "scan": "0·8."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n382/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n382/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 10 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 800 %, the mark after “0·8” is a round point on the line with no tail below it; the comma after “1·0” in the line above has a plain tail; it is a full stop, pale at the line’s end, and the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "gonys-angle 0·8.",
+        "picture_has": "gonys-angle 0·8,",
+        "class": "punctuation"
+       }
+      ],
+      "note": "Not read for certain. The last figure and the mark after it stand at the pale right-hand end of the second line: the figure reads '0·8' but is weak (the 8 looks almost like an S), and the mark after it looks like a comma rather than a clean full stop. It may be a full stop with a smudge. Everything else, all figures and raised decimal points, agrees with the words.",
+      "words": "Adult male. Length 14·75 to 15·3 inches; wing 5·75 to 5·9; tail 3·75 to 4·0; tarsus 0·7; middle toe 1·0, its claw (straight) 0·42; outer toe 1·0, its claw (straight) 0·3; bill to gape 3·6 to 3·75, depth at gonys-angle 0·8.",
+      "then": "kept: enlarged to 800 %, the mark after “0·8” is a round point on the line with no tail below it; the comma after “1·0” in the line above has a plain tail; it is a full stop, pale at the line’s end, and the first reading stands"
+     }
+    ]
+   }
+  },
+  {
+   "id": "size10",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 384,
+   "page": "296",
+   "lines": [
+    [
+     384,
+     1
+    ],
+    [
+     384,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 384,
+     "page": "296",
+     "text_layer": "Female. Length 15-0 to 15:3 inches; wing 6-0 to 6-3; tail 40 to 4-4; tarsus 0-8; bill to gape 3:8.",
+     "text": "Female. Length 15·0 to 15·3 inches; wing 6·0 to 6·3; tail 4·0 to 4·4; tarsus 0·8; bill to gape 3·8.",
+     "differences": [
+      {
+       "text_layer": "15-0 to 15:3",
+       "scan": "15·0 to 15·3"
+      },
+      {
+       "text_layer": "6-0 to 6-3",
+       "scan": "6·0 to 6·3"
+      },
+      {
+       "text_layer": "tail 40 to 4-4",
+       "scan": "tail 4·0 to 4·4"
+      },
+      {
+       "text_layer": "tarsus 0-8",
+       "scan": "tarsus 0·8"
+      },
+      {
+       "text_layer": "gape 3:8",
+       "scan": "gape 3·8"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n383/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n383/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 800 %, the mark after “inches” has a point above and below it a point with a short tail to the left, as the semicolons after “6·3” and “4·4” in the same line have; it is a semicolon, lightly printed, and the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "15·3 inches; wing",
+        "picture_has": "15·3 inches : wing",
+        "class": "punctuation"
+       }
+      ],
+      "note": "Not read for certain. The whole line is lightly printed. The mark after 'inches' looks like a colon (two dots, no tail visible), while the three later marks (after 6·3, 4·4 and 0·8) are plain semicolons; it may be a semicolon whose tail did not print. A small speck also stands just before 'tail'; it is a mark on the paper. All figures and raised decimal points agree with the words.",
+      "words": "Female. Length 15·0 to 15·3 inches; wing 6·0 to 6·3; tail 4·0 to 4·4; tarsus 0·8; bill to gape 3·8.",
+      "then": "kept: enlarged to 800 %, the mark after “inches” has a point above and below it a point with a short tail to the left, as the semicolons after “6·3” and “4·4” in the same line have; it is a semicolon, lightly printed, and the first reading stands"
+     }
+    ]
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 385,
+   "page": "297",
+   "lines": [
+    [
+     385,
+     4
+    ],
+    [
+     385,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 385,
+     "page": "297",
+     "text_layer": "It is not uncommon about Calcutta, and Dr. Hamilton observed that it bred in mud walls in that neighbourhood; it extends to the lower Himalayas.",
+     "text": "It is not uncommon about Calcutta, and Dr. Hamilton observed that it bred in mud walls in that neighbourhood; it extends to the lower Himalayas.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n384/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n384/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 385,
+   "page": "297",
+   "lines": [
+    [
+     385,
+     6
+    ],
+    [
+     385,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 385,
+     "page": "297",
+     "text_layer": "In Burmah it is replaced by the paler race P. burmanica, and even in Cachar Mr. Hume says the Stork-billed Kingfisher belongs more to the latter than to the present species.",
+     "text": "In Burmah it is replaced by the paler race P. burmanica, and even in Cachar Mr. Hume says the Stork-billed Kingfisher belongs more to the latter than to the present species.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n384/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n384/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name11",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 384,
+   "page": "296",
+   "lines": [
+    [
+     384,
+     34
+    ],
+    [
+     384,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 384,
+     "page": "296",
+     "text_layer": "All these species are so nearly allied that they appear to me to be merely races of P. gurial; and I observe Mr. Hume remarks to the same effect, ‘ Stray Feathers,’ 1877, p-19.",
+     "text": "All these species are so nearly allied that they appear to me to be merely races of P. gurial; and I observe Mr. Hume remarks to the same effect, ‘ Stray Feathers,’ 1877, p. 19.",
+     "differences": [
+      {
+       "text_layer": "p-19.",
+       "scan": "p. 19."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n383/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n383/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat1",
+     "habitat4",
+     "range1",
+     "habitat5",
+     "food2",
+     "food3",
+     "voice1",
+     "habitat6",
+     "habitat7",
+     "food5",
+     "food6",
+     "nest1",
+     "nest2",
+     "size8",
+     "nest3",
+     "name9",
+     "name10",
+     "size9",
+     "size10",
+     "range2",
+     "range3",
+     "name11"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 383,
+   "parts": [
+    "A. S. B. p. 47. no. 200 (1849), et Ibis, 1865, p. 30."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 383,
+   "parts": [
+    [
+     "Journ. 1840, Cat.",
+     "Ann. & Mag."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 383,
+   "parts": [
+    "Hist. 1853, xii. p. 177; Legge, Ibis, 1874, p. 14."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 383,
+   "parts": [
+    "E. I. Co. p. 125 (1854); Jerdon, Birds of Ind. i. p. 222."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 383,
+   "parts": [
+    "Hein. ii. p. 156 (1860); Sharpe, P. Z.S. 1870, p. 66; id."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name6",
+   "leaf": 383,
+   "parts": [
+    [
+     "Alced. pl. 54",
+     "Ball, Str."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name7",
+   "leaf": 383,
+   "parts": [
+    [
+     "The Gurial Kingfisher,",
+     "in Ceylon."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 384,
+   "parts": [
+    [
+     "Iris brown, chestnut-brown",
+     "claws dusky."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 384,
+   "parts": [
+    [
+     "The Ceylon race",
+     "5°65 inches."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 384,
+   "parts": [
+    [
+     "Indian examples of",
+     "the gape."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 384,
+   "parts": [
+    [
+     "Mr. Ball gives",
+     "gape 3°55."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 384,
+   "parts": [
+    [
+     "The wing of an",
+     "this bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name8",
+   "leaf": 384,
+   "parts": [
+    [
+     "Mr. Holdsworth was",
+     "Journal, 1840."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 384,
+   "parts": [
+    [
+     "It is also an",
+     "by streams."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 384,
+   "parts": [
+    [
+     "It is pretty",
+     "with fish."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 384,
+   "parts": [
+    [
+     "The lonely tanks,",
+     "that valley."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 385,
+   "parts": [
+    [
+     "When wounded it",
+     "the breast.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 385,
+   "parts": [
+    [
+     "Mr. Ball remarks",
+     "capturing a fish."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 385,
+   "parts": [
+    [
+     "Another writer, Mr.",
+     "in June,"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat1",
+  "habitat4",
+  "range1",
+  "habitat5",
+  "food2",
+  "food3",
+  "voice1",
+  "habitat6",
+  "habitat7",
+  "food5",
+  "food6",
+  "nest1",
+  "nest2",
+  "size8",
+  "nest3",
+  "name9",
+  "name10",
+  "size9",
+  "size10",
+  "range2",
+  "range3",
+  "name11"
+ ]
+}

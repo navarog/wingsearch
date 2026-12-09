@@ -1,0 +1,1167 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once this was an abundant bird. Its fall in recent years is among the fastest of any abundant bird in North America.",
+   "key_sha256": "c84465cfcf810550fae81f5b80e392695f520ae1653abb0f0156c18dfa356e64",
+   "note": "Grounds: \"Formerly abundant ... one of the […]\". The line keeps the \"one of\" as \"among\".",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "drop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Drop in its numbers, past 40 years: 85–98%",
+   "key_sha256": "5092d1d566bb790fab73cd837328229813150418ce385c8718f6ee2f7d0e59cf",
+   "note": "Grounds: \"have dropped 85 […]\". The span, unit and time match.",
+   "rests_on": [
+    "wp:Population/p2/s1"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls it abundant.",
+   "key_sha256": "b6c5a0278a8ba60fae0fcac90b12b51929006e59148eb3fa84b116ca0392084a",
+   "note": "Coues's Key, 1903, p. 480: \"Migratory, abundant\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Why its numbers fell so fast is not well understood.",
+   "key_sha256": "4aa7cd6e8b1865d8e34e84925627a5bd119f84234930f6f59285746296aa69b5",
+   "note": "Grounds: \"for reasons that […]\", said of the rapid decline.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Scientists are working with urgency to learn what causes it.",
+   "key_sha256": "f379bd025aad3ea05504da1e6e6e70dba6785a02975f6a8cf07df9196043ec5c",
+   "note": "Grounds: \"Scientists are urgently […].\"",
+   "rests_on": [
+    "wp:Population/p2/s2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "len-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives the bird’s length as 9.00 to 9.50 and its “extent” as 14.00 to 15.00. It names no unit there; the nest it measures in inches.",
+   "key_sha256": "0e58f68df8d34b987bca883698423837120b7a5ed65cb1f54d74f6abf3f0e743",
+   "note": "The 1903 book gives \"Length 9.00–9.50; extent 14.00–15.00\" with no unit, and the nest as \"7 inches or more across outside\".",
+   "rests_on": [
+    "size1",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird has a pale yellow eye and a pointed bill. Its feathers are black with a faint gloss of green and purple; the female is greyer.",
+   "key_sha256": "97ddb0c7ae543198ac750c2420a0a9aaa1ec89cb894e19b620607c4baf90d282",
+   "note": "Grounds: \"Adults have a […]\" and \"black plumage with […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Brewer’s blackbird, the western bird of the same genus, looks like it, but its bill is longer and the male has an iridescent green head.",
+   "key_sha256": "ad0269a3794133adca71729cc32962cf9e89fe48c388afdecc9650c5c073cbfc",
+   "note": "Grounds: \"resemble the western […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter its feathers are brownish. That is the “rusty” of its name.",
+   "key_sha256": "ac6213b0885e50e76e05e80bf9c0ceb9e99a212f44e3726a6fe664f6ff3e621f",
+   "note": "Grounds: \"'Rusty' refers to […].\"",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book: as usually found in flocks in the United States, in fall, winter and early spring, young and old of both sexes are very rusty, with a light line over the eye.",
+   "key_sha256": "a4ec87b06741f6997a9984b17b8b3037b923026791d966a461e72b981fea2369",
+   "note": "The 1903 book: \"As usually found in flocks in the U. S., in fall, winter, and early spring, young and old of both sexes are very rusty, with light line over eye.\" The hedge \"usually\" is kept.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It prefers wooded places that are wet, and breeds in muskeg and boreal forest.",
+   "key_sha256": "b78c4cbaa2656fed895b0986c8f21cd8766bc8ff4b76aa8ecbcda4a76a6ec8a8",
+   "note": "The grounds say 'prefers wet forested […]'. The line drops 'across northern Canada', which is an allowed omission.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for food where the ground is wet or the water shallow.",
+   "key_sha256": "a67533a7c569f340038bff1e57712fabf70d1426c8dec6882430f41c6da492d2",
+   "note": "The grounds say 'forage on wet […]'.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has it breeding in swampy tangle, in loose colonies.",
+   "key_sha256": "33bd5915dd5cfbaa81d5c365bb9bf8bd998dd53cc6c192b489f462ef68f4f2a3",
+   "note": "Coues 1903 says 'in summer, breeding ... in loose colonies, in swampy tangle'. The kind of source and the year match.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season it eats mainly insects, crustaceans and small fish.",
+   "key_sha256": "b7a6eab35bb9c34bbeb13815c1ed760579231210438c3c21d21f7e755953eba1",
+   "note": "The grounds say 'mainly eating insects […]'. The hedge 'mainly' is kept.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Dragonflies are an important summer food, both as larvae and when they emerge.",
+   "key_sha256": "cddc85500658e712a83b79aed06a7e99932613143b4adfe95c281568233b642d",
+   "note": "The grounds say 'Emerging dragonflies and […]'.",
+   "rests_on": [
+    "wp:Habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Winter makes it more flexible: its food then includes grains, such as rice and corn, and other seeds.",
+   "key_sha256": "f0b043fbca0a728e5674befc7595d85b39ccb8441446f7482b514c2b3df90c10",
+   "note": "The grounds say 'In winter, their […]'. 'Winter makes it more flexible' is only a plainer rewording.",
+   "rests_on": [
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In broken-up landscapes, birds wintering there may depend as well on mast, the crop of seed-bearing trees such as oaks and pecans.",
+   "key_sha256": "a1d85563b84fbb2d6fd3e353398149173bb564da92b527105da3f1b07156c4a1",
+   "note": "The grounds say 'In fragmented landscapes […]'. The hedge 'may' is kept.",
+   "rests_on": [
+    "wp:Behavior/p1/s3"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually nests by the edge of a pond or a wetland. The nest is a cup in a dense shrub or a tree, often above the water.",
+   "key_sha256": "0526f6f25a42421f01bd2c128028d1f27fb787111f69fd3a1662c96ac366ae09",
+   "note": "The grounds say 'usually nest at […]'. Both hedges are kept.",
+   "rests_on": [
+    "wp:Habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book describes a firm, bulky nest of sticks and grasses mixed with moss and mud, 7 inches or more across on the outside and 5 deep.",
+   "key_sha256": "c08df79f9d4338cec0d05dc4462170dd70ee514cf0f9bf3d410d6030a2259ec2",
+   "note": "Coues 1903 says 'of sticks and grasses mixed with moss and mud ... firm, durable structure, quite bulky, 7 inches or more across outside, and 5 deep'.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs, says a 1903 book, are dull greenish, bluish or greyish white, flecked and mottled with dark browns.",
+   "key_sha256": "6f9149511ffb32961fc023bd4f131dd0fdec3eac67b26ed199eade0555a9d364",
+   "note": "Coues 1903 says the eggs are 'dull greenish, bluish, or grayish white, flecked and mottled with dark browns'.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "incub",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book: the eggs are said to be sat on for 14 days, and the young are said to leave the nest at 16 days.",
+   "key_sha256": "948856986794e23f0cf45ae2ce1ce645b0845b3150c7f885a2ca6071cec49ae6",
+   "note": "Coues 1903: \"Incubation is said to last 14 days, and the young to leave the nest in 16 days\". The figures and the hedge \"said to\" are kept, and the source is the same book.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "early",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a bird of the boreal forest it nests rather early.",
+   "key_sha256": "ee126d3c0d8cd9f90607c7b7aa347ff1efcadc73c5c65ba59e2c26cc26512791",
+   "note": "\"nests relatively early […]\" is rendered faithfully as \"rather early\".",
+   "rests_on": [
+    "wp:Behavior/p3/s1"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On migration and on its winter grounds it feeds in flocks, some all of its own kind, some mixed with European starlings, common grackles and red-winged blackbirds.",
+   "key_sha256": "2c1baed288c5ff2c99b5f48ecc3d0c7ed6b58aae1eafd4457c49b581d127e436",
+   "note": "\"feed in flocks […]\". The line matches, with the species in a different order.",
+   "rests_on": [
+    "wp:Behavior/p2/s1"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "More often it roosts together with other blackbirds. Some of its roosts are small, in the brush of old fields; others are huge mixed flocks, sometimes in built-up areas.",
+   "key_sha256": "4e86b69f97abdaddcaeaee26b170379f47cdbe24f2c6462569e4ac9a21566538",
+   "note": "\"more often roost […]\". The hedges \"some\" and \"sometimes\" are kept.",
+   "rests_on": [
+    "wp:Behavior/p2/s2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female both sing in late winter and in spring, above all on warm days. For most of the winter, and while migrating in fall, the bird is fairly quiet.",
+   "key_sha256": "7664fae8968ee000dd67556da5af25d0997171cae500c3933a2f7faa805fb69f",
+   "note": "\"Fairly quiet in […]\". The line matches, including \"most of\" and \"particularly\".",
+   "rests_on": [
+    "wp:Behavior/p4/s1"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song is made of gurgles and high squeaks.",
+   "key_sha256": "dc6a9d7c77b7353b743ba802dc90500950bbe2b00953c6a7a82f9b8cae24d9a2",
+   "note": "\"The song consists […].\"",
+   "rests_on": [
+    "wp:Behavior/p4/s2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the book’s “E. N. Am.”, eastern North America, the map fills Canada and the main part of the United States, each whole: more land than the book means. Greenland and Lower California, where the book calls the bird accidental, are not drawn.",
+   "key_sha256": "7c9754254d2593151b45c658e2470e86b289595b0b1a9c35e02d83ee3e0bdaec",
+   "note": "The legend gives \"E. N. Am.\" filled as Canada and United States (main part), and the line itself says this is more than the book means. The rule's text lists \"accidental in Greenland and Lower California\" under \"Named in the book, not drawn\", as the line says.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds across Canada and in Alaska, and also in the Adirondack Mountains of New York, on Michigan’s Upper Peninsula and in New England.",
+   "key_sha256": "f02882fd81034f58f915464de737b9f36eca50a05227ae5e11fdc47266729b5e",
+   "note": "\"breeding habitat ... across Canada, New […]\". All the places are kept, in a different order.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the winter it migrates south-east, to the United States: to the east and south-east of the country and, in parts, to the Grain Belt.",
+   "key_sha256": "01c7dc8cbd0948b3ec515fe9bbdd987f708d20c1b313b9a81af44bf039c031c9",
+   "note": "\"migrating southeast to […]\" and \"migrate to the […]\". The line leaves out the stray birds in Mexico, which is allowed.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The lower Mississippi Valley has the biggest winter gatherings. Smaller ones are on the south Atlantic coastal plain and on the Piedmont.",
+   "key_sha256": "4d083f1eb8972dcb07e31c356afe3d5bbda1e6f00c84b5cf4eda0e12b7e8e511",
+   "note": "\"The largest wintering […].\"",
+   "rests_on": [
+    "wp:Behavior/p3/s4"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some stray into Mexico at times. Strays have also been reported from Greenland and from Russian Siberia.",
+   "key_sha256": "3f58d9f6c962b9c2e07aa810aaff29604520b8597e467d11ac355a3ca6950b07",
+   "note": "\"sometimes straying into Mexico\" and \"Additional vagrants have […] in Greenland and Russian Siberia\" carry both sentences, and the hedge is kept as \"at times\".",
+   "rests_on": [
+    "wp:Habitat/p2/s1",
+    "wp:Habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It was moved up from Least Concern to Vulnerable on the Red List of 2007: it had proved rarer than was believed before.",
+   "key_sha256": "07c71f4ad12820815b81edee4f0d2ade644e28e1e79a11ad667ee4efca2d2d5c",
+   "note": "\"Rarer than previously […]\" matches the line.",
+   "rests_on": [
+    "wp:Population/p1/s5"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nobody is sure of the reasons. Losing its habitat is likely a big part of the decline.",
+   "key_sha256": "ca013cd6d3c162b874e41d19a4ffa978701071dca94a5bde7df6c3dffaf47a98",
+   "note": "\"The reasons are […]\": the line keeps the hedge \"likely\".",
+   "rests_on": [
+    "wp:Population/p1/s2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That loss likely has several causes, among them forests cleared for forestry, hydroelectric projects, and development for mining, gas and oil.",
+   "key_sha256": "8257da934ce5b0c6541f31ef94652676c0a71f188d6b751b95e8864a651b0062",
+   "note": "\"likely due to […]\": the line keeps the hedge and the list.",
+   "rests_on": [
+    "wp:Population/p1/s3"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the south-eastern U.S., mixed flocks of blackbirds are poisoned on purpose, to kill brown-headed cowbirds, red-winged blackbirds and common grackles. That may play a part too; so far nobody has estimated how many rusty blackbirds it kills.",
+   "key_sha256": "1caa68e37835d6a82f0f1a5750b72348031f1236a7f3a5c59ab4a1cc3526278a",
+   "note": "\"Deliberate poisoning of […]\": the line names the same targets and region and keeps the hedge.",
+   "rests_on": [
+    "wp:Population/p1/s6"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For the birds of north-eastern North America, contamination with mercury may be a problem. Acid rain, in the east of the range, may be leaving fewer of the calcium-rich invertebrates it depends on for food.",
+   "key_sha256": "b4167a1e506d55da71eae9c6bc71b9c0697da2e5cbc2b4d59a740b0a29e3efbe",
+   "note": "\"Mercury contamination may […]\" and \"acid rain may […]\": the line keeps both hedges and both places.",
+   "rests_on": [
+    "wp:Population/p1/s4",
+    "wp:Population/p1/s7"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Since 2005 an international working group for this bird has coordinated and carried out research on it.",
+   "key_sha256": "cf029816029d8c4fb7d8d95d8c15282ebc5214b5d2927352f8751fb89d614856",
+   "note": "\"The International Rusty […]\" carries the line.",
+   "rests_on": [
+    "wp:Population/p2/s4"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Very rarely, when food is extremely short, it attacks small passerine birds (perching birds).",
+   "key_sha256": "eb0a501463c58a41f75fd39fb5faeb1e3417fd165748bfe488171b5a79f99cce",
+   "note": "\"very rarely will […]\" matches the line.",
+   "rests_on": [
+    "wp:Behavior/p1/s4"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its autumn migration is slow: birds often stay well into December in the northern states. In spring it migrates much faster.",
+   "key_sha256": "dc226f5a7837fd79b3e8e503e0bb74202dfba50c630bb6890666879927adc0fe",
+   "note": "\"autumn migration is […]\": the line keeps \"often\".",
+   "rests_on": [
+    "wp:Behavior/p3/s3"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is one of the New World blackbirds, a medium-sized one, and a close relative of the grackles. An older name for it is “rusty grackle”.",
+   "key_sha256": "c0f0694b358b91260ede4d499e07426a6a8e743644b246488505483a475a548a",
+   "note": "\"a medium-sized […])\" carries the line.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book gives it two English names: Rusty Grackle and Thrush Blackbird.",
+   "key_sha256": "b1db411348ea1532977c1b0fae6ebb91a60c4cd8e668e3cc5e0100d15e8b655f",
+   "note": "The grounds give \"Rusty Grackle. Thrush Blackbird.\" from Coues, Key to North American Birds, vol. 1, 1903, so the 1903 book and both names match.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Latin carolinus, says the 1903 book, means “of Charles” and points to what is now North or South Carolina, a name found in French as early as 1564.",
+   "key_sha256": "9759b1187e65cdb5ae3ec96c197b9b97ff52ae3d47b949f86bb64df4131cee0f",
+   "note": "The grounds say \"of or pertaining to Carolus, Charles … referring to the present N. or S. Carolina, name of which is found in French as early as 1564\", which the line restates.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Which King Charles is meant, the book leaves open: Charles II of England or Charles IX of France.",
+   "key_sha256": "ed0ca451c7f26e064b6960ab3b33bc885b1056edb5461a55515624e33144aedb",
+   "note": "The grounds say \"whether King Charles II. of England or IX. of France\", so the book leaves the choice open.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Worked out by citizen science projects, the Christmas Bird Count among them.",
+   "key_sha256": "2f07b6099922c655c71d42c4f4836801e9ea2f30c9e9bd565a46c08031f93077",
+   "note": "The grounds say \"citizen science projects […]\", which matches the figure beside the note.",
+   "rests_on": [
+    "wp:Population/p2/s1"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both weights are Wikidata’s: one for a grown male, one for a grown female.",
+   "key_sha256": "43b42c16857705c2336dc5df590df1c9c2a90107f915b78f95fdc5e135aa1bc2",
+   "note": "Wikidata gives 64.3 gram for a male organism and 55.2 gram for a female organism, both with the role \"adult weight\".",
+   "rests_on": [
+    "wd:P2067:2",
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The words under the pictures are Wikipedia’s. A beetle stands for “insects”, a shrimp for “crustaceans”.",
+   "key_sha256": "69cfdddc0fd629a6f28808ae0826ef8298a92e622a7855eaeaa4edd8e14b556d",
+   "note": "The words \"insects\", \"crustaceans\" and \"grains\" are Wikipedia's, and the beetle is held as a stand-in for \"insects\". But the picture under \"crustaceans\" is \"unread\": only its file name \"delapouite/shrimp\" says it is a shrimp.",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. to Labrador and the Hudson Bay region, thence N. W. to Alaska and Behring Sea”, and the map does not draw it: limits (“N. to”, “N. W. to”): the book says how far north and north-west the range runs, and these words by themselves fill no land; a bay and a sea are no lands.",
+   "key_sha256": "690cd20f8702e44ecbf2b5d986af542921e8f33d75812a64c29725cc09e25fab",
+   "note": "\"N. to Labrador … thence N. W. to Alaska and Behring Sea\" gives how far the range runs, not lands the bird is said to live in. Hudson Bay and Behring Sea are waters, not lands.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “in the U. S. extending W. regularly to the Dakotas, Nebraska, Indian Territory, and Texas, sparingly to the Rocky Mts.”, and the map does not draw it: limits (“W. … to”): the book says how far west the bird goes inside the United States; the last of them is a range of mountains.",
+   "key_sha256": "fe5aa5f0d71804a6b3baaf3cb8fa479cf9fb894e6fa47e4645ed3de24b7a585a",
+   "note": "\"in the U. S. extending W. regularly to the Dakotas … sparingly to the Rocky Mts.\" gives a western limit, and the Rocky Mts. are a range of mountains.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “accidental in Greenland and Lower California”, and the map does not draw it: the book calls the bird accidental there: a straggler, not a bird that lives there.",
+   "key_sha256": "2b40fa47b450447a99050e4c3a2bc81d846c613e4b1638e9a7c4ba344a542c2b",
+   "note": "The book says \"accidental in Greenland and Lower California\", i.e. the bird only strays there.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “breeding from N. New England, New York, and Michigan northward”, and the map does not draw it: a limit and a direction (“from … northward”): the book says where the breeding range begins in the south, and these words by themselves fill no state.",
+   "key_sha256": "8187cfc52934dc9b0d602355e7681d3383098ca998af029af7417edd8f347b41",
+   "note": "\"breeding from N. New England, New York, and Michigan northward\" can be read as saying the bird breeds in (northern parts of) New York and Michigan, which the rule would let fill as Breeds. So \"fill no state\" is questionable.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Canada and the main part of the United States are filled for a 1903 book’s “E. N. Am.”, each whole. A sentence of Wikipedia’s marks Canada, Alaska, Michigan and New York as “Breeds”; of the last two it names only a part. New England is not marked as a breeding land. Mexico, Greenland and Siberia, where the last line below has only strays, are not filled.",
+   "key_sha256": "33e201fb422f812e0c273f766951a2d6d1b21cc90b021b03884d77bdaa80367c",
+   "note": "The note correctly describes the map. It fills Canada and the US (main part) for “E. N. Am.” and Canada, Alaska, Michigan and New York as “Breeds”, naming only the Upper Peninsula and the Adirondacks for the last two. New England is not marked, and Greenland, Mexico and Siberia are given only as strays or accidental. The fills it describes are faulty (see map-1 and map-2), but the note reports them truly.",
+   "rests_on": [
+    "range2",
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p2/s1",
+    "wp:Habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “E. N. Am.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "308b63615581e4eecb50b62ea2c6f1c4d36408b48960f0041ace2d0c019ed745",
+   "note": "“E. N. Am.” (eastern North America) is a direction on a continent, not the name of Canada or an older or shorter name for it. The book names Labrador and the Hudson Bay region only as limits (“N. to …”), which the rule says are not filled.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “E. N. Am.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0e10399c5c18cc3c008adc676193aee1bacdb9c200b6cca5d539112139c45205",
+   "note": "The fill is given for “E. N. Am.”, which is a direction on a continent, not a name of the United States. The book does name “the U. S.” elsewhere, but not in the words this item rests on.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Canada”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5cdbf053f65bacad806e5aab02c490034e5711a95a7ba7e19b40d20726ca2233",
+   "note": "“Their breeding habitat is … across Canada” names Canada as a breeding land without a hedge.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the areas “Michigan” and “New York” are filled and listed under “Breeds”, for these words of Wikipedia’s: “the Upper Peninsula of Michigan, the Adirondack Mountains in New York”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "58a5725c4e63471d63a1f8e828d816b00839a041474ad79cc701a21a0b3a8115",
+   "note": "The sentence gives breeding only for “the Upper Peninsula […]” and “the Adirondack Mountains […]”. Filling each state whole as “Breeds” says more than these parts carry, and the part-fills-whole allowance is stated only for books.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Alaska”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "bf5fa698895e7bb319064be29cabee455661155f397d6cf5670d05a38dc3b3c3",
+   "note": "“Their breeding habitat is … across … Alaska” names Alaska as a breeding land without a hedge.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fast decline",
+   "key_sha256": "5b27561eef382c453fe782005792ee36b4de599327464457a566daaf519a0103",
+   "note": "“one of the […]” and “dropped 85%–98 […]” carry “The fast decline”.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Population/p2/s1",
+    "nest1",
+    "wp:lead/p2/s1",
+    "wp:Population/p2/s2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male’s weight",
+   "key_sha256": "1039d50ad6dc247c080ce72a153ffb25df649ee466761b9518fd6be82362efb6",
+   "note": "Wikidata gives “mass: 64.3 gram; sex or gender: male organism; role: adult weight”, which is a grown male’s weight.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female’s weight",
+   "key_sha256": "e724c1437dae98a4269c8fc2641cf8fcfba1db56d93987e9765428f3b81d78f8",
+   "note": "Wikidata gives “mass: 55.2 gram; sex or gender: female organism; role: adult weight”, which is a grown female’s weight.",
+   "rests_on": [
+    "wd:P2067:3"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "8831dea4f3a8b16d2526386a0e972ae72549c511a84d3a76dd2e5425059f36cc",
+   "note": "The part holds weights, the book’s length and extent, and the plumage, eye and bill descriptions, so “Size and look” claims nothing beyond them.",
+   "rests_on": [
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "size1",
+    "size2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s3",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "8056f6a48b5bbb7b5f271bf43eed606f3fa0fcc1af32e8b6dd9f2524bfff1451",
+   "note": "The book's \"Eggs 4–5, usually 4\" gives the number of eggs laid, which is a clutch. The page keeps the hedge \"usually 4\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book’s words.",
+   "key_sha256": "bab0d91c3cd276bc53eb0ffae03b11ab77b0dfb1166039ce8863d71d505987c4",
+   "note": "The ground is Elliott Coues, Key to North American Birds, vol. 1, 1903, p. 480, so \"A 1903 book\" names the right kind of source and year.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the label claims nothing more than that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "For the book’s “E. N. Am.”, eastern North America, the map fills Canada and the main part of the United States, each whole: more land than the book means. Greenland and Lower California, where the book calls the bird accidental, are not drawn.",
+   "key_sha256": "d31e6b4ee6bf8e6a89ce092f4d8aa7694bd8aeeee3076b0ab40b575a28617f0f",
+   "note": "The legend shows “E. N. Am.” filled as Canada and United States (main part), and the book has “accidental in Greenland and Lower California”, which the map lists as not drawn. The line rightly says this fills more land than the book means.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A beetle stands for “insects”.",
+   "key_sha256": "60bcaa0852fa7a28381e05491744b60d847b75d470d420fdd444fe38f438e73e",
+   "note": "“insects” and “grains” are words of Wikipedia's diet sentences. The picture under “insects” is a scarab beetle, judged a stand-in, so “a beetle stands for” is accurate.",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “breeding from N. New England, New York, and Michigan northward”, and the map does not draw it: a limit (“from … northward”): the book says from where northward it breeds, not that it breeds all through those states.",
+   "key_sha256": "6db25c240a44fcf540e1fd6e4ce740ce6f5c2449464d4fa7b3da72483bf5423f",
+   "note": "The book says “breeding from N. New England, New York, and Michigan northward”. This is a limit with a direction, and the map lists it as named in the book, not drawn.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Canada and the main part of the United States are filled for a 1903 book’s “E. N. Am.”, each whole. A sentence of Wikipedia’s marks Canada and Alaska as “Breeds”. New England, Michigan and New York, of which the first line below names breeding places, are not marked as breeding lands. Mexico, Greenland and Siberia, where the last line below has only strays, are not filled.",
+   "key_sha256": "84faa6228106599ad802abb36062a6743e994a01316e23cb3f18967fd3ad8479",
+   "note": "Each part matches the grounds. The map fills Canada and United States (main part) for “E. N. Am.” and has Breeds for Canada and Alaska. New England, Michigan's Upper Peninsula and New York's Adirondacks are named only in the page line. Mexico (“sometimes straying”) and Greenland and Russian Siberia (“vagrants”) are not filled.",
+   "rests_on": [
+    "range2",
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p2/s1",
+    "wp:Habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "false",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “E. N. Am.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "308b63615581e4eecb50b62ea2c6f1c4d36408b48960f0041ace2d0c019ed745",
+   "note": "“E. N. Am.” (eastern North America) is a region spanning several lands, not the name of Canada or an older or shorter name for it. Filling the whole of Canada also takes in land the book reaches only by a limit (“N. to Labrador… thence N. W. to Alaska”).",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "602",
+   "verdict": "false",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “E. N. Am.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0e10399c5c18cc3c008adc676193aee1bacdb9c200b6cca5d539112139c45205",
+   "note": "“E. N. Am.” does not name the United States, and the main part of the United States reaches well west of what the book's words cover. The book gives the west only as limits: “regularly to the Dakotas… Texas, sparingly to the Rocky Mts.”",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book says “in winter, more or less dispersed in the U. S.”: the map fills the United States whole, without Alaska and Hawaii, as a winter land. The book also has it breeding there in summer, from northern New England, New York and Michigan northward. Greenland and Lower California, where the book calls the bird accidental, are not drawn.",
+   "key_sha256": "a9e373d18732c47ebe6989d3c78e6d9b1782d79a4c80813c6e2db5c430c14f9c",
+   "note": "The book has \"in winter, more or less dispersed in the U. S.\", \"breeding from N. New England, New York, and Michigan northward\" and \"accidental in Greenland and Lower California\". The map grounds list those last two as not drawn and fill the United States (main part) under Winters.",
+   "rests_on": [
+    "nest1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The book names “E. N. Am.”, and the map does not draw it: a part of a continent, told by a direction; no area of the map’s set has that name. A ruling of 7 Dec 2026 draws such words as Canada and the United States; on this map those two lands are filled for other words, which name them.",
+   "key_sha256": "e6eb0d2f4e4afc500e7aa7af8887f1dd39098c8040950fd92219a025c7258347",
+   "note": "\"E. N. Am.\" is a direction and part of a continent, so leaving it undrawn fits the grounds. But no ground shows the \"ruling of 7 Dec 2026\" the line cites, or what Canada and the United States are filled for on this map.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The book names “extending W. regularly to the Dakotas, Nebraska, Indian Territory, and Texas, sparingly to the Rocky Mts.”, and the map does not draw it: limits (“W. … to”): the book says how far west the bird goes inside the United States; the last of them is a range of mountains.",
+   "key_sha256": "94fa54b249ce181461d7c5c072af61e67338f8241e3ffc3a69062a19d5fa5f2e",
+   "note": "The book has \"in the U. S. extending W. regularly to the Dakotas, Nebraska, Indian Territory, and Texas, sparingly to the Rocky Mts.\" These are westward limits inside the U.S., and the last is a mountain range.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The United States, without Alaska and Hawaii, is filled as a winter land from a 1903 book. Canada and Alaska are marked “Breeds” for a sentence of Wikipedia’s. New England, Michigan and New York, where the first line below has it breeding too, are not marked as breeding lands. Mexico, Greenland and Siberia, where the last line below has only strays, are not filled.",
+   "key_sha256": "1c907a4c61cf4b4049d610ec15d4a70b67e8e443f9c5cae1f9991bc1bf16753a",
+   "note": "The map fills the United States (main part) as Winters from the 1903 book and Canada and Alaska as Breeds from Wikipedia's breeding sentence. New England, Michigan and New York, named in \"It breeds across Canada and in Alaska, and also in…\", are not marked as breeding, and the page line \"Some stray into Mexico… Greenland and… Russian Siberia\" gives only strays there, which are not filled.",
+   "rests_on": [
+    "nest1",
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p2/s1",
+    "wp:Habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “in winter, more or less dispersed in the U. S.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "71f654a51bc1ef5592625320172a148f3e6d63c3ce96b3aa49f71f3560d91c91",
+   "note": "\"In winter, more or less dispersed in the U. S.\" names the United States and says the bird spends the winter there, which matches the legend's Winters. The hedge \"more or less dispersed\" means perhaps only part of the area, which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "The book’s “E. N. Am.”, eastern North America, is not drawn by that name: the United States is filled whole, without Alaska and Hawaii, for the book’s “in winter, more or less dispersed in the U. S.”, and Canada for a sentence of Wikipedia’s. In summer the book has the bird breeding from northern New England, New York and Michigan northward. Greenland and Lower California, where it calls the bird accidental, are not drawn.",
+   "key_sha256": "a101127d048919bf6ab41153ff91cb70e3b9908101096facc52729de68b2ea09",
+   "note": "The legend and map grounds carry each claim: “E. N. Am.” is listed as named in the book but not drawn; Winters is “United States (main part)” for “in winter, more or less dispersed in the U. S.”; Breeds Canada rests on Wikipedia's words. The breeding range “from N. New England, New York, and Michigan northward” and “accidental in Greenland and Lower California” are also not drawn. “Without Alaska and Hawaii” is read from “main part”, with Alaska filled separately as Breeds.",
+   "rests_on": [
+    "nest1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The book names “E. N. Am.”, and the map does not draw it: a part of a continent, told by a direction; no area of the map’s set has that name.",
+   "key_sha256": "297ca362a81899212e5e9f45250b9c6e61b8960f33e2dabdce40a1bbffd2d723",
+   "note": "The book's “E. N. Am.” (eastern North America) is a part of a continent told by a direction. The map's rule lists it under “Named in the book, not drawn: E. N. Am”, so it is not drawn as an area.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "605",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "8534b89aab1d2e0dd6e6ee664a46da14c9170e9059f0a66830aecc3bcc593c1c",
+   "note": "The title stands over weights (64.3 g male, 55.2 g female), the 1903 book's length and extent, and the plumage, eye and bill descriptions. 'Size and look' claims nothing beyond these.",
+   "rests_on": [
+    "wd:P2067:2",
+    "wd:P2067:3",
+    "size1",
+    "size2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "which",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "The book’s “E. N. Am.”, eastern North America, is not drawn by that name: the United States is filled whole, without Alaska and Hawaii, for the book’s “in winter, more or less dispersed in the U. S.”, and Canada for a sentence of Wikipedia’s. In summer the book has the bird breeding from northern New England, New York and Michigan northward. Greenland and Lower California, where it calls the bird accidental, are not drawn.",
+   "key_sha256": "8368976b33e694ea6872ab522bd226b69e4ec17a865b0e229e625fd259f6ae0e",
+   "note": "The map's legend fills the United States (main part) as Winters for the book's \"in winter, more or less dispersed in the U. S.\", and Canada as Breeds for Wikipedia's sentence. \"Breeding from N. New England, New York, and Michigan northward\" and the accidental records in Greenland and Lower California are listed as named in the book but not drawn, as the line says.",
+   "rests_on": [
+    "nest1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "606",
+   "verdict": "true",
+   "line": "The United States, without Alaska and Hawaii, is filled as a winter land from a 1903 book. Canada and Alaska are marked “Breeds” for a sentence of Wikipedia’s. The same sentence names New England and parts of Michigan and New York as breeding places; those are not marked as breeding lands. Mexico, Greenland and Siberia, where the last line below has only strays, are not filled.",
+   "key_sha256": "1f3a5c4c42cedd40b4755d6f7fe62206874d644fbac4becb9aa03c79e057bed5",
+   "note": "The map has Breeds: Canada, Alaska (from \"across Canada, ... and Alaska\") and Winters: United States (main part) from the 1903 book; New England, Michigan and New York are not marked as breeding. Mexico (\"sometimes straying\") and Greenland and Siberia (\"vagrants\") are only strays and are not filled.",
+   "rests_on": [
+    "nest1",
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p2/s1",
+    "wp:Habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "606",
+   "verdict": "true",
+   "line": "On the map the areas “Canada” and “Alaska” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Canada, New England, the Upper Peninsula of Michigan, the Adirondack Mountains in New York and Alaska”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a73fabbb6758d3ddfc19f34081bdc9c0e68e6cf5dec83d6a13fa04c1328a4f8b",
+   "note": "\"Their breeding habitat is ... across Canada, New […]\" names Canada and Alaska as breeding lands, with no hedge.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "which",
+   "kind": "say",
+   "round": "611",
+   "verdict": "true",
+   "line": "The book’s “E. N. Am.”, eastern North America, is not drawn by that name: the United States is filled whole, without Alaska and Hawaii, for the book’s “in winter, more or less dispersed in the U. S.”, and Canada for a sentence of Wikipedia’s. In summer the book has the bird breeding from northern New England, New York and Michigan northward. Greenland and Lower California, where it calls the bird accidental, are not drawn.",
+   "key_sha256": "a303e4fa67e4ec67dd345e5bbadd9f0406fc942139c8aa87bb97f55c43d0774a",
+   "note": "The book gives \"E. N. Am.\" and \"in winter, more or less dispersed in the U. S.\", breeding \"from N. New England, New York, and Michigan northward\", and \"accidental in Greenland and Lower California\". The legend fills the United States (main part) for the winter words and Canada for Wikipedia's sentence, and lists the other names as not drawn, so the line matches.",
+   "rests_on": [
+    "nest1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "The United States, without Alaska and Hawaii, is filled as a winter land from a 1903 book. Canada and Alaska are marked “Breeds” for a sentence of Wikipedia’s. So are the six states of New England, which the same sentence names as a whole: Maine, New Hampshire, Vermont, Massachusetts, Rhode Island and Connecticut. The sentence also names parts of Michigan and New York as breeding places; those two states are not marked as breeding lands. Mexico, Greenland and Siberia, where the last line below has only strays, are not filled.",
+   "key_sha256": "d9b1e2cd0631f53de5194d4fc1c691087e80007773789a94bfaaa75947f1b165",
+   "note": "The legend fills the United States (main part) as Winters from the 1903 book, and Canada, Alaska and the six New England states as Breeds for \"Canada, New England, ... and Alaska\". Michigan's Upper Peninsula and the Adirondacks are named but not filled, and Mexico, Greenland and Siberia appear only as strays (\"sometimes straying into Mexico\", \"vagrants ... Greenland and Russian Siberia\") and are not filled.",
+   "rests_on": [
+    "nest1",
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p2/s1",
+    "wp:Habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "611",
+   "verdict": "true",
+   "line": "On the map the areas “Maine”, “New Hampshire”, “Vermont”, “Massachusetts”, “Rhode Island” and “Connecticut” are filled and listed under “Breeds”, for these words of Wikipedia’s: “New England”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9ca45a78a66946bb3d29711a821631366f4ae04fb16d7ec682f12c4fe5865b87",
+   "note": "\"Their breeding habitat is ... across Canada, New England, ...\" names New England as a whole as a breeding land, without hedge, so the fill covers its six states. The 6 Dec 2026 ruling speaks of a name holding two areas; I read it as covering a name holding six.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "702",
+   "verdict": "doubt",
+   "line": "The book names “E. N. Am.”, and the map does not draw it: a part of a continent, named as a whole; no area of the map’s set has that name, and the two lands of that part, Canada and the United States, are on the map for other words.",
+   "key_sha256": "c4c6b8dbed0c1503c95a76241cf362ac4690c25f4fd33e250692f2251f9145a2",
+   "note": "The book does say \"E. N. Am.\", and its other words name \"the U. S.\" and Labrador and the Hudson Bay region, which lie in Canada. But the grounds give neither the map's set of names nor what the map fills, so it is unclear that no area has that name or that Canada and the United States are drawn for other words.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Euphagus carolinus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "703",
+   "verdict": "true",
+   "line": "The book names “E. N. Am.”, and the map does not draw it: the eastern part of a continent, named as a whole; these words name no land by itself.",
+   "key_sha256": "423e807f5fd202bc979849219b947c23c6f8083558347333f5565e5c5f2df916",
+   "note": "The book's words \"E. N. Am.\" (eastern North America) name a broad region of the continent, not one land of the map's set. So leaving it undrawn and saying it names no land by itself matches the grounds.",
+   "rests_on": [
+    "range2"
+   ]
+  }
+ ]
+}

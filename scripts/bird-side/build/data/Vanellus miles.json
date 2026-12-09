@@ -1,0 +1,1127 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Vanellus miles",
+ "common": "Masked Lapwing",
+ "card": {
+  "id": 313,
+  "common": "Masked Lapwing",
+  "set": "oceania",
+  "points": 1.0,
+  "wingspan_cm": 80,
+  "egg_limit": 3.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Asia",
+   "Oceania"
+  ],
+  "fact_line": "These birds defend their nests with loud calls and swooping attacks using the spurs on their wings.",
+  "power": "Reset the birdfeeder, then, for each type of food in the birdfeeder, gain 1 of that type.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-2",
+   "leaf": 232,
+   "page": "220",
+   "lines": [
+    [
+     232,
+     22
+    ],
+    [
+     232,
+     23
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 232,
+     "page": "220",
+     "text_layer": "Sp. 501. LOBIVANELLUS PERSONATUS, Gould. Maskep PLover.",
+     "text": "Sp. 501. LOBIVANELLUS PERSONATUS, Gould. Masked Plover.",
+     "differences": [
+      {
+       "text_layer": "Maskep PLover.",
+       "scan": "Masked Plover."
+      }
+     ]
+    }
+   ],
+   "level": "form, as a species heading",
+   "speaks_of": "Lobivanellus personatus, Gould, “Masked Plover”: the northern form of the card's species",
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n231/mode/1up",
+   "of": "of the form miles",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "w",
+   "volume": "gould1865-2",
+   "leaf": 230,
+   "page": "218",
+   "lines": [
+    [
+     230,
+     21
+    ],
+    [
+     230,
+     22
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 230,
+     "page": "218",
+     "text_layer": "Sp. 500. LOBIVANELLUS LOBATUS. WarrLep PLover.",
+     "text": "Sp. 500. LOBIVANELLUS LOBATUS. Wattled Plover.",
+     "differences": [
+      {
+       "text_layer": "WarrLep PLover.",
+       "scan": "Wattled Plover."
+      }
+     ]
+    }
+   ],
+   "level": "form, as a species heading",
+   "speaks_of": "Lobivanellus lobatus, “Wattled Plover”, which has Vanellus novæ-hollandiæ, Stephens, among its older names: the southern form of the card's species",
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n229/mode/1up",
+   "of": "of the form novaehollandiae",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "g",
+   "volume": "gould1865-2",
+   "leaf": 230,
+   "page": "218",
+   "lines": [
+    [
+     230,
+     16
+    ],
+    [
+     230,
+     16
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 230,
+     "page": "218",
+     "text_layer": "Genus LOBIVANELLUS, Strickland.",
+     "text": "Genus LOBIVANELLUS, Strickland.",
+     "differences": []
+    }
+   ],
+   "level": "genus",
+   "speaks_of": "the genus Lobivanellus, Strickland: the group the book puts this bird in",
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n229/mode/1up",
+   "of": "of the genus",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "two1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 230,
+   "page": "218",
+   "lines": [
+    [
+     230,
+     17
+    ],
+    [
+     230,
+     19
+    ]
+   ],
+   "heading": "g",
+   "parts": [
+    {
+     "leaf": 230,
+     "page": "218",
+     "text_layer": "Two species of this beautiful form inhabit Australia, one the northern and the other the southern parts of the country; I believe they are both confined to this portion of the globe.",
+     "text": "Two species of this beautiful form inhabit Australia, one the northern and the other the southern parts of the country; I believe they are both confined to this portion of the globe.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n229/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n229/mode/1up"
+   ],
+   "of": "of the genus’s two Australian species, the Wattled Plover and the Masked Plover",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "native1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 232,
+   "page": "220",
+   "lines": [
+    [
+     232,
+     25
+    ],
+    [
+     232,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 232,
+     "page": "220",
+     "text_layer": "Al-ga-ra-ra, Aborigines of Port Essington.",
+     "text": "Al-ga-ra-ra, Aborigines of Port Essington.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n231/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n231/mode/1up"
+   ],
+   "of": "of the form miles",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 232,
+   "page": "220",
+   "lines": [
+    [
+     232,
+     29
+    ],
+    [
+     233,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 232,
+     "page": "220",
+     "text_layer": "This Plover, which is as abundant in the northern parts of Australia as the Wattled Pewit is in the eastern, is more elegantly formed than that species, being of the same size in the body, but with more lengthened legs; the fleshy wattles surrounding the eyes are much more extensively developed;",
+     "text": "This Plover, which is as abundant in the northern parts of Australia as the Wattled Pewit is in the eastern, is more elegantly formed than that species, being of the same size in the body, but with more lengthened legs; the fleshy wattles surrounding the eyes are much more extensively developed;",
+     "differences": []
+    },
+    {
+     "leaf": 233,
+     "page": "221",
+     "text_layer": "the crown of the head only in the present species is black, while in the Wattled Plover the sides of the chest and upper part of the back are of the same colour.",
+     "text": "the crown of the head only in the present species is black, while in the Wattled Plover the sides of the chest and upper part of the back are of the same colour.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n231/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n231/mode/1up",
+    "https://archive.org/details/handbooktobirdso02gou/page/n232/mode/1up"
+   ],
+   "of": "of the form miles",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 233,
+   "page": "221",
+   "lines": [
+    [
+     233,
+     3
+    ],
+    [
+     233,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "221",
+     "text_layer": "It is a very common bird in the Cobourg Peninsula, inhabiting swamps, the borders of lakes, and open spots among the mangroves, and, like its near ally, is mostly seen associated im small families.",
+     "text": "It is a very common bird in the Cobourg Peninsula, inhabiting swamps, the borders of lakes, and open spots among the mangroves, and, like its near ally, is mostly seen associated in small families.",
+     "differences": [
+      {
+       "text_layer": "associated im small",
+       "scan": "associated in small"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n232/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n232/mode/1up"
+   ],
+   "of": "of the form miles",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 233,
+   "page": "221",
+   "lines": [
+    [
+     233,
+     6
+    ],
+    [
+     233,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "221",
+     "text_layer": "It is rather a noisy species, frequently uttering a note, which is not unlike its native name, both while on the wing and on the ground.",
+     "text": "It is rather a noisy species, frequently uttering a note, which is not unlike its native name, both while on the wing and on the ground.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n232/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n232/mode/1up"
+   ],
+   "of": "of the form miles",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "spur1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 233,
+   "page": "221",
+   "lines": [
+    [
+     233,
+     10
+    ],
+    [
+     233,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "221",
+     "text_layer": "T. F. Gregory, Esq., informs me that he found this beautiful little wader at Breaker Inlet; where it frequented the sandbanks in pairs, and was very shy; that the hood or membranous sheath which covers more than half the head is of the clearest gamboge-yellow,and, when the bird is alive, resembles the petal ofa flower; and that it lies close over the feathers, and protects them when the beak is plunged into the sand in search of food; the eye is also bright yellow; that the spine at the shoulder is used very vigorously and with advantage when attacked by birds of prey.",
+     "text": "T. F. Gregory, Esq., informs me that he found this beautiful little wader at Breaker Inlet; where it frequented the sand-banks in pairs, and was very shy; that the hood or membranous sheath which covers more than half the head is of the clearest gamboge-yellow, and, when the bird is alive, resembles the petal of a flower; and that it lies close over the feathers, and protects them when the beak is plunged into the sand in search of food; the eye is also bright yellow; that the spine at the shoulder is used very vigorously and with advantage when attacked by birds of prey.",
+     "differences": [
+      {
+       "text_layer": "sandbanks",
+       "scan": "sand-banks"
+      },
+      {
+       "text_layer": "gamboge-yellow,and,",
+       "scan": "gamboge-yellow, and,"
+      },
+      {
+       "text_layer": "ofa flower",
+       "scan": "of a flower"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n232/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n232/mode/1up"
+   ],
+   "of": "of the form miles",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 233,
+   "page": "221",
+   "lines": [
+    [
+     233,
+     21
+    ],
+    [
+     233,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "221",
+     "text_layer": "The stomach of the Masked Plover is very muscular, and its food, while livmg in the marshes, consists of aquatic coleoptera and small crustaceous animals, but when on the plains of the interior it readily accommodates itself to the kind of insect-food it may find there.",
+     "text": "The stomach of the Masked Plover is very muscular, and its food, while living in the marshes, consists of aquatic coleoptera and small crustaceous animals, but when on the plains of the interior it readily accommodates itself to the kind of insect-food it may find there.",
+     "differences": [
+      {
+       "text_layer": "livmg",
+       "scan": "living"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n232/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n232/mode/1up"
+   ],
+   "of": "of the form miles",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 233,
+   "page": "221",
+   "lines": [
+    [
+     233,
+     26
+    ],
+    [
+     233,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "221",
+     "text_layer": "The task of incubation is performed during the months of August and September, the eggs, which are two or three in number, being laid in a hollow on the bare ground at the edge of a flat adjoming a salt-marsh; they are of a dull oliveyellow, dashed all over with spots and markings of blackish brown and dark olive-brown, particularly at the larger end; they are one inch and five-eighths long by one inch and threesixteenths broad, somewhat pointed at the smaller end.",
+     "text": "The task of incubation is performed during the months of August and September, the eggs, which are two or three in number, being laid in a hollow on the bare ground at the edge of a flat adjoining a salt-marsh; they are of a dull olive-yellow, dashed all over with spots and markings of blackish brown and dark olive-brown, particularly at the larger end; they are one inch and five-eighths long by one inch and three-sixteenths broad, somewhat pointed at the smaller end.",
+     "differences": [
+      {
+       "text_layer": "adjoming",
+       "scan": "adjoining"
+      },
+      {
+       "text_layer": "oliveyellow",
+       "scan": "olive-yellow"
+      },
+      {
+       "text_layer": "threesixteenths",
+       "scan": "three-sixteenths"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n232/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n232/mode/1up"
+   ],
+   "of": "of the form miles",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "looks1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 233,
+   "page": "221",
+   "lines": [
+    [
+     233,
+     34
+    ],
+    [
+     234,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 233,
+     "page": "221",
+     "text_layer": "Crown of the head and occiput jet-black; sides of the face, back of the neck, rump, and all the under surface pure white;",
+     "text": "Crown of the head and occiput jet-black; sides of the face, back of the neck, rump, and all the under surface pure white;",
+     "differences": []
+    },
+    {
+     "leaf": 234,
+     "page": "222",
+     "text_layer": "back and scapularies light brownish grey; wing-coverts grey; primaries deep black; secondaries white at the base on their inner webs, cinnamon-grey on their outer webs, and largely tipped with black; tail white at the base, largely tipped with black, the extreme ends of the feathers being cinnamon-grey, particularly the two centre ones; irides primrose-yellow; wattles lemon-yellow; bill lemon-yellow at the base, black at the tip; legs and feet carmine-red; the scales in front blackish green.",
+     "text": "back and scapularies light brownish grey; wing-coverts grey; primaries deep black; secondaries white at the base on their inner webs, cinnamon-grey on their outer webs, and largely tipped with black; tail white at the base, largely tipped with black, the extreme ends of the feathers being cinnamon-grey, particularly the two centre ones; irides primrose-yellow; wattles lemon-yellow; bill lemon-yellow at the base, black at the tip; legs and feet carmine-red; the scales in front blackish green.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n232/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n232/mode/1up",
+    "https://archive.org/details/handbooktobirdso02gou/page/n233/mode/1up"
+   ],
+   "of": "of the form miles",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "gould1865-2",
+   "leaf": 234,
+   "page": "222",
+   "lines": [
+    [
+     234,
+     10
+    ],
+    [
+     234,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 234,
+     "page": "222",
+     "text_layer": "Total length 12 inches",
+     "text": "Total length 12 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n233/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n233/mode/1up"
+   ],
+   "of": "of the form miles",
+   "label": "Total length",
+   "value": "12",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "30.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "common5",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 230,
+   "page": "218",
+   "lines": [
+    [
+     230,
+     33
+    ],
+    [
+     231,
+     3
+    ]
+   ],
+   "heading": "w",
+   "parts": [
+    {
+     "leaf": 230,
+     "page": "218",
+     "text_layer": "This species is common in most parts of New South Wales,",
+     "text": "This species is common in most parts of New South Wales,",
+     "differences": []
+    },
+    {
+     "leaf": 231,
+     "page": "219",
+     "text_layer": "and on some of the islands in Bass’s Straits, particularly on Green Island, where it was breeding at the period of my visit in January 1839.",
+     "text": "and on some of the islands in Bass’s Straits, particularly on Green Island, where it was breeding at the period of my visit in January 1839.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n229/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n229/mode/1up",
+    "https://archive.org/details/handbooktobirdso02gou/page/n230/mode/1up"
+   ],
+   "of": "of the form novaehollandiae",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "tasmania1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 231,
+   "page": "219",
+   "lines": [
+    [
+     231,
+     3
+    ],
+    [
+     231,
+     5
+    ]
+   ],
+   "heading": "w",
+   "parts": [
+    {
+     "leaf": 231,
+     "page": "219",
+     "text_layer": "I did not observe it in Tasmania, but it is not improbable that it will hereafter be found to be an inhabitant of that country as well as of those above mentioned.",
+     "text": "I did not observe it in Tasmania, but it is not improbable that it will hereafter be found to be an inhabitant of that country as well as of those above mentioned.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n230/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n230/mode/1up"
+   ],
+   "of": "of the form novaehollandiae",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "west1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 231,
+   "page": "219",
+   "lines": [
+    [
+     231,
+     6
+    ],
+    [
+     231,
+     8
+    ]
+   ],
+   "heading": "w",
+   "parts": [
+    {
+     "leaf": 231,
+     "page": "219",
+     "text_layer": "It has not yet been seen in Western Australia, neither have I heard of its occurrence on the northern coast of the continent.",
+     "text": "It has not yet been seen in Western Australia, neither have I heard of its occurrence on the northern coast of the continent.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n230/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n230/mode/1up"
+   ],
+   "of": "of the form novaehollandiae",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "tame1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 231,
+   "page": "219",
+   "lines": [
+    [
+     231,
+     8
+    ],
+    [
+     231,
+     11
+    ]
+   ],
+   "heading": "w",
+   "parts": [
+    {
+     "leaf": 231,
+     "page": "219",
+     "text_layer": "It is an attractive and showy bird, and when unmolested approaches sufficiently close to the dwellings of the settlers to permit its actions and manners to be minutely observed.",
+     "text": "It is an attractive and showy bird, and when unmolested approaches sufficiently close to the dwellings of the settlers to permit its actions and manners to be minutely observed.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n230/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n230/mode/1up"
+   ],
+   "of": "of the form novaehollandiae",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "flats1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 231,
+   "page": "219",
+   "lines": [
+    [
+     231,
+     15
+    ],
+    [
+     231,
+     21
+    ]
+   ],
+   "heading": "w",
+   "parts": [
+    {
+     "leaf": 231,
+     "page": "219",
+     "text_layer": "Open flats and high dry grounds appeared to be equally suitable to its existence; for nothing could be more sterile and parched than the islands in Bass’s Straits, when compared with the humid flats of the Upper Hunter, covered as they are with grasses and rank vegetation; yet in both these situations I observed it at nearly the same season of the year.",
+     "text": "Open flats and high dry grounds appeared to be equally suitable to its existence; for nothing could be more sterile and parched than the islands in Bass’s Straits, when compared with the humid flats of the Upper Hunter, covered as they are with grasses and rank vegetation; yet in both these situations I observed it at nearly the same season of the year.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n230/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n230/mode/1up"
+   ],
+   "of": "of the form novaehollandiae",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food5",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 231,
+   "page": "219",
+   "lines": [
+    [
+     231,
+     21
+    ],
+    [
+     231,
+     22
+    ]
+   ],
+   "heading": "w",
+   "parts": [
+    {
+     "leaf": 231,
+     "page": "219",
+     "text_layer": "Its food consists of insects and worms.",
+     "text": "Its food consists of insects and worms.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n230/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n230/mode/1up"
+   ],
+   "of": "of the form novaehollandiae",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "pewit1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 231,
+   "page": "219",
+   "lines": [
+    [
+     231,
+     22
+    ],
+    [
+     231,
+     28
+    ]
+   ],
+   "heading": "w",
+   "parts": [
+    {
+     "leaf": 231,
+     "page": "219",
+     "text_layer": "While on the ground it has much of the carriage of the common European Pewit (Vanellus cristatus), but a decided difference is observable in its mode of running, and in its bold and attractive manners. The more lengthened form of its wings also induces a considerable difference in its flight, which has less of the flapping laboured action so conspicuous in that of the Pewit.",
+     "text": "While on the ground it has much of the carriage of the common European Pewit (Vanellus cristatus), but a decided difference is observable in its mode of running, and in its bold and attractive manners. The more lengthened form of its wings also induces a considerable difference in its flight, which has less of the flapping laboured action so conspicuous in that of the Pewit.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n230/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n230/mode/1up"
+   ],
+   "of": "of the form novaehollandiae",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "alarm1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 231,
+   "page": "219",
+   "lines": [
+    [
+     231,
+     29
+    ],
+    [
+     231,
+     34
+    ]
+   ],
+   "heading": "w",
+   "parts": [
+    {
+     "leaf": 231,
+     "page": "219",
+     "text_layer": "In some parts of New South Wales this ornamental bird has obtained the name of the Alarm-bird from its rising in the air, flymg round and screaming at the approach of an intruder, causing not only all of its own species to follow its example, but every other animal in the district to be on the alert.",
+     "text": "In some parts of New South Wales this ornamental bird has obtained the name of the Alarm-bird from its rising in the air, flying round and screaming at the approach of an intruder, causing not only all of its own species to follow its example, but every other animal in the district to be on the alert.",
+     "differences": [
+      {
+       "text_layer": "flymg",
+       "scan": "flying"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n230/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n230/mode/1up"
+   ],
+   "of": "of the form novaehollandiae",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "sexes1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 232,
+   "page": "220",
+   "lines": [
+    [
+     232,
+     6
+    ],
+    [
+     232,
+     13
+    ]
+   ],
+   "heading": "w",
+   "parts": [
+    {
+     "leaf": 232,
+     "page": "220",
+     "text_layer": "The sexes are scarcely to be distinguished from each other, either in size or plumage; both possess the spur on the shoulder, but it is much more developed in the male than in the female; the beautiful primrose-coloured wattle, with which the colouring of the bill and the bold eye closely assimilate, the pinky vermilion hue of its legs, and the strongly contrasted colours of its plumage, render it one of the most beautiful of the Plovers yet discovered.",
+     "text": "The sexes are scarcely to be distinguished from each other, either in size or plumage; both possess the spur on the shoulder, but it is much more developed in the male than in the female; the beautiful primrose-coloured wattle, with which the colouring of the bill and the bold eye closely assimilate, the pinky vermilion hue of its legs, and the strongly contrasted colours of its plumage, render it one of the most beautiful of the Plovers yet discovered.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n231/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n231/mode/1up"
+   ],
+   "of": "of the form novaehollandiae",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "looks5",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 232,
+   "page": "220",
+   "lines": [
+    [
+     232,
+     14
+    ],
+    [
+     232,
+     21
+    ]
+   ],
+   "heading": "w",
+   "parts": [
+    {
+     "leaf": 232,
+     "page": "220",
+     "text_layer": "Head, back of the neck, and sides of the chest black; back, wing-coverts, and scapularies dark greyish brown inclining to cinnamon; primaries black; tail white, crossed near the extremity by a broad band of black; sides of the face, throat, and all the under surface white; eye rich primrose-yellow; wattles primrose-yellow; bill pale yellow, with a horn-coloured tip; tarsi purplish red; scales black; spur yellow.",
+     "text": "Head, back of the neck, and sides of the chest black; back, wing-coverts, and scapularies dark greyish brown inclining to cinnamon; primaries black; tail white, crossed near the extremity by a broad band of black; sides of the face, throat, and all the under surface white; eye rich primrose-yellow; wattles primrose-yellow; bill pale yellow, with a horn-coloured tip; tarsi purplish red; scales black; spur yellow.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n231/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n231/mode/1up"
+   ],
+   "of": "of the form novaehollandiae",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "two1",
+     "native1",
+     "range1",
+     "habitat1",
+     "voice1",
+     "spur1",
+     "food2",
+     "nest1",
+     "looks1",
+     "number1",
+     "common5",
+     "tasmania1",
+     "west1",
+     "tame1",
+     "flats1",
+     "food5",
+     "pewit1",
+     "alarm1",
+     "sexes1",
+     "looks5"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 232,
+   "parts": [
+    [
+     "Lobivanellus personatus, Gould,",
+     "vi. pl. 10."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 233,
+   "parts": [
+    [
+     "T. F. Gregory,",
+     "very graceful."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 234,
+   "parts": [
+    "Total length 12 inches; billl?; wing 82; tail4; tarsi 22."
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "two1",
+  "native1",
+  "range1",
+  "habitat1",
+  "voice1",
+  "spur1",
+  "food2",
+  "nest1",
+  "looks1",
+  "number1",
+  "common5",
+  "tasmania1",
+  "west1",
+  "tame1",
+  "flats1",
+  "food5",
+  "pewit1",
+  "alarm1",
+  "sexes1",
+  "looks5"
+ ]
+}

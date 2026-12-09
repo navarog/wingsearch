@@ -1,0 +1,48 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Sporophila corvina",
+ "common": "Variable Seedeater",
+ "card": {
+  "id": 699,
+  "common": "Variable Seedeater",
+  "set": "americas",
+  "points": 3.0,
+  "wingspan_cm": 17,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "This species’ plumage is almost entirely black in Mexico but about half-white in Panama.",
+  "power": "Discard 1 [seed] to lay 1 [egg] each on the bird(s) immediately to the left and right of this bird. You may discard 1 additional [seed] to lay 1 [egg] on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Sporophila corvina.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 32,
+  "volumes_not_searched": 0,
+  "headings_found": 8,
+  "lines_to_read": 14,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, every leaf the look names. Three headings are this bird’s: “35. Spermophila corvina.” in the British Museum’s Catalogue of Birds, vol. 12, leaf 157 (printed page 137), and “SPOROPHILA CORVINA (Sclater). BLACK SEEDEATER.” in Ridgway 1901 (item cu31924090256870), leaves 606 and 607, both a catalogue’s entry (older names, plumage, measures, a line of where it is found); and “6. Spermophila corvina.” in Salvin and Godman’s Biologia Centrali-Americana, Aves, vol. 1 (item cu31924000110472), leaves 404 and 405 (printed pages 355 and 356): older names, a Latin diagnosis, a list of places and one paragraph on its range, whose last sentence says where it is found and what it feeds on. That is no account of how the bird lives, and the text is held as a catalogue and is no volume of the build. The other headings are other birds’ (a barbet, “1. Chotorhea corvina”, the Catalogue, vol. 19, leaf 72; other seedeaters). No account of this bird in a held book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

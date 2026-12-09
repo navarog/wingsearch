@@ -1,0 +1,801 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird is known for its nest: woven of leaves, shaped like a retort, and hung up. It is usually on a thorny tree or a palm frond, beside water or right above it, where a predator has a hard time getting at it.",
+   "key_sha256": "ea3d473bb2c4f1ef099a3b632ea5f5fc26d4d6dd746fa31907286b0794a4ff8b",
+   "note": "The line keeps the source's hedge: \"usually found on […]\" is rendered faithfully.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A long upright tube leads to an entrance in the side of the nesting chamber, which is the middle of the nest.",
+   "key_sha256": "ce87d398b61b8221822b62ea9127a3b2d242559d36d0b3e97739d993f9382941",
+   "note": "Matches \"a long vertical […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird’s size: 15 cm",
+   "key_sha256": "81ffac388271e81a6d45cd90f5006f386157b17582f5d5a0ae5a4c3dedb3b7e3",
+   "note": "\"sparrow-sized (15 […]])\" gives 15 cm as the bird's size, with no span or hedge to lose.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "strip",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Strips it weaves: 20–60 cm",
+   "key_sha256": "c29246c6d418a40cc73068c9be599868a9efc33c72429f42259c5fceefd7439f",
+   "note": "Matches \"strips of between […]\" that the birds cut and weave. The number, unit and span are the sentence's.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The males do the building. With their strong beaks the birds cut strips from paddy leaves, palm fronds and rough grasses, gather them, weave them and knot them. One nest can take up to 500 trips.",
+   "key_sha256": "45492fbe0e8f6d98bd3dbcb43d71cc8219bd687115858eb6505e8b4ee1b468de",
+   "note": "Rests on \"The males construct […]\" and \"use their strong […]\". The \"up to\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka calls the nest wonderful, and its long entrance-tube the most striking part. The tube, it says,",
+   "key_sha256": "4ae625f3639792e4f5e0f32866d54c0d932051102bd6d086fbf3a8061df1ee93",
+   "note": "Legge, A History of the Birds of Ceylon, 1880, speaks of \"its wonderful nest, the most striking part of which is the long entrance-tube\". Ceylon is Sri Lanka. The line breaks off before the quoted words, which are not judged here.",
+   "rests_on": [
+    "size5"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is the size of a sparrow. In the plumage they wear when not breeding, males and females alike look like female house sparrows.",
+   "key_sha256": "aab94928e955b4140380381837d520951420cec86af61f8b3d1c09f1bbc153fd",
+   "note": "Matches \"sparrow-sized ... in their non […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A breeding male has a bright yellow crown and a dark brown mask; his bill is blackish brown and his breast yellow.",
+   "key_sha256": "0fc5c5407eb24fd5d365e4c0cc8ba11481f8dcf25fa1d590f21fbc318052fb6f",
+   "note": "Matches \"Breeding males have […] ... with a yellow breast\". The line only leaves parts out.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka gives these measures of the adult male, in inches:",
+   "key_sha256": "781c92947b7e388bf582508613ef864bad2248202608ba1e623b00fa2ddba4cc",
+   "note": "The 1880 Birds of Ceylon (Legge) gives \"Adult male. Length 5·7 to 6·0 inches; wing ...\", so the book, the year, the sex and the unit are all right.",
+   "rests_on": [
+    "size12"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "You find its flocks in grassland, on cultivated land, in scrub and in secondary growth.",
+   "key_sha256": "082c4b7972df15c1269564fec05475f67309ee7f717e88f334be45d34e24ba1f",
+   "note": "Matches \"Flocks are found […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For roosting they pick reed-beds that border water.",
+   "key_sha256": "a2ae33b6d3c01740f4a006411b3f800a083c2a9f8b55a95a655706a4823fabc9",
+   "note": "The ground says \"They roost in […]\"; the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flocks search for seeds together, picking them off the ground and off the plants themselves.",
+   "key_sha256": "4eb51b67a52361d75917066906789ab3069bfa5d26afbef5774912dd0a8c955c",
+   "note": "The ground says \"forage in flocks […]\", which the line carries.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wild grasses (Guinea grass is one) and crops like rice are what they depend on, for food and for nesting material alike. As food they take seedlings that are just germinating, and grain in its early stages.",
+   "key_sha256": "efa7cb281b6dea73e18137612bb8e3e31d4f1702306bb47d4e227591daf91e03",
+   "note": "The ground has \"depend on wild […] ... and nesting material\", and the food is seedlings in the […] and early stages of grain. The line matches.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They also eat insects, butterflies among them, and sometimes take molluscs, geckos and small frogs, especially as food for their young.",
+   "key_sha256": "46f1b1fee6473fb3f9a1d3f630e84aff3199de3a16b0cd4540d65157becec0c3",
+   "note": "The ground has \"insects including butterflies […]\". The line keeps both the \"sometimes\" and the \"especially\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: about 2–4 eggs",
+   "key_sha256": "9795d13dc3980e4a62c3115e787ce28f313218d03c31e5016c0229f27035072f",
+   "note": "The ground says \"lays about two […]\". The number, the span and the hedge \"about\" all match.",
+   "rests_on": [
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "build",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Building the whole nest: about 18 days",
+   "key_sha256": "081d5c13340e2af25a4dcbb9539589c757cdf5255e3295a43cc1a1a89d145e37",
+   "note": "The ground says \"take about 18 […]\". The line's name and figure match.",
+   "rests_on": [
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sitting on the eggs: about 14–17 days",
+   "key_sha256": "2d98ca0f93d8b1c90fbfec4731ed82440d9b10f6bab12626c0d8c855eb07e7e0",
+   "note": "The ground says \"incubates them for […]\". The line's span and hedge match.",
+   "rests_on": [
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young in the nest: about 17 days",
+   "key_sha256": "3b3f396cbfe78523281bd4f1bc03847f98ce0523206bfbe08ed5df92b28b0716",
+   "note": "The ground says \"The chicks leave […]\", which supports the young being in the nest for about 17 days.",
+   "rests_on": [
+    "wp:Breeding/p3/s6"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male starts many nests and leaves them partly built. Hanging from one, he flaps his wings and calls to females passing by. Only when a female has looked the nest over and accepted him does he complete it, and the entrance tunnel is what he adds.",
+   "key_sha256": "7e26a80f352920f63d5f4cbf3b45346685bcc93eab943b2b0787841ceb64c8ef",
+   "note": "The grounds give partial nests, the display of flapping and calling while […] the nests, and females inspecting the nest and signalling acceptance before the male adds the entrance tunnel. \"Finishes the nest […]\" carries the line's \"only\".",
+   "rests_on": [
+    "wp:Breeding/p3/s2",
+    "wp:Breeding/p2/s5",
+    "wp:Breeding/p2/s6",
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males and females alike are polygamous. Once he has mated, a male typically goes on to court other females, at other partly built nests.",
+   "key_sha256": "6e9bdcc0d607d5391dae598e57b4e6aac96252d55376b3d069259e6234f827e0",
+   "note": "The grounds say \"Both males and […]\" and \"the male typically […]\". The line keeps \"typically\".",
+   "rests_on": [
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p3/s7"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white, and the female sits on them. An 1880 book generally found three or four, and describes them as long ovals of a pure white without gloss, quite unspotted. Of their size it says:",
+   "key_sha256": "aa1bc940ac8afaf3aa9d28ebf3c9c2633a12a9c777b6303bcd190a08ff1fe0f7",
+   "note": "Wikipedia says the female lays \"white eggs and […]\". Legge 1880 says \"generally found the number ... three or four\", \"long ovals\", \"pure but glossless white\" and \"quite unspotted\".",
+   "rests_on": [
+    "wp:Breeding/p3/s4",
+    "nest27",
+    "size11"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a social bird. Its flocks fly in tight formation and often carry out complicated manoeuvres.",
+   "key_sha256": "e9599d730cdf13f8b31ec4b261da37e2cdf6e2c6bab2a1f278212f79e7643c0d",
+   "note": "The grounds say \"social and gregarious birds\" and \"Flocks fly in […]\"; the line keeps the hedge \"often\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "col1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The colonies they nest in are typically of 20–30 at the most, and lie close to food, to water and to nesting material. A nest away from any colony is not unknown.",
+   "key_sha256": "722ecbfd0c915c46f1c090e428e8826e8c18698baca10c5d4c48205265fa872d",
+   "note": "\"typically of up […]\" is fairly rendered as \"typically of 20–30 at the most\". The line names food, water and nesting material, as the grounds do. \"isolated nests are […]\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "col1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book tells of a very large and noisy colony: a large flock nesting in neighbouring trees, with from one to a dozen or so nests hung from the branches of each. It calls the birds “busy little architects”.",
+   "key_sha256": "8ab6bae618588c5440ee79a774666cc21c5df9efb2d3444e26e2f41335f7b9b4",
+   "note": "Legge 1880 p. 643: \"a large flock, which make their nests in adjacent trees, suspending from one to a dozen or so to the branches of each ... a very large and noisy colony of these busy little architects\". The line tells of one such colony and does not claim it is always so.",
+   "rests_on": [
+    "nest9"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book: while the nests are being built the whole flock keeps up a chirping without a stop, and now and then a male, clinging to the nest he is making, gives a long grating whistle.",
+   "key_sha256": "290862010c692801e7403dad1563e48876d895dcaf82ce1cf35203a81d40b370",
+   "note": "Legge 1880 p. 644: \"the whole flock keep up an incessant chirping, varied now and then by the long grating whistle uttered by the male as he clings to the nest he is making\". \"Without a stop\" renders \"incessant\".",
+   "rests_on": [
+    "nest22"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sri Lanka is filled whole, though the book speaks of its low country, and of its south-west, south and north as breeding places. India is filled whole. The book’s Burmah, named with a doubt, is not drawn for the book; Myanmar is filled for a sentence of Wikipedia’s.",
+   "key_sha256": "dde7e01277ded86d874bb76acca9cffa9f3b58769fffdb60312aecc7ace9d2e3",
+   "note": "The book names \"all the low country\" of Ceylon and the \"south-west and south\" and \"north\" as breeding places. India is \"throughout peninsular and continental India\". Burmah is hedged (\"would appear ... to extend\") and is listed as not drawn; the legend fills Myanmar from Wikipedia's \"Burma\".",
+   "rests_on": [
+    "range9",
+    "range3",
+    "range5"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives all over the Indian subcontinent, and in Southeast Asia too.",
+   "key_sha256": "b2ee9c0637efaefd9a6995ed9b934ca4fad6a1e9a896a6696e881eded14239d9",
+   "note": "The grounds say \"found across the […]\"; \"all over\" is a plain rendering of \"across\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The birds are prone to move about locally with the seasons, as rain and food come and go.",
+   "key_sha256": "be438c3948c0d67749323324cbd80b647b78080258d51980638c9db38ac625a7",
+   "note": "The grounds say \"prone to local […]\".",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka calls it common throughout all the low country, though more numerous in the provinces by the sea than in the interior.",
+   "key_sha256": "9b57431e4d8952e4e30e9792fe6db104d811a1355539a42751d69d82382f4a35",
+   "note": "Legge 1880, a book on the birds of Ceylon: \"common throughout all the low country, but ... more numerous in the maritime provinces than in the interior\".",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds during the monsoons. The 1880 book gives the months for Sri Lanka: from May and June until August in the south-west and south, from October until January in the north.",
+   "key_sha256": "5ba38601049b4b0902fae94e451b060e372ddda17d6f7fbc4862cb9118fafc62",
+   "note": "Wikipedia says \"The breeding season […]\". Legge 1880 gives \"south-west and south ... from May and June until August, and in the north from October until January\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "range9"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Within its range the bird is widespread and common.",
+   "key_sha256": "47a7d02b65ead7fc818c3bfcb9ac0a7f6603266009d607333bae2c0a4bdc3663",
+   "note": "The line matches \"They are widespread […]\".",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After the harvest they glean grain from the fields, paddy and other kinds. People sometimes count them as pests, because now and then they damage crops that are ripening.",
+   "key_sha256": "5e8306fa35d41d190664de591caefc8bba7cfc5347e09a5bb087b0af53e7475a",
+   "note": "\"glean paddy and […]\" are kept with their hedges.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka calls the bird very destructive in paddy-fields: it settles near them in large colonies and feeds greedily on the grain.",
+   "key_sha256": "79a55f4cf6b2788ffab18af921a40af878e3fb7a91641ac610243c793e006461",
+   "note": "Legge, A History of the Birds of Ceylon, 1880: \"very destructive in paddy-fields, establishing itself in the vicinity of these in large colonies, and feeding greedily on the grain\". Ceylon is Sri Lanka, so the kind of source and the year are right.",
+   "rests_on": [
+    "food3"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Thorns and water do not keep every nest safe: it is not unusual for crows to prey on nests. Lizards or rodents may destroy broods as well.",
+   "key_sha256": "d41df3f5ff66228be8de242a9dcd70b6f027491e972079cf91a8133954c760c7",
+   "note": "\"Despite the protection […]\" and \"Broods may also […] ... or rodents\". The hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p4/s1",
+    "wp:Breeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A folk belief widespread in India: the baya sticks fireflies onto the walls of its nest with mud, to light up the inside at night. An 1880 book already tells of such an idea held in India: that the pieces of clay in the nest are meant for sticking flies on, to light up the compartment at night.",
+   "key_sha256": "bdb993cffaf1ffb761016d32971ff3a42233b215116dd1cf1dc1e3e5f483924f",
+   "note": "\"A widespread folk […]\". The 1880 book says the natives of India think the pieces of clay \"are intended to stick flies on in order to light up the compartment at night\".",
+   "rests_on": [
+    "wp:In_culture/p1/s1",
+    "habits4",
+    "nest19"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The birds do add mud or dung, in blobs, to the inside of the nest chamber. It has been suggested that this may help to keep the nest steady when the wind is strong. Layard, a writer named in the 1880 book, suggested the clay might be for sharpening the bill.",
+   "key_sha256": "6a860e96427c4aa5dc448a0bb588661b0d1376a0a8b95a8b49af4edf450afb6b",
+   "note": "\"Blobs of mud […]\", and the 1880 book has \"Layard suggests that it might be for sharpening the bird's bill on\".",
+   "rests_on": [
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p2/s7",
+    "habits4",
+    "nest19"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In earlier times street performers in India trained bayas to entertain people. Firing toy cannons, threading beads and picking up coins were among the things the birds were trained to do; such uses were noted as far back as Akbar’s time.",
+   "key_sha256": "308a14a57903b18048e11e6e02e0a14af5e924334f31242fbdf7f4060486194f",
+   "note": "\"trained by street […]\" and \"noted from the […]\". \"Among the things\" covers the \"other objects\".",
+   "rests_on": [
+    "wp:In_culture/p2/s1",
+    "wp:In_culture/p2/s3",
+    "wp:In_culture/p2/s8"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To a female, where a nest hangs matters more than how it is built. She prefers one high in a tree, over dry land, on a thin branch.",
+   "key_sha256": "51be54b98fee44c413a3b567c2dff1e5fe1859d89b03da65d0fdb0e48be09a43",
+   "note": "\"Location is more […].\"",
+   "rests_on": [
+    "wp:Breeding/p2/s8"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mathurin Jacques Brisson, a French zoologist, described the bird in 1760 from a specimen that he believed, wrongly, to have come from the Philippines. Later the mistake was realised; Sri Lanka was then named as the type locality instead.",
+   "key_sha256": "a9f0145b958bcfc6364c2f942d4092c93c24f861edba2b3c9bad93c73d26d1b0",
+   "note": "\"In 1760, French […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book calls the name philippinus “an inappropriate name altogether”, because the bird is not found in the Philippine archipelago.",
+   "key_sha256": "9bb77e0aab7fa8bd1b2b987aebf25606d105d2f46b21826555ae2654a35efc0f",
+   "note": "Legge 1880, p. 642: \"an inappropriate name altogether, as the bird is not found in the Philippine archipelago\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1880 book heads its account “The Common Weaver-bird” and calls the bird the Baya. Among the Tamils of Sri Lanka, it says, the name is Thuckenam kuruvi, literally “Basket-maker bird”.",
+   "key_sha256": "4785a6acd64fa11b9ff4ab8e0b2f3d703473bbe60aeb044fe84321b5289dce58",
+   "note": "The heading \"(THE COMMON WEAVER-BIRD.)\", the sentence \"The Baya is common throughout all the low country\" and \"Thuckenam kuruvi, lit. 'Basket-maker bird,' Ceylonese Tamils\" carry every part of the line.",
+   "rests_on": [
+    "H:s",
+    "range3",
+    "name9"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Baya weaver”, the revision of 22 November 2026: no sentence gives one. Wikidata, item Q1319774, revision 2543874788: no wingspan. Legge, 1880, vol. 2, p. 641: the only measure of a wing is “wing 2·6 to 2·8”; no spread of the wings is given.",
+   "key_sha256": "c40f5bf5add4fc3050b43dd000030b403b667baddbb026d0e42b51f473a345c8",
+   "note": "No sentence, list, table, caption or box line of the article gives a wingspan, and Wikidata has no P2050 statement. The only wing figure among the book's passages is \"wing 2·6 to 2·8\", given for the adult male; it is not a spread of the wings."
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A scarab beetle stands for “insects”.",
+   "key_sha256": "3f025670f3ad5bad4fa71ecafc26c6ed5bbbb28376d358e0dde55c470c7d4816",
+   "note": "The three words stand under Wikipedia's sentences on seeds, \"paddy and other grain\" and \"insects including butterflies\". The insects picture is a scarab beetle, judged a \"stand-in\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2",
+    "wp:Behaviour_and_ecology/p1/s4",
+    "wp:Behaviour_and_ecology/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “would appear, from Mr. Hume’s first writings on the subject, to extend to Burmah and Tenasserim”, and the map does not draw it: the book says only that it would appear to reach there, by one writer’s first reports, and adds that the same writer later took the bird of those regions for another kind.",
+   "key_sha256": "0370222c7c6018888db4802820019f303e97609434802c50300babd0c6f355c5",
+   "note": "The book says \"would appear, from Mr. Hume's first writings ... to extend to Burmah and Tenasserim\", and that later \"he identifies the bird inhabiting those regions with ... Blyth's true P. baya\". The line reports both parts rightly.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “not found in the Philippine archipelago”, and the map does not draw it: the book says the bird is missing there.",
+   "key_sha256": "2e8f4a2f87b721f46d4df7d945e51e27955b0f62afc09b7f3618b0c91daf5515",
+   "note": "The book says \"the bird is not found in the Philippine archipelago\", so it is rightly left unfilled.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Nepal, Sikhim, and Eastern Bengal”, and the map does not draw it: the book names them as the home of a bird that one writer took for another kind, P. baya, not as places of this bird.",
+   "key_sha256": "a94786eac48c828b53f459f32ac70b49de54c4c1be6319bcb35deb69bc1c0ab7",
+   "note": "Nepal, Sikhim and Eastern Bengal are named only as the home of \"Blyth's true P. baya\", with which Hume identifies the Burmese bird. They are not named as places of this bird.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Sri Lanka and India are filled from a book of 1880, Myanmar for a sentence of Wikipedia’s. The first line below names Southeast Asia and the Indian subcontinent whole; of these the map fills only the three lands that a source names one by one, so it shows less than that line says. The Philippines, where the 1880 book says the bird is not found, are left plain.",
+   "key_sha256": "4ce51b6df522c1717467ca95908737f60b6f50e1b9920dc04e4f9c372c2c1b8e",
+   "note": "\"only the three lands that a source names one by one\" can be read to say no source names other lands. Yet the article's Taxonomy list names Pakistan, Nepal, Bhutan, Bangladesh, Thailand, Laos, Vietnam and China as places of subspecies. The rest of the line (Sri Lanka and India from the book, Myanmar from \"In Burma\", the Philippines plain) fits the grounds.",
+   "rests_on": [
+    "range9",
+    "range5",
+    "wp:Breeding/p2/s3",
+    "range2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In the south-west and south of Ceylon the Common Weaver-bird breeds”. The legend’s word rests on: “The Baya is common throughout all the low country”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "af53f61cb48781332b1c7c5e5ac4dad8fe9732f0154158af862a8c5653770a61",
+   "note": "\"Ceylon\" is the older name of Sri Lanka, and the book says the bird breeds there and is common through the low country, so it is found there. The book means parts of the island (south-west, south, north), which is no fault under the rule.",
+   "rests_on": [
+    "range9"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “found throughout peninsular and continental India”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4f50ca6bf2a4fc75fedb27d03c8fe33c6aeb4c14b5013c838355b76e72dcd4d3",
+   "note": "\"This Weaver-bird is found throughout peninsular and continental India\" names India as a place where the bird is found.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Myanmar” is filled and listed under “Lives”, for these words of Wikipedia’s: “Burma”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "d2a1af73e420fa6d765d1da62535f45edb92a07dce8a344a320fe18b385110b7",
+   "note": "\"In Burma, nests […]\" says the bird nests in Burma, without a hedge on its presence there, which carries \"Lives\" for Myanmar.",
+   "rests_on": [
+    "wp:Breeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The hanging nest",
+   "key_sha256": "66538df38b0cab3ec3802ad331f073a514fc6370948da18aa25e1041308952f9",
+   "note": "The grounds call the nests 'hanging retort shaped nests' and 'pendulous', and everything under the title is about the nest.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Breeding/p1/s5",
+    "wp:Description/p1/s1",
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6",
+    "size5",
+    "size5"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of a grown bird",
+   "key_sha256": "0aded1b0e544fbcd6aad31def46f438ed5ac8703b4cecd8896b1109d2ff1ce73",
+   "note": "Wikidata gives 'mass: 25 gram' with the role 'adult weight', which 'grown bird' matches.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "8bdd148e8e49a0a7bf6e2e5292fcfc65a1fecaead21934b2e6bb353d1bbcca7a",
+   "note": "The 25 g figure comes from Wikidata's item Q1319774, as the line says.",
+   "rests_on": [
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "1a35893ed26434a1fbd6248b630e627ab6d86957c5f760909edfb6b57dae57c2",
+   "note": "Under the title stand the sparrow size, the plumage of both sexes and the breeding male, the 1880 book's measures and the 25 g weight, so 'size and look' claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s4",
+    "size12",
+    "size12",
+    "wd:P2067:2"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints 'nest: wild', which is what follows the words before it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its calls, in Wikipedia’s words",
+   "key_sha256": "f2cbe1a4e8b3243596cee5c251e714a9ff65c2382c73389d063a2a644c74b3f6",
+   "note": "The block is Wikipedia's own words from 'Their calls are […]'. The plural 'calls' is the source's own, and leaving out 'produced by males […]' is an omission, not a fault.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s9"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Sri Lanka and India are filled from a book of 1880, Myanmar for a sentence of Wikipedia’s. The first line below names Southeast Asia and the Indian subcontinent whole; the map fills neither region for its name, only those three lands in them, so it shows less than that line says. The Philippines, where the 1880 book says the bird is not found, are left plain.",
+   "key_sha256": "d6883c67d195b3b20e9fa5f66ce2334982009ac9b7507917cd7429ae35db82f5",
+   "note": "The note matches its grounds. Legge's 1880 book says the bird breeds \"in the south-west and south of Ceylon\" and is \"found throughout peninsular and continental India\", and the map's Myanmar fill rests on Wikipedia's \"In Burma, nests […]\". The first line names \"the Indian subcontinent […]\" whole, while the map fills only Sri Lanka, India and Myanmar and leaves the Philippines (\"not found in the Philippine archipelago\") plain.",
+   "rests_on": [
+    "range9",
+    "range5",
+    "wp:Breeding/p2/s3",
+    "range2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ploceus philippinus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "630",
+   "verdict": "true",
+   "line": "To a female, where a nest hangs matters more than how it is built. Nests are usually found near water or hanging over it, but what she prefers is one high in a tree, over dry land, on a thin branch.",
+   "key_sha256": "984020b449e143a79f0a0adf79d82340e77c79b31d6fad437ce2bd3b5fd88466",
+   "note": "The grounds say 'Location is more […]' and nests are 'usually found ... near or hanging […]'. The line keeps the hedge 'usually' and adds nothing; the 'but' only sets two grounded statements side by side.",
+   "rests_on": [
+    "wp:Breeding/p2/s8",
+    "wp:lead/p1/s3"
+   ]
+  }
+ ]
+}

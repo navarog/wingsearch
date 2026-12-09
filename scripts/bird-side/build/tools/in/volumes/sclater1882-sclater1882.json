@@ -1,0 +1,38 @@
+{
+ "book": {
+  "item": "monographofjacam00scla",
+  "server": "ia600606.us.archive.org",
+  "dir": "/4/items/monographofjacam00scla",
+  "work": "sclater1882",
+  "volume": "sclater1882",
+  "text_file": "monographofjacam00scla/monographofjacam00scla_djvu.xml",
+  "scandata_file": "monographofjacam00scla/monographofjacam00scla_scandata.xml",
+  "record_file": "monographofjacam00scla/record.json"
+ },
+ "files": {
+  "monographofjacam00scla/monographofjacam00scla_djvu.xml": {
+   "url": "https://ia600606.us.archive.org/4/items/monographofjacam00scla/monographofjacam00scla_djvu.xml",
+   "sha256": "8a0aa306d00e194b02fbc7218d3db1775ed6ad35d41084e021e85fab7e61e2d4",
+   "bytes": 6317442,
+   "fetched": "2026-12-07T00:13:51Z",
+   "kind": "text layer",
+   "log": "fetch-log line 7774 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "monographofjacam00scla/monographofjacam00scla_scandata.xml": {
+   "url": "https://ia600606.us.archive.org/4/items/monographofjacam00scla/monographofjacam00scla_scandata.xml",
+   "sha256": "9b04bd3477b8340d754f08e40a8fb045f9613a2fa503bc172192a384fd9c4b75",
+   "bytes": 476963,
+   "fetched": "2026-12-07T00:13:57Z",
+   "kind": "scan data",
+   "log": "fetch-log line 7775 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "monographofjacam00scla/record.json": {
+   "url": "https://archive.org/metadata/monographofjacam00scla",
+   "sha256": "ed33d3a1f76a3031830241a02e311fca6a89b312872fb8a59ebaf566cbe228cc",
+   "bytes": 72890,
+   "fetched": "2026-12-04T17:53:26Z",
+   "kind": "record",
+   "log": "fetch-log line 4084 of an earlier log; taken from the fetch tool’s cache"
+  }
+ }
+}

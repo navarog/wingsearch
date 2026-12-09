@@ -1,0 +1,889 @@
+{
+ "bird": "Menura novaehollandiae",
+ "slug": "superb-lyrebird",
+ "name": "Superb Lyrebird",
+ "sources": {
+  "wikipedia": "Superb_lyrebird",
+  "wikidata": "Q757013"
+ },
+ "why": [
+  "The article gives more room to the bird’s voice than to anything else (four of its sections), and the 1848 book already tells of a male mocking other birds and the dingo; so the lead is the mimic, with the share of copied sounds as its figure. The packet names no figure of the book, so the page has no picture.",
+  "Gould’s account of 1848 is an eye-witness’s (the hillocks, the call across the gullies, the one nest he saw, the tail through the year), and its words stand beside the article’s in nearly every part. The map is his New South Wales, with Victoria added for a sentence of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The mimic",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This bird is a famous mimic: with its voice it copies other species, and does so excellently. It is famous too for its showy tail and its courting displays.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Vocalisation_and_mimicry/p1/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "Life of Birds, by David Attenborough, shows a male copying a car alarm, a chainsaw and camera shutters. Of the three lyrebirds it features, though, two were captive.",
+      "on": [
+       "wp:Mimicry_of_anthropogenic_sounds/p1/s1",
+       "wp:Mimicry_of_anthropogenic_sounds/p1/s2",
+       "wp:Mimicry_of_anthropogenic_sounds/p1/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Estimated part of a male’s sounds that is copied",
+       "stat": {
+        "id": "share",
+        "fig": "70–80",
+        "unit": "%",
+        "as": "an estimated 70–80%",
+        "on": [
+         "wp:Vocalisation_and_mimicry/p1/s1"
+        ]
+       },
+       "whose": "Mostly other birds are copied, now and then marsupials."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "exact",
+      "say": "Its copies are highly exact. At times even the birds it copies cannot tell a copy from the real song.",
+      "on": [
+       "wp:Vocalisation_and_mimicry/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "oldname",
+      "say": "An 1848 book calls this bird Menura superba, the Lyre-Bird. The accepted scientific name is a different one, Menura novaehollandiae.",
+      "on": [
+       "H:s",
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "mock-book",
+      "say": "It says the male sometimes mocks the notes of other birds, and even the howling of the native dog, or Dingo.",
+      "on": [
+       "voice5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Length of a male",
+       "stat": {
+        "id": "len-m",
+        "fig": "1",
+        "unit": "m",
+        "as": "1 m",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Length of a female",
+       "stat": {
+        "id": "len-f",
+        "fig": "860",
+        "unit": "mm",
+        "as": "860 mm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Weight of a male",
+       "stat": {
+        "id": "w-m",
+        "fig": "1.1",
+        "unit": "kg",
+        "as": "around 1.1 kg",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Weight of a female",
+       "stat": {
+        "id": "w-f",
+        "fig": "0.9",
+        "unit": "kg",
+        "as": "around 0.9 kg",
+        "on": [
+         "wp:Description/p1/s2"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "It is one of the largest songbirds in the world, about the size of a pheasant. It is mainly dark brown above and greyish-brown below, with a red tinge on its flight feathers.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "tail1",
+      "say": "A grown male’s tail can be up to 70 cm long and has sixteen feathers. The two outer ones, broad and S-shaped, are called lyrates because they look like a lyre. A female’s tail is plainer.",
+      "on": [
+       "wp:Tail_feathers/p1/s1",
+       "wp:Tail_feathers/p1/s2",
+       "wp:Tail_feathers/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "tail1b",
+      "say": "An 1848 book: new tail feathers appear in February or March, are perfect only in June and stay at their finest for four more months; then they are slowly shed.",
+      "on": [
+       "range3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "title": "In forest, on the ground",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in forests of several kinds. It likes rainforest and other wet forest best, where the open ground is shaded and covered with damp fallen leaves.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Distribution_and_habitat/p3/s1",
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "It lives on the ground, typically alone. Grown birds usually keep a territory each; young birds without one may form small groups.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1",
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab4",
+      "say": "Its short, round wings manage only weak flight. When alarmed it tends to run off, sometimes with a short glide to a lower perch or down a slope.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Threats_and_predators/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "hab4b",
+      "say": "An 1848 book’s writer calls it by far the shyest bird he ever met, and the hardest to get.",
+      "on": [
+       "habits4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "An 1848 book says it probably keeps to the same brush, but is always crossing it, from the mountain top to the bottom of the gullies.",
+      "on": [
+       "size3"
+      ]
+     },
+     "more": {
+      "id": "hab3b",
+      "say": "The book’s writer had heard that it will spring ten feet straight up from the ground.",
+      "on": [
+       "size3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food2",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, a word of an 1848 book’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its food is mainly invertebrates (animals without a backbone) from the forest floor, such as insects and earthworms. There are also signs that it eats fungi.",
+      "on": [
+       "wp:Diet_and_foraging/p1/s1",
+       "wp:Diet_and_foraging/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1848 book says its food appears to be mainly insects, above all centipedes and beetles (“coleoptera”). Its writer also found remains of shelled snails in its strong, muscular gizzard.",
+      "on": [
+       "food2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It scratches hard in the top layers of the soil for food, stirring up earth and fallen leaves. Its strong feet can shift a branch as thick as 10 cm.",
+      "on": [
+       "wp:Diet_and_foraging/p2/s1",
+       "wp:Description/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "1",
+        "unit": "egg",
+        "as": "usually laying a single egg",
+        "on": [
+         "wp:Mating_and_breeding/p3/s1"
+        ],
+        "q": "usually"
+       }
+      },
+      {
+       "kicker": "Weeks the female sits on it",
+       "stat": {
+        "id": "incub",
+        "fig": "7",
+        "unit": "weeks",
+        "as": "up to 7 weeks",
+        "on": [
+         "wp:Mating_and_breeding/p3/s2"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female builds the nest: a large dome of sticks, set on a raised platform of earth.",
+      "on": [
+       "wp:Mating_and_breeding/p2/s1",
+       "wp:Mating_and_breeding/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "nest2",
+      "say": "The one nest an 1848 book’s writer found sat on a point of rock. It was large and deep like a basin, looked as if it had been roofed, and was made of sticks, lined with inner bark and fibrous roots.",
+      "on": [
+       "nest1",
+       "nest3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "She breeds once a year, in winter. The egg is laid inside the nest, on a deep bed made of lyrebird feathers.",
+      "on": [
+       "wp:Mating_and_breeding/p3/s1",
+       "wp:Mating_and_breeding/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Only the female cares for the young, and her care goes on for several months after it has left the nest.",
+      "on": [
+       "wp:Mating_and_breeding/p2/s1",
+       "wp:Mating_and_breeding/p3/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Years a male takes to mature",
+        "stat": {
+         "id": "mat-m",
+         "fig": "7–9",
+         "unit": "years",
+         "as": "7–9 years",
+         "on": [
+          "wp:Tail_feathers/p2/s3"
+         ]
+        }
+       },
+       {
+        "label": "Years a female takes",
+        "other": true,
+        "stat": {
+         "id": "mat-f",
+         "fig": "6–7",
+         "unit": "years",
+         "as": "6–7 years",
+         "on": [
+          "wp:Tail_feathers/p2/s3"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Song and dance",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "In his territory a male makes several round mounds of bare earth to display on. He defends them fiercely against other males.",
+      "on": [
+       "wp:Mating_and_breeding/p1/s3",
+       "wp:Mating_and_breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "An 1848 book tells of small round hillocks, visited constantly by day, on which the male keeps trampling while he raises and spreads his tail.",
+      "on": [
+       "voice5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "When he meets a female he displays on the nearest mound, with song and dance. He spreads his tail flat over his whole body and head, makes its feathers quiver, strikes his body with his wings and struts round the mound.",
+      "on": [
+       "wp:Mating_and_breeding/p1/s6",
+       "wp:Mating_and_breeding/p1/s7",
+       "wp:Mating_and_breeding/p1/s8",
+       "wp:Mating_and_breeding/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "An 1848 book says its loud, full call may be heard at least a quarter of a mile off, over the gullies. Its varied inward song has low notes that can be heard only within a few yards of the singer.",
+      "on": [
+       "voice7"
+      ]
+     },
+     "more": {
+      "id": "beh3b",
+      "say": "Females sing as well: they regularly give both the lyrebird’s own song and mimicry.",
+      "on": [
+       "wp:Vocalisation_and_mimicry/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh4",
+      "say": "As a rule, young birds first learn their copies from older lyrebirds, not from the animals copied. In Sherbrooke Forest in Victoria, lyrebirds often copied the pilotbird’s song, though none had been recorded there for over 10 years.",
+      "on": [
+       "wp:Vocalisation_and_mimicry/p3/s1",
+       "wp:Vocalisation_and_mimicry/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "AU-NSW",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "the great stronghold of the Lyre-bird is the colony of New South Wales",
+       "to": "the great stronghold of the Lyre-bird is the colony of New South Wales"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "strictly peculiar to Australia",
+       "to": "strictly peculiar to Australia"
+      },
+      "why": "the book goes on at once to say that the bird is known only from one colony, New South Wales, and that colony is filled; the whole of Australia would be far more than the book says"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range2",
+       "from": "its range does not extend so far to the eastward as Moreton Bay",
+       "to": "its range does not extend so far to the eastward as Moreton Bay"
+      },
+      "why": "a limit: the place the book says the range does not reach; and no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range2",
+       "from": "neither have I been able to trace it to the westward of Port Philip on the southern coast",
+       "to": "neither have I been able to trace it to the westward of Port Philip on the southern coast"
+      },
+      "why": "a limit: the writer could not trace the bird beyond that place; and no area of the map’s set has that name"
+     }
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "AU-VIC",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s4",
+      "from": "southern Victoria"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "New South Wales is filled whole: the 1848 book calls that colony the bird’s great stronghold. Not drawn are the book’s other words: that the bird is found only in Australia, that as far as its writer could learn its range stops short of Moreton Bay, and that he could not trace it west of Port Philip.",
+    "on": [
+     "range1",
+     "range2"
+    ]
+   },
+   "map_note": {
+    "text": "New South Wales is filled from a book of 1848. Victoria is filled whole for a sentence of Wikipedia’s, though it names only the south of that land. Queensland, of which the same sentence names only the south-east, is left unfilled; so is Tasmania, to whose south people brought the bird in 1934–54.",
+    "of": [
+     "map1",
+     "mapw1",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found nowhere but in Australia: in forests of the south-east, from the south of Victoria to the south-east of Queensland.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "People brought it to southern Tasmania between 1934 and 1954. At that time there were fears, ill-founded ones, that the mainland birds were coming into danger of dying out. In Tasmania it thrives, and its numbers are even growing.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1848 book knew it, as yet, only from the colony of New South Wales. Its writer learned that it did not range as far as Moreton Bay, and he could not trace it west of Port Philip.",
+      "on": [
+       "range1",
+       "range2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its range is large. Outside Tasmania, across all the rest of it, the bird is common.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s2",
+       "wp:Distribution_and_habitat/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Because it lives on the ground, vehicles are a special danger to it. Roads also bring domestic animals that disturb it, and introduced animals that prey on it, like the red fox.",
+      "on": [
+       "wp:Threats_and_predators/p3/s2",
+       "wp:Threats_and_predators/p3/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Native birds that hunt are a danger to it, for example the collared sparrowhawk, the grey goshawk and currawongs. Nests are especially at risk.",
+      "on": [
+       "wp:Threats_and_predators/p1/s1",
+       "wp:Threats_and_predators/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The writer of an 1848 book says that, were he asked to suggest a bird as an emblem for Australia, he would pick this one without the slightest hesitation.",
+      "on": [
+       "range1"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Australia’s 10-cent coin has a male lyrebird on its back.",
+      "on": [
+       "wp:In_culture/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A single lyrebird may move and bury as much as 200 tonnes of soil and fallen leaves on each hectare in a year. Hardly any other animal disturbs the soil so much.",
+      "on": [
+       "wp:Ecosystem_engineers/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "John Gould, who wrote the 1848 book quoted on this page, painted a pair of these birds with the male’s tail feathers set the wrong way.",
+      "on": [
+       "wp:Museum_specimens/p1/s1",
+       "H:s"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "He painted from a specimen prepared for the British Museum, whose taxidermist had never set eyes on a living lyrebird.",
+      "on": [
+       "wp:Museum_specimens/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The name Menura is built from Ancient Greek words for “moon” and “tail”: John Latham had described many transparent “lunules” on the outer tail feathers’ inner webs.",
+      "on": [
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Latham named the bird Menura novaehollandiae in 1801. Thomas Davies had described it in 1800 as Menura superba, yet his account was printed only in 1802, so Latham’s name is the accepted one.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Distribution_and_habitat/p2/s3",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "In one study, shrike-thrushes reacted to lyrebirds’ copies just as they did to their own songs.",
+   "on": [
+    "wp:Vocalisation_and_mimicry/p2/s2"
+   ],
+   "why": "the lead already says that the copied birds can be fooled; left out for length"
+  },
+  {
+   "say": "A study found signs that his dance moves are closely fitted to the different kinds of song he sings.",
+   "on": [
+    "wp:Mating_and_breeding/p1/s13"
+   ],
+   "why": "taken out to bring the page under 60 statements; the display line already says song and dance go together"
+  },
+  {
+   "say": "Wikidata has a grown male at 1.1 kg and a grown female at 860 g.",
+   "on": [
+    "wd:P2067:1",
+    "wd:P2067:2"
+   ],
+   "why": "the same weights as the article’s rounded ones, which stand as the figures; a second pair would only repeat them"
+  },
+  {
+   "say": "Wikidata has a clutch of 1.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "the article’s usual single egg is the figure; Wikidata’s 1 says the same without the hedge"
+  },
+  {
+   "say": "A cedar cutter told the writer of the 1848 book of a nest built like a magpie’s, with but one egg, and later a newly hatched young one, helpless and unable to see.",
+   "on": [
+    "nest1"
+   ],
+   "why": "hearsay of one nest; the article’s usual single egg is the figure, and Nesting has its four tiles"
+  },
+  {
+   "say": "People assured the writer of the 1848 book that the nest is placed on a ledge of rock, at the foot of a tree or on top of a stump, but always near the ground.",
+   "on": [
+    "nest1"
+   ],
+   "why": "left out for length; the nest the writer saw himself stands on the page"
+  },
+  {
+   "say": "The 1848 book says the female lacks the male’s singular tail, and that the bare space round her eye is smaller and less brightly coloured.",
+   "on": [
+    "voice9"
+   ],
+   "why": "the tail line already says a female’s tail is plainer; left out for length"
+  },
+  {
+   "say": "Between the two lyrates the male has twelve fine, silvery feathers, and two more silvery ones in the middle of the tail.",
+   "on": [
+    "wp:Tail_feathers/p1/s4",
+    "wp:Tail_feathers/p1/s5"
+   ],
+   "why": "the tail line is long enough with the lyrates"
+  },
+  {
+   "say": "Young birds, male or female, have none of the tail’s ornamental feathers; the grown tail comes over a series of yearly moults.",
+   "on": [
+    "wp:Tail_feathers/p2/s1",
+    "wp:Tail_feathers/p2/s2"
+   ],
+   "why": "the ruler of the years to maturity shows how long growing up takes"
+  },
+  {
+   "say": "One male mates with several females; his territory can overlap those of as many as six.",
+   "on": [
+    "wp:Mating_and_breeding/p1/s1",
+    "wp:Mating_and_breeding/p1/s2"
+   ],
+   "why": "Song and dance has its four tiles"
+  },
+  {
+   "say": "Females choose: they visit several males’ territories, and they prefer a male whose mimicry is more exact and more varied.",
+   "on": [
+    "wp:Mating_and_breeding/p1/s5",
+    "wp:Mimicry_as_a_sexually_selected_trait/p1/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "By one study, females mimic too while they look for food and while they defend the nest.",
+   "on": [
+    "wp:Mimicry_in_females/p1/s3"
+   ],
+   "why": "the page already says that females sing and mimic; left out for length"
+  },
+  {
+   "say": "Older birds mimic better: more exactly, and with more kinds of copied song, than birds not yet grown.",
+   "on": [
+    "wp:Vocalisation_and_mimicry/p4/s1"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "One lyrebird copied a laughing kookaburra so well that a kookaburra nearby began to answer it.",
+   "on": [
+    "wp:Mimicry_of_anthropogenic_sounds/p1/s4"
+   ],
+   "why": "a fourth fun fact; it is one of the birds of the television programme, two of which were captive"
+  },
+  {
+   "say": "In 2013 a recording of a lyrebird that copies workmen, chainsaws and a shooting game of the electronic kind went onto a national register of Australian sounds.",
+   "on": [
+    "wp:Mimicry_of_anthropogenic_sounds/p2/s1"
+   ],
+   "why": "the lead already has the car alarm, the chainsaw and the cameras"
+  },
+  {
+   "say": "The bare patches it clears leave less fuel for forest fires, which makes wildfires smaller and less fierce.",
+   "on": [
+    "wp:Ecosystem_engineers/p1/s4"
+   ],
+   "why": "the fun fact on the soil it moves is enough; left out for length"
+  },
+  {
+   "say": "Males die at a higher rate than females, which suggests that their displays put them in danger.",
+   "on": [
+    "wp:Threats_and_predators/p1/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Lyrebird fossils go back about 15 million years.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "said of lyrebirds as a family, not of this species (the rule for fun facts)"
+  },
+  {
+   "say": "The other lyrebird, Albert’s, is much rarer.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "a fact about another bird"
+  },
+  {
+   "say": "The word novaehollandiae comes from New Holland, a name early Dutch explorers gave to Western Australia.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "it may mislead a child: the bird does not live in Western Australia"
+  },
+  {
+   "say": "A county of Victoria, Buln Buln, is named after the bird’s name in the Woiwurrung language.",
+   "on": [
+    "wp:In_culture/p1/s3"
+   ],
+   "why": "taken out to keep the page at 60 statements or fewer"
+  },
+  {
+   "say": "The parks service of New South Wales has the bird as its emblem.",
+   "on": [
+    "wp:In_culture/p1/s2"
+   ],
+   "why": "the coin is the plainer emblem for a child"
+  },
+  {
+   "say": "Wikidata marks the bird as active by day.",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "no line of the article to set beside it; left out for length"
+  },
+  {
+   "say": "The 1848 book speaks of the bird’s powerful, muscular thighs.",
+   "on": [
+    "size3"
+   ],
+   "why": "the article’s powerful legs and strong feet are in the Food part; left out for length"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Superb lyrebird”, the revision of 14 October 2026: no sentence gives one, and no list, table, caption or box of the article does. Wikidata, item Q757013, as it stood on 15 November 2026: no wingspan. Gould, 1848, vol. 3 (unnumbered page): the passages held of the bird’s account give no measure of the bird."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead. No picture file was opened.",
+  "The book’s name for the bird: Gould (1848) heads the account Menura superba, Davies, Lyre-Bird. The lead says so once, where the page first tells something as the book’s, and sets the accepted name beside it. The page does not call the book’s name “older”: by the article Davies showed his account in 1800 but it was printed in 1802, a year after Latham’s name, which is the accepted one. Its names tells that in one line.",
+  "The map, the book’s part: New South Wales is filled for the book’s words that the colony is the bird’s great stronghold (range2). The book’s “strictly peculiar to Australia” (range1) is not drawn: the same sentence narrows the bird to that one colony, so the whole of Australia would say far more than the book. Moreton Bay and Port Philip are limits and no areas of the set.",
+  "The colony of New South Wales of 1848 was a larger land than today’s state (this is the writer’s own knowledge; none of the sources in hand says it). The rule of names fills the area that has the name, and the book’s two limits lie outside today’s state, so only the state is filled for the book. The small Australian Capital Territory, which the set has as an area of its own inside New South Wales, is not filled: no source names it.",
+  "The map, Wikipedia’s part (S1): Victoria is filled whole for the one sentence that gives the range from the south of Victoria to the south-east of Queensland, by the clause “part”; the line under the map says the sentence names only the south.",
+  "Queensland is not filled. The same sentence names only its south-east as the far end of the range, a small part beside so large a land; the answer of 7 Dec 2026 lets a writer leave such a land unfilled, with the line under the map saying which part is named. The 1848 book says the range stops short of Moreton Bay. A reader may rule that Queensland should be filled whole by the clause “part” or “end”.",
+  "Tasmania is not filled. The article names it only for birds that people brought there in 1934–54 (they are doing well): an introduced population, cut off from the range, which the rule does not fill. The line under the map and the second Range line say so.",
+  "Book and article differ on the range: the 1848 book knew the bird only from New South Wales and says it does not reach Moreton Bay; the article has it from southern Victoria to south-eastern Queensland. Both stand, each as its source’s.",
+  "The lengths: the article gives the female in millimetres and the male in metres. Both stand as written, as two figures; they cannot share a ruler, and the page does not turn one unit into the other.",
+  "The weights: the article has around 0.9 kg for females and around 1.1 kg for males; Wikidata has 860 g and 1.1 kg, from a handbook of Australian birds. The article’s stand; Wikidata’s are under candidates.",
+  "The time on the egg: the article says up to 7 weeks. Wikidata’s 50 days names the Handbook of the Birds of the World as its source, a work this site links and never copies; it is not shown.",
+  "The clutch: the article’s usual single egg is the figure. Wikidata has 1; the 1848 book has one nest, told of by a cedar cutter, with one egg. Neither is shown beside it.",
+  "The nest: the article has a large dome of sticks on a raised platform of earth; the one nest the 1848 book’s writer found sat on a point of rock and looked as if it had been roofed. Both stand, each as its source’s.",
+  "The female’s tail: the article calls it less ornate and gives it shorter lyrates; the 1848 book says she lacks the male’s singular tail. The page says “plainer”, from the article.",
+  "The book’s tail calendar (new feathers in February or March, perfect in June) is told without a season: neither source in hand says that June is winter there, though the article says the female breeds in winter.",
+  "The car alarm, the chainsaw and the cameras: the article itself adds that two of the three birds of the programme were captive; the small line under the lead keeps that.",
+  "Some sentences of the article speak of “lyrebirds” without saying which (that they are weak fliers and often stay in one area for life; the fossils). Neither is used: the page takes the weak flight and the running from sentences that name this species, and the 1848 book’s line on the same brush stands by itself.",
+  "The 1848 book’s “coleoptera” is told as beetles, with the book’s word beside it in quotation marks; “invertebrates” is glossed in brackets for a child. Neither gloss is in a source in hand.",
+  "“Sclerophyll forest” is not on the page: no source in hand says what the word means; the Habitat line says “forests of several kinds”.",
+  "S3: one sentence of the article names a status, the same as Wikidata’s (least concern) and with no year; it is named in status_read, and the first Conservation line rests on its other half (the bird is common). The box of the species says the same.",
+  "The wingspan: no source in hand gives one (the game card prints 73 cm, which a page does not show). A note says so. Wikidata’s “endemic to: Australia” has no reference and is not shown; the article’s own sentence carries the first Range line.",
+  "Food pictures: one, the flying beetle under the 1848 book’s word “insects”, a pair read before as a stand-in. No picture in hand shows an earthworm, a centipede, a snail or a fungus; they are said in lines.",
+  "Length: 59 statements. The page is long in words (the legend, the fixed lines and a ruler are counted too): the 1848 book speaks to nearly every part, and its lines stand beside the article’s. Twenty-four further facts were weighed and stand under candidates.",
+  "Readings: round 601 read 65 items (63 true, 2 doubt, none false). The two doubts were the second Range line (it made the fear the reason for bringing the bird to Tasmania, where the article only sets the two side by side) and the line under the map (it gave the same ground for filling Victoria and for leaving Queensland unfilled). Both were worded anew once and read true in round 602; no line was dropped."
+ ]
+}

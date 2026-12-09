@@ -1,0 +1,69 @@
+{
+ "bird": "Amazilia rutila",
+ "fills": [
+  {
+   "area": "MX-YUC",
+   "kind": "lives",
+   "words": "Yucatán",
+   "fact": "mapw9",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GTM",
+   "kind": "lives",
+   "words": "Guatemala",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MX-ROO",
+   "kind": "lives",
+   "words": "Quintana Roo",
+   "fact": "mapw8",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SLV",
+   "kind": "lives",
+   "words": "El Salvador",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MX-CAM",
+   "kind": "lives",
+   "words": "Campeche",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "HND",
+   "kind": "lives",
+   "words": "Honduras",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BLZ",
+   "kind": "lives",
+   "words": "Belize",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NIC",
+   "kind": "lives",
+   "words": "Nicaragua",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CRI",
+   "kind": "lives",
+   "words": "Costa Rica",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

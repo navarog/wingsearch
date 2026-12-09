@@ -1,0 +1,26 @@
+{
+ "bird": "Pandion haliaetus",
+ "files": {
+  "sections/wikipedia/Osprey.html": {
+   "url": "https://en.wikipedia.org/wiki/Osprey",
+   "fetched": "2026-12-07T12:30:12Z",
+   "bytes": 500458,
+   "sha256": "be16db0431190d6ba1464d37bb30fc8353caa1d137ae987ca431b5f5c2717cf7",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25332.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25332.json",
+   "fetched": "2026-12-05T02:44:24Z",
+   "bytes": 236296,
+   "sha256": "1a9a5f3584c4e4bde62e9c012d08bd4f69cb83bcf3cbff974d55f6fde37b395a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25332.html": {
+   "url": "https://www.wikidata.org/wiki/Q25332",
+   "fetched": "2026-12-07T12:30:28Z",
+   "bytes": 863547,
+   "sha256": "d6eb7043f6723b8bd394ef5d63ea83bbeb7267f7fdeb04266386dbe4f100fd18",
+   "licence": "CC0 1.0"
+  }
+ }
+}

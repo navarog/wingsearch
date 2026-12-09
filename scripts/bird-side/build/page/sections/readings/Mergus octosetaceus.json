@@ -1,0 +1,885 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Few waterfowl in the world are as threatened as this diving duck from South America.",
+   "key_sha256": "c51d26678758be6b22b3e3a6695ec748da5fbb66cbbd7b03e7b4055f73803876",
+   "note": "'one of the […]' and 'a South American […]' carry 'few waterfowl are as threatened as this diving duck from South America'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How many there are believed to be: under 250 birds",
+   "key_sha256": "9f5c27a7d5c61ba7f0b3910aeb808da7cc671927866d1c7a81acfa5e94cc75cd",
+   "note": "'The merganser population […]': the figure and the hedge 'believed' are kept.",
+   "rests_on": [
+    "wp:Population/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "cnt1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As of 2006 the region of the Serra da Canastra had 47 of them: 19 were young and 28 were adults.",
+   "key_sha256": "b99d4b3222e6e532ba1d9299aa76be1fe6597610741c11944ee9692702ad495e",
+   "note": "'47 individuals—28 […]': the numbers and the year match, and 'da' is only another spelling of the same name.",
+   "rests_on": [
+    "wp:Population/p1/s5"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "cnt1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the Novo river, in the Jalapão region, 13 were estimated in 2009/2010: four pairs and some adults living alone.",
+   "key_sha256": "afd55fa959df8a3543f4142c9df5afc4d013c94899a1e279359b8e582afb04ea",
+   "note": "'estimated 13 individuals […])': the hedge, the date and the counts are kept.",
+   "rests_on": [
+    "wp:Population/p1/s8"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Brazil and in Czechia, people keep a small number of them in captivity.",
+   "key_sha256": "260d621e85e3311a81a81b8f526dcb990ac572ac96c419a82d8e44035243754d",
+   "note": "'a small number […]'.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird’s size: 49–56 cm",
+   "key_sha256": "72b570a322cd696c2222f85c83b2c90fccd0c19f7d73dfb5285020445358ec97",
+   "note": "'range in size […] ... as an adult': the span, the unit and the name 'size' of a grown bird match.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Slim and dark, this duck wears a glossy hood of dark green, with a long crest.",
+   "key_sha256": "8f696f94b802123f26ab0838c8fc534e120b2e0beebad8b2aad3747167cc2677",
+   "note": "'a dark, slender […]'. The line only leaves out that the crest is usually shorter in females.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Above it is dark grey; the breast is a lighter grey, the belly whitish. A white patch called the speculum shows well in flight.",
+   "key_sha256": "2a62a161b8d699ec5b8180b2394a6ce02ba0c5571e4040e2f2bcc450df0066b7",
+   "note": "'Upperparts are dark […]'. 'Shows well' is a plainer word for 'particularly noticeable'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "bill1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill is black, long and thin, with sharp, jagged edges that look like a great many teeth.",
+   "key_sha256": "d0d444b7315fd0634abd79601a7ccefc2508a4d9303a180265cb38c3a01e4fd9",
+   "note": "'long, sharp-edged […]' and 'long thin jagged […]' carry the line.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "bill1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Legs and feet are red.",
+   "key_sha256": "06faae3f0c20b87d42c9fda966d653edd0478f286ac9123d71ef4c1cb2fc93f7",
+   "note": "'with red feet […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "sex1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female have the same colours, but she is smaller and her bill is shorter. Her crest is usually shorter too, and looks more worn.",
+   "key_sha256": "26238b0221d34dc671b6885a721dd9f080b730e07a8243846af20967af117d27",
+   "note": "Grounds say \"both sexes are […]\", and the crest \"is usually shorter […]\". The line keeps the hedge \"usually\".",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird is mainly black; its throat and breast are white.",
+   "key_sha256": "f032c3a83a5376db8724455e969d6a1020bf430d3e049d8f918a4e302f063161",
+   "note": "Grounds: \"Young Brazilian mergansers […].\" The line keeps \"mainly\".",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives on clean rivers and streams that have rapids, with plants growing along the banks.",
+   "key_sha256": "8768d239949a0d22b8e2c54be7acadfa0038d7a44171a1b42bbc974f0917e2f3",
+   "note": "Grounds: \"inhabits clean rivers […]\". Plants along the banks is a plain rendering of riparian vegetation.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "These waters lie in remote, mountainous regions, and the ducks are thinly spread there.",
+   "key_sha256": "abb87e9a0466c7475c9bb0bd317cf65468827c5476e4b05c9472ee057dfe8cc1",
+   "note": "Grounds: \"live in low […]\". \"Thinly spread\" renders low densities.",
+   "rests_on": [
+    "wp:Habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "terr",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair holds a stretch of river 8 to 14 km long, and keeps it for good.",
+   "key_sha256": "d2cded8da906057909ceb6bac407c0ca95bc31392b4474eb621fae6751358392",
+   "note": "Grounds: \"pairs occupy permanent […] ... stretches of rivers\". \"Keeps it for good\" renders permanent.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long it is depends on how many fit places to nest and to feed the river offers.",
+   "key_sha256": "75faadcda6bdc0c60670fea2e8c42c2172723cfe9962dd9c2724aa8caebf39d5",
+   "note": "Grounds: \"Depending on the […] stretches\". Reading this as the stretch's length depending on the sites is the natural reading.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "These ducks need a great deal of room, yet their habitat is dwindling fast.",
+   "key_sha256": "294e9d40caa4e0ae008160ec39d8f55f02dbb7a56a9f3815c9c327f2dbfe6e4c",
+   "note": "Grounds: \"The birds need […].\"",
+   "rests_on": [
+    "wp:Habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fish is its main food. It eats molluscs, insects and the larvae of insects too.",
+   "key_sha256": "b328fd65d8a46a1949919a4d4b41e82aa0e6202e3e07cd109554969ed77ceaec",
+   "note": "Grounds: \"Fish is the […].\"",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It catches fish by diving, both in the rapids of a river and in its backwater.",
+   "key_sha256": "1de933530b2d64b4382126cedafb341d53f899eee4a76eff137bb708a2855226",
+   "note": "Grounds: \"capture fish by […]\".",
+   "rests_on": [
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The birds usually do this in pairs.",
+   "key_sha256": "b755b41a87cf15e0fb5e3249e0be24f38ecf531b5c1af8b2dfe957bbaa9501e1",
+   "note": "Grounds: \"The birds, usually […]\". The line keeps the hedge \"usually\".",
+   "rests_on": [
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 3–6 eggs",
+   "key_sha256": "d4b71693017a7286d7bde3b33f5bf47b89034753502dac315ec523185b60287f",
+   "note": "The ground says \"usually lays three […]\". The line keeps the hedge \"usually\", the span 3–6 and the right name for the figure.",
+   "rests_on": [
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The best places for its nest are holes: a hollow in a tree, a crack in the rocks, or an old burrow that is no longer used.",
+   "key_sha256": "0f19bd3362fe11b4a2c7191309dfe5f9ca9274928e6ac26ab23a85cbbe392a15",
+   "note": "The ground says \"Tree cavities, rock […] ... are the ideal places\". The line restates this in plainer words and leaves out the armadillos, which is allowed.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "sit1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Only the female sits on the eggs.",
+   "key_sha256": "fe3148dc39c909013382443d5d64debc0433830baa67f7f958e9f2892dbee167",
+   "note": "The ground says \"Only the female […]\", so the \"only\" is carried.",
+   "rests_on": [
+    "wp:Description/p3/s6"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "June and July are the usual months for the eggs; the chicks hatch in the July and August that follow.",
+   "key_sha256": "d882097ef5a2cf9970235f88ba9c024df64c3cb1a005ebc49d8c3a206b975c55",
+   "note": "The ground says \"usually lays ... in June and […]\". The line keeps \"usual\" and both spans of months.",
+   "rests_on": [
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By September or October the young are able to fly.",
+   "key_sha256": "cab9e9588ffa3b61cbd15f302c4172c8a2cd31b5bb50951a0443533dfca48b43",
+   "note": "The ground says \"capable of flight […] or October\" carries the same sense.",
+   "rests_on": [
+    "wp:Description/p3/s5"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it is a silent bird, but in some situations it may give barking calls. Four calls are on record.",
+   "key_sha256": "cd4421bc121b219c18f4ee36203fb61bc9c7a4ed435ec897b4d21f9e23114efe",
+   "note": "The grounds say \"generally silent\", \"may make barking […]\" and \"Four calls have […]\". The line keeps the hedges \"Mostly\" and \"may\" and the count of four.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s call sounds like a dog barking. The alarm call, given in flight, is a harsh krack-krack.",
+   "key_sha256": "d197b8ea26864c10693a52c0a672413fdc388d494db7951a02e3305ec7b463ba",
+   "note": "The grounds say \"Males make a […]\" and \"A harsh krack […]\", which is what the line says.",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "duck1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A duckling’s call is ik-ik-ik, high in pitch.",
+   "key_sha256": "732f0cccdc816d15451c4441a2c5a59df9e994bb37d94e23aa572aa8a4292e6a",
+   "note": "The ground says \"Ducklings give a […]\", which the line matches.",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "terr1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "These ducks guard their ground hard: the land beside the fast water as well as long stretches of the river itself.",
+   "key_sha256": "82e8d18e7e31341df84c93eb4e056ac0f17c116715477c17f0285c601c934884",
+   "note": "The ground says \"very territorial birds […]\". \"Guard their ground hard\" and \"long stretches\" are plainer words for the same thing.",
+   "rests_on": [
+    "wp:Habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "stay1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is known as a bird that stays put on the waters where it has its territory. Even after its habitat has gone, it does not move away.",
+   "key_sha256": "321d6ab555ec48afa79e6dcac283e39bbeabeae3634ae125d53d72eb14ad7a51",
+   "note": "The grounds say \"resident species that […]\" and \"do not move ... once their […]\". The line says no more than this.",
+   "rests_on": [
+    "wp:Habitat/p1/s3",
+    "wp:Habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Paraná, Goiás and Tocantins are filled whole, though the sentence places the bird on one river in each: the Tibagi, the Paranã and the Novo.",
+   "key_sha256": "8a8648b1ecabf75662ac37b5fa796ccade9e1af20cf25cb0964f5b229cbf076a",
+   "note": "The sentence names one river per state, \"Paraná (rio Tibagi […])\", and the map grounds show all three states filled under Lives. The line describes this correctly.",
+   "rests_on": [
+    "wp:Threat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once it lived in the central south of Brazil and in the neighbouring parts of Paraguay and Argentina.",
+   "key_sha256": "add55f544803baf9a9ab93df91808857e6c4352b1e2c95328f32210f4b5882e6",
+   "note": "\"Originally ... comprised central-south […]\" is rendered faithfully.",
+   "rests_on": [
+    "wp:Population/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "rng1p",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From Paraguay the last report is of 1984, and hardly any habitat is left there. Some local reports have it that a few may still live there.",
+   "key_sha256": "f075b786e36c2b84638bf054d8605a8c846e1ea7e6d4b131ff6b28e20c14966e",
+   "note": "\"last reported seen […]\" and \"some local reports […]\": the line keeps the hedges \"some\" and \"may\".",
+   "rests_on": [
+    "wp:Population/p2/s2"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Today every confirmed population is in Brazil, but for a newer one in Argentina. Of most of them very little is known.",
+   "key_sha256": "0a661e0362fd1caaff2c48c544b15458033e0d373c3317062075ffa421929622",
+   "note": "\"all confirmed populations […]\" are matched.",
+   "rests_on": [
+    "wp:Population/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The best-known population, and the most important, lives in the region of the Serra da Canastra. The populations lie hundreds of kilometres apart.",
+   "key_sha256": "3c598057de318bc2d5e510e549728a06571d06bc79a0d03ca01fb32ae2c95c91",
+   "note": "\"population in the […]\" and \"populations occurring hundreds […]\" are matched.",
+   "rests_on": [
+    "wp:Population/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 2002 it turned up in Argentina, on a stream in Misiones named Arroyo Uruzu: the country’s first record for ten years.",
+   "key_sha256": "d6f1f4c007e53faf4591ab7620b15556ea081d26c1b257e620a342fbbb9ec54e",
+   "note": "\"In 2002 ... found on the […]\" carries the line. The second ground calls the Uruzu a stream.",
+   "rests_on": [
+    "wp:Population/p2/s1",
+    "wp:Threat/p4/s4"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When the Urugua-i reservoir was filled, between 1989 and 1991, Argentina’s birds were hit hard. Since that dam was built they have been seen only on the Uruzu, a stream that flows into the Urugua-i.",
+   "key_sha256": "eb66b3eff5b0e038559a642afe63e65fb3047904502c2ffdec5641d2705bbcfd",
+   "note": "\"filling of the […]\" and \"only been seen […]\" are matched; \"hit hard\" is a plain rendering of \"major impact\".",
+   "rests_on": [
+    "wp:Threat/p4/s2",
+    "wp:Threat/p4/s4"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "threat1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is very sensitive to the harm or loss of its habitat, which people mostly cause. A major threat is silt building up in rivers, caused by spreading farms, mining, soil erosion and the felling of forests.",
+   "key_sha256": "fa00b56b4c536dd9c24b3410620dbcb6e0a3dfe4374151bf74c69469a4bee6a1",
+   "note": "\"very sensitive to […]\" is kept as \"mostly\". The causes of silting are listed as in the source, leaving out \"watershed degradation\", which is allowed.",
+   "rests_on": [
+    "wp:Threat/p1/s1",
+    "wp:Threat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "threat1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hydropower plants are planned on rivers where it has been found. They change creeks, streams and rivers into murky lakes.",
+   "key_sha256": "4542f54a7152b70602b153d31d8f986f848157dc05793cf3aadf962cf965ca10",
+   "note": "\"Hydropower plants are […]\" and \"transform systems such […]\" are matched; \"murky\" renders \"turbid\".",
+   "rests_on": [
+    "wp:Threat/p3/s2",
+    "wp:Threat/p3/s3"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "zoo1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A zoo in Brazil, Itatiba Zooparque, leads the programme that breeds the bird in captivity. The first eggs collected hatched there in 2011.",
+   "key_sha256": "5776a191307b2ad503c7fc975ef4561f67db288511ddf0e5375546e03a199841",
+   "note": "\"captive-breeding program […]\" and \"The first collected eggs ... hatched in captivity […]\" are matched.",
+   "rests_on": [
+    "wp:Conservation/p1/s1",
+    "wp:Conservation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "zoo2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At that zoo, seven fertilised eggs from one female have all hatched: a first.",
+   "key_sha256": "808ce35d7e66ed79e2f8b1fbf9b5059dd706456a9e6811eca89f83c21743cdd8",
+   "note": "The paragraph's sentences are about Itatiba Zooparque, and 'For the […]' carries the line. 'That zoo' is read from the surrounding sentences.",
+   "rests_on": [
+    "wp:Conservation/p1/s2",
+    "wp:Conservation/p1/s3",
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "seven",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "One female, a first: 7 eggs",
+   "key_sha256": "b2ac9949e09089916070eea4d26d45a8790219486bd1096df3870549d082137c",
+   "note": "The sentence says 'one female laid […]'. The bare name '7 eggs' drops 'fertilized' and 'all hatched', so it can be read as a first clutch of seven, which the sentence does not say.",
+   "rests_on": [
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Father and mother both look after the ducklings, and even bring food straight to them. Among ducks that is very unusual.",
+   "key_sha256": "a8ea26d9649f36a62b93a326d44cdda61c228ed481b55863c170178b96b9e66b",
+   "note": "'both parents care […]' and 'a very unusual […]' carry the line.",
+   "rests_on": [
+    "wp:Description/p3/s6",
+    "wp:Description/p3/s7"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The old burrows it likes for a nest were mostly dug by armadillos.",
+   "key_sha256": "bc5f65874bc3f382f3f66fb6c4f6eb278cfd23e2f1a89a8cc46dfb3142f1a4fa",
+   "note": "'disused burrows predominantly […] ... to build their nests' carries 'mostly dug by armadillos'.",
+   "rests_on": [
+    "wp:Description/p3/s2"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As of 2025 the Prague Zoo was the only place outside Brazil to keep this duck. The first five ducklings there hatched in the spring of that year.",
+   "key_sha256": "1895a596e904a4dabe03f59eed08272ac2e30b6ffc3e69f3b17ca36fa8a95900",
+   "note": "'As of 2025 […]' and 'First five ducklings […]' carry the line.",
+   "rests_on": [
+    "wp:Conservation/p1/s5",
+    "wp:Conservation/p1/s6"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "nf-wingspan",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia’s article as it stood on 14 October 2026, with its lists and its box, and Wikidata’s item Q907237.",
+   "key_sha256": "b3606a35a783ee0bc836b63219eea40cb26d88128d933600580421424d7c82f2",
+   "note": "No wingspan stands in the article's sentences, box, caption or lists. Wikidata has no P2050 statement."
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight that this page may show. Read for it: Wikipedia’s article as it stood on 14 October 2026 gives none. Wikidata’s item Q907237 gives one, but rests it on a work this site links and never copies, so it is not shown.",
+   "key_sha256": "49fc1a97b3b0bd5c0b5744402b6adde430401c77985ac838297237eea173b083",
+   "note": "The article gives no weight anywhere. Wikidata gives 'mass: 650 gram', stated in Handbook of the Birds of the World, as the line says; the site's copying policy cannot be checked from the grounds."
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats these besides fish. A beetle stands for “insects”; the larvae are those of insects.",
+   "key_sha256": "e97aa4e10165d2ca604a024ad7b60c5c57cccbad7ab5b1a0676eec044ba2a575",
+   "note": "'Fish is ... main food, and […]' carries 'besides fish' and 'larvae of insects'. The beetle picture is judged a stand-in for 'insects'.",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s, which names three states of Brazil: Brazil is filled in these three alone, not whole. The Serra da Canastra, in the lines below, has no area of its own on this map and is not drawn. Argentina is left plain: the lines place the bird there on one stream in Misiones. Paraguay is left plain too: its last report is of 1984, and the lines say only that a few may still live there.",
+   "key_sha256": "46d84a19fc3ea05951da457e51eaf0c36fe1cd76ff81ab0ec58f51864763a8af",
+   "note": "The map fills Paraná, Goiás and Tocantins from the hydropower sentence, and the note matches it. The grounds place the Argentine birds only on the Uruzu stream in Misiones, and say of Paraguay 'last reported seen […]' and 'a few individuals […]'.",
+   "rests_on": [
+    "wp:Threat/p3/s2",
+    "wp:Threat/p3/s2",
+    "wp:Threat/p3/s2",
+    "wp:Population/p1/s2",
+    "wp:Population/p2/s2",
+    "wp:Population/p1/s3",
+    "wp:Population/p1/s4",
+    "wp:Population/p2/s1",
+    "wp:Threat/p4/s4",
+    "wp:Threat/p4/s2",
+    "wp:Threat/p4/s4"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Paraná” is filled and listed under “Lives”, for these words of Wikipedia’s: “Paraná (rio Tibagi)”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "e6c40c338aa652c460fdd0a51374658a3bdd9472136abb2a467a704bea1085a6",
+   "note": "The sentence 'Hydropower plants are planned ... in the same […])' is about a threat. It names the place only as where birds 'have been found', which may be in passing and does not clearly say the bird lives there now.",
+   "rests_on": [
+    "wp:Threat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Goiás” is filled and listed under “Lives”, for these words of Wikipedia’s: “Goiás (rio Paranã)”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "76ae3786b209044f35a7984e6ea89a5213801ff253c7eb88747b2f765130910d",
+   "note": "The sentence says mergansers 'have been […] … Goiás (rio Paranã)', so the bird is found there. Only the Paranã river is named, and the rule lets a part fill the whole land.",
+   "rests_on": [
+    "wp:Threat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tocantins” is filled and listed under “Lives”, for these words of Wikipedia’s: “Tocantins (rio Novo)”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "72310e41be408b2097b4fbed63b19e4319d91a417f8c7e721aa5f979cfa188eb",
+   "note": "The sentence says mergansers 'have been […] … Tocantins (rio Novo)', so the bird is found there. Only the Novo river is named, and the rule lets a part fill the whole land.",
+   "rests_on": [
+    "wp:Threat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Among the world’s most threatened",
+   "key_sha256": "3785e0e9c95806b1ed913593417eed0066794f77c5d6972f528adc6d640e7e1f",
+   "note": "The grounds say 'one of the […]'. Without 'waterfowl', the title can be read as among the most threatened of all species, which the grounds do not say.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Population/p1/s1",
+    "wp:Population/p1/s5",
+    "wp:Population/p1/s8",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "c7e61d6ab51f5284c48f090d2dabd7e38a65ef4e10696a40a84104a844fe7650",
+   "note": "Everything under the title is length and plumage, bill and leg description ('49 to 56 centimetres', 'dark, slender duck…'), so 'Size and look' fits.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints 'nest: cavity', and the title only introduces that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two more calls, in Wikipedia’s words",
+   "key_sha256": "48d0595eab4d214775293a46b6a64cb8098c1dd72e4578dd1c31604671fab0b1",
+   "note": "Two calls stand under it in Wikipedia's words: the female's 'harsh rrr-rrrr […] 'soft rak-rak-rak' contact call. 'More' sets them beside the male's barking call.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A usual clutch",
+   "key_sha256": "841a9bfd5cb7500cd2b7dfd1dca9a16889e835ddd5832a948182ddf4618af404",
+   "note": "The grounds say it 'usually lays three […]', so 'A usual clutch' over 'usually 3–6 eggs' keeps the hedge.",
+   "rests_on": [
+    "wp:Description/p3/s4"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Goiás and Tocantins are filled whole, though the sentence places the bird on one river in each: the Paranã and the Novo.",
+   "key_sha256": "a274ab71be23e15a7cd56e305a2bdcb6884f3423f000daf586db04a33dc60a93",
+   "note": "The sentence names \"Goiás (rio Paranã […])\", one river in each state, and the map's rule lists \"Lives: Goiás, Tocantins\" as whole areas, as the line says.",
+   "rests_on": [
+    "wp:Threat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "seven",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "One female’s fertilised eggs, all hatched: 7 eggs",
+   "key_sha256": "5dac6f60edce83d4ef383d9afe5244406d1837240bb3b92d6439aac23048ffcf",
+   "note": "\"one female laid […]\" carries the figure, the unit and the name; leaving out \"For the first time\" is an omission, not a fault.",
+   "rests_on": [
+    "wp:Conservation/p1/s4"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s, which names states of Brazil: Brazil is filled in Goiás and Tocantins alone, not whole. Paraná, which that sentence names too, with its river Tibagi, is left plain. The Serra da Canastra, in the lines below, has no area of its own on this map and is not drawn. Argentina is left plain: the lines place the bird there on one stream in Misiones. Paraguay is left plain too: its last report is of 1984, and the lines say only that a few may still live there.",
+   "key_sha256": "aba86352af242f9077f2ae415b08a40ee47b4de1b78307911fc6c545f9d06040",
+   "note": "The map fills only \"Goiás, Tocantins\", so Paraná (rio Tibagi) is left plain. Argentina rests on \"Arroyo Uruzu in Misiones\" and \"only been seen […]\", and Paraguay on \"last reported seen […]\" and \"a few individuals […]\"; the note says all of this rightly.",
+   "rests_on": [
+    "wp:Threat/p3/s2",
+    "wp:Threat/p3/s2",
+    "wp:Population/p1/s2",
+    "wp:Population/p2/s2",
+    "wp:Population/p1/s3",
+    "wp:Population/p1/s4",
+    "wp:Population/p2/s1",
+    "wp:Threat/p4/s4",
+    "wp:Threat/p4/s2",
+    "wp:Threat/p4/s4"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The threatened diving duck",
+   "key_sha256": "dd5914e463bc55b5d5f532bd909283829e7e366f2dde824e15a85ccf2f43c321",
+   "note": "\"a South American […]\" and \"one of the […]\" carry \"The threatened diving duck\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Population/p1/s1",
+    "wp:Population/p1/s5",
+    "wp:Population/p1/s8",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "The young can fly once September or October has come.",
+   "key_sha256": "ad6cf424e0fa9bc22cf61da6c6c65eeb8932d87f8f075476435c5bf5a87ceffc",
+   "note": "The ground says \"capable of flight […]\". The line's \"once September or October has come\" restates this without adding or weakening anything.",
+   "rests_on": [
+    "wp:Description/p3/s5"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "606",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “critically endangered” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "e1236044faad5841dd4beb938358e4b6eee46a1f7f5c74fb11917961b5506606",
+   "note": "The sentence says only \"one of the […]\"; it names no Red List status and no year, so it states no other status and no newer year.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Mergus octosetaceus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "608",
+   "verdict": "true",
+   "line": "It eats these besides fish. A beetle stands for “insects”; the larvae are those of insects.",
+   "key_sha256": "819a6d82f6b84ee4274ff20bea2229dfd7268a141f43e2c8fb510b71e754481e",
+   "note": "The grounds say \"Fish is the […]\", so \"besides fish\" holds and \"their larvae\" are those of insects. The beetle is judged a stand-in for \"insects\", as the line says; leaving out molluscs is no fault.",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s1"
+   ]
+  }
+ ]
+}

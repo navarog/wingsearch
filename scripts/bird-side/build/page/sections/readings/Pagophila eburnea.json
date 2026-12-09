@@ -1,0 +1,1091 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown ivory gull is pure white all over. It has none of the grey that other gulls wear on the back.",
+   "key_sha256": "47cca96be212bbfd30b43af7acff933eaded937fd9c480912838ecd98e7016df",
+   "note": "\"The adult has […]\" carries both sentences; \"grown\" renders \"adult\".",
+   "rests_on": [
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 40–43 cm",
+   "key_sha256": "74cb4633dec32d421e2f90bde6724a2fb9aa7a5e15018a83e3b157830121f641",
+   "note": "\"40–43 cm […]\" matches the number, unit, span and name.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread: 108–120 cm",
+   "key_sha256": "7852cd1e9082eb034a732c7c537421bc3e8d6f9c2845058ea1953fd176eb30b2",
+   "note": "\"with a wingspan […]\" matches, and the line names the wingspan, not the wing.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in the high Arctic, near sea ice.",
+   "key_sha256": "6284f01a78887670f11bc7646050aeb2c8e4ed853158c98a2762c877c354dd0e",
+   "note": "\"resident breeding bird […]\" carry the line.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Status/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name speaks of ice and of colour: Pagophila is built from Greek words for “sea-ice” and “loving”, and eburnea means “ivory-coloured” in Latin.",
+   "key_sha256": "259127f660cec1b7154ff78c10d80246ac9605fb1a5fbec0b3317a4e14497c25",
+   "note": "\"Pagophila is from […]'\" matches the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male weighs: 500–687 g",
+   "key_sha256": "90e2e6fcad6cb5ec266312ccbf1d4b46b3890142edd8db93ad69796c39e819c1",
+   "note": "\"males weigh between […]\" matches the number, unit, span and sex.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female weighs: 448–583 g",
+   "key_sha256": "32b08c9d1c05fa379a8b55d63b23c0affc95be94acc5a62eff0606f11c820587",
+   "note": "\"females between 448 […]\" matches the number, unit, span and sex.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book measures the bird in bare numbers and names no unit beside them:",
+   "key_sha256": "2f886184802b0396bf29b247b07534059f597d27a17cc60f8a93e72159b469ee",
+   "note": "Coues, Key to North American Birds, 1903, gives \"Length 16.00–19.00; extent 41.00 ...\" with no unit beside the numbers, and the source kind and year match.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is shaped more like a pigeon than the Larus gulls are, and its short legs add to that look.",
+   "key_sha256": "b579feb0b862ab4b3e23e1b71e0cba7d06bef4dd923dc9b1c91994fd86f74388",
+   "note": "\"more pigeon-like […]\" matches the line.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its thick bill is blue and yellow-tipped; a 1903 book calls it greenish-gray, yellow at the tip and along the cutting edges.",
+   "key_sha256": "25cae3feee9558f0b960cec11c491fec52b3782e4c496ba35aefc8b549827c00",
+   "note": "\"The thick bill […]\" carries the first part; leaving out \"occasionally with a […]\" is an omission, not a fault. Coues 1903 gives \"Bill greenish-gray, yellow at tip and along cutting edges\", which matches.",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter it lives near polynyas: large stretches of open water with sea ice all around.",
+   "key_sha256": "6609f4626c815e2e143fdaf45cc1a48fc7f4307cc40b2e79284825714a00a387",
+   "note": "The ground says \"During the winter […]\"; the line keeps this.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds on the coasts and cliffs of the Arctic.",
+   "key_sha256": "bd21453479c3b34b21e97b8acde70285873b91377ddb3012b9f54914fc32aa66",
+   "note": "The ground says \"breeds on Arctic […]\"; the line says the same.",
+   "rests_on": [
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says the bird abounds in summer at its Arctic breeding places.",
+   "key_sha256": "ed591f7c08f5aa15061c0d0d7d10ea79ac1484776596ecabb6638bd5df3bef5f",
+   "note": "Coues 1903 says \"The bird abounds in summer in its Arctic breeding resorts\". \"Breeding places\" is a plainer word for \"breeding resorts\", and the source kind and year match the grounds.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds on fish, on crustaceans, and on eggs and small chicks.",
+   "key_sha256": "2ec26d23748cfe2fa886f322a6f69b1ebafb35a71c8c934a6a6aa94327abc659",
+   "note": "The ground says \"It takes fish […]\". The line leaves out the scavenging, which is allowed.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It scavenges too when it gets the chance, and is often found at a dead seal or porpoise.",
+   "key_sha256": "d373b8d9db597c6d4bfb38826e233dfaa31bf7163306d7120eceb92ad6c16c66",
+   "note": "The ground says \"also an opportunist […]\". \"When it gets the chance\" renders \"opportunist\", and the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also eats the droppings of polar bears and seals, and the afterbirth of seals.",
+   "key_sha256": "5694f667b026a746d9b616f58c384000a57ac86fefb4ecd22272d1be12c50a09",
+   "note": "The ground says \"also eats polar […]\". \"Droppings\" and \"afterbirth\" are plainer words for the same things.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 1–3 eggs",
+   "key_sha256": "c0b366582ae764fc7ad86da1f6dc899890bf8eb404e419d696f5d9544d277d74",
+   "note": "The ground says \"laying one to […]\"; the figure 1–3 eggs matches.",
+   "rests_on": [
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "pairs",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pairs in most colonies: 5–60 pairs",
+   "key_sha256": "b31f17b06815d7a648ede1ce88ad038260ca14f346f479457b139e9d54b45fde",
+   "note": "The ground says \"Most colonies are […]\"; the figure, its span and the hedge \"most\" match.",
+   "rests_on": [
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is on the ground, with a lining of moss, lichens or seaweed.",
+   "key_sha256": "406c8f7c658889582f11c85a2b12b2484cde819670035588c3898f0803ecdba7",
+   "note": "The ground says \"a ground nest […]\"; the line says the same.",
+   "rests_on": [
+    "wp:Reproduction/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says it usually nests on cliffs, like a Kittiwake, and sometimes on low ground.",
+   "key_sha256": "750af52f7687f3310a43ebc0ad3040ddb4f79117efd9a1ec1a89d3585862ec03",
+   "note": "Coues 1903 says \"usually nests on cliffs like a Kittiwake, sometimes on low ground\". The hedges \"usually\" and \"sometimes\" are kept, and the source kind and year match the grounds.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are olive. They are laid late in June or early in July, and the chicks fledge in August.",
+   "key_sha256": "dc2c31f001c87b684fde67567c32a0b9666417d1e0382e6f9ba723843a6f86d6",
+   "note": "The grounds give \"olive eggs\" and \"laying eggs in […]\", which the line restates.",
+   "rests_on": [
+    "wp:Reproduction/p1/s1",
+    "wp:Reproduction/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book calls them olivaceous-buff, marked with shades of brown and gray, and has them laid late in June and in July.",
+   "key_sha256": "069b4e0f458c6e8320be1d212cbc8feba4435bd44ea1f7e5f094820e3152b496",
+   "note": "Coues 1903 gives \"olivaceous-buff, marked with different shades of brown and gray; laid late in June and in July\"; the source kind and year match.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird’s face is dusky, and black flecks mark its wings and tail. It needs two years to grow an adult’s full plumage.",
+   "key_sha256": "b32fe9205eb319b0aa11d1fc43ee640dad9acd693a8080a19e62954ececd11c1",
+   "note": "The grounds say juveniles have \"a dusky […]\" and \"take two years […]\". Dropping \"variable amounts\" leaves out a detail but adds no claim.",
+   "rests_on": [
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In autumn it migrates only a short way south. Most winter in northern latitudes, where the pack ice ends, though some reach more temperate parts.",
+   "key_sha256": "fea087868b28f61ee83f8cc1e87320d305300fc08dc50c3ef249624715645343",
+   "note": "This matches \"migrate only short […]\".",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young tend to roam farther from the Arctic than grown birds do.",
+   "key_sha256": "1c17828c1168ee2d1aa0c5c5f455f5a983b7907ebed358f1e4d24f0ede3b9a18",
+   "note": "This matches \"Juveniles tend to […]\"; the hedge \"tend\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s7"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has many more calls. A warbling “fox-call” tells of a possible predator near a nest, for instance an arctic fox, a polar bear, a glaucous gull or a human.",
+   "key_sha256": "7add16725fa6a9e66d3b5d07011b3ac6b80d2cfad4c2f77adfeb2654456bf534",
+   "note": "This matches \"many other calls […]\".",
+   "rests_on": [
+    "wp:Description/p2/s9"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Nunavut and Newfoundland and Labrador are each filled whole, though the sentences name less: one island’s colony, and the eastern coasts.",
+   "key_sha256": "86e28b3e8b220fa8ec02dcd9278cb8e1faf61013ab77d683374ab5b5d6352d3a",
+   "note": "The fills match the legend (Breeds: Nunavut; Winters: Newfoundland and Labrador), and \"eastern coasts\" fits the second sentence. But \"one island's colony\" understates the first sentence, which names Seymour Island, Nunavut, and also Ellesmere, Devon, Cornwallis […] as colony sites, though only Seymour is tied to Nunavut by name.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range runs right round the pole: through Greenland, the far north of North America, and Eurasia.",
+   "key_sha256": "f10c891f0f9aa09128d4bb528cd634db7a152d436dd7fe6343509de9b01cc13a",
+   "note": "This matches \"circumpolar distribution through […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says it breeds only in very high latitudes, goes south to the United States rarely, in winter, and reaches New Brunswick “casually”.",
+   "key_sha256": "10136c732e8d142f54e09e7e45b2ff571e4bdbc022ec2b1af80d175be4988fa6",
+   "note": "Coues 1903 says \"breeding only in very high latitudes, S. rarely to the U. S. in winter; New Brunswick casually\"; the source kind and year match.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Svalbard is one place where it breeds; the groups of islands north of Russia are another. In North America it breeds nowhere but the Canadian Arctic.",
+   "key_sha256": "f56fa54bed74422a5843f55f9100822fa6890685d4525274962a591757da5fa2",
+   "note": "This matches \"breeds on Svalbard […]\" and \"In North America […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The largest breeding colony that is known is on Seymour Island, in Nunavut.",
+   "key_sha256": "75d367a1dd275ce996fd261b45a89686adee33c6d0b9626cb7c5728be69b2d37",
+   "note": "The grounds say \"Seymour Island, Nunavut […]\", which the line follows.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The birds of North America, and some of Greenland’s and Europe’s, spend the winter along an edge of ice 2000 km long between the Labrador Sea and Davis Strait.",
+   "key_sha256": "ccc85e7979077faccf2c50960ed733b926d0e72a47a019a129b959fc0b27bb46",
+   "note": "The grounds say \"winter along the […]\", for North American birds […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People often see wintering gulls on the coasts in the east of Newfoundland and Labrador.",
+   "key_sha256": "524c1c5da3476fd0f646b90f072c061e65afa4ca46de3ffa63469e3f0cd862b9",
+   "note": "The grounds say wintering gulls \"are […] the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "All ivory gulls, estimated in 2012: 19,000–27,000 birds",
+   "key_sha256": "c357ecc42b0128ddca9fa48c969ec4f51e48bb495d362d13813c4cd2153d42a9",
+   "note": "The grounds say \"In 2012 the […]\"; the number, the year and the hedge match.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "pop-grl",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ivory gulls in Greenland, an estimate: about 4,000 birds",
+   "key_sha256": "d21424d1f06832e37091f7531bc12126ecc36305d84d6aa3d764b0d033f45a81",
+   "note": "The grounds say \"estimated to be […]\"; the line's \"about\" keeps that hedge. The line gives no year.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of the gulls in that 2012 estimate were in Russia: on its Arctic coast, on Victoria Island, on the islands of Severnaya Zemlya and on Franz Josef Land.",
+   "key_sha256": "ae3bacffe4d0a03df868e1f86e7c1a941409a7fe33a3fb4a82bed71032afa00e",
+   "note": "The grounds say \"The majority of […]\" and name the Arctic coastline, Severnaya Zemlya, and \"Franz Josef Land […]\" in that Russian count.",
+   "rests_on": [
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Canada, 500 to 700 were recorded in 2002–03. Its numbers there are falling fast: the count of the early 2000s was about 80% below that of the 1980s.",
+   "key_sha256": "5ad51a09ff43946121256e2a760e8cda63830c7475b8be8d6643f247210dbdaa",
+   "note": "The grounds say \"500–700 were […]\" in 2002–03, that the species \"is […]\", and that numbers were \"approximately 80 […]\"; the line's \"about\" keeps the hedge.",
+   "rests_on": [
+    "wp:Status/p1/s3",
+    "wp:Status/p1/s5",
+    "wp:Status/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The main cause of its decline across the world is the loss of sea ice as people warm the climate. With less ice near where they breed, the gulls find it hard to get enough food for their chicks.",
+   "key_sha256": "de813002a08da712050666c49ea38910bec7bc9a70fc60917f384becb46f4330",
+   "note": "The grounds say \"the main cause […]\" and that the gulls \"breed near […] … to feed their chicks\".",
+   "rests_on": [
+    "wp:Status/p2/s1",
+    "wp:Status/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "con4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The risk is high that it could be the first animal with a backbone to die out because of global warming caused by people.",
+   "key_sha256": "c81bec2b8e5be3cc5d2591aa8b7796b852a03a4565114458ef2140febc42cce3",
+   "note": "The grounds say \"There is a […]\".",
+   "rests_on": [
+    "wp:Status/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It often trails after polar bears to feed on what is left of their kills.",
+   "key_sha256": "ab181292014da0e07a4e4e4cc549aa901330d60018d880cd94c0990f85dfa6cc",
+   "note": "The grounds say \"frequently follows polar […]\". The line uses \"often\" for \"frequently\" and leaves out the other predators, which is no fault.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is often unwilling to land on water during the Arctic winter: the drops might freeze onto its feathers.",
+   "key_sha256": "1dc6bfcb67fdbeda1ebdbe28ff24044dc0e1ea1b196c1a05898f1efde5599922",
+   "note": "\"often reluctant to […]\" and \"risk of water […]\" match \"often unwilling\" and \"might freeze onto its feathers\"; the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Off Greenland, people have found some colonies breeding on floes of floating ice that were covered with gravel.",
+   "key_sha256": "fb231afc77b2487a403deb6d42e0338193c4a51d9d8c7b13978f0d80a1209aad",
+   "note": "\"Some colonies have […]\" is restated faithfully, and \"some\" is kept.",
+   "rests_on": [
+    "wp:Reproduction/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Constantine Phipps first described it. That was in 1774; the name he used was Larus eburneus, and his specimen had been collected on his expedition of 1773 towards the North Pole.",
+   "key_sha256": "b71f9f5967e5966527e20dfbb452cf2c9c3dd06da4d4f23bf99d1ff7ff3999ac",
+   "note": "Phipps, 1774, \"Larus eburneus\" and the \"1773 expedition towards […]\" all match. Leaving out Spitsbergen is no fault.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1829 Johann Jakob Kaup, who noted its unique traits, gave it a genus to itself: Pagophila. It is the only species there.",
+   "key_sha256": "c8505a0a689324a8bbe9279c073da1c8187e9c964dfdd52b18873d0e1d9805e0",
+   "note": "\"noted the unique traits ... gave it a […]\" and \"the only species […]\" carry the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People in Newfoundland have called it the slob gull (“slob” is what drift ice is called there) and the ice partridge, as it looks vaguely like a ptarmigan.",
+   "key_sha256": "460fbcf8ca4e8a686c2b48b6a9f6f7b4c00f8edbaac32f4566499476df192b4a",
+   "note": "\"Colloquial names from […]\" matches the line.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book heads its account “P. alba”, gives alba as Latin for white, and calls the bird Ivory Gull or Snow Gull.",
+   "key_sha256": "ce3e4aa1ce9bb29172429bd7c4a745e831c30cfb8dd796a41bd7d34dfc58c756",
+   "note": "Coues 1903 gives \"P. al'ba. (Lat. alba, white.) Ivory Gull. Snow Gull.\" The line is a correct 1903 book source, and the accent mark is only typographic.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Spread out, its wings measure more than twice its length.",
+   "key_sha256": "7ef20663522af2a05bb8e3cc9942bcadd00a8de522a9da8c1d374fc589c8dafb",
+   "note": "The wingspan of 108 […] is more than twice even the greatest length of 43 cm (86 cm), so the line holds across the whole of both spans.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two spans overlap: a heavy female can weigh more than a light male.",
+   "key_sha256": "7524408564cdfa605eb27f1dbbbb8e9941f848223c84494d8d909b4a335c664c",
+   "note": "Females weigh 448–583 g and males 500–687 g. A female near 583 g outweighs a male near 500 g, so the spans overlap.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A shrimp stands for “crustaceans”. Both words are Wikipedia’s.",
+   "key_sha256": "4d7dbe5f7c91efaa30b1047450b276601e91282e115e8ce4b390eafa25112066",
+   "note": "The picture under \"crustaceans\" is delapouite/shrimp. \"crustaceans\" and \"eggs\" both stand in the sentence \"It takes fish […]\".",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “S. rarely to the U. S. in winter”, and the map does not draw it: a limit (“S. … to”): the book says how far south the bird goes in winter, and that it does so rarely.",
+   "key_sha256": "8a97117c1e310c0d7fe85558fe1d177a1125a096d5c9d69f96932c8d717231c8",
+   "note": "The book's \"S. rarely to the U. S. in winter\" is a southward limit with the hedge \"rarely\", not a place where the bird is said to be found. Leaving it unfilled is right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “New Brunswick casually”, and the map does not draw it: the book says the bird comes there casually, which is read as a chance visitor and not as a place of the bird.",
+   "key_sha256": "f6ebd0f70a69e0d8e3b419e065306206f9826776587c50bd96057a0b91d12c09",
+   "note": "The book's words \"New Brunswick casually\" carry that it comes there casually. Reading this as a chance visitor and leaving it undrawn adds nothing to the grounds.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from sentences of Wikipedia’s alone; nothing is filled for the 1903 book’s words. Nunavut is filled whole for a colony on one island, Newfoundland and Labrador for its eastern coasts; the rest of Canada is not filled. Russia is left unfilled: within it the lines name only the Arctic coast and some islands. The United States and New Brunswick, where the book has the bird rarely or casually, are not filled; nor is any continent as a whole, the Arctic as such, or the seas and the ice.",
+   "key_sha256": "eddf534d877ff366dc992e8293b278c262fb3698ed0e977cb99a31ca8a6eb504",
+   "note": "This matches the map line: Lives: Greenland; Breeds: Svalbard, Nunavut; Winters: Newfoundland and Labrador. The book's \"S. rarely to the U. S.\" and \"New Brunswick casually\" are not drawn. Russia's lines name only its Arctic coastline and archipelagos. \"A colony on one island\" (Seymour Island, Nunavut) leaves out the other named colonies but claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s3",
+    "nest1",
+    "nest1",
+    "wp:lead/p1/s2",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s3",
+    "wp:Status/p1/s5",
+    "wp:Status/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Greenland” is filled and listed under “Lives”, for these words of Wikipedia’s: “Greenland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3f8da216057269ce8183283a5deeb50dddb2815d0c0ec5c62777c6be9f9ecc4f",
+   "note": "\"a resident breeding bird ... circumpolar distribution through Greenland\" names Greenland as a place where the bird lives, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Svalbard” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Svalbard”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "42b7a70209ad348ce3b19c9aee7e0a0c8ee3e712a6117c96f9fc106b5e00514a",
+   "note": "\"it breeds on Svalbard\" carries Breeds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Nunavut” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Nunavut”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "9ca2e2650cc2a04aa7ca071f3a2a9ebdf3408a1fc55708346f53ebb2543a8168",
+   "note": "\"Seymour Island, Nunavut […]\" names a part of Nunavut where it breeds. The rule says a part fills the land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Newfoundland and Labrador” is filled and listed under “Winters”, for these words of Wikipedia’s: “Newfoundland and Labrador”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "56a43b39750b9d7884816bdfef886cb069cef41dd36e8a1fd792fbe9c34c3399",
+   "note": "\"Wintering gulls are […]\" names a part of the land where it winters. \"Often\" speaks of how often they are seen, not of whether they winter there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "a0e6061948701a59179da732d58f4a0294ecd609da8d140907ca4a94896a8f43",
+   "note": "The sentence states only \"Near Threatened\" and gives no year. That is no other status and no newer year.",
+   "rests_on": [
+    "wp:Status/p3/s1"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The white gull of the sea ice",
+   "key_sha256": "a72158d5302dc3bca325aa49e5a02aa52448d6a088b1bc3bdbae2df2b15dee36",
+   "note": "\"completely pure white plumage\", \"breed near to […] Pagophila \"sea-ice ... -loving\" carry a white gull tied to the sea ice.",
+   "rests_on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Status/p2/s2",
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight",
+   "key_sha256": "67b62a29b1f55ff195b6bd50892417aa192955f0686d733df3de33e9e0a6891a",
+   "note": "\"males weigh between […]\" matches the row's name and figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight",
+   "key_sha256": "8959271a5534726dd932e837fd14defc174b82c2a7e26045e76e145488f69f09",
+   "note": "\"females between 448 […]\" matches the row's name and figure.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "4a9e0328504fe198f7cf0746fb47637140e659df5029c9621c85643ca2ec87da",
+   "note": "Everything under the title is about size or look: the length, wingspan and weights ('males weigh between […]'), Coues's measurements, the 'more pigeon-like shape' and the bill colour. The title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "size2",
+    "size2",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s4",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "3fb7312190598dedb767941f66e6707414655934b7635008d7d5dfcad2103cf3",
+   "note": "The quotation is from 'Elliott Coues, Key to North American Birds, vol. 2, 1903', so it is a book of 1903 as the line says.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints 'nest: ground', which is what the line introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its call in flight, in Wikipedia’s words",
+   "key_sha256": "f189025f2d2c3dcee3e41062310d114b5ba6adc22d2595fc2af81916895dfa66",
+   "note": "Wikipedia says 'Its flight call […]'. The block is Wikipedia's own words and is its call in flight.",
+   "rests_on": [
+    "wp:Description/p2/s8"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "167503e902640a561aa0edc48a1daa4646db719a4742fcbcebfcbd72b097b969",
+   "note": "What stands under the title is migration and wintering ('migrate only short […]'), juveniles wandering, and calls ('flight call cry', 'fox-call'). All of it is behaviour or voice.",
+   "rests_on": [
+    "wp:Ecology_and_behaviour/p1/s1",
+    "wp:Distribution_and_habitat/p2/s7",
+    "wp:Description/p2/s8",
+    "wp:Description/p2/s9"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Nunavut is filled whole for Seymour Island, the one island that the sentence places in it. Newfoundland and Labrador is filled whole, though the sentence speaks of its eastern coasts.",
+   "key_sha256": "7fe6ad8320158e043c713be13c47b91c787dc58cdc1333023d4b2c431b6dca10",
+   "note": "The first sentence ties only Seymour Island to Nunavut by name (\"Seymour Island, Nunavut\") and does not say where Ellesmere, Devon, Cornwallis and Baffin lie. The legend shows Breeds: Nunavut and Winters: Newfoundland and Labrador, and the second sentence speaks of \"the eastern coasts […]\", so the line's account of both fills matches its grounds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Nunavut is filled whole for Seymour Island, the one island that the sentence places in it. Newfoundland and Labrador is filled whole, though the sentence speaks of its eastern coasts.",
+   "key_sha256": "e751ece76c67bc919c34c5a9f6685a8a8d0528cd52897aaf6985145a0009000c",
+   "note": "The sentence places only Seymour Island in Nunavut (\"Seymour Island, Nunavut\") and does not place Ellesmere, Devon, Cornwallis or Baffin in any land. The second sentence speaks of \"the eastern coasts […]\", which the legend fills whole under Winters.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "Filled from sentences of Wikipedia’s alone; nothing is filled for the 1903 book’s words. Nunavut is filled whole for a colony on one island, Newfoundland and Labrador for its eastern coasts; the rest of Canada is not filled. Russia is left unfilled: within it the lines name only the Arctic coast and some islands. The United States and New Brunswick, where the book has the bird rarely or casually, are not filled; nor is any continent as a whole, the Arctic as such, or the seas and the ice.",
+   "key_sha256": "423be38419d03024db2dacdf64b301cdc9098c981a845513466899b554498083",
+   "note": "The legend fills only Greenland, Svalbard, Nunavut and Newfoundland and Labrador, all from Wikipedia's words, so nothing is filled for Coues 1903. Of Russia the lines name only \"the Arctic coastline\" and islands (Severnaya Zemlya, Franz Josef Land, \"archipelagos north of Russia\"), and the book has the bird \"rarely to the U. S.\" and in \"New Brunswick casually\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:lead/p1/s2",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s3",
+    "wp:Status/p1/s5",
+    "wp:Status/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "607",
+   "verdict": "true",
+   "line": "Filled from sentences of Wikipedia’s alone; nothing is filled for the 1903 book’s words. Nunavut is filled whole for a colony on one island, Newfoundland and Labrador for its eastern coasts; the rest of Canada is not filled. Russia is left unfilled: within it the lines name only the Arctic coast and some islands. The United States and New Brunswick, where the book has the bird rarely or casually, are not filled; nor are North America, Europe and Eurasia as wholes, the Arctic as such, or the seas and the ice.",
+   "key_sha256": "d5d0a98f9c73d41772e1bd2e1a65ec687c8b1a9dd86e7c811896bf75a6336f83",
+   "note": "Every fill rests on a Wikipedia sentence: Greenland for \"circumpolar distribution through Greenland\", Svalbard for \"breeds on Svalbard\", Nunavut for \"Seymour Island, Nunavut […]\", and Newfoundland and Labrador for \"Wintering gulls are […]\". Russia (only \"Arctic coastline\" and the archipelagos), the United States and New Brunswick (\"rarely\", \"casually\" in the 1903 book) and the wholes and seas are rightly left unfilled; of the islands with colonies, only Seymour Island is said in the grounds to be in Nunavut.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:lead/p1/s2",
+    "nest1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s3",
+    "wp:Status/p1/s5",
+    "wp:Status/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "620",
+   "verdict": "doubt",
+   "line": "A shrimp stands for “crustaceans”. Both words are Wikipedia’s.",
+   "key_sha256": "bd2c9e6ba1a6b91ca0b7e85dffc07b7ef4e5cd139fb430bffa90a9f192c96106",
+   "note": "The picture is a shrimp and the sentence says \"fish and crustaceans, eggs\", so \"crustaceans\" is Wikipedia's word. But \"Both words are Wikipedia's\" most naturally reads as taking in \"shrimp\", which the sentence never uses; it holds only if \"both\" means the page's two food words, crustaceans and eggs, and the line names only one of them.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "A shrimp stands for “crustaceans”. The words under the two pictures are Wikipedia’s.",
+   "key_sha256": "946b8d9348b026ae551512d0441fc8fd6249bf30d540b80c9595dba8064371ce",
+   "note": "The words \"crustaceans\" and \"eggs\" both stand in Wikipedia's sentence \"It takes fish […]…\", and the reader saw the crustaceans picture as \"a shrimp or prawn\", so \"A shrimp stands for crustaceans\" holds.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "a132a53c08bebbcd5bb909463b2d368641a28d637837d844f32306a87befe426",
+   "note": "The row stands over 40–43 cm, and the sentence says \"The ivory gull […]\", so it is the bird's length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Its length in a 1903 book",
+   "key_sha256": "7510c6f645d3dcb464b883ad5442ae95fb2b254efc73bc472f8b5ece1e2c7eb1",
+   "note": "Coues's Key, 1903, gives \"Length 16.00–19.00\" (inches), which is 40.6–48.3 cm. The row names a 1903 book, as the grounds show.",
+   "rests_on": [
+    "len"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "44ae81596e520faed564b0ad1e62c421e2cecdc6b8e6b33145c0f3965f7332a9",
+   "note": "The sentence gives \"a wingspan of […]\", which is the spread wings.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Its wings, spread, in a 1903 book",
+   "key_sha256": "bab1c72e13f43378e53b2d5b678cd36b4aa7e11700cbd497a37ba529b45c82ac",
+   "note": "Coues 1903 gives \"extent 41.00\": the spread of the wings, 41 in, which is 104.1 cm.",
+   "rests_on": [
+    "ext"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "One wing in a 1903 book",
+   "key_sha256": "65d54856cf22db903d876ab2455649e7c00f66d90ef3a00afa621746cde959b8",
+   "note": "Coues 1903 gives \"wing 13.25\": a single wing, 13.25 in, which is 33.7 cm.",
+   "rests_on": [
+    "wing"
+   ]
+  },
+  {
+   "bird": "Pagophila eburnea",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "801",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "e01f626f96b5c951fd3075b5c5525920829a1b227856541e6b348a22410d9ef6",
+   "note": "The title stands over weights, length, spread and wing figures, the pigeon-like shape and the bill colours, all of size and look. The bill line leaves out the \"occasionally reddish tip\", which is only an omission.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "len",
+    "ext",
+    "wing",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s4",
+    "size1"
+   ]
+  }
+ ]
+}

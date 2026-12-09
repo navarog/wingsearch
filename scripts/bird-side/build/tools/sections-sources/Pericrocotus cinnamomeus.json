@@ -1,0 +1,26 @@
+{
+ "bird": "Pericrocotus cinnamomeus",
+ "files": {
+  "sections/wikipedia/Small_minivet.html": {
+   "url": "https://en.wikipedia.org/wiki/Small_minivet",
+   "fetched": "2026-12-07T12:35:08Z",
+   "bytes": 111505,
+   "sha256": "faa6dfa0ee77468f0085a86936e4d88ae9947627f6b78ba3a8366ea55ba389e7",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q244251.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q244251.json",
+   "fetched": "2026-12-05T05:27:55Z",
+   "bytes": 123219,
+   "sha256": "7ee642312c379d786c27e42608e486842a83e1ca67a81bddf5bceb7a91f0aa97",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q244251.html": {
+   "url": "https://www.wikidata.org/wiki/Q244251",
+   "fetched": "2026-12-07T12:35:24Z",
+   "bytes": 432244,
+   "sha256": "69564d6678c2d0cb425e87b4118bc559ab999fa498aaa756ce098e676dbce463",
+   "licence": "CC0 1.0"
+  }
+ }
+}

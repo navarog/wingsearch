@@ -1,0 +1,1026 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Corvus corax",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The common raven is a large bird, black all over, and an unusually clever one. Some of its feats of problem-solving are notable, and they are the evidence.",
+   "key_sha256": "5e639540264f1f9452b4abd9fdfa38f49dcb8874ec88a47dba7897263c27ed7d",
+   "note": "The source says the feats \"provide evidence that […]\". The line states the cleverness as plain fact and calls the feats \"the evidence\", which can read as the only evidence.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In one experiment meat hung on a string under a perch. A raven had to pull the string up bit by bit and hold each loop down with its foot. Four out of five managed it in the end.",
+   "key_sha256": "5cd663ac19491100ce9c08bca7539a3e9ba017d299dab388a059da8fd65f6525",
+   "note": "\"meat attached to […]\", and \"Four of five […]\" carry every part of the line.",
+   "rests_on": [
+    "wp:Intelligence/p3/s1",
+    "wp:Intelligence/p3/s2",
+    "wp:Intelligence/p3/s3"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ravens watch where other ravens bury food, remember the places and rob them. Some have been seen only pretending to hide food, presumably to confuse the watchers.",
+   "key_sha256": "5b69cf3667bc094d8a4cce70307696c98d0d8c75c56ccf9b236c17c460c1ce6c",
+   "note": "\"watch where other […] ... so they can steal\" and \"observed pretending to […] ... presumably to confuse onlookers\". The line keeps the hedge \"presumably\".",
+   "rests_on": [
+    "wp:Intelligence/p5/s3",
+    "wp:Intelligence/p5/s5"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At four months old a raven does about as well as a grown chimpanzee or orangutan in tests of reasoning about causes, of learning from others and more: so the first large study of ravens’ thinking suggests.",
+   "key_sha256": "d56eb520a78bc44eb377f56fe30652a99bd9441068b6802d13bcf7410b4ab07f",
+   "note": "\"The first large […].\" The line keeps \"suggests\" and \"about\"; \"and more\" stands for the rest of the list.",
+   "rests_on": [
+    "wp:Intelligence/p7/s1"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 54–71 cm",
+   "key_sha256": "6a3168e2c703a709c9dc08d7a1c2dc485e8a95ce6af097f41923f4eb2d47c4bf",
+   "note": "\"A mature common […]\". This is the bird's length, given apart from the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 116–153 cm",
+   "key_sha256": "715b2f318b7a020f9ea64e9a2f5a178408d5292f0c48b7dda39af6e7972bd36d",
+   "note": "\"has a wingspan […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weights on record: 0.69–2.25 kg",
+   "key_sha256": "f825e65a729c03c165592eeda2fb30a19514c1df8c9e1d7eaef5227b4d85f89f",
+   "note": "\"Recorded weights range […]\". \"Weights on record\" matches \"Recorded weights\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill (the culmen): 5.7–8.5 cm",
+   "key_sha256": "3ea7bd2541ebedca26f6e49a39b3343d1c4265741b5ec2c45fcd9ee5941db75a",
+   "note": "\"with a culmen […]\".",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Its plumage is mostly a shimmering, iridescent black; an 1899 book sees the gloss as purplish-blue. Next to the crows related to it the raven is bigger, with a larger, heavier beak, shaggy throat feathers and a wedge-shaped tail.",
+   "key_sha256": "8bd425e3d8579ca82dffb9c9df14cb6e4bb0d59bd4be3f3920e783f4c5a73de5",
+   "note": "The 1899 book says the black is \"glossed with purplish-blue on the upper parts and the acuminate feathers of the throat\". The line drops those places, so it reads as if the gloss is purplish-blue everywhere. The comparison with related crows matches \"greater size ... larger and heavier […] ... wedge-shaped tail\".",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "size1",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Europe an 1899 book finds the raven most of all in wooded and mountainous districts and along the sea-coast.",
+   "key_sha256": "80c19b7f564f49870a27f8af6da0056906cecb2814b22eb473582dc5a6528f79",
+   "note": "Saunders 1899 says \"distributed all over Europe, especially in the wooded and mountainous districts, and along the sea-coast\". \"Most of all\" renders \"especially\", and the year and kind of source are right.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "alt-tibet",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Recorded in Tibet: up to 5,000 m",
+   "key_sha256": "2e9353e6720b813d3edfa1cd4e8df0528f4459b2d7198ec4db6ddfbd5b6f159c",
+   "note": "The grounds say \"In Tibet, they […]\", and the line keeps the place, the figure and the \"up to\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "alt-everest",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "On Mount Everest: up to 6,350 m",
+   "key_sha256": "38764c25bdd8b9a00d1dd833eed5244cbc37163786bdb807aeefc9422c019b7a",
+   "note": "The grounds say \"as high as […]\". \"Up to 6,350 m\" says the same thing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The raven is omnivorous, an 1899 book says: it eats plants and animals alike. What it eats may vary widely with the place, the season and plain luck.",
+   "key_sha256": "c355d2b1db9ca0591a56b2b6ea062907129bb7bd245e68c626b69394abc3f767",
+   "note": "Saunders 1899 says \"In its food it is omnivorous\", and \"plants and animals alike\" is only a plain gloss of that word. The second sentence rests on Wikipedia's \"diet may vary […]\", keeps the \"may\", and is not put to the book.",
+   "rests_on": [
+    "food1",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In some places ravens are mainly scavengers: they eat carrion (dead animals) and the maggots and carrion beetles on it. They also hunt small animals, and regularly rob birds’ nests of eggs and nestlings.",
+   "key_sha256": "924d9ba63f73ce8b0f5bb041cb0ff4b937bc5c145ce9e0e5364dea3d18230786",
+   "note": "The grounds say \"In some places […]\" and \"prey on small […]\". They also say \"regular predators at […] the line keeps the hedges.",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s5",
+    "wp:Feeding/p2/s10"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 18–21 days",
+   "key_sha256": "f0b8cfa053a9ffe4847c2f9ff6a928a8d7535e83c5b9f4234088ec1b96c821e7",
+   "note": "The grounds say \"Incubation is about […]\", and the line keeps the \"about\" and the span.",
+   "rests_on": [
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Age at fledging: 35–49 days",
+   "key_sha256": "46318e367702090f7cd197c71a23aa59981ec2795a0de1db4e2d344160e51d38",
+   "note": "The grounds say \"The young fledge […]\", which matches the line.",
+   "rests_on": [
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book describes the eggs as bluish-green, flecked with olive-brown. Only the female sits on them.",
+   "key_sha256": "cbab06a75f7f8c999a2bf0c883d4f74116f64347f0f8d100385b169672c413ca",
+   "note": "Saunders 1899 says the eggs \"are bluish-green, flecked with olive-brown\"; the line leaves out his variants, which is no fault. \"Only the female sits on them\" rests on Wikipedia's \"by the female only\" and is not put to the book.",
+   "rests_on": [
+    "nest3",
+    "wp:Breeding/p3/s2"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a bowl, and a deep one, of large sticks and twigs with a softer lining such as deer fur. It usually sits in a big tree or on a ledge of a cliff.",
+   "key_sha256": "d2e4248a1d62ce7dd4578a22de8c6049572ac4b7f830e944331675a17d1a5b80",
+   "note": "The grounds say \"a deep bowl […] ... and twigs ... lined with a […]\" and \"usually placed in […]\", and the line keeps the \"usually\".",
+   "rests_on": [
+    "wp:Breeding/p2/s3",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ravens mostly go about in mated pairs, and a pair tends to go on nesting together as long as both live. The young may gather in flocks.",
+   "key_sha256": "bceb24a6e37c73d618a01391191394eff6d1681ced4f6cb48d219f8e8c730455",
+   "note": "The grounds say \"usually travel in […]\" and \"tend to nest […]\". \"Mostly\" and \"tend to\" keep these hedges.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its usual call is a deep croak. An 1899 book writes its harsh, defiant bark as “whow, whow”, a sound never forgotten once heard.",
+   "key_sha256": "455d10afbf4478d741ca51bcd91eb3ce474c6b8e46d36aeb3a172ff6830147c4",
+   "note": "Wikipedia says \"its usual call […]\". Saunders 1899 says \"its harsh, defiant, barking whow, whow, when once heard, will never be forgotten\", which the line follows.",
+   "rests_on": [
+    "wp:Description/p2/s5",
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ravens often follow wolves in winter to scavenge from their kills. They have also been seen leading hunting packs to possible prey that the ravens alone could see, from the air.",
+   "key_sha256": "9e40421f9a600217996f8faaec011623f7ed3ec39c7db22740364d442ee26dcd",
+   "note": "Matches \"often associate with … the wolf … following to scavenge […]\" and \"observed to lead […]\".",
+   "rests_on": [
+    "wp:Feeding/p2/s9"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "map2w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "the book’s “In America … across the continent”; and a ruling of the map’s owner (7 Dec 2026): for a book’s words that name North America as a whole, Canada and the main part of the United States are filled, each whole",
+   "key_sha256": "d0829d149556be3c19a11df2a95d02bd41444661bd11a1601d852bdd4fb64f4b",
+   "note": "The book says \"In America the Raven is found across the continent from the Pacific to Greenland\". The item's ruling of 7 Dec 2026 fills Canada and the main part of the United States for that. Its words \"local and not common to the east of the Mississippi Valley\" still say the bird is found there, so this is only a part-of-area matter.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Europe is filled whole for the book’s “all over Europe”; for its words on America, Canada and the main part of the United States are filled, each whole.",
+   "key_sha256": "3f3e12521cf6ab7ea1bfea57391d84903080e191926ce9109d7b475f9c604838",
+   "note": "\"it is distributed all over Europe\" carries Lives for Europe whole. \"In America the Raven is found across the continent\" carries Canada and the main part of the United States under the item's ruling.",
+   "rests_on": [
+    "habitat1",
+    "range5",
+    "range3",
+    "range7"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other bird of the crow family is spread so widely: it lives right round the Northern Hemisphere, from the Arctic to North Africa’s deserts.",
+   "key_sha256": "0b001e6004640f685a5805d2c38b020fb696f1dce61b42244ffcba0a77a377f4",
+   "note": "Matches \"the most widely […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ravens generally stay in their range the whole year, in Alaska and Arctic Canada too. Young birds may move about locally.",
+   "key_sha256": "be176328ddd73d93441bcd1a817f07da3a419e86cd3bc7b26d7ee49f62111e13",
+   "note": "Matches \"generally resident within […]\" and \"Young birds may […]\"; the hedges are kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s6",
+    "wp:Distribution_and_habitat/p1/s8",
+    "wp:Distribution_and_habitat/p1/s9"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls it a diminishing species in the British Islands, hated by sheep-farmers and easily trapped. Today its range in the United Kingdom is growing, now that the law protects it better.",
+   "key_sha256": "b0bcd1384afea9c4ef249f2257c51cf901a6ab5d29229ac31198a69fff70c4d5",
+   "note": "The 1899 book's \"diminishing species … hatred entertained for it by sheep-farmers and the ease with which it can be trapped … British Islands\" is rendered rightly. \"range is currently […]\" carries the second sentence.",
+   "rests_on": [
+    "range6",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "life",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Life in the wild: usually 10–15 years",
+   "key_sha256": "2e16abdf891f193b6ba3ac8da7b07d1f0ae8eae211ae5636594741fe70243c18",
+   "note": "\"lifespans in the wild … typically 10 to […]\"; \"usually\" keeps the hedge, and the span and unit match.",
+   "rests_on": [
+    "wp:Breeding/p5/s2"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "oldest",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A wild raven can live: over 23 years",
+   "key_sha256": "e4e2fab58e35be7e7bcbd238171cd0208d1edbf578d841261286ec2fd2fd3eac",
+   "note": "\"common ravens can […]\" matches \"can live: over 23 years\".",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "tower",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Tower of London ravens: over 40 years",
+   "key_sha256": "5abb36b2de6bf7202b5c124dfe67ce6bc5c9b72dbf287574704f5aef811ec84e",
+   "note": "The ground says only that \"individuals at the […]\". The label \"Tower of London ravens: over 40 years\" can be read as the lifespan of Tower ravens in general.",
+   "rests_on": [
+    "wp:Breeding/p5/s1"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When a possible predator comes near their nest, ravens have been seen to drop stones on it.",
+   "key_sha256": "5756d94d6189be1ba7cb8b7ff99c2656047495058ce8c1bd48e6ad310b80ff01",
+   "note": "Matches \"observed dropping stones […]\".",
+   "rests_on": [
+    "wp:Breeding/p4/s5"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Young ravens rank with the most playful of birds: they have been seen sliding down banks of snow, apparently just for fun. Ravens also break twigs off to play with one another.",
+   "key_sha256": "38caff33dc9032f0f41c9a99a4306b154ce0490da73dcaf6a65840d9d0a95b1f",
+   "note": "In the grounds, \"They have been […]\" refers back to juvenile common ravens. The line's \"Ravens also break twigs off\" can be read as true of all ravens.",
+   "rests_on": [
+    "wp:Play/p1/s2",
+    "wp:Play/p1/s3",
+    "wp:Play/p3/s2"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Faroe Islands once had “pied ravens”, a colour form of this bird beside the ordinary black one. An 1899 book calls pied birds rather frequent there; today the form is extinct.",
+   "key_sha256": "ddc56c4bea92f8e62394ef3a32ad54ccce90f316c7f961d61b96f794b3598b24",
+   "note": "The 1899 book says pied birds \"are rather frequent\" in the Færoes. The article says \"a now-extinct […]\" existed beside the \"ordinary black […]\".",
+   "rests_on": [
+    "range7",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus described the bird in 1758 as Corvus corax, and it bears that name still. An 1899 book heads its account “The Raven”.",
+   "key_sha256": "fa6da6f532cfabc31bd583bf26c15a15bf6db8e6bb6021349c4e8777e612691a",
+   "note": "Linnaeus described it in his \"1758 10th […]\". The 1899 book's heading reads \"THE RAVEN. Corvus córax, Linnæus.\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A group of ravens may be called an “unkindness” or a “conspiracy”.",
+   "key_sha256": "9fc9c9b1429dc9e9e12495abc6177ee17fabdb68e2c40d0e8f3e236a61a60b74",
+   "note": "\"Collective nouns for […] ... include 'unkindness' and 'conspiracy'.\" The line's \"may be called\" keeps the hedge.",
+   "rests_on": [
+    "wp:Etymology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Norse myth two ravens, Huginn (“thought”) and Muninn (“memory” or “mind”), fly all over the human world and carry news to the god Odin. An 1899 book calls the raven “the bird formerly sacred to Odin”.",
+   "key_sha256": "e0c715e691a26787dc157d5393dd49f12ea3b0277ce0e900d959ff092c9cb420",
+   "note": "Huginn (\"thought\") and Muninn (\"memory\" or \"mind\") \"fly all over […]\". The book's words are \"the bird formerly sacred to Odin\", from an 1899 source.",
+   "rests_on": [
+    "wp:Mythology/p2/s1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A rat stands for “small mammals”.",
+   "key_sha256": "cbf14ffee26d19d45c37606e643b18b7aab0c1ffe1ae0501c460a86027520610",
+   "note": "The rat picture is judged a \"stand-in\" for \"small mammals\", which the grounds give in \"small mammals and birds\" as prey.",
+   "rests_on": [
+    "wp:Feeding/p2/s4",
+    "wp:Feeding/p2/s4",
+    "wp:Feeding/p2/s5"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “It very rarely visits Heligoland”, and the map does not draw it: the book says it very rarely visits there, and no area of the map’s set has that name.",
+   "key_sha256": "69fab3b1cbfe2235135ed025a7e6662adcb39bd4b777c075efcf96887a2c46b7",
+   "note": "The book says only \"It very rarely visits Heligoland\", which is not a place where the bird lives. The map's set is not given among the grounds, so the claim that no area has that name could not be checked; Heligoland is a named island, not a land-level area.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the northern half of Asia down to the Himalayas”, and the map does not draw it: half of a continent, told by a direction, with a limit (“down to”); no area of the map’s set has that name.",
+   "key_sha256": "1dabafce99eda85567000e77d9c697833a82181fb1ad1f5191bdc0c313f86b82",
+   "note": "\"the northern half of Asia down to the Himalayas\" is half of a continent told by a direction, with a limit (\"down to\"), as the note says. The map's set is not given among the grounds.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “between Palestine and the Cape Verde Islands”, and the map does not draw it: the book gives these lands to two other ravens, which take this bird’s place there.",
+   "key_sha256": "284b0a18233b17fae3f4fedd0d4532a7ac8b9f627a1ae8e309d248e041a93737",
+   "note": "\"between Palestine and the Cape Verde Islands it is represented by the smaller Brown-necked Raven, C. umbrinus, or by C. affinis\". The book does not itself call C. affinis a raven, but it is given as this bird's stand-in there.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from the Pacific to Greenland, and southward to Guatemala”, and the map does not draw it: limits of the range (“from … to”, “southward to”), which the rule for a book does not fill.",
+   "key_sha256": "8620c8fb5096323915f0ffeb6d73082f96caf9af348e58f1f48848d94a0bd6b4",
+   "note": "\"from the Pacific to Greenland, and southward to Guatemala\" consists of range limits (\"from … to\", \"southward to\"), as the note says.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The fills are from a book of 1899; Alaska, Greenland, Tibet and Pakistan are added for sentences of Wikipedia’s. Europe’s fill takes in Svalbard, where the book knows of one sighting only, by hearsay. Not drawn: the book’s “northern half of Asia down to the Himalayas” and “southward to Guatemala”, and the North Africa of the first line below. Pakistan is filled whole for a sentence that names Sindh; the north-west of India, named beside it, is left plain.",
+   "key_sha256": "0dc5d8dd76ec696c894b0500afa956ed98dd5cdc0339d496a4d310cc5d53dd9b",
+   "note": "Most of the note matches the grounds: Alaska, Greenland, Tibet and Pakistan come from Wikipedia sentences, the book's limits are left undrawn, India is not among the filled areas, and the Sindh sentence is described correctly. But the claim that \"Europe's fill takes in Svalbard\" is not carried: Svalbard is not among the areas the Europe fill is shown to hold. The grounds show only that the book says the bird was \"said to have been observed once in Spitsbergen\".",
+   "rests_on": [
+    "habitat1",
+    "range5",
+    "wp:Distribution_and_habitat/p1/s8",
+    "wp:Description/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "range3",
+    "range5",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Europe” (a continent of the map’s set; it holds: Albania, Åland, Andorra, Austria, Belgium, Bulgaria, Bosnia and Herzegovina, Belarus, Switzerland, Czech Republic, Germany, Denmark, Balearic Islands, Spain (main part), Estonia, Finland, Corsica, France (main part), Faroe Islands, United Kingdom, Guernsey, Greece, Croatia, Hungary, Isle of Man, Ireland, Iceland, Italy, Jersey, Liechtenstein, Lithuania, Luxembourg, Latvia, Monaco, Moldova, North Macedonia, Malta, Montenegro, Netherlands (main part), Norway, Poland, Portugal (main part), Romania, Russia (in Europe), Kaliningrad, San Marino, Serbia, Slovakia, Slovenia, Sweden, Ukraine, Vatican City) is filled whole and listed under “Lives”, for these words of the book: “it is distributed all over Europe”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "a4ad821bea1aef6c7df9694d56f8b8b371657e805fb2912cf593ea5d6377b3ac",
+   "note": "The book says \"it is distributed all over Europe\", which names the area Europe and says the bird is found there. Iceland and Scandinavia, within the area, are called \"abundant\".",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In America the Raven is found across the continent”. The legend’s word rests on: the book’s “In America … across the continent”; and a ruling of the map’s owner (7 Dec 2026): for a book’s words that name North America as a whole, Canada and the main part of the United States are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c263937a96619a6d63218b827feaf55bd92e0da854392da26724d2cc8182a472",
+   "note": "The book says \"In America the Raven is found across the continent from the Pacific to Greenland\". Under the ruling of 7 Dec 2026 for North America as a whole, Canada is filled whole.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In America the Raven is found across the continent”. The legend’s word rests on: the book’s “In America … across the continent”; and a ruling of the map’s owner (7 Dec 2026): for a book’s words that name North America as a whole, Canada and the main part of the United States are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6993603a3097366c31fc29da95c75760a76868bdbb17776a3f9d2c515a33208b",
+   "note": "Under the same ruling, \"found across the continent\" fills the main part of the United States. The book's \"local and not common to the east of the Mississippi Valley\" still says the bird is present there, so it is not a missing-from.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Alaska” is filled and listed under “Lives”, for these words of Wikipedia’s: “Alaska”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "85dbfe415d73897cb16be6e70a7ea9c9553ec3a8699f955b1e1a00e9352304d8",
+   "note": "The sentence says \"in Arctic Canada […]\", which states the bird lives in Alaska.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s8"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Greenland” is filled and listed under “Lives”, for these words of Wikipedia’s: “Greenland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5600d0e175c0696c4ecd2bec2622514dcb0f34b2623170a54d31fdda9d65db2d",
+   "note": "\"Birds from colder […]\" is a sentence about size. It names Greenland only by implication as a place of the bird, close to a land named in passing while it speaks of something else.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Xizang” is filled and listed under “Lives”, for these words of Wikipedia’s: “Tibet”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "3cdc4cb9f269bc33dad21d25219a8a8b94e273fbb95b427d21790b35ba31b068",
+   "note": "\"In Tibet, they […]\" says the bird is found in Tibet (Xizang), though the sentence's point is altitude.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Pakistan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Pakistan”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "4f213180efae9319bc77244d8be0ba132eab69e51f88f0912a7b5f00cdc27b7b",
+   "note": "The sentence says a population \"occurs in the […]\". Under the page's clause, a part of the land fills it whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "0d3a69575d736bb7a31b095793630680b726a384bf63e183977e5d04c4d3e528",
+   "note": "\"critically endangered\" is said of the California condor, another bird. No Red List status of the raven is stated.",
+   "rests_on": [
+    "wp:Feeding/p2/s11"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "c81f090a458cf78f5ffae9ef0f149e3d6c3e771fe3914ed8252cc6fa00ea1191",
+   "note": "\"a threatened species\" is said of the desert tortoise, not the raven. No Red List status or year of the raven is stated.",
+   "rests_on": [
+    "wp:Conservation_and_management/p2/s4"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "bf3e23acb4f06c9dd0a7b0e2224b461ad52e44bbc40b619f59d595749a325596",
+   "note": "The sentence speaks of culling in Alaska. The only status it names, \"vulnerable\", belongs to Steller's eider, not to the raven, so it states no other Red List status or year for the raven.",
+   "rests_on": [
+    "wp:Conservation_and_management/p2/s8"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The problem-solver",
+   "key_sha256": "203c72695bc3f67710867bb4903d4690bf24e7d020116c6692dd732177878418",
+   "note": "Everything under the title rests on \"notable feats of […]\": the string-pulling experiment, the cache theft and pretend caching, and the cognitive tests. The title claims nothing beyond them.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s3",
+    "wp:Intelligence/p3/s1",
+    "wp:Intelligence/p3/s2",
+    "wp:Intelligence/p3/s3",
+    "wp:Intelligence/p5/s3",
+    "wp:Intelligence/p5/s5",
+    "wp:Intelligence/p7/s1"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "69280bb7ed8fb5228f2dce1d87900fd38100ab21f8adc6edf2c6526aef676a93",
+   "note": "\"A mature common […]\" gives the bird's length, as distinct from the wingspan of 116 […].",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "b2c4fda09d9b3cdf6db06283b43ed8864e5fb985bf66451e0b29f09ef339fdfa",
+   "note": "\"has a wingspan […]\" is the spread wings, and the row's name matches it.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "4266701b5bfa0e368efeca5dbca5a88272bd32b983bf697aac3acdcd0eb641a4",
+   "note": "The part holds length, wingspan, weight, culmen length, plumage (including the 1899 Saunders gloss) and the differences from related crows, all of which are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "size1",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "5245a3ffa909a9a820a1f59f0af55222f318653003fb0d2845f3a84076c359f7",
+   "note": "\"Females usually lay […]) ... eggs\" is the number of eggs laid, which is the clutch size.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "8e5fe770cbb18f08160c20c380e71bd7604438b5415ec5e693fc3e1a4e920c53",
+   "note": "The source is Howard Saunders, An Illustrated Manual of British Birds, 1899, so it is a book of 1899, and it says \"The eggs, 3–5, rarely 6 or 7 in number\".",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the label introduces exactly that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "9f76352d32653f8563665f2e2db6b0a761ef5db1374c8d77a6ba54b036c0b527",
+   "note": "Under the title stand pairing and flocking, the call (\"usual call being […]\", the 1899 \"whow, whow\") and the association with wolves. These are behaviour and voice.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Breeding/p1/s3",
+    "wp:Description/p2/s5",
+    "nest4",
+    "wp:Feeding/p2/s9"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "9fea92ac532f03ba8c9251cf7e2154b8b4b4250a9186ea8f70ed03e708f115d0",
+   "note": "The part holds Wikidata's IUCN \"least concern\" status, the 1899 book's \"diminishing species\", the UK range \"currently increasing after […]\" and the lifespans (\"typically 10 to […]\", \"more than 23 years\", \"more than 40 years\"), which fit the title.",
+   "rests_on": [
+    "wd:P141",
+    "range6",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Breeding/p5/s2",
+    "wp:lead/p1/s5",
+    "wp:Breeding/p5/s1"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Names and stories",
+   "key_sha256": "19a222a188b72ec825d59f0f9a7c03a6a64455b984072673d396b4cfe69b7a39",
+   "note": "The part holds names (Linnaeus's 1758 Corvus corax, the 1899 heading \"The Raven\", the collective nouns \"unkindness\" and \"conspiracy\") and a story (the Norse myth of Huginn and Muninn bringing Odin information). \"Names and stories\" claims nothing beyond these grounds.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "H:s",
+    "wp:Etymology/p2/s3",
+    "wp:Mythology/p2/s1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The common raven is a large bird, black all over. Some of its notable problem-solving feats give evidence of an unusual intelligence.",
+   "key_sha256": "addfb189eb8f0aa9d8309fbff2f114a5f64630fb8bb2dccdabd7bec660ee9bd1",
+   "note": "Both clauses follow \"a large all […]\" and \"Some notable feats […]\". The hedge \"Some\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "look1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Its plumage is mostly a shimmering, iridescent black; an 1899 book sees a purplish-blue gloss on the upper parts and on the feathers of the throat. Next to the crows related to it the raven is bigger, with a larger, heavier beak, shaggy throat feathers and a wedge-shaped tail.",
+   "key_sha256": "b792d9132cc70f9ab488b333ef02313ed789801bf7b7b3e5e141a45c80a4b439",
+   "note": "\"mostly iridescent black plumage\" carries the first clause, and Saunders 1899 has \"glossed with purplish-blue on the upper parts and the acuminate feathers of the throat\". The comparison follows \"greater size … larger and heavier […] … wedge-shaped tail\".",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "size1",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Europe is filled whole for the book’s “all over Europe”; for its words on America, Canada and the main part of the United States are filled, each whole.",
+   "key_sha256": "4609d369225b4523df760ec4314d7906e7f3faf771ff42c3c0cc8d2875e6f18c",
+   "note": "Europe whole rests on \"it is distributed all over Europe\". Canada and the main United States rest on \"found across the continent from the Pacific to Greenland, and southward to Guatemala\"; the book's \"local and not common to the east of the Mississippi Valley\" still has it found there, so the Lives fill holds.",
+   "rests_on": [
+    "habitat1",
+    "range5",
+    "range3",
+    "range7"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "tower",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Some ravens at London’s Tower: over 40 years",
+   "key_sha256": "62207e7784dcd6883b204d163a67ce6dda308e5b9713f8ea209007dd95c20d6a",
+   "note": "The figure follows \"individuals at the […]\". \"over 40 years\" and \"Some\" match the sentence.",
+   "rests_on": [
+    "wp:Breeding/p5/s1"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Young ravens rank with the most playful of birds: they have been seen sliding down banks of snow, apparently just for fun.",
+   "key_sha256": "4db8b1d2fbb8740e4a99031ea9fce9d926fc1ec085ddd7c77829e6eeb1d3938a",
+   "note": "The line follows \"among the most […]\" and \"observed to slide […]\". The hedge \"apparently\" is kept.",
+   "rests_on": [
+    "wp:Play/p1/s2",
+    "wp:Play/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The fills are from a book of 1899; Alaska, Tibet and Pakistan are added for sentences of Wikipedia’s. Of Spitsbergen the book has one sighting only, by hearsay; the map does not mark it apart from Europe. Not drawn: the book’s “northern half of Asia down to the Himalayas”, its limits in America (“from the Pacific to Greenland, and southward to Guatemala”), and the North Africa of the first line below. Pakistan is filled whole for a sentence that names Sindh; the north-west of India, named beside it, is left plain.",
+   "key_sha256": "8b4996672be5d27dc4f1fa5d50ff7d0e819612cf699df3fa82d63de6aa555dcb",
+   "note": "Each claim matches its grounds: \"said to have been observed once in Spitsbergen\", the Alaska, Tibet and Pakistan sentences, the not-drawn limits in the map's words, and the Pakistan sentence naming \"Sindh district of […]\". North Africa comes from Wikipedia's \"to the deserts […] is not drawn.",
+   "rests_on": [
+    "habitat1",
+    "range5",
+    "wp:Distribution_and_habitat/p1/s8",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5",
+    "range3",
+    "range5",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The problem-solver",
+   "key_sha256": "16e58b824b275834279cd732db92ba1c2b03f660a4035bb0c0cd6024928d3006",
+   "note": "Everything under the title concerns problem-solving and cognition: \"feats of problem-solving\", the string experiment, cache-watching and pretend caching, and the \"assessment of ravens […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s3",
+    "wp:Intelligence/p3/s1",
+    "wp:Intelligence/p3/s2",
+    "wp:Intelligence/p3/s3",
+    "wp:Intelligence/p5/s3",
+    "wp:Intelligence/p5/s5",
+    "wp:Intelligence/p7/s1"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "9a331d01c8cf8fef5bb7c92f33f99c5057345388dc8d8723497b542692283c4b",
+   "note": "Under it stand length, wingspan, weight and bill figures (\"54 and 71 cm\", \"116 to 153 cm\", \"0.69 to 2.250 kg\", \"5.7 to 8.5 cm\") and the plumage and beak description. \"Size and look\" claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "size1",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "The problem-solver",
+   "key_sha256": "ac4759ddfe013058a947fa33443ddb244c920836da22b18cc3268c1abf70f17f",
+   "note": "The grounds say \"some notable feats […]\" and describe the string-pulling experiment, so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s3",
+    "wp:Intelligence/p3/s1",
+    "wp:Intelligence/p3/s2",
+    "wp:Intelligence/p3/s3",
+    "wp:Intelligence/p5/s3",
+    "wp:Intelligence/p5/s5"
+   ]
+  },
+  {
+   "bird": "Corvus corax",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Names and stories",
+   "key_sha256": "49b499c5157290e6507ed3fcd8e58ff58b639b1a03bf80c1b3360c3ad716ba23",
+   "note": "Under the title stand the collective nouns \"unkindness\" and \"conspiracy\" (names) and the Norse myth of Huginn and Muninn, plus Saunders's 1899 \"bird formerly sacred to Odin\" (stories), so the title fits and claims no more.",
+   "rests_on": [
+    "wp:Etymology/p2/s3",
+    "wp:Mythology/p2/s1",
+    "habitat1"
+   ]
+  }
+ ]
+}

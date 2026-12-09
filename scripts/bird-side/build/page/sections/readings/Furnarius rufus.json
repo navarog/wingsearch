@@ -1,0 +1,874 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Furnarius rufus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is a large, thick “oven” of clay. It sits on a tree, or on something people have made, such as a fence post, a telephone pole or a building.",
+   "key_sha256": "4465979cf034031297f37088e73054e4b2ceaccdc2fd6859b5057bec970aa1a5",
+   "note": "Matches 'a large thick […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says the finished nest is shaped outwardly like a baker’s oven, only with a deeper and narrower entrance.",
+   "key_sha256": "7583cc9ecc8f35b3cd57e108e472990b158fc4ced5e10f36aed491fbba2f7dc2",
+   "note": "Follows 'shaped outwardly like a baker's oven, only with a deeper and narrower entrance'. The grounds give the book as Argentine Ornithology, 1888–89.",
+   "rests_on": [
+    "nest9"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 tells how big, how heavy and how strong the oven is:",
+   "key_sha256": "c6af5b0bf143d8cb30eb689db483d0302aeb40dd2d2da48afbaf156e530f5fe5",
+   "note": "Only introduces the quoted passage, which gives the oven's size ('a foot or more in diameter'), weight ('eight or nine pounds') and strength.",
+   "rests_on": [
+    "size5"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is Argentina’s national bird, and well known by sight in much of its range.",
+   "key_sha256": "67188c52bd825181d58c2e6d7e9168b33adb74ea94a58f49871ec1c2e1ca4fc5",
+   "note": "'is the national […]' and 'a familiar sight […]' carry both claims.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 calls it extremely well known in Argentina and, where it is found, a great favourite: for its familiarity with people, its loud, ringing, cheerful voice, and its wonderful mud nest.",
+   "key_sha256": "add6a4097727e3d82e94fe15293d814ca610b26749a660e2b70018e64a4a1e62",
+   "note": "Follows 'an extremely well-known species in Argentina, and, where found, a great favourite on account of its familiarity with man, its loud, ringing, cheerful voice, and its wonderful mud nest'.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird’s length: 18–20 cm",
+   "key_sha256": "1c177cff280706594120798346cf87cce68b3faf9dacde5218b2ede4b0575218",
+   "note": "'18 to 20 centimetres' is the bird's length; the number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 31–58 g",
+   "key_sha256": "d7af7be337787e4371cee8da8563e02a25b9a8d23fc06dbbfb557c2b39d8bbea",
+   "note": "'31 to 58 grams' matches; the line leaves out 'males being heavier', which is allowed.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "wing",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A wing’s length: 10.2 cm",
+   "key_sha256": "d24106a70ea59417ce1139c8611d143ed9415f464cb3ebb75a6799e7b14730f1",
+   "note": "'Wings length is […]' is given flatly. The note that males are generally larger is left out, but the figure itself carries no hedge.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "tail",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its tail: 7.1 cm",
+   "key_sha256": "cbb7fc14e53824af3e87d3968daa5ee7a7c82c95ecb01a04471f96a50b53b2a9",
+   "note": "'The tail is […]' matches.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill: 2.5 cm",
+   "key_sha256": "b4f9ca187b62f222a26fbc33f6e357d80c72ad05de3f1a53e4528a2ed3447282",
+   "note": "'bill ... with a length […]' matches.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its plumage is reddish brown overall, with a whitish throat and a crown of dull brown; the underparts are a pale buffy brown.",
+   "key_sha256": "020afb861e55058c06b10a76a4166480bcbceb29bac11ad7d3833097f8a8fb57",
+   "note": "The grounds say 'overall reddish brown […]'. Leaving out the back is not a fault.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tail is square, and the bill curves down very slightly. Male and female look the same; young birds are a little paler below, which is probably because the young are cleaner.",
+   "key_sha256": "c1deb99ea362051f6e22911f8ef726232a6186ba3505ad9e6f98c62318e85b2f",
+   "note": "The grounds say 'square tail and […]', 'Sexes are alike' and 'slightly paler below […])'. The line keeps the hedge 'probably'.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 gives the whole length as 7·8 inches, yet it also says of the bird:",
+   "key_sha256": "433f91e8e8d8adc4d1ed5e883cca320fb4a8446426501833d45acf6146db3c66",
+   "note": "The 1888–89 book gives 'whole length 7·8 inches' and also 'about 8½ to 9 inches long'. The line gives the first figure rightly and leads into the second passage, and the kind of source and the year match.",
+   "rests_on": [
+    "number1",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Savanna, pasture, farmland and second-growth scrub: in all of these it is common.",
+   "key_sha256": "cf130860293f726c855d7cddfc24c4cf45aea37008db586c450dca38ca895100",
+   "note": "The grounds say 'common in savannas […]'. Farmland is a plain word for agricultural land.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says it delights in open places, where it can move freely about on the ground, and is partial to courtyards and clean garden-walks.",
+   "key_sha256": "fd4e4032791ed9c69a8fc3e03d5844d51821baf33c4f4d731085a26561239c77",
+   "note": "The book says 'delights in open places, where it can move freely about on the ground; and is partial to courtyards, clean garden-walks'. The line keeps these words, and the year and kind of source match.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It prefers to build near where people live, the same book says: often on a cornice, on a projecting beam, or on the roof of the house itself.",
+   "key_sha256": "8257cdcffa4358729d694f729760050ffc41d3e7c3501d63a0b531ece133b24d",
+   "note": "The book says 'prefers to build near a human habitation, often on a cornice, a projecting beam, or on the roof of the house itself'. The line keeps the hedge 'often'.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats insects and other arthropods, and gets them on the ground, walking as it searches.",
+   "key_sha256": "36093fd1f70d91de0d3b4f1447a7ce9275a4aae048d9717a89adeb40d12ebee1",
+   "note": "The grounds say 'feed on insects […]'.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Now and then it eats scraps, bread crumbs for example.",
+   "key_sha256": "c6d413c1512357dffd07c601402377e180c8ca4b5d1b1fa3adb77a073160266e",
+   "note": "The grounds say 'sometimes feed on […]'. 'Now and then' keeps the hedge 'sometimes'.",
+   "rests_on": [
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 has it finding its food, larvae and worms, on the ground and nowhere else.",
+   "key_sha256": "b2b5f5ca9be484df3b9f7732aefffcb9d13399fa3335dae5cc99d1b2f0249833",
+   "note": "The book says 'finds its food, which consists of larvæ and worms, exclusively on the ground'. 'Nowhere else' renders 'exclusively'.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 2–4 eggs",
+   "key_sha256": "50d5a68edc82080176e3882a19d57c1ea8418ef108df11a8fb6a27bfa50767cf",
+   "note": "The grounds say 'A clutch generally […]'. 'Usually 2–4' keeps the hedge and the span.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sitting on the eggs: 14–18 days",
+   "key_sha256": "070348369a08801369e92654592cf549436d442b9237eabcb6a9689ce6864b7a",
+   "note": "The sentence says the eggs are \"incubated for 14 […]\"; the figure, unit and span match, and \"sitting on the eggs\" names incubation.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Chicks fed before fledging: 23–26 days",
+   "key_sha256": "fd67fcaa21016b76a583f419f25d80b318bb6ef5e7912fe351dcb8deaefab747",
+   "note": "The sentence says \"Chicks are fed […]\", which matches the figure and its name.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair works at its nest the whole year. Building can take only 5 days; usually it takes longer, and occasionally months.",
+   "key_sha256": "3c58df8dc185c87ccc51fc9c129f659cc0eb09d89a5cd9ccdaf926e76c4ed8be",
+   "note": "The ground has \"Pairs remain together […]\" and \"as little as […]\". The hedges \"usually\" and \"occasionally\" are kept, and \"only 5 days\" renders \"as little as […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 names the material: mud, with horsehair or slender rootlets added, which make it harder and keep it from cracking. Its writer often saw a builder pick up a thread or hair, work it into a pellet of mud at a puddle, and carry that to the nest.",
+   "key_sha256": "950837a2c6566df3517899521ef832f6b6ed0b83350a483c245379f2c126daba",
+   "note": "The book (Sclater and Hudson, Argentine Ornithology, 1888–89) says mud \"with the addition of horsehair or slender fibrous rootlets, which make the structure harder and prevent it from cracking\". It also says \"I have frequently seen a bird… pick up a thread or hair… repair to a puddle… pellet of mud… carried to the nest\"; \"often\" renders \"frequently\".",
+   "rests_on": [
+    "nest8",
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are laid between August and December, on every second day. Both parents sit on them, and both feed the young.",
+   "key_sha256": "27800e6d11af1d08b32e9150661ec8bd5d0e76feeca97651b9a9d723a735acea",
+   "note": "The grounds have \"laying eggs between […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 has the inside lined with dry soft grass, and the eggs white and pear-shaped.",
+   "key_sha256": "8eb89846934ad96e672d55e7734cf805b4a61c61e8fc240d513e008a8f235c62",
+   "note": "The book (1888–89) says \"The interior is lined with dry soft grass, and five white pear-shaped eggs are laid\". The line leaves out the number five, which is no fault.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female do not sing alike. The fast trill of their duet, as it is usually heard, comes quicker from the male and slower from the female.",
+   "key_sha256": "0779f941cf34c61ef47681abb14c3a65cca695b99b08fab3d08d2170b1b79de6",
+   "note": "The grounds have \"Songs… are sexually distinct\" and \"The rapid trill […]\". The hedge \"usually heard\" is kept.",
+   "rests_on": [
+    "wp:lead/p2/s6",
+    "wp:lead/p2/s7"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each singer beats its wings by its sides, at the trill’s own rate. So a watcher may tell male from female by the speed of the wings.",
+   "key_sha256": "d6a06d78f9348fcf5cdc15458f1bc84cc503b681466137842bce0f9be7fd9349",
+   "note": "The grounds have \"both beat their […]\" and \"an observer may […]\".",
+   "rests_on": [
+    "wp:lead/p2/s7",
+    "wp:lead/p2/s8"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 has male and female meeting at frequent intervals in the day to sing clear, resonant notes in concert. They stand facing each other, necks outstretched, wings hanging, tails spread; the first bird trembles with its rapid notes, the second beats on the branch with its wings.",
+   "key_sha256": "cdde6f1cb810c55d14f790c2d7392f7b05dc3bd7a15e894610609e60bd8e3b5f",
+   "note": "The book (1888–89, p. 168) has \"At frequent intervals during the day the male and female meet… clear, resonant notes sung in concert\" and \"stand facing each other, their necks outstretched, wings hanging, and tails spread, the first bird trembling with its rapid utterances, the second beating on the branch with its wings\".",
+   "rests_on": [
+    "voice4",
+    "voice6"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The species is monogamous: a pair keeps together all through the year, for a long time and sometimes for life. A book of 1888–89 says simply that it pairs for life.",
+   "key_sha256": "177a90b0096facb84dd815d51e2ca33d710c15e511cf285e2b2a676a1effbb6b",
+   "note": "The grounds have \"monogamous and the […]\" and \"Pairs remain together […]\". The book (1888–89, p. 167) says it \"pairs for life\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s4",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young do not leave soon: after fledging they stay on their parents’ territory around 6 months, sometimes right up to the next breeding season.",
+   "key_sha256": "b09dc1728d24e03dbc8c6600bfede3ae88ea113a9de777176e6e6f858c5c5512",
+   "note": "The ground says the young stay \"in the parental […]\"; the line keeps both \"around\" and \"sometimes\".",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 on how it walks in a courtyard or on a garden-walk:",
+   "key_sha256": "d47ab143a75f79afa63bab710fc0e0942afc248d70285f2ad0d3847444687507",
+   "note": "The book is \"partial to courtyards, clean garden-walks, &c., where ... it struts along\"; the intro claims only that the quote is about how it walks there. Source and year 1888–89 match.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each of the three lands in the book’s list is filled whole. In the Argentine Republic the book takes the bird only as far south as Bahia Blanca; that limit is not drawn.",
+   "key_sha256": "b20468ae7386b3e87aa89fce672eda201ab2d728c82ce457f71ac7f6f238b66c",
+   "note": "The legend fills Argentina, Uruguay and Paraguay under \"Lives\" from \"Hab. Argentina, Uruguay, and Paraguay\". The map lists \"to Bahia Blanca in the south\" as named but not drawn, matching \"ranges throughout the Argentine Republic to Bahia Blanca in the south\".",
+   "rests_on": [
+    "range3",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is the east of South America: Bolivia, Paraguay, Uruguay, the north and centre of Argentina down to the north of Patagonia, and Brazil’s midwest, south-east and south.",
+   "key_sha256": "d8f5b67782781fd93bf606dc7ccb29042ceb0e09b7be07cc2512083471797eee",
+   "note": "This matches \"eastern South America\" and the range: \"midwestern, southeastern, and […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 on the birds of Argentina has it throughout that country, south to Bahia Blanca, and lists Uruguay and Paraguay as its home too. It calls the bird resident.",
+   "key_sha256": "000ad07e34a5daf7df890024160795340522742544dc085676c3629357df8332",
+   "note": "The book says \"ranges throughout the Argentine Republic to Bahia Blanca in the south\", \"Hab. Argentina, Uruguay, and Paraguay\" and \"It is resident\". The 1888–89 book on Argentine birds is rightly named.",
+   "rests_on": [
+    "voice1",
+    "range3",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has gained from the changes people have made to the land: many live in places that are changed a great deal, such as the suburbs of cities. Human activities are no threat to it.",
+   "key_sha256": "ea9f050ba1e669ce299a286fb110bc0a59cd17e7f3a93f9f5724608774cfa478",
+   "note": "The grounds say it \"has benefited from […]\" and it \"is not […]\".",
+   "rests_on": [
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds and young are hunted by snakes of a number of species, by small mammals and house cats, possibly by lizards, and by birds of prey, black-chested buzzard-eagles among them. The roof over the nest probably lowers the risk.",
+   "key_sha256": "c0703470d7b2231743b0ce64fd86052832d6d069bc117ccfd94497b4af637c14",
+   "note": "The predators of \"adult […]\" are birds of prey […]\", small mammals, domestic cats, \"a number of […]\". The line keeps \"probably\" from \"covered nest probably […]\".",
+   "rests_on": [
+    "wp:Threats/p1/s1",
+    "wp:Threats/p1/s2"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young are great chatterers. A book of 1888–89 says that, only half-fledged, they may be heard practising trills and duets inside their oven, in shrill, tremulous voices.",
+   "key_sha256": "28a35397477d56a9206d6fdc16520742d9f566b3afe87ca5172b05f923feca91",
+   "note": "The book says the young are \"exceedingly garrulous, and when only half-fledged may be heard practising trills and duets in their secure oven, in shrill tremulous voices\". The line keeps the hedge \"may\".",
+   "rests_on": [
+    "food4"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of a book of 1888–89 was often assured by local people that the hornero is a pious bird, which always stops work on sacred days.",
+   "key_sha256": "789836b2fab758dda8a72e7362125b98bf8abfdac173b447855ef77bac4dcfe1",
+   "note": "The book says \"I have frequently been assured by natives that the Hornero is a pious bird, and always suspends its labours on sacred days\"; \"often\" and \"local people\" are plainer words for the same.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An oven the builders have left may be of use to other birds: various species nest in the unused ovens. The saffron finch commonly does.",
+   "key_sha256": "73403d689fcffa8fc6802e8b668dba5746f376035eea908ffdb83ce9e4bb0e67",
+   "note": "The grounds say \"abandoned hornero nests […]'\" and the saffron finch \"commonly nests in […]\"; the line keeps \"may\" and \"commonly\".",
+   "rests_on": [
+    "wp:Status/p1/s2",
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two of its names have an oven in them. Hornero is Spanish and is made from horno, “oven”; Furnarius, its genus, is named from furnus, Latin for “an oven”. Rufus goes back to rufum, Latin for “red” or “reddish”.",
+   "key_sha256": "358cf26f55d9a34f230d4d0d7088230f8f47c117210e41cdd13b0a0e48614d7e",
+   "note": "The grounds give Furnarius from Latin furnus \"an oven\", Spanish hornero from horno \"oven\", and the epithet from Latin rufum \"red\" or \"reddish\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy/p4/s1",
+    "wp:Taxonomy/p4/s2",
+    "wp:Taxonomy/p4/s3"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 heads its account “Red Oven-bird”. It says the bird is usually named Hornero or Casera, which it gives in English as Oven-bird or House-builder, but is called Alonzo Garsia or Alonzito in Paraguay and Corrientes.",
+   "key_sha256": "f35b4e77fa8bd1bae775ef3520848ea4ea5538374cd6b67fad5ed2f403370af9",
+   "note": "The 1888–89 book heads the account \"(RED OVEN-BIRD.)\" and says \"usually named Hornero or Casera (Oven-bird or House-builder), but in Paraguay and Corrientes it is called Alonzo Garsia or Alonzito\".",
+   "rests_on": [
+    "H:s",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Philibert Commerson took the first notes on it, in 1767, and named it Turdus fulvus. Johann Friedrich Gmelin, a German naturalist, gave it its first scientific description in 1788, under the name Merops rufus.",
+   "key_sha256": "118a38dcacb3019665578e8bb3e925a3858d8e70f97f208be884b30af1771f2c",
+   "note": "The grounds say \"first notes … made by Philibert […]\" and \"Commerson named the […]\". They also say it was \"first scientifically […] 1788\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus has five other species. South America is home to all six, and each builds a mud nest in the likeness of an old wood-fired oven. The crested hornero is the closest relative.",
+   "key_sha256": "f50b8f430e7f2d013ba587f39c4a466332148370fa9326320823bc971c4866ad",
+   "note": "The grounds say \"integrates the genus […]\" and \"They are all […]\". They also say \"Its closest relative […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p3/s2",
+    "wp:Taxonomy/p3/s3"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Rufous hornero”, the revision of 2 December 2026: no sentence gives one; the article has the length of one wing. Wikidata, item Q852731, revision 2569310425: no wingspan. Sclater and Hudson, 1888–89, vol. 1, p. 167: the only measure of a wing is “wing 4·0”; no spread of the wings is given.",
+   "key_sha256": "c84f1ac32a3102d53ae77ea940778725d051b87c81b592ea2d8b93cd4dbf042a",
+   "note": "The article gives only \"Wings length is […]\" and has no wingspan in any sentence, list or box. Wikidata has no P2050, and the book gives only \"wing 4·0\"."
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, Wikipedia’s word; “larvæ” is the word of a book of 1888–89.",
+   "key_sha256": "b8386ec761ae16fbc5e7dcb83e2dc349f191959af80d01c4746188fa4b4e4776",
+   "note": "\"insects\" is Wikipedia's word (\"feed on insects […]\") and the picture under it is a beetle. \"larvæ\" is the book's word (\"larvæ and worms\", 1888–89).",
+   "rests_on": [
+    "wp:lead/p2/s4",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to Bahia Blanca in the south”, and the map does not draw it: a limit (“to … in the south”): the book names the place as the southern end of the range in the Argentine Republic.",
+   "key_sha256": "cd8ff3c30cddc6f61cdeacc1ec79c4dc52cb89db75d02870bf9f9e893b461ca0",
+   "note": "The book's words \"to Bahia Blanca in the south\" are a limit, giving the southern end of the range in the Argentine Republic. Under the rule a limit is not drawn.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Argentina, Uruguay and Paraguay are filled whole from a book of 1888–89; Brazil and Bolivia are added for a sentence of Wikipedia’s. Brazil is filled whole, though that sentence names only its midwest, south-east and south. Argentina is filled whole too, though both sources give the range a southern end there: Bahia Blanca in the book, the north of Patagonia in the first line below.",
+   "key_sha256": "c31eb9eea67e02de6536249cb812c3f7cdcc5901d0c911649e6698e09d88b39b",
+   "note": "The book's \"Hab. Argentina, Uruguay, and Paraguay\" carries those three areas, and the Wikipedia sentence names Bolivia and \"midwestern, southeastern, and […]\". Both sources give a southern end in Argentina: \"to Bahia Blanca in the south\" and \"as far south […]\", which is also the first page line listed below.",
+   "rests_on": [
+    "range3",
+    "voice1",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s4",
+    "voice1",
+    "range3",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Argentina, Uruguay, and Paraguay”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d1856bcb7c551c2b0d4f45859ea7f64779a34827964795b43bd2fd52de7d1c33",
+   "note": "\"Hab. Argentina, Uruguay, and Paraguay\" names Argentina as the bird's habitat, which carries \"Lives\".",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Uruguay” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Argentina, Uruguay, and Paraguay”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "497eb374b7550b209f7e3b119930f5a2213bfa1291f4446c8e12904af689dfc9",
+   "note": "\"Hab. Argentina, Uruguay, and Paraguay\" names Uruguay as the bird's habitat, which carries \"Lives\".",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Paraguay” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Argentina, Uruguay, and Paraguay”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c16d8aed55d2a288f03c0657f272448eef793192b6b5a73d9debe84656123372",
+   "note": "The book's 'Hab. Argentina, Uruguay, and Paraguay' names Paraguay as a land where the bird is found, which carries 'Lives'.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “Brazil”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "2645842f100ed1f19137754c3bd0f6da50f5a9ac9663e8aee840a2f1be2125cb",
+   "note": "'Its range includes […]' says the bird lives in a part of Brazil, which carries 'Lives' for Brazil under the page's part-fills-whole clause.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bolivia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "487a77131af76874a563e68e49ae5be1d52e6e750dada417cc1a7c2842b86974",
+   "note": "'Its range includes ... Bolivia' names Bolivia as part of the range, with no hedge.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "43046100136343d44c6fe053ef8cc1b7c521c76900b60539b3c63d3a2066edb0",
+   "note": "'listed as least […]' states the same status and gives no year, so there is no other status and no newer year.",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Whole length, in a book of 1888–89",
+   "key_sha256": "33fb8f3ee3da35fde43d52cea5cb0519e88bcc5bbb84da6366c190438534bae2",
+   "note": "The book of 1888–89 gives 'whole length 7·8 inches', which is the 19.8 cm shown, so the row name matches.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The oven of mud",
+   "key_sha256": "e13ee229643befbaff5d621f27466bf2d033aced8b479c7b8ecda03001fb3ae2",
+   "note": "Wikipedia calls the nest a 'large thick […]\"' and the book calls it 'its wonderful mud nest' and 'the oven', so 'The oven of mud' is carried.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "nest9",
+    "wp:Description/p1/s1",
+    "number1",
+    "size5",
+    "size5",
+    "wp:lead/p1/s2",
+    "wp:Status/p1/s4",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males are the heavier.",
+   "key_sha256": "a1815dfbc0dd589844f4b20745519a9ec7684c8e71ad15be43e1e8c8a0a6f25d",
+   "note": "'31 to 58 grams ..., with males being heavier.'",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "e940702c53c0b98dfdecd706544d55f2df937561531331e98161286b29e91d8e",
+   "note": "The part holds weight, wing, tail and bill figures and words on plumage and form; 'Size and look' claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s2",
+    "wp:lead/p2/s2",
+    "wp:Description/p1/s7",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s3",
+    "number1",
+    "size2",
+    "size2"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says:",
+   "key_sha256": "95e094ed38475b7b2656e4a65104f75b7a96e21ca8a76a8ad49f23bb15ee86e6",
+   "note": "The quoted words 'five white pear-shaped eggs' come from Sclater and Hudson, 1888–89, p. 169.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints 'nest: wild'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "5bd409a2a46b6d1d7f7496253825af9e1cea4c133f858ced1794446ed77f588a",
+   "note": "The title fits what stands under it: voice (the sexually distinct songs, the duet trill, the singing in concert) and behaviour (the wing-beating while singing, the life-long pairing, the young staying on the parents' territory, the strutting gait). It claims nothing those grounds do not carry.",
+   "rests_on": [
+    "wp:lead/p2/s6",
+    "wp:lead/p2/s7",
+    "wp:lead/p2/s7",
+    "wp:lead/p2/s8",
+    "voice4",
+    "voice6",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s4",
+    "food1",
+    "wp:Breeding/p1/s7",
+    "habitat1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Furnarius rufus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, Wikipedia’s word; “larvæ” is the word of a book of 1888–89.",
+   "key_sha256": "d262bf1255e87cf89de531878d66491d692021e048218955ec6cd82a8d360314",
+   "note": "Wikipedia's sentence says the bird feeds on \"insects\", and the beetle picture is held as a stand-in for that word. \"Larvæ\" is the word of Sclater and Hudson's Argentine Ornithology, vol. 1, 1888–89, p. 167, as the line says.",
+   "rests_on": [
+    "wp:lead/p2/s4",
+    "food1"
+   ]
+  }
+ ]
+}

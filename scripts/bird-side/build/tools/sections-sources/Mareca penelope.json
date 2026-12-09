@@ -1,0 +1,26 @@
+{
+ "bird": "Mareca penelope",
+ "files": {
+  "sections/wikipedia/Eurasian_wigeon.html": {
+   "url": "https://en.wikipedia.org/wiki/Eurasian_wigeon",
+   "fetched": "2026-12-07T12:39:59Z",
+   "bytes": 191195,
+   "sha256": "ff389b739f69bef4414dbae93fc8fd2960a9b4ed513cc3eeb12e2102707e9c66",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q28106837.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q28106837.json",
+   "fetched": "2026-12-05T05:45:25Z",
+   "bytes": 138357,
+   "sha256": "bcd3556fc7e0cb7a77a95e8c8e1f4730ed02dbc8b3eb5dbe8e3beacf2d83ba8e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q28106837.html": {
+   "url": "https://www.wikidata.org/wiki/Q28106837",
+   "fetched": "2026-12-07T12:40:45Z",
+   "bytes": 530353,
+   "sha256": "95d00011b3a6441da8d1d2169658c90b20b36eed49e7794bd61f45084bd6e203",
+   "licence": "CC0 1.0"
+  }
+ }
+}

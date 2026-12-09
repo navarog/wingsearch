@@ -1,0 +1,537 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Thryothorus ludovicianus",
+ "common": "Carolina Wren",
+ "card": {
+  "id": 63,
+  "common": "Carolina Wren",
+  "set": "core",
+  "points": 1.0,
+  "wingspan_cm": 20,
+  "egg_limit": 5.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "A single male Carolina Wren can sing nearly 3,000 times in a single day.",
+  "power": "Draw 2 [card].",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 350,
+   "page": "294",
+   "lines": [
+    [
+     350,
+     15
+    ],
+    [
+     350,
+     16
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 350,
+     "page": "294",
+     "text_layer": "T. ludovicia'nus. (Lat. Ludon'cianus, Louisiana; of Ludovicus, Louis XIV., of France. Fig. 155.) Great Carolina Wren.",
+     "text": "T. ludovicia'nus. (Lat. Ludovicianus, Louisiana; of Ludovicus, Louis XIV., of France. Fig. 155.) Great Carolina Wren.",
+     "differences": [
+      {
+       "text_layer": "Ludon'cianus",
+       "scan": "Ludovicianus"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "T. ludovicianus, “Great Carolina Wren”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n347/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "look",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 350,
+   "page": "294",
+   "lines": [
+    [
+     350,
+     16
+    ],
+    [
+     350,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 350,
+     "page": "294",
+     "text_layer": "LTpper parts uniform reddish-brown, brightest on rump, where are concealed whitish spots; a long whitish superciliary line, usually bordered with dusky streaks; upper surfaces of wings and tail like back, barred with dusky; outer edges of primaries and lateral tail-feathers showing wliitish spots. Below, rusty or muddy whitisli, clearest anteriorly, deepening behind, the under tail-coverts reddish-brown barred with blacki.sh. Wing-coverts usually with dusky and whitish tips. Feet livid flesh-coh)red.",
+     "text": "Upper parts uniform reddish-brown, brightest on rump, where are concealed whitish spots; a long whitish superciliary line, usually bordered with dusky streaks; upper surfaces of wings and tail like back, barred with dusky; outer edges of primaries and lateral tail-feathers showing whitish spots. Below, rusty or muddy whitish, clearest anteriorly, deepening behind, the under tail-coverts reddish-brown barred with blackish. Wing-coverts usually with dusky and whitish tips. Feet livid flesh-colored.",
+     "differences": [
+      {
+       "text_layer": "LTpper",
+       "scan": "Upper"
+      },
+      {
+       "text_layer": "wliitish spots",
+       "scan": "whitish spots"
+      },
+      {
+       "text_layer": "whitisli",
+       "scan": "whitish"
+      },
+      {
+       "text_layer": "blacki.sh",
+       "scan": "blackish"
+      },
+      {
+       "text_layer": "flesh-coh)red",
+       "scan": "flesh-colored"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 350,
+   "page": "294",
+   "lines": [
+    [
+     350,
+     26
+    ],
+    [
+     350,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 350,
+     "page": "294",
+     "text_layer": "Length 6.00",
+     "text": "Length 6.00",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n347/mode/1up"
+   ],
+   "label": "Length",
+   "value": "6.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "15.2",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 350,
+   "page": "294",
+   "lines": [
+    [
+     350,
+     27
+    ],
+    [
+     350,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 350,
+     "page": "294",
+     "text_layer": "extent nearly 7.50",
+     "text": "extent nearly 7.50",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n347/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "7.50",
+   "unit": "inches",
+   "qualifier": "nearly",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "19.1",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 350,
+   "page": "294",
+   "lines": [
+    [
+     350,
+     28
+    ],
+    [
+     350,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 350,
+     "page": "294",
+     "text_layer": "Eastern U. S., southerly; N. regularly to the Middle States, rarely to Massachusetts and Ontario; Michigan; Nebraska; resident in most of its range.",
+     "text": "Eastern U. S., southerly; N. regularly to the Middle States, rarely to Massachusetts and Ontario; Michigan; Nebraska; resident in most of its range.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 350,
+   "page": "294",
+   "lines": [
+    [
+     350,
+     31
+    ],
+    [
+     350,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 350,
+     "page": "294",
+     "text_layer": "A common and well-known inhabitant of shrubbery, with a loud ringing song; shy and secretive.",
+     "text": "A common and well-known inhabitant of shrubbery, with a loud ringing song; shy and secretive.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 350,
+   "page": "294",
+   "lines": [
+    [
+     350,
+     34
+    ],
+    [
+     350,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 350,
+     "page": "294",
+     "text_layer": "Nest in any nook about out-buildings, trees or stumps, or in shrubbery, when iu the latter usually roofed over, of the most miscellaneous materials; eggs 4-7, 0.72 X 0.60, white, profusely speckled and blotched with shades of reddish, brown, and purplish.",
+     "text": "Nest in any nook about out-buildings, trees or stumps, or in shrubbery, when in the latter usually roofed over, of the most miscellaneous materials; eggs 4–7, 0.72 × 0.60, white, profusely speckled and blotched with shades of reddish, brown, and purplish.",
+     "differences": [
+      {
+       "text_layer": "when iu the",
+       "scan": "when in the"
+      },
+      {
+       "text_layer": "0.72 X 0.60",
+       "scan": "0.72 × 0.60"
+      },
+      {
+       "text_layer": "4-7",
+       "scan": "4–7"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 350,
+   "page": "294",
+   "lines": [
+    [
+     350,
+     37
+    ],
+    [
+     350,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 350,
+     "page": "294",
+     "text_layer": "eggs 4-7",
+     "text": "eggs 4–7",
+     "differences": [
+      {
+       "text_layer": "4-7",
+       "scan": "4–7"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "look",
+     "len",
+     "ext",
+     "range1",
+     "voice1",
+     "nest1",
+     "eggs"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size3",
+   "leaf": 350,
+   "parts": [
+    "Wing 2.75; tail 2.60: bill 0.90; tarsus 0.95."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 350,
+   "parts": [
+    [
+     "(Of Lornita ranch,",
+     "were taken.)"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 350,
+   "parts": [
+    [
+     "Similar to ludovicianus",
+     "approaching berlandieri."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 350,
+   "parts": [
+    [
+     "Sennett, Auk, Jan.",
+     "lomitensis), A. 0."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 350,
+   "parts": [
+    "(To Dr. Louis Berlandier.)"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 350,
+   "parts": [
+    "Similar: smaller; length 5.25; wing 2.25; tail 2.12."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 350,
+   "parts": [
+    "(Of the Mi River,",
+    {
+     "leaf": 351,
+     "p": [
+      "below; flanks as",
+      "irregular nebulation."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 351,
+   "parts": [
+    [
+     "Valley of the",
+     "the A. 0."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 350,
+   "parts": [
+    "Feet livid flesh-coh)red."
+   ],
+   "why": "proposed by the chooser and not kept: it is the last line of the plumage, which is kept whole"
+  },
+  {
+   "item": "size2",
+   "leaf": 350,
+   "parts": [
+    [
+     "Length 6.00; extent",
+     "tarsus 0.75."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: the length and the extent are kept as numbers"
+  }
+ ],
+ "uses": [
+  "look",
+  "len",
+  "ext",
+  "range1",
+  "voice1",
+  "nest1",
+  "eggs"
+ ]
+}

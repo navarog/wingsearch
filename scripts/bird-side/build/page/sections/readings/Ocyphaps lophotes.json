@@ -1,0 +1,867 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At take-off its wings beat and whistle. Of all it does, that sound is the most distinctive.",
+   "key_sha256": "f67e0b78f7a55ca50d32b6d5ab017bf46eae24d4bf4c73fe19da9d58f7c21cdc",
+   "note": "Grounds: 'Their most distinctive […].' The line says the same and adds nothing.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A startled bird flies up with a whistling “call” that marks it out. The noise can be put down to air rushing over a primary feather of the wings that is modified.",
+   "key_sha256": "07aabb62af29363a1ffa568348dc8ec582267c9d4b956266dc2bedae7f03e8ff",
+   "note": "Grounds: 'If startled ... distinctive whistling 'call' ... can be attributed […].' The hedge 'can be' is kept.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most likely this sound does two things: it turns predators’ attention to the birds in the air, away from any left on the ground, and for other pigeons it is an alarm call.",
+   "key_sha256": "e8b4b429afb1efae1e2cde16aab6b0f5e0486b29a3fb16cf099edfb4f69a1001",
+   "note": "Grounds: 'This is most […].' The hedge 'most likely' is kept.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says no member of its group can match its rapid flight: after a few quick flaps it goes skimming off, seemingly with no further movement of its wings.",
+   "key_sha256": "2752abc4c5c3783aa5e33bb2a812310d8228ee77f21f573178389277f39ce9b9",
+   "note": "Gould's Handbook to the Birds of Australia, 1865, is a book of that year. It says 'unequalled by those of any member of the group', 'a few quick flaps' and 'apparently without any further movement of the pinions'; 'seemingly' keeps the hedge.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 30–34 cm",
+   "key_sha256": "3996cd2376f1c1bbf6b00676797b474681c90142db298ddc213b0bc9aaadc96b",
+   "note": "'The length of […]' matches the figure, the unit, the span and the name.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a grey bird, tinged with green, pink and brown.",
+   "key_sha256": "665745159f4d9742555daa7b16d7d9a41223f71d9aef5293a7c072d9301b0f77",
+   "note": "'Colouration is grey […].'",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "crest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On top of its head stands a slender black spike, which is feathered. The skin round its eyes is bright orange.",
+   "key_sha256": "10c76c739eafad7f358c48d4223903f8685ee6bdb8dbcd7c5897847400f3b24c",
+   "note": "'a feathered, but […]' and 'The periorbital skin […].'",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "wings1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings are bronzed and striped with black; the primary feathers shimmer in places with green, blue, purple and brown.",
+   "key_sha256": "078b5f8ba57599f412b18af1b09af8c047b013b845f891d1a261f0b0e98b2d9c",
+   "note": "'Wings have black […].' 'Shimmer in places' renders 'iridescent areas'.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "sexes1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female wear the same plumage, so telling one from the other is almost impossible.",
+   "key_sha256": "d54cad05ade00808e5fbbd5dbc1bb20cb04d9531e3be0c477e8379bdad5300a5",
+   "note": "'It is almost […].' The hedge 'almost' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds are duller in colour, and their wings are not bronzed.",
+   "key_sha256": "dd0168d50021453fc9c2c00303552c2a5371db795cedcd2f0434b2eb8d878f6b",
+   "note": "'Immature birds have […].'",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in grassland with a light cover of trees, in the country and in towns alike.",
+   "key_sha256": "d05c2c0437c5a52c27a6246fc9ee752e2f67e764cb93c526df730979fb70b8b1",
+   "note": "Grounds: \"found in lightly […]\"; the line restates this in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other places where it can be seen: golf courses, sports grounds, pastoral land, homestead gardens and watercourses.",
+   "key_sha256": "32a546f54762e8d25c37240ef17a15a5ff88405b9c215b64c2cb00cfd31b1a22",
+   "note": "Grounds: \"can also be […]\"; the same five places, framed as other places where it can be seen.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls it exclusively a bird of the plains of the interior.",
+   "key_sha256": "ba24d511ff53d34098c0ecc205dcf159fe7bab34e9def971faf2707ee0c1778d",
+   "note": "Gould's Handbook to the Birds of Australia, 1865, a book, says \"exclusively an inhabitant of the plains of the interior\"; the kind of source and the year match.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It forages for grains.",
+   "key_sha256": "a87dd23787356c75f0542c54df28b9e79b1458d1d1538ff126754297565d8903",
+   "note": "Grounds: \"Foraging for grains\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A noxious weed, Echium plantagineum, is often among its food.",
+   "key_sha256": "52fc445b65a4977a7291f5f68e82c2b6ccc5686269aee440b9272c90b5c16f26",
+   "note": "Grounds: \"often feeding on […]\"; the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "abc53f8fa7276d2e242f3a216e37a57a0abb77acff6d3cb0ce0574867f70d5c7",
+   "note": "Grounds: \"They lay two […].\" The number 2 is the sentence's; the sentence gives no hedge.",
+   "rests_on": [
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 15–19 days",
+   "key_sha256": "4295916691241e35958e68055d56ddb7d7fa5f7f3eb1a35d2424359bf7cc1534",
+   "note": "Grounds: \"Both parents incubate […]\"; the span, the unit and the hedge \"around\" (as \"about\") are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white, oval and glossy. Both parents sit on them.",
+   "key_sha256": "287c8978f0c68e84bc733e7307d4ba477abc3fc7ba458eaf4d7183dddc003dfc",
+   "note": "Grounds: \"oval, white, glossy eggs\" and \"Both parents incubate […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The article also says that hatching usually comes 3 weeks after laying.",
+   "key_sha256": "3a240d9016518786f9389dd4867f093b7cb5cfad30056abd016f1e976e8c134b",
+   "note": "Grounds: \"The eggs usually […]\"; the hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For a nest it usually has a platform of twigs, usually in a shrub or a tree.",
+   "key_sha256": "07a6612baee106f82572cfec5ec063f69778f02be3f81b5d5b5ed2c0d3877128",
+   "note": "Grounds: \"Nesting usually occurs […]\" and \"Nests usually consist […]\"; both uses of \"usually\" are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds all year round, though more commonly in the warmer months.",
+   "key_sha256": "b722f0ed92bf442f6fbc99398a595dd31b1de5e4d1ff0d99eee6fbe1f2dbf8a4",
+   "note": "Matches \"While they breed […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "nestbook",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1865 book met with one nest, on 23 December 1839, in a low tree: a slight structure of small twigs, with the female sitting on two white eggs. He gives the size of the eggs:",
+   "key_sha256": "18314f59f1982f10b92c5c550dc2de11c94081d91a097c6143a9920a5abd05f7",
+   "note": "Gould 1865 says \"I met with the nest of this species in a low tree… on the 23rd of December 1839\", \"a slight structure of small twigs\", \"two white eggs\", \"upon which the female was then sitting\", and gives the egg size. \"One nest\" is a fair reading of \"the nest\".",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male courts a female with an elaborate dance. He bobs up and down, and at every bob his wings open and shut like a fan.",
+   "key_sha256": "286743c79d1877f449bbb433e9eb7a6812db0940c94c00991d4df11c14be08b6",
+   "note": "Matches \"Males approach females […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A soft hooting goes with the dance, timed to the bobbing.",
+   "key_sha256": "ec5e4396f6a02dbad6a8ab1f12c2824ebd965e61e4232633418f74e9802bc70f",
+   "note": "Matches \"accompanied by a […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can be very sociable, and tends to appear in flocks of different sizes.",
+   "key_sha256": "16abe12b567523aa7f54bb08dec4b3ba59a4f6504210914c0120e5856e12711a",
+   "note": "Keeps the hedges of \"They can be […].\"",
+   "rests_on": [
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says it frequently assembles in very large flocks.",
+   "key_sha256": "d2114acc116d22435931c943efc616aefaf909fe94c0603cca02354f2fed0b30",
+   "note": "Gould 1865, p. 139: \"It frequently assembles in very large flocks\". The year is shown in the grounds.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It runs with its crest held erect. When it lands, its tail tilts upward.",
+   "key_sha256": "ff0b9d8759a18a1c149b6e5458ea2d5c893c7f4433b592ce43196b827c6886bf",
+   "note": "Matches \"It runs with […]\" and \"When the birds […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book tells more: on alighting on a branch it raises its tail and throws back its head until the two nearly meet, and puts up its crest, showing itself off to the utmost.",
+   "key_sha256": "2d1a34ff210cc0ecdffd51643f26bb7edfceaae28d38f3db8055231601d0029b",
+   "note": "Gould 1865, p. 140: \"Upon alighting on a branch it elevates its tail and throws back its head, so as to bring them nearly together, at the same time erecting its crest and showing itself off to the utmost advantage.\"",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The mainland of Australia is filled whole for a sentence of Wikipedia’s, though that sentence leaves out the tropical areas of the far north. The 1865 book names plains, a valley, the banks of a water and, for one locality by a river, South Australia; none of them is drawn as a place of its own.",
+   "key_sha256": "dd2be2c7174c57f011a3d6dbffc389b9675cc88e67194b69e645fd240a4401a7",
+   "note": "The legend fills \"Australia (main part)\" for \"mainland Australia\", and the line states the sentence's exception \"except for the […]\". The book's plains, Wellington valley, the banks of the Namoi and \"the bend of the river Murray in South Australia\" are listed as named in the book but not drawn.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "habitat1",
+    "habitat2",
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives widely all through mainland Australia. The exception is the tropical areas of the far north.",
+   "key_sha256": "610622b2c0409eb102f9fdf6298879e5f9958844743fd604e4de1490f98ce4c5",
+   "note": "Matches \"found widely throughout […].\"",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Earlier it was found only inland and in Western Australia.",
+   "key_sha256": "67975a289f90b3439bcf02717bf15694fe72ed77447e8485bdc8aa520564f4eb",
+   "note": "The line follows \"previously they were […]\", keeping the \"only\" and both places.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1865 book knew no locality nearer the coast-line for it than the country near the bend of the river Murray in South Australia.",
+   "key_sha256": "f0c7ea363124b0de3858adf7cfaf55022874cbb978cbec8a7e4b3d0d45ac471b",
+   "note": "Gould 1865 writes \"The locality nearest the coast-line that I know it to inhabit is the country near the bend of the river Murray in South Australia\". The line keeps the limit to his own knowledge and names the right book and year.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book cites Captain Sturt, who mentions it as numerous on the plains of Wellington valley and in the neighbourhood of the Morumbidgee.",
+   "key_sha256": "e146bdf1ae06e3aef93fc5ea8acf7da0b07cc2e6407b4e60ea854ce419e8a8b5",
+   "note": "The same 1865 book says \"Captain Sturt mentions it as being numerous on the plains of Wellington valley, and in the neighbourhood of the Morumbidgee\", which the line follows.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its habitat has grown rapidly since settlement produced pastoral lands, and it has adapted to areas where grain is farmed.",
+   "key_sha256": "6c059a0bcebfa6f89087942fe226d9dd009ec78253babddaf9a352d530e66066",
+   "note": "The grounds say \"habitat has expanded […]\" and \"they have adapted […]\"; the line says no more.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book has it abounding on the banks of the Namoi, tolerably abundant near the bend of the river Murray, and seen occasionally on the Liverpool Plains.",
+   "key_sha256": "94087788fbbba1eb265e8cfbb3b59e1cbce5d2a932770c1a96bd94c14aee54dc",
+   "note": "The 1865 book says \"tolerably abundant\" of the Murray bend, \"abounds on the banks of the Namoi\" and \"occasionally seen on the Liverpool Plains\"; each degree is kept. Leaving out \"in South Australia\" is no fault.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of 1865 counted it among the loveliest of its family, and was sorry: a bird that lived only on the inland plains, he wrote, could never become an object of general observation.",
+   "key_sha256": "460e23668d5d20f02d0567316c3f245b65b1105c02eb783a5723c650dcdfe94a",
+   "note": "Gould writes \"one of the most lovely members of its family\", \"it is therefore to be regretted\" and \"exclusively an inhabitant of the plains of the interior, it can never become an object of general observation\"; the line paraphrases these faithfully.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In dry seasons, says the 1865 book, a flock that comes to a lagoon or a river-side for water generally picks a single tree, or even one branch, to gather on. Then all fly down at once to drink.",
+   "key_sha256": "e56905680914cd4c602622707185c65b8d13b731eca0a4747b50f60997b88121",
+   "note": "The book says \"when it visits the lagoons or river-sides for water, during the dry seasons, generally selects a single tree, or even a particular branch, on which to congregate before descending simultaneously to drink\". The \"generally\" is kept and the source's \"It\" refers to the flocking bird, so the line is faithful.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Just two pigeons of Australia have a crest that stands erect: this one and the spinifex pigeon. This one is the larger.",
+   "key_sha256": "7a25befeae2341c5d4dcb2b0f5b3b40ac1497eaf0e8c4dfcc436e828dc7a2aad",
+   "note": "The grounds say \"Only two Australian […]\" and \"The crested pigeon […]\"; the line matches both.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Temminck described the species in 1822. In 1842 G. R. Gray set up the genus Ocyphaps, which holds this one species alone.",
+   "key_sha256": "221e9c99ef17ec3a3aa3e33150a8d7518803c865292bc089c1a828bd071d8814",
+   "note": "The grounds say \"described in 1822 […]\"; names, dates and \"only species\" all match.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes people call it a wire-wing, and sometimes they call it a topknot pigeon.",
+   "key_sha256": "eb6748dfd1dd76186881181b71d902aabe6995c7f524dd2437c6083d0f6af0df",
+   "note": "The grounds say \"sometimes referred to […]\". The hedge \"sometimes\" is kept, and leaving out the shared-name remark is no fault.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Eastern Australia’s Lopholaimus antarcticus, reddish and crested, shares the second of these names.",
+   "key_sha256": "094562f8bca63e54a433e5e8cfdcb94996190c485739f534a14742045db2373c",
+   "note": "The ground says the bird is called \"a wire-wing […]\" Lopholaimus antarcticus. The singular \"a common name\" most likely means topknot pigeon, but the ground does not say outright which name is shared, so \"the second of these names\" may claim more than it carries.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other common names call it a bronzewing or a dove, again marked out by its crest. An 1865 book heads its account “Crested Bronze-wing”.",
+   "key_sha256": "a4122b2d05ed03bd9c4841adf42d225f262b41390997e9d305e9bf1634425291",
+   "note": "\"characterise them as […]\" carries the first sentence. The 1865 Gould Handbook heading reads \"Sp. 469. OCYPHAPS LOPHOTES. Crested Bronze-wing.\"",
+   "rests_on": [
+    "wp:Taxonomy/p2/s2",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book also gives the name “The Crested Pigeon of the Marshes”, with a reference to Sturt’s two expeditions to the interior of Southern Australia.",
+   "key_sha256": "68ca6d7236b40a9ffb1866920ef92ad1c8950a606f3686576a5358271f956358",
+   "note": "The book's line reads \"The Crested Pigeon of the Marshes, Sturt's two Exp. to the interior of Southern Australia, vol. i.\", which is a name given with a reference to Sturt's work.",
+   "rests_on": [
+    "name1"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has two recognised subspecies. One occurs across the continent’s south. The other, whitlocki, lives in Western Australia, in regions of its centre and north.",
+   "key_sha256": "7719d070b66c6fbd1ae661a2be4a5e38f7fcac28897ae4691fee7e23951be7dd",
+   "note": "\"Two subspecies are […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name whitlocki is for F. Lawson Whitlock. In those areas he collected bird specimens, and his collections were important.",
+   "key_sha256": "003c2b5fb2368b6e92bdf729858d48cc8852d20fe6017f73d8a5cbb1478448d2",
+   "note": "\"The taxon was […].\"",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a weight. Read for it: Wikipedia, “Crested pigeon”, the revision of 17 November 2026: no sentence, list, table or caption gives one. Wikidata, item Q167857, as it stood on 13 November 2026: no mass. Gould, 1865, vol. 2, pp. 139–140: none.",
+   "key_sha256": "155779da2385ecfa16198dbc1cbb374fd015a6bf9e5d6622a6f96094ec3f78ef",
+   "note": "No sentence, box row, caption or list in the article gives a mass. The Wikidata statements have no P2067, and the book passages give only egg sizes."
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Crested pigeon”, the revision of 17 November 2026: no sentence, list, table or caption gives one. Wikidata, item Q167857, as it stood on 13 November 2026: no wingspan. Gould, 1865, vol. 2, pp. 139–140: none.",
+   "key_sha256": "40154abb4ff343709c7844afcc3e94fdf956dabfe70014924507a81a83300132",
+   "note": "The article gives only a length (30 to 34 cm) and no wingspan. Wikidata has no P2050, and the book passages give none."
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the plains of the interior”, and the map does not draw it: plains named by no land; no area of the map’s set has that name.",
+   "key_sha256": "3a575823d4ddf7a81bed962189f4e2c9fa898362592411ef7827d39e0d15e4b7",
+   "note": "\"exclusively an inhabitant of the plains of the interior\" names no land, so no area of the map's set matches it.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the plains of Wellington valley, and in the neighbourhood of the Morumbidgee”, and the map does not draw it: the plains of a valley and a neighbourhood; no area of the map’s set has either name.",
+   "key_sha256": "f942f5dfef4362676b5fbcf701435feb30c93a73c2d87129adb03c274c60af6a",
+   "note": "\"numerous on the plains of Wellington valley, and in the neighbourhood of the Morumbidgee\" names a valley and a river neighbourhood, not an area of the map's set.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the country near the bend of the river Murray in South Australia”, and the map does not draw it: one locality, the country near a bend of a river; the state is named only to say where that locality lies.",
+   "key_sha256": "131e7e3ddeeef23cc18ec7e4cdf723ec698a1ddd4575582bfcc0e520194dcddd",
+   "note": "\"the country near the bend of the river Murray in South Australia\" is one locality. The words \"in South Australia\" only place that locality.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the banks of the Namoi, and is occasionally seen on the Liverpool Plains”, and the map does not draw it: the banks of a water and some plains; no area of the map’s set has either name.",
+   "key_sha256": "89f46f6eefe8131d7e9a1743b7dcd84d6184d3442e961bb999e9b77dcfb3dab2",
+   "note": "The book's words are \"it abounds on the banks of the Namoi, and is occasionally seen on the Liverpool Plains\". These are a river's banks and some plains, and the map's legend lists them as named in the book and not drawn.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled for the first sentence of Wikipedia’s article: the mainland of Australia, whole. The tropical areas of the far north, which the first line below leaves out, are not taken out. An 1865 book names South Australia for one locality only; that state has no fill of its own and lies inside the mainland.",
+   "key_sha256": "790da194c15c6ec9e06c6687209aa42a91f49d8d0d6afa26c99b0b4dd100164e",
+   "note": "The first sentence reads \"found widely throughout […]\", and the map fills \"Australia (main part)\" whole. The 1865 book names South Australia only in \"the country near the bend of the river Murray in South Australia\", which the legend lists as not drawn.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "habitat3",
+    "wp:lead/p1/s1",
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia (main part)” is filled and listed under “Lives”, for these words of Wikipedia’s: “mainland Australia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1eb97a45e8541d63b546ee005cbcd32c5c0e18097b660256c01151be4094eee0",
+   "note": "\"found widely throughout […]\" names the land as a place where the bird lives, with no hedge. The \"except for the […]\" leaves out only a part of the land, so it does not undo the fill.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings that whistle",
+   "key_sha256": "56582b6ffa110e4831ccaf88e05ce86eb4c9830b74231434fdb18b378ca679fd",
+   "note": "The title rests on \"Their most distinctive […]\" and on the \"distinctive whistling 'call'\" from a modified primary feather.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Description/p2/s1",
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s2",
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "d9e5130c841511a05f567195cf327ce64c9b42132cecff7592a6b3292a7bdca5",
+   "note": "What stands under the title is the length (30 to 34 cm), the colouration, the crest, the wings, the alike plumage of the sexes and the young birds. All of it is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "One nest in an 1865 book held:",
+   "key_sha256": "1a0e81917bc2bd968eb7eaeab992cee6ff4d0c461d7e73ec1c28a0ba580448b2",
+   "note": "Gould describes one nest found on 23 December 1839 that \"contained two white eggs\", in the Handbook of 1865.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and that is what the label stands over.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It shares a common name with Eastern Australia’s Lopholaimus antarcticus, which is reddish and crested.",
+   "key_sha256": "e1010e2b20d12e5e234775f3eae0abc6797c73b37886846719637456579575a4",
+   "note": "The grounds say the bird is 'sometimes referred […].' The line only says it shares a common name and does not claim the name is its main one, so dropping 'sometimes' adds nothing; 'reddish and crested' and 'Eastern Australia' match the grounds.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "The mainland of Australia is filled whole for a sentence of Wikipedia’s, though that sentence leaves out the tropical areas of the far north. The 1865 book names plains, a valley, the banks of a water and, for one locality by a river, South Australia; none of them is drawn as a place of its own.",
+   "key_sha256": "b704a09b5f046b39de6bdf86009501994ba480b46f9c1167ec5c47ee21eda5d6",
+   "note": "The line matches the grounds. Wikipedia says \"throughout mainland Australia […]\", and the map fills \"Australia (main part)\". The book names \"plains of the interior\", \"Wellington valley\", \"banks of the Namoi\" and \"the bend of the river Murray in South Australia\", all listed as \"Named in the book, not drawn\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "habitat1",
+    "habitat2",
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "The book names “the great plain near Gundermein on the Lower Namoi”, and the map does not draw it: a plain near a place, where the writer met with one nest; no area of the map’s set has that name.",
+   "key_sha256": "5286d6855314e547cbfa7e1b4a9d6ceb0474072175959dea667e7c8935eb879b",
+   "note": "The book does say \"I met with the nest of this species in a low tree, on the great plain near Gundermein on the Lower Namoi\". But this item's grounds show neither the map nor the map's set of names, so \"the map does not draw it\" and \"no area of the map's set has that name\" cannot be checked here.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The map is filled for the first sentence of Wikipedia’s article: the mainland of Australia, whole. The tropical areas of the far north, which the first line below leaves out, are not taken out. An 1865 book names South Australia for one locality only; that state has no fill of its own and lies inside the mainland.",
+   "key_sha256": "00d89231b793ef85902c5937f40014e95f92a3a885327695d410de331bff8191",
+   "note": "The map fills \"Australia (main part)\" for \"mainland Australia\" and does not take out \"the far northern […]\", as the note says. The book names South Australia only for \"the country near the bend of the river Murray in South Australia\", which the map lists as not drawn. That South Australia is a state lying inside the mainland is plain wording and claims nothing new.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "habitat3",
+    "wp:lead/p1/s1",
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "The book names “the great plain near Gundermein on the Lower Namoi”, and the map does not draw it: a plain, not a land; the writer met with one nest there.",
+   "key_sha256": "fdcd9e89f33903181dcda1c97dcb1138dd4a01041fd1a73ac2496f77b460ebde",
+   "note": "Gould writes \"I met with the nest of this species in a low tree, on the great plain near Gundermein on the Lower Namoi\". That carries the plain's name and a single nest found there, and a plain is not a land the map fills.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "which",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "The mainland of Australia is filled whole for a sentence of Wikipedia’s, though that sentence leaves out the tropical areas of the far north. The 1865 book names plains, a valley, the banks of a water and, for one locality by a river, South Australia; none of them is drawn as a place of its own.",
+   "key_sha256": "4a56a3bda6bc66a23a0c0aa86fec078b28acc9cd20f1e2e4d236d9c1122e6fd2",
+   "note": "The line matches \"mainland Australia except […]\" and the map's \"Lives: Australia (main part)\". The 1865 book does name the plains of the interior and the Liverpool Plains, Wellington valley, the banks of the Namoi, and \"the bend of the river Murray in South Australia\"; the map draws none of these as a place of its own.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "habitat1",
+    "habitat2",
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Ocyphaps lophotes",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "623",
+   "verdict": "true",
+   "line": "The map is filled for the first sentence of Wikipedia’s article: the mainland of Australia, whole. The tropical areas of the far north, which the first line below leaves out, are not taken out. An 1865 book names South Australia for one locality only; that state has no fill of its own and lies inside the mainland.",
+   "key_sha256": "b0c708320b99e1755d487b7a2086dcd6ceb8aba393f4028098c238152e4a154e",
+   "note": "The note says openly that the whole mainland is filled although the sentence excepts \"the far northern […]\", which matches the map's \"Australia (main part)\". It rightly gives the 1865 book's South Australia as named for one locality, \"the country near the bend of the river Murray in South Australia\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "habitat3"
+   ]
+  }
+ ]
+}

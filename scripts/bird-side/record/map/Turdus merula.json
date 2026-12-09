@@ -1,0 +1,115 @@
+{
+ "bird": "Turdus merula",
+ "fills": [
+  {
+   "area": "su-PAZ",
+   "kind": "breeds",
+   "words": "it is found nesting down to the Azores, Madeira, the Canaries, both sides of the Mediterranean, Asia Minor",
+   "fact": "map3"
+  },
+  {
+   "area": "su-PMD",
+   "kind": "breeds",
+   "words": "it is found nesting down to the Azores, Madeira, the Canaries, both sides of the Mediterranean, Asia Minor",
+   "fact": "map3"
+  },
+  {
+   "area": "su-ESC",
+   "kind": "breeds",
+   "words": "it is found nesting down to the Azores, Madeira, the Canaries, both sides of the Mediterranean, Asia Minor",
+   "fact": "map3"
+  },
+  {
+   "area": "TUR",
+   "kind": "breeds",
+   "words": "it is found nesting down to the Azores, Madeira, the Canaries, both sides of the Mediterranean, Asia Minor",
+   "fact": "map3"
+  },
+  {
+   "area": "su-SCT",
+   "kind": "lives",
+   "words": "Scotland",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-ENG",
+   "kind": "lives",
+   "words": "England",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-NOR",
+   "kind": "lives",
+   "words": "Norway",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IRL",
+   "kind": "winters",
+   "words": "Ireland",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SWE",
+   "kind": "breeds",
+   "words": "Sweden",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NZL",
+   "kind": "lives",
+   "words": "New Zealand",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AU-TAS",
+   "kind": "lives",
+   "words": "Tasmania",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "of general distribution throughout the British Islands, where it may be considered as a resident",
+   "why": "the name of a group of islands and not of one land; no area of the map’s set has that name",
+   "fact": "nd7"
+  },
+  {
+   "words": "About 67° N. lat. in Norway appears to be its highest breeding-range",
+   "why": "a limit told by a line of latitude, with the hedge “appears”: the book says how far north the bird breeds",
+   "fact": "nd8"
+  },
+  {
+   "words": "even in the Outer Hebrides it is increasing as a breeding-species, and it now nests in Orkney, and is said to have done so in Shetland, to which it is chiefly an autumn and winter visitor",
+   "why": "no area of the map’s set has the name of one of these three island groups",
+   "fact": "nd1"
+  },
+  {
+   "words": "In the Færoes the Blackbird has occurred in spring; it undoubtedly wandered to Iceland in the winter of 1877, and it has been recorded from the island of Jan Mayen",
+   "why": "the book has the bird in these three places only as a straggler: it “has occurred”, it “wandered” there in one winter, it “has been recorded”",
+   "fact": "nd2"
+  },
+  {
+   "words": "both sides of the Mediterranean",
+   "why": "the shores of a sea, told without the name of a land; no area of the map’s set has that name",
+   "fact": "nd3"
+  },
+  {
+   "words": "In Russia it does not appear to range further north or east than the valley of the Volga",
+   "why": "a limit told by a river’s valley: the book says how far north and east the bird ranges in Russia, and a limit is not drawn",
+   "fact": "nd6"
+  },
+  {
+   "words": "being represented in Turkestan, Afghanistan, and Kashmir by a larger resident species or form",
+   "why": "the book does not place this bird in these three lands: it says a larger species or form stands for it there",
+   "fact": "nd5"
+  }
+ ]
+}

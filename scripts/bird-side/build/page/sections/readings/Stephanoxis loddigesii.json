@@ -1,0 +1,853 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male has a crest that is shaggy and violet-blue.",
+   "key_sha256": "2141f43f6b62e7cf5bc9688129467f84a35fc240e06a8256ccb455bbad38eb8d",
+   "note": "Matches \"Adult males have […].\"",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown females and young birds have a crest too, but a much smaller one.",
+   "key_sha256": "bd30cb4739d4fcb369e7cca05daaae953ca699af36ab195ee4b58acf8b6b5558",
+   "note": "\"Adult females and […]\" carries the line; that they have a crest at all follows from the comparison.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They are yellowish green above and gray underneath.",
+   "key_sha256": "86cec26be716579c2cc1af5a6fc25e08b16070c99fa29ffaac9df4366b5ff15b",
+   "note": "Matches \"Their upperparts are […],\" said of adult females and juveniles.",
+   "rests_on": [
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 8.5–9.5 cm",
+   "key_sha256": "2a173377313a5a68184a4eda88d56882b1a3237595974582d9203c366a658da9",
+   "note": "Same number, unit and span as \"8.5 to 9.5 cm ... long\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight: about 3.7 g",
+   "key_sha256": "3c8858d3b74a93e9cef3452a227901e269f78c5262946624742e4b780ca38796",
+   "note": "The figure, the hedge and the sex all match \"Males weigh about […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bill is black, straight and rather short, in males and females alike.",
+   "key_sha256": "8a43e7f4882f3ff2c7f508ede855acedb81cf08f7a28c774c2df0f49f9b4604f",
+   "note": "\"Both sexes have […]\" carries the line; \"rather short\" is a fair plain word for \"shortish\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male has a brownish face, chin and throat. A white spot sits behind his eye.",
+   "key_sha256": "213a9d06782fa6480cf151ee7835521739af1492129c6583d915474439d67a07",
+   "note": "Matches \"Their face, chin […],\" said of adult males.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Blackish violet-blue runs from his lower throat to his upper belly. The rest of his underside is gray.",
+   "key_sha256": "1d356c2a71571d31da74e5a946e2da33079c0d4ff4a4dd7719f8f13efb48c399",
+   "note": "Matches \"lower throat to […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On his upper side he is yellowish green.",
+   "key_sha256": "b5d8830765793aa7dbb87855c340ee2a50a9a189fa36e3acd64bd8f74422a4e7",
+   "note": "Matches \"Their upperparts yellowish green,\" said of adult males.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "look3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "His tail is green. Except for the two pairs in the middle, its feathers end in whitish tips, with a blackish band close to the end.",
+   "key_sha256": "77584b5db141fa3eccf2c9874ad29605c54fd22c40e42612afc2e3de1555498e",
+   "note": "Matches \"central two pairs […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives low down in the forest, in the understory. Scrublands are home to it too, and so are the plants along watercourses.",
+   "key_sha256": "998073a20e7ee0666f4a70ffc546431068ee01b9085ae2137fb93cf3895c6c6e",
+   "note": "The grounds say it \"inhabits the […]\", and the line repeats all three in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "elev",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Highest ground it lives on: about 900 m",
+   "key_sha256": "7d2d4df6ed7b2b8e759a465f4d3900b927c93ca5253ff1f93341e21a7659acad",
+   "note": "The grounds say it \"ranges between […]\". The figure is the upper end, and the line keeps the hedge \"about\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The lowest ground it lives on is at sea level.",
+   "key_sha256": "649986c83441edb04ba58d526ea1136b416bab7be48fbcfe6c8cff9c79be0138",
+   "note": "The grounds say it \"ranges between […]\", so sea level is the low end.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It takes readily to land that people have changed, such as farmland, provided that some scrub or forest is left in patches.",
+   "key_sha256": "7479a735216e9fce7b0c0a22fd36c00be8d15f5fae706a0de0356a5457fb9f22",
+   "note": "The grounds say it \"[r]eadily accepts […]. The line keeps both the example and the condition.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for nectar anywhere from close to the ground up to the canopy.",
+   "key_sha256": "bb921bffbe56ebbb36f91b0d536185cb02cd188c8c8881cc592a699090dfb324",
+   "note": "The grounds say it \"forages for nectar […]\", which the line matches.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds at native flowering plants and at introduced ones alike.",
+   "key_sha256": "dc373c979c194dd282ee72a786b4d8d70273964115fb8b7575767044d42fb6b9",
+   "note": "The grounds say \"utilizing both native […]\", which the line matches.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Besides nectar it eats insects. Some it catches in flight; others it picks off leaves.",
+   "key_sha256": "ff4be2971627ea5d64f12d69e5189b96d26a380e5f9f0325b0210a17ccb22044",
+   "note": "The grounds say \"In addition to […]\", which the line matches.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "3bb731b78711b96779e52269c2c6f9b4ebfbc5e447ab952ceab1154130921dcf",
+   "note": "The grounds say \"the clutch of […]\". The number and the name of the figure both match.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 14–16 days",
+   "key_sha256": "ee6bdd25b1999b835deba5e6a31cebf6ac5c9a5ef049047725bf064b15750346",
+   "note": "The grounds say \"incubate the clutch […] span and the unit both match.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is the female that sits on the eggs.",
+   "key_sha256": "1998a9354691aaa9119b7875bdc4e266907ff6feea32efb3fdcc632476c20525",
+   "note": "The grounds say \"Females incubate the clutch\", which assigns incubation to the female. The line's \"it is the female that\" adds nothing beyond that.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long the young take to fledge has not been recorded.",
+   "key_sha256": "1c11484fcdfce6f97cf018a183da60c1c68d87db6be7211c5c22dbb46d732b6f",
+   "note": "Grounds: \"the time to […].\" The line says the same.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female makes the nest: a cup of soft fibers from plants and seeds.",
+   "key_sha256": "a1e85d9de1a7286b88758af05850491facebf94f910a3d2980c1abec645a0e06",
+   "note": "Grounds: \"Females make a […]\". The line leaves out the spiderweb and lichens, which is allowed.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It typically sits in the fork of a branch among plants, roughly 1 to 3 m above the ground.",
+   "key_sha256": "d2aa916f0054ba1df294b36f76bf590b7b662f83e24edc947674d38eea1a4e88",
+   "note": "Grounds: \"typically placed on […]\". The line keeps both hedges (\"typically\", \"roughly\").",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "breed1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Brazil it breeds from October to March.",
+   "key_sha256": "3802f7decaaeb3d2dfe3da16e4a39f7e77bd4a41b03c0ec37d9e963038da9f08",
+   "note": "Grounds: \"breeding season spans […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The males usually come together at places called leks, where they court the females.",
+   "key_sha256": "8067d055ef056c503160b09b10fcba1a7d89078df4174389b73dafe3095986af",
+   "note": "Grounds: \"Males usually gather […]\". The line keeps \"usually\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Single birds display as well.",
+   "key_sha256": "02de00aa55d0713ddc291a985f2c0823a86e02bcd515617890e6dd2d20027cf7",
+   "note": "Grounds: \"but single birds […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The males sing when they are at a lek, and when they chase other plovercrests too.",
+   "key_sha256": "fb99d3115c9c0a1bf822c3434ccf557469c57b7c03da0bd2188cccc31f68393c",
+   "note": "Grounds: \"Males sing ... at leks and […].\"",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "What they sing is described as complex and modulated.",
+   "key_sha256": "59da45cba1ad86da2df84893f5df08e00b07be4fb78b1a876e9ef80f2e666996",
+   "note": "Grounds: \"a complex, modulated vocalization\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "For the most part it is sedentary: it does not migrate.",
+   "key_sha256": "31fa0698772584a593251aea2cd778656e7cd6ef8b430897f4a9a07c71863a21",
+   "note": "Grounds say only \"mostly sedentary\" and that some birds \"move to lower […]\". The added gloss \"it does not migrate\" is unhedged and can be read as more than the grounds say, since the grounds describe a seasonal move.",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the far south of its range, though, some birds go down to lower ground for the winter.",
+   "key_sha256": "f50a15e8b55b8088877c84d3cfa1493631645f8c8d87e4b884f978ccd4494817",
+   "note": "Grounds: \"in the southernmost […].\" The line keeps \"some\".",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "During the breeding season, males defend territories for feeding.",
+   "key_sha256": "3055ae9bf5ae62704b2ab1cda3ee764bb8a14212abb900b968ae556893e57f9b",
+   "note": "Restates \"Males defend feeding […].\"",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Paraguay, Argentina and São Paulo state are each filled whole, though the sentence names only the east of Paraguay, the far north-east of Argentina and the south of São Paulo state. Brazil as a whole is not filled.",
+   "key_sha256": "126d6b117af3b01cd01eef3e43392a7d421edf252c65e168826129376614df6b",
+   "note": "The legend and the map's rule show Paraguay, Argentina and São Paulo filled whole for \"eastern Paraguay\", \"far […] São Paulo state\". Brazil does not appear among the filled lands, so the line describes the page correctly.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in three countries: Paraguay, Argentina and Brazil.",
+   "key_sha256": "d194351d1312aa0732d11073770979e44b3f89cd6b68a3941cda48858980e485",
+   "note": "\"It is found […].\" These are three countries, as the line says.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is the east of Paraguay, the far north-east of Argentina and the south of Brazil. In Brazil it reaches north as far as the south of São Paulo state.",
+   "key_sha256": "d369085a7d582a9b226abea0eceb5e85d64e2685cc7312504eacc5a79da50663",
+   "note": "Restates \"eastern Paraguay, far […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is thought to be spread in patches. Here and there within parts of its range it is common; in Paraguay it is uncommon to rare.",
+   "key_sha256": "6a0b68a991d9cd9e3099cf086e6108644accef40ff28051ba4c0addcce1f27fd",
+   "note": "\"considered patchily distributed […]\". The hedges \"considered\" and \"locally\" are kept as \"thought\" and \"here and there\".",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nobody knows how many of these birds there are, nor whether their number is rising or falling.",
+   "key_sha256": "31d35d0c647d31a2d82efee5225d70c404b10a75bfe06300143d11e1388a9286",
+   "note": "\"its population size […]\". Leaving out the Least Concern status is no fault.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No immediate threat to it has been found.",
+   "key_sha256": "316270089de69396500cb0df1d64927dd5ad44fe978a5869f8e91cde8c4a97b7",
+   "note": "Restates \"No immediate threats […].\"",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Private reserves have it, and so do several national parks.",
+   "key_sha256": "5100d9ea41164d155352e260c18f68c141ccd46d43f211c676960ba96c89385b",
+   "note": "\"It occurs in […]\". Here \"several\" is said of the national parks, as in the line.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is bound together with spiderweb, and has lichens on its outer side.",
+   "key_sha256": "6e1bf6bd39c5fb39acb50e3147308d8f49e83b43bb0a73104105093c68bc31b3",
+   "note": "\"cup nest ... bound with spiderweb […]\". Leaving out that females build it is no fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From the mid-1900s on, this bird and the green-crowned plovercrest were counted as one species, called simply the plovercrest. In 2014 a study was published with evidence that they are two after all.",
+   "key_sha256": "075d408b3444a066ed76f4c57f64a845f99927489d8b8b44fe981335fd677951",
+   "note": "\"in the mid […]\\\"\" and \"A study published […].\" The line keeps \"evidence\" and does not overstate it.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Taxonomists around the world agreed, and each is a species of its own again.",
+   "key_sha256": "65e77266a7981e49852e6d47e0ee74bab50d3bb9fa07a502a29fb06915aca7f6",
+   "note": "The grounds say \"Taxonomists worldwide agreed […].\" The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another English name for it is violet-crowned plovercrest. Its scientific name is Stephanoxis loddigesii.",
+   "key_sha256": "b2fea0e9abaad7d48132ce2e54994a24e3883d649612ff8e1e2d317f915e3b46",
+   "note": "The grounds give \"or violet-crowned […])\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a hummingbird, and belongs to the group called the “emeralds”.",
+   "key_sha256": "f67edb2b56fa409d0a5f5ccb8eb2f9fd39d37c8a801bcf8d563fe78a5c8739e0",
+   "note": "The grounds say \"a species of […]\\\"\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In science the emeralds are a tribe, the Trochilini, within the subfamily Trochilinae.",
+   "key_sha256": "420578e1f2b1d5f37110c6380eeb1419bae10b2cea58a441ce2b693f0b33d147",
+   "note": "The grounds give \"the \\\"emeralds\\\", tribe […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus, Stephanoxis, has only two members: this bird and Stephanoxis lalandi, the green-crowned plovercrest.",
+   "key_sha256": "69b222b4e2f56600ecb5112f11391f1903448a86844b8527b6c144054a109fd8",
+   "note": "The grounds say \"They are the […]\", meaning the purple-crowned and the green-crowned plovercrest […]). The genus is Stephanoxis by the binomials.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s4"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both are monotypic, which means that neither is split into subspecies.",
+   "key_sha256": "4e253e016ca357d4aaf8b07a8107d0044199df02261c7880c17c8669897a154c",
+   "note": "The grounds say \"and are monotypic\". The line's explanation of the word adds no claim of fact.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s4"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Purple-crowned plovercrest”, the revision of 15 November 2026: nothing in the article gives one. Wikidata, item Q17630679, as it stood on 16 October 2026: no wingspan.",
+   "key_sha256": "0a9ce36443b5fd7e6ba8c4e01c097ad1f31ed1dcc578f415d8383b6346076c08",
+   "note": "No sentence, list or box line of the article gives a wingspan; it gives only length (8.5 to 9.5 cm) and male weight. The Wikidata statements hold only P141 and P181, with no P2050."
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled only for one sentence of Wikipedia’s. Paraguay and Argentina are each filled whole, though that sentence has the bird only in the east of Paraguay and the far north-east of Argentina. Brazil is filled in one part only: São Paulo state, filled whole, though the sentence names just its south, as the northern end of the range. The rest of southern Brazil stays plain, because no sentence names a state there. So the southern Brazil of the second line below is drawn only as that one state.",
+   "key_sha256": "0eaba5f6220ae8c345da0ed44b3df02d4fe6261dd2a38014d830b515a88e562c",
+   "note": "The note matches the map line \"Lives: Paraguay, Argentina, São Paulo\". It also matches the sentence's \"eastern Paraguay, far […]\". It openly says the fills are whole while the sentence names only parts, and that São Paulo is named as the northern limit.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Paraguay” is filled and listed under “Lives”, for these words of Wikipedia’s: “eastern Paraguay”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "ba61e503d0f92cb579626b4f0327967ed7568a83df314aeca633dddf7064abe0",
+   "note": "The sentence says \"is found in […]\", which carries Lives. Under the stated rule a part fills the whole land; the sentence means only the east.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” is filled and listed under “Lives”, for these words of Wikipedia’s: “far northeastern Argentina”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "6fabeb27e6f3fb7f95433bc13b5c3687ffd31dbabfa8876297d2088379367448",
+   "note": "The sentence says \"is found in ... far northeastern Argentina\", which carries Lives. Under the stated rule a part fills the whole land; the sentence means only the far north-east.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “São Paulo” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern São Paulo state”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "57b676adc084788d50f97dedcdd98458a757c843e343c5bb54d786b121c11a2a",
+   "note": "The words \"southern Brazil as […]\" set the northern limit inside São Paulo, so the bird is found in southern São Paulo. Under the page's rule a part fills the land whole; only the south of the state is meant.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "124c05cedbec405ae57394b7b0ba8de02c8b85650a0b1cca73d085b60171327c",
+   "note": "The sentence states only \"Least Concern\" and gives no year, so it carries no other Red List status and no newer year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The shaggy crest",
+   "key_sha256": "b0a1ff3d4caa846de8becaa0b3fe95fde0f8beff1744a4db821853bc84003a46",
+   "note": "The part is about the crest: \"Adult males have […]\" and \"Adult females and […].\" The title claims nothing beyond that, though only the male's crest is called shaggy.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "ec2c7cd07eac2cd23869cc60176628c49d9bac827efaf7aafc70691b261efa40",
+   "note": "Everything under the title is length, weight, bill and plumage (\"8.5 to 9.5 cm\", \"about 3.7 g\", colours), which is fairly called size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "The title only introduces what the card prints, \"nest: none\", and claims nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its names and its kin",
+   "key_sha256": "68bed86f640138133710314933de55f4cfd7354c7f105971598a9d8d6508b9f4",
+   "note": "Under the title stand the other English name, the scientific name, the tribe and subfamily, and the genus mate S. lalandi (\"the only members […]\"), which are its names and its kin.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s4",
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s4"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It is mostly sedentary: for the most part it stays where it lives.",
+   "key_sha256": "56c0f17317e8b53c5428f108ede955baf2d5c8a5ac2a8de70ccda686a4b9337e",
+   "note": "The grounds say \"mostly sedentary\", and the line keeps that hedge in \"mostly\" and \"for the most part\". It leaves out the winter movement of some southern birds, which is an omission and not a fault.",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Paraguay, Argentina and Brazil are each filled whole, though the sentence has the bird only in the east of Paraguay, the far north-east of Argentina and the south of Brazil, north as far as the south of São Paulo state.",
+   "key_sha256": "f12e4dfa3792a715ac9e1c7f7a377e553ababfb86dca0faebe5fdb5c4d273e0a",
+   "note": "The legend and the map's rule show Paraguay, Argentina and Brazil filled whole under Lives. The sentence says only \"eastern Paraguay, far […]\", and the line restates that faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The map is filled only for one sentence of Wikipedia’s. Paraguay, Argentina and Brazil are each filled whole, though that sentence has the bird only in the east of Paraguay, the far north-east of Argentina and the south of Brazil, north as far as the south of São Paulo state. So the map shows more land than the second line below tells of.",
+   "key_sha256": "155d80c3a0e8c70fe17ccb79eb82ac0347f0498a9af9e6d7eb44d97064726fe5",
+   "note": "The map fills the three countries whole, while the second page line (\"Its home is the east of Paraguay, the far north-east of Argentina and the south of Brazil…\") gives only parts of them, as the sentence does. So the map does show more land than that line tells of.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "603",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “southern Brazil”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "9501ef54eda08c951fae5533f379e2e6cad95df6e50a218a5e7c930ea2b6e2b2",
+   "note": "\"is found in … southern Brazil\" says the bird lives in Brazil, which carries the Lives fill. The sentence means only the south of Brazil, up to southern São Paulo state, and the page fills the whole country, as its stated clause says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "610",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "e0118fd1614260e33f873cbc803d29c4d33a64b3672ee368ca50ad7dd935dc72",
+   "note": "The row name 'Its length' stands over 8.5–9.5 cm, and the grounds say the bird 'is 8.5 to […].'",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Stephanoxis loddigesii",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "610",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "1f700c47de6dbf4122a152954803de43bc08c72822373ad28b3ea652e69a28d3",
+   "note": "The title 'Size and look' stands over the length ('8.5 to 9.5 cm long'), the weight ('Males weigh about […]') and the male's plumage, so it claims nothing beyond size and appearance.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s8"
+   ]
+  }
+ ]
+}

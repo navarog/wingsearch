@@ -1,0 +1,461 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Protonotaria citrea",
+ "common": "Prothonotary Warbler",
+ "card": {
+  "id": 190,
+  "common": "Prothonotary Warbler",
+  "set": "core",
+  "points": 8.0,
+  "wingspan_cm": 23,
+  "egg_limit": 4.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 2,
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America"
+  ],
+  "fact_line": "The name prothonotary comes from Catholic scribes who wore yellow robes.",
+  "power": null,
+  "color": null,
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 365,
+   "page": "309",
+   "lines": [
+    [
+     365,
+     15
+    ],
+    [
+     365,
+     16
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 365,
+     "page": "309",
+     "text_layer": "P. cit'rea. (Lat. citrea, pertaining to the citron; i. e., yellow.) Prothonotary War- Bi,ER.",
+     "text": "P. cit'rea. (Lat. citrea, pertaining to the citron; i. e., yellow.) Prothonotary Warbler.",
+     "differences": [
+      {
+       "text_layer": "War- Bi,ER.",
+       "scan": "Warbler."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "P. citrea, “Prothonotary Warbler”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n362/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 365,
+   "page": "309",
+   "lines": [
+    [
+     365,
+     16
+    ],
+    [
+     365,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 365,
+     "page": "309",
+     "text_layer": "Adult ^ 9 • Golden-yellow, paler on belly, changing to olivaceous on back, thence to bluish-ashy on rump, wings, and tail; most of the tail-feathers largely white on inner webs; no other special markings; bill entirely black, very large, at least 0.50 long.",
+     "text": "Adult ♂ ♀: Golden-yellow, paler on belly, changing to olivaceous on back, thence to bluish-ashy on rump, wings, and tail; most of the tail-feathers largely white on inner webs; no other special markings; bill entirely black, very large, at least 0.50 long.",
+     "differences": [
+      {
+       "text_layer": "Adult ^ 9 •",
+       "scan": "Adult ♂ ♀:"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n362/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n362/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 365,
+   "page": "309",
+   "lines": [
+    [
+     365,
+     18
+    ],
+    [
+     365,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 365,
+     "page": "309",
+     "text_layer": "Length about 5.50",
+     "text": "Length about 5.50",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n362/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n362/mode/1up"
+   ],
+   "label": "Length",
+   "value": "5.50",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "14.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 365,
+   "page": "309",
+   "lines": [
+    [
+     365,
+     19
+    ],
+    [
+     365,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 365,
+     "page": "309",
+     "text_layer": "extent 9.25",
+     "text": "extent 9.25",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n362/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n362/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "9.25",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "23.5",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "orange",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 365,
+   "page": "309",
+   "lines": [
+    [
+     365,
+     19
+    ],
+    [
+     365,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 365,
+     "page": "309",
+     "text_layer": "In highest feather the yellow of the head sometimes becomes orange-red.",
+     "text": "In highest feather the yellow of the head sometimes becomes orange-red.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n362/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n362/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 365,
+   "page": "309",
+   "lines": [
+    [
+     365,
+     20
+    ],
+    [
+     365,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 365,
+     "page": "309",
+     "text_layer": "Eastern U. S., southerly; N. to Virginia, southern Michigan, and S. E. Minnesota, casually to Maine and Ontario, W. to Kansas, Nebraska, Indian Territory, and Texas; winters extra-limital.",
+     "text": "Eastern U. S., southerly; N. to Virginia, southern Michigan, and S. E. Minnesota, casually to Maine and Ontario, W. to Kansas, Nebraska, Indian Territory, and Texas; winters extra-limital.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n362/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n362/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 365,
+   "page": "309",
+   "lines": [
+    [
+     365,
+     22
+    ],
+    [
+     365,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 365,
+     "page": "309",
+     "text_layer": "A beautiful species, of striking form and colors, and sedate manners, inhabiting swamps and thickets; nest in holes or other sheltered cavities in trees, stumps, and logs, of the most miscellaneous materials; eggs usually 4-5, but varying 3-7, 0.68 X 0.54, creamy white, profusely speckled with brown and gray.",
+     "text": "A beautiful species, of striking form and colors, and sedate manners, inhabiting swamps and thickets; nest in holes or other sheltered cavities in trees, stumps, and logs, of the most miscellaneous materials; eggs usually 4–5, but varying 3–7, 0.68 × 0.54, creamy white, profusely speckled with brown and gray.",
+     "differences": [
+      {
+       "text_layer": "0.68 X 0.54",
+       "scan": "0.68 × 0.54"
+      },
+      {
+       "text_layer": "4-5",
+       "scan": "4–5"
+      },
+      {
+       "text_layer": "3-7",
+       "scan": "3–7"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n362/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n362/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 365,
+   "page": "309",
+   "lines": [
+    [
+     365,
+     25
+    ],
+    [
+     365,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 365,
+     "page": "309",
+     "text_layer": "eggs usually 4-5, but varying 3-7",
+     "text": "eggs usually 4–5, but varying 3–7",
+     "differences": [
+      {
+       "text_layer": "4-5",
+       "scan": "4–5"
+      },
+      {
+       "text_layer": "3-7",
+       "scan": "3–7"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n362/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n362/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "len",
+     "ext",
+     "orange",
+     "range1",
+     "nest1",
+     "eggs"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 365,
+   "parts": [
+    [
+     "(Gr. tXfiis, gen.",
+     "verinirora, wormeating.)"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 365,
+   "parts": [
+    "Worm-eating Swamp Warblers."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 365,
+   "parts": [
+    "The name of the genus is Helmitheros Raf., Journ."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 365,
+   "parts": [
+    [
+     "Length about 5.50;",
+     "tarsus 0.75."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: the length and the extent are kept as numbers"
+  }
+ ],
+ "uses": [
+  "size1",
+  "len",
+  "ext",
+  "orange",
+  "range1",
+  "nest1",
+  "eggs"
+ ]
+}
