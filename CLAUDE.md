@@ -346,7 +346,7 @@ and it holds the table of `i18n/README.md` that tells translators where the rows
 and the language file made from it,
 to having each key once and every row the chips of a sentence read (see "Internationalization").
 `test/data-corrections.test.mjs` holds the points of the bonus cards that were read on a printed card to that card,
-and the points of one bird to a number that was read on no printed card,
+and five birds to a value that was read on no printed card (the points of one, and a habitat, a food cost or a facing of four others),
 and says in its comments where each was read.
 Photographer pays 6 points for 6+ birds:
 the data said 7 from 2020 to December 2026,
@@ -365,7 +365,7 @@ The German and the Lithuanian Photographer said 4 and 7 points until December 20
 and the test holds each to the 3 and 6 it says since:
 a script wrote the English card's numbers into the two lines,
 and no printed German or Lithuanian card was read (see "Internationalization").
-The bird is Horsfield's Bushlark (card 297),
+The bird with the points is Horsfield's Bushlark (card 297),
 which the test holds to 3 points:
 a visitor reported 3 where the data said 2,
 the Wingspan Wiki's page for the card says 3,
@@ -374,6 +374,16 @@ from January to October 2025,
 until a spreadsheet that was brought in whole put the 2 back,
 which stood until December 2026.
 The printed card itself was not read, and the test's comment says so.
+The four others are held to the value the data had until that spreadsheet came,
+which is also the value on the Wingspan Wiki's page for each card:
+the Green Bee-Eater (card 398) lives in forest and grassland and not in wetland,
+the Eurasian Hobby (card 111) costs one food,
+an invertebrate or a rodent,
+and not one of each,
+the Purple Martin (card 192) faces left,
+and Gould's Finch (card 289) faces right.
+The data said the other value of each from October 2025 to December 2026.
+No printed card was read for any of the four, and the test's comments say so.
 `test/aligned-with-english.test.mjs` holds the record of the translated lines whose numbers a script set to the English card's,
 `i18n/aligned-with-english.json` (see "Internationalization"):
 the record names exactly the lines that are aligned,
@@ -3349,7 +3359,7 @@ A bonus card keeps its dialog.
   no power reached past its band,
   and the smallest letters were 10px (Japanese and Portuguese, on a phone 320px wide).
   `e2e/every-card.spec.ts` holds every bird's row to saying what its drawn card says.
-- **Under the fold, 40 birds have a line about another beak** (`app-pack-beak`, [src/app/bird-card/pack-beak/](src/app/bird-card/pack-beak/)).
+- **Under the fold, 39 birds have a line about another beak** (`app-pack-beak`, [src/app/bird-card/pack-beak/](src/app/bird-card/pack-beak/)).
   The Fan Art Pack's card of those birds has a beak that counts another way than the card's own (see "The Fan Art Pack"),
   and the page says so where it tells the card's facts:
   "Beak direction",
@@ -5562,7 +5572,7 @@ Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
 - The filter (`query.fanArt`) narrows to those birds and is a bird property like the nest: bonus cards pass, hummingbirds do not.
   Unlike the sets it is **not** kept in a cookie, because it narrows rather than describing a collection, and Reset clears it.
   `displayedStats.fanArtCards` is the count on its toggle.
-- A bird's page shows both beak directions where they score differently: 40 birds, judged by left/right the way the beak filter reads a card, so the Great Crested Grebe's `LL` → `L` does not count.
+- A bird's page shows both beak directions where they score differently: 39 birds, judged by left/right the way the beak filter reads a card, so the Great Crested Grebe's `LL` → `L` does not count.
   The line stands with the card's facts, under the fold (see "A bird's page").
   **The page shows nothing else of the pack's card.**
   Until 6 December 2026 its "Fan art" part had a small heading "Fan Art Pack" with the card's flavour text under it,
