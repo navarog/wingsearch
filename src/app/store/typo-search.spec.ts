@@ -22,12 +22,18 @@ import UkJson from '../../assets/data/i18n/uk.json'
  *
  * Measured on that set, the share of misspellings whose card is shown, before and after:
  *
- *   |                      | first | in the first 6 |
- *   |----------------------|-------|----------------|
- *   | before (search only) |  4.0% |           4.3% |
- *   | with suggestions     | 78.3% |          91.2% |
+ *   |                                        | first | in the first 6 |
+ *   |----------------------------------------|-------|----------------|
+ *   | before (search only)                   |  4.0% |           4.3% |
+ *   | with suggestions                       | 78.3% |          91.2% |
+ *   | and a search that reads Cyrillic words | 79.6% |          92.5% |
  *
- * The two floors below are those numbers as counts. A change that lowers either fails here; one that
+ * The last row came with the index that reads the letters of every script (cards-search.ts). Until
+ * then a misspelt Ukrainian name with an о in it was searched as the Latin letter o and listed nearly
+ * every card, so no name was guessed for it: 14 of the 30 Ukrainian misspellings showed their card
+ * first, and 29 do now.
+ *
+ * The two floors below are the last row as counts. A change that lowers either fails here; one that
  * raises them should raise the floor in the same commit.
  */
 
@@ -279,7 +285,7 @@ describe('name suggestions', () => {
             ]))
         })
 
-        it('shows the intended card first at least 902 times in 1152, and in the first six at least 1051', () => {
+        it('shows the intended card first at least 917 times in 1152, and in the first six at least 1066', () => {
             let first = 0
             let firstSix = 0
             typos.forEach(typo => {
@@ -289,8 +295,8 @@ describe('name suggestions', () => {
             })
 
             expect(typos.length).toBe(1152)
-            expect(first).toBeGreaterThanOrEqual(902)
-            expect(firstSix).toBeGreaterThanOrEqual(1051)
+            expect(first).toBeGreaterThanOrEqual(917)
+            expect(firstSix).toBeGreaterThanOrEqual(1066)
         })
 
         it('returns exactly what it returned before for every control query that found something', () => {
