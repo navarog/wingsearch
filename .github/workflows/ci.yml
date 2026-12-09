@@ -14,11 +14,12 @@ concurrency:
 
 # Every job has a time limit. GitHub's default is six hours, and because master runs queue
 # one after another (above), a single hung step would hold every later deploy that long.
-# Each limit is several times the job's longest healthy run, so only a stuck run reaches it:
+# Each limit is more than twice the job's longest healthy run, so only a stuck run reaches it:
 #
-#   build          5 to 6m expected (9m 28s on 8 Dec 2026 with the bird pages' checks in it)
+#   build          6 to 7m expected (9m 28s on 8 Dec 2026 with the bird pages' checks in it and
+#                  before the tests of the maps of recorded sightings were in its data step)
 #   bird-pages     about 12m expected with 392 birds (see the job)
-#   browser-tests  9 to 14m expected for the slowest shard (see the job)
+#   browser-tests  11 to 18m expected for the slowest shard (see the job)
 #   visual-diff    4m 7s on 3 Dec 2026
 #   deploy         54s on 3 Dec 2026
 #
@@ -217,22 +218,31 @@ jobs:
   # 3m 4s.
   #
   # Thirty-eight since 8 Dec 2026, for the list with 392 birds, which is a third longer again.
-  # One machine's times of a run of that list, played the same way, make the slowest of nineteen
+  # One machine's times of a run of that list, played the same way, made the slowest of nineteen
   # shards 12.5 minutes of tests on that machine and 19 by that most; of thirty-eight, 8.9
-  # minutes and about 12 and a half by that most, with four more shards over 10 by it. No run of
-  # the workflow has timed that list. Four of those five hold tests of e2e/bird-side.spec.ts and
-  # nothing else, short tests that stand together in the list by the hundred: the tests of the
-  # late credit in a language (one for every twenty birds with a plate, in each language) and the
-  # tests of four or five maps, on each screen. The fifth holds the plates' desktop tests. A
-  # shard of the first kind is slow by the number of its tests and not by a long test, so more
-  # shards make it shorter, but only as the cuts fall: by the same times the slowest of
-  # forty-eight takes about 11 and a half minutes by that most, of sixty 11 and of seventy 9 and
-  # a half. Those tests standing apart in the list would do more than more shards. The limit is
-  # for a stuck run, not for a slow machine or a suite that has grown: it is three to four times
-  # the 9 to 14 minutes expected for the slowest job (its tests and about a minute's set-up). A
-  # shard that is slow by the tests of the plates' files named above gets shorter only when their
-  # tests do. When a shard that holds none of the tests named here takes over 8 minutes, add
-  # shards.
+  # minutes and about 12 and a half by that most, with four more shards over 10 by it.
+  #
+  # The list of 9 Dec 2026 is about a tenth longer again, by the tests of other changes, and a
+  # test added anywhere moves every cut after it: one of the thirty-eight shards now holds every
+  # test of the maps on the phone and another every test of the maps on the desktop, where the
+  # cuts of the day before had dealt each screen's over two shards. One machine's times of a run
+  # of that list make the first of them the slowest: 12.8 minutes of tests on that machine and
+  # about 17 by that most, with three more shards over 10 by it. No run of the workflow has timed
+  # either list. Three of those four hold tests of e2e/bird-side.spec.ts and nothing else, short
+  # tests that stand together in the list by the hundred: the tests of four or five maps, on
+  # each screen, and on the phone the tests of the late credit in a language (one for every
+  # twenty birds with a plate, in each language). The fourth holds the desktop tests of
+  # e2e/plate-large.spec.ts and of the files beside it in the list. A shard of the first kind is
+  # slow by the number of its tests and not by a long test, so more shards make it shorter, but
+  # only as the cuts fall: by the same times the slowest of forty-four takes about 13 and a half
+  # minutes by that most, of forty-eight 15, of fifty-two 11 and a half, of sixty 10 and a half
+  # and of seventy just under 10. Those tests standing apart in the list, a few among the tests
+  # a bird, would do more than more shards: the slowest of thirty-eight would then take about 13
+  # minutes by that most, and of sixty 9 and a half. The limit is for a stuck run, not for a
+  # slow machine or a suite that has grown: it is more than twice the 11 to 18 minutes expected
+  # for the slowest job (its tests and about a minute's set-up). A shard that is slow by the
+  # tests of the plates' files named above gets shorter only when their tests do. When a shard
+  # that holds none of the tests named here takes over 8 minutes, add shards.
   #
   # Every time above is of a shard that has a machine as soon as the build job has passed. The
   # run of a pull request then has 40 jobs that want one at once (these shards, bird-pages and

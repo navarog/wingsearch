@@ -1627,13 +1627,21 @@ By the most the workflow's machines were measured to take over such tests,
 that was about 11 minutes of tests with 193 birds,
 and the workflow's own run of that list was that most:
 its slowest job took 12 min 14 s.
-With 392 birds one machine's times make the slowest of nineteen shards about 19 minutes of tests by that most,
+With 392 birds one machine's times of the list of 8 Dec 2026 made the slowest of nineteen shards about 19 minutes of tests by that most,
 and the slowest of thirty-eight about 12 and a half,
-with four more shards over 10 (`e2e/README.md` has that reckoning, which no run of the workflow has timed).
-Four of those five hold short tests of `e2e/bird-side.spec.ts` and nothing else,
+with four more shards over 10.
+The list of 9 Dec 2026 is about a tenth longer again,
+by the tests of other changes,
+and its cuts fall another way:
+one of the thirty-eight shards holds every test of the maps on the phone,
+where the cuts of the day before had dealt them over two.
+By one machine's times of a run of that list that shard takes 12.8 minutes of tests on that machine and about 17 by that most,
+with three more shards over 10 (`e2e/README.md` has both reckonings, which no run of the workflow has timed).
+Three of those four hold short tests of `e2e/bird-side.spec.ts` and nothing else,
+the maps on either screen and the late credit in a language on the phone,
 so they are slow by the number of those tests and get shorter with more shards,
 as the cuts fall;
-the fifth holds the plates' desktop tests.
+the fourth holds the desktop tests of `e2e/plate-large.spec.ts` and of the files beside it in the list.
 **No browser test should take a minute or more in the workflow.**
 `e2e/README.md` ("How long a test may take") has that rule and the one about where a slow test stands in the list, for whoever writes a test with a loop in it.
 `node scripts/ci/slow-browser-tests.mjs <log of a run>` lists a run's slow tests from its log (`gh run view <run id> --log`);
@@ -1662,7 +1670,7 @@ and the file reads the variable in one line and gives the skip to exactly its te
 **When that job takes longer than the slowest shard, the check is what to cut, by bird.**
 On master the `deploy` job runs as soon as the build job,
 the job `bird-pages` and every shard have passed,
-so **a push to master goes live some minutes later** (the build job, then the slowest shard, which is expected to take 9 to 14 minutes, then the deploy):
+so **a push to master goes live some minutes later** (the build job, then the slowest shard, which is expected to take 11 to 18 minutes, then the deploy):
 nothing in the workflow waits for an approval.
 **Those times are for jobs that run side by side.**
 Once the build job has passed,
@@ -4347,7 +4355,7 @@ What is here is the tool that draws the maps, the one way they come in, the chec
   when the first card's page opens,
   and for a bird's file when its page opens.
   With every one of the 747 cards on it the list is 32.6 kB (11.3 kB gzipped).
-  In the bundle it would be about as much more for every first load, the list's as well, where the part's own list of 193 birds is 3.4 kB gzipped.
+  In the bundle it would be about as much more for every first load, the list's as well, where the part's own list of 392 birds is 6.6 kB gzipped.
   Today it is 215 bytes, and that request is the one thing a card's page asks for that it did not ask for before.
   A list or a file that cannot be had leaves the page as it is without the map, and the next page asks again.
 - **One frame, two views** (`MapFrame` in `map-frame.ts`).

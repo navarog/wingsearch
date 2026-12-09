@@ -2748,19 +2748,33 @@ A shard that holds only this file's tests is slow by their number and not by a l
 With 392 birds the list is a third longer than with 193.
 One machine's times of a run of that list on 8 Dec 2026,
 laid on it and played the same way,
-make the slowest of nineteen shards 12.5 minutes of tests on that machine,
+made the slowest of nineteen shards 12.5 minutes of tests on that machine,
 and about 19 by the most the workflow's machines were measured to take.
-So the shards are thirty-eight since: by the same times the slowest of them takes 8.9 minutes of tests on that machine and about 12 and a half by that most, with four more shards over 10 by it.
-No run of the workflow has timed that list.
-Four of those five hold tests of `bird-side.spec.ts` and nothing else,
-the tests of the late credit in a language or the tests of the maps,
-on one screen or the other:
+So the shards are thirty-eight since: by the same times the slowest of them took 8.9 minutes of tests on that machine and about 12 and a half by that most, with four more shards over 10 by it.
+The list of 9 Dec 2026 is about a tenth longer again, by the tests that other changes brought, and a test added anywhere moves every cut after it.
+In that list one of the thirty-eight shards holds every test of the maps on the phone and another every test of the maps on the desktop,
+where the cuts of the day before had dealt each screen's over two shards.
+One machine's times of a run of that list,
+played the same way,
+make the first of the two the slowest:
+12.8 minutes of tests on that machine and about 17 by that most,
+with three more shards over 10 by it.
+No run of the workflow has timed either list.
+Three of those four hold tests of `bird-side.spec.ts` and nothing else,
+the tests of the maps on the phone,
+the tests of the maps on the desktop and the tests of the late credit in a language on the phone:
 short tests that stand together in the list by the hundred.
-The fifth holds the plates' desktop tests.
+The fourth holds the desktop tests of `plate-large.spec.ts` and of the files beside it in the list.
 More shards make a shard of the first kind shorter only as the cuts fall:
-by the same times the slowest of forty-eight takes about 11 and a half minutes by that most,
-of sixty 11 and of seventy 9 and a half.
-Those tests standing apart in the list, a few among the tests a bird, would do more than more shards.
+by the same times the slowest of forty-four takes about 13 and a half minutes by that most,
+of forty-eight 15,
+of fifty-two 11 and a half,
+of sixty 10 and a half and of seventy just under 10.
+Those tests standing apart in the list,
+a few among the tests a bird,
+would do more than more shards:
+by the same times the slowest of thirty-eight would then take about 13 minutes by that most,
+of forty-eight 11 and of sixty 9 and a half.
 The job's limit is for a stuck run and is set well above all of that; the comment above the job has the numbers and says when to add shards.
 `test/ci-browser-shards.test.mjs` holds the workflow to the numbers (the shards are 1 to their number with none left out,
 the deploy needs them all,
