@@ -1,99 +1,52 @@
-:host {
-    background-image: url('../../assets/consent-background.webp');
-    background-size: cover;
-    background-position-y: center;
-    border-radius: 10px;
-}
-
+// The question is one line and two buttons, and its box is no larger than that takes: one row
+// where it has the room, and the buttons under the line where it has not (a phone, the side
+// column of the daily puzzle). It has no picture: a plain ground, the search panel's.
 mat-card {
+    // MDC's card is a column; this one is a row that wraps.
+    flex-flow: row wrap;
+    align-items: center;
+    // Between the line and the buttons in a row. Nothing between them when the buttons are under
+    // the line: their own height keeps the two apart.
+    gap: 0 20px;
+    // MDC's `mat-card` has no padding of its own. Less at the buttons' end, whose words stand
+    // 12px inside their own boxes.
+    padding: 6px 4px 6px 16px;
+    // One line of a translation that is longer than this goes on a second row, and the buttons
+    // under it: on a first visit the box is a column of the search form, beside the row that says
+    // how a search was read, and that row has what the box leaves it.
+    max-width: 560px;
     border-radius: 10px;
-    // 347px, not the 315px this was, because v9's `.mat-card` had `padding: 16px` and nothing
-    // here sets `box-sizing`, so `max-width: 315px` described the *content* box and the card
-    // measured 347px on screen. Restoring the 16px inset below (MDC's card has none) inside a
-    // 315px box would instead have taken it out of the text, which is what turned the banner
-    // from four lines into five.
-    max-width: 347px;
-    background: unset;
-    background-image: url('../../assets/falcon.webp');
-    // The falcon's size when the banner was four lines tall, pinned to the bottom corner. With
-    // `contain` it grew with the banner's height, so the longer two-choice text, and German's
-    // longer still, ran under its head: `.text` only reserves the 101px it was at 148px tall.
-    background-size: auto 148px;
-    background-repeat: no-repeat;
-    background-position: right bottom;
+    background: #f5f6f1;
 }
 
-// With its line about the count without cookies (`.counting`) the question is 460px. At 347px
-// that line took three lines of text, and four in the longest languages, and the question grew by
-// as much: on a first visit it stands in the room under the search panel, so the cards started 70
-// to 90px further down. At this width the line is two lines in every language of the site, the
-// sentence under it at most four, and the question is one height in all of them. A site that
-// counts nothing has no such line, and its question is the size it always was.
-mat-card.counting {
-    max-width: 460px;
+#consent-heading {
+    // The line takes what the row has and breaks only where the row is narrower than its words.
+    flex: 0 1 auto;
+    min-width: 0;
+    padding: 4px 0;
+    overflow-wrap: anywhere;
 }
 
-mat-card-actions {
-    display: flex;
-    // MDC reserves 52px here for a row of icon buttons. This row is one text link, and v9's
-    // card actions had no minimum, so the banner was 16px shorter.
-    min-height: unset;
+// The two buttons are one size: each column is as wide as the longer of the two words needs.
+.choices {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+    // Under the line they start where the line starts: the words stand 12px inside their boxes.
+    margin-left: -12px;
 }
 
 .choice {
     // Both choices share this one rule: same colour, same size, same weight.
-    margin-right: 20px;
-    padding: 6px 0;
+    // A finger's height on every screen, which is also all the height the box has.
+    min-height: 44px;
+    padding: 0 12px;
     border: none;
     background: none;
     font: inherit;
-    // A shade under `darkgreen` (#006400), which is 4.5 to 1 only on the lighter parts of the
-    // picture the question stands on. The picture has a darker patch at its lower left, which is
-    // where the choices are: how much of it shows depends on the question's size, and at the
-    // size it has now `darkgreen` on it was 4.47 to 1. This green is 4.5 to 1 and more on the
-    // darkest place of the picture that is as large as a choice's word, at every size the
-    // picture is drawn in.
     color: #005a00;
     text-decoration: underline;
     text-decoration-style: dotted;
+    white-space: nowrap;
     cursor: pointer;
-}
-
-.choice:first-of-type {
-    margin-left: 10px;
-}
-
-.body {
-    // MDC's `mat-card` has no padding of its own (v9's `.mat-card` had 16px), and this text
-    // is a bare div rather than a `mat-card-content`, so nothing else supplies one.
-    padding: 16px;
-}
-
-// The heading keeps clear of the falcon as the sentence under it does: the two were one text.
-#consent-heading {
-    display: block;
-    padding-right: 82px;
-}
-
-// What is counted whatever the answer. It stands above the falcon and so has the card's whole
-// width, and the heading over it too: the picture is 148px tall from the card's foot, and the
-// sentence under this one and the two buttons are never less than that (the sentence's least
-// height below sees to it).
-.counted {
-    margin: 2px 0 8px;
-}
-
-.counting #consent-heading {
-    padding-right: 0;
-}
-
-.text {
-    margin: 0;
-    padding-right: 82px;
-}
-
-.counting .text {
-    // The falcon's 148px less the buttons' row (48px) and the 16px above it: the line above
-    // this sentence never reaches down to the picture.
-    min-height: 84px;
 }

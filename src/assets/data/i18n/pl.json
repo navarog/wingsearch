@@ -6541,9 +6541,6 @@
     "\u00d7": {
       "Translated": null
     },
-    "May Google Analytics count your visit too?": {
-      "Translated": "Czy Google Analytics te\u017c mo\u017ce policzy\u0107 Twoj\u0105 wizyt\u0119?"
-    },
     "Every visit is counted without cookies by GoatCounter: the site you came from and your country.": {
       "Translated": "Ka\u017cda wizyta jest liczona bez plik\u00f3w cookie przez GoatCounter: witryna, z kt\u00f3rej przychodzisz, i Tw\u00f3j kraj."
     },
@@ -7380,6 +7377,15 @@
     },
     "Correct or add to this page": {
       "Translated": null
+    },
+    "May Google Analytics count your visit?": {
+      "Translated": "Czy Google Analytics mo\u017ce policzy\u0107 Twoj\u0105 wizyt\u0119?"
+    },
+    "Visits are counted with GoatCounter, no cookies.": {
+      "Translated": "Wizyty s\u0105 liczone przez GoatCounter, bez plik\u00f3w cookie."
+    },
+    "What is counted": {
+      "Translated": "Co jest liczone"
     }
   },
   "parameters": {

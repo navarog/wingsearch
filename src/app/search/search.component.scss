@@ -33,9 +33,11 @@ $switched-off-symbol: #8e8e8e;
     // is the row's. So the two are columns of one grid: the row has the panel's column as far as the
     // question's column leaves it, and the question's column is as wide as the question. A row that is
     // narrower wraps its chips sooner; nothing here depends on how many there are or how long.
-    // The room is no least height then. It is as tall as the question, which is what it came to when
-    // the question was pulled up into it and the cards followed the question, or as the row where
-    // that is taller.
+    // The room is the one every other visitor has: its least height here and the 64px of the two
+    // links, which follow the form in the flow while it holds the question. The question is one
+    // line and two buttons in the room's top corner, so the cards start where they start once it
+    // is answered, and do not move at the answer. A question or a row that is taller than the room
+    // pushes the links and the cards down.
     :host(.with-question) .search-area:not(.expanded) .below-panel {
         display: grid;
         // The panel's left margin, the panel's column, what is left over, the question.
@@ -43,6 +45,7 @@ $switched-off-symbol: #8e8e8e;
         // 15px and the question's own 5px are the 20px it keeps from the panel.
         grid-template-rows: 15px auto;
         align-items: start;
+        min-height: calc(var(--room-below) - 64px);
     }
 }
 
