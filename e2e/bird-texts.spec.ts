@@ -4,7 +4,9 @@ import { BrowserContext, Page } from '@playwright/test'
 import { test, expect } from './fixtures'
 import { visitor, leave, events, heard } from './analytics-stand-in'
 import { FORM_ADDRESS, form, noTabs, tabs, takesPress } from './correction-form'
-import { ALPHABETS, ANY_TEXTS_FILE, IN_PLACE_OF, LETTERS, MadeUp, READY_ALPHABETS, TEXTS_FILE, madeUp, reads } from './made-up-bird-texts'
+import {
+  ALPHABETS, ANY_TEXTS_FILE, IN_PLACE_OF, LETTERS, MadeUp, READY_ALPHABETS, TEXTS_FILE, madeUp, markedTexts, reads,
+} from './made-up-bird-texts'
 import { layoutFaults } from './part-layout'
 
 // The part "The bird" of a card's page in a language that has its texts.
@@ -24,7 +26,8 @@ import { layoutFaults } from './part-layout'
 // the language has no texts of or in English; the mark, its box, the keyboard and the way out; the
 // English texts in place and back, with nothing asked for; a file that comes late, and one that does
 // not come; nothing past its box at the widths where the part's layout changes; a first visit; that
-// Analytics hears nothing; and which face draws the letters of each alphabet.
+// Analytics hears nothing; which face draws the letters of each alphabet; and, on every bird that has
+// the part, that the site finds the texts the builder finds, each written the same way.
 //
 // No test is a test a language: the languages are a list, and a language more adds no test here.
 
@@ -177,6 +180,15 @@ for (const { slug, id, name } of THREE) {
     // The source's own words are as they were written: no passage and no licence's name says the language.
     expect(shown.filter(text => ['passage', 'licence', 'card'].includes(text.mark) && text.lang)).toEqual([])
     expect(shown.some(text => text.mark === 'passage')).toBe(true)
+    // Nor do quoted words: a text that the page sets between quotation marks is shown as it was written.
+    const quoted = await side(page).evaluate(part => {
+      const beside = (node: Node | null) => node?.nodeType === Node.TEXT_NODE ? node.textContent : ''
+      return Array.from(part.querySelectorAll('[data-fact]'))
+        .filter(element => /“[^”]*$/.test(beside(element.previousSibling)) || /^[^“]*”/.test(beside(element.nextSibling)))
+        .map(element => ({ words: element.textContent, lang: element.getAttribute('lang') }))
+    })
+    expect(quoted.length, 'statements between quotation marks').toBeGreaterThan(0)
+    expect(quoted.filter(text => text.lang)).toEqual([])
 
     // The box says what the part shows: that texts are left in English only where some are.
     const says = await box(page).locator('.texts-says p').allTextContents()
@@ -191,6 +203,57 @@ for (const { slug, id, name } of THREE) {
     // One request for the bird's texts, whatever was shown and hidden.
     expect(guard.requests.filter(url => ANY_TEXTS_FILE.test(url)).map(url => url.match(TEXTS_FILE)?.[1])).toEqual([slug])
     expect(await layoutFaults(page)).toEqual([])
+  })
+}
+
+// ---- the two readers, on every bird ----
+//
+// A translation is found by the English text it was made from. The builder reads that text in a part's
+// markup and the site in the part's elements, so the two have to find the same texts and write each the
+// same way: where they do not, a text stays English and nothing says so. The examples the two share are
+// one made-up piece of markup. Here every bird's part is read. The builder says which marked texts its
+// reader finds on the page (`pages.mjs --marked`); the made-up language has a line for every one of them
+// that can have a line; and the page has to show each of those in the language, and every other marked
+// text as the part has it. The readers read a part the same on every screen, so these run on the desktop
+// alone, some birds a test, each bird's page loaded once.
+const BIRDS_A_TEST = 14
+for (let from = 0; from < BIRDS.length; from += BIRDS_A_TEST) {
+  const some = BIRDS.slice(from, from + BIRDS_A_TEST)
+  test(`the site finds on a bird’s page the texts the builder finds there, each written the same way (birds ${from + 1} to ${from + some.length} of the list)`, async ({
+    page, context, baseURL, isMobile,
+  }) => {
+    test.skip(isMobile, 'the two readers read a part the same on every screen')
+    const slugs = some.map(bird => bird.slug)
+    const built = madeUp(slugs)
+    const marked = markedTexts(slugs)
+    await answered(context, baseURL)
+    await reads(context, baseURL, built)
+    const wrong: string[] = []
+    let translated = 0
+    for (const { slug, id, name } of some) {
+      const file: TextsFile = JSON.parse(built.files.get(slug))
+      const written = (text: Text) => `${text.mark} “${text.markup}”${text.lang ? ` in ${text.lang} ${text.dir}` : ''}`
+      const expected = marked.get(slug).map(({ mark, en, line }): Text => {
+        const has = line ? file.texts[mark]?.[en] : undefined
+        if (line !== !!has) wrong.push(`${name}: a line ${line ? 'can' : 'cannot'} be written for ${mark} “${en}”, and the bird’s file ${has ? 'has' : 'lacks'} it`)
+        return has ? { mark, markup: has.t, lang: IN_PLACE_OF, dir: 'ltr' } : { mark, markup: en, lang: null, dir: null }
+      })
+      translated += expected.filter(text => text.lang).length
+      await open(page, id)
+      // What the page shows against what the builder read, as two heaps of texts: the boxes stand elsewhere in a drawn page.
+      const left = new Map<string, number>()
+      for (const text of expected) left.set(written(text), (left.get(written(text)) ?? 0) + 1)
+      const shown = await texts(page)
+      for (const text of shown) {
+        if (left.get(written(text))) left.set(written(text), left.get(written(text)) - 1)
+        else wrong.push(`${name}: the page shows ${written(text)}, which the builder did not read so`)
+      }
+      for (const [text, times] of left) if (times) wrong.push(`${name}: the builder read ${text}${times > 1 ? `, ${times} times` : ''}, which the page does not show so`)
+      expect(shown.length, name).toBe(expected.length)
+    }
+    expect(wrong.slice(0, 12), `${wrong.length} texts that the two readers do not read alike`).toEqual([])
+    // Most of what a part says in words can have a line: the look above is of texts in the language.
+    expect(translated).toBeGreaterThan(80 * some.length)
   })
 }
 

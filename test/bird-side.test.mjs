@@ -420,6 +420,15 @@ const notOfTheRecord = (slug, file) => {
   }).map(en => `${mark}: ${en}`))
 }
 
+/** A bird's part and its boxes as its file has them. */
+const markupOf = slug => {
+  const file = JSON.parse(read(`src/assets/data/bird-side/${slug}.json`))
+  return file.part + file.boxes
+}
+
+/** The texts of a bird's built file that the bird's page sets between quotation marks. */
+const quotedIn = (bird, file) => bird.texts.filter(text => text.quoted && file.texts[text.mark]?.[text.en]).map(text => `${text.mark}: ${text.en}`)
+
 test('every English text that a bird’s file of texts in a language can hold is a text of that bird’s record', t => {
   const birds = readPages()
   // A made-up memory with a line for every text the builder lists, each its bird's own: what it builds
@@ -427,8 +436,12 @@ test('every English text that a bird’s file of texts in a language can hold is
   const memory = new Memory({ site: 'wingsearch', language: 'zz', part: 'pages' })
   let listed = 0
   for (const bird of birds) {
-    for (const { mark, id, en } of bird.texts) {
-      if (!MARKS.includes(mark) || !inWords(en) || (mark === 'fact' && NEVER.facts.includes(bird.kinds.get(id))) || (mark === 'label' && bird.labels.has(plain(en)))) continue
+    // A text that stands twice on a page is one text, and is the source's own where one of its places is: a
+    // statement that the record calls so, or a text that the page sets between quotation marks.
+    const sourcesOwn = new Set(bird.texts.filter(text => text.quoted || (text.mark === 'fact' && NEVER.facts.includes(bird.kinds.get(text.id))))
+      .map(text => `${text.mark}\u0000${text.en}`))
+    for (const { mark, en } of bird.texts) {
+      if (!MARKS.includes(mark) || !inWords(en) || sourcesOwn.has(`${mark}\u0000${en}`) || (mark === 'label' && bird.labels.has(plain(en)))) continue
       const line = { kind: `${KIND}${mark}`, en, ctx: bird.cards[0], t: `Zzz ${en}`, from: 'machine', by: 'a model' }
       memory.lines.set(`${line.kind}\u0000${line.en}\u0000${line.ctx}`, line)
       listed++
@@ -440,8 +453,17 @@ test('every English text that a bird’s file of texts in a language can hold is
   assert.deepEqual([counted.rest, counted.unused], [0, 0])
   const built = slug => JSON.parse(dump(files.get(slug)))
   let texts = 0
+  let betweenMarks = 0
   for (const bird of birds) {
     const file = built(bird.slug)
+    // No text of a file stands between quotation marks on the bird's page: quoted words are the source's own.
+    // The page's markup is read here once more, in the form it writes them in a map's legend and under a
+    // book's words (`“<span … data-fact="…">…</span>”`), apart from the builder's reader.
+    assert.deepEqual(quotedIn(bird, file), [], `${bird.slug}: a text that the page sets between quotation marks`)
+    const written = [...markupOf(bird.slug).matchAll(/“<([a-z]+)\b[^<>]*\sdata-fact="([^"]*)"[^<>]*>[^<>]*<\/\1>”/g)].map(([, , id]) => id)
+    const called = new Set(bird.texts.filter(text => text.mark === 'fact' && text.quoted).map(text => text.id))
+    assert.deepEqual(written.filter(id => !called.has(id)), [], `${bird.slug}: a statement between quotation marks that the builder's reader does not call quoted`)
+    betweenMarks += written.length
     assert.deepEqual(notOfTheRecord(bird.slug, file), [], `${bird.slug}: a text that is no line of the bird’s record`)
     texts += Object.values(file.texts).reduce((sum, of) => sum + Object.keys(of).length, 0)
     // The source's own words are in no file: a passage, a licence's name, and a statement that the record says is one.
@@ -454,7 +476,9 @@ test('every English text that a bird’s file of texts in a language can hold is
     assert.deepEqual(Object.keys(file.texts.label ?? {}).filter(en => bird.labels.has(plain(en))), [], bird.slug)
   }
   assert.equal(texts, counted.machine)
+  assert.ok(betweenMarks > 0, 'no page sets a statement between quotation marks: the look above has nothing to read')
   t.diagnostic(`${texts} texts of ${birds.length} birds can have a line (${listed} listed; a text that stands twice on a page is one)`)
+  t.diagnostic(`${betweenMarks} statements stand between quotation marks, and none of them is in a file`)
   // The look finds a planted text: a file with a statement and a title that the record does not have.
   const some = birds[0]
   const planted = built(some.slug)
@@ -464,6 +488,24 @@ test('every English text that a bird’s file of texts in a language can hold is
   // And a text under another mark than its line's.
   const [mark, of] = Object.entries(built(some.slug).texts).find(([name]) => name !== 'fact' && name !== 'label')
   assert.deepEqual(notOfTheRecord(some.slug, { texts: { fact: { [Object.keys(of)[0]]: { t: 'Zzz' } } } }), [`fact: ${Object.keys(of)[0]}`], mark)
+  // And a quoted place planted in a file: a bird whose map's legend quotes a place that Wikipedia names.
+  const legend = birds.find(bird => bird.texts.some(text => text.quoted && bird.kinds.get(text.id) === 'wpw'))
+  const place = legend.texts.find(text => text.quoted && legend.kinds.get(text.id) === 'wpw').en
+  const withPlace = built(legend.slug)
+  withPlace.texts.fact = { ...withPlace.texts.fact, [place]: { t: 'Zzz', m: true } }
+  assert.deepEqual(quotedIn(legend, withPlace), [`fact: ${place}`])
+})
+
+test('the guide of the take-in names the step that makes the language files again', () => {
+  // A language's file names the birds whose page has a text of its pages memory (the builder of the
+  // language files writes the list from the memory and the birds' files), so a take-in can change it.
+  const guide = squeezed(read(`${HERE}/README.md`))
+  const newer = guide.slice(guide.indexOf('**A newer hand-over**'))
+  assert.match(newer.slice(0, newer.indexOf('A file of a hand-over')),
+    /once a language has a pages memory \(`i18n\/tm\/<code>\.pages\.jsonl`\), run `npm run i18n` as well/)
+  // And that is the command that writes the list.
+  assert.match(JSON.parse(read('package.json')).scripts.i18n, /scripts\/i18n\/build\.mjs/)
+  assert.match(read('scripts/i18n/build.mjs'), /HAS_PAGES/)
 })
 
 test('the part’s texts in a language are none of the take-in’s files', () => {
@@ -491,7 +533,7 @@ test('the part’s texts in a language are none of the take-in’s files', () =>
   // each of those lines names the folder it was handed to write to, and none a place of the part.
   const WRITES = /fs\.(writeFileSync|mkdirSync|unlinkSync|rmdirSync|rmSync|renameSync|copyFileSync|appendFileSync|cpSync)\((folder|file|path\.join\(folder, name\))?/g
   const writes = [...builder.matchAll(WRITES)]
-  assert.deepEqual(writes.map(([, how]) => how), ['mkdirSync', 'writeFileSync', 'rmdirSync', 'unlinkSync'])
+  assert.deepEqual(writes.map(([, how]) => how), ['mkdirSync', 'writeFileSync', 'unlinkSync', 'unlinkSync', 'rmdirSync'])
   assert.deepEqual(writes.filter(([, , where]) => !where), [], 'a write that does not name the folder it was handed')
   assert.match(builder, /const folder = path\.join\(out, code\)/)
 })

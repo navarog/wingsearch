@@ -16,6 +16,10 @@
 //                                              another folder of memories, built into another folder
 //     node scripts/i18n/pages.mjs --texts [<bird's file name> …]
 //                                              the English texts a line can be written for, one a line
+//     node scripts/i18n/pages.mjs --marked [<bird's file name> …]
+//                                              every marked text of a bird's page as this reader finds it,
+//                                              in the page's order, with whether a line can be written
+//                                              for it there: a bird a line
 //
 // The part about a bird is a page that was made, read and passed where its sources are, and it comes
 // into the repository by scripts/bird-side/take-in.py, in English. No word of it is changed here. A
@@ -54,6 +58,9 @@
 //     it has (a problem: the command fails and names the line);
 //   - a line for the source's own words: a passage of Wikipedia, a book's exact words, the name of a
 //     licence (NEVER, below; a problem too). They are shown as they were written, in every language;
+//   - a line for a text that the page sets between quotation marks (a problem too), whatever the record
+//     says it is: quoted words are the source's own. A place that Wikipedia names, in a map's legend,
+//     is such a text;
 //   - a line for one of the site's fixed words in a part (a problem too). Those are rows of the
 //     `Other` sheet and are translated there;
 //   - a line for a text without a letter, the "1,000" of a scale (a problem too): a figure is shown
@@ -61,6 +68,10 @@
 //     A text can be the site's statement on one bird's page and a source's own word on another's
 //     ("insects"): its line is built on the first page and not on the second, and is a problem only
 //     where no page has the text as one that can be translated.
+//
+// Where the files cannot be written (a container that has the source to read only), the builder says
+// so, leaves the files as they are and ends without a fault: a part without its file is shown in
+// English.
 //
 // A language's pages memory may be no larger than BYTES_A_BIRD for each bird of the list (the cap): a
 // memory over it is refused whole, and nothing is built of it.
@@ -95,9 +106,10 @@ export const MARKS = ['fact', 'label', 'source', 'credit', 'whose', 'conv', 'num
 /**
  * The source's own words, which are shown as they were written in every language: the marks of such a
  * text, and the kinds of a statement that is one (the record says of each statement what it is).
- * Not among them: a word or two of Wikipedia's under a food picture or in a map's legend (`wpw`), and
- * the word the game card prints (`card`). Each can have a line. In a legend the first stands in
- * quotation marks; refusing it is one word here.
+ * Not among them: a word or two of Wikipedia's (`wpw`) and the word the game card prints (`card`).
+ * Each can have a line where the page sets it without quotation marks, as under a food picture. A
+ * text between quotation marks has none, whatever its kind (`textsOf` says which those are): the
+ * places that Wikipedia names in a map's legend stand so.
  */
 export const NEVER = { marks: ['passage', 'licence', 'card'], facts: ['quote', 'word', 'wpq'] }
 
@@ -133,20 +145,33 @@ export const inWords = markup => /\p{L}/u.test(plain(markup))
  * The texts of a part's markup: each element that carries one mark of a text and holds nothing but
  * text and the elements of INLINE, with its mark, the mark's value and what it holds, written the one
  * way (the head of this file). src/app/bird-side/bird-texts.ts reads a drawn part by the same rule.
+ *
+ * A text that the page sets between quotation marks says `quoted`: an opening mark stands before its
+ * element, in the run of text that ends there, with no closing mark after it (`“<span …>`, `“… <span …>`),
+ * or a closing mark stands after its element before any opening one (`</span>”`, `</span> …”`).
+ * Quoted words are the source's own, and no line is written for them.
  */
 export const textsOf = markup => {
   const texts = []
   const open = []       // the names of the elements that are open
-  const reading = []    // the marked elements among them: { mark, id, depth, parts, text }
+  const reading = []    // the marked elements among them: { mark, id, depth, parts, text, quoted }
+  let closed = []       // the texts whose element the last tag closed: what follows them is not read yet
   const done = () => {
-    const { mark, id, parts, text } = reading.pop()
+    const { mark, id, parts, text, quoted } = reading.pop()
     const en = parts.join('')
-    if (text && en.trim()) texts.push({ mark, id, en })
+    if (!text || !en.trim()) return
+    texts.push({ mark, id, en, ...(quoted ? { quoted } : {}) })
+    closed.push(texts.at(-1))
+  }
+  const follows = between => {
+    if (/^[^“]*”/.test(decoded(between))) for (const text of closed) text.quoted = true
+    closed = []
   }
   let last = 0
   for (const token of markup.matchAll(TOKEN)) {
     const between = markup.slice(last, token.index)
     last = token.index + token[0].length
+    follows(between)
     if (between) for (const one of reading) one.parts.push(asText(decoded(between)))
     const [whole, closing, written, rest] = token
     if (whole.startsWith('<!--')) continue
@@ -172,9 +197,13 @@ export const textsOf = markup => {
       one.parts.push(`<${name}${attributes.map(([key, value]) => ` ${key}="${asValue(value)}"`).join('')}>`)
     }
     if (alone) continue
-    if (marks.length === 1 && name !== 'svg') reading.push({ mark: marks[0][0].slice('data-'.length), id: marks[0][1], depth: open.length, parts: [], text: true })
+    if (marks.length === 1 && name !== 'svg') {
+      reading.push({ mark: marks[0][0].slice('data-'.length), id: marks[0][1], depth: open.length, parts: [], text: true,
+        quoted: /“[^”]*$/.test(decoded(between)) })
+    }
     open.push(name)
   }
+  follows(markup.slice(last))
   return texts
 }
 
@@ -243,6 +272,31 @@ const pageOf = (at, slug) => {
   return { texts, labels: new Set(file.labels), kinds }
 }
 
+/**
+ * The texts of a bird's page, each once, in the page's order: its mark, its English, the values of its
+ * marks, and why no line can be written for it on this page, or nothing. A text that stands twice on
+ * a page is one text, and is the source's own where one of its places is.
+ */
+export const textsOn = bird => {
+  const texts = new Map()
+  for (const { mark, id, en, quoted } of bird.texts) {
+    const key = `${mark}\u0000${en}`
+    const text = texts.get(key) ?? { mark, en, ids: [], quoted: false }
+    text.ids.push(id)
+    text.quoted ||= !!quoted
+    texts.set(key, text)
+  }
+  return [...texts.values()].map(({ mark, en, ids, quoted }) => ({ mark, en, ids,
+    why: !MARKS.includes(mark) ? 'the text is the source’s own words, which are shown as they were written'
+      : mark === 'fact' && ids.some(id => NEVER.facts.includes(bird.kinds.get(id)))
+        ? `the text is the source’s own words on the page of ${bird.name}, which are shown as they were written`
+        : quoted ? `the text stands between quotation marks on the page of ${bird.name}: quoted words are the source’s own, and are shown as they were written`
+          : !inWords(en) ? 'the text holds no letter: a figure is shown as it was written'
+            // The site's own words in a part are rows of the Other sheet, and are translated there.
+            : mark === 'label' && bird.labels.has(plain(en)) ? `the text is one of the site’s fixed words on the page of ${bird.name}, which is a row of the Other sheet and is translated there`
+              : '' }))
+}
+
 /** What a built text says of who made it, as a language file does. */
 const built = line => ({ t: line.t, ...(line.from === 'machine' ? { m: true } : line.from === 'community' ? { c: line.by ?? '' } : {}) })
 const short = text => JSON.stringify(text.length > 60 ? `${text.slice(0, 60)}…` : text)
@@ -281,26 +335,12 @@ export const buildPages = (birds, memory, stays = new Set()) => {
   }
   for (const bird of birds) {
     const lines = (mark, en) => [...bird.cards, undefined].map(card => memory.get(`${KIND}${mark}`, en, card)).filter(Boolean)
-    // What the page says of each text: a text that stands twice on a page is one text.
-    const texts = new Map()
-    for (const { mark, id, en } of bird.texts) {
-      const key = `${mark}\u0000${en}`
-      const text = texts.get(key) ?? { mark, en, ids: [] }
-      text.ids.push(id)
-      texts.set(key, text)
-    }
     const parts = new Map()
     let rest = 0
-    for (const { mark, en, ids } of [...texts.values()].sort((a, b) => MARKS.indexOf(a.mark) - MARKS.indexOf(b.mark) || byCodePoints(a.en, b.en))) {
-      const own = mark === 'fact' && ids.some(id => NEVER.facts.includes(bird.kinds.get(id)))
+    for (const { mark, en, why } of textsOn(bird).sort((a, b) => MARKS.indexOf(a.mark) - MARKS.indexOf(b.mark) || byCodePoints(a.en, b.en))) {
       const candidates = lines(mark, en)
       candidates.forEach(line => used.add(line))
       if (!MARKS.includes(mark)) continue
-      // The site's own words in a part are rows of the Other sheet, and are translated there.
-      const why = own ? `the text is the source’s own words on the page of ${bird.name}, which are shown as they were written`
-        : !inWords(en) ? 'the text holds no letter: a figure is shown as it was written'
-        : mark === 'label' && bird.labels.has(plain(en)) ? `the text is one of the site’s fixed words on the page of ${bird.name}, which is a row of the Other sheet and is translated there`
-          : ''
       if (why) {
         for (const line of candidates) if (!never.has(line)) never.set(line, why)
         continue
@@ -372,56 +412,81 @@ export const run = ({ at = places(), codes = [], check = false, memories = at.me
     const pages = pagesOf(birds, memories, code, fs.existsSync(english) ? staysEnglish(read(english)) : new Set())
     const folder = path.join(out, code)
     const wanted = new Map([...pages.files].map(([slug, file]) => [`${slug}.json`, dump(file)]))
-    const differs = []
-    for (const [name, text] of wanted) {
-      const file = path.join(folder, name)
-      if (fs.existsSync(file) && read(file) === text) continue
-      differs.push(path.relative(at.root, file))
-      if (check) continue
-      fs.mkdirSync(folder, { recursive: true })
-      fs.writeFileSync(file, text)
+    const writes = [...wanted].filter(([name, text]) => !fs.existsSync(path.join(folder, name)) || read(path.join(folder, name)) !== text)
+    const gone = left(folder, name => !wanted.has(name))
+    const differs = [...writes.map(([name]) => path.relative(at.root, path.join(folder, name))), ...builtNoMore(at, folder, gone)]
+    const unwritten = !check && differs.length > 0 && !writable(folder)
+    if (!check && !unwritten) {
+      if (writes.length) fs.mkdirSync(folder, { recursive: true })
+      for (const [name, text] of writes) fs.writeFileSync(path.join(folder, name), text)
+      for (const name of gone) fs.unlinkSync(path.join(folder, name))
     }
-    differs.push(...left(at, folder, name => !wanted.has(name), check))
-    result[code] = { ...pages, differs, bytes: [...wanted.values()].reduce((sum, text) => sum + Buffer.byteLength(text), 0) }
+    result[code] = { ...pages, differs, unwritten, bytes: [...wanted.values()].reduce((sum, text) => sum + Buffer.byteLength(text), 0) }
   }
   // The folder of a language whose pages memory is gone.
   const gone = codes.length || !fs.existsSync(out) ? []
     : fs.readdirSync(out, { withFileTypes: true }).filter(entry => entry.isDirectory() && !all.includes(entry.name)).map(entry => entry.name)
   for (const code of gone) {
     const folder = path.join(out, code)
-    result[code] = { files: new Map(), problems: [], counted: undefined, bytes: 0, differs: left(at, folder, () => true, check) }
-    if (!check && !fs.readdirSync(folder).length) fs.rmdirSync(folder)
+    const files = left(folder, () => true)
+    // The folder itself goes with its last file, so it is the folder above that has to take a change.
+    const unwritten = !check && !(writable(folder) && writable(out))
+    if (!check && !unwritten) {
+      for (const name of files) fs.unlinkSync(path.join(folder, name))
+      if (!fs.readdirSync(folder).length) fs.rmdirSync(folder)
+    }
+    result[code] = { files: new Map(), problems: [], counted: undefined, bytes: 0, differs: builtNoMore(at, folder, files), unwritten }
   }
   return result
 }
 
-/** The built files of a folder that are built no more: named, and taken away one by one unless `check`. */
-const left = (at, folder, gone, check) => {
-  if (!fs.existsSync(folder)) return []
-  return fs.readdirSync(folder).filter(name => name.endsWith('.json') && gone(name)).map(name => {
-    if (!check) fs.unlinkSync(path.join(folder, name))
-    return `${path.relative(at.root, path.join(folder, name))} (no pages memory builds it)`
-  })
+/** The built files of a folder that `gone` picks: the files that are built no more. */
+const left = (folder, gone) => !fs.existsSync(folder) ? [] : fs.readdirSync(folder).filter(name => name.endsWith('.json') && gone(name))
+const builtNoMore = (at, folder, names) => names.map(name => `${path.relative(at.root, path.join(folder, name))} (no pages memory builds it)`)
+
+/** What an error is called when a place cannot be written to. */
+const NOT_WRITTEN = ['EROFS', 'EACCES', 'EPERM']
+const notWritten = where => `The pages files could not be written (${where}). They are left as they are; a part without its file is shown in English.`
+
+/**
+ * Whether a file can be made or changed in a folder. The question is put to the nearest folder that
+ * is there, and before anything is written: what a refused write is called depends on how it was
+ * tried (on a file system that is mounted to be read only, making a folder with those above it is
+ * refused as if a folder were missing), and "cannot be written here" is one case whatever it is called.
+ */
+const writable = folder => {
+  let there = folder
+  while (!fs.existsSync(there) && path.dirname(there) !== there) there = path.dirname(there)
+  try {
+    fs.accessSync(there, fs.constants.W_OK)
+    return true
+  } catch {
+    return false
+  }
 }
 
 const main = argv => {
   const value = flag => argv.includes(flag) ? argv[argv.indexOf(flag) + 1] : undefined
   const taken = new Set(['--tm', '--out'].flatMap(flag => argv.includes(flag) ? [argv.indexOf(flag), argv.indexOf(flag) + 1] : []))
   const named = argv.filter((word, at) => !word.startsWith('--') && !taken.has(at))
-  if (argv.includes('--texts')) {
-    // Every text a line can be written for, as the head of such a line: a text that is the source's own
-    // words, a fixed word of the site's and a figure are left out.
+  if (argv.includes('--texts') || argv.includes('--marked')) {
     const birds = readPages().filter(bird => !named.length || named.includes(bird.slug))
     const unknown = named.filter(slug => !birds.some(bird => bird.slug === slug))
     if (unknown.length) throw new Error(`no bird's files are named ${unknown.join(', ')}`)
     for (const bird of birds) {
-      const seen = new Set()
-      for (const { mark, id, en } of bird.texts) {
-        const own = !MARKS.includes(mark) || !inWords(en) || (mark === 'fact' && NEVER.facts.includes(bird.kinds.get(id))) || (mark === 'label' && bird.labels.has(plain(en)))
-        if (own || seen.has(`${mark}\u0000${en}`)) continue
-        seen.add(`${mark}\u0000${en}`)
-        console.log(JSON.stringify({ bird: bird.slug, card: bird.cards[0], kind: `${KIND}${mark}`, en }))
+      const texts = textsOn(bird)
+      if (argv.includes('--marked')) {
+        // Every marked text of the page as this reader finds it, in the page's order, with whether a
+        // line can be written for it there: what the site's reader has to find too.
+        const line = new Map(texts.map(({ mark, en, why }) => [`${mark}\u0000${en}`, !why]))
+        console.log(JSON.stringify({ bird: bird.slug, card: bird.cards[0],
+          texts: bird.texts.map(({ mark, en }) => ({ mark, en, line: line.get(`${mark}\u0000${en}`) })) }))
+        continue
       }
+      // Every text a line can be written for, as the head of such a line: a text that is the source's own
+      // words, a text between quotation marks, a fixed word of the site's and a figure are left out.
+      for (const { mark, en, why } of texts)
+        if (!why) console.log(JSON.stringify({ bird: bird.slug, card: bird.cards[0], kind: `${KIND}${mark}`, en }))
     }
     return
   }
@@ -437,6 +502,7 @@ const main = argv => {
     const counted = by ? `${pages.files.size} birds, ${pages.bytes} bytes; texts: ${by.official} from a publisher, ${by.community} by people, ${by.machine} by a machine; `
       + `${by.rest} texts without a line; ${by.unused} lines that no bird's page has` : 'no pages memory'
     if (!pages.differs.length) console.log(`${code}: as the pages memory builds it. ${counted}`)
+    else if (pages.unwritten) console.error(`${code}: ${notWritten(`nothing can be written in ${path.join(value('--out') ?? places().pagesFiles, code)}`)} ${counted}`)
     else if (!check) console.log(`${code}: ${pages.differs.length} files written or taken away. ${counted}`)
     else {
       wrong++
@@ -453,10 +519,10 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   try {
     main(process.argv.slice(2))
   } catch (error) {
-    // Where the files' folder cannot be written (a container that mounts the source to read it only),
-    // the files stay as they are, and a part whose file is missing is shown in English.
-    if (error.code === 'EROFS') {
-      console.error(`The pages files could not be written (${error.message}). They are left as they are; a part without its file is shown in English.`)
+    // Where a file cannot be written though its folder said it could (a file that is itself kept from
+    // being changed), the files stay as they are too, and a part whose file is missing is shown in English.
+    if (NOT_WRITTEN.includes(error.code)) {
+      console.error(notWritten(error.message))
     } else {
       console.error(error.message)
       process.exitCode = 1

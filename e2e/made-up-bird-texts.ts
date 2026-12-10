@@ -76,6 +76,23 @@ export function pageTexts(birds: string[]): PageText[] {
   return ran.stdout.split('\n').filter(Boolean).map(line => JSON.parse(line))
 }
 
+/** A marked text of a bird's page as the builder's reader finds it, and whether a line can be written for it there. */
+export interface MarkedText {
+  /** The mark of the text's element. */
+  mark: string
+  /** What the element holds, written the one way a line has it. */
+  en: string
+  /** Whether the text can have a line on this page: not the source's own words, a figure or a fixed word. */
+  line: boolean
+}
+
+/** Every marked text of these birds' pages as the builder's reader finds it, in each page's order, by the name of the bird's files. */
+export function markedTexts(birds: string[]): Map<string, MarkedText[]> {
+  const ran = spawnSync(process.execPath, [join('scripts', 'i18n', 'pages.mjs'), '--marked', ...birds], { encoding: 'utf8', maxBuffer: 1 << 28 })
+  if (ran.status !== 0) throw new Error(`the builder did not read the pages of ${birds.join(', ')}:\n${ran.stdout}${ran.stderr}`)
+  return new Map(ran.stdout.split('\n').filter(Boolean).map(line => JSON.parse(line)).map(({ bird, texts }) => [bird, texts] as [string, MarkedText[]]))
+}
+
 export interface MadeUp {
   /** The made-up language's file, which names the birds that have texts. */
   language: string

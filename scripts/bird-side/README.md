@@ -56,7 +56,10 @@ again, and take the new hand-over in.
 
 **A newer hand-over** is taken in by the same command. The repository is then as that hand-over gives
 it, and a second run changes nothing. Read what the command says changed; where it says that the fixed
-words of the pages changed, run `add-labels.py` (below); then `npm run test:data`, and `npm run
+words of the pages changed, run `add-labels.py` (below); once a language has a pages memory
+(`i18n/tm/<code>.pages.jsonl`), run `npm run i18n` as well, because each such language's file names
+the birds whose page has a text of the memory, and a batch changes which those are; then
+`npm run test:data`, and `npm run
 build-pages && npm run test:e2e`. A file of a hand-over that the tool neither takes nor knows to leave
 stops it before it writes anything: somebody has to say which it is (`TAKE` and `LEFT` in the tool).
 A `*` in a name of those two lists stands for one name and never reaches into a folder below

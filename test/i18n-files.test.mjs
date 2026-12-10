@@ -930,8 +930,11 @@ const pageText = (fits, what) => {
   }
   assert.fail(`no bird's page has ${what}: the test needs another example`)
 }
-const canHaveALine = ({ mark, en, id }, bird) => PAGE_MARKS.includes(mark) && inWords(en)
-  && !(mark === 'fact' && NEVER.facts.includes(bird.kinds.get(id))) && !(mark === 'label' && bird.labels.has(plain(en)))
+// The source's own words: a statement the record calls so, and a text that the page sets between quotation marks.
+const sourcesOwn = (text, bird) => !!text.quoted || (text.mark === 'fact' && NEVER.facts.includes(bird.kinds.get(text.id)))
+// A text that stands twice on a page is one text, and is the source's own where one of its places is.
+const canHaveALine = ({ mark, en }, bird) => PAGE_MARKS.includes(mark) && inWords(en)
+  && !bird.texts.some(one => one.mark === mark && one.en === en && sourcesOwn(one, bird)) && !(mark === 'label' && bird.labels.has(plain(en)))
 const plainFact = pageText((text, bird) => text.mark === 'fact' && !text.en.includes('<') && bird.kinds.get(text.id) === 'say', 'a statement without a tag')
 const taggedFact = pageText((text, bird) => text.mark === 'fact' && /<small/.test(text.en) && canHaveALine(text, bird), 'a statement with a tag')
 const ownTitle = pageText((text, bird) => text.mark === 'label' && canHaveALine(text, bird), 'a title of its own')
@@ -940,6 +943,10 @@ const aPlace = pageText(text => text.mark === 'area' && inWords(text.en), 'a pla
 const aPassage = pageText(text => text.mark === 'passage', 'a passage')
 const ownWords = pageText((text, bird) => text.mark === 'fact' && NEVER.facts.includes(bird.kinds.get(text.id)), 'a statement that is the source\'s own words')
 const aFigure = pageText(text => text.mark === 'label' && !inWords(text.en), 'a figure of a scale')
+// A place that Wikipedia names in a map's legend stands between quotation marks; its word under a food picture does not.
+const wikipediasWord = (text, bird) => text.mark === 'fact' && bird.kinds.get(text.id) === 'wpw'
+const quotedWord = pageText((text, bird) => wikipediasWord(text, bird) && text.quoted, 'a word of Wikipedia\'s between quotation marks')
+const plainWord = pageText((text, bird) => wikipediasWord(text, bird) && canHaveALine(text, bird), 'a word of Wikipedia\'s without quotation marks')
 
 const pagesMemoryOf = lines => {
   const memory = new Memory({ site: 'wingsearch', language: 'zz', part: 'pages' })
@@ -960,9 +967,12 @@ const withBirds = (t, birds) => {
 }
 
 test('the builder and the site read a part\'s texts, and take a translation, by one rule: the examples the two share', () => {
-  const { markup, texts, english, translations } = json('src/app/bird-side/bird-texts.fixture.json')
+  const { markup, texts, quoted, english, translations } = json('src/app/bird-side/bird-texts.fixture.json')
   // What an element holds is the key a translation is found by, so the two readers have to write it one way.
   assert.deepEqual(textsOf(markup).map(({ mark, en }) => ({ mark, en })), texts)
+  // Which of them stand between quotation marks is the builder's to know: it writes no line's text into a file for such a text.
+  assert.deepEqual(textsOf(markup).filter(text => text.quoted).map(text => text.en), quoted)
+  assert.ok(quoted.length >= 3 && texts.some(text => text.mark === 'fact' && !quoted.includes(text.en) && !text.en.includes('<')))
   assert.ok(texts.some(text => text.en.includes('<small')) && texts.some(text => text.en.includes('&amp;')) && texts.some(text => text.en.includes(' ')))
   assert.ok(translations.filter(one => one.fits).length > 2 && translations.filter(one => !one.fits).length > 5)
   assert.equal(new Set(translations.map(one => one.text)).size, translations.length, 'an example that stands twice')
@@ -1078,6 +1088,13 @@ test('a line that a pages memory may not have is refused, and named: each plante
   await t.test('no translation', () => refused(lineFor(plainFact, { t: ' ', ...machine }), /has no translation/))
   await t.test('a passage: the source\'s own words', () => refused(lineFor(aPassage, { t: 'Zzz', ...machine }), /the source’s own words, which are shown as they were written/))
   await t.test('a statement that is a book\'s or an article\'s own words', () => refused(lineFor(ownWords, { t: zzz(ownWords), ...machine }), /the source’s own words on the page of /))
+  await t.test('a text between quotation marks, whatever the record calls it', () => {
+    const line = lineFor(quotedWord, { t: zzz(quotedWord), ...machine })
+    const { files, problems } = buildPages([quotedWord.bird], pagesMemoryOf([line]))
+    assert.equal(files.size, 0)
+    assert.equal(problems.length, 1, JSON.stringify(problems))
+    assert.match(problems[0], /^page\.fact .*: the text stands between quotation marks on the page of .*: quoted words are the source’s own/)
+  })
   await t.test('a fixed word of the site\'s', () => refused(lineFor(fixedWord, { t: 'Zzz', ...machine }), /one of the site’s fixed words .* row of the Other sheet/))
   await t.test('a figure', () => refused(lineFor(aFigure, { t: 'Zzz', ...machine }), /holds no letter: a figure is shown as it was written/))
   await t.test('a kind that is none of a pages memory', () => {
@@ -1109,6 +1126,94 @@ test('a text that is the site\'s statement on one page and a source\'s own word 
   assert.deepEqual([...files.keys()], [found.other.slug])
   // Where the one page that has it has it as the source's word, the line is a problem.
   assert.equal(buildPages([found.bird], pagesMemoryOf([line])).problems.length, 1)
+})
+
+test('a word of Wikipedia\'s has a line where the page sets it without quotation marks, and none on a page that quotes it', () => {
+  // Under a food picture the word stands as the page's own; in a map's legend it stands between quotation marks.
+  const line = lineFor(plainWord, { t: zzz(plainWord), ...machine })
+  const { files, problems } = buildPages([plainWord.bird], pagesMemoryOf([line]))
+  assert.deepEqual(problems, [])
+  assert.deepEqual(JSON.parse(dump(files.get(plainWord.bird.slug))).texts.fact[plainWord.en], { t: zzz(plainWord), m: true })
+  // The same line beside a page that quotes its text: built on the first page alone, and no problem.
+  const quotes = allPages.find(bird => bird !== plainWord.bird && bird.texts.some(text => text.mark === 'fact' && text.en === plainWord.en && text.quoted))
+  if (quotes) assert.deepEqual([...buildPages([plainWord.bird, quotes], pagesMemoryOf([line])).files.keys()], [plainWord.bird.slug])
+  // A text that one page has both ways is quoted words there, and has no line on that page.
+  const both = { ...quotedWord.bird, texts: [...quotedWord.bird.texts, { mark: 'fact', id: 'planted', en: quotedWord.en }] }
+  both.kinds = new Map([...quotedWord.bird.kinds, ['planted', 'say']])
+  assert.equal(buildPages([both], pagesMemoryOf([lineFor(quotedWord, { t: zzz(quotedWord), ...machine })])).files.size, 0)
+  // The reader, on the forms a page writes: the marks stand outside the element, with or without words left out.
+  const read = markup => textsOf(markup).map(text => [text.en, !!text.quoted])
+  assert.deepEqual(read('<li>“<span class="st" data-fact="a">Alaska</span>”<span class="tie"> <button>i</button></span></li>'), [['Alaska', true]])
+  assert.deepEqual(read('<p>“… <span data-fact="a">a rising whistle</span> …”</p>'), [['a rising whistle', true]])
+  assert.deepEqual(read('<p>“<span data-fact="a">Total length 3 inches</span> …”</p>'), [['Total length 3 inches', true]])
+  assert.deepEqual(read('<p>He said “no”. <span data-fact="a">Plain words</span> and “yes”.</p>'), [['Plain words', false]])
+  assert.deepEqual(read('<p><span data-fact="a">It says “far” there.</span></p>'), [['It says “far” there.', false]])
+  assert.deepEqual(read('<p>“<span data-fact="a">One</span>” and <span data-fact="b">two</span></p>'), [['One', true], ['two', false]])
+})
+
+test('where nothing can be written the builder says so, leaves the files as they are and fails nothing', t => {
+  const folder = scratch(t)
+  const memories = path.join(folder, 'tm')
+  fs.mkdirSync(memories)
+  const own = text => lineFor(text, { ctx: text.bird.cards[0], t: zzz(text), ...machine })
+  const write = line => fs.writeFileSync(path.join(memories, 'zz.pages.jsonl'), pagesMemoryOf([line]).text())
+  write(own(plainFact))
+  const command = (out, ...more) => spawnSync(process.execPath, [path.join(root, 'scripts/i18n/pages.mjs'), 'zz', ...more, '--tm', memories, '--out', out], { encoding: 'utf8' })
+  // A folder without its write bit stands in for a source that a container has to read only.
+  const closed = []
+  const close = made => {
+    fs.mkdirSync(made, { recursive: true })
+    fs.chmodSync(made, 0o555)
+    closed.push(made)
+    return made
+  }
+  try {
+    // Whoever may write there all the same (root) cannot try this.
+    const probe = close(path.join(folder, 'probe'))
+    let refused
+    try {
+      fs.writeFileSync(path.join(probe, 'file'), '')
+    } catch (error) {
+      refused = error.code
+    }
+    if (!refused) return t.skip('this user writes into a folder without its write bit, so a folder that cannot be written to cannot be made here')
+    assert.equal(refused, 'EACCES')
+    const said = /^zz: The pages files could not be written \(nothing can be written in .*\)\. They are left as they are; a part without its file is shown in English\./
+    // The language's folder is not there yet, which is every checkout that never built the files.
+    const fresh = close(path.join(folder, 'fresh'))
+    let ran = command(fresh)
+    assert.equal(ran.status, 0, ran.stdout + ran.stderr)
+    assert.match(ran.stderr, said)
+    assert.deepEqual(fs.readdirSync(fresh), [])
+    // The folder is there, with a file of an older build: the file stays as it is.
+    const older = path.join(folder, 'older')
+    assert.equal(command(older).status, 0)
+    const file = path.join(older, 'zz', `${plainFact.bird.slug}.json`)
+    const before = fs.readFileSync(file, 'utf8')
+    write({ ...own(plainFact), t: `Zzz Zzz ${plainFact.en}` })
+    close(path.join(older, 'zz'))
+    ran = command(older)
+    assert.equal(ran.status, 0, ran.stdout + ran.stderr)
+    assert.match(ran.stderr, said)
+    assert.equal(fs.readFileSync(file, 'utf8'), before)
+    // A check is still a check there: it writes nowhere, and says that the files are not what the memory builds.
+    assert.equal(command(older, '--check').status, 1)
+    // With nothing to write, the builder has nothing to say of the folder.
+    write(own(plainFact))
+    ran = command(older)
+    assert.equal(ran.status, 0)
+    assert.match(ran.stdout, /^zz: as the pages memory builds it\./)
+    // A fault of the memory is still a fault where nothing can be written.
+    write({ ...own(plainFact), t: 'Zzz <b>fett</b>' })
+    assert.equal(command(fresh).status, 1)
+  } finally {
+    // Before the folder of temporary files is taken away.
+    for (const made of closed) fs.chmodSync(made, 0o755)
+  }
+  // The builder asks before it writes, and takes a refused write by any of its names for the one case.
+  const builder = read('scripts/i18n/pages.mjs')
+  assert.match(builder, /const unwritten = !check && differs\.length > 0 && !writable\(folder\)/)
+  assert.match(builder, /const NOT_WRITTEN = \['EROFS', 'EACCES', 'EPERM'\]/)
 })
 
 test('a pages memory over the cap is refused whole', t => {
@@ -1271,6 +1376,13 @@ test('the command builds the pages files of a folder of memories, and fails on a
   assert.deepEqual(listed.map(text => [text.bird, text.card, text.kind, text.en]),
     can.filter((text, k) => can.findIndex(one => one.mark === text.mark && one.en === text.en) === k)
       .map(text => [plainFact.bird.slug, plainFact.bird.cards[0], `${PAGE_KIND}${text.mark}`, text.en]))
+  // And the list of every marked text the reader finds on a page, in the page's order, says of each whether
+  // a line can be written for it there: the browser tests hold the site's reader to it.
+  const marked = spawnSync(process.execPath, [path.join(root, 'scripts/i18n/pages.mjs'), '--marked', quotedWord.bird.slug], { encoding: 'utf8' }).stdout
+    .split('\n').filter(Boolean).map(line => JSON.parse(line))
+  assert.deepEqual(marked.map(bird => [bird.bird, bird.card]), [[quotedWord.bird.slug, quotedWord.bird.cards[0]]])
+  assert.deepEqual(marked[0].texts, quotedWord.bird.texts.map(text => ({ mark: text.mark, en: text.en, line: canHaveALine(text, quotedWord.bird) })))
+  assert.ok(marked[0].texts.some(text => text.line) && marked[0].texts.some(text => !text.line && text.en === quotedWord.en))
 })
 
 const pagesMemories = () => pagesCodes(at.memories)

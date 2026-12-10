@@ -633,9 +633,27 @@ with who made each translation and how many texts are left,
 a plain line on every page that has its English and a card's own line before it,
 a person's line before a machine's,
 a line that is not built (a reworded text, an orphan, a text that stays English),
-each fault the builder fails on (a tag or a symbol its English lacks, a missing tag, the source's own words, a fixed word, a figure, a kind that is none, a memory of another language),
+each fault the builder fails on (a tag or a symbol its English lacks,
+a missing tag,
+the source's own words,
+a text between quotation marks,
+a fixed word,
+a figure,
+a kind that is none,
+a memory of another language),
+a word of Wikipedia's,
+which has a line where a page sets it without quotation marks and none on a page that quotes it,
 the cap,
-the command (the files it writes, the same bytes twice, the language file naming the birds, a file changed by hand, a file no memory makes any more, a memory that is gone),
+the command (the files it writes,
+the same bytes twice,
+the language file naming the birds,
+a file changed by hand,
+a file no memory makes any more,
+a memory that is gone,
+the list of every marked text of a page),
+a folder that cannot be written to,
+where the builder says so,
+leaves the files as they are and fails nothing (a folder without its write bit stands in for a source that a container has to read only, and a user who writes there all the same skips it and says so),
 and the repository to having no built file committed,
 the package's build scripts to beginning with the builder,
 and every language file to naming birds exactly where its language has a pages memory,
@@ -1129,6 +1147,7 @@ with which the runner would hand them to its workers and the workflow's shards i
 It holds the check to writing the passed pages that are asked for and no others, each the page of its SHA-256, and the browser tests to asking for them bird by bird.
 And it holds the room the page keeps for a plate's credit above the part to the room of the plate's narrowest column, to the pixel.
 For the part's texts in a language (see "The part's texts in a language") it holds every English text that a bird's file of texts can hold to being a text of that bird's record,
+and to standing between quotation marks nowhere on that bird's page,
 with planted texts,
 the folder of the built texts and the builder's writes to being none of the take-in's,
 the service worker's lists to naming no file of the texts,
@@ -1832,8 +1851,15 @@ with the mark and each control of its box taking a press at the middle and no co
 that Analytics is told nothing in each of the three states of the cookie question;
 which face draws the letters of each alphabet in a statement and in a heading,
 with the alphabets that are ready in one list;
-and that no bird's English part sets a character in the headings' faces that the first of them lacks,
-so that none asks for the site's second face.
+that no bird's English part sets a character in the headings' faces that the first of them lacks,
+so that none asks for the site's second face;
+and,
+on every bird that has the part,
+some birds a test,
+that the site finds on the bird's page the texts the builder's reader finds there,
+each written the same way:
+with a line for every text that can have one,
+each such text is shown in the language and every other marked text as the part has it.
 `e2e/part-layout.ts` is the look for things that reach past their box, which that spec shares with `e2e/bird-side.spec.ts`.
 `e2e/open-page.ts` is the road some tests of `e2e/plates.spec.ts`,
 `e2e/plate-large.spec.ts` and `e2e/bird-side.spec.ts` take from one look to the next without a load:
@@ -5643,20 +5669,30 @@ On the English site nothing is different: the part's files are the same byte for
   A line without `ctx` is the text of every bird's page that has that English.
   A line with `ctx`, the card's English name, is that bird's own and is taken first, but a person's line is taken before a machine's whichever of the two it is.
   `node scripts/i18n/pages.mjs --texts` lists every text a line can be written for, in that form, one a line.
+  `--marked` lists every marked text the builder's reader finds on a bird's page, in the page's order, each with whether a line can be written for it there.
+  **A plain line is built on every page that has its English**:
+  one machine's line for the citation "Wikipedia" names every bird in the language's file and puts the mark on every part,
+  for that one word.
 - **What never has a line.**
   The source's own words (`NEVER`): a passage of Wikipedia or of a book, a book's exact words where they stand as a statement, and the name of a licence.
   They are shown as they were written, in every language.
-  **A word or two of Wikipedia's under a food picture or in a map's legend can have a line**,
+  **A text that the page sets between quotation marks, whatever the record calls it**: quoted words are the source's own, and the mark's box says so.
+  The builder's reader says which texts those are (`quoted`, in `textsOf`):
+  an opening mark stands before the text's element with no closing one after it,
+  or a closing mark after the element before any opening one.
+  The places that Wikipedia names in a map's legend stand so (1,114 statements on 9 December 2026), and so does every book's and every article's quoted sentence.
+  **A word or two of Wikipedia's that the page sets without quotation marks,
+  as under a food picture,
+  can have a line**,
   and so can the word the game card prints,
   for the printed card's own word in the language (the record's kinds `wpw` and `card`).
-  In a map's legend such a word of Wikipedia's stands in quotation marks,
-  and its translation then stands in them too,
-  under a box that says that quoted words are the sources' own:
-  whether such a word should have a line is for the site's owner to rule,
-  and refusing it is one word of `NEVER.facts` in the builder.
+  A text that one page has both ways has no line on that page.
+  Whether a word of Wikipedia's should have a line at all is for the site's owner to rule:
+  the Sources of most parts say that the few words of Wikipedia's under a food picture are Wikipedia's own,
+  and refusing them all is one word of `NEVER.facts` in the builder.
   The site's fixed words in a part, which are rows of the `Other` sheet and are translated there.
   And a text without a letter, the "1,000" of a scale: a figure is shown as it was written.
-  The builder fails on a line for any of the three, and names it, where no bird's page has the line's English as a text that can have one.
+  The builder fails on a line for any of the four, and names it, where no bird's page has the line's English as a text that can have one.
   It fails as well on a translation with a tag or a symbol that its English text does not have,
   on one without a tag that it has,
   and on a `<` that is no part of such a tag:
@@ -5676,26 +5712,45 @@ On the English site nothing is different: the part's files are the same byte for
   With no pages memory the command says so and writes nothing.
   It writes a file only where the file is not what the memory makes.
   **With `docker compose up` the container has `src/` read-only**, so there the builder can write nothing: it says so, leaves the files as they are and the dev server starts.
+  It asks whether the folder can be written to before it writes (`writable()`),
+  because what a refused write is called depends on how it was tried:
+  on a file system that is mounted to be read only,
+  Node refuses to make a folder with those above it as if a folder were missing (`ENOENT`),
+  and until 10 December 2026 the builder took only `EROFS` for the case and stopped the dev server on a checkout that had never built the files.
   Once a language has a pages memory, a part whose file was not built outside the container is then shown in English there: the site asks for the file and does not get it.
-  That was not tried in a container.
+  That was tried with a made-up memory and `src/` bound read-only in a mount namespace,
+  with the files' folder not there,
+  and with a folder without its write bit,
+  which the data test does again;
+  it was not tried in a container.
   **It is the one script of `scripts/` that a build runs.**
   It is plain Node with no package, reads files of the repository and makes no request.
   The folder is none of the take-in's, which owns its folders whole and takes out of them what a hand-over does not give; `test/bird-side.test.mjs` holds the two apart.
 - **A memory has a cap.**
   The builder fails on a pages memory whose file is more than `BYTES_A_BIRD` bytes for each bird of the part's list, builds nothing of it and says both numbers.
   The number stands once, in `scripts/i18n/pages.mjs`.
-  A memory that has a line for every text of every page,
-  the citations among them,
-  was reckoned to come out over the cap,
-  and one without the citations under it;
-  neither was measured on a real memory,
-  because there is none.
+  A memory that has a line for every text of every page, the citations among them, comes out over the cap, and one without the citations under it.
+  That was measured on a made-up memory on 10 December 2026,
+  with 392 birds and a cap of 12,152,000 bytes:
+  a plain line by a machine for each of the 43,080 different texts,
+  each translation its English text and four characters more,
+  is 13,048,307 bytes,
+  and without the 18,367 citations 7,040,825.
+  It was not measured on a real memory, because there is none, and a real translation is longer than its English.
 - **The language's own file says which birds have a file**:
   the parameter `Translated bird pages`,
   a list of the birds' file names,
   which the builder of the language files writes from the pages memory and leaves out where the memory builds nothing.
   So the site asks for a file of texts only in a language that has them and only for a bird it has them of.
   In English, in a language without a pages memory and for every other bird no request is made.
+  **Once a language has a pages memory,
+  a take-in is followed by `npm run i18n`**:
+  the list is made from the memory and the birds' files,
+  so a batch that brings a bird whose page has a text of a plain line,
+  or rewords the one statement a bird had a line for,
+  changes it,
+  and `test/i18n-files.test.mjs` is red until the language files are made again.
+  `scripts/bird-side/README.md` names the step where it describes the take-in, and `test/bird-side.test.mjs` holds it to that.
 - **The texts are asked for with the bird's file** (`BirdTexts` in `src/app/bird-side/bird-texts.service.ts`, from `BirdSideService.sideOf()`), once for a bird and a language in a visit.
   A part waits for them no longer than the page's own three seconds (`TEXTS_WITHIN`) and is then drawn in English.
   The request goes on, and the texts are shown where they stand when it answers: nothing above the part moves for them.
