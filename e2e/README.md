@@ -176,7 +176,8 @@ It shows the build under the published name with the counter's stand-in, as coun
 [controls-walk.ts](controls-walk.ts) is a walk through the controls,
 screen by screen,
 as a visitor with a pointer makes it:
-the search field and the filter panel;
+the search field,
+the language picker's button and the filter panel;
 the list,
 with a ruling among the cards,
 a tile of each kind of card,

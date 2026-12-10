@@ -138,7 +138,7 @@ export async function slide(page: Page, name: string, low: boolean) {
   await page.keyboard.press(low ? 'ArrowRight' : 'ArrowLeft')
 }
 
-/** The search field and the filter panel: every control of the panel that is counted, two buttons of each row. */
+/** The search row and the filter panel: the search field, the language picker's button, and every control of the panel that is counted, two buttons of each row. */
 export async function panel(page: Page, said: Walked) {
   said.load()
   await page.goto('./')
