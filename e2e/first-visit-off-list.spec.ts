@@ -207,6 +207,24 @@ test.describe('a first visit that opens off the list, in a browser whose languag
     expect(asked).toEqual(['de.json'])
   })
 
+  test('with the question answered is shown it in the same way, and no language is kept: seeing the list is no choice', async ({ page, context, baseURL }) => {
+    await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
+    const asked = await arrive(page, BIRD.path)
+    expect(await shown(page, BIRD.path)).toBe(BIRD.english)
+
+    await cross(page).click()
+
+    await listWithItsLine(page)
+    await expect(banner(page)).toHaveCount(0)
+    expect(await kept(context)).toEqual({ consent: 'denied' })
+    expect(address(page)).toBe('')
+    // The list loaded again is a first visit to the list, as it always was.
+    await page.reload()
+    await listWithItsLine(page)
+    expect(await kept(context)).toEqual({ consent: 'denied' })
+    expect(asked).toEqual(['de.json', 'de.json'])
+  })
+
   test('is shown it when a bonus card is closed with Escape, and when the rules question page is closed', async ({ page }) => {
     const asked = await arrive(page, BONUS.path)
     expect(await shown(page, BONUS.path)).toBe(BONUS.english)
