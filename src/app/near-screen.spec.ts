@@ -11,13 +11,15 @@ import { displayFor } from './store/asset-packs'
 import { TranslatePipe } from './translate.pipe'
 import { WORDS } from './words.directive'
 
+// The wait is shorter than the 5 s Jasmine gives a spec. A wait as long as that ran out after its
+// spec had: the error then belonged to no spec, and the whole run broke off at it.
 const until = async (done: () => boolean, what: string) => {
-  for (let i = 0; i < 200; i++) {
+  for (let i = 0; i < 120; i++) {
     if (done())
       return
     await new Promise(resolve => setTimeout(resolve, 25))
   }
-  throw new Error(`waited 5 s for ${what}`)
+  throw new Error(`waited 3 s for ${what}`)
 }
 const frames = (count: number) => new Promise<void>(resolve => {
   const next = (left: number) => left ? requestAnimationFrame(() => next(left - 1)) : resolve()
