@@ -1439,12 +1439,13 @@ at 1280x800,
 1000x800 and 390x844:
 the first card on the first screen,
 cards painted with plates,
-nothing opened and nothing stored,
+no dialog put into the page since its first script and nothing stored,
 and under a list of one card the footer's line about the painted birds inside the footer,
 with a press at the middle of each of its lines landing on it,
 its button taking a press at its middle and just inside either end,
 and the button then pressed,
-which opens the list of plate credits.
+which opens the list of plate credits,
+the one dialog of the visit.
 `e2e/near-screen.spec.ts` holds on the build that a card of the list asks for its bird's picture when it comes near the screen (see "A card of the list asks for its picture when it is near"):
 a first visit asking for the pictures of the cards within a window's height of the window and for no other,
 at four sizes of the window,
