@@ -1,7 +1,7 @@
 import { Browser, BrowserContext, Page } from '@playwright/test'
 import { STAND_IN, Told, device, events, heard, leave, visitor } from './analytics-stand-in'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
-import { test, expect, searchBox, tiles, birdTile, openFilters } from './fixtures'
+import { test, expect, searchBox, tiles, birdTile, openFilters, languageButton, pickLanguage } from './fixtures'
 import { QUESTION } from './count-lines'
 
 // The view in the address: the search text and every filter are kept in the query string, so a
@@ -341,8 +341,7 @@ test.describe('what the visitor has stored', () => {
     await banner(page).getByRole('button', { name: 'Decline' }).click()
     await openFilters(page)
     await toggle(page, 'British Birds promo pack')
-    await page.getByRole('combobox', { name: 'Language' }).click()
-    await page.getByRole('option', { name: 'Deutsch' }).click()
+    await pickLanguage(page, 'Deutsch')
     await expect(tiles(page).first().locator('.title')).toHaveText('Abbott-Tölpel')
     // Their own choices need nothing in the address.
     expect(address(page)).toBe('')
@@ -354,7 +353,7 @@ test.describe('what the visitor has stored', () => {
     // Someone's link: the base game alone, no promo packs, in French.
     await page.goto('./?fanart=on&expansion=base&promo=&lang=fr')
     await settled(page, `?${FAN_ART}expansion=base&promo=&lang=fr`)
-    await expect(page.locator('.language-select img').first()).toHaveAttribute('alt', 'Français')
+    await expect(languageButton(page)).toHaveAccessibleName('Language: Français')
     expect(await figures(page)).not.toEqual(home.figures)
     expect(await stored(page)).toEqual(mine)
 
@@ -377,7 +376,7 @@ test.describe('what the visitor has stored', () => {
     await banner(page).getByRole('button', { name: 'Decline' }).click()
     await page.goto('./?fanart=on&expansion=base&promo=&lang=de')
     await settled(page, `?${FAN_ART}expansion=base&promo=&lang=de`)
-    await expect(page.locator('.language-select img').first()).toHaveAttribute('alt', 'Deutsch')
+    await expect(languageButton(page)).toHaveAccessibleName('Language: Deutsch')
     await page.reload()
     await settled(page, `?${FAN_ART}expansion=base&promo=&lang=de`)
 
@@ -388,9 +387,10 @@ test.describe('what the visitor has stored', () => {
 test.describe('the language', () => {
   test('is in the address beside a search that is not in English, and the link opens in it', async ({ page, browser, baseURL }) => {
     await page.goto('./')
-    await openFilters(page)
-    await page.getByRole('combobox', { name: 'Language' }).click()
-    await page.getByRole('option', { name: 'Deutsch' }).click()
+    // A pick is the visitor's own once the cookie question is answered; until then it rides in the
+    // address (e2e/first-visit.spec.ts).
+    await banner(page).getByRole('button', { name: 'Decline' }).click()
+    await pickLanguage(page, 'Deutsch')
     await expect(tiles(page).first().locator('.title')).toHaveText('Abbott-Tölpel')
     // A language alone needs no parameter: it is the visitor's own.
     expect(address(page)).toBe('')
@@ -415,9 +415,9 @@ test.describe('the language', () => {
 
   test('of a link with filters and no search is the reader\'s own', async ({ page, browser, baseURL }) => {
     await page.goto('./')
+    await banner(page).getByRole('button', { name: 'Decline' }).click()
+    await pickLanguage(page, 'Deutsch')
     await openFilters(page)
-    await page.getByRole('combobox', { name: 'Language' }).click()
-    await page.getByRole('option', { name: 'Deutsch' }).click()
     await toggle(page, 'platform nest')
     await settled(page, '?nest=platform')
     await expect(tiles(page).first().locator('.title')).toHaveText('Abbott-Tölpel')

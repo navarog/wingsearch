@@ -1,4 +1,4 @@
-import { test, expect, searchBox, tiles, birdTile, birdCount, openFilters } from './fixtures'
+import { test, expect, searchBox, tiles, birdTile, birdCount, openFilters, pickLanguage } from './fixtures'
 import { QUESTION, SAYS } from './count-lines'
 
 // Every test here also runs the guard in fixtures.ts: no uncaught error, no failed request for
@@ -147,10 +147,7 @@ test('switching the language translates the cards', async ({ page }) => {
   await searchBox(page).fill('Fischadler')
   await expect(tiles(page)).toHaveCount(0)
 
-  await openFilters(page)
-  await page.getByRole('combobox', { name: 'Language' }).click()
-  await expect(page.getByRole('listbox')).toBeVisible()
-  await page.getByRole('option', { name: 'Deutsch' }).click()
+  await pickLanguage(page, 'Deutsch')
 
   const osprey = birdTile(page, 'Fischadler')
   await expect(osprey).toBeVisible()

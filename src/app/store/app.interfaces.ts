@@ -26,7 +26,8 @@ export interface AppState {
     promoPack: PromoPack
     displayedStats: DisplayedStats
     scrollDisabled: boolean
-    translatedContent: { [key: string]: { Translated: string } }
+    /** The site's own words in the language in use; `m` on a row a machine translated. */
+    translatedContent: { [key: string]: { Translated: string, m?: boolean } }
     parameters: { [key: string]: {Value: unknown} }
     assetPack: string
     // The site's own language code ('en', 'de', 'da', ...), for anything that has to pick a file or
@@ -121,6 +122,10 @@ export interface BirdCard {
     CardType: CardType
     /** In another language than English: the texts the language file has for this card (see `englishOnly`). */
     translated?: string[]
+    /** The texts among them that a machine translated (see `writerOf`). */
+    m?: string[]
+    /** The texts among them that people wrote and no printed edition has, each with their credit. */
+    c?: { [text: string]: string }
 }
 
 export enum CardType {
@@ -259,6 +264,10 @@ export interface BonusCard {
     CardType: CardType
     /** In another language than English: the texts the language file has for this card (see `englishOnly`). */
     translated?: string[]
+    /** The texts among them that a machine translated (see `writerOf`). */
+    m?: string[]
+    /** The texts among them that people wrote and no printed edition has, each with their credit. */
+    c?: { [text: string]: string }
 }
 
 /**
@@ -269,6 +278,27 @@ export interface BonusCard {
  */
 export const englishOnly = (card: { translated?: string[] }, text: string): boolean =>
     !card?.translated?.includes(text)
+
+/** Who wrote a translation that is not a printed edition's: a machine, or people, with their credit. */
+export type Writer = { by: 'machine' } | { by: 'people', credit: string }
+
+/**
+ * Who wrote a card's text (`'Common name'`, `'Power text'`, ...) as the language file has it, where
+ * that is not the printed edition: the builder of the language files says so beside the text (`m`,
+ * `c`), and `setLanguage` carries its marks onto the card. Null for a text of the printed edition,
+ * for a text the language lacks, which is shown in English, and for every text of the English site.
+ */
+export const writerOf = (card: { translated?: string[], m?: string[], c?: { [text: string]: string } }, text: string): Writer | null => {
+    if (!card?.translated?.includes(text))
+        return null
+    if (card.c && text in card.c)
+        return { by: 'people', credit: card.c[text] }
+    return card.m?.includes(text) ? { by: 'machine' } : null
+}
+
+/** A card's texts that are not the printed edition's, in the order the card lists its translated texts. */
+export const notPrinted = (card: { translated?: string[], m?: string[], c?: { [text: string]: string } }): string[] =>
+    (card?.translated ?? []).filter(text => writerOf(card, text) !== null)
 
 export function isBonusCard(object: any): object is BonusCard {
     return object?.CardType === CardType.Bonus

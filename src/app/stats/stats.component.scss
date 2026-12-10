@@ -33,7 +33,9 @@
     color: #606060;
     display: flex;
     align-items: center;
-    margin-right: 16px;
+    // 12px between the counts in the panel's header, where the language's button stands after them
+    // in a row that had 18px to spare. They were 16px apart.
+    margin-right: 12px;
 
     img {
         height: 36px;
