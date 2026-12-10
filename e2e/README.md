@@ -3080,7 +3080,7 @@ In either view, and on a bird with the map alone, the page must be the one box t
 The page must ask for the list and the bird's file once each and for nothing of another host.
 A bird without the part must end with the map alone, under the heading "Sightings", with no chip, no arrow and no range map, and ask of the part for its style sheet and the lands only.
 A bird whose sightings give no map must have the part of the page without sightings, to the letter, and ask for the list alone.
-A card with neither must have the sheet it had, read down to its end, and make the same requests.
+A card with neither must have the sheet it had, read down to its end, and ask for the same files (each counted once: a browser can ask for a font twice when two texts want it at one moment).
 The legend's line of a name that is joined for a region ("records filed under T. guttata, Australia only") must stand on that card's map, whole inside the window, and on no other bird's.
 On one machine the file took 26 s with four workers, both screens.
 

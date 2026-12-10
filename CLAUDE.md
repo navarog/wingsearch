@@ -1514,7 +1514,7 @@ with no chip and no arrow;
 a bird whose sightings give no map has its part to the letter and asks for the list alone;
 a card with neither has the page it had,
 read to its end,
-with the same requests;
+and asks for the same files;
 the legend's line of a name that is joined for a region stands on that card's map,
 whole inside the window,
 and on no other bird's;

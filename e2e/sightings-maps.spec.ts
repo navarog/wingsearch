@@ -305,17 +305,20 @@ for (const bird of NEITHER) {
       await twoFrames(page)
       return page.locator('.card-page .sheet').evaluate(sheet => sheet.innerHTML)
     }
+    // The files a load asks for, each once and in one order: a browser can ask for a font twice when two texts
+    // want it at one moment, and how often it does is the moment's and not the page's.
+    const files = () => [...new Set(guard.requests.map(url => new URL(url).pathname))].sort()
     await openWithoutMaps(page, context, bird.id)
     const before = await read()
-    const askedBefore = guard.requests.map(url => new URL(url).pathname)
+    const askedBefore = files()
 
     guard.requests.length = 0
     await open(page, bird.id)
     expect(await read()).toBe(before)
     await expect(side(page)).toHaveCount(0)
     await expect(page.locator(OF_THE_FRAME)).toHaveCount(0)
-    // The same requests, the one for the list among them, and none for a bird's file, a part or the lands.
-    expect(guard.requests.map(url => new URL(url).pathname)).toEqual(askedBefore)
+    // The same files, the list among them, and none of a bird's sightings, of a part or of the lands.
+    expect(files()).toEqual(askedBefore)
     expect(asked(guard.requests, SIGHTINGS)).toEqual(['data/bird-sightings/index.json'])
     expect(asked(guard.requests, THE_PART)).toEqual([])
   })
