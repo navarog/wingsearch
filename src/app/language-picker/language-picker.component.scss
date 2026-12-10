@@ -1,4 +1,4 @@
-// The language picker: its button in the search row, and the panel the button opens. The panel and
+// The language picker: its button among the filters, and the panel the button opens. The panel and
 // the veil under its sheet are popovers, so they are drawn in the window's own coordinates.
 $ink: #2b2b2b;
 $soft: #595959;
@@ -8,42 +8,40 @@ $hover: #e9eef1;
 :host {
     display: block;
     flex: 0 0 auto;
-    // In the middle of the row's height, where the arrow after it is.
-    align-self: center;
+    max-width: 100%;
 }
 
+// The button is drawn as a field of the filters, like the expansions' field under it: a small label,
+// the value under it and a line under both. Its box is the 50px the language select's field had.
+// A grid, so that the button is as wide as its label or as its flag and name, whichever is wider.
 .language-button {
-    display: flex;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-areas: "label label" "flag name";
     align-items: center;
-    gap: 4px;
+    align-content: end;
+    gap: 2px 6px;
     box-sizing: border-box;
-    min-height: 36px;
+    min-width: 44px;
+    min-height: 50px;
     max-width: 100%;
-    padding: 4px 6px;
+    padding: 0 0 5px;
     border: 0;
-    border-radius: 4px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.42);
+    border-radius: 0;
     background: none;
-    color: #606060;
+    color: rgba(0, 0, 0, 0.87);
     font: inherit;
     font-size: 14px;
     line-height: 20px;
     letter-spacing: normal;
-    white-space: nowrap;
+    text-align: start;
     cursor: pointer;
     -webkit-tap-highlight-color: transparent;
 
-    mat-icon {
-        flex: 0 0 auto;
-        width: 20px;
-        height: 20px;
-        font-size: 20px;
-        line-height: 20px;
-    }
-
     &:hover,
     &[aria-expanded="true"] {
-        background-color: rgba(0, 0, 0, 0.06);
-        color: $ink;
+        border-bottom-color: rgba(0, 0, 0, 0.87);
     }
 
     &:focus-visible {
@@ -52,51 +50,50 @@ $hover: #e9eef1;
     }
 }
 
+// Where the filters' right-hand column is a column, the button is as wide as the expansions' field
+// under it, so that the two lines begin at one place. In a narrower window that column is a row
+// that wraps, and the button takes the room of its words.
+@media (min-width: 461px) {
+    .language-button {
+        min-width: 144px;
+    }
+}
+
+// The word "Language", on a line of its own over the flag and the name.
+.label {
+    grid-area: label;
+    color: rgba(0, 0, 0, 0.6);
+    font-size: 10.5px;
+    line-height: 12px;
+}
+
+// A flag has its box before its picture is here, so nothing beside it moves when the picture
+// arrives. The flags are not of one shape: each is drawn whole in the box, 16px high, as the
+// options of the language select drew them.
+.flag {
+    flex: 0 0 auto;
+    width: 32px;
+    height: 16px;
+    object-fit: contain;
+}
+
+// On the button the flag begins where the label over it begins.
+.language-button .flag {
+    grid-area: flag;
+    object-position: left center;
+}
+
 .name,
 .own,
 .english {
     unicode-bidi: isolate;
 }
 
-// A name that is longer than the row has room for is cut; the button's name for a screen reader and
-// the panel have it whole. The room is what the search field's label leaves of the row at its
-// narrowest, in the 700px panel.
+// The name is whole at every width: one that is longer than the filters have room for goes on.
 .name {
-    max-width: 5.5em;
-    overflow: hidden;
-    text-overflow: ellipsis;
-}
-
-// The code is what a narrow row has room for.
-.code {
-    display: none;
-    letter-spacing: 0.03em;
-}
-
-@media (max-width: 699px) {
-    .name {
-        display: none;
-    }
-
-    .code {
-        display: inline;
-    }
-}
-
-// On the narrowest phones the search field's label needs the code's room too.
-@media (max-width: 343px) {
-    .code {
-        display: none;
-    }
-}
-
-// A finger gets 44 by 44 pixels.
-@media (max-width: 599px), (pointer: coarse) {
-    .language-button {
-        min-width: 44px;
-        min-height: 44px;
-        justify-content: center;
-    }
+    grid-area: name;
+    min-width: 0;
+    overflow-wrap: anywhere;
 }
 
 // ---- The veil under the sheet
@@ -112,7 +109,7 @@ $hover: #e9eef1;
     background: rgba(0, 0, 0, 0.4);
 }
 
-// ---- The panel: hung from the button, 560px wide, two columns
+// ---- The panel: hung from the button, 640px wide, two columns
 
 .panel {
     // A popover is in the middle of the window unless told otherwise; the component says where it is.
@@ -121,7 +118,9 @@ $hover: #e9eef1;
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    width: 560px;
+    // Wide enough for a flag, both names and the mark of a language that is partly there in one line
+    // of a column.
+    width: 640px;
     max-width: calc(100vw - 16px);
     max-height: 600px;
     border: 0;
@@ -242,6 +241,7 @@ h3 {
 }
 
 .row {
+    position: relative;
     display: flex;
     flex-wrap: wrap;
     align-items: baseline;
@@ -250,6 +250,8 @@ h3 {
     width: 100%;
     min-height: 40px;
     padding: 8px;
+    // Room for the flag, which stands before the row's first line whether the names wrap or not.
+    padding-inline-start: 48px;
     // Room for the bar that marks the language in use.
     border: 0;
     border-inline-start: 3px solid transparent;
@@ -279,6 +281,14 @@ h3 {
             font-weight: 600;
         }
     }
+}
+
+// In the middle of the row's first line: the row's padding, and half of what a line of 1.3em has
+// over the flag's 16px.
+.row .flag {
+    position: absolute;
+    inset-inline-start: 8px;
+    top: calc(8px + (1.3em - 16px) / 2);
 }
 
 .own {
@@ -365,6 +375,11 @@ h3 {
     .row {
         min-height: 46px;
         padding: 10px 8px;
+        padding-inline-start: 48px;
+    }
+
+    .row .flag {
+        top: calc(10px + (1.3em - 16px) / 2);
     }
 
     .about button {
