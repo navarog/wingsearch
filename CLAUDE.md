@@ -6046,6 +6046,10 @@ The three kinds:
   the row's comes back when the mouse has left the row and entered it again.
   Where it always stood, a row's tooltip still lies over some buttons of the row below (at 1280px the colours' over nectar, wild food and no food, the foods' over the button for no nest).
   Letting clicks through a tooltip is a setting for the whole site (`disableTooltipInteractivity` in `MAT_TOOLTIP_DEFAULT_OPTIONS`), and is not set.
+  A promo pack's tooltip lies the same way on what stands under the packs from 461px, which is the "Bird display" field: on its top 24px, and on its top 40px where the pack's name takes two lines.
+  With the mouse brought straight down from "Birds of Continental Europe" a press at the field's middle lands on that tooltip and the list stays shut until the mouse has left the tooltip;
+  from the five other packs the list opens (read with a mouse at 1280, 1000, 860, 700 and 500px wide).
+  While the field was hidden the same tooltips lay on Reset, which stood in that place.
 - **The names are texts of the translators' sheet**, like every other name in this panel (the tooltips, the sliders' handles; see "Internationalization").
   A button's `name` in the component's lists is marked `phrase()` and the template hands it to `appLabel`,
   so the button says the name in the visitor's language,
@@ -7476,6 +7480,12 @@ Until December 2026 it was the silhouettes, and the plates were a pack to be cho
   so every other language shows it in English and says so;
   the button's name is the row the credit under a plate already had.
   A plate's own credit is under the plate on the bird's page, one press from the bird's card in the list (see "A bird's page").
+  **The line is drawn whatever the display.**
+  A visitor who chose the silhouettes has no painted bird on a card,
+  and one who chose Robbie's birds has Robbie's drawings there,
+  of which the line says nothing:
+  the plates such a visitor is shown are those of the birds' pages.
+  Whether the line should follow the display is for the site's owner to rule.
   **The plates' own note is shown by nothing while the plates are the default**: the part of `AssetPackDialogComponent` that says what the plates are, how many birds have one and where the credits are.
   Its strings are still rows of the sheets and its spec still holds what it says.
   The note opens for a pack that is neither the silhouettes nor the default, so it is one condition in `SearchComponent.assetPackChange` to show it when the plates are picked by hand.
@@ -7533,6 +7543,19 @@ So a bird or a hummingbird card of the list paints its bird when the card comes 
   Without the wait each of the three sizes asked for all 18.
   With the worker, a second load inside the ten minutes for which a browser may keep a file of Pages asks the server for no picture.
   After them the worker asks the server again for each plate the list shows, because the plates are a `freshness` group, and is answered with a 304; a silhouette it has kept is not asked for again.
+- **So a returning visitor's plates wait for the server, where a kept silhouette is drawn at once.**
+  The worker draws a plate it has kept only when the server has answered or the group's four seconds are over.
+  Measured the same day at 1280×800 with the worker in place,
+  on loads that come later than a browser may keep a file:
+  with a server that answers at once each of the 15 plates of the first screen took 51 to 81 ms and each of the 3 silhouettes 16 ms or less;
+  with one that answers a card's picture 1.5 s late each plate took 1.5 to 4.0 s;
+  and with one that never answers a card's picture every plate took those four seconds,
+  the last of them there 4.5 s after the load began.
+  On the build before, the 18 silhouettes took 15 ms or less each in all three.
+  Without a connection at all the worker's request fails and the kept plate is drawn, which `e2e/offline-pictures.spec.ts` holds; how soon was not timed.
+  The group's strategy was chosen for the pack before the plates were what a visitor starts with (see "Offline" under "The historical plates"),
+  and was left as it is:
+  whether the worker should answer a plate from what it has kept first is for the site's owner to rule.
 - **Not done.**
   The list behind an open card's page is painted like any list: its cards near the window are covered by the page and ask for their pictures all the same, on a card's own address too.
   On a first visit that starts on a card's own address those were 18 pictures at 1280×800 (460 kB, where the silhouettes were 26 kB) and 10 at 390×844 (226 kB), in the same measure.
