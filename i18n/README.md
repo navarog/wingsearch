@@ -225,6 +225,8 @@ The rows from `About this translation` to `Hide the English text` belong to the 
 
 `Suggest a better translation` is the button that opens the form for a better wording. `English original` is the button under a ruling that is shown in translation, and `Translated from the English ruling. The English text is the official one.` stands over the English text it opens. The three rows that begin `It is shown here in` are said in the small note beside such a ruling. The last row, which begins `Card names and texts come from the printed edition`, is a sentence at the foot of the page in a language that has machine-translated texts; `{mark}` is drawn as the small "i" of a card's note, so keep it where your sentence speaks of that mark.
 
+`All texts in this language as a spreadsheet` is a button that hands the reader a spreadsheet of every text the site shows in the language (see "Every text of a language as a spreadsheet" below). It stands beside the small "i" of a card's note, under that sentence at the foot of the page, and at the end of the language picker's list. `The spreadsheet could not be fetched.` is what the site says under the button when the file does not arrive, as it does not without a connection.
+
 Any row you leave blank, or leave out of the sheet entirely, falls back to the English text, so a partly filled sheet is never broken. Where the site shows such an English text inside your language, it tells a screen reader that the text is English, so that it is read out as English and not as a word of your language.
 
 #### The rest of the site's words
@@ -293,6 +295,14 @@ i18n/<code>.xlsx   --scripts/i18n/import.mjs-->   i18n/tm/<code>.jsonl   --scrip
 * **`tm/<code>.rulings.jsonl`** is a language's translated rulings, a memory of its own with the same kind of line. The builder makes `src/assets/data/rulings/<code>.json` from it, and the site asks for that file when a ruling is first shown, never before. A ruling is found by its English text, so a ruling whose English is edited is shown in English until its line has followed. A translation may use the tags (a link to a card, italics, bold) and the symbols (`[forest]`) of its English text and no others, and holds no `<` that is not part of such a tag (a less-than sign is written `&lt;`; a `>` is fine); the builder refuses the line otherwise. No language has one yet.
 
 The format of a line is described at the top of [`scripts/i18n/memory.mjs`](../scripts/i18n/memory.mjs), and what each text of a language file is in the memory at the top of [`scripts/i18n/site.mjs`](../scripts/i18n/site.mjs).
+
+## Every text of a language as a spreadsheet
+
+For every language but English the site serves a spreadsheet of every text it shows in that language: a row for each text, beside its English text, with who wrote it (typed in by a player from the printed edition, written by people, or machine-made) and, at the end of the row, a link that opens the form for a better translation with that row filled in. A reader gets it from the site, with the button "All texts in this language as a spreadsheet" in the language picker, and can read a whole language at once.
+
+* **It is not the workbook of this folder, and it is not sent back.** Its first sheet is "About this file", each of its rows is a text and not a card, and it is made anew from the translation memory whenever the site is built (`scripts/i18n/sheets.mjs`). A change made in it changes nothing on the site, and the tool that reads the translators' workbooks refuses it. A correction is sent with the form, row by row, and a printed text is typed into the workbook of this folder, as above.
+* **It is in no commit.** A language's texts are in the three kinds of file above and nowhere else.
+
 
 ## Submitting your file
 If you know how to work with git, just open the pull request. If not, you can email me the file at matej.cief@gmail.com

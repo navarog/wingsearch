@@ -84,12 +84,18 @@ node scripts/i18n/build.mjs --check   # write nothing; fail where a file is not 
 | `memory.mjs` | the memory's format: the header, a line's fields and their order, the order of the lines |
 | `site.mjs` | what a language file holds, and which line of the memory each of its texts is |
 | `workbook.mjs` | reads a workbook's cells with Node alone (a workbook is a zip of XML) |
+| `sheets.mjs` | writes a workbook of every text of each language, for readers, into a built site (`<built site>/translations/<code>.xlsx`): a row a text, with its English text, who wrote it and a link to the form for a better translation. The last step of `npm run build-pages` and `npm run build-preview`; `--check` writes nothing and says which workbook of a folder is not the one made here; `--out <folder> [codes]` writes into another folder |
 
 They are plain Node with no package to install and make no request. The workbook is where a
 printed text is changed; the memory and the language file follow by `npm run i18n`, and all
 three are committed. `test/i18n-files.test.mjs` holds the three to each other in both
 directions, so a workbook changed without the tools being run, and a memory or a language file
 changed by hand, each fail `npm run test:data`.
+
+`sheets.mjs` is the one script of this directory that the site's build runs. The workbooks it
+makes are for readers and are in no commit; nothing reads one back, and `import.mjs` refuses one.
+`test/i18n-sheets.test.mjs` holds its rows to the built language files and to the lines of the
+memory the builder takes.
 
 Every script of this directory that adds rows to the workbooks ends with
 `transform/run.py language-to-json`, which runs these two tools. **After a merge that leaves a
