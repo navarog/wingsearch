@@ -44,7 +44,13 @@
                   "**/*.jpeg",
                   "**/.gitkeep",
                   "fonts/**",
-                  "cards/birds-diffusion/**"
+                  "cards/birds-diffusion/**",
+                  "icons/i18n/bg.*",
+                  "icons/i18n/cs.*",
+                  "icons/i18n/el.*",
+                  "icons/i18n/hu.*",
+                  "icons/i18n/pt.*",
+                  "icons/i18n/pt-PT.*"
                 ]
               },
               {
@@ -124,7 +130,13 @@
                     "**/*.jpg",
                     "**/*.jpeg",
                     "**/.gitkeep",
-                    "fonts/**"
+                    "fonts/**",
+                    "icons/i18n/bg.*",
+                    "icons/i18n/cs.*",
+                    "icons/i18n/el.*",
+                    "icons/i18n/hu.*",
+                    "icons/i18n/pt.*",
+                    "icons/i18n/pt-PT.*"
                   ]
                 },
                 {

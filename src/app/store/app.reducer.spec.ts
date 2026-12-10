@@ -687,14 +687,43 @@ describe('appReducer', () => {
       expect(state.scrollDisabled).toBe(true)
     })
 
-    // Known quirk: `search` hardcodes scrollDisabled: false, so a result set that
-    // fits in one page still leaves infinite scroll armed with nothing to load.
-    // It self-corrects on the first scroll event. Pinned rather than fixed here.
-    it('leaves scrolling enabled after a search that fits in one page', () => {
+    // The list listens for a scroll only while it has cards it does not show. `search` used to leave
+    // it listening whatever it found, so the next scroll over a list with nothing to take was still
+    // told to Analytics as 'Scroll cards'.
+    it('does not listen for a scroll after a search that fits in one page', () => {
       const state = search({ main: 'Osprey' })
 
+      expect(state.displayedCards.length).toBe(1)
       expect(state.displayedCardsHidden.length).toBe(0)
-      expect(state.scrollDisabled).toBe(false)
+      expect(state.scrollDisabled).toBe(true)
+    })
+
+    it('does not listen for a scroll over an empty list', () => {
+      // Letters that are in no card's text, close to no card's name and no phrase a sentence is read by.
+      const state = search({ main: 'qqqqxxzz' })
+
+      expect(state.displayedCards.length).toBe(0)
+      expect(state.displayedCardsHidden.length).toBe(0)
+      expect(state.scrollDisabled).toBe(true)
+    })
+
+    it('listens again when the next search has more than a page', () => {
+      const short = search({ main: 'Osprey' })
+      expect(short.scrollDisabled).toBe(true)
+
+      const whole = search({}, short)
+      expect(whole.displayedCardsHidden.length).toBe(TOTAL_CARDS - SLICE_WINDOW)
+      expect(whole.scrollDisabled).toBe(false)
+    })
+
+    it('keeps to that through a change of language', () => {
+      const english = appReducer(search({ main: 'Osprey' }), appActions.resetLanguage({ expansion: allExpansions() }))
+      expect(english.displayedCardsHidden.length).toBe(0)
+      expect(english.scrollDisabled).toBe(true)
+
+      const whole = appReducer(search(), appActions.resetLanguage({ expansion: allExpansions() }))
+      expect(whole.displayedCardsHidden.length).toBe(TOTAL_CARDS - SLICE_WINDOW)
+      expect(whole.scrollDisabled).toBe(false)
     })
 
     it('preserves the cards already on screen', () => {
