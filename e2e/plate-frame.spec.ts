@@ -387,11 +387,14 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       const parts = () => page.locator('.card-page .sheet').evaluate(sheet => {
         const top = sheet.getBoundingClientRect().top
         const at = (el: Element) => Math.round((el.getBoundingClientRect().top - top) * 10) / 10
+        // A part that draws no box of its own (the way to propose a bird's page) stands where the
+        // one thing it holds does: asked for its own place, it is at the window's corner wherever the page is.
+        const drawn = (part: Element) => getComputedStyle(part).display === 'contents' ? part.firstElementChild : part
         const frame = sheet.querySelector('app-page-plate .frame').getBoundingClientRect()
         // Not the sheet's height: below 1200px the plate is the last part of the page, no room is
         // held for its credit there, and the sheet grows downwards by the credit, under everything.
         return {
-          parts: [...sheet.children].map(part => [part.tagName.toLowerCase() + '.' + part.className, at(part)]),
+          parts: [...sheet.children].map(part => [part.tagName.toLowerCase() + '.' + part.className, at(drawn(part))]),
           frame: [frame.width, frame.height],
           caption: at(sheet.querySelector('app-page-plate figcaption')),
         }
