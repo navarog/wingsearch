@@ -65,6 +65,12 @@ const WITH_PLATE: Card[] = [...BIRDS, ...HUMMINGBIRDS].filter(card => card.id in
 // scientific names, each with the name its files and the ids of its boxes begin with.
 const SIDES: Record<string, string> = data('bird-side/index.json').birds
 const sideOf = (id: number) => SIDES[String(MASTER.find(card => Number(card.id) === id)?.['Scientific name'])] ?? null
+// The cards whose page shows a map of the bird's recorded sightings: the build's list names them by their
+// scientific names. The map stands in the part about the bird where the bird has that part, and alone at the
+// end of the sheet where it has not.
+const SEEN: Record<string, string> = data('bird-sightings/index.json').birds
+const SCIENTIFIC = new Map([...MASTER, ...data('hummingbirds.json') as Row[]].map(card => [Number(card.id), String(card['Scientific name'])]))
+const seenOn = (id: number) => String(SCIENTIFIC.get(id)) in SEEN
 // Where the bird is in each plate's picture of 446 by 684 pixels: left, top, width, height. The page frames the bird.
 const BOXES: Record<string, number[]> = data('plate-boxes.json').boxes
 // The languages of the language select, without English.
@@ -78,7 +84,7 @@ const CHUNK = 101
  * asked about one question at a time.
  */
 const visit = (page: Page, card: Card, openFold: boolean, say: Say = text => text, chosen = false) => page.evaluate(async (
-  { id, name, openFold, plate, chosen, box, side, fanArt, fanArtRule, otherBeak, words }) => {
+  { id, name, openFold, plate, chosen, box, side, seen, fanArt, fanArtRule, otherBeak, words }) => {
   // The picture of the page's plate is drawn larger than its frame, which cuts it: the frame is
   // held to its place like every other box, and the picture to its frame further down.
   const SKIPPED = 'app-bird-card, app-hummingbird-card, app-bonus-card, app-page-plate .frame img'
@@ -142,6 +148,14 @@ const visit = (page: Page, card: Card, openFold: boolean, say: Say = text => tex
       await frame()
     }
   }
+  // The map of the bird's recorded sightings, on a bird that has one, arrives after its page as well, and a
+  // page is looked at with it.
+  if (seen) {
+    while (!sheet().querySelector('app-bird-side .map-frame svg.seenmap')) {
+      if (performance.now() - since > 15000) return [`the map of the recorded sightings on the page of ${name} was not there after 15 s`]
+      await frame()
+    }
+  }
   // What the card says is folded at every width, and on a phone the related rulings are too; both
   // are looked at open.
   const fold = sheet().querySelector<HTMLDetailsElement>('details.fold')
@@ -176,8 +190,19 @@ const visit = (page: Page, card: Card, openFold: boolean, say: Say = text => tex
   const row = paper.querySelector('app-bonus-strip .strip')
   const scrolls = !!row && getComputedStyle(row).overflowX !== 'visible'
   const paperFrame = paper.getBoundingClientRect()
+  // A map of the part about the bird, or of the bird's recorded sightings, is a drawing that cuts what reaches
+  // out of its box: its lands are the whole world's, and the map shows the part of them that its frame takes.
+  // So such a drawing is held to the sheet as a box, like everything else, and a shape in it is not, which is
+  // how the part's own tests hold a map. A drawing that cuts nothing has every shape held.
+  const cuts = new Map<Element, boolean>()
+  const cutByItsMap = (el: Element) => {
+    const map = el.closest('app-bird-side svg')
+    if (!map || map === el) return false
+    if (!cuts.has(map)) cuts.set(map, getComputedStyle(map).overflowX !== 'visible')
+    return cuts.get(map)
+  }
   for (const el of paper.querySelectorAll('*')) {
-    if (el.closest(SKIPPED) || el.closest('.visually-hidden') || (scrolls && row.contains(el) && el !== row)) continue
+    if (el.closest(SKIPPED) || el.closest('.visually-hidden') || (scrolls && row.contains(el) && el !== row) || cutByItsMap(el)) continue
     const rect = el.getBoundingClientRect()
     if (!rect.width && !rect.height) continue
     if (rect.left < paperFrame.left - 1 || rect.right > paperFrame.right + 1) found.push(`${describe(el)} reaches past the sheet`)
@@ -351,7 +376,7 @@ const visit = (page: Page, card: Card, openFold: boolean, say: Say = text => tex
   }
   return found.map(problem => `${name} (${id}): ${problem}`)
 }, {
-  ...card, openFold, plate: card.id in PLATES, chosen, box: BOXES[card.id] ?? null, side: sideOf(card.id),
+  ...card, openFold, plate: card.id in PLATES, chosen, box: BOXES[card.id] ?? null, side: sideOf(card.id), seen: seenOn(card.id),
   fanArt: fanArtOf(card), fanArtRule: partRule(card, say), otherBeak: OTHER_BEAK.has(card.id),
   words: Object.fromEntries(WORDS.map(text => [text, say(text)])),
 })

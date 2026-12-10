@@ -47,6 +47,8 @@ const BIRDS = Object.entries(JSON.parse(repo('src/assets/data/bird-side/index.js
   return { bird, slug, id: card.id, name: card['Common name'], hummingbird: card.hummingbird }
 })
 const the = (slug: string) => BIRDS.find(bird => bird.slug === slug)
+/** The birds that have a map of their recorded sightings, as the repository lists them: scientific name to file. */
+const SEEN: Record<string, string> = JSON.parse(repo('src/assets/data/bird-sightings/index.json')).birds
 const THREE = [the('trumpeter-swan'), the('red-junglefowl'), the('sri-lanka-frogmouth')]
 const PLATES: Record<string, unknown> = JSON.parse(repo('src/assets/data/plates.json')).plates
 // Every bird that has the part and a historical plate, read from the two files the build ships: a plate that is
@@ -235,6 +237,11 @@ const layoutFaults = (page: Page) => page.evaluate(() => {
   const sheet = document.querySelector('.sheet')
   const pad = parseFloat(getComputedStyle(sheet).paddingLeft)
   const inside = { left: sheet.getBoundingClientRect().left + pad - 0.5, right: sheet.getBoundingClientRect().right - pad + 0.5 }
+  // On a bird that has a map of recorded sightings too, the frame of its two maps has an arrow at either side from
+  // 761px. The arrows stand in the sheet's own margin, so that a view is as wide with them as without: an arrow
+  // and its sign are held to the sheet itself, and everything else to what is inside the sheet's margin.
+  const sheetItself = { left: sheet.getBoundingClientRect().left - 0.5, right: sheet.getBoundingClientRect().right + 0.5 }
+  const room = (el: Element) => el.closest('.map-frame .mf-arrow') ? sheetItself : inside
   const words = (el: Element) => (el.getAttribute('aria-label') ?? el.textContent).trim().slice(0, 40)
   const name = (el: Element) => `${el.localName}.${el.getAttribute('class') ?? ''} “${words(el)}”`
   if (scroller.scrollWidth > scroller.clientWidth) wrong.push(`the page scrolls sideways: ${scroller.scrollWidth}px in ${scroller.clientWidth}px`)
@@ -243,9 +250,11 @@ const layoutFaults = (page: Page) => page.evaluate(() => {
     if (el.closest('app-bird-side [popover], svg') && !el.matches('svg')) continue
     if (!el.getClientRects().length) continue
     const box = el.getBoundingClientRect()
-    if (box.left < inside.left || box.right > inside.right) wrong.push(`${name(el)} reaches past the sheet`)
+    if (box.left < room(el).left || box.right > room(el).right) wrong.push(`${name(el)} reaches past the sheet`)
     const style = getComputedStyle(el)
     if (el.matches('svg') || style.display === 'inline') continue
+    // The frame's line for a screen reader, which says the view that is on, is drawn in one pixel on purpose.
+    if (el.matches('.map-frame .mf-said')) continue
     // A box that hides what does not fit, or scrolls it, holds more than it shows.
     if (style.overflowX !== 'visible' && el.scrollWidth > el.clientWidth + 1)
       wrong.push(`${name(el)} is cut at its side: ${el.scrollWidth}px in ${el.clientWidth}px`)
@@ -259,7 +268,7 @@ const layoutFaults = (page: Page) => page.evaluate(() => {
     if (!node.textContent.trim() || node.parentElement.closest('app-bird-side [popover], svg')) continue
     range.selectNodeContents(node)
     for (const line of Array.from(range.getClientRects()))
-      if (line.width > 0 && (line.left < inside.left - 0.5 || line.right > inside.right + 0.5))
+      if (line.width > 0 && (line.left < room(node.parentElement).left - 0.5 || line.right > room(node.parentElement).right + 0.5))
         wrong.push(`the text “${node.textContent.trim().slice(0, 40)}” reaches past the sheet`)
   }
   return [...new Set(wrong)]
@@ -447,7 +456,8 @@ for (const [index, { slug, id, name }] of BIRDS.entries()) {
         for (const el of Array.from(part.querySelectorAll(`[${mark}]:not(svg)`))) texts.push(`${mark}\t${el.getAttribute(mark)}\t${text(el)}`)
       for (const picture of Array.from(part.querySelectorAll('img[data-figure]')))
         texts.push(`alt\t${picture.getAttribute('data-figure')}\t${picture.getAttribute('alt')}`)
-      for (const title of Array.from(part.querySelectorAll('svg.rangemap > title'))) texts.push(`map-words\t${title.id.slice(0, -2)}\t${text(title)}`)
+      // (The map of recorded sightings, where a bird has one, is no text of the part's record: its words are its own record's.)
+      for (const title of Array.from(part.querySelectorAll('svg.rangemap:not(.seenmap) > title'))) texts.push(`map-words\t${title.id.slice(0, -2)}\t${text(title)}`)
       return {
         facts: Array.from(part.querySelectorAll('[data-fact]')).map(el => `${el.getAttribute('data-fact')}\t${text(el)}`),
         texts,
@@ -460,7 +470,7 @@ for (const [index, { slug, id, name }] of BIRDS.entries()) {
         }).length,
         boxes: part.querySelectorAll('[popover]').length,
         opened: new Set(Array.from(part.querySelectorAll('[popovertarget]')).map(button => button.getAttribute('popovertarget'))).size,
-        maps: part.querySelectorAll('svg.rangemap').length,
+        maps: part.querySelectorAll('svg.rangemap:not(.seenmap)').length,
         last: part.parentElement.lastElementChild === part,
         language: part.getAttribute('lang'),
       }
@@ -482,7 +492,7 @@ for (const [index, { slug, id, name }] of BIRDS.entries()) {
     await expect(page.locator('.card-page .sheet .card-content .title'), where).toHaveText(card('common'))
     expect(card('scientific'), where).toBe(the(slug).bird)
 
-    // The parts in their order, the row of their names at the top, the sources at the end; one map. A page has the
+    // The parts in their order, the row of their names at the top, the sources at the end; one range map. A page has the
     // parts its record has statements of, and no other: the build leaves out a part of which the bird's sources
     // say nothing and puts no line in its place, so most pages have the ten, some nine, and a few seven or eight.
     const parts = PARTS.filter(part => lines.some(row => row.part === part))
@@ -580,7 +590,24 @@ type Box = HTMLElement & { showPopover(): void, hidePopover(): void }
 const showBox = (page: Page, id: string) => page.evaluate(id => (document.getElementById(id) as Box).showPopover(), id)
 const hideBox = (page: Page, id: string) => page.evaluate(id => (document.getElementById(id) as Box).hidePopover(), id)
 
-/** The site's page of a bird and the passed page beside it, in windows that make the part equally wide. */
+/**
+ * A visitor to a site whose list of recorded sightings names no bird. A bird that has a map of sightings shows it
+ * in one frame with its range map, and a passed page has no frame, no chip and no second map. So the tests that lay
+ * the part beside its passed page, element for element, lay it there as it is without the sightings: the frame is
+ * held by e2e/map-two-views.spec.ts, and what the frame does to the part around it, on the build's own maps, by
+ * e2e/sightings-maps.spec.ts.
+ */
+const NO_SIGHTINGS = new WeakSet<BrowserContext>()
+async function withoutSightings(context: BrowserContext) {
+  if (NO_SIGHTINGS.has(context)) return
+  NO_SIGHTINGS.add(context)
+  await context.route('**/assets/data/bird-sightings/index.json', route => route.fulfill({ json: { about: '', birds: {} } }))
+}
+
+/**
+ * The site's page of a bird, without a map of recorded sightings, and the passed page beside it, in windows that
+ * make the part equally wide.
+ */
 async function sideBySide(browser: Browser, page: Page, slug: string, id: number, options: { isMobile: boolean, text?: number, baseURL?: string }) {
   const { height } = page.viewportSize()
   const beside = await browser.newContext({
@@ -591,7 +618,9 @@ async function sideBySide(browser: Browser, page: Page, slug: string, id: number
   const other = await beside.newPage()
   await other.goto(passed(slug))
   await other.evaluate(() => document.fonts.ready)
+  await withoutSightings(page.context())
   await open(page, id)
+  await expect(side(page).locator('.map-frame')).toHaveCount(0)
   await allArrives(page)
   return {
     other,
@@ -804,7 +833,10 @@ test('on a first visit, with the cookie question unanswered, every control of th
       // Every "i", every name of the row at the top, the map's button and every link out of the site: each
       // is what lies at its own middle, also at the foot of the screen, where a question that floats would lie.
       const pressed = await side(page).evaluate(root => {
+        // (On a bird that has a map of recorded sightings too, the frame of its two maps has arrows from 761px and
+        // none on a narrower screen: an arrow that is not drawn is no control there, and takes no press.)
         const controls = Array.from(root.querySelectorAll<HTMLElement>('button, a')).filter(el => !el.closest('app-bird-side [popover]'))
+          .filter(el => !(el.matches('.map-frame .mf-arrow') && !el.getClientRects().length))
         const under: string[] = []
         for (const el of controls) {
           el.scrollIntoView({ block: 'end', behavior: 'instant' })
@@ -1459,10 +1491,14 @@ test('the part asks for no font but its signs’, and no text of it is drawn by 
   test.setTimeout(300_000)
   await visitor(context, baseURL)
   const fonts = () => [...new Set(guard.requests.filter(url => /\.(woff2?|otf|ttf)$/.test(url)).map(url => url.split('/').pop()))].sort()
-  // The same page when the part's file cannot be had is the page without the part.
+  // The same page when the part's file cannot be had is the page without the part. A bird that has a map of
+  // recorded sightings would then end its page with that map alone, in the part's own element, so for that load
+  // the list of sightings names no bird: what the part asks for is counted from a page that has nothing of it,
+  // and the frame of the two maps is counted with the part.
   let held = false
   guard.mayFail.push(/\/assets\/data\/bird-side\//)
   await page.route('**/assets/data/bird-side/*.json', route => held ? route.abort() : route.continue())
+  await page.route('**/assets/data/bird-sightings/index.json', route => held ? route.fulfill({ json: { about: '', birds: {} } }) : route.continue())
 
   const asked: string[] = []
   // The falcon's page has signs of old books that the three others have not.
@@ -1529,9 +1565,15 @@ test('with the cookie question answered with Accept, the part tells analytics no
   expect(outside.filter(url => /bird-side|bird_side|Where%20this/i.test(url))).toEqual([])
 })
 
-test('a bird without the part has the page it always had, and asks for nothing of the part', async ({ page, context, baseURL, guard }) => {
+// A bird without the part that has a map of its recorded sightings ends its page with that map, in the part's
+// element, and asks for the part's style sheet and the lands (e2e/sightings-maps.spec.ts holds that page). So the
+// card here is one that has neither: the first, by the card data, that is on neither list.
+test('a bird without the part and without a map of its sightings has the page it always had, and asks for nothing of the part', async ({
+  page, context, baseURL, guard,
+}) => {
   await visitor(context, baseURL)
-  const other = CARDS.find(card => !BIRDS.some(bird => bird.id === card.id) && card.id > 2)
+  const other = CARDS.find(card => !BIRDS.some(bird => bird.id === card.id) && !(card['Scientific name'] in SEEN) && card.id > 2)
+  expect(other, 'a card that has neither the part nor a map of sightings').toBeDefined()
   await page.goto(`card/${other.id}`)
   await expect(page.locator('.card-page .sheet .card-content .title')).toHaveText(other['Common name'])
   await expect(page.locator('.card-page.arriving')).toHaveCount(0)

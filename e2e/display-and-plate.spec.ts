@@ -29,17 +29,22 @@ const CREDITS_OF: Record<string, Credit> = data('plates.json').plates
 interface Card { id: number, 'Common name': string, 'Scientific name': string }
 /** The birds whose page goes on with the part about the bird, as the build lists them: scientific name to file. */
 const PARTS: Record<string, string> = data('bird-side/index.json').birds
-const goesOn = (card: Card) => !!PARTS[card['Scientific name']]
+const hasThePart = (card: Card) => !!PARTS[card['Scientific name']]
+/** The birds that have a map of their recorded sightings, as the build lists them: scientific name to file. */
+const SEEN: Record<string, string> = data('bird-sightings/index.json').birds
+/** A page goes on after its plate with the part about the bird, or, for a bird without the part, with the map of its recorded sightings. */
+const goesOn = (card: Card) => hasThePart(card) || !!SEEN[card['Scientific name']]
 /** The bird cards and the hummingbird cards, each kind in the order of the card data. */
 const CARDS: Card[] = [...data('master.json'), ...data('hummingbirds.json')]
 /** The birds whose page goes on with the part about the bird and has a plate, as the build lists both. */
-const WITH_THE_PART: Card[] = data('master.json').filter((card: Card) => goesOn(card) && CREDITS_OF[card.id])
+const WITH_THE_PART: Card[] = data('master.json').filter((card: Card) => hasThePart(card) && CREDITS_OF[card.id])
 /**
  * A card whose page ends with its plate below 1200px: it has a plate, and its page does not go on with
- * the part about the bird. More birds get that part with every batch, so the card is looked up and not
- * named: the first such card of the card data, a bird while there is one. Any such card serves; the first
- * one is the same on every run, asks nothing to be known of the birds, and moves on by itself when its
- * bird gets the part.
+ * the part about the bird or with the map of the bird's recorded sightings, which the same element draws
+ * at the end of a page. More birds get that part with every batch, and most birds have such a map, so the
+ * card is looked up and not named: the first such card of the card data, a bird while there is one. Any
+ * such card serves; the first one is the same on every run, asks nothing to be known of the birds, and
+ * moves on by itself when its bird gets the part or a map.
  */
 const ENDS_WITH_ITS_PLATE: Card | undefined = CARDS.find(card => CREDITS_OF[card.id] && !goesOn(card))
 /** The languages of the site beside English, as the repository lists them. */
@@ -286,7 +291,7 @@ test('when the credits cannot be fetched the plate\'s place is given up, for a v
 test('when the credits fail once the page is shown, the plate\'s place is given up in sight, for a visitor who chose nothing',
   async ({ page, context, baseURL, guard, isMobile }) => {
     const card = ENDS_WITH_ITS_PLATE
-    expect(card, 'No card is left that has a plate and whose page does not go on with the part about the bird, '
+    expect(card, 'No card is left that has a plate and whose page does not go on with the part about the bird or with a map of its sightings, '
       + 'so no page ends with its plate any more. This test needs such a page: it has to be given another page, or to go.').toBeDefined()
     await returning(context, baseURL)
     guard.mayFail.push(CREDITS)
@@ -312,7 +317,7 @@ test('when the credits fail once the page is shown, the plate\'s place is given 
     // The page is shown, with the plate's place in it and no credit yet.
     await shown(page, card.id, false)
     await expect(sheet(page).locator('h1')).toHaveText(card['Common name'])
-    await expect(theBird(page), 'the page does not go on with the part about the bird').toHaveCount(0)
+    await expect(theBird(page), 'the page does not go on with the part about the bird or with a map of the bird’s sightings').toHaveCount(0)
     await expect(frameOf(page)).toHaveCount(1)
     await expect(credit(page)).toBeEmpty()
     await expect.poll(() => !!fail, 'the page has asked for the credits').toBe(true)

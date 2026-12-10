@@ -14,7 +14,7 @@ import { BAND, madeUpBird, madeUpFile, serveMadeUp, withoutBand } from './made-u
 //
 // The eight made-up birds (scripts/bird-side/sightings/made_up_site.py):
 //   four that have the part "The bird" and enough hexagons: both views, the sightings first;
-//   the Wrybill, with the part and three hexagons: its range map alone, as today;
+//   the Wrybill, with the part and three hexagons: its range map alone, as on a page without sightings;
 //   the American Robin, a card without the part: the sightings alone, under a heading of their own;
 //   the Trumpeter Swan with eight hexagons, the fewest that give the view, and the Red Junglefowl with seven.
 
@@ -57,6 +57,19 @@ async function open(page: Page, id: number) {
   await expect(page.locator('.card-page .sheet')).toBeVisible()
   await expect(page.locator('.card-page.arriving')).toHaveCount(0)
   await page.evaluate(() => document.fonts.ready)
+}
+
+/**
+ * A card's page for a visitor to a site whose list of recorded sightings names no bird: the page as it is without
+ * a map of sightings, which the tests below hold a page of made-up maps against. (The build's own list names birds
+ * since the first downloads were taken in, so the build's own page of such a bird has its own map and frame;
+ * e2e/sightings-maps.spec.ts holds those.) The list is answered so for this one load.
+ */
+async function openWithoutSightings(page: Page, context: BrowserContext, id: number) {
+  const none = (route: Route) => route.fulfill({ json: { about: '', birds: {} } })
+  await context.route('**/assets/data/bird-sightings/index.json', none)
+  await open(page, id)
+  await context.unroute('**/assets/data/bird-sightings/index.json', none)
 }
 
 /** The page of a card opened over the list that is there, as a press on the card's tile opens it. */
@@ -175,17 +188,17 @@ for (const { bird, hexagons, view } of THE_NUMBER) {
   })
 }
 
-test('a bird with the range map alone has the part it has today, to the letter', async ({ page, context, baseURL }) => {
+test('a bird with the range map alone has the part of a page without sightings, to the letter', async ({ page, context, baseURL }) => {
   await visitor(context, baseURL)
-  await open(page, RANGE_ONLY.id)
+  await openWithoutSightings(page, context, RANGE_ONLY.id)
   await expect(side(page).locator('#sources')).toBeAttached()
-  const today = await partMarkup(page)
+  const without = await partMarkup(page)
 
   await serveMadeUp(context)
   await open(page, RANGE_ONLY.id)
   await expect(side(page).locator('#sources')).toBeAttached()
-  expect(await partMarkup(page)).toBe(today)
-  expect(today).not.toContain('map-frame')
+  expect(await partMarkup(page)).toBe(without)
+  expect(without).not.toContain('map-frame')
 })
 
 // ---- the chips ----
@@ -270,14 +283,14 @@ for (const bird of BOTH) {
   })
 }
 
-test('the range view in the frame is the markup of the bird’s own file, and the part around the frame is the part of today', async ({
+test('the range view in the frame is the markup of the bird’s own file, and the part around the frame is the part of a page without sightings', async ({
   page, context, baseURL,
 }) => {
   const bird = BOTH[0]
   await visitor(context, baseURL)
-  await open(page, bird.id)
+  await openWithoutSightings(page, context, bird.id)
   await expect(side(page).locator('#sources')).toBeAttached()
-  const today = await side(page).evaluate(part => ({
+  const without = await side(page).evaluate(part => ({
     view: part.querySelector('section.sx-range > div.sx-map').outerHTML, part: part.innerHTML,
   }))
 
@@ -287,13 +300,13 @@ test('the range view in the frame is the markup of the bird’s own file, and th
   const framed = await side(page).evaluate(part => {
     const view = part.querySelector('.mf-range > div.sx-map')
     const outer = view.outerHTML
-    // Take the frame out and put the range view back where the frame stands: the part of today.
+    // Take the frame out and put the range view back where the frame stands: the part of a page without sightings.
     const copy = part.cloneNode(true) as HTMLElement
     copy.querySelector('.map-frame').replaceWith(copy.querySelector('.mf-range > div.sx-map'))
     return { view: outer, part: copy.innerHTML }
   })
-  expect(framed.view).toBe(today.view)
-  expect(framed.part).toBe(today.part)
+  expect(framed.view).toBe(without.view)
+  expect(framed.part).toBe(without.part)
 })
 
 // ---- the arrows ----
@@ -912,14 +925,14 @@ test('the part waits for the map of sightings, so the frame is there when the pa
   expect(await page.locator('.card-page .sheet').evaluate(sheet => sheet.lastElementChild.localName)).toBe('app-bird-side')
 })
 
-test('a map of sightings that has not come after the page’s three seconds is not waited for: the page is today’s, and stays so', async ({
+test('a map of sightings that has not come after the page’s three seconds is not waited for: the page is the page without sightings, and stays so', async ({
   page, context, baseURL,
 }) => {
   const bird = BOTH[0]
   await visitor(context, baseURL)
-  await open(page, bird.id)
+  await openWithoutSightings(page, context, bird.id)
   await expect(side(page).locator('#sources')).toBeAttached()
-  const today = await partMarkup(page)
+  const without = await partMarkup(page)
 
   let arrive: () => void
   const held = new Promise<void>(release => arrive = release)
@@ -931,14 +944,14 @@ test('a map of sightings that has not come after the page’s three seconds is n
   await open(page, bird.id)
   await expect(side(page).locator('#sources')).toBeAttached({ timeout: 10_000 })
   expect(Date.now() - since, 'the part waited for its three seconds').toBeGreaterThan(2500)
-  expect(await partMarkup(page)).toBe(today)
+  expect(await partMarkup(page)).toBe(without)
 
   // The file comes: the page that is open is not drawn anew under its reader.
   const answered = page.waitForResponse(response => response.url().endsWith(`/${slugOf(bird)}.json`))
   arrive()
   await answered
   await twoFrames(page)
-  expect(await partMarkup(page)).toBe(today)
+  expect(await partMarkup(page)).toBe(without)
   // The next page of the bird has it.
   await page.keyboard.press('Escape')
   await openFromList(page, bird.id)
@@ -989,19 +1002,19 @@ const CANNOT = [
   { what: 'the bird’s file is another bird’s', file: (bird: Bird) => `${slugOf(bird)}.json`, answer: (route: Route) => route.fulfill({ json: madeUpFile(slugOf(BOTH[1])) }) },
 ]
 for (const { what, file, answer } of CANNOT) {
-  test(`when ${what}, the page is the page of today, and the next page asks again`, async ({ page, context, baseURL, guard }) => {
+  test(`when ${what}, the page is the page without sightings, and the next page asks again`, async ({ page, context, baseURL, guard }) => {
     const bird = BOTH[0]
     await visitor(context, baseURL)
-    await open(page, bird.id)
+    await openWithoutSightings(page, context, bird.id)
     await expect(side(page).locator('#sources')).toBeAttached()
-    const today = await partMarkup(page)
+    const without = await partMarkup(page)
 
     let fails = true
     guard.mayFail.push(/\/assets\/data\/bird-sightings\//)
     await serveMadeUp(context, (route, made) => fails && route.request().url().endsWith(`/${file(bird)}`) ? answer(route) : made(route))
     await open(page, bird.id)
     await expect(side(page).locator('#sources')).toBeAttached()
-    expect(await partMarkup(page)).toBe(today)
+    expect(await partMarkup(page)).toBe(without)
     await expect(side(page).locator('.map-frame, .mf-chip, svg.seenmap')).toHaveCount(0)
 
     fails = false
@@ -1029,14 +1042,14 @@ const PLANTED: [string, (piece: string) => string, RegExp][] = [
   ['something that is no piece of a page', () => '<p class="seen">Recorded sightings</p>', /it is not one piece of a page/],
 ]
 for (const [what, plant, why] of PLANTED) {
-  test(`a piece that holds ${what} is refused whole: nothing of it runs or is drawn, and the page is the page of today`, async ({
+  test(`a piece that holds ${what} is refused whole: nothing of it runs or is drawn, and the page is the page without sightings`, async ({
     page, context, baseURL, guard,
   }) => {
     const bird = BOTH[0]
     await visitor(context, baseURL)
-    await open(page, bird.id)
+    await openWithoutSightings(page, context, bird.id)
     await expect(side(page).locator('#sources')).toBeAttached()
-    const today = await partMarkup(page)
+    const without = await partMarkup(page)
 
     const said: string[] = []
     page.on('console', message => { if (message.type() === 'error') said.push(message.text()) })
@@ -1051,7 +1064,7 @@ for (const [what, plant, why] of PLANTED) {
     await open(page, bird.id)
     await expect(side(page).locator('#sources')).toBeAttached()
 
-    expect(await partMarkup(page)).toBe(today)
+    expect(await partMarkup(page)).toBe(without)
     await expect(page.locator('.map-frame, .mf-chip, svg.seenmap, .seen')).toHaveCount(0)
     expect(await page.evaluate(() => (window as unknown as { sightingsRan?: boolean }).sightingsRan), 'nothing ran').toBeUndefined()
     expect(said.filter(line => /^The map of recorded sightings was not drawn/.test(line)).length).toBe(1)
@@ -1266,9 +1279,15 @@ test('a page that is served the made-up maps says so on every one, and the look 
 // ---- the build as it is ----
 
 // Which birds the build's own list names. The tests below follow the list: a bird it does not name has the page
-// it had before there was a frame, and until a download of counts is taken in the list names no bird.
+// it had before there was a frame. Since the first downloads of counts were taken in the list names most birds,
+// the birds of this file among them. So the first of the tests also takes, of the cards in their order, the first
+// that has the part "The bird" and that the list does not name, and the first without the part that it does not
+// name, where there is such a card. (e2e/sightings-maps.spec.ts holds the build's own pages of birds with a map.)
 const LISTED: Record<string, string> = JSON.parse(repo('src/assets/data/bird-sightings/index.json')).birds
-const NOT_LISTED = [...BOTH.slice(0, 2), RANGE_ONLY, ALONE].filter(bird => !(bird.scientific in LISTED))
+const unnamed = (withThePart: boolean) => CARDS
+  .filter(c => !(c['Scientific name'] in LISTED) && c['Scientific name'] in PARTS === withThePart).slice(0, 1).map(c => card(c['Common name']))
+const NOT_LISTED = [...new Map([...BOTH.slice(0, 2), RANGE_ONLY, ALONE].filter(bird => !(bird.scientific in LISTED))
+  .concat(unnamed(true), unnamed(false)).map(bird => [bird.id, bird])).values()]
 
 for (const bird of NOT_LISTED) {
   test(`on the build as it is, a bird the list of sightings does not name has no frame, no chip and no arrow (${bird.name})`, async ({
@@ -1287,7 +1306,7 @@ for (const bird of NOT_LISTED) {
 
     // A second card of the visit does not ask for the list again.
     await page.keyboard.press('Escape')
-    await openFromList(page, NOT_LISTED.find(other => other !== bird).id)
+    await openFromList(page, (NOT_LISTED.find(other => other !== bird) ?? bird).id)
     await page.waitForLoadState('networkidle')
     expect(guard.requests.filter(url => url.includes('/bird-sightings/')).length).toBe(1)
   })
