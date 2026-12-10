@@ -920,7 +920,8 @@ every line of that list to being a row of every language file,
 but for the legend's line of a name that is joined for a region,
 which it holds to standing last in the list and to a row of the table of names,
 the service worker's lists to naming no file of the sightings,
-and what the site serves to saying nothing of made-up counts.
+and what the site serves to saying nothing of made-up counts,
+with a record of a download saying in its one field for it that its counts are not made up and speaking of made-up counts nowhere else.
 Its last tests read the maps that were taken in,
 as plain data and with no Python:
 the list,

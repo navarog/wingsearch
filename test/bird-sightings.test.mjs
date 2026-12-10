@@ -122,8 +122,22 @@ test('the repository’s maps of sightings are the files that were taken in, eac
 // Made-up counts are for the tool's tests, the browser tests and pictures. The way in refuses them and the
 // check names a made-up piece (the tests above); this is the plain look at what the site would serve.
 test('nothing the site serves of the sightings says that it is made up, and the maker of made-up files writes outside the repository', needsPython, () => {
-  for (const file of [...files(SERVED), ...files(HERE).filter(file => file.startsWith(`${HERE}/record/`))])
-    assert.doesNotMatch(read(file), /made[-_ ]up|not data/i, file)
+  const speaksOfMadeUp = /made[-_ ]up|not data/i
+  for (const file of files(SERVED)) assert.doesNotMatch(read(file), speaksOfMadeUp, file)
+  // A record has one field for it, which the way in reads, and a record of a download says `false` there.
+  // That field is the one place where a record has the words: the look is at everything else of it.
+  const ofRecord = text => (JSON.parse(text).made_up === false ? text.replace('"made_up": false', '') : text)
+  for (const file of files(HERE).filter(file => file.startsWith(`${HERE}/record/`)))
+    assert.doesNotMatch(ofRecord(read(file)), speaksOfMadeUp, file)
+  // The look is alive: a record that says its counts are made up, in the field or in a text, is named, and so
+  // is one that says in the field that they are not and in a text that they are.
+  for (const [what, record] of [
+    ['the field says so', { bird: 'A bird', made_up: true }],
+    ['a text says so', { bird: 'A bird', made_up: false, words: { heading: 'Made-up counts, not data' } }],
+    ['the field stands twice', { bird: 'A bird', made_up: false, also: [{ made_up: false }] }],
+    ['no field', { bird: 'A bird', words: { heading: 'not data' } }],
+  ]) assert.match(ofRecord(JSON.stringify(record, null, 1)), speaksOfMadeUp, what)
+  assert.doesNotMatch(ofRecord(JSON.stringify({ bird: 'A bird', made_up: false, words: {} }, null, 1)), speaksOfMadeUp)
   // made_up_site.py refuses a folder of the repository, of a build, and one that lies in either.
   for (const folder of ['.', 'src/assets/data/bird-sightings', 'scripts/bird-side/sightings/record', 'dist/wingsearch', 'dist/made-up']) {
     const done = run('made_up_site.py', [folder])
