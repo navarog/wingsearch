@@ -4342,11 +4342,11 @@ A bonus card keeps its dialog.
   at the end of the page,
   or before the bird side on a page that has one.
   That is some way down:
-  on the 509 pages that have a plate,
+  on the 525 pages that have a plate,
   as they open,
   the plate's frame begins 1.5 to 3.3 heights of the window down the page at 390×844 (1.8 on the middle one),
   0.8 to 2.8 at 768×1024 (1.8) and 1.1 to 3.7 at 1000×800 (2.5),
-  measured on 8 Dec 2026.
+  measured on 10 Dec 2026.
   - **The answer comes in two steps, so that nothing moves.**
     At once the plate's place, without a credit (`credit: null`), and the credit when the file is there; if the file cannot be fetched the answer turns to `null` and the place is given up.
     A file that fails at once, as it does without a connection, takes the place away before the page is shown.
