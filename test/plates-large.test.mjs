@@ -339,7 +339,8 @@ test('the import passes a plate with its larger picture and writes both, and the
     const without = some(plate => !plate.large, 'without a larger picture')
     const result = await importOf({ [plain]: plates[plain], [without]: plates[without] }, { mode: [] })
     assert.equal(result.code, 0, result.stderr)
-    assert.deepEqual(result.written, [`${plain}.webp`, `${without}.webp`, 'large'].sort())
+    // (With the pictures the import writes the list of the files that are offered under a ShareAlike licence.)
+    assert.deepEqual(result.written, [`${plain}.webp`, `${without}.webp`, 'large', 'share-alike.txt'].sort())
     assert.deepEqual(result.writtenLarge, [`${plain}.webp`])
     assert.equal(result.credits[plain].large, 'scan')
     assert.equal(result.credits[without].large, undefined)
@@ -456,7 +457,7 @@ test('the import holds an enlarged picture to its upscaler: named whole, twice a
         plate.large.scan = [Math.ceil(plate.large.size[0] / 2), Math.ceil(plate.large.size[1] / 2)]
     }))
     assert.notEqual(underLicence.code, 0)
-    assert.match(underLicence.stderr, new RegExp(`^${licensed} .*"large\\.upscaled": the scan is under a licence that asks for credit`, 'm'))
+    assert.match(underLicence.stderr, new RegExp(`^${licensed} .*"large\\.upscaled": the picture is under a licence that asks for credit\\. Its credit says what this site changed, and that nothing in it was drawn; an enlarged picture holds pixels that are no pixel of its source: such a plate is not enlarged by an upscaler`, 'm'))
     assert.match(upscaler, /if record\.get\("licence"\) is not None:\n\s+print\([^\n]+\n[^\n]+\n\s+continue/)
 
     for (const id of enlarged.slice(0, 1)) {

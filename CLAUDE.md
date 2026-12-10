@@ -769,6 +769,9 @@ the cutter asks no server for anything and mirrors nothing,
 a script that the folder's README starts by its path has its `#!` line and its executable bit,
 the numbers the folder's README and this file give for the pack are the records',
 what the two say of the Emu's page is what the held list quotes of it,
+no text says that nothing else of the site is under a ShareAlike licence,
+which the words of Wikipedia on the birds' pages are,
+and the three texts that speak of it say that nothing else changes licence,
 and the feature's strings are in every language file.
 It also runs `scripts/plates/import-plates.py`,
 which is the rule:
@@ -785,6 +788,29 @@ a licence that is not listed,
 a ported one,
 and a page whose statement of a licence is unclear or names two among them,
 on a licensed plate whose page is changed into one that offers several versions of the licence with one tag,
+which is taken under 4.0 where that is among them and under the newest of them otherwise,
+on a made-up record of every listed licence,
+beside a ground and alone,
+whose credit has to name the licence its picture is offered under exactly where the licence is a ShareAlike one,
+on three plates at once whose files of a ShareAlike licence have to be the rows of the list beside the pictures and no other file,
+with `--check` failing on a list that lacks one or has one too many,
+on a made-up person's own picture under CC BY-SA 3.0 whose page also offers the GNU Free Documentation License,
+with its title and its copyright notice,
+refused with another offered licence than the rule gives,
+without the line on the freer pictures that were looked at,
+with an author that its page's author field does not name and with a public-domain statement or another source beside it,
+on a picture and a scan whose page names the holder only as an account,
+and on the Black Vulture's record written that way,
+which is refused for its public-domain mark and for the library its page names,
+on an edited picture under a licence,
+which passes with what was done in its credit and is refused with a change of colour or an upscaled larger picture,
+on a made-up person's own picture under CC BY 4.0 and on one under CC0,
+which passes on its maker's word and is refused beside a licence or without the page's words for CC0,
+on four made-up licensed records whose page states CC0 beside the licence,
+in each way a page writes CC0,
+which are refused,
+on a licensed picture whose painted scene was left out,
+which passes with the scene in the list of files' words for what was changed,
 on a plate that is held back by one line and brought back by taking the line out,
 on a plate whose painted scene was left out whose record does not say so and on a record that says so of a plate that is none,
 on two made-up plates from a book at the Internet Archive with a picture made by the test,
@@ -796,6 +822,7 @@ a plate's record that says the source states no rights passes while the fetched 
 and is refused when a copyright notice stands in the words of any of its fields,
 until the plate's record quotes it.
 It runs it again with a made-up file page of Wikimedia Commons: a record that says nothing of a second version of its file is refused when the page's file history lists two.
+And with the made-up page of a picture whose licence stands in the words "I, the copyright holder of this work": a record with a licence that does not quote those words is refused.
 With `PLATES_FETCHED=<folder>` it runs `check-fetched.py` on a folder that holds the fetched files and,
 where numpy,
 pillow and scipy are installed in the versions the cutter pins,
@@ -808,13 +835,21 @@ a painted wash and a named rectangle are left out,
 a pale part of the bird that is named is kept,
 no kept pixel differs from the drawn one,
 and the same settings give the same bytes twice.
+`tools/card-pages/share-alike.test.mjs`,
+part of `npm run test:pages`,
+holds the build to serving the list of the picture files that are offered under a ShareAlike licence as the repository has it,
+to every file the list names being a file of the build,
+to the list's rows being the pictures of the plates whose credit names an offered licence,
+and to a service worker that fetches the list for nobody ahead of time.
 
 `test/plate-style.test.mjs` holds the plates that were edited after the cut (see "A plate can be edited after the cut" under "The historical plates").
 Without the scans it holds what can be held from the files of the repository:
 a picture of the pack that is not the cutter's has an `edit` in its record that pins it and no other picture has one,
 every mask is the 1-bit file its record pins and no mask is left over,
 every credit says what the record's operations make and nothing else,
-no edit has an operation that changes a colour and no licensed plate has an edit,
+no edit has an operation that changes a colour,
+on a licensed plate either,
+which may be edited like any other,
 the three plates that were looked at and left are the files they were,
 a plate that the folder's README lists as looked at and left in a later batch,
 or as not mended,
@@ -1138,7 +1173,28 @@ that link followed,
 in a browser profile of the test's own where the address is answered by the test,
 with nothing leaving the site before the press;
 a made-up plate that rests on a licence alone,
-whose credit names no ground and says that the cut picture is under the same licence;
+whose credit names no ground and names the licence its picture is offered under,
+with a link to that licence's text;
+a made-up person's own picture under CC BY-SA 3.0,
+as it is cut and edited after the cut,
+whose credit names its maker,
+its title,
+its licence,
+its page's copyright notice,
+what this site changed and CC BY-SA 4.0 as the licence its picture is offered under,
+under the plate and in the bird's row,
+with each address read from its link,
+nothing cut off,
+each licence's name on one line and never the words "the same licence";
+a made-up picture under CC BY 4.0,
+which names no offered licence,
+and one under CC0,
+whose credit says that its maker waived all rights in it;
+on a first visit at 1280,
+1000 and 390px,
+with the cookie question unanswered,
+a press at the middle of each line of both licence links of such a credit,
+under the plate and in the list;
 nothing in the page moving when such a credit,
 the longest there is,
 arrives after the page is drawn;
@@ -4591,10 +4647,12 @@ A bonus card keeps its dialog.
     for a plate whose painted scene was left out,
     the sentence that it was edited ("A painted scene is left out, and the credit says so" under "The historical plates");
     one line for where the scan is from (`Scan:` with the holder the scan's page names, then the source, or `Source:` alone; the source's name is the link to the scan's page);
-    where the scan is under a licence that asks for credit,
-    one line that says the picture was cut to the card and names whom the licence asks to be named and the licence,
-    whose name is the link to its text (`LICENCE_LINE`; see "The historical plates");
-    where this site edited the plate after the cut,
+    where the scan or the picture is under a licence that asks for credit,
+    one line that says what this site changed in it and names whom the licence asks to be named and the licence,
+    whose name is the link to its text,
+    and for a ShareAlike licence the licence this site's picture is offered under,
+    a link too (`LICENCE_LINES`, `OFFERED_UNDER`; see "The historical plates");
+    where this site edited a plate without a licence after the cut,
     one line that says so and what was done (`EDITED_LINE`, `editedLine()`);
     the ground on which the plate is in the public domain (`GROUND_TEXT`);
     the other species on the plate;
@@ -7793,9 +7851,13 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   files of Wikimedia Commons and leaves of books at the Internet Archive,
   and a plate from another source passes with the same record;
   `test/plates.test.mjs` runs the import on two made-up plates from a book.
-  A plate passes on one of the five public-domain grounds,
+  A plate passes on one of the six public-domain grounds,
   on a licence the script's `ALLOWED_LICENCES` lists,
   or on both;
+  the sixth ground,
+  `cc0`,
+  is for a picture whose maker gave up their rights in it with CC0 1.0,
+  and no plate of the pack stands on it;
   a plate whose page states a licence that asks for credit,
   and whose record has none,
   is refused ("A licence that asks for credit" below).
@@ -8206,7 +8268,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     At that size a checker of single pixels and fine hatching look alike.
     A look at eight times the size, at the places where the enlarged picture has the most fine texture that the cut-out lacks, found the same change in all sixteen, and they were taken out.
     `test/plates-large.test.mjs` names the 49 and fails on an enlarged picture of one of them, so that one comes back only with a new look.
-    A plate whose scan is under a licence that asks for credit is never enlarged, and the import refuses a record that says it was: its credit says that the picture was cut and nothing else.
+    A plate under a licence that asks for credit is never enlarged,
+    and the import refuses a record that says it was:
+    its credit says what this site changed and that nothing in it was drawn,
+    and an enlarged picture holds pixels that are no pixel of its source.
     `cut-plate.py --check` holds an enlarged picture without the network:
     by its SHA-256,
     by its outline and by the two numbers measured again;
@@ -8233,12 +8298,20 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the credit in both places (under the page's plate and in the credits list),
   "adapted" in the credit where the picture was cut,
   and nothing under a licence with NC or ND or under a licence that is not clear.
-  A record can therefore hold a `licence`: its short name, its version, the address of its text and the `author` the licence asks to be named.
+  **Since 9 December 2026 the pack can also take a picture under an older version of the ShareAlike licence,
+  a person's own picture of our own time and a licensed picture that is edited after the cut;
+  no plate came in with that.**
+  Asked on that day, for every bird's page: free bird art in the plates' painted style, edited to the plates' standard, with the credit line the plates have, and never anything whose licence is unclear.
+  Answered the same day: bird art under CC BY-SA, yes.
+  Each such plate carries its own credit and "CC BY-SA 4.0" with a link, and this site's cut or edit of it is marked as published under CC BY-SA 4.0 too.
+  Only those image files carry it, and nothing else on the site changes licence.
+  Public domain, CC0 and CC BY stay first choice where a bird has both.
+  No model-made pictures, nothing painted in, the bird not altered.
+  A record can hold a `licence`: its short name, its version, the address of its text and the `author` the licence asks to be named.
   It stands beside a `ground` where the page states both, a public-domain mark for the plate and a licence for the scan, and in the place of one where the page states the licence alone.
-  `ALLOWED_LICENCES` lists licences by version,
-  CC BY 2.0 and CC BY-SA 4.0 today,
-  and a licence joins it only once its text has been read:
-  the folder's README says what each of the two asks and where the credit meets it.
+  `ALLOWED_LICENCES` lists licences by version: CC BY 2.0, 2.5, 3.0 and 4.0 and CC BY-SA 2.0, 2.5, 3.0 and 4.0.
+  A licence joins it only once its text has been read: the folder's README has the table of the texts as they were fetched and quotes, for each thing a credit must say, the clause that asks for it.
+  CC BY-SA 1.0 is not listed, because its text lets a changed work go out under 1.0 alone.
   The import refuses,
   each with a message that names the field:
   a licence that is not listed;
@@ -8264,34 +8337,115 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   which is how Wikimedia Commons writes the short name of a port (`CC BY-SA 3.0 de`),
   where the statement ends with it,
   and in brackets (`CC BY 2.0 (DE)`).
-  One tag that offers several versions (`CC-BY-SA-4.0,3.0,2.5,2.0,1.0`) states the record's version where that is among them.
-  The rule reads Creative Commons BY licences, by their tag, their name in words or the address of their text, and no other licence that asks for credit.
+  **A page with more than one offer.**
+  One tag that offers several versions (`CC-BY-SA-4.0,3.0,2.5,2.0,1.0`) is one offer:
+  the picture is taken under 4.0 where that is among them and under the newest of them otherwise,
+  and a record that names another of them is refused.
+  A page that offers the GNU Free Documentation License beside a Creative Commons licence is taken under the Creative Commons one, and the record quotes the page's words for both.
+  Two licences of different names on one page (CC BY beside CC BY-SA) are refused as unclear.
+  The rule reads Creative Commons BY licences,
+  by their tag,
+  their name in words or the address of their text,
+  CC0,
+  and the GNU Free Documentation License only to require its quote;
+  no other licence that asks for credit.
   The 35 plates that came in this way are scans the Biodiversity Heritage Library put on Flickr under CC BY 2.0, of plates that are in the public domain themselves.
   The author their credit names is that library, in the words of each page's Credit field and Flickr review; the artist stays in the credit's first line.
-  **The licence's line** is `LICENCE_LINE` in `plates.service.ts`,
+  **Whose work, and whom to name.**
+  `licence.of` is `"picture"` for a person's own picture and left out for a scan.
+  A person's own picture is credited to whom the page's author field names (`read.licenceAuthor` has to quote a field called Author, Artist, Creator or Photographer),
+  has no ground,
+  and is refused where its page states a public domain beside the licence or names somebody else the file comes from.
+  **A page that states CC0 beside a licence is out whichever way its record is written**:
+  a record with a `licence` is refused where the page's statement or the words quoted for the licence state CC0,
+  however the page writes it,
+  for a person's own picture,
+  an account's own work and a scan alike,
+  and a record on the ground `cc0` is refused where its page states a licence that asks for credit.
+  CC0 comes before every licence, and a page that states both does not say clearly which the picture is under.
+  The same author-field rule holds for any file, a scan too, whose licence stands in the words "I, the copyright holder of this work".
+  Where the page names that holder only as the account that put the file there,
+  the record says `"holder": "account"` and credits the account's name as the page prints it,
+  **if nothing else on the page speaks against it**:
+  the import then asks for those words of the page (`read.licence`),
+  for the source field's "Own work" (`read.ownWork`),
+  and refuses a public-domain statement beside the licence and another source (`scan.by`).
+  That is what keeps the Black Vulture's page (card 32) out, and what lets in an old plate that somebody scanned and offers as their own work with nothing else on its page.
+  The import reads the record and no page, so that the page's author field names nobody else is for whoever writes the record.
+  That the holder's words are quoted wherever the page has them is held where the fetched files are: `check-fetched.py` refuses a record with a licence whose fetched page has them unquoted.
+  `licence.title` and `licence.notice` hold the title the page gives the picture and the copyright notice it carries,
+  each quoted (`read.licenceTitle`, `read.licenceNotice`) and left out where the page has none.
+  **ShareAlike: under which licence this site's picture goes out.**
+  `licence.offered` says it,
+  and it is the import's rule (`offered_under()`),
+  never typed freely:
+  CC BY-SA 4.0 for a source under CC BY-SA 2.0,
+  2.5,
+  3.0 or 4.0,
+  because the text of each older version lets a changed work go out under a later version (the README quotes each clause).
+  The import refuses a record whose `offered` is anything else, and an `offered` on a licence without ShareAlike.
+  **The list of the files.**
+  The import writes `src/assets/cards/birds-plates/share-alike.txt`:
+  every picture file that is offered under a ShareAlike licence (the pack's file of such a plate, which for an edited plate is the edited picture, and its larger picture),
+  with its card,
+  its author,
+  its title,
+  its source,
+  the source's licence,
+  the licence it is offered under and what was changed.
+  It is generated from the records and from nothing else,
+  `--check` and `test/plates.test.mjs` fail on a list that is not what the records give,
+  the build serves it beside the pictures (`tools/card-pages/share-alike.test.mjs`),
+  and the front README names it under "License" with the sentence that nothing else changes licence.
+  **It lists no file today.**
+  **The order of choice.**
+  Public domain and CC0 first, then CC BY, and a ShareAlike licence only where none of those fits the bird.
+  The import sees one record a card and cannot look,
+  so a ShareAlike record holds `licence.freer`,
+  one line on which freer pictures of the bird were looked at and why none was taken,
+  and is refused without it.
+  For the 35 under CC BY 2.0 the records hold no other scan of the same plate, and nobody searched the sources for one.
+  **The licence's line** is one of four sentences,
+  `LICENCE_LINES` in `plates.service.ts` (a scan or a picture, with a title or without),
   "Adapted (cut to the card) from a scan by Biodiversity Heritage Library under CC BY 2.0.",
   with the licence's name as the link to its text.
   It is the same line under the page's plate and in the plate's row of the credits list (`licenceWords()` writes both),
-  and a translatable string with `{licence}` and `{author}` where the names go,
-  like the scan's line;
-  a translation that has lost one of the two places is not used.
-  "Adapted" is said of every licensed plate and means cut to the card and nothing else:
-  no such picture is redrawn,
-  recoloured,
-  flipped or retouched,
-  none is edited after the cut (the import refuses an `edit` beside a `licence`),
-  and the list's third paragraph says so.
-  None of them is a plate whose painted scene was left out either (above), and `test/plates.test.mjs` fails on the first that is: its credit and that paragraph would then have to say more.
-  **CC BY-SA** asks that a changed picture is offered under the same licence.
-  Such a credit ends with the sentence that the cut picture is offered under the same licence (`SAME_LICENCE`, for a credit with `sameLicence` in `plates.json`),
-  and the repository's README says for the files that a picture cut from a scan under a Creative Commons licence is under that licence and not under the repository's.
+  and a translatable string with `{what}`,
+  `{title}`,
+  `{author}` and `{licence}` where what was changed and the names go;
+  a translation that has lost one of its places is not used.
+  What stands in the brackets is everything this site did,
+  in the order it was done:
+  "cut to the card" (`CUT_TO_THE_CARD`),
+  "painted scene removed" where the cut left a painted scene out (`SCENE_CHANGED`),
+  and the words of the edit where the picture was edited after the cut.
+  **A licensed picture may be edited by the pack's tool** (the import no longer refuses an `edit` beside a `licence`),
+  and then has no separate line "Edited for Wingsearch":
+  what was changed is said once,
+  in the licence's line.
+  A licensed picture whose painted scene was left out has no line "Edited for Wingsearch: painted scene removed." either,
+  for the same reason;
+  the list of ShareAlike files says what was changed in the same words and the same order.
+  A change of colour (`levels`) stays refused for every plate, and an upscaled larger picture for every licensed one.
+  The page's copyright notice is printed after the sentence as the page writes it.
+  For a ShareAlike licence the line ends "This adapted picture is offered under CC BY-SA 4.0."
+  (`OFFERED_UNDER`), with that licence's name as the link to its text.
+  **It never says "the same licence"**: for a source under 3.0 that would be untrue.
+  "Adapted" is said of every licensed plate.
+  No such picture is drawn in, filled, repainted, recoloured or mirrored, and the list's third paragraph says so.
+  None of the 35 is edited after the cut, and none is a plate whose painted scene was left out.
   No plate of the pack is under CC BY-SA today: the one candidate (card 32) is held back because its page does not say clearly whom the licence asks to be named.
-  The tests show such a credit with a made-up plate (`e2e/made-up-licensed-plate.mjs`), which also rests on its licence alone.
-  **Public domain first.**
-  Where the records hold a public-domain scan of the same plate, the licensed one stays held back.
-  They hold none for these 35, and nobody searched the sources for another scan.
-  The pack's note and the list's first paragraph still say "all in the public domain".
-  That is true while every plate has a ground: `test/plates.test.mjs` fails on the first plate of the pack that rests on a licence alone, and the two sentences are then reworded.
+  The tests show such credits with made-up plates (`e2e/made-up-licensed-plate.mjs`):
+  a museum's scan that rests on its licence alone,
+  a person's own picture under CC BY-SA 3.0,
+  the same edited,
+  one whose page names only an account,
+  one under CC BY 4.0 and one under CC0.
+  **The pack's note and the list's first paragraph are worded for both kinds**:
+  "plates from old bird books and, where a credit says so, newer pictures by their makers, each in the public domain or under a free licence that its credit names".
+  They said "all in the public domain" until 9 December 2026.
+  `test/plates.test.mjs` holds every plate to a ground or a listed licence and every credit to naming the one it rests on.
+  **A painting of our own time stands under the option's name "Historical plates"**, which was not changed: that is the site owner's to rule on before the first such picture comes in.
 - **Every value a credit shows is quoted from a fetched file.**
   The files of Wikimedia Commons,
   renditions and file pages,
@@ -8491,10 +8645,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     which is the pack's file.
     The import and the tests compare the pack's file with `edit.picture` where a record has an `edit`.
     `plate_style.py check --scans <folder>` makes every edited picture again and compares the bytes.
-    A plate whose scan is under a licence that asks for credit is not edited,
-    and the import refuses an `edit` beside a `licence`:
-    such a credit says that the picture was cut to the card,
-    and the list says that nothing else was done to it.
+    A plate under a licence that asks for credit may be edited like any other since 9 December 2026: its credit then says what was done in the licence's own line ("A licence that asks for credit" above).
+    None of the 35 licensed plates of the pack is edited.
   - **The credit says it.**
     The import writes what was done into the plate's credit (`edited` in `plates.json`), in the tool's fixed words and order: "recut", "frame removed", "background removed", "edges softened".
     The page's plate and the plate's row of the credits list print "Edited for Wingsearch: " and those words, after the line where the scan is from (`editedLine()` in `plates.service.ts`).
@@ -8605,7 +8757,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   "Also on the plate",
   the sentence about the beak,
   the credits list's second paragraph,
-  the five grounds,
+  the five grounds that rest on an age,
   the three sentences a ground can have beside it and the sentence about a name that was first another bird's) is translated in German,
   Danish,
   Spanish,
@@ -8617,8 +8769,18 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   except where the word is the same as the English one ("Scan" in German and Dutch, "via" in four languages);
   no native speaker has read those translations.
   Lithuanian and Turkish show them in English.
-  The three strings about a licence (the credit's line, the sentence about the same licence and the list's third paragraph) came later and without translations:
+  The strings about a licence (the four forms of the credit's line,
+  "cut to the card",
+  "painted scene removed",
+  the sentence about the licence a picture is offered under and the list's third paragraph) came later and without translations:
   every language shows them in English until its translators have them.
+  So does the sixth ground, "Public domain: its maker waived all rights in it (CC0 1.0)".
+  Five wordings were retired on 9 December 2026:
+  the note's first paragraph and the list's first paragraph ("all in the public domain"),
+  the list's third paragraph ("nothing in it was redrawn, recoloured, flipped or retouched"),
+  the credit's line with "cut to the card" as fixed words,
+  and "This cut picture is offered under the same licence.".
+  The note's paragraph had nine translations, which went with it: the note's and the list's first paragraphs show in English in every language until a translator has the new rows.
   So did the six about a plate that was edited after the cut: the line `Edited for Wingsearch: {what}`, the four things that can have been done and the list's first paragraph as it read then.
   That paragraph was reworded once more, and again without translations, when the first plate came that was only cut again: it now names a new cut among the things this site did to some plates.
   And so did the three that came with the painted scenes:

@@ -35,7 +35,10 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { MADE_UP_CREDIT, MADE_UP_FACTS_CREDIT, MADE_UP_FACTS_RECORD, MADE_UP_ID, MADE_UP_RECORD, flatPicture } from '../e2e/made-up-plate.mjs'
-import { LICENSED_CREDIT, LICENSED_ID, LICENSED_RECORD } from '../e2e/made-up-licensed-plate.mjs'
+import {
+    ATTRIBUTION_CREDIT, ATTRIBUTION_RECORD, BY_ACCOUNT_CREDIT, BY_ACCOUNT_RECORD, EDITED_CREDIT, LICENSED_CREDIT, LICENSED_ID, LICENSED_RECORD,
+    OWN_WORK_CREDIT, OWN_WORK_RECORD, WAIVED_CREDIT, WAIVED_RECORD, editedRecord,
+} from '../e2e/made-up-licensed-plate.mjs'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
 const json = path => JSON.parse(readFileSync(join(root, path), 'utf8'))
@@ -58,8 +61,11 @@ const difference = (a, b) => a.filter(id => !b.includes(id)).sort(numeric)
 
 // And one folder, `large`: the larger pictures a card's page draws on a screen with more device
 // pixels, which test/plates-large.test.mjs holds to their records.
+// And one text, `share-alike.txt`: the list of the picture files that are offered under a ShareAlike
+// licence, which the import writes (further down).
+const SHARE_ALIKE_LIST = 'share-alike.txt'
 test('the pack directory holds nothing but <id>.webp', () => {
-    assert.deepEqual(onDisk.filter(name => !/^[1-9]\d*\.webp$/.test(name) && name !== 'large'), [])
+    assert.deepEqual(onDisk.filter(name => !/^[1-9]\d*\.webp$/.test(name) && name !== 'large' && name !== SHARE_ALIKE_LIST), [])
 })
 
 test('every picture has a record, a credit and an index entry, and the other way round', () => {
@@ -93,14 +99,15 @@ test('every picture is the file its record describes, cut to the card', () => {
 // What the site shows of a record. The import writes it; a credit changed by hand, or a record
 // changed without running the import, fails here (and so does the import's own --check, below).
 // "scan" is the institution that made the scan, or the citation it asks for.
-// "licence" is the licence that asks for credit, where the scan's page states one: its name and
-// version, the address of its text, whom it asks to be named, and "sameLicence" for a licence
-// that asks that a changed picture is offered under the same licence.
+// "licence" is the licence that asks for credit, where the page of the scan or of the picture
+// states one: its name and version, the address of its text, whom it asks to be named, whose work
+// it is of where that is a person's own picture, the title and the copyright notice where the page
+// gives them, and "offered" for a ShareAlike licence: the licence this site's picture goes out under.
 const scanOf = plate => plate.scan.cite ?? plate.scan.by
 const COMMONS = 'Wikimedia Commons'
 const ARCHIVE = 'Internet Archive'
 // Beside a ground that rests on a year, a painter who is known to have died less than 100 years ago.
-const painterOf = plate => plate.ground === 'artist' ? undefined : plate.evidence.painter
+const painterOf = plate => plate.ground === 'artist' ? undefined : plate.evidence?.painter
 // On the artist ground the credit has a line, "The artist died more than 100 years ago (name, year)". Where a
 // record says who drew the plate, the line counts those who drew it: the names of the credit's first line. A
 // record can have a year of death for someone else as well (the author of the plate's book, where the scan's
@@ -128,17 +135,25 @@ const lineNames = (artist, people) => {
 const NO_PORT = String.raw`(?![\w,-])(?!\s+(?!Generic\b|Unported\b|International\b)[A-Z])`
     + String.raw`(?!\s*\((?!(?:Generic|Unported|International)\))[A-Za-z][\w-]*\))`
     + String.raw`(?!\s+[a-z]{2}(?![\w-])\s*(?:$|[|,;.)\]"]|licen[cs]e\b|deed\b))`
-const LICENCES = {
-    'CC BY 2.0': {
-        url: 'https://creativecommons.org/licenses/by/2.0/',
-        states: new RegExp(String.raw`(?:[Aa]ttribution 2\.0|[Cc][Cc]-[Bb][Yy]-2\.0)${NO_PORT}`),
-    },
-    'CC BY-SA 4.0': {
-        url: 'https://creativecommons.org/licenses/by-sa/4.0/',
-        states: new RegExp(String.raw`(?:[Aa]ttribution-[Ss]hare ?[Aa]like 4\.0|[Cc][Cc]-[Bb][Yy]-[Ss][Aa]-4\.0)${NO_PORT}`),
-        sameLicence: true,
-    },
-}
+// A ShareAlike licence asks that a changed picture goes out under ShareAlike too, and every picture
+// of the pack is cut to the card. "offered" is the licence this site's picture goes out under: the
+// newest version, because the text of each older listed version lets a changed work go out under a
+// later one (section 4(b) of 2.0, 2.5 and 3.0; the folder's README quotes each).
+const LISTED = [['CC BY', '2.0'], ['CC BY', '2.5'], ['CC BY', '3.0'], ['CC BY', '4.0'],
+    ['CC BY-SA', '2.0'], ['CC BY-SA', '2.5'], ['CC BY-SA', '3.0'], ['CC BY-SA', '4.0']]
+const NEWEST_SHARE_ALIKE = { name: 'CC BY-SA', version: '4.0', url: 'https://creativecommons.org/licenses/by-sa/4.0/' }
+const LICENCES = Object.fromEntries(LISTED.map(([name, version]) => {
+    const shareAlike = name === 'CC BY-SA', number = version.replace('.', String.raw`\.`)
+    const named = shareAlike ? String.raw`(?:[Aa]ttribution-[Ss]hare ?[Aa]like ${number}|[Cc][Cc]-[Bb][Yy]-[Ss][Aa]-${number})`
+        : String.raw`(?:[Aa]ttribution ${number}|[Cc][Cc]-[Bb][Yy]-${number})`
+    return [`${name} ${version}`, {
+        name,
+        version,
+        url: `https://creativecommons.org/licenses/${shareAlike ? 'by-sa' : 'by'}/${version}/`,
+        states: new RegExp(named + NO_PORT),
+        ...(shareAlike ? { offered: NEWEST_SHARE_ALIKE } : {}),
+    }]
+}))
 // What the credit of an edited plate says was done, from the edit's operations, in the tool's fixed words
 // and order. A background that is taken away with a ground patch kept has that patch's rim softened.
 const EDITED_WORDS = [['recut', 'recut'], ['frame removed', 'remove-frame'], ['background removed', 'remove-background'], ['edges softened', 'fade']]
@@ -152,7 +167,10 @@ const licenceOf = plate => ({
     version: plate.licence.version,
     url: plate.licence.url,
     author: plate.licence.author,
-    ...(LICENCES[titleOf(plate.licence)]?.sameLicence ? { sameLicence: true } : {}),
+    ...(plate.licence.of === 'picture' ? { of: 'picture' } : {}),
+    ...(plate.licence.title === undefined ? {} : { title: plate.licence.title }),
+    ...(plate.licence.notice === undefined ? {} : { notice: plate.licence.notice }),
+    ...(LICENCES[titleOf(plate.licence)]?.offered ? { offered: LICENCES[titleOf(plate.licence)].offered } : {}),
 })
 const creditOf = plate => ({
     artist: plate.artist,
@@ -240,8 +258,9 @@ test('a credit under a licence names one the site owner allowed, the address of 
         assert.doesNotMatch(titleOf(licence), /NC|ND/, `${id}: a licence with NC or ND`)
         assert.equal(licence.url, allowed.url, `${id}: not the address of the text of ${titleOf(licence)}`)
         assert.ok(licence.author?.trim(), `${id}: nobody to name`)
-        assert.equal(licence.sameLicence, allowed.sameLicence, `${id}: sameLicence`)
-        assert.deepEqual(Object.keys(licence).sort(), ['author', 'name', 'url', 'version', ...(allowed.sameLicence ? ['sameLicence'] : [])].sort(), id)
+        assert.deepEqual(licence.offered, allowed.offered, `${id}: the licence this site's picture is offered under`)
+        const besides = ['of', 'title', 'notice'].filter(field => field in licence)
+        assert.deepEqual(Object.keys(licence).sort(), ['author', 'name', 'url', 'version', ...besides, ...(allowed.offered ? ['offered'] : [])].sort(), id)
     }
 })
 
@@ -263,7 +282,7 @@ test('a credit under a licence names one the site owner allowed, the address of 
 //
 // A plate of this list that was edited after the cut (the Asian Koel's frame, a painted background) is
 // still the survey's file and the survey's cut: "picture" is that cut, and the edit is beside it.
-const GROUNDS = ['artist', 'before-1870', 'us-before-1929', 'old-publication', 'printed-by-1849']
+const GROUNDS = ['artist', 'before-1870', 'us-before-1929', 'old-publication', 'printed-by-1849', 'cc0']
 const FIRST_IMPORT = `3 6 7 8 9 10 11 12 13 14 15 17 18 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 40 41 42 43 44 45 46 47 48 49 50
 51 53 54 56 58 59 62 63 64 67 69 72 73 75 76 77 78 79 80 81 83 84 86 87 88 89 90 91 92 93 94 95 96 97 100 101 102 103
 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 120 121 122 123 128 129 130 131 132 133 134 136 137 141
@@ -1169,6 +1188,8 @@ const run = args => new Promise(resolve => execFile(python, [script, ...args], {
     (error, stdout, stderr) => resolve({ code: error ? error.code : 0, stdout, stderr })))
 const writtenIn = folder => ({
     credits: JSON.parse(readFileSync(join(folder, 'out/data/plates.json'), 'utf8')).plates,
+    // The list of the picture files that are offered under a ShareAlike licence, as the import wrote it.
+    shareAlike: readFileSync(join(folder, 'out/cards/birds-plates', SHARE_ALIKE_LIST), 'utf8'),
     // The cards' pictures: the folder also holds the folder of the larger pictures.
     pictures: Object.fromEntries(readdirSync(join(folder, 'out/cards/birds-plates')).filter(name => name.endsWith('.webp'))
         .map(name => [name, readFileSync(join(folder, 'out/cards/birds-plates', name))])),
@@ -1218,6 +1239,8 @@ test('the import can ask no server for anything, and names no file but the recor
         'data/plates.json', 'decisions.json', 'extra-assets.json', 'hummingbirds.json', 'master.json', 'plates.json', 'records.json',
         'scripts/images/index-extra-assets.sh', 'scripts/plates/decisions.json', 'scripts/plates/import-plates.py',
         'scripts/plates/records.json', 'src/assets/data/plates.json',
+        // The list of the picture files that are offered under a ShareAlike licence, which it writes beside the pictures.
+        'share-alike.txt', 'src/assets/cards/birds-plates/share-alike.txt',
         // Named in its own notes as what cuts a picture, and as what edits one after the cut. The import runs
         // neither: the one thing it runs is above.
         'scripts/plates/cut-plate.py', 'scripts/plates/style/plate_style.py',
@@ -1299,7 +1322,7 @@ const REFUSED = [
     ['a Commons plate without the file\'s address', changed(ONE, plate => delete plate.scan.original), /"scan\.original"/],
     ['no statement of the source that the plate is in the public domain', changed(ONE, plate => { plate.pageSays.licence = 'CC-BY-SA-4.0' }),
         /"pageSays\.licence": the source's own statement that the plate is in the public domain/],
-    ['no ground', changed(ONE, plate => delete plate.ground), /"ground": None is none of artist, before-1870, us-before-1929, old-publication, printed-by-1849/],
+    ['no ground', changed(ONE, plate => delete plate.ground), /"ground": None is none of artist, before-1870, us-before-1929, old-publication, printed-by-1849, cc0/],
     ['a ground nobody decided', changed(ONE, plate => { plate.ground = 'old' }), /"ground": 'old' is none of/],
     ['no word on where the evidence was read', changed(ONE, plate => delete plate.evidence.read), /"evidence\.read"/],
 
@@ -1535,10 +1558,16 @@ const REFUSED = [
 
     // Only the licences the site owner allowed, by version. NC and ND never.
     ['licence: a version that is not listed', underLicence((licence, plate) => {
-        licence.version = '4.0'
-        licence.url = 'https://creativecommons.org/licenses/by/4.0/'
-        plate.pageSays.licence = plate.pageSays.licence.replace('CC-BY-2.0', 'CC-BY-4.0')
-    }), /"licence": CC BY 4\.0 is not a licence the site owner has allowed, which are CC BY 2\.0, CC BY-SA 4\.0\. A licence is allowed by version/],
+        licence.version = '1.0'
+        licence.url = 'https://creativecommons.org/licenses/by/1.0/'
+        plate.pageSays.licence = plate.pageSays.licence.replace('CC-BY-2.0', 'CC-BY-1.0')
+    }), new RegExp(`"licence": CC BY 1\\.0 is not a licence the site owner has allowed, which are ${Object.keys(LICENCES).join(', ').replaceAll('.', '\\.')}\\. A licence is allowed by version`)],
+    ['licence: ShareAlike in a version that is not listed', underLicence((licence, plate) => {
+        Object.assign(licence, { name: 'CC BY-SA', version: '1.0', url: 'https://creativecommons.org/licenses/by-sa/1.0/', offered: 'CC BY-SA 1.0', freer: 'none was found' })
+        plate.pageSays.licence = plate.pageSays.licence.replace('CC-BY-2.0', 'CC-BY-SA-1.0')
+    }), /"licence": CC BY-SA 1\.0 is not a licence the site owner has allowed/],
+    ['licence: a field that a licence does not hold', underLicence(licence => { licence.sameLicence = true }),
+        /"licence\.sameLicence": not something a licence's entry holds, which are name, version, url, author, of, holder, title, notice, offered, freer/],
     ['licence: one that asks for no credit and is not listed', changed(ONE, plate => {
         plate.licence = { name: 'CC0', version: '1.0', url: 'https://creativecommons.org/publicdomain/zero/1.0/', author: 'Somebody' }
     }), /"licence": CC0 1\.0 is not a licence the site owner has allowed/],
@@ -1581,7 +1610,7 @@ const REFUSED = [
         licence.version = '2.0 DE'
         licence.url = 'https://creativecommons.org/licenses/by/2.0/de/'
         plate.pageSays.licence = plate.pageSays.licence.replace('CC-BY-2.0', 'CC-BY-2.0-DE')
-    }), /"licence": CC BY 2\.0 DE is not a licence the site owner has allowed, which are CC BY 2\.0, CC BY-SA 4\.0\./],
+    }), /"licence": CC BY 2\.0 DE is not a licence the site owner has allowed, which are CC BY 2\.0, CC BY 2\.5, CC BY 3\.0, CC BY 4\.0, CC BY-SA 2\.0, /],
     ['a port: the page states it by the address of its text', changed(LICENSED, plate => { plate.pageSays.licence = plate.pageSays.licence.replace('CC-BY-2.0', 'https://creativecommons.org/licenses/by/2.0/fr/') }),
         /"pageSays\.licence": the page states CC BY 2\.0 FR, and the record says CC BY 2\.0\./],
     // Wikimedia Commons writes the short name of a port with a space and small letters ("CC BY-SA 3.0 de"),
@@ -1592,10 +1621,36 @@ const REFUSED = [
         /"pageSays\.licence": the page states CC BY 2\.0 DE, and the record says CC BY 2\.0\./],
     ['a port: its code stands in brackets', changed(LICENSED, plate => { plate.read.licence = [{ field: 'Licensing', words: 'This file is licensed under CC BY 2.0 (DE).' }] }),
         /"read\.licence": the quoted words name CC BY 2\.0 DE, and the record says CC BY 2\.0\./],
-    // One tag that offers several versions states the record's where that is among them (the test
-    // after this list shows one that passes), and its first otherwise.
+    // One tag that offers several versions states one of them by a rule, 4.0 where it is among them and
+    // the newest otherwise (the test after this list shows one that passes), and no other.
     ['a tag that offers several versions, and the record\'s is not among them', changed(LICENSED, plate => { plate.pageSays.licence = plate.pageSays.licence.replace('CC-BY-2.0', 'CC-BY-2.5,1.0') }),
         /"pageSays\.licence": the page states CC BY 2\.5, and the record says CC BY 2\.0\./],
+    ['a tag that offers several versions, and the record takes an older one than the rule gives', changed(LICENSED, plate => { plate.pageSays.licence = plate.pageSays.licence.replace('CC-BY-2.0', 'CC-BY-2.5,2.0,1.0') }),
+        /"licence\.version": the page offers CC BY under 2\.5, 2\.0, 1\.0\. Such a picture is taken under 4\.0 where that is among them and under the newest of them otherwise, which is 2\.5; the record says 2\.0/],
+    ['two tags of one licence, and the record takes the older version', changed(LICENSED, plate => { plate.pageSays.licence = plate.pageSays.licence.replace('CC-BY-2.0', 'CC-BY-3.0 | CC-BY-2.0') }),
+        /"licence\.version": the page offers CC BY under 3\.0, 2\.0\. .* which is 3\.0; the record says 2\.0/],
+    // What a ShareAlike licence adds, and only such a licence.
+    ['a licence without ShareAlike that says what the picture is offered under', underLicence(licence => { licence.offered = 'CC BY 2.0' }),
+        /"licence\.offered": for a picture under a ShareAlike licence only\. CC BY 2\.0 asks for credit, and for no licence on a changed picture/],
+    ['a line about freer pictures that says nothing', underLicence(licence => { licence.freer = ' ' }), /"licence\.freer": empty; leave the field out/],
+    // Whose work the licence is of, the title and the notice.
+    ['licence: of something the site has no words for', underLicence(licence => { licence.of = 'photograph' }), /"licence\.of": whose work the licence is of: "picture" for a person's own picture/],
+    // A library's scan that is said to be an account's own: the page's words for the licence are not the holder's, its
+    // source field says nothing of an own work, and its public-domain mark and the library it names speak against it.
+    ['licence: an account as the holder, on a page that names a library', underLicence(licence => { licence.holder = 'account' }),
+        /"read\.licence": the page's words "I, the copyright holder of this work"[^]*"read\.ownWork": the words of the page's source field[^]*"pageSays\.licence": the page states beside the licence that the picture is in the public domain\. That speaks against the file being the account's own to license[^]*"scan\.by": the page names somebody else the file comes from/],
+    ['licence: a holder that is no account', underLicence(licence => { licence.holder = 'library' }), /"licence\.holder": "account", where the page names the holder of the copyright only as the account that put the file there; left out otherwise/],
+    ['licence: a title without the page\'s words for it', underLicence(licence => { licence.title = 'Plate 353' }), /"read\.licenceTitle": the words of a fetched page that state it/],
+    ['licence: a title that is not in the words quoted', underLicence((licence, plate) => {
+        licence.title = 'Plate 353'
+        plate.read.licenceTitle = [{ field: 'Title', words: 'Plate 35' }]
+    }), /"read\.licenceTitle": the words of the page that hold the title the page gives the picture, "Plate 353", as the record writes it/],
+    ['licence: words for a title the record does not have', changed(LICENSED, plate => { plate.read.licenceTitle = [{ field: 'Title', words: 'Plate 353' }] }),
+        /"read\.licenceTitle": words for something the record does not show/],
+    ['licence: a notice that is no copyright notice', underLicence((licence, plate) => {
+        licence.notice = 'All rights reserved'
+        plate.read.licenceNotice = [{ field: 'Description', words: 'All rights reserved' }]
+    }), /"licence\.notice": the copyright notice the page carries, as it is written there; leave the field out where the page has none/],
     ['licence: the one to name is a part of the name the page gives', underLicence(licence => { licence.author = 'Library' }),
         /"read\.licenceAuthor": the words of the page that name Library, whom the record says the licence asks to be named: the name whole, and not a part of a longer name/],
 
@@ -1716,17 +1771,24 @@ test('the import takes the credit "artist not named" where the record quotes the
 })
 
 // A file of Wikimedia Commons can be offered under several versions of one licence at once, which its
-// page states with one tag and one sentence. Such a page states the record's version where that is
-// among them. No plate of the pack has such a page, so a licensed plate's record is changed into one.
-test('one tag that offers several versions of a licence states the record\'s version, where that is among them', needsPython, async () => {
-    const offered = changed(LICENSED, plate => {
-        plate.pageSays.licence = plate.pageSays.licence.replace('CC-BY-2.0', 'CC-BY-2.5,2.0,1.0')
-        plate.read.licence = [{ field: 'Licensing', words: 'This file is licensed under the Creative Commons Attribution 2.5 Generic, 2.0 Generic and 1.0 Generic license.' }]
+// page states with one tag and one sentence, or with two tags. Such a page states one of them, by a
+// rule and not by the record's choice: 4.0 where it is among them, and the newest of them otherwise.
+// No plate of the pack has such a page, so a licensed plate's record is changed into one.
+test('a page that offers several versions of a licence states one of them: 4.0 where it is among them, and the newest otherwise', needsPython, async () => {
+    const under = (tag, words, version) => changed(LICENSED, plate => {
+        plate.pageSays.licence = plate.pageSays.licence.replace('CC-BY-2.0', tag)
+        plate.read.licence = [{ field: 'Licensing', words }]
+        Object.assign(plate.licence, { version, url: LICENCES[`CC BY ${version}`].url })
     })
-    assert.match(offered[LICENSED].pageSays.licence, /CC-BY-2\.5,2\.0,1\.0/)
-    const run = await runImport(offered)
-    assert.equal(run.code, 0, run.stderr)
-    assert.match(run.stderr, /^1 plates pass: .*; 1 under a licence that asks for credit, 1 CC BY 2\.0; /m)
+    for (const [tag, words, version] of [
+        ['CC-BY-2.5,2.0,1.0', 'This file is licensed under the Creative Commons Attribution 2.5 Generic, 2.0 Generic and 1.0 Generic license.', '2.5'],
+        ['CC-BY-4.0,3.0,2.5,2.0,1.0', 'This file is licensed under the Creative Commons Attribution 4.0 International, 3.0 Unported, 2.5 Generic, 2.0 Generic and 1.0 Generic license.', '4.0'],
+        ['CC-BY-3.0 | CC-BY-2.5,2.0,1.0', 'This file is licensed under the Creative Commons Attribution 3.0 Unported license. | Attribution 2.5 Generic, 2.0 Generic and 1.0 Generic', '3.0'],
+    ]) {
+        const run = await runImport(under(tag, words, version))
+        assert.equal(run.code, 0, `${tag}: ${run.stderr}`)
+        assert.match(run.stderr, new RegExp(`^1 plates pass: .*; 1 under a licence that asks for credit, 1 CC BY ${version.replace('.', '\\.')}; `, 'm'), tag)
+    }
 })
 
 // Two small letters after a version are a port's code where the statement ends with them ("CC BY 2.0 de", which
@@ -1934,8 +1996,8 @@ test('a plate whose painted scene was left out says so in its record and its cre
 // A plate can rest on a licence alone: no public-domain ground, and a licence that asks for credit.
 // No plate of the pack does today, so this one is made up as well (e2e/made-up-licensed-plate.mjs):
 // a museum's photograph of a plate, under CC BY-SA 4.0. That licence also asks that a changed
-// picture is offered under the same licence, which the credit carries as "sameLicence" so that
-// the site says so. A plate under CC BY 2.0 has no such mark.
+// picture is offered under ShareAlike too, and the credit carries the licence this site's picture
+// goes out under as "offered", so that the site names it. A plate under CC BY 2.0 has no such mark.
 test('a plate that rests on a licence alone passes, and a ShareAlike licence is marked in its credit', needsPython, async () => {
     const pictures = mkdtempSync(join(tmpdir(), 'plates-pictures-'))
     try {
@@ -1948,8 +2010,8 @@ test('a plate that rests on a licence alone passes, and a ShareAlike licence is 
         const run = await runImport({ [LICENSED_ID]: licensed }, { pictures, mode: [] })
         assert.equal(run.code, 0, run.stderr)
         assert.deepEqual(run.written.credits, { [LICENSED_ID]: LICENSED_CREDIT })
-        assert.match(run.stderr, /^1 plates pass: 0 artist, 0 before-1870, 0 us-before-1929, 0 old-publication, 0 printed-by-1849; 1 under a licence that asks for credit, 1 CC BY-SA 4\.0; /m)
-        assert.equal(manifest[LICENSED].licence.sameLicence, undefined, 'CC BY 2.0 does not ask for the same licence')
+        assert.match(run.stderr, /^1 plates pass: 0 artist, 0 before-1870, 0 us-before-1929, 0 old-publication, 0 printed-by-1849, 0 cc0; 1 under a licence that asks for credit, 1 CC BY-SA 4\.0; 1 picture files offered under a ShareAlike licence; /m)
+        assert.equal(manifest[LICENSED].licence.offered, undefined, 'CC BY 2.0 asks for no licence on a changed picture')
 
         // It is held to the rule for licences: without whom to name, or under NC, it is refused.
         const nobody = structuredClone(licensed)
@@ -1969,6 +2031,471 @@ test('a plate that rests on a licence alone passes, and a ShareAlike licence is 
         const bare = await runImport({ [LICENSED_ID]: neither }, { pictures })
         assert.match(bare.stderr, /"pageSays\.licence": the source's own statement that the plate is in the public domain/)
         assert.match(bare.stderr, /"ground": None is none of artist, before-1870, us-before-1929, old-publication/)
+        // What ShareAlike adds is held too: the licence the picture is offered under is the rule's, and
+        // the line on the freer pictures that were looked at first is there.
+        const typed = structuredClone(licensed)
+        typed.licence.offered = 'CC BY 4.0'
+        assert.match((await runImport({ [LICENSED_ID]: typed }, { pictures })).stderr,
+            /"licence\.offered": "CC BY-SA 4\.0", the licence this site's picture is offered under\. For a picture under CC BY-SA 4\.0 the rule gives that same version, and nothing else is taken/)
+        const unsaid = structuredClone(licensed)
+        delete unsaid.licence.offered
+        assert.match((await runImport({ [LICENSED_ID]: unsaid }, { pictures })).stderr, /"licence\.offered": "CC BY-SA 4\.0"/)
+        const unlooked = structuredClone(licensed)
+        delete unlooked.licence.freer
+        assert.match((await runImport({ [LICENSED_ID]: unlooked }, { pictures })).stderr,
+            /"licence\.freer": one line on which freer pictures of the bird were looked at \(public domain and CC0 first, then CC BY\) and why none was taken/)
+    } finally {
+        rmSync(pictures, { recursive: true, force: true })
+    }
+})
+
+// ---- What the pack can take since 9 December 2026 -------------------------------------------------
+//
+// Asked on 9 December 2026, for every bird's page: free bird art in the plates' painted style, edited to
+// the plates' standard and credited as the plates are, and never anything whose licence is unclear.
+// Answered the same day: bird art under CC BY-SA, yes; each such plate carries its own credit and
+// "CC BY-SA 4.0" with a link, and this site's cut or edit of it is marked as published under
+// CC BY-SA 4.0 too; only those image files carry it, and nothing else on the site changes licence;
+// public domain, CC0 and CC BY stay first choice where a bird has both; no model-made pictures,
+// nothing painted in, the bird not altered.
+//
+// No plate came in with that. What follows shows each rule on records that are made up, laid on a
+// picture of the pack or on a flat one (e2e/made-up-licensed-plate.mjs).
+
+/** The rows of the list of picture files that are offered under a ShareAlike licence: its lines of fields. */
+const rowsOf = list => list.split('\n').filter(line => line.includes('\t')).map(line => line.split('\t'))
+/** That list's rows as the records give them, by this test's own reckoning: [file, card, source's licence, offered under]. */
+const shareAlikeFiles = records => Object.entries(records).filter(([, plate]) => plate.licence?.name === 'CC BY-SA')
+    .flatMap(([id, plate]) => [`${id}.webp`, ...(plate.large ? [`large/${id}.webp`] : [])]
+        .map(file => [file, id, titleOf(plate.licence), titleOf(NEWEST_SHARE_ALIKE)]))
+const brief = rows => rows.map(row => [row[0], row[1], row[6], row[8]])
+
+/** A record changed into one under a listed licence, as a page of Wikimedia Commons states it: a tag, and a sentence. */
+const tagOf = (name, version) => `${name.replace(' ', '-')}-${version}`
+const sentenceOf = (name, version) => `This file is licensed under the Creative Commons Attribution${name === 'CC BY-SA' ? '-Share Alike' : ''} ${version} `
+    + `${{ '4.0': 'International', '3.0': 'Unported' }[version] ?? 'Generic'} license.`
+const under = (name, version) => plate => {
+    const listed = LICENCES[`${name} ${version}`]
+    // What the page says of the public domain stays; the licence it states is the new one.
+    plate.pageSays.licence = [tagOf(name, version), ...plate.pageSays.licence.split(' | ').filter(part => /PD/.test(part))].join(' | ')
+    plate.read.licence = [{ field: 'Licensing', words: sentenceOf(name, version) }]
+    plate.licence = {
+        name, version, url: listed.url, author: plate.licence.author,
+        ...(listed.offered ? { offered: titleOf(listed.offered), freer: 'No scan of this plate that is in the public domain or under CC BY was found.' } : {}),
+    }
+}
+/** A folder with these pictures in it, which the caller takes away. */
+const picturesOf = files => {
+    const folder = mkdtempSync(join(tmpdir(), 'plates-pictures-'))
+    mkdirSync(join(folder, 'large'))
+    for (const [name, data] of Object.entries(files)) writeFileSync(join(folder, name), data)
+    return folder
+}
+const pinned = data => ({ bytes: data.length, sha256: sha256(data) })
+
+test('the import passes a made-up record of every listed licence, beside a ground and alone, and writes its credit and the licence its picture is offered under', needsPython, async () => {
+    const flat = flatPicture()
+    const pictures = picturesOf({ [`${LICENSED_ID}.webp`]: flat })
+    try {
+        assert.deepEqual(Object.keys(LICENCES), ['CC BY 2.0', 'CC BY 2.5', 'CC BY 3.0', 'CC BY 4.0', 'CC BY-SA 2.0', 'CC BY-SA 2.5', 'CC BY-SA 3.0', 'CC BY-SA 4.0'])
+        assert.notEqual(plates[LICENSED].ground, undefined)
+        const runs = await Promise.all(LISTED.flatMap(([name, version]) => {
+            // Beside a ground: a plate of the pack whose page states a licence beside its public-domain mark.
+            const beside = changed(LICENSED, under(name, version))
+            // Alone: the made-up museum's scan, with no ground at all.
+            const alone = { ...structuredClone(LICENSED_RECORD), picture: pinned(flat) }
+            under(name, version)(alone)
+            return [runImport(beside, { mode: [] }), runImport({ [LICENSED_ID]: alone }, { pictures, mode: [] })]
+        }))
+        LISTED.forEach(([name, version], at) => {
+            const listed = LICENCES[`${name} ${version}`]
+            for (const [what, run, id, record] of [['beside a ground', runs[2 * at], LICENSED, plates[LICENSED]], ['alone', runs[2 * at + 1], LICENSED_ID, LICENSED_RECORD]]) {
+                assert.equal(run.code, 0, `${name} ${version}, ${what}: ${run.stderr}`)
+                const credit = run.written.credits[id]
+                assert.deepEqual(credit.licence, { name, version, url: listed.url, author: record.licence.author, ...(listed.offered ? { offered: NEWEST_SHARE_ALIKE } : {}) },
+                    `${name} ${version}, ${what}`)
+                assert.equal(credit.ground, record.ground, `${name} ${version}, ${what}: the ground`)
+                // The list beside the pictures has the files of a picture under ShareAlike, and no file of another.
+                const files = name === 'CC BY-SA' ? [`${id}.webp`, ...(record.large ? [`large/${id}.webp`] : [])] : []
+                assert.deepEqual(brief(rowsOf(run.written.shareAlike)), files.map(file => [file, id, `${name} ${version}`, 'CC BY-SA 4.0']), `${name} ${version}, ${what}: the list`)
+                assert.match(run.stderr, new RegExp(`; 1 under a licence that asks for credit, 1 ${name} ${version.replace('.', '\\.')}; ${files.length} picture files offered under a ShareAlike licence; `), `${name} ${version}, ${what}`)
+            }
+        })
+    } finally {
+        rmSync(pictures, { recursive: true, force: true })
+    }
+})
+
+// "Only those image files carry it." The import writes one list of every picture file that is offered
+// under a ShareAlike licence, beside the pictures: the pack's file of each such plate, which for an
+// edited plate is the edited picture, and its larger picture. The list is what the records give and
+// nothing else; --check fails on a list that lacks a file or has one too many.
+test('the list of the picture files under a ShareAlike licence is what the records give: every file of every such plate and no other', needsPython, async () => {
+    // The pack as it is: the committed list is the list of the committed records, which today is no file.
+    const committed = readFileSync(join(packDir, SHARE_ALIKE_LIST), 'utf8')
+    assert.deepEqual(brief(rowsOf(committed)), shareAlikeFiles(plates))
+    assert.equal(/^No picture of this folder is under such a licence today\.$/m.test(committed), shareAlikeFiles(plates).length === 0, 'the list says whether it is empty')
+    assert.match(committed, /No other picture of this folder is offered\nunder such a licence, and nothing else of the site or of its repository changes licence with\nthese files\./)
+
+    // Three plates at once: one of the pack made into one under CC BY-SA 2.5, one made into CC BY 3.0, and
+    // a person's own picture under CC BY-SA 3.0 on the card of the made-up plates.
+    const withLarge = some(plate => plate.licence !== undefined && plate.large !== undefined && !plate.edit)
+    const plain = Object.keys(plates).find(id => plates[id].licence !== undefined && id !== withLarge && id !== LICENSED_ID)
+    const flat = flatPicture()
+    const read = (id, large) => readFileSync(join(packDir, ...(large ? ['large'] : []), `${id}.webp`))
+    const pictures = picturesOf({
+        [`${LICENSED_ID}.webp`]: flat, [`${withLarge}.webp`]: read(withLarge), [`large/${withLarge}.webp`]: read(withLarge, true),
+        [`${plain}.webp`]: read(plain), ...(plates[plain].large ? { [`large/${plain}.webp`]: read(plain, true) } : {}),
+    })
+    const folder = mkdtempSync(join(tmpdir(), 'plates-share-alike-'))
+    try {
+        const records = {
+            ...changed(withLarge, under('CC BY-SA', '2.5')),
+            ...changed(plain, under('CC BY', '3.0')),
+            [LICENSED_ID]: { ...structuredClone(OWN_WORK_RECORD), picture: pinned(flat) },
+        }
+        writeFileSync(join(folder, 'records.json'), JSON.stringify({ plates: records }))
+        writeFileSync(join(folder, 'decisions.json'), JSON.stringify({ held: {}, scenes: scenesOf(records) }))
+        const importIt = (mode = []) => run([...mode, '--records', join(folder, 'records.json'), '--decisions', join(folder, 'decisions.json'),
+            '--pictures', pictures, '--out', join(folder, 'out')])
+        const wrote = await importIt()
+        assert.equal(wrote.code, 0, wrote.stderr)
+        const list = join(folder, 'out/cards/birds-plates', SHARE_ALIKE_LIST)
+        const rows = rowsOf(readFileSync(list, 'utf8'))
+        assert.deepEqual(brief(rows), shareAlikeFiles(records))
+        assert.deepEqual(rows.map(row => row[0]).sort(), [`${withLarge}.webp`, `large/${withLarge}.webp`, `${LICENSED_ID}.webp`].sort(), 'the files of the two plates under ShareAlike')
+        // Every listed file is a file the import wrote, and a row says whose picture it was, where it is from and what was done.
+        for (const row of rows) assert.ok(existsSync(join(folder, 'out/cards/birds-plates', row[0])), `${row[0]} is listed and not written`)
+        const own = rows.find(row => row[0] === `${LICENSED_ID}.webp`)
+        assert.deepEqual(own, [`${LICENSED_ID}.webp`, LICENSED_ID, OWN_WORK_RECORD.bird, 'Pat Sample', 'Bittern in the Reeds', OWN_WORK_RECORD.scan.page,
+            'CC BY-SA 3.0', 'https://creativecommons.org/licenses/by-sa/3.0/', 'CC BY-SA 4.0', 'https://creativecommons.org/licenses/by-sa/4.0/', 'cut to the card'])
+        assert.match(readFileSync(list, 'utf8'), /^3 files of 2 plates:$/m)
+        assert.equal((await importIt(['--check'])).code, 0, 'the list as it was written')
+
+        // A file that the list lacks, and a file that it has too many: the check names the list.
+        const written = readFileSync(list, 'utf8')
+        const missing = written.split('\n').filter(line => !line.startsWith(`large/${withLarge}.webp\t`)).join('\n')
+        assert.notEqual(missing, written)
+        for (const [what, text] of [['a file of a plate under ShareAlike is missing from the list', missing],
+            ['a file of a plate under CC BY is in the list', written + rows[0].join('\t').replace(`${withLarge}.webp`, `${plain}.webp`) + '\n']]) {
+            writeFileSync(list, text)
+            const check = await importIt(['--check'])
+            assert.notEqual(check.code, 0, what)
+            assert.match(check.stderr, /share-alike\.txt is not the list of the picture files that are offered under a ShareAlike licence, as the records give it/, what)
+        }
+        rmSync(list)
+        assert.match((await importIt(['--check'])).stderr, /share-alike\.txt is not the list of the picture files/, 'no list at all')
+    } finally {
+        rmSync(pictures, { recursive: true, force: true })
+        rmSync(folder, { recursive: true, force: true })
+    }
+})
+
+// A person's own picture, of our own time, is no plate from an old book: it rests on the licence its
+// maker gave it and on nothing else. Its page offers it under the GNU Free Documentation License and
+// under four versions of Creative Commons Attribution-ShareAlike at once; it is taken under the
+// Creative Commons licence, in the newest of those versions (3.0), and this site's picture of it goes
+// out under CC BY-SA 4.0, which the text of 3.0 allows (section 4(b)).
+test('a person\'s own picture under an older ShareAlike version passes: credited to whom its author field names, with its title and notice, and offered under CC BY-SA 4.0', needsPython, async () => {
+    const flat = flatPicture()
+    const pictures = picturesOf({ [`${LICENSED_ID}.webp`]: flat })
+    const own = { ...structuredClone(OWN_WORK_RECORD), picture: pinned(flat) }
+    const tried = change => { const plate = structuredClone(own); change(plate); return runImport({ [LICENSED_ID]: plate }, { pictures }) }
+    try {
+        const run = await runImport({ [LICENSED_ID]: own }, { pictures, mode: [] })
+        assert.equal(run.code, 0, run.stderr)
+        assert.deepEqual(run.written.credits, { [LICENSED_ID]: OWN_WORK_CREDIT })
+        assert.deepEqual(creditOf(own), OWN_WORK_CREDIT)
+        assert.match(run.stderr, /; 1 under a licence that asks for credit, 1 CC BY-SA 3\.0; 1 picture files offered under a ShareAlike licence; /)
+
+        const refused = [
+            // The licence its picture is offered under is the rule's: 4.0, since the text of 3.0 allows a later version.
+            ['offered under its own version', plate => { plate.licence.offered = 'CC BY-SA 3.0' },
+                /"licence\.offered": "CC BY-SA 4\.0", the licence this site's picture is offered under\. For a picture under CC BY-SA 3\.0 the rule gives the newest version, because the text of CC BY-SA 3\.0 lets a changed work go out under a later version, and nothing else is taken/],
+            ['no line on the freer pictures that were looked at', plate => delete plate.licence.freer, /"licence\.freer": one line on which freer pictures of the bird were looked at/],
+            // The page offers 3.0, 2.5, 2.0 and 1.0: the record takes the newest, and no other.
+            ['an older version than the newest the page offers', plate => { Object.assign(plate.licence, { version: '2.5', url: LICENCES['CC BY-SA 2.5'].url }) },
+                /"licence\.version": the page offers CC BY-SA under 3\.0, 2\.5, 2\.0, 1\.0\. Such a picture is taken under 4\.0 where that is among them and under the newest of them otherwise, which is 3\.0; the record says 2\.5/],
+            // The other licence the page offers is quoted too.
+            ['the page\'s words for the GNU Free Documentation License are not quoted', plate => { plate.read.licence = plate.read.licence.slice(0, 1) },
+                /"read\.licence": the page also offers the picture under the GNU Free Documentation License \("pageSays\.licence"\)\. It is taken under CC BY-SA 3\.0, and the record quotes both statements/],
+            // Whom to name: the page's author field, and the name whole.
+            ['the author is named in another field than the author\'s', plate => { plate.read.licenceAuthor = [{ field: 'Description', words: 'Painted by Pat Sample' }] },
+                /"read\.licenceAuthor": the words of the page's author field that name Pat Sample/],
+            ['the author is not in the words quoted', plate => { plate.licence.author = 'Sam Pattern' }, /"read\.licenceAuthor": the words of the page that name Sam Pattern, whom the record says the licence asks to be named/],
+            // What speaks against the picture being its maker's own to license.
+            ['a public-domain statement beside the licence', plate => { plate.pageSays.licence += ' | PD-old-100' },
+                /"pageSays\.licence": the page states beside the licence that the picture is in the public domain\. That speaks against the file being the own work of the one the record names/],
+            ['a ground beside the licence', plate => { plate.ground = 'artist'; plate.pageSays.licence += ' | PD-old-100' }, /"ground": a person's own picture \("licence\.of": "picture"\) rests on its licence alone/],
+            ['somebody else the file comes from', plate => { plate.scan.by = 'Example Museum'; plate.read.scanBy = [{ field: 'Source', words: 'This file comes from Example Museum' }] },
+                /"scan\.by": the page names somebody else the file comes from\. That speaks against the file being the own work of the one the record names: the page does not say clearly whom the licence asks to be named, and such a plate stays out of the pack/],
+            // The title and the notice are the page's, as it writes them.
+            ['a title the page does not give', plate => { plate.licence.title = 'Bittern in the Rushes' }, /"read\.licenceTitle": the words of the page that hold the title the page gives the picture, "Bittern in the Rushes"/],
+            ['a notice the page does not carry', plate => { plate.licence.notice = '© 2012 Pat Sample' }, /"read\.licenceNotice": the words of the page that hold the copyright notice the page carries, "© 2012 Pat Sample"/],
+            // NC and ND, wherever they stand.
+            ['a version of the offer that keeps commercial use back', plate => { plate.pageSays.licence = 'GFDL | CC-BY-NC-SA-3.0' }, /"pageSays\.licence": the page states CC BY-NC-SA 3\.0\. A licence that keeps commercial use back/],
+            ['a port', plate => { plate.pageSays.licence = 'GFDL | CC-BY-SA-3.0-DE' }, /"pageSays\.licence": the page states CC BY-SA 3\.0 DE, and the record says CC BY-SA 3\.0\. .* A ported licence is the licence as the law of one country has it/],
+            // And two licences that are not one offer: Attribution beside Attribution-ShareAlike.
+            ['a second licence beside it', plate => { plate.pageSays.licence += ' | CC-BY-2.5' }, /"pageSays\.licence": the page states CC BY-SA 3\.0, CC BY 2\.5, and the record says CC BY-SA 3\.0\. A page that states another licence, or a second one beside it, does not say clearly/],
+        ]
+        const runs = await Promise.all(refused.map(([, change]) => tried(change)))
+        refused.forEach(([what, , message], at) => {
+            assert.notEqual(runs[at].code, 0, `${what}: the import took it`)
+            assert.match(runs[at].stderr, message, what)
+        })
+
+        // The tag Wikimedia Commons gives a file that came under 3.0 with the licensing update of the GNU Free
+        // Documentation License names no port.
+        const migrated = await tried(plate => { plate.pageSays.licence = 'GFDL | CC-BY-SA-3.0-migrated | CC-BY-SA-2.5,2.0,1.0' })
+        assert.equal(migrated.code, 0, migrated.stderr)
+    } finally {
+        rmSync(pictures, { recursive: true, force: true })
+    }
+})
+
+// A picture under a licence whose painted scene the cut left out. A scene left out is a change of the picture
+// like any other, and a licence asks that what was changed is said: so it stands where everything this
+// site changed in such a picture stands, in the brackets of the licence's line, after "cut to the card"
+// and before what the edit after the cut did. The import writes the same words, in the same order, into
+// the list of ShareAlike files; the credit keeps "scene", from which the site makes the brackets, and the
+// site draws no line "Edited for Wingsearch: painted scene removed." beside a licence (a Karma spec draws
+// both places). No plate of the pack is such a picture: none of the licensed ones has a scene left out.
+test('a licensed picture whose painted scene was left out passes, and what was changed is said once, in the same words in the credit\'s line and in the list of files', needsPython, async () => {
+    const flat = flatPicture()
+    const pictures = picturesOf({ [`${LICENSED_ID}.webp`]: flat })
+    try {
+        const own = { ...structuredClone(OWN_WORK_RECORD), picture: pinned(flat), scene: 'removed' }
+        const row = { card: Number(LICENSED_ID), bird: own.bird, leaf: own.scan.page, state: 'in', batch: 1 }
+        const run = await runImport({ [LICENSED_ID]: own }, { pictures, mode: [], scenes: { plates: [row] } })
+        assert.equal(run.code, 0, run.stderr)
+        assert.deepEqual(run.written.credits, { [LICENSED_ID]: { ...OWN_WORK_CREDIT, scene: 'removed' } })
+        assert.deepEqual(rowsOf(run.written.shareAlike).map(fields => fields.at(-1)), ['cut to the card, painted scene removed'])
+    } finally {
+        rmSync(pictures, { recursive: true, force: true })
+    }
+    // The words and their order, in the import and on the site.
+    const importer = read('scripts/plates/import-plates.py'), service = read('src/app/plates/plates.service.ts')
+    const [, inTheList] = /^SCENE_REMOVED = '([^']+)'$/m.exec(importer) ?? []
+    const [, inTheLine] = /export const SCENE_CHANGED: Record<PlateScene, string> = \{\n  removed: phrase\('([^']+)'\),\n\}/.exec(service) ?? []
+    assert.equal(inTheList, 'painted scene removed')
+    assert.equal(inTheLine, inTheList, 'the site\'s words for a scene that was left out, in the brackets of a licence\'s line')
+    assert.ok(strings.includes(inTheLine), 'those words are a row of the sheets')
+    assert.match(importer, /return \(\[CUT_TO_THE_CARD\] \+ \(\[SCENE_REMOVED\] if record\.get\('scene'\) else \[\]\)\n\s+\+ \(edited_words\(record\['edit'\]\['ops'\]\) if record\.get\('edit'\) else \[\]\)\)/,
+        'the import: the cut, the scene, the edit')
+    assert.match(service, /\[CUT_TO_THE_CARD, \.\.\.\(credit\.scene && SCENE_CHANGED\[credit\.scene\] \? \[SCENE_CHANGED\[credit\.scene\]\] : \[\]\), \.\.\.credit\.edited \?\? \[\]\]/,
+        'the site: the cut, the scene, the edit')
+    // And the sentence a plate without a licence has for it is not drawn beside a licence.
+    assert.match(service, /credit\.scene && !credit\.licence && SCENE_TEXT\[credit\.scene\] \? words\(SCENE_TEXT\[credit\.scene\]\) : ''/)
+    assert.deepEqual(Object.keys(plates).filter(id => plates[id].licence && plates[id].scene), [], 'licensed plates of the pack whose painted scene was left out')
+})
+
+// A page that states CC0 beside a licence that asks for credit. CC0 is its maker's waiver of every right in
+// the picture; the answer of 9 December 2026 puts public domain and CC0 before every licence. A page that
+// states both does not say clearly which of the two the picture is under, so it is out whichever way its
+// record is written: with a licence (here), and on the ground "cc0" (a later test refuses a licence beside
+// that ground). Without this rule such a picture came in under the less free of the two, and a ShareAlike
+// one stood in the list of files as "offered under CC BY-SA 4.0".
+test('a page that states CC0 beside a licence is refused, however the page writes CC0 and whatever the licence', needsPython, async () => {
+    const flat = flatPicture()
+    const pictures = picturesOf({ [`${LICENSED_ID}.webp`]: flat })
+    const made = record => ({ ...structuredClone(record), picture: pinned(flat) })
+    const tried = (record, change) => { const plate = made(record); change(plate); return runImport({ [LICENSED_ID]: plate }, { pictures }) }
+    const beside = (licence) => new RegExp(`"pageSays\\.licence": the page states CC0 beside ${licence.replace('.', '\\.')}\\. A picture whose maker gave up their rights in it `
+        + 'with CC0 is under no licence that asks for credit, and comes in on the ground "cc0" before any licence; a page that states both does not say '
+        + 'clearly what the picture is under, and such a plate stays out of the pack')
+    const WAYS = ['CC-Zero', 'CC0', 'Cc-zero', 'CC0 1.0', 'CC0-1.0 Universal Public Domain Dedication', 'Creative Commons Zero',
+        'https://creativecommons.org/publicdomain/zero/1.0/']
+    try {
+        // As they are, the four records pass.
+        const kinds = [
+            ['a person\'s own picture under CC BY-SA 3.0', OWN_WORK_RECORD, 'CC BY-SA 3.0'],
+            ['a person\'s own picture under CC BY 4.0', ATTRIBUTION_RECORD, 'CC BY 4.0'],
+            ['a scan that rests on CC BY-SA 4.0 alone', LICENSED_RECORD, 'CC BY-SA 4.0'],
+            ['an account\'s own work under CC BY-SA 4.0', BY_ACCOUNT_RECORD, 'CC BY-SA 4.0'],
+        ]
+        for (const [what, record, licence] of kinds)
+            assert.equal(made(record).licence.name + ' ' + made(record).licence.version, licence, what)
+        const plain = await Promise.all(kinds.map(([, record]) => tried(record, () => {})))
+        kinds.forEach(([what], at) => assert.equal(plain[at].code, 0, `${what}, as it is: ${plain[at].stderr}`))
+
+        // CC0 in the page's statement, before the licence and after it, in every way a page writes it.
+        const stated = [
+            ...WAYS.map(way => [`"${way}" before the licence of a person's own picture`, OWN_WORK_RECORD, 'CC BY-SA 3.0', plate => { plate.pageSays.licence = `${way} | ${plate.pageSays.licence}` }]),
+            ...kinds.slice(1).map(([what, record, licence]) => [`"CC-Zero" after the licence of ${what}`, record, licence, plate => { plate.pageSays.licence += ' | CC-Zero' }]),
+            // And where the record quotes the page's sentence about CC0 among its words for the licence.
+            ['the page\'s CC0 sentence among the quoted words', OWN_WORK_RECORD, 'CC BY-SA 3.0', plate => {
+                plate.read.licence.push({ field: 'Licensing', words: 'This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication.' })
+            }],
+        ]
+        const runs = await Promise.all(stated.map(([, record, , change]) => tried(record, change)))
+        stated.forEach(([what, , licence], at) => {
+            assert.notEqual(runs[at].code, 0, `${what}: the import took it`)
+            assert.match(runs[at].stderr, beside(licence), what)
+        })
+
+        // A public-domain statement beside a person's own picture is read however the page writes its capitals.
+        for (const words of ['Public Domain Dedication', 'PUBLIC DOMAIN', 'Public-Domain']) {
+            const run = await tried(OWN_WORK_RECORD, plate => { plate.pageSays.licence += ` | ${words}` })
+            assert.notEqual(run.code, 0, `"${words}" beside a person's own picture: the import took it`)
+            assert.match(run.stderr, /"pageSays\.licence": the page states beside the licence that the picture is in the public domain\. That speaks against the file being the own work of the one the record names/, words)
+        }
+    } finally {
+        rmSync(pictures, { recursive: true, force: true })
+    }
+})
+
+// Where the page names the holder of the copyright only as the account that put the file there, the
+// account's name as the page prints it is the name, if nothing else on the page speaks against it. The
+// record says that it is so ("licence.holder"), and is then held to three things: the licence stands
+// in the words "I, the copyright holder of this work", the page's source field says "Own work", and
+// the page states no public domain and names nobody else the file comes from. The page of the Black
+// Vulture's plate (card 32) fails the last two, which is why that plate is held back.
+test('a picture whose page names its holder only as an account is credited to the account, if nothing on the page speaks against it', needsPython, async () => {
+    const flat = flatPicture()
+    const pictures = picturesOf({ [`${LICENSED_ID}.webp`]: flat })
+    const account = { ...structuredClone(BY_ACCOUNT_RECORD), picture: pinned(flat) }
+    const tried = change => { const plate = structuredClone(account); change(plate); return runImport({ [LICENSED_ID]: plate }, { pictures }) }
+    try {
+        const run = await runImport({ [LICENSED_ID]: account }, { pictures, mode: [] })
+        assert.equal(run.code, 0, run.stderr)
+        assert.deepEqual(run.written.credits, { [LICENSED_ID]: BY_ACCOUNT_CREDIT })
+        const refused = [
+            ['the licence does not stand in the holder\'s own words', plate => { plate.read.licence = [{ field: 'Licensing', words: sentenceOf('CC BY-SA', '4.0') }] },
+                /"read\.licence": the page's words "I, the copyright holder of this work", in which the licence stands where the page names the holder only as the account/],
+            ['the source field does not say that it is the uploader\'s own work', plate => { plate.read.ownWork = [{ field: 'Source', words: 'Scanned from a book' }] },
+                /"read\.ownWork": the words of the page's source field that say that the file is the uploader's own work/],
+            ['no words of the source field', plate => delete plate.read.ownWork, /"read\.ownWork": the words of the page's source field/],
+            ['a public-domain statement beside it', plate => { plate.pageSays.licence += ' | CC-PD-Mark | PD-old-100-expired' },
+                /"pageSays\.licence": the page states beside the licence that the picture is in the public domain\. That speaks against the file being the account's own to license: the page does not say clearly whom the licence asks to be named, and such a plate stays out of the pack/],
+            ['somebody else the file comes from', plate => { plate.scan.by = 'Gallica Digital Library'; plate.read.scanBy = [{ field: 'Source/Photographer', words: 'This file comes from Gallica Digital Library' }] },
+                /"scan\.by": the page names somebody else the file comes from\. That speaks against the file being the account's own to license/],
+            ['without the word that the holder is an account, and no author field', plate => delete plate.licence.holder, /"read\.licenceAuthor": the words of the page's author field that name Reedpainter/],
+            ['a holder that is no account', plate => { plate.licence.holder = 'museum' }, /"licence\.holder": "account", where the page names the holder of the copyright only as the account that put the file there; left out otherwise/],
+        ]
+        const runs = await Promise.all(refused.map(([, change]) => tried(change)))
+        refused.forEach(([what, , message], at) => {
+            assert.notEqual(runs[at].code, 0, `${what}: the import took it`)
+            assert.match(runs[at].stderr, message, what)
+        })
+        // The same holds for a scan: an old plate that the account scanned itself, with nothing on its page but the
+        // account's own licence. It rests on that licence alone and is credited as a scan by the account.
+        const scanned = structuredClone(account)
+        delete scanned.licence.of
+        const ofAScan = await runImport({ [LICENSED_ID]: scanned }, { pictures, mode: [] })
+        assert.equal(ofAScan.code, 0, ofAScan.stderr)
+        const { of, ...asAScan } = BY_ACCOUNT_CREDIT.licence
+        assert.deepEqual(ofAScan.written.credits, { [LICENSED_ID]: { ...BY_ACCOUNT_CREDIT, licence: asAScan } })
+        // A licence that stands in its holder's own words needs the holder: the author field's name, or the word
+        // that the page names nobody but the account.
+        const unsaid = structuredClone(scanned)
+        delete unsaid.licence.holder
+        const whose = await runImport({ [LICENSED_ID]: unsaid }, { pictures })
+        assert.notEqual(whose.code, 0)
+        assert.match(whose.stderr, /"read\.licenceAuthor": the words of the page's author field that name Reedpainter \(with "field": "Author", or whatever the page calls that field\)\. A file whose licence stands in the words "I, the copyright holder of this work" is credited to whom that field names/)
+
+        // The page of the plate that is held back for this, as its record and its held line have it: written as a
+        // record that credits the account, it is refused twice over.
+        const vulture = structuredClone(everything['32'])
+        vulture.licence = { name: 'CC BY-SA', version: '4.0', url: LICENCES['CC BY-SA 4.0'].url, author: 'Reedpainter', holder: 'account', offered: 'CC BY-SA 4.0', freer: 'None was looked for: the record is made up.' }
+        Object.assign(vulture.read, {
+            licence: [{ field: 'Licensing', words: 'I, the copyright holder of this work, hereby publish it under the following license: Creative Commons Attribution-Share Alike 4.0 International' }],
+            licenceAuthor: [{ field: 'File history', words: 'Uploaded by Reedpainter' }], ownWork: [{ field: 'Source', words: 'Own work' }],
+        })
+        const asItsPageIs = await runImport({ 32: vulture })
+        assert.notEqual(asItsPageIs.code, 0)
+        assert.match(asItsPageIs.stderr, /"pageSays\.licence": the page states beside the licence that the picture is in the public domain\. That speaks against the file being the account's own to license/)
+        assert.match(asItsPageIs.stderr, /"scan\.by": the page names somebody else the file comes from\. That speaks against the file being the account's own to license/)
+        assert.match(held['32'].why, /names that holder nowhere but as the account that put the file there, while its source field says that the file comes from Gallica Digital Library and its permission field that the file is free of known restrictions/)
+        assert.match(everything['32'].pageSays.licence, /CC-BY-SA-4\.0 \| CC-PD-Mark/)
+        assert.equal(everything['32'].scan.by, 'Gallica Digital Library')
+    } finally {
+        rmSync(pictures, { recursive: true, force: true })
+    }
+})
+
+// A picture under a licence may be edited after the cut as a plate in the public domain may: the edit
+// changes how much of a pixel shows, and nothing else. Its credit then carries what was done, which
+// the site says in the licence's own line. What changes a colour is refused for it as for every
+// plate, and so is a larger picture that an upscaler enlarged: such a picture holds pixels that are
+// no pixel of its source.
+test('an edited picture under a licence passes and its credit says what was done; a change of colour and an upscaled picture are refused', needsPython, async () => {
+    const edited = flatPicture(446, 684, [120, 130, 90, 255])
+    const pictures = picturesOf({ [`${LICENSED_ID}.webp`]: edited })
+    const record = editedRecord(pinned(flatPicture()), pinned(edited))
+    try {
+        const run = await runImport({ [LICENSED_ID]: record }, { pictures, mode: [] })
+        assert.equal(run.code, 0, run.stderr)
+        assert.deepEqual(run.written.credits, { [LICENSED_ID]: EDITED_CREDIT })
+        assert.deepEqual(creditOf(record), EDITED_CREDIT)
+        assert.match(run.stderr, /; 1 picture files offered under a ShareAlike licence; 0 with a painted scene left out; 1 edited; /)
+        // The list beside the pictures says what was done to the file: the cut, and what the edit did.
+        assert.deepEqual(rowsOf(run.written.shareAlike).map(row => [row[0], row[10]]), [[`${LICENSED_ID}.webp`, 'cut to the card, background removed, edges softened']])
+        // The pack's file is the edited picture.
+        assert.deepEqual(Object.keys(run.written.pictures), [`${LICENSED_ID}.webp`])
+        assert.equal(sha256(run.written.pictures[`${LICENSED_ID}.webp`]), sha256(edited))
+
+        const recoloured = structuredClone(record)
+        recoloured.edit.ops.push({ op: 'levels', black: 10, white: 240 })
+        const levels = await runImport({ [LICENSED_ID]: recoloured }, { pictures })
+        assert.notEqual(levels.code, 0)
+        assert.match(levels.stderr, /"edit\.ops": a levels operation changes the picture's colours, and the site says that nothing was recoloured/)
+
+        const enlarged = structuredClone(record)
+        enlarged.large = {
+            size: [400, 600], scan: [200, 300], bytes: 1000, sha256: 'f'.repeat(64),
+            upscaled: { by: 'an upscaler', tag: 'v0', weights: 'weights.pth', sha256: 'e'.repeat(64), factor: 2, small: { mean: 0.1, worst: 1 } },
+        }
+        const upscaled = await runImport({ [LICENSED_ID]: enlarged }, { pictures })
+        assert.notEqual(upscaled.code, 0)
+        assert.match(upscaled.stderr, /"large\.upscaled": the picture is under a licence that asks for credit\. Its credit says what this site changed, and that nothing in it was drawn; an enlarged picture holds pixels that are no pixel of its source: such a plate is not enlarged by an upscaler/)
+        // The same holds for a library's scan under a licence without ShareAlike, edited: it passes.
+        const scan = changed(LICENSED, plate => { plate.edit = structuredClone(record.edit); plate.edit.masks = Object.fromEntries(Object.entries(record.edit.masks).map(([name, mask]) => [name, { ...mask, file: `${LICENSED}.${name}.png` }])) })
+        scan[LICENSED].edit.picture = pinned(readFileSync(join(packDir, `${LICENSED}.webp`)))
+        const ofAScan = await runImport(scan)
+        assert.equal(ofAScan.code, 0, ofAScan.stderr)
+        assert.match(ofAScan.stdout, / \| edited: background removed, edges softened \| CC BY 2\.0, credit to Biodiversity Heritage Library, adapted$/m)
+    } finally {
+        rmSync(pictures, { recursive: true, force: true })
+    }
+})
+
+// The freer kinds, which come first where a bird has both: a picture under Creative Commons
+// Attribution, which asks for credit and for no licence on a changed picture, and a picture whose
+// maker gave up their rights in it with CC0 1.0, which asks for nothing and is a ground of its own.
+test('a person\'s own picture under CC BY 4.0 passes without the marks of ShareAlike, and a picture under CC0 passes on its maker\'s word', needsPython, async () => {
+    const flat = flatPicture()
+    const pictures = picturesOf({ [`${LICENSED_ID}.webp`]: flat })
+    const attribution = { ...structuredClone(ATTRIBUTION_RECORD), picture: pinned(flat) }
+    const waived = { ...structuredClone(WAIVED_RECORD), picture: pinned(flat) }
+    const tried = (record, change) => { const plate = structuredClone(record); change(plate); return runImport({ [LICENSED_ID]: plate }, { pictures }) }
+    try {
+        const by = await runImport({ [LICENSED_ID]: attribution }, { pictures, mode: [] })
+        assert.equal(by.code, 0, by.stderr)
+        assert.deepEqual(by.written.credits, { [LICENSED_ID]: ATTRIBUTION_CREDIT })
+        assert.deepEqual(rowsOf(by.written.shareAlike), [], 'a picture under CC BY is in no list of ShareAlike files')
+        assert.match(by.written.shareAlike, /^No picture of this folder is under such a licence today\.$/m)
+
+        const cc0 = await runImport({ [LICENSED_ID]: waived }, { pictures, mode: [] })
+        assert.equal(cc0.code, 0, cc0.stderr)
+        assert.deepEqual(cc0.written.credits, { [LICENSED_ID]: WAIVED_CREDIT })
+        assert.deepEqual(creditOf(waived), WAIVED_CREDIT)
+        assert.match(cc0.stderr, /^1 plates pass: 0 artist, 0 before-1870, 0 us-before-1929, 0 old-publication, 0 printed-by-1849, 1 cc0; 0 under a licence that asks for credit; /m)
+
+        const refused = [
+            ['no words of the page for CC0', plate => delete plate.read.cc0, /"read\.cc0": the words of the page that state CC0 1\.0, with its version or the address of its text/],
+            ['words that name no version of CC0', plate => { plate.read.cc0 = [{ field: 'Licensing', words: 'Public domain dedication' }] }, /"read\.cc0": the words of the page that state CC0 1\.0/],
+            ['a page that does not state CC0', plate => { plate.pageSays.licence = 'PD-self' }, /"pageSays\.licence": the page's own statement of CC0/],
+            ['nobody who made it', plate => delete plate.evidence.maker, /"evidence\.maker": who made the picture and gave up their rights in it, as the page names them/],
+            ['a maker the credit does not name', plate => { plate.evidence.maker = 'Sam Pattern' }, /"evidence\.maker": Sam Pattern is not one of those the credit names as having made the picture/],
+            ['a licence that asks for credit beside CC0', plate => { plate.pageSays.licence += ' | CC-BY-4.0' }, /"pageSays\.licence": the page states CC BY 4\.0, a licence that asks for credit, and the record has no "licence"/],
+            ['somebody else the file comes from', plate => { plate.scan.by = 'Example Museum'; plate.read.scanBy = [{ field: 'Source', words: 'Example Museum' }] },
+                /"scan\.by": the page names somebody else the file comes from, which speaks against the picture being its maker's to give up/],
+        ]
+        const runs = await Promise.all(refused.map(([, change]) => tried(waived, change)))
+        refused.forEach(([what, , message], at) => {
+            assert.notEqual(runs[at].code, 0, `${what}: the import took it`)
+            assert.match(runs[at].stderr, message, what)
+        })
     } finally {
         rmSync(pictures, { recursive: true, force: true })
     }
@@ -2486,7 +3013,8 @@ const places = text => (text.match(/\{[^{}]*\}/g) ?? []).sort()
 test('a translation keeps the places for the numbers and the names', () => {
     const withPlaces = strings.filter(string => places(string).length > 0)
     assert.deepEqual(withPlaces.map(places), [['{birds}', '{plates}'], ['{institution}', '{source}'], ['{year}'], ['{artist}', '{year}'],
-        ['{name}'], ['{author}', '{licence}'], ['{what}']], 'the strings with places')
+        ['{name}'], ['{author}', '{licence}', '{what}'], ['{author}', '{licence}', '{title}', '{what}'], ['{author}', '{licence}', '{what}'],
+        ['{author}', '{licence}', '{title}', '{what}'], ['{licence}'], ['{what}']], 'the strings with places')
     for (const string of withPlaces) {
         for (const language of languages) {
             const translated = other[language][string]?.Translated
@@ -2566,26 +3094,45 @@ test('what the list of all credits says about the pack is true of it', () => {
     // painted scenes has it, skipped with that reason.
     assert.ok(scenes.some(row => row.state === 'skipped' && NOT_WHOLE.test(row.why)), 'no painted scene was skipped because its bird cannot be taken out whole')
 
-    // "All in the public domain", in the pack's note and at the head of the list: every plate of the
-    // pack has a public-domain ground, the ones whose scan is under a licence too. A plate that
-    // rests on a licence alone passes the import, and the day one is added these two sentences are
-    // no longer true of the pack: reword them (scripts/plates/strings.json) with that plate.
-    says('These pictures are plates from old bird books, all in the public domain.')
-    says('The bird pictures are plates from old bird books, all in the public domain.')
-    assert.deepEqual(Object.keys(plates).filter(id => !GROUNDS.includes(plates[id].ground)), [], 'plates without a public-domain ground')
+    // "Each in the public domain or under a free licence that its credit names", in the pack's note and
+    // at the head of the list. The two sentences said "all in the public domain" until the pack could
+    // hold a picture that rests on a licence alone; they are worded for both kinds now, so that the
+    // first such picture changes no string. Every plate of the pack has a public-domain ground or a
+    // licence the import lists, and its credit names the one it rests on. "Where a credit says so,
+    // newer pictures by their makers": a person's own picture says "a picture by" in its licence's
+    // line, and one whose maker gave up their rights has that for its ground.
+    const KINDS = 'plates from old bird books and, where a credit says so, newer pictures by their makers, each in the public domain or under a free licence that its credit names.'
+    says(`These pictures are ${KINDS}`)
+    says(`The bird pictures are ${KINDS}`)
+    assert.deepEqual(strings.filter(string => /all in the public domain/.test(string)), [], 'a string still says that every picture is in the public domain')
+    assert.deepEqual(Object.keys(plates).filter(id => !GROUNDS.includes(plates[id].ground) && !LICENCES[titleOf(plates[id].licence ?? {})]), [],
+        'plates that are neither in the public domain nor under a licence the import lists')
+    for (const [id, credit] of Object.entries(manifest))
+        assert.ok(credit.ground || credit.licence, `${id}: a credit that names neither a ground nor a licence`)
 
-    // What a licence asks for, and what was done to the picture. Every licensed credit has the three
-    // things the sentence names (the test of the credits above holds them), and the picture of a
-    // licensed plate is the cut of its scan and nothing else: no such plate is edited after the cut
-    // (the import refuses an `edit` beside a `licence`, and plate-style.test.mjs plants one).
-    says('the credit names the licence, with a link to its text, and whom the licence asks to be named.')
-    says('it was cut to the card from the scan, and nothing in it was redrawn, recoloured, flipped or retouched.')
+    // What a licence asks for, and what was done to the picture. Every licensed credit has what the
+    // sentence names (the test of the credits above holds them). The picture of a licensed plate was
+    // cut to the card, and what else was done to it is in its credit: what the edit after the cut did
+    // ("edited") and a painted scene that the cut left out ("scene"), both of which the site says in
+    // the licence's own line, after "cut to the card". "Nothing in it was drawn": the import takes no edit that
+    // changes a colour, on any plate, and no picture of a licensed plate that an upscaler enlarged.
+    says('the credit names the licence, with a link to its text, whom the licence asks to be named, and the title where the page gives one.')
+    says('it was cut to the card, and its credit says what else this site did to it.')
+    says('Nothing in it was drawn, filled, repainted, recoloured or mirrored.')
     assert.ok(Object.values(manifest).some(credit => credit.licence), 'the list speaks of a licence, and no plate has one')
-    assert.deepEqual(Object.keys(plates).filter(id => plates[id].licence && plates[id].edit), [], 'a licensed plate that was edited after the cut')
-    // "It was cut to the card from the scan", and nothing else was done to it: a plate under a licence whose painted
-    // scene was left out would be more than cut, and neither this paragraph nor the credit's "Adapted (cut to the
-    // card)" would say all that was done to it. No plate is both today; the first that is needs those words changed.
-    assert.deepEqual(Object.keys(manifest).filter(id => manifest[id].licence && manifest[id].scene), [], 'a plate under a licence whose painted scene was left out')
+    for (const [id, plate] of Object.entries(plates).filter(([, plate]) => plate.licence)) {
+        assert.deepEqual(manifest[id].edited, plate.edit ? editedWords(plate.edit.ops) : undefined, `${id}: what the edit did, in the credit`)
+        assert.equal(manifest[id].scene, plate.scene, `${id}: the painted scene that was left out, in the credit`)
+        assert.notEqual(manifest[id].large, 'upscaled', `${id}: a picture under a licence that an upscaler enlarged`)
+        assert.ok(!plate.edit?.ops.some(op => op.op === 'levels'), `${id}: an edit that changes a colour`)
+    }
+    // "Where the licence is a ShareAlike licence, this site offers its adapted picture under the licence
+    // that the credit names for it, and nothing else of the site changes licence with it": such a credit
+    // has "offered", and the list beside the pictures has exactly the files of those plates (below).
+    says('Where the licence is a ShareAlike licence, this site offers its adapted picture under the licence that the credit names for it, '
+        + 'and nothing else of the site changes licence with it.')
+    for (const [id, credit] of Object.entries(manifest).filter(([, credit]) => credit.licence))
+        assert.equal(credit.licence.offered !== undefined, credit.licence.name === 'CC BY-SA', `${id}: the licence its picture is offered under`)
 
     // "A recent copyright notice": the notice a plate is held back for is of a year from which a copyright can
     // still run, and the one notice the pack shows a plate beside is of a year from which none can (the credit
@@ -2625,6 +3172,50 @@ test('what the list of all credits says about the pack is true of it', () => {
     assert.ok(sceneText.endsWith(': painted scene removed.'), 'the credit\'s line no longer ends with the words the list quotes')
     // The two parts of the first paragraph are drawn one after the other, in one paragraph of the list.
     assert.match(read('src/app/plates/plate-credits-dialog.component.html'), /<p>\s*\{\{about \| translate\}\}\s*\{\{aboutAScene \| translate\}\}\s*<\/p>/)
+})
+
+// "Nothing else on the site changes licence" is what was answered, and it is all a text may say. The site
+// has other things under a ShareAlike licence: the words of Wikipedia on the birds' pages stand in blocks
+// marked "Wikipedia · CC BY-SA 4.0" (src/assets/data/bird-side), and the front README says so two lines
+// under the plates' own. So a sentence that only the listed files are under such a licence, or that
+// nothing else of the site is, is untrue of this site. The three texts that speak of it (the third
+// paragraph of the list of credits, the head of the list beside the pictures, the front README's
+// "License") say that nothing else changes licence, and no more. Two comments speak of it as well, the
+// import's own description and the head of the build's test of the list: nobody is shown them, and they
+// are held to the same.
+test('no text says that nothing else of the site is under a ShareAlike licence: it says that nothing else changes licence', () => {
+    const said = {
+        'the third paragraph of the list of credits (scripts/plates/strings.json)': strings.filter(string => /ShareAlike licence, this site offers/.test(string)).join(' '),
+        'the paragraph as the list draws it (plate-credits-dialog.component.html)':
+            (/appWords="([^"]*ShareAlike licence, this site offers[^"]*)"/.exec(read('src/app/plates/plate-credits-dialog.component.html')) ?? [])[1] ?? '',
+        'the head of the list of ShareAlike files (share-alike.txt)': readFileSync(join(packDir, SHARE_ALIKE_LIST), 'utf8').split('\nWritten by')[0],
+        'the front README, "License"': read('README.md').split(/^## License$/m)[1]?.split(/\n\n/).find(part => part.includes(SHARE_ALIKE_LIST)) ?? '',
+    }
+    // The words that claim more: "only these files are under ...", "only such a file is", "nothing else ... is under ...",
+    // at the start of a sentence too.
+    const more = /\b[Oo]nly (?:these|those|the) (?:image )?files\b[^.]*\b(?:is|are) under\b|\b[Oo]nly such (?:a file|files) (?:is|are)\b|\b[Nn]othing else\b[^.]*\b(?:is|are) under\b/
+    for (const [where, words] of Object.entries(said)) {
+        const flat = words.replace(/\s+/g, ' ')
+        assert.match(flat, /nothing else of the site(?: or of (?:its|this) repository)? changes licence with/, `${where} does not say that nothing else changes licence`)
+        assert.doesNotMatch(flat, more, `${where} says that nothing else of the site is under such a licence`)
+    }
+    // The two comments, each as one run of words without the marks of a comment.
+    const comments = {
+        'the import\'s own description (scripts/plates/import-plates.py)': read('scripts/plates/import-plates.py').split('"""')[1] ?? '',
+        'the head of the build\'s test of the list (tools/card-pages/share-alike.test.mjs)':
+            read('tools/card-pages/share-alike.test.mjs').split(/^import /m)[0].replace(/^\/\/ ?/gm, ''),
+    }
+    for (const [where, words] of Object.entries(comments)) {
+        const flat = words.replace(/\s+/g, ' ')
+        assert.match(flat, /[Nn]othing else of the site changes licence with/, `${where} does not say that nothing else changes licence`)
+        assert.doesNotMatch(flat, more, `${where} says that nothing else of the site is under such a licence`)
+    }
+    // Why: what else of the site is under one. If the birds' pages ever hold no such block, this test's
+    // reason is gone and its message says so; the sentences stay true either way.
+    const side = join(root, 'src/assets/data/bird-side')
+    const blocks = readdirSync(side).filter(name => name.endsWith('.json') && readFileSync(join(side, name), 'utf8').includes('CC BY-SA 4.0'))
+    assert.ok(blocks.length > 0, 'no file of src/assets/data/bird-side names CC BY-SA 4.0 any more: read this test\'s comment again')
+    assert.match(read('README.md'), /The words of Wikipedia in their marked blocks are under \[CC BY-SA 4\.0\]/, 'the front README no longer says what the words of Wikipedia are under')
 })
 
 // What is said of a plate whose painted scene was left out is what was done and what was measured, and no more. The cutter leaves the scene
@@ -2751,6 +3342,69 @@ test('a record that says nothing of a second version of its file is refused when
     }
 })
 
+// The import holds a record to whom a licence asks to be named where the record quotes the page's words "I, the
+// copyright holder of this work": the page's author field then has to name the author, or the record says that
+// the holder is the account that put the file there, and nothing else on the page may speak against that. The
+// import reads no page, so a record could leave those words out and quote the licence's name alone.
+// check-fetched.py reads the page: a record with a licence whose fetched page has those words has to quote them.
+// Shown on a folder the test makes, with the made-up page of a picture whose holder is an account.
+test('a record with a licence is refused when its fetched page states the licence in the copyright holder\'s own words and the record does not quote them', needsPython, () => {
+    const folder = mkdtempSync(join(tmpdir(), 'plates-holder-'))
+    try {
+        const id = LICENSED_ID
+        const record = { ...structuredClone(BY_ACCOUNT_RECORD), picture: { bytes: 1, sha256: '0'.repeat(64) } }
+        const HOLDER = 'I, the copyright holder of this work, hereby publish it under the following license:'
+        const NAMED = 'Creative Commons Attribution-Share Alike 4.0 International'
+        assert.deepEqual(record.read.licence.map(entry => entry.words), [`${HOLDER} ${NAMED}`], 'the made-up record quotes the holder\'s words')
+        const others = Object.entries(record.read).filter(([name]) => name !== 'licence').flatMap(([, entries]) => entries.map(entry => entry.words))
+        const pageOf = licensing => Buffer.from(`<!DOCTYPE html><html><body><p>${others.join('</p><p>')}</p><div class="licensing">${licensing}</div></body></html>`)
+        // As such a page writes it: the words broken over elements and lines.
+        const spoken = pageOf(`<p>I, the copyright holder\n of this work, hereby publish it under the following license:</p><p>${NAMED}</p>`)
+        const tagged = pageOf(`<p>This file is licensed under the ${NAMED} license.</p>`)
+        const rendition = Buffer.from('the rendition of a picture, for this test')
+        mkdirSync(join(folder, 'files'))
+        writeFileSync(join(folder, 'files/rendition'), rendition)
+        const check = (page, change = () => {}) => {
+            writeFileSync(join(folder, 'files/page'), page)
+            const changed = structuredClone(record)
+            changed.fetched.page.sha256 = sha256(page)
+            changed.fetched.rendition.sha256 = sha256(rendition)
+            change(changed)
+            const row = (what, file, data) => [id, what, changed.fetched[file].address, '2026-12-09T00:00:00Z', data.length, sha256(data)].join('\t')
+            writeFileSync(join(folder, 'fetched.tsv'), ['card_id\twhat\taddress\tlog_time_utc\tbytes\tsha256',
+                row('rendition', 'rendition', rendition), row('page', 'page', page), ''].join('\n'))
+            writeFileSync(join(folder, 'records.json'), JSON.stringify({ plates: { [id]: changed } }))
+            writeFileSync(join(folder, 'decisions.json'), JSON.stringify({ held: {} }))
+            return spawnSync(python, ['scripts/plates/check-fetched.py', join(folder, 'files'), '--records', join(folder, 'records.json'),
+                '--decisions', join(folder, 'decisions.json'), '--table', join(folder, 'fetched.tsv')], { cwd: root, encoding: 'utf8' })
+        }
+        const nameAlone = changed => { changed.read.licence = [{ field: 'Licensing', words: NAMED }] }
+
+        // The record quotes the holder's words, as the made-up record does: it passes, and the page was read for them.
+        const quoted = check(spoken)
+        assert.equal(quoted.status, 0, quoted.stderr)
+        assert.match(quoted.stdout, /1 pages of plates under a licence were read for the words of a copyright holder's own licence, and the 1 that have them are quoted with them\./)
+
+        // The page has the words and the record quotes the licence's name alone: refused, by the field's name.
+        const dodged = check(spoken, nameAlone)
+        assert.notEqual(dodged.status, 0, 'a licence in the holder\'s own words went unquoted')
+        assert.match(dodged.stderr, new RegExp(`^${id} read\\.licence: the fetched page states its licence in the words "I, the copyright holder of this work", `
+            + 'and the record does not quote them\\. .*\\n1 problem\\(s\\)\\.\\n$'))
+
+        // A page that states the licence without those words asks for no such quote.
+        const plain = check(tagged, changed => { changed.read.licence = [{ field: 'Licensing', words: `This file is licensed under the ${NAMED} license.` }] })
+        assert.equal(plain.status, 0, plain.stderr)
+        assert.match(plain.stdout, /1 pages of plates under a licence were read for the words of a copyright holder's own licence, and the 0 that have them are quoted with them\./)
+
+        // A record without a licence is not asked: its plate rests on a ground or is held back, as the Black Vulture's is.
+        const unlicensed = check(spoken, changed => { delete changed.licence; nameAlone(changed) })
+        assert.equal(unlicensed.status, 0, unlicensed.stderr)
+        assert.match(unlicensed.stdout, /0 pages of plates under a licence were read/)
+    } finally {
+        rmSync(folder, { recursive: true, force: true })
+    }
+})
+
 // The READMEs and the project notes say how many plates the pack holds and how many are held
 // back, and for which reason. Those numbers are typed there, so they are held to the records
 // here: a plate added, held back or brought back fails until the texts say so.
@@ -2761,19 +3415,20 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     const readme = read('scripts/plates/README.md').replace(/\s+/g, ' ')
     const licensed = Object.values(manifest).filter(credit => credit.licence)
     const under = title => licensed.filter(credit => titleOf(credit.licence) === title).length
-    const said = readme.match(/The pack holds (\d+) plates: (\d+) birds and (\d+) hummingbirds; (\d+) are files of Wikimedia Commons and (\d+) are leaves of books at the Internet Archive\. The scans of (\d+) of them are under a licence that asks for credit, (\d+) under CC BY 2\.0 and (\d+) under CC BY-SA 4\.0, and their credits name it\. (\d+) of the leaves were cut with their painted scene left out, and their credits say that they were edited\. (\d+) more have a record and are held back: (\d+) whose file was changed after the scan was made, (\d+) whose file carries a copyright notice, (\d+) whose page states a licence without saying clearly whom it asks to be named, (\d+) whose page states a licence that its record does not credit yet, (\d+) whose page says that the plate shows another bird, (\d+) whose cut loses a pale bird with the paper, (\d+) whose bird cannot be taken out of its painted scene whole, and (\d+) whose cut with the painted scene left out is not in the pack yet\. (\d+) credits name who the scan comes from\./)
+    const underShareAlike = licensed.filter(credit => credit.licence.name === 'CC BY-SA').length
+    const said = readme.match(/The pack holds (\d+) plates: (\d+) birds and (\d+) hummingbirds; (\d+) are files of Wikimedia Commons and (\d+) are leaves of books at the Internet Archive\. The scans of (\d+) of them are under a licence that asks for credit, (\d+) under CC BY 2\.0 and (\d+) under a ShareAlike licence, and their credits name it\. (\d+) picture files of the pack are offered under a ShareAlike licence\. (\d+) of the leaves were cut with their painted scene left out, and their credits say that they were edited\. (\d+) more have a record and are held back: (\d+) whose file was changed after the scan was made, (\d+) whose file carries a copyright notice, (\d+) whose page states a licence without saying clearly whom it asks to be named, (\d+) whose page states a licence that its record does not credit yet, (\d+) whose page says that the plate shows another bird, (\d+) whose cut loses a pale bird with the paper, (\d+) whose bird cannot be taken out of its painted scene whole, and (\d+) whose cut with the painted scene left out is not in the pack yet\. (\d+) credits name who the scan comes from\./)
     assert.ok(said, 'scripts/plates/README.md no longer has the paragraph with the pack\'s numbers')
     const from = source => Object.values(plates).filter(plate => plate.source.name === source).length
     assert.deepEqual(said.slice(1).map(Number), [
         total, total - hummingbirds, hummingbirds, from(COMMONS), from(ARCHIVE),
-        licensed.length, under('CC BY 2.0'), under('CC BY-SA 4.0'), scenesIn.length, Object.keys(held).length,
+        licensed.length, under('CC BY 2.0'), underShareAlike, shareAlikeFiles(plates).length, scenesIn.length, Object.keys(held).length,
         why(/^The file is not the scan as it was made\./), why(/^The file's embedded data names .* copyright/),
         why(/^The page states a licence without saying clearly whom it asks to be named\./),
         why(/^The page states a licence that asks for credit, and the record does not hold the credit yet:/), why(/^The plate shows another bird than the card's\./),
         why(/^The cut loses the bird\./), why(/^The plate is a painted scene, and its bird cannot be taken out of it whole\./), why(SCENE_WAITS),
         Object.values(manifest).filter(credit => credit.scan).length,
     ], 'scripts/plates/README.md')
-    assert.equal(licensed.length, under('CC BY 2.0') + under('CC BY-SA 4.0'), 'a licence the paragraph does not count')
+    assert.equal(licensed.length, under('CC BY 2.0') + underShareAlike, 'a licence the paragraph does not count')
     // Both texts name the one plate whose page says it in another field than its file history.
     const otherVersions = Object.keys(held).filter(id => held[id].why.includes('"Other versions" field'))
     const named = readme.match(/in its file history or, for card (\d+), in its "Other versions" field/)
@@ -2900,9 +3555,9 @@ test('the numbers the READMEs and the project notes give for the pack are the re
         ]],
         ['whose scans the plates under a licence are', /The (\d+) plates that came in this way are scans the Biodiversity Heritage Library put on Flickr under CC BY 2\.0,/,
             [fromFlickr.length]],
-        ['for how many plates under a licence the records hold no other scan', /They hold none for these (\d+),/, [licensed.length]],
+        ['for how many plates under a licence the records hold no other scan', /For the (\d+) under CC BY 2\.0 the records hold no other scan of the same plate,/, [under('CC BY 2.0')]],
         ['how many plates are under CC BY-SA', /(\w+) plates? of the pack (?:is|are) under CC BY-SA today: the (\w+) candidates? \(card (\d+)\) (?:is|are) held back/,
-            [under('CC BY-SA 4.0'), shareAlike.length, ...shareAlike.map(Number)]],
+            [underShareAlike, shareAlike.length, ...shareAlike.map(Number)]],
         ['what became of the painted scenes of the books', new RegExp('found (\\d+) such plates, .*? '
             + '(\\d+) are in the pack with the scene left out \\(`in`, with the batch\\), '
             + '(\\d+) were cut with the scene left out and are not in the pack yet \\(`waits`[^()]*\\), '
