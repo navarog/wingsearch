@@ -12,14 +12,17 @@ import { TranslatePipe } from './translate.pipe'
 import { WORDS } from './words.directive'
 
 // The wait is shorter than the 5 s Jasmine gives a spec. A wait as long as that ran out after its
-// spec had: the error then belonged to no spec, and the whole run broke off at it.
+// spec had: the error then belonged to no spec, and the whole run broke off at it. It goes by the
+// clock and not by a count of turns: a timer that is held back runs late, and on a machine slow
+// enough a hundred and twenty turns of 25 ms are more than those 5 s.
+const WAITS = 3000
 const until = async (done: () => boolean, what: string) => {
-  for (let i = 0; i < 120; i++) {
-    if (done())
-      return
+  const end = performance.now() + WAITS
+  while (!done()) {
+    if (performance.now() >= end)
+      throw new Error(`waited ${WAITS / 1000} s for ${what}`)
     await new Promise(resolve => setTimeout(resolve, 25))
   }
-  throw new Error(`waited 3 s for ${what}`)
 }
 const frames = (count: number) => new Promise<void>(resolve => {
   const next = (left: number) => left ? requestAnimationFrame(() => next(left - 1)) : resolve()
