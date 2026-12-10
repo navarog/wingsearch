@@ -25,6 +25,7 @@ npm test               # specs in watch mode
 npm run lint           # eslint (angular-eslint); clean, and blocking in CI — keep it that way
 npm run docs:lines     # put CLAUDE.md and e2e/README.md back into one sentence a line (see "Conventions")
 npm run i18n           # read the translators' workbooks into the translation memory and build the language files from it (see "The translation memory, and the files built from it")
+node scripts/images/pwa-icons.mjs   # makes the installed app's icons from the logo file; `--check` writes nothing (see "The icons of the installed app")
 npm run preview        # build + serve an exact production replica (see below)
 npm run build-pages    # production build into dist/wingsearch, plus the card pages and their preview pictures (what CI deploys)
 npm run test:pages     # node --test over that build: card pages, preview pictures, sitemap.xml, robots.txt, the fonts' licence texts (build first)
@@ -51,6 +52,29 @@ the `setLanguage`/`resetLanguage` round trip,
 what a language change does to an active bonus filter,
 and the rulings view (~91% statement coverage of the store).
 `src/app/store/carousel-bonuses.spec.ts` pins the detail dialogs' bonus carousels.
+`src/app/fittext.directive.spec.ts` holds the fit of a text to its box and of the texts of a column to the column (see "Cards size their own typography"),
+on a column of its own whose sums are in its comments:
+a column with room,
+left as the stylesheet has it,
+a condition that ends no further under the top of the points than the reach,
+left alone,
+one that ends further down,
+made smaller until it ends above them with nothing else changed,
+the reach of a small text,
+no reach beside a scoring line that the column has made smaller,
+a text that cannot help keeping its size,
+a note that is too long at its least size,
+which has no reach,
+the least share,
+the order of giving way,
+the same sizes whatever sizes were there before,
+a pass when a font has arrived and when a picture in a text has loaded,
+and one pass a frame.
+`src/app/bonus-card/bonus-card.component.spec.ts` holds what a bonus card hands the fit:
+the two sizes a condition starts from,
+every text with the card as its column,
+the order in which they give way,
+and the least sizes.
 `src/app/store/cards-search.spec.ts` holds the text search in every script (see "The index reads the letters of every script"):
 a Cyrillic word that is not searched as the Latin letter o,
 in any language,
@@ -341,6 +365,36 @@ nothing in it is drawn by nothing,
 and no group the worker fetches by itself reaches a bird picture,
 a link-preview picture,
 a card's page or the card data (see "What the service worker keeps for a visit without a connection").
+`test/pwa-icons.test.mjs` holds the icons of the installed app (see "The icons of the installed app"):
+every icon the manifest names and the page's `apple-touch-icon` is an opaque PNG of the size its entry says,
+on the manifest's `background_color`,
+with a logo that stands out from that ground,
+and a maskable one has nothing but the ground outside the safe zone;
+the manifest has an icon of 192 and of 512 px for `any` and for `maskable`,
+one purpose an entry;
+the page has one `apple-touch-icon` link,
+written so that `<base href>` puts it under the site's own folder,
+and its `theme-color` is the manifest's `theme_color`;
+every named file is one the build copies,
+no PNG of the folder that the build copies is named by nothing,
+and each file is,
+byte for byte,
+what `scripts/images/pwa-icons.mjs` makes,
+which gives the same bytes twice and writes nothing but the ground beside the logo's picture.
+It tries the check on copies with one fault each (a transparent pixel,
+the logo as it was,
+a dark pixel past the safe zone,
+a ground as dark as the logo,
+a missing purpose,
+a missing size,
+two purposes on one entry,
+a file the build does not copy,
+a second theme colour,
+no link,
+two links,
+a link with a slash before it,
+a file that was encoded again,
+a file left in the folder) and fails on a fault that is not found.
 `test/i18n-files.test.mjs` holds the three copies of a language's texts to each other (see "The translation memory, and the files built from it"):
 the cells of every workbook to the lines of its memory,
 by reading each workbook again with the importer,
@@ -833,6 +887,14 @@ it does not see a command that changes the build after `test:pages` without nami
 part of `npm run test:pages` too,
 holds every page of the build to the two lines of `src/index.html` that say where visits are counted,
 and every other file of the build to holding no such address.
+`tools/card-pages/pwa-icons.test.mjs`,
+part of `npm run test:pages` as well,
+holds the build to the installed app's icons (see "The icons of the installed app"):
+the manifest and every icon it names are the source's files,
+every page of the build names the manifest,
+the `apple-touch-icon` and the theme colour as `src/index.html` does,
+each at an address that is a file of the build under the page's own `<base href>`,
+and the service worker fetches the manifest with every version and no icon by itself.
 `src/app/store/local-packs.spec.ts` covers the select's list,
 the dialog and the visitor whose stored choice is a pack the build does not have;
 `src/ai-pack/ai-pack.spec.ts` what the local build's pack says about itself.
@@ -1064,6 +1126,19 @@ at the note's end,
 and on a first visit at 1280,
 1000 and 390px on screen,
 with a press at the middle of each of its lines landing on the note.
+`e2e/room-on-a-bonus-card.spec.ts` holds every bonus card to holding its texts,
+in every language of `i18n/languages.json` and in the four places the site draws a bonus card (its tile in the list, its own page, the row beside that card and a bird's page):
+no text of a card on another text of it and none outside the card,
+by the boxes of the letters as a browser laid them (`e2e/card-texts.ts` is the measure and says what it cannot see);
+each English condition as it was drawn before the condition was fitted (no size of the fit's, the stylesheet's part of its card's height, its lines);
+a named list,
+which is empty,
+of the cards that do not fit at their least sizes;
+and made-up words,
+a condition longer than any language has and a table taller than any card's,
+each with its ground first,
+and the first of them at one size on a first visit,
+after a reload and from the list.
 `e2e/card-page.spec.ts` holds the page of a bird's or a hummingbird's card (see "A bird's page"):
 a visitor's first request for a card's address,
 what the first screen holds at 1280×800 and 1920×1080,
@@ -5642,6 +5717,68 @@ every line inside its box by rectangles,
 and nothing shrunk more than needed.
 Range rectangles and line counting were tried as the measure and are wrong on the scoring lines (icons, mixed line heights); a slack on `scrollHeight` depends on the font.
 
+**A bonus card's texts are fitted together, as one column.**
+A text's own box does not say whether it has room on a bonus card.
+The card is a column of a fixed height, and its condition (`.description`) has a least height of its own, `min-height: 14%`, which takes the place of the least height a flex item has from its lines.
+So a card that is too full squeezes the condition's box down to that height while the condition's lines run on,
+over the points under it,
+and what the column still cannot hold leaves the card at its lower edge.
+Until December 2026 the condition was also the one text of a card that was not fitted at all.
+A whole line of it lay on the points on eleven cards in three languages,
+on the card's own page (the Dutch Forest, Grassland and Wetland Ranger, the Ukrainian Forest, Grassland and Wetland Data Analyst, five Japanese cards),
+and on the Ukrainian and the Japanese ones wherever else the card is drawn,
+a scoring line of the Japanese Cartographer left the card,
+and on nine English tiles of the list the share of cards stood under the card's edge,
+where the tile cuts it off.
+Every text of a bonus card now names the card as its `fitColumn`,
+and `FitColumn` in `fittext.directive.ts` fits them in one pass a frame,
+whichever of them asked:
+first every text by its own box,
+from the top down,
+as before;
+then,
+only where a text's lines end further below the top of the next text than `REACH` or the last text ends below the card,
+the texts that say `givesWay` once more,
+the last to give way first,
+each with the texts that give way before it held at their least sizes.
+A bonus card's condition gives way first, then its share of cards, its explanation and, last, its scoring lines; its title never does.
+The scoring lines are in that order because the Japanese Cartographer needs them: its three scoring lines alone are taller than the room a card has for them.
+A text is made smaller only as far as that helps the column, so a text that cannot help (a condition whose box is already at its least height) keeps its size.
+**A card that holds its texts is left exactly as the texts' own fits leave it**,
+which at the two sizes the tests open is every English card in every place but those nine tiles,
+whose explanation is now smaller so that the share of cards is on the card.
+`REACH` is what sees to that:
+the English Forest,
+Grassland and Wetland Ranger's conditions end 2.4 to 3.5px below the top of their points wherever a card is drawn,
+and read clean,
+so a text that ends no further down than 4px,
+and three tenths of one of its lines,
+is left.
+One that ends further down is not fitted to that reach: it is fitted to end above the next text.
+So is one whose next text the column has made smaller: the reach was read beside points of the size the stylesheet asks for.
+And the reach is a squeezed box's alone:
+the explanation's box is held at a greatest height (`max-height: 9%`) under lines that are too long at their least size,
+and such a text has to end above the share of cards under it.
+The condition's least size is six tenths of the size the stylesheet asks for (`CONDITION_LEAST_SHARE` in `bonus-card.component.ts`),
+and 7px like every text of a card;
+the Japanese Cartographer's is the one condition that ends there.
+The pass starts from the stylesheet's sizes every time, so what it ends at depends on the texts and the card's size and not on what an earlier pass left.
+**The stylesheet did not change.**
+A layout in which the points begin under the condition's last line moves the English cards whose condition reaches into that gap,
+in every place,
+and no rule of a stylesheet gives a box "its lines' height, or less where the card is full, but never under the lines".
+`fittext.directive.spec.ts` holds the fit on a column of its own whose sums are in its comments,
+`bonus-card.component.spec.ts` holds what a bonus card hands the fit,
+and [e2e/room-on-a-bonus-card.spec.ts](e2e/room-on-a-bonus-card.spec.ts) reads every bonus card in every language where a browser draws it.
+**A text added to a bonus card names the card as its `fitColumn` and says when it gives way**, or it is fitted alone and the column does not know that it is there.
+**Left as it is:** a card can still be too full at its least sizes at a width the tests do not open.
+A sweep at 320, 768, 1000 and 1920px (9 Dec 2026) found seventeen such cards at 768 and 1000px, none English and none that the site before the fit did not have there (`e2e/README.md` names them).
+Most are an explanation that is too long at 7px for its box on the smallest cards the site draws, and that is the explanation's own fit, which the column does not change.
+At those widths the fit also moves sixteen English cards that it leaves alone at the two sizes (`e2e/README.md` names them too).
+And a card that is opened from its tile is fitted while its dialog is still growing,
+as every fitted text of a dialog is:
+there a text can end a px larger than by the card's address (the share of cards of five Dutch cards; `e2e/README.md` has them and what would mend it).
+
 The detail views are off measured heights too.
 In the bonus card's dialog the card wrapper's radius is `clamp(9.75px, 1.365vw, 15.6px)` (2.5% of a card that is `35vw * 1.56` clamped the way its width is;
 `3.12vw` on mobile,
@@ -5697,6 +5834,90 @@ It did **not** make the page lighter for current visitors:
 `<picture>` was already handing them the WebP,
 and the `.no-webpalpha` CSS fallbacks had been dead since `8d16d71 Remove Modernizr` deleted the only thing that set that class.
 The one real download saved is the bonus-card expansion indicators, which had no WebP variant in the SCSS at all.
+
+### The icons of the installed app
+
+The site can be installed,
+and what a phone then puts on its home screen and on its splash are files of `src/assets/icons/pwa/`:
+four that `src/manifest.webmanifest` names and one that the `apple-touch-icon` link of `src/index.html` names for iOS.
+**Every one of them is opaque**, the logo on one ground, the manifest's `background_color`.
+The logo (`original.png` in that folder) is black on nothing.
+Until December 2026 the manifest's seven icons were that logo on a transparent ground, each with `"purpose": "maskable"` and no other.
+A browser lays the transparent pixels of a maskable icon "onto a solid fill (e.g., white) of the user agent's choice" (W3C,
+Web Application Manifest,
+"Icon masks and safe zone",
+https://www.w3.org/TR/appmanifest/),
+so on a fill that is dark the black logo was one black shape,
+and the logo reached past the safe zone,
+where a mask may cut it.
+On a phone, "iOS, iPadOS, and Android 8 and later fill in the transparency with a background color out of your control" (web.dev, Learn PWA, "Web app manifest").
+Chromium found no icon it could take for any other purpose:
+asked through its debugging interface on a build,
+it answered `manifest-missing-suitable-icon` and `no-acceptable-icon`. iOS took none of the files:
+it shows a manifest icon only with the purpose `any` or without a purpose (Apple, Safari 15.4 Release Notes),
+and the page named no `apple-touch-icon`.
+**Nothing of this was seen on a phone.**
+What is here follows the documents, and they leave open which colour a given launcher fills with and what an iPhone showed for the site before.
+
+- **`node scripts/images/pwa-icons.mjs` makes the five files, and no icon is made another way.**
+  It is plain compositing: a square of the manifest's `background_color`, and the logo's picture, scaled as a whole, on its middle.
+  No pixel of the logo is drawn anew, recoloured or cut: each pixel written is the average of the logo's pixels it covers, laid over the ground by their alpha.
+  It needs Node and `pngjs`, which the repository has, and nothing else.
+  It gives the same bytes on every machine: its sums are whole numbers, and it writes the PNG itself, with a compression of its own, so that the bytes do not follow the zlib a Node is built with.
+  **Run it by hand after a change of the logo file, of `background_color` or of its table, and commit the files**; `--check` writes nothing and says which file is not what it makes.
+  `test/pwa-icons.test.mjs` fails until the committed files are the script's.
+- **Two kinds for the manifest, each in 192 and 512 px**, the sizes Chromium asks for (web.dev, "Add a web app manifest").
+  An icon for `any` purpose is shown as it is, so its logo is three quarters of the icon's width.
+  A `maskable` icon may be cut down to the safe zone,
+  a circle about the middle with a radius of two fifths of the width,
+  so its logo is 19/32 of the width:
+  the logo's farthest drawn pixel is then 0.38 of the width from the middle.
+  An entry says one purpose.
+  `"any maskable"` on one file is what web.dev advises against ("Adaptive icon support in PWAs with maskable icons"): a maskable picture shown unmasked is a small logo with a wide margin.
+- **For iOS, a 180 px `apple-touch-icon`.**
+  Safari takes such a link before the manifest's icons (MDN, CycleTracker tutorial, "Manifest and iconography"),
+  and its picture should have no transparent ground (Chrome for Developers, Lighthouse, "Does not provide a valid apple-touch-icon").
+  The link is in `src/index.html`, so every page of the build has it: the card pages, `rulings.html`, `birdle.html` and `404.html` are copies of the shell.
+  Its address is written from `assets/` on, without a slash before it, so that `<base href="/wingsearch/">` puts it under the site's own folder on a card's page too.
+- **A file's name begins with a digit**, or the build does not copy it (`icons/pwa/[0-9]*.png` in `angular.json`; see "The app serves WebP only").
+  That is why the file for iOS is `180-apple-touch-icon.png`.
+  A PNG of the folder that the build copies and that nothing names fails the test, so an icon that is no longer named is taken out.
+- **The ground is `background_color`**, so the icon and the splash have one ground: Chrome makes the splash of the manifest's name, `background_color` and icons (web.dev, "Add a web app manifest").
+  A change of that colour changes every icon, and the test fails until the script was run.
+- **One theme colour.**
+  The page's `<meta name="theme-color">` is the manifest's `theme_color`.
+  The page said `#1976d2` until December 2026,
+  the blue that Angular's schematic wrote into the page in 2020,
+  while the manifest had the site's own brown,
+  and where a browser reads both the page's wins (MDN, "Customize your app's theme and background colors").
+  **The page's colour is not an installed app's alone**:
+  "on some browsers, like Safari on macOS and Chrome on Android, the theme-color meta element value is used to style the browser UI too" (the same page).
+  So a visitor in such a browser has the brown around the page where the blue was, with nothing installed; the pages' own pixels are what they were.
+  The test holds the two to each other.
+- **An installed copy gets the icons by the platform's own rules.**
+  Chrome on Android looks at the manifest of an installed app when the app is opened,
+  at most once a day,
+  and makes the app anew once its windows are closed and the phone is charging and on WiFi (web.dev, "How Chrome handles updates to the web app manifest").
+  A browser should take an icon for changed when its `src` has changed (the specification, "Updating the manifest"),
+  which is why the new icons have new names:
+  **an icon that is changed gets a new file name.**
+  The manifest itself is never renamed or moved, which the same page of web.dev warns against.
+  A shortcut on an Android home screen and an app on an iPhone's Home Screen keep the icon they were added with: it has to be removed and added again (web.dev, Learn PWA, "Update").
+- **The service worker fetches the manifest with every version and no icon by itself.**
+  The manifest is a file of the `app` group.
+  The icons are files of the lazy `assets` group: no page draws one, and a phone asks for them when the site is installed, with a connection.
+  A browser that can offer the install asks for one on a plain visit as well, to see whether the site can be installed.
+  Measured at the server, Chromium with a profile of its own asked for `192-any.png` (11 kB) and for no other icon, and the tests' browser for none.
+  When Safari asks for the `apple-touch-icon`, on a visit or when the site is added, is in no document that was read, and it was not measured.
+  The page names the `apple-touch-icon`,
+  so `test/offline-pictures.test.mjs` would ask for it in the list the worker fetches by itself;
+  it is an entry of that test's `LEFT_TO_THE_VISIT`,
+  with the reason.
+- **Not done.** iOS does not make its launch picture from the manifest:
+  a page names one picture for each size of window with `apple-touch-startup-image`,
+  more than 25 of them for all devices (web.dev, Learn PWA, "Enhancements"),
+  and the site names none.
+  The favicon is as it was.
 
 ### Raster sizes are capped to what the layout actually paints
 
@@ -6008,6 +6229,10 @@ Two things keep the pictures now, the same two as for the fonts:
   and a visitor keeps those of the pages they have read.
   The files of the maps of recorded sightings (`assets/data/bird-sightings/`): a data group of their own as well, with room for every bird's file and the list.
   The cookie question's two pictures (112 kB): only a visitor who has not answered sees them.
+  The icons of the installed app (`assets/icons/pwa/`):
+  no page draws them,
+  a phone asks for them when the site is installed,
+  and a browser that can offer the install asks for one of them on a visit (see "The icons of the installed app").
   And seven symbols that are in the folder and that nothing draws, which are the `!` lines of the group.
 - **What the page has loaded is handed to the worker**:
   [src/app/offline-files.ts](src/app/offline-files.ts) asks again for every file under `assets/` and `media/` that the page loaded before the worker took control.
@@ -7695,6 +7920,9 @@ and write nothing in the tree:
 `i18n-files.test.mjs` runs `i18n/import.mjs` and `i18n/build.mjs`,
 which need Node and nothing else,
 with `--check` and on copies in a temp folder,
+`pwa-icons.test.mjs` runs `images/pwa-icons.mjs`,
+which needs Node and `pngjs`,
+in memory,
 `slow-browser-tests.test.mjs` runs `ci/slow-browser-tests.mjs` on the log of a run that it makes up in a temp folder,
 `plates.test.mjs` and `plates-large.test.mjs` run `plates/import-plates.py`,
 plain Python with no package to install,
@@ -7706,10 +7934,12 @@ and `plate-boxes.test.mjs` runs `plates/plate-boxes.mjs`,
 which needs Node and nothing else,
 on the committed pictures and on copies in a temp folder);
 the committed JSON under `src/assets/data/` is the only contract between `scripts/` and the app,
-with two additions:
+with three additions:
 the two scripts in `fonts/` make three font files,
 which are committed too:
 the icon font and the two `jost-ukrainian` files (see "Fonts are files of the site");
+`images/pwa-icons.mjs` makes the five icons of the installed app,
+which are committed as well (see "The icons of the installed app");
 and `plates/plate-boxes.mjs` writes the heights of the plates' frames into `src/app/page-plate/plate-frames.json`,
 which is part of the bundle (see "A bird's page").
 `scripts/bird-side/` is of another kind:
@@ -7883,6 +8113,11 @@ requires ImageMagick / cwebp / OpenCV and operates on the gitignored `new_assets
 `webp.sh` (bulk PNG/JPG → WebP),
 `index-extra-assets.sh` (regenerates `extra-assets.json` from directory listings),
 `ai-bird-art/`.
+
+`pwa-icons.mjs` is of another kind:
+it needs Node and `pngjs` and nothing else,
+reads the logo file and the manifest of the repository,
+and writes the installed app's icons into `src/assets/icons/pwa/` (see "The icons of the installed app").
 
 ### Bird art sent by players
 

@@ -367,7 +367,7 @@
     {
      "line": {
       "id": "voice1",
-      "say": "A courting male’s call is like a cat’s meow; the female’s is a rasping “prrak prrak”. In flight the female gives a harsh “gruk”. At other times the bird is largely silent.",
+      "say": "A courting male’s call is like a cat’s meow; the female’s is rasping. In flight the female gives a harsh call. At other times the bird is largely silent.",
       "on": [
        "wp:Voice/p1/s1",
        "wp:Voice/p1/s2",
