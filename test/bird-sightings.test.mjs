@@ -48,10 +48,11 @@ test('the tool that draws the maps passes its own tests', needsPython, () => {
   assert.ok(ok, done.stdout + done.stderr)
   assert.ok(count >= 60, `${count} tests ran`)
   assert.doesNotMatch(done.stderr, /skipped/, 'a test of the tool skipped itself')
-  // How a line of the file finds its card, and what the tool asks for: each is the name of a test that must
-  // go on being tried, whatever else is added.
+  // What a record never says of its download, how a line of the file finds its card, and what the tool asks
+  // for: each is the name of a test that must go on being tried, whatever else is added.
   const tests = read(`${HERE}/test_sightings.py`)
   for (const name of [
+    'test_a_record_names_no_download_by_its_key_and_no_file_by_its_name',
     'test_a_file_whose_keys_are_codes_is_read_and_every_line_is_joined_by_its_name',
     'test_a_line_whose_name_is_no_cards_goes_by_a_number_of_the_table_of_keys',
     'test_it_gives_every_card_its_own_name_and_a_name_to_one_card',
@@ -82,6 +83,7 @@ test('the way in takes a run of a download, refuses what must not come in, and t
   for (const name of [
     'test_made_up_counts_never_come_in',
     'test_a_record_has_to_name_what_its_map_rests_on',
+    'test_a_record_names_its_download_by_its_doi_and_never_by_its_key_or_a_files_name',
     'test_a_piece_has_to_be_what_its_record_makes_byte_for_byte',
     'test_a_bird_has_to_be_a_card_of_the_site',
     'test_a_bird_has_the_view_from_eight_hexagons_on',

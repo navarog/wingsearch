@@ -1584,8 +1584,8 @@ class TheDownload(unittest.TestCase):
         self.assertEqual(ran.returncode, 0, ran.stderr)
         with open(os.path.join(out, 'acorn-woodpecker.json'), encoding='utf-8') as f:
             numbers = json.load(f)
-        self.assertEqual((numbers['doi'], numbers['date'], numbers['licence'], numbers['licence_address'], numbers['download_key']),
-                         ('10.15468/dl.other', '9 December 2026', 'CC0 1.0', 'http://creativecommons.org/publicdomain/zero/1.0/legalcode', None))
+        self.assertEqual((numbers['doi'], numbers['date'], numbers['licence'], numbers['licence_address']),
+                         ('10.15468/dl.other', '9 December 2026', 'CC0 1.0', 'http://creativecommons.org/publicdomain/zero/1.0/legalcode'))
         # a licence that is none of the three, and a DOI that is none
         for more, said in ((('--date', 'x', '--doi', '10.15468/dl.abc123', '--licence', 'CC BY-SA 4.0'),
                             '--licence takes the name of a licence the download can state (CC0 1.0, CC BY 4.0, CC BY-NC 4.0); it was given "CC BY-SA 4.0".'),
@@ -1605,10 +1605,10 @@ class TheDownload(unittest.TestCase):
         for slug, card in (('acorn-woodpecker', 2), ('sri-lanka-frogmouth', 435)):
             with open(os.path.join(out, slug + '.json'), encoding='utf-8') as f:
                 numbers = json.load(f)
-            # the download by its DOI, its date, its licence and its key; the file of counts by its SHA-256; the bird by the keys
+            # the download by its DOI, its date and its licence; the file of counts by its SHA-256; the bird by the keys
             # the file gave for its lines, as text, and by the names they came under
-            self.assertEqual((numbers['doi'], numbers['date'], numbers['licence'], numbers['licence_address'], numbers['download_key']),
-                             ('10.15468/dl.abc123', '08 December 2026', 'CC BY-NC 4.0', 'http://creativecommons.org/licenses/by-nc/4.0/legalcode', KEY))
+            self.assertEqual((numbers['doi'], numbers['date'], numbers['licence'], numbers['licence_address']),
+                             ('10.15468/dl.abc123', '08 December 2026', 'CC BY-NC 4.0', 'http://creativecommons.org/licenses/by-nc/4.0/legalcode'))
             self.assertEqual(numbers['file_sha256'], sightings_read.sha256_of(counts))
             self.assertEqual(numbers['keys'], [str(k) for k in by_card[card]['keys']])
             self.assertEqual(numbers['names'], [by_card[card]['scientific']])
@@ -1619,7 +1619,45 @@ class TheDownload(unittest.TestCase):
         # a map from made-up counts names no download
         with open(os.path.join(TheDownload.made_up_out(), 'acorn-woodpecker.json'), encoding='utf-8') as f:
             numbers = json.load(f)
-        self.assertEqual((numbers['made_up'], numbers['doi'], numbers['date'], numbers['licence'], numbers['download_key']), (True, None, None, None, None))
+        self.assertEqual((numbers['made_up'], numbers['doi'], numbers['date'], numbers['licence']), (True, None, None, None))
+
+    def test_a_record_names_no_download_by_its_key_and_no_file_by_its_name(self):
+        # a download as GBIF gives it out: the file of counts and the download's own record are named after its key
+        counts, record = a_gbif_download()
+        self.assertIn(KEY, os.path.basename(counts))
+        out = os.path.join(scratch(), 'out')
+        ran = run_the_command(counts, out, '--cards', '2,435')
+        self.assertEqual(ran.returncode, 0, ran.stderr)
+        # the report stays with whoever made the run, and says the key
+        with open(os.path.join(out, 'REPORT.md'), encoding='utf-8') as f:
+            self.assertIn('Key: `%s`' % KEY, f.read())
+        # what a run hands to the way in does not: not a bird's record, not its picture, not its piece
+        self.never_in(out, ('acorn-woodpecker', 'sri-lanka-frogmouth'), (KEY, os.path.basename(counts), os.path.basename(record), os.path.dirname(counts)))
+        # nor where the lines came from two files read as one: neither download's key, neither file's name
+        first, second = a_download_of(made('codes'), KEY, '10.15468/dl.abc123', META['license']), \
+            a_download_of(made('follow-up'), '0005678-261209123456789', '10.15468/dl.xyz789', 'http://creativecommons.org/licenses/by/4.0/legalcode')
+        out = os.path.join(scratch(), 'out')
+        ran = subprocess.run([sys.executable, '-I', '-B', os.path.join(HERE, 'sightings.py'), first, second, '--keys', KEYS, '--map', MAP, '--out', out,
+                              '--cards', '2,95,201'], stdout=subprocess.PIPE, stderr=subprocess.PIPE, universal_newlines=True)
+        self.assertEqual(ran.returncode, 0, ran.stderr)
+        records = self.never_in(out, ('acorn-woodpecker', 'coopers-hawk', 'red-cockaded-woodpecker'),
+                                (KEY, '0005678-261209123456789', os.path.basename(first), os.path.basename(second), os.path.dirname(first), os.path.dirname(second)))
+        for numbers in records:
+            self.assertEqual([sorted(further) for further in numbers['also']], [['date', 'doi', 'file_sha256', 'licence', 'licence_address']])
+
+    def never_in(self, out, slugs, never):
+        """The birds' records of a run, each held with its picture and its piece to holding none of these texts."""
+        records = []
+        for slug in slugs:
+            for ext in ('.json', '.svg', '.html'):
+                with open(os.path.join(out, slug + ext), encoding='utf-8') as f:
+                    text = f.read()
+                for words in never:
+                    self.assertNotIn(words, text, '%s%s' % (slug, ext))
+                if ext == '.json':
+                    records.append(json.loads(text))
+            self.assertFalse([field for field in records[-1] if 'key' in field and field != 'keys' or 'file' in field and field != 'file_sha256'], slug)
+        return records
 
     @staticmethod
     def made_up_out():
@@ -2621,11 +2659,11 @@ class TwoFilesAsOne(unittest.TestCase):
         one = 'Sightings: GBIF.org (08 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.abc123. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode).'
         two = 'Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.xyz789. Licence: CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/legalcode).'
         also = [{'file_sha256': sightings_read.sha256_of(second), 'doi': '10.15468/dl.xyz789', 'date': '09 December 2026', 'licence': 'CC BY 4.0',
-                 'licence_address': 'http://creativecommons.org/licenses/by/4.0/legalcode', 'download_key': '0005678-261209123456789'}]
+                 'licence_address': 'http://creativecommons.org/licenses/by/4.0/legalcode'}]
         for slug, lines_from, credits in (('acorn-woodpecker', [0], [one]), ('coopers-hawk', [1], [two]), ('red-cockaded-woodpecker', [0, 1], [one, two])):
             with open(os.path.join(out, slug + '.json'), encoding='utf-8') as f:
                 record = json.load(f)
-            self.assertEqual((record['file_sha256'], record['doi'], record['download_key']), (sightings_read.sha256_of(first), '10.15468/dl.abc123', '0001234-261208123456789'))
+            self.assertEqual((record['file_sha256'], record['doi']), (sightings_read.sha256_of(first), '10.15468/dl.abc123'))
             self.assertEqual((record['also'], record['lines_from']), (also, lines_from), slug)
             self.assertEqual([text for kind, text in record['words']['parts']['credit'] if kind == 'credit'], credits, slug)
             with open(os.path.join(out, slug + '.html'), encoding='utf-8') as f:

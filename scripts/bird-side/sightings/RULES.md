@@ -46,6 +46,11 @@ of its first file or of a further one, is not taken in, and neither is one that 
 which names its lines came under, or that says another thing of a name's region than the table of names.
 (I, C)
 
+**A record names a download by its DOI and a file of counts by its SHA-256, and by nothing else.** The key
+GBIF gives a download and the names of its two files are in the run's own report, which stays with whoever
+made the run, and in no record, no served file and not in `taken-in.json`. (T) A record that has a field
+beside the ones named here is not taken in. (I, C)
+
 The numbers of `keys.tsv` are not in the record: they are Wikidata's statements, and a download's keys are
 not those numbers.
 

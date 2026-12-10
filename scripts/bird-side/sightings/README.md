@@ -116,6 +116,8 @@ It refuses the run whole, saying why bird by bird, when
 - a record says that its counts are made up, or does not name the SHA-256 of the file of counts, the DOI,
   the date or the licence, of its first file or of a further one, or does not say which keys the file gave
   for the bird's lines and which names they came under;
+- a record has a field that a record does not keep: it names a download by its DOI and a file of counts by
+  its SHA-256, never by the download's key at GBIF or by a file's name;
 - a record's lines came under a name that the table of names joins for a region alone and the record does
   not say so, or the other way round;
 - a bird is no card of the site;

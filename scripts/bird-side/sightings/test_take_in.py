@@ -334,6 +334,32 @@ class TheWayIn(unittest.TestCase):
             code, said = take_in(run, '--into', T.scratch())
             self.assertEqual(code, 0, said)
 
+    def test_a_record_names_its_download_by_its_doi_and_never_by_its_key_or_a_files_name(self):
+        # a record that names the download's key beside its DOI
+        run = a_copy()
+        change(run, 'swainsons-hawk', lambda r: r.update(download_key=T.KEY))
+        self.refused(run, 'swainsons-hawk: the record has `download_key`, which a record does not keep: it names a download by its DOI and a file of '
+                          'counts by its SHA-256, never by a key of the download or by a file\'s name')
+        # the file's name, a path: anything a record does not keep
+        run = a_copy()
+        change(run, 'swainsons-hawk', lambda r: r.update(file='gbif-%s.zip' % T.KEY, path='/somewhere/inbox'))
+        self.refused(run, 'swainsons-hawk: the record has `file`, `path`, which a record does not keep')
+        # and of a further file, where the lines came from two files read as one
+        run = a_copy(a_run_of_two())
+        change(run, 'acorn-woodpecker', lambda r: r['also'][0].update(download_key=SECOND['key']))
+        self.refused(run, 'acorn-woodpecker: the record\'s further file 1 (`also`) has `download_key`, which a record does not keep')
+        # what is taken in of a download names neither its key nor its file: not a record, not a served file, not
+        # the list of what was taken in, which names each download by five things
+        for run, keys in ((a_run(), (T.KEY,)), (a_run_of_two(), (T.KEY, SECOND['key']))):
+            files = files_in(taken_in(run))
+            self.assertTrue(len(files) > 4, sorted(files))
+            for rel, data in files.items():
+                for never in keys + ('gbif-', '.zip', '.meta.json'):
+                    self.assertNotIn(never.encode('utf-8'), data, rel)
+            listed = json.loads(files[MANIFEST].decode('utf-8'))['download']
+            for download in [listed] + listed.get('also', []):
+                self.assertEqual(sorted(k for k in download if k != 'also'), ['date', 'doi', 'file_sha256', 'licence', 'licence_address'])
+
     def test_a_piece_has_to_be_what_its_record_makes_byte_for_byte(self):
         run = a_copy()
         path = os.path.join(run, 'red-crossbill.html')
@@ -403,10 +429,10 @@ class TheWayIn(unittest.TestCase):
         files = files_in(into)
         first, second = _made['two-files']
         also = [{'file_sha256': sightings_read.sha256_of(second), 'doi': SECOND['doi'], 'date': '09 December 2026', 'licence': 'CC BY 4.0',
-                 'licence_address': SECOND['licence'], 'download_key': SECOND['key']}]
+                 'licence_address': SECOND['licence']}]
         listed = json.loads(files[MANIFEST].decode('utf-8'))
         self.assertEqual(listed['download'], {'file_sha256': sightings_read.sha256_of(first), 'doi': T.META['doi'], 'date': '08 December 2026',
-                                              'licence': 'CC BY-NC 4.0', 'licence_address': T.META['license'], 'download_key': T.KEY, 'also': also})
+                                              'licence': 'CC BY-NC 4.0', 'licence_address': T.META['license'], 'also': also})
         one, two = (sightings_words.sightings_credit(d) for d in (listed['download'], also[0]))
         self.assertIn('https://doi.org/10.15468/dl.abc123. Licence: CC BY-NC 4.0', one)
         self.assertIn('https://doi.org/10.15468/dl.xyz789. Licence: CC BY 4.0', two)
