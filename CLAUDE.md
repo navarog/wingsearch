@@ -1959,7 +1959,7 @@ Things that hold this together:
     So the previews did not change when `DEFAULT_ASSET_PACK` became the plates (see "The display a visitor starts with"):
     the 808 of the build that first had the plates as the default are byte for byte those of the build before it.
     The card of a preview is the card of a bird's page, which paints its bird at once: only a card of the list waits until it is near the screen.
-    `card-previews.test.mjs` draws the preview of a bird that has one of Robbie's drawings and holds the card in it to the silhouette.
+    `card-previews.test.mjs` draws the preview of a bird that has one of Robbie's drawings and a historical plate, and holds the card in it to the silhouette.
   - 808 pictures take ~33 s with four pages on four cores.
     **English only**,
     like the pages:
