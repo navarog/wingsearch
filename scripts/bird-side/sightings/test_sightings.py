@@ -873,7 +873,7 @@ class TheReader(unittest.TestCase):
         # and the command says the same sentence, writes nothing, and ends with 2
         out = os.path.join(scratch(), 'out')
         bad = table([ok, '2478133\tMelanerpes formicivorus\t76\t-244\t5\t1\t1'])
-        run = subprocess.run([sys.executable, '-I', os.path.join(HERE, 'sightings.py'), bad, '--keys', KEYS, '--map', MAP, '--out', out],
+        run = subprocess.run([sys.executable, '-I', '-B', os.path.join(HERE, 'sightings.py'), bad, '--keys', KEYS, '--map', MAP, '--out', out],
                              stdout=subprocess.PIPE, stderr=subprocess.PIPE, universal_newlines=True)
         self.assertEqual(run.returncode, 2)
         self.assertEqual(run.stderr.strip(), 'sightings: the file was refused. line 3: the square lat_cell 76, lon_cell -244 stands twice '
@@ -1044,7 +1044,7 @@ def a_small_file(name):
 
 
 def run_the_command(file, out, *more):
-    return subprocess.run([sys.executable, '-I', os.path.join(HERE, 'sightings.py'), file, '--keys', KEYS, '--map', MAP, '--out', out] + list(more),
+    return subprocess.run([sys.executable, '-I', '-B', os.path.join(HERE, 'sightings.py'), file, '--keys', KEYS, '--map', MAP, '--out', out] + list(more),
                           stdout=subprocess.PIPE, stderr=subprocess.PIPE, universal_newlines=True)
 
 
@@ -2695,7 +2695,7 @@ class TwoFilesAsOne(unittest.TestCase):
         self.assertEqual(str(caught.exception), 'made-up-second.tsv: line 2: records is 0; a line stands for at least one record')
         # and the command refuses, writes nothing, and ends with 2
         out = os.path.join(scratch(), 'out')
-        ran = subprocess.run([sys.executable, '-I', os.path.join(HERE, 'sightings.py'), made('codes'), made('follow-up', '--clash'), '--keys', KEYS,
+        ran = subprocess.run([sys.executable, '-I', '-B', os.path.join(HERE, 'sightings.py'), made('codes'), made('follow-up', '--clash'), '--keys', KEYS,
                               '--map', MAP, '--out', out], stdout=subprocess.PIPE, stderr=subprocess.PIPE, universal_newlines=True)
         self.assertEqual(ran.returncode, 2)
         self.assertIn('sightings: the file was refused. the name Dryobates pubescens has lines in two files', ran.stderr)
@@ -2707,7 +2707,7 @@ class TwoFilesAsOne(unittest.TestCase):
             a_download_of(made('follow-up'), '0005678-261209123456789', '10.15468/dl.xyz789', 'http://creativecommons.org/licenses/by/4.0/legalcode',
                           created='2026-12-09T08:00:00.000+00:00')
         out = os.path.join(scratch(), 'out')
-        ran = subprocess.run([sys.executable, '-I', os.path.join(HERE, 'sightings.py'), first, second, '--keys', KEYS, '--map', MAP, '--out', out,
+        ran = subprocess.run([sys.executable, '-I', '-B', os.path.join(HERE, 'sightings.py'), first, second, '--keys', KEYS, '--map', MAP, '--out', out,
                               '--cards', '2,95,201'], stdout=subprocess.PIPE, stderr=subprocess.PIPE, universal_newlines=True)
         self.assertEqual(ran.returncode, 0, ran.stderr)
         one = 'Sightings: GBIF.org (08 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.abc123. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode).'
@@ -2733,7 +2733,7 @@ class TwoFilesAsOne(unittest.TestCase):
         for more, said in ((['--meta', sightings_download.meta_beside(first)], 'Every file of counts has its own record of its download: 2 files were given and 1 records'),
                            (['--date', '9 December 2026', '--doi', '10.15468/dl.abc123', '--licence', 'CC0 1.0'], '--date, --doi and --licence state one download, and 2 files were given')):
             out = os.path.join(scratch(), 'out')
-            ran = subprocess.run([sys.executable, '-I', os.path.join(HERE, 'sightings.py'), first if more[0] == '--meta' else a_download(),
+            ran = subprocess.run([sys.executable, '-I', '-B', os.path.join(HERE, 'sightings.py'), first if more[0] == '--meta' else a_download(),
                                   second if more[0] == '--meta' else table(['ZZ9Z\tAvis tertia\t1\t1\t1\t1\t1']), '--keys', KEYS, '--map', MAP, '--out', out] + more,
                                  stdout=subprocess.PIPE, stderr=subprocess.PIPE, universal_newlines=True)
             self.assertEqual(ran.returncode, 2, ran.stderr)
