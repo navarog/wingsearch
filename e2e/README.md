@@ -1075,8 +1075,20 @@ One test goes from the panel's header to Reset by Tab and holds every control (`
 to being found by its role and its name,
 to showing where the keyboard is and to saying its state where it has one.
 The list reads the flag of the Fan Art Pack filter and has that switch while the build draws it, and no test names how many controls there are.
-The language picker's button is one of the stops: the counts stand before it where they are in the search row and after it where they are in the panel, and the list asks the page which.
-Nothing else of the picker is held here; [language-picker.spec.ts](language-picker.spec.ts) is its own.
+The language picker's button is one of the stops, among the filters, after the beaks and before the list of expansions.
+Nothing else of the picker is held here; [language-picker.spec.ts](language-picker.spec.ts) and [language-in-filters.spec.ts](language-in-filters.spec.ts) are its own.
+The six counts are the stops after the search field: in the search row from the width of window at which the row holds them (`STATS_IN_THE_ROW`), and inside the open filters in a narrower window.
+The list says which for the window the page has, and the walk holds each count to standing there.
+**The counts at the row's narrow end** are walked at six widths on either side of that width,
+in the desktop project:
+at each,
+Tab comes from the search field to the six counts,
+and each is held to standing where the width says,
+to being whole in the window with nothing cut off,
+to a press at its middle being its own,
+and to the search field standing where it stood,
+because a browser moves a row sideways when the keyboard comes to a control that the row cuts off.
+No tooltip is hidden for that test: one that lay on a count's middle would be found.
 The others press:
 Space and Enter on the counts of the three kinds of card and on the rulings switch;
 a habitat's count and a food through their three states,
@@ -2234,7 +2246,10 @@ the beaks and the Expansions field beside it and every part of the open picker t
 
 [language-in-filters.spec.ts](language-in-filters.spec.ts) is about where the picker stands, on the build as it is, with its own twelve languages.
 The header of the filter panel holds the search field,
-that field's own button to clear it and the arrow,
+that field's own button to clear it,
+at 1280x800 the six counts,
+which are buttons and are told by their own class,
+and the arrow,
 and nothing of the language;
 the picker stands after the beaks and before the Expansions field,
 with the flag and the name of the language in use on its button.

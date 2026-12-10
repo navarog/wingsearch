@@ -1283,6 +1283,8 @@ that the list goes to its place in one step when the banner is answered or sent 
 the rows of filter buttons (`e2e/filter-buttons.spec.ts`: a newcomer's clicks against the card data, every row, the way back, the keyboard, what a screen reader is told, old addresses),
 the search bar and the filter panel with the keyboard alone (`e2e/filters-keyboard.spec.ts`:
 Tab to every control in the order of the screen,
+the six counts in the search row or inside the open filters as the window's width says,
+each whole in the window and taking a press at its middle at six widths on either side of that width,
 Space and Enter on it and the list's counts before and after,
 the three states of a food and of a habitat's count,
 said and told,
@@ -1848,7 +1850,11 @@ and with the cookie question unanswered the button,
 the beaks and the Expansions field beside it and every part of the open picker taking a press at its middle at three sizes.
 `e2e/language-in-filters.spec.ts` holds the build as it is to the picker's place (see "The language picker"):
 the header of the filter panel holding the search field,
-that field's own button and the arrow and nothing of the language,
+that field's own button,
+on the desk the six counts,
+which are buttons,
+and the arrow,
+and nothing of the language,
 twenty presses in a row at the arrow and at three more places of the header outside the search field each opening or closing the filters,
 with a mouse and with a finger,
 the picker after the beaks and before the Expansions field,
@@ -6684,10 +6690,10 @@ The search bar and the open panel hold 48 controls before anything is filtered:
 the panel's header,
 the two text fields,
 the six counts of the list,
-the language picker's button,
 the 27 buttons of the rows,
 the eight handles of the sliders,
 the rulings switch,
+the language picker's button,
 the list of expansions and Reset.
 The Fan Art Pack's switch is one more, between the promo packs and Reset, while the site has that filter (see "The Fan Art Pack").
 Tab reaches each of them, in the order of the screen, and each shows where the keyboard is.
@@ -6802,14 +6808,28 @@ Tab passed them by, and a screen reader was told a number and nothing else.
   Space clicks when it is let go and is left alone, and the Enter after the one that was let go is a press of its own, which chooses the marked card as it does when Tab came to the field.
 - **A press on a count in the header is the count's.**
   The click stops at the count and the key stops at the header's title (see "The search field sits inside the filter panel's header"), so neither opens or closes the panel as well.
-- **Below 640px the counts stand in the panel, and from 640px in the search row** (`STATS_IN_THE_ROW`, `canFitStats`), and they are made anew when a window crosses that width.
-  In the row they come before the language picker's button and in the panel after it, so Tab reaches them before the button in a wide window and after it in a narrow one.
-  The keyboard's place on a count is lost then, as it is on any element that leaves the page.
+- **Where the counts stand follows the window's width.**
+  They stand in the search row from the width at which the row holds them, and inside the open panel in a narrower window (`STATS_IN_THE_ROW` in `src/app/search/stats-in-the-row.ts`, `canFitStats`).
+  "The search field sits inside the filter panel's header" has the width and how it was measured.
+  The counts are made anew when a window crosses that width.
+  Either way they are the six stops of Tab after the search field: in the row they follow the field, and in the panel they stand above the bonus cards field.
+  **No count that Tab stops on is out of sight.**
+  While the counts stood in the row from 600px,
+  a part of each habitat's count was cut off at the row's end in a window up to 671px wide,
+  and a count that is a button is a stop of Tab whether it can be seen or not.
+  `e2e/filters-keyboard.spec.ts` walks the counts at six widths on either side of that width and holds each to standing where the width says,
+  whole in the window,
+  with nothing cut off,
+  a press at its middle its own,
+  and the search field where it stood,
+  because a browser moves a row sideways when the keyboard comes to a control that the row cuts off.
+  The keyboard's place on a count is lost at that crossing, as it is on any element that leaves the page.
   A picture of the whole page makes the headless browser of the tests report a window of 1 by 1 for a moment,
   which is such a crossing:
   a test that takes one loses its counts,
   so `e2e/filters-keyboard.spec.ts` takes pictures of the window only.
 - **The language picker's button is a stop of the walk, and the picker's own in everything else** (see "The language picker").
+  It stands among the filters, after the beaks and before the list of expansions, and is the stop between them at every width.
   It shows the keyboard by a ring of its own, 2px of the picker's ink.
   `controls()` holds it to its place in the order of the screen, to its role and name and to showing the keyboard; what it opens is held by the picker's tests.
 - **A control added to the panel** is a real button or input where the markup allows,

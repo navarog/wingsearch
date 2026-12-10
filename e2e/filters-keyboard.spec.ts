@@ -5,6 +5,8 @@ import { contrast } from './contrast'
 import { QUESTION } from './count-lines'
 import { THREE_STATES } from '../src/app/search/three-states'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
+import { STATS_IN_THE_ROW } from '../src/app/search/stats-in-the-row'
+import { faults, row } from './search-row'
 
 // The search bar and the filter panel with the keyboard alone. Seven controls of the panel were
 // elements with a click on them: the six counts of the list and the rulings switch. Tab passed
@@ -13,9 +15,15 @@ import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
 // list's counts read before and after. Each walk is made twice, on a first visit, with the cookie
 // question unanswered, and with the question answered.
 //
-// The language picker's button stands in the search row and is a stop of the walk: these tests
-// hold it to its place among the others and to showing the keyboard, and nothing else of it
-// (e2e/language-picker.spec.ts is the picker's own).
+// The language picker's button stands among the filters, after the beaks and before the list of
+// expansions, and is a stop of the walk: these tests hold it to its place among the others and to
+// showing the keyboard, and nothing else of it (e2e/language-picker.spec.ts and
+// e2e/language-in-filters.spec.ts are the picker's own).
+//
+// The six counts stand in the search row in a window wide enough for the row to hold them
+// (src/app/search/stats-in-the-row.ts) and inside the open filters in a narrower one. They are the
+// stops after the search field either way, and the walk holds each to standing where the window's
+// width says.
 //
 // A control of three states (a food, a habitat's count) is held to saying its state and what the
 // next press does, and to telling a press when it happens.
@@ -35,6 +43,8 @@ const SLIDERS = ['Fewest eggs', 'Most eggs', 'Fewest points', 'Most points', 'Sm
   'Lowest food cost', 'Highest food cost']
 const KINDS = ['bonus cards', 'hummingbirds', 'birds']
 const HABITATS = ['forest birds', 'grassland birds', 'wetland birds']
+/** Widths of window on either side of the one from which the counts stand in the search row, each once and in their order. */
+const NARROW_END = [...new Set([600, 660, 700, STATS_IN_THE_ROW - 1, STATS_IN_THE_ROW, 720])].sort((a, b) => a - b)
 
 const header = (page: Page) => page.locator('mat-expansion-panel-header')
 const button = (page: Page, name: string) => page.getByRole('button', { name, exact: true })
@@ -61,7 +71,11 @@ type State = [attribute: string, values: RegExp] | null
 const PRESSED: State = ['aria-pressed', /^(true|false)$/]
 const OPEN: State = ['aria-expanded', /^(true|false)$/]
 
-type Control = { name: string, at: Locator, state: State, field?: boolean }
+/** The search row, which is the panel's header, and the open filters under it: where a control can be held to standing. */
+const ROW = 'mat-expansion-panel-header'
+const FILTERS = '.mat-expansion-panel-body'
+
+type Control = { name: string, at: Locator, state: State, field?: boolean, within?: string }
 
 /**
  * Every control of the search bar and of the open panel, in the order of the screen, with the way it
@@ -69,22 +83,23 @@ type Control = { name: string, at: Locator, state: State, field?: boolean }
  * (src/app/store/fan-art-filter.ts), and no test here names how many controls there are: a build
  * with the flag set is held to its own panel by the same tests.
  *
- * The six counts stand in the search row where the window has room for them, before the language's
- * button, and in the open panel where it has not, after it: the page is asked which.
+ * The six counts are the stops after the search field: in the search row from the width of window
+ * at which the row holds them, and inside the open filters, above the bonus cards field, in a
+ * narrower window. The list says which for the window the page has (`within`), and the walk holds
+ * each count to standing there.
  */
-async function controls(page: Page): Promise<Control[]> {
-  const sixCounts: Control[] = [...KINDS, ...HABITATS].map(of => ({ name: `the count of ${of}`, at: count(page, of), state: PRESSED }))
-  const language: Control = { name: 'the language\'s button', at: languageButton(page), state: OPEN }
-  const inTheRow = await page.locator('mat-panel-title app-stats').count() > 0
+function controls(page: Page): Control[] {
+  const within = page.viewportSize().width >= STATS_IN_THE_ROW ? ROW : FILTERS
   return [
     { name: 'the panel\'s header', at: header(page), state: OPEN },
-    { name: 'the search field', at: searchField(page), state: null, field: true },
-    ...(inTheRow ? [...sixCounts, language] : [language, ...sixCounts]),
-    { name: 'the bonus cards field', at: bonusField(page), state: OPEN, field: true },
+    { name: 'the search field', at: searchField(page), state: null, field: true, within: ROW },
+    ...[...KINDS, ...HABITATS].map(of => ({ name: `the count of ${of}`, at: count(page, of), state: PRESSED, within })),
+    { name: 'the bonus cards field', at: bonusField(page), state: OPEN, field: true, within: FILTERS },
     ...[...POWERS, ...FOODS, ...NESTS].map(name => ({ name, at: button(page, name), state: PRESSED })),
     ...SLIDERS.map(name => ({ name, at: slider(page, name), state: ['aria-valuenow', /^\d+$/] as State })),
     { name: 'the rulings switch', at: rulings(page), state: ['aria-checked', /^(true|false)$/] },
     ...BEAKS.map(name => ({ name, at: button(page, name), state: PRESSED })),
+    { name: 'the language\'s button', at: languageButton(page), state: OPEN, within: FILTERS },
     { name: 'the expansions', at: select(page, 'Expansions'), state: OPEN, field: true },
     ...PACKS.map(name => ({ name, at: button(page, name), state: PRESSED })),
     ...(FAN_ART_FILTER ? [{ name: 'the Fan Art Pack switch', at: fanArt(page), state: PRESSED }] : []),
@@ -147,20 +162,79 @@ for (const { name, answered } of VISITS) {
         await visit(page, baseURL, answered)
         await openWithKeys(page)
 
-        const all = await controls(page)
+        const all = controls(page)
         await expect(all[0].at).toBeFocused()
-        for (const [index, { name: what, at, state }] of all.entries()) {
+        for (const [index, { name: what, at, state, within }] of all.entries()) {
           if (index) await page.keyboard.press('Tab')
           // Found by its role and its name, which is what a screen reader says of it.
           await expect(at, `${what} is one control, with a role and a name`).toHaveCount(1)
           await expect(at, `${what} is stop ${index + 1} of Tab`).toBeFocused()
           expect(await at.evaluate(el => el.matches(':focus-visible')), `${what} shows where the keyboard is`).toBe(true)
           if (state) await expect(at, `${what} says its state`).toHaveAttribute(state[0], state[1])
+          if (within) expect(await at.evaluate((el, where) => !!el.closest(where), within), `${what} stands in ${within}`).toBe(true)
         }
         // Reset is the last: the next stop is outside the panel.
         await page.keyboard.press('Tab')
         expect(await page.evaluate(() => !!document.activeElement.closest('mat-expansion-panel'))).toBe(false)
       })
+
+    // The counts at the search row's narrow end. They stand in the row from the width at which it
+    // holds them, and inside the open filters in a narrower window. While they stood in the row
+    // from 600px, a part of each habitat's count was cut off at the row's end in a window up to
+    // 671px wide, and a count that is a button is a stop of Tab whether it can be seen or not. So
+    // on either side of that width every count Tab stops on is whole in the window, nothing cuts
+    // it, a press at its middle is its own, and the search field stands where it stood: a browser
+    // moves a row sideways when the keyboard comes to a control that the row cuts off.
+    // No tooltip is hidden for it: one that lay on a count's middle would be found.
+    for (const width of NARROW_END) {
+      const where = width < STATS_IN_THE_ROW ? FILTERS : ROW
+      test(`at ${width}px of window Tab comes to six counts ${where === ROW ? 'in the search row' : 'inside the open filters'}, each whole in the window and taking a press at its middle`,
+        async ({ page, baseURL, isMobile }) => {
+          test.skip(isMobile, 'a window of this width is tried once, in the desktop project')
+          await page.setViewportSize({ width, height: 800 })
+          await visit(page, baseURL, answered)
+          await openWithKeys(page)
+          const sixCounts = controls(page).filter(({ name: what }) => what.startsWith('the count of '))
+          expect(sixCounts.map(({ within }) => within), 'where the list says the six counts stand').toEqual(Array(6).fill(where))
+          const fieldAt = () => searchField(page).evaluate(el => el.getBoundingClientRect().left)
+          const stood = await fieldAt()
+
+          await tabTo(page, searchField(page))
+          for (const { name: what, at } of sixCounts) {
+            await page.keyboard.press('Tab')
+            await expect(at, `${what} is the next stop of Tab`).toBeFocused()
+            const seen = await at.evaluate((el, within) => {
+              const layout = document.documentElement.clientWidth
+              const box = el.getBoundingClientRect()
+              // What of its width is in sight: inside the window and inside every box above it that cuts off what reaches out of it.
+              let [left, right] = [Math.max(box.left, 0), Math.min(box.right, layout)]
+              for (let up = el.parentElement; up && up !== document.documentElement; up = up.parentElement) {
+                if (getComputedStyle(up).overflowX === 'visible') continue
+                const outer = up.getBoundingClientRect()
+                left = Math.max(left, outer.left)
+                right = Math.min(right, outer.right)
+              }
+              const hit = document.elementFromPoint(box.left + box.width / 2, box.top + box.height / 2)
+              return {
+                standsThere: !!el.closest(within),
+                showsTheKeyboard: el.matches(':focus-visible'),
+                wholeInTheWindow: box.left >= 0 && box.right <= layout && box.top >= 0 && box.bottom <= innerHeight,
+                cutOff: Math.round((box.width - Math.max(0, right - left)) * 100) / 100,
+                pressAtItsMiddleIsItsOwn: !!hit && el.contains(hit),
+                pageWiderThanItsWindow: document.documentElement.scrollWidth - layout,
+              }
+            }, where)
+            expect(seen, `${what}, with the keyboard on it`).toEqual({
+              standsThere: true, showsTheKeyboard: true, wholeInTheWindow: true, cutOff: 0, pressAtItsMiddleIsItsOwn: true, pageWiderThanItsWindow: 0,
+            })
+            expect(await fieldAt(), `where the search field stands with the keyboard on ${what}`).toBe(stood)
+          }
+          // The row as its own tests read it (search-row.ts), with the keyboard on its last count.
+          expect(faults(await row(page)), 'the search row and the counts').toEqual([])
+          await page.keyboard.press('Tab')
+          await expect(bonusField(page), 'the stop after the counts').toBeFocused()
+        })
+    }
 
     test('Space and Enter each take a kind of card out of the list and put it back', async ({ page, baseURL }) => {
       await visit(page, baseURL, answered)
@@ -559,8 +633,8 @@ for (const { name, answered } of VISITS) {
     // middle, two or more deep, and enough of them for a line around seven tenths of its box. A
     // text field and a list keep the line Material draws under them, which is as wide as the field.
     // Two tests, so that neither is long: the header to the foods, and the nests to Reset, which is
-    // the last control however many the panel has.
-    for (const [part, from, to] of [['from the header to the foods', 0, 23], ['from the nests to Reset', 23, undefined]] as const) {
+    // the last control however many the panel has and wherever a control stands before the nests.
+    for (const [part, first] of [['from the header to the foods', true], ['from the nests to Reset', false]] as const) {
       test(`every control ${part} shows where the keyboard is, by a ring or a line that is 3 to 1 against what was there`,
         async ({ page, baseURL }) => {
           await visit(page, baseURL, answered)
@@ -568,11 +642,14 @@ for (const { name, answered } of VISITS) {
           // A tooltip comes up beside a control that the keyboard is on, and is not what is measured.
           await page.addStyleTag({ content: 'mat-tooltip-component { visibility: hidden !important }' })
 
-          const all = await controls(page)
-          expect(all[23].name, 'the two tests are about every control between them: the second begins at the nests').toBe(NESTS[0])
-          expect(all[all.length - 1].name, 'and ends at the last control').toBe('Reset')
-          await tabTo(page, all[from].at)
-          for (const [index, { name: what, at, field }] of all.slice(from, to).entries()) {
+          const all = controls(page)
+          // The two tests are about every control between them: the first ends where the second begins.
+          const nests = all.findIndex(({ name: what }) => what === NESTS[0])
+          expect(nests, 'the nests are in the list, after the foods').toBeGreaterThan(0)
+          expect(all[all.length - 1].name, 'and the second ends at the last control').toBe('Reset')
+          const walked = first ? all.slice(0, nests) : all.slice(nests)
+          await tabTo(page, walked[0].at)
+          for (const [index, { name: what, at, field }] of walked.entries()) {
             if (index) await page.keyboard.press('Tab')
             await expect(at).toBeFocused()
             const { strong, sides, box } = await ringOf(page, at)
