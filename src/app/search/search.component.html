@@ -23,9 +23,10 @@
       }
     </mat-panel-title>
   </mat-expansion-panel-header>
-  <!-- Below 600px the header has no room for the stats bar, so it renders here instead: its own
-       row between the two search fields. It used to be the last element in the panel, where it
-       was three screens of filters below the counts it belongs to. -->
+  <!-- In a window too narrow for the header to hold the stats bar (STATS_IN_THE_ROW says from
+       which width it does) the bar renders here instead: its own row between the two search
+       fields. It used to be the last element in the panel, where it was three screens of filters
+       below the counts it belongs to. -->
   @if (!canFitStats) {
     <app-stats [mobile]="true" [statsControls]="query.stats" (statsChange)="onStatsChange($event)">
     </app-stats>
