@@ -406,3 +406,12 @@ language JSON. `list-strings.mjs` is where it gets them: the sentences as the co
 drop a sentence, take the workbooks and `src/assets/data/i18n/*.json` from `master` again and
 run it once more. `test/daily-words.test.mjs` fails while a sentence has no row. Both need
 Node 22.18 or newer, which runs the page's TypeScript as it is.
+
+## [languages/](languages/) — the words of the language picker and of the note on a translation
+
+`add-strings.py` puts every text of `src/app/language-words.ts` into the `Other` sheet of
+`i18n/template.xlsx`, has `transform/sync-i18n-sheets.py` copy the new rows into every
+language's workbook and regenerates the language JSON; `--check` writes nothing and says what
+is missing. The work is `daily/add-strings.py`'s, which it loads. It only adds rows and writes
+no translation, and `test/interface-words.test.mjs` fails while a text has no row. It needs
+Node 22.18 or newer, which reads the TypeScript file as it is.

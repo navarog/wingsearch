@@ -1,0 +1,20 @@
+// The footer's sentence about where a language's texts come from: a paragraph among the footer's
+// lines, in the footer's own face. Where there is no such sentence the element takes no room.
+:host {
+    display: contents;
+}
+
+.translated {
+    max-width: 38em;
+    margin: 0 auto 1em;
+    text-wrap: balance;
+}
+
+// The mark of a card's note, as a letter of the sentence.
+.mark {
+    width: 1em;
+    height: 1em;
+    font-size: 1em;
+    line-height: 1;
+    vertical-align: -0.15em;
+}

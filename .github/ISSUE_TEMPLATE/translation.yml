@@ -1,0 +1,74 @@
+# The "Suggest a better translation" form: a reader says that a text of the site reads wrong in
+# their language, and how it should read.
+#
+# The site opens this form from the note on a text that is not a printed edition's, with what the
+# reader was looking at filled in: a link fills a field by its id (language, card, field, current).
+# src/app/correction/correction-address.ts writes that address, and test/translation-form.test.mjs
+# fails when a field it fills is no field of this form.
+# (.../issues/new?template=translation.yml&title=%5Bde%5D%20Osprey&language=de&card=182&field=Power%20text)
+#
+# No label is named here: GitHub puts a label on a new issue only where the repository has it, and
+# creating one is the owner's.
+#
+# The file is written in a small part of YAML, so that the test can read it without a YAML
+# library: text in double quotes, lists with one item a line, "|" for text of several lines.
+name: "Suggest a better translation"
+description: "A text of a bird, a bonus or a ruling, or a word of the site, reads wrong in your language."
+title: "[language] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. The button on the site fills in what you were looking at: please check it, and write your wording below.
+
+        The English text stays as it is. This form is for the other languages.
+
+        **This issue is public, and so is everything you put into it. Please put nothing private here.**
+  - type: input
+    id: language
+    attributes:
+      label: "Language"
+      description: "The language's code as the site's address has it after lang= (de, ja), or the language's name."
+      placeholder: "de"
+    validations:
+      required: true
+  - type: input
+    id: card
+    attributes:
+      label: "Page number, English name or ruling"
+      description: "The number at the end of the page's address (182 in navarog.github.io/wingsearch/card/182), the English name of the bird or of the bonus, or the ruling's number. Leave it empty for a word of the site itself."
+    validations:
+      required: false
+  - type: input
+    id: field
+    attributes:
+      label: "Which text"
+      description: "The name, the power text, the flavor text, the appendix entry, another text, or the ruling."
+    validations:
+      required: false
+  - type: textarea
+    id: current
+    attributes:
+      label: "The text as the site shows it"
+    validations:
+      required: false
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: "Your wording"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: "Where your wording is from"
+      description: "Write \"the printed edition\" and which one (the publisher and the year), or \"my own wording\"."
+    validations:
+      required: true
+  - type: checkboxes
+    id: printed
+    attributes:
+      label: "Printed wording"
+      options:
+        - label: "This is the printed wording, letter for letter."
+          required: false

@@ -1,0 +1,32 @@
+<!-- The mark. Its name is what a screen reader says for it, and the box's sentences are its
+     description, so that they are read with the button whether the box is drawn or not. -->
+<button #mark type="button" class="mark" [attr.aria-label]="words(WORDS.name)" [appEnglish]="inEnglish(WORDS.name)"
+  [attr.aria-expanded]="open()" [attr.aria-controls]="id" [attr.aria-describedby]="id + '-says'" (click)="press()">
+  <mat-icon aria-hidden="true">info_outline</mat-icon>
+</button>
+<!-- The box can take the focus itself (not by Tab), so that a press on its words does not hand the
+     focus to something outside the note, which would close it. -->
+<div #box class="box" popover="manual" role="group" tabindex="-1" [id]="id" [attr.aria-labelledby]="id + '-title'">
+  <p class="title" [id]="id + '-title'" [appWords]="WORDS.name"></p>
+  <!-- A row for each text that is not a printed edition's: which text, what it is, and the way to
+       the form for a better wording of that text. -->
+  <ul class="rows">
+    @for (row of rows; track row.text) {
+      <li [attr.data-text]="row.text">
+        <span class="row" [id]="id + '-row-' + $index"><span class="label" [appWords]="row.label" after=": "></span><span
+          class="what" [appWords]="row.says" [fill]="row.fill"></span></span>
+        <app-correction [form]="row.form" [about]="id + '-row-' + $index"></app-correction>
+      </li>
+    }
+  </ul>
+  <div class="says" [id]="id + '-says'">
+    <p class="may" [appWords]="byMachine ? WORDS.byMachine : WORDS.notPublisher"></p>
+    @if (printedToo) {
+      <p class="others" [appWords]="WORDS.others"></p>
+    }
+  </div>
+  <p class="actions">
+    <button type="button" class="swap" [attr.aria-pressed]="english" [appWords]="english ? WORDS.hideEnglish : WORDS.showEnglish"
+      (click)="toggle()"></button>
+  </p>
+</div>

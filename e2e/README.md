@@ -955,6 +955,7 @@ and every box,
 opened in turn,
 is inside the window and clear of its mark with its link taking a press;
 on the list also with the banner answered.
+At 1000x600 the keyboard walks a bird's page, Tab down and Shift+Tab back up: every mark that takes the keyboard is whole under the page's bar with its box open, and no box is over the bar.
 No link to a source is followed.
 
 [consent-placement.spec.ts](consent-placement.spec.ts) opens the filter panel on a first visit,
@@ -1872,6 +1873,7 @@ On the English site `tuck` lists the cards it listed before the search read thos
 in their order (the figures and the first eighteen tiles against `src/app/store/cards-search.controls.json`),
 and a Cyrillic word lists nothing.
 No result may be a guess of a name or a search read as a sentence.
+It names the search field by its form field, because the header it stands in also holds the search field of the language picker's panel.
 [sentence-search.spec.ts](sentence-search.spec.ts) types `cheap wetland birds that tuck cards` and checks the chips under the search box:
 that each is a button named `Filter understood: Wetland. Remove.`,
 at least 44px tall on the phone and in view under the box;
@@ -2028,6 +2030,72 @@ in English ones;
 `innerText` is the text as it is drawn,
 capitals included.
 The two words under the wingspan slider, `min` and `max`, which the Turkish file does not have, are in English capitals there too.
+
+[language-picker.spec.ts](language-picker.spec.ts) is about the language picker, the button at the end of the search row and the panel it opens.
+The site's own list has twelve languages and the picker is made for sixty and more, so the tests bring a list of 72 ([made-up-languages.ts](made-up-languages.ts)).
+The build has no door for a list,
+so that file answers the request for the site's script itself,
+with the script as it was built but for the one list in it,
+and a test fails where the list was not put in exactly once.
+The tests hold the button's place and its name;
+the search field's label whole beside the button,
+measured by where its words end against where the field cuts them off,
+at 1280x800 and 390x844 and on phones 320,
+325,
+330,
+343,
+344 and 360px wide,
+a test a width (up to 343px the button is the globe alone and the row gives the field its margins);
+the panel hung from the button,
+with two columns that read across and then down,
+scrolling by itself;
+on a phone the sheet from the bottom,
+with one column and rows a finger can press;
+"Your languages" for a browser that asks for two of the site's languages;
+the search field,
+by a language's own name,
+its English name and its code;
+the tag "partly translated" on a language that is only listed and on no other;
+the arrow keys and Escape;
+that a row is a button and no element of the list holds an address with a language in it;
+the panel inside the window with a language in use that reads right to left;
+the way to the dialog about helping with a language,
+at the panel's foot;
+the open panel inside the window,
+8px from its edges and taking its own presses,
+at eighteen sizes of the window,
+a test a size;
+the panel above its button where less than 320px are free under it;
+and,
+with the cookie question unanswered,
+the button and every part of the open picker taking a press at their middle at 1280x800,
+1000x800 and 390x844.
+
+[first-visit.spec.ts](first-visit.spec.ts) is about the language of a first visit and what is kept of a choice.
+No language of the site but English has shipped,
+so these tests bring a list of their own as well:
+German has shipped in it,
+with its printed edition behind it;
+Arabic has shipped without one,
+with the sentence that offers it;
+and Finnish the same without the sentence.
+The test's browser says which languages it asks for (`navigator.languages`, set before the page's scripts run).
+A German browser is shown German with one line that says so, in German where the language has the words.
+"English" and "Keep German" are tried with the cookie question unanswered and after an answer:
+before the answer nothing is kept,
+the address carries the pick and a reload shows the same language;
+after it the pick is kept at once and the address stays plain;
+a visitor who never answers and comes back by the plain address gets the browser's language and the line again.
+A pick in the picker is a choice too.
+A link with a search text and no language is read in English, a link with filters alone is shown in the browser's language with the line, and a link that names a language is shown in it with no line.
+A browser whose language has shipped without an edition gets the English site and one line that offers the language, in that language where the list has the sentence and in English where not.
+No line is shown to a browser set to English, to one whose language is only listed, and, on the build as it is, to a German browser.
+With the cookie question unanswered each kind of line and everything beside it take their own presses at three sizes, a test a size and kind.
+From 850px the list stays where it is when the line goes; below, the line is in the flow and the list moves up by it, as it does when the question is answered, and the test is a desktop's.
+Two tests walk a first visit with the stand-in for the tag:
+nothing reaches an analytics host before an answer and after Decline,
+and after Accept no request holds a language,
+the tag hears of no change of the address and the title is the one title.
 
 [view-address.spec.ts](view-address.spec.ts) is about the view kept in the address.
 It filters the list and reloads;
@@ -2458,6 +2526,129 @@ The last tests are about the build as it is: a language asks for a rulings file 
 One reads the build's files alone: the rulings files it has are those of the languages whose language file says so, which today are none.
 The others are a test a language, read from the build's language files when the tests are listed, so that a language more is a test more and no test gets longer.
 Each opens its language (English and German in the four places, every other language on a bird's page) and lists the rulings files asked for, which today are none.
+
+The same file holds what a translated ruling has beside and under it, a place a test.
+"English original" is under each ruling that is shown in translation and under no other:
+a button,
+closed at first;
+a press opens the English text beneath the translation,
+said to be English,
+under the sentence that the English text is the official one;
+the next ruling's stays closed;
+nothing is asked of the server for it.
+The note beside such a ruling says who translated it (a machine, and for one ruling of the made-up language players, by their name),
+and its button hands the form the language,
+the ruling,
+the first words of its English text and the translation;
+the note of a ruling that is shown in English says nothing of a translation.
+The form is on GitHub and no test goes there: the page's `window.open` is the test's own and writes down what it was asked to open ([correction-form.ts](correction-form.ts)).
+On a first visit, with the cookie question unanswered, the button and the note's button to the form take a press at their middle at the two usual sizes and at 1000px wide.
+The open note of a translated ruling lies over none of that ruling,
+a place a test:
+the ruling is put in the middle of the window,
+where it has the least room on either side of it,
+and the note is opened with the English text closed and then open.
+Its box is inside the window and over no row of "English original",
+which takes a press at its middle under the open note;
+with the English text closed the window always has the box's room on a side of the ruling,
+and wherever it has that room the box is over no row of the ruling at all.
+The same is held at 1000x800 and 768x1024, where a ruling's column is narrow.
+On the rules question page a mouse goes from the mark to "English original" step by step (a hover that waits for its target would wait the note away):
+the button stands where a box hung under the mark would lie,
+is free under the mouse,
+and its press opens the English text.
+On a bird's page a ruling with its English text open is put at the bar, where its note's box stands under that text, away from the mark.
+A mouse that opened the box sets out from the mark for it,
+50px further every 200 ms:
+the box is there at every step and when the mouse arrives,
+its button to the form takes a press,
+and the box goes 300 ms after the mouse has left it and turned away.
+A mouse that rests on that way is not waited for.
+The page's clock is the test's for this, so that the page has the time the test says however busy the machine is.
+A card's page has a bar that stays at its top, with the cross that leaves the card, and a note's box is drawn over everything.
+At 320x568,
+360x740,
+390x844,
+768x1024,
+1000x800 and 1280x800 each translated ruling of a bird's page is put at eight places under the window's top,
+from 60 to 300px down,
+with its English text closed and open,
+and its note is opened:
+the box never begins over the bar's foot and the cross is what a press at its middle meets,
+and with a note open that press leaves the card.
+At the same sizes each translated ruling is put every 20px from 60 to 300px down with its English text open:
+near the bar the window can lack the room for a box that is clear of "English original" as a whole,
+and the box then stands under the button,
+so the button takes a press at its middle wherever it is in sight,
+with the box inside the window and under the bar.
+At the same sizes an open note is scrolled with its page,
+12px a step:
+the box is never over the bar,
+it is open while its mark is whole under the bar's foot and closed once the mark is under the bar,
+and the cross then leaves the card;
+a test for a ruling that is shown in translation and one for a ruling that is shown in English.
+For these the test gives the page a window's height more at its end, as a longer card's page has, so that every ruling can be scrolled up to the bar.
+On a bird's page the keyboard reaches the button after the ruling's note and opens and closes the English text with the focus staying on it.
+Three tests walk the rules question page with the stand-in for the tag, one for each state of the cookie question: nothing of it reaches an analytics host.
+
+[translation-note.spec.ts](translation-note.spec.ts) is about the note on a card's texts that are not a printed edition's.
+No language file of the site says of a text who wrote it,
+so the tests answer the request for the German file with one that does ([translated-cards.ts](translated-cards.ts)):
+a card of each kind,
+with texts by a machine,
+by players and from Wikidata beside printed ones.
+A test a kind of card holds the one mark,
+the row for each such text,
+the sentences under the rows,
+the tint on the named texts while the box is open,
+the box whole,
+inside the window and over none of the card's texts,
+and what each row's button hands to the form.
+A card that is printed throughout has no mark, a tile of the list has none, and on the build as it is German has neither a mark nor the footer's sentence.
+"Show the English text" shows the named texts in English, in place and marked, and back, with the box open and the focus on the button, on a bird's page and in a bonus card's dialog.
+In both places the keyboard opens the note and reaches its buttons,
+Escape closes the note and not the card,
+the mouse shows the note and may cross to it,
+and a finger's press opens it on a mark that takes 44px.
+On a first visit the mark and every button of its box take a press at their middle at the two usual sizes and at 1000px wide,
+with the cookie question still unanswered at the end and no cookie written.
+At 761x800,
+768x1024,
+800x800 and 819x800 a bird's page has two columns and the column beside the card is narrower than the box:
+there the open box of a bird with three such texts,
+of the bird with four and of a hummingbird lies over none of the drawn card,
+is whole and inside the window,
+and its buttons take a press.
+At 1536x730 and at 1920x880 the page of a bird that has a historical plate has the plate's column beside the card's texts,
+as wide as the box,
+and the window is too low for the box of the bird with four such texts under its mark:
+opened by a press,
+by the keyboard and under the mouse alone,
+the box hangs under its mark and reaches into none of the plate's column,
+over none of the plate's frame,
+of its credit or of "Plate credits",
+and every line of the credit's links that is in sight takes a press at its middle;
+a press moves the page up for the box,
+and under the mouse alone nothing moves.
+In a bonus card's dialog at 1536x730 the box stands beside what holds the card's texts, at the window's foot, and the mark stays where it is.
+At 1536x730 Tab comes to the mark of a hummingbird's page after the links under the card, for which the page has scrolled: the mark is whole under the page's bar, in the window, and its box opens.
+Two tests hold that, because the browser brings the mark back in one of two ways.
+On a page that goes on with the part about the bird,
+as the page of the stand-in's hummingbird does,
+the mark is wholly out of sight and is put in the window's middle:
+the first test takes that page as the browser leaves it.
+On a page that ends before that part the scroll for the links stops at the page's end with the mark half under the bar, which is what the room over the mark is for.
+The second test takes the first hummingbird of the build whose page has no such part, by the build's own list, and gives it the name from Wikidata that the stand-in's hummingbird has.
+Where the browser has not left the mark half under the bar, also on the day no hummingbird is left without the part, that test moves the page there itself, as a wheel moves it.
+Neither test goes by what a named card's page holds: the pages of the part come in batches.
+On a bird's page and on a hummingbird's the open box is scrolled with its page,
+12px a step:
+it is never over the page's bar,
+it closes once its mark is under the bar,
+and the cross then leaves the card.
+The footer's sentence is there in a language with a machine's text and not in English, and its button opens the form with the language alone.
+One test lets the browser open the tab itself, in a browser profile of its own where the form's address is answered by the test: the tab is told nothing of the page it came from.
+Three tests hold that Analytics is told nothing of the note, one for each state of the cookie question.
 
 [english-in-parts.spec.ts](english-in-parts.spec.ts) is the same question for the parts of the site that say their texts through their component: one view of each, in German.
 Each test answers the request for the German file itself, with the build's file and a few rows set: a text for a row the view is to show in German, nothing for a row the language is to lack.
@@ -3105,6 +3296,7 @@ the stand-in for the counter does it for every file of the site,
 which it shows under the published name (`count-stand-in.ts`),
 one test of `count.spec.ts` does the same by itself,
 and four specs do it for a file that they change on its way to the page (a language file, the plates' credits, a bird's part).
+So does the helper with which some specs bring a list of languages the build does not have, for the site's script (`made-up-languages.ts`).
 Every such handler asks through `fromOwnServer` of [own-server.ts](own-server.ts).
 Some specs also ask the server from Node without a handler, with `request.get`, `page.request.get` or `context.request.get`.
 Those do not go through the helper and need not:

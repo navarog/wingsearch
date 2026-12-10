@@ -109,6 +109,17 @@
     }
 }
 
+// The note on the card's texts that are not a printed edition's: a line of its own under them, as
+// wide as they are, with its mark at its end.
+.about {
+    max-width: none;
+    margin: 0 5% 3%;
+
+    &.alone {
+        margin-top: 3%;
+    }
+}
+
 .rulings {
     font-family: Jost, sans-serif;
     font-weight: 300;

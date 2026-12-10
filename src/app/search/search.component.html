@@ -21,6 +21,9 @@
         <app-stats [mobile]="false" [statsControls]="query.stats"
         (statsChange)="onStatsChange($event)"></app-stats>
       }
+      <!-- The language, at the end of the row, before the arrow that opens the filters. It stops
+           its own clicks, like everything in the title. -->
+      <app-language-picker [language]="language" (pick)="languageChange($event)"></app-language-picker>
     </mat-panel-title>
   </mat-expansion-panel-header>
   <!-- Below 600px the header has no room for the stats bar, so it renders here instead: its own
@@ -250,33 +253,6 @@
           }
         </div>
       </div>
-      <div class="language-wrapper">
-        <div appAnalyticsEvent="Show language support" appTip="More about language support"
-          (click)="openLanguageDialog()">
-          <mat-icon>help_outline</mat-icon>
-        </div>
-        <mat-form-field class="language-select">
-          <mat-label appWords="Language"></mat-label>
-          <mat-select [(ngModel)]="language" (ngModelChange)="languageChange($event)" [panelWidth]="null">
-            <mat-select-trigger>
-              <img src="assets/icons/i18n/{{language}}.webp" [alt]="currentLanguageDisplay()">
-            </mat-select-trigger>
-            @for (language of supportedLanguages; track language) {
-              <mat-option class="language-option"
-                [value]="language.value">
-                <span class="option-content">
-                  <span class="option-icon">
-                    <picture>
-                      <img src="assets/icons/i18n/{{language.value}}.webp" alt="">
-                    </picture>
-                  </span>
-                  {{language.display}}
-                </span>
-              </mat-option>
-            }
-          </mat-select>
-        </mat-form-field>
-      </div>
       <div class="expansion-wrapper">
         <mat-form-field>
           <mat-label appWords="Expansions"></mat-label>
@@ -370,7 +346,10 @@
   <!-- How a search that found nothing was read as a sentence: a chip for each phrase that became a
        filter. Outside the panel header, which is itself a button, and under it rather than in the filter
        form, so that it is in view with the panel closed. -->
-  <app-understood [read]="understood | async" (removed)="readAsText($event.words, $event.index, $event.touch)"></app-understood>
+  <app-understood [read]="understood | async" (removed)="readAsText($event.words, $event.index, $event.touch)">
+    <!-- The one line of a first visit about its language, above the chips in the row's box. -->
+    <app-first-visit (pick)="languageChange($event)"></app-first-visit>
+  </app-understood>
   <!-- The cookie question of a first visit (app.component.html). It is laid out here, with the row of
        chips, so that the two can never share room: beside the row under the closed panel on a wide
        screen, after it everywhere else. -->

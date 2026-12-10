@@ -4959,6 +4959,96 @@
     "Counted without cookies: a guess's number and result, how a game ended. No bird, nothing typed.": {
       "Translated": null
     },
+    "Language: {name}": {
+      "Translated": null
+    },
+    "Search languages": {
+      "Translated": null
+    },
+    "Your languages": {
+      "Translated": null
+    },
+    "All languages": {
+      "Translated": null
+    },
+    "partly translated": {
+      "Translated": null
+    },
+    "No language found.": {
+      "Translated": null
+    },
+    "Shown in {language}, the language of your browser.": {
+      "Translated": null
+    },
+    "Keep {language}": {
+      "Translated": null
+    },
+    "This site is also in {language}, as a machine translation.": {
+      "Translated": null
+    },
+    "About this translation": {
+      "Translated": null
+    },
+    "Name": {
+      "Translated": null
+    },
+    "Power text": {
+      "Translated": null
+    },
+    "Flavor text": {
+      "Translated": null
+    },
+    "Condition": {
+      "Translated": null
+    },
+    "Explanatory text": {
+      "Translated": null
+    },
+    "machine translation": {
+      "Translated": null
+    },
+    "the bird's usual name in this language, from Wikidata": {
+      "Translated": null
+    },
+    "translated by players ({name})": {
+      "Translated": null
+    },
+    "A machine translated the texts named here, not the publisher. They may be wrong. When in doubt, the English text counts.": {
+      "Translated": null
+    },
+    "The texts named here are not the publisher's. They may be wrong. When in doubt, the English text counts.": {
+      "Translated": null
+    },
+    "The other texts on this card are from the printed edition.": {
+      "Translated": null
+    },
+    "Show the English text": {
+      "Translated": null
+    },
+    "Hide the English text": {
+      "Translated": null
+    },
+    "Suggest a better translation": {
+      "Translated": null
+    },
+    "English original": {
+      "Translated": null
+    },
+    "Translated from the English ruling. The English text is the official one.": {
+      "Translated": null
+    },
+    "It is shown here in a machine translation, which may be wrong.": {
+      "Translated": null
+    },
+    "It is shown here in a translation by players ({name}).": {
+      "Translated": null
+    },
+    "It is shown here in translation.": {
+      "Translated": null
+    },
+    "Card names and texts come from the printed edition where one exists. Everything else is machine translation. Open a card: its {mark} says which texts.": {
+      "Translated": null
+    },
     "There is no page about this bird yet. Anyone can propose one.": {
       "Translated": null
     },
