@@ -107,6 +107,14 @@
       </div>
     }
 
+    <!-- A bird the site has no part "The bird" for: that part's heading, the sentence that there is
+         no page about the bird yet, and the way to propose one. After what the card says and before
+         the fan art: everything from the fan art on can move under a reader (the fan art when the
+         players' file comes late with a picture of the bird, the plate's credit when it arrives). -->
+    @if (proposable) {
+      <app-propose-page class="propose-part" [card]="data.card"></app-propose-page>
+    }
+
     <!-- Fan art: on every card's page, and the same whatever "Bird display" is set to. It holds the
          pictures the site has of the bird, or the sentence that it has none, and the way to send a
          picture. -->
@@ -125,8 +133,12 @@
          Only the birds the site has one of the two for have this part; for every other the page ends
          above. -->
     @if (side$ | async; as bird) {
-      <app-bird-side class="bird-side" [side]="bird.side" [seen]="bird.seen" [card]="data.card.id"></app-bird-side>
+      <app-bird-side class="bird-side" [side]="bird.side" [seen]="bird.seen" [card]="data.card.id" [after]="correct"></app-bird-side>
     }
+    <!-- What the frame of the part puts after the part: the way to correct or add to it. -->
+    <ng-template #correct>
+      <app-correct-page [card]="data.card"></app-correct-page>
+    </ng-template>
   </article>
 </div>
 

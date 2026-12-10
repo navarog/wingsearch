@@ -224,8 +224,9 @@ const sourceLine = (say: (text: string) => string, source = 'Wikimedia Commons')
 // what was done to some of them after the cut, and then the sentence about the plates whose painted
 // scene was left out by the cut itself.
 const LIST_ABOUT = [
-  'The bird pictures are plates from old bird books, all in the public domain. '
-    + 'Each was cut to the card from a scan. '
+  'The bird pictures are plates from old bird books and, where a credit says so, newer pictures by their makers, '
+    + 'each in the public domain or under a free licence that its credit names. '
+    + 'Each was cut to the card from the scan or the picture its credit links to. '
     + 'On some, this site cut the plate again, took away a frame or a painted background, or softened a cut edge; '
     + 'the credit of such a plate says so. Where a background was taken away, a program marked the bird\'s outline and plain code '
     + 'removed the rest. Nothing was drawn, filled, repainted, recoloured or mirrored. '
@@ -236,9 +237,12 @@ const LIST_ABOUT = [
     + 'Archive it is the library that the record of the book there names as its contributor. The repository of this '
     + 'site lists every file as it was fetched by a program that names itself to the server, with its address, '
     + 'the time of the request and its checksum.',
-  'Where the page of a scan states a licence that asks for credit, the credit names the licence, with a link to its text, '
-    + 'and whom the licence asks to be named. Such a picture is an adapted one: it was cut to the card from the scan, '
-    + 'and nothing in it was redrawn, recoloured, flipped or retouched.',
+  'Where the page of a scan or of a picture states a licence that asks for credit, the credit names the licence, '
+    + 'with a link to its text, whom the licence asks to be named, and the title where the page gives one. '
+    + 'Such a picture is an adapted one: it was cut to the card, and its credit says what else this site did to it. '
+    + 'Nothing in it was drawn, filled, repainted, recoloured or mirrored. '
+    + 'Where the licence is a ShareAlike licence, this site offers its adapted picture under the licence that the credit names for it, '
+    + 'and nothing else of the site changes licence with it.',
   'A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, '
     + 'where the file carries a recent copyright notice, where its page states a licence that this site cannot credit yet, '
     + 'where its page says that the plate shows another bird, where cutting the plate to the card loses a pale bird '

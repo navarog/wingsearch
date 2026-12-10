@@ -211,18 +211,27 @@ need ImageMagick, `cwebp` and OpenCV, and are the least load-bearing thing here.
 | `index-extra-assets.sh` | regenerate `extra-assets.json` (every pack the site has) and `src/ai-pack/pictures.json` (the pack only a local build has) from the `.webp` files; checked in CI by `test/extra-assets.test.mjs` |
 | `ai-bird-art/` | made the AI-generated pictures in `src/assets/cards/birds-diffusion/`, which the public site does not have (a local build does: `npm run start:ai-pack`); has its own `requirements.txt` |
 
-One tool here is of another kind. `pwa-icons.mjs` makes the icons of the installed app (the
-manifest's four and the `apple-touch-icon` for iOS) from the logo file,
-`src/assets/icons/pwa/original.png`, by plain compositing on the manifest's `background_color`.
-It needs Node and `pngjs` and nothing else, and gives the same bytes on every machine:
+One tool here is of another kind. `pwa-icons.mjs` makes every picture of the site's logo: the
+icons of the installed app (the manifest's four and the `apple-touch-icon` for iOS) and the tab's
+icon, `src/favicon.ico`. It makes them from one drawing, `logo.svg` beside it: it reads the
+drawing's shapes and draws them itself. An icon of the installed app is the shapes on the
+drawing's own ground, which is also the manifest's `background_color`. The tab's icon is the
+shapes on nothing, so that a tab strip, light or dark, shows beside them, with an outline about
+them in the drawing's light colour, which is what tells the brown bird from a dark strip. It
+needs Node and nothing else, and gives the same bytes on every machine:
 
 ```bash
-node scripts/images/pwa-icons.mjs           # writes the five files into src/assets/icons/pwa/
+node scripts/images/pwa-icons.mjs           # writes the five icons into src/assets/icons/pwa/, and src/favicon.ico
 node scripts/images/pwa-icons.mjs --check   # writes nothing; names a file that is not what it makes
 ```
 
-Run it after a change of the logo file, of the manifest's `background_color` or of the table at
-its top, and commit the files; `test/pwa-icons.test.mjs` holds them to what it makes.
+Run it after a change of the drawing or of the tables at its top, and commit the files;
+`test/pwa-icons.test.mjs` holds them to what it makes. `logo.svg` is a plain drawing (rects,
+circles and paths in flat colours) and the script stops at anything else in it. It was drawn as
+code by an AI model for this site in December 2026; it is original work, not modelled on the
+game's art or logo or on another brand; the site's owner chose it on 9 Dec 2026.
+`logo-before.json` lists, by SHA-256, the files of the logo the site had before; the tests fail
+on one of them under `src` or in a build.
 
 ## [plates/](plates/) — the historical plates
 
@@ -395,6 +404,16 @@ workbook and regenerates the language JSON; `--check` writes nothing and says wh
 the sentences of `src/app/fan-art/fan-art-words.ts`. It only adds rows and writes no
 translation. `test/fan-art-section.test.mjs` fails while a string has no row. Both need Node
 22.18 or newer, which runs the part's TypeScript as it is.
+
+## [bird-page-forms/](bird-page-forms/) — the words of the links to the bird page forms
+
+`add-strings.py` puts the strings of the two places of a bird's page that lead to an issue form
+(the block of a bird without the part "The bird", and the line after that part) into the `Other`
+sheet of `i18n/template.xlsx`, has `transform/sync-i18n-sheets.py` copy them into every
+language's workbook and regenerates the language JSON; `--check` writes nothing and says what is
+missing. `list-strings.mjs` is where it gets them: what the two templates of
+`src/app/bird-page-forms/` hand to the translation. It only adds rows and writes no translation.
+`test/bird-page-forms.test.mjs` fails while a string has no row. Both need Node 22.18 or newer.
 
 ## [daily/](daily/) — the daily puzzle's schedule and words
 

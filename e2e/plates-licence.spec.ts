@@ -1,13 +1,16 @@
 import { BrowserContext, Locator, Page } from '@playwright/test'
 import { test, expect, searchBox, tiles, ANALYTICS } from './fixtures'
 import { flatPicture } from './made-up-plate.mjs'
-import { LICENSED_CREDIT, LICENSED_ID } from './made-up-licensed-plate.mjs'
+import { ATTRIBUTION_CREDIT, EDITED_CREDIT, LICENSED_CREDIT, LICENSED_ID, OWN_WORK_CREDIT, WAIVED_CREDIT } from './made-up-licensed-plate.mjs'
 import { QUESTION } from './count-lines'
 
 // A historical plate whose scan is under a licence that asks for credit (src/app/plates/,
 // src/app/page-plate/, scripts/plates/), in the real build. The credit under the plate on the
 // bird's page and the bird's row in the list of credits name the licence, with a link to its text,
-// and whom the licence asks to be named, and say that the picture was cut to the card. Each test
+// and whom the licence asks to be named, and say what this site changed in the picture. Where the
+// licence is a ShareAlike one they also name the licence this site's picture is offered under, with
+// a link to that licence's text. No plate of the pack is under such a licence, so those tests serve
+// the credits of made-up pictures (e2e/made-up-licensed-plate.mjs). Each test
 // runs at 1280x800 and at 390x844. The guard in fixtures.ts applies here too: a page that asks
 // another host for anything fails its test. So the licence's link is followed in a browser profile
 // the test opens itself, where the licence's address is answered by the test and reaches no server.
@@ -26,36 +29,77 @@ const AVOCET = {
   page: 'https://commons.wikimedia.org/wiki/File:The_birds_of_America_(Pl._353)_(8592710314).jpg',
 }
 const CC_BY = { name: 'CC BY 2.0', address: 'https://creativecommons.org/licenses/by/2.0/' }
+const CC_BY_4 = { name: 'CC BY 4.0', address: 'https://creativecommons.org/licenses/by/4.0/' }
 const CC_BY_SA = { name: 'CC BY-SA 4.0', address: 'https://creativecommons.org/licenses/by-sa/4.0/' }
-// The made-up plate of e2e/made-up-licensed-plate.mjs, which rests on a licence alone.
+const CC_BY_SA_3 = { name: 'CC BY-SA 3.0', address: 'https://creativecommons.org/licenses/by-sa/3.0/' }
+// The made-up plate of e2e/made-up-licensed-plate.mjs, which rests on a licence alone: a museum's
+// scan under CC BY-SA 4.0. This site's picture of it is offered under that licence, which the
+// credit names a second time, as the licence of the adapted picture.
 const MADE_UP = {
   name: 'American Bittern',
   credit: 'Ann Example · A Made-Up History of Shore Birds · 1862',
   source: 'Source: Example Museum',
   licence: 'Adapted (cut to the card) from a scan by Pat Sample, Example Museum under CC BY-SA 4.0. '
-    + 'This cut picture is offered under the same licence.',
+    + 'This adapted picture is offered under CC BY-SA 4.0.',
   page: 'https://museum.example/objects/123/plate-12',
+}
+// A person's own picture of our own time, on the same card: its page offers it under an older
+// version of the ShareAlike licence, gives it a title and carries a copyright notice. The credit
+// names that version, and for this site's picture the newest one. It never says "the same licence".
+const OWN = {
+  name: 'American Bittern',
+  credit: 'Pat Sample · 2011',
+  source: 'Source: Example Bird Art',
+  licence: 'Adapted (cut to the card) from "Bittern in the Reeds", a picture by Pat Sample, under CC BY-SA 3.0. '
+    + '© 2011 Pat Sample. This adapted picture is offered under CC BY-SA 4.0.',
+  page: 'https://birdart.example/pictures/bittern-in-the-reeds',
+}
+// The same picture, edited after the cut: what was done stands in the licence's line, in the edit tool's words.
+const EDITED = {
+  ...OWN,
+  licence: 'Adapted (cut to the card, background removed, edges softened) from "Bittern in the Reeds", a picture by Pat Sample, '
+    + 'under CC BY-SA 3.0. © 2011 Pat Sample. This adapted picture is offered under CC BY-SA 4.0.',
 }
 
 // The pack's strings, as the site prints them in English.
 const PLATES_NAME = 'Historical plates'
 const CREDITS_NAME = 'Plate credits'
-const LICENCE_LINE = 'Adapted (cut to the card) from a scan by {author} under {licence}.'
-const SAME_LICENCE = 'This cut picture is offered under the same licence.'
 // The paragraph of the list of credits that says what such a credit holds and what "adapted" means.
-const LIST_ON_LICENCES = 'Where the page of a scan states a licence that asks for credit, the credit names the licence, '
-  + 'with a link to its text, and whom the licence asks to be named. Such a picture is an adapted one: it was cut to '
-  + 'the card from the scan, and nothing in it was redrawn, recoloured, flipped or retouched.'
+const LIST_ON_LICENCES = 'Where the page of a scan or of a picture states a licence that asks for credit, the credit names the licence, '
+  + 'with a link to its text, whom the licence asks to be named, and the title where the page gives one. '
+  + 'Such a picture is an adapted one: it was cut to the card, and its credit says what else this site did to it. '
+  + 'Nothing in it was drawn, filled, repainted, recoloured or mirrored. '
+  + 'Where the licence is a ShareAlike licence, this site offers its adapted picture under the licence that the credit names for it, '
+  + 'and nothing else of the site changes licence with it.'
 
 const PLATE = /\/assets\/cards\/birds-plates\/(\d+)\.webp$/
 const CREDITS = /\/assets\/data\/plates\.json$/
 
-interface Credit { licence?: { name: string, version: string, url: string, author: string, sameLicence?: boolean } }
+interface Named { name: string, version: string, url: string }
+interface Credit {
+  edited?: string[]
+  licence?: Named & { author: string, of?: string, title?: string, notice?: string, offered?: Named }
+}
+
+/**
+ * The line of a licensed plate as the site prints it in English, from the plate's credit in the
+ * build's file: what this site changed, the title where the page gives one, whose scan or picture
+ * it is, the licence, the page's copyright notice, and for a ShareAlike licence the licence this
+ * site's picture is offered under.
+ */
+const lineOf = ({ licence, edited = [] }: Credit) => {
+  const what = ['cut to the card', ...edited].join(', ')
+  const kind = licence.of === 'picture' ? 'picture' : 'scan'
+  const from = licence.title ? `from "${licence.title}", a ${kind} by ${licence.author}, under` : `from a ${kind} by ${licence.author} under`
+  return `Adapted (${what}) ${from} ${licence.name} ${licence.version}.`
+    + (licence.notice ? ` ${licence.notice}${/[.!?]$/.test(licence.notice) ? '' : '.'}` : '')
+    + (licence.offered ? ` This adapted picture is offered under ${licence.offered.name} ${licence.offered.version}.` : '')
+}
 
 /** The plate on a card's page, the credit under it and the credit's lines above the sentence about the beak. */
 const pagePlate = (dialog: Locator) => dialog.locator('app-page-plate')
 const credit = (dialog: Locator) => pagePlate(dialog).locator('figcaption')
-const lines = (dialog: Locator) => credit(dialog).locator('.credit, .source, .licence, .ground')
+const lines = (dialog: Locator) => credit(dialog).locator('.credit, .source, .licence, .edited, .ground')
 /** The list of every plate's credit, and a bird's row in it. */
 const creditsList = (page: Page) => page.getByRole('dialog').filter({ has: page.locator('.plate-credits') })
 const rowOf = (page: Page, bird: string) =>
@@ -116,6 +160,13 @@ async function misses(link: Locator): Promise<string[]> {
     return a.contains(hit) ? '' : `<${hit?.tagName.toLowerCase()} class="${hit?.getAttribute('class')}">`
   }).filter(Boolean))
 }
+
+/**
+ * On how many lines a link stands. The name of a ShareAlike licence has a hyphen in it, where a line
+ * may end: on a phone the list's row read "CC BY-" and "SA 3.0" under it.
+ */
+const linesOf = (link: Locator) => link.evaluate(a =>
+  new Set([...a.getClientRects()].filter(line => line.width && line.height).map(line => Math.round(line.top))).size)
 
 /** What of a credit's or a row's words reaches past the box it stands in, sideways. */
 const cut = (box: Locator) => box.evaluate(holder => {
@@ -200,21 +251,23 @@ test('the bird\'s row in the list of credits has the same line, and the list say
   await expect(creditsList(page).locator('.plate-credits > p').nth(2)).toHaveText(LIST_ON_LICENCES)
 
   // Every plate whose credit holds a licence has the line in its row, with that licence's own
-  // address behind its name, and no other row has one.
-  const licensed = Object.values(manifest).filter(plate => plate.licence).map(plate => plate.licence)
+  // address behind its name, and after it, for a ShareAlike licence, the licence its picture is
+  // offered under with that licence's address; no other row has such a line.
+  const licensed = Object.values(manifest).filter(plate => plate.licence)
   expect(licensed.length, 'plates of the pack under a licence').toBeGreaterThan(0)
   const withLine = creditsList(page).locator('li').filter({ has: page.locator('.licence') })
-  const lineOf = await said(withLine.locator('.licence'))
-  const named = await withLine.locator('.licence a').evaluateAll(links => links.map(link => ({
-    name: link.textContent.trim(),
-    address: link.getAttribute('href'),
+  const said_ = await said(withLine.locator('.licence'))
+  const named = await withLine.locator('.licence').evaluateAll(spans => spans.map(span => [...span.querySelectorAll('a')].map(link => {
+    const copy = link.cloneNode(true) as Element
+    copy.querySelectorAll('mat-icon').forEach(icon => icon.remove())
+    return { name: copy.textContent.trim(), address: link.getAttribute('href') }
   })))
-  const rows = lineOf.map((line, at) => ({ line, ...named[at] }))
-  const written = licensed.map(licence => ({
-    line: LICENCE_LINE.replace('{licence}', `${licence.name} ${licence.version}`).replace('{author}', licence.author)
-      + (licence.sameLicence ? ` ${SAME_LICENCE}` : ''),
-    name: `${licence.name} ${licence.version}`,
-    address: licence.url,
+  const rows = said_.map((line, at) => ({ line, links: named[at] }))
+  const written = licensed.map(plate => ({
+    line: lineOf(plate),
+    links: [plate.licence, ...(plate.licence.offered ? [plate.licence.offered] : [])].map(licence => ({
+      name: `${licence.name} ${licence.version}`, address: licence.url,
+    })),
   }))
   const inOrder = (list: typeof rows) => list.map(entry => JSON.stringify(entry)).sort()
   expect(inOrder(rows)).toEqual(inOrder(written))
@@ -270,28 +323,59 @@ test('the link to the licence opens the licence\'s address in a new tab, and not
   await context.close()
 })
 
+/** Answers the page with the credit of a made-up picture on the made-up plates' card, and with a flat picture for it. */
+async function serveMadeUp(page: Page, made: unknown) {
+  await page.route(CREDITS, route => route.fulfill({ json: { plates: { [LICENSED_ID]: made } } }))
+  await page.route(new RegExp(`/assets/cards/birds-plates/(large/)?${LICENSED_ID}\\.webp$`),
+    route => route.fulfill({ contentType: 'image/webp', body: flatPicture() }))
+}
+
+/** The names and the addresses of a credit's or a row's links, as they are read from the links themselves. */
+const linksOf = (box: Locator) => box.locator('a').evaluateAll(links => links.map(link => {
+  const copy = link.cloneNode(true) as Element
+  copy.querySelectorAll('mat-icon').forEach(icon => icon.remove())
+  return { name: copy.textContent.trim(), address: link.getAttribute('href'), target: link.getAttribute('target'), rel: link.getAttribute('rel') }
+}))
+const link = (name: string, address: string) => ({ name, address, target: '_blank', rel: 'noopener noreferrer' })
+
+/** Whether the credit stands under its plate, inside the screen and inside the room the page holds for it. */
+const fitOf = (caption: Locator) => caption.evaluate(box => {
+  const edges = box.getBoundingClientRect()
+  const frame = box.closest('app-page-plate').querySelector('.frame').getBoundingClientRect()
+  const held = parseFloat(getComputedStyle(box).minHeight) || 0
+  return {
+    underThePlate: edges.top >= frame.bottom - 0.5 && Math.abs(edges.left - frame.left) < 1 && Math.abs(edges.right - frame.right) < 1,
+    inScreen: edges.left >= 0 && edges.right <= innerWidth,
+    inItsRoom: !held || edges.height <= held + 0.5,
+    pageWider: document.documentElement.scrollWidth - innerWidth,
+    sheetWider: box.closest('.card-page').scrollWidth - box.closest('.card-page').clientWidth,
+  }
+})
+const FITS = { underThePlate: true, inScreen: true, inItsRoom: true, pageWider: 0, sheetWider: 0 }
+
 // Every licensed plate of the pack is also in the public domain and under a licence that asks for
 // credit only. The made-up plate of e2e/made-up-licensed-plate.mjs is neither: it rests on its
-// licence alone, and that licence asks that a changed picture is offered under the same licence.
-// test/plates.test.mjs puts its record through the import; this test serves what the import wrote.
-test('a plate that rests on a licence alone names no ground, and its credit says that the cut picture is under the same licence', async ({
+// licence alone, and that licence asks that a changed picture is offered under a ShareAlike
+// licence too. test/plates.test.mjs puts its record through the import; this test serves what the
+// import wrote.
+test('a plate that rests on a licence alone names no ground, and its credit names the licence its picture is offered under, with a link', async ({
   page, context, baseURL,
 }) => {
   await withPlates(context, baseURL)
-  await page.route(CREDITS, route => route.fulfill({ json: { plates: { [LICENSED_ID]: LICENSED_CREDIT } } }))
-  await page.route(new RegExp(`/assets/cards/birds-plates/${LICENSED_ID}\\.webp$`),
-    route => route.fulfill({ contentType: 'image/webp', body: flatPicture() }))
+  await serveMadeUp(page, LICENSED_CREDIT)
   const dialog = await openCard(page, Number(LICENSED_ID))
 
   await expect.poll(() => said(lines(dialog))).toEqual([MADE_UP.credit, MADE_UP.source, MADE_UP.licence])
   await expect(credit(dialog).locator('.ground')).toHaveCount(0)
-  const links = credit(dialog).getByRole('link')
-  await expect(links).toHaveText(['Example Museum', CC_BY_SA.name])
-  await expect(links.first()).toHaveAttribute('href', MADE_UP.page)
-  await expect(links.last()).toHaveAttribute('href', CC_BY_SA.address)
+  // Three links: the source, the licence of the scan, and the licence the adapted picture is offered under.
+  expect(await linksOf(credit(dialog))).toEqual([
+    link('Example Museum', MADE_UP.page), link(CC_BY_SA.name, CC_BY_SA.address), link(CC_BY_SA.name, CC_BY_SA.address),
+  ])
   await credit(dialog).locator('.licence').scrollIntoViewIfNeeded()
   expect(await cut(credit(dialog)), 'words of the credit that reach past it').toEqual([])
-  expect(await misses(links.last()), 'a press on the link to the licence').toEqual([])
+  expect(await fitOf(credit(dialog))).toEqual(FITS)
+  for (const pressed of await credit(dialog).locator('.licence a').all())
+    expect(await misses(pressed), 'a press on a link of the licence\'s line').toEqual([])
 
   // The list of credits says the same, and has no ground to name either.
   await openList(page, dialog)
@@ -301,7 +385,96 @@ test('a plate that rests on a licence alone names no ground, and its credit says
   await expect(row.locator('.source')).toHaveText(MADE_UP.source)
   expect(await said(row.locator('.licence'))).toEqual([MADE_UP.licence])
   await expect(row.locator('.ground')).toHaveCount(0)
-  await expect(row.getByRole('link', { name: CC_BY_SA.name })).toHaveAttribute('href', CC_BY_SA.address)
+  expect(await linksOf(row.locator('.licence'))).toEqual([link(CC_BY_SA.name, CC_BY_SA.address), link(CC_BY_SA.name, CC_BY_SA.address)])
+  expect(await cut(row), 'words of the row that reach past it').toEqual([])
+})
+
+// A person's own picture under an older version of the ShareAlike licence, as it is cut and as it
+// is edited after the cut. Under the plate and in the bird's row of the list the credit shows who
+// made the picture, its title, the licence it is under as a link to that licence's own text, the
+// copyright notice of its page, what this site changed, and the licence this site's picture is
+// offered under as a link to the text of that one. The addresses are read from the links.
+for (const [what, made, shown] of [
+  ['as it is cut', OWN_WORK_CREDIT, OWN],
+  ['edited after the cut', EDITED_CREDIT, EDITED],
+] as const) {
+  test(`a person's own picture under CC BY-SA 3.0, ${what}: its credit names its maker, its title, its licence and the licence it is offered under, under the plate and in the list`,
+    async ({ page, context, baseURL, guard }) => {
+      await withPlates(context, baseURL)
+      await serveMadeUp(page, made)
+      const dialog = await openCard(page, Number(LICENSED_ID))
+
+      await expect.poll(() => said(lines(dialog))).toEqual([shown.credit, shown.source, shown.licence])
+      // What was done after the cut is said once, in the licence's line: the plate has no line "Edited for Wingsearch".
+      await expect(credit(dialog).locator('.edited')).toHaveCount(0)
+      await expect(credit(dialog).locator('.ground')).toHaveCount(0)
+      await expect(credit(dialog)).not.toContainText('same licence')
+      const three = [link('Example Bird Art', shown.page), link(CC_BY_SA_3.name, CC_BY_SA_3.address), link(CC_BY_SA.name, CC_BY_SA.address)]
+      expect(await linksOf(credit(dialog))).toEqual(three)
+
+      // Nothing of it is cut off, it stands under its plate in the room the page holds for a credit,
+      // and each link takes a press at the middle of each of its lines.
+      await credit(dialog).locator('.licence').scrollIntoViewIfNeeded()
+      expect(await cut(credit(dialog)), 'words of the credit that reach past it').toEqual([])
+      expect(await fitOf(credit(dialog))).toEqual(FITS)
+      for (const pressed of await credit(dialog).locator('a').all())
+        expect(await misses(pressed), 'a press on a link of the credit').toEqual([])
+      for (const name of await credit(dialog).locator('.licence a').all())
+        expect(await linesOf(name), 'the lines the name of a licence stands on, under the plate').toBe(1)
+
+      // The bird's row in the list of credits: the same line, to the letter, with the same links.
+      const [underThePlate] = await said(credit(dialog).locator('.licence'))
+      await openList(page, dialog)
+      const row = rowOf(page, shown.name)
+      await expect(row.locator('.credit')).toHaveText(shown.credit)
+      await expect(row.locator('.source')).toHaveText(shown.source)
+      expect(await said(row.locator('.licence'))).toEqual([underThePlate])
+      await expect(row.locator('.edited')).toHaveCount(0)
+      await expect(row.locator('.ground')).toHaveCount(0)
+      expect(await linksOf(row)).toEqual(three)
+      expect(await cut(row), 'words of the row that reach past it').toEqual([])
+      for (const pressed of await row.locator('a').all())
+        expect(await misses(pressed), 'a press on a link of the row').toEqual([])
+      for (const name of await row.locator('.licence a').all())
+        expect(await linesOf(name), 'the lines the name of a licence stands on, in the list').toBe(1)
+
+      await page.waitForLoadState('networkidle')
+      expect(guard.requests.filter(outside(baseURL)), 'requests that left the site').toEqual([])
+    })
+}
+
+// The two freer kinds, which come first where a bird has both. A person's own picture under CC BY
+// asks for credit and for no licence on a changed picture: its credit has the licence's line and
+// names no licence that the picture is offered under. A picture under CC0 asks for nothing: its
+// credit has a ground, that its maker waived all rights in it, and no line about a licence.
+test('a person\'s own picture under CC BY 4.0 names no offered licence, and a picture under CC0 says that its maker waived all rights in it', async ({
+  page, context, baseURL,
+}) => {
+  await withPlates(context, baseURL)
+  await serveMadeUp(page, ATTRIBUTION_CREDIT)
+  let dialog = await openCard(page, Number(LICENSED_ID))
+  await expect.poll(() => said(lines(dialog))).toEqual([
+    'Pat Sample · 2020', 'Source: Example Bird Art', 'Adapted (cut to the card) from a picture by Pat Sample under CC BY 4.0.',
+  ])
+  expect(await linksOf(credit(dialog))).toEqual([
+    link('Example Bird Art', 'https://birdart.example/pictures/bittern-calling'), link(CC_BY_4.name, CC_BY_4.address),
+  ])
+  await expect(credit(dialog).locator('.licence .offered')).toHaveCount(0)
+  await expect(credit(dialog)).not.toContainText('offered under')
+  expect(await cut(credit(dialog)), 'words of the credit that reach past it').toEqual([])
+
+  await page.unrouteAll({ behavior: 'wait' })
+  await serveMadeUp(page, WAIVED_CREDIT)
+  dialog = await openCard(page, Number(LICENSED_ID))
+  await expect.poll(() => said(lines(dialog))).toEqual([
+    'Pat Sample · 2022', 'Source: Example Bird Art', 'Public domain: its maker waived all rights in it (CC0 1.0)',
+  ])
+  await expect(credit(dialog).locator('.licence')).toHaveCount(0)
+  expect(await cut(credit(dialog)), 'words of the credit that reach past it').toEqual([])
+  await openList(page, dialog)
+  const row = rowOf(page, 'American Bittern')
+  await expect(row.locator('.ground')).toHaveText('Public domain: its maker waived all rights in it (CC0 1.0)')
+  await expect(row.locator('.licence')).toHaveCount(0)
 })
 
 // A licensed plate's credit is the longest there is: it has a line more than the others. From
@@ -391,6 +564,38 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       const inTheList = rowOf(page, AVOCET.name).getByRole('link', { name: CC_BY.name })
       expect(await misses(inTheList), 'a press on the licence\'s link in the list of credits').toEqual([])
       // The question is still there to answer, and nothing was stored: the choice lasts as long as the page.
+      await expect(question(page)).toHaveCount(1)
+      expect((await page.context().cookies()).map(cookie => cookie.name)).toEqual([])
+    })
+}
+
+// The link to the licence a picture is offered under is one more control, which only the credit of
+// a picture under a ShareAlike licence has. A bird's page shows its plate to every visitor, so a
+// first visit by the card's address meets it with the question about counting the visit still
+// unanswered: each link of the credit and of the bird's row takes a press at the middle of each of
+// its lines, and the question is still there to answer afterwards.
+for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
+  test(`on a first visit, with the cookie question unanswered, both licence links of a ShareAlike credit take their own press in both places, ${width}px wide`,
+    async ({ page, isMobile }) => {
+      test.skip(isMobile !== width <= 760, 'a phone\'s width on the phone, the others on the desktop')
+      await page.setViewportSize({ width, height })
+      await serveMadeUp(page, EDITED_CREDIT)
+      const dialog = await openCard(page, Number(LICENSED_ID))
+      await expect(question(page)).toHaveCount(1)
+      await expect.poll(() => said(lines(dialog))).toEqual([EDITED.credit, EDITED.source, EDITED.licence])
+
+      const underThePlate = credit(dialog).locator('a')
+      await expect(underThePlate).toHaveCount(3)
+      for (const pressed of await underThePlate.all())
+        expect(await misses(pressed), `a press on "${await pressed.textContent()}" under the plate`).toEqual([])
+      expect(await cut(credit(dialog)), 'words of the credit that reach past it').toEqual([])
+
+      await openList(page, dialog)
+      const inTheList = rowOf(page, EDITED.name).locator('a')
+      await expect(inTheList).toHaveCount(3)
+      for (const pressed of await inTheList.all())
+        expect(await misses(pressed), `a press on "${await pressed.textContent()}" in the list of credits`).toEqual([])
+      // The question is still there to answer, and nothing was stored.
       await expect(question(page)).toHaveCount(1)
       expect((await page.context().cookies()).map(cookie => cookie.name)).toEqual([])
     })

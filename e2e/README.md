@@ -79,8 +79,8 @@ its fields,
 every header and its body.
 The live site and the counter are never asked.
 The page is handed stand-in addresses in place of the two lines of the build (`<meta name="count-visits">` and `<meta name="count-views">`),
-so that a test can have the views address set,
-which the build ships empty;
+so that a test can have each address set or empty,
+whatever the build's own lines hold;
 the tests of the build as it is leave the lines alone and hold the build to what count-lines.ts says of them.
 What is sent:
 a first visit is one `POST` to the visits address with the path `/` and the mark of an automated browser,
@@ -249,6 +249,28 @@ A second test looks at the icons where they are: the open filter panel with a se
 The dialog draws its close button and the mark of the note beside each ruling, and the page that mark alone.
 The bar of a bird's page must draw none: its cross is a character of a font the device has.
 
+[logo.spec.ts](logo.spec.ts) is about the site's logo, which no page draws: it is the tab's icon and the icons of the installed app.
+Every file of it is made by `scripts/images/pwa-icons.mjs` from one drawing, `scripts/images/logo.svg`, and that script reads the drawing's shapes and draws them itself.
+So the test takes each file of the build as this browser decodes it (each icon, and each of the three pictures of `favicon.ico` as a file of its own) and the drawing as this browser draws it,
+and compares the two pixel for pixel.
+A browser smooths an edge in coarse steps, so it draws the drawing eight times as wide and a pixel is the average of its finer pixels; no channel of any pixel may then be more than 24 of 255 away.
+An icon of the installed app stands on the drawing's ground.
+The tab's icon has no ground: its three pictures are the drawing's shapes on nothing, with an outline about them that the script draws.
+So for those the browser draws the outline as well,
+each shape once more under the shapes with its line made wider and round joins,
+and the file and the browser's drawing are each laid on a light ground and on a dark one,
+which stand for a tab strip,
+before they are compared.
+Each of the three has to be clear in its four corners and over a third of its pixels.
+As a control it holds the same files against the drawing with its eye a quarter of a pixel off, without its beak and with its wing in the body's colour, and each has to be found.
+In each of the three pictures of the tab's icon, on the dark ground, it does the same without the outline and with an outline a quarter wider.
+It reads the files from the build's folder and asks the server for nothing:
+where a context has a route,
+as every test's has,
+Playwright ends a request for a `favicon.ico` before it is sent,
+so a page under test cannot fetch the tab's icon.
+It runs once, on the desktop, and takes about a second.
+
 [offline-fonts.spec.ts](offline-fonts.spec.ts) and [offline-pictures.spec.ts](offline-pictures.spec.ts) are the two specs that let the service worker register,
 and they are about a visitor who comes back without a connection.
 
@@ -387,6 +409,38 @@ and Forward must then lead onto both again.
 At every step the one open dialog must show the card the address names;
 Back from the first card must close it onto the list with the search kept,
 the scroll position kept and the tile that opened it focused.
+
+[list-end.spec.ts](list-end.spec.ts) is about the list's end, where the list takes its next 18 cards.
+One scroll to the page's end must bring one page of cards and no more:
+the list has 36 cards,
+and still 36 three seconds later;
+the page stands where it stood when the cards came,
+with some of the new cards in the window,
+where the footer was;
+and a second scroll to the end brings 54,
+and no more in the second after it.
+It is tried at 390px wide in windows 568,
+667,
+700 and 844px tall and at 1280x800 and 1280x600,
+for a visitor who has not answered the cookie question,
+one who declined and one who accepted,
+each with the footer as it is and with the footer made 120px taller by a style the test adds,
+so that no test hangs on the height the footer has.
+In a window no taller than the footer the list used to go on by itself until every card was in the page:
+the browser kept its place by the footer,
+which the new cards moved down,
+so the page was at its end again after every page of cards (see "One reducer does everything" in [CLAUDE.md](../CLAUDE.md)).
+The three seconds are the page's own,
+and are not over before the page has drawn thirty frames:
+a list that goes on by itself takes a page of cards every few frames,
+so a machine that stands still for three seconds has shown nothing.
+The last two tests are a search that finds one card and one that finds none,
+for a visitor who accepted,
+with the analytics hosts answered by the stand-in of [analytics-stand-in.ts](analytics-stand-in.ts):
+scrolls to the end,
+to the top and to the end again must take nothing and tell Analytics nothing,
+because a list that shows every card it has does not listen for a scroll.
+Then the whole list is brought back and the same scroll must be told as `Scroll cards`, so the stand-in was listening.
 
 [card-page.spec.ts](card-page.spec.ts) is about the page a bird's or a hummingbird's card opens as.
 A visitor's first request for `/card/2` must be answered with status 200 and the card's own page,
@@ -720,6 +774,57 @@ with the page no wider than the window;
 with the stylesheet it must stand over its credit;
 and once the app has started and drawn its part,
 the drawing must have been asked for once in all.
+
+[bird-page-forms.spec.ts](bird-page-forms.spec.ts) is about the two places of that page that lead to an issue form:
+the block of a card the site has no part "The bird" for,
+and the line after the part of a bird that has it.
+It names no bird:
+which birds have the part changes with every batch of pages,
+so each test takes the first bird of its kind by the files of the build,
+and is not run,
+saying which kind,
+where the build has none.
+A bird without the part whose name has an apostrophe and whose page has no plate,
+one whose name has a letter outside the plain Latin ones and whose page has a plate,
+and a hummingbird must each have the block after what the card says and before the fan art:
+the part's heading,
+the sentence,
+one link and the line under it,
+with no picture.
+The link's address is read letter for letter and taken apart:
+the form's file,
+the title,
+the card's English name and its id,
+and no other parameter;
+it must open a tab of its own,
+tell the other site nothing of the page,
+and be named for a screen reader with what it does.
+The block must stand inside the sheet's margins and clear of the plate, the page must not scroll sideways, and the link must be 44px tall.
+A bird with the part,
+with a plate and without,
+must have one line as the last thing in the part's element,
+after the part's own markup and under its sources,
+with the link to the correcting form read the same way,
+and no block.
+The line must bring no id into the part, and no id of the part may stand twice in the page.
+The block must be in every frame of the shown page, at one place, and the page must ask for no file of the part; the line must come in the frame the part comes in.
+In a German that the test gives two of the rows,
+the texts the language lacks must be English and say so,
+the ones it has must say nothing in the block and German in the line,
+which stands inside a part that says English,
+and the addresses must be the ones of the English site.
+In every other language of the site, as the build has it, each text of the block must be the language's where its file has it and English, saying so, where it has not.
+The link that proposes a page must be the keyboard's stop before the first link of the fan art,
+and Tab must go on from it to that link,
+and Tab must go from the last control of the part to the line's link;
+each must show the keyboard's place and take Enter,
+which the test keeps from opening anything.
+On a first visit, with the cookie question unanswered, at 1280x800, 1000x800 and 390x844, each link must take a press at its middle and just inside each end, and no cookie may be written.
+Both links are pressed with the stand-in for the analytics tag listening, and the tag must hear of two page views and nothing else.
+In a browser that runs no script the address of a card without the part must say the sentence,
+the link and the line before the fan art,
+and the address of a bird with the part and of a bonus card must name no form.
+A bonus card's dialog must have neither place.
 
 [card-page-scrollbar.spec.ts](card-page-scrollbar.spec.ts) is the one spec that runs in a browser with its scrollbars drawn:
 Playwright starts Chromium with `--hide-scrollbars`,
@@ -1524,7 +1629,7 @@ With `E2E_PICTURES=<folder>` the walk leaves a picture of each of its states in 
 With the plates chosen,
 the American Avocet's page has under its plate,
 between the line about the scan and the ground,
-a line that says the picture was cut to the card and names whom the licence asks to be named and the licence;
+a line that says what this site changed in the picture (it was cut to the card) and names whom the licence asks to be named and the licence;
 the licence's name is a link to the licence's own address that opens a new tab,
 every line of the credit is inside it,
 the credit is under the plate and no taller than the room the page holds for it,
@@ -1540,10 +1645,32 @@ in a browser profile of its own where every address of another host is answered 
 nothing leaves the site before the link is pressed,
 each press opens the licence's address in a new tab that cannot reach the page it came from,
 and no request reaches Creative Commons.
-One test serves a made-up plate that rests on a licence alone ([made-up-licensed-plate.mjs](made-up-licensed-plate.mjs); `test/plates.test.mjs` runs the import on its record):
+No plate of the pack is under a ShareAlike licence or rests on a licence alone,
+so the tests of those credits serve made-up ones ([made-up-licensed-plate.mjs](made-up-licensed-plate.mjs); `test/plates.test.mjs` runs the import on each record).
+One serves a museum's scan that rests on its licence alone:
 its credit and its row name no ground,
-and say that the cut picture is offered under the same licence,
-which that licence asks for.
+and name the licence the adapted picture is offered under,
+which that licence asks for,
+with a link to that licence's text.
+Two serve a person's own picture under CC BY-SA 3.0,
+as it is cut and edited after the cut:
+under the plate and in the bird's row the credit names the picture's maker,
+its title,
+CC BY-SA 3.0 as a link to that version's text,
+the copyright notice of its page,
+what this site changed (for the edited one in the edit tool's words, and with no line "Edited for Wingsearch" beside it),
+and CC BY-SA 4.0 as the licence the adapted picture is offered under,
+a link to the text of 4.0;
+the addresses are read from the links,
+no word reaches past the credit or the row,
+the credit is under the plate and no taller than the room the page holds for it,
+each link takes a press at the middle of each of its lines,
+the name of each licence stands on one line (it has a hyphen in it, where the list's row broke it on a phone),
+and nowhere do the words "the same licence" stand.
+One serves a person's own picture under CC BY 4.0,
+whose credit names no offered licence,
+and then a picture under CC0,
+whose credit and row say that its maker waived all rights in it and have no line about a licence.
 A licensed plate's credit has a line more than any other,
 so with the file of credits held back the pages of the bird and the hummingbird whose licensed credits are the tallest are measured before and after it arrives,
 at 1200 and 1424px:
@@ -1556,6 +1683,11 @@ at 1280,
 a press at the middle of the licence's link lands on it,
 under the plate and in the list,
 the question is still there and no cookie was written.
+The same is tried for the made-up edited picture under a ShareAlike licence,
+opened by its card's address on a first visit:
+the link to the source,
+the link to the licence and the link to the licence the picture is offered under each take a press at the middle of each of their lines,
+under the plate and in the list.
 With the silhouettes chosen, the Avocet's page shows the plate with the licence's line under it, and its card stays the silhouette.
 
 [plates-edited.spec.ts](plates-edited.spec.ts) is about the plates that this site edited after they were cut to the card (`scripts/plates/style/`).
@@ -1910,7 +2042,7 @@ On the English site `tuck` lists the cards it listed before the search read thos
 in their order (the figures and the first eighteen tiles against `src/app/store/cards-search.controls.json`),
 and a Cyrillic word lists nothing.
 No result may be a guess of a name or a search read as a sentence.
-It names the search field by its form field, because the header it stands in also holds the search field of the language picker's panel.
+It names the search field by its form field, because the page also holds the search field of the language picker's panel.
 [sentence-search.spec.ts](sentence-search.spec.ts) types `cheap wetland birds that tuck cards` and checks the chips under the search box:
 that each is a button named `Filter understood: Wetland. Remove.`,
 at least 44px tall on the phone and in view under the box;
@@ -2073,26 +2205,30 @@ in English ones;
 capitals included.
 The two words under the wingspan slider, `min` and `max`, which the Turkish file does not have, are in English capitals there too.
 
-[language-picker.spec.ts](language-picker.spec.ts) is about the language picker, the button at the end of the search row and the panel it opens.
+[language-picker.spec.ts](language-picker.spec.ts) is about the language picker, the button among the filters and the panel it opens.
 The site's own list has twelve languages and the picker is made for sixty and more, so the tests bring a list of 72 ([made-up-languages.ts](made-up-languages.ts)).
 The build has no door for a list,
 so that file answers the request for the site's script itself,
 with the script as it was built but for the one list in it,
 and a test fails where the list was not put in exactly once.
-The tests hold the button's place and its name;
-the search field's label whole beside the button,
+A made-up language has no flag in the build, so the same file answers the request for its flag with the build's flag of English.
+The button is hidden while the filters are closed, so every test opens the filters first (`openFilters`), and the picker leaves them open.
+The tests hold the button's place among the filters,
+its flag and its name;
+on phones 320,
+340 and 360px wide,
+a test a width,
+the search field's label whole in the header,
 measured by where its words end against where the field cuts them off,
-at 1280x800 and 390x844 and on phones 320,
-325,
-330,
-343,
-344 and 360px wide,
-a test a width (up to 343px the button is the globe alone and the row gives the field its margins);
+and the button a finger's size with its name whole and nothing wider than the window (the widths were six, around a rule for 343px, while the button stood in the header);
 the panel hung from the button,
+640px wide,
 with two columns that read across and then down,
+a flag at the start of every row,
 scrolling by itself;
 on a phone the sheet from the bottom,
-with one column and rows a finger can press;
+with one column and rows a finger can press,
+and a press beside the sheet closing it and leaving the filters open;
 "Your languages" for a browser that asks for two of the site's languages;
 the search field,
 by a language's own name,
@@ -2107,11 +2243,40 @@ the open panel inside the window,
 8px from its edges and taking its own presses,
 at eighteen sizes of the window,
 a test a size;
-the panel above its button where less than 320px are free under it;
+the panel above its button where less than 320px are free under it,
+which is where the button stands in the open filters of a window 800px tall,
+and under it in a window 1100px tall;
 and,
 with the cookie question unanswered,
-the button and every part of the open picker taking a press at their middle at 1280x800,
+the button,
+the beaks and the Expansions field beside it and every part of the open picker taking a press at their middle at 1280x800,
 1000x800 and 390x844.
+
+[language-in-filters.spec.ts](language-in-filters.spec.ts) is about where the picker stands, on the build as it is, with its own twelve languages.
+The header of the filter panel holds the search field,
+that field's own button to clear it and the arrow,
+and nothing of the language;
+the picker stands after the beaks and before the Expansions field,
+with the flag and the name of the language in use on its button.
+One test presses the header twenty times in a row at each of four places outside the search field (the arrow, between the row's last thing and the arrow, after the arrow and before the search field),
+with the mouse at 1280x800 and with a finger at 390x844,
+and every press has to open or close the filters.
+The places are not chosen under the field or close beside it: the line under the field is the field's hint, and the browser gives a finger's tap that lands a few pixels beside the field to the field.
+At 1280x800,
+390x844 and 320x640,
+a test a size,
+no page is wider than its window with the filters closed,
+open and with the picker open,
+and the open picker is inside the window:
+a panel 8px from every edge with its far edge at its button's,
+or on a phone the sheet.
+With the page scrolled until the button is near the window's top the panel hangs under its button and goes with it when the page is scrolled.
+In the open picker every language of `i18n/languages.json` has its flag,
+loaded (a picture whose file the build did not ship has no width),
+at the start of its row before the name,
+in a box of 32 by 16px,
+and every row is one line.
+A pick by its row shows the page in that language and its flag on the button, and leaves the filters open.
 
 [first-visit.spec.ts](first-visit.spec.ts) is about the language of a first visit and what is kept of a choice.
 No language of the site but English has shipped,
@@ -2223,7 +2388,11 @@ which put the list in its place) and must hear nothing more.
 Leaving a card is a step back in the history that the site makes itself,
 or the list written in the card's place:
 in these walks and in the two of a filtered view above the stand-in must hear of neither.
-Both leave out the list's own `Scroll cards`, which a list shorter than the window sends once when a card is opened over it.
+Both leave out the list's own `Scroll cards`.
+A list that shows every card it has sends none ([list-end.spec.ts](list-end.spec.ts)),
+as the lists of these walks do;
+on a build from before that,
+such a list that was shorter than the window sent one when a card was opened over it.
 
 [daily.spec.ts](daily.spec.ts) plays Birdle, the daily puzzle, at `/birdle`, with the page's clock held at a day so the test knows the bird ([daily.ts](daily.ts) asks the schedule, as the page does).
 The page must be called Birdle where a visitor meets it:
