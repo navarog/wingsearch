@@ -1,0 +1,12 @@
+<!-- Always in sight under a translated ruling. It says whether the English text is open, and names
+     what it opens for a screen reader. -->
+<button type="button" class="toggle" [attr.aria-expanded]="open()" [attr.aria-controls]="id"
+  [appEnglish]="english(WORDS.original)" (click)="toggle($event)">{{ words(WORDS.original) }}</button>
+<!-- The English text, beneath: which of the two counts, and then the ruling as the card data has
+     it. It says that it is English, whatever the page's language. -->
+<div class="english" [id]="id" [hidden]="!open()">
+  @if (open()) {
+    <p class="official" [appEnglish]="english(WORDS.official)">{{ words(WORDS.official) }}</p>
+    <div class="text" lang="en" dir="ltr" [innerHTML]="text | iconize | safe" appLinkWatcher></div>
+  }
+</div>

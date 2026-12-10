@@ -5,7 +5,7 @@ import { tryFanArtFilter } from './fan-art-filter'
 import { LANGUAGE_CODES } from './languages'
 import { tokenize } from './sentence-search'
 import {
-    AddressView, Home, QUESTION, RANGE_STEPS, VIEW_PARAMS, changedFields, defaultQuery, fromParams, homeView, questionIn,
+    AddressView, Home, QUESTION, RANGE_STEPS, VIEW_PARAMS, changedFields, defaultQuery, fromParams, homeView, languageIn, questionIn,
     searchWithView, searchWithoutView, serialize, toParams,
 } from './view-address'
 
@@ -365,6 +365,33 @@ describe('the view in the address', () => {
                 .toBe('expansion=base,european&promo=asia,ca,europe,nz,uk&lang=en')
             expect(address(view(() => {}, 'fr'), everything())).toBe('lang=fr')
             expect(fromParams('lang=fr', everything())).toEqual(view(() => {}, 'fr'))
+        })
+
+        // A visitor who has not answered the cookie question keeps nothing, so a language they picked is
+        // carried by the address: it is said there also where it is what the plain address would show.
+        it('says a language that only the address can hold, their own included', () => {
+            const carrying = (language: string, home = everything()): Home => ({ ...home, language, carried: language })
+
+            expect(address(view(() => {}, 'en'), carrying('en'))).toBe('lang=en')
+            expect(address(view(() => {}, 'de'), carrying('de'))).toBe('lang=de')
+            expect(address(view(query => query.fanArt = true, 'de'), carrying('de'))).toBe('fanart=on&lang=de')
+            expect(address(view(query => query.main = 'osprey', 'en'), carrying('en'))).toBe('find=osprey&lang=en')
+            // The sets are said beside it where they are not all on: such an address is complete in itself.
+            expect(address({ ...homeView(mine()), language: 'de' }, carrying('de', mine())))
+                .toBe('expansion=base,european&promo=asia,ca,europe,nz,uk&lang=de')
+            // A view in another language than the carried one goes by the rules it always had.
+            expect(address(view(() => {}, 'en'), { ...everything(), carried: 'de' })).toBe('')
+            expect(address(view(() => {}, 'fr'), { ...everything(), carried: 'de' })).toBe('lang=fr')
+            // And it reads back as the same view.
+            expect(fromParams('lang=en', carrying('en'))).toEqual(view(() => {}, 'en'))
+        })
+
+        it('finds the language an address names', () => {
+            expect(languageIn('?find=owl&lang=de')).toBe('de')
+            expect(languageIn('lang=JP')).toBe('ja')
+            expect(languageIn('?lang=xx')).toBeUndefined()
+            expect(languageIn('?find=owl')).toBeUndefined()
+            expect(languageIn('')).toBeUndefined()
         })
 
         // Danish was `dk` and Japanese `jp` until the site took the languages' own codes. Links from

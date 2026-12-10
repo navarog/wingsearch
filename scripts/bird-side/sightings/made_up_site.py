@@ -145,7 +145,7 @@ def main(argv):
     site = sightings_site.Site()
     land = site.land
     keys = os.path.join(HERE, 'keys.tsv')
-    cards, _, _ = read_keys(keys)
+    cards, _ = read_keys(keys)
     by_card = {c['card']: c for c in cards}
     for made in (os.path.dirname(counts), served):
         os.makedirs(made, exist_ok=True)

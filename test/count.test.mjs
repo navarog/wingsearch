@@ -427,7 +427,8 @@ test('every name a template or a component hands over is a name of the list, wri
 // after another of them, an element that has lost the name, or has another's, sends nothing either
 // way. So every such template stands here, with the number of its elements that carry the name and
 // the browser test that presses each of them after a load of its own. An element that joins one of
-// them, or a template that becomes one, fails here until that test presses it too.
+// them, or a template that becomes one, fails here. This test cannot see a press, so the list is
+// changed by whoever has made that test press the element too.
 // The two of the bonus field are one press: the list hears that a card was picked and the option
 // says which card it was, so a pick is both, and the test picks a card after a load of its own
 // and holds the field's name and, after it, the card's number.

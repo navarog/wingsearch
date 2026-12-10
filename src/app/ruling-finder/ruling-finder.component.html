@@ -97,6 +97,10 @@ as leaving it too. -->
                 <app-ruling-note class="in-row" [ruling]="entry" [counted]="true"></app-ruling-note>
               </div>
               <div class="ruling-text" [appEnglish]="rulingTexts.inEnglish(entry.text)" [innerHTML]="rulingTexts.text(entry.text) | iconize | safe" appLinkWatcher></div>
+              <!-- Under a ruling that is shown in translation: the way to the English text, which is the official one. -->
+              @if (!rulingTexts.inEnglish(entry.text)) {
+                <app-ruling-original [text]="entry.text"></app-ruling-original>
+              }
               @if (entry.general && entry.cards.length) {
                 <div class="ruling-cards">
                   <span class="label" appWords="Applies to" after=":"></span>

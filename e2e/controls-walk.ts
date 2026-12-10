@@ -1,6 +1,6 @@
 import { BrowserContext, Page } from '@playwright/test'
 import { TODAY, answerOf, at, guess, helpSheet, reveal, wrongGuesses } from './daily'
-import { expect, openFilters, searchBox, tiles } from './fixtures'
+import { expect, languagePanel, languageRow, openFilters, searchBox, tiles } from './fixtures'
 
 // A walk through the controls of the site, screen by screen, as a visitor with a pointer makes it.
 //
@@ -149,7 +149,7 @@ export async function slide(page: Page, name: string, low: boolean) {
   await page.keyboard.press(low ? 'ArrowRight' : 'ArrowLeft')
 }
 
-/** The search field and the filter panel: every control of the panel that is counted, two buttons of each row. */
+/** The search row and the filter panel: the search field, the language picker's button, and every control of the panel that is counted, two buttons of each row. */
 export async function panel(page: Page, said: Walked) {
   said.load()
   await page.goto('./')
@@ -206,12 +206,12 @@ export async function panel(page: Page, said: Walked) {
     await chip(page, `${habitat} birds`).click()
   }
 
-  // The Language list: opened, and closed again with nothing picked.
+  // The language picker, at the end of the search row: opened by its button, and closed again with nothing picked.
   said.press('language-opened')
-  await page.getByRole('combobox', { name: 'Language' }).click()
-  await expect(page.getByRole('option', { name: 'Deutsch' })).toBeVisible()
+  await page.getByRole('button', { name: 'Language: English', exact: true }).click()
+  await expect(languageRow(page, 'Deutsch')).toBeVisible()
   await page.keyboard.press('Escape')
-  await expect(page.getByRole('listbox')).toHaveCount(0)
+  await expect(languagePanel(page)).toHaveCount(0)
 
   said.press('filter-expansions', 'Toggle expansion label=european', 'Toggle expansion label=americas')
   await pickSets(page, ['European expansion', 'Americas expansion'])

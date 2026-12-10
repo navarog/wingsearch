@@ -13,13 +13,22 @@ import { ViewAddressService } from './view-address.service'
  *
  * It is the language whose words are on the page, as `<html lang>` says it, and not the one that
  * was asked for. The store says English until the file of another language has arrived, so where
- * a visit starts in another language (a visitor's own choice of an earlier visit, or a link that
- * names one) nothing is told until that file is there: English is not counted for the moment
- * before it. A language whose file cannot be fetched is never told, and neither is the English
- * the page then stays in.
+ * a visit starts in another language (a visitor's own choice, a link that names one, or a
+ * language the site shows by itself) nothing is told until that file is there: English is not
+ * counted for the moment before it. A language whose file cannot be fetched is never told, and
+ * neither is the English the page then stays in.
  *
- * What a first visit starts in is English, whatever the browser's own languages are: the site
- * reads none of them. So the language of a first visit says nothing of the visitor.
+ * A choice has no name of its own: a row of the language picker and the two buttons of a first
+ * visit's line are not counted, and the language the site is then shown in is what is told.
+ *
+ * What a first visit starts in follows the list of languages (store/language-choice.ts). Until a
+ * visitor has said which language they want, the site goes by what their browser asks for, and
+ * shows by itself a language that has shipped with an edition or a reader behind it. Today
+ * English is the one language that has shipped, so a first visit is English whatever the browser
+ * asks for and its language says nothing of the visitor. On the day another language ships that
+ * way, the language told for a first visit says that the visitor's browser asks for it before
+ * any other language the site has whole: something a browser says by itself in every request,
+ * and from then on a figure of the count as well.
  */
 @Injectable({ providedIn: 'root' })
 export class CountShown {

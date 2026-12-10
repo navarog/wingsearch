@@ -4,7 +4,7 @@ import { ANATOMIST, HABITATS, KINDS, ROWS, SETS, pickSets } from './controls-wal
 import { Drawn, FAMILIES, VIEW_NAMES, cardOf, cardsOf, isUse, member, membersOf } from './count-names'
 import { COUNTER, Counted, VIEWS, VISITS, counted, kept, leave } from './count-stand-in'
 import { ZONE, answerOf, birdNamed, guess, openDaily, reveal, rows, wrongGuessThat } from './daily'
-import { test, expect, openFilters, searchBox, tiles } from './fixtures'
+import { test, expect, openFilters, pickLanguage, searchBox, tiles } from './fixtures'
 
 // Which of the site's own things is used, as the count without cookies is told it
 // (src/app/count.service.ts, src/app/count-families.ts): beside the fixed name of a control or of
@@ -296,10 +296,8 @@ for (const [consent, who] of WHO) {
       await expect(tiles(page)).toHaveCount(18)
       await expect.poll(told.languages, soon).toEqual(['language-shown-en'])
 
-      await openFilters(page)
       const pick = async (name: string, code: string) => {
-        await page.getByRole('combobox', { name: 'Language' }).click()
-        await page.getByRole('option', { name, exact: true }).click()
+        await pickLanguage(page, name)
         await expect(page.locator('html')).toHaveAttribute('lang', code)
       }
       await pick('Deutsch', 'de')
@@ -311,8 +309,8 @@ for (const [consent, who] of WHO) {
       await expect.poll(told.languages, soon).toEqual(['language-shown-en', 'language-shown-de', 'language-shown-fr'])
       await page.waitForTimeout(1500)
       expect(told.languages()).toEqual(['language-shown-en', 'language-shown-de', 'language-shown-fr'])
-      // The list of languages was opened: its own name, once. What was picked is told by the language that is then shown.
-      expect(told.controls()).toEqual(['filters-opened', 'language-opened'])
+      // The picker was opened four times: its button's name, once. What was picked in it is told by the language that is then shown.
+      expect(told.controls()).toEqual(['language-opened'])
       expect(told.members()).toEqual([])
 
       // A page loaded again: for a visitor who has answered, in the language that was picked last, which a cookie keeps.
@@ -449,9 +447,7 @@ test.describe('the language', () => {
     await page.waitForTimeout(2500)
     expect(sinceVisit(told)).toEqual(['view-list'])
     // A language the visitor then picks, whose file arrives, is told.
-    await openFilters(page)
-    await page.getByRole('combobox', { name: 'Language' }).click()
-    await page.getByRole('option', { name: 'Polski', exact: true }).click()
+    await pickLanguage(page, 'Polski')
     await expect(page.locator('html')).toHaveAttribute('lang', 'pl')
     await expect.poll(told.languages, soon).toEqual(['language-shown-pl'])
     await leave(told)

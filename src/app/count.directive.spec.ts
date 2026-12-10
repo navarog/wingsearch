@@ -37,13 +37,6 @@ const WORD = 'zzyzxq'
       <span id="in-panel" appCount="filter-power">in the panel</span>
     </mat-expansion-panel>
     <mat-form-field>
-      <mat-select id="one" [(ngModel)]="language" appCount="language-opened">
-        @for (code of ['en', 'de', 'pl']; track code) {
-          <mat-option [value]="code">{{code}}</mat-option>
-        }
-      </mat-select>
-    </mat-form-field>
-    <mat-form-field>
       <mat-select id="many" multiple [(ngModel)]="sets">
         @for (set of ['core', 'european', 'asia']; track set) {
           <mat-option [value]="set" appCount="filter-expansions">{{set}}</mat-option>
@@ -66,7 +59,6 @@ class ControlsComponent {
   word = WORD
   clicks = 0
   typed = ''
-  language = 'en'
   sets = ['core']
   bonus = new FormControl('')
   low = 1
@@ -136,7 +128,6 @@ describe('CountDirective', () => {
 
     const component = fixture.componentInstance
     component.typed = `${WORD} heron`
-    component.language = 'de'
     component.sets = ['core', 'asia']
     component.bonus.setValue('Anatomist')
     component.low = 2
@@ -236,18 +227,6 @@ describe('CountDirective', () => {
     expect(handed()).toEqual([['filter-power']])
   })
 
-  it('counts a select when its list is opened, and nothing more for the choice made in it', async () => {
-    element('#one .mat-mdc-select-trigger').click()
-    await settle()
-    expect(handed()).toEqual([['language-opened']])
-
-    option('pl').click()
-    await settle()
-    expect(fixture.componentInstance.language).toBe('pl')
-    // Not the language, and no second name.
-    expect(handed()).toEqual([])
-  })
-
   it('counts an option of a list when the visitor picks it or takes it away, by the list\'s one name', async () => {
     element('#many .mat-mdc-select-trigger').click()
     await settle()
@@ -303,11 +282,10 @@ describe('CountDirective', () => {
     element('#fold').click()
     element<HTMLInputElement>('#field').dispatchEvent(new InputEvent('input', { bubbles: true, data: WORD }))
     element('mat-expansion-panel-header').click()
-    element('#one .mat-mdc-select-trigger').click()
     await settle()
 
     const calls = handed()
-    expect(calls.length).toBe(7)
+    expect(calls.length).toBe(6)
     for (const call of calls) {
       expect(call.length).toBe(1)
       expect(CONTROL_NAMES as readonly string[]).toContain(call[0])
