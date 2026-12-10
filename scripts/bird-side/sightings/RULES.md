@@ -13,7 +13,7 @@ is red (`sightings_check.py`, which `npm run test:data` runs), **T** a test of t
   GBIF's own record of the download. The tool writes the request (`sightings_request.py`) and a person
   sends it. A request that follows the full one asks further names of the same birds; its file is read with
   the full one's as one, and **a name's lines lie in one file**: the tool refuses two files that share a
-  name, so that no record is counted twice. (T) Every map of the site is drawn from those files, and every
+  name, or a key whose lines carry no name, so that no record is counted twice. (T) Every map of the site is drawn from those files, and every
   record names each of them: by its SHA-256, its DOI, its date and its licence. (I, C: all records name
   the same file or files)
 - **Nothing is asked of GBIF by a program of the repository**: not by the tool, not by a test, not by a
@@ -104,6 +104,12 @@ the check names a made-up piece planted in the data (C), and a build that holds 
 - **A name that only GBIF's list of names, or only eBird's taxonomy, ties to a card is joined by a
   person's yes**, which is one changed cell of the table (`confirmed on` and the day). Until then its
   lines are counted apart under the card it is proposed for, and no map is drawn from them. (T)
+- **So is a card's own name that the repository's review of the species says is another bird's today, or
+  a part of the card's bird**, where GBIF's list holds another name of the split: the row quotes the
+  review's words, and the card has no map until a person has said yes. (T)
+- **So is a name of an old book that Wikispecies alone ties to the card's bird.** Every name of an old
+  book says where it is printed (the Internet Archive's item, the leaf and the words read there) and every
+  step of its tie with its place; a source without the leaf and its words is refused. (T)
 - **The lines of a whole species are not the lines of a card that is one race of it.** They are counted
   apart, and such a card has no map. (T)
 - **A name can be the card's in one region alone.** The region is boxes in whole and half degrees, every

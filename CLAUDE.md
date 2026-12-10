@@ -797,6 +797,11 @@ every line of which is joined to its card by the bird's name,
 a line whose name is no card's,
 which goes by a number of the table of keys,
 the table of names (every card's own name, a name for one card and no second, a table that says otherwise, which is refused, and the one changed cell that joins a name that waits for a person's yes),
+a card's own name that waits where the repository's review of the species says it is another bird's today or a part of the card's bird,
+which gives its card no square until one cell says yes,
+a name of an old book,
+which names its leaf,
+the words read there and every step of its tie,
 a name with lines in two files,
 the region of a name that is a card's in one region alone (named places inside it and outside, its edges on whole and half degrees and on no border of a state, the squares outside it counted apart),
 the request the tool writes and the request that follows it,
@@ -4443,6 +4448,7 @@ What is here is the tool that writes the request and draws the maps, the one way
   both handed to `sightings.py`,
   and a name's lines lie in one file:
   the tool refuses two files that share a name,
+  or a key whose lines carry no name,
   so that no record is counted twice,
   and it does not take the newer file's lines for the older's.
   A bird's record then names each download, and its credit has the sentence for each.
@@ -4483,8 +4489,10 @@ What is here is the tool that writes the request and draws the maps, the one way
   the name eBird's taxonomy has for the bird,
   from `scripts/species/ebird-match.json`;
   and a name an old book prints for the bird,
-  by the book's leaf,
-  as the plates' records quote it.
+  by the Internet Archive's item,
+  the leaf and the words that were read there,
+  with every step that ties the printed name to the card's bird and the place of each.
+  The words are the scan's text as a machine read it, and nobody has held a tie to the books themselves.
   A line whose name is no card's goes by its key where that is a number of the table of keys,
   and the report says how many lines went that way;
   every other line is no card's and is listed by key and name (`no-card.tsv`).
@@ -4497,6 +4505,16 @@ What is here is the tool that writes the request and draws the maps, the one way
   ties to a card is joined by a person's yes and in no other way**:
   until then its cell of the table says `to be confirmed`,
   and the yes is that one cell changed to `confirmed on` and the day.
+  **A card's own name waits in the same way where the repository's review of the species (`scripts/species/overrides.json`) says that the name is another bird's today,
+  or a part of the card's bird,
+  and GBIF's list of names holds another name of the split**:
+  the Barn Owl's (card 22),
+  the Yellow Warbler's (707),
+  the Australasian Pipit's (264) and the Rufous-Naped Wren's (672),
+  each row with the review's words.
+  Such a card has no map until a person has said yes.
+  A name of an old book that Wikispecies alone ties to the card's bird waits in the same way.
+  The tool's README has, under "What the rule does not stop", what nothing here sees: a split the review does not speak of, or a name under which GBIF files a second bird.
   **The lines of a whole species are never the lines of a card that is one race of it**: the request asks for the species, because a download has no line under a race's name, and such a card has no map.
   **A name can be a card's in one region alone.**
   GBIF files the Australian Zebra Finch (card 272) under a name that also holds another finch, of the Lesser Sundas, and introduced birds elsewhere.
@@ -4627,7 +4645,7 @@ What is here is the tool that writes the request and draws the maps, the one way
   None is translated today, so every language shows them in English, inside the part's `lang="en"`; a word that a language has says that language (`relabel()`).
   **One line of the list is no row yet**: the legend's line of a name that is joined for a region, "records filed under T. guttata, Australia only", the last line of the list.
   It is a bird's name and a place's, no language file has it, and every language shows it as it is written.
-  `test/bird-sightings.test.mjs` leaves lines of that shape out of what it asks the language files for, and holds each to a row of the table of names.
+  `test/bird-sightings.test.mjs` leaves lines of that shape out of what it asks the language files for, and holds them to being exactly the lines that the table's rows with a region make.
   The next run of `add-labels.py` makes it a row of the sheets like the others, for a translator who wants the place's name in the language.
 - **On paper** the frame is the view that is on, with its lands, without chips and arrows.
 - **Offline.**

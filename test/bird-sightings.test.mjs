@@ -57,6 +57,9 @@ test('the tool that draws the maps passes its own tests', needsPython, () => {
     'test_it_gives_every_card_its_own_name_and_a_name_to_one_card',
     'test_a_table_that_breaks_its_rules_is_refused_in_one_sentence',
     'test_one_changed_cell_turns_a_name_to_be_confirmed_into_a_joined_one',
+    'test_a_cards_own_name_waits_where_the_species_review_says_it_is_another_birds_or_a_part_of_the_bird',
+    'test_a_cards_own_name_that_waits_gives_the_card_no_square_until_one_cell_says_yes',
+    'test_a_name_of_an_old_book_names_its_leaf_and_the_words_and_every_step_of_its_tie',
     'test_a_name_with_lines_in_two_files_is_refused_and_named',
     'test_the_named_places_are_in_and_out',
     'test_the_boxes_stand_on_whole_and_half_degrees_and_on_no_border_of_a_state',
@@ -210,18 +213,29 @@ test('the frame’s words are the first lines of the sightings’ approved list,
 //
 // But for one kind of line: the legend's line of a map whose records are filed under a name that is the
 // bird's in one region alone ("records filed under T. guttata, Australia only"). It is a bird's name and a
-// region's, which the tool's own tests hold to the table of names; no language file has it as a row yet,
-// and a map shows it as it is written, in every language.
+// region's: this test makes the line of every row of the table of names that has a region (the first letter
+// of the name, its other words, and the region's short word as sightings_region.py has it) and holds the
+// list's lines of that shape to being exactly those. No language file has such a line as a row yet, and a
+// map shows it as it is written, in every language.
 const FILED_UNDER = /^records filed under [A-Z]\. [a-z-]+(?: [a-z-]+)*, [A-Z][A-Za-z ]* only$/
 test('the fixed words of the sightings are rows of every language file, and the script that adds them reads their list', () => {
   const lines = read(`${HERE}/labels-approved.txt`).split('\n').filter(line => line)
   const approved = lines.filter(line => !FILED_UNDER.test(line))
   assert.ok(approved.length > 6, `${approved.length} lines`)
-  // The lines that are left out here stand last in the list, and each is a name and a region of the table.
+  // The lines that are left out here stand last in the list, and each is the line of a name and its region
+  // in the table of names: one for each such row, in these words, and no other.
   const filed = lines.filter(line => FILED_UNDER.test(line))
   assert.deepEqual(lines.slice(lines.length - filed.length), filed, 'a line about a name and its region stands among the other words')
   const regions = read(`${HERE}/names.tsv`).split('\n').slice(1).map(row => row.split('\t')).filter(row => row[6])
-  assert.equal(filed.length, new Set(regions.map(row => `${row[2]}\t${row[6]}`)).size, 'a line for each name that is joined for a region, and no other')
+  assert.ok(regions.length >= 1, 'no name of the table is joined for a region')
+  const places = read(`${HERE}/sightings_region.py`)
+  const lineOf = ([, , name, , , , region]) => {
+    const [, short] = places.match(new RegExp(`^    '${region}': \\('([^']+)', \\($`, 'm')) ?? []
+    assert.ok(short, `sightings_region.py has no short word for the region "${region}"`)
+    const [genus, ...others] = name.split(' ')
+    return `records filed under ${genus[0]}. ${others.join(' ')}, ${short} only`
+  }
+  assert.deepEqual([...filed].sort(), [...new Set(regions.map(lineOf))].sort(), 'the lines about a name and its region are not the lines of the table\'s rows that have a region')
   for (const line of ['records filed under T. guttata, Australia only', 'records filed under A. novaeseelandiae major, New Zealand only'])
     assert.match(line, FILED_UNDER)
   for (const line of ['Counted by half-degree square.', 'records filed under Taeniopygia guttata, Australia only', 'records filed under T. guttata'])

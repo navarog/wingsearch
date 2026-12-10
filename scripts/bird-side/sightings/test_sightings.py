@@ -10,6 +10,9 @@ of with the pages' own files (check.py in BIRD_PAGE_CHECK, or beside the map's f
 BIRD_PAGE_DATA, or src/assets/data/bird-side). A test whose file is not at hand is skipped and says so. Every count the tests read is made
 up by made_up.py or written in the test. Standard library only. No request.
 
+The table of names is held to the repository's review of the species the cards name (scripts/species/overrides.json,
+or BIRD_SPECIES_REVIEW): where it says that a card's printed name is another bird's today, the card's own name waits.
+
 The made-up counts of the five birds are made inside the lands of made-up-lists/ beside this file: the lands
 those birds' maps filled on the day the counts were first made, by name and nothing else. They are a copy, so
 that the made-up counts, and every number here that is read off them, stay what they are when a bird's map is
@@ -55,6 +58,8 @@ PAGES = os.environ.get('BIRD_PAGE_DATA') or os.path.normpath(os.path.join(MAP, '
 LISTS = os.environ.get('BIRD_MAP_LISTS') or os.path.normpath(os.path.join(MAP, '..', 'record', 'map'))
 MADE_UP_LISTS = os.path.join(HERE, 'made-up-lists')      # the lands the made-up counts are made inside: see the head
 RULE = os.environ.get('BIRD_MAP_RULE') or os.path.normpath(os.path.join(MAP, '..', 'build', 'tools'))
+# the repository's own review of the species the cards name: what a card's printed name means today
+SPECIES_REVIEW = os.environ.get('BIRD_SPECIES_REVIEW') or os.path.normpath(os.path.join(HERE, '..', '..', 'species', 'overrides.json'))
 LAND = Land(MAP)
 P = LAND.projection
 SEA, GROUND = '#f5f6f1', '#e4dfd2'               # the page's colours of the sea and the land (its style sheet's --map-sea, --map-land)
@@ -1995,21 +2000,51 @@ def a_names_table(change):
     return path
 
 
+# A source of a made-up name of an old book that Wikispecies alone ties to its card, as the table writes one.
+A_BOOK_AND_WIKISPECIES = ('printed for the bird in A Book of Birds (Internet Archive, abookofbirds, leaf 12: "PICUS FORMICIVORUS. The Ant-eating '
+                          'Woodpecker."); tied to the card\'s bird: Picus formicivorus is Melanerpes formicivorus by Wikispecies alone '
+                          '(page Melanerpes formicivorus, revision 1: "Picus formicivorus (protonym)")')
+
+
+def outside_quotes(text, mark='; '):
+    """The parts of a text that `mark` parts, where the mark stands outside double quotes."""
+    parts, start, quoted, i = [], 0, False, 0
+    while i < len(text):
+        if text[i] == '"':
+            quoted = not quoted
+        elif not quoted and text.startswith(mark, i):
+            parts.append(text[start:i])
+            start = i + len(mark)
+            i = start
+            continue
+        i += 1
+    return parts + [text[start:]]
+
+
 def under(got, card, name):
     """What a card's lines under one name came to: {key: [lines, records, how]}."""
     return {key: v for (said, key), v in got['joined'].get(card, {}).items() if said == name}
 
 
 class TheTableOfNames(unittest.TestCase):
+    # The cards whose own name the repository's review of the species says is another bird's today, or names a species as
+    # it was before a split. Where GBIF's list of names holds another name of the split, the card's own name waits for a
+    # person's yes: its lines would draw another bird, or a part of the card's. Where the list holds no such name, the
+    # name is still the card's whole bird there, and is joined all the same.
+    OWN_NAME_WAITS = ('Anthus novaeseelandiae', 'Campylorhynchus rufinucha', 'Setophaga petechia', 'Tyto alba')
+    OWN_NAME_STAYS = ('Cinnyris jugularis',)
+
     def test_it_gives_every_card_its_own_name_and_a_name_to_one_card(self):
         cards, _ = sightings_read.read_keys(KEYS)
         by_name = sightings_read.read_names(NAMES, cards)
         rows = names_rows()
         self.assertEqual(rows[0], ['card_id', 'scientific_name', 'name', 'kind', 'asked', 'joined', 'region', 'source'])
         self.assertEqual(len(by_name), len(rows) - 1)                      # no name twice, in any case of its letters
+        waits = set(self.OWN_NAME_WAITS)                                   # (the test after the next holds these to the species' review)
         for c in cards:
             own = [n for n in c['names'] if n['kind'] == 'card']
-            self.assertEqual([(n['name'], n['request'], n['joined'], n['region']) for n in own], [(c['scientific'], 'yes', True, None)], c['card'])
+            self.assertEqual([(n['name'], n['request'], n['joined'], n['apart'], n['region']) for n in own],
+                             [(c['scientific'], 'yes', c['scientific'] not in waits, 'to be confirmed' if c['scientific'] in waits else None, None)], c['card'])
         for row in rows[1:]:
             self.assertEqual(len(row), 8, row)
             self.assertIn(row[3], sightings_read.KINDS)
@@ -2096,8 +2131,25 @@ class TheTableOfNames(unittest.TestCase):
             (add('2', 'Picus formicivorus', 'Picus formicivorus', 'wikidata-alias', 'no', 'yes', '', 'made up for this test'),
              'calls card 2 Picus formicivorus, and the table of keys calls it Melanerpes formicivorus'),
             (cell('Anser caerulescens', 'joined', 'yes'), 'a name of the kind species-of-race is the whole species of a race and is never joined'),
-            (cell('Melanerpes formicivorus', 'asked', 'no'), 'the own name of card 2 is asked by the full request and joined everywhere'),
-            (cell('Melanerpes formicivorus', 'joined', 'to be confirmed'), 'is joined; the cell says "yes"'),
+            (cell('Melanerpes formicivorus', 'asked', 'no'), 'the own name of card 2 is asked by the full request, and is joined for no region alone'),
+            (cell('Melanerpes formicivorus', 'region', REGION), 'the own name of card 2 is asked by the full request, and is joined for no region alone'),
+            (cell('Melanerpes formicivorus', 'joined', 'no'), 'is joined; the cell says "yes", "to be confirmed", or "confirmed on" and a day'),
+            # a card's own name waits for a yes only where its source says why
+            (cell('Melanerpes formicivorus', 'joined', 'to be confirmed'), 'the own name of card 2 waits for a person\'s yes, and its source does not say why'),
+            (cell('Melanerpes formicivorus', 'joined', 'confirmed on 2026-12-10'), 'the own name of card 2 waits for a person\'s yes, and its source does not say why'),
+            # a source that rests on an old book names the leaf and the words read there, whatever the row's kind
+            (add('2', 'Melanerpes formicivorus', 'Picus formicivorus', 'old-book', 'no', 'yes', '',
+                 'printed for the bird in A Book of Birds (Internet Archive, abookofbirds); tied to the card\'s bird by a printed synonymy'),
+             'the source of the name Picus formicivorus (card 2) names an old book and not the leaf and the words that were read there'),
+            (add('2', 'Melanerpes formicivorus', 'Picus formicivorus', 'wikidata-alias', 'no', 'yes', '',
+                 'made up for this test | printed for the bird in A Book of Birds (Internet Archive, abookofbirds, leaf 12); the name on the card'),
+             'the source of the name Picus formicivorus (card 2) names an old book and not the leaf and the words that were read there'),
+            (add('2', 'Melanerpes formicivorus', 'Picus formicivorus', 'old-book', 'no', 'yes', '', 'made up for this test'),
+             'the name Picus formicivorus (card 2) is of the kind old-book, and its source names no book'),
+            # and a name of an old book that Wikispecies alone ties to the card's bird is joined by a person's yes alone
+            (add('2', 'Melanerpes formicivorus', 'Picus formicivorus', 'old-book', 'no', 'yes', '', A_BOOK_AND_WIKISPECIES),
+             'the name Picus formicivorus (card 2) is tied to the card\'s bird by Wikispecies alone, in every ground of its source: '
+             'it is joined by a person\'s yes ("to be confirmed", and then "confirmed on" and the day) and in no other way'),
             (without('Melanerpes formicivorus'), 'the table of names has no row of the kind card for card 2'),
             (lambda rows: rows.__setitem__(0, rows[0][:5] + rows[0][6:]), 'the table of names does not have the columns'),
         )
@@ -2140,6 +2192,185 @@ class TheTableOfNames(unittest.TestCase):
         for what in ('lines', 'no_card', 'merged', 'key_forms'):
             self.assertEqual(now[what], got[what], what)
         self.assertEqual({card: rows.squares() for card, rows in now['rows'].items() if card != 22}, {card: rows.squares() for card, rows in got['rows'].items()})
+
+    # The names of old books that Wikispecies alone ties to their card's bird: each waits for a person's yes.
+    BY_WIKISPECIES_ALONE = ('Archibuteo ferrugineus', 'Ardea coerulea', 'Ardea novaehollandiae', 'Centropus phasianus', 'Chelidon urbica',
+                            'Eupodotis edwardsi', 'Fuligula rubida', 'Hirundo urbica', 'Meliphaga novaehollandiae', 'Ocydromus australis',
+                            'Ortygometra jamaicensis', 'Otis nigriceps', 'Pediocaetes columbianus')
+
+    def test_a_name_of_an_old_book_names_its_leaf_and_the_words_and_every_step_of_its_tie(self):
+        cards, _ = sightings_read.read_keys(KEYS)
+        by_name = sightings_read.read_names(NAMES, cards)
+        scientific = {c['card']: c['scientific'] for c in cards}
+        rows = names_rows()[1:]
+        old = sightings_read.OLD_BOOK
+        place = r'\(Internet Archive, [A-Za-z0-9_.-]+, leaf \d+: "[^"]+"(?: and (?:leaf \d+: )?"[^"]+")*\)'
+        name = r'[A-Z][a-z]+(?: [a-z]+){1,2}'
+        wikidata = (r'Wikidata Q\d+ names Q\d+ as (?:original combination \(P1403\)|taxon synonym \(P1420\)), and this is that item\'s taxon name '
+                    r'\(P225\); revision \d+, read on 2026-12-\d\d; Q\d+ at revision \d+, read on 2026-12-\d\d')
+        first_ground = 'the statement of Wikidata that is this row\'s first ground'
+        printed = re.compile(r'^printed for the bird in (?P<book>[^|]+?) %s; (?P<tie>.+)$' % place)
+        steps = (('printed', re.compile(r'^(%s) is (%s) in [^|]+? %s$' % (name, name, place))),
+                 ('wikispecies', re.compile(r'^(%s) is (%s) by Wikispecies alone \(page [^|()]+, revision \d+: "[^"]+"\)$' % (name, name))),
+                 ('form', re.compile(r'^(%s) is (%s) by the form of the name: a three-word name is a race of the species its first two words name$' % (name, name))),
+                 ('wikidata', re.compile(r'^(%s) is (the card\'s bird) by %s$' % (name, wikidata))))
+        seen, kinds, waits = 0, set(), []
+        for row in rows:
+            card, said, kind, joined, source = int(row[0]), row[2], row[3], row[5], row[7]
+            grounds = source.split(' | ')
+            mine = [g for g in grounds if g.startswith(old)]
+            self.assertEqual(bool(mine), old in source, row[:3])                 # an old book is named at the start of a ground, and nowhere else
+            if kind == 'old-book':
+                self.assertTrue(mine, row[:3])
+            alone = []
+            for ground in mine:
+                seen += 1
+                self.assertNotIn('a printed synonymy', ground)                   # (what such a ground said before it named its places)
+                got = printed.match(ground)
+                self.assertIsNotNone(got, (row[:3], ground[:160]))
+                tie = got.group('tie')
+                if tie.startswith('an old spelling of '):
+                    spelt, tie = tie.split('; ', 1)
+                    self.assertRegex(spelt, r'^an old spelling of %s$' % name)
+                if tie == 'the name on the card':
+                    self.fail('a name on the card is no name of the kind old-book: %r' % row[:3])
+                if tie.startswith('tied to the card\'s bird by '):
+                    self.assertRegex(tie[len('tied to the card\'s bird by '):], '^(?:%s|%s)$' % (wikidata, first_ground), row[:3])
+                    if tie.endswith(first_ground):                               # and then the row's first ground is that statement
+                        self.assertRegex(grounds[0], r'^Wikidata Q\d+', row[:3])
+                    alone.append(False)
+                    kinds.add('wikidata alone')
+                    continue
+                self.assertTrue(tie.startswith('tied to the card\'s bird: '), (row[:3], tie[:80]))
+                chain, at, on_wikispecies = outside_quotes(tie[len('tied to the card\'s bird: '):]), said, False
+                # a statement of Wikidata is written with its two revisions after "; ": they are parts of the last step
+                while len(chain) > 1 and re.match(r'^(?:revision \d+, read on|Q\d+ at revision \d+, read on) ', chain[-1]):
+                    chain[-2:] = [chain[-2] + '; ' + chain[-1]]
+                for step in chain:
+                    how, found = next(((how, shape.match(step)) for how, shape in steps if shape.match(step)), (None, None))
+                    self.assertIsNotNone(found, (row[:3], step[:200]))
+                    kinds.add(how)
+                    self.assertEqual(found.group(1), at, (row[:3], step[:120]))  # each step begins at the name the step before ended at
+                    at = found.group(2)
+                    on_wikispecies = on_wikispecies or how == 'wikispecies'
+                    if how == 'form':
+                        self.assertEqual(found.group(1).split()[:2], at.split(), row[:3])
+                # and the last step ends at the card's own name, or at a name that Wikidata's statement gives the card's bird
+                self.assertIn(at, (scientific[card], 'the card\'s bird'), (row[:3], at))
+                self.assertEqual(on_wikispecies, sightings_read.WIKISPECIES_ALONE in ground, row[:3])
+                alone.append(on_wikispecies)
+            if kind == 'old-book' and len(mine) == len(grounds) and all(alone):
+                waits.append(said)
+                self.assertTrue(joined == 'to be confirmed' or re.fullmatch(r'confirmed on \d{4}-\d{2}-\d{2}', joined), row[:6])
+                entry = by_name[said.lower()]
+                self.assertEqual((entry['joined'], entry['apart']), (False, 'to be confirmed') if joined == 'to be confirmed' else (True, None))
+            elif kind == 'old-book':
+                self.assertEqual(joined, 'yes', row[:6])
+        self.assertEqual(sorted(waits), sorted(self.BY_WIKISPECIES_ALONE))
+        self.assertEqual(kinds, {'printed', 'wikispecies', 'form', 'wikidata', 'wikidata alone'})     # every way a tie is written is in the table
+        self.assertGreater(seen, len(waits))
+        # no name of an old book is asked by a request: no line of a download carries one yet
+        self.assertEqual(sorted({row[4] for row in rows if row[3] == 'old-book'}), ['no'])
+        # one changed cell joins such a name, as it joins a name that one list alone ties to its card
+        self.assertEqual(sightings_read.joined_of('old-book', 'to be confirmed'), (False, 'to be confirmed'))
+        self.assertEqual(sightings_read.joined_of('old-book', 'confirmed on 2026-12-10'), (True, None))
+        waiting = a_names_table(lambda t: t.append(['2', 'Melanerpes formicivorus', 'Picus formicivorus', 'old-book', 'no', 'to be confirmed', '', A_BOOK_AND_WIKISPECIES]))
+        entry = sightings_read.read_names(waiting, sightings_read.read_keys(KEYS)[0])['picus formicivorus']
+        self.assertEqual((entry['card'], entry['joined'], entry['apart']), (2, False, 'to be confirmed'))
+        # and a second ground of another kind beside the book's is enough for a plain yes
+        both = a_names_table(lambda t: t.append(['2', 'Melanerpes formicivorus', 'Picus formicivorus', 'old-book', 'no', 'yes', '',
+                                                 'made up for this test | ' + A_BOOK_AND_WIKISPECIES]))
+        entry = sightings_read.read_names(both, sightings_read.read_keys(KEYS)[0])['picus formicivorus']
+        self.assertEqual((entry['joined'], entry['apart']), (True, None))
+
+    def test_a_cards_own_name_waits_where_the_species_review_says_it_is_another_birds_or_a_part_of_the_bird(self):
+        with open(SPECIES_REVIEW, encoding='utf-8') as f:
+            review = {name: said for name, said in json.load(f).items() if isinstance(said, dict)}
+        # the review's own marks: the printed name "is now" another species, or the review gives the card no species of
+        # today's ("nothing on it picks one": no code)
+        marked = sorted(name for name, said in review.items() if said['code'] is None or ('%s is now' % name) in said['reason'])
+        self.assertEqual(marked, sorted(self.OWN_NAME_WAITS + self.OWN_NAME_STAYS))
+        rows = {row[2]: row for row in names_rows()[1:] if row[3] == 'card'}
+        self.assertEqual(sorted(name for name, row in rows.items() if row[5] != 'yes'), sorted(self.OWN_NAME_WAITS))
+        self.assertEqual(sorted(name for name, row in rows.items() if row[7] != 'keys.tsv, the card\'s scientific name'), marked)
+        cards, _ = sightings_read.read_keys(KEYS)
+        by_name = sightings_read.read_names(NAMES, cards)
+        for name in marked:
+            row = rows[name]
+            self.assertEqual(row[4], 'yes', name)                              # asked as before: the request is the one that ran
+            self.assertTrue(row[7].startswith('keys.tsv, the card\'s scientific name | '), row)
+            self.assertIn('scripts/species/overrides.json says', row[7])
+            self.assertIn('GBIF\'s list of names of 9 Dec 2026 holds', row[7])
+            quoted = re.findall(r'"([^"]+)"', row[7])
+            self.assertGreaterEqual(len(quoted), 2, row)
+            for words in quoted:                                               # the review's own words, letter for letter
+                self.assertIn(words, review[name]['reason'], name)
+            entry = by_name[name.lower()]
+            if name in self.OWN_NAME_WAITS:
+                self.assertIn(' | waits for a person\'s yes: ', row[7])
+                self.assertTrue(row[5] == 'to be confirmed' or re.fullmatch(r'confirmed on \d{4}-\d{2}-\d{2}', row[5]), row)
+                self.assertEqual((entry['joined'], entry['apart']), (False, 'to be confirmed') if row[5] == 'to be confirmed' else (True, None))
+            else:
+                self.assertIn(' | joined all the same: ', row[7])
+                self.assertIn('holds neither of those two names', row[7])
+                self.assertEqual((row[5], entry['joined'], entry['apart']), ('yes', True, None))
+        # the name the review says is the card's bird today waits for its own yes beside it
+        for own, todays in (('Tyto alba', 'Tyto furcata'), ('Setophaga petechia', 'Setophaga aestiva')):
+            self.assertIn('(%s)' % todays, rows[own][7])
+            entry = by_name[todays.lower()]
+            self.assertEqual((entry['card'], entry['kind'], entry['apart']), (by_name[own.lower()]['card'], 'ebird', 'to be confirmed'))
+
+    def test_a_cards_own_name_that_waits_gives_the_card_no_square_until_one_cell_says_yes(self):
+        cards, _ = sightings_read.read_keys(KEYS)
+        number = {c['scientific']: c['keys'][0] for c in cards if c['keys']}
+        lines = ['%d\tTyto alba\t60\t-200\t9\t3\t2' % number['Tyto alba'],       # under the card's own number: the name decides
+                 'AB1C\tTyto alba\t61\t-200\t4\t2\t1',
+                 'AB2C\tSetophaga petechia\t62\t-200\t7\t2\t1',
+                 'AB3C\tAnthus novaeseelandiae\t-80\t340\t5\t2\t1',
+                 'AB4C\tCampylorhynchus rufinucha\t30\t-190\t6\t1\t1',
+                 'AB5C\tCinnyris jugularis\t10\t220\t8\t2\t2',                    # the review speaks of it, and it is joined all the same
+                 'AB6C\tMelanerpes formicivorus\t76\t-244\t12\t3\t2']
+        got = read(table(lines), KEYS)
+        self.assertEqual(sorted(got['rows']), [2, 410])
+        self.assertEqual(got['joined'], {2: {('Melanerpes formicivorus', 'AB6C'): [1, 12, 'name']}, 410: {('Cinnyris jugularis', 'AB5C'): [1, 8, 'name']}})
+        self.assertEqual(got['apart'], {22: {('Tyto alba', str(number['Tyto alba'])): [1, 9, 'to be confirmed'], ('Tyto alba', 'AB1C'): [1, 4, 'to be confirmed']},
+                                        707: {('Setophaga petechia', 'AB2C'): [1, 7, 'to be confirmed']},
+                                        264: {('Anthus novaeseelandiae', 'AB3C'): [1, 5, 'to be confirmed']},
+                                        672: {('Campylorhynchus rufinucha', 'AB4C'): [1, 6, 'to be confirmed']}})
+        self.assertEqual(got['no_card'], {})
+        # the command: such a card gets no map, and the report and the tables say why
+        many = ['AB1C\tTyto alba\t%d\t%d\t60\t3\t2' % (lat, lon) for lat, lon, _, _ in row_of_hexagons(12)]
+        out = os.path.join(scratch(), 'out')
+        ran = run_the_command(table(many, name='made-up-own-name.tsv'), out, '--cards', '22')
+        self.assertEqual(ran.returncode, 0, ran.stderr)
+        self.assertEqual(sorted(os.listdir(out)), ['REPORT.md', 'birds.tsv', 'joined.tsv', 'no-card.tsv', 'seen.css'])   # and no map
+        with open(os.path.join(out, 'birds.tsv'), encoding='utf-8') as f:
+            birds = [line.rstrip('\n').split('\t') for line in f]
+        bird = dict(zip(birds[0], next(row for row in birds[1:] if row[0] == '22')))
+        self.assertEqual((bird['squares'], bird['joined_by'], bird['outcome'], bird['why']),
+                         ('12', 'name to be confirmed', 'no map', 'lines under a name that waits for a yes'))
+        with open(os.path.join(out, 'REPORT.md'), encoding='utf-8') as f:
+            report = f.read()
+        self.assertIn('- Lines under a name that waits for a person\'s yes (`to be confirmed` in the table of names): Barn Owl (card 22, under '
+                      'Tyto alba, 12 lines with 720 records). They are counted apart under the name\'s card and give it no square', report)
+
+        # one changed cell, and the same lines are the card's: its squares, and a map
+        def yes(rows):
+            row = next(row for row in rows if row[2] == 'Tyto alba')
+            self.assertEqual((row[3], row[5]), ('card', 'to be confirmed'))
+            row[5] = 'confirmed on 2026-12-10'
+
+        changed = a_names_table(yes)
+        now = read(table(lines), KEYS, names_path=changed)
+        self.assertEqual(sorted(now['rows'][22].squares()), [(60, -200, 9, 3), (61, -200, 4, 2)])
+        self.assertEqual(sorted(now['apart']), [264, 672, 707])
+        out = os.path.join(scratch(), 'out')
+        ran = run_the_command(table(many, name='made-up-own-name.tsv'), out, '--cards', '22', '--names', changed)
+        self.assertEqual(ran.returncode, 0, ran.stderr)
+        self.assertEqual([name for name in sorted(os.listdir(out)) if name.endswith('.svg')], ['barn-owl.svg'])
+        # a table without the column species has no name to wait for: its lines go by the key, as before the table of names
+        only_keys = read(table(['%d\t60\t-200\t9\t3\t2' % number['Tyto alba']], header='specieskey\tlat_cell\tlon_cell\trecords\tyears\tdatasets'), KEYS)
+        self.assertEqual((sorted(only_keys['rows']), only_keys['apart']), ([22], {}))
 
 
 class TheJoinByName(unittest.TestCase):
@@ -2228,7 +2459,7 @@ class TheJoinByName(unittest.TestCase):
                 '- Lines of the whole species of a card that is one race of it: Greater Snow Goose (card 481, under Anser caerulescens, 3 lines with '
                 '49 records); New Zealand Fairy Tern (card 530, under Sternula nereis, 2 lines with 10 records). They are counted apart',
                 '- Lines under a name that waits for a person\'s yes (`to be confirmed` in the table of names): Barn Owl (card 22, under Tyto furcata, '
-                '2 lines with 13 records). They are counted apart under the card the name is proposed for and give it no square',
+                '2 lines with 13 records). They are counted apart under the name\'s card and give it no square',
                 '- Australian Zebra Finch (card 272) is joined to the name Taeniopygia guttata within the region "mainland Australia and Tasmania" '
                 'alone. Inside the region: 402 squares with 2,013 records. Outside the card\'s region: 6 squares with 124 records; they are counted '
                 'apart, and are never drawn or added to the card\'s numbers.',
@@ -2352,6 +2583,16 @@ class TwoFilesAsOne(unittest.TestCase):
         with self.assertRaises(Broken) as caught:
             read([nameless, nameless], KEYS)
         self.assertEqual(str(caught.exception), 'the file counts.tsv was given twice')
+        # two files whose lines carry no name and share a key: the key's lines lie in one file, as a name's do
+        head = 'specieskey\tlat_cell\tlon_cell\trecords\tyears\tdatasets'
+        one = table(['2478133\t76\t-244\t12\t3\t2', '9ZZ9\t70\t-244\t2\t1\t1'], name='made-up-one.tsv', header=head)
+        with self.assertRaises(Broken) as caught:
+            read([one, table(['2478133\t76\t-244\t12\t3\t2', '2478133\t77\t-244\t1\t1\t1', '9ZZ9\t71\t-244\t2\t1\t1'], name='made-up-two.tsv', header=head)], KEYS)
+        self.assertEqual(str(caught.exception), 'the key 2478133 has lines without a name in two files (made-up-one.tsv and made-up-two.tsv), and so have '
+                         '1 more keys: a square\'s records of one key would be counted twice. A key\'s lines are read from one file')
+        # two such files that share no key are read as one, and no square's records are added up
+        both = read([one, table(['ZZ9Z\t77\t-244\t1\t1\t1'], name='made-up-three.tsv', header=head)], KEYS)
+        self.assertEqual((sorted(both['rows']), sorted(both['rows'][2].squares())), ([2], [(76, -244, 12, 3)]))
         # a slip in the second file is said with the file's name
         with self.assertRaises(Broken) as caught:
             read([made('codes'), table(['ZZ9Z\tAvis tertia\t1\t1\t0\t1\t1'], name='made-up-second.tsv')], KEYS)

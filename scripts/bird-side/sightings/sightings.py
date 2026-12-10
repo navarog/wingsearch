@@ -380,7 +380,7 @@ def report(got, plans, asked, downloads, drew, far=None, site=None):
                    'square: a line of the species is not a line of the race, and no map is drawn from it.' % apart_listed('species'))
     if TO_BE_CONFIRMED in whys:
         out.append('- Lines under a name that waits for a person\'s yes (`to be confirmed` in the table of names): %s. They are counted '
-                   'apart under the card the name is proposed for and give it no square: no map is drawn from them until the name is confirmed.'
+                   'apart under the name\'s card and give it no square: no map is drawn from them until the name is confirmed.'
                    % apart_listed(TO_BE_CONFIRMED))
     region_of = {(c['card'], name['name']): name['region'] for c in cards for name in c['names'] if name['region']}
     for (card, name), region in sorted(region_of.items()):

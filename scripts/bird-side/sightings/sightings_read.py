@@ -48,13 +48,17 @@ that way becomes one line, its records added up. Both are counted for the report
 
 Some lines under a name of a card's are not the card's, and are counted apart: they give the card no square
 and no map. The species of a card that is one race of it (the kind `species-of-race`): a line of the whole
-species is not a line of the race. A name that waits for a person's yes (`to be confirmed` in the table). And
-a square outside the region a name is joined for: a name that GBIF files more birds under than the card's is
-the card's inside one region alone (sightings_region.py).
+species is not a line of the race. A name that waits for a person's yes (`to be confirmed` in the table): a
+name that one list alone ties to a card, a name of an old book that Wikispecies alone ties to the card's bird,
+and a card's own name where the repository's review of the species says that the name is another bird's today,
+or names a part of the card's bird alone. And a square outside the
+region a name is joined for: a name that GBIF files more birds under than the card's is the card's inside one
+region alone (sightings_region.py).
 
 Several files of one request's shape are read as one: the full request's file and the file of a request that
 follows it with further names. A name's lines lie in one file; a name with lines in two stops the reading, so
-that a square's records of one name are never counted twice.
+that a square's records of one name are never counted twice. So does a key whose lines carry no name and lie in
+two files.
 
 Standard library only. No request. Nothing is written.
 """
@@ -116,6 +120,13 @@ NEVER = ('species-of-race',)
 BY_A_YES = ('gbif-list', 'ebird')
 TO_BE_CONFIRMED = 'to be confirmed'
 _CONFIRMED = re.compile(r'^confirmed on (\d{4})-(\d{2})-(\d{2})$')
+# A ground of a row's source that rests on an old book: where the name is printed, by the Internet Archive's
+# item, the number of the leaf and the words that were read there, and after that what ties the printed name
+# to the card's bird.
+OLD_BOOK = 'printed for the bird in '
+_PRINTED = re.compile(r'^printed for the bird in [^|]+? \(Internet Archive, [A-Za-z0-9_.-]+, leaf \d+: "[^"]+"(?: and (?:leaf \d+: )?"[^"]+")*\); \S')
+# A step of such a tie that no printed page gives: Wikispecies' page alone says that the one name is the other.
+WIKISPECIES_ALONE = 'by Wikispecies alone'
 # Why a line under a name of a card's is counted apart, and gives the card no square: the name is the whole
 # species of the card's race; it waits for a person's yes; the square lies outside the region the name is joined
 # for; or the table has no squares, so that it cannot be said whether the line lies in that region.
@@ -304,15 +315,15 @@ def joined_of(kind, cell):
         if cell != 'no':
             raise ValueError('a name of the kind %s is the whole species of a race and is never joined: the cell says "no"' % kind)
         return False, 'species'
-    if cell == TO_BE_CONFIRMED and kind != 'card':
+    if cell == TO_BE_CONFIRMED:
         return False, TO_BE_CONFIRMED
-    if confirmed and kind != 'card':
+    if confirmed:
         return True, None
     if kind in BY_A_YES:
         raise ValueError('a name of the kind %s is joined by a person\'s yes alone: the cell says "%s", or "confirmed on" and the day '
                          'of the yes (confirmed on 2026-12-09)' % (kind, TO_BE_CONFIRMED))
     if cell != 'yes':
-        raise ValueError('the cell says "yes"%s' % ('' if kind == 'card' else ', "%s", or "confirmed on" and a day' % TO_BE_CONFIRMED))
+        raise ValueError('the cell says "yes", "%s", or "confirmed on" and a day' % TO_BE_CONFIRMED)
     return True, None
 
 
@@ -334,8 +345,14 @@ def read_names(path, cards):
       "confirmed on" with the day of that yes. A name tied by GBIF's list or by eBird's taxonomy alone
       (BY_A_YES) is joined in no other way: one changed cell turns such a row into a joined one;
     - `region` is empty, or a region of sightings_region.py that a joined name is joined for alone;
-    - every card has one row of the kind `card`: its scientific name, asked and joined;
+    - every card has one row of the kind `card`: its scientific name, asked by the full request. It is joined;
+      or it waits for a person's yes, and then its source says why after the table of keys (the repository's
+      review of the species says the name is another bird's today, or a part of the card's bird);
     - a name of the kind `species-of-race` is the first two words of a card's name of three;
+    - a ground of a source that rests on an old book (the grounds are parted by " | ") says where the name is
+      printed: the Internet Archive's item, the leaf's number and the words that were read there, and then what
+      ties the name to the card's bird. A name of the kind `old-book` has such a ground, and where every ground
+      of its source has a step that Wikispecies alone gives, it waits for a person's yes like a name of BY_A_YES;
     - a name is two or three words of plain letters and hyphens."""
     if not os.path.isfile(path):
         raise Broken('there is no table of names %s' % os.path.basename(path))
@@ -391,8 +408,25 @@ def read_names(path, cards):
             if name != scientific:
                 raise Broken('the table of names: line %d says %s is the own name of card %d, whose name is %s' % (n, name, card, scientific))
             if asked != 'yes' or region:
-                raise Broken('the table of names: line %d: the own name of card %d is asked by the full request and joined everywhere' % (n, card))
+                raise Broken('the table of names: line %d: the own name of card %d is asked by the full request, and is joined for no region alone' % (n, card))
+            if joined != 'yes' and ' | ' not in source:
+                raise Broken('the table of names: line %d: the own name of card %d waits for a person\'s yes, and its source does not say why '
+                             '(a second ground, after " | ")' % (n, card))
             own[card] = name
+        grounds = source.split(' | ')
+        printed = [g for g in grounds if g.startswith(OLD_BOOK)]
+        if any(not _PRINTED.match(g) for g in printed):
+            raise Broken('the table of names: line %d: the source of the name %s (card %d) names an old book and not the leaf and the words that '
+                         'were read there. It is written: %s<the book> (Internet Archive, <the item>, leaf <its number>: "<the words>"); '
+                         '<what ties the name to the card\'s bird>' % (n, name, card, OLD_BOOK))
+        if kind == 'old-book':
+            if not printed:
+                raise Broken('the table of names: line %d: the name %s (card %d) is of the kind old-book, and its source names no book '
+                             '("%s...")' % (n, name, card, OLD_BOOK))
+            if joined == 'yes' and len(printed) == len(grounds) and all(WIKISPECIES_ALONE in g for g in printed):
+                raise Broken('the table of names: line %d: the name %s (card %d) is tied to the card\'s bird by Wikispecies alone, in every ground '
+                             'of its source: it is joined by a person\'s yes ("%s", and then "confirmed on" and the day) and in no other way'
+                             % (n, name, card, TO_BE_CONFIRMED))
         if kind in NEVER and (len(scientific.split()) != 3 or scientific.split()[:2] != name.split()):
             raise Broken('the table of names: line %d says %s is the species of card %d, whose name %s is not a race of it'
                          % (n, name, card, scientific))
@@ -633,7 +667,7 @@ def read(path, keys_path, letters='from-origin', degrees='nearest-corner', names
             i_records, i_years, i_datasets = at['records'], at.get('years'), at.get('datasets')
             tallied = [(c, at[c]) for c in TALLIED if c in at]
             need = max(at.values()) + 1
-            seen, edge_seen, names_here = {}, set(), {}
+            seen, edge_seen, names_here, nameless_here = {}, set(), {}, set()
             if shared['tallies'] is None:
                 shared['tallies'] = {c: {} for c, _ in tallied}
             tallies = shared['tallies']
@@ -725,6 +759,8 @@ def read(path, keys_path, letters='from-origin', degrees='nearest-corner', names
                     names_here[ident[1]] = name
                 else:
                     shared['without_name'] += 1
+                    if key is not None:
+                        nameless_here.add(key)
                 if not no_squares:
                     # no square twice for a key and a name
                     bits = seen.get(ident)
@@ -799,7 +835,8 @@ def read(path, keys_path, letters='from-origin', degrees='nearest-corner', names
                 'table': table, 'also_in_the_zip': others, 'lines': lines, 'header': header, 'form': form,
                 'columns': sorted(at, key=lambda k: at[k]), 'not_read': extra, 'made_up': made_up,
                 'has_years': i_years is not None, 'has_datasets': i_datasets is not None,
-                'has_key': i_key is not None, 'has_species': i_species is not None, 'names_here': names_here}
+                'has_key': i_key is not None, 'has_species': i_species is not None, 'names_here': names_here,
+                'nameless_here': nameless_here}
 
     files = []
     for file_no, each in enumerate(paths):
@@ -823,10 +860,18 @@ def read(path, keys_path, letters='from-origin', degrees='nearest-corner', names
                                                                          ', and so have %d more names' % (len(both) - 1) if len(both) > 1 else ''))
         if got['sha256'] in [f['sha256'] for f in files]:
             raise Broken('the file %s was given twice' % got['file'])
+        # and so do the lines of a key that carry no name
+        for earlier in files:
+            nameless = sorted(got['nameless_here'] & earlier['nameless_here'], key=keys_first)
+            if nameless:
+                raise Broken('the key %s has lines without a name in two files (%s and %s)%s: a square\'s records of one key would be counted '
+                             'twice. A key\'s lines are read from one file' % (nameless[0], earlier['file'], got['file'],
+                                                                              ', and so have %d more keys' % (len(nameless) - 1) if len(nameless) > 1 else ''))
         files.append(got)
     names = set()
     for f in files:
         names |= set(f.pop('names_here'))
+        f.pop('nameless_here')
 
     # a card that two keys or two names brought lines for, or a line on the world's last edge: a square that is
     # given twice in that way becomes one line

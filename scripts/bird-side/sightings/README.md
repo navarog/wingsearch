@@ -54,6 +54,8 @@ that both hold lines of one name, in a sentence that names the name and both fil
 records of that name would be counted twice. (It does not take the newer file's lines in the older one's
 place: which of two files is the newer is not something a file says.) A card whose lines came under two
 names, one in each file, has its squares added up, as under two names in one file.
+Lines that carry no name are held the same way by their key: two files that both hold lines of one key
+without a name are refused, with the key and both files named.
 
 It reads the date, the DOI and the licence from each download's own record, so nobody types them, and
 writes into `<run>`: `REPORT.md`, `birds.tsv` (a line for each of the 747 cards), `joined.tsv` (every name
@@ -220,17 +222,31 @@ cards. The kinds, and where each comes from:
 
 | Kind | The name | Its source |
 |---|---|---|
-| `card` | the card's own scientific name | `keys.tsv` |
+| `card` | the card's own scientific name | `keys.tsv`; where the name waits for a yes, or the species' review speaks of it, a second ground with that review's words (below) |
 | `earlier-request` | a name the tool's first request asked a card by | that request's own list |
 | `species-of-race` | the first two words of a card's name of three: the whole species of a card that is one race of it | `keys.tsv` |
 | `wikidata-taxon-name`, `wikidata-alias`, `wikidata-synonym` | the taxon name of the card's item at Wikidata, an English alias of it that is a scientific name, or the taxon name of an item it names as a synonym | the statement, with the item, its revision and the day it was read |
 | `gbif-list` | the name GBIF's own list of names files the bird under, tied to the card by that list alone | the list, and the day a person confirmed it |
 | `ebird` | the name eBird's taxonomy has for the card's bird | `scripts/species/ebird-match.json` |
-| `old-book` | a name an old book prints for the card's bird | the book, by its leaf, as the plates' records quote it |
+| `old-book` | a name an old book prints for the card's bird | where the name is printed, and every step that ties it to the card's bird (below) |
 
 Which names are asked and joined:
 
-- A card's own name is asked by the full request and joined.
+- A card's own name is asked by the full request. It is joined, with one exception.
+  **Where the repository's review of the species (`scripts/species/overrides.json`) says that a card's
+  printed name is another bird's today, or names a species as it was before a split, and GBIF's list of
+  names holds another name of that split, the card's own name waits for a person's yes**: its lines would
+  draw another bird, or a part of the card's bird. Its cell says `to be confirmed`, its lines are read and
+  counted apart, and the card gets no square and no map until the cell says `confirmed on` and the day.
+  Four names wait: `Tyto alba` (the Barn Owl, card 22), `Setophaga petechia` (the Yellow Warbler, 707),
+  `Anthus novaeseelandiae` (the Australasian Pipit, 264) and `Campylorhynchus rufinucha` (the Rufous-Naped
+  Wren, 672). Each row's source quotes the review's words and says which other names of the split GBIF's
+  list holds. For the first two the review names the card's bird of today (`Tyto furcata`, `Setophaga
+  aestiva`); that name is a row of the kind `ebird`, asked by no request yet, and waits for its own yes.
+  A fifth name the review speaks of, `Cinnyris jugularis` (the Olive-Backed Sunbird, 410), is joined: GBIF's
+  list holds neither of the two names that were split from it, so the name is the card's whole bird there,
+  and the row's source says so.
+  The request asks for a name that waits as for any card's own name: it is the request that ran.
 - A name of the card's Wikidata item is joined. It is asked, in a request that follows the full one, where
   GBIF's list of names holds it (the row's source says so, with the day of the list); the others are not
   asked.
@@ -238,6 +254,20 @@ Which names are asked and joined:
   yes and in no other way.** Until then its cell says `to be confirmed`: its lines are read, counted apart
   in the report under the card the name is proposed for, and give the card no square and no map. The yes
   is one changed cell, `confirmed on` and the day.
+- **A name of an old book says where it is printed and how it is tied to the card's bird.** A ground of
+  its source reads `printed for the bird in <the book> (Internet Archive, <the item>, leaf <its number>:
+  "<the words>"); <the tie>`. The leaf is the leaf of the book's scan at the Internet Archive, and the
+  words are the scan's text as a machine read it, letter for letter with its misreadings, cut after 200
+  characters. The tie is a chain of steps from the printed name to the card's own name, each with its
+  place: a later book that lists the one name under the other (the item, the leaf and the words of both
+  lines), a page of Wikispecies (its title, its revision and the words), the form of a name (a name of
+  three words is a race of the species its first two words name), or the statement of the card's item at
+  Wikidata that gives the name as an original combination or a synonym (both items' revisions and the days
+  they were read). The tool refuses a source that names a book without a leaf and its words.
+  **Where every ground of such a name has a step that Wikispecies alone gives, the name waits for a
+  person's yes** (`to be confirmed`), like a name that one list alone ties to its card; the tool's test
+  names the names that do. The others are joined. No request asks for a name of an old book, so no line of a download carries one
+  yet. Nobody has held a chain to the books themselves: each place was read in the scan's text.
 - **The whole species of a race is asked and never joined.** Where a card is one race of a species (a name
   of three words), the request asks for the species, because a download has no lines under a race's name;
   the lines are counted apart, and the card gets no map: a line of the species is not a line of the race.
@@ -297,7 +327,8 @@ file of a request that follows it (`follow-up`), a table without squares (`probe
 The tests read the repository's map (`scripts/bird-side/map`, or `BIRD_MAP_DIR`), the birds' lists for
 their range maps (`scripts/bird-side/record/map`, or `BIRD_MAP_LISTS`) and the range maps' own rule
 (`scripts/bird-side/build/tools/map_rule.py`, or `BIRD_MAP_RULE`): the frame of a map of sightings is held
-to that rule.
+to that rule. They also read the repository's review of the species the cards name
+(`scripts/species/overrides.json`, or `BIRD_SPECIES_REVIEW`), which the table of names is held to.
 
 ## What is assumed of the file
 
@@ -312,6 +343,15 @@ to that rule.
   written, and no map.
 
 ## What the rule does not stop
+
+**A card's own name can hold more than the card's bird, or less of it.** The table holds a card's own
+name back only where the repository's review of the species says that the name is another bird's today or
+a part of the card's bird, and GBIF's list holds another name of the split (the four names above). A split
+that the review does not speak of, a name under which GBIF files a second bird, or a bird whose records
+GBIF files under a name the table lacks is not seen by anything here: the map is drawn from the lines of
+the names the table joins, whatever they hold. `REPORT.md` says for every card how many lines and records
+came under each name, and `sightings_names.py` proposes names for the cards without a line; nothing
+compares a map with where the bird lives. That look is a person's, map by map, before a map is taken in.
 
 One far square with reports from two different years is drawn, and the frame goes round every drawn hexagon.
 So a few far records can widen a bird's frame and its hexagons, until fewer than eight are left and the bird has
