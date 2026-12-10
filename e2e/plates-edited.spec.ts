@@ -182,19 +182,20 @@ for (const language of ['de', 'pl', 'ja']) {
   })
 }
 
-// With the silhouettes, which is what a visitor has who chose nothing, the card of such a bird
-// keeps its silhouette. The bird's page shows the plate all the same, as every bird's page does,
-// and the picture there is the edited one for every visitor: so every visitor is told that it was
-// edited and what was done, in the same line at the same place. The picture follows the screen as
-// it does for a visitor who chose the plates: on a screen with more device pixels than CSS pixels
-// it is the larger picture of the same edit, where the build has one of the plate. Which of the
-// plates opened here has one is the build's file of credits to say, as in the first test.
-test('a visitor who has not chosen the plates gets the edited plate on the bird\'s page, with the line that says what was done', async ({
+// With the silhouettes chosen, the card of such a bird is its silhouette. The bird's page shows
+// the plate all the same, as every bird's page does, and the picture there is the edited one for
+// every visitor: so every visitor is told that it was edited and what was done, in the same line
+// at the same place. The picture follows the screen as it does for a visitor whose cards are
+// painted with the plates: on a screen with more device pixels than CSS pixels it is the larger
+// picture of the same edit, where the build has one of the plate. Which of the plates opened here
+// has one is the build's file of credits to say, as in the first test.
+test('a visitor who chose the silhouettes gets the edited plate on the bird\'s page, with the line that says what was done', async ({
   page, context, baseURL, guard, request,
 }) => {
   const manifest = (await (await request.get('assets/data/plates.json')).json()).plates
   const { hostname } = new URL(baseURL)
-  await context.addCookies([{ name: 'consent', value: 'denied', domain: hostname, path: '/wingsearch' }])
+  await context.addCookies(Object.entries({ consent: 'denied', assetPack: 'silhouette' })
+    .map(([name, value]) => ({ name, value, domain: hostname, path: '/wingsearch' })))
   const shown = [EDITED[1], EDITED[5]]
   const drawnFrom: string[] = []
   for (const plate of shown) {

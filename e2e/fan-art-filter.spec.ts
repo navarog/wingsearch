@@ -33,6 +33,8 @@ const list = async (page: Page) => ({ figures: await figures(page), names: await
 const panel = (page: Page) => page.locator('mat-expansion-panel')
 const fanArtSwitch = (page: Page) => page.locator('.fan-art-toggle')
 const reset = (page: Page) => page.getByRole('button', { name: 'Reset all filters' })
+/** The "Bird display" select, which stands between the promo packs and Reset. */
+const display = (page: Page) => page.getByRole('combobox', { name: 'Bird display' })
 const expansions = (page: Page) => page.getByRole('combobox', { name: 'Expansions' })
 const lastPack = (page: Page) => page.getByRole('button', { name: 'Birds of U.S.A. promo pack', exact: true })
 // The six promo packs are buttons of the panel, in this order, between the Expansions list and what follows them.
@@ -84,8 +86,10 @@ test.describe('hidden, the Fan Art Pack filter', () => {
       await page.goto('./')
       await expect(tiles(page)).toHaveCount(18)
       await openFilters(page)
-      // The panel is open, and what stood around the switch is there: the promo packs before it, Reset after it.
+      // The panel is open, and what stood around the switch is there: the promo packs before it,
+      // the "Bird display" field and Reset after it.
       await expect(lastPack(page)).toBeVisible()
+      await expect(display(page)).toBeVisible()
       await expect(reset(page)).toBeVisible()
 
       await expect(page.locator('.fan-art-toggle, .fan-art-wrapper, .fan-art-count')).toHaveCount(0)
@@ -98,90 +102,86 @@ test.describe('hidden, the Fan Art Pack filter', () => {
       // The 255 of the switch's count is nowhere in the panel either.
       await expect(panel(page).getByText('255', { exact: true })).toHaveCount(0)
 
-      // No room: Reset follows the promo packs, on their line or right under it, at the panel's right edge.
+      // No room: the "Bird display" field follows the promo packs, on their line or right under it,
+      // and Reset follows the field, on its line or right under it, at the panel's right edge.
       const edges = (el: Element) => {
         const { top, bottom, right } = el.getBoundingClientRect()
         return { top, bottom, right }
       }
       const packs = await lastPack(page).locator('xpath=ancestor::div[1]').evaluate(edges)
+      const field = await page.locator('.assetPack-wrapper').evaluate(edges)
       const button = await reset(page).evaluate(edges)
       const whole = await panel(page).evaluate(edges)
-      expect(button.top - packs.bottom, 'from the promo packs down to Reset').toBeLessThanOrEqual(4.5)
+      expect(field.top - packs.bottom, 'from the promo packs down to the "Bird display" field').toBeLessThanOrEqual(4.5)
+      expect(field.bottom, 'the "Bird display" field is not above the promo packs').toBeGreaterThan(packs.top)
+      expect(button.top - field.bottom, 'from the "Bird display" field down to Reset').toBeLessThanOrEqual(4.5)
+      expect(button.bottom, 'Reset is not above the "Bird display" field').toBeGreaterThan(field.top)
       expect(whole.right - button.right, 'from Reset to the panel\'s right edge').toBeGreaterThanOrEqual(20)
       expect(whole.right - button.right, 'from Reset to the panel\'s right edge').toBeLessThanOrEqual(30)
-      expect(whole.bottom - button.bottom, 'from Reset to the panel\'s foot').toBeLessThanOrEqual(20)
+      expect(whole.bottom - Math.max(button.bottom, field.bottom), 'from the lower of the two to the panel\'s foot').toBeLessThanOrEqual(20)
     })
   }
 
   // Up to 460px the foot of the panel is a row that wraps, and what shares a line changes with the width:
-  // Reset beside the promo packs, or under them where it does not fit there, and the "Bird display" field
-  // before it when `images` is typed. A lone item of that row stands at the left, where Reset stood on some
-  // of these widths while the switch was drawn. Without the switch it ends its line on all of them.
+  // the "Bird display" field beside the promo packs, or under them where it does not fit there, and Reset
+  // after it. A lone item of that row stands at the left, where Reset stood on some of these widths while
+  // the switch was drawn. Without the switch it ends its line on all of them.
   test('keeps Reset at the right end of its line at every width up to 460px', async ({ page, isMobile }) => {
     test.skip(!isMobile, 'a phone\'s widths in the phone project')
-    // 36 widths, twice: more than the usual time on a busy machine.
+    // 36 widths: more than the usual time on a busy machine.
     test.setTimeout(120_000)
     await page.setViewportSize({ width: 320, height: 844 })
     await page.goto('./')
     await expect(tiles(page)).toHaveCount(18)
     await openFilters(page)
     await expect(reset(page)).toHaveCount(1)
-    const field = page.locator('.assetPack-wrapper')
+    await expect(page.locator('.assetPack-wrapper')).toHaveCount(1)
 
-    for (const typed of ['', 'images']) {
-      await searchBox(page).fill(typed)
-      await expect(field).toHaveCount(typed ? 1 : 0)
-      for (let width = 320; width <= 460; width += 4) {
-        const at = `at ${width}px${typed ? ' with the "Bird display" field' : ''}`
-        await page.setViewportSize({ width, height: 844 })
-        const row = await reset(page).evaluate(button => {
-          button.scrollIntoView({ block: 'center', behavior: 'instant' })
-          const { left, right, top, bottom } = button.getBoundingClientRect()
-          return {
-            fromEdge: button.closest('mat-expansion-panel').getBoundingClientRect().right - right,
-            // What a press at its middle would land on.
-            pressed: button.contains(document.elementFromPoint((left + right) / 2, (top + bottom) / 2)),
-            pageWidth: document.documentElement.scrollWidth,
-            field: document.querySelector('.assetPack-wrapper')?.getBoundingClientRect().width,
-          }
-        })
-        expect(row.fromEdge, `from Reset to the panel's right edge ${at}`).toBeGreaterThanOrEqual(20)
-        expect(row.fromEdge, `from Reset to the panel's right edge ${at}`).toBeLessThanOrEqual(30)
-        expect(row.pressed, `a press at the middle of Reset lands on it ${at}`).toBe(true)
-        expect(row.pageWidth, `the page's width ${at}`).toBeLessThanOrEqual(width)
-        // The field keeps its width whatever it stands beside: it does not grow into an empty line.
-        if (typed)
-          expect(row.field, `the "Bird display" field's width ${at}`).toBeCloseTo(144, 0)
-      }
+    for (let width = 320; width <= 460; width += 4) {
+      const at = `at ${width}px`
+      await page.setViewportSize({ width, height: 844 })
+      const row = await reset(page).evaluate(button => {
+        button.scrollIntoView({ block: 'center', behavior: 'instant' })
+        const { left, right, top, bottom } = button.getBoundingClientRect()
+        return {
+          fromEdge: button.closest('mat-expansion-panel').getBoundingClientRect().right - right,
+          // What a press at its middle would land on.
+          pressed: button.contains(document.elementFromPoint((left + right) / 2, (top + bottom) / 2)),
+          pageWidth: document.documentElement.scrollWidth,
+          field: document.querySelector('.assetPack-wrapper')?.getBoundingClientRect().width,
+        }
+      })
+      expect(row.fromEdge, `from Reset to the panel's right edge ${at}`).toBeGreaterThanOrEqual(20)
+      expect(row.fromEdge, `from Reset to the panel's right edge ${at}`).toBeLessThanOrEqual(30)
+      expect(row.pressed, `a press at the middle of Reset lands on it ${at}`).toBe(true)
+      expect(row.pageWidth, `the page's width ${at}`).toBeLessThanOrEqual(width)
+      // The field keeps its width whatever it stands beside: it does not grow into an empty line.
+      expect(row.field, `the "Bird display" field's width ${at}`).toBeCloseTo(144, 0)
     }
   })
 
-  test('leaves Tab from the Expansions list to go through the promo packs to Reset', async ({ page }) => {
+  test('leaves Tab from the Expansions list to go through the promo packs and the "Bird display" select to Reset', async ({ page }) => {
     await page.goto('./')
     await expect(tiles(page)).toHaveCount(18)
     await openFilters(page)
     await expect(expansions(page)).toHaveCount(1)
 
-    // The promo packs are buttons, so they are the stops between the two. There is no other.
+    // The promo packs are buttons, so they are stops between the two, and the "Bird display" select
+    // is the one stop between the packs and Reset. There is no other.
+    await expect(display(page)).toHaveCount(1)
     await tabThroughPacks(page)
     await page.keyboard.press('Tab')
+    await expect(display(page)).toBeFocused()
+    await page.keyboard.press('Tab')
     await expect(reset(page)).toBeFocused()
+    await page.keyboard.press('Shift+Tab')
+    await expect(display(page)).toBeFocused()
     for (const pack of [...PACKS].reverse()) {
       await page.keyboard.press('Shift+Tab')
       await expect(page.getByRole('button', { name: pack, exact: true })).toBeFocused()
     }
     await page.keyboard.press('Shift+Tab')
     await expect(expansions(page)).toBeFocused()
-
-    // With the "Bird display" select in the panel, that select is the one stop between the packs and Reset.
-    await searchBox(page).fill('images')
-    const display = page.getByRole('combobox', { name: 'Bird display' })
-    await expect(display).toHaveCount(1)
-    await tabThroughPacks(page)
-    await page.keyboard.press('Tab')
-    await expect(display).toBeFocused()
-    await page.keyboard.press('Tab')
-    await expect(reset(page)).toBeFocused()
   })
 
   test('is not what a link that asks for it opens: the same list as without it, at the address without it', async ({ page }) => {
@@ -347,9 +347,9 @@ test.describe('hidden, the Fan Art Pack filter', () => {
     await expect(searchBox(page)).toHaveValue('')
   })
 
-  // Reset stands where the switch's row was, and on a phone the promo packs share its line. On a
-  // first visit the cookie question is under the panel: each control of the panel's foot still
-  // takes a press at its middle, at the two usual sizes and at a width between them.
+  // The "Bird display" field and Reset stand where the switch's row was. On a first visit the
+  // cookie question is under the panel: each control of the panel's foot still takes a press at
+  // its middle, at the two usual sizes and at a width between them.
   for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
     const size = `${width}x${height}`
     test(`leaves the foot of the open panel to its own presses on a first visit, at ${size}`, async ({ page, context, isMobile }) => {
@@ -378,8 +378,9 @@ test.describe('hidden, the Fan Art Pack filter', () => {
         }
         return { tried: controls.length, missed }
       })
-      // The rulings switch, two beaks, the language, the expansions, six promo packs, eight slider handles and Reset.
-      expect(pressed.tried, 'controls pressed').toBeGreaterThanOrEqual(19)
+      // The rulings switch, two beaks, the language, the expansions, six promo packs, the "Bird display"
+      // field, eight slider handles and Reset.
+      expect(pressed.tried, 'controls pressed').toBeGreaterThanOrEqual(20)
       expect(pressed.missed).toEqual([])
       await expect(page.getByRole('region', { name: QUESTION })).toHaveCount(1)
     })
@@ -389,7 +390,7 @@ test.describe('hidden, the Fan Art Pack filter', () => {
 test.describe('shown, the Fan Art Pack filter', () => {
   test.skip(!FAN_ART_FILTER, 'the filter is hidden (src/app/store/fan-art-filter.ts): the tests of the hidden filter run instead')
 
-  test('is a switch in the open panel, between the promo packs and Reset, with the count of the birds that have a Fan Art card',
+  test('is a switch in the open panel, between the promo packs and the "Bird display" field, with the count of the birds that have a Fan Art card',
     async ({ page }) => {
       await page.goto('./')
       await expect(tiles(page)).toHaveCount(18)
@@ -400,10 +401,13 @@ test.describe('shown, the Fan Art Pack filter', () => {
       await expect(page.locator('.fan-art-count')).toHaveText('255')
       await expect(fanArtSwitch(page)).toHaveAttribute('aria-pressed', 'false')
 
-      // Tab from the Expansions list goes through the promo packs to the switch, and from there to Reset.
+      // Tab from the Expansions list goes through the promo packs to the switch, and from there
+      // through the "Bird display" select to Reset.
       await tabThroughPacks(page)
       await page.keyboard.press('Tab')
       await expect(fanArtSwitch(page)).toBeFocused()
+      await page.keyboard.press('Tab')
+      await expect(display(page)).toBeFocused()
       await page.keyboard.press('Tab')
       await expect(reset(page)).toBeFocused()
     })
