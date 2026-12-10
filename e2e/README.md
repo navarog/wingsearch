@@ -815,9 +815,10 @@ the link and the line before the fan art,
 and the address of a bird with the part and of a bonus card must name no form.
 A bonus card's dialog must have neither place.
 
-[card-page-scrollbar.spec.ts](card-page-scrollbar.spec.ts) is the one spec that runs in a browser with its scrollbars drawn:
+[card-page-scrollbar.spec.ts](card-page-scrollbar.spec.ts) runs in a browser with its scrollbars drawn:
 Playwright starts Chromium with `--hide-scrollbars`,
 and this file starts it without (`launchOptions` at the top of the file, which gives it a browser of its own).
+[search-row-scrollbar.spec.ts](search-row-scrollbar.spec.ts) is the other file that does.
 With a card's page open the window must have one scrollbar,
 the page's,
 at the window's edge,
@@ -2187,6 +2188,64 @@ at the start of its row before the name,
 in a box of 32 by 16px,
 and every row is one line.
 A pick by its row shows the page in that language and its flag on the button, and leaves the filters open.
+
+[search-row-counts.spec.ts](search-row-counts.spec.ts) is about what the search row has room for.
+The row is the header of the filter panel: the search field, the six counts and the arrow.
+The counts stand in it from the width of window at which it holds them (`STATS_IN_THE_ROW` in `src/app/search/stats-in-the-row.ts`, which the tests read),
+and inside the open filters in a narrower window.
+They stood in the row from 600px,
+where it could not hold them:
+up to 671px a part of each of the three habitat counts was cut off at the row's end,
+up to 643px none of the three took a press at its middle,
+and up to 673px the last count lay under the arrow's drawing.
+At 599,
+600,
+620,
+640,
+655,
+671,
+700 and 1280px,
+at the width the counts come into the row at and at the one before it,
+a test a width,
+no count may be cut off,
+reach under the arrow or lie over the search field,
+the element at each count's middle has to be the count,
+the page may not be wider than its window,
+and a press at the arrow's middle has to open the filters and a second one close them,
+with a mouse and,
+below 850px,
+with a finger too.
+The same is asked of the counts inside the open filters, where they stand there.
+"Under the arrow" goes by the arrow's drawing and not by its box:
+the arrow is a square piece turned an eighth of a turn,
+so its drawing reaches 1.7px past the box of its element on either side,
+and [search-row.ts](search-row.ts),
+the measure of these tests,
+works that out from the piece's own style.
+One test loads the page a pixel under that width and makes the window wider and narrower: the counts have to go with it, into the row and back among the filters.
+The numbers of the whole list are not the widest the counts can show (their face draws `20` wider than `61`),
+so at that width,
+at 849,
+850 and 1280px a test puts the widest number each count can show into its place and asks the same of the row;
+which number that is,
+it measures in the count's own font.
+A press on each of the six counts in the row has to change that count and leave the filters closed.
+At 640px and a pixel under that width the counts inside the filters have to take the same room,
+and every filter button under them the same place,
+under the whole list,
+a short one and one without a bird;
+[filter-buttons.spec.ts](filter-buttons.spec.ts) holds that from 320 to 599px.
+And on a first visit at 620 and 700px,
+with the cookie question unanswered,
+the arrow opens the filters,
+a press on the first count there switches the bonus cards off,
+the question's two choices take a press at their middle,
+and no cookie is written.
+
+[search-row-scrollbar.spec.ts](search-row-scrollbar.spec.ts) is the same row in a browser that draws its scrollbars as part of the window.
+The site goes by the window's width, and beside a scrollbar the row is narrower than the window, by 15px in the tests' browser.
+So at the width the counts come into the row at, the row has to hold them there too, with the widest numbers each can show, and a pixel narrower they have to be among the filters.
+It runs on the desktop only: a phone draws its scrollbars over the page.
 
 [first-visit.spec.ts](first-visit.spec.ts) is about the language of a first visit and what is kept of a choice.
 No language of the site but English has shipped,
