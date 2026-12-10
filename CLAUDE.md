@@ -3889,6 +3889,11 @@ A visitor who does not read English finds the button in the open filters, as the
   1000x800,
   600x800,
   390x844 and 320x640.
+  That is also the row with what it cannot hold.
+  The six counts end 640px across the window,
+  so up to 671px of window they reach under the arrow,
+  and up to 640px the three counts of the habitats are cut off at the row's end and take no press (measured at 600, 620 and 640px; at 660px all six take one).
+  While the button stood in the row the counts stood there from 640px, beside a search field that gave them room.
   The globe that the button showed in the row is no icon of the icon font any more (see "Fonts are files of the site").
 - **The panel** has a search field on top, which takes the keyboard when the panel opens and finds a language by its own name, by its English name or by the start of its code.
   Under it are "Your languages": the one in use, the browser's languages that the site has, and English, always.
