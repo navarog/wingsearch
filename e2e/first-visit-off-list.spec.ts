@@ -415,9 +415,14 @@ test.describe('a visitor who has said which language they want is followed on ev
     expect(await kept(context)).toEqual({ consent: 'denied' })
   })
 
-  test('English named by the address of a card is English on the list behind it too, with no line', async ({ page }) => {
+  test('English named by the address of a card, with the question answered, is English on the list behind it too, with no line', async ({ page, context, baseURL }) => {
+    // With the question answered the address says the language only because the view is not in the
+    // visitor's own: a page view that held German back here would let the address go plain, and the
+    // list would then be German.
+    await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
     const asked = await arrive(page, `${BIRD.path}?lang=en`)
     expect(await shown(page, BIRD.path)).toBe(BIRD.english)
+    await expect.poll(() => address(page)).toBe(`${BIRD.path}?lang=en`)
 
     await cross(page).click()
 
@@ -427,6 +432,7 @@ test.describe('a visitor who has said which language they want is followed on ev
     await expect(line(page)).toHaveCount(0)
     expect(address(page)).toBe('?lang=en')
     expect(asked).toEqual([])
+    expect(await kept(context)).toEqual({ consent: 'denied' })
   })
 })
 
