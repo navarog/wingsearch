@@ -1,6 +1,6 @@
 import {
-  ChangeDetectionStrategy, Component, ElementRef, EventEmitter, HostBinding, HostListener, Input, OnChanges, OnDestroy, Output, SimpleChanges,
-  ViewChild, inject,
+  ChangeDetectionStrategy, Component, ElementRef, EventEmitter, HostBinding, HostListener, Input, OnChanges, OnDestroy, Output,
+  SimpleChanges, ViewChild, inject,
 } from '@angular/core'
 import { Correction } from '../correction/correction-address'
 import { LANGUAGE_WORDS } from '../language-words'

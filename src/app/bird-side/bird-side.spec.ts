@@ -169,7 +169,7 @@ describe('BirdSideService', () => {
       expect(answers.map(side => side?.bird)).toEqual(['Avis ficta', 'Avis ficta', 'Avis ficta', 'Avis ficta'])
     })
 
-    it('asks for the bird’s texts with its file where the language’s file names the bird, once, and hands the part out when both are here', () => {
+    it('asks for the bird’s texts with its file where the language names the bird, once, and hands the part out when both are here', () => {
       store.setState(inLanguage('de'))
       const answers: (BirdSide | null)[] = []
       sides.sideOf('Avis ficta').subscribe(side => answers.push(side))
@@ -407,7 +407,8 @@ describe('the texts of a part', () => {
         expect(texts.some(other => other !== text && text.element.contains(other.element))).withContext(text.english).toBeFalse()
       expect(new Set(texts.map(text => text.mark)).has('fact')).toBeTrue()
       expect(texts.filter(text => !TEXT_MARKS.includes(text.mark) && !NEVER_MARKS.includes(text.mark))).toEqual([])
-      expect(texts.every(text => Array.from(text.element.querySelectorAll('*')).every(inner => INLINE.includes(inner.localName)))).toBeTrue()
+      expect(texts.every(text => Array.from(text.element.querySelectorAll('*')).every(inner => INLINE.includes(inner.localName))))
+        .toBeTrue()
     }
   })
 
@@ -667,12 +668,15 @@ describe('BirdSideComponent', () => {
       const ran = jasmine.createSpy('ran')
       Object.assign(window, { ran })
       // A bird's texts are kept for the visit by their language, so each is tried in a language of its own.
-      const tried: [string, string][] = [['de', 'Er ist <b>erfunden</b>.'], ['pl', 'Er <img src=x onerror=ran()>'], ['fr', 'Er <img src=x onerror=ran() '],
-        ['nl', '<script>ran()</script>Er'], ['es', FIGURE_DE]]
+      const tried: [string, string][] = [
+        ['de', 'Er ist <b>erfunden</b>.'], ['pl', 'Er <img src=x onerror=ran()>'], ['fr', 'Er <img src=x onerror=ran() '],
+        ['nl', '<script>ran()</script>Er'], ['es', FIGURE_DE],
+      ]
       for (const [language, t] of tried) {
         speaks(inLanguage(language))
         draw(MADE_UP)
-        http.expectOne(`assets/data/bird-texts/${language}/made-up.json`).flush({ ...TEXTS, texts: { fact: { 'It is made up.': { t, m: true } }, label: TEXTS.texts.label } })
+        http.expectOne(`assets/data/bird-texts/${language}/made-up.json`)
+          .flush({ ...TEXTS, texts: { fact: { 'It is made up.': { t, m: true } }, label: TEXTS.texts.label } })
         TestBed.tick()
         expect(statement().textContent).withContext(t).toBe('It is made up.')
         expect(says(statement())).withContext(t).toEqual([null, null])
@@ -688,7 +692,8 @@ describe('BirdSideComponent', () => {
     })
 
     it('does not show a tagged statement’s translation that lacks a tag, though its English text has it', () => {
-      inGerman({ ...TEXTS, texts: { fact: { [FIGURE]: { t: 'etwa 12 cm', m: true }, 'It is made up.': TEXTS.texts.fact['It is made up.'] } } }, WITH_FIGURE)
+      const fact = { [FIGURE]: { t: 'etwa 12 cm', m: true as const }, 'It is made up.': TEXTS.texts.fact['It is made up.'] }
+      inGerman({ ...TEXTS, texts: { fact } }, WITH_FIGURE)
       expect(host.querySelector('[data-fact="two"]').innerHTML).toBe(FIGURE)
       expect(statement().textContent).toBe('Er ist erfunden.')
     })
@@ -738,7 +743,8 @@ describe('BirdSideComponent', () => {
       speaks(inLanguage('pl'))
       expect(statement().textContent).toBe('It is made up.')
       expect(mark()).toBeNull()
-      http.expectOne('assets/data/bird-texts/pl/made-up.json').flush({ ...TEXTS, texts: { fact: { 'It is made up.': { t: 'Jest zmyślony.', m: true } } } })
+      http.expectOne('assets/data/bird-texts/pl/made-up.json')
+        .flush({ ...TEXTS, texts: { fact: { 'It is made up.': { t: 'Jest zmyślony.', m: true } } } })
       TestBed.tick()
       expect(statement().textContent).toBe('Jest zmyślony.')
       expect(says(statement())).toEqual(['pl', 'ltr'])
@@ -761,7 +767,8 @@ describe('BirdSideComponent', () => {
     it('keeps the site’s own words apart: they follow the language’s words, and a title follows the bird’s texts', () => {
       speaks(inLanguage('de', ['made-up'], { Close: 'Schließen', 'The bird': 'Der Vogel' }))
       draw(MADE_UP)
-      http.expectOne(TEXTS_FILE).flush({ ...TEXTS, texts: { ...TEXTS.texts, label: { ...TEXTS.texts.label, Close: { t: 'Zu', m: true }, Range: { t: 'Gebiet', m: true } } } })
+      const label = { ...TEXTS.texts.label, Close: { t: 'Zu', m: true as const }, Range: { t: 'Gebiet', m: true as const } }
+      http.expectOne(TEXTS_FILE).flush({ ...TEXTS, texts: { ...TEXTS.texts, label } })
       TestBed.tick()
       // A fixed word that the bird's file has a text for is still the site's word.
       expect(host.querySelector('.shut').textContent).toBe('Schließen')
@@ -788,7 +795,8 @@ describe('BirdSideComponent', () => {
       })
 
       it('is not there for texts that people wrote: a place’s name from the map’s own data set is no machine’s', () => {
-        inGerman({ ...TEXTS, texts: { fact: { 'It is made up.': { t: 'Er ist erfunden.', c: 'Vogelfreunde Köln' } }, label: { [TITLE]: { t: 'Ein Titel' } } } })
+        const fact = { 'It is made up.': { t: 'Er ist erfunden.', c: 'Vogelfreunde Köln' } }
+        inGerman({ ...TEXTS, texts: { fact, label: { [TITLE]: { t: 'Ein Titel' } } } })
         expect(statement().textContent).toBe('Er ist erfunden.')
         expect(title().textContent).toBe('Ein Titel')
         expect(host.querySelector('app-bird-texts-note')).toBeNull()
@@ -857,15 +865,19 @@ describe('BirdSideComponent', () => {
       // A piece of recorded sightings in the shape the sightings' tool writes one, made up and saying so.
       const seen = (side: BirdSide): BirdSightings => ({
         bird: side.bird, slug: side.slug, labels: [],
-        piece: `<div class="sx-map seen" id="seen-${side.slug}"><p class="kicker seen-head"><span data-seen="made-up">(made-up counts, not data)</span></p>`
-          + `<div class="maprow"><figure class="mapfig"><svg id="map-${side.slug}-seen" class="rangemap seenmap" xmlns="http://www.w3.org/2000/svg" `
-          + `viewBox="0 0 100 50" role="img"><g id="map-${side.slug}-seen-b" class="rm-b">\n<!--base--><!--/base-->\n</g></svg></figure></div></div>\n`,
+        piece: `<div class="sx-map seen" id="seen-${side.slug}"><p class="kicker seen-head">`
+          + '<span data-seen="made-up">(made-up counts, not data)</span></p><div class="maprow"><figure class="mapfig">'
+          + `<svg id="map-${side.slug}-seen" class="rangemap seenmap" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 50" role="img">`
+          + `<g id="map-${side.slug}-seen-b" class="rm-b">\n<!--base--><!--/base-->\n</g></svg></figure></div></div>\n`,
       })
       // A text of the shipped part's range map, which the frame moves into itself, and a translation of it.
       const side = Swan as BirdSide
-      const inMap = textsIn(readPart(side.part).nodes).find(text => text.element.closest('section.sx-range > div.sx-map') && TEXT_MARKS.includes(text.mark)
-        && /\p{L}/u.test(text.english) && !side.labels.includes(text.element.textContent) && !text.english.includes('<'))
-      const file: BirdTextsFile = { bird: side.bird, rest: 5, texts: { [inMap.mark]: { [inMap.english]: { t: 'Zzz im Rahmen', m: true } } } }
+      const inMap = textsIn(readPart(side.part).nodes).find(text => text.element.closest('section.sx-range > div.sx-map')
+        && TEXT_MARKS.includes(text.mark) && /\p{L}/u.test(text.english) && !side.labels.includes(text.element.textContent)
+        && !text.english.includes('<'))
+      const file: BirdTextsFile = {
+        bird: side.bird, rest: 5, texts: { [inMap.mark]: { [inMap.english]: { t: 'Zzz im Rahmen', m: true } } },
+      }
       const shown = () => Array.from(host.querySelectorAll('.map-frame .mf-range [lang="de"]')).map(element => element.textContent)
       const both = (to: BirdSightings | null) => {
         fixture.componentRef.setInput('side', side)
@@ -895,7 +907,8 @@ describe('BirdSideComponent', () => {
         http.expectOne(FILE).flush(file)
         TestBed.tick()
         expect(host.querySelector('.map-frame')).toBeNull()
-        expect(Array.from(host.querySelectorAll('section.sx-range [lang="de"]')).map(element => element.textContent)).toContain('Zzz im Rahmen')
+        expect(Array.from(host.querySelectorAll('section.sx-range [lang="de"]')).map(element => element.textContent))
+          .toContain('Zzz im Rahmen')
 
         both(seen(side))
         expect(host.querySelector('.map-frame')).not.toBeNull()

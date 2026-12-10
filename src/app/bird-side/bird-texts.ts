@@ -15,7 +15,9 @@
 import { fits } from '../ruling-texts.service'
 
 /** The marks of a text that can have a translation (`MARKS` in scripts/i18n/pages.mjs). */
-export const TEXT_MARKS = ['fact', 'label', 'source', 'credit', 'whose', 'conv', 'numlabel', 'area', 'frame', 'mapnote', 'looked', 'wd', 'wikidata']
+export const TEXT_MARKS = [
+  'fact', 'label', 'source', 'credit', 'whose', 'conv', 'numlabel', 'area', 'frame', 'mapnote', 'looked', 'wd', 'wikidata'
+]
 /** The marks of the source's own words, which are shown as they were written in every language (`NEVER.marks` there). */
 export const NEVER_MARKS = ['passage', 'licence', 'card']
 /** The elements a text can hold (`INLINE` there). An element that holds any other is no text. */
