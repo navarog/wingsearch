@@ -244,9 +244,10 @@ describe('the language a visitor is shown', () => {
         // name a language whose code has a region or a script, or that a browser names in several
         // ways. A language that joins the list with such a code gets its lines here.
         const TAGS: [tag: string, language: string][] = [
-            ['pt', 'pt'],
-            ['pt-BR', 'pt'],
-            ['pt-PT', 'pt'],
+            ['pt', 'pt-BR'],
+            ['pt-BR', 'pt-BR'],
+            ['pt-PT', 'pt-BR'],
+            ['pt-AO', 'pt-BR'],
         ]
 
         it('reads a browser\'s tag with a region or a script as the language of the list it names', () => {

@@ -16,7 +16,7 @@
     "lt": { "firstVisit": "english", "machineTexts": false },
     "nl": { "firstVisit": "english", "machineTexts": false },
     "pl": { "firstVisit": "english", "machineTexts": false },
-    "pt": { "firstVisit": "english", "machineTexts": false },
+    "pt-BR": { "firstVisit": "offered", "machineTexts": true },
     "tr": { "firstVisit": "shown", "machineTexts": true },
     "uk": { "firstVisit": "english", "machineTexts": false }
   }

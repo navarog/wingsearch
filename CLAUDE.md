@@ -586,7 +586,7 @@ whose message says what a changed ruling does to its translations.
 `test/languages.test.mjs` holds the list of languages (see "Internationalization"):
 the files to the list in both directions,
 every code to being one `Intl` has a language for,
-the two old codes to staying readable,
+the old codes to staying readable,
 every language to saying whether it has shipped,
 a language that would be offered to having its sentence,
 today's state by name,
@@ -3541,7 +3541,12 @@ There is no compile-time locale build.
   `languageCode()` turns `dk` and `jp` into `da` and `ja` wherever a visitor may bring one,
   which is a link (`?lang=jp`) and a cookie (`language=dk`, which lasts 180 days from the visitor's last choice),
   and takes a word that names no language as none.
-  `test/languages.test.mjs` holds the files to the list in both directions, every code to being one `Intl` has a language for, and the two old codes to staying readable.
+  Brazilian Portuguese was `pt` while the site had one Portuguese,
+  and took `pt-BR` so that the Portuguese of Portugal can stand beside it under a code of its own:
+  `pt` in a link or a cookie is read as `pt-BR` in the same way,
+  and so is a browser that asks for Portuguese without a region or with a region the site has no Portuguese of.
+  Its four files were renamed with the code, so what is said below of a renamed file held for it once more.
+  `test/languages.test.mjs` holds the files to the list in both directions, every code to being one `Intl` has a language for, and the old codes to staying readable.
   Adding a language is a line in the list, the three files, the memory that `npm run i18n` makes of the workbook, its flag, and nothing in the app.
   Beside them it has a line in `APP_LANGUAGES` of `scripts/species/species-links.py`,
   with which `--from-record <code>` makes its file of species links from what is committed (see "Species mapping"),
@@ -4273,7 +4278,15 @@ The other languages, in the order of the list:
   its files hold what its workbook has and nothing else.
 - Dutch (`nl`): only listed, with the publisher of its printed edition recorded, so a browser that asks for it gets the English site and no line; its files hold what its workbook has and nothing else.
 - Polish (`pl`): only listed, with the publisher of its printed edition recorded, so a browser that asks for it gets the English site and no line; its files hold what its workbook has and nothing else.
-- Portuguese (`pt`): only listed, so a browser that asks for it gets the English site and no line; its files hold what its workbook has and nothing else.
+- Brazilian Portuguese (`pt-BR`, which was `pt` while the site had one Portuguese):
+  shipped,
+  with no printed edition and no reader recorded,
+  so a browser that asks for it,
+  or for Portuguese without a region,
+  gets the English site with the line that offers the language,
+  in Portuguese;
+  its files hold a machine's texts beside the printed ones,
+  and it has a rulings file.
 - Turkish (`tr`):
   shipped,
   with the publisher of its printed edition recorded,

@@ -148,9 +148,11 @@ test('a code the site once used names no language of today, and one language onl
     assert.ok(!codes.includes(code), `${code} is a language of the list and a former code of another`)
     assert.equal(code, code.toLowerCase().trim(), `${code}: a former code is compared in lower case`)
   }
-  // The two the site had. Taking one out breaks every link and every cookie written with it.
+  // The three the site had. Taking one out breaks every link and every cookie written with it.
   assert.deepEqual(languages.find(language => language.code === 'da').formerly, ['dk'])
   assert.deepEqual(languages.find(language => language.code === 'ja').formerly, ['jp'])
+  // `pt` was Portuguese while the site had one Portuguese, the Brazilian edition's.
+  assert.deepEqual(languages.find(language => language.code === 'pt-BR').formerly, ['pt'])
 })
 
 test('the workbooks, the language files, the species links and the flags are named by the list, and nothing else is', () => {

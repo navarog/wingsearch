@@ -202,7 +202,7 @@ const TRANSLATION_EXCEPTIONS = {
   'fr 1008': 'Citizen Scientist: 7 points for 7+ birds, English 6',
   'lt 1017': 'Historian: 3 points per bird, English 2',
   'pl 1007': 'Cartographer: 8 points for 4+ birds, English 7',
-  'pt 1016': 'Forester: 5 points for 5 birds, English 8',
+  'pt-BR 1016': 'Forester: 5 points for 5 birds, English 8',
   // One of the three cards the Asia expansion printed again (see its test above); the others are
   // Photographer and Cartographer.
   'lt 1000': 'Anatomist: 6 points for 4+ birds, English 7; 6 is what the Asia printing pays',

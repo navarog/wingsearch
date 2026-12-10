@@ -54,7 +54,7 @@ const load = path => JSON.parse(readFileSync(join(root, path), 'utf8'))
 const LINES = {
   'de 1023 VP': null,
   'lt 1023 VP': null,
-  'pt 1023 VP': null,
+  'pt-BR 1023 VP': null,
 }
 
 const RECORD = 'i18n/aligned-with-english.json'

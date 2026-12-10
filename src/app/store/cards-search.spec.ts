@@ -11,7 +11,7 @@ import JaJson from '../../assets/data/i18n/ja.json'
 import LtJson from '../../assets/data/i18n/lt.json'
 import NlJson from '../../assets/data/i18n/nl.json'
 import PlJson from '../../assets/data/i18n/pl.json'
-import PtJson from '../../assets/data/i18n/pt.json'
+import PtBrJson from '../../assets/data/i18n/pt-BR.json'
 import TrJson from '../../assets/data/i18n/tr.json'
 import UkJson from '../../assets/data/i18n/uk.json'
 
@@ -49,7 +49,7 @@ const formQuery = (main: string, overrides: Partial<SearchQuery> = {}): SearchQu
 // file holds queries for it; no test below counts the languages.
 const payloads: { [language: string]: unknown } = {
     da: DaJson, de: DeJson, es: EsJson, fr: FrJson, ja: JaJson, lt: LtJson,
-    nl: NlJson, pl: PlJson, pt: PtJson, tr: TrJson, uk: UkJson,
+    nl: NlJson, pl: PlJson, 'pt-BR': PtBrJson, tr: TrJson, uk: UkJson,
 }
 
 // One translated state per language, built once: setLanguage builds the card arrays and the indexes.
@@ -558,6 +558,10 @@ describe('the text search in every script', () => {
                 орно: 'the birds with these letters in their name, where every card with a Latin o in it was shown',
                 гравця: 'found: a word of the texts, where there was nothing',
                 Бджолоїдка: 'the one bird, where every card with a Latin o in it was shown',
+            },
+            'pt-BR': {
+                jogadores: 'more cards, the old in another order: a translation run gave the language a text for them',
+                mão: 'more cards, the old in another order: a translation run gave the language a text for them',
             },
         }
         const languages: { [language: string]: { kind: string, query: string, ids: number[] }[] } = Controls.languages

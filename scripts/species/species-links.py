@@ -121,7 +121,7 @@ APP_LANGUAGES = {
     'lt': 'lt',
     'nl': 'nl',
     'pl': 'pl',
-    'pt': 'pt',
+    'pt-BR': 'pt',
     'tr': 'tr',
     'uk': 'uk',
 }

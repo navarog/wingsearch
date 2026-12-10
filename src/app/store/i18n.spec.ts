@@ -10,7 +10,7 @@ import JaJson from '../../assets/data/i18n/ja.json'
 import LtJson from '../../assets/data/i18n/lt.json'
 import NlJson from '../../assets/data/i18n/nl.json'
 import PlJson from '../../assets/data/i18n/pl.json'
-import PtJson from '../../assets/data/i18n/pt.json'
+import PtBrJson from '../../assets/data/i18n/pt-BR.json'
 import TrJson from '../../assets/data/i18n/tr.json'
 import UkJson from '../../assets/data/i18n/uk.json'
 import Today from '../../../test/languages-today.json'
@@ -141,7 +141,7 @@ describe('the committed i18n files', () => {
             ['lt', LtJson],
             ['nl', NlJson],
             ['pl', PlJson],
-            ['pt', PtJson],
+            ['pt-BR', PtBrJson],
             ['tr', TrJson],
             ['uk', UkJson],
         ]
