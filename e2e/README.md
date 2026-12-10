@@ -1560,7 +1560,7 @@ With `E2E_PICTURES=<folder>` the walk leaves a picture of each of its states in 
 With the plates chosen,
 the American Avocet's page has under its plate,
 between the line about the scan and the ground,
-a line that says the picture was cut to the card and names whom the licence asks to be named and the licence;
+a line that says what this site changed in the picture (it was cut to the card) and names whom the licence asks to be named and the licence;
 the licence's name is a link to the licence's own address that opens a new tab,
 every line of the credit is inside it,
 the credit is under the plate and no taller than the room the page holds for it,
@@ -1576,10 +1576,32 @@ in a browser profile of its own where every address of another host is answered 
 nothing leaves the site before the link is pressed,
 each press opens the licence's address in a new tab that cannot reach the page it came from,
 and no request reaches Creative Commons.
-One test serves a made-up plate that rests on a licence alone ([made-up-licensed-plate.mjs](made-up-licensed-plate.mjs); `test/plates.test.mjs` runs the import on its record):
+No plate of the pack is under a ShareAlike licence or rests on a licence alone,
+so the tests of those credits serve made-up ones ([made-up-licensed-plate.mjs](made-up-licensed-plate.mjs); `test/plates.test.mjs` runs the import on each record).
+One serves a museum's scan that rests on its licence alone:
 its credit and its row name no ground,
-and say that the cut picture is offered under the same licence,
-which that licence asks for.
+and name the licence the adapted picture is offered under,
+which that licence asks for,
+with a link to that licence's text.
+Two serve a person's own picture under CC BY-SA 3.0,
+as it is cut and edited after the cut:
+under the plate and in the bird's row the credit names the picture's maker,
+its title,
+CC BY-SA 3.0 as a link to that version's text,
+the copyright notice of its page,
+what this site changed (for the edited one in the edit tool's words, and with no line "Edited for Wingsearch" beside it),
+and CC BY-SA 4.0 as the licence the adapted picture is offered under,
+a link to the text of 4.0;
+the addresses are read from the links,
+no word reaches past the credit or the row,
+the credit is under the plate and no taller than the room the page holds for it,
+each link takes a press at the middle of each of its lines,
+the name of each licence stands on one line (it has a hyphen in it, where the list's row broke it on a phone),
+and nowhere do the words "the same licence" stand.
+One serves a person's own picture under CC BY 4.0,
+whose credit names no offered licence,
+and then a picture under CC0,
+whose credit and row say that its maker waived all rights in it and have no line about a licence.
 A licensed plate's credit has a line more than any other,
 so with the file of credits held back the pages of the bird and the hummingbird whose licensed credits are the tallest are measured before and after it arrives,
 at 1200 and 1424px:
@@ -1592,6 +1614,11 @@ at 1280,
 a press at the middle of the licence's link lands on it,
 under the plate and in the list,
 the question is still there and no cookie was written.
+The same is tried for the made-up edited picture under a ShareAlike licence,
+opened by its card's address on a first visit:
+the link to the source,
+the link to the licence and the link to the licence the picture is offered under each take a press at the middle of each of their lines,
+under the plate and in the list.
 With the silhouettes chosen, the Avocet's page shows the plate with the licence's line under it, and its card stays the silhouette.
 
 [plates-edited.spec.ts](plates-edited.spec.ts) is about the plates that this site edited after they were cut to the card (`scripts/plates/style/`).
