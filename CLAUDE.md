@@ -255,8 +255,12 @@ and what the picker lists and finds.
 `src/app/language-picker/language-picker.component.spec.ts` holds the language picker (see "The language picker"):
 where its panel stands for a button anywhere in a window of any size,
 the button's two names,
+the flag of the language in use on the button,
 the rows and their marks,
-that it draws no flag and holds no address,
+the flag that begins every row,
+by the language's code,
+with an empty `alt` and its box before the picture is there,
+that it holds no address,
 the search field,
 the arrow keys and Escape,
 what a pick hands on,
@@ -443,8 +447,23 @@ written so that `<base href>` puts it under the site's own folder,
 and its `theme-color` is the manifest's `theme_color`;
 the page names the tab's icon once,
 as `favicon.ico`,
-which holds three opaque pictures of 16,
-32 and 48 px;
+which holds three pictures of 16,
+32 and 48 px,
+each without a ground:
+its four corners are clear,
+and the drawing's outer edge is 3 to 1 or more from what is around it as the picture is seen on a light tab,
+a light tab strip,
+a dark tab and a dark tab strip;
+the outline of the tab's icon has a colour of the drawing's own,
+and with it the drawing fills its tile and stays inside it;
+each pixel of the tab's icon is the drawing's shapes over the outline's one colour,
+with its colour as it is;
+at 16 px the drawing's outer edge is 3.11 to 1 on the dark strip and 2.96 on pure black,
+which is under the line and darker than a strip,
+and at 32 and 48 px it is over the line on black too;
+the icons of the installed app and the manifest are,
+by their SHA-256,
+the files they were when the tab's icon lost its ground;
 the manifest's `background_color` is the ground of the drawing;
 every named file is one the build copies,
 no PNG of the folder that the build copies is named by nothing,
@@ -470,10 +489,20 @@ beak,
 wing and tail,
 the search field,
 its rim,
-the word typed into it and the magnifying glass) and nothing but the ground beside the drawing;
+the word typed into it and the magnifying glass) and nothing but the ground beside the drawing,
+or in the tab's icon nothing at all beside the drawing and its outline;
 and no PNG or `.ico` under `src` or beside the script is a file of the logo the site had before (`scripts/images/logo-before.json` has their SHA-256).
-It tries the check on copies with one fault each (a transparent pixel in an icon and in the tab's icon,
-an icon and a tab's icon on no ground,
+It tries the check on copies with one fault each (a transparent pixel in an icon,
+an icon on no ground,
+the tab's icon on its square ground,
+which is the file the site had,
+one of its three pictures left on that ground,
+a corner of it that shows something,
+the tab's icon without its outline,
+which is told on a light strip and not on a dark one,
+as a black shape on nothing,
+with its colours multiplied by how much of each pixel shows,
+and with an outline of another colour,
 a dark pixel past the safe zone,
 a ground as dark as the drawing's lines,
 a ground that is not the drawing's,
@@ -557,7 +586,8 @@ the two old codes to staying readable,
 every language to saying whether it has shipped,
 a language that would be offered to having its sentence,
 today's state by name (English alone has shipped),
-and that no file of the site names a flag and no build ships one.
+and that every language has its flag,
+which the picker names by the language's code and every build ships.
 `test/translation-form.test.mjs` holds the form for a better translation to the address the site opens it with (see "The form for a better translation"):
 the form's fields,
 their kinds,
@@ -1098,8 +1128,14 @@ is a file of the logo the site had before or the drawing itself.
 `e2e/logo.spec.ts` holds each file of the logo in the build to what the tests' browser draws of the drawing:
 the browser decodes each icon and each picture of the tab's icon and draws the drawing itself,
 and no channel of any pixel may be more than 24 of 255 away;
+a picture of the tab's icon,
+which has no ground,
+is compared as it is seen on a light ground and on a dark one,
+with its outline drawn by the browser as a line made wider,
+and has to be clear in its four corners;
 it tries that look on the drawing with its eye a quarter of a pixel off,
-without its beak and with its wing in the body's colour.
+without its beak and with its wing in the body's colour,
+and on each of the three pictures of the tab's icon without its outline and with an outline a quarter wider.
 `src/app/store/local-packs.spec.ts` covers the select's list,
 the dialog and the visitor whose stored choice is a pack the build does not have;
 `src/ai-pack/ai-pack.spec.ts` what the local build's pack says about itself.
@@ -1692,17 +1728,40 @@ the mark on what is English inside another language and none on the English site
 a link with `lang=jp` and a cookie `language=dk` showing Japanese and Danish from the files under their codes of today,
 and a Turkish name in Turkish capitals beside an English one in English capitals.
 `e2e/language-picker.spec.ts` holds the language picker with a list of 72 languages (see "The language picker"):
-the button at the end of the search row and its name,
-the search field's label whole beside the button on phones from 320px wide,
-the panel hung from the button with two columns and the sheet on a phone,
+the button among the filters,
+with its flag and its name,
+the button a finger's size with its name whole on phones from 320px wide,
+and the search field's label whole in the header there,
+the panel hung from the button with two columns,
+a flag at the start of every row,
+and the sheet on a phone,
 "Your languages",
 the search field,
 the tag of a language that is only partly there,
 the keyboard,
 that no element of the list holds an address with a language in it,
 the way to the dialog about helping with a language,
-the panel inside the window at eighteen sizes of the window and above its button where the room is there,
-and with the cookie question unanswered every part of the open picker taking a press at its middle at three sizes.
+the panel inside the window at eighteen sizes of the window,
+above its button where the room is there and under it where it is there,
+and with the cookie question unanswered the button,
+the beaks and the Expansions field beside it and every part of the open picker taking a press at its middle at three sizes.
+`e2e/language-in-filters.spec.ts` holds the build as it is to the picker's place (see "The language picker"):
+the header of the filter panel holding the search field,
+that field's own button and the arrow and nothing of the language,
+twenty presses in a row at the arrow and at three more places of the header outside the search field each opening or closing the filters,
+with a mouse and with a finger,
+the picker after the beaks and before the Expansions field,
+no page wider than its window with the filters closed,
+open and with the picker open,
+at 1280x800,
+390x844 and 320x640,
+the open panel inside the window at those sizes,
+and under its button and going with it where the page is scrolled,
+every language's flag loaded in the open picker,
+before its name,
+in a row of one line,
+and a pick by its row showing the page in that language and its flag on the button,
+with the filters left open.
 `e2e/first-visit.spec.ts` holds a first visit's language with lists of its own (see "A first visit's language, and what is kept of a choice"):
 a browser whose language the site shows by itself,
 with the line and its two ways,
@@ -3454,8 +3513,8 @@ There is no compile-time locale build.
   which is a link (`?lang=jp`) and a cookie (`language=dk`, which lasts 180 days from the visitor's last choice),
   and takes a word that names no language as none.
   `test/languages.test.mjs` holds the files to the list in both directions, every code to being one `Intl` has a language for, and the two old codes to staying readable.
-  Adding a language is a line in the list, the three files, the memory that `npm run i18n` makes of the workbook, and nothing in the app.
-  It needs no flag: the picker draws none (see "The language picker").
+  Adding a language is a line in the list, the three files, the memory that `npm run i18n` makes of the workbook, its flag, and nothing in the app.
+  The flag is `src/assets/icons/i18n/<code>.webp`, which the picker draws (see "The language picker").
 - **A renamed file starts again in the service worker.**
   The worker carries a file from one version of the site to the next under its own address only,
   so the version that renamed `dk.json` and `jp.json` had neither language kept,
@@ -3933,42 +3992,77 @@ No language has one yet, so the folder is not there, and every ruling is shown i
 
 ### The language picker
 
-The language is chosen in the search row: a button at the row's end, before the arrow that opens the filters, and the panel it opens ([src/app/language-picker/](src/app/language-picker/)).
-It took the place of the select in the filter panel, which showed a flag for each language and its name only in the open list.
-A flag stands for a country and a language is not one,
-a list of flags is nothing to find one of sixty languages in,
-and a visitor who does not read English had to open the filters to find the select at all.
+The language is chosen among the filters: a button in the open filter panel, where the language select stood, and the panel it opens ([src/app/language-picker/](src/app/language-picker/)).
+The picker took the place of that select, which showed a flag for each language and its name only in the open list.
+For a time its button stood in the search row, at the row's end before the arrow that opens the filters.
+The search row is the header of the filter panel, and the header is one button that opens and closes the filters (see "The search field sits inside the filter panel's header").
+With the language's button in it, less of the row was left for that.
+On a phone 390px wide a finger's tap opened the filters on 44px of the row's width,
+and does on 98px without the button (a tap every 2px across the row's middle in the tests' browser, which gives a tap that lands a few pixels beside the search field to the field).
+**So the header holds nothing of the language**:
+the search field,
+the counts where they fit,
+and the arrow,
+and a press on it outside the search field and the counts opens or closes the filters,
+every time.
+A visitor who does not read English finds the button in the open filters, as they found the select.
 
-- **The button** is the globe of the icon font (`language`) and the name of the language in use, in the language itself.
-  Below 700px of window it shows the language's code in the name's place (`DE`), and below 344px the globe alone.
-  Its name for a screen reader is one sentence, `Language: Deutsch` (a row with the place `{name}`), so its two spans are not read.
+- **The button** stands in the filters' right-hand column, after the beaks and before the Expansions field, at every width (`search.component.html`).
+  It is drawn as a field of the filters,
+  like the Expansions field under it:
+  the word "Language" (the row the picker's panel is named by),
+  under it the flag of the language in use and the language's own name,
+  whole at every width,
+  and a line under them.
+  It is a button and no `mat-select`.
+  Its box is 50px high, as the select's field was, so the open filters are as tall as they were with the select (measured at 1280x800 and at 390x844).
+  From 461px of window it is at least 144px wide, as wide as the Expansions field under it; in a narrower window that column is a row that wraps, and the button takes the room of its words.
+  A finger has its 44 by 44px on it at every width.
+  Its name for a screen reader is one sentence, `Language: Deutsch` (a row with the place `{name}`), so its label and its name are not read, and its flag has an empty `alt`.
   The name on the button says its own language (`lang`, `dir`) only while the page is not in it yet: its file is on the way, or could not be fetched.
-  Below 600px and on a coarse pointer the button is 44 by 44px.
-  It stands inside the panel's title, so it stops its own clicks, and the title stops the two keys (see "The search field sits inside the filter panel's header").
-- **The row was laid out anew for it.**
-  The search field is 300px where the row has them and gives room where it has not (`flex: 0 1 300px`).
-  The counts stand at the row's end before the button, 12px apart where they were 16px.
-  And they stand in the row from 640px of window (`STATS_IN_THE_ROW` in `search.component.ts`) where it was 600px: beside the field's label and the button they need that much.
-  From 600 to 639px they therefore stand inside the open panel, as on a phone, where they stood in the row before.
-  Up to 343px of window the title and the search field have no margin at their end.
-  The button is the globe alone there, in a finger's 44px, and its own padding keeps the globe clear of the field and of the arrow.
-  The field's label needs 216px and has 220px at 320px; with the margins the field was 204px wide and the label was cut short ("Search birds and bonus carc").
+  A press on it opens the picker and leaves the filters open.
+  While the filters are closed the button is hidden with them and takes no press:
+  `pickLanguage` in `e2e/fixtures.ts` opens the filters for a pick and closes them after it,
+  and a test that only reads the language in use reads the button's text (`languageName`),
+  which is there while the filters are closed too.
+- **The header is the one the site had before the picker.**
+  The search field is 300px wide, 70% of the window at the most, with 16px after it.
+  The counts are 16px apart and stand in the row from 600px of window (`STATS_IN_THE_ROW` in `search.component.ts`).
+  On a build of the commit before the picker and on one with the picker in the filters,
+  the header,
+  the search field,
+  the counts and the arrow have the same boxes at 1280x800,
+  1000x800,
+  600x800,
+  390x844 and 320x640.
+  That is also the row with what it cannot hold.
+  The six counts end 640px across the window,
+  so up to 671px of window they reach under the arrow,
+  and up to 640px the three counts of the habitats are cut off at the row's end and take no press (measured at 600, 620 and 640px; at 660px all six take one).
+  While the button stood in the row the counts stood there from 640px, beside a search field that gave them room.
+  The globe that the button showed in the row is no icon of the icon font any more (see "Fonts are files of the site").
 - **The panel** has a search field on top, which takes the keyboard when the panel opens and finds a language by its own name, by its English name or by the start of its code.
   Under it are "Your languages": the one in use, the browser's languages that the site has, and English, always.
   Then every language by its own name, with its English name beside it, so that a name in a script the device cannot draw can still be read.
   They are sorted by the root collation, which keeps each script together whatever language the page is in; sorted by the page's language, the list would be in another order for every visitor.
   A row's own name says its language and its direction, and the English name beside it says `lang="en"`.
-  No row has a flag, and the panel holds no picture at all.
+  **Every row begins with the language's flag**, in both lists (the point about the flags, below, says which file).
   A language that is only partly there (`state: "listed"`, next section) is tagged "partly translated".
   At the panel's foot is the way to the dialog about helping with a language, which the `help_outline` mark beside the select used to open: the same dialog and the same analytics event.
   The rows are drawn only while the panel is open, so a closed picker adds no `lang` to a page.
-  The panel's search field is in the page while the panel is closed too, and the panel is written inside the search row's header.
-  So that header holds two `input` elements,
-  and a test that means the site's own search field names it by its form field (`mat-expansion-panel-header mat-form-field input`) or by its role and name (`searchBox` in `e2e/fixtures.ts`).
-- **It is a `popover`**, placed by the component in the window's coordinates (`place()`), so nothing of the row it stands in can cut it off.
-  From 600px of window it hangs under the button, its far edge at the button's, 560px wide with two columns that read across and then down.
-  It is no taller than the window has room under the button, and 600px at the most, so it scrolls by itself and not with the page.
+  The panel's search field is in the page while the panel is closed too, among the filters.
+  So the page holds two search fields,
+  and a test that means the site's own names it by its form field (`mat-expansion-panel-header mat-form-field input`) or by its role and name (`searchBox` in `e2e/fixtures.ts`).
+- **It is a `popover`**, placed by the component in the window's coordinates (`place()`), so nothing of the filters it stands in can cut it off.
+  From 600px of window it hangs from the button, its far edge at the button's, 640px wide with two columns that read across and then down.
+  The width is what a row of a column needs for its flag, both names and the tag "partly translated" in one line; it was 560px while a row had no flag.
+  In a window narrower than 656px it is as wide as its two margins leave the window.
+  It is no taller than the window has room on its side of the button, and 600px at the most, so it scrolls by itself and not with the page.
   Where less than 320px are free under the button and more above, it stands above.
+  The button stands at the foot of the open filters,
+  so that is where the panel stands in a window 800px tall with the page at its top;
+  with the page scrolled until the button is near the window's top it hangs under the button,
+  and it goes with the button when the page is scrolled under it.
   It is never nearer than 8px to an edge of the window.
   In a narrower window,
   and in one too low for a panel on either side of the button,
@@ -3993,10 +4087,24 @@ and a visitor who does not read English had to open the filters to find the sele
   A spec hands the picker a list the site does not have and is a browser of another language.
   A browser test cannot provide a token, and the build has no door for a list: a door would be a way for an address or a stored value to change the site's languages.
   So `e2e/made-up-languages.ts` answers the request for the site's script with the script as the build made it but for the one list in it, and a test fails where the list is not found exactly once.
-- **No flag is shipped.**
-  The pictures the select showed (`src/assets/icons/i18n/`) are still in the repository, one for each of the twelve languages the select listed.
-  `angular.json` leaves the folder out of both of its copies of `src/assets`, and `test/languages.test.mjs` fails on a file of the site that names one and on a copy that would ship them.
-  A language that joins the list needs no flag.
+- **Every language has a flag, and the build ships it.**
+  The flag is `src/assets/icons/i18n/<code>.webp`, one for each language of the list.
+  They are the pictures the language select showed: none was chosen or drawn anew.
+  (The `.jpg` beside each is its master and is not shipped; see "The app serves WebP only".)
+  The picker draws the flag of the language in use on its button and each language's flag at the start of its row, before the language's own name.
+  A flag is drawn 16px high, as the select's options drew it, whole in a box of 32 by 16px: the files are 80 or 81px high and 107 to 160px wide, so the flags are not of one shape.
+  The `<img>` has its `width` and `height`, so the box is there before the picture and no row moves when it arrives.
+  Its `alt` is empty: a flag stands for a country and not for a language, so it never stands alone, and the name beside it is what says the language.
+  The flags are the panel's only pictures.
+  **Without a connection the flags are there**:
+  `ngsw-config.json` takes every `.webp` under `assets/icons/` into `first-screen-pictures`,
+  so each visitor's worker fetches the twelve flags by itself with every version (6.9 kB together).
+  `test/languages.test.mjs` holds every language of the list to its flag file,
+  the folder to holding no other flag,
+  the picker's template to naming a flag by its language's code,
+  and `angular.json` to shipping the folder in every one of its copies of `src/assets`.
+  **A language that joins the list needs its flag**: the test fails until the file is there, and says its name.
+  A browser test that brings a made-up list answers the flags of its made-up languages with the build's flag of English (`e2e/made-up-languages.ts`).
 - **Analytics hears what it heard**: the language as `site_language`, for a visitor who accepted, as the select told it (`AnalyticsService.setLanguage`).
   The service is started with the language that is kept, or with English where none is, and is told again at a choice.
   So a visitor who is shown a language by itself is handed to the tag as `en` until they pick a language or keep the one they are shown.
@@ -6082,10 +6190,8 @@ Under the card, a bird's and a hummingbird's page links to the real species: eBi
 
 ### The search field sits inside the filter panel's header
 
-`mat-expansion-panel-header` in `search.component.html` holds the search field,
-its clear button,
-from 640px up the count chips,
-and at its end the language picker's button (see "The language picker").
+`mat-expansion-panel-header` in `search.component.html` holds the search field, its clear button, and from 600px up the count chips.
+It holds nothing of the language: the language picker's button stood at its end for a time and stands among the filters (see "The language picker").
 The header is a button:
 it opens or closes the panel on a click and on **every Enter and Space keydown that reaches it**,
 its own or one from anything inside it,
@@ -6104,6 +6210,11 @@ the count chips in `StatsComponent`.
 The chips cannot take the keyboard focus; a click on one leaves the focus on the header, as a click on the header does.
 So an Enter or Space pressed after a click on a chip still opens the panel, as it always did; that goes away only when the chips become controls of their own, which take the focus themselves.
 **A control added to the header has to go inside the title and stop its own clicks**, or it will open the panel.
+And it takes its room from what opens the panel: the language picker's button was such a control, and is among the filters for that reason.
+The search field's part of the header is larger than its box.
+The line under the field holds the field's hint,
+which is part of the field and keeps its clicks,
+and a finger's tap that lands within a few pixels of the field is given to the field by the browser (measured in the tests' browser as a phone).
 
 Enter in the field does nothing on a desktop, because the list already follows the typing.
 Where the main pointer is a finger (`(pointer: coarse)`) the field also gives up the focus, which is what puts an on-screen keyboard away so that the list shows.
@@ -6325,9 +6436,7 @@ The three kinds:
   A new row of one-value buttons needs a `choose` call, a `...Filters()` getter for its mark and its way back, and an entry in `clearRow`.
 
 **On a phone the count chips stand above these rows, inside the panel, and must take the same room under every list.**
-They stand there below 640px (`STATS_IN_THE_ROW`; it was 600px until the language's button came into the search row),
-in two lines,
-the three kinds and under them the habitats (`.habitat-container.mobile` in `stats.component.scss`, `flex-basis: 100%`).
+They stand there below 600px (`STATS_IN_THE_ROW`), in two lines, the three kinds and under them the habitats (`.habitat-container.mobile` in `stats.component.scss`, `flex-basis: 100%`).
 Left to wrap by themselves,
 the habitats joined the kinds' line whenever the numbers were short enough to fit (at 325 to 436px wide),
 and the first click in a row now makes the list short:
@@ -6858,8 +6967,9 @@ The one real download saved is the bonus-card expansion indicators, which had no
 
 ### The site's logo
 
-The logo is a round bird sitting on a search field, on a teal ground.
+The logo is a round bird sitting on a search field, drawn on a teal ground.
 It is one drawing, `scripts/images/logo.svg`, 512 units wide.
+The icons of the installed app show it on that ground, and the tab's icon shows it on nothing.
 The logo was drawn as code by an AI model for this site in December 2026; it is original work, not modelled on the game's art or logo or on another brand; the site's owner chose it on 9 Dec 2026.
 It is the one picture of the public site that a model made (see "The AI-made pack is for a local build only").
 Until then the logo was a black magnifying glass with a hummingbird on no ground, a PNG of 512 px, and no file of the repository says who drew it.
@@ -6868,7 +6978,11 @@ Until then the logo was a black magnifying glass with a hummingbird on no ground
   The head of every page names both, because every page of the build is a copy of the shell.
   The picture that a shared link shows (`src/assets/ogimage.jpg`) never was the logo and is as it was: a screenshot of the list under a plain magnifying glass, beside the site's name.
 - **`node scripts/images/pwa-icons.mjs` makes every file of the logo from the drawing, and no file is made another way.**
-  The script reads the drawing's shapes and draws them itself: a ground of the drawing's own colour, and on it the shapes as the file gives them, scaled as a whole about the middle.
+  The script reads the drawing's shapes and draws them itself,
+  as the file gives them,
+  scaled as a whole about the middle:
+  on a ground of the drawing's own colour for an icon of the installed app,
+  and on nothing for the tab's icon.
   No shape is changed, left out or recoloured, and a pixel is the plain average of what the shapes cover of it.
   It needs Node and nothing else.
   It gives the same bytes on every machine:
@@ -6891,20 +7005,22 @@ Until then the logo was a black magnifying glass with a hummingbird on no ground
   which is what the script's pixel is:
   drawn at the file's own size the browser's picture was up to 64 of 255 away at single pixels along the curves,
   and drawn finer 13 at the most (9 Dec 2026).
+  A picture of the tab's icon is clear in places, so the spec lays the file and the browser's drawing each on a light ground and on a dark one and compares what is seen: 8 of 255 at the most.
 - **The drawing does not ship.**
   It lies beside the script and not under `src/assets`: an SVG there is copied into the build, where nothing would ask for it, and is one more line of the list every visitor's service worker downloads.
   The build has the pictures made of it.
   The data test fails on a file under `src` that has the drawing's bytes, whatever its name, and the build test on such a file in a build.
 - **How large the drawing is in a file goes by who shows it** (`ICONS` and `TAB` in the script).
   In a `maskable` icon it has the size it was drawn in, and in an icon for `any` purpose and in the one for iOS it is a quarter larger (next section).
-  In the tab's icon it is three eighths larger and reaches the tile's sides:
+  In the tab's icon it is five sixteenths larger and reaches,
+  with the outline about it,
+  the tile's sides:
   a tab shows that picture whole and 16 pixels wide,
   where the bird,
   from its back to the tip of its beak,
   is then seven pixels wide and not five.
 - **The tab's icon keeps its address and its three sizes**: `favicon.ico`, with pictures of 16, 32 and 48 px, each a bitmap of 32 bits a pixel, as the file before had them.
-  It stands on the drawing's ground like the icons.
-  Without a ground the drawing's brown lines would stand on the tab strip's own colour, and against a dark one they hardly show (1.8 to 1 against `#202124`).
+  The fourth byte of a pixel says how much of it shows.
   The service worker fetches `favicon.ico` with every version (it is a file of the `app` group), so a visitor whose worker has the site gets the new picture with the new version.
   **No browser test and no screenshot of the visual comparison loads the tab's icon.**
   The tests' headless browser asks for no tab's icon by itself,
@@ -6912,6 +7028,55 @@ Until then the logo was a black magnifying glass with a hummingbird on no ground
   as every test's has,
   Playwright ends a request for a `favicon.ico` before it is sent (tried on 9 Dec 2026: the page's own `fetch` of it failed and the server was not asked).
   So the spec above is handed the file's bytes.
+- **The tab's icon has no ground.**
+  What is beside the drawing's shapes is clear, and the tab strip shows there.
+  It stood on a square of the drawing's ground at first, like the icons, and that square was a teal tile on every tab strip, a light one and a dark one.
+  Without a ground the drawing's brown lines stand on the tab strip's own colour, and against a dark one they hardly show (1.8 to 1 against `#202124`, 1.3 to 1 against `#35363a`).
+  **So the shapes have an outline about them**:
+  every shape once more,
+  under the shapes,
+  20 units of the drawing larger all round,
+  in the light colour the drawing has,
+  `#f5f6f1`,
+  which is the search field's and the eye's (`TAB.outline` and `outlined()` in the script).
+  It is as wide as the rim of the search field: 0.8 of a pixel in the picture of 16 px, 1.6 in the one of 32 px and 2.5 in the one of 48 px.
+  On a light strip it hardly shows (1.1 to 1 on white, 1.2 to 1 on `#dee1e6`), and on a dark one it is the light edge that the bird is told by (14.8 to 1 on `#202124`).
+  **No shape is redrawn for it and no colour is new.**
+  A shape made larger all round is what a browser paints when the shape's line is made that much wider on either side with round joins,
+  which is how `e2e/logo.spec.ts` has the browser draw it,
+  and the script stops at an outline's colour that no shape of the drawing has.
+  **Three pictures were drawn and measured,
+  and this one was built**:
+  the shapes on nothing,
+  with an outline and without,
+  the shapes on a round ground of the drawing's teal,
+  and the shapes on a rounded square of it.
+  The measure is the drawing's outer edge in the picture of 16 px as it is seen on a strip:
+  for every pair of neighbouring pixels of which one is the shapes' and the other is not,
+  how far apart the two are,
+  and of those numbers the middle one.
+  On its square the icon was at 2.7 to 1.
+  Without a ground and without an outline it is at 3.6 to 4.5 to 1 on a light strip and at 1.1 to 1.7 to 1 on a dark one, where the bird is not told at all.
+  With the outline it is at 3.4 to 3.5 to 1 on a light strip and at 3.1 to 3.3 to 1 on a dark one.
+  On a round ground, where the drawing has to be smaller to stay inside the circle, it was at 1.9 to 2.4 to 1, and on a rounded square at 2.1 to 2.7 to 1, by the corners' radius and the drawing's size.
+  The light strips were white, `#dee1e6` and `#f0f0f4`, and the dark ones `#35363a`, `#42414d`, `#202124` and `#1c1b22`: approximations of two browsers' themes.
+  **No real tab strip was measured or photographed**, and the icon was not looked at in a browser's own tab.
+  The data test holds each picture to 3 to 1 or more on two of the light grounds and two of the dark ones.
+  **At 16 px that is close to the line.**
+  On `#202124` the middle step is 3.11 and half of the steps are under 3, and on pure black, which is darker than every strip that was measured, it is 2.96: under the line.
+  The outline is 0.8 of a pixel wide there, so the pixel beside the bird is part outline and part strip, and the measure falls as the strip gets darker.
+  In the pictures of 32 and 48 px it does not depend on the ground: 4.98 and 4.19 to 1.
+  Two heavier outlines were measured that stay over the line on black, each with a smaller drawing: 24 units at five fourths of its size (3.29 to 1 on black) and 32 units at nineteen sixteenths (3.40).
+  At those sizes both rims of the search field fall between lines of pixels at 16 px.
+  The data test pins the 3.11 and the 2.96 (`AT_16_PX`),
+  and its floor of 3 to 1 is 0.11 under the icon as it is:
+  whoever changes the outline's width or the drawing's size in the tab (`TAB`) meets one or the other.
+  The same test holds each pixel of the three pictures to being the drawing's shapes over the outline's one colour,
+  with its colour as it is:
+  a file whose colours are multiplied by how much of each pixel shows does not pass.
+  At 16 px the lower rim of the search field falls across two lines of pixels and is softer than it was on the square,
+  where the drawing was three eighths larger and each rim lay on a line of pixels of its own;
+  the outline needs the room.
 - **The two colours.**
   The manifest's `background_color` is the drawing's ground, `#67c1b8`, so the icons and the splash have one ground; the script's `--check` and the test fail where the two differ.
   The `theme_color`, and with it the page's `<meta name="theme-color">`, is `#62430f`, the brown of the drawing's lines, which is the brown of the site's own palette (`src/styles.scss`).
@@ -7495,9 +7660,10 @@ Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
     alone under the switch and the "Bird display" field.
     At those widths it now ends its line like everywhere else, which at 454 to 460px is 307 to 313px further right.
     The widths were read in the test browser at every pixel from 320 to 470px and follow the fonts.
-    They were read while the language select stood in the panel's right-hand column,
-    which it has left for the search row,
-    and were not read again;
+    They were read while the language select stood in the panel's right-hand column.
+    The language picker's button stands there now and is as wide as the name of the language in use,
+    so the widths follow the language as well,
+    and they were not read again;
     `e2e/fan-art-filter.spec.ts` holds the rule,
     Reset at the right end of its line up to 460px,
     and not the widths.
@@ -7745,7 +7911,7 @@ while the toggle is not drawn (see "The Fan Art Pack") the field has its 144px o
 with the name on one line.
 Up to 451px it starts the line that Reset ends.
 From 452 to 460px it fits beside the promo packs and stands there, and Reset is alone on the line under it, at the right end; the open panel is then 3px shorter than with the toggle drawn.
-(Those two widths were read while the language select stood in that column, and were not read again since it left for the search row.)
+(Those two widths were read while the language select stood in that column, and were not read again since the language picker's button stands there.)
 `e2e/plates.spec.ts` holds each pack's name,
 in every language that has one,
 to being whole at 1280,
