@@ -4274,7 +4274,12 @@ The other languages, in the order of the list:
 - Dutch (`nl`): only listed, with the publisher of its printed edition recorded, so a browser that asks for it gets the English site and no line; its files hold what its workbook has and nothing else.
 - Polish (`pl`): only listed, with the publisher of its printed edition recorded, so a browser that asks for it gets the English site and no line; its files hold what its workbook has and nothing else.
 - Portuguese (`pt`): only listed, so a browser that asks for it gets the English site and no line; its files hold what its workbook has and nothing else.
-- Turkish (`tr`): only listed, with the publisher of its printed edition recorded, so a browser that asks for it gets the English site and no line; its files hold what its workbook has and nothing else.
+- Turkish (`tr`):
+  shipped,
+  with the publisher of its printed edition recorded,
+  so a browser that asks for it is shown the site in Turkish with the line that says so;
+  its files hold a machine's texts beside the printed ones,
+  and it has a rulings file.
 - Ukrainian (`uk`):
   only listed,
   with the publisher of its printed edition recorded,

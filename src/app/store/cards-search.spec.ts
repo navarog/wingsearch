@@ -549,7 +549,9 @@ describe('the text search in every script', () => {
                 '３枚': 'found: a number and its counter in the texts, where there was nothing',
             },
             tr: {
-                İspinoz: 'the same cards in another order: the small İ is an i and a dot (U+0307), which used to cut the word in two',
+                İspinoz: 'more cards, the old in another order: İ is an i and a dot (U+0307); a translation run named more birds',
+                ayku: 'more cards: a translation run gave the language a name or a text for them',
+                supply: 'no card: the word is English, and a translation run made the texts that had it Turkish',
             },
             uk: {
                 'Гіла чорновола': 'the one bird, where every card with a Latin o in it was shown',
