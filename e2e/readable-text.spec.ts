@@ -1,8 +1,8 @@
 import { Page } from '@playwright/test'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
 import { test, expect, tiles, openFilters, searchBox } from './fixtures'
-import { PaintedText, contrast, onPictures, paintedTexts, rgb } from './contrast'
-import { QUESTION, SAYS } from './count-lines'
+import { PaintedText, contrast, paintedTexts, rgb } from './contrast'
+import { QUESTION } from './count-lines'
 
 // The page's own text has to stand out from its ground: 4.5 to 1, and 3 to 1 for large type and for
 // a symbol of the icon font (contrast.ts has the measure). A switched-off filter used to be drawn at
@@ -17,8 +17,9 @@ import { QUESTION, SAYS } from './count-lines'
 // that page for every visitor, and is read with it.
 //
 // Not held to the line here: the faces of the cards, which follow the printed cards, and text on a
-// picture. One place on a picture is held all the same, by the pixels under its letters: the cookie
-// question. The footer's text is on a picture too and is not looked at. One thing on a picture is
+// picture. The cookie question stood on a picture until it became one line; its ground is one plain
+// colour now, and it is read like any other text. The footer's text is on a picture and is not
+// looked at. One thing on a picture is
 // known to be under 3 to 1 and is left as it is: the site's name over the background. The cross
 // that closes a bonus card was the other, white at half strength over the dimmed list; it stands on
 // a disc of its own now and is read here like any symbol (bonus-card-cross.spec.ts holds the disc).
@@ -171,13 +172,11 @@ test('the list as it opens, the cookie question, a search that finds nothing', a
   await settled(page)
   const opened = await paintedTexts(page, { mark: true })
   expect(opened.length).toBeGreaterThan(150)
-  // The question stands on a picture: its heading, the line about the count without cookies (on a
-  // build that counts visits), its words and its two buttons are held to the pixels under them.
+  // The question's ground is one plain colour: its line and its two choices are held to it like
+  // any other text of the page.
   const question = at(opened, 'app-consent')
-  expect(question.length, 'texts of the cookie question').toBe(4 + SAYS.sentences.length)
-  expect(question.map(text => text.ground), 'the question is on a picture').toEqual(question.map(() => null))
-  await onPictures(page, opened, text => question.includes(text))
-  expect(question.map(text => text.ratio), 'the picture was measured under each').not.toContain(null)
+  expect(question.length, 'texts of the cookie question').toBe(3)
+  expect(question.map(text => text.ratio), 'no text of the question stands on a picture').not.toContain(null)
   expect(faint(opened)).toEqual([])
 
   // Under the pointer the closed panel's header is a shade darker.
