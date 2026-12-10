@@ -79,8 +79,8 @@ its fields,
 every header and its body.
 The live site and the counter are never asked.
 The page is handed stand-in addresses in place of the two lines of the build (`<meta name="count-visits">` and `<meta name="count-views">`),
-so that a test can have the views address set,
-which the build ships empty;
+so that a test can have each address set or empty,
+whatever the build's own lines hold;
 the tests of the build as it is leave the lines alone and hold the build to what count-lines.ts says of them.
 What is sent:
 a first visit is one `POST` to the visits address with the path `/` and the mark of an automated browser,

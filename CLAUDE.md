@@ -1700,7 +1700,7 @@ and that nothing of a game goes to a views address.
 `e2e/own-origin.spec.ts` checks the fonts (a first visit asks no other host for anything while the banner waits,
 but,
 under the published name,
-the counter for the count of the visit,
+the counters for what the build's two count lines count of the visit (with a views address the view of each page that is loaded beside the visit itself),
 and each of Jost,
 Open Sans,
 Pangolin and Material Icons is drawn from a file the site served,
@@ -2496,7 +2496,7 @@ the room is as tall as the question there,
 the row of links follows the form in the flow (it is not pulled up while the form holds the question, or it would lie on the question on a window 850 to 1500px wide),
 and only a row taller than the question pushes the links and the cards down.
 The room for everyone else is 300px, which is a question 200px tall with its margin and the links' 64px.
-The question is 254px tall there,
+Without a views address the question is 254px tall there,
 in every language of the site (see "Cookies, consent, and preferences" for its size),
 so the cards of a first visit start 670px down the page at 1280×800 and those of a visitor who has answered 616px.
 Until the question had its line about the count without cookies it was 200px tall in English, and the two started alike; in German it was 240px.
@@ -2505,7 +2505,9 @@ With a views address the question has a sentence more and is 274px tall, 254px i
 **When the question leaves the form** (it is answered, or the footer's Cookie settings is opened before it is) the room is the 300px again with the links in its foot,
 and the cards are where every other visitor has them in one step:
 54px further up,
-in every language.
+in every language,
+or with a views address 74px and in Danish,
+Spanish and Portuguese 54px.
 Only the panel's opening and closing slide the room.
 That is why the row's `min-height` on a first visit with the panel closed is the keyword `auto` and not `0`: a transition runs from one length to another and never from a keyword.
 With `0` there the room slid from nothing to 300px when the question left, and the cards jumped up to the panel and came down again over 225 ms.
@@ -4177,7 +4179,7 @@ or the card before this one.
 - **The count without cookies is told what it is told at Back.**
   A step back from a card to the card before it shows a card again, so with a views address it is one view of a card, by the cross and by Escape as by Back.
   A card that is left for the list, the rules question or the puzzle it was opened over is none: that page never left (see "The count without cookies").
-  The build ships without a views address and sends none of it.
+  A build without a views address sends none of it.
 
 ### A bird's page
 
@@ -5411,7 +5413,7 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   and takes away the 12px a link keeps above itself (without that the cards started 12px lower once the question was answered).
   While the search form shows chips under its panel the row is not pulled up: it follows the form in the flow, 12px under the chips (see "Reading a search as a sentence").
   On a first visit the cookie question is in that room, as content of the form, and the row follows the form in the flow instead: pulled up behind the question, a link would lie on it.
-  The question is 54px taller than the room has for it,
+  The question is 54px taller than the room has for it (with a views address 74px, and 54px in Danish, Spanish and Portuguese),
   so in a window from 850px wide the cards start that much lower on a first visit than once the question is answered,
   and go up by it in one step at the answer (see "Reading a search as a sentence").
   On a phone the question stands in the flow above the links, and the links and the cards move up when it is answered, as the cards always did there.
@@ -6044,10 +6046,10 @@ The things worth knowing before touching it:
   On a site that counts nothing it has no such line and is the box it was: 347px at the most and, in English, 200px tall, so that the list does not move at the answer.
   Everything below is about the question with its line.
   At 347px that line took three lines of text, four in the longest languages, and the question grew by as much.
-  At 460px the line is three lines in every language of the site,
+  At 460px the line without a views address is three lines in every language of the site,
   the sentence about visits and after it the sentence about Birdle,
   and the sentence under it at most four,
-  so from 850px the question is one height in all of them:
+  so from 850px the question is then one height in all of them:
   254px,
   where it was 200px in English and up to 240px in translation.
   (With the sentence about visits alone the line was two lines and the question 234px.)
@@ -6067,8 +6069,10 @@ The things worth knowing before touching it:
   From 850px the room under the closed panel is then the 300px it is for every other visitor,
   with the two links in its foot,
   which has 200px for the question;
-  the question is 254px tall there in every language,
-  and the list goes up by those 54px;
+  the question is 254px tall there in every language without a views address,
+  and the list goes up by those 54px,
+  or with one by 74px and in Danish,
+  Spanish and Portuguese by 54px;
   the list is at its place in one step,
   as it was when the question was a sibling of the form.
   On a phone the links and the list go up to the panel in one step.
@@ -6093,14 +6097,15 @@ for every visitor,
 whatever they answered about Google Analytics:
 [src/app/count.service.ts](src/app/count.service.ts) sends one request to GoatCounter's `/count` address when a page is first seen.
 Birdle is counted on a line of its own, and of a game of Birdle a guess and how the game ended, by requests of the same kind to the same address.
+The kind of each page that is opened is counted by one more such request, to a second address.
 Those requests are the whole count: no script of the counter's is loaded, and Google's tag and this service know nothing of each other.
 
 - **The addresses are two lines of `src/index.html`, and stand nowhere else.**
   `<meta name="count-visits">` holds this site's own counter, which counts visits, Birdle and what is told of a game.
   With its "Sessions" on, one browser name behind one internet address is one visit in eight hours, and is counted once in that time for each other name it sends.
   `<meta name="count-views">` is for a second counter, one that several sites share and that counts every request it is sent: page views by kind.
-  **It ships empty, so nothing is sent for a page view.**
-  Putting `https://navarog.goatcounter.com/count` into it switches those on.
+  **It holds `https://navarog.goatcounter.com/count`, so a request is sent for a page view.**
+  Emptying it switches those off and nothing else.
   **Nothing of Birdle's own line or of a game goes to it**, set or empty.
   Emptying `count-visits` switches the whole count off, whatever the other line says, and the pages then say nothing about a count.
   **Either line is the whole change: nothing else in the repository names the state a build is in.**
