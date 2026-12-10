@@ -18,6 +18,12 @@
 // builder to what such a file may hold, the files to the memories, and the English rulings, which
 // every translation is found by, to being the ones they were.
 //
+// A language's translations of the part "The bird" of a card's page are a memory of their own as well
+// (i18n/tm/<code>.pages.jsonl). scripts/i18n/pages.mjs builds a file a bird of it, with the site: those
+// files are not committed. This test holds that builder to what a file may hold, with a fault planted
+// for each thing it refuses, to the cap on a memory's size, and to giving the same bytes twice; and
+// the language files to naming the birds that have a file.
+//
 // The languages of these tests' own examples are made up and stand in no file of the repository: a
 // workbook of them is cells written here, and a memory of them is lines written here.
 import { test } from 'node:test'
@@ -32,6 +38,10 @@ import { crc32 } from 'node:zlib'
 import { asTitle, build, dump, run as runBuild, staysEnglish } from '../scripts/i18n/build.mjs'
 import { WRITTEN_OTHERWISE, imported, importWorkbook, run as runImport } from '../scripts/i18n/import.mjs'
 import { FIELD_ORDER, Memory, byCodePoints, fromWorkbook, ordered } from '../scripts/i18n/memory.mjs'
+import {
+  BYTES_A_BIRD, HAS_PAGES, INLINE, KIND as PAGE_KIND, MARKS as PAGE_MARKS, NEVER, buildPages, inWords, pagesCodes, pagesOf, plain,
+  readPages, run as runPages, textsOf, unfitText,
+} from '../scripts/i18n/pages.mjs'
 import { HAS_RULINGS, buildRulings, unfit } from '../scripts/i18n/rulings.mjs'
 import { FLAGS, memoryCodes, places, readSite, workbookCodes } from '../scripts/i18n/site.mjs'
 import { readWorkbook, sheetParts, table, unzip } from '../scripts/i18n/workbook.mjs'
@@ -901,4 +911,395 @@ test('the English rulings are the ones they were', () => {
   assert.equal(englishRulings(), ENGLISH_RULINGS, 'A ruling was changed, added or taken out. If that was meant, put the new hash into ENGLISH_RULINGS. '
     + 'A translated ruling is found by its English text, so in every language that has a rulings memory (i18n/tm/<code>.rulings.jsonl) '
     + 'a ruling whose text was changed is shown in English until its line has followed.')
+})
+
+// ---- the texts of the part about the bird: a pages memory ----
+//
+// A language's translations of the part "The bird" of a card's page are a memory of their own
+// (i18n/tm/<code>.pages.jsonl), which scripts/i18n/pages.mjs builds into a file a bird. Those files are
+// made with the site and are not committed, so nothing here reads one that the repository holds: a
+// test builds from lines it writes, for birds it finds on the list by what their pages hold. A batch
+// of pages changes none of them.
+
+const allPages = readPages(at)
+/** The first text of the birds' pages that `fits`, with its bird. A bird's page is read when it is first looked at. */
+const pageText = (fits, what) => {
+  for (const bird of allPages) {
+    const text = bird.texts.find(one => fits(one, bird))
+    if (text) return { bird, ...text }
+  }
+  assert.fail(`no bird's page has ${what}: the test needs another example`)
+}
+const canHaveALine = ({ mark, en, id }, bird) => PAGE_MARKS.includes(mark) && inWords(en)
+  && !(mark === 'fact' && NEVER.facts.includes(bird.kinds.get(id))) && !(mark === 'label' && bird.labels.has(plain(en)))
+const plainFact = pageText((text, bird) => text.mark === 'fact' && !text.en.includes('<') && bird.kinds.get(text.id) === 'say', 'a statement without a tag')
+const taggedFact = pageText((text, bird) => text.mark === 'fact' && /<small/.test(text.en) && canHaveALine(text, bird), 'a statement with a tag')
+const ownTitle = pageText((text, bird) => text.mark === 'label' && canHaveALine(text, bird), 'a title of its own')
+const fixedWord = pageText((text, bird) => text.mark === 'label' && inWords(text.en) && bird.labels.has(plain(text.en)), 'a fixed word')
+const aPlace = pageText(text => text.mark === 'area' && inWords(text.en), 'a place of the map')
+const aPassage = pageText(text => text.mark === 'passage', 'a passage')
+const ownWords = pageText((text, bird) => text.mark === 'fact' && NEVER.facts.includes(bird.kinds.get(text.id)), 'a statement that is the source\'s own words')
+const aFigure = pageText(text => text.mark === 'label' && !inWords(text.en), 'a figure of a scale')
+
+const pagesMemoryOf = lines => {
+  const memory = new Memory({ site: 'wingsearch', language: 'zz', part: 'pages' })
+  for (const line of lines) memory.lines.set(`${line.kind}\u0000${line.en}\u0000${line.ctx ?? ''}`, line)
+  return Memory.parse(memory.text())
+}
+const lineFor = (text, more) => ({ kind: `${PAGE_KIND}${text.mark}`, en: text.en, ...more })
+/** A translation that keeps what its English text holds in tags: a word before it. */
+const zzz = text => `Zzz ${text.en}`
+const naturalEarth = { from: 'community', by: 'Natural Earth', licence: 'public domain' }
+
+/** The folders of the repository, with a list of the birds that names `birds` alone. */
+const withBirds = (t, birds) => {
+  const folder = scratch(t)
+  fs.writeFileSync(path.join(folder, 'index.json'), JSON.stringify({ birds: Object.fromEntries(birds.map(bird => [bird.name, bird.slug])) }))
+  for (const bird of birds) fs.copyFileSync(path.join(at.birdSides, `${bird.slug}.json`), path.join(folder, `${bird.slug}.json`))
+  return { ...at, birdSides: folder }
+}
+
+test('the builder and the site read a part\'s texts, and take a translation, by one rule: the examples the two share', () => {
+  const { markup, texts, english, translations } = json('src/app/bird-side/bird-texts.fixture.json')
+  // What an element holds is the key a translation is found by, so the two readers have to write it one way.
+  assert.deepEqual(textsOf(markup).map(({ mark, en }) => ({ mark, en })), texts)
+  assert.ok(texts.some(text => text.en.includes('<small')) && texts.some(text => text.en.includes('&amp;')) && texts.some(text => text.en.includes(' ')))
+  assert.ok(translations.filter(one => one.fits).length > 2 && translations.filter(one => !one.fits).length > 5)
+  assert.equal(new Set(translations.map(one => one.text)).size, translations.length, 'an example that stands twice')
+  for (const { what, text, fits } of translations)
+    assert.equal(unfitText(english, text) === '', fits, `${what}: ${JSON.stringify(text)}`)
+  // The rule of a translated ruling is part of it, and every example that rule refuses is refused here.
+  for (const { what, text } of translations.filter(one => unfit(english, one.text)))
+    assert.notEqual(unfitText(english, text), '', what)
+  const spec = read('src/app/bird-side/bird-side.spec.ts')
+  assert.match(spec, /import Fixture from '\.\/bird-texts\.fixture\.json'/)
+  assert.match(spec, /expect\(fitsText\(Fixture\.english, one\.text\)\)\.withContext\(one\.what\)\.toBe\(one\.fits\)/, 'the site\'s spec tries every translation')
+  assert.match(spec, /expect\(textsIn\(nodes\)\.map\(\(\{ mark, english \}\) => \(\{ mark, en: english \}\)\)\)\.toEqual\(Fixture\.texts\)/, 'and reads the same texts')
+  // The two lists of marks, and of what a text can hold, are one.
+  const site = read('src/app/bird-side/bird-texts.ts')
+  const listed = name => JSON.parse(site.match(new RegExp(`export const ${name} = (\\[[^\\]]*\\])`))[1].replace(/'/g, '"'))
+  assert.deepEqual(listed('TEXT_MARKS'), PAGE_MARKS)
+  assert.deepEqual(listed('NEVER_MARKS'), NEVER.marks)
+  assert.deepEqual(listed('INLINE'), INLINE)
+})
+
+test('a pages memory is built into a file a bird: each text by its English, with who made it', () => {
+  const birds = [...new Set([plainFact.bird, taggedFact.bird, ownTitle.bird, aPlace.bird])]
+  const lines = [
+    lineFor(plainFact, { t: 'Zzz, ein Satz.', ...machine }),
+    lineFor(taggedFact, { t: zzz(taggedFact), ...machine }),
+    lineFor(ownTitle, { t: 'Zzz Titel', ...people('Vogelfreunde Köln') }),
+    lineFor(aPlace, { t: 'Zzz Ort', ...naturalEarth }),
+  ]
+  const { files, problems, counted } = buildPages(birds, pagesMemoryOf(lines))
+  assert.deepEqual(problems, [])
+  const built = slug => JSON.parse(dump(files.get(slug)))
+  assert.deepEqual(built(plainFact.bird.slug).texts.fact[plainFact.en], { t: 'Zzz, ein Satz.', m: true })
+  assert.deepEqual(built(taggedFact.bird.slug).texts.fact[taggedFact.en], { t: zzz(taggedFact), m: true })
+  assert.deepEqual(built(ownTitle.bird.slug).texts.label[ownTitle.en], { t: 'Zzz Titel', c: 'Vogelfreunde Köln' })
+  // A place's name from the map's own data set is a line by people, with who it is by: no machine made it.
+  assert.deepEqual(built(aPlace.bird.slug).texts.area[aPlace.en], { t: 'Zzz Ort', c: 'Natural Earth' })
+  for (const bird of birds) {
+    const file = built(bird.slug)
+    assert.equal(file.bird, bird.name)
+    // What a file holds is texts of that bird's page that can have a line, and `rest` is how many of them it lacks.
+    const can = new Set(bird.texts.filter(text => canHaveALine(text, bird)).map(text => `${text.mark}\u0000${text.en}`))
+    const has = Object.entries(file.texts).flatMap(([mark, texts]) => Object.keys(texts).map(en => `${mark}\u0000${en}`))
+    assert.deepEqual(has.filter(key => !can.has(key)), [])
+    assert.equal(file.rest, can.size - has.length, bird.slug)
+    assert.ok(file.rest > 0)
+    assert.deepEqual(Object.keys(file.texts), PAGE_MARKS.filter(mark => mark in file.texts), 'the marks in the one order')
+  }
+  assert.ok(counted.machine >= 2 && counted.community >= 2 && counted.official === 0)
+  // A bird none of whose texts has a line has no file.
+  assert.equal(buildPages(birds, pagesMemoryOf([lineFor(plainFact, { t: 'Zzz', ...machine })])).files.size, 1)
+})
+
+test('a text is found on every bird\'s page that has it; a bird\'s own line before the plain one, a person\'s before a machine\'s', () => {
+  // A text that the pages of two birds have: the name of a source, as a rule.
+  const first = allPages[0]
+  const second = allPages.find(bird => bird !== first && bird.texts.some(text => first.texts.some(one => canHaveALine(one, first) && one.mark === text.mark && one.en === text.en)))
+  const shared = first.texts.find(one => canHaveALine(one, first) && second.texts.some(text => one.mark === text.mark && one.en === text.en))
+  const of = (lines, bird) => JSON.parse(dump(buildPages([first, second], pagesMemoryOf(lines)).files.get(bird.slug))).texts[shared.mark][shared.en]
+  const plainLine = lineFor(shared, { t: 'Zzz für alle', ...machine })
+  assert.deepEqual([of([plainLine], first), of([plainLine], second)], [{ t: 'Zzz für alle', m: true }, { t: 'Zzz für alle', m: true }])
+  const own = lineFor(shared, { ctx: second.cards[0], t: 'Zzz nur hier', ...machine })
+  assert.deepEqual([of([plainLine, own], first), of([plainLine, own], second)], [{ t: 'Zzz für alle', m: true }, { t: 'Zzz nur hier', m: true }])
+  // A machine's line of a bird's own does not stand where people wrote the plain one.
+  const byPeople = lineFor(shared, { t: 'Zzz von Menschen', ...people('Vogelfreunde Köln') })
+  assert.deepEqual(of([byPeople, own], second), { t: 'Zzz von Menschen', c: 'Vogelfreunde Köln' })
+  // A line of a card that is not the bird's is no line of its page.
+  const elsewhere = lineFor(plainFact, { ctx: 'No Such Bird', t: 'Zzz', ...machine })
+  const { files, counted } = buildPages([plainFact.bird], pagesMemoryOf([elsewhere]))
+  assert.deepEqual([files.size, counted.unused], [0, 1])
+})
+
+test('what a pages memory does not build: a line no page has, an orphan, a text that stays English', () => {
+  const birds = [plainFact.bird]
+  const builds = (lines, stays) => buildPages(birds, pagesMemoryOf(lines), stays)
+  const good = lineFor(plainFact, { t: 'Zzz', ...machine })
+  // A statement that was reworded: its line is the line of a text that no page has any more. It is
+  // built nowhere, counted, and no problem: the text is shown in English until its line has followed.
+  const reworded = { ...good, en: `${plainFact.en} And then some.` }
+  const { files, problems, counted } = builds([good, reworded])
+  assert.deepEqual([problems, counted.unused, counted.machine], [[], 1, 1])
+  assert.deepEqual(Object.keys(JSON.parse(dump(files.get(plainFact.bird.slug))).texts.fact), [plainFact.en])
+  assert.deepEqual([builds([reworded]).files.size, builds([reworded]).counted.unused], [0, 1])
+  assert.equal(builds([{ ...good, orphan: true }]).files.size, 0)
+  // The list of what stays English holds for a machine's line, and not for a line people wrote.
+  const stays = staysEnglish(`${JSON.stringify({ kind: good.kind, en: good.en })}\n`)
+  assert.equal(builds([good], stays).files.size, 0)
+  assert.equal(builds([{ ...good, ...people('Vogelfreunde Köln') }], stays).files.size, 1)
+})
+
+test('a line that a pages memory may not have is refused, and named: each planted fault', async t => {
+  const birds = [...new Set([plainFact, taggedFact, ownTitle, fixedWord, aPassage, ownWords, aFigure].map(text => text.bird))]
+  const problemsOf = lines => buildPages(birds, pagesMemoryOf(lines))
+  const refused = (line, why) => {
+    const { files, problems } = problemsOf([line])
+    assert.equal(problems.length, 1, JSON.stringify(problems))
+    assert.match(problems[0], why)
+    assert.ok(problems[0].startsWith(`${line.kind} `), 'the problem names the line')
+    assert.equal(files.size, 0, 'and the line is in no file')
+  }
+  await t.test('the fault-free lines pass', () => {
+    assert.deepEqual(problemsOf([lineFor(plainFact, { t: 'Zzz', ...machine }), lineFor(taggedFact, { t: zzz(taggedFact), ...machine })]).problems, [])
+  })
+  await t.test('a tag its English text lacks', () => refused(lineFor(plainFact, { t: 'Zzz <b>fett</b>', ...machine }), /markup its English text does not have: <b> <\/b>/))
+  await t.test('a tag that is opened and not closed', () => refused(lineFor(plainFact, { t: 'Zzz <img src=x onerror=alert(1)', ...machine }), /a `<` that is no part of a tag/))
+  await t.test('without a tag its English text has', () => refused(lineFor(taggedFact, { t: `Zzz ${plain(taggedFact.en)}`, ...machine }), /does not have the tags of its English text, each as often/))
+  await t.test('its tags closed out of turn', () => {
+    const [open] = taggedFact.en.match(/<small[^>]*>/)
+    const turned = taggedFact.en.replace(open, '\u0000').replace('</small>', open).replace('\u0000', '</small>')
+    assert.notEqual(turned, taggedFact.en)
+    refused(lineFor(taggedFact, { t: turned, ...machine }), /closes a tag that is not the one it opened last/)
+  })
+  await t.test('a symbol its English text lacks', () => refused(lineFor(plainFact, { t: 'Zzz [egg]', ...machine }), /a symbol its English text does not have: \[egg\]/))
+  await t.test('no translation', () => refused(lineFor(plainFact, { t: ' ', ...machine }), /has no translation/))
+  await t.test('a passage: the source\'s own words', () => refused(lineFor(aPassage, { t: 'Zzz', ...machine }), /the source’s own words, which are shown as they were written/))
+  await t.test('a statement that is a book\'s or an article\'s own words', () => refused(lineFor(ownWords, { t: zzz(ownWords), ...machine }), /the source’s own words on the page of /))
+  await t.test('a fixed word of the site\'s', () => refused(lineFor(fixedWord, { t: 'Zzz', ...machine }), /one of the site’s fixed words .* row of the Other sheet/))
+  await t.test('a figure', () => refused(lineFor(aFigure, { t: 'Zzz', ...machine }), /holds no letter: a figure is shown as it was written/))
+  await t.test('a kind that is none of a pages memory', () => {
+    refused({ kind: 'ruling', en: plainFact.en, t: 'Zzz', ...machine }, /not a kind of line a pages memory has/)
+    refused({ kind: 'page.heading', en: plainFact.en, t: 'Zzz', ...machine }, /not a kind of line a pages memory has/)
+  })
+  await t.test('a refused line beside a good one: the good one is built', () => {
+    const { files, problems } = problemsOf([lineFor(plainFact, { t: 'Zzz', ...machine }), lineFor(aPassage, { t: 'Zzz', ...machine })])
+    assert.equal(problems.length, 1)
+    assert.deepEqual([...files.keys()], [plainFact.bird.slug])
+  })
+})
+
+test('a text that is the site\'s statement on one page and a source\'s own word on another is built on the first alone', t => {
+  // "insects" is such a text: a word of this site's on some pages and a quoted word on others.
+  let found
+  for (const bird of allPages) {
+    const own = bird.texts.find(text => text.mark === 'fact' && NEVER.facts.includes(bird.kinds.get(text.id)))
+    const other = own && allPages.find(one => one !== bird && one.texts.some(text => text.mark === 'fact' && text.en === own.en && canHaveALine(text, one)))
+    if (other) {
+      found = { own, bird, other }
+      break
+    }
+  }
+  if (!found) return t.diagnostic('no text of the pages is of both kinds today')
+  const line = lineFor(found.own, { t: zzz(found.own), ...machine })
+  const { files, problems } = buildPages([found.bird, found.other], pagesMemoryOf([line]))
+  assert.deepEqual(problems, [])
+  assert.deepEqual([...files.keys()], [found.other.slug])
+  // Where the one page that has it has it as the source's word, the line is a problem.
+  assert.equal(buildPages([found.bird], pagesMemoryOf([line])).problems.length, 1)
+})
+
+test('a pages memory over the cap is refused whole', t => {
+  const folder = scratch(t)
+  const birds = [plainFact.bird, taggedFact.bird]
+  const cap = BYTES_A_BIRD * birds.length
+  const file = path.join(folder, 'zz.pages.jsonl')
+  const good = lineFor(plainFact, { t: 'Zzz', ...machine })
+  const padded = size => {
+    const lines = [good]
+    for (let k = 0; Buffer.byteLength(pagesMemoryOf(lines).text()) < size; k++)
+      lines.push({ kind: 'page.fact', en: `A sentence that no page has, number ${k}. ${'Zzz '.repeat(200)}`, t: 'Zzz', ...machine })
+    return pagesMemoryOf(lines).text()
+  }
+  // Under the cap: built.
+  fs.writeFileSync(file, padded(cap - 2000).slice(0, -1) + '\n')
+  assert.ok(fs.statSync(file).size <= cap)
+  assert.equal(pagesOf(birds, folder, 'zz').files.size, 1)
+  // Over it: nothing is built, and the problem says both numbers.
+  fs.writeFileSync(file, padded(cap + 1))
+  assert.ok(fs.statSync(file).size > cap)
+  const over = pagesOf(birds, folder, 'zz')
+  assert.equal(over.files.size, 0)
+  assert.equal(over.problems.length, 1)
+  assert.match(over.problems[0], new RegExp(`zz\\.pages\\.jsonl is ${fs.statSync(file).size} bytes, and a pages memory may have ${cap} \\(${BYTES_A_BIRD} for each of the 2 birds`))
+  // The cap is one number, a bird: with a bird more on the list the same memory is under it.
+  assert.equal(pagesOf([...birds, ownTitle.bird, aPlace.bird, aPassage.bird].filter((bird, k, all) => all.indexOf(bird) === k).concat(allPages.slice(-3)), folder, 'zz').problems.length, 0)
+  assert.equal([...read('scripts/i18n/pages.mjs').matchAll(/BYTES_A_BIRD = /g)].length, 1, 'the cap is written once')
+  t.diagnostic(`the cap is ${BYTES_A_BIRD} bytes a bird: ${BYTES_A_BIRD * allPages.length} bytes for the ${allPages.length} birds of the list today`)
+  // A memory that says it is another language's is refused.
+  fs.writeFileSync(file, pagesMemoryOf([good]).text().replace('"language":"zz"', '"language":"yy"'))
+  assert.throws(() => pagesOf(birds, folder, 'zz'), /its first line says the language is "yy"/)
+  // Without a pages memory there is nothing to say.
+  assert.equal(pagesOf(birds, folder, 'yy'), undefined)
+})
+
+test('the builder writes a file a bird, the same bytes twice, and the language file names the birds', async t => {
+  const birds = [...new Set([plainFact.bird, taggedFact.bird, aPlace.bird])]
+  const some = withBirds(t, [...birds, ...allPages.filter(bird => !birds.includes(bird)).slice(0, 2)])
+  const folder = scratch(t)
+  const memories = path.join(folder, 'tm'), out = path.join(folder, 'pages'), files = path.join(folder, 'language')
+  fs.mkdirSync(memories)
+  fs.writeFileSync(path.join(memories, 'zz.jsonl'), memoryOf([{ kind: 'name', en: first, t: 'Zzz Name', ...machine }]).text())
+  const lines = [lineFor(plainFact, { t: 'Zzz', ...machine }), lineFor(taggedFact, { t: zzz(taggedFact), ...machine }), lineFor(aPlace, { t: 'Zzz Ort', ...naturalEarth })]
+  const write = rows => fs.writeFileSync(path.join(memories, 'zz.pages.jsonl'), pagesMemoryOf(rows).text())
+  const builds = (options = {}) => runPages({ at: some, memories, out, ...options })
+  const built = () => fs.existsSync(path.join(out, 'zz')) ? fs.readdirSync(path.join(out, 'zz')).sort() : []
+  const parameters = () => JSON.parse(fs.readFileSync(path.join(files, 'zz.json'), 'utf8')).parameters
+  const language = () => runBuild({ at: some, memories, out: files, codes: ['zz'] }).zz
+
+  await t.test('without a pages memory: no file, and nothing in the language file', () => {
+    assert.deepEqual(builds(), {})
+    assert.deepEqual([language().pages, built(), HAS_PAGES in parameters()], [0, [], false])
+  })
+  await t.test('with one: a check says what is not built yet, and writes nothing', () => {
+    write(lines)
+    const { zz } = builds({ check: true })
+    assert.deepEqual(zz.differs.sort(), birds.map(bird => path.relative(root, path.join(out, 'zz', `${bird.slug}.json`))).sort())
+    assert.deepEqual(built(), [])
+  })
+  await t.test('built: a file for each bird that has a text, and for no other', () => {
+    const { zz } = builds()
+    assert.deepEqual(zz.problems, [])
+    assert.deepEqual(built(), birds.map(bird => `${bird.slug}.json`).sort())
+    assert.equal(zz.bytes, built().reduce((sum, name) => sum + fs.statSync(path.join(out, 'zz', name)).size, 0))
+    assert.deepEqual(builds({ check: true }).zz.differs, [], 'a second run finds nothing to do')
+    const file = JSON.parse(fs.readFileSync(path.join(out, 'zz', `${plainFact.bird.slug}.json`), 'utf8'))
+    assert.deepEqual(Object.keys(file), ['bird', 'rest', 'texts'])
+    assert.deepEqual(file.texts.fact[plainFact.en], { t: 'Zzz', m: true })
+  })
+  await t.test('the same bytes twice, into another folder', () => {
+    const again = path.join(folder, 'again')
+    builds({ out: again })
+    for (const name of built())
+      assert.ok(fs.readFileSync(path.join(again, 'zz', name)).equals(fs.readFileSync(path.join(out, 'zz', name))), name)
+    assert.deepEqual(fs.readdirSync(path.join(again, 'zz')).sort(), built())
+    // As a built file is written: ASCII alone, two spaces a level, no line end after the last brace.
+    const text = fs.readFileSync(path.join(out, 'zz', built()[0]), 'utf8')
+    assert.match(text, /^\{\n  "bird": "[^"]+",\n  "rest": \d+,\n  "texts": \{\n/)
+    // eslint-disable-next-line no-control-regex
+    assert.ok(/^[\x00-\x7f]*\}$/.test(text))
+  })
+  await t.test('the language file names exactly the birds that have a file', () => {
+    assert.equal(language().pages, birds.length)
+    // In the order of the list of the birds.
+    assert.deepEqual(parameters()[HAS_PAGES], { Value: birds.map(bird => bird.slug) })
+    assert.deepEqual([...parameters()[HAS_PAGES].Value].sort(), built().map(name => name.slice(0, -'.json'.length)))
+  })
+  await t.test('a file that was changed by hand is found, and made again', () => {
+    const file = path.join(out, 'zz', `${plainFact.bird.slug}.json`)
+    const text = fs.readFileSync(file, 'utf8')
+    fs.writeFileSync(file, text.replace('"Zzz"', '"Zzy"'))
+    assert.deepEqual(builds({ check: true }).zz.differs, [path.relative(root, file)])
+    builds()
+    assert.equal(fs.readFileSync(file, 'utf8'), text)
+  })
+  await t.test('a bird whose texts have no line any more: its file goes, and its name with it', () => {
+    write(lines.slice(1))
+    const stale = path.relative(root, path.join(out, 'zz', `${plainFact.bird.slug}.json`))
+    const gone = birds.filter(bird => !lines.slice(1).some(line => bird.texts.some(text => text.en === line.en)))
+    assert.deepEqual(builds({ check: true }).zz.differs.filter(name => name.startsWith(stale)).length, gone.includes(plainFact.bird) ? 1 : 0)
+    builds()
+    assert.deepEqual(built(), birds.filter(bird => !gone.includes(bird)).map(bird => `${bird.slug}.json`).sort())
+    language()
+    assert.deepEqual([...parameters()[HAS_PAGES].Value].sort(), built().map(name => name.slice(0, -'.json'.length)))
+  })
+  await t.test('a line that is refused: the language file names no bird for it, and the builder of the language files says so', () => {
+    write([lineFor(plainFact, { t: 'Zzz <b>fett</b>', ...machine })])
+    const { zz } = builds()
+    assert.equal(zz.problems.length, 1)
+    assert.deepEqual(built(), [])
+    const told = language()
+    assert.deepEqual([told.pages, told.pagesProblems.length, HAS_PAGES in parameters()], [0, 1, false])
+  })
+  await t.test('a pages memory that is gone: the language\'s folder goes', () => {
+    write(lines)
+    builds()
+    assert.equal(built().length, birds.length)
+    // A file that is no built file stays where it is, and the folder with it.
+    fs.unlinkSync(path.join(memories, 'zz.pages.jsonl'))
+    assert.deepEqual(builds({ check: true }).zz.differs.length, birds.length)
+    builds()
+    assert.equal(fs.existsSync(path.join(out, 'zz')), false)
+    language()
+    assert.equal(HAS_PAGES in parameters(), false)
+  })
+})
+
+test('the command builds the pages files of a folder of memories, and fails on a line it refuses', t => {
+  const folder = scratch(t)
+  const memories = path.join(folder, 'tm'), out = path.join(folder, 'pages')
+  fs.mkdirSync(memories)
+  const command = (...more) => spawnSync(process.execPath, [path.join(root, 'scripts/i18n/pages.mjs'), ...more, '--tm', memories, '--out', out], { encoding: 'utf8' })
+  // No memory: the command says so and is content. That is the repository today, and what a build runs first.
+  let ran = command()
+  assert.equal(ran.status, 0, ran.stderr)
+  assert.match(ran.stdout, /No language has a pages memory/)
+  assert.equal(fs.existsSync(out), false)
+  // Each line its bird's own, so that the files are these birds' and no other's.
+  const own = text => lineFor(text, { ctx: text.bird.cards[0], t: zzz(text), ...machine })
+  fs.writeFileSync(path.join(memories, 'zz.pages.jsonl'), pagesMemoryOf([own(plainFact), own(taggedFact)]).text())
+  ran = command('zz')
+  assert.equal(ran.status, 0, ran.stdout + ran.stderr)
+  const birds = [...new Set([plainFact.bird.slug, taggedFact.bird.slug])].sort()
+  assert.deepEqual(fs.readdirSync(path.join(out, 'zz')).sort(), birds.map(slug => `${slug}.json`))
+  assert.match(ran.stdout, new RegExp(`^zz: ${birds.length} files written or taken away\\. ${birds.length} birds, \\d+ bytes; texts: 0 from a publisher, 0 by people, 2 by a machine; \\d+ texts without a line; 0 lines that no bird's page has\\n$`))
+  assert.equal(command('--check').status, 0)
+  fs.writeFileSync(path.join(memories, 'zz.pages.jsonl'), pagesMemoryOf([own(plainFact), { ...own(taggedFact), t: `Zzz <b>fett</b> ${plain(taggedFact.en)}` }]).text())
+  ran = command()
+  assert.equal(ran.status, 1, ran.stdout + ran.stderr)
+  assert.match(ran.stderr, /^zz, the pages: page\.fact on .* markup its English text does not have: <b> <\/b>$/m)
+  assert.deepEqual(fs.readdirSync(path.join(out, 'zz')), [`${plainFact.bird.slug}.json`], 'the refused line is in no file')
+  // The list a line is written from names no text that may not have one.
+  const listed = spawnSync(process.execPath, [path.join(root, 'scripts/i18n/pages.mjs'), '--texts', plainFact.bird.slug], { encoding: 'utf8' }).stdout
+    .split('\n').filter(Boolean).map(line => JSON.parse(line))
+  const can = plainFact.bird.texts.filter(text => canHaveALine(text, plainFact.bird))
+  assert.deepEqual(listed.map(text => [text.bird, text.card, text.kind, text.en]),
+    can.filter((text, k) => can.findIndex(one => one.mark === text.mark && one.en === text.en) === k)
+      .map(text => [plainFact.bird.slug, plainFact.bird.cards[0], `${PAGE_KIND}${text.mark}`, text.en]))
+})
+
+const pagesMemories = () => pagesCodes(at.memories)
+
+test('the pages files are made with the site and are not committed; each language file names the birds its pages memory builds', t => {
+  // A pages memory is committed, and what it builds is not: the files are made by `npm run i18n:pages`,
+  // which every script that builds or serves the site runs first.
+  const scripts = json('package.json').scripts
+  assert.equal(scripts['i18n:pages'], 'node scripts/i18n/pages.mjs')
+  for (const name of ['start', 'build', 'build-local', 'build-pages', 'build-preview'])
+    assert.ok(scripts[name].startsWith('npm run i18n:pages && ng '), `npm run ${name} builds the pages files first`)
+  assert.equal(path.relative(root, at.pagesFiles).split(path.sep).join('/'), 'src/assets/data/bird-texts')
+  assert.ok(read('.gitignore').split('\n').includes('/src/assets/data/bird-texts/'), '.gitignore names the folder of the pages files')
+  const tracked = spawnSync('git', ['ls-files', '--', 'src/assets/data/bird-texts'], { cwd: root, encoding: 'utf8' })
+  if (tracked.status === 0) assert.equal(tracked.stdout, '', 'a built pages file is committed')
+  else t.diagnostic('git was not asked which files are committed: it is not there, or this is no checkout')
+  // A folder of its own: every `.json` beside the language files is read as a language file, and the
+  // folders of the part itself are the take-in's, which takes out of them what a hand-over does not give.
+  for (const other of [at.languageFiles, at.rulingsFiles, at.birdSides])
+    assert.equal(path.relative(other, at.pagesFiles).startsWith('..'), true)
+  // The site asks for a bird's file where the builder writes it, of a bird the language file names.
+  const service = read('src/app/bird-side/bird-texts.service.ts')
+  assert.ok(service.includes(`export const HAS_PAGES = '${HAS_PAGES}'`), 'the site reads the parameter the builder writes')
+  assert.ok(service.includes('`assets/data/bird-texts/${language}/${slug}.json`'), 'and asks for the file in the folder the builder writes to')
+  // What the language files say, held to the pages memories of the repository, whichever there are.
+  assert.deepEqual(pagesMemories().filter(code => !memoryCodes(at).includes(code)), [], 'a pages memory of a language that has no memory')
+  for (const code of memoryCodes(at)) {
+    const named = json(`src/assets/data/i18n/${code}.json`).parameters[HAS_PAGES]?.Value
+    const pages = pagesOf(allPages, at.memories, code)
+    assert.deepEqual(pages?.problems ?? [], [], `i18n/tm/${code}.pages.jsonl has a line that is not built`)
+    assert.deepEqual(named, pages?.files.size ? [...pages.files.keys()] : undefined,
+      `${code}: the language file names under "${HAS_PAGES}" exactly the birds whose part the pages memory builds a file of`)
+  }
+  t.diagnostic(`languages with a pages memory: ${pagesMemories().join(', ') || 'none'}`)
 })

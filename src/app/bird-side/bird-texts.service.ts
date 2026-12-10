@@ -4,6 +4,7 @@ import { Store } from '@ngrx/store'
 import { Observable, of } from 'rxjs'
 import { catchError, map, shareReplay } from 'rxjs/operators'
 import { AppState } from '../store/app.interfaces'
+import { DEFAULT_LANGUAGE } from '../store/languages'
 import { BirdTextsFile, BirdTextsRead, readTexts } from './bird-texts'
 
 /**
@@ -46,6 +47,11 @@ export class BirdTexts {
   private readonly asked = new Map<string, Observable<BirdTextsRead | null>>()
   private readonly failed = new Set<string>()
 
+  /** Whether the language the site is shown in has texts of this bird's part. The part itself is the English. */
+  private has(language: string, slug: string): boolean {
+    return !!language && language !== DEFAULT_LANGUAGE && this.birds().has(slug)
+  }
+
   /** Another object once the language, its birds or a file has changed: whoever draws texts reads it, to be told. */
   readonly now = computed(() => ({ language: this.language(), birds: this.birds(), files: this.files() }))
 
@@ -64,7 +70,7 @@ export class BirdTexts {
    */
   ask(slug: string): Observable<BirdTextsRead | null> {
     const language = untracked(this.language)
-    if (!language || !untracked(this.birds).has(slug))
+    if (!untracked(() => this.has(language, slug)))
       return of(null)
     const key = `${language}/${slug}`
     const here = untracked(this.files).get(key)
@@ -101,7 +107,7 @@ export class BirdTexts {
    */
   of(slug: string): BirdTextsRead | null {
     const language = this.language()
-    if (!language || !this.birds().has(slug))
+    if (!this.has(language, slug))
       return null
     const key = `${language}/${slug}`
     const texts = this.files().get(key) ?? null

@@ -55,7 +55,9 @@
 //   - a line for the source's own words: a passage of Wikipedia, a book's exact words, the name of a
 //     licence (NEVER, below; a problem too). They are shown as they were written, in every language;
 //   - a line for one of the site's fixed words in a part (a problem too). Those are rows of the
-//     `Other` sheet and are translated there.
+//     `Other` sheet and are translated there;
+//   - a line for a text without a letter, the "1,000" of a scale (a problem too): a figure is shown
+//     as it was written.
 //     A text can be the site's statement on one bird's page and a source's own word on another's
 //     ("insects"): its line is built on the first page and not on the second, and is a problem only
 //     where no page has the text as one that can be translated.
@@ -120,6 +122,9 @@ const asValue = text => asText(text).replace(/"/g, '&quot;')
 
 /** A text without its tags, as its letters: what a reader sees of it. */
 export const plain = markup => decoded(markup.replace(TAG, ''))
+
+/** Whether a text says anything in words. A text without a letter is a figure (the "1,000" of a scale), and no line is written for it. */
+export const inWords = markup => /\p{L}/u.test(plain(markup))
 
 /**
  * The texts of a part's markup: each element that carries one mark of a text and holds nothing but
@@ -290,6 +295,7 @@ export const buildPages = (birds, memory, stays = new Set()) => {
       if (!MARKS.includes(mark)) continue
       // The site's own words in a part are rows of the Other sheet, and are translated there.
       const why = own ? `the text is the source’s own words on the page of ${bird.name}, which are shown as they were written`
+        : !inWords(en) ? 'the text holds no letter: a figure is shown as it was written'
         : mark === 'label' && bird.labels.has(plain(en)) ? `the text is one of the site’s fixed words on the page of ${bird.name}, which is a row of the Other sheet and is translated there`
           : ''
       if (why) {
@@ -401,14 +407,14 @@ const main = argv => {
   const named = argv.filter((word, at) => !word.startsWith('--') && !taken.has(at))
   if (argv.includes('--texts')) {
     // Every text a line can be written for, as the head of such a line: a text that is the source's own
-    // words, and a fixed word of the site's, are left out.
+    // words, a fixed word of the site's and a figure are left out.
     const birds = readPages().filter(bird => !named.length || named.includes(bird.slug))
     const unknown = named.filter(slug => !birds.some(bird => bird.slug === slug))
     if (unknown.length) throw new Error(`no bird's files are named ${unknown.join(', ')}`)
     for (const bird of birds) {
       const seen = new Set()
       for (const { mark, id, en } of bird.texts) {
-        const own = !MARKS.includes(mark) || (mark === 'fact' && NEVER.facts.includes(bird.kinds.get(id))) || (mark === 'label' && bird.labels.has(plain(en)))
+        const own = !MARKS.includes(mark) || !inWords(en) || (mark === 'fact' && NEVER.facts.includes(bird.kinds.get(id))) || (mark === 'label' && bird.labels.has(plain(en)))
         if (own || seen.has(`${mark}\u0000${en}`)) continue
         seen.add(`${mark}\u0000${en}`)
         console.log(JSON.stringify({ bird: bird.slug, card: bird.cards[0], kind: `${KIND}${mark}`, en }))

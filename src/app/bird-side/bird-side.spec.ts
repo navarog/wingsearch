@@ -1,4 +1,5 @@
-import { ComponentFixture, TestBed } from '@angular/core/testing'
+import { NO_ERRORS_SCHEMA } from '@angular/core'
+import { ComponentFixture, TestBed, fakeAsync, tick } from '@angular/core/testing'
 import { provideHttpClient } from '@angular/common/http'
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
@@ -6,7 +7,15 @@ import { Observable, Subject, of } from 'rxjs'
 import { BirdSideComponent } from './bird-side.component'
 import { ATTRIBUTES, ELEMENTS, MAP_PROPERTIES, readBase, readPart } from './bird-side-markup'
 import { BIRD_SIDES, BirdSide, BirdSideService, MAP_BASE, PART_SHEET_LOADER } from './bird-side.service'
+import { BirdTextsFile, INLINE, NEVER_MARKS, TEXT_MARKS, fitsText, readTexts, textsIn } from './bird-texts'
+import { BirdTextsNoteComponent } from './bird-texts-note.component'
+import { BirdTexts, HAS_PAGES, TEXTS_WITHIN } from './bird-texts.service'
+import { BIRD_TEXTS_WORDS } from './bird-texts-words'
+import Fixture from './bird-texts.fixture.json'
+import { BirdSightings } from '../bird-sightings/bird-sightings.service'
+import { CorrectionComponent, NEW_TAB } from '../correction/correction.component'
 import { TranslatePipe } from '../translate.pipe'
+import { WORDS } from '../words.directive'
 import Index from '../../assets/data/bird-side/index.json'
 import Swan from '../../assets/data/bird-side/trumpeter-swan.json'
 import Junglefowl from '../../assets/data/bird-side/red-junglefowl.json'
@@ -43,18 +52,41 @@ const BASE = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 50">\n<!-
   + '<g class="land"><path id="a-AAA" d="M0 0l5 5z"/></g>\n<!--/base-->\n</svg>\n'
 const STATE = { app: { bonusCards: [], birdCards: [], expansion: {}, translatedContent: {}, language: 'en' } }
 
+// The made-up bird's texts in a language, as the builder of the pages files writes a bird's file
+// (scripts/i18n/pages.mjs): a title and a statement by a machine. And the same bird with a statement
+// that holds what makes a part of it small, as a figure's unit is.
+const TEXTS: BirdTextsFile = {
+  bird: 'Avis ficta', rest: 0,
+  texts: {
+    fact: { 'It is made up.': { t: 'Er ist erfunden.', m: true } },
+    label: { 'A bird nobody has seen': { t: 'Ein Vogel, den niemand sah', m: true } },
+  },
+}
+const FIGURE = '<small class="q">about </small>12<small> cm</small>'
+const FIGURE_DE = '<small class="q">etwa </small>12<small> cm</small>'
+const WITH_FIGURE: BirdSide = { ...MADE_UP, part: PART.replace('<figure class="hero">',
+  `<p class="sx-line"><span class="st" data-fact="two">${FIGURE}</span></p><figure class="hero">`) }
+/** The site in a language whose file names the birds `named` as the ones it has texts of. */
+const inLanguage = (language: string, named: string[] | null = ['made-up'], translated: Record<string, string> = {}) => ({ app: {
+  ...STATE.app, language,
+  translatedContent: Object.fromEntries(Object.entries(translated).map(([k, v]) => [k, { Translated: v }])),
+  parameters: named ? { [HAS_PAGES]: { Value: named } } : {},
+} })
+const TEXTS_FILE = 'assets/data/bird-texts/de/made-up.json'
+
 describe('BirdSideService', () => {
   let http: HttpTestingController
   let sides: BirdSideService
   let sheet: Subject<boolean>
   let sheetsAsked: number
+  let store: MockStore
   const FILE = 'assets/data/bird-side/made-up.json'
 
   beforeEach(() => {
     sheetsAsked = 0
     TestBed.configureTestingModule({
       providers: [
-        provideHttpClient(), provideHttpClientTesting(),
+        provideHttpClient(), provideHttpClientTesting(), provideMockStore({ initialState: STATE }),
         { provide: BIRD_SIDES, useValue: { 'Avis ficta': 'made-up', 'Avis altera': 'another' } },
         { provide: PART_SHEET_LOADER, useValue: (): Observable<boolean> => {
           sheetsAsked++
@@ -64,6 +96,7 @@ describe('BirdSideService', () => {
       ],
     })
     http = TestBed.inject(HttpTestingController)
+    store = TestBed.inject(MockStore)
     sides = TestBed.inject(BirdSideService)
   })
 
@@ -119,6 +152,83 @@ describe('BirdSideService', () => {
     arrives()
     expect(answer.bird).toBe('Avis ficta')
     expect(sheetsAsked).toBe(2)
+  })
+
+  describe('in a language of the site', () => {
+    it('asks for the bird’s file alone where the language has no texts of the part, or none of this bird', () => {
+      const answers: (BirdSide | null)[] = []
+      for (const state of [inLanguage('de', null), inLanguage('de', []), inLanguage('de', ['another']), inLanguage('en')]) {
+        store.setState(state)
+        sides.sideOf('Avis ficta').subscribe(side => answers.push(side))
+      }
+      http.expectOne(FILE).flush(MADE_UP)
+      arrives()
+
+      http.expectNone(() => true)
+      expect(answers.map(side => side?.bird)).toEqual(['Avis ficta', 'Avis ficta', 'Avis ficta', 'Avis ficta'])
+    })
+
+    it('asks for the bird’s texts with its file where the language’s file names the bird, once, and hands the part out when both are here', () => {
+      store.setState(inLanguage('de'))
+      const answers: (BirdSide | null)[] = []
+      sides.sideOf('Avis ficta').subscribe(side => answers.push(side))
+      http.expectOne(FILE).flush(MADE_UP)
+      arrives()
+      // Not without its texts: the part would be drawn in English and then again.
+      expect(answers).toEqual([])
+      http.expectOne(TEXTS_FILE).flush(TEXTS)
+      expect(answers.map(side => side?.bird)).toEqual(['Avis ficta'])
+
+      sides.sideOf('Avis ficta').subscribe(side => answers.push(side))
+      http.expectNone(() => true)
+      expect(answers.length).toBe(2)
+      expect(TestBed.inject(BirdTexts).of('made-up').texts.get('fact').get('It is made up.')).toEqual({ t: 'Er ist erfunden.', m: true })
+    })
+
+    it('hands the part out without its texts when their file cannot be had, and asks for it again for the next page', () => {
+      store.setState(inLanguage('de'))
+      const answers: (BirdSide | null)[] = []
+      sides.sideOf('Avis ficta').subscribe(side => answers.push(side))
+      http.expectOne(FILE).flush(MADE_UP)
+      arrives()
+      http.expectOne(TEXTS_FILE).error(new ProgressEvent('error'))
+      expect(answers.map(side => side?.bird)).toEqual(['Avis ficta'])
+      // The part that is drawn does not ask again by itself.
+      expect(TestBed.inject(BirdTexts).of('made-up')).toBeNull()
+      http.expectNone(() => true)
+
+      sides.sideOf('Avis ficta').subscribe(side => answers.push(side))
+      http.expectOne(TEXTS_FILE).flush(TEXTS)
+      expect(answers.length).toBe(2)
+      expect(TestBed.inject(BirdTexts).of('made-up')).not.toBeNull()
+    })
+
+    it('does not wait for the texts longer than a page waits for anything, and has them when they come', fakeAsync(() => {
+      store.setState(inLanguage('de'))
+      const answers: (BirdSide | null)[] = []
+      sides.sideOf('Avis ficta').subscribe(side => answers.push(side))
+      http.expectOne(FILE).flush(MADE_UP)
+      arrives()
+      tick(TEXTS_WITHIN - 1)
+      expect(answers).toEqual([])
+      tick(1)
+      expect(answers.map(side => side?.bird)).toEqual(['Avis ficta'])
+      // The request goes on: the part shows the texts where they stand when it answers.
+      expect(TestBed.inject(BirdTexts).of('made-up')).toBeNull()
+      http.expectOne(TEXTS_FILE).flush(TEXTS)
+      expect(TestBed.inject(BirdTexts).of('made-up')).not.toBeNull()
+    }))
+
+    it('asks for a bird’s texts by the name of the bird’s files, in the folder of the language', () => {
+      store.setState(inLanguage('pl', ['made-up', 'another']))
+      sides.sideOf('Avis altera').subscribe()
+      http.expectOne('assets/data/bird-side/another.json').flush({ ...MADE_UP, bird: 'Avis altera', slug: 'another' })
+      http.expectOne('assets/data/bird-texts/pl/another.json').flush({ ...TEXTS, bird: 'Avis altera' })
+      http.expectNone(() => true)
+      expect(TestBed.inject(BirdTexts).of('another').language).toBe('pl')
+      expect(TestBed.inject(BirdTexts).of('made-up')).toBeNull()
+      http.expectOne('assets/data/bird-texts/pl/made-up.json')
+    })
   })
 
   it('fetches the map base when a map asks, once, and again after it could not be fetched', () => {
@@ -274,6 +384,56 @@ describe('the markup of a part', () => {
   })
 })
 
+// The texts of a part and their translations: how a drawn part is read for the texts a translation is
+// found by, and which translations may be shown. The builder of the pages files reads a part's markup
+// by the same rule and takes a translation by the same rule, and test/i18n-files.test.mjs holds it to
+// the same list of examples.
+describe('the texts of a part', () => {
+  it('are read as the builder reads them: each by its mark and what its element holds, written the one way', () => {
+    const { nodes, refused } = readPart(Fixture.markup)
+    expect(refused).toBeNull()
+    expect(textsIn(nodes).map(({ mark, english }) => ({ mark, en: english }))).toEqual(Fixture.texts)
+  })
+
+  it('are read the same in every part the site ships: nothing is lost by drawing a part', () => {
+    for (const side of SHIPPED) {
+      const texts = textsIn(readPart(side.part + side.boxes).nodes)
+      expect(texts.length).withContext(side.slug).toBeGreaterThan(100)
+      // No text holds another, and each stands on the page as it is read.
+      for (const text of texts)
+        expect(texts.some(other => other !== text && text.element.contains(other.element))).withContext(text.english).toBeFalse()
+      expect(new Set(texts.map(text => text.mark)).has('fact')).toBeTrue()
+      expect(texts.filter(text => !TEXT_MARKS.includes(text.mark) && !NEVER_MARKS.includes(text.mark))).toEqual([])
+      expect(texts.every(text => Array.from(text.element.querySelectorAll('*')).every(inner => INLINE.includes(inner.localName)))).toBeTrue()
+    }
+  })
+
+  it('take a translation by the builder’s rule: the examples the two share', () => {
+    expect(Fixture.translations.filter(one => one.fits).length).toBeGreaterThan(2)
+    expect(Fixture.translations.filter(one => !one.fits).length).toBeGreaterThan(5)
+    for (const one of Fixture.translations)
+      expect(fitsText(Fixture.english, one.text)).withContext(one.what).toBe(one.fits)
+  })
+
+  it('are read from a bird’s file as data: what is no translated text is left out', () => {
+    const read = readTexts('de', {
+      bird: 'Avis ficta', rest: 3,
+      texts: {
+        fact: { one: { t: 'eins', m: true }, empty: { t: ' ' }, none: {}, wrong: { t: 4 } },
+        passage: { quoted: { t: 'zitiert', m: true } },
+        heading: { made: { t: 'erfunden' } },
+        label: null,
+      },
+    } as unknown as BirdTextsFile)
+    expect(read.language).toBe('de')
+    expect(read.rest).toBe(3)
+    expect(Array.from(read.texts.keys())).toEqual(['fact'])
+    expect(Array.from(read.texts.get('fact').keys())).toEqual(['one'])
+    for (const bad of [null, undefined, {}, { texts: 'no' }, { rest: -2, texts: [] }] as unknown as BirdTextsFile[])
+      expect([readTexts('de', bad).rest, readTexts('de', bad).texts.size]).toEqual([0, 0])
+  })
+})
+
 // The observer the component watches the places of its pictures and of its map with, in the spec's hands.
 class Watcher {
   static made: Watcher[] = []
@@ -293,17 +453,23 @@ describe('BirdSideComponent', () => {
   let http: HttpTestingController
   let store: MockStore
   let said: jasmine.Spy
+  let opened: jasmine.Spy
   const observer = window.IntersectionObserver
 
   beforeEach(() => {
     Watcher.made = []
     window.IntersectionObserver = Watcher as unknown as typeof IntersectionObserver
+    opened = jasmine.createSpy('new tab')
     TestBed.configureTestingModule({
-      declarations: [BirdSideComponent],
+      // The mark of a part that is shown in a machine's translation is made by the part when it is needed.
+      declarations: [BirdSideComponent, BirdTextsNoteComponent, CorrectionComponent, ...WORDS],
       providers: [
         provideHttpClient(), provideHttpClientTesting(), provideMockStore({ initialState: STATE }), TranslatePipe,
         { provide: PART_SHEET_LOADER, useValue: () => of(true) },
+        { provide: NEW_TAB, useValue: opened },
       ],
+      // mat-icon is left unrendered: the font's own test holds the icons' names to the font.
+      schemas: [NO_ERRORS_SCHEMA],
     })
     http = TestBed.inject(HttpTestingController)
     store = TestBed.inject(MockStore)
@@ -413,6 +579,327 @@ describe('BirdSideComponent', () => {
       expect(host.querySelector('.shut').textContent).toBe('Zamknij')
       speak({})
       expect(host.querySelector('.shut').textContent).toBe('Close')
+    })
+  })
+
+  describe('the bird’s texts in the site’s language', () => {
+    const TITLE = 'A bird nobody has seen'
+    const title = () => host.querySelector('#lead h2')
+    const statement = () => host.querySelector('[data-fact="one"]')
+    const mark = () => host.querySelector<HTMLButtonElement>('app-bird-texts-note .texts-mark')
+    const box = () => host.querySelector<HTMLElement>('app-bird-texts-note .texts-box')
+    const swap = () => host.querySelector<HTMLButtonElement>('app-bird-texts-note .texts-swap')
+    const says = (element: Element) => [element.getAttribute('lang'), element.getAttribute('dir')]
+    const speaks = (state: object) => {
+      store.setState(state)
+      fixture.detectChanges()
+      TestBed.tick()
+    }
+    /** The made-up bird's part in German, with its texts as `file` has them. */
+    const inGerman = (file: BirdTextsFile = TEXTS, side = MADE_UP) => {
+      speaks(inLanguage('de'))
+      draw(side)
+      http.expectOne(TEXTS_FILE).flush(file)
+      TestBed.tick()
+    }
+
+    it('asks for nothing in English, and nothing in a language that has no texts of the bird', () => {
+      for (const state of [STATE, inLanguage('de', null), inLanguage('de', ['another']), inLanguage('en')]) {
+        speaks(state)
+        draw(MADE_UP)
+        draw(null)
+      }
+      http.expectNone(() => true)
+      expect(host.querySelector('app-bird-texts-note')).toBeNull()
+    })
+
+    it('shows each text that has a translation in its place, in the language it says, and leaves every other text as it was', () => {
+      draw(MADE_UP)
+      const english = host.innerHTML
+      draw(null)
+      inGerman()
+
+      expect(statement().textContent).toBe('Er ist erfunden.')
+      expect(says(statement())).toEqual(['de', 'ltr'])
+      // A title stands twice, over its part and in the row of the parts' names.
+      const titles = [title(), host.querySelector('.sx-jump a')]
+      expect(titles.map(one => one.textContent)).toEqual(['Ein Vogel, den niemand sah', 'Ein Vogel, den niemand sah'])
+      expect(titles.map(says)).toEqual([['de', 'ltr'], ['de', 'ltr']])
+      // The part goes on saying that it is English: every other text of it is.
+      expect(host.getAttribute('lang')).toBe('en')
+      const translated = Array.from(host.querySelectorAll('[lang]')).filter(element => !element.closest('app-bird-texts-note'))
+      expect(translated.length).toBe(3)
+      // The site's fixed words, the source's own words and what is no marked text are as they were.
+      expect(host.querySelector('.kicker').textContent).toBe('The bird')
+      expect(host.querySelector('blockquote').textContent).toBe('made up')
+      expect(host.querySelector('button.i').getAttribute('aria-label')).toBe('Where this is from: It is made up.')
+      // Without the mark and the three texts, the part is the English part, node for node.
+      host.querySelector('app-bird-texts-note').remove()
+      const back = (element: Element, text: string) => {
+        element.textContent = text
+        element.removeAttribute('lang')
+        element.removeAttribute('dir')
+      }
+      back(statement(), 'It is made up.')
+      titles.forEach(one => back(one, TITLE))
+      expect(host.innerHTML).toBe(english)
+    })
+
+    it('puts a translation that holds tags through the part’s own reader: its tags are elements, as its English text’s are', () => {
+      inGerman({ ...TEXTS, texts: { fact: { [FIGURE]: { t: FIGURE_DE, m: true } } } }, WITH_FIGURE)
+      const figure = host.querySelector('[data-fact="two"]')
+      expect(figure.textContent).toBe('etwa 12 cm')
+      expect(Array.from(figure.children).map(child => [child.localName, child.className, child.textContent]))
+        .toEqual([['small', 'q', 'etwa '], ['small', '', ' cm']])
+      expect(says(figure)).toEqual(['de', 'ltr'])
+    })
+
+    it('shows a translation with a sign of markup as the text it is', () => {
+      inGerman({ ...TEXTS, texts: { fact: { 'It is made up.': { t: 'Erfunden &amp; &lt;b&gt;nicht&lt;/b&gt; wahr, 3 > 2', m: true } } } })
+      expect(statement().textContent).toBe('Erfunden & <b>nicht</b> wahr, 3 > 2')
+      expect(statement().children.length).toBe(0)
+    })
+
+    it('does not show a translation that has other tags than its English text, and runs nothing of it', () => {
+      const ran = jasmine.createSpy('ran')
+      Object.assign(window, { ran })
+      // A bird's texts are kept for the visit by their language, so each is tried in a language of its own.
+      const tried: [string, string][] = [['de', 'Er ist <b>erfunden</b>.'], ['pl', 'Er <img src=x onerror=ran()>'], ['fr', 'Er <img src=x onerror=ran() '],
+        ['nl', '<script>ran()</script>Er'], ['es', FIGURE_DE]]
+      for (const [language, t] of tried) {
+        speaks(inLanguage(language))
+        draw(MADE_UP)
+        http.expectOne(`assets/data/bird-texts/${language}/made-up.json`).flush({ ...TEXTS, texts: { fact: { 'It is made up.': { t, m: true } }, label: TEXTS.texts.label } })
+        TestBed.tick()
+        expect(statement().textContent).withContext(t).toBe('It is made up.')
+        expect(says(statement())).withContext(t).toEqual([null, null])
+        expect(host.querySelector('img:not([data-figure]), script, b')).withContext(t).toBeNull()
+        // The title beside it is shown, and the box says that not every text is.
+        expect(title().textContent).toBe('Ein Vogel, den niemand sah')
+        expect(says(title())).toEqual([language, 'ltr'])
+        expect(box().querySelector('.texts-rest')).withContext(t).not.toBeNull()
+        draw(null)
+      }
+      expect(ran).not.toHaveBeenCalled()
+      delete (window as unknown as { ran?: unknown }).ran
+    })
+
+    it('does not show a tagged statement’s translation that lacks a tag, though its English text has it', () => {
+      inGerman({ ...TEXTS, texts: { fact: { [FIGURE]: { t: 'etwa 12 cm', m: true }, 'It is made up.': TEXTS.texts.fact['It is made up.'] } } }, WITH_FIGURE)
+      expect(host.querySelector('[data-fact="two"]').innerHTML).toBe(FIGURE)
+      expect(statement().textContent).toBe('Er ist erfunden.')
+    })
+
+    it('asks once for a bird, however often its part is drawn', () => {
+      inGerman()
+      draw(null)
+      draw(MADE_UP)
+      expect(statement().textContent).toBe('Er ist erfunden.')
+      draw({ ...MADE_UP })
+      expect(statement().textContent).toBe('Er ist erfunden.')
+      http.expectNone(() => true)
+    })
+
+    it('is the English part when the file cannot be had, and does not ask again until a page does', () => {
+      speaks(inLanguage('de'))
+      draw(MADE_UP)
+      http.expectOne(TEXTS_FILE).error(new ProgressEvent('error'))
+      TestBed.tick()
+      expect(statement().textContent).toBe('It is made up.')
+      expect(host.querySelectorAll('[lang]').length).toBe(0)
+      expect(host.querySelector('app-bird-texts-note')).toBeNull()
+      draw(null)
+      draw(MADE_UP)
+      http.expectNone(() => true)
+      expect(said).not.toHaveBeenCalled()
+      // The next page asks, as the service that hands a part out does, and the part that is drawn shows what comes.
+      TestBed.inject(BirdTexts).ask('made-up').subscribe()
+      http.expectOne(TEXTS_FILE).flush(TEXTS)
+      TestBed.tick()
+      expect(statement().textContent).toBe('Er ist erfunden.')
+    })
+
+    it('follows a language file that arrives after the part is drawn, and a change of language', () => {
+      draw(MADE_UP)
+      http.expectNone(() => true)
+      expect(statement().textContent).toBe('It is made up.')
+
+      speaks(inLanguage('de'))
+      http.expectOne(TEXTS_FILE).flush(TEXTS)
+      TestBed.tick()
+      expect(statement().textContent).toBe('Er ist erfunden.')
+      expect(says(statement())).toEqual(['de', 'ltr'])
+      expect(mark()).not.toBeNull()
+
+      // Another language that has the bird's texts: its file, and its texts in the place of the first's.
+      speaks(inLanguage('pl'))
+      expect(statement().textContent).toBe('It is made up.')
+      expect(mark()).toBeNull()
+      http.expectOne('assets/data/bird-texts/pl/made-up.json').flush({ ...TEXTS, texts: { fact: { 'It is made up.': { t: 'Jest zmyślony.', m: true } } } })
+      TestBed.tick()
+      expect(statement().textContent).toBe('Jest zmyślony.')
+      expect(says(statement())).toEqual(['pl', 'ltr'])
+      expect(title().textContent).toBe(TITLE)
+      expect(says(title())).toEqual([null, null])
+
+      // A language without them, and English: the part as it was, and no mark.
+      for (const state of [inLanguage('tr', null), STATE]) {
+        speaks(state)
+        expect(statement().textContent).toBe('It is made up.')
+        expect(host.querySelectorAll('[lang]').length).toBe(0)
+        expect(mark()).toBeNull()
+      }
+      // Back to the first: its file is here, and nothing is asked for.
+      speaks(inLanguage('de'))
+      expect(statement().textContent).toBe('Er ist erfunden.')
+      http.expectNone(() => true)
+    })
+
+    it('keeps the site’s own words apart: they follow the language’s words, and a title follows the bird’s texts', () => {
+      speaks(inLanguage('de', ['made-up'], { Close: 'Schließen', 'The bird': 'Der Vogel' }))
+      draw(MADE_UP)
+      http.expectOne(TEXTS_FILE).flush({ ...TEXTS, texts: { ...TEXTS.texts, label: { ...TEXTS.texts.label, Close: { t: 'Zu', m: true }, Range: { t: 'Gebiet', m: true } } } })
+      TestBed.tick()
+      // A fixed word that the bird's file has a text for is still the site's word.
+      expect(host.querySelector('.shut').textContent).toBe('Schließen')
+      expect(host.querySelector('#range h2').textContent).toBe('Range')
+      expect(host.querySelector('.kicker').textContent).toBe('Der Vogel')
+      expect(title().textContent).toBe('Ein Vogel, den niemand sah')
+    })
+
+    describe('the mark at the part’s head', () => {
+      it('is there while the part shows a machine’s text, before the part’s first line, and nowhere in a part that shows none', () => {
+        draw(MADE_UP)
+        expect(host.querySelector('app-bird-texts-note')).toBeNull()
+        draw(null)
+        inGerman()
+        const notes = host.querySelectorAll('app-bird-texts-note')
+        expect(notes.length).toBe(1)
+        expect(host.querySelector('main.bird').firstElementChild).toBe(notes[0])
+        expect(says(notes[0])).toEqual(['de', 'ltr'])
+        expect(mark().getAttribute('aria-label')).toBe('About this translation')
+        expect(box().querySelector('.texts-says').textContent).toContain(BIRD_TEXTS_WORDS.machine)
+        expect(box().querySelector('.texts-rest')).toBeNull()
+        draw(null)
+        expect(document.querySelector('app-bird-texts-note')).toBeNull()
+      })
+
+      it('is not there for texts that people wrote: a place’s name from the map’s own data set is no machine’s', () => {
+        inGerman({ ...TEXTS, texts: { fact: { 'It is made up.': { t: 'Er ist erfunden.', c: 'Vogelfreunde Köln' } }, label: { [TITLE]: { t: 'Ein Titel' } } } })
+        expect(statement().textContent).toBe('Er ist erfunden.')
+        expect(title().textContent).toBe('Ein Titel')
+        expect(host.querySelector('app-bird-texts-note')).toBeNull()
+      })
+
+      it('says that texts without a translation are shown in English where the bird’s file says the part has such', () => {
+        inGerman({ ...TEXTS, rest: 2 })
+        expect(box().querySelector('.texts-rest').textContent).toBe(BIRD_TEXTS_WORDS.rest)
+      })
+
+      it('puts the English texts back in place, and the translations again, and asks for nothing', () => {
+        inGerman({ ...TEXTS, texts: { ...TEXTS.texts, fact: { ...TEXTS.texts.fact, [FIGURE]: { t: FIGURE_DE, m: true } } } }, WITH_FIGURE)
+        const figure = host.querySelector('[data-fact="two"]')
+        const small = figure.querySelector('small')
+        mark().click()
+        expect(swap().textContent).toBe('Show the English text')
+        swap().click()
+        TestBed.tick()
+
+        expect(statement().textContent).toBe('It is made up.')
+        expect(title().textContent).toBe(TITLE)
+        expect(figure.innerHTML).toBe(FIGURE)
+        expect(Array.from(host.querySelectorAll('[lang]')).filter(element => !element.closest('app-bird-texts-note'))).toEqual([])
+        // The mark stays, with the way back, and its box stays open.
+        expect(swap().textContent).toBe('Hide the English text')
+        expect(swap().getAttribute('aria-pressed')).toBe('true')
+        expect(box().classList.contains('shown')).toBeTrue()
+
+        swap().click()
+        TestBed.tick()
+        expect(statement().textContent).toBe('Er ist erfunden.')
+        expect(figure.textContent).toBe('etwa 12 cm')
+        expect(says(figure)).toEqual(['de', 'ltr'])
+        expect(swap().textContent).toBe('Show the English text')
+        // The same element holds the text each time: nothing around it is drawn anew.
+        expect(host.querySelector('[data-fact="two"]')).toBe(figure)
+        expect(small.isConnected).toBeFalse()
+        http.expectNone(() => true)
+      })
+
+      it('shows the language’s texts again for the next bird, whatever was asked of the one before', () => {
+        inGerman()
+        mark().click()
+        swap().click()
+        TestBed.tick()
+        expect(statement().textContent).toBe('It is made up.')
+        draw({ ...MADE_UP })
+        expect(statement().textContent).toBe('Er ist erfunden.')
+        expect(swap().textContent).toBe('Show the English text')
+      })
+
+      it('hands the form the language, the card by its English name and its number, and the part’s name', () => {
+        const swan = initialState.birdCards.find(card => card['Common name'] === 'Trumpeter Swan')
+        fixture.componentRef.setInput('card', swan.id)
+        inGerman()
+        host.querySelector<HTMLButtonElement>('app-bird-texts-note app-correction button').click()
+        expect(opened).toHaveBeenCalledTimes(1)
+        expect(Object.fromEntries(new URL(opened.calls.mostRecent().args[0]).searchParams.entries())).toEqual({
+          template: 'translation.yml', title: '[de] Trumpeter Swan', language: 'de', card: String(swan.id), field: 'The bird',
+        })
+        expect(host.querySelector('app-bird-texts-note').querySelectorAll('a, [href]').length).toBe(0)
+      })
+    })
+
+    describe('in the frame the bird’s two maps share', () => {
+      // A piece of recorded sightings in the shape the sightings' tool writes one, made up and saying so.
+      const seen = (side: BirdSide): BirdSightings => ({
+        bird: side.bird, slug: side.slug, labels: [],
+        piece: `<div class="sx-map seen" id="seen-${side.slug}"><p class="kicker seen-head"><span data-seen="made-up">(made-up counts, not data)</span></p>`
+          + `<div class="maprow"><figure class="mapfig"><svg id="map-${side.slug}-seen" class="rangemap seenmap" xmlns="http://www.w3.org/2000/svg" `
+          + `viewBox="0 0 100 50" role="img"><g id="map-${side.slug}-seen-b" class="rm-b">\n<!--base--><!--/base-->\n</g></svg></figure></div></div>\n`,
+      })
+      // A text of the shipped part's range map, which the frame moves into itself, and a translation of it.
+      const side = Swan as BirdSide
+      const inMap = textsIn(readPart(side.part).nodes).find(text => text.element.closest('section.sx-range > div.sx-map') && TEXT_MARKS.includes(text.mark)
+        && /\p{L}/u.test(text.english) && !side.labels.includes(text.element.textContent) && !text.english.includes('<'))
+      const file: BirdTextsFile = { bird: side.bird, rest: 5, texts: { [inMap.mark]: { [inMap.english]: { t: 'Zzz im Rahmen', m: true } } } }
+      const shown = () => Array.from(host.querySelectorAll('.map-frame .mf-range [lang="de"]')).map(element => element.textContent)
+      const both = (to: BirdSightings | null) => {
+        fixture.componentRef.setInput('side', side)
+        fixture.componentRef.setInput('seen', to)
+        fixture.detectChanges()
+      }
+      const FILE = `assets/data/bird-texts/de/${side.slug}.json`
+
+      it('has a text of the range map to show', () => {
+        expect(inMap).toBeDefined()
+      })
+
+      it('shows a translated text in the range map the frame has moved, when the language’s file comes last', () => {
+        speaks(inLanguage('de', [side.slug]))
+        both(seen(side))
+        expect(host.querySelector('.map-frame')).not.toBeNull()
+        expect(shown()).toEqual([])
+        http.expectOne(FILE).flush(file)
+        TestBed.tick()
+        expect(shown()).toContain('Zzz im Rahmen')
+        expect(mark()).not.toBeNull()
+      })
+
+      it('shows it when the frame’s list comes last, and the part is drawn again with the frame', () => {
+        speaks(inLanguage('de', [side.slug]))
+        both(null)
+        http.expectOne(FILE).flush(file)
+        TestBed.tick()
+        expect(host.querySelector('.map-frame')).toBeNull()
+        expect(Array.from(host.querySelectorAll('section.sx-range [lang="de"]')).map(element => element.textContent)).toContain('Zzz im Rahmen')
+
+        both(seen(side))
+        expect(host.querySelector('.map-frame')).not.toBeNull()
+        expect(shown()).toContain('Zzz im Rahmen')
+        expect(host.querySelectorAll('app-bird-texts-note').length).toBe(1)
+        http.expectNone(() => true)
+      })
     })
   })
 

@@ -340,12 +340,14 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
 
   /**
    * The texts of the part that can have a translation: every marked text but the site's own words,
-   * which are translated as such, and the source's own words, which are shown as they were written.
+   * which are translated as such, the source's own words, which are shown as they were written, and
+   * a text without a letter, which is a figure.
    */
   private translatable(nodes: ParentNode, labels: string[] | undefined): ShownText[] {
     const own = new Set(labels ?? [])
     return textsIn(nodes)
-      .filter(text => TEXT_MARKS.includes(text.mark) && !(text.mark === 'label' && own.has(text.element.textContent)))
+      .filter(text => TEXT_MARKS.includes(text.mark) && /\p{L}/u.test(text.element.textContent)
+        && !(text.mark === 'label' && own.has(text.element.textContent)))
       .map(text => ({ ...text, was: null, shown: null }))
   }
 
