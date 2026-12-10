@@ -249,6 +249,19 @@ A second test looks at the icons where they are: the open filter panel with a se
 The dialog draws its close button and the mark of the note beside each ruling, and the page that mark alone.
 The bar of a bird's page must draw none: its cross is a character of a font the device has.
 
+[logo.spec.ts](logo.spec.ts) is about the site's logo, which no page draws: it is the tab's icon and the icons of the installed app.
+Every file of it is made by `scripts/images/pwa-icons.mjs` from one drawing, `scripts/images/logo.svg`, and that script reads the drawing's shapes and draws them itself.
+So the test takes each file of the build as this browser decodes it (each icon, and each of the three pictures of `favicon.ico` as a file of its own) and the drawing as this browser draws it,
+and compares the two pixel for pixel.
+A browser smooths an edge in coarse steps, so it draws the drawing eight times as wide and a pixel is the average of its finer pixels; no channel of any pixel may then be more than 24 of 255 away.
+As a control it holds the same files against the drawing with its eye a quarter of a pixel off, without its beak and with its wing in the body's colour, and each has to be found.
+It reads the files from the build's folder and asks the server for nothing:
+where a context has a route,
+as every test's has,
+Playwright ends a request for a `favicon.ico` before it is sent,
+so a page under test cannot fetch the tab's icon.
+It runs once, on the desktop, and takes about a second.
+
 [offline-fonts.spec.ts](offline-fonts.spec.ts) and [offline-pictures.spec.ts](offline-pictures.spec.ts) are the two specs that let the service worker register,
 and they are about a visitor who comes back without a connection.
 
