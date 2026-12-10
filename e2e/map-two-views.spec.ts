@@ -606,6 +606,55 @@ test('when a finger or an arrow turns the frame away from a view that has the ke
   expect(await page.evaluate(() => document.activeElement?.textContent)).toBe('Sightings')
 })
 
+// ---- the page is the one box that scrolls ----
+
+/**
+ * The boxes of the dialog around the page that hold more than they show. Such a box scrolls beside the page: a
+ * second scrollbar at the window's edge in a browser that draws its scrollbars as part of the window, and a page
+ * that can be scrolled out of its window.
+ */
+const scrollBesideThePage = (page: Page) => page.evaluate(() => {
+  const out: string[] = []
+  for (let up = document.querySelector('.card-page').parentElement; up && !up.matches('.cdk-overlay-container'); up = up.parentElement)
+    if (up.scrollHeight > up.clientHeight + 1) out.push(`${up.localName}.${up.className} holds ${up.scrollHeight}px in ${up.clientHeight}px`)
+  return out
+})
+
+// The frame's line for a screen reader (`.mf-said`) is taken out of the flow by the part's sheet, and what is
+// taken out of the flow is laid out against the nearest box above it that is positioned. The frame is that box.
+// When no box of the page was, the line was laid out against the dialog, some thousands of pixels down it.
+for (const bird of [BOTH[0], ALONE]) {
+  test(`the page is the one box that scrolls: nothing of the frame is laid out against the dialog around the page (${bird.name})`, async ({
+    page, context, baseURL,
+  }) => {
+    await visitor(context, baseURL)
+    await serveMadeUp(context)
+    await open(page, bird.id)
+    await expect(frame(page)).toBeAttached()
+    const both = await frame(page).locator('.mf-chip').count() === 2
+    expect(both).toBe(bird !== ALONE)
+    expect(await scrollBesideThePage(page), 'as the page opens').toEqual([])
+    await toFrame(page)
+    expect(await scrollBesideThePage(page), 'at the frame').toEqual([])
+    if (both) {
+      await chip(page, 'Range (books)').click()
+      await atRest(page)
+      expect(await scrollBesideThePage(page), 'with the range view on').toEqual([])
+      await chip(page, 'Sightings').click()
+      await atRest(page)
+      // The line is laid out against the frame, which stands inside the page.
+      expect(await frame(page).evaluate(the => the.querySelector<HTMLElement>('.mf-said').offsetParent === the)).toBe(true)
+      // The look is alive: a frame that is no such box lets its line out, and the dialog then holds more than it shows.
+      await frame(page).evaluate((the: HTMLElement) => { the.style.position = 'static' })
+      expect((await scrollBesideThePage(page)).join('; '), 'with the frame made a box like any other').toMatch(/dialog.* holds \d+px in \d+px/)
+      await frame(page).evaluate((the: HTMLElement) => { the.style.position = '' })
+    }
+    await page.locator('.card-page').evaluate(scroller => { scroller.scrollTop = scroller.scrollHeight })
+    await twoFrames(page)
+    expect(await scrollBesideThePage(page), 'at the page’s end').toEqual([])
+  })
+}
+
 // ---- a bird that has sightings and no part ----
 
 test('a bird without the part “The bird” ends with the map of sightings alone, under a heading of its own', async ({

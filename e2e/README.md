@@ -2928,6 +2928,14 @@ that the map of either view stands at one place and the chips stay where they we
 that a switch makes the Range section as tall as the view that is on and moves what stands under it by that much and nothing else,
 that every small "i" of the range view is there and opens its box,
 and that the page is the same again after a switch there and back;
+that the page is the one box that scrolls,
+on a bird with both maps and on one with the map alone,
+as the page opens,
+at the frame,
+in either view and at the page's end:
+no box of the dialog around the page may hold more than it shows,
+which it did while the frame's line for a screen reader was laid out against the dialog,
+and the look has to name the dialog when the frame is made a box like any other;
 that the range view's markup is the bird's file's and the part around the frame the part of a page without sightings;
 the arrows at 1440,
 1280,
@@ -3068,6 +3076,7 @@ and the range view as large as the range map was alone;
 a press on "Sightings" must bring the first state back.
 The lands of the world must be in the map that is shown and in no other.
 The credit must be text with no link in it, name each download in the words GBIF asks for, with its licence, and end with the sentence that the site uses the counts for no commercial purpose.
+In either view, and on a bird with the map alone, the page must be the one box that scrolls: no box of the dialog around it may hold more than it shows.
 The page must ask for the list and the bird's file once each and for nothing of another host.
 A bird without the part must end with the map alone, under the heading "Sightings", with no chip, no arrow and no range map, and ask of the part for its style sheet and the lands only.
 A bird whose sightings give no map must have the part of the page without sightings, to the letter, and ask for the list alone.

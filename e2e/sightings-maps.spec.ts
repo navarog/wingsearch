@@ -153,6 +153,22 @@ async function noSidewaysScroll(page: Page) {
   expect(Math.min(wide.left, wide.right), 'the views reach past the sheet').toBeGreaterThanOrEqual(-0.5)
 }
 
+/**
+ * The page is the one box that scrolls. A box of the dialog around it that holds more than it shows scrolls beside
+ * the page: a second scrollbar at the window's edge in a browser that draws its scrollbars, and a page that can be
+ * scrolled out of its window. The frame's line for a screen reader is taken out of the flow, so it has to be laid
+ * out against a box of the page, which the frame is.
+ */
+async function oneScroller(page: Page) {
+  const beside = await page.evaluate(() => {
+    const out: string[] = []
+    for (let up = document.querySelector('.card-page').parentElement; up && !up.matches('.cdk-overlay-container'); up = up.parentElement)
+      if (up.scrollHeight > up.clientHeight + 1) out.push(`${up.localName}.${up.className} holds ${up.scrollHeight}px in ${up.clientHeight}px`)
+    return out
+  })
+  expect(beside, 'a box around the page scrolls beside it').toEqual([])
+}
+
 for (const bird of BOTH) {
   test(`a bird with both maps opens with its recorded sightings, and its range view is the map of its own file (${bird.name})`, async ({
     page, context, baseURL, guard,
@@ -192,6 +208,7 @@ for (const bird of BOTH) {
     expect(await side(page).locator(`${SEEN_MAP} g.hexagons path`).count()).toBeGreaterThan(0)
     await credit(page)
     await noSidewaysScroll(page)
+    await oneScroller(page)
     // The other view is one press away, and the sightings one press back.
     const chips = frame(page).locator('.mf-chip')
     await expect(chips).toHaveCount(2)
@@ -200,6 +217,7 @@ for (const bird of BOTH) {
     await landsArrive(page, RANGE_MAP)
     expect(await landsIn(page, SEEN_MAP)).toBe(0)
     await noSidewaysScroll(page)
+    await oneScroller(page)
     // The frame takes no room from the part around it: every element there is as wide, and as far from the left,
     // as on the page without sightings, and the range view in the frame is as large as the range map was alone.
     await expect(frame(page).locator('.from-left, .from-right')).toHaveCount(0)
@@ -240,6 +258,7 @@ for (const bird of ALONE) {
     await expect(side(page).locator(SEEN_MAP)).toBeVisible()
     await credit(page)
     await noSidewaysScroll(page)
+    await oneScroller(page)
     // The page asks for the list, the bird's file, the part's style sheet and the lands, and for nothing of a part.
     expect(asked(guard.requests, SIGHTINGS)).toEqual(['data/bird-sightings/index.json', `data/bird-sightings/${slug}.json`])
     expect(asked(guard.requests, THE_PART).sort()).toEqual(['bird-side/map-base.svg', 'bird-side/part.css'])

@@ -342,6 +342,7 @@ the arrows going round,
 the shape of the lower of the two maps told to the stylesheet for the arrows' place,
 a finger that goes sideways and one that scrolls,
 where the keyboard goes when its view is no longer shown,
+the frame being the box that its line for a screen reader is laid out against,
 an open box of the view that goes closed with it,
 the lands of the world in the page once and going with the view,
 a bird with one of the two maps,
@@ -1456,6 +1457,9 @@ a finger that goes sideways and one that scrolls the page;
 the keyboard and what a screen reader is told;
 a box of the range view that is open when the keyboard turns the frame,
 which is closed with its view;
+the page being the one box that scrolls,
+with no box of the dialog around it holding more than it shows,
+and the look naming the dialog when the frame is made a box like any other;
 a bird without the part,
 whose page ends with the map alone under its heading;
 a first visit at 1280,
@@ -1503,6 +1507,7 @@ the chips turn the frame there and back,
 with the lands of the world in the map that is shown;
 the credit is text and no link,
 names each download as GBIF asks and says that the site uses the counts for no commercial purpose;
+the page is the one box that scrolls;
 and the page asks for the list and the bird's file and nothing of another host.
 A bird without the part ends with its map alone under the heading "Sightings",
 with no chip and no arrow;
@@ -5293,6 +5298,18 @@ The look was made by a language model from the run's pictures and tables; no per
   A box behind a small "i" of the range view stands after the part, outside the frame, so a switch closes every open box of the view it turns away.
   A press on a chip closes such a box by the browser's own doing; a key on a chip does not, and the box lay over the map of sightings.
   The view that comes in slides the last of its way, in 0.2 s, and not for a visitor who asked for less motion.
+- **The frame is the box that its line for a screen reader is laid out against.**
+  That line (`.mf-said`) is taken out of the flow by the part's style sheet (`.vh`), and what is taken out of the flow is laid out against the nearest box above it that is positioned.
+  The frame is that box (`position: relative` in `map-frame.scss`).
+  Until the first real maps came no box of the page was, so the line was laid out against the dialog around the page, some thousands of pixels down it.
+  The dialog then held more than it showed and scrolled beside the page:
+  a second scrollbar at the window's edge in a browser that draws its scrollbars as part of the window,
+  and a page that could be scrolled out of its window.
+  It showed on the Acorn Woodpecker's page in `e2e/card-page-scrollbar.spec.ts`,
+  which is the one file that runs in a browser with its scrollbars drawn;
+  the frame's own tests now hold it by what the dialog holds,
+  which no scrollbar is needed for.
+  **What a part of a card's page takes out of the flow needs a positioned box of the page above it.**
 - **The map of either view stands at one place, and the frame is as tall as the view that is on.**
   The piece's heading stands beside its map on a wide screen and under it on a narrow one, so that the two maps cover each other and the eye stays where it was.
   The two views are not equally tall (their legends are not),
