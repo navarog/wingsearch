@@ -1,7 +1,7 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 import { Download, Locator, Page } from '@playwright/test'
-import { test, expect, tiles, pressesMissed } from './fixtures'
+import { test, expect, tiles, pressesMissed, openFilters, languageButton } from './fixtures'
 import { STAND_IN, TAG, events, heard, leave, visitor } from './analytics-stand-in'
 import { languageFile, manyLanguages, withLanguages, SITE_LANGUAGES } from './made-up-languages'
 
@@ -75,12 +75,13 @@ async function openCard(page: Page) {
   expect(made.times(), 'the list of languages was put into the site\'s script').toBe(1)
 }
 
-async function openPicker(page: Page) {
-  const button = page.locator('.language-button')
-  await expect(button).toHaveCount(1)
-  await button.click()
+/** The picker's button stands among the filters: they are opened for it, and its panel with a press on it. */
+async function openPicker(page: Page, buttons = 1) {
+  await openFilters(page)
+  await expect(languageButton(page)).toHaveCount(1)
+  await languageButton(page).click()
   await expect(panel(page)).toBeVisible()
-  await expect(inThePicker(page)).toHaveCount(1)
+  await expect(inThePicker(page)).toHaveCount(buttons)
 }
 
 /** Presses the button and takes what the browser is handed to save. */
@@ -235,7 +236,7 @@ test('the keyboard: Tab comes to the button after the note\'s mark and after the
   // Escape closes the panel and gives the keyboard back to the picker's button, as before.
   await page.keyboard.press('Escape')
   await expect(panel(page)).toBeHidden()
-  await expect(page.locator('.language-button')).toBeFocused()
+  await expect(languageButton(page)).toBeFocused()
 })
 
 test('an English page has no such button, in the picker or under the list, and asks for no workbook', async ({ page, guard }) => {
@@ -244,8 +245,7 @@ test('an English page has no such button, in the picker or under the list, and a
   await expect(page.locator('html')).toHaveAttribute('lang', 'en')
   await expect(tiles(page)).not.toHaveCount(0)
   expect(made.times()).toBe(1)
-  await page.locator('.language-button').click()
-  await expect(panel(page)).toBeVisible()
+  await openPicker(page, 0)
   await expect(panel(page).locator('.about').getByRole('button')).toHaveCount(1)
   await expect(page.locator('app-language-sheet button')).toHaveCount(0)
   await expect(page.getByRole('button', { name: ALL })).toHaveCount(0)

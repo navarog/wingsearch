@@ -2730,6 +2730,7 @@ The note on a card's texts and the footer's sentence are there only in a languag
 So the tests answer the request for a language's file with the build's own file in which one bird's name is said to be a machine's, and show the build with a list of languages of their own.
 Which language that is, is read from the build: the first of the list that the build has a workbook for.
 The spec names no language.
+The picker's button stands among the filters, so a test opens them before it opens the picker.
 The button is held in its three places,
 at the start of the line of a card's note,
 on a line of its own under the footer's sentence and at the foot of the picker's panel:
