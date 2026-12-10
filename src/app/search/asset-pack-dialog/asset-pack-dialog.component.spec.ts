@@ -43,11 +43,12 @@ describe('AssetPackDialogComponent', () => {
   }
 
   describe('for the historical plates', () => {
-    it('says what the pictures are, that they are public domain and where to find the credit of each', () => {
+    it('says what the pictures are, on what each may be shown, and where to find the credit of each', () => {
       open('plates')
 
-      expect(paragraphs()[0]).toBe('These pictures are plates from old bird books, all in the public domain. '
-        + 'Open a bird to see its plate whole, with its credit under it.')
+      expect(paragraphs()[0]).toBe('These pictures are plates from old bird books and, where a credit says so, '
+        + 'newer pictures by their makers, each in the public domain or under a free licence that its credit names. '
+        + 'Open a bird to see its picture whole, with its credit under it.')
     })
 
     it('says how many birds have a plate, counted from the pack and the cards, and what the others show', () => {

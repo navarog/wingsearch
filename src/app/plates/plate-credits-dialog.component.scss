@@ -41,6 +41,12 @@
         font-weight: 300;
     }
 
+    // The name of a ShareAlike licence has a hyphen in it, where a line may end: "CC BY-" and
+    // "SA 3.0" on the next line. Such a name stays whole, as every link under a page's plate does.
+    .licence.whole-names a {
+        white-space: nowrap;
+    }
+
     a {
         color: #33627a;
         font-weight: 400;

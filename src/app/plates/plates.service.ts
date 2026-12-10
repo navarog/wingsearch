@@ -7,8 +7,12 @@ import { phrase } from '../phrase'
 import PlateFrames from '../page-plate/plate-frames.json'
 import { PLATES } from '../store/asset-packs'
 
-/** Why a plate is in the public domain. `scripts/plates/import-plates.py` decides which applies. */
-export type PlateGround = 'artist' | 'before-1870' | 'us-before-1929' | 'old-publication' | 'printed-by-1849'
+/**
+ * Why a plate is in the public domain. `scripts/plates/import-plates.py` decides which applies.
+ * `cc0` is another kind than the five before it: not the age of a plate, but its maker's own word
+ * that they gave up their rights in the picture.
+ */
+export type PlateGround = 'artist' | 'before-1870' | 'us-before-1929' | 'old-publication' | 'printed-by-1849' | 'cc0'
 
 /**
  * What the cutter left out of a plate for this site besides the paper around the picture.
@@ -19,9 +23,9 @@ export type PlateGround = 'artist' | 'before-1870' | 'us-before-1929' | 'old-pub
 export type PlateScene = 'removed'
 
 /**
- * A licence that asks for credit, where the page of a plate's scan states one. The site owner
- * allows Creative Commons Attribution, with or without ShareAlike, and nothing with NC or ND;
- * `scripts/plates/import-plates.py` holds the records to that.
+ * A licence that asks for credit, where the page of a plate's scan, or of a person's own picture,
+ * states one. The site owner allows Creative Commons Attribution, with or without ShareAlike, and
+ * nothing with NC or ND; `scripts/plates/import-plates.py` holds the records to that.
  */
 export interface PlateLicence {
   /** Its short name and its version: "CC BY" and "2.0" */
@@ -29,10 +33,20 @@ export interface PlateLicence {
   version: string
   /** The address of the licence's text */
   url: string
-  /** Whom the licence asks to be named, as the scan's page names them */
+  /** Whom the licence asks to be named, as the page names them */
   author: string
-  /** The licence asks that a changed picture is offered under the same licence, and the cut plate is */
-  sameLicence?: boolean
+  /** `picture` where the licence is of a person's own picture; a scan that a library or another holder offers otherwise */
+  of?: 'picture'
+  /** The title the page gives the picture, where it gives one */
+  title?: string
+  /** The copyright notice the page carries, as it is written there, where it carries one */
+  notice?: string
+  /**
+   * For a ShareAlike licence: the licence under which this site offers its own picture, which is a
+   * changed one (it was cut to the card). The import gives it by a rule: the newest version where
+   * the text of the source's version allows a later one.
+   */
+  offered?: { name: string, version: string, url: string }
 }
 
 /** One plate's entry in `assets/data/plates.json`, keyed there by card id. */
@@ -146,6 +160,8 @@ export const GROUND_TEXT: Record<PlateGround, string> = {
   // The year of the artist's death was read nowhere, and the year of printing settles it: someone in
   // print by 1849 was 16 or older then, and nobody is known to have lived past 122 (1849 - 16 + 122).
   'printed-by-1849': phrase('Public domain: printed by 1849, so its artist cannot have died after 1955, which is more than 70 years ago'),
+  // The maker's own word, in the text of CC0 1.0: they waive all their rights in the picture.
+  cc0: phrase('Public domain: its maker waived all rights in it (CC0 1.0)'),
 }
 
 /**
@@ -158,9 +174,21 @@ export const SCENE_TEXT: Record<PlateScene, string> = {
   removed: 'Edited for Wingsearch: painted scene removed.',
 }
 
-/** That sentence in the reader's language, or nothing for a plate whose scene was not left out. */
-export const sceneWords = (credit: Pick<PlateCredit, 'scene'>, words: (text: string) => string): string =>
-  credit.scene && SCENE_TEXT[credit.scene] ? words(SCENE_TEXT[credit.scene]) : ''
+/**
+ * The same thing as the brackets of a licence's line say it, after "cut to the card": a key of the
+ * `Other` translation sheet, and the words the import writes into the list of ShareAlike files.
+ */
+export const SCENE_CHANGED: Record<PlateScene, string> = {
+  removed: phrase('painted scene removed'),
+}
+
+/**
+ * That sentence in the reader's language, or nothing for a plate whose scene was not left out. And
+ * nothing for a picture under a licence that asks for credit: what this site changed in such a
+ * picture is said once, in the licence's own line (`changedWords()`).
+ */
+export const sceneWords = (credit: Pick<PlateCredit, 'scene' | 'licence'>, words: (text: string) => string): string =>
+  credit.scene && !credit.licence && SCENE_TEXT[credit.scene] ? words(SCENE_TEXT[credit.scene]) : ''
 
 /**
  * The facts a ground can have beside it, each a sentence of its own after the ground and a key of
@@ -211,30 +239,86 @@ export const scanWords = (credit: Pick<PlateCredit, 'scan'>, translated: string)
 }
 
 /**
- * The line of a plate whose scan is under a licence that asks for credit, in English: a key of the
- * `Other` translation sheet. It names the licence, whose name is the link to its text, and whom
- * the licence asks to be named, and says that the picture is not the scan as it was: every plate
- * was cut to the card. The same line stands under a card's plate and in the list of all credits.
+ * The line of a picture that is under a licence that asks for credit, in English: four keys of the
+ * `Other` translation sheet, for a scan and for a person's own picture, each without a title and
+ * with the title its page gives it. The line names the licence, whose name is the link to its
+ * text, and whom the licence asks to be named, and says what this site changed: every picture was
+ * cut to the card, and what was done after the cut follows in the same brackets. The same line
+ * stands under a card's plate and in the list of all credits.
  */
-export const LICENCE_LINE = 'Adapted (cut to the card) from a scan by {author} under {licence}.'
+export const LICENCE_LINES = {
+  scan: {
+    plain: phrase('Adapted ({what}) from a scan by {author} under {licence}.'),
+    titled: phrase('Adapted ({what}) from "{title}", a scan by {author}, under {licence}.'),
+  },
+  picture: {
+    plain: phrase('Adapted ({what}) from a picture by {author} under {licence}.'),
+    titled: phrase('Adapted ({what}) from "{title}", a picture by {author}, under {licence}.'),
+  },
+}
 
-/** What follows that line where the licence asks that a changed picture is offered under the same licence. */
-export const SAME_LICENCE = 'This cut picture is offered under the same licence.'
-
-/** "CC BY 2.0": the words of the link to the licence's text. */
-export const licenceName = (licence: PlateLicence): string => `${licence.name} ${licence.version}`
+/** What was done to every picture of the pack, the first thing in the brackets of that line: a key of the sheet. */
+export const CUT_TO_THE_CARD = phrase('cut to the card')
 
 /**
- * The words before and after the licence's name in that line, which is a link and so cannot be
- * part of a text. A translation that has lost the place of the licence or of the name is not
- * used: the credit a licence asks for would be short of one of them.
+ * What follows that line where the licence is a ShareAlike one: the licence under which this site
+ * offers its own, changed picture, whose name is the link to that licence's text. It is named, and
+ * never called "the same licence": the picture of a source under an older version goes out under
+ * the newest.
  */
-export const licenceWords = (licence: PlateLicence, translated: string, sameLicence: string): [string, string] => {
-  const whole = (text: string) => text.split('{licence}').length === 2 && text.split('{author}').length === 2
-  const [before, after] = (whole(translated) ? translated : LICENCE_LINE).split('{licence}')
-  // A function, because a name is not a pattern: "$&" in one would otherwise be read as one.
-  const named = (text: string) => text.replace('{author}', () => licence.author)
-  return [named(before), named(after) + (licence.sameLicence ? ` ${sameLicence}` : '')]
+export const OFFERED_UNDER = phrase('This adapted picture is offered under {licence}.')
+
+/** "CC BY 2.0": the words of the link to the licence's text. */
+export const licenceName = (licence: Pick<PlateLicence, 'name' | 'version'>): string => `${licence.name} ${licence.version}`
+
+/** The key of the line for a licence: by whose work it is of, and by whether its page gives a title. */
+export const licenceKey = (licence: PlateLicence): string =>
+  LICENCE_LINES[licence.of === 'picture' ? 'picture' : 'scan'][licence.title ? 'titled' : 'plain']
+
+/**
+ * Everything this site changed in a licensed picture, as the brackets of its line say it, in the
+ * order it was done: "cut to the card", a painted scene that the cut left out, and what was done
+ * after the cut, in the tool's fixed words and order. The import writes the same words into the
+ * list of ShareAlike files (`changed_words()` in scripts/plates/import-plates.py).
+ */
+export const changedWords = (credit: Pick<PlateCredit, 'edited' | 'scene'>, words: (text: string) => string): string =>
+  [CUT_TO_THE_CARD, ...(credit.scene && SCENE_CHANGED[credit.scene] ? [SCENE_CHANGED[credit.scene]] : []), ...credit.edited ?? []]
+    .map(word => words(word)).join(', ')
+
+/** The words of a licence's line around its links, which cannot be part of a text. */
+export interface LicenceWords {
+  /** Up to the name of the licence, which is the link to its text */
+  before: string
+  /** After that name: the rest of the sentence, the copyright notice, and the next sentence up to the offered licence's name */
+  after: string
+  /** After the name of the offered licence, which is a link too; nothing for a licence without ShareAlike */
+  end: string
+}
+
+/**
+ * The words of a licensed picture's line around the two names that are links: the licence's, and
+ * for a ShareAlike licence the name of the licence this site's picture is offered under. `words`
+ * is the translation. One that has lost a place is not used: the credit a licence asks for would
+ * be short of a name, of the title or of what was changed.
+ */
+export const licenceWords = (credit: Pick<PlateCredit, 'licence' | 'edited' | 'scene'>, words: (text: string) => string): LicenceWords => {
+  const licence = credit.licence
+  const key = licenceKey(licence)
+  const places = ['{licence}', '{author}', '{what}', ...(licence.title ? ['{title}'] : [])]
+  const whole = (text: string, needed: string[]) => needed.every(place => text.split(place).length === 2)
+  const translated = words(key)
+  const [before, after] = (whole(translated, places) ? translated : key).split('{licence}')
+  // In one pass, and by a function: a name or a title is not a pattern ("$&" in one would otherwise
+  // be read as one), and braces that stand in one are its own letters and no place of the sentence.
+  const values: Record<string, string> = { what: changedWords(credit, words), title: licence.title ?? '', author: licence.author }
+  const filled = (text: string) => text.replace(/\{(what|title|author)\}/g, (_, place: string) => values[place])
+  // A copyright notice is the page's own words and is kept as it is written.
+  const notice = licence.notice ? ` ${licence.notice}${/[.!?]$/.test(licence.notice) ? '' : '.'}` : ''
+  if (!licence.offered)
+    return { before: filled(before), after: filled(after) + notice, end: '' }
+  const offered = words(OFFERED_UNDER)
+  const [lead, end] = (whole(offered, ['{licence}']) ? offered : OFFERED_UNDER).split('{licence}')
+  return { before: filled(before), after: `${filled(after)}${notice} ${lead}`, end }
 }
 
 /**
@@ -256,8 +340,9 @@ export const EDITED_WORDS = ['recut', 'frame removed', 'background removed', 'ed
  * the translation; a line that has lost the place of what was done is not used, because the credit
  * would then say that a plate was edited and not how.
  */
-export const editedLine = (credit: Pick<PlateCredit, 'edited'>, words: (text: string) => string): string => {
-  if (!credit.edited?.length)
+export const editedLine = (credit: Pick<PlateCredit, 'edited' | 'licence'>, words: (text: string) => string): string => {
+  // What was done to a picture under a licence is said in the licence's line, once.
+  if (!credit.edited?.length || credit.licence)
     return ''
   const translated = words(EDITED_LINE)
   const what = credit.edited.map(word => words(word)).join(', ')
@@ -320,15 +405,21 @@ export const shownGroundFacts = (credit: PlateCredit, words: (text: string) => s
  * translation lost a place and was not used. A line of which a language has one part and not
  * another is marked as neither.
  */
-export const sceneInEnglish = (credit: Pick<PlateCredit, 'scene'>, words: (text: string) => string, elsewhere: boolean): boolean =>
+export const sceneInEnglish = (
+  credit: Pick<PlateCredit, 'scene' | 'licence'>, words: (text: string) => string, elsewhere: boolean,
+): boolean =>
   elsewhere && !!sceneWords(credit, words) && sceneWords(credit, words) === sceneWords(credit, text => text)
 
-export const licenceInEnglish = (licence: PlateLicence, translated: string, sameLicence: string, elsewhere: boolean): boolean =>
-  elsewhere &&
-  licenceWords(licence, translated, sameLicence).join('{licence}') === licenceWords(licence, LICENCE_LINE, SAME_LICENCE).join('{licence}')
+export const licenceInEnglish = (
+  credit: Pick<PlateCredit, 'licence' | 'edited' | 'scene'>, words: (text: string) => string, elsewhere: boolean,
+): boolean => {
+  const said = (lookup: (text: string) => string) => Object.values(licenceWords(credit, lookup)).join('|')
+  return elsewhere && !!credit.licence && said(words) === said(text => text)
+}
 
-export const editedInEnglish = (credit: Pick<PlateCredit, 'edited'>, words: (text: string) => string, elsewhere: boolean): boolean =>
-  elsewhere && !!editedLine(credit, words) && editedLine(credit, words) === editedLine(credit, text => text)
+export const editedInEnglish = (
+  credit: Pick<PlateCredit, 'edited' | 'licence'>, words: (text: string) => string, elsewhere: boolean,
+): boolean => elsewhere && !!editedLine(credit, words) && editedLine(credit, words) === editedLine(credit, text => text)
 
 /**
  * The credits of the historical plates. Like the species links the file is not in the bundle: it

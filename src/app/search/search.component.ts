@@ -25,11 +25,10 @@ import { TranslatePipe, phrase } from '../translate.pipe'
 import { showsRow } from './understood/understood.component'
 
 /**
- * The width from which the counts stand in the search row. Beside the field's label (216px) and the
- * language's button they need a window of 640px. They stood there from 600px before the button, in a
- * row that then had room for them only from 690px.
+ * The width from which the counts stand in the search row, beside the search field. In a narrower
+ * window they stand inside the open panel.
  */
-export const STATS_IN_THE_ROW = 640
+export const STATS_IN_THE_ROW = 600
 
 @Component({
   standalone: false,

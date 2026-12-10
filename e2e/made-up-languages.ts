@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import type { BrowserContext, Page } from '@playwright/test'
 import { fromOwnServer } from './own-server'
@@ -109,6 +109,7 @@ const filesOf = (code: string): string | undefined =>
     ? SITE_LANGUAGES.find(language => language.code === code || language.formerly?.includes(code))?.code
     : undefined
 const built = (folder: string, code: string) => readFileSync(join(SITE, 'assets', 'data', folder, `${code}.json`), 'utf8')
+const flagOf = (code: string) => join(SITE, 'assets', 'icons', 'i18n', `${code}.webp`)
 
 /**
  * Shows the build with `list` in the place of its list of languages, and answers the files of every
@@ -117,7 +118,10 @@ const built = (folder: string, code: string) => readFileSync(join(SITE, 'assets'
  *   - for one of the twelve languages above, the build's language file as the language's workbook
  *     alone has it (workbook-only.ts), and the build's species links of that language;
  *   - for any other language a language file that holds no text, and the English species links,
- *     also where the site has come to have files under that code.
+ *     also where the site has come to have files under that code;
+ *   - as the flag the picker asks for, the build's flag under that code or under the code the
+ *     language has today, and the build's flag of English where the build has neither: a language
+ *     that joins the site's list brings its own (test/languages.test.mjs), and a made-up one has none.
  *
  * Call it before the page is loaded. The answer says how often the list was put in: a test asks it
  * once the page is there (`await expect.poll(made.times).toBe(1)`), because a build whose script
@@ -142,8 +146,10 @@ export async function withLanguages(context: BrowserContext | Page, list: Langua
     const has = filesOf(code)
     const file = files[code] ?? (has ? JSON.stringify(workbookOnly(JSON.parse(built('i18n', has)))) : EMPTY_FILE)
     const links = built('species', has ?? 'en')
+    const flag = readFileSync([code, has ?? 'en', 'en'].map(flagOf).find(existsSync)!)
     await context.route(new RegExp(`/assets/data/i18n/${code}\\.json(\\?|$)`), route => route.fulfill({ ...json, body: file }))
     await context.route(new RegExp(`/assets/data/species/${code}\\.json(\\?|$)`), route => route.fulfill({ ...json, body: links }))
+    await context.route(new RegExp(`/assets/icons/i18n/${code}\\.webp(\\?|$)`), route => route.fulfill({ contentType: 'image/webp', body: flag }))
   }
   return { times: () => times }
 }

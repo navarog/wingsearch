@@ -3,7 +3,7 @@ import { MatDialog } from '@angular/material/dialog'
 import { TranslatePipe } from '../translate.pipe'
 import { openPlateCredits } from '../plates/plate-credits-dialog.component'
 import {
-  GROUND_TEXT, GroundFact, LICENCE_LINE, SAME_LICENCE, SCAN_VIA, UPSCALED, creditLine, editedInEnglish, editedLine, groundDetail,
+  GROUND_TEXT, GroundFact, LicenceWords, SCAN_VIA, UPSCALED, creditLine, editedInEnglish, editedLine, groundDetail,
   licenceInEnglish, licenceName, licenceWords, scanWords, sceneInEnglish, sceneWords, shownGroundFacts,
 } from '../plates/plates.service'
 import { DEFAULT_LANGUAGE } from '../store/languages'
@@ -15,9 +15,11 @@ import { PLATE_SCREEN } from './plate-screen'
  * A card's plate on the card's page: the picture with its credit under it. The credit is the
  * artist, the work and the year, that the plate's painted scene was left out where it was, who the
  * scan comes from where its page says, the source's name as the link to the scan's page, the
- * licence of the scan where its page states one that asks for credit, what this site did to the
- * picture after the cut where it did anything, and the ground on which the plate is in the public
- * domain, with the facts that ground has beside it for this plate.
+ * licence of the scan or of the picture where its page states one that asks for credit (with whom
+ * it asks to be named, the title, what this site changed, and for a ShareAlike licence the licence
+ * this site's picture is offered under), what this site did to a picture without a licence after
+ * the cut where it did anything, and the ground on which the plate is in the public domain, with
+ * the facts that ground has beside it for this plate.
  *
  * The picture is put in when its place comes into view and not before: on a phone it is at the
  * end of the page. Every visitor is shown the plate, whatever they chose for the cards, and for
@@ -193,17 +195,25 @@ export class PagePlateComponent implements OnChanges, AfterViewInit, OnDestroy {
     return this.translate.inEnglish('Scan') && this.translate.inEnglish(SCAN_VIA)
   }
 
-  /** "CC BY 2.0", the words of the link to the text of the licence the scan is under. */
+  /** "CC BY 2.0", the words of the link to the text of the licence the scan or the picture is under. */
   get licenceName(): string {
     return licenceName(this.plate.credit.licence)
   }
 
-  /** The words before and after that link: whom the licence asks to be named, and that the plate was cut. */
-  get licenceWords(): [string, string] {
-    return licenceWords(this.plate.credit.licence, this.words(LICENCE_LINE), this.words(SAME_LICENCE))
+  /** "CC BY-SA 4.0", the words of the link to the text of the licence this site's picture is offered under, where it says one. */
+  get offeredName(): string {
+    return licenceName(this.plate.credit.licence.offered)
   }
 
-  /** "Edited for Wingsearch: frame removed, edges softened" for a plate that was edited after the cut; nothing for the others. */
+  /** The words around those links: whom the licence asks to be named, the title, and what this site changed. */
+  get licenceWords(): LicenceWords {
+    return licenceWords(this.plate.credit, text => this.words(text))
+  }
+
+  /**
+   * "Edited for Wingsearch: frame removed, edges softened" for a plate that was edited after the cut; nothing for the others,
+   * and nothing for a picture under a licence, whose own line says what was done.
+   */
   get edited(): string {
     return editedLine(this.plate.credit, text => this.words(text))
   }
@@ -214,7 +224,7 @@ export class PagePlateComponent implements OnChanges, AfterViewInit, OnDestroy {
   }
 
   get licenceInEnglish(): boolean {
-    return licenceInEnglish(this.plate.credit.licence, this.words(LICENCE_LINE), this.words(SAME_LICENCE), this.elsewhere)
+    return licenceInEnglish(this.plate.credit, text => this.words(text), this.elsewhere)
   }
 
   get editedInEnglish(): boolean {

@@ -15,7 +15,7 @@
     </p>
   }
   @if (data.assetPack === 'plates') {
-    <p appWords="These pictures are plates from old bird books, all in the public domain. Open a bird to see its plate whole, with its credit under it."></p>
+    <p appWords="These pictures are plates from old bird books and, where a credit says so, newer pictures by their makers, each in the public domain or under a free licence that its credit names. Open a bird to see its picture whole, with its credit under it."></p>
     @if (coverage$ | async; as count) {
       <p class="coverage" [appWords]="coverageWords" [fill]="count"></p>
     }

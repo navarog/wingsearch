@@ -13,7 +13,7 @@ const banner = (page: Page) => page.getByRole('region', { name: QUESTION })
 
 /**
  * Everything in the panel a player can tap: the toggles (`.pointer`), the text and select fields,
- * the slider handles and the buttons, the language picker's in the panel's header among them. A
+ * the slider handles and the buttons, the language picker's among the filters among them. A
  * text field counts as its whole form field, because a tap on its floating label is a tap on the
  * field.
  */

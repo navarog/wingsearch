@@ -1,0 +1,142 @@
+# The "Correct or add to a bird's page" form: anyone says what is wrong or missing in the part
+# "The bird" of a bird's page on Wingsearch, in its facts, its sources, its map or its picture.
+#
+# What comes in through this form is material for a page and never a page: a page is changed
+# where its sources are, read and passed there, and taken in by the repository's one way in
+# (scripts/bird-side/README.md).
+#
+# A link can fill two fields, by their ids: bird and card.
+# (.../issues/new?template=bird-page-correction.yml&bird=Acorn+Woodpecker&card=2)
+# The site's own link does (src/app/bird-page-forms/bird-page-forms.ts), and test/bird-page-forms.test.mjs
+# holds the link and this file to each other.
+#
+# The list of parts begins with the ten parts of a page, in the page's order and under the
+# format's own names (ORDER and PARTS in scripts/bird-side/build/page/sections.py); the same test
+# fails when the format and this file differ. The lead has no name in the format, so its line is
+# this form's. After the ten come the sources, the map and the picture.
+#
+# The label is "bird page". No form but the "Bird art" form may carry the label "bird art".
+#
+# The file is written in a small part of YAML, so that the test can read it without a YAML
+# library: text in double quotes, lists with one item a line, "|" for text of several lines.
+name: "Correct or add to a bird's page"
+description: "Say what is wrong or missing on the page about a bird on Wingsearch: a fact, a source, the map or the picture."
+title: "Bird page correction: "
+labels:
+  - "bird page"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping to get a bird's page on Wingsearch right.
+
+        What happens next:
+
+        1. The maintainer reads what you send, with the help of an AI assistant.
+        2. It is checked against the source you name for it. What holds is written into the page, in the format that every bird's page has.
+        3. You get an answer here, in this issue. Nothing on Wingsearch changes before that.
+
+        What you send may be shortened, reworded or not used.
+
+        How to write it:
+
+        - One form for one part of the page. For another part, please send the form again.
+        - **In your own words**, one fact a line. Never copy a sentence.
+        - Say where each fact is from: an address, or a book with its year and its page.
+
+        What can be used: free and open sources only. That is Wikipedia, Wikidata, a book in the public domain, or another page that is in the public domain or under CC0, CC BY or CC BY-SA. A page under another licence, or one that forbids copying, can be named as a link, and nothing of it is copied. Nothing of the Cornell Lab's sites (eBird, All About Birds) is on a page but links.
+
+        **This issue is public, and so is everything you put into it. Please put nothing private here.**
+
+        More about what is asked and what happens to it: [Bird pages, "Proposing or correcting a bird's page"](https://github.com/navarog/wingsearch/blob/master/CONTRIBUTING.md#proposing-or-correcting-a-birds-page).
+  - type: input
+    id: bird
+    attributes:
+      label: "Which bird?"
+      description: "The bird's name as its Wingspan card prints it."
+      placeholder: "Acorn Woodpecker"
+    validations:
+      required: true
+  - type: input
+    id: card
+    attributes:
+      label: "Number of the bird's page on Wingsearch"
+      description: "The number at the end of the address of the bird's page, for example 2 in navarog.github.io/wingsearch/card/2. Leave it empty if you do not know it."
+    validations:
+      required: false
+  - type: dropdown
+    id: part
+    attributes:
+      label: "Which part of the page?"
+      description: "The page's parts under their headings, then its list of sources, its map and its picture."
+      options:
+        - "The first lines, about the bird as a whole"
+        - "Its size"
+        - "Habitat"
+        - "Food"
+        - "Nesting"
+        - "Behaviour"
+        - "Range"
+        - "Conservation"
+        - "Fun facts"
+        - "Its names"
+        - "The sources"
+        - "The map"
+        - "The picture"
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: "What the page says now"
+      description: "The line as the page has it. Leave it empty if you are adding something the page does not have."
+    validations:
+      required: false
+  - type: textarea
+    id: should
+    attributes:
+      label: "What it should say"
+      description: "In your own words, one fact a line. For the map: the place that is missing or wrongly filled. For the picture: what is wrong with it, or the picture that should be there."
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: "Where that is from"
+      description: "The source of each fact, one a line, each with its kind. A Wikipedia article: its address. A Wikidata item: its address. A book in the public domain: its title, its year, the page, and where its scan is. Another page: its address and the licence that page states."
+      placeholder: "Wikipedia article: https://en.wikipedia.org/wiki/Acorn_woodpecker"
+    validations:
+      required: true
+  - type: dropdown
+    id: licence
+    attributes:
+      label: "If a source is another page: its licence"
+      description: "Only where one of your sources is something else than a Wikipedia article, a Wikidata item or a book in the public domain. Choose what that page states about itself, and everything that applies if there are several such pages. A page that is not free can still be named as a link; nothing of it is copied."
+      multiple: true
+      options:
+        - "Public domain"
+        - "CC0"
+        - "CC BY"
+        - "CC BY-SA"
+        - "I do not know"
+    validations:
+      required: false
+  - type: textarea
+    id: plate
+    attributes:
+      label: "An old plate or painting of the bird"
+      description: "Optional. Wingsearch shows old plates and paintings that are in the public domain or under a free licence, as they are. Give the picture's address, who painted it, the work it is from and its year, where the scan is from, the licence as that page states it, and why the picture is free. A picture that you made yourself goes with the Bird art form instead: https://github.com/navarog/wingsearch/issues/new?template=bird-art.yml"
+    validations:
+      required: false
+  - type: checkboxes
+    id: statements
+    attributes:
+      label: "Your statements"
+      description: "All three are needed: what you send cannot be used without them."
+      options:
+        - label: "The facts are in my own words, and no sentence is copied"
+          required: true
+        - label: "Each fact names where it is from"
+          required: true
+        - label: "I know that this issue is public"
+          required: true

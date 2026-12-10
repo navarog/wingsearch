@@ -21,9 +21,6 @@
         <app-stats [mobile]="false" [statsControls]="query.stats"
         (statsChange)="onStatsChange($event)"></app-stats>
       }
-      <!-- The language, at the end of the row, before the arrow that opens the filters. It stops
-           its own clicks, like everything in the title. -->
-      <app-language-picker [language]="language" (pick)="languageChange($event)"></app-language-picker>
     </mat-panel-title>
   </mat-expansion-panel-header>
   <!-- Below 600px the header has no room for the stats bar, so it renders here instead: its own
@@ -253,6 +250,9 @@
           }
         </div>
       </div>
+      <!-- The language, where the language select stood: among the filters, so that the panel's
+           header holds no control of it and a press on the header only opens and closes the filters. -->
+      <app-language-picker [language]="language" (pick)="languageChange($event)"></app-language-picker>
       <div class="expansion-wrapper">
         <mat-form-field>
           <mat-label appWords="Expansions"></mat-label>

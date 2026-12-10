@@ -50,6 +50,13 @@ in its line under "held". The count is here because nothing else made anyone rea
 record was written for the pack that said nothing of versions while its page listed two, the
 current one with the words "higher resolution, color, brightness".
 
+A page can state a licence in the words of the one who holds the copyright: "I, the copyright holder
+of this work, hereby publish it under the following license". Whom such a licence asks to be named is
+then for the page's author field to say, or it is the account that put the file there, and the import
+holds a record to that where the record quotes those words ("read.licence"). The import reads no
+page, so this script does: a record with a licence whose fetched page has those words has to quote
+them. A record without a licence is not asked: such a plate rests on a ground, or is held back.
+
 Words that a record quotes from the plate itself ("on": "plate": the line that names who drew it,
 the name under the bird) are printed in the picture and in no text. This script counts them and
 does not read them; they are for a reader with the picture at hand.
@@ -71,6 +78,9 @@ ARCHIVE_RECORD = 'https://archive.org/metadata/'
 COMMONS_FILE = 'https://commons.wikimedia.org/wiki/File:'
 # A field of a book's record that says something about rights: by its name, or by what it holds.
 ABOUT_RIGHTS = re.compile(r'copyright|rights|licen[cs]e|public domain|\(c\)|©', re.I)
+# The words in which the holder of a copyright licenses their own work, as a page of Wikimedia Commons
+# has them, without their spaces (as squash() leaves a page's words) and in small letters.
+THE_HOLDER_SPEAKS = 'i,thecopyrightholderofthiswork'
 
 
 def page_words(raw):
@@ -243,11 +253,33 @@ def main():
                             f'a record gives the number where there is more than one, and whoever writes it reads what the entry of the '
                             f'current version says ({address})')
 
+    # A licence that its page states in the copyright holder's own words is quoted in those words, so that
+    # the import can hold the record to whom such a licence asks to be named.
+    licensed = holders = 0
+    for key, record in records.items():
+        address = record['fetched']['page']['address']
+        if not record.get('licence') or address.startswith(ARCHIVE_RECORD) or address not in by_address:
+            continue
+        licensed += 1
+        if address not in words_of:
+            words_of[address] = squash(page_words(by_address[address].read_bytes()))
+        if THE_HOLDER_SPEAKS not in words_of[address].lower():
+            continue
+        holders += 1
+        quoted = [squash(entry.get('words', '')).lower() for entry in (record.get('read') or {}).get('licence', [])]
+        if not any(THE_HOLDER_SPEAKS in words for words in quoted):
+            problems.append(f'{key} read.licence: the fetched page states its licence in the words "I, the copyright holder of this work", '
+                            f'and the record does not quote them. Whom such a licence asks to be named is for the page\'s author field '
+                            f'to say, or it is the account that put the file there ("licence.holder"), and the import holds the record '
+                            f'to that only where those words are quoted ({address})')
+
     if problems:
         sys.exit('\n'.join(problems) + f'\n{len(problems)} problem(s).')
     print(f'{len(table)} files are there with the size and SHA-256 of their rows; '
           f'{checked} quoted passages are on the pages and in the records they name. '
           f'{on_the_plates(records)} more are quoted from the plates themselves, which this does not read. '
+          f'{licensed} pages of plates under a licence were read for the words of a copyright holder\'s own licence, '
+          f'and the {holders} that have them are quoted with them. '
           f'{histories} file histories list the number of versions their records say.')
 
 

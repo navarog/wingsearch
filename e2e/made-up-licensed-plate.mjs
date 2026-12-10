@@ -1,16 +1,27 @@
-// A second plate that does not exist, for the tests: one that rests on a licence alone. Every
-// licensed plate of the pack today is under CC BY 2.0 beside a public-domain ground, so nothing
-// real shows the two other things the pack allows: a plate with no public-domain ground at all,
-// and a licence that asks that a changed picture is offered under the same licence (CC BY-SA 4.0).
-// test/plates.test.mjs gives this record and a flat picture to scripts/plates/import-plates.py and
-// expects the credit below; e2e/plates-licence.spec.ts serves that credit in the place of a real
-// plate's and expects the page and the list of credits to show it. Nothing here is shipped: the
-// museum, the photographer and the addresses are invented.
+// Plates that do not exist, for the tests: pictures that rest on a licence, or on their maker's
+// CC0, and on no public-domain ground of an old book. Every licensed plate of the pack today is
+// under CC BY 2.0 beside a public-domain ground, so nothing real shows what else the pack can take:
+//
+//   LICENSED       a museum's scan under CC BY-SA 4.0, with no ground at all
+//   OWN_WORK       a person's own picture under CC BY-SA 3.0, whose page also offers the GNU Free
+//                  Documentation License and older versions, gives a title and carries a copyright
+//                  notice; this site's picture of it is offered under CC BY-SA 4.0
+//   EDITED         the same picture, edited after the cut
+//   BY_ACCOUNT     a person's own picture whose page names the holder only as an account
+//   ATTRIBUTION    a person's own picture under CC BY 4.0
+//   WAIVED         a picture whose maker gave up their rights in it with CC0 1.0
+//
+// test/plates.test.mjs gives each record and a flat picture to scripts/plates/import-plates.py and
+// expects the credit beside it; the browser tests serve those credits in the place of a real
+// plate's and expect the page and the list of credits to show them. Nothing here is shipped: the
+// museum, the people, the site and the addresses are invented.
 import { MADE_UP_ID, MADE_UP_RECORD } from './made-up-plate.mjs'
 
 // The same card as the other made-up plate: it has a plate of its own in the pack, which is what
 // makes the site ask for a picture and a credit there at all.
 export const LICENSED_ID = MADE_UP_ID
+
+const BY_SA_4 = { name: 'CC BY-SA', version: '4.0', url: 'https://creativecommons.org/licenses/by-sa/4.0/' }
 
 export const LICENSED_RECORD = {
     bird: MADE_UP_RECORD.bird,
@@ -28,6 +39,10 @@ export const LICENSED_RECORD = {
         version: '4.0',
         url: 'https://creativecommons.org/licenses/by-sa/4.0/',
         author: 'Pat Sample, Example Museum',
+        // What a ShareAlike licence adds: the licence this site's picture is offered under, which
+        // is the import's rule and not the record's choice, and what was looked at first.
+        offered: 'CC BY-SA 4.0',
+        freer: 'No scan of this plate in the public domain or under CC BY was found: the museum holds the only copy of the book.',
     },
     fetched: {
         page: { address: 'https://museum.example/objects/123/plate-12', sha256: '3'.repeat(64) },
@@ -47,8 +62,8 @@ export const LICENSED_RECORD = {
     },
 }
 
-// What the import makes of that record: the plate's entry in plates.json. No ground, and
-// "sameLicence" because the licence asks that the cut picture is offered under it too.
+// What the import makes of that record: the plate's entry in plates.json. No ground, and "offered"
+// because the licence asks that a changed picture is offered under ShareAlike too.
 export const LICENSED_CREDIT = {
     artist: 'Ann Example',
     work: 'A Made-Up History of Shore Birds',
@@ -60,6 +75,227 @@ export const LICENSED_CREDIT = {
         version: '4.0',
         url: 'https://creativecommons.org/licenses/by-sa/4.0/',
         author: 'Pat Sample, Example Museum',
-        sameLicence: true,
+        offered: BY_SA_4,
     },
+}
+
+// A person's own picture, of our own time: no plate of an old book. Its page is one such as a
+// site that people put their own work on has: an author field, a source field that says "Own
+// work", and a licensing part with two offers, the GNU Free Documentation License and one tag of
+// Creative Commons Attribution-ShareAlike with four versions. The picture is taken under the
+// Creative Commons one, in the newest of those versions.
+export const OWN_WORK_RECORD = {
+    bird: MADE_UP_RECORD.bird,
+    scientific: MADE_UP_RECORD.scientific,
+    artist: 'Pat Sample',
+    date: '2011',
+    source: { name: 'Example Bird Art', page: 'https://birdart.example/pictures/bittern-in-the-reeds' },
+    scan: { page: 'https://birdart.example/pictures/bittern-in-the-reeds' },
+    licence: {
+        name: 'CC BY-SA',
+        version: '3.0',
+        url: 'https://creativecommons.org/licenses/by-sa/3.0/',
+        author: 'Pat Sample',
+        of: 'picture',
+        title: 'Bittern in the Reeds',
+        notice: '© 2011 Pat Sample',
+        offered: 'CC BY-SA 4.0',
+        freer: 'The plates of this bird that are in the public domain show it standing; none shows the bird among reeds, and no picture under CC0 or CC BY was found.',
+    },
+    fetched: {
+        page: { address: 'https://birdart.example/pictures/bittern-in-the-reeds', sha256: '5'.repeat(64) },
+        rendition: { address: 'https://birdart.example/files/bittern-in-the-reeds-960.jpg', sha256: '6'.repeat(64) },
+    },
+    read: {
+        artist: [{ field: 'Author', words: 'Pat Sample' }],
+        date: [{ field: 'Date', words: '14 May 2011' }],
+        licence: [
+            { field: 'Licensing', words: 'This file is licensed under the Creative Commons Attribution-Share Alike 3.0 Unported, 2.5 Generic, 2.0 Generic and 1.0 Generic license.' },
+            { field: 'Licensing', words: 'Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License' },
+        ],
+        licenceAuthor: [{ field: 'Author', words: 'Pat Sample' }],
+        licenceTitle: [{ field: 'Title', words: 'Bittern in the Reeds' }],
+        licenceNotice: [{ field: 'Description', words: 'Watercolour on paper. © 2011 Pat Sample' }],
+    },
+    pageSays: {
+        artist: 'Pat Sample',
+        date: '14 May 2011',
+        licence: 'GFDL | CC-BY-SA-3.0,2.5,2.0,1.0',
+    },
+}
+
+export const OWN_WORK_CREDIT = {
+    artist: 'Pat Sample',
+    year: '2011',
+    source: 'Example Bird Art',
+    page: 'https://birdart.example/pictures/bittern-in-the-reeds',
+    licence: {
+        name: 'CC BY-SA',
+        version: '3.0',
+        url: 'https://creativecommons.org/licenses/by-sa/3.0/',
+        author: 'Pat Sample',
+        of: 'picture',
+        title: 'Bittern in the Reeds',
+        notice: '© 2011 Pat Sample',
+        offered: BY_SA_4,
+    },
+}
+
+/**
+ * That picture, edited after the cut: its painted background was taken away and the cut edge of
+ * its perch fades. `cut` is the picture as the cutter made it and `edited` the pack's file, each as
+ * { bytes, sha256 }. The masks are named and pinned as the import asks; it reads no mask.
+ */
+export const editedRecord = (cut, edited) => ({
+    ...structuredClone(OWN_WORK_RECORD),
+    picture: cut,
+    edit: {
+        outcome: 'remove-background',
+        why: 'The bird stands before a painted wash of reeds, which the cut keeps as a block.',
+        ops: [{ op: 'remove-background', keep: ['bird', 'perch'] }, { op: 'fade', edge: 'bottom', mask: 'perch' }],
+        masks: {
+            bird: { file: `${LICENSED_ID}.bird.png`, sha256: '7'.repeat(64) },
+            perch: { file: `${LICENSED_ID}.perch.png`, sha256: '8'.repeat(64) },
+        },
+        credit: 'Edited for Wingsearch: background removed, edges softened',
+        picture: edited,
+    },
+})
+
+export const EDITED_CREDIT = { ...OWN_WORK_CREDIT, edited: ['background removed', 'edges softened'] }
+
+// A person's own picture whose page names the holder of the copyright only as the account that
+// put the file there: the licence stands in the words "I, the copyright holder of this work", the
+// source field says "Own work", and nothing else on the page speaks against it.
+export const BY_ACCOUNT_RECORD = {
+    bird: MADE_UP_RECORD.bird,
+    scientific: MADE_UP_RECORD.scientific,
+    artist: 'Reedpainter',
+    date: '2019',
+    source: { name: 'Example Bird Art', page: 'https://birdart.example/pictures/bittern-at-dusk' },
+    scan: { page: 'https://birdart.example/pictures/bittern-at-dusk' },
+    licence: {
+        name: 'CC BY-SA',
+        version: '4.0',
+        url: 'https://creativecommons.org/licenses/by-sa/4.0/',
+        author: 'Reedpainter',
+        of: 'picture',
+        holder: 'account',
+        offered: 'CC BY-SA 4.0',
+        freer: 'No picture of this bird at dusk was found in the public domain, under CC0 or under CC BY.',
+    },
+    fetched: {
+        page: { address: 'https://birdart.example/pictures/bittern-at-dusk', sha256: '9'.repeat(64) },
+        rendition: { address: 'https://birdart.example/files/bittern-at-dusk-960.jpg', sha256: 'a'.repeat(64) },
+    },
+    read: {
+        artist: [{ field: 'File history', words: 'Uploaded by Reedpainter' }],
+        date: [{ field: 'Date', words: '2019' }],
+        licence: [{ field: 'Licensing', words: 'I, the copyright holder of this work, hereby publish it under the following license: Creative Commons Attribution-Share Alike 4.0 International' }],
+        licenceAuthor: [{ field: 'File history', words: 'Uploaded by Reedpainter' }],
+        ownWork: [{ field: 'Source', words: 'Own work' }],
+    },
+    pageSays: {
+        artist: 'Reedpainter',
+        date: '2019',
+        licence: 'CC-BY-SA-4.0',
+    },
+}
+
+export const BY_ACCOUNT_CREDIT = {
+    artist: 'Reedpainter',
+    year: '2019',
+    source: 'Example Bird Art',
+    page: 'https://birdart.example/pictures/bittern-at-dusk',
+    licence: {
+        name: 'CC BY-SA',
+        version: '4.0',
+        url: 'https://creativecommons.org/licenses/by-sa/4.0/',
+        author: 'Reedpainter',
+        of: 'picture',
+        offered: BY_SA_4,
+    },
+}
+
+// A person's own picture under a licence that asks for credit and for nothing on a changed picture.
+export const ATTRIBUTION_RECORD = {
+    bird: MADE_UP_RECORD.bird,
+    scientific: MADE_UP_RECORD.scientific,
+    artist: 'Pat Sample',
+    date: '2020',
+    source: { name: 'Example Bird Art', page: 'https://birdart.example/pictures/bittern-calling' },
+    scan: { page: 'https://birdart.example/pictures/bittern-calling' },
+    licence: {
+        name: 'CC BY',
+        version: '4.0',
+        url: 'https://creativecommons.org/licenses/by/4.0/',
+        author: 'Pat Sample',
+        of: 'picture',
+    },
+    fetched: {
+        page: { address: 'https://birdart.example/pictures/bittern-calling', sha256: 'b'.repeat(64) },
+        rendition: { address: 'https://birdart.example/files/bittern-calling-960.jpg', sha256: 'c'.repeat(64) },
+    },
+    read: {
+        artist: [{ field: 'Author', words: 'Pat Sample' }],
+        date: [{ field: 'Date', words: '2020' }],
+        licence: [{ field: 'Licensing', words: 'This file is licensed under the Creative Commons Attribution 4.0 International license.' }],
+        licenceAuthor: [{ field: 'Author', words: 'Pat Sample' }],
+    },
+    pageSays: {
+        artist: 'Pat Sample',
+        date: '2020',
+        licence: 'CC-BY-4.0',
+    },
+}
+
+export const ATTRIBUTION_CREDIT = {
+    artist: 'Pat Sample',
+    year: '2020',
+    source: 'Example Bird Art',
+    page: 'https://birdart.example/pictures/bittern-calling',
+    licence: {
+        name: 'CC BY',
+        version: '4.0',
+        url: 'https://creativecommons.org/licenses/by/4.0/',
+        author: 'Pat Sample',
+        of: 'picture',
+    },
+}
+
+// A picture whose maker gave up their rights in it: no licence, and a ground of its own.
+export const WAIVED_RECORD = {
+    bird: MADE_UP_RECORD.bird,
+    scientific: MADE_UP_RECORD.scientific,
+    artist: 'Pat Sample',
+    date: '2022',
+    source: { name: 'Example Bird Art', page: 'https://birdart.example/pictures/bittern-in-winter' },
+    scan: { page: 'https://birdart.example/pictures/bittern-in-winter' },
+    ground: 'cc0',
+    evidence: {
+        maker: 'Pat Sample',
+        read: 'the licensing part of the picture\'s page, and its author field',
+    },
+    fetched: {
+        page: { address: 'https://birdart.example/pictures/bittern-in-winter', sha256: 'd'.repeat(64) },
+        rendition: { address: 'https://birdart.example/files/bittern-in-winter-960.jpg', sha256: 'e'.repeat(64) },
+    },
+    read: {
+        artist: [{ field: 'Author', words: 'Pat Sample' }],
+        date: [{ field: 'Date', words: '2022' }],
+        cc0: [{ field: 'Licensing', words: 'This file is made available under the Creative Commons CC0 1.0 Universal Public Domain Dedication.' }],
+    },
+    pageSays: {
+        artist: 'Pat Sample',
+        date: '2022',
+        licence: 'CC-Zero',
+    },
+}
+
+export const WAIVED_CREDIT = {
+    artist: 'Pat Sample',
+    year: '2022',
+    source: 'Example Bird Art',
+    page: 'https://birdart.example/pictures/bittern-in-winter',
+    ground: 'cc0',
 }

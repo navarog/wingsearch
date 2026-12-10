@@ -19,10 +19,11 @@ import { PagePlateComponent } from '../page-plate/page-plate.component'
 import { PagePlates, Plate } from '../page-plate/page-plates.service'
 import { ABOUT_A_SCENE, ABOUT_THE_PICTURES, PlateCreditsDialogComponent } from './plate-credits-dialog.component'
 import {
-  ARTIST_DIED, EDITED_LINE, EDITED_WORDS, GROUND_TEXT, LICENCE_LINE, NAME_OF_ANOTHER, PlateCredit, PlateCredits, PlateLicence, RIGHTS_NONE,
-  RIGHTS_NOTICE,
-  SAME_LICENCE, SCAN_VIA, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, licenceName, licenceWords, scanWords, sceneWords,
-  shownGroundFacts,
+  ARTIST_DIED, CUT_TO_THE_CARD, EDITED_LINE, EDITED_WORDS, GROUND_TEXT, LICENCE_LINES, NAME_OF_ANOTHER, OFFERED_UNDER, PlateCredit,
+  PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
+  SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, licenceInEnglish, licenceKey, licenceName,
+  licenceWords,
+  scanWords, sceneWords, shownGroundFacts,
 } from './plates.service'
 import PlatesFile from '../../assets/data/plates.json'
 import BoxesFile from '../../assets/data/plate-boxes.json'
@@ -36,14 +37,41 @@ const card = (name: string): BirdCard => initialState.birdCards.find(c => c['Com
 const state = (assetPack: string, extra: Partial<AppState> = {}) => ({ app: { ...initialState, assetPack, ...extra } })
 // The line of a plate whose scan is under a licence that asks for credit, as both places print it.
 const LICENSED_LINE = 'Adapted (cut to the card) from a scan by Biodiversity Heritage Library under CC BY 2.0.'
-// A plate that does not exist: a museum's photograph under a licence that asks for the same licence, and no ground.
+// The key of that line in the translators' sheet: a scan, without a title.
+const LICENCE_LINE = LICENCE_LINES.scan.plain
+// Plates that do not exist. A museum's photograph under a ShareAlike licence, and no ground: this site's picture of
+// it is offered under that licence too.
+const BY_SA_4 = { name: 'CC BY-SA', version: '4.0', url: 'https://creativecommons.org/licenses/by-sa/4.0/' }
+const BY_SA_3_TEXT = 'https://creativecommons.org/licenses/by-sa/3.0/'
+// That picture's line as both places print it, cut and edited.
+const OWN_LINE = 'Adapted (cut to the card) from "Bittern in the Reeds", a picture by Pat Sample, under CC BY-SA 3.0. '
+  + '© 2011 Pat Sample. This adapted picture is offered under CC BY-SA 4.0.'
+const EDITED_OWN_LINE = OWN_LINE.replace('(cut to the card)', '(cut to the card, background removed, edges softened)')
 const SHARED_ALIKE: PlateCredit = {
   artist: 'Ann Example', work: 'A Made-Up History of Shore Birds', year: '1862', source: 'Example Museum', scan: 'Example Museum',
   page: 'https://museum.example/objects/123/plate-12',
+  licence: { ...BY_SA_4, author: 'Pat Sample, Example Museum', offered: BY_SA_4 },
+}
+// A person's own picture of our own time under an older ShareAlike version, with a title and a copyright notice:
+// this site's picture of it is offered under the newest version, which the credit names.
+const OWN_PICTURE: PlateCredit = {
+  artist: 'Pat Sample', year: '2011', source: 'Example Bird Art', page: 'https://birdart.example/pictures/bittern-in-the-reeds',
   licence: {
-    name: 'CC BY-SA', version: '4.0', url: 'https://creativecommons.org/licenses/by-sa/4.0/', author: 'Pat Sample, Example Museum',
-    sameLicence: true,
+    name: 'CC BY-SA', version: '3.0', url: BY_SA_3_TEXT, author: 'Pat Sample', of: 'picture',
+    title: 'Bittern in the Reeds', notice: '© 2011 Pat Sample', offered: BY_SA_4,
   },
+}
+// The same picture, edited after the cut.
+const EDITED_PICTURE: PlateCredit = { ...OWN_PICTURE, edited: ['background removed', 'edges softened'] }
+// The same picture where the cut left a painted scene out, and that one edited after the cut as well: what
+// this site changed is everything in the brackets, in the order it was done.
+const SCENE_PICTURE: PlateCredit = { ...OWN_PICTURE, scene: 'removed' }
+const SCENE_OWN_LINE = OWN_LINE.replace('(cut to the card)', '(cut to the card, painted scene removed)')
+const SCENE_AND_EDIT: PlateCredit = { ...SCENE_PICTURE, edited: ['edges softened'] }
+const SCENE_AND_EDIT_LINE = OWN_LINE.replace('(cut to the card)', '(cut to the card, painted scene removed, edges softened)')
+// A picture whose maker gave up their rights in it.
+const WAIVED: PlateCredit = {
+  artist: 'Pat Sample', year: '2022', source: 'Example Bird Art', page: 'https://birdart.example/pictures/bittern-in-winter', ground: 'cc0',
 }
 
 describe('historical plates', () => {
@@ -118,57 +146,158 @@ describe('historical plates', () => {
         expect(scanWords(scanned, broken)).withContext(broken).toEqual(['Biodiversity Heritage Library, via ', ''])
     })
 
-    // The line of a licence is a sentence around a link too: the licence's name, which leads to its text.
+    // The line of a licence is a sentence around links too: the licence's name, which leads to its text, and for a
+    // ShareAlike licence the name of the licence this site's picture is offered under.
     describe('licenceWords()', () => {
-      const licence: PlateLicence = {
-        name: 'CC BY', version: '2.0', url: 'https://creativecommons.org/licenses/by/2.0/', author: 'Biodiversity Heritage Library',
+      const english = (words: string) => words
+      const scanned: Pick<PlateCredit, 'licence' | 'edited'> = {
+        licence: {
+          name: 'CC BY', version: '2.0', url: 'https://creativecommons.org/licenses/by/2.0/', author: 'Biodiversity Heritage Library',
+        },
+      }
+      const whole = (credit: Pick<PlateCredit, 'licence' | 'edited' | 'scene'>, words = english) => {
+        const { before, after, end } = licenceWords(credit, words)
+        const offered = credit.licence.offered ? `[${licenceName(credit.licence.offered)}]` : ''
+        return `${before}[${licenceName(credit.licence)}]${after}${offered}${end}`
       }
 
       it('names the licence by its short name and version', () => {
-        expect(licenceName(licence)).toBe('CC BY 2.0')
+        expect(licenceName(scanned.licence)).toBe('CC BY 2.0')
         expect(licenceName(SHARED_ALIKE.licence)).toBe('CC BY-SA 4.0')
+        expect(licenceName(OWN_PICTURE.licence.offered)).toBe('CC BY-SA 4.0')
       })
 
-      it('puts whom the licence asks to be named, and that the plate was cut, around the licence\'s name', () => {
-        expect(licenceWords(licence, LICENCE_LINE, SAME_LICENCE))
-          .toEqual(['Adapted (cut to the card) from a scan by Biodiversity Heritage Library under ', '.'])
-        // A language puts the two names where its sentence needs them.
-        expect(licenceWords(licence, 'Lizenz des Scans: {licence}, von {author}. Bearbeitet (zugeschnitten).', SAME_LICENCE))
-          .toEqual(['Lizenz des Scans: ', ', von Biodiversity Heritage Library. Bearbeitet (zugeschnitten).'])
-      })
-
-      it('says that the cut picture is under the same licence where the licence asks for that, and only there', () => {
-        expect(licenceWords(SHARED_ALIKE.licence, LICENCE_LINE, SAME_LICENCE)).toEqual([
-          'Adapted (cut to the card) from a scan by Pat Sample, Example Museum under ',
-          '. This cut picture is offered under the same licence.',
-        ])
-        expect(licenceWords(SHARED_ALIKE.licence, LICENCE_LINE, 'Dieses Bild steht unter derselben Lizenz.')[1])
-          .toBe('. Dieses Bild steht unter derselben Lizenz.')
-        expect(licenceWords(licence, LICENCE_LINE, SAME_LICENCE).join('')).not.toContain('same licence')
-      })
-
-      // The credit a licence asks for is not left short of the licence or of the name.
-      it('does not use a translation that has lost the licence or the name', () => {
-        const lost = ['Lizenz: {licence}', 'Dank an {author}', '{licence} {licence} {author}', '{lizenz}, {author}', '']
-        for (const broken of lost)
-          expect(licenceWords(licence, broken, SAME_LICENCE)).withContext(broken)
-            .toEqual(['Adapted (cut to the card) from a scan by Biodiversity Heritage Library under ', '.'])
-      })
-
-      it('prints a name as it is written, whatever is in it', () => {
-        expect(licenceWords({ ...licence, author: 'A $& B {licence} $1' }, LICENCE_LINE, SAME_LICENCE)[0])
-          .toBe('Adapted (cut to the card) from a scan by A $& B {licence} $1 under ')
-      })
-
-      it('finds every licence of the manifest among the two the site owner allowed, with the address of its text', () => {
-        const texts: Record<string, string> = {
-          'CC BY 2.0': 'https://creativecommons.org/licenses/by/2.0/',
-          'CC BY-SA 4.0': 'https://creativecommons.org/licenses/by-sa/4.0/',
+      it('puts whom the licence asks to be named, and what this site changed, around the licence\'s name', () => {
+        expect(licenceWords(scanned, english))
+          .toEqual({ before: 'Adapted (cut to the card) from a scan by Biodiversity Heritage Library under ', after: '.', end: '' })
+        // A language puts the names where its sentence needs them, and says what was changed in its own words.
+        const german: Record<string, string> = {
+          [LICENCE_LINE]: 'Lizenz des Scans: {licence}, von {author}. Bearbeitet ({what}).',
+          [CUT_TO_THE_CARD]: 'auf die Karte zugeschnitten',
         }
+        expect(licenceWords(scanned, text => german[text] ?? text)).toEqual({
+          before: 'Lizenz des Scans: ', after: ', von Biodiversity Heritage Library. Bearbeitet (auf die Karte zugeschnitten).', end: '',
+        })
+      })
+
+      it('has a sentence for a scan and one for a person\'s own picture, each with a title and without', () => {
+        const { licence } = OWN_PICTURE
+        expect(licenceKey(scanned.licence)).toBe('Adapted ({what}) from a scan by {author} under {licence}.')
+        expect(licenceKey({ ...scanned.licence, title: 'Plate 12' }))
+          .toBe('Adapted ({what}) from "{title}", a scan by {author}, under {licence}.')
+        expect(licenceKey({ ...licence, title: undefined })).toBe('Adapted ({what}) from a picture by {author} under {licence}.')
+        expect(licenceKey(licence)).toBe('Adapted ({what}) from "{title}", a picture by {author}, under {licence}.')
+        expect(whole({ licence: { ...scanned.licence, title: 'Plate 12' } }))
+          .toBe('Adapted (cut to the card) from "Plate 12", a scan by Biodiversity Heritage Library, under [CC BY 2.0].')
+        expect(whole({ licence: { ...licence, title: undefined, notice: undefined, offered: undefined } }))
+          .toBe('Adapted (cut to the card) from a picture by Pat Sample under [CC BY-SA 3.0].')
+      })
+
+      it('prints the copyright notice of the page as the page writes it, after the sentence', () => {
+        const { licence } = OWN_PICTURE
+        expect(whole({ licence: { ...licence, offered: undefined } }))
+          .toBe('Adapted (cut to the card) from "Bittern in the Reeds", a picture by Pat Sample, under [CC BY-SA 3.0]. © 2011 Pat Sample.')
+        // A notice that ends its own sentence gets no second full stop.
+        expect(whole({ licence: { ...licence, offered: undefined, notice: 'Copyright 2011 Pat Sample. All rights reserved.' } }))
+          .toBe('Adapted (cut to the card) from "Bittern in the Reeds", a picture by Pat Sample, under [CC BY-SA 3.0]. '
+            + 'Copyright 2011 Pat Sample. All rights reserved.')
+      })
+
+      it('names the licence this site\'s picture is offered under where the licence is a ShareAlike one, and only there', () => {
+        expect(licenceWords(SHARED_ALIKE, english)).toEqual({
+          before: 'Adapted (cut to the card) from a scan by Pat Sample, Example Museum under ',
+          after: '. This adapted picture is offered under ',
+          end: '.',
+        })
+        // A source under an older version: the licence of this site's picture is named, and it is another one.
+        expect(whole(OWN_PICTURE)).toBe(OWN_LINE.replace(/CC BY-SA \d\.0/g, name => `[${name}]`))
+        for (const credit of [SHARED_ALIKE, OWN_PICTURE, EDITED_PICTURE, scanned])
+          expect(whole(credit)).not.toContain('same licence')
+        expect(licenceWords(scanned, english).end).toBe('')
+        expect(whole(scanned)).not.toContain('offered')
+        // A language puts the licence's name where its sentence needs it.
+        const german = (text: string) => text === OFFERED_UNDER ? 'Unter {licence} wird dieses bearbeitete Bild angeboten.' : text
+        expect(licenceWords(SHARED_ALIKE, german)).toEqual({
+          before: 'Adapted (cut to the card) from a scan by Pat Sample, Example Museum under ',
+          after: '. Unter ',
+          end: ' wird dieses bearbeitete Bild angeboten.',
+        })
+        // And one that has lost the name's place is not used.
+        expect(licenceWords(SHARED_ALIKE, text => text === OFFERED_UNDER ? 'Dieses Bild steht unter derselben Lizenz.' : text))
+          .toEqual(licenceWords(SHARED_ALIKE, english))
+      })
+
+      // A painted scene that the cut left out is a change of the picture too. Under a licence it is said
+      // where everything this site changed is said, in the brackets, and the sentence a plate without a
+      // licence has for it ("Edited for Wingsearch: painted scene removed.") is not said beside it: the
+      // credit would say in two lines what the licence asks to be said, and the licence's line less than was done.
+      it('says in the brackets that a painted scene was left out of a licensed picture, and gives the scene no line of its own', () => {
+        expect(SCENE_CHANGED.removed).toBe('painted scene removed')
+        expect(whole(SCENE_PICTURE)).toBe(SCENE_OWN_LINE.replace(/CC BY-SA \d\.0/g, name => `[${name}]`))
+        expect(sceneWords(SCENE_PICTURE, english)).toBe('')
+        // The order is the order it was done in: the cut, the scene the cut left out, the edit after the cut.
+        expect(whole(SCENE_AND_EDIT)).toBe(SCENE_AND_EDIT_LINE.replace(/CC BY-SA \d\.0/g, name => `[${name}]`))
+        expect(editedLine(SCENE_AND_EDIT, english)).toBe('')
+        // Without a licence the same plate has its sentence, and no brackets to say it in.
+        expect(sceneWords({ scene: 'removed' }, english)).toBe('Edited for Wingsearch: painted scene removed.')
+        // In the reader's language, each thing by its own row; and marked as English where every row is.
+        const german: Record<string, string> = { 'painted scene removed': 'gemalte Szene entfernt' }
+        expect(licenceWords(SCENE_PICTURE, text => german[text] ?? text).before)
+          .toBe('Adapted (cut to the card, gemalte Szene entfernt) from "Bittern in the Reeds", a picture by Pat Sample, under ')
+        expect(licenceInEnglish(SCENE_PICTURE, text => german[text] ?? text, true)).toBe(false)
+        expect(licenceInEnglish(SCENE_PICTURE, english, true)).toBe(true)
+      })
+
+      it('says what was done to an edited picture in the brackets, in the tool\'s words, and gives the edit no line of its own', () => {
+        expect(whole(EDITED_PICTURE)).toBe(EDITED_OWN_LINE.replace(/CC BY-SA \d\.0/g, name => `[${name}]`))
+        expect(editedLine(EDITED_PICTURE, english)).toBe('')
+        expect(editedLine({ edited: EDITED_PICTURE.edited }, english)).toBe('Edited for Wingsearch: background removed, edges softened')
+        const german: Record<string, string> = {
+          [CUT_TO_THE_CARD]: 'auf die Karte zugeschnitten', 'edges softened': 'Kanten weich gemacht',
+        }
+        expect(licenceWords(EDITED_PICTURE, text => german[text] ?? text).before)
+          .toBe('Adapted (auf die Karte zugeschnitten, background removed, Kanten weich gemacht) from "Bittern in the Reeds", '
+            + 'a picture by Pat Sample, under ')
+      })
+
+      // The credit a licence asks for is not left short of the licence, of the name, of what was changed or of the title.
+      it('does not use a translation that has lost a place', () => {
+        const lost = ['Lizenz: {licence} ({what})', 'Dank an {author} ({what})', '{licence} {licence} {author} {what}',
+          '{lizenz}, {author}, {what}', 'Lizenz des Scans: {licence}, von {author}.', '']
+        for (const broken of lost)
+          expect(licenceWords(scanned, text => text === LICENCE_LINE ? broken : text)).withContext(broken)
+            .toEqual({ before: 'Adapted (cut to the card) from a scan by Biodiversity Heritage Library under ', after: '.', end: '' })
+        const titled = LICENCE_LINES.picture.titled
+        expect(whole(OWN_PICTURE, text => text === titled ? 'Bearbeitet ({what}) nach einem Bild von {author}, unter {licence}.' : text))
+          .withContext('the title').toBe(whole(OWN_PICTURE))
+      })
+
+      it('prints a name and a title as they are written, whatever is in them', () => {
+        expect(licenceWords({ licence: { ...scanned.licence, author: 'A $& B {licence} $1' } }, english).before)
+          .toBe('Adapted (cut to the card) from a scan by A $& B {licence} $1 under ')
+        expect(licenceWords({ licence: { ...OWN_PICTURE.licence, title: '{author} $& {what}', author: '{title} $1' } }, english).before)
+          .toBe('Adapted (cut to the card) from "{author} $& {what}", a picture by {title} $1, under ')
+      })
+
+      it('says whether the line is English inside another language', () => {
+        const german = (text: string) => text === LICENCE_LINE ? 'Bearbeitet ({what}). Dank an {author}, Lizenz des Scans: {licence}' : text
+        expect(licenceInEnglish(scanned, english, false)).toBeFalse()
+        expect(licenceInEnglish(scanned, english, true)).toBeTrue()
+        expect(licenceInEnglish(scanned, german, true)).toBeFalse()
+        expect(licenceInEnglish({}, english, true)).toBeFalse()
+      })
+
+      it('finds every licence of the manifest among those the site owner allowed, with the address of its text', () => {
+        const texts: Record<string, string> = Object.fromEntries(['2.0', '2.5', '3.0', '4.0'].flatMap(version => [
+          [`CC BY ${version}`, `https://creativecommons.org/licenses/by/${version}/`],
+          [`CC BY-SA ${version}`, `https://creativecommons.org/licenses/by-sa/${version}/`],
+        ]))
         const licensed = Object.values(credits).filter(credit => credit.licence)
         expect(licensed.length).toBeGreaterThan(0)
         expect(licensed.filter(credit => texts[licenceName(credit.licence)] !== credit.licence.url)).toEqual([])
         expect(licensed.filter(credit => !credit.licence.author?.trim())).toEqual([])
+        // A picture under a ShareAlike licence says under which licence this site's picture goes out, and no other does.
+        expect(licensed.filter(credit => (credit.licence.name === 'CC BY-SA') !== (credit.licence.offered !== undefined))).toEqual([])
       })
     })
 
@@ -426,6 +555,8 @@ describe('historical plates', () => {
       // What was done to a plate after the cut is another field, and this sentence does not follow it.
       const editedAfterTheCut: PlateCredit = { ...drawn, edited: ['background removed'] }
       expect(sceneWords(editedAfterTheCut, english)).toBe('')
+      // And a picture under a licence says it in the licence's own line, with everything else this site changed.
+      expect(sceneWords({ ...drawn, scene: 'removed', licence: OWN_PICTURE.licence }, english)).toBe('')
     })
 
     it('says it in the reader\'s language', () => {
@@ -637,9 +768,9 @@ describe('historical plates', () => {
       expect(text(el.querySelector('figcaption'))).not.toMatch(/Licence|Adapted|CC BY/)
     })
 
-    // No plate of the pack rests on a licence alone, or is under a licence that asks for the same
-    // licence, so this one is made up. It has no ground, and nothing is printed in a ground's place.
-    it('credits a plate that rests on a licence alone, and says where the cut picture is under the same licence', () => {
+    // No plate of the pack rests on a licence alone, or is under a ShareAlike licence, so this one
+    // is made up. It has no ground, and nothing is printed in a ground's place.
+    it('credits a plate that rests on a licence alone, and names the licence its picture is offered under', () => {
       const robin = card('American Robin')
       const el = show(robin, { plates: { [robin.id]: SHARED_ALIKE } }, false)
 
@@ -647,13 +778,63 @@ describe('historical plates', () => {
         'Ann Example · A Made-Up History of Shore Birds · 1862',
         'Scan: Example Museum, via Example Museum',
         'Adapted (cut to the card) from a scan by Pat Sample, Example Museum under CC BY-SA 4.0. '
-          + 'This cut picture is offered under the same licence.',
+          + 'This adapted picture is offered under CC BY-SA 4.0.',
       ])
       expect(el.querySelector('figcaption .ground')).toBeNull()
       expect(text(el.querySelector('figcaption'))).not.toContain('Public domain')
-      const licence = el.querySelector<HTMLAnchorElement>('figcaption .licence a')
-      expect(text(licence)).toBe('CC BY-SA 4.0')
-      expect(licence.href).toBe('https://creativecommons.org/licenses/by-sa/4.0/')
+      const links = Array.from(el.querySelectorAll<HTMLAnchorElement>('figcaption .licence a'))
+      expect(links.map(text)).toEqual(['CC BY-SA 4.0', 'CC BY-SA 4.0'])
+      expect(links.map(link => link.href)).toEqual([BY_SA_4.url, BY_SA_4.url])
+      expect(links.map(link => link.className)).toEqual(['', 'offered'])
+    })
+
+    // A person's own picture under an older ShareAlike version, edited after the cut: who made it, its title,
+    // the licence it is under, the notice its page carries, what this site did to it, and the licence this
+    // site's picture is offered under, which is another one. Each licence's name is the link to its own text.
+    it('credits a person\'s own picture under an older ShareAlike version: what was done, and the licence it is offered under', () => {
+      const robin = card('American Robin')
+      const el = show(robin, { plates: { [robin.id]: EDITED_PICTURE } }, false)
+
+      expect(caption(el)).toEqual([
+        'Pat Sample · 2011',
+        'Source: Example Bird Art',
+        EDITED_OWN_LINE,
+      ])
+      // What was done is said once, in the licence's line.
+      expect(el.querySelector('figcaption .edited')).toBeNull()
+      expect(text(el.querySelector('figcaption'))).not.toMatch(/Edited for Wingsearch|same licence|Public domain/)
+      const links = Array.from(el.querySelectorAll<HTMLAnchorElement>('figcaption .licence a'))
+      expect(links.map(text)).toEqual(['CC BY-SA 3.0', 'CC BY-SA 4.0'])
+      expect(links.map(link => link.href)).toEqual([BY_SA_3_TEXT, BY_SA_4.url])
+      for (const link of links) {
+        expect(link.target).toBe('_blank')
+        expect(link.rel).toBe('noopener noreferrer')
+      }
+      expect(el.querySelector<HTMLAnchorElement>('figcaption .source a').href).toBe(EDITED_PICTURE.page)
+    })
+
+    // A licensed picture whose painted scene the cut left out: the scene is in the brackets of the licence's
+    // line, and the caption has no line "Edited for Wingsearch" of any kind.
+    it('says under a licensed picture whose painted scene was left out what was changed once, in the licence\'s line', () => {
+      const robin = card('American Robin')
+      const el = show(robin, { plates: { [robin.id]: SCENE_PICTURE } }, false)
+
+      expect(caption(el)).toEqual(['Pat Sample · 2011', 'Source: Example Bird Art', SCENE_OWN_LINE])
+      expect(el.querySelector('figcaption .scene-removed')).toBeNull()
+      expect(el.querySelector('figcaption .edited')).toBeNull()
+      expect(text(el.querySelector('figcaption'))).not.toMatch(/Edited for Wingsearch/)
+      expect(text(el.querySelector('figcaption .licence'))).toContain('(cut to the card, painted scene removed)')
+    })
+
+    // A picture whose maker gave up their rights in it: a ground of its own, and no line about a licence.
+    it('says of a picture under CC0 that its maker waived all rights in it', () => {
+      const robin = card('American Robin')
+      const el = show(robin, { plates: { [robin.id]: WAIVED } }, false)
+
+      expect(caption(el))
+        .toEqual(['Pat Sample · 2022', 'Source: Example Bird Art', 'Public domain: its maker waived all rights in it (CC0 1.0)'])
+      expect(el.querySelector('figcaption .licence')).toBeNull()
+      expect(GROUND_TEXT.cc0).toBe('Public domain: its maker waived all rights in it (CC0 1.0)')
     })
 
     it('follows a late language file in the line about the licence, in the order that language has', () => {
@@ -666,11 +847,11 @@ describe('historical plates', () => {
       expect(line()).toBe(LICENSED_LINE)
 
       store.setState(state(PLATES, { translatedContent: {
-        [LICENCE_LINE]: { Translated: 'Bearbeitet: auf die Karte zugeschnitten. Dank an {author}, Lizenz des Scans: {licence}' },
+        [LICENCE_LINE]: { Translated: 'Bearbeitet ({what}). Dank an {author}, Lizenz des Scans: {licence}' },
       } }))
       again()
 
-      expect(line()).toBe('Bearbeitet: auf die Karte zugeschnitten. Dank an Biodiversity Heritage Library, Lizenz des Scans: CC BY 2.0')
+      expect(line()).toBe('Bearbeitet (cut to the card). Dank an Biodiversity Heritage Library, Lizenz des Scans: CC BY 2.0')
       // The link is the licence's name and nothing more, wherever the sentence has it.
       expect(text(el.querySelector('figcaption .licence a'))).toBe('CC BY 2.0')
 
@@ -976,7 +1157,7 @@ describe('historical plates', () => {
         again({ language: 'de' })
         expect(mark(el, 'licence')).toEqual(['en', 'ltr'])
         again({ language: 'de', translatedContent: {
-          [LICENCE_LINE]: { Translated: 'Bearbeitet: auf die Karte zugeschnitten. Dank an {author}, Lizenz des Scans: {licence}' },
+          [LICENCE_LINE]: { Translated: 'Bearbeitet ({what}). Dank an {author}, Lizenz des Scans: {licence}' },
         } })
         expect(mark(el, 'licence')).toEqual([null, null])
         // A translation that has lost the place of the name is not used, so the line is the English one.
@@ -1339,8 +1520,9 @@ describe('historical plates', () => {
       // paragraph, the sentence about the plates whose painted scene the cutter left out: no outline
       // was marked for those, which the paragraph's fourth sentence would otherwise be read to say.
       expect(paragraphs[0]).toBe(`${ABOUT_THE_PICTURES} ${ABOUT_A_SCENE}`)
-      expect(ABOUT_THE_PICTURES).toBe('The bird pictures are plates from old bird books, all in the public domain. '
-        + 'Each was cut to the card from a scan. '
+      expect(ABOUT_THE_PICTURES).toBe('The bird pictures are plates from old bird books and, where a credit says so, '
+        + 'newer pictures by their makers, each in the public domain or under a free licence that its credit names. '
+        + 'Each was cut to the card from the scan or the picture its credit links to. '
         + 'On some, this site cut the plate again, took away a frame or a painted background, or softened a cut edge; '
         + 'the credit of such a plate says so. Where a background was taken away, a program marked the bird\'s outline and plain code '
         + 'removed the rest. Nothing was drawn, filled, repainted, recoloured or mirrored.')
@@ -1370,12 +1552,16 @@ describe('historical plates', () => {
       const paragraphs = Array.from(open().querySelectorAll('.plate-credits > p')).map(text)
 
       expect(paragraphs.length).toBe(4)
-      expect(paragraphs[2]).toBe('Where the page of a scan states a licence that asks for credit, the credit names the licence, '
-        + 'with a link to its text, and whom the licence asks to be named. Such a picture is an adapted one: it was cut to the card '
-        + 'from the scan, and nothing in it was redrawn, recoloured, flipped or retouched.')
+      expect(paragraphs[2]).toBe('Where the page of a scan or of a picture states a licence that asks for credit, '
+        + 'the credit names the licence, with a link to its text, whom the licence asks to be named, '
+        + 'and the title where the page gives one. '
+        + 'Such a picture is an adapted one: it was cut to the card, and its credit says what else this site did to it. '
+        + 'Nothing in it was drawn, filled, repainted, recoloured or mirrored. '
+        + 'Where the licence is a ShareAlike licence, this site offers its adapted picture under the licence that the credit names for it, '
+        + 'and nothing else of the site changes licence with it.')
     })
 
-    it('lists a plate that rests on a licence alone without a ground, and with the sentence about the same licence', () => {
+    it('lists a plate that rests on a licence alone without a ground, and with the licence its picture is offered under', () => {
       configure(SILHOUETTES, [PlateCreditsDialogComponent])
       const fixture = TestBed.createComponent(PlateCreditsDialogComponent)
       fixture.detectChanges()
@@ -1388,9 +1574,52 @@ describe('historical plates', () => {
         'Ann Example · A Made-Up History of Shore Birds · 1862',
         'Scan: Example Museum, via Example Museum',
         'Adapted (cut to the card) from a scan by Pat Sample, Example Museum under CC BY-SA 4.0. '
-          + 'This cut picture is offered under the same licence.',
+          + 'This adapted picture is offered under CC BY-SA 4.0.',
       ])
       expect(only.querySelector('.ground')).toBeNull()
+    })
+
+    // The row of a person's own picture says what the credit under its plate says, to the letter: the same
+    // line, with the same two links.
+    it('lists a person\'s own picture under an older ShareAlike version as the credit under its plate has it', () => {
+      configure(SILHOUETTES, [PlateCreditsDialogComponent])
+      const fixture = TestBed.createComponent(PlateCreditsDialogComponent)
+      fixture.detectChanges()
+      http.expectOne(MANIFEST).flush({ plates: { [card('American Robin').id]: EDITED_PICTURE, [card('American Avocet').id]: WAIVED } })
+      fixture.detectChanges()
+      const [avocet, robin] = rows(fixture.nativeElement)
+
+      expect(Array.from(robin.querySelectorAll('span')).map(text)).toEqual([
+        'American Robin',
+        'Pat Sample · 2011',
+        'Source: Example Bird Art',
+        EDITED_OWN_LINE,
+      ])
+      expect(robin.querySelector('.edited')).toBeNull()
+      const links = Array.from(robin.querySelectorAll<HTMLAnchorElement>('.licence a'))
+      expect(links.map(text)).toEqual(['CC BY-SA 3.0', 'CC BY-SA 4.0'])
+      expect(links.map(link => link.href)).toEqual([BY_SA_3_TEXT, BY_SA_4.url])
+      expect(links.map(link => `${link.target} ${link.rel}`)).toEqual(['_blank noopener noreferrer', '_blank noopener noreferrer'])
+      // And a picture under CC0 has its ground and no line about a licence.
+      expect(Array.from(avocet.querySelectorAll('span')).map(text)).toEqual([
+        'American Avocet', 'Pat Sample · 2022', 'Source: Example Bird Art', 'Public domain: its maker waived all rights in it (CC0 1.0)',
+      ])
+    })
+
+    // The row of a licensed picture whose painted scene was left out says what its credit under the plate says.
+    it('lists a licensed picture whose painted scene was left out with the scene in the licence\'s line, and no line of its own', () => {
+      configure(SILHOUETTES, [PlateCreditsDialogComponent])
+      const fixture = TestBed.createComponent(PlateCreditsDialogComponent)
+      fixture.detectChanges()
+      http.expectOne(MANIFEST).flush({ plates: { [card('American Robin').id]: SCENE_AND_EDIT } })
+      fixture.detectChanges()
+      const [robin] = rows(fixture.nativeElement)
+
+      expect(Array.from(robin.querySelectorAll('span')).map(text))
+        .toEqual(['American Robin', 'Pat Sample · 2011', 'Source: Example Bird Art', SCENE_AND_EDIT_LINE])
+      expect(robin.querySelector('.scene-removed')).toBeNull()
+      expect(robin.querySelector('.edited')).toBeNull()
+      expect(text(robin)).not.toMatch(/Edited for Wingsearch/)
     })
 
     it('follows a language file that arrives after the list is drawn, in the line about the licence', () => {
@@ -1403,7 +1632,8 @@ describe('historical plates', () => {
       expect(text(avocet.querySelector('.licence'))).toBe(LICENSED_LINE)
 
       store.setState(state(SILHOUETTES, { translatedContent: {
-        [LICENCE_LINE]: { Translated: 'Licencja skanu: {licence}, podziękowania dla {author}. Zmieniono: przycięto do karty.' },
+        [LICENCE_LINE]: { Translated: 'Licencja skanu: {licence}, podziękowania dla {author}. Zmieniono: {what}.' },
+        [CUT_TO_THE_CARD]: { Translated: 'przycięto do karty' },
       } }))
       fixture.detectChanges()
 
@@ -1516,7 +1746,7 @@ describe('historical plates', () => {
         [SCENE_TEXT.removed]: { Translated: 'Für Wingsearch bearbeitet: gemalte Szene entfernt.' },
         Scan: { Translated: 'Scan' },
         Source: { Translated: 'Quelle' },
-        [LICENCE_LINE]: { Translated: 'Bearbeitet: auf die Karte zugeschnitten. Dank an {author}, Lizenz des Scans: {licence}' },
+        [LICENCE_LINE]: { Translated: 'Bearbeitet ({what}). Dank an {author}, Lizenz des Scans: {licence}' },
         [EDITED_LINE]: { Translated: 'Für Wingsearch bearbeitet: {what}' },
       } })
 

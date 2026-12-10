@@ -1,32 +1,32 @@
 {
   "name": "Wingsearch",
   "short_name": "Wingsearch",
-  "theme_color": "#936e39",
-  "background_color": "#fafafa",
+  "theme_color": "#62430f",
+  "background_color": "#67c1b8",
   "display": "standalone",
   "scope": "./",
   "start_url": "./",
   "icons": [
     {
-      "src": "assets/icons/pwa/192-any.png",
+      "src": "assets/icons/pwa/192-any-perch.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "assets/icons/pwa/512-any.png",
+      "src": "assets/icons/pwa/512-any-perch.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "assets/icons/pwa/192-maskable.png",
+      "src": "assets/icons/pwa/192-maskable-perch.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "maskable"
     },
     {
-      "src": "assets/icons/pwa/512-maskable.png",
+      "src": "assets/icons/pwa/512-maskable-perch.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"

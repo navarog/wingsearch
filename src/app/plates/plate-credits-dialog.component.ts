@@ -6,7 +6,7 @@ import { map } from 'rxjs/operators'
 import { AppState, englishOnly } from '../store/app.interfaces'
 import { DEFAULT_LANGUAGE } from '../store/languages'
 import {
-  GROUND_TEXT, GroundFact, LICENCE_LINE, PlateCredit, PlateLicence, PlatesService, SAME_LICENCE, SCAN_VIA, UPSCALED, creditLine,
+  GROUND_TEXT, GroundFact, LicenceWords, PlateCredit, PlateLicence, PlatesService, SCAN_VIA, UPSCALED, creditLine,
   editedInEnglish, editedLine, groundDetail, licenceInEnglish, licenceName, licenceWords, scanWords, sceneInEnglish, sceneWords,
   shownGroundFacts,
 } from './plates.service'
@@ -15,11 +15,15 @@ import { TranslatePipe } from '../translate.pipe'
 /**
  * The list's first paragraph, a key of the `Other` translation sheet: what the pictures are, and
  * what this site did to some of them after they were cut to the card. Every part of it is a
- * sentence about the pack, which `test/plate-style.test.mjs` holds the records to. Here and not in
- * the template because it holds an apostrophe.
+ * sentence about the pack, which `test/plate-style.test.mjs` holds the records to. Its first two
+ * sentences are worded for both kinds of picture the pack can hold, a plate from an old book and a
+ * picture of our own time that its maker offers under a free licence or gave up their rights in:
+ * the first picture of the second kind changes no word. Here and not in the template because it
+ * holds an apostrophe.
  */
-export const ABOUT_THE_PICTURES = 'The bird pictures are plates from old bird books, all in the public domain. ' +
-  'Each was cut to the card from a scan. ' +
+export const ABOUT_THE_PICTURES = 'The bird pictures are plates from old bird books and, where a credit says so, ' +
+  'newer pictures by their makers, each in the public domain or under a free licence that its credit names. ' +
+  'Each was cut to the card from the scan or the picture its credit links to. ' +
   'On some, this site cut the plate again, took away a frame or a painted background, or softened a cut edge; ' +
   'the credit of such a plate says so. Where a background was taken away, a program marked the bird\'s outline and plain code ' +
   'removed the rest. Nothing was drawn, filled, repainted, recoloured or mirrored.'
@@ -51,7 +55,7 @@ export interface PlateCreditRow {
   page: string
   /** Who made the scan, where the scan's page says */
   scan?: string
-  /** The licence the scan's page states, where it states one that asks for credit */
+  /** The licence the page of the scan or of the picture states, where it states one that asks for credit */
   licence?: PlateLicence
   also?: string[]
 }
@@ -60,7 +64,7 @@ export interface PlateCreditRow {
  * The credits list, "Plate credits": every historical plate with its artist, work, year, that its
  * painted scene was left out where it was, who made
  * the scan where its page says, its source with a link to the scan's page, the licence of the scan
- * where its page states one that asks for credit, what this site did to the picture after the cut
+ * or of the picture where its page states one that asks for credit, what this site did to the picture after the cut
  * where it did anything, and the ground on which it is public domain, with the facts that ground
  * has beside it. Built from `assets/data/plates.json`, the manifest
  * `test/plates.test.mjs` holds to the pictures, so a plate cannot ship without appearing here.
@@ -163,7 +167,7 @@ export class PlateCreditsDialogComponent {
   }
 
   licenceInEnglish(row: PlateCreditRow): boolean {
-    return licenceInEnglish(row.licence, this.words(LICENCE_LINE), this.words(SAME_LICENCE), this.elsewhere)
+    return licenceInEnglish(row.credit, text => this.words(text), this.elsewhere)
   }
 
   editedInEnglish(row: PlateCreditRow): boolean {
@@ -175,17 +179,20 @@ export class PlateCreditsDialogComponent {
     return sceneWords(row.credit, text => this.words(text))
   }
 
-  /** "CC BY 2.0", the words of the link to a licence's text. */
-  licenceName(licence: PlateLicence): string {
+  /**
+   * "CC BY 2.0", the words of the link to a licence's text: the licence of the scan or the picture,
+   * or the one this site's picture is offered under.
+   */
+  licenceName(licence: Pick<PlateLicence, 'name' | 'version'>): string {
     return licenceName(licence)
   }
 
   /**
-   * The words before and after that link, as under a card's plate: whom the licence asks to be
-   * named, and that the picture was cut to the card.
+   * The words around those links, as under a card's plate: whom the licence asks to be named, the
+   * title where the page gives one, and what this site changed.
    */
-  licenceLine(row: PlateCreditRow): [string, string] {
-    return licenceWords(row.licence, this.words(LICENCE_LINE), this.words(SAME_LICENCE))
+  licenceLine(row: PlateCreditRow): LicenceWords {
+    return licenceWords(row.credit, text => this.words(text))
   }
 
   /** What this site did to a row's picture after the cut, as under a card's plate; nothing for a plate that was not edited. */

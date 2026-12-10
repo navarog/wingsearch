@@ -53,35 +53,15 @@ $switched-off-symbol: #8e8e8e;
     display: flow-root;
 }
 
-// The field is 300px where the row has them, and gives the room that the counts and the language's
-// button after it need: the row had 18px to spare before the button came.
 mat-panel-title > mat-form-field {
     margin-bottom: 20px;
-    flex: 0 1 300px;
-    min-width: 0;
+    width: 300px;
     max-width: 70vw;
-    margin-right: 8px;
-}
-
-// The counts stand at the row's end, before the language's button, however short their numbers are.
-mat-panel-title > app-stats {
-    margin-left: auto;
+    margin-right: 16px;
 }
 
 mat-panel-title {
     justify-content: space-between;
-    // Material keeps 16px between the title and the arrow. The language's button is the last thing
-    // in the title and brings its own padding.
-    margin-right: 8px;
-}
-
-// On the narrowest phones the field's label needs those margins too: the button is the globe in a
-// finger's 44px there, and its own padding keeps the globe clear of the field and of the arrow.
-@media (max-width: 343px) {
-    mat-panel-title,
-    mat-panel-title > mat-form-field {
-        margin-right: 0;
-    }
 }
 
 .long-field {

@@ -1,0 +1,16 @@
+<!-- What the page of a bird without the part "The bird" has where that part would begin: its
+     heading, the sentence that there is no such page yet, and the way to propose one. It leaves
+     the site, so the link opens in a tab of its own and is told nothing of the page it came from.
+     Each text says on its element when it is English inside another language. -->
+<section class="propose">
+  <h2 [appEnglish]="english('The bird')">{{words('The bird')}}</h2>
+  <p class="propose-none" [appEnglish]="english('There is no page about this bird yet. Anyone can propose one.')"
+    >{{words('There is no page about this bird yet. Anyone can propose one.')}}</p>
+  <p class="propose-link">
+    <a [href]="proposeUrl" target="_blank" rel="noopener noreferrer" [appEnglish]="english('Propose a page for this bird')"
+      [attr.aria-label]="words('Propose a page for this bird') + ' (' + words('opens GitHub in a new tab') + ')'"
+      >{{words('Propose a page for this bird')}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>
+  </p>
+  <p class="propose-note" [appEnglish]="english('You need a GitHub account. Write the facts in your own words and say where each is from.')"
+    >{{words('You need a GitHub account. Write the facts in your own words and say where each is from.')}}</p>
+</section>
