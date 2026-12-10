@@ -99,7 +99,9 @@ and once for a page load,
 however often Birdle is opened again.
 With a views address a walk through the list,
 cards,
-the rules question page and Birdle is exactly the views of the pages that were opened,
+the rules question page,
+while the site has it,
+and Birdle is exactly the views of the pages that were opened,
 and none for closing a card,
 with Birdle's own line once at the visits address;
 seven cards opened within a quarter of a second leave no more than four requests in any second.
@@ -149,7 +151,7 @@ both addresses and none,
 in three of the translated languages,
 and no link to the counter anywhere) and the question on a first visit at 1280x800,
 1000x800 and 390x844:
-its buttons and the two links under it each take a press at their middle and near both ends,
+its buttons and the links under it each take a press at their middle and near both ends,
 the question is inside the window,
 and its line about the count ends above the falcon.
 The footer's line is held to lines alike in length at 1280, 1000 and 720px, so that it does not end on one word alone.
@@ -810,6 +812,50 @@ its picture must load,
 its credit must stand under it with no empty line,
 and where the page holds a room for the credit the credit must fit it.
 
+[rules-page.spec.ts](rules-page.spec.ts) is about the rules question page as a whole, which is behind one flag (`RULES_PAGE` in `src/app/store/rules-page.ts`).
+It reads the flag and holds the build to the state it says, as [fan-art-filter.spec.ts](fan-art-filter.spec.ts) does for its filter; the tests of the other state are skipped.
+The flag is off, so the tests that run are those of the site without the page.
+One holds the row between the search panel and the cards:
+the puzzle's link alone in it,
+with its words,
+its symbol,
+its size and its target,
+in the middle of the page,
+and no link to the rules question page.
+One walks the list, a search that finds nothing, the list with its rulings, a bird's page, a bonus card's dialog and the puzzle, and fails on anything that leads to the page or speaks of it.
+Four open the page's address from before,
+alone,
+with a question,
+with a question and a search of the list and with a question and a campaign tag:
+the server answers with status 200,
+the list is shown at the list's own address (the search and the tag kept, the question gone),
+no dialog opens,
+the tab has the list's title,
+the load is one entry of the history,
+and Back leads to the card the test came from and Forward to the list.
+One puts an entry with the old address into the open page's history, as the site wrote one while it had the page, and goes Back onto it: the list, at the list's address, and no way round.
+One answers the analytics tag with the stand-in of [view-address.spec.ts](view-address.spec.ts) for a visitor who accepted,
+opens an old link with a question and fails on a word of the question in anything the tag is told or asks for.
+Three are a first visit at 1280x800,
+900x800 and 390x844:
+the puzzle's link is under the cookie question and above the cards,
+in the middle of the page,
+and the link and the question's two buttons take a press at their middle and just inside each end.
+With the flag set one test runs in their place: the link before the puzzle's, and the page's address showing the page with its question.
+**While the flag is off these are skipped**,
+each with a message that names the flag:
+every test of [rules-question.spec.ts](rules-question.spec.ts);
+the rules question page as one of the places of [ruling-note.spec.ts](ruling-note.spec.ts) and of [translated-rulings.spec.ts](translated-rulings.spec.ts);
+the test of a ruling of that page in [english-in-parts.spec.ts](english-in-parts.spec.ts);
+the four tests of [way-back.spec.ts](way-back.spec.ts) that open a card from a question;
+the tests of a rules question in [view-address.spec.ts](view-address.spec.ts);
+and the test of [chips-and-links.spec.ts](chips-and-links.spec.ts) that puts the two links one under the other.
+Other tests go on without the page:
+the walks of [count.spec.ts](count.spec.ts) leave the page out and hold its address to being counted as the list,
+[bonus-card-cross.spec.ts](bonus-card-cross.spec.ts) measures the one other cross,
+and the tests of the row of links hold the links the site has.
+The skipped tests were run with the flag set, on a build made that way, when the flag was added.
+
 [rules-question.spec.ts](rules-question.spec.ts) covers the rules question page at `/rulings`,
 with the question in the address as `?ask=`:
 the link on the list opens it over the list;
@@ -1149,7 +1195,7 @@ on a phone 320,
 the disc reaches into the card's corner on a narrow phone,
 and over the card's edge on each of the three once the card is scrolled under it.
 As the card opens and with the card scrolled by 40px, every point of the disc takes the press, every pixel of the rim's ring is white and every pixel of the ring just inside it is the disc's face.
-The last measures the two other crosses that close a dialog, the rules question page's and a bird's page's, against every pixel under them.
+The last measures the other crosses that close a dialog, a bird's page's and, while the site has that page, the rules question page's, against every pixel under them.
 [way-back.spec.ts](way-back.spec.ts) holds where the cross leads.
 
 [plates.spec.ts](plates.spec.ts) covers the historical plates,
@@ -1687,7 +1733,7 @@ on the phone it is below them;
 and twelve chips under the open filter panel,
 which need 140px where the panel leaves 100px,
 end above the cards instead of on them.
-Two more are the row beside the link to the rules question page,
+Two more are the row beside the first link under the form (the link to the rules question page while the site has it, the puzzle's otherwise),
 for a visitor who has answered the banner,
 at the project's size and at 900px wide:
 with the panel closed the link is under the row,
@@ -1743,8 +1789,8 @@ Then it removes the last of six chips with a real click on its cross and answers
 A second test does the same with the filter panel open,
 each point scrolled to the lower edge of the window,
 and a third (from 850px) holds the banner,
-the rules link and the first card to where they were before the first chip appeared.
-A fourth is the link to the rules question page,
+the first link under the form and the first card to where they were before the first chip appeared.
+A fourth is that link,
 which on a first visit follows the form instead of standing in the foot of its room:
 with each of those sentences and one of sixteen chips,
 and then with the panel open,
@@ -1753,7 +1799,7 @@ above the list,
 and take a press at its middle and just inside each end.
 The banner has to be whole inside the window as well: its buttons are at its left, and a row that kept its width would push its right half out while the buttons stayed in reach.
 
-[chips-and-links.spec.ts](chips-and-links.spec.ts) is the chips beside the two links under the search panel, to the rules question page and to the daily puzzle.
+[chips-and-links.spec.ts](chips-and-links.spec.ts) is the chips beside the links under the search panel: to the daily puzzle, and before it to the rules question page while the site has it.
 From 850px wide those links are pulled up into the foot of the room under the closed panel, which is where the chips stand; while the chips show anything the links follow the form in the flow instead.
 The file sets its own widths (320, 360, 390, 414, 600 and 760px in the phone project, 849, 850, 1000, 1199, 1280 and 1440px in the desktop one),
 each on a first visit and after the banner was declined.
@@ -1786,7 +1832,7 @@ Accept,
 Decline,
 and the footer's "Cookie settings" before an answer,
 after which it floats in the corner.
-From 850px wide the room under the closed panel is then the 300px every other visitor has, with the two links in its foot, and the list has to be at its place in one step.
+From 850px wide the room under the closed panel is then the 300px every other visitor has, with the row of links in its foot, and the list has to be at its place in one step.
 For one build it slid there: the cards jumped up to the panel and came down again over 225 ms.
 The tests read where the list starts in every frame from the click until it has stood still for thirty frames,
 with nothing typed and with a sentence of six chips,
@@ -2008,20 +2054,21 @@ as a tick is,
 would be drawn by whatever the visitor's device has.
 
 One group is a first visit, with the cookie question on the page and not answered, at 1280×800, 960×800 and 390×844.
-On the list the links to the rules question page and to the puzzle,
-which share a row,
-and the question's two buttons are each hit at their middle (the check [consent-placement.spec.ts](consent-placement.spec.ts) makes for the filter panel),
+On the list the links of the row under the search panel (the puzzle's,
+and before it the rules question page's while the site has it) and the question's two buttons are each hit at their middle (the check [consent-placement.spec.ts](consent-placement.spec.ts) makes for the filter panel),
 as the page stands,
 scrolled to the screen's lower edge and with the filter panel open,
-and neither link may share a part of the screen with the question.
+and no link may share a part of the screen with the question.
 That is also done at 850×800: from 850px the question lies in the room under the closed panel, where the links go once the question is answered, and 850px is where they are nearest.
 The row itself is held at 1280×800,
 850×800 and 390×844,
 with the question unanswered,
 once it is answered and on a later visit:
-in a window on a desk the two links are one row and the first card starts where it starts with the row taken away,
+in a window on a desk the links are one row and the first card starts where it starts with the row taken away,
 before the answer and after it;
-on the phone the puzzle's link is 48px under the rules link and the cards start 96px lower than without the two.
+on the phone each link is a row of 48px,
+the puzzle's under the rules link while the site has that page,
+and the cards start that much lower than without the row.
 On the puzzle's page every link,
 button,
 field,

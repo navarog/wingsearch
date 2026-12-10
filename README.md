@@ -47,7 +47,7 @@ Birdle is counted on a line of its own, at the same address: the path `/birdle`,
 
 Google Analytics is separate, and is asked about: nothing is requested from Google unless a visitor accepts.
 
-The count's two addresses are two lines of [src/index.html](src/index.html). Emptying `count-visits` switches the whole count off, Birdle's with it, and the pages then say nothing about it. `count-views` is empty: the site can also count the kind of page that is opened (the list, a card, the rules question page, Birdle) at a second address, and its pages say so once that line holds an address. That part is built and not switched on. Either line is the whole change: what the pages say follows the two lines, and so does every test.
+The count's two addresses are two lines of [src/index.html](src/index.html). Emptying `count-visits` switches the whole count off, Birdle's with it, and the pages then say nothing about it. `count-views` is empty: the site can also count the kind of page that is opened (the list, a card, Birdle, and the rules question page while the site has one) at a second address, and its pages say so once that line holds an address. That part is built and not switched on. Either line is the whole change: what the pages say follows the two lines, and so does every test.
 
 ## License
 This project is licensed under the terms of the [GNU GPLv3  license](LICENSE.md).

@@ -246,6 +246,15 @@ Forward and a page shown again ending at the site.
 `src/app/store/ruling-finder.spec.ts` holds the rules question search to its fixture,
 in every language of the site (see "The rules question page"),
 and the two specs in `src/app/ruling-finder/` render that page's template and drive its opening and closing.
+`src/app/rules-page.spec.ts` holds the flag of the rules question page (see "The rules question page") to each of its doors in the app,
+both ways,
+whatever the flag says:
+the link above the list,
+the page's dialog,
+the page's address with a question and without (a page opened at it, Back or Forward onto it and a link inside the app),
+a question in the address,
+and what the count is told and sends.
+The specs of the page set the state they are about with `tryRulesPage(true)`, and `tryRulesPage()` afterwards puts the flag's own value back, as the specs of the Fan Art Pack filter do with theirs.
 `src/app/bird-side/bird-side.spec.ts` holds the site's frame around the part about the bird (see "The bird side of a bird's page"):
 that a bird without the part is answered at once and asks for nothing,
 that a bird's file and the part's style sheet are fetched once and asked for again after a failure,
@@ -519,6 +528,15 @@ the switch's template is under the flag's `@if`,
 and the card data's three columns,
 the strings in every language file,
 the switch's analytics event and its icon are still there.
+`test/rules-page.test.mjs` does the same for the flag of the rules question page (see "The rules question page"):
+the file that holds it reads nothing,
+only a Karma spec calls `tryRulesPage`,
+the line stands once (the page tool and the browser tests read it from that file),
+each door asks the flag,
+the link is in the shell's template under the flag's `@if` and in no other template,
+and the page's code,
+the route's name,
+the link's words in every language file and the count's word for the page are still there.
 `test/card-page.test.mjs` holds three things about a bird's page that are about files beside the app:
 every word the page hands to the translation is a row of `other` in every language file,
 with the fold's line translated in all eleven and the tiles handing over no word of their own,
@@ -880,7 +898,7 @@ with the panel's filters and with the word `images`),
 the species links in a bird's dialog (the addresses, a new tab, and no request to those sites),
 Back/Forward between cards (the dialog shows the card the address names, the list keeps its scroll position and focus returns to the tile),
 the keyboard and screen-reader names (Enter and Space open each kind of card from its tile, the dialog takes the focus and is named after the card, and the icon-only controls have names),
-the rules question page (a question shows its ruling with the card link and the source link,
+the rules question page while the site has it (a question shows its ruling with the card link and the source link,
 a shared link,
 the two ways of saying nothing fits,
 the page of a card the question names,
@@ -895,7 +913,7 @@ and so does every chip of a sentence,
 at its middle and at its cross,
 with the banner beside the row and never over it,
 that the chips,
-the banner's buttons and the two links under the search panel never lie over one another and the list starts below them all (`e2e/chips-and-links.spec.ts`,
+the banner's buttons and the links under the search panel never lie over one another and the list starts below them all (`e2e/chips-and-links.spec.ts`,
 at twelve widths,
 before the banner is answered and after),
 that the list goes to its place in one step when the banner is answered or sent to the corner by the footer's link,
@@ -1369,6 +1387,44 @@ Back and Forward and the typed words `fan art` each narrow nothing,
 and the address is put right where it stands;
 and on a first visit the foot of the panel takes its own presses.
 Shown: the switch with its count, the address and the typed phrase.
+`e2e/rules-page.spec.ts` reads the flag of the rules question page and holds the build to the state it says (see "The rules question page").
+Without the page:
+the puzzle's link has the row above the cards alone,
+with its words,
+its symbol,
+its size and its target;
+nothing on the list,
+a search,
+the list's rulings,
+a bird's page,
+a bonus card's dialog or the puzzle leads to the page;
+its address from before,
+alone,
+with a question,
+with a question and a search and with a question and a campaign tag,
+is answered with status 200 and shows the list at the list's own address,
+with no dialog,
+the list's title and no entry added,
+and Back leads to where the visitor came from;
+Back onto an entry of the open page that holds the address shows the list too;
+Analytics is told nothing of the question in such a link;
+and on a first visit at 1280x800,
+900x800 and 390x844 the puzzle's link is clear of the cookie question and takes its own presses.
+With the page: the link before the puzzle's, and the address showing the page with its question.
+The page's own tests (`e2e/rules-question.spec.ts`) and the tests of other files that open the page run only with the page:
+the rules question page as a place of `e2e/ruling-note.spec.ts`,
+`e2e/translated-rulings.spec.ts` and `e2e/english-in-parts.spec.ts`,
+the cards opened from a question in `e2e/way-back.spec.ts`,
+the question in the address in `e2e/view-address.spec.ts`,
+the page's cross in `e2e/bonus-card-cross.spec.ts`,
+the row of links made two lines in `e2e/chips-and-links.spec.ts`,
+and the page in the walks of `e2e/count.spec.ts`.
+The tests of the row of links under the search panel hold the links the site has:
+`e2e/chips-and-links.spec.ts`,
+`e2e/chips-first-visit.spec.ts`,
+`e2e/sentence-search.spec.ts`,
+`e2e/question-leaves.spec.ts`,
+`e2e/daily.spec.ts` and `e2e/count.spec.ts`.
 `e2e/languages.spec.ts` is about the languages:
 `<html lang>` and `<html dir>` at the start and after a switch,
 the mark on what is English inside another language and none on the English site,
@@ -1788,12 +1844,22 @@ After `ng build`, `build-pages` (and `build-preview`) run [tools/card-pages/card
   Pages serves `card/<id>.html` for the extensionless `/card/<id>` with status 200 (checked: the live `/wingsearch/index` answers 200 from `index.html`),
   so existing links keep their URL and no redirect is involved.
   Do **not** switch to `card/<id>/index.html`: Pages answers a directory URL without its trailing slash with a redirect to the slashed one, so every existing link would bounce.
-- **`rulings.html`** — the same for the route `/rulings` (see "The rules question page"): the shell with its own title, description and canonical URL, and two sentences inside `<app-root>`.
+- **`rulings.html`** — the same for the route `/rulings` (see "The rules question page"),
+  while the site has that page:
+  the shell with its own title,
+  description and canonical URL,
+  and two sentences inside `<app-root>`.
   One file serves every question, because the question is read from the address (`?ask=`) by the app.
   `RulingFinderLinkComponent` puts `HOME_TITLE` back when the person leaves the page, as `DisplayComponent` does for a card.
   It keeps the site's picture: there is nothing card-shaped to draw.
+  **While the site has no rules question page the file is the list's page under that name**:
+  the shell with the list's own title and description and one line more,
+  the list's address as its canonical URL.
+  It is still written so that Pages answers a link from before with status 200, as it answers a card's address, and the app then shows the list at the list's own address.
+  Without the file Pages would answer such a link from `404.html` with status 404 (not built that way, and not tried).
+  The generator reads the flag from its line of `src/app/store/rules-page.ts`, and throws where it cannot read it.
 - **`birdle.html`** — the same for the daily puzzle's route (see "The daily puzzle"), with no card in it and the site's general preview picture.
-- **`sitemap.xml`** — the home page, the rules question page, the daily puzzle and every card page, absolute URLs under `https://navarog.github.io/wingsearch/`.
+- **`sitemap.xml`** — the home page, the rules question page while the site has it, the daily puzzle and every card page, absolute URLs under `https://navarog.github.io/wingsearch/`.
 - **`robots.txt`** — allows everything and names the sitemap.
   Crawlers only read `robots.txt` at the root of a host,
   and `navarog.github.io/robots.txt` is not this repo's to write,
@@ -1890,13 +1956,21 @@ Things that hold this together:
 a page for every card id and no other,
 each naming its card and its own preview picture,
 every bird's page saying its power in words once with the words of its kind (nothing is folded in that file: it is what a crawler and a reader without JavaScript get),
-`rulings.html` named after the route in `router.ts`,
+`rulings.html` named after the route in `router.ts` (while the site has the rules question page),
 unique titles and descriptions,
 the sitemap listing exactly those URLs,
 no relative link to a missing file,
 the same bundles as `index.html`,
 `404.html` still the shell.
 It fails rather than skips when there is no build.
+[tools/card-pages/rules-page.test.mjs](tools/card-pages/rules-page.test.mjs) holds the generator to the flag of the rules question page (see "The rules question page"):
+it reads the flag's one line and throws at a line it cannot read;
+on a stand-in build it writes the page's own file and its line of the sitemap with the page,
+and the list's page and no such line without it,
+with every other file the same either way;
+and the build is in the state the line says,
+with no page,
+manifest or list of the build leading to the page while the site has none.
 [tools/card-pages/fan-art.test.mjs](tools/card-pages/fan-art.test.mjs) holds the "Fan art" part of those pages (see "The Fan art part of a bird's page"):
 what the generator writes for a bird with Robbie's drawing,
 with a player's picture,
@@ -2236,7 +2310,10 @@ From 850px up the room the panel used to keep below it as a margin (`--room-belo
 so the first row of cards does not move when chips appear,
 and chips that need more than the room push the cards down.
 They were positioned absolutely into the margin before, and the third row covered the cards.
-**The foot of that room is the two links'**: the link to the rules question page and the link to the daily puzzle, in one row (`.list-links`; see "The rules question page" and "The daily puzzle").
+**The foot of that room is the links'**:
+the link to the daily puzzle,
+and before it the link to the rules question page while the site has that page,
+in one row (`.list-links`; see "The rules question page" and "The daily puzzle").
 For a visitor who has answered the cookie question `app.component.scss` pulls that row up into the room by 52px, a link's 36px and the 16px under it, while the form's row shows nothing.
 **While the row shows anything the links are not pulled up: they follow the form, and so the chips, in the flow**, 12px under it.
 Nothing is kept free for the links then, so chips and links cannot lie on each other however many lines either takes.
@@ -2256,7 +2333,7 @@ by 16px.
 Before the puzzle's link came the one link was pulled up whatever the row showed, into a foot the row kept free under its chips; that rested on the foot being as tall as what was pulled into it.
 Below 850px the row is in the flow and pushes the links and the cards down.
 `e2e/chips-and-links.spec.ts` holds the chips,
-the question's two buttons and the two links to places of their own at twelve widths from 320 to 1440px,
+the question's two buttons and the links to places of their own at twelve widths from 320 to 1440px,
 on a first visit and after the question was declined,
 with nothing typed,
 one chip,
@@ -2268,7 +2345,9 @@ at the middle of each edge and at the corners of its shape,
 nothing lies over the corners of its box,
 and the list starts below all of them;
 from 850px the links and the first card are where they were before the chips appeared,
-also with the links made to stand one under the other.
+also,
+while the row has two links,
+with the links made to stand one under the other.
 They live in their own component because their styles took `search.component.scss` past the 6 kB at which the build warns about a component stylesheet.
 The row's own box is styled there too, as `:host` rules of `understood.component.scss`: its least height, the foot it keeps free, its place in the grid of a first visit and the `room-opens` keyframes.
 They were in the form's stylesheet until the form gained the rules of the "Bird display" select's field and the build warned about it again.
@@ -2314,7 +2393,7 @@ and asks what a click at the middle and at the cross of every chip,
 at the middle of every note and of the question's two buttons would hit;
 it also holds the question whole inside the window,
 the question,
-the rules link and the first card where they were before the chips appeared,
+the first link under the form and the first card where they were before the chips appeared,
 and the link under the row and under the question,
 taking its own presses,
 with sixteen chips too.
@@ -2433,6 +2512,54 @@ Headings go through `IconizePipe` like the body, because some of them are writte
 Those numbers move whenever `rulings.tsv` or a general predicate changes, exactly like `rulings.spec.ts`'s per-ruling counts — update both in the same commit and say why.
 
 ### The rules question page
+
+**The site has no rules question page today: `RULES_PAGE` in [src/app/store/rules-page.ts](src/app/store/rules-page.ts) is `false`.**
+The rules search is taken off the front page until it is better.
+**Set that line to `true` and the page is back as this section describes it; nothing else has to change.**
+The flag stands in front of the page's four doors.
+Three ask it through `rulesPage()`, and the page tool reads the line:
+
+- **The link above the list** (`hasRulesPage` in `AppComponent`, an `@if` around `<app-ruling-finder-link>` in `app.component.html`).
+  Without the page no element is drawn and no room is kept: the puzzle's link has the row `.list-links` alone, and the row's rules are what they were.
+  From 589px the puzzle's link stands in the middle of the page (at 1280 and at 900px wide 162.6px further left than beside the other link), and the cards start where they started.
+  On a phone the row is one row of 48px where it was two, and the cards start 48px higher.
+  Those were measured at 1280×800, 900×800 and 390×844, on a first visit and after the answer, on a build of the commit before the flag and on one with it.
+  The link's component is also the one thing that opens the page, so without the link nothing does.
+- **What the app takes for the page's address** (`isRulingsUrl()` in `store/router.ts`, which says no of every address while the site has no page).
+  The dialog,
+  the question kept in the address (`ViewAddressService`),
+  the count's word for the page and the scroll position kept behind the page each go by that answer,
+  so none of them has a line about the flag.
+- **The route** (`app-routing.module.ts`): the page's route has `canMatch: [rulesPage]`, and the route after it turns the same path to the list.
+  So `/rulings`, with a question or without, shows the list.
+  The router writes the list's address over the entry that held the old one, on a load and on Back or Forward alike, so no entry holds the old address and Back leads to where the visitor came from.
+  A question in the address goes with it,
+  because a question is written on the page's own entries only,
+  and anything else the address holds stays,
+  as on any address of the list:
+  `/rulings?ask=…&find=heron` becomes `/?find=heron`.
+  The address is turned in the table of routes and not where the dialog was opened: there the address would already have been read, counted and written for a page the site does not have.
+- **The page's file and its line of the sitemap** (`tools/card-pages/card-pages.mjs`; see "A real page for every card").
+  The generator reads the flag's line from the app's file, so the line stands once, and stops the build where it cannot read it.
+  Without the page `rulings.html` is the list's page under that name and the sitemap does not list the address.
+
+**Nothing of the page is taken away for it**:
+its code and the search behind it,
+the route's name,
+the rows of the translators' sheets and the word a view of the page is counted under are all still there.
+Nothing on the site leads to the page meanwhile: no link of any page, no shortcut of the installed app and no line of the sitemap.
+It is not a setting: no address, cookie, stored value or typed word changes it, and `test/rules-page.test.mjs` holds the file to reading nothing.
+**Tests follow the flag in two ways**, as they follow the flag of the Fan Art Pack filter (see "The Fan Art Pack").
+A Karma spec sets the state it is about with `tryRulesPage()`, which nothing but a spec calls, and `src/app/rules-page.spec.ts` holds every door both ways.
+A browser test imports the constant and runs the tests of the state the build has.
+`e2e/rules-page.spec.ts` holds the site without the page;
+the page's own tests,
+and the tests of other files that open the page,
+are skipped until the flag is set,
+so they run only on a build made with the flag set,
+which CI does not make.
+As after any deploy, a visitor whose service worker has the site gets the page of the version before on the first load, which here still has the link and the page; that was not tried for this change.
+**The rest of this section describes the page as it is with the flag set.**
 
 `/rulings`: a question typed in plain words, and under it the rulings the site holds that come closest to it, best first.
 Not the rulings view above.
@@ -4669,7 +4796,12 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   which is what keeps the guess box above a phone's keyboard;
   a visitor who opens a shared link does not load and draw the list behind it;
   and the cookie question can be answered on it (the shell hands its `<app-consent>` to the page as a template, and the page puts it beside the board).
-  The link to it is `DailyLinkComponent`, between the search panel and the cards, in one row with the link to the rules question page (`.list-links` in `app.component.html`, the rules link first).
+  The link to it is `DailyLinkComponent`, between the search panel and the cards, in the row `.list-links` of `app.component.html`.
+  It has that row alone while the site has no rules question page (see "The rules question page"):
+  in the middle of the page at every width,
+  and on a phone one row of 48px,
+  so that the cards start 48px lower than without it.
+  With that page its link stands in the same row, before the puzzle's.
   The two stand side by side in a window from 589px wide and one under the other in a narrower one, so on a phone they are two rows of 48px and the cards start 96px lower than without them.
   From 850px the row sits in the empty room under the closed panel,
   so the cards start where they did:
@@ -4682,9 +4814,13 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   and go up by it in one step at the answer (see "Reading a search as a sentence").
   On a phone the question stands in the flow above the links, and the links and the cards move up when it is answered, as the cards always did there.
   `e2e/daily.spec.ts` holds a first visit at three sizes of the window:
-  with the question unanswered the two links,
+  with the question unanswered the links of that row,
   the question's two buttons and every control of the puzzle's page take a tap at their middle.
-  It also holds the row: one row at 1280 and 850px, before the answer and after it, which takes no room from the cards once the question is answered, and two rows at 390px.
+  It also holds the row:
+  one row at 1280 and 850px,
+  before the answer and after it,
+  which takes no room from the cards once the question is answered,
+  and at 390px a row of 48px for each link the row has.
   It names the controls of each state of the puzzle's page, so **a control added to the puzzle's page fails there until it is named.**
 - **Not in the first load.**
   `AppComponent.loadDaily()` imports `daily-page.component` when the address is the puzzle's,
@@ -5325,7 +5461,7 @@ The things worth knowing before touching it:
   `e2e/count.spec.ts` holds every text of the question to the pixels under it at 1280×800, 1000×800 and 390×844, in English and German, with a views address and without.
   **Answering it takes it out of the form, and so does opening Cookie settings before answering.**
   From 850px the room under the closed panel is then the 300px it is for every other visitor,
-  with the two links in its foot,
+  with the row of links in its foot,
   which has 200px for the question;
   the question is 254px tall there in every language,
   and the list goes up by those 54px;
@@ -5335,7 +5471,7 @@ The things worth knowing before touching it:
   The room slides only with the panel (that section says how the row's `min-height` sees to it),
   and `e2e/question-leaves.spec.ts` reads the list's place in every frame after the answer and after the footer's link.
   **A control added under the panel goes into `.below-panel`**, where the form's layout keeps it clear of the question, and gets a test of that kind with the question unanswered.
-  The row of the two links is the one thing under the panel that is not in there:
+  The row of links is the one thing under the panel that is not in there:
   it follows the form,
   pulled up into the room only while the form's row of chips shows nothing (see "Reading a search as a sentence").
 - The lookup that `TranslatePipe` reads is kept in signals.
@@ -5448,6 +5584,12 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
 - **A page view is a route, never a keystroke.**
   The page a load opens is a view, sent with the visit.
   After that a card that is opened is one, another card again, and the list, the rules question page and Birdle are one each time they take the screen from another of the three.
+  While the site has no rules question page (see "The rules question page") its address is the list's to the count,
+  as it is to the router:
+  a visit that begins there is a visit and,
+  with a views address,
+  a view of the list,
+  and no name with `rulings` in it is sent.
   A card that closes over the page it was opened from is none: that page never left.
   Nothing typed, no filter and no step through the history of one page is a view, because none of them moves the router to another kind of page.
   A card opened over Birdle is none either (it adds a history entry and no route), and an address `/card/<id>` that names no card is still counted as `card`.
