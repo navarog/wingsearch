@@ -8391,7 +8391,8 @@ So a bird or a hummingbird card of the list paints its bird when the card comes 
   and the list asks for their 18 pictures as it did before:
   460 kB where the silhouettes were 26 kB,
   15 of them plates.
-  At 390×844 it asks for 10 pictures (226 kB) and for 4 more when the page is scrolled one screen down, and at 320×568 for 2 (34 kB) and then for 1 more.
+  At 390×844 it asks for 10 pictures (226 kB) and for 6 more when the page is scrolled one screen down, and at 320×568 for 2 (34 kB) and then for 1 more.
+  The scroll at 390×844 brought 4 more while the cookie question was the tall box, under which the list started 190px lower.
   Without the wait each of the three sizes asked for all 18.
   With the worker, a second load inside the ten minutes for which a browser may keep a file of Pages asks the server for no picture.
   After them the worker asks the server again for each plate the list shows, because the plates are a `freshness` group, and is answered with a 304; a silhouette it has kept is not asked for again.
