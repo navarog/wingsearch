@@ -44,7 +44,7 @@ import UkJson from '../../assets/data/i18n/uk.json'
 const FLOORS: { [language: string]: [of: number, first: number, firstSix: number] } = {
     en: [674, 516, 618],
     de: [48, 48, 48],
-    da: [53, 41, 41],
+    da: [53, 41, 42],
     es: [55, 53, 53],
     fr: [55, 37, 50],
     ja: [24, 22, 22],

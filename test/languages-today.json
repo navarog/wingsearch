@@ -8,7 +8,7 @@
     "heldBack: where there is one, why the language is only listed although its count of English card texts would make it shipped: the cards on which one of its texts leaves its box or is cut, by their English names, as they were measured when its texts came in. Such a language keeps what stands behind it in the list (its edition, or the sentence that offers it). When those cards are whole, this goes, and the language's state follows its count."
   ],
   "languages": {
-    "da": { "firstVisit": "english", "machineTexts": false },
+    "da": { "firstVisit": "english", "machineTexts": true, "heldBack": "the name of Tomtit (card 543) takes two lines over the card's native name and leaves the name plate" },
     "de": { "firstVisit": "english", "machineTexts": false },
     "es": { "firstVisit": "english", "machineTexts": false },
     "fr": { "firstVisit": "english", "machineTexts": false },

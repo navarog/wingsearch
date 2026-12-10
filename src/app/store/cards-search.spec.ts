@@ -563,6 +563,10 @@ describe('the text search in every script', () => {
                 jogadores: 'more cards, the old in another order: a translation run gave the language a text for them',
                 mão: 'more cards, the old in another order: a translation run gave the language a text for them',
             },
+            da: {
+                foderbrættet: 'more cards: a translation run gave the language a name or a text for them',
+                Fisk: 'more cards: a translation run gave the language a name or a text for them',
+            },
         }
         const languages: { [language: string]: { kind: string, query: string, ids: number[] }[] } = Controls.languages
 
