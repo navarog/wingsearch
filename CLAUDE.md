@@ -212,7 +212,10 @@ and what it tells after a page loaded again,
 results cleared,
 storage refused,
 midnight with the page open and a game that another tab played on.
-It also holds the button of a sheet and the button of a hint to handing the count their names, and the sheet a newcomer is shown and a guess to handing it none.
+It also holds each of the three buttons that open a sheet,
+pressed by itself,
+and the button of a hint to handing the count their names,
+and the sheet a newcomer is shown and a guess to handing it none.
 The sentence search (see "Reading a search as a sentence") has three:
 `sentence-search.spec.ts` for the parser as plain functions,
 `sentence-search.reducer.spec.ts` for what the reducer does with a reading,
@@ -544,6 +547,8 @@ or of every button or each click,
 the names of the controls,
 small letters and hyphens,
 each handed over by a template or by the code as it is written and each name of the list by something,
+the templates that put one name on several elements,
+which are one list with the number of such elements in each and the browser test that presses each of them after a page load of its own,
 the guide's table of them,
 which has the list's rows in the list's order with the files that hand each over,
 that a sentence the site shows no more is in no language file and in no translation memory,
@@ -1554,7 +1559,15 @@ that the walks and the test of a bird's two maps send every name of the list bet
 every button of a row,
 every handle of a slider,
 every count chip and every set by its row's one name;
-every kind of link to a source;
+each of the nine links to a source that share a template with another,
+after a load of its own (under a plate and in the list of plate credits the scan with a holder,
+the scan without one and the licence,
+and in "Fan art" Robbie's credit,
+a player's name and a player's licence);
+Birdle's three buttons that open a sheet,
+each after a load of its own,
+in one order with the visit,
+Birdle's line and a guess;
 a bird's two maps turned by a chip,
 an arrow and a finger,
 with made-up maps;
@@ -5628,17 +5641,33 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   and "Cookie settings";
   the ways out of a card (the cross, Escape, a click beside the sheet and Back, which the browser does not tell apart from Forward);
   the buttons that clear a field or put a row back,
+  and the cross of a chosen bonus card's chip,
   which undo a control that is counted;
+  a press on a field that types nothing,
+  Enter in the search field,
+  and what is typed into the bonus field,
+  which only narrows the list a card is picked from;
+  the Expansions list as it is opened and the language that is picked,
+  since the pick is what is counted of the first and the opening of the second;
   a chip of a search read as a sentence;
   the help beside the Language list and the "Bird display" list,
-  which is drawn only while the search text is `images`;
+  which is drawn only while the search text is `images`,
+  with everything in the dialogs the two open;
+  the Fan Art Pack's switch,
+  which is not drawn and has no name in the list (see "The Fan Art Pack");
   a link from a ruling to a card and a card opened from another card's page or over Birdle;
+  the "+N" that shows the rest of the cards a ruling is filed under,
+  and its "Show less";
   the rules question page's own field,
   its examples and its buttons;
   Birdle's guess box and its questions,
-  since a game is counted by its guesses and its end;
+  since a game is counted by its guesses and its end,
+  its link back to the list,
+  "Start guessing" on the sheet a newcomer is shown,
+  "Clear my results" and "Try again";
   "Plate credits" and every "Close";
   and the footer's links.
+  A press of the middle button on a link opens the link and is no click to a browser, so it is not counted; a click with Control held is.
   The scrolling of the list is not counted either: no press makes it.
   **A phone and a desk are not told apart**: no name says how the page was laid out.
   The same control has the same name at every width, and the one name a wide window never sends is `related-rulings-fold`, because that fold is drawn up to 760px only.
@@ -5652,7 +5681,18 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   add its row to the table,
   and read the sentence the pages show ("Which buttons, filters and links get used is counted"):
   a control that is none of the three makes it untrue.
+  Five names of the list are at the edge of those three words,
+  and the sentence was left as it is:
+  `search-typed`,
+  which says that something was typed into the search field,
+  the two folds of a card's page,
+  `language-opened` and `bird-map-switched`.
+  **The sentence is about this count alone.**
+  It ends "never what you type or which card you open", and of this count that is so: the kind of card that was opened from the list is in a name, and the card is not.
+  For a visitor who accepted, Google Analytics is told the name of a card that is opened from the list (`Bird detail`), as it was before; the question's next paragraph is the one about Analytics.
   `e2e/count-controls.spec.ts` then wants the control pressed in one of its walks (`e2e/controls-walk.ts`), and fails until the walks send every name of the list between them.
+  **Where the control's template already has an element with the same name, the walk is not enough**: a name leaves once after a load, so the walk holds whichever of the two it presses first.
+  `test/count.test.mjs` fails on such a template until it is in that test's list, and the test of `e2e/count-controls.spec.ts` that the list names presses each of the elements after a load of its own.
 
 | Name | What sends it | Where | Handed over in |
 | --- | --- | --- | --- |
@@ -5746,6 +5786,8 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
 - **Never more than four requests in a second.**
   The counter takes four requests a second from one internet address and browser name and refuses the fifth, and a browser writes a refused request to the console.
   `inTurn` lets four leave in any second and a tenth and sends the rest when there is room; past sixteen that wait, the newest are dropped.
+  The sixteen are of everything the service sends, so a guess of Birdle that is made while sixteen names of controls wait is dropped and is not told later.
+  That takes twenty controls, each used for the first time since the page loaded, inside the second before the guess.
   It keeps the times in memory and nothing else.
   Twenty controls pressed in one moment are therefore twenty requests, the last of them 4.4 seconds after the first (`e2e/count-controls.spec.ts` presses them).
 - **A counter that is down or blocked changes nothing for the visitor.**
@@ -6529,6 +6571,9 @@ Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
   the sentence search (the phrase is not in the vocabulary, in English or as a translator wrote the label),
   and the reducer (a query with `fanArt: true` is not narrowed).
   **Set it to `true` and the filter is back as it was; nothing else has to change.**
+  The switch is then the one filter of the panel that the count without cookies has no name for:
+  a build that shows it counts nothing for it,
+  and giving it a name is a change of its own (see "The count without cookies").
   It is not a setting: no address, cookie, stored value or typed word changes it, and `test/fan-art-filter.test.mjs` holds the file to reading nothing.
   - **An address is the one place a visitor can have the filter saved**: a link, a bookmark, a tab the browser restores, an entry of the history.
     The site stores no query (its cookies are the language, the picture pack, the sets and the cookie answer, and the daily puzzle keeps its results in `localStorage`).

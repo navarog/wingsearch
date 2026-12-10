@@ -199,17 +199,38 @@ nothing at a views address but page views (the visitor who declined is handed on
 and no cookie but the site's own.
 The first test holds the walks to the list: between them, and with the test of a bird's two maps, they send every name the service has.
 [count-names.ts](count-names.ts) reads that list from the service's own file, so a name is written once.
-**A control that is counted is pressed in a walk**, or that test fails on the name nothing sends.
+**A name that is counted is sent in a walk**, or that test fails on the name nothing sends.
+**A walk holds a name, and not every element that has the name.**
+A name leaves once after a load, so an element that is pressed after another of the same name sends nothing, whether it has the name or has lost it.
+An element is held to its name by a press that is the name's first use after a load.
+Where a template has one element of a name, `test/count.test.mjs` holds the element, by the files that hand each name over.
+Where a template has several,
+a test of this file presses each of them after a load of its own,
+and `test/count.test.mjs` has the list of those templates with the number of such elements in each:
+**an element that joins one of them fails there until it is pressed after a load of its own.**
 A row has one name:
 two tests press every button of each row of the panel,
 every handle of the sliders,
 every count chip and every set,
 one of each after each load,
 and require the row's name each time.
-One test presses every kind of link to a source,
+One test presses the nine links to a source that share a template with another,
+each after a load of its own,
 with a made-up picture of a player answered in the place of the players' file:
-the scan and the licence of a plate under the plate and in the list of credits,
-and a player's name and licence.
+under a plate and in the list of plate credits the scan where its page names a holder,
+the scan where it names none,
+and the licence;
+and in "Fan art" the credit of Robbie's drawing,
+a player's name and a player's licence.
+Each press first reads which of the template's lines it is on ("Scan:" or "Source:"), and the test tries all nine and names together the ones that said something else.
+One presses Birdle's three buttons that open a sheet,
+"How to play",
+"Results" and "Your results" of a game that is over,
+each after a load of its own,
+and holds one order over everything the count is told on the way:
+the visit,
+Birdle's line,
+a control's name and a guess.
 One turns the frame of a bird's two maps,
 with the made-up maps of map-two-views.spec.ts (it needs `python3`):
 by a chip,
