@@ -97,11 +97,12 @@ test('the icons of the search form, of a bonus card and of a bird\'s page are ea
   await expect(page.locator('mat-chip-row')).toHaveCount(1)
   const inPanel = await shown()
   // The places this test was written against are still looked at; another may join them. One is
-  // the globe of the language picker's button, and one the Fan Art Pack switch, which is drawn
-  // only while the site has that filter.
-  expect(inPanel).toEqual(expect.arrayContaining(['cancel', 'close', 'filter_alt', 'gavel', 'language',
+  // the Fan Art Pack switch, which is drawn only while the site has that filter. The language
+  // picker's button, which stands in the panel, draws a flag and no icon of the font.
+  expect(inPanel).toEqual(expect.arrayContaining(['cancel', 'close', 'filter_alt', 'gavel',
     ...(FAN_ART_FILTER ? ['palette'] : [])]))
   if (!FAN_ART_FILTER) expect(inPanel).not.toContain('palette')
+  await expect(languageButton(page).locator('mat-icon, .material-icons')).toHaveCount(0)
 
   // The open language picker: the mark of the way to the page about helping with a language.
   await languageButton(page).click()

@@ -1969,7 +1969,7 @@ On the English site `tuck` lists the cards it listed before the search read thos
 in their order (the figures and the first eighteen tiles against `src/app/store/cards-search.controls.json`),
 and a Cyrillic word lists nothing.
 No result may be a guess of a name or a search read as a sentence.
-It names the search field by its form field, because the header it stands in also holds the search field of the language picker's panel.
+It names the search field by its form field, because the page also holds the search field of the language picker's panel.
 [sentence-search.spec.ts](sentence-search.spec.ts) types `cheap wetland birds that tuck cards` and checks the chips under the search box:
 that each is a button named `Filter understood: Wetland. Remove.`,
 at least 44px tall on the phone and in view under the box;
@@ -2127,26 +2127,30 @@ in English ones;
 capitals included.
 The two words under the wingspan slider, `min` and `max`, which the Turkish file does not have, are in English capitals there too.
 
-[language-picker.spec.ts](language-picker.spec.ts) is about the language picker, the button at the end of the search row and the panel it opens.
+[language-picker.spec.ts](language-picker.spec.ts) is about the language picker, the button among the filters and the panel it opens.
 The site's own list has twelve languages and the picker is made for sixty and more, so the tests bring a list of 72 ([made-up-languages.ts](made-up-languages.ts)).
 The build has no door for a list,
 so that file answers the request for the site's script itself,
 with the script as it was built but for the one list in it,
 and a test fails where the list was not put in exactly once.
-The tests hold the button's place and its name;
-the search field's label whole beside the button,
+A made-up language has no flag in the build, so the same file answers the request for its flag with the build's flag of English.
+The button is hidden while the filters are closed, so every test opens the filters first (`openFilters`), and the picker leaves them open.
+The tests hold the button's place among the filters,
+its flag and its name;
+on phones 320,
+340 and 360px wide,
+a test a width,
+the search field's label whole in the header,
 measured by where its words end against where the field cuts them off,
-at 1280x800 and 390x844 and on phones 320,
-325,
-330,
-343,
-344 and 360px wide,
-a test a width (up to 343px the button is the globe alone and the row gives the field its margins);
+and the button a finger's size with its name whole and nothing wider than the window (the widths were six, around a rule for 343px, while the button stood in the header);
 the panel hung from the button,
+640px wide,
 with two columns that read across and then down,
+a flag at the start of every row,
 scrolling by itself;
 on a phone the sheet from the bottom,
-with one column and rows a finger can press;
+with one column and rows a finger can press,
+and a press beside the sheet closing it and leaving the filters open;
 "Your languages" for a browser that asks for two of the site's languages;
 the search field,
 by a language's own name,
@@ -2161,11 +2165,40 @@ the open panel inside the window,
 8px from its edges and taking its own presses,
 at eighteen sizes of the window,
 a test a size;
-the panel above its button where less than 320px are free under it;
+the panel above its button where less than 320px are free under it,
+which is where the button stands in the open filters of a window 800px tall,
+and under it in a window 1100px tall;
 and,
 with the cookie question unanswered,
-the button and every part of the open picker taking a press at their middle at 1280x800,
+the button,
+the beaks and the Expansions field beside it and every part of the open picker taking a press at their middle at 1280x800,
 1000x800 and 390x844.
+
+[language-in-filters.spec.ts](language-in-filters.spec.ts) is about where the picker stands, on the build as it is, with its own twelve languages.
+The header of the filter panel holds the search field,
+that field's own button to clear it and the arrow,
+and nothing of the language;
+the picker stands after the beaks and before the Expansions field,
+with the flag and the name of the language in use on its button.
+One test presses the header twenty times in a row at each of four places outside the search field (the arrow, between the row's last thing and the arrow, after the arrow and before the search field),
+with the mouse at 1280x800 and with a finger at 390x844,
+and every press has to open or close the filters.
+The places are not chosen under the field or close beside it: the line under the field is the field's hint, and the browser gives a finger's tap that lands a few pixels beside the field to the field.
+At 1280x800,
+390x844 and 320x640,
+a test a size,
+no page is wider than its window with the filters closed,
+open and with the picker open,
+and the open picker is inside the window:
+a panel 8px from every edge with its far edge at its button's,
+or on a phone the sheet.
+With the page scrolled until the button is near the window's top the panel hangs under its button and goes with it when the page is scrolled.
+In the open picker every language of `i18n/languages.json` has its flag,
+loaded (a picture whose file the build did not ship has no width),
+at the start of its row before the name,
+in a box of 32 by 16px,
+and every row is one line.
+A pick by its row shows the page in that language and its flag on the button, and leaves the filters open.
 
 [first-visit.spec.ts](first-visit.spec.ts) is about the language of a first visit and what is kept of a choice.
 No language of the site but English has shipped,
