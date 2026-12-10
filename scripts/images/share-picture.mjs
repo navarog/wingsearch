@@ -112,12 +112,16 @@ export function jpegSize(bytes) {
   return null
 }
 
+/** The mark, kept for each text of the drawing it was drawn from: drawing the shapes takes the longest. */
+const marks = new Map()
+
 /**
  * The mark as this script draws it: the drawing's `ground`, and a square of MARK.size pixels of
  * that ground with the drawing's shapes on it, as `rgb` (three bytes a pixel) and as a `png` file.
  * `text` is the drawing, where it is not to be read from its file.
  */
 export function mark(root = ROOT, text = readFileSync(join(root, LOGO), 'utf8')) {
+  if (marks.has(text)) return marks.get(text)
   const logo = drawing(text)
   if (!logo.areas.some(area => area.colour.join() === colour(INK).join())) {
     throw new Error(`share-picture: the words are ${INK}, and no shape of ${LOGO} has that colour: the picture brings no colour of its own`)
@@ -125,7 +129,9 @@ export function mark(root = ROOT, text = readFileSync(join(root, LOGO), 'utf8'))
   const reach = Math.max(...logo.areas.flatMap(area => area.box).map(edge => Math.abs(edge - SIDE / 2))) * MARK.logo / SIDE
   if (reach > MARK.size / 2) throw new Error(`share-picture: the shapes reach ${reach} pixels from the mark's middle, and its square ends at ${MARK.size / 2}`)
   const rgb = compose(drawn(logo.areas), MARK.size, MARK.logo, colour(logo.ground))
-  return { ground: logo.ground, size: MARK.size, rgb, png: png(MARK.size, rgb) }
+  const made = { ground: logo.ground, size: MARK.size, rgb, png: png(MARK.size, rgb) }
+  marks.set(text, made)
+  return made
 }
 
 /**
