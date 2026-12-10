@@ -1275,6 +1275,39 @@
    "rests_on": [
     "habitat4"
    ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "981",
+   "verdict": "true",
+   "line": "Its call is sharp. When disturbed, a bird may repeat it as a wooden rattle.",
+   "key_sha256": "eb625c3c13e60228f9e6016e0c0e0799851e2676c501910d975efa39e582449c",
+   "note": "The grounds say the call is \"a sharp […]\". The line keeps the hedge \"may\" and the condition of being disturbed.",
+   "rests_on": [
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dendrocopos major",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "981",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "d869c78fd39bfeed9490a07419c1930a4706f315d3cff4d3ecde037ff15dbabf",
+   "note": "The part covers climbing, hammering, roosting \"at night, and […]\", and \"The call … is a sharp kik\", so behaviour and voice both stand under the title. The body adaptations it also covers are tied to that behaviour, and the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p2/s1",
+    "wp:Behaviour/p2/s2",
+    "wp:Behaviour/p2/s3",
+    "wp:Behaviour/p2/s4",
+    "wp:Behaviour/p3/s1",
+    "wp:Voice/p1/s1"
+   ]
   }
  ]
 }
