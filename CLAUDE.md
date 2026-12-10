@@ -236,6 +236,12 @@ one that is offered and one that is only listed,
 a choice that counts only once the cookie question has an answer,
 when the first visit's line is there,
 and what the picker lists and finds.
+It also holds what a page view that opens off the list holds back (`heldBack`):
+on each kind of page,
+for a visitor who never chose,
+one who keeps a choice,
+an address that names a language,
+and a browser the site shows English to.
 `src/app/language-picker/language-picker.component.spec.ts` holds the language picker (see "The language picker"):
 where its panel stands for a button anywhere in a window of any size,
 the button's two names,
@@ -310,6 +316,16 @@ The specs of a bird's page and of a bonus card's dialog also hold where the note
 and the rules question kept there with it:
 what is written and read,
 and when (see "View in the address").
+`src/app/view-address.service.spec.ts` also holds a page view that opens off the list (see "A first visit's language, and what is kept of a choice"):
+English on a card,
+on the rules question page and on the daily puzzle,
+the browser's language told to the list's form once,
+when the router is at the list's own address and the form listens,
+which coming from the puzzle is after the router has arrived,
+a choice that is kept,
+a language the address names and a pick followed on every page,
+filters alone and a search text,
+and a reload off the list.
 `src/app/browser-history.spec.ts` covers what keeps that view from a script that follows the address:
 the writes that go through the browser's own history functions,
 the mark that says an entry was written by the site,
@@ -1506,6 +1522,29 @@ in a window from 850px wide;
 and what Analytics is told,
 which is nothing before an answer and after Decline and no language after Accept.
 `e2e/made-up-languages.ts` is how those two bring a list of languages the build does not have: it answers the request for the site's script with the script as it was built but for that list.
+`e2e/first-visit-off-list.spec.ts` holds a first visit that opens off the list (see "A first visit's language, and what is kept of a choice"),
+with a list of its own in which German has shipped,
+brought the same way,
+and a German browser:
+the daily puzzle,
+a bird's page,
+a bonus card's dialog and the rules question page in English,
+with no language file asked for;
+the list in German with its line when a card or the rules question page is closed and when the puzzle is left for it,
+with the language file asked for then;
+the puzzle after the list in German,
+with the birds that were guessed under their German names;
+a page loaded again off the list,
+which is English again;
+"English" and "Keep German" on the list that is seen after a card;
+a card's address with filters alone and with a search text;
+a choice that is kept and a language the address names on every kind of page;
+a language that is offered;
+the build as it is;
+the line and everything beside it taking their own presses with the question unanswered at three sizes;
+and what Analytics is told,
+which is nothing before an answer and after Decline,
+and after Accept the language it was always told and no address with a language in it.
 `e2e/search-scripts.spec.ts` types what the cards print in Ukrainian and in Japanese and reads the three figures of the stats bar and the tiles:
 the first word of several Ukrainian names,
 the second word of one of them,
@@ -3791,6 +3830,31 @@ the browser's languages and the choice;
   a pick in this page view,
   or an address that named the language when the page opened.
   From 850px the list stays where it is when the line goes; below, the line is in the flow and the list moves up by it, as it does when the question is answered.
+- **A page view that opens off the list is English until the list is seen.**
+  The line and the picker stand in the list's form.
+  The daily puzzle is drawn in that form's place, and a card's page and the rules question page lie over it, so a page view that opens there has neither in reach.
+  Shown in the browser's language, a visitor who followed a link to a card or opened the puzzle had the site in a language they had not asked for, with no way to English on the page.
+  So where no choice is kept and the address names no language,
+  a page view that opens on a card's address,
+  on the rules question page or on the puzzle holds the browser's language back (`heldBack()` in `language-choice.ts`) and is English.
+  It asks for no language file.
+  **The list is seen when the router is at the list's own address and the list's form is on the page** (`seeList()` in `ViewAddressService`).
+  From then on the page view is as one that opened on the list: in the browser's language, with the line.
+  The form is told through `moved`, as it is told the view of a Back or Forward, and the language file is asked for then.
+  Coming from a card or from the rules question page that is when the router arrives at the list.
+  Coming from the puzzle the form is drawn after the router has arrived, so it is when the form begins to listen.
+  A page that is opened later in the same page view is in the browser's language:
+  a card from the list,
+  and the puzzle,
+  where the birds that were guessed stand under their names in that language from then on.
+  **Nothing is kept for it**: no cookie, no store and no mark in the history.
+  So a page that is loaded again off the list is a page view that opens off the list, and is English again until the list is seen once more.
+  "Keep German" and a pick in the picker are a choice, and a choice is followed on every page.
+  A choice that is kept and a language the address names are followed on every page, as they always were.
+  A card's address with filters alone is English, and the list behind it is in the browser's language, with the filters, once the card is closed.
+  One with a search text is English on the list too, as a link with a text always was.
+  A card's address that names no card shows the list at that address: English, with the picker in reach and no line, until the list's own address is opened.
+  A language that is offered was never shown by itself, on the list or off it, and nothing changed for it.
 - **A choice is a pick in the picker, "English", or "Keep German"**, and all three go through `ViewAddressService.choose()`.
   English is a choice like any other: before, no cookie meant English, and now no cookie means "never chose".
   Once the cookie question has an answer the choice is kept in the `language` cookie for 180 days.
