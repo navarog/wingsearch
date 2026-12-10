@@ -624,6 +624,56 @@ the app to the folder's name,
 `src` to holding no workbook,
 and `ngsw-config.json` to reaching none by any group,
 which it tries on a copy with a workbook put into a group the worker fetches by itself.
+`test/flags.test.mjs` holds the flag pictures that came in with their source on record to that record,
+`scripts/flags/flags.json` (see "Flag pictures"):
+every flag of the record has its two files,
+each 80 px high,
+as wide as the proportions of the fetched file make that,
+and the file its entry pins;
+a code has the flag of the country the test names for it;
+no flag file is in the folder without an entry,
+but for the files that were there before the record,
+which the test names by their twelve codes and holds to being the files they were,
+so that no flag and no other picture comes in under them;
+an entry names a file page of Wikimedia Commons and the file of that page as it was uploaded,
+each with the time of its request,
+its size and its SHA-256,
+and quotes words of the page that say public domain,
+with every licence box of the page named public domain or CC0,
+and the two lines about rights of the page's structured data;
+what an entry says of its page is held to a mark of what was read there,
+so that a changed word fails until it was held to the fetched page again;
+the one entry whose page says something else than public domain in its structured data is named,
+with the words (Serbia's, whose page says "copyrighted" there beside its statements of public domain);
+and the table of the folder's README is the record's,
+row for row.
+It tries the check of `scripts/flags/flags.mjs` on copies with one fault each (an entry taken out,
+a file missing,
+a file of another size,
+a file that was encoded again,
+a file without an entry,
+a page under a licence,
+a rendition in the file's place,
+a host that only looks like the file host and others) and fails on a fault that is not found.
+A record that is not in order ends the script with what is wrong there, by name, also when it is handed the fetched files, which it then leaves alone.
+So do a record that is no record and a folder of fetched files that is not there.
+It starts the script by a path that has a link in it, where the script once did nothing and ended without a word, and holds it to checking there as well.
+It holds the script's readers to made-up pages and drawings:
+a picture's size from its own header,
+a page's words,
+the names of its licence boxes,
+its notices and the lines of its structured data,
+a page that writes its structured data in a way the reader does not know,
+which is named and not read as a page without the lines,
+and what an SVG holds that could run or fetch while it is drawn.
+With `FLAGS_FETCHED=<folder>` it runs the script on a folder that holds the fetched pages and files,
+which are not in the repository:
+every quoted word is looked up on its page,
+every box a page sets as a notice has to be quoted,
+and the two lines of the structured data have to be the page's.
+A test of its own is about the pictures, which are made again there; on a machine whose ImageMagick is not the one the record names it is skipped and says so.
+It runs the making with a folder of temporary files of its own and holds it to leaving nothing there, also no link of ImageMagick's.
+Which flags a build ships is not that test's: `test/languages.test.mjs` holds the folder to the list of languages and to the build.
 `test/i18n-markers.test.mjs` holds the language files to the symbols the site has pictures of (see "Internationalization").
 `test/languages.test.mjs` holds the list of languages (see "Internationalization"):
 the files to the list in both directions,
@@ -633,7 +683,8 @@ every language to saying whether it has shipped,
 a language that would be offered to having its sentence,
 today's state by name (English alone has shipped),
 and that every language has its flag,
-which the picker names by the language's code and every build ships.
+which the picker names by the language's code and every build ships,
+and that no build copies a flag of the folder whose language is not in the list.
 `test/translation-form.test.mjs` holds the form for a better translation to the address the site opens it with (see "The form for a better translation"):
 the form's fields,
 their kinds,
@@ -4248,6 +4299,10 @@ A visitor who does not read English finds the button in the open filters, as the
   The flag is `src/assets/icons/i18n/<code>.webp`, one for each language of the list.
   They are the pictures the language select showed: none was chosen or drawn anew.
   (The `.jpg` beside each is its master and is not shipped; see "The app serves WebP only".)
+  **No build ships a flag of the folder whose language is not in the list yet** (see "Flag pictures"):
+  `angular.json` leaves each such flag out of both of its copies of `src/assets`,
+  by a line of its own (`"icons/i18n/<code>.*"`),
+  so no visitor's worker fetches it.
   The picker draws the flag of the language in use on its button and each language's flag at the start of its row, before the language's own name.
   A flag is drawn 16px high, as the select's options drew it, whole in a box of 32 by 16px: the files are 80 or 81px high and 107 to 160px wide, so the flags are not of one shape.
   The `<img>` has its `width` and `height`, so the box is there before the picture and no row moves when it arrives.
@@ -4257,10 +4312,11 @@ A visitor who does not read English finds the button in the open filters, as the
   `ngsw-config.json` takes every `.webp` under `assets/icons/` into `first-screen-pictures`,
   so each visitor's worker fetches the twelve flags by itself with every version (6.9 kB together).
   `test/languages.test.mjs` holds every language of the list to its flag file,
-  the folder to holding no other flag,
   the picker's template to naming a flag by its language's code,
-  and `angular.json` to shipping the folder in every one of its copies of `src/assets`.
+  `angular.json` to shipping the flag of every language of the list in every one of its copies of `src/assets`,
+  and to leaving out of every one of them a flag of the folder that is no language's of the list.
   **A language that joins the list needs its flag**: the test fails until the file is there, and says its name.
+  Where the flag is in the folder already, the test fails until its two lines are out of `angular.json`, and names the language.
   A browser test that brings a made-up list answers the flags of its made-up languages with the build's flag of English (`e2e/made-up-languages.ts`).
 - **Analytics hears what it heard**: the language as `site_language`, for a visitor who accepted, as the select told it (`AnalyticsService.setLanguage`).
   The service is started with the language that is kept, or with English where none is, and is told again at a choice.
@@ -9369,6 +9425,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
 `rulings/` (the official-rulings pipeline),
 `species/` (the species links),
 `images/` (card art),
+`flags/` (the flag pictures of the languages, each with where it is from),
 `plates/` (the historical plates pack),
 `ci/` (what a run of the workflow's browser tests took, from its log) — with Python deps in `scripts/requirements.txt` and an orientation map in [scripts/README.md](scripts/README.md).
 **None of it runs during a build or in CI** (the exceptions are data tests that run a script to hold it to something,
@@ -9385,6 +9442,9 @@ in memory and into a temp folder,
 `pwa-icons.test.mjs` runs `images/pwa-icons.mjs`,
 which needs Node and nothing else,
 in memory,
+`flags.test.mjs` runs the check of `flags/flags.mjs`,
+which needs Node and nothing else,
+on the committed record and on changed copies in a temp folder,
 `slow-browser-tests.test.mjs` runs `ci/slow-browser-tests.mjs` on the log of a run that it makes up in a temp folder,
 `plates.test.mjs` and `plates-large.test.mjs` run `plates/import-plates.py`,
 plain Python with no package to install,
@@ -9590,6 +9650,64 @@ reads the logo's drawing,
 `logo.svg` beside it,
 and writes the installed app's icons into `src/assets/icons/pwa/` and the tab's icon,
 `src/favicon.ico` (see "The site's logo").
+
+### Flag pictures
+
+`src/assets/icons/i18n/` holds a flag for a language, two files a code, `<code>.webp` and `<code>.jpg`.
+The language picker draws the `.webp` of every language of the site's list, and a build ships those flags and no other (see "The language picker").
+Twelve of them are the pictures the language select showed, and no file of the repository says where they are from.
+The others are there for languages that are being added, and each came in with its source on record.
+**Until its language is in the list such a flag is copied by no build**:
+`angular.json` leaves its files out of both of its copies of `src/assets`,
+by a line of its own in each (`"icons/i18n/<code>.*"`),
+so no build holds it and no visitor's service worker fetches it.
+`test/languages.test.mjs` fails on a build that would copy it, and once the language is in the list it fails until the flag's two lines are taken out.
+No build copies a `.jpg`, and nothing of the site reads the `.jpg` of a flag: it is in the folder because the flags from before stand in both forms.
+`scripts/flags/flags.json` is the record:
+for each flag the country,
+the title and the address of the file's page on Wikimedia Commons,
+what that page states about the file's rights,
+quoted,
+the address of the file that was fetched,
+the time of each request,
+the size and the SHA-256 of what came,
+and the two pictures made of it.
+The twelve from before are listed there by their codes and nothing else is said of them.
+The test names those twelve and holds each of their files to being the file it was, so the list never grows.
+**A flag comes in only where its page states that the file is in the public domain or under CC0**: every licence box of the page is named so, and the entry quotes the page's words.
+An entry also quotes the two lines about rights of the page's part "Structured data", "copyright status" and "copyright license", which volunteers and programs fill in apart from the page's own text.
+**Serbia's page says "copyrighted" there**, as a second value beside "copyrighted, dedicated to the public domain by copyright holder", while its licence box and its licence line say public domain.
+The flag is in the folder with that on record: the check says it at every run, and the test names it, so that a second such page is looked at before its flag comes in.
+What a page says beside that about laws other than copyright (most say that the use of a flag is restricted in many countries, whatever its copyright) is quoted in the entry as well,
+under `also`,
+and keeps no flag out.
+A flag stands for a country and a language is not one,
+so which flag a language has is a choice:
+the flag of the country the language is named after,
+and Brazil's and Portugal's for the two kinds of Portuguese.
+The pictures are 80 px high and as wide as the fetched file's own proportions make that, with no border, no rounded corner, no shadow and nothing drawn on them.
+`node scripts/flags/flags.mjs make <folder>` makes them from the fetched files,
+which are SVGs,
+with ImageMagick,
+in the versions the record names:
+the file drawn large,
+on white,
+and averaged down,
+the `.webp` lossless and the `.jpg` at quality 95.
+No model draws or changes a pixel.
+`node scripts/flags/flags.mjs --check` holds the record to the files and needs Node and nothing else; `npm run test:data` runs it (`test/flags.test.mjs`).
+The script asks no server for anything,
+and the fetched pages and files are not in the repository;
+with a folder that holds them,
+`--check <folder>` looks every quoted word up on its page,
+holds the page's notices and the two lines of its structured data to the entry,
+names a page whose structured data its reader cannot read,
+and makes every picture again.
+The pictures are drawn in a scratch folder that the script makes among the temporary files and takes away again whatever stops it;
+ImageMagick is handed that folder as its own,
+because it leaves a link for every SVG it reads where it keeps its temporary files.
+**A flag file that is put into the folder needs its entry**, or the test fails, and so does another picture under the name of one of the twelve from before.
+[scripts/flags/README.md](scripts/flags/README.md) has the table of the flags, how to read an entry and how to add one.
 
 ### Bird art sent by players
 
