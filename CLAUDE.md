@@ -25,7 +25,7 @@ npm test               # specs in watch mode
 npm run lint           # eslint (angular-eslint); clean, and blocking in CI — keep it that way
 npm run docs:lines     # put CLAUDE.md and e2e/README.md back into one sentence a line (see "Conventions")
 npm run i18n           # read the translators' workbooks into the translation memory and build the language files from it (see "The translation memory, and the files built from it")
-node scripts/images/pwa-icons.mjs   # makes the installed app's icons from the logo file; `--check` writes nothing (see "The icons of the installed app")
+node scripts/images/pwa-icons.mjs   # makes every file of the site's logo, the installed app's icons and the tab's icon, from its drawing; `--check` writes nothing (see "The site's logo")
 npm run preview        # build + serve an exact production replica (see below)
 npm run build-pages    # production build into dist/wingsearch, plus the card pages and their preview pictures (what CI deploys)
 npm run test:pages     # node --test over that build: card pages, preview pictures, sitemap.xml, robots.txt, the fonts' licence texts (build first)
@@ -477,26 +477,53 @@ nothing in it is drawn by nothing,
 and no group the worker fetches by itself reaches a bird picture,
 a link-preview picture,
 a card's page or the card data (see "What the service worker keeps for a visit without a connection").
-`test/pwa-icons.test.mjs` holds the icons of the installed app (see "The icons of the installed app"):
+`test/pwa-icons.test.mjs` holds the site's logo in every place it stands,
+the icons of the installed app and the tab's icon (see "The site's logo" and "The icons of the installed app"):
 every icon the manifest names and the page's `apple-touch-icon` is an opaque PNG of the size its entry says,
 on the manifest's `background_color`,
-with a logo that stands out from that ground,
+with a drawing that stands out from that ground,
 and a maskable one has nothing but the ground outside the safe zone;
 the manifest has an icon of 192 and of 512 px for `any` and for `maskable`,
 one purpose an entry;
 the page has one `apple-touch-icon` link,
 written so that `<base href>` puts it under the site's own folder,
 and its `theme-color` is the manifest's `theme_color`;
+the page names the tab's icon once,
+as `favicon.ico`,
+which holds three opaque pictures of 16,
+32 and 48 px;
+the manifest's `background_color` is the ground of the drawing;
 every named file is one the build copies,
 no PNG of the folder that the build copies is named by nothing,
-and each file is,
+each file is,
 byte for byte,
-what `scripts/images/pwa-icons.mjs` makes,
-which gives the same bytes twice and writes nothing but the ground beside the logo's picture.
-It tries the check on copies with one fault each (a transparent pixel,
-the logo as it was,
+what `scripts/images/pwa-icons.mjs` makes of `scripts/images/logo.svg`,
+which gives the same bytes twice;
+the drawing is the one that was chosen,
+by its SHA-256,
+and lies outside `src`,
+where no file has its bytes under any name;
+it is a plain drawing by the test's own reading of its text:
+rects,
+circles and paths in flat colours,
+with no picture,
+script,
+text,
+style,
+font or address;
+each picture has the drawing's colours at its places (the bird's body,
+eye,
+beak,
+wing and tail,
+the search field,
+its rim,
+the word typed into it and the magnifying glass) and nothing but the ground beside the drawing;
+and no PNG or `.ico` under `src` or beside the script is a file of the logo the site had before (`scripts/images/logo-before.json` has their SHA-256).
+It tries the check on copies with one fault each (a transparent pixel in an icon and in the tab's icon,
+an icon and a tab's icon on no ground,
 a dark pixel past the safe zone,
-a ground as dark as the logo,
+a ground as dark as the drawing's lines,
+a ground that is not the drawing's,
 a missing purpose,
 a missing size,
 two purposes on one entry,
@@ -506,7 +533,33 @@ no link,
 two links,
 a link with a slash before it,
 a file that was encoded again,
-a file left in the folder) and fails on a fault that is not found.
+a file left in the folder,
+the tab's icon under another address,
+named twice or not at all,
+with two pictures and with one byte changed,
+an icon and a tab's icon that the same script made of a drawing with one colour a shade off,
+a changed drawing with the script not run,
+a file of the logo before back under `src`,
+one of its icons named again,
+and a copy of the drawing under `src`) and fails on a fault that is not found.
+It holds its search for such a copy to a folder it makes, with the drawing under its own name and under another, some folders down, and with two files that are nearly the drawing.
+It plants in the drawing,
+one at a time,
+a picture,
+a script,
+a handler,
+text,
+a style sheet with a font,
+a font,
+a style,
+a link,
+a `<use>`,
+a `<foreignObject>`,
+a paint from elsewhere,
+a named colour,
+an entity,
+an instruction and a second namespace,
+and holds its own reading and the script's reader to refusing each.
 `test/i18n-files.test.mjs` holds the three copies of a language's texts to each other (see "The translation memory, and the files built from it"):
 the cells of every workbook to the lines of its memory,
 by reading each workbook again with the importer,
@@ -1007,6 +1060,7 @@ an arrow or a second map,
 and to a service worker that lists none of the files.
 
 The public build holds nothing of the AI-made picture pack, and these tests keep it so (see "The AI-made pack is for a local build only").
+The one picture of the public build that a model made is the site's logo, which is no picture of that pack (see "The site's logo").
 `test/ai-pack.test.mjs` reads the source:
 no copy of one of the pack's pictures elsewhere under `src`,
 what `angular.json` copies with and without the `ai-pack` configuration,
@@ -1025,12 +1079,22 @@ holds every page of the build to the two lines of `src/index.html` that say wher
 and every other file of the build to holding no such address.
 `tools/card-pages/pwa-icons.test.mjs`,
 part of `npm run test:pages` as well,
-holds the build to the installed app's icons (see "The icons of the installed app"):
+holds the build to the site's logo (see "The site's logo" and "The icons of the installed app"):
 the manifest and every icon it names are the source's files,
-every page of the build names the manifest,
+and so is the tab's icon;
+every page of the build names the tab's icon,
+the manifest,
 the `apple-touch-icon` and the theme colour as `src/index.html` does,
-each at an address that is a file of the build under the page's own `<base href>`,
-and the service worker fetches the manifest with every version and no icon by itself.
+each at an address that is a file of the build under the page's own `<base href>`;
+the service worker fetches the manifest and the tab's icon with every version and no icon of the installed app by itself;
+and no file of the build,
+whatever its name or folder,
+is a file of the logo the site had before or the drawing itself.
+`e2e/logo.spec.ts` holds each file of the logo in the build to what the tests' browser draws of the drawing:
+the browser decodes each icon and each picture of the tab's icon and draws the drawing itself,
+and no channel of any pixel may be more than 24 of 255 away;
+it tries that look on the drawing with its eye a quarter of a pixel off,
+without its beak and with its wing in the body's colour.
 `src/app/store/local-packs.spec.ts` covers the select's list,
 the dialog and the visitor whose stored choice is a pack the build does not have;
 `src/ai-pack/ai-pack.spec.ts` what the local build's pack says about itself.
@@ -1860,7 +1924,7 @@ and that nothing of a game goes to a views address.
 `e2e/own-origin.spec.ts` checks the fonts (a first visit asks no other host for anything while the banner waits,
 but,
 under the published name,
-the counter for the count of the visit,
+the counters for what the build's two count lines count of the visit (with a views address the view of each page that is loaded beside the visit itself),
 and each of Jost,
 Open Sans,
 Pangolin and Material Icons is drawn from a file the site served,
@@ -2656,7 +2720,7 @@ the room is as tall as the question there,
 the row of links follows the form in the flow (it is not pulled up while the form holds the question, or it would lie on the question on a window 850 to 1500px wide),
 and only a row taller than the question pushes the links and the cards down.
 The room for everyone else is 300px, which is a question 200px tall with its margin and the links' 64px.
-The question is 274px tall there,
+Without a views address the question is 274px tall there,
 and 294px in German,
 Japanese,
 Polish and Ukrainian (see "Cookies, consent, and preferences" for its size),
@@ -2666,11 +2730,12 @@ and those of a visitor who has answered 616px.
 Until the question had its line about the count without cookies it was 200px tall in English, and the two started alike; in German it was 240px.
 It was 234px while that line was the sentence about visits alone, before the sentence about Birdle came after it.
 It was 254px in every language while the sentence about Birdle was the line's last, before the sentence about the controls came after it.
-With a views address the question has a sentence more and is 294px tall, 314px in Japanese, and the cards of a first visit start that much lower.
+With a views address the question has a sentence more and is 294px tall in every language but Japanese, where it is 314px, and the cards of a first visit start 710px down the page, 730px in Japanese.
 **When the question leaves the form** (it is answered, or the footer's Cookie settings is opened before it is) the room is the 300px again with the links in its foot,
 and the cards are where every other visitor has them in one step:
 74px further up,
-and 94px in those four languages.
+and 94px in those four languages,
+or with a views address 94px and in Japanese 114px.
 Only the panel's opening and closing slide the room.
 That is why the row's `min-height` on a first visit with the panel closed is the keyword `auto` and not `0`: a transition runs from one length to another and never from a keyword.
 With `0` there the room slid from nothing to 300px when the question left, and the cards jumped up to the panel and came down again over 225 ms.
@@ -4349,7 +4414,7 @@ or the card before this one.
 - **The count without cookies is told what it is told at Back.**
   A step back from a card to the card before it shows a card again, so with a views address it is one view of a card, by the cross and by Escape as by Back.
   A card that is left for the list, the rules question or the puzzle it was opened over is none: that page never left (see "The count without cookies").
-  The build ships without a views address and sends none of it.
+  A build without a views address sends none of it.
 
 ### A bird's page
 
@@ -5584,7 +5649,7 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   While the search form shows chips under its panel the row is not pulled up: it follows the form in the flow, 12px under the chips (see "Reading a search as a sentence").
   On a first visit the cookie question is in that room, as content of the form, and the row follows the form in the flow instead: pulled up behind the question, a link would lie on it.
   The question is 74px taller than the room has for it,
-  94px in four of the languages,
+  94px in four of the languages (with a views address 94px, and 114px in Japanese),
   so in a window from 850px wide the cards start that much lower on a first visit than once the question is answered,
   and go up by it in one step at the answer (see "Reading a search as a sentence").
   On a phone the question stands in the flow above the links, and the links and the cards move up when it is answered, as the cards always did there.
@@ -6224,13 +6289,13 @@ The things worth knowing before touching it:
   On a site that counts nothing it has no such line and is the box it was: 347px at the most and, in English, 200px tall, so that the list does not move at the answer.
   Everything below is about the question with its line.
   At 347px that line took three lines of text, four in the longest languages, and the question grew by as much.
-  At 460px the line is four lines in eight languages of the site and five in German,
+  At 460px the line without a views address is four lines in eight languages of the site and five in German,
   Japanese,
   Polish and Ukrainian:
   the sentence about visits,
   after it the sentence about Birdle and last the sentence about the controls,
   which is English in every language.
-  The sentence under it is at most four lines, so from 850px the question is 274px tall, and 294px in those four languages, where it was 200px in English and up to 240px in translation.
+  The sentence under it is at most four lines, so from 850px the question is then 274px tall, and 294px in those four languages, where it was 200px in English and up to 240px in translation.
   (With the sentence about visits alone the line was two lines and the question 234px.
   With the sentence about Birdle as its last the line was three lines and the question 254px, in every language.)
   On a phone it is as wide as the screen leaves it (385px on a screen of 390px) and 294 to 334px tall by the language,
@@ -6238,7 +6303,12 @@ The things worth knowing before touching it:
   on a screen 320px wide it is 370 to 430px,
   where it was 220 to 280px.
   There the cards of a first visit start below the first screen of a phone 568px tall in every language (595 to 655px down the page).
-  With a views address it has one sentence more: 294px from 850px (314px in Japanese), 314 to 350px on a screen of 390px and 390 to 450px on one of 320px.
+  With a views address it has one sentence more,
+  and the line is five lines,
+  six in Japanese:
+  294px from 850px (314px in Japanese),
+  314 to 350px on a screen of 390px and 390 to 450px on one of 320px,
+  where the cards of a first visit start 615 to 675px down the page.
   **The two choices are `#005a00` and not `darkgreen`.**
   The picture the question stands on has a darker patch at its lower left,
   where the choices are,
@@ -6250,9 +6320,10 @@ The things worth knowing before touching it:
   From 850px the room under the closed panel is then the 300px it is for every other visitor,
   with the two links in its foot,
   which has 200px for the question;
-  the question is 274px tall there,
+  the question is 274px tall there without a views address,
   294px in four of the languages,
-  and the list goes up by those 74 or 94px;
+  and the list goes up by those 74 or 94px,
+  or with one by 94px and in Japanese by 114px;
   the list is at its place in one step,
   as it was when the question was a sibling of the form.
   On a phone the links and the list go up to the panel in one step.
@@ -6284,14 +6355,15 @@ the food of the row of foods,
 the card whose page is drawn,
 by its number,
 the language the site is shown in.
+The kind of each page that is opened is counted by one more such request, to a second address.
 Those requests are the whole count: no script of the counter's is loaded, and Google's tag and this service know nothing of each other.
 
 - **The addresses are two lines of `src/index.html`, and stand nowhere else.**
   `<meta name="count-visits">` holds this site's own counter, which counts visits, Birdle, what is told of a game, the controls that are used, the screens that are drawn and the language.
   With its "Sessions" on, one browser name behind one internet address is one visit in eight hours, and is counted once in that time for each other name it sends.
   `<meta name="count-views">` is for a second counter, one that several sites share and that counts every request it is sent: page views by kind.
-  **It ships empty, so nothing is sent for a page view.**
-  Putting `https://navarog.goatcounter.com/count` into it switches those on.
+  **It holds `https://navarog.goatcounter.com/count`, so a request is sent for a page view.**
+  Emptying it switches those off and nothing else.
   **Nothing of Birdle's own line, of a game, of a control, of a screen's own name or of the language goes to it**, set or empty.
   Emptying `count-visits` switches the whole count off, whatever the other line says, and the pages then say nothing about a count.
   **Either line is the whole change: nothing else in the repository names the state a build is in.**
@@ -7093,14 +7165,80 @@ It did **not** make the page lighter for current visitors:
 and the `.no-webpalpha` CSS fallbacks had been dead since `8d16d71 Remove Modernizr` deleted the only thing that set that class.
 The one real download saved is the bonus-card expansion indicators, which had no WebP variant in the SCSS at all.
 
+### The site's logo
+
+The logo is a round bird sitting on a search field, on a teal ground.
+It is one drawing, `scripts/images/logo.svg`, 512 units wide.
+The logo was drawn as code by an AI model for this site in December 2026; it is original work, not modelled on the game's art or logo or on another brand; the site's owner chose it on 9 Dec 2026.
+It is the one picture of the public site that a model made (see "The AI-made pack is for a local build only").
+Until then the logo was a black magnifying glass with a hummingbird on no ground, a PNG of 512 px, and no file of the repository says who drew it.
+
+- **Two places show it, and no page draws it**: the tab's icon, `src/favicon.ico`, and the icons of the installed app (next section).
+  The head of every page names both, because every page of the build is a copy of the shell.
+  The picture that a shared link shows (`src/assets/ogimage.jpg`) never was the logo and is as it was: a screenshot of the list under a plain magnifying glass, beside the site's name.
+- **`node scripts/images/pwa-icons.mjs` makes every file of the logo from the drawing, and no file is made another way.**
+  The script reads the drawing's shapes and draws them itself: a ground of the drawing's own colour, and on it the shapes as the file gives them, scaled as a whole about the middle.
+  No shape is changed, left out or recoloured, and a pixel is the plain average of what the shapes cover of it.
+  It needs Node and nothing else.
+  It gives the same bytes on every machine:
+  the drawing's numbers are whole,
+  a pixel is tried at the middles of the sixteenths of a unit of the drawing,
+  which are odd thirty-seconds and numbers a machine holds exactly,
+  the sums are whole numbers,
+  and it writes the PNG and the `.ico` itself,
+  with a compression of its own,
+  so that the bytes do not follow the zlib a Node is built with.
+  **Run it by hand after a change of the drawing or of its tables, and commit the files**; `--check` writes nothing and says which file is not what it makes.
+  `test/pwa-icons.test.mjs` fails until the committed files are the script's.
+- **The drawing is a plain one, and the script stops at anything else**: an `<svg>` of rects, circles and paths in flat colours, its ground first.
+  No picture, script, text, style, font or address has a place in it, so nothing in it can run, fetch or change with the device it is drawn on.
+  The script draws what the drawing uses (a rect with round corners, a circle, a filled path of lines and curves, one straight line with round ends) and refuses the rest,
+  so that it never draws something else than the file says.
+  The repository has no other program that draws an SVG but a browser, and `e2e/logo.spec.ts` holds each file of the build to what the tests' browser draws of the drawing.
+  A browser smooths an edge in coarse steps,
+  so that spec has the browser draw the drawing eight times as wide and takes a pixel as the average of its finer pixels,
+  which is what the script's pixel is:
+  drawn at the file's own size the browser's picture was up to 64 of 255 away at single pixels along the curves,
+  and drawn finer 13 at the most (9 Dec 2026).
+- **The drawing does not ship.**
+  It lies beside the script and not under `src/assets`: an SVG there is copied into the build, where nothing would ask for it, and is one more line of the list every visitor's service worker downloads.
+  The build has the pictures made of it.
+  The data test fails on a file under `src` that has the drawing's bytes, whatever its name, and the build test on such a file in a build.
+- **How large the drawing is in a file goes by who shows it** (`ICONS` and `TAB` in the script).
+  In a `maskable` icon it has the size it was drawn in, and in an icon for `any` purpose and in the one for iOS it is a quarter larger (next section).
+  In the tab's icon it is three eighths larger and reaches the tile's sides:
+  a tab shows that picture whole and 16 pixels wide,
+  where the bird,
+  from its back to the tip of its beak,
+  is then seven pixels wide and not five.
+- **The tab's icon keeps its address and its three sizes**: `favicon.ico`, with pictures of 16, 32 and 48 px, each a bitmap of 32 bits a pixel, as the file before had them.
+  It stands on the drawing's ground like the icons.
+  Without a ground the drawing's brown lines would stand on the tab strip's own colour, and against a dark one they hardly show (1.8 to 1 against `#202124`).
+  The service worker fetches `favicon.ico` with every version (it is a file of the `app` group), so a visitor whose worker has the site gets the new picture with the new version.
+  **No browser test and no screenshot of the visual comparison loads the tab's icon.**
+  The tests' headless browser asks for no tab's icon by itself,
+  and where a context has a route,
+  as every test's has,
+  Playwright ends a request for a `favicon.ico` before it is sent (tried on 9 Dec 2026: the page's own `fetch` of it failed and the server was not asked).
+  So the spec above is handed the file's bytes.
+- **The two colours.**
+  The manifest's `background_color` is the drawing's ground, `#67c1b8`, so the icons and the splash have one ground; the script's `--check` and the test fail where the two differ.
+  The `theme_color`, and with it the page's `<meta name="theme-color">`, is `#62430f`, the brown of the drawing's lines, which is the brown of the site's own palette (`src/styles.scss`).
+  Until the new logo they were `#fafafa` and `#936e39`.
+- **`scripts/images/logo-before.json` lists the files of the logo before**, by SHA-256: its own file, the tab's icon made of it and the icons of the installed app in both sets the site had.
+  The data test fails on one of them under `src`, and the build test on one in a build, whatever its name.
+  A picture made anew of the old logo has another hash and is not seen by the list; it is seen where the manifest or a page names it, because it is then not what the script makes.
+
 ### The icons of the installed app
 
 The site can be installed,
 and what a phone then puts on its home screen and on its splash are files of `src/assets/icons/pwa/`:
 four that `src/manifest.webmanifest` names and one that the `apple-touch-icon` link of `src/index.html` names for iOS.
 **Every one of them is opaque**, the logo on one ground, the manifest's `background_color`.
-The logo (`original.png` in that folder) is black on nothing.
-Until December 2026 the manifest's seven icons were that logo on a transparent ground, each with `"purpose": "maskable"` and no other.
+The logo is the drawing of the section above, and each icon is made of it.
+Until December 2026 the logo was a black shape on nothing (`original.png` in that folder),
+and the manifest's seven icons were that logo on a transparent ground,
+each with `"purpose": "maskable"` and no other.
 A browser lays the transparent pixels of a maskable icon "onto a solid fill (e.g., white) of the user agent's choice" (W3C,
 Web Application Manifest,
 "Icon masks and safe zone",
@@ -7117,31 +7255,37 @@ and the page named no `apple-touch-icon`.
 **Nothing of this was seen on a phone.**
 What is here follows the documents, and they leave open which colour a given launcher fills with and what an iPhone showed for the site before.
 
-- **`node scripts/images/pwa-icons.mjs` makes the five files, and no icon is made another way.**
-  It is plain compositing: a square of the manifest's `background_color`, and the logo's picture, scaled as a whole, on its middle.
-  No pixel of the logo is drawn anew, recoloured or cut: each pixel written is the average of the logo's pixels it covers, laid over the ground by their alpha.
-  It needs Node and `pngjs`, which the repository has, and nothing else.
-  It gives the same bytes on every machine: its sums are whole numbers, and it writes the PNG itself, with a compression of its own, so that the bytes do not follow the zlib a Node is built with.
-  **Run it by hand after a change of the logo file, of `background_color` or of its table, and commit the files**; `--check` writes nothing and says which file is not what it makes.
+- **`node scripts/images/pwa-icons.mjs` makes the five files, and no icon is made another way** (see "The site's logo" for how it draws them).
+  **Run it by hand after a change of the drawing or of its tables, and commit the files**; `--check` writes nothing and says which file is not what it makes.
   `test/pwa-icons.test.mjs` fails until the committed files are the script's.
 - **Two kinds for the manifest, each in 192 and 512 px**, the sizes Chromium asks for (web.dev, "Add a web app manifest").
-  An icon for `any` purpose is shown as it is, so its logo is three quarters of the icon's width.
   A `maskable` icon may be cut down to the safe zone,
   a circle about the middle with a radius of two fifths of the width,
-  so its logo is 19/32 of the width:
-  the logo's farthest drawn pixel is then 0.38 of the width from the middle.
+  so there the drawing has the size it was drawn in:
+  its shapes take 67% of the tile's width and half of its height,
+  and its farthest drawn pixel is 0.39 of the width from the middle.
+  An icon for `any` purpose is shown as it is,
+  so there the drawing is a quarter larger:
+  its shapes take 84% of the width,
+  and its farthest drawn pixel is 0.49 of the width from the middle,
+  inside the circle that touches the tile's edges.
+  The numbers were measured on the files, to the far corner of the farthest pixel.
   An entry says one purpose.
-  `"any maskable"` on one file is what web.dev advises against ("Adaptive icon support in PWAs with maskable icons"): a maskable picture shown unmasked is a small logo with a wide margin.
+  `"any maskable"` on one file is what web.dev advises against ("Adaptive icon support in PWAs with maskable icons"): a maskable picture shown unmasked is a small drawing with a wide margin.
 - **For iOS, a 180 px `apple-touch-icon`.**
   Safari takes such a link before the manifest's icons (MDN, CycleTracker tutorial, "Manifest and iconography"),
   and its picture should have no transparent ground (Chrome for Developers, Lighthouse, "Does not provide a valid apple-touch-icon").
   The link is in `src/index.html`, so every page of the build has it: the card pages, `rulings.html`, `birdle.html` and `404.html` are copies of the shell.
   Its address is written from `assets/` on, without a slash before it, so that `<base href="/wingsearch/">` puts it under the site's own folder on a card's page too.
 - **A file's name begins with a digit**, or the build does not copy it (`icons/pwa/[0-9]*.png` in `angular.json`; see "The app serves WebP only").
-  That is why the file for iOS is `180-apple-touch-icon.png`.
+  That is why the file for iOS is `180-apple-touch-icon-perch.png`.
   A PNG of the folder that the build copies and that nothing names fails the test, so an icon that is no longer named is taken out.
-- **The ground is `background_color`**, so the icon and the splash have one ground: Chrome makes the splash of the manifest's name, `background_color` and icons (web.dev, "Add a web app manifest").
-  A change of that colour changes every icon, and the test fails until the script was run.
+- **The ground is the drawing's,
+  and `background_color` is the same colour**,
+  so the icon and the splash have one ground:
+  Chrome makes the splash of the manifest's name,
+  `background_color` and icons (web.dev, "Add a web app manifest").
+  The script's `--check` and the test fail where the two colours differ.
 - **One theme colour.**
   The page's `<meta name="theme-color">` is the manifest's `theme_color`.
   The page said `#1976d2` until December 2026,
@@ -7152,6 +7296,7 @@ What is here follows the documents, and they leave open which colour a given lau
   "on some browsers, like Safari on macOS and Chrome on Android, the theme-color meta element value is used to style the browser UI too" (the same page).
   So a visitor in such a browser has the brown around the page where the blue was, with nothing installed; the pages' own pixels are what they were.
   The test holds the two to each other.
+  With the new logo both are `#62430f` (see "The site's logo").
 - **An installed copy gets the icons by the platform's own rules.**
   Chrome on Android looks at the manifest of an installed app when the app is opened,
   at most once a day,
@@ -7159,13 +7304,25 @@ What is here follows the documents, and they leave open which colour a given lau
   A browser should take an icon for changed when its `src` has changed (the specification, "Updating the manifest"),
   which is why the new icons have new names:
   **an icon that is changed gets a new file name.**
+  The icons of the new logo have `-perch` in their names for that reason.
   The manifest itself is never renamed or moved, which the same page of web.dev warns against.
   A shortcut on an Android home screen and an app on an iPhone's Home Screen keep the icon they were added with: it has to be removed and added again (web.dev, Learn PWA, "Update").
+  **A new file name costs one load.**
+  A visitor whose service worker has the site gets the page and the manifest of the version before on the first load after the deploy, and the icons those name are no longer files of the site.
+  The worker keeps an icon only once a request for it has passed through it, so it asks the server, and the server answers 404.
+  The next load has the new page, the new manifest and the new icons.
+  So an install that is begun in that one load finds no icon, and a deploy that renames an icon is looked at in the load after it.
+  Measured on 10 Dec 2026 on a local server that answered with a build from before the new logo and then, at the same address, with one that has it, in the tests' browser and in the whole Chromium.
+  In the first load after the change each of the five addresses the old page and manifest name answered 404,
+  and the whole Chromium,
+  asked through its debugging interface,
+  handed back no icon and held `no-acceptable-icon` against installing.
+  In the load after it the five new icons answered 200 and it held nothing of the kind.
 - **The service worker fetches the manifest with every version and no icon by itself.**
   The manifest is a file of the `app` group.
   The icons are files of the lazy `assets` group: no page draws one, and a phone asks for them when the site is installed, with a connection.
   A browser that can offer the install asks for one on a plain visit as well, to see whether the site can be installed.
-  Measured at the server, Chromium with a profile of its own asked for `192-any.png` (11 kB) and for no other icon, and the tests' browser for none.
+  Measured at the server, Chromium with a profile of its own asked for `192-any-perch.png` (11 kB) and for no other icon, and the tests' browser for none.
   When Safari asks for the `apple-touch-icon`, on a visit or when the site is added, is in no document that was read, and it was not measured.
   The page names the `apple-touch-icon`,
   so `test/offline-pictures.test.mjs` would ask for it in the list the worker fetches by itself;
@@ -7175,7 +7332,6 @@ What is here follows the documents, and they leave open which colour a given lau
   a page names one picture for each size of window with `apple-touch-startup-image`,
   more than 25 of them for all devices (web.dev, Learn PWA, "Enhancements"),
   and the site names none.
-  The favicon is as it was.
 
 ### Raster sizes are capped to what the layout actually paints
 
@@ -7921,6 +8077,9 @@ and the public site must not have them:
 Stonemaier Games' page of fan projects,
 which lists the site,
 says "No AI-generated content of any kind is allowed" (read 4 Dec 2026).
+One picture of the public site was made by an AI model, and it is the only one: the site's logo (see "The site's logo").
+The logo was drawn as code by an AI model for this site in December 2026; it is original work, not modelled on the game's art or logo or on another brand; the site's owner chose it on 9 Dec 2026.
+Nothing else of this section changes for it: no picture of the pack is published.
 The pictures and the scripts that made them (`scripts/images/ai-bird-art/`) stay in the repository.
 What keeps them out of the site, and in a local build:
 
@@ -9097,7 +9256,7 @@ and write nothing in the tree:
 which need Node and nothing else,
 with `--check` and on copies in a temp folder,
 `pwa-icons.test.mjs` runs `images/pwa-icons.mjs`,
-which needs Node and `pngjs`,
+which needs Node and nothing else,
 in memory,
 `slow-browser-tests.test.mjs` runs `ci/slow-browser-tests.mjs` on the log of a run that it makes up in a temp folder,
 `plates.test.mjs` and `plates-large.test.mjs` run `plates/import-plates.py`,
@@ -9114,8 +9273,8 @@ with three additions:
 the two scripts in `fonts/` make three font files,
 which are committed too:
 the icon font and the two `jost-ukrainian` files (see "Fonts are files of the site");
-`images/pwa-icons.mjs` makes the five icons of the installed app,
-which are committed as well (see "The icons of the installed app");
+`images/pwa-icons.mjs` makes the five icons of the installed app and the tab's icon,
+which are committed as well (see "The site's logo");
 and `plates/plate-boxes.mjs` writes the heights of the plates' frames into `src/app/page-plate/plate-frames.json`,
 which is part of the bundle (see "A bird's page").
 `scripts/bird-side/` is of another kind:
@@ -9293,9 +9452,11 @@ requires ImageMagick / cwebp / OpenCV and operates on the gitignored `new_assets
 `ai-bird-art/`.
 
 `pwa-icons.mjs` is of another kind:
-it needs Node and `pngjs` and nothing else,
-reads the logo file and the manifest of the repository,
-and writes the installed app's icons into `src/assets/icons/pwa/` (see "The icons of the installed app").
+it needs Node and nothing else,
+reads the logo's drawing,
+`logo.svg` beside it,
+and writes the installed app's icons into `src/assets/icons/pwa/` and the tab's icon,
+`src/favicon.ico` (see "The site's logo").
 
 ### Bird art sent by players
 
