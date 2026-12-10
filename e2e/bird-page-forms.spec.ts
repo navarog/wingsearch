@@ -344,14 +344,16 @@ test('in another language the words are English, and say so, until the language 
   await expect(line(page).getByRole('link')).toHaveAccessibleName(`Diese Seite berichtigen oder ergänzen (${OPENS})`)
 })
 
-test('in every other language of the site, as the build has it, the words are English and say so', async ({ page, context, baseURL }) => {
-  test.skip(!HUMMINGBIRD, none('hummingbird without the part'))
-  const languages: { code: string }[] = JSON.parse(readFileSync(join(__dirname, '..', 'i18n', 'languages.json'), 'utf8'))
-  const others = languages.map(language => language.code).filter(code => code !== 'en')
-  expect(others.length).toBeGreaterThan(5)
-  for (const code of others) {
+// A test a language, made from the list of languages when this file is read, so that no test grows
+// with the list.
+const OTHERS: string[] = (JSON.parse(readFileSync(join(__dirname, '..', 'i18n', 'languages.json'), 'utf8')) as { code: string }[])
+  .map(language => language.code).filter(code => code !== 'en')
+if (OTHERS.length <= 5) throw new Error(`i18n/languages.json has ${OTHERS.length} languages beside English`)
+
+for (const code of OTHERS) {
+  test(`in another language of the site (${code}), as the build has it, each word is the language's where its file has it, and English, saying so, where it has not`, async ({ page, context, baseURL }) => {
+    test.skip(!HUMMINGBIRD, none('hummingbird without the part'))
     const other: Record<string, { Translated: string | null }> = data(`i18n/${code}.json`).other
-    await context.clearCookies()
     await returning(context, baseURL, { language: code })
     await page.goto(`card/${HUMMINGBIRD.id}`)
     await expect(page.locator('html')).toHaveAttribute('lang', code)
@@ -359,14 +361,14 @@ test('in every other language of the site, as the build has it, the words are En
     // Each text in the language's words where its file has them, and in English, saying so, where it has not.
     for (const [selector, text] of [['h2', 'The bird'], ['.propose-none', NONE], ['a', PROPOSE], ['.propose-note', NOTE]]) {
       const translated = other[text]?.Translated
-      await expect(block(page).locator(selector), `${code}: ${text}`).toHaveText(translated || text)
-      await expect.poll(() => says(block(page).locator(selector)), `${code}: ${text}`).toBe(translated ? '' : 'en ltr')
+      await expect(block(page).locator(selector), text).toHaveText(translated || text)
+      await expect.poll(() => says(block(page).locator(selector)), text).toBe(translated ? '' : 'en ltr')
     }
-    await expect(block(page).getByRole('link'), code).toHaveAttribute('href', proposes(HUMMINGBIRD))
+    await expect(block(page).getByRole('link')).toHaveAttribute('href', proposes(HUMMINGBIRD))
     const at = await places(page)
-    expect(at.page[0], `${code}: the page is no wider than its window`).toBeLessThanOrEqual(at.page[1])
-  }
-})
+    expect(at.page[0], 'the page is no wider than its window').toBeLessThanOrEqual(at.page[1])
+  })
+}
 
 // ---- the keyboard ----
 

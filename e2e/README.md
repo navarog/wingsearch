@@ -2198,7 +2198,7 @@ the button,
 the beaks and the Expansions field beside it and every part of the open picker taking a press at their middle at 1280x800,
 1000x800 and 390x844.
 
-[language-in-filters.spec.ts](language-in-filters.spec.ts) is about where the picker stands, on the build as it is, with its own twelve languages.
+[language-in-filters.spec.ts](language-in-filters.spec.ts) is about where the picker stands, on the build as it is, with its own languages.
 The header of the filter panel holds the search field,
 that field's own button to clear it and the arrow,
 and nothing of the language;
@@ -2222,7 +2222,9 @@ loaded (a picture whose file the build did not ship has no width),
 at the start of its row before the name,
 in a box of 32 by 16px,
 and every row is one line.
+A language whose two names and mark are longer than a column is wide is named in the spec (`TWO_LINES`) with the screens on which its row takes two lines, and is held to two there.
 A pick by its row shows the page in that language and its flag on the button, and leaves the filters open.
+The button's name there is read from the build's file of that language.
 
 [first-visit.spec.ts](first-visit.spec.ts) is about the language of a first visit and what is kept of a choice.
 What each language of the site is today changes with the languages,

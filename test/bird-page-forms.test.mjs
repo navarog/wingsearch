@@ -373,7 +373,8 @@ test('every string of the two places is a row of every language file', () => {
     'You need a GitHub account. Write the facts in your own words and say where each is from.',
     'Something wrong or missing here?', 'Correct or add to this page',
   ])
-  assert.equal(languages.length, 11)
+  // A file for every language of the list but English, however many the list has.
+  assert.equal(languages.length, JSON.parse(read('i18n/languages.json')).length - 1)
   for (const language of languages) {
     const other = new Set(Object.keys(JSON.parse(read(`src/assets/data/i18n/${language}`)).other).map(plain))
     assert.deepEqual(strings.filter(string => !other.has(string)), [], `${language} has no row for these; run scripts/bird-page-forms/add-strings.py`)

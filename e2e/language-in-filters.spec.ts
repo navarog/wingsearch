@@ -9,6 +9,17 @@ import { test, expect, tiles, openFilters, languageButton, languagePanel, langua
 // language-picker.spec.ts has the picker with a list of 72.
 
 const LANGUAGES: { code: string, name: string }[] = JSON.parse(readFileSync('i18n/languages.json', 'utf8'))
+const SITE = process.env.E2E_SITE || 'dist/wingsearch'
+
+/** A text of the interface as the build's file of a language has it: the language's words, or the English text where it has none. */
+const wordsOf = (code: string, text: string): string =>
+  (JSON.parse(readFileSync(`${SITE}/assets/data/i18n/${code}.json`, 'utf8')).other[text]?.Translated as string | null) || text
+
+// A row of the picker is one line: the flag, both names and the mark of a language that is partly
+// there. A language whose names and mark are longer than a column is wide is named here with the
+// screens on which its row takes two lines, and is held to two there.
+type Screen = 'desktop' | 'phone'
+const TWO_LINES: { [code: string]: Screen[] } = {}
 const EDGE = 8
 
 test.beforeEach(async ({ context, baseURL }) => {
@@ -218,7 +229,7 @@ test('every language has its flag in the open picker, loaded, before its name, a
   await start(page)
   await openPicker(page)
   const flags = page.locator('app-language-picker .row img')
-  // The twelve of the list, and English once more under "Your languages".
+  // Every language of the list, and English once more under "Your languages".
   await expect(flags).toHaveCount(LANGUAGES.length + 1)
   await expect.poll(() => flags.evaluateAll(imgs => imgs.every(img => (img as HTMLImageElement).complete))).toBe(true)
   const rows = await page.locator('app-language-picker .row').evaluateAll(rows => rows.map(row => {
@@ -241,7 +252,12 @@ test('every language has its flag in the open picker, loaded, before its name, a
     expect([row.width, row.height], row.code).toEqual([32, 16])
     expect(row.beforeName, `the flag of ${row.code} stands before the name`).toBe(true)
     // A row is one line: the flag, both names and the mark of a language that is partly there.
-    expect(row.tall, `the row of ${row.code}`).toBeLessThanOrEqual(isMobile ? 47 : 41)
+    // (TWO_LINES names the rows that take two.)
+    const line = isMobile ? 47 : 41
+    if ((TWO_LINES[row.code] ?? []).includes(isMobile ? 'phone' : 'desktop')) {
+      expect(row.tall, `the row of ${row.code} takes two lines`).toBeGreaterThan(line)
+      expect(row.tall, `the row of ${row.code} takes no more than two lines`).toBeLessThanOrEqual(isMobile ? 61 : 57)
+    } else expect(row.tall, `the row of ${row.code}`).toBeLessThanOrEqual(line)
   }
   // The flags are the panel's only pictures.
   await expect(languagePanel(page).locator('picture, svg, img:not(.flag)')).toHaveCount(0)
@@ -254,7 +270,8 @@ test('a pick by its row shows the page in that language and its flag on the butt
   await expect(languagePanel(page)).toHaveCount(0)
   await expect(page.locator('html')).toHaveAttribute('lang', 'de')
   const button = languageButton(page)
-  await expect(button).toHaveAccessibleName('Language: Deutsch')
+  // The button's name is one sentence, in German's words where the build's German file has them.
+  await expect(button).toHaveAccessibleName(wordsOf('de', 'Language: {name}').replace('{name}', 'Deutsch'))
   await expect(button.locator('.name')).toHaveText('Deutsch')
   await expect(button.locator('img')).toHaveAttribute('src', 'assets/icons/i18n/de.webp')
   await expect.poll(() => button.locator('img').evaluate(img => (img as HTMLImageElement).naturalWidth)).toBeGreaterThan(0)

@@ -1781,7 +1781,7 @@ the open panel inside the window at those sizes,
 and under its button and going with it where the page is scrolled,
 every language's flag loaded in the open picker,
 before its name,
-in a row of one line,
+in a row of one line (the spec names a language whose row takes two),
 and a pick by its row showing the page in that language and its flag on the button,
 with the filters left open.
 `e2e/first-visit.spec.ts` holds a first visit's language with lists of its own (see "A first visit's language, and what is kept of a choice"):
