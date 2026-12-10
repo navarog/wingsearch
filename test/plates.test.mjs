@@ -282,7 +282,7 @@ test('a credit under a licence names one the site owner allowed, the address of 
 //
 // A plate of this list that was edited after the cut (the Asian Koel's frame, a painted background) is
 // still the survey's file and the survey's cut: "picture" is that cut, and the edit is beside it.
-const GROUNDS = ['artist', 'before-1870', 'us-before-1929', 'old-publication', 'printed-by-1849', 'cc0']
+const GROUNDS = ['artist', 'before-1870', 'us-before-1929', 'old-publication', 'printed-by-1849', 'cc0', 'died-by-1955']
 const FIRST_IMPORT = `3 6 7 8 9 10 11 12 13 14 15 17 18 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 40 41 42 43 44 45 46 47 48 49 50
 51 53 54 56 58 59 62 63 64 67 69 72 73 75 76 77 78 79 80 81 83 84 86 87 88 89 90 91 92 93 94 95 96 97 100 101 102 103
 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 120 121 122 123 128 129 130 131 132 133 134 136 137 141
@@ -500,9 +500,18 @@ test('the folder\'s README names every file found by the bird\'s name that was c
 // which check-fetched.py counts on the fetched page) is held back, by a line that quotes what the entry of
 // the current version says. Pesquet's Parrot (card 322) is such a plate: "higher resolution, color,
 // brightness". To show a plate of this kind, this rule has to be changed first, on purpose.
+//
+// It was changed once, on purpose, for one kind of second version that changes nothing of the picture: a
+// bot's turn of the file by a quarter or a half, which the file history enters in fixed words ("Bot: Image
+// rotated by 90°"). A record may quote the words of every entry after the first ("pageSays.turned", which
+// check-fetched.py reads on the fetched page and the import holds to being such words), and its plate is
+// then shown. Any other words keep the plate held back: "Uncrop" is no turn.
+const TURNED_BY_A_BOT = /^Bot: Image rotated by (?:90|180|270)°$/
 const versionProblems = (records, heldBack) => foundByName.flatMap(id => {
     const versions = records[id].pageSays.versions ?? 1
     if (versions === 1) return []
+    const turned = records[id].pageSays.turned
+    if (Array.isArray(turned) && turned.length === versions - 1 && turned.every(words => TURNED_BY_A_BOT.test(words))) return []
     const line = heldBack[id]
     if (line?.words && /^The file is not the scan as it was made\. The page says so in the file history's entry for the current version/.test(line.why)
         && line.why.includes(`"${line.words}"`)) return []
@@ -526,6 +535,18 @@ test('a plate found by the bird\'s name whose file was uploaded again is held ba
     assert.match(versionProblems(twice, { ...held, [shown]: { why: 'The page states a licence that the pack cannot credit yet.', licence: 'CC-BY-2.0' } }).join('\n'), /is not held back with the words/)
     assert.match(versionProblems(twice, { ...held, [shown]: { ...line, words: 'another entry' } }).join('\n'), /is not held back with the words/)
     assert.match(versionProblems(twice, { ...held, [shown]: { why: line.why } }).join('\n'), /is not held back with the words/)
+
+    // A second version that is a bot's turn of the file is no change of the picture, and the record says so
+    // by the entry's words; other words, or fewer entries than versions after the first, are none.
+    const turned = words => { const records = structuredClone(twice); records[shown].pageSays.turned = words; return versionProblems(records, held).join('\n') }
+    assert.equal(turned(['Bot: Image rotated by 90°']), '')
+    assert.equal(turned(['Bot: Image rotated by 270°']), '')
+    for (const words of [['Uncrop'], ['Bot: Image rotated by 90°, colour'], ['higher resolution'], [], ['Bot: Image rotated by 90°', 'Bot: Image rotated by 90°']])
+        assert.match(turned(words), /is not held back with the words/, JSON.stringify(words))
+    for (const id of foundByName) {
+        const says = everything[id].pageSays
+        assert.ok(says.turned === undefined || says.versions > 1, `${id}: "pageSays.turned" is for a file with more than one version`)
+    }
 })
 
 // ---- The fetch table ------------------------------------------------------------------------------

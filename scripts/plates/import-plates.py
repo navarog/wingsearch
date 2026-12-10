@@ -132,7 +132,18 @@ NOT_THE_LAST = ('"evidence.last" and "evidence.died": not the one who died last 
 # both years, so the two numbers are here together.
 PRINTED_BY = 1849
 PAINTER_DEAD_BY = PRINTED_BY - 16 + 122
-GROUNDS = ('artist', 'before-1870', 'us-before-1929', 'old-publication', 'printed-by-1849', 'cc0')
+# 'died-by-1955': everyone who painted or drew the plate died in 1955 or earlier, which is more than
+# 70 years ago, and the plate was published before 1929, anywhere (answered on 10 December 2026,
+# README). Two fixed years, both read and quoted, and the credit prints both. The first is the year
+# 'printed-by-1849' ends at, so it is that constant, PAINTER_DEAD_BY, and no second number; the
+# second is the year of 'us-before-1929'. The ground is for a plate that none of the older grounds
+# carries: a plate that one of them carries is written on that one.
+DIED_BY_1955 = 'died-by-1955'
+PUBLISHED_BEFORE = US_PUBLISHED_BEFORE
+# The grounds that name who died last of those who drew the plate, and the year ("evidence.last",
+# "evidence.died"), with the latest year each allows.
+DIED_BY = {'artist': ARTIST_DIED_BY, DIED_BY_1955: PAINTER_DEAD_BY}
+GROUNDS = ('artist', 'before-1870', 'us-before-1929', 'old-publication', 'printed-by-1849', 'cc0', DIED_BY_1955)
 # 'cc0': whoever made the picture gave up their rights in it with Creative Commons' CC0 1.0. That is
 # no licence that asks for anything: the record quotes the page's statement of it and names the
 # maker, and the credit says it as a ground. Its text was read on 9 December 2026 (README).
@@ -404,6 +415,60 @@ def last_counted(record, people):
     return max(counted, key=lambda person: person[1]) if counted else None
 
 
+def too_late(ground):
+    """What a year of death that is too late for the ground is, in the message's words."""
+    return 'less than 100 years ago' if ground == 'artist' else f'which is later than {DIED_BY[ground]}'
+
+
+def published_problems(record):
+    """The year of publication of a plate on the ground 'died-by-1955': one year or a span of years, the latest before 1929.
+
+    Not "c.", not a year in brackets, not "before": the year is one that was read, and "read.date" quotes it."""
+    date, latest = text(record.get('date')), (record.get('evidence') or {}).get('latest')
+    if not date:
+        return [f'"date": the year the plate was published, which the ground {DIED_BY_1955} rests on']
+    if not re.fullmatch(r'(?:\d{4}–)?\d{4}', date):
+        return [f'"date": {date!r} is not a year, or a span of years, of publication that was read: the ground {DIED_BY_1955} '
+                f'takes no "c.", no year in brackets and no "before"']
+    year = latest_year(date)
+    if latest != year:
+        return [f'"evidence.latest": {latest!r} is not the latest year of {date!r}, which is {year}']
+    if year >= PUBLISHED_BEFORE:
+        return [f'"evidence.latest": published in {year}, not before {PUBLISHED_BEFORE}']
+    return []
+
+
+# Someone the plate prints beside the one who painted or drew it, who put it on stone or engraved it,
+# and whose year of death no fetched page gives: named in the record, and nothing is made up for the
+# year. The one who painted or drew the picture decides the ground. A year that was read goes under
+# "read.died" like anyone's, and one later than the ground allows keeps the plate out.
+YEAR_NOT_READ = 'year not read'
+
+
+def others_problems(record):
+    """"evidence.others": who else the plate prints, what each did, and that the year of death was not read."""
+    others = (record.get('evidence') or {}).get('others')
+    if others is None:
+        return []
+    if not (isinstance(others, list) and others and all(
+            isinstance(other, dict) and text(other.get('who')) and text(other.get('what')) and other.get('died') == YEAR_NOT_READ
+            for other in others)):
+        return [f'"evidence.others": who else the plate prints, as [{{"who": ..., "what": ..., "died": "{YEAR_NOT_READ}"}}]; '
+                f'a year of death that was read goes under "read.died"']
+    found = []
+    lettering = plain(' | '.join(text(entry.get('words')) for entry in (record.get('read') or {}).get('artist') or []
+                                 if isinstance(entry, dict) and entry.get('on') == 'plate'))
+    years = {entry.get('who') for entry in (record.get('read') or {}).get('died') or [] if isinstance(entry, dict)}
+    for other in others:
+        if plain(other['who'].strip().split(' ')[-1]) not in lettering:
+            found.append(f'"read.artist": the lettering of the plate, marked "on": "plate", does not name {other["who"]}, '
+                         f'whom "evidence.others" names')
+        if other['who'] in years or other['who'] in (drew(record) or []):
+            found.append(f'"evidence.others": {other["who"]} has a year of death under "read.died" or is named in the credit '
+                         f'as one who drew the plate, and is not somebody whose year was not read')
+    return found
+
+
 def ground_problems(record):
     """What the record's ground still needs, each naming the field."""
     ground = record.get('ground')
@@ -421,12 +486,12 @@ def ground_problems(record):
     if not text(evidence.get('read')):
         found.append('"evidence.read": where the year the ground rests on was read')
 
-    if ground == 'artist':
+    if ground in DIED_BY:
         last, died, names = text(evidence.get('last')), evidence.get('died'), evidence.get('names')
         if not last or not isinstance(died, int):
             found.append('"evidence.last" and "evidence.died": who of the artists died last, and the year')
-        elif died > ARTIST_DIED_BY:
-            found.append(f'"evidence.died": {last} died in {died}, less than 100 years ago')
+        elif died > DIED_BY[ground]:
+            found.append(f'"evidence.died": {last} died in {died}, {too_late(ground)}')
         # "The artist died more than 100 years ago" is said of the one the line names: who died last of
         # those who drew the plate (last_counted()). Nobody else the record has a year of death for may
         # have died later than that year allows either: read_problems() holds every year of "read.died".
@@ -456,7 +521,12 @@ def ground_problems(record):
         if not field:
             found.append('"pageSays.artist": who the source names as the artist, in its own words')
         if evidence.get('painter') is not None:
-            found.append('"evidence.painter": the artist ground has "evidence.last" and "evidence.died" for this')
+            found.append(f'"evidence.painter": the ground {ground} has "evidence.last" and "evidence.died" for this')
+        if ground == DIED_BY_1955:
+            found += published_problems(record)
+            found += others_problems(record)
+        elif evidence.get('others') is not None:
+            found.append(f'"evidence.others": for the ground {DIED_BY_1955}; beside {ground} everyone the plate prints is in "pageSays.people"')
         return found
 
     # The three grounds that rest on a year.
@@ -739,6 +809,9 @@ def licence_problems(record, held=False):
     # where the page names the holder in no other way, and then only if nothing on the page speaks
     # against that.
     of, holder = licence.get('of'), licence.get('holder')
+    # The page speaks as the holder and names the holder only as the account, and the plate itself is in
+    # the public domain on a ground that the record shows: the record holds the ground and the licence together.
+    grounded = holder in HOLDERS and of is None and record.get('ground') in GROUNDS and record.get('ground') != CC0
     speaks = any(THE_HOLDER_SPEAKS.search(words) for words in quoted_licence)
     by_field = any(AUTHOR_FIELD.search(text(entry.get('field'))) and names(text(entry.get('words')), author) for entry in entries)
     if of is not None and of not in LICENCE_OF:
@@ -756,15 +829,24 @@ def licence_problems(record, held=False):
                          f'where the page names the holder of the copyright only as the account that put the file there, '
                          f'the record says so ("licence.holder": "account")')
     else:
+        own_work = any(OWN_WORK.search(words) for words in quoted(record, 'ownWork'))
         if not speaks:
             found.append('"read.licence": the page\'s words "I, the copyright holder of this work", in which the licence '
                          'stands where the page names the holder only as the account that put the file there')
-        if not any(OWN_WORK.search(words) for words in quoted(record, 'ownWork')):
+        if grounded and not own_work and 'by' not in (record.get('scan') or {}):
+            # The plate stands on a ground of its own. The page then either says that the file is the
+            # uploader's own work, or gives the library the scan comes from, and the credit names it.
+            found.append('"scan.by": the library the page gives as the scan\'s source, quoted under "read.scanBy" (or '
+                         '"read.ownWork": the words of the page\'s source field that say that the file is the uploader\'s '
+                         'own work, where the page gives no library)')
+        elif not grounded and not own_work:
             found.append('"read.ownWork": the words of the page\'s source field that say that the file is the '
                          'uploader\'s own work')
     # What speaks against it, as on the page of the Black Vulture's plate (README): a public-domain
-    # statement beside the licence, somebody else the file comes from.
-    if not held and (of == 'picture' or holder is not None):
+    # statement beside the licence, somebody else the file comes from. Both fall where the plate itself
+    # stands on a ground (answered on 10 December 2026): the ground carries the plate, and the credit
+    # names the library, the account and the licence the page states.
+    if not held and not grounded and (of == 'picture' or holder is not None):
         whom = 'the account\'s own to license' if holder is not None else 'the own work of the one the record names'
         unclear = (f'. That speaks against the file being {whom}: the page does not say '
                    f'clearly whom the licence asks to be named, and such a plate stays out of the pack')
@@ -835,7 +917,7 @@ def read_problems(record):
     found, read = [], record.get('read') or {}
     evidence = record.get('evidence') or {}
     shown = {'artist': True, 'date': True, 'work': 'work' in record,
-             'died': record.get('ground') == 'artist' or 'painter' in evidence,
+             'died': record.get('ground') in DIED_BY or 'painter' in evidence,
              'also': 'also' in record, 'scanBy': 'by' in (record.get('scan') or {}),
              'licence': record.get('licence') is not None, 'licenceAuthor': record.get('licence') is not None,
              'licenceTitle': isinstance(record.get('licence'), dict) and 'title' in record['licence'],
@@ -867,7 +949,14 @@ def read_problems(record):
     if from_a_book(record) and not any(isinstance(entry, dict) and entry.get('on') == 'plate' and text(entry.get('words'))
                                        for entry in read.get('name') or [] if isinstance(read.get('name'), list)):
         found.append('"read.name": the name the plate prints for its bird, marked "on": "plate"')
-    if record.get('ground') == 'artist' and not found:
+    if record.get('ground') == DIED_BY_1955 and not found:
+        # Both years of this ground are read on a fetched page, and the record says on which: a field of
+        # the plate's own page, another fetched page ("in": its address), or the plate itself ("on").
+        for name in ('died', 'date'):
+            if not all(text(entry.get('field')) or text(entry.get('in')) or entry.get('on') == 'plate' for entry in read[name]):
+                found.append(f'"read.{name}": where each year was read: the field of the plate\'s own page ("field"), the '
+                             f'address of another fetched page ("in"), or the plate itself ("on": "plate")')
+    if record.get('ground') in DIED_BY and not found:
         years = [(entry.get('who'), entry.get('died')) for entry in read['died']]
         unread = [name for name in drew(record) or [] if name not in dict(years)]
         if not any(entry.get('who') == evidence.get('last') and entry.get('died') == evidence.get('died')
@@ -883,7 +972,8 @@ def read_problems(record):
             # The line names one of those who drew the plate. A year the record holds for anyone else,
             # the author of the plate's book for one, still keeps the plate off this ground when it is
             # too late: nothing comes onto the ground by being left out of the line.
-            found += [f'"read.died": {who} died in {died}, less than 100 years ago' for who, died in years if died > ARTIST_DIED_BY]
+            found += [f'"read.died": {who} died in {died}, {too_late(record["ground"])}'
+                      for who, died in years if died > DIED_BY[record['ground']]]
     return found
 
 
@@ -913,6 +1003,36 @@ def name_problems(record):
     return found
 
 
+def printed_name_problems(record):
+    """The name the plate itself prints for its bird, where that is an older name or the name of a race ("printedName").
+
+    The credit then says it ("The plate names this bird ..."), so that a reader who sees another name under the
+    bird than the card's knows that it was seen. The record quotes the name under "read.name" as the plate prints
+    it ("on": "plate"), and quotes there the words of a fetched page that tie the plate to the card's scientific
+    name: a field of the file's own page, or another fetched page ("in": its address). Whether those words tie the
+    name to the card's bird is read by a person; this holds that both quotes are there and that the name is not
+    simply the card's own."""
+    if 'printedName' not in record:
+        return []
+    name = text(record.get('printedName'))
+    if not name:
+        return ['"printedName": the name the plate prints for its bird, where it is an older name or a race\'s; left out otherwise']
+    if plain(name) == plain(text(record.get('scientific'))):
+        return ['"printedName": the name the plate prints is the card\'s own scientific name, and the credit says nothing of it: leave the field out']
+    if 'nameOfAnother' in record:
+        return ['"printedName": the credit says one thing of the plate\'s name: "nameOfAnother" where the name was first another bird\'s, "printedName" otherwise']
+    entries = (record.get('read') or {}).get('name')
+    entries = [entry for entry in entries if isinstance(entry, dict)] if isinstance(entries, list) else []
+    found = []
+    if not any(entry.get('on') == 'plate' and plain(name) in plain(text(entry.get('words'))) for entry in entries):
+        found.append('"read.name": the words the plate prints that hold the name in "printedName", marked "on": "plate"')
+    if not any(entry.get('on') != 'plate' and (text(entry.get('field')) or text(entry.get('in')))
+               and plain(text(record.get('scientific'))) in plain(text(entry.get('words'))) for entry in entries):
+        found.append('"read.name": the words of a fetched page that give the card\'s scientific name for this plate, with '
+                     'the field of the file\'s own page ("field") or the address of the other page ("in")')
+    return found
+
+
 # The credit of a plate whose own lettering names nobody who drew it (the site owner's ruling of 5 December 2026). The record
 # quotes the whole lettering that was read on the plate, so that what was read is on record, and stands on a
 # ground that asks for no artist.
@@ -930,8 +1050,9 @@ def shown_problems(record):
                    for entry in record['read'].get('artist') or []):
             found.append(f'"read.artist": a credit that says "{ARTIST_NOT_NAMED}" quotes the lettering that was read on '
                          f'the plate, marked "on": "plate"')
-        if record.get('ground') == 'artist':
-            found.append(f'"ground": a plate whose credit says "{ARTIST_NOT_NAMED}" cannot stand on the artist ground')
+        if record.get('ground') in DIED_BY:
+            found.append(f'"ground": a plate whose credit says "{ARTIST_NOT_NAMED}" cannot stand on the '
+                         + ('artist ground' if record['ground'] == 'artist' else f'ground {record["ground"]}'))
     for name in names:
         last = name.strip().split(' ')[-1]
         if last not in ('artist', 'others') and plain(last) not in artist_words:
@@ -1062,6 +1183,42 @@ def edit_problems(key, record):
     return found
 
 
+# A file of Wikimedia Commons that was uploaded again under its name is not the scan as it was made, and
+# stays out. One kind of second version changes nothing of the picture: a bot's turn of the file by a
+# quarter or a half, which the file history enters in fixed words. A record whose page lists more than
+# one version may say that every version after the first is such a turn, by quoting the words of each
+# entry ("pageSays.turned", the newest first); check-fetched.py reads them on the fetched page. Any
+# other words ("Uncrop", "higher resolution", "lightened") are no turn, and the plate is held back.
+TURNED_BY_A_BOT = re.compile(r'Bot: Image rotated by (?:90|180|270)°')
+
+
+def turned_problems(record):
+    """"pageSays.turned": the words of the file history's entry for every version after the first, each a bot's turn."""
+    says = record.get('pageSays') or {}
+    if 'turned' not in says:
+        return []
+    turned, versions = says['turned'], says.get('versions')
+    if not (isinstance(turned, list) and turned and all(isinstance(words, str) for words in turned)):
+        return ['"pageSays.turned": the words of the file history\'s entry for each version after the first, the newest first']
+    if not isinstance(versions, int) or len(turned) != versions - 1:
+        return [f'"pageSays.turned": one entry for each version after the first: the record says {versions!r} versions '
+                f'("pageSays.versions") and quotes {len(turned)}']
+    return [f'"pageSays.turned": {words!r} is not a bot\'s turn of the file ("Bot: Image rotated by 90°"). A file that was '
+            f'changed in any other way after the scan was made stays out of the pack'
+            for words in turned if not TURNED_BY_A_BOT.fullmatch(words.strip())]
+
+
+def account_on_years_read(record):
+    """Whether the page speaks as the holder of the file, names that holder only as the account, and the plate
+    itself stands on a ground that rests on years that were read (answered on 10 December 2026).
+
+    Such a page need not state the public domain: what it states of rights is the licence, which the record holds
+    beside the ground and the credit names. A ground that rests on the source's own word still asks for that word."""
+    licence = record.get('licence')
+    return (isinstance(licence, dict) and licence.get('holder') in HOLDERS and licence.get('of') is None
+            and record.get('ground') in GROUNDS and record.get('ground') not in NEED_THE_SOURCES_WORD + (CC0,))
+
+
 def record_problems(key, record, cards, picture, held=False, scene=None):
     """Everything that keeps this plate out, as sentences that name the field. `picture` is the file's bytes or None.
 
@@ -1117,7 +1274,8 @@ def record_problems(key, record, cards, picture, held=False, scene=None):
             found.append(f'"pageSays.licence": "{KNOWS_OF_NO_ISSUE}" is not the source\'s own statement that the plate is in the '
                          f'public domain, and no ground rests on it: the ground {record["ground"]} rests on what the source says')
     elif (not PUBLIC_DOMAIN.search(statement) and record.get('ground') != CC0
-          and (record.get('ground') is not None or record.get('licence') is None)):
+          and (record.get('ground') is not None or record.get('licence') is None)
+          and not account_on_years_read(record)):
         found.append('"pageSays.licence": the source\'s own statement that the plate is in the public domain '
                      '(or "pageSays.rights": "none" where its record states no rights at all, "notice" where it holds a '
                      'copyright notice and nothing else about rights)')
@@ -1127,6 +1285,8 @@ def record_problems(key, record, cards, picture, held=False, scene=None):
     found += fetched_problems(record)
     found += read_problems(record)
     found += name_problems(record)
+    found += printed_name_problems(record)
+    found += turned_problems(record)
 
     also = record.get('also')
     if also is not None and not (isinstance(also, list) and also and all(text(name) for name in also)):
@@ -1224,10 +1384,11 @@ def credit(record):
         'scan': record['scan'].get('cite') or record['scan'].get('by'),
         'page': record['scan']['page'],
         'ground': ground,
-        # For the artist ground, who died last of those who drew the plate (last_counted()); beside a
-        # ground that rests on a year, the painter who is known to have died less than 100 years ago.
-        'last': evidence.get('last') if ground == 'artist' else (evidence.get('painter') or {}).get('who'),
-        'died': evidence.get('died') if ground == 'artist' else (evidence.get('painter') or {}).get('died'),
+        # For the artist ground and for 'died-by-1955', who died last of those who drew the plate
+        # (last_counted()), which the line about the ground names with the year; beside a ground that
+        # rests on a year alone, the painter who is known to have died less than 100 years ago.
+        'last': evidence.get('last') if ground in DIED_BY else (evidence.get('painter') or {}).get('who'),
+        'died': evidence.get('died') if ground in DIED_BY else (evidence.get('painter') or {}).get('died'),
         # The source's record of the book states no rights, or nothing but a copyright notice of the
         # year in "noticeYear": the credit says which.
         'rights': (record.get('pageSays') or {}).get('rights'),
@@ -1236,6 +1397,8 @@ def credit(record):
         'also': record.get('also'),
         # A name the plate's book gives the bird that was first given to another bird: the credit says so.
         'nameOfAnother': record.get('nameOfAnother'),
+        # The name the plate itself prints for its bird, where that is an older name or a race's: the credit says it.
+        'printedName': record.get('printedName'),
         # What the cutter left out of the plate for this site: the credit says that it was edited.
         'scene': record.get('scene'),
         # What this site did to the picture after it was cut, in the words the credit shows.
@@ -1353,6 +1516,10 @@ def summary(record):
         rests = f"cc0: {evidence['maker']} gave up all rights"
     elif ground == 'artist':
         rests = f"artist: {evidence['last']} died in {evidence['died']} (names: {evidence['names']})"
+    elif ground == DIED_BY_1955:
+        others = ''.join(f"; {other['who']} ({other['what']}): {other['died']}" for other in evidence.get('others') or [])
+        rests = (f"{DIED_BY_1955}: {evidence['last']} died in {evidence['died']} (names: {evidence['names']}), "
+                 f"published in {record['date']}{others}")
     else:
         place = f", in the {evidence['publishedIn']}" if evidence.get('publishedIn') else ''
         painter = f"; {evidence['painter']['who']} died in {evidence['painter']['died']}" if evidence.get('painter') else ''
@@ -1364,6 +1531,8 @@ def summary(record):
         rests = f"{ground}: latest year {evidence['latest']}{place}{painter}{rights}"
     if record.get('nameOfAnother'):
         rests += f"; the name {record['nameOfAnother']} was first given to another bird"
+    if record.get('printedName'):
+        rests += f"; the plate names the bird {record['printedName']}"
     if record.get('edit'):
         rests += ' | edited: ' + ', '.join(edited_words(record['edit']['ops']))
     return f'{rests} | {under}' if under else rests

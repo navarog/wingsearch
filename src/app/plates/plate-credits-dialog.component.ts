@@ -6,7 +6,7 @@ import { map } from 'rxjs/operators'
 import { AppState, englishOnly } from '../store/app.interfaces'
 import { DEFAULT_LANGUAGE } from '../store/languages'
 import {
-  GROUND_TEXT, GroundFact, LicenceWords, PlateCredit, PlateLicence, PlatesService, SCAN_VIA, UPSCALED, creditLine,
+  GROUND_TEXT, GroundFact, LicenceWords, PlateCredit, PlateLicence, PlatesService, SCAN_VIA, UPSCALED, creditLine, groundFill,
   editedInEnglish, editedLine, groundDetail, licenceInEnglish, licenceName, licenceWords, scanWords, sceneInEnglish, sceneWords,
   shownGroundFacts,
 } from './plates.service'
@@ -48,6 +48,8 @@ export interface PlateCreditRow {
   ground?: string
   /** " (Edward Lear, 1888)" or nothing */
   detail: string
+  /** What fills the places of the ground's line, for the one ground whose line has places (`groundFill()`) */
+  fill?: { [name: string]: string | number }
   /** The credit itself, for the sentences its ground has beside it and for what was done to an edited plate */
   credit: PlateCredit
   /** What the source is called, and the scan's page there */
@@ -224,6 +226,7 @@ export class PlateCreditsDialogComponent {
           line: creditLine(credit),
           ground: GROUND_TEXT[credit.ground],
           detail: groundDetail(credit),
+          fill: groundFill(credit),
           credit,
           source: credit.source,
           page: credit.page,

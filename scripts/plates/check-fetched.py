@@ -106,6 +106,15 @@ def versions(raw):
     return len(re.findall(r'(?is)<tr\b[^>]*>\s*<td\b', history.group(1))) if history else None
 
 
+def history_entries(raw):
+    """The rows of the file history of a file page of Wikimedia Commons as plain words, the newest first."""
+    if raw[:2] == b'\x1f\x8b':
+        raw = gzip.decompress(raw)
+    history = re.search(r'(?is)<table\b[^>]*\bclass="[^"]*\bfilehistory\b[^"]*"[^>]*>(.*?)</table\s*>', raw.decode('utf-8', 'replace'))
+    rows = re.findall(r'(?is)<tr\b[^>]*>\s*(<td\b.*?)</tr\s*>', history.group(1)) if history else []
+    return [html.unescape(re.sub(r'(?s)<[^>]*>', ' ', row)) for row in rows]
+
+
 def squash(words):
     """Words without spaces and without the marks that say which way text runs."""
     return re.sub(r'[\s\u200b\u200e\u200f\u2060\ufeff]+', '', words)
@@ -252,6 +261,15 @@ def main():
                             f'{said if "versions" in (record.get("pageSays") or {}) else "nothing of a second one"}; '
                             f'a record gives the number where there is more than one, and whoever writes it reads what the entry of the '
                             f'current version says ({address})')
+        # A record that says every version after the first is a bot's turn of the file quotes the words
+        # of each such entry, the newest first ("pageSays.turned"): each row of the history but the
+        # oldest ends with the words quoted for it, and the import holds the words to being a turn.
+        turned = (record.get('pageSays') or {}).get('turned')
+        if turned is not None and listed is not None:
+            entries = history_entries(by_address[address].read_bytes())[:-1]
+            if len(entries) != len(turned) or any(not squash(entry).endswith(squash(words)) for entry, words in zip(entries, turned)):
+                problems.append(f'{key} pageSays.turned: the file history of the fetched page does not end each entry after the first '
+                                f'with the words the record quotes for it, the newest first ({address})')
 
     # A licence that its page states in the copyright holder's own words is quoted in those words, so that
     # the import can hold the record to whom such a licence asks to be named.
