@@ -7288,7 +7288,8 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   A page load sent one request before a screen had a name, or two with a views address, so two loads inside one second stayed under four between them.
   It sends four in its first moment now (three on the list without a views address), so a second load inside that second is over the limit.
   Without a views address a bird's address that was loaded again at once sent five in one second in one of four takes in the test browser and four in the other three, where it sent one.
-  With one, the two takes that were made each sent four in a second, where they sent two: the second load took longer than a second to come.
+  With one, three of the four takes that were made sent four in a second, where they sent two: the second load took longer than a second to come.
+  The fourth sent six: the first load's card's number and language, which leave a second and a tenth after its first four, and the second load's first four.
   What the counter refuses then is lost, with the browser's one line in the console.
   Of a page that is loaded again that is a name the first load has sent,
   which the counter would count no second time;
