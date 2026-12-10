@@ -106,6 +106,9 @@ test('the workbooks, the language files, the species links and the flags are nam
 // list (src/app/language-picker), from `assets/icons/i18n/<code>.webp`, so a language without the file
 // is a broken picture there. The flags are the pictures the language select showed, 80px high and
 // drawn 16px high; the `.jpg` beside each is its master and is not shipped.
+// The folder can hold a flag before its language is in the list (scripts/flags/flags.json is the record
+// of those, and test/flags.test.mjs holds every file of the folder to where it is from). Such a flag is
+// no file of the site yet: a build ships a flag for every language of the list and for nothing else.
 const FLAGS = 'src/assets/icons/i18n'
 
 /** Whether `name`, a path inside src/assets, is one that the glob `pattern` of angular.json fits. */
@@ -120,8 +123,7 @@ test('every language has its flag, the picker draws it by the language\'s code, 
     const bytes = readFileSync(join(root, file))
     assert.ok(bytes.subarray(0, 4).toString('latin1') === 'RIFF' && bytes.subarray(8, 12).toString('latin1') === 'WEBP', `${file} is not a WebP picture`)
   }
-  assert.deepEqual(named(FLAGS, '.webp'), [...codes].sort(),
-    `${FLAGS}/<code>.webp: a flag for every language of the list and for nothing else (a build ships every one, and every visitor's service worker fetches it)`)
+  const waiting = named(FLAGS, '.webp').filter(code => !codes.includes(code))
 
   // The picker names the flag in two places, each by the code of the language it stands for, with no
   // name of its own (the language's name stands beside it) and with its size.
@@ -149,6 +151,11 @@ test('every language has its flag, the picker draws it by the language\'s code, 
     for (const code of codes) {
       const left = (copy.ignore ?? []).filter(pattern => fits(pattern, `icons/i18n/${code}.webp`))
       assert.deepEqual(left, [], `a build does not copy the flag of ${code}: this copy of src/assets leaves it out`)
+    }
+    // A build ships every flag it copies, and every visitor's service worker fetches it.
+    for (const code of waiting) {
+      assert.ok((copy.ignore ?? []).some(pattern => fits(pattern, `icons/i18n/${code}.webp`)),
+        `a build copies ${FLAGS}/${code}.webp, the flag of no language of the list: leave it out of this copy of src/assets with the line "icons/i18n/${code}.*" until the language is in the list`)
     }
   }
   // The measure itself: it knows a pattern that leaves the flags out, and one that leaves out their masters only.
