@@ -642,3 +642,36 @@ test('every name the site can send for a use stands in exactly one row of the gu
   assert.match(guidePart, new RegExp(`\\b${VIEW_NAMES.length} names of screens\\b`))
   assert.match(guidePart, new RegExp(`\\b${Object.keys(FAMILIES).length} families\\b`))
 })
+
+// The front README tells a reader of the repository what is counted. It said, while a control had
+// one name and nothing beside it, that a name tells no card and not the language that was picked,
+// and that a row of buttons has one name whichever button was pressed; each of the three stopped
+// being true when a second name came to say which one it was. So every name the README gives as an
+// example is one the site can send, it gives one of each kind, and it says none of the three.
+test('the front README names what is counted with names the site can send, one of each kind, and no longer says that a name tells no card and no language', () => {
+  const front = read('README.md')
+  const from = front.indexOf('Every visit to the published site is counted without cookies')
+  const to = front.indexOf('Google Analytics is separate')
+  assert.ok(from > 0 && to > from, 'the front README has its paragraphs about the count, up to the one about Google Analytics')
+  const about = front.slice(from, to)
+  const sendable = [...CONTROLS, ...VIEW_NAMES, ...EVERY_MEMBER]
+  // The names of use are in the paragraphs from the one about the controls on; the names of a game of Birdle stand before them.
+  const used = about.indexOf('Which controls get used is counted too')
+  assert.ok(used > 0, 'the front README has its paragraph about the controls')
+  const examples = [...about.slice(used).matchAll(/`((?:filter|card|link|view|language|search|bird|bonus|rules|birdle-link|birdle-sheet|birdle-hint|birdle-share)[a-z0-9-]*)`/g)]
+    .map(([, name]) => name)
+  assert.ok(examples.length >= 8, `the front README gives ${examples.length} names as examples`)
+  for (const name of examples) assert.ok(sendable.includes(name), `the front README gives \`${name}\` as a name, and the site sends no such name`)
+  const kinds = {
+    'a control': name => CONTROLS.includes(name),
+    'which button of a row': name => EVERY_MEMBER.includes(name) && /^filter-/.test(name),
+    'a screen': name => VIEW_NAMES.includes(name),
+    'a card by its number': name => /^view-card-[a-z]+-\d+$/.test(name),
+    'the language': name => name.startsWith(`${SHOWN_IN}-`),
+  }
+  for (const [kind, is] of Object.entries(kinds)) assert.ok(examples.some(is), `the front README gives no name of ${kind}`)
+  for (const untrue of [/\bno card\b/, /not which card/, /not the language that was picked/, /whichever button was pressed/, /which control it was and nothing else/])
+    assert.doesNotMatch(about, untrue, 'the front README says of the names what was true before a second name said which one it was')
+  // What it still says a name never holds is what the guide says.
+  assert.match(about, /No name holds anything that was typed, a ruling, a value a slider was set to or a link's address/)
+})

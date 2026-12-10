@@ -26,7 +26,8 @@ import { test, expect, openFilters, pickLanguage, searchBox, tiles } from './fix
 // what a typed search came to; every language; that a card opened over Birdle tells nothing, and
 // that a card reached from Birdle by a link in such a card, in the same tab or in a tab of its
 // own, is counted by its kind and never by its number; and that fifty cards in a hurry leave four
-// requests a second, with the cards' own names giving way.
+// requests a second, with the cards' own names giving way, behind the views of the cards where a
+// views address is set.
 // count-controls.spec.ts holds the controls' fixed names and what is never in a name.
 
 const visit = `${VISITS} p=/`
@@ -669,70 +670,110 @@ test.describe('Birdle', () => {
 // are fifty names of the cards' own beside the names of their kind: the limit holds for all of
 // them, the fixed names are sent, and of the cards' own names sixteen wait at the most and the
 // rest is dropped. A card whose name was dropped is counted the next time its page is drawn.
-test('fifty cards in a hurry: never more than four requests in a second, every fixed name sent, and of the cards\' own names as many as the limit lets through', async ({ browser, baseURL, isMobile }) => {
-  test.skip(isMobile, 'what is sent does not depend on the window: the desktop project')
-  const told = await counted(browser, baseURL, { consent: 'denied' })
-  const { page } = told
-  await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
-  await expect.poll(() => sinceVisit(told), soon).toEqual(['language-shown-en', 'view-list'])
-  // The visit has left more than a second ago: the next four leave at once.
-  await page.waitForTimeout(1500)
-  const left: { at: number, name: string }[] = []
-  page.on('request', request => {
-    if (COUNTER.test(request.url())) left.push({ at: Date.now(), name: new URL(request.url()).searchParams.get('p') })
-  })
+//
+// With a views address every card that is opened is a page view as well, which is a request of
+// the first list, as it was before a screen had a name. Fifty views in five seconds keep that list
+// full: the views leave first, four a second, sixteen wait and the rest is dropped; the names of
+// the screens leave after them and the cards' own names last. A control that is pressed while
+// sixteen views wait finds no room, as it found none before, and is counted at its next use.
+for (const views of ['', VIEWS])
+  test(`fifty cards in a hurry, ${views ? 'with a views address: the views of the cards leave first, ' : ''}never more than four requests in a second, `
+    + 'every fixed name sent, and of the cards\' own names as many as the limit lets through', async ({ browser, baseURL, isMobile }) => {
+    test.skip(isMobile, 'what is sent does not depend on the window: the desktop project')
+    test.setTimeout(90_000)
+    const told = await counted(browser, baseURL, { consent: 'denied', views })
+    const { page } = told
+    await page.goto('./')
+    await expect(tiles(page)).toHaveCount(18)
+    await expect.poll(() => sinceVisit(told), soon).toEqual(['language-shown-en', 'view-list'])
+    // The visit has left more than a second ago: the next four leave at once.
+    await page.waitForTimeout(1500)
+    const left: { at: number, name: string }[] = []
+    page.on('request', request => {
+      if (COUNTER.test(request.url())) left.push({ at: Date.now(), name: new URL(request.url()).searchParams.get('p') })
+    })
 
-  const birds = cardsOf('bird').slice(0, 50)
-  const took = await page.evaluate(async numbers => {
-    const began = performance.now()
-    for (const number of numbers) {
+    const birds = cardsOf('bird').slice(0, 50)
+    const took = await page.evaluate(async numbers => {
+      const began = performance.now()
+      for (const number of numbers) {
+        history.pushState(null, '', `/wingsearch/card/${number}`)
+        window.dispatchEvent(new PopStateEvent('popstate'))
+        await new Promise(done => setTimeout(done, 100))
+      }
+      return performance.now() - began
+    }, birds.map(card => card.number))
+    expect(took, 'fifty cards in about five seconds').toBeLessThan(9000)
+    // A control of the last card's page, pressed while cards wait: it does not wait behind them.
+    const fold = page.getByRole('dialog').locator('details.fold > summary')
+    const pressedAt = Date.now()
+    await fold.evaluate((line: HTMLElement) => line.click())
+    if (!views) {
+      await expect.poll(told.controls, { timeout: 3000 }).toEqual(['card-words-fold'])
+      expect(left.find(({ name }) => name === 'card-words-fold').at - pressedAt, 'the fold\'s name left with the next turn after its press').toBeLessThan(2500)
+    }
+
+    // Until nothing more leaves: sixteen wait in a list at the most, four leave a second.
+    const rests = async () => {
+      let before = -1
+      await expect.poll(() => {
+        const same = left.length === before
+        before = left.length
+        return same
+      }, { intervals: [2500], timeout: 40_000 }).toBe(true)
+    }
+    await rests()
+    const viewed = left.filter(({ name }) => name === 'wingsearch-view-card').length
+    if (views) {
+      // The views: those that left while the cards were opened and the sixteen that waited, and fewer than fifty.
+      expect(viewed, `views of a card that were sent, of fifty: ${viewed}`).toBeGreaterThanOrEqual(16)
+      expect(viewed).toBeLessThan(50)
+      // The fold's name waited behind the views, or found the sixteen places taken: then its next press is counted.
+      if (!told.controls().length) {
+        await fold.evaluate((line: HTMLElement) => line.click())
+        await expect.poll(told.controls, { timeout: 3000 }).toEqual(['card-words-fold'])
+        await rests()
+      }
+      expect(told.controls()).toEqual(['card-words-fold'])
+    } else {
+      expect(viewed).toBe(0)
+    }
+
+    for (let first = 0; first + 4 < left.length; first++)
+      expect(left[first + 4].at - left[first].at, `between the request ${first} and the fourth after it`).toBeGreaterThanOrEqual(1000)
+    // The fixed names of what was drawn: the kind of card, and the two kinds of page the fifty birds have between them.
+    const kinds = [...new Set(birds.map(card => card.part ? 'view-bird-part' : 'view-no-bird-part'))]
+    expect(sorted(left.map(({ name }) => name).filter(name => !/[0-9]/.test(name) && name !== 'wingsearch-view-card')))
+      .toEqual(sorted(['view-card-bird', ...kinds, 'card-words-fold']))
+    // With a views address no name of a screen and no card's own name left before the last view of the hurry had.
+    if (views) {
+      const names = left.map(({ name }) => name)
+      const firstCard = names.findIndex((name, index) => index > 3 && /^view-card-bird-\d+$/.test(name))
+      const viewsBefore = names.slice(0, firstCard).filter(name => name === 'wingsearch-view-card').length
+      expect(viewsBefore, 'the views that had left before the first card\'s own name that waited').toBeGreaterThanOrEqual(viewed - 1)
+    }
+    // The cards' own names: each once, in the order the cards were opened, and fewer than fifty.
+    const cards = told.cards()
+    expect(new Set(cards).size).toBe(cards.length)
+    const order = cards.map(name => birds.findIndex(card => own(card) === name))
+    expect(order).not.toContain(-1)
+    expect(order, 'in the order the cards were opened').toEqual([...order].sort((one, other) => one - other))
+    expect(cards.length, `cards that were counted by their own name, of fifty: ${cards.length}`).toBeGreaterThanOrEqual(16)
+    expect(cards.length).toBeLessThan(50)
+    test.info().annotations.push({
+      type: 'fifty cards', description: `${cards.length} of 50 cards were counted by their own name, ${viewed} views of a card were sent, ${left.length} requests in all`,
+    })
+
+    // A card whose name found no room is counted the next time its page is drawn.
+    const dropped = birds.find(card => !cards.includes(own(card)))
+    await page.evaluate(number => {
       history.pushState(null, '', `/wingsearch/card/${number}`)
       window.dispatchEvent(new PopStateEvent('popstate'))
-      await new Promise(done => setTimeout(done, 100))
-    }
-    return performance.now() - began
-  }, birds.map(card => card.number))
-  expect(took, 'fifty cards in about five seconds').toBeLessThan(9000)
-  // A control of the last card's page, pressed while cards wait: it does not wait behind them.
-  const pressedAt = Date.now()
-  await page.getByRole('dialog').locator('details.fold > summary').evaluate((line: HTMLElement) => line.click())
-  await expect.poll(told.controls, { timeout: 3000 }).toEqual(['card-words-fold'])
-  expect(left.find(({ name }) => name === 'card-words-fold').at - pressedAt, 'the fold\'s name left with the next turn after its press').toBeLessThan(2500)
-
-  // Until nothing more leaves: sixteen wait at the most, four leave a second.
-  let before = -1
-  await expect.poll(() => {
-    const same = left.length === before
-    before = left.length
-    return same
-  }, { intervals: [2500], timeout: 20_000 }).toBe(true)
-
-  for (let first = 0; first + 4 < left.length; first++)
-    expect(left[first + 4].at - left[first].at, `between the request ${first} and the fourth after it`).toBeGreaterThanOrEqual(1000)
-  // The fixed names of what was drawn: the kind of card, and the two kinds of page the fifty birds have between them.
-  const kinds = [...new Set(birds.map(card => card.part ? 'view-bird-part' : 'view-no-bird-part'))]
-  expect(sorted(left.map(({ name }) => name).filter(name => !/[0-9]/.test(name)))).toEqual(sorted(['view-card-bird', ...kinds, 'card-words-fold']))
-  // The cards' own names: each once, in the order the cards were opened, and fewer than fifty.
-  const cards = told.cards()
-  expect(new Set(cards).size).toBe(cards.length)
-  const order = cards.map(name => birds.findIndex(card => own(card) === name))
-  expect(order).not.toContain(-1)
-  expect(order, 'in the order the cards were opened').toEqual([...order].sort((one, other) => one - other))
-  expect(cards.length, `cards that were counted by their own name, of fifty: ${cards.length}`).toBeGreaterThanOrEqual(16)
-  expect(cards.length).toBeLessThan(50)
-  test.info().annotations.push({ type: 'fifty cards', description: `${cards.length} of 50 cards were counted by their own name, ${left.length} requests in all` })
-
-  // A card whose name found no room is counted the next time its page is drawn.
-  const dropped = birds.find(card => !cards.includes(own(card)))
-  await page.evaluate(number => {
-    history.pushState(null, '', `/wingsearch/card/${number}`)
-    window.dispatchEvent(new PopStateEvent('popstate'))
-  }, dropped.number)
-  await expect.poll(told.cards, soon).toEqual([...cards, own(dropped)])
-  expectOnlyNames(told)
-  await leave(told)
-})
+    }, dropped.number)
+    await expect.poll(told.cards, soon).toEqual([...cards, own(dropped)])
+    expectOnlyNames(told)
+    await leave(told)
+  })
 
 test('the families of this file and of count-controls.spec.ts are the families of the list: each is pressed, drawn or shown by a test', () => {
   const here = [

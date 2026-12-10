@@ -551,6 +551,12 @@ export class CountService {
    * and for as many of the cards as the limit let through, the first sixteen that waited. A name
    * that found no room is not held to be sent: its card is counted the next time its page is
    * drawn, its button the next time it is pressed.
+   *
+   * With a views address the view of every card that is opened is a request of the first list,
+   * as it was before a screen had a name. In such a hurry the views then take the turns: sixteen
+   * of them wait and the rest is dropped, nothing that says which screen or which card leaves
+   * before the last of them, and a control that is pressed while sixteen views wait finds no
+   * room, as it found none before, and is counted at its next press.
    */
   private inTurn(go: () => void, turn = Turn.Pressed): boolean {
     const list = this.waiting[turn]

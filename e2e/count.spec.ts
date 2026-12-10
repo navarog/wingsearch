@@ -9,7 +9,7 @@ import {
   BIRDLE, COUNTS, GOOGLE, HEADING, LINE, LINES, LINES_AS_BUILT, MORE, OLD_HEADING, PUZZLE, PUZZLE_ROW, QUESTION, SAYS, STATE, USED, ends,
   draws, guesses, loads, opens, says, shows, uses,
 } from './count-lines'
-import { cardOf, isControl, isUse } from './count-names'
+import { cardOf, isControl, isUse, isView } from './count-names'
 import {
   COUNTER, COUNTER_COOKIE, Counted, LIVE, LIVE_ORIGIN, NOTHING, SHIPPED_VIEWS, SHIPPED_VISITS, VIEWS, VISITS, counted, kept, leave,
 } from './count-stand-in'
@@ -454,19 +454,23 @@ test.describe(`the build as it is (${STATE})`, () => {
     expect(asked(told)).toEqual([...everything].sort())
     // In the order it was sent. A control's name leaves at the press and what the page it opens
     // sends leaves a moment later, and of two requests that close together the stand-in can hear
-    // of the second first: the order is held among the controls' names, among the names of the
-    // screens and the language (but for the three names of one card's page, which leave together)
-    // and among everything else.
+    // of the second first: the order is held among the controls' names, among the fixed names of
+    // the screens (but for the two of one card's page, which leave together), among the names
+    // that say which one it was (the language, the card's own name) and among everything else.
+    // A name that says which one waits for its turn behind the fixed names: with a views address,
+    // where a card that is opened is a request more, the card's own name leaves after the name
+    // of the rules question page, which was drawn after the card's page.
     const kind = (address: string) => {
       const name = new URL(address).searchParams.get('p')
-      return isControl(name) ? 'control' : isUse(name) ? 'screen' : 'other'
+      return isControl(name) ? 'control' : isView(name) ? 'screen' : isUse(name) ? 'which one' : 'other'
     }
     const ofKind = (addresses: string[], which: string) => addresses.filter(address => kind(address) === which)
     expect(ofKind(told.arrived, 'control'), 'the names of the controls, in the order they were sent').toEqual(ofKind(everything, 'control'))
     expect(ofKind(told.arrived, 'other'), 'everything else that was counted, in the order it was sent').toEqual(ofKind(everything, 'other'))
     const ofCard = draws('card', first)
     const screens = (addresses: string[]) => ofKind(addresses, 'screen').map(address => ofCard.includes(address) ? 'the card\'s page' : address)
-    expect(screens(told.arrived), 'the names of the screens and the language, in the order they were sent').toEqual(screens(everything))
+    expect(screens(told.arrived), 'the fixed names of the screens, in the order they were sent').toEqual(screens(everything))
+    expect(ofKind(told.arrived, 'which one'), 'the language and the card\'s own name, in the order they were sent').toEqual(ofKind(everything, 'which one'))
     for (const count of told.counts) {
       expect(count.method).toBe('POST')
       expect(count.body).toBeNull()

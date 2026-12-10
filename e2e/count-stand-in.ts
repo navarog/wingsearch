@@ -26,9 +26,9 @@ import { fromOwnServer } from './own-server'
 //
 // The page is handed stand-in count addresses in place of the two lines of the build
 // (`<meta name="count-visits">` and `<meta name="count-views">` in src/index.html), so that a test
-// can have the views address set, which the build ships empty. A test of the build as it ships
-// asks for the lines to be left alone (`asBuilt`): the real visits address is then in the page,
-// and the request to it ends here like any other.
+// can have the views address set or empty, whatever the build has. A test of the build as it ships
+// asks for the lines to be left alone (`asBuilt`): the real addresses are then in the page, and
+// the requests to them end here like any other.
 
 /** The published site. */
 export const LIVE_ORIGIN = 'https://navarog.github.io'

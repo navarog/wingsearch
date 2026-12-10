@@ -206,6 +206,9 @@ every name of use as a list made from the two lists of fixed names and from the 
 with a digit in a card's number alone,
 fifty cards in a hurry and twenty controls pressed in one moment,
 with what leaves first and what is dropped,
+the same fifty with a views address,
+where the views of the cards leave first,
+and what a page load sends at once with a views address and what waits,
 a control that finds no room dropped whole,
 with which one it was,
 and what the question and the footer say with each of the two addresses set and empty (see "The count without cookies").
@@ -717,7 +720,10 @@ that a template hands a member over as a value of the component's or written out
 that every name the site can send for a use stands in exactly one row of the guide's three tables,
 that a sentence the site shows no more is in no language file and in no translation memory,
 the notes that `i18n/README.md` has for translators about those rows,
-and that no browser test writes the cookie question's heading itself (see "The count without cookies").
+that no browser test writes the cookie question's heading itself,
+and that the front README gives names the site can send,
+one of each kind,
+and says of a name nothing that stopped being true when a second name came to say which one it was (see "The count without cookies").
 `test/de-asia-bonus-cards.test.mjs` holds the German bonus cards of the Asia expansion (ids 1039 to 1049) to their two fields (see "Internationalization"):
 the card's entry in the German appendix is its `Note`,
 character for character,
@@ -1902,7 +1908,9 @@ a name of the row of the part about the bird that is opened in a tab of its own 
 whose page is counted by its kind as well,
 also when the tab is loaded again;
 and fifty cards opened in five seconds,
-which leave four requests a second with every fixed name sent and the cards' own names giving way.
+which leave four requests a second with every fixed name sent and the cards' own names giving way,
+without a views address and with one,
+where the views of the cards leave first and a control that found no room among them is counted at its next press.
 `e2e/count-names.ts` reads the lists of the fixed names from the service's own file and each family's members from the site's data, so no browser test writes either a second time.
 `e2e/analytics-controls.spec.ts` takes the same walks at the tests' own address and holds what Google Analytics is told on the way:
 for a visitor who accepted every event with its label,

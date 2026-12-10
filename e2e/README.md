@@ -371,6 +371,15 @@ every fixed name sent,
 a control pressed meanwhile sent with the next turn,
 the cards' own names in the order of the cards and fewer than fifty,
 and a card whose name was dropped counted when its page is drawn again.
+The same test runs once more with a views address,
+which is what the site has:
+every card that is opened is then a page view as well,
+a request of the list a control's name waits in,
+so the views leave first,
+at least sixteen of them and fewer than fifty,
+no card's own name that waited leaves before the last of them,
+and the fold's name waits behind them or finds the sixteen places taken,
+and is then counted at its next press.
 The last test holds the families of this file and of count-controls.spec.ts to the list of the families.
 
 [analytics-controls.spec.ts](analytics-controls.spec.ts) takes the same walks at the tests' own address, where nothing is counted, with the stand-in for Google's tag (analytics-stand-in.ts).

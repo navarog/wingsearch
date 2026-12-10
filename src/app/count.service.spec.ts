@@ -1644,6 +1644,43 @@ describe('CountService', () => {
       pass(1)
       expect(names(sent).slice(4)).toEqual(['language-shown-en'])
     })
+
+    // With a views address the view of the page is a request of the load as well, and leaves with
+    // the visit: the four that leave at once are then the visit, the view and the two fixed names
+    // of the screen, and the card's own name waits with the language.
+    it('leaves after the card\'s name where a views address is set, and both a second later than the view and the screen\'s names', () => {
+      const { count, sent, pass } = browse({ views: VIEWS })
+      count.shownIn('en')
+      count.visit('card')
+      count.drawn('card', A.birdWithPart)
+      expect(names(sent)).toEqual(['/', 'wingsearch-view-card'])
+
+      pass(0)
+      expect(names(sent)).toEqual(['/', 'wingsearch-view-card', 'view-card-bird', 'view-bird-part'])
+      pass(1099)
+      expect(sent.length).toBe(4)
+      pass(1)
+      expect(names(sent).slice(4)).toEqual([`view-card-bird-${A.birdWithPart}`, 'language-shown-en'])
+      expect(sent.filter(({ to }) => to === VIEWS).map(({ fields }) => fields.p)).toEqual(['wingsearch-view-card'])
+    })
+
+    it('is the fifth request of a bonus card\'s address where a views address is set, and the fourth of the list\'s', () => {
+      const bonus = browse({ views: VIEWS })
+      bonus.count.shownIn('en')
+      bonus.count.visit('card')
+      bonus.count.drawn('card', A.bonus)
+      bonus.pass(0)
+      expect(names(bonus.sent)).toEqual(['/', 'wingsearch-view-card', 'view-card-bonus', `view-card-bonus-${A.bonus}`])
+      bonus.pass(1100)
+      expect(names(bonus.sent).slice(4)).toEqual(['language-shown-en'])
+
+      const list = browse({ views: VIEWS })
+      list.count.shownIn('en')
+      list.count.visit('list')
+      list.count.drawn('list')
+      list.pass(0)
+      expect(names(list.sent)).toEqual(['/', 'wingsearch-view-list', 'view-list', 'language-shown-en'])
+    })
   })
 
   // ---- many cards in a hurry ----
@@ -1684,6 +1721,45 @@ describe('CountService', () => {
       // What was sent is in the order the cards were drawn: a card that found no room is left out, none is sent late.
       const order = own(sent).map(name => birds.indexOf(Number(name.slice('view-card-bird-'.length))))
       expect(order).toEqual([...order].sort((a, b) => a - b))
+    })
+
+    // With a views address every card that is opened is a view as well, which is a request of the
+    // first list, as it was before a screen had a name. Fifty of them in five seconds keep that
+    // list full, so the views leave first, and nothing that says which screen or which card leaves
+    // until the last view that waited has. A control pressed while sixteen views wait finds no
+    // room, as it found none before a screen had a name, and is counted at its next press.
+    it('send the cards\' views first where a views address is set, then the cards that waited, and a control at its next press', () => {
+      const visitor = browse({ views: VIEWS })
+      const { count, sent, pass } = visitor
+      count.visit('list')
+      count.drawn('list')
+      pass(5000)
+      const birds = birdCards.filter(card => cardOf(card.id).part).slice(0, 50).map(card => card.id)
+      const before = sent.length
+
+      for (const bird of birds) {
+        count.page('card')
+        count.drawn('card', bird)
+        pass(100)
+      }
+      // The fold of the last card's page, pressed while sixteen views wait.
+      count.used('card-words-fold')
+      pass(60000)
+
+      const told = names(sent).slice(before)
+      for (let first = 0; first + 4 < sent.length; first++)
+        expect(sent[first + 4].at - sent[first].at).withContext(`requests ${first} to ${first + 4}`).toBeGreaterThanOrEqual(1100)
+      // The first card's view, its two fixed names and its own name left at once: nothing was waiting.
+      expect(told.slice(0, 4)).toEqual(['wingsearch-view-card', 'view-card-bird', 'view-bird-part', ownName(birds[0])])
+      // Then views and nothing else: those that left while the cards were opened and the sixteen
+      // that waited at the end, thirty-three of the fifty in all. Seventeen found no room.
+      expect(told.slice(4, 36)).toEqual(Array(32).fill('wingsearch-view-card'))
+      // Then the cards that waited, the second to the seventeenth. The others found no room.
+      expect(told.slice(36)).toEqual(birds.slice(1, 17).map(ownName))
+      // The fold's name found the sixteen places of its list taken by views. Its next press is counted, at once.
+      expect(told).not.toContain('card-words-fold')
+      count.used('card-words-fold')
+      expect(names(sent).slice(before + told.length)).toEqual(['card-words-fold'])
     })
 
     it('never drop or delay another name for a card\'s own: sixteen cards wait apart, a control used meanwhile goes first', () => {
