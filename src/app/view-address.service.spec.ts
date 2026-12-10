@@ -22,9 +22,9 @@ describe('ViewAddressService', () => {
   let browser: string[] | undefined
   let languages: Language[] | undefined
 
-  /** The service, as a page opened at `search` builds it. */
-  function open(search = ''): ViewAddressService {
-    bar = new FakeAddressBar(search)
+  /** The service, as a page opened at `search` builds it: on the list, or on the page that `path` names. */
+  function open(search = '', path = '/'): ViewAddressService {
+    bar = new FakeAddressBar(search, path)
     TestBed.configureTestingModule({
       providers: [
         { provide: ADDRESS_BAR, useValue: bar },
@@ -44,9 +44,9 @@ describe('ViewAddressService', () => {
   }
 
   /** The page loaded again, or opened later: another service, with the cookies as they are by then. */
-  const reopen = (search = ''): ViewAddressService => {
+  const reopen = (search = '', path = '/'): ViewAddressService => {
     TestBed.resetTestingModule()
-    return open(search)
+    return open(search, path)
   }
 
   /** The view the visitor is looking at after `change`: what SearchComponent hands over. */
@@ -490,6 +490,331 @@ describe('ViewAddressService', () => {
       routerEvents.next(new NavigationEnd(2, '/birdle', '/birdle'))
 
       expect(bar.search()).toBe('')
+    })
+  })
+
+  // The first visit's line and the picker stand in the list's form. A page view that opens anywhere
+  // else has neither in reach, so there the language the site would follow the browser to is held
+  // back until the list is seen: the router is at the list's own address and the form is listening.
+  describe('a page view that opens off the list', () => {
+    const OFF_THE_LIST: [string, string][] = [
+      ['a card', '/card/182'], ['the rules question page', '/rulings'], ['the daily puzzle', '/birdle'],
+    ]
+    let moved: AddressView[]
+    let step: number
+
+    /** German as a language that has shipped with a printed edition behind it, and a browser that asks for it. */
+    beforeEach(() => {
+      languages = LANGUAGES.map(one => one.code === 'de' ? { ...one, state: 'shipped' as const, edition: 'Feuerland' } : one)
+      browser = ['de-DE', 'en']
+      moved = []
+      step = 0
+    })
+
+    /** The router arrives at `url`: the entry is the router's own until the service has put the view back. */
+    const arrives = (url: string, how: 'push' | 'replace' | 'first' = 'push') => {
+      if (how !== 'first')
+        bar.routerWrites('', how)
+      routerEvents.next(new NavigationEnd(++step, url, url))
+    }
+    /** The list's form is on the page: it listens for as long as it is drawn. */
+    const formDrawn = (address: ViewAddressService) => address.moved.subscribe(view => moved.push(view))
+    /** A page opened at `path`, with the form behind it where a page has one, and the router arrived. */
+    const opened = (path: string, search = '') => {
+      const address = open(search, path)
+      const form = path === '/birdle' ? null : formDrawn(address)
+      arrives(path, 'first')
+      return { address, form }
+    }
+
+    it('is English on a card, on the rules question page and on the daily puzzle, and says so to nobody', () => {
+      for (const [page, path] of OFF_THE_LIST) {
+        const { address } = opened(path)
+
+        expect(address.current.language).withContext(page).toBe('en')
+        expect(address.home.language).withContext(page).toBe('en')
+        // The browser's language is still the one the site would follow: it is only held back.
+        expect(address.visitor.followed).withContext(page).toBe('de')
+        expect(address.saidLanguage()).withContext(page).toBe(false)
+        expect(moved).withContext(page).toEqual([])
+        expect(bar.search()).withContext(`${page}: the address stays plain`).toBe('')
+        TestBed.resetTestingModule()
+      }
+    })
+
+    it('is in the browser\'s language at once on the list, as it always was', () => {
+      const address = open()
+      formDrawn(address)
+      arrives('/', 'first')
+
+      expect(address.current.language).toBe('de')
+      expect(moved).withContext('the form took the view when it was made').toEqual([])
+      expect(bar.search()).toBe('')
+    })
+
+    it('shows the browser\'s language when a card is closed over the list: the form is told, once', () => {
+      const { address } = opened('/card/182')
+
+      // The cross of a card the visit started on puts the list in the card's place.
+      arrives('/', 'replace')
+
+      expect(moved.map(view => view.language)).toEqual(['de'])
+      expect(moved[0].query).toEqual(defaultQuery())
+      expect(address.current.language).toBe('de')
+      expect(address.home.language).toBe('de')
+      expect(address.saidLanguage()).withContext('the line is for a visitor who has not said').toBe(false)
+      expect(bar.search()).withContext('German is what the plain address shows on the list').toBe('')
+      expect(cookieJar).toEqual({})
+
+      // From here on the page view is as one that opened on the list: a card, and the list again.
+      arrives('/card/263')
+      expect(address.current.language).toBe('de')
+      arrives('/')
+
+      expect(moved.length).toBe(1)
+      expect(bar.search()).toBe('')
+    })
+
+    it('shows it when the rules question page is closed over the list', () => {
+      const { address } = opened('/rulings')
+
+      arrives('/')
+
+      expect(moved.map(view => view.language)).toEqual(['de'])
+      expect(address.current.language).toBe('de')
+    })
+
+    it('coming from the daily puzzle, shows it when the form is drawn, which is after the router has arrived', () => {
+      const { address } = opened('/birdle')
+
+      arrives('/')
+
+      // The puzzle stood in the form's place: nobody listens yet, and nothing is given up.
+      expect(address.current.language).toBe('en')
+      expect(address.home.language).toBe('en')
+
+      formDrawn(address)
+
+      expect(moved.map(view => view.language)).toEqual(['de'])
+      expect(address.current.language).toBe('de')
+      expect(address.home.language).toBe('de')
+
+      // Back on the puzzle, later in the same page view: in the language the list was seen in.
+      arrives('/birdle')
+      expect(address.current.language).toBe('de')
+      expect(bar.search()).toBe('')
+    })
+
+    it('tells a form that is drawn later nothing a second time', () => {
+      const { address } = opened('/birdle')
+      arrives('/')
+      const first = formDrawn(address)
+      arrives('/birdle')
+      first.unsubscribe()
+      arrives('/')
+
+      formDrawn(address)
+
+      expect(moved.length).toBe(1)
+    })
+
+    it('holds it through every page that is not the list: card to card, the rules question, the puzzle', () => {
+      const { address, form } = opened('/card/13')
+
+      arrives('/card/77')
+      arrives('/rulings')
+      expect(address.current.language).toBe('en')
+      // The puzzle takes the form's place.
+      form.unsubscribe()
+      arrives('/birdle')
+      // Back, to the card: the form is drawn again, and the address is still a card's.
+      bar.back()
+      formDrawn(address)
+      arrives('/rulings', 'first')
+      bar.back()
+      arrives('/card/77', 'first')
+
+      expect(address.current.language).toBe('en')
+      expect(address.home.language).toBe('en')
+      expect(moved).toEqual([])
+    })
+
+    it('does not count the list as seen at a card\'s address that names no card, though the form is drawn there', () => {
+      const { address } = opened('/card/99999')
+
+      expect(address.current.language).toBe('en')
+      expect(moved).toEqual([])
+
+      arrives('/')
+
+      expect(moved.map(view => view.language)).toEqual(['de'])
+    })
+
+    it('does not count a form that listens before the router has said where the page is', () => {
+      const address = open('', '/card/182')
+
+      formDrawn(address)
+
+      expect(moved).toEqual([])
+      expect(address.current.language).toBe('en')
+    })
+
+    it('reads filters alone in the browser\'s language once the list is seen, and keeps them', () => {
+      const { address } = opened('/card/182', '?nest=platform')
+      expect(address.current.language).toBe('en')
+      expect(bar.search()).toBe('?nest=platform')
+
+      arrives('/', 'replace')
+
+      expect(moved.length).toBe(1)
+      expect(moved[0].language).toBe('de')
+      expect(moved[0].query.nest).toEqual({ ...defaultQuery().nest, bowl: false, cavity: false, ground: false, wild: false, none: false })
+      expect(bar.search()).toBe('?nest=platform')
+    })
+
+    it('leaves a search text English when the list is seen, as a link with a text always was', () => {
+      const { address } = opened('/card/182', '?find=osprey')
+
+      arrives('/', 'replace')
+
+      expect(moved).withContext('the view is the one the form has').toEqual([])
+      expect(address.current.language).toBe('en')
+      expect(address.current.query.main).toBe('osprey')
+      expect(bar.search()).toBe('?find=osprey')
+      // As in a page view that opens on the list with that text.
+      expect(address.home.language).toBe('de')
+      expect(reopen('?find=osprey').home.language).toBe('de')
+    })
+
+    it('follows a choice that is kept on every page, English like any other, and tells the form nothing', () => {
+      for (const kept of ['de', 'en', 'fr']) {
+        for (const [page, path] of [['the list', '/'], ...OFF_THE_LIST]) {
+          cookieJar = { consent: 'denied', language: kept }
+          moved = []
+          const { address } = opened(path)
+
+          expect(address.current.language).withContext(`${kept} kept, ${page}`).toBe(kept)
+          expect(address.saidLanguage()).withContext(`${kept} kept, ${page}`).toBe(true)
+
+          arrives('/')
+          formDrawn(address)
+
+          expect(address.current.language).withContext(`${kept} kept, ${page}, then the list`).toBe(kept)
+          expect(moved).withContext(`${kept} kept, ${page}, then the list`).toEqual([])
+          expect(bar.search()).withContext(`${kept} kept, ${page}, then the list`).toBe('')
+          TestBed.resetTestingModule()
+        }
+      }
+    })
+
+    it('follows a language the address names on every page, and tells the form nothing', () => {
+      for (const named of ['de', 'en', 'fr']) {
+        for (const [page, path] of [['the list', '/'], ...OFF_THE_LIST]) {
+          const where = `lang=${named}, ${page}`
+          moved = []
+          const address = open(`?lang=${named}`, path)
+
+          // What the page is drawn in is read as the page opens (AppEffects).
+          expect(address.current.language).withContext(where).toBe(named)
+          expect(address.saidLanguage()).withContext(where).toBe(true)
+          // Nothing is held back: the visitor's own language is the browser's, as on the list.
+          expect(address.home.language).withContext(where).toBe('de')
+
+          if (path !== '/birdle')
+            formDrawn(address)
+          arrives(path, 'first')
+          arrives('/')
+          if (path === '/birdle')
+            formDrawn(address)
+
+          expect(moved).withContext(`${where}, then the list`).toEqual([])
+          // Every page but the puzzle goes on in the language the address named, and the address goes
+          // on saying it, because nothing can be kept before the question has an answer. The puzzle's
+          // address carries nothing of the list, a language included, so the list after it is in the
+          // visitor's own language, which the address then says where it is the one it had named.
+          const afterPuzzle = path === '/birdle'
+          expect(address.current.language).withContext(`${where}, then the list`).toBe(afterPuzzle ? 'de' : named)
+          expect(bar.search()).withContext(`${where}, then the list`).toBe(afterPuzzle && named !== 'de' ? '' : `?lang=${named}`)
+          TestBed.resetTestingModule()
+        }
+      }
+    })
+
+    it('holds nothing back once the visitor has picked a language in the page view', () => {
+      // The list drawn at a card's address that names no card has the picker in reach.
+      for (const picked of ['en', 'de', 'fr']) {
+        moved = []
+        const { address } = opened('/card/99999')
+
+        address.choose(picked)
+        address.show(changed(address, view => view.language = picked), false)
+        arrives('/')
+
+        expect(address.current.language).withContext(picked).toBe(picked)
+        expect(address.home.language).withContext(picked).toBe(picked)
+        expect(moved).withContext(picked).toEqual([])
+        expect(bar.search()).withContext(`${picked}: nothing can be kept, so the address carries the pick`).toBe(`?lang=${picked}`)
+        TestBed.resetTestingModule()
+      }
+    })
+
+    it('keeps nothing when the cookie question is answered while the language is held back', () => {
+      const { address } = opened('/birdle')
+      cookieJar.consent = 'granted'
+
+      address.answered()
+
+      expect(cookieJar).toEqual({ consent: 'granted' })
+      expect(address.current.language).toBe('en')
+      expect(bar.search()).toBe('')
+
+      arrives('/')
+      formDrawn(address)
+
+      expect(moved.map(view => view.language)).toEqual(['de'])
+      expect(cookieJar).withContext('seeing the list is no choice').toEqual({ consent: 'granted' })
+      expect(bar.search()).toBe('')
+    })
+
+    it('starts again with a reload off the list: nothing is kept that says the list was seen', () => {
+      opened('/card/182')
+      arrives('/', 'replace')
+      arrives('/card/263')
+
+      const again = reopen('', '/card/263')
+
+      expect(again.current.language).toBe('en')
+    })
+
+    it('has nothing to hold back for a browser the site shows English to', () => {
+      for (const wanted of [['en-US', 'de'], ['pl'], ['xx']]) {
+        browser = wanted
+        moved = []
+        const { address } = opened('/card/182')
+
+        arrives('/')
+
+        expect(address.current.language).withContext(wanted.join()).toBe('en')
+        expect(moved).withContext(wanted.join()).toEqual([])
+        TestBed.resetTestingModule()
+      }
+    })
+
+    it('reads Back and Forward in English while the language is held back, and in the browser\'s language after', () => {
+      const { address } = opened('/card/13')
+      arrives('/card/77')
+      bar.back()
+      arrives('/card/13', 'first')
+
+      expect(address.current.language).toBe('en')
+      expect(moved).toEqual([])
+
+      arrives('/')
+      bar.back()
+      arrives('/card/13', 'first')
+
+      expect(address.current.language).toBe('de')
+      expect(moved.length).withContext('told once, when the list was seen').toBe(1)
     })
   })
 
