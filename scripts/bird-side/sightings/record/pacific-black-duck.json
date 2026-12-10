@@ -1,0 +1,593 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Pacific Black Duck",
+ "box": [
+  -1800.0,
+  -1146.8,
+  3600.0,
+  2466.6
+ ],
+ "by_step": [
+  15,
+  14,
+  20,
+  13,
+  11
+ ],
+ "card": 320,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   1,
+   -9,
+   1
+  ],
+  [
+   -2,
+   -8,
+   3
+  ],
+  [
+   0,
+   -8,
+   5
+  ],
+  [
+   -1,
+   -7,
+   1
+  ],
+  [
+   32,
+   -2,
+   1
+  ],
+  [
+   31,
+   -1,
+   18
+  ],
+  [
+   35,
+   -1,
+   30
+  ],
+  [
+   37,
+   -1,
+   1
+  ],
+  [
+   22,
+   0,
+   36
+  ],
+  [
+   24,
+   0,
+   1
+  ],
+  [
+   28,
+   0,
+   147
+  ],
+  [
+   30,
+   0,
+   9
+  ],
+  [
+   32,
+   0,
+   74
+  ],
+  [
+   34,
+   0,
+   11
+  ],
+  [
+   -37,
+   1,
+   2
+  ],
+  [
+   23,
+   1,
+   2
+  ],
+  [
+   25,
+   1,
+   35
+  ],
+  [
+   27,
+   1,
+   383
+  ],
+  [
+   29,
+   1,
+   142
+  ],
+  [
+   31,
+   1,
+   29
+  ],
+  [
+   33,
+   1,
+   466
+  ],
+  [
+   35,
+   1,
+   814
+  ],
+  [
+   37,
+   1,
+   171
+  ],
+  [
+   -40,
+   2,
+   265
+  ],
+  [
+   22,
+   2,
+   554
+  ],
+  [
+   24,
+   2,
+   6
+  ],
+  [
+   28,
+   2,
+   6089
+  ],
+  [
+   30,
+   2,
+   6699
+  ],
+  [
+   32,
+   2,
+   1682
+  ],
+  [
+   34,
+   2,
+   31407
+  ],
+  [
+   36,
+   2,
+   1
+  ],
+  [
+   38,
+   2,
+   21
+  ],
+  [
+   40,
+   2,
+   34
+  ],
+  [
+   42,
+   2,
+   166
+  ],
+  [
+   44,
+   2,
+   73
+  ],
+  [
+   -43,
+   3,
+   57
+  ],
+  [
+   -41,
+   3,
+   5
+  ],
+  [
+   25,
+   3,
+   284
+  ],
+  [
+   27,
+   3,
+   2009
+  ],
+  [
+   29,
+   3,
+   1085
+  ],
+  [
+   31,
+   3,
+   6013
+  ],
+  [
+   33,
+   3,
+   19324
+  ],
+  [
+   35,
+   3,
+   13601
+  ],
+  [
+   39,
+   3,
+   660
+  ],
+  [
+   41,
+   3,
+   501
+  ],
+  [
+   43,
+   3,
+   68
+  ],
+  [
+   26,
+   4,
+   2633
+  ],
+  [
+   28,
+   4,
+   290
+  ],
+  [
+   30,
+   4,
+   602
+  ],
+  [
+   32,
+   4,
+   2647
+  ],
+  [
+   34,
+   4,
+   16903
+  ],
+  [
+   36,
+   4,
+   204494
+  ],
+  [
+   40,
+   4,
+   150
+  ],
+  [
+   42,
+   4,
+   2
+  ],
+  [
+   25,
+   5,
+   78
+  ],
+  [
+   27,
+   5,
+   88168
+  ],
+  [
+   29,
+   5,
+   103
+  ],
+  [
+   31,
+   5,
+   35358
+  ],
+  [
+   33,
+   5,
+   74236
+  ],
+  [
+   35,
+   5,
+   301300
+  ],
+  [
+   37,
+   5,
+   230
+  ],
+  [
+   41,
+   5,
+   2710
+  ],
+  [
+   32,
+   6,
+   25724
+  ],
+  [
+   34,
+   6,
+   354940
+  ],
+  [
+   40,
+   6,
+   1740
+  ],
+  [
+   42,
+   6,
+   1636
+  ],
+  [
+   33,
+   7,
+   311
+  ],
+  [
+   35,
+   7,
+   5055
+  ],
+  [
+   39,
+   7,
+   1467
+  ],
+  [
+   41,
+   7,
+   839
+  ],
+  [
+   43,
+   7,
+   287
+  ],
+  [
+   40,
+   8,
+   4
+  ],
+  [
+   37,
+   9,
+   39
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world-antarctica",
+ "hexagon_width": 80,
+ "hexagons": 73,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 12,
+ "keys": [
+  "DGPM"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Anas superciliosa"
+ ],
+ "records": 1214932,
+ "records_beyond": 0,
+ "records_left_out": 12,
+ "scientific": "Anas superciliosa",
+ "slug": "pacific-black-duck",
+ "where": {
+  "countries": [
+   [
+    "Australia",
+    1037401
+   ],
+   [
+    "New Zealand",
+    5830
+   ],
+   [
+    "Papua New Guinea (main part)",
+    862
+   ],
+   [
+    "Indonesia",
+    681
+   ],
+   [
+    "New Caledonia",
+    274
+   ],
+   [
+    "East Timor (main part)",
+    68
+   ],
+   [
+    "Fiji",
+    55
+   ],
+   [
+    "French Polynesia",
+    53
+   ],
+   [
+    "Solomon Islands",
+    43
+   ],
+   [
+    "Samoa",
+    15
+   ],
+   [
+    "Germany",
+    6
+   ],
+   [
+    "Vanuatu",
+    6
+   ],
+   [
+    "Bougainville",
+    5
+   ],
+   [
+    "Netherlands (main part)",
+    2
+   ],
+   [
+    "Belgium",
+    1
+   ]
+  ],
+  "records": 1214932,
+  "sea": 169630,
+  "states": [
+   [
+    "Victoria",
+    344754
+   ],
+   [
+    "New South Wales",
+    264623
+   ],
+   [
+    "Queensland",
+    185625
+   ],
+   [
+    "Western Australia",
+    97643
+   ],
+   [
+    "Australian Capital Territory",
+    60758
+   ],
+   [
+    "South Australia",
+    50263
+   ],
+   [
+    "Tasmania",
+    23780
+   ],
+   [
+    "Northern Territory",
+    9955
+   ]
+  ],
+  "states_of": "Australia"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 73 hexagons hold 1,214,932 records. Most records lie in Australia (85%). In Australia most lie in Victoria, New South Wales and Queensland. 14% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 12 records in 12 hexagons. The picture shows: The world with Antarctica (all the way round, 84° N to 90° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 12 records in 12 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 890 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 12 records in 12 hexagons. A hexagon is about 890 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Australia (85%). In Australia most lie in Victoria, New South Wales and Queensland. 14% lie at sea or on small islands the map does not name."
+ }
+}

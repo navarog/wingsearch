@@ -1,0 +1,864 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Anhinga",
+ "box": [
+  -2015.7,
+  -1244.6,
+  2016.1,
+  2016.1
+ ],
+ "by_step": [
+  14,
+  13,
+  29,
+  33,
+  11
+ ],
+ "card": 14,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -32,
+   -10,
+   5
+  ],
+  [
+   -35,
+   -9,
+   1
+  ],
+  [
+   -33,
+   -9,
+   6
+  ],
+  [
+   -31,
+   -9,
+   185
+  ],
+  [
+   -29,
+   -9,
+   212
+  ],
+  [
+   -27,
+   -9,
+   106
+  ],
+  [
+   -38,
+   -8,
+   795
+  ],
+  [
+   -36,
+   -8,
+   11
+  ],
+  [
+   -34,
+   -8,
+   163
+  ],
+  [
+   -32,
+   -8,
+   7
+  ],
+  [
+   -30,
+   -8,
+   1280
+  ],
+  [
+   -28,
+   -8,
+   1136
+  ],
+  [
+   -43,
+   -7,
+   33
+  ],
+  [
+   -39,
+   -7,
+   3
+  ],
+  [
+   -37,
+   -7,
+   120
+  ],
+  [
+   -35,
+   -7,
+   8189
+  ],
+  [
+   -33,
+   -7,
+   5581
+  ],
+  [
+   -31,
+   -7,
+   67057
+  ],
+  [
+   -29,
+   -7,
+   14895
+  ],
+  [
+   -42,
+   -6,
+   7
+  ],
+  [
+   -40,
+   -6,
+   36
+  ],
+  [
+   -38,
+   -6,
+   50
+  ],
+  [
+   -36,
+   -6,
+   70860
+  ],
+  [
+   -34,
+   -6,
+   58593
+  ],
+  [
+   -32,
+   -6,
+   151938
+  ],
+  [
+   -30,
+   -6,
+   273151
+  ],
+  [
+   -41,
+   -5,
+   2
+  ],
+  [
+   -39,
+   -5,
+   431
+  ],
+  [
+   -37,
+   -5,
+   38825
+  ],
+  [
+   -31,
+   -5,
+   529433
+  ],
+  [
+   -29,
+   -5,
+   73
+  ],
+  [
+   -38,
+   -4,
+   9375
+  ],
+  [
+   -36,
+   -4,
+   3720
+  ],
+  [
+   -34,
+   -4,
+   6539
+  ],
+  [
+   -32,
+   -4,
+   7829
+  ],
+  [
+   -30,
+   -4,
+   4501
+  ],
+  [
+   -28,
+   -4,
+   300
+  ],
+  [
+   -37,
+   -3,
+   1069
+  ],
+  [
+   -35,
+   -3,
+   2633
+  ],
+  [
+   -33,
+   -3,
+   15660
+  ],
+  [
+   -31,
+   -3,
+   135
+  ],
+  [
+   -27,
+   -3,
+   1
+  ],
+  [
+   -23,
+   -3,
+   21
+  ],
+  [
+   -32,
+   -2,
+   44367
+  ],
+  [
+   -30,
+   -2,
+   10227
+  ],
+  [
+   -28,
+   -2,
+   1508
+  ],
+  [
+   -26,
+   -2,
+   1515
+  ],
+  [
+   -24,
+   -2,
+   3360
+  ],
+  [
+   -31,
+   -1,
+   357
+  ],
+  [
+   -29,
+   -1,
+   5184
+  ],
+  [
+   -27,
+   -1,
+   2553
+  ],
+  [
+   -25,
+   -1,
+   121
+  ],
+  [
+   -23,
+   -1,
+   1337
+  ],
+  [
+   -21,
+   -1,
+   396
+  ],
+  [
+   -30,
+   0,
+   7208
+  ],
+  [
+   -28,
+   0,
+   1787
+  ],
+  [
+   -26,
+   0,
+   46
+  ],
+  [
+   -24,
+   0,
+   616
+  ],
+  [
+   -22,
+   0,
+   249
+  ],
+  [
+   -20,
+   0,
+   176
+  ],
+  [
+   -18,
+   0,
+   3
+  ],
+  [
+   -31,
+   1,
+   235
+  ],
+  [
+   -29,
+   1,
+   1474
+  ],
+  [
+   -27,
+   1,
+   367
+  ],
+  [
+   -25,
+   1,
+   268
+  ],
+  [
+   -23,
+   1,
+   707
+  ],
+  [
+   -21,
+   1,
+   151
+  ],
+  [
+   -19,
+   1,
+   30
+  ],
+  [
+   -17,
+   1,
+   70
+  ],
+  [
+   -15,
+   1,
+   38
+  ],
+  [
+   -30,
+   2,
+   1
+  ],
+  [
+   -28,
+   2,
+   1730
+  ],
+  [
+   -26,
+   2,
+   531
+  ],
+  [
+   -24,
+   2,
+   581
+  ],
+  [
+   -22,
+   2,
+   2201
+  ],
+  [
+   -20,
+   2,
+   619
+  ],
+  [
+   -18,
+   2,
+   8
+  ],
+  [
+   -16,
+   2,
+   34
+  ],
+  [
+   -27,
+   3,
+   2258
+  ],
+  [
+   -25,
+   3,
+   1506
+  ],
+  [
+   -23,
+   3,
+   8967
+  ],
+  [
+   -21,
+   3,
+   689
+  ],
+  [
+   -19,
+   3,
+   229
+  ],
+  [
+   -17,
+   3,
+   12
+  ],
+  [
+   -24,
+   4,
+   249
+  ],
+  [
+   -22,
+   4,
+   2114
+  ],
+  [
+   -20,
+   4,
+   2667
+  ],
+  [
+   -18,
+   4,
+   2142
+  ],
+  [
+   -16,
+   4,
+   4
+  ],
+  [
+   -25,
+   5,
+   568
+  ],
+  [
+   -23,
+   5,
+   2053
+  ],
+  [
+   -21,
+   5,
+   2535
+  ],
+  [
+   -19,
+   5,
+   5391
+  ],
+  [
+   -26,
+   6,
+   3
+  ],
+  [
+   -24,
+   6,
+   453
+  ],
+  [
+   -22,
+   6,
+   1218
+  ],
+  [
+   -20,
+   6,
+   163
+  ],
+  [
+   -25,
+   7,
+   7
+  ],
+  [
+   -23,
+   7,
+   2001
+  ],
+  [
+   -21,
+   7,
+   10
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "un-americas",
+ "hexagon_width": 60,
+ "hexagons": 100,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 1,
+ "keys": [
+  "672B8"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Anhinga anhinga"
+ ],
+ "records": 1400261,
+ "records_beyond": 0,
+ "records_left_out": 1,
+ "scientific": "Anhinga anhinga",
+ "slug": "anhinga",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    1036731
+   ],
+   [
+    "Costa Rica",
+    31651
+   ],
+   [
+    "Mexico",
+    30502
+   ],
+   [
+    "Brazil",
+    28387
+   ],
+   [
+    "Panama",
+    9823
+   ],
+   [
+    "Colombia",
+    9626
+   ],
+   [
+    "Belize",
+    7888
+   ],
+   [
+    "Argentina",
+    7510
+   ],
+   [
+    "Ecuador (main part)",
+    7343
+   ],
+   [
+    "Peru",
+    5753
+   ],
+   [
+    "Guatemala",
+    3363
+   ],
+   [
+    "Nicaragua",
+    2869
+   ],
+   [
+    "Venezuela",
+    2759
+   ],
+   [
+    "Cuba",
+    2241
+   ],
+   [
+    "Bolivia",
+    2167
+   ],
+   [
+    "Honduras",
+    1960
+   ],
+   [
+    "Trinidad (main part)",
+    1452
+   ],
+   [
+    "Guyana",
+    1000
+   ],
+   [
+    "Paraguay",
+    941
+   ],
+   [
+    "French Guiana",
+    357
+   ],
+   [
+    "Suriname",
+    283
+   ],
+   [
+    "El Salvador",
+    188
+   ],
+   [
+    "Uruguay",
+    179
+   ],
+   [
+    "Canada",
+    135
+   ]
+  ],
+  "records": 1400261,
+  "sea": 205153,
+  "states": [
+   [
+    "Florida",
+    765434
+   ],
+   [
+    "Texas",
+    95505
+   ],
+   [
+    "South Carolina",
+    67174
+   ],
+   [
+    "Louisiana",
+    41248
+   ],
+   [
+    "Georgia",
+    37207
+   ],
+   [
+    "Alabama",
+    9150
+   ],
+   [
+    "North Carolina",
+    6465
+   ],
+   [
+    "Mississippi",
+    5228
+   ],
+   [
+    "Virginia",
+    1974
+   ],
+   [
+    "Oklahoma",
+    1717
+   ],
+   [
+    "Arkansas",
+    1694
+   ],
+   [
+    "Maryland",
+    819
+   ],
+   [
+    "Colorado",
+    795
+   ],
+   [
+    "New York",
+    766
+   ],
+   [
+    "Tennessee",
+    730
+   ],
+   [
+    "Illinois",
+    183
+   ],
+   [
+    "New Jersey",
+    157
+   ],
+   [
+    "Missouri",
+    152
+   ],
+   [
+    "Pennsylvania",
+    86
+   ],
+   [
+    "Maine",
+    72
+   ],
+   [
+    "Ohio",
+    47
+   ],
+   [
+    "California",
+    40
+   ],
+   [
+    "Kansas",
+    26
+   ],
+   [
+    "New Mexico",
+    23
+   ],
+   [
+    "Kentucky",
+    11
+   ],
+   [
+    "Michigan",
+    11
+   ],
+   [
+    "Indiana",
+    7
+   ],
+   [
+    "Massachusetts",
+    4
+   ],
+   [
+    "Iowa",
+    2
+   ],
+   [
+    "Delaware",
+    1
+   ],
+   [
+    "Nebraska",
+    1
+   ],
+   [
+    "Vermont",
+    1
+   ],
+   [
+    "Wisconsin",
+    1
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 100 hexagons hold 1,400,261 records. Most records lie in the United States of America (74%), Costa Rica (2%) and Mexico (2%). In the United States of America most lie in Florida, Texas and South Carolina. 15% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 1 record in 1 hexagon. The picture shows: 169° E to 11° E, 88° N to 65° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 1 record in 1 hexagon."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 660 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 1 record in 1 hexagon. A hexagon is about 660 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (74%), Costa Rica (2%) and Mexico (2%). In the United States of America most lie in Florida, Texas and South Carolina. 15% lie at sea or on small islands the map does not name."
+ }
+}

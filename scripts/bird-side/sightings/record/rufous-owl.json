@@ -1,0 +1,285 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Rufous Owl",
+ "box": [
+  742.2,
+  -413.9,
+  1299.6,
+  649.8
+ ],
+ "by_step": [
+  10,
+  10,
+  3,
+  2,
+  0
+ ],
+ "card": 337,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   80,
+   0,
+   98
+  ],
+  [
+   82,
+   0,
+   3
+  ],
+  [
+   87,
+   1,
+   7
+  ],
+  [
+   86,
+   2,
+   1
+  ],
+  [
+   88,
+   2,
+   25
+  ],
+  [
+   90,
+   2,
+   5
+  ],
+  [
+   87,
+   3,
+   5
+  ],
+  [
+   91,
+   3,
+   1
+  ],
+  [
+   80,
+   4,
+   13
+  ],
+  [
+   82,
+   4,
+   1
+  ],
+  [
+   88,
+   4,
+   2
+  ],
+  [
+   79,
+   5,
+   1365
+  ],
+  [
+   81,
+   5,
+   210
+  ],
+  [
+   83,
+   5,
+   5
+  ],
+  [
+   87,
+   5,
+   44
+  ],
+  [
+   89,
+   5,
+   90
+  ],
+  [
+   76,
+   6,
+   7
+  ],
+  [
+   80,
+   6,
+   24
+  ],
+  [
+   82,
+   6,
+   44
+  ],
+  [
+   88,
+   6,
+   10
+  ],
+  [
+   90,
+   6,
+   1367
+  ],
+  [
+   89,
+   7,
+   321
+  ],
+  [
+   91,
+   7,
+   26
+  ],
+  [
+   90,
+   8,
+   366
+  ],
+  [
+   92,
+   8,
+   13
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-sub-micronesia-sub-south-eastern-asia",
+ "hexagon_width": 30,
+ "hexagons": 25,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 2,
+ "keys": [
+  "47FKM"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Ninox rufa"
+ ],
+ "records": 4053,
+ "records_beyond": 0,
+ "records_left_out": 2,
+ "scientific": "Ninox rufa",
+ "slug": "rufous-owl",
+ "where": {
+  "countries": [
+   [
+    "Australia",
+    1214
+   ],
+   [
+    "Indonesia",
+    103
+   ],
+   [
+    "Papua New Guinea (main part)",
+    32
+   ]
+  ],
+  "records": 4053,
+  "sea": 2704,
+  "states": [
+   [
+    "Queensland",
+    894
+   ],
+   [
+    "Northern Territory",
+    313
+   ],
+   [
+    "Western Australia",
+    7
+   ]
+  ],
+  "states_of": "Australia"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 25 hexagons hold 4,053 records. Most records lie in Australia (30%), Indonesia (3%) and Papua New Guinea (main part) (1%). In Australia most lie in Queensland, the Northern Territory and Western Australia. 67% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 2 records in 2 hexagons. The picture shows: 85° E to 145° W, 39° N to 23° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 2 records in 2 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 330 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 2 records in 2 hexagons. A hexagon is about 330 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Australia (30%), Indonesia (3%) and Papua New Guinea (main part) (1%). In Australia most lie in Queensland, the Northern Territory and Western Australia. 67% lie at sea or on small islands the map does not name."
+ }
+}

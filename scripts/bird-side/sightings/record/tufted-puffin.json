@@ -1,0 +1,492 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Tufted Puffin",
+ "box": [
+  0.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  16,
+  25,
+  14,
+  9,
+  0
+ ],
+ "card": 496,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -20,
+   -14,
+   2
+  ],
+  [
+   2,
+   -14,
+   3
+  ],
+  [
+   -45,
+   -13,
+   4
+  ],
+  [
+   -43,
+   -13,
+   14
+  ],
+  [
+   -41,
+   -13,
+   2
+  ],
+  [
+   43,
+   -13,
+   1
+  ],
+  [
+   -44,
+   -12,
+   79
+  ],
+  [
+   -42,
+   -12,
+   79
+  ],
+  [
+   -40,
+   -12,
+   1
+  ],
+  [
+   -38,
+   -12,
+   5
+  ],
+  [
+   42,
+   -12,
+   2
+  ],
+  [
+   44,
+   -12,
+   11
+  ],
+  [
+   -45,
+   -11,
+   3502
+  ],
+  [
+   -43,
+   -11,
+   51
+  ],
+  [
+   41,
+   -11,
+   14
+  ],
+  [
+   43,
+   -11,
+   25
+  ],
+  [
+   -44,
+   -10,
+   36
+  ],
+  [
+   -42,
+   -10,
+   89
+  ],
+  [
+   -40,
+   -10,
+   8855
+  ],
+  [
+   -38,
+   -10,
+   293
+  ],
+  [
+   -36,
+   -10,
+   1270
+  ],
+  [
+   34,
+   -10,
+   81
+  ],
+  [
+   36,
+   -10,
+   24
+  ],
+  [
+   38,
+   -10,
+   43
+  ],
+  [
+   40,
+   -10,
+   66
+  ],
+  [
+   42,
+   -10,
+   58
+  ],
+  [
+   44,
+   -10,
+   260
+  ],
+  [
+   -45,
+   -9,
+   5320
+  ],
+  [
+   -43,
+   -9,
+   749
+  ],
+  [
+   -41,
+   -9,
+   2399
+  ],
+  [
+   -39,
+   -9,
+   28
+  ],
+  [
+   -37,
+   -9,
+   1631
+  ],
+  [
+   -35,
+   -9,
+   62
+  ],
+  [
+   31,
+   -9,
+   21
+  ],
+  [
+   33,
+   -9,
+   9
+  ],
+  [
+   37,
+   -9,
+   303
+  ],
+  [
+   39,
+   -9,
+   189
+  ],
+  [
+   41,
+   -9,
+   383
+  ],
+  [
+   43,
+   -9,
+   36
+  ],
+  [
+   -44,
+   -8,
+   31
+  ],
+  [
+   -42,
+   -8,
+   3
+  ],
+  [
+   -36,
+   -8,
+   937
+  ],
+  [
+   -34,
+   -8,
+   4536
+  ],
+  [
+   -32,
+   -8,
+   1
+  ],
+  [
+   32,
+   -8,
+   3
+  ],
+  [
+   34,
+   -8,
+   18
+  ],
+  [
+   36,
+   -8,
+   181
+  ],
+  [
+   38,
+   -8,
+   23
+  ],
+  [
+   40,
+   -8,
+   475
+  ],
+  [
+   42,
+   -8,
+   660
+  ],
+  [
+   44,
+   -8,
+   841
+  ],
+  [
+   -35,
+   -7,
+   152
+  ],
+  [
+   -33,
+   -7,
+   7082
+  ],
+  [
+   -21,
+   -7,
+   65
+  ],
+  [
+   -19,
+   -7,
+   47
+  ],
+  [
+   31,
+   -7,
+   1
+  ],
+  [
+   33,
+   -7,
+   199
+  ],
+  [
+   35,
+   -7,
+   98
+  ],
+  [
+   37,
+   -7,
+   12
+  ],
+  [
+   -34,
+   -6,
+   3877
+  ],
+  [
+   32,
+   -6,
+   8
+  ],
+  [
+   34,
+   -6,
+   1
+  ],
+  [
+   -33,
+   -5,
+   594
+  ],
+  [
+   31,
+   -5,
+   2
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world-pacific",
+ "hexagon_width": 80,
+ "hexagons": 64,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 4,
+ "keys": [
+  "6JN2R"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Fratercula cirrhata"
+ ],
+ "records": 45847,
+ "records_beyond": 0,
+ "records_left_out": 5,
+ "scientific": "Fratercula cirrhata",
+ "slug": "tufted-puffin",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    12501
+   ],
+   [
+    "Canada",
+    546
+   ],
+   [
+    "Russia",
+    240
+   ],
+   [
+    "Hokkaido",
+    10
+   ]
+  ],
+  "records": 45847,
+  "sea": 32550,
+  "states": [
+   [
+    "Oregon",
+    6080
+   ],
+   [
+    "Alaska",
+    5974
+   ],
+   [
+    "California",
+    309
+   ],
+   [
+    "Washington",
+    121
+   ],
+   [
+    "Maine",
+    17
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 64 hexagons hold 45,847 records. Most records lie in the United States of America (27%), Canada (1%) and Russia (1%). In the United States of America most lie in Oregon, Alaska and California. 71% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 5 records in 4 hexagons. The picture shows: The world, the Pacific in the middle (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 5 records in 4 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 5 records in 4 hexagons. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (27%), Canada (1%) and Russia (1%). In the United States of America most lie in Oregon, Alaska and California. 71% lie at sea or on small islands the map does not name."
+ }
+}

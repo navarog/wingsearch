@@ -1,0 +1,676 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Rufous-Collared Sparrow",
+ "box": [
+  -2015.7,
+  -1244.6,
+  2016.1,
+  2016.1
+ ],
+ "by_step": [
+  13,
+  12,
+  14,
+  20,
+  30
+ ],
+ "card": 671,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -3,
+   -11,
+   8
+  ],
+  [
+   -1,
+   -11,
+   1
+  ],
+  [
+   -36,
+   -4,
+   2
+  ],
+  [
+   -28,
+   -4,
+   596
+  ],
+  [
+   -35,
+   -3,
+   21898
+  ],
+  [
+   -33,
+   -3,
+   21047
+  ],
+  [
+   -27,
+   -3,
+   49
+  ],
+  [
+   -25,
+   -3,
+   1
+  ],
+  [
+   -32,
+   -2,
+   150267
+  ],
+  [
+   -30,
+   -2,
+   72
+  ],
+  [
+   -28,
+   -2,
+   17011
+  ],
+  [
+   -26,
+   -2,
+   13012
+  ],
+  [
+   -24,
+   -2,
+   94
+  ],
+  [
+   -31,
+   -1,
+   11
+  ],
+  [
+   -29,
+   -1,
+   226099
+  ],
+  [
+   -27,
+   -1,
+   3496
+  ],
+  [
+   -25,
+   -1,
+   568
+  ],
+  [
+   -23,
+   -1,
+   234
+  ],
+  [
+   -21,
+   -1,
+   50
+  ],
+  [
+   -30,
+   0,
+   97512
+  ],
+  [
+   -28,
+   0,
+   925
+  ],
+  [
+   -26,
+   0,
+   3
+  ],
+  [
+   -24,
+   0,
+   9
+  ],
+  [
+   -22,
+   0,
+   41
+  ],
+  [
+   -20,
+   0,
+   50
+  ],
+  [
+   -18,
+   0,
+   1
+  ],
+  [
+   -31,
+   1,
+   8119
+  ],
+  [
+   -29,
+   1,
+   10324
+  ],
+  [
+   -27,
+   1,
+   4
+  ],
+  [
+   -25,
+   1,
+   1
+  ],
+  [
+   -23,
+   1,
+   13
+  ],
+  [
+   -21,
+   1,
+   789
+  ],
+  [
+   -19,
+   1,
+   124
+  ],
+  [
+   -17,
+   1,
+   971
+  ],
+  [
+   -15,
+   1,
+   701
+  ],
+  [
+   -30,
+   2,
+   18456
+  ],
+  [
+   -28,
+   2,
+   17536
+  ],
+  [
+   -26,
+   2,
+   2
+  ],
+  [
+   -24,
+   2,
+   103
+  ],
+  [
+   -22,
+   2,
+   433
+  ],
+  [
+   -20,
+   2,
+   195
+  ],
+  [
+   -18,
+   2,
+   2661
+  ],
+  [
+   -16,
+   2,
+   1341
+  ],
+  [
+   -29,
+   3,
+   3725
+  ],
+  [
+   -27,
+   3,
+   45591
+  ],
+  [
+   -25,
+   3,
+   4345
+  ],
+  [
+   -23,
+   3,
+   778
+  ],
+  [
+   -21,
+   3,
+   240
+  ],
+  [
+   -19,
+   3,
+   6880
+  ],
+  [
+   -17,
+   3,
+   2292
+  ],
+  [
+   -28,
+   4,
+   2495
+  ],
+  [
+   -26,
+   4,
+   7226
+  ],
+  [
+   -24,
+   4,
+   1337
+  ],
+  [
+   -22,
+   4,
+   577
+  ],
+  [
+   -20,
+   4,
+   19405
+  ],
+  [
+   -18,
+   4,
+   30653
+  ],
+  [
+   -16,
+   4,
+   5
+  ],
+  [
+   -27,
+   5,
+   4533
+  ],
+  [
+   -25,
+   5,
+   26486
+  ],
+  [
+   -23,
+   5,
+   14969
+  ],
+  [
+   -21,
+   5,
+   21309
+  ],
+  [
+   -19,
+   5,
+   56850
+  ],
+  [
+   -28,
+   6,
+   20559
+  ],
+  [
+   -26,
+   6,
+   29089
+  ],
+  [
+   -24,
+   6,
+   24126
+  ],
+  [
+   -22,
+   6,
+   16991
+  ],
+  [
+   -20,
+   6,
+   17888
+  ],
+  [
+   -29,
+   7,
+   18
+  ],
+  [
+   -27,
+   7,
+   118776
+  ],
+  [
+   -25,
+   7,
+   23043
+  ],
+  [
+   -23,
+   7,
+   95518
+  ],
+  [
+   -21,
+   7,
+   9044
+  ],
+  [
+   -28,
+   8,
+   42045
+  ],
+  [
+   -26,
+   8,
+   7417
+  ],
+  [
+   -24,
+   8,
+   10231
+  ],
+  [
+   -22,
+   8,
+   4789
+  ],
+  [
+   -29,
+   9,
+   2491
+  ],
+  [
+   -27,
+   9,
+   5454
+  ],
+  [
+   -25,
+   9,
+   5215
+  ],
+  [
+   -28,
+   10,
+   11439
+  ],
+  [
+   -26,
+   10,
+   3989
+  ],
+  [
+   -24,
+   10,
+   1
+  ],
+  [
+   -29,
+   11,
+   1205
+  ],
+  [
+   -27,
+   11,
+   26635
+  ],
+  [
+   -25,
+   11,
+   8
+  ],
+  [
+   -23,
+   11,
+   16
+  ],
+  [
+   -28,
+   12,
+   65
+  ],
+  [
+   -26,
+   12,
+   11730
+  ],
+  [
+   -24,
+   12,
+   11
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "un-americas",
+ "hexagon_width": 60,
+ "hexagons": 89,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 3,
+ "keys": [
+  "5D763"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Zonotrichia capensis"
+ ],
+ "records": 1352319,
+ "records_beyond": 0,
+ "records_left_out": 33,
+ "scientific": "Zonotrichia capensis",
+ "slug": "rufous-collared-sparrow",
+ "where": {
+  "countries": [
+   [
+    "Argentina",
+    251216
+   ],
+   [
+    "Colombia",
+    243744
+   ],
+   [
+    "Chile (main part)",
+    162808
+   ],
+   [
+    "Brazil",
+    160477
+   ],
+   [
+    "Costa Rica",
+    135410
+   ],
+   [
+    "Ecuador (main part)",
+    91161
+   ],
+   [
+    "Peru",
+    80510
+   ],
+   [
+    "Uruguay",
+    35254
+   ],
+   [
+    "Guatemala",
+    31118
+   ],
+   [
+    "Panama",
+    14830
+   ],
+   [
+    "Venezuela",
+    14750
+   ],
+   [
+    "Bolivia",
+    12817
+   ],
+   [
+    "Mexico",
+    7893
+   ],
+   [
+    "Paraguay",
+    6718
+   ],
+   [
+    "Honduras",
+    2326
+   ],
+   [
+    "El Salvador",
+    1584
+   ],
+   [
+    "Dominican Republic",
+    586
+   ],
+   [
+    "Guyana",
+    225
+   ],
+   [
+    "French Guiana",
+    27
+   ],
+   [
+    "Nicaragua",
+    26
+   ],
+   [
+    "Suriname",
+    22
+   ],
+   [
+    "Haiti",
+    10
+   ],
+   [
+    "Netherlands (main part)",
+    3
+   ],
+   [
+    "Belgium",
+    1
+   ]
+  ],
+  "records": 1352319,
+  "sea": 98803,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 89 hexagons hold 1,352,319 records. Most records lie in Argentina (19%), Colombia (18%) and Chile (main part) (12%). 7% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 33 records in 3 hexagons. The picture shows: 169° E to 11° E, 88° N to 65° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 33 records in 3 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 660 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 33 records in 3 hexagons. A hexagon is about 660 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Argentina (19%), Colombia (18%) and Chile (main part) (12%). 7% lie at sea or on small islands the map does not name."
+ }
+}

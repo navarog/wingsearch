@@ -1,0 +1,554 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Red-Headed Barbet",
+ "box": [
+  -1025.0,
+  -143.6,
+  347.8,
+  347.8
+ ],
+ "by_step": [
+  22,
+  22,
+  20,
+  13,
+  2
+ ],
+ "card": 664,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -192,
+   -12,
+   1140
+  ],
+  [
+   -190,
+   -12,
+   3882
+  ],
+  [
+   -191,
+   -11,
+   80
+  ],
+  [
+   -189,
+   -11,
+   6419
+  ],
+  [
+   -187,
+   -11,
+   92
+  ],
+  [
+   -163,
+   -11,
+   12
+  ],
+  [
+   -161,
+   -11,
+   103
+  ],
+  [
+   -188,
+   -10,
+   1115
+  ],
+  [
+   -186,
+   -10,
+   389
+  ],
+  [
+   -184,
+   -10,
+   3
+  ],
+  [
+   -176,
+   -10,
+   3
+  ],
+  [
+   -172,
+   -10,
+   7
+  ],
+  [
+   -170,
+   -10,
+   1
+  ],
+  [
+   -166,
+   -10,
+   2
+  ],
+  [
+   -164,
+   -10,
+   101
+  ],
+  [
+   -162,
+   -10,
+   12
+  ],
+  [
+   -177,
+   -9,
+   86
+  ],
+  [
+   -175,
+   -9,
+   2
+  ],
+  [
+   -171,
+   -9,
+   2
+  ],
+  [
+   -167,
+   -9,
+   7
+  ],
+  [
+   -165,
+   -9,
+   5
+  ],
+  [
+   -174,
+   -8,
+   219
+  ],
+  [
+   -172,
+   -8,
+   1410
+  ],
+  [
+   -170,
+   -8,
+   2
+  ],
+  [
+   -168,
+   -8,
+   26
+  ],
+  [
+   -166,
+   -8,
+   1
+  ],
+  [
+   -175,
+   -7,
+   1626
+  ],
+  [
+   -173,
+   -7,
+   5721
+  ],
+  [
+   -171,
+   -7,
+   58
+  ],
+  [
+   -169,
+   -7,
+   2
+  ],
+  [
+   -167,
+   -7,
+   52
+  ],
+  [
+   -174,
+   -6,
+   7091
+  ],
+  [
+   -172,
+   -6,
+   294
+  ],
+  [
+   -170,
+   -6,
+   3
+  ],
+  [
+   -168,
+   -6,
+   143
+  ],
+  [
+   -166,
+   -6,
+   27
+  ],
+  [
+   -175,
+   -5,
+   564
+  ],
+  [
+   -173,
+   -5,
+   4382
+  ],
+  [
+   -171,
+   -5,
+   1076
+  ],
+  [
+   -169,
+   -5,
+   1244
+  ],
+  [
+   -167,
+   -5,
+   27
+  ],
+  [
+   -176,
+   -4,
+   11534
+  ],
+  [
+   -174,
+   -4,
+   416
+  ],
+  [
+   -172,
+   -4,
+   45
+  ],
+  [
+   -170,
+   -4,
+   153
+  ],
+  [
+   -177,
+   -3,
+   30
+  ],
+  [
+   -175,
+   -3,
+   45
+  ],
+  [
+   -173,
+   -3,
+   341
+  ],
+  [
+   -171,
+   -3,
+   5
+  ],
+  [
+   -178,
+   -2,
+   6
+  ],
+  [
+   -176,
+   -2,
+   53
+  ],
+  [
+   -174,
+   -2,
+   1196
+  ],
+  [
+   -183,
+   -1,
+   1
+  ],
+  [
+   -181,
+   -1,
+   78
+  ],
+  [
+   -179,
+   -1,
+   692
+  ],
+  [
+   -177,
+   -1,
+   117
+  ],
+  [
+   -175,
+   -1,
+   360
+  ],
+  [
+   -173,
+   -1,
+   1
+  ],
+  [
+   -182,
+   0,
+   39
+  ],
+  [
+   -180,
+   0,
+   22158
+  ],
+  [
+   -178,
+   0,
+   666
+  ],
+  [
+   -176,
+   0,
+   2
+  ],
+  [
+   -183,
+   1,
+   3
+  ],
+  [
+   -181,
+   1,
+   136
+  ],
+  [
+   -179,
+   1,
+   418
+  ],
+  [
+   -177,
+   1,
+   4032
+  ],
+  [
+   -184,
+   2,
+   10
+  ],
+  [
+   -180,
+   2,
+   2
+  ],
+  [
+   -178,
+   2,
+   22
+  ],
+  [
+   -181,
+   3,
+   274
+  ],
+  [
+   -179,
+   3,
+   88
+  ],
+  [
+   -177,
+   3,
+   12
+  ],
+  [
+   -180,
+   4,
+   303
+  ],
+  [
+   -178,
+   4,
+   6
+  ],
+  [
+   -181,
+   5,
+   425
+  ],
+  [
+   -179,
+   5,
+   509
+  ],
+  [
+   -180,
+   6,
+   89
+  ],
+  [
+   -181,
+   7,
+   13
+  ],
+  [
+   -179,
+   7,
+   2
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-COL-PER",
+ "hexagon_width": 10,
+ "hexagons": 79,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 3,
+ "keys": [
+  "3BP5G"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Eubucco bourcierii"
+ ],
+ "records": 81713,
+ "records_beyond": 0,
+ "records_left_out": 3,
+ "scientific": "Eubucco bourcierii",
+ "slug": "red-headed-barbet",
+ "where": {
+  "countries": [
+   [
+    "Colombia",
+    38832
+   ],
+   [
+    "Ecuador (main part)",
+    29315
+   ],
+   [
+    "Costa Rica",
+    11702
+   ],
+   [
+    "Panama",
+    1499
+   ],
+   [
+    "Venezuela",
+    242
+   ],
+   [
+    "Peru",
+    113
+   ]
+  ],
+  "records": 81713,
+  "sea": 10,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 79 hexagons hold 81,713 records. Most records lie in Colombia (48%), Ecuador (main part) (36%) and Costa Rica (14%). The darker a hexagon, the more records it holds. Not drawn: 3 records in 3 hexagons. The picture shows: 92° W to 57° W, 14° N to 20° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 3 records in 3 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 110 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 3 records in 3 hexagons. A hexagon is about 110 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Colombia (48%), Ecuador (main part) (36%) and Costa Rica (14%)."
+ }
+}

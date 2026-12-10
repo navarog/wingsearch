@@ -1,0 +1,648 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Cassin's Finch",
+ "box": [
+  -1884.9,
+  -1198.7,
+  1754.6,
+  1159.9
+ ],
+ "by_step": [
+  22,
+  17,
+  14,
+  17,
+  14
+ ],
+ "card": 65,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -82,
+   -20,
+   80
+  ],
+  [
+   -80,
+   -20,
+   173
+  ],
+  [
+   -72,
+   -20,
+   1
+  ],
+  [
+   -81,
+   -19,
+   42
+  ],
+  [
+   -73,
+   -19,
+   32
+  ],
+  [
+   -72,
+   -18,
+   7
+  ],
+  [
+   -70,
+   -18,
+   1
+  ],
+  [
+   -66,
+   -18,
+   7
+  ],
+  [
+   -71,
+   -17,
+   5
+  ],
+  [
+   -69,
+   -17,
+   4
+  ],
+  [
+   -67,
+   -17,
+   814
+  ],
+  [
+   -65,
+   -17,
+   35
+  ],
+  [
+   -63,
+   -17,
+   44
+  ],
+  [
+   -61,
+   -17,
+   2
+  ],
+  [
+   -59,
+   -17,
+   2
+  ],
+  [
+   -68,
+   -16,
+   197
+  ],
+  [
+   -66,
+   -16,
+   11774
+  ],
+  [
+   -64,
+   -16,
+   3896
+  ],
+  [
+   -62,
+   -16,
+   1791
+  ],
+  [
+   -60,
+   -16,
+   1
+  ],
+  [
+   -58,
+   -16,
+   2
+  ],
+  [
+   -54,
+   -16,
+   1
+  ],
+  [
+   -67,
+   -15,
+   2137
+  ],
+  [
+   -65,
+   -15,
+   26774
+  ],
+  [
+   -63,
+   -15,
+   12727
+  ],
+  [
+   -61,
+   -15,
+   2864
+  ],
+  [
+   -59,
+   -15,
+   71
+  ],
+  [
+   -57,
+   -15,
+   116
+  ],
+  [
+   -55,
+   -15,
+   10
+  ],
+  [
+   -49,
+   -15,
+   44
+  ],
+  [
+   -68,
+   -14,
+   181
+  ],
+  [
+   -66,
+   -14,
+   22968
+  ],
+  [
+   -64,
+   -14,
+   23430
+  ],
+  [
+   -62,
+   -14,
+   12544
+  ],
+  [
+   -60,
+   -14,
+   6193
+  ],
+  [
+   -58,
+   -14,
+   939
+  ],
+  [
+   -56,
+   -14,
+   3
+  ],
+  [
+   -48,
+   -14,
+   78
+  ],
+  [
+   -67,
+   -13,
+   9166
+  ],
+  [
+   -65,
+   -13,
+   7618
+  ],
+  [
+   -63,
+   -13,
+   8233
+  ],
+  [
+   -61,
+   -13,
+   15004
+  ],
+  [
+   -59,
+   -13,
+   5461
+  ],
+  [
+   -57,
+   -13,
+   484
+  ],
+  [
+   -55,
+   -13,
+   1
+  ],
+  [
+   -68,
+   -12,
+   177
+  ],
+  [
+   -66,
+   -12,
+   29178
+  ],
+  [
+   -64,
+   -12,
+   1342
+  ],
+  [
+   -62,
+   -12,
+   17635
+  ],
+  [
+   -60,
+   -12,
+   10554
+  ],
+  [
+   -58,
+   -12,
+   40073
+  ],
+  [
+   -56,
+   -12,
+   23
+  ],
+  [
+   -54,
+   -12,
+   1
+  ],
+  [
+   -67,
+   -11,
+   224
+  ],
+  [
+   -65,
+   -11,
+   24562
+  ],
+  [
+   -63,
+   -11,
+   6043
+  ],
+  [
+   -61,
+   -11,
+   12675
+  ],
+  [
+   -59,
+   -11,
+   31229
+  ],
+  [
+   -57,
+   -11,
+   438
+  ],
+  [
+   -55,
+   -11,
+   9
+  ],
+  [
+   -66,
+   -10,
+   161
+  ],
+  [
+   -64,
+   -10,
+   7266
+  ],
+  [
+   -62,
+   -10,
+   5568
+  ],
+  [
+   -60,
+   -10,
+   7291
+  ],
+  [
+   -58,
+   -10,
+   2364
+  ],
+  [
+   -56,
+   -10,
+   69
+  ],
+  [
+   -54,
+   -10,
+   9
+  ],
+  [
+   -63,
+   -9,
+   158
+  ],
+  [
+   -61,
+   -9,
+   4570
+  ],
+  [
+   -59,
+   -9,
+   106
+  ],
+  [
+   -57,
+   -9,
+   1015
+  ],
+  [
+   -55,
+   -9,
+   332
+  ],
+  [
+   -53,
+   -9,
+   5
+  ],
+  [
+   -62,
+   -8,
+   11
+  ],
+  [
+   -60,
+   -8,
+   21
+  ],
+  [
+   -58,
+   -8,
+   1
+  ],
+  [
+   -56,
+   -8,
+   21
+  ],
+  [
+   -54,
+   -8,
+   5
+  ],
+  [
+   -57,
+   -7,
+   3
+  ],
+  [
+   -55,
+   -7,
+   14
+  ],
+  [
+   -58,
+   -6,
+   20
+  ],
+  [
+   -56,
+   -6,
+   34
+  ],
+  [
+   -54,
+   -6,
+   6
+  ],
+  [
+   -53,
+   -5,
+   1
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-sub-caribbean-sub-northern-america",
+ "hexagon_width": 40,
+ "hexagons": 84,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 3,
+ "keys": [
+  "3J96D"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Haemorhous cassinii"
+ ],
+ "records": 379171,
+ "records_beyond": 0,
+ "records_left_out": 8,
+ "scientific": "Haemorhous cassinii",
+ "slug": "cassins-finch",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    349766
+   ],
+   [
+    "Canada",
+    26064
+   ],
+   [
+    "Mexico",
+    3036
+   ]
+  ],
+  "records": 379171,
+  "sea": 305,
+  "states": [
+   [
+    "California",
+    57264
+   ],
+   [
+    "Colorado",
+    54825
+   ],
+   [
+    "Oregon",
+    37221
+   ],
+   [
+    "Washington",
+    32252
+   ],
+   [
+    "New Mexico",
+    29137
+   ],
+   [
+    "Utah",
+    28945
+   ],
+   [
+    "Idaho",
+    28208
+   ],
+   [
+    "Montana",
+    23964
+   ],
+   [
+    "Arizona",
+    23317
+   ],
+   [
+    "Nevada",
+    17751
+   ],
+   [
+    "Wyoming",
+    13737
+   ],
+   [
+    "Texas",
+    2050
+   ],
+   [
+    "South Dakota",
+    318
+   ],
+   [
+    "Alaska",
+    292
+   ],
+   [
+    "Nebraska",
+    165
+   ],
+   [
+    "North Dakota",
+    125
+   ],
+   [
+    "Michigan",
+    122
+   ],
+   [
+    "Oklahoma",
+    46
+   ],
+   [
+    "Kansas",
+    25
+   ],
+   [
+    "Louisiana",
+    2
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 84 hexagons hold 379,171 records. Most records lie in the United States of America (92%), Canada (7%) and Mexico (1%). In the United States of America most lie in California, Colorado and Oregon. The darker a hexagon, the more records it holds. Not drawn: 8 records in 3 hexagons. The picture shows: 177° W to 2° W, 86° N to 4° N.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 8 records in 3 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 320 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 8 records in 3 hexagons. A hexagon is about 320 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (92%), Canada (7%) and Mexico (1%). In the United States of America most lie in California, Colorado and Oregon."
+ }
+}

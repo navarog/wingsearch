@@ -1,0 +1,530 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Pygmy Nuthatch",
+ "box": [
+  -1884.9,
+  -1198.7,
+  1754.6,
+  1159.9
+ ],
+ "by_step": [
+  11,
+  8,
+  19,
+  12,
+  12
+ ],
+ "card": 193,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -64,
+   -18,
+   1
+  ],
+  [
+   -65,
+   -17,
+   2
+  ],
+  [
+   -68,
+   -16,
+   5
+  ],
+  [
+   -66,
+   -16,
+   23600
+  ],
+  [
+   -64,
+   -16,
+   360
+  ],
+  [
+   -62,
+   -16,
+   6
+  ],
+  [
+   -58,
+   -16,
+   142
+  ],
+  [
+   -67,
+   -15,
+   685
+  ],
+  [
+   -65,
+   -15,
+   34395
+  ],
+  [
+   -63,
+   -15,
+   16195
+  ],
+  [
+   -61,
+   -15,
+   983
+  ],
+  [
+   -59,
+   -15,
+   3
+  ],
+  [
+   -57,
+   -15,
+   1
+  ],
+  [
+   -68,
+   -14,
+   172
+  ],
+  [
+   -66,
+   -14,
+   45756
+  ],
+  [
+   -64,
+   -14,
+   9742
+  ],
+  [
+   -62,
+   -14,
+   2256
+  ],
+  [
+   -60,
+   -14,
+   108
+  ],
+  [
+   -58,
+   -14,
+   1321
+  ],
+  [
+   -54,
+   -14,
+   3
+  ],
+  [
+   -52,
+   -14,
+   319
+  ],
+  [
+   -67,
+   -13,
+   5726
+  ],
+  [
+   -65,
+   -13,
+   1353
+  ],
+  [
+   -63,
+   -13,
+   68
+  ],
+  [
+   -61,
+   -13,
+   57
+  ],
+  [
+   -59,
+   -13,
+   709
+  ],
+  [
+   -57,
+   -13,
+   2739
+  ],
+  [
+   -55,
+   -13,
+   60
+  ],
+  [
+   -53,
+   -13,
+   4
+  ],
+  [
+   -68,
+   -12,
+   5762
+  ],
+  [
+   -66,
+   -12,
+   21858
+  ],
+  [
+   -64,
+   -12,
+   2
+  ],
+  [
+   -62,
+   -12,
+   173
+  ],
+  [
+   -60,
+   -12,
+   2094
+  ],
+  [
+   -58,
+   -12,
+   119432
+  ],
+  [
+   -56,
+   -12,
+   20
+  ],
+  [
+   -54,
+   -12,
+   8
+  ],
+  [
+   -67,
+   -11,
+   197780
+  ],
+  [
+   -65,
+   -11,
+   10926
+  ],
+  [
+   -63,
+   -11,
+   4957
+  ],
+  [
+   -61,
+   -11,
+   46384
+  ],
+  [
+   -59,
+   -11,
+   43934
+  ],
+  [
+   -57,
+   -11,
+   514
+  ],
+  [
+   -66,
+   -10,
+   381
+  ],
+  [
+   -64,
+   -10,
+   25404
+  ],
+  [
+   -62,
+   -10,
+   9308
+  ],
+  [
+   -60,
+   -10,
+   39948
+  ],
+  [
+   -58,
+   -10,
+   5052
+  ],
+  [
+   -63,
+   -9,
+   675
+  ],
+  [
+   -61,
+   -9,
+   731
+  ],
+  [
+   -59,
+   -9,
+   253
+  ],
+  [
+   -57,
+   -9,
+   24
+  ],
+  [
+   -60,
+   -8,
+   139
+  ],
+  [
+   -58,
+   -8,
+   7
+  ],
+  [
+   -56,
+   -8,
+   18
+  ],
+  [
+   -59,
+   -7,
+   168
+  ],
+  [
+   -57,
+   -7,
+   13
+  ],
+  [
+   -55,
+   -7,
+   134
+  ],
+  [
+   -58,
+   -6,
+   278
+  ],
+  [
+   -56,
+   -6,
+   1781
+  ],
+  [
+   -54,
+   -6,
+   481
+  ],
+  [
+   -55,
+   -5,
+   11
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-sub-caribbean-sub-northern-america",
+ "hexagon_width": 40,
+ "hexagons": 62,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 2,
+ "keys": [
+  "6YSPB"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Sitta pygmaea"
+ ],
+ "records": 685421,
+ "records_beyond": 0,
+ "records_left_out": 2,
+ "scientific": "Sitta pygmaea",
+ "slug": "pygmy-nuthatch",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    613514
+   ],
+   [
+    "Canada",
+    29674
+   ],
+   [
+    "Mexico",
+    4569
+   ]
+  ],
+  "records": 685421,
+  "sea": 37664,
+  "states": [
+   [
+    "California",
+    219891
+   ],
+   [
+    "Colorado",
+    129495
+   ],
+   [
+    "Arizona",
+    88789
+   ],
+   [
+    "Oregon",
+    51389
+   ],
+   [
+    "New Mexico",
+    45229
+   ],
+   [
+    "Washington",
+    33151
+   ],
+   [
+    "Montana",
+    16581
+   ],
+   [
+    "Idaho",
+    9095
+   ],
+   [
+    "Nevada",
+    8924
+   ],
+   [
+    "Utah",
+    5559
+   ],
+   [
+    "Nebraska",
+    2136
+   ],
+   [
+    "Wyoming",
+    1574
+   ],
+   [
+    "South Dakota",
+    1120
+   ],
+   [
+    "Minnesota",
+    319
+   ],
+   [
+    "Texas",
+    238
+   ],
+   [
+    "Kansas",
+    19
+   ],
+   [
+    "Oklahoma",
+    3
+   ],
+   [
+    "Iowa",
+    2
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 62 hexagons hold 685,421 records. Most records lie in the United States of America (90%), Canada (4%) and Mexico (1%). In the United States of America most lie in California, Colorado and Arizona. 5% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 2 records in 2 hexagons. The picture shows: 177° W to 2° W, 86° N to 4° N.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 2 records in 2 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 320 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 2 records in 2 hexagons. A hexagon is about 320 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (90%), Canada (4%) and Mexico (1%). In the United States of America most lie in California, Colorado and Arizona. 5% lie at sea or on small islands the map does not name."
+ }
+}

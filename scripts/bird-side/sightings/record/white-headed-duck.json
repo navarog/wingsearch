@@ -1,0 +1,620 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "White-Headed Duck",
+ "box": [
+  -1800.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  15,
+  20,
+  19,
+  5,
+  2
+ ],
+ "card": 443,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -5,
+   -9,
+   1
+  ],
+  [
+   -3,
+   -9,
+   16
+  ],
+  [
+   -1,
+   -9,
+   38
+  ],
+  [
+   1,
+   -9,
+   649
+  ],
+  [
+   3,
+   -9,
+   2
+  ],
+  [
+   13,
+   -9,
+   75
+  ],
+  [
+   15,
+   -9,
+   11
+  ],
+  [
+   17,
+   -9,
+   572
+  ],
+  [
+   -4,
+   -8,
+   21
+  ],
+  [
+   -2,
+   -8,
+   3211
+  ],
+  [
+   0,
+   -8,
+   93
+  ],
+  [
+   2,
+   -8,
+   97
+  ],
+  [
+   8,
+   -8,
+   51
+  ],
+  [
+   10,
+   -8,
+   1
+  ],
+  [
+   12,
+   -8,
+   47
+  ],
+  [
+   14,
+   -8,
+   126
+  ],
+  [
+   16,
+   -8,
+   100
+  ],
+  [
+   18,
+   -8,
+   76
+  ],
+  [
+   20,
+   -8,
+   154
+  ],
+  [
+   22,
+   -8,
+   1
+  ],
+  [
+   -5,
+   -7,
+   1
+  ],
+  [
+   -3,
+   -7,
+   210
+  ],
+  [
+   -1,
+   -7,
+   78
+  ],
+  [
+   1,
+   -7,
+   71
+  ],
+  [
+   3,
+   -7,
+   17
+  ],
+  [
+   5,
+   -7,
+   291
+  ],
+  [
+   7,
+   -7,
+   151
+  ],
+  [
+   9,
+   -7,
+   131
+  ],
+  [
+   11,
+   -7,
+   179
+  ],
+  [
+   13,
+   -7,
+   2
+  ],
+  [
+   15,
+   -7,
+   57
+  ],
+  [
+   17,
+   -7,
+   334
+  ],
+  [
+   19,
+   -7,
+   254
+  ],
+  [
+   21,
+   -7,
+   32
+  ],
+  [
+   23,
+   -7,
+   7
+  ],
+  [
+   -6,
+   -6,
+   1
+  ],
+  [
+   -4,
+   -6,
+   26654
+  ],
+  [
+   -2,
+   -6,
+   10480
+  ],
+  [
+   0,
+   -6,
+   116
+  ],
+  [
+   2,
+   -6,
+   7
+  ],
+  [
+   4,
+   -6,
+   1161
+  ],
+  [
+   6,
+   -6,
+   1058
+  ],
+  [
+   8,
+   -6,
+   872
+  ],
+  [
+   10,
+   -6,
+   154
+  ],
+  [
+   12,
+   -6,
+   14
+  ],
+  [
+   14,
+   -6,
+   23
+  ],
+  [
+   16,
+   -6,
+   4
+  ],
+  [
+   26,
+   -6,
+   4
+  ],
+  [
+   -5,
+   -5,
+   769
+  ],
+  [
+   -3,
+   -5,
+   1318
+  ],
+  [
+   -1,
+   -5,
+   992
+  ],
+  [
+   5,
+   -5,
+   2297
+  ],
+  [
+   7,
+   -5,
+   866
+  ],
+  [
+   9,
+   -5,
+   163
+  ],
+  [
+   11,
+   -5,
+   44
+  ],
+  [
+   15,
+   -5,
+   1
+  ],
+  [
+   25,
+   -5,
+   10
+  ],
+  [
+   4,
+   -4,
+   3
+  ],
+  [
+   6,
+   -4,
+   8
+  ],
+  [
+   10,
+   -4,
+   1
+  ],
+  [
+   26,
+   -4,
+   41
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world",
+ "hexagon_width": 80,
+ "hexagons": 61,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 4,
+ "keys": [
+  "4BMPJ"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Oxyura leucocephala"
+ ],
+ "records": 54218,
+ "records_beyond": 0,
+ "records_left_out": 4,
+ "scientific": "Oxyura leucocephala",
+ "slug": "white-headed-duck",
+ "where": {
+  "countries": [
+   [
+    "Spain (main part)",
+    34381
+   ],
+   [
+    "Israel",
+    2943
+   ],
+   [
+    "Turkey",
+    1756
+   ],
+   [
+    "Netherlands (main part)",
+    1577
+   ],
+   [
+    "Algeria",
+    1050
+   ],
+   [
+    "Russia",
+    920
+   ],
+   [
+    "Kazakhstan",
+    830
+   ],
+   [
+    "Belgium",
+    789
+   ],
+   [
+    "Bulgaria",
+    572
+   ],
+   [
+    "People's Republic of China",
+    314
+   ],
+   [
+    "Armenia",
+    307
+   ],
+   [
+    "France (main part)",
+    264
+   ],
+   [
+    "Ukraine",
+    256
+   ],
+   [
+    "Iran",
+    200
+   ],
+   [
+    "Mongolia",
+    189
+   ],
+   [
+    "Germany",
+    136
+   ],
+   [
+    "Tunisia",
+    119
+   ],
+   [
+    "Iraq",
+    101
+   ],
+   [
+    "Balearic Islands",
+    92
+   ],
+   [
+    "Poland",
+    92
+   ],
+   [
+    "Portugal (main part)",
+    84
+   ],
+   [
+    "Denmark (main part)",
+    83
+   ],
+   [
+    "United Kingdom",
+    76
+   ],
+   [
+    "Morocco",
+    66
+   ],
+   [
+    "Greece",
+    60
+   ],
+   [
+    "West Bank",
+    53
+   ],
+   [
+    "Azerbaijan",
+    52
+   ],
+   [
+    "Italy (main part)",
+    44
+   ],
+   [
+    "Jordan",
+    41
+   ],
+   [
+    "Syria",
+    41
+   ],
+   [
+    "Uzbekistan",
+    30
+   ],
+   [
+    "Austria",
+    25
+   ],
+   [
+    "Georgia",
+    21
+   ],
+   [
+    "Lebanon",
+    19
+   ],
+   [
+    "Kyrgyzstan",
+    16
+   ],
+   [
+    "Romania",
+    15
+   ],
+   [
+    "Cyprus",
+    11
+   ],
+   [
+    "Hungary",
+    10
+   ],
+   [
+    "Egypt",
+    4
+   ],
+   [
+    "Turkmenistan",
+    4
+   ],
+   [
+    "Latvia",
+    2
+   ],
+   [
+    "Gaza",
+    1
+   ],
+   [
+    "India",
+    1
+   ],
+   [
+    "Saudi Arabia",
+    1
+   ],
+   [
+    "Slovakia",
+    1
+   ]
+  ],
+  "records": 54218,
+  "sea": 6569,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 61 hexagons hold 54,218 records. Most records lie in Spain (main part) (63%), Israel (5%) and Turkey (3%). 12% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 4 records in 4 hexagons. The picture shows: The world (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 4 records in 4 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 4 records in 4 hexagons. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Spain (main part) (63%), Israel (5%) and Turkey (3%). 12% lie at sea or on small islands the map does not name."
+ }
+}

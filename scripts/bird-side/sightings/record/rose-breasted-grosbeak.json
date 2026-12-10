@@ -1,0 +1,921 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Rose-Breasted Grosbeak",
+ "box": [
+  -1800.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  20,
+  15,
+  17,
+  17,
+  24
+ ],
+ "card": 209,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -35,
+   -11,
+   1
+  ],
+  [
+   -33,
+   -11,
+   1
+  ],
+  [
+   -31,
+   -11,
+   2
+  ],
+  [
+   -9,
+   -11,
+   20
+  ],
+  [
+   1,
+   -11,
+   6
+  ],
+  [
+   -36,
+   -10,
+   13
+  ],
+  [
+   -34,
+   -10,
+   630
+  ],
+  [
+   -32,
+   -10,
+   42
+  ],
+  [
+   -30,
+   -10,
+   43
+  ],
+  [
+   -28,
+   -10,
+   1
+  ],
+  [
+   -26,
+   -10,
+   7
+  ],
+  [
+   -4,
+   -10,
+   3
+  ],
+  [
+   -2,
+   -10,
+   8
+  ],
+  [
+   0,
+   -10,
+   14
+  ],
+  [
+   -37,
+   -9,
+   11
+  ],
+  [
+   -35,
+   -9,
+   34
+  ],
+  [
+   -33,
+   -9,
+   2866
+  ],
+  [
+   -31,
+   -9,
+   11571
+  ],
+  [
+   -29,
+   -9,
+   1110
+  ],
+  [
+   -27,
+   -9,
+   13
+  ],
+  [
+   -21,
+   -9,
+   13
+  ],
+  [
+   -5,
+   -9,
+   1
+  ],
+  [
+   -1,
+   -9,
+   1
+  ],
+  [
+   -34,
+   -8,
+   232
+  ],
+  [
+   -32,
+   -8,
+   6129
+  ],
+  [
+   -30,
+   -8,
+   3562
+  ],
+  [
+   -28,
+   -8,
+   12822
+  ],
+  [
+   -26,
+   -8,
+   13047
+  ],
+  [
+   -24,
+   -8,
+   1006
+  ],
+  [
+   -22,
+   -8,
+   1802
+  ],
+  [
+   -20,
+   -8,
+   14899
+  ],
+  [
+   -18,
+   -8,
+   867
+  ],
+  [
+   -16,
+   -8,
+   254
+  ],
+  [
+   -6,
+   -8,
+   8
+  ],
+  [
+   -4,
+   -8,
+   23
+  ],
+  [
+   -2,
+   -8,
+   2
+  ],
+  [
+   0,
+   -8,
+   1
+  ],
+  [
+   -33,
+   -7,
+   944
+  ],
+  [
+   -31,
+   -7,
+   673
+  ],
+  [
+   -29,
+   -7,
+   842
+  ],
+  [
+   -27,
+   -7,
+   81738
+  ],
+  [
+   -25,
+   -7,
+   369248
+  ],
+  [
+   -23,
+   -7,
+   330439
+  ],
+  [
+   -21,
+   -7,
+   448493
+  ],
+  [
+   -19,
+   -7,
+   17914
+  ],
+  [
+   -17,
+   -7,
+   504
+  ],
+  [
+   -15,
+   -7,
+   120
+  ],
+  [
+   -3,
+   -7,
+   4
+  ],
+  [
+   -34,
+   -6,
+   2443
+  ],
+  [
+   -32,
+   -6,
+   586
+  ],
+  [
+   -30,
+   -6,
+   2834
+  ],
+  [
+   -28,
+   -6,
+   5413
+  ],
+  [
+   -26,
+   -6,
+   116568
+  ],
+  [
+   -24,
+   -6,
+   366023
+  ],
+  [
+   -22,
+   -6,
+   381377
+  ],
+  [
+   -20,
+   -6,
+   28473
+  ],
+  [
+   -10,
+   -6,
+   122
+  ],
+  [
+   -4,
+   -6,
+   2
+  ],
+  [
+   -33,
+   -5,
+   3454
+  ],
+  [
+   -31,
+   -5,
+   3797
+  ],
+  [
+   -29,
+   -5,
+   2586
+  ],
+  [
+   -27,
+   -5,
+   13717
+  ],
+  [
+   -25,
+   -5,
+   57531
+  ],
+  [
+   -23,
+   -5,
+   83001
+  ],
+  [
+   -21,
+   -5,
+   396
+  ],
+  [
+   -19,
+   -5,
+   380
+  ],
+  [
+   -32,
+   -4,
+   56
+  ],
+  [
+   -30,
+   -4,
+   51
+  ],
+  [
+   -28,
+   -4,
+   21057
+  ],
+  [
+   -26,
+   -4,
+   48097
+  ],
+  [
+   -24,
+   -4,
+   19695
+  ],
+  [
+   -22,
+   -4,
+   3846
+  ],
+  [
+   -31,
+   -3,
+   5
+  ],
+  [
+   -29,
+   -3,
+   740
+  ],
+  [
+   -27,
+   -3,
+   5368
+  ],
+  [
+   -25,
+   -3,
+   15667
+  ],
+  [
+   -23,
+   -3,
+   1032
+  ],
+  [
+   -21,
+   -3,
+   210
+  ],
+  [
+   -19,
+   -3,
+   108
+  ],
+  [
+   -28,
+   -2,
+   84
+  ],
+  [
+   -26,
+   -2,
+   15257
+  ],
+  [
+   -24,
+   -2,
+   17807
+  ],
+  [
+   -22,
+   -2,
+   2895
+  ],
+  [
+   -20,
+   -2,
+   201
+  ],
+  [
+   -18,
+   -2,
+   83
+  ],
+  [
+   -25,
+   -1,
+   2
+  ],
+  [
+   -23,
+   -1,
+   14212
+  ],
+  [
+   -21,
+   -1,
+   11852
+  ],
+  [
+   -19,
+   -1,
+   12
+  ],
+  [
+   -17,
+   -1,
+   2
+  ],
+  [
+   -22,
+   0,
+   2602
+  ],
+  [
+   -20,
+   0,
+   3
+  ],
+  [
+   -23,
+   1,
+   8
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world",
+ "hexagon_width": 80,
+ "hexagons": 93,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 4,
+ "keys": [
+  "4G3K3"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Pheucticus ludovicianus"
+ ],
+ "records": 2571639,
+ "records_beyond": 0,
+ "records_left_out": 4,
+ "scientific": "Pheucticus ludovicianus",
+ "slug": "rose-breasted-grosbeak",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    1932747
+   ],
+   [
+    "Canada",
+    438041
+   ],
+   [
+    "Costa Rica",
+    17186
+   ],
+   [
+    "Mexico",
+    16742
+   ],
+   [
+    "Colombia",
+    13074
+   ],
+   [
+    "Guatemala",
+    12227
+   ],
+   [
+    "Panama",
+    5650
+   ],
+   [
+    "Belize",
+    4386
+   ],
+   [
+    "Honduras",
+    3469
+   ],
+   [
+    "El Salvador",
+    2143
+   ],
+   [
+    "Nicaragua",
+    1788
+   ],
+   [
+    "Ecuador (main part)",
+    1333
+   ],
+   [
+    "Venezuela",
+    444
+   ],
+   [
+    "Cuba",
+    375
+   ],
+   [
+    "Jamaica",
+    120
+   ],
+   [
+    "Guadeloupe",
+    45
+   ],
+   [
+    "Puerto Rico",
+    43
+   ],
+   [
+    "Dominican Republic",
+    34
+   ],
+   [
+    "Trinidad (main part)",
+    24
+   ],
+   [
+    "Norway (main part)",
+    14
+   ],
+   [
+    "Sweden",
+    6
+   ],
+   [
+    "The Bahamas",
+    6
+   ],
+   [
+    "Haiti",
+    5
+   ],
+   [
+    "France (main part)",
+    4
+   ],
+   [
+    "United Kingdom",
+    3
+   ],
+   [
+    "United States Virgin Islands",
+    3
+   ],
+   [
+    "Germany",
+    2
+   ],
+   [
+    "French Guiana",
+    1
+   ],
+   [
+    "Netherlands (main part)",
+    1
+   ],
+   [
+    "Peru",
+    1
+   ],
+   [
+    "Suriname",
+    1
+   ]
+  ],
+  "records": 2571639,
+  "sea": 121721,
+  "states": [
+   [
+    "New York",
+    235007
+   ],
+   [
+    "Wisconsin",
+    231714
+   ],
+   [
+    "Michigan",
+    222843
+   ],
+   [
+    "Pennsylvania",
+    136548
+   ],
+   [
+    "Illinois",
+    135643
+   ],
+   [
+    "Ohio",
+    131045
+   ],
+   [
+    "Minnesota",
+    90665
+   ],
+   [
+    "Massachusetts",
+    76330
+   ],
+   [
+    "Indiana",
+    58440
+   ],
+   [
+    "Iowa",
+    47366
+   ],
+   [
+    "New Jersey",
+    46761
+   ],
+   [
+    "Texas",
+    40475
+   ],
+   [
+    "Virginia",
+    40118
+   ],
+   [
+    "New Hampshire",
+    38692
+   ],
+   [
+    "Maine",
+    37353
+   ],
+   [
+    "North Carolina",
+    36989
+   ],
+   [
+    "Vermont",
+    36174
+   ],
+   [
+    "Missouri",
+    33779
+   ],
+   [
+    "Connecticut",
+    31957
+   ],
+   [
+    "Tennessee",
+    30435
+   ],
+   [
+    "Georgia",
+    27132
+   ],
+   [
+    "Maryland",
+    17960
+   ],
+   [
+    "Florida",
+    17765
+   ],
+   [
+    "Alabama",
+    17097
+   ],
+   [
+    "Kentucky",
+    17067
+   ],
+   [
+    "Nebraska",
+    12699
+   ],
+   [
+    "Arkansas",
+    10958
+   ],
+   [
+    "West Virginia",
+    10778
+   ],
+   [
+    "Kansas",
+    8877
+   ],
+   [
+    "Louisiana",
+    7493
+   ],
+   [
+    "South Carolina",
+    7230
+   ],
+   [
+    "North Dakota",
+    6089
+   ],
+   [
+    "South Dakota",
+    5607
+   ],
+   [
+    "California",
+    4774
+   ],
+   [
+    "Colorado",
+    4579
+   ],
+   [
+    "Mississippi",
+    4171
+   ],
+   [
+    "Rhode Island",
+    3140
+   ],
+   [
+    "Arizona",
+    2556
+   ],
+   [
+    "New Mexico",
+    1896
+   ],
+   [
+    "Oklahoma",
+    1682
+   ],
+   [
+    "Delaware",
+    1108
+   ],
+   [
+    "Montana",
+    1022
+   ],
+   [
+    "Oregon",
+    643
+   ],
+   [
+    "Nevada",
+    579
+   ],
+   [
+    "Wyoming",
+    557
+   ],
+   [
+    "Washington",
+    352
+   ],
+   [
+    "Utah",
+    348
+   ],
+   [
+    "Idaho",
+    218
+   ],
+   [
+    "Alaska",
+    36
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 93 hexagons hold 2,571,639 records. Most records lie in the United States of America (75%), Canada (17%) and Costa Rica (1%). In the United States of America most lie in New York, Wisconsin and Michigan. 5% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 4 records in 4 hexagons. The picture shows: The world (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 4 records in 4 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 4 records in 4 hexagons. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (75%), Canada (17%) and Costa Rica (1%). In the United States of America most lie in New York, Wisconsin and Michigan. 5% lie at sea or on small islands the map does not name."
+ }
+}

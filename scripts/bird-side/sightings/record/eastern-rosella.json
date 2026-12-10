@@ -1,0 +1,457 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Eastern Rosella",
+ "box": [
+  -1800.0,
+  -1146.8,
+  3600.0,
+  1803.1
+ ],
+ "by_step": [
+  22,
+  6,
+  3,
+  3,
+  7
+ ],
+ "card": 284,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -3,
+   -9,
+   3
+  ],
+  [
+   -1,
+   -9,
+   6
+  ],
+  [
+   -4,
+   -8,
+   1
+  ],
+  [
+   -2,
+   -8,
+   212
+  ],
+  [
+   0,
+   -8,
+   28
+  ],
+  [
+   2,
+   -8,
+   9
+  ],
+  [
+   -5,
+   -7,
+   2
+  ],
+  [
+   -3,
+   -7,
+   12
+  ],
+  [
+   -1,
+   -7,
+   25
+  ],
+  [
+   1,
+   -7,
+   5
+  ],
+  [
+   3,
+   -7,
+   1
+  ],
+  [
+   5,
+   -7,
+   1
+  ],
+  [
+   7,
+   -7,
+   2
+  ],
+  [
+   -6,
+   -6,
+   4
+  ],
+  [
+   -4,
+   -6,
+   9
+  ],
+  [
+   -2,
+   -6,
+   16
+  ],
+  [
+   0,
+   -6,
+   2
+  ],
+  [
+   -5,
+   -5,
+   1
+  ],
+  [
+   -22,
+   -4,
+   5
+  ],
+  [
+   -6,
+   -4,
+   1
+  ],
+  [
+   -43,
+   3,
+   19
+  ],
+  [
+   35,
+   3,
+   2
+  ],
+  [
+   -20,
+   4,
+   1
+  ],
+  [
+   30,
+   4,
+   2
+  ],
+  [
+   34,
+   4,
+   334
+  ],
+  [
+   36,
+   4,
+   27391
+  ],
+  [
+   -21,
+   5,
+   6
+  ],
+  [
+   27,
+   5,
+   6
+  ],
+  [
+   31,
+   5,
+   14691
+  ],
+  [
+   33,
+   5,
+   64292
+  ],
+  [
+   35,
+   5,
+   303443
+  ],
+  [
+   37,
+   5,
+   1
+  ],
+  [
+   41,
+   5,
+   31782
+  ],
+  [
+   32,
+   6,
+   5562
+  ],
+  [
+   34,
+   6,
+   235150
+  ],
+  [
+   40,
+   6,
+   6568
+  ],
+  [
+   42,
+   6,
+   14170
+  ],
+  [
+   33,
+   7,
+   3
+  ],
+  [
+   35,
+   7,
+   689
+  ],
+  [
+   39,
+   7,
+   1880
+  ],
+  [
+   41,
+   7,
+   54
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "world",
+ "hexagon_width": 80,
+ "hexagons": 41,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 13,
+ "keys": [
+  "4JP8G"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Platycercus eximius"
+ ],
+ "records": 706391,
+ "records_beyond": 0,
+ "records_left_out": 16,
+ "scientific": "Platycercus eximius",
+ "slug": "eastern-rosella",
+ "where": {
+  "countries": [
+   [
+    "Australia",
+    614768
+   ],
+   [
+    "New Zealand",
+    31779
+   ],
+   [
+    "Belgium",
+    103
+   ],
+   [
+    "Netherlands (main part)",
+    67
+   ],
+   [
+    "France (main part)",
+    55
+   ],
+   [
+    "Germany",
+    33
+   ],
+   [
+    "Spain (main part)",
+    12
+   ],
+   [
+    "United Kingdom",
+    11
+   ],
+   [
+    "Italy (main part)",
+    9
+   ],
+   [
+    "Portugal (main part)",
+    9
+   ],
+   [
+    "Chile (main part)",
+    6
+   ],
+   [
+    "United States of America",
+    5
+   ],
+   [
+    "Czech Republic",
+    4
+   ],
+   [
+    "Poland",
+    3
+   ],
+   [
+    "Hungary",
+    2
+   ],
+   [
+    "Russia",
+    2
+   ],
+   [
+    "Austria",
+    1
+   ],
+   [
+    "Balearic Islands",
+    1
+   ],
+   [
+    "Slovakia",
+    1
+   ],
+   [
+    "Switzerland",
+    1
+   ],
+   [
+    "Ukraine",
+    1
+   ]
+  ],
+  "records": 706391,
+  "sea": 59518,
+  "states": [
+   [
+    "Victoria",
+    260109
+   ],
+   [
+    "New South Wales",
+    227053
+   ],
+   [
+    "Australian Capital Territory",
+    88689
+   ],
+   [
+    "South Australia",
+    17076
+   ],
+   [
+    "Tasmania",
+    11390
+   ],
+   [
+    "Queensland",
+    10443
+   ],
+   [
+    "Western Australia",
+    6
+   ],
+   [
+    "Northern Territory",
+    2
+   ]
+  ],
+  "states_of": "Australia"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 41 hexagons hold 706,391 records. Most records lie in Australia (87%) and New Zealand (4%). In Australia most lie in Victoria, New South Wales and the Australian Capital Territory. 8% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 16 records in 13 hexagons. The picture shows: The world (all the way round, 84° N to 58° S).",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 16 records in 13 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 870 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 16 records in 13 hexagons. A hexagon is about 870 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Australia (87%) and New Zealand (4%). In Australia most lie in Victoria, New South Wales and the Australian Capital Territory. 8% lie at sea or on small islands the map does not name."
+ }
+}

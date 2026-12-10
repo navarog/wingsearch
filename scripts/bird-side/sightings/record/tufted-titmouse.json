@@ -1,0 +1,782 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Tufted Titmouse",
+ "box": [
+  -1851.6,
+  -911.4,
+  1132.3,
+  691.7
+ ],
+ "by_step": [
+  11,
+  9,
+  5,
+  10,
+  63
+ ],
+ "card": 236,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -53,
+   -21,
+   32
+  ],
+  [
+   -68,
+   -20,
+   8
+  ],
+  [
+   -66,
+   -20,
+   54
+  ],
+  [
+   -64,
+   -20,
+   6
+  ],
+  [
+   -56,
+   -20,
+   3
+  ],
+  [
+   -54,
+   -20,
+   122
+  ],
+  [
+   -52,
+   -20,
+   98
+  ],
+  [
+   -50,
+   -20,
+   2
+  ],
+  [
+   -71,
+   -19,
+   7
+  ],
+  [
+   -69,
+   -19,
+   6341
+  ],
+  [
+   -67,
+   -19,
+   4729
+  ],
+  [
+   -65,
+   -19,
+   7536
+  ],
+  [
+   -63,
+   -19,
+   7018
+  ],
+  [
+   -61,
+   -19,
+   50
+  ],
+  [
+   -59,
+   -19,
+   92
+  ],
+  [
+   -57,
+   -19,
+   33226
+  ],
+  [
+   -55,
+   -19,
+   22490
+  ],
+  [
+   -53,
+   -19,
+   19051
+  ],
+  [
+   -51,
+   -19,
+   199
+  ],
+  [
+   -49,
+   -19,
+   14
+  ],
+  [
+   -72,
+   -18,
+   36
+  ],
+  [
+   -70,
+   -18,
+   1926
+  ],
+  [
+   -68,
+   -18,
+   81091
+  ],
+  [
+   -66,
+   -18,
+   59724
+  ],
+  [
+   -64,
+   -18,
+   254845
+  ],
+  [
+   -62,
+   -18,
+   40980
+  ],
+  [
+   -60,
+   -18,
+   101696
+  ],
+  [
+   -58,
+   -18,
+   140555
+  ],
+  [
+   -56,
+   -18,
+   421482
+  ],
+  [
+   -54,
+   -18,
+   346048
+  ],
+  [
+   -52,
+   -18,
+   4805
+  ],
+  [
+   -75,
+   -17,
+   2
+  ],
+  [
+   -73,
+   -17,
+   14
+  ],
+  [
+   -71,
+   -17,
+   7136
+  ],
+  [
+   -69,
+   -17,
+   29018
+  ],
+  [
+   -67,
+   -17,
+   76142
+  ],
+  [
+   -65,
+   -17,
+   223494
+  ],
+  [
+   -63,
+   -17,
+   337272
+  ],
+  [
+   -61,
+   -17,
+   378809
+  ],
+  [
+   -59,
+   -17,
+   357334
+  ],
+  [
+   -57,
+   -17,
+   917575
+  ],
+  [
+   -55,
+   -17,
+   1094971
+  ],
+  [
+   -53,
+   -17,
+   18227
+  ],
+  [
+   -74,
+   -16,
+   7
+  ],
+  [
+   -72,
+   -16,
+   35032
+  ],
+  [
+   -70,
+   -16,
+   151688
+  ],
+  [
+   -68,
+   -16,
+   211405
+  ],
+  [
+   -66,
+   -16,
+   142619
+  ],
+  [
+   -64,
+   -16,
+   360128
+  ],
+  [
+   -62,
+   -16,
+   266050
+  ],
+  [
+   -60,
+   -16,
+   411997
+  ],
+  [
+   -58,
+   -16,
+   1677898
+  ],
+  [
+   -56,
+   -16,
+   125605
+  ],
+  [
+   -75,
+   -15,
+   1
+  ],
+  [
+   -73,
+   -15,
+   17450
+  ],
+  [
+   -71,
+   -15,
+   48787
+  ],
+  [
+   -69,
+   -15,
+   71184
+  ],
+  [
+   -67,
+   -15,
+   102704
+  ],
+  [
+   -65,
+   -15,
+   210845
+  ],
+  [
+   -63,
+   -15,
+   103395
+  ],
+  [
+   -61,
+   -15,
+   261809
+  ],
+  [
+   -59,
+   -15,
+   355519
+  ],
+  [
+   -57,
+   -15,
+   31563
+  ],
+  [
+   -76,
+   -14,
+   1
+  ],
+  [
+   -74,
+   -14,
+   4009
+  ],
+  [
+   -72,
+   -14,
+   65146
+  ],
+  [
+   -70,
+   -14,
+   97623
+  ],
+  [
+   -68,
+   -14,
+   88743
+  ],
+  [
+   -66,
+   -14,
+   116647
+  ],
+  [
+   -64,
+   -14,
+   389804
+  ],
+  [
+   -62,
+   -14,
+   468556
+  ],
+  [
+   -60,
+   -14,
+   431748
+  ],
+  [
+   -58,
+   -14,
+   46587
+  ],
+  [
+   -75,
+   -13,
+   4
+  ],
+  [
+   -73,
+   -13,
+   55985
+  ],
+  [
+   -71,
+   -13,
+   126569
+  ],
+  [
+   -69,
+   -13,
+   42255
+  ],
+  [
+   -67,
+   -13,
+   37869
+  ],
+  [
+   -65,
+   -13,
+   109168
+  ],
+  [
+   -63,
+   -13,
+   296144
+  ],
+  [
+   -61,
+   -13,
+   211191
+  ],
+  [
+   -59,
+   -13,
+   6244
+  ],
+  [
+   -76,
+   -12,
+   7
+  ],
+  [
+   -74,
+   -12,
+   356
+  ],
+  [
+   -72,
+   -12,
+   119728
+  ],
+  [
+   -70,
+   -12,
+   71526
+  ],
+  [
+   -68,
+   -12,
+   81541
+  ],
+  [
+   -66,
+   -12,
+   72403
+  ],
+  [
+   -64,
+   -12,
+   90914
+  ],
+  [
+   -62,
+   -12,
+   280618
+  ],
+  [
+   -73,
+   -11,
+   2255
+  ],
+  [
+   -71,
+   -11,
+   22584
+  ],
+  [
+   -67,
+   -11,
+   124
+  ],
+  [
+   -63,
+   -11,
+   183622
+  ],
+  [
+   -61,
+   -11,
+   164891
+  ],
+  [
+   -72,
+   -10,
+   43
+  ],
+  [
+   -62,
+   -10,
+   33028
+  ],
+  [
+   -60,
+   -10,
+   143
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "USA",
+ "hexagon_width": 30,
+ "hexagons": 98,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 2,
+ "keys": [
+  "KCM4"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Baeolophus bicolor"
+ ],
+ "records": 13298022,
+ "records_beyond": 0,
+ "records_left_out": 2,
+ "scientific": "Baeolophus bicolor",
+ "slug": "tufted-titmouse",
+ "where": {
+  "countries": [
+   [
+    "United States of America",
+    12285488
+   ],
+   [
+    "Canada",
+    102253
+   ],
+   [
+    "Mexico",
+    3
+   ]
+  ],
+  "records": 13298022,
+  "sea": 910278,
+  "states": [
+   [
+    "Pennsylvania",
+    1171340
+   ],
+   [
+    "New York",
+    1040222
+   ],
+   [
+    "Virginia",
+    852999
+   ],
+   [
+    "North Carolina",
+    808060
+   ],
+   [
+    "Ohio",
+    724599
+   ],
+   [
+    "Michigan",
+    622435
+   ],
+   [
+    "Massachusetts",
+    620392
+   ],
+   [
+    "Florida",
+    598770
+   ],
+   [
+    "Georgia",
+    582446
+   ],
+   [
+    "New Jersey",
+    484301
+   ],
+   [
+    "Maryland",
+    477175
+   ],
+   [
+    "Tennessee",
+    408278
+   ],
+   [
+    "Texas",
+    399256
+   ],
+   [
+    "Indiana",
+    377428
+   ],
+   [
+    "Missouri",
+    345916
+   ],
+   [
+    "South Carolina",
+    326033
+   ],
+   [
+    "New Hampshire",
+    262926
+   ],
+   [
+    "Connecticut",
+    237420
+   ],
+   [
+    "Illinois",
+    237021
+   ],
+   [
+    "Kentucky",
+    217766
+   ],
+   [
+    "Maine",
+    216638
+   ],
+   [
+    "Alabama",
+    193875
+   ],
+   [
+    "Vermont",
+    163645
+   ],
+   [
+    "Arkansas",
+    163487
+   ],
+   [
+    "Wisconsin",
+    154035
+   ],
+   [
+    "Kansas",
+    136287
+   ],
+   [
+    "Louisiana",
+    107213
+   ],
+   [
+    "Oklahoma",
+    95574
+   ],
+   [
+    "West Virginia",
+    81179
+   ],
+   [
+    "Mississippi",
+    61312
+   ],
+   [
+    "Iowa",
+    43207
+   ],
+   [
+    "Delaware",
+    41419
+   ],
+   [
+    "Rhode Island",
+    24681
+   ],
+   [
+    "Minnesota",
+    4980
+   ],
+   [
+    "Nebraska",
+    3168
+   ],
+   [
+    "South Dakota",
+    5
+   ]
+  ],
+  "states_of": "United States of America"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 98 hexagons hold 13,298,022 records. Most records lie in the United States of America (92%) and Canada (1%). In the United States of America most lie in Pennsylvania, New York and Virginia. 7% lie at sea or on small islands the map does not name. The darker a hexagon, the more records it holds. Not drawn: 2 records in 2 hexagons. The picture shows: 174° W to 61° W, 73° N to 22° N.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 2 records in 2 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 230 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 2 records in 2 hexagons. A hexagon is about 230 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in the United States of America (92%) and Canada (1%). In the United States of America most lie in Pennsylvania, New York and Virginia. 7% lie at sea or on small islands the map does not name."
+ }
+}

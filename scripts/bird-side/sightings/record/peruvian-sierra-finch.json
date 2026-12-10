@@ -1,0 +1,448 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Peruvian Sierra-Finch",
+ "box": [
+  -963.8,
+  -10.7,
+  207.3,
+  207.3
+ ],
+ "by_step": [
+  12,
+  22,
+  23,
+  4,
+  0
+ ],
+ "card": 659,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   -179,
+   7,
+   2
+  ],
+  [
+   -177,
+   7,
+   3
+  ],
+  [
+   -180,
+   8,
+   118
+  ],
+  [
+   -178,
+   8,
+   870
+  ],
+  [
+   -179,
+   9,
+   110
+  ],
+  [
+   -177,
+   9,
+   79
+  ],
+  [
+   -180,
+   10,
+   1
+  ],
+  [
+   -178,
+   10,
+   102
+  ],
+  [
+   -176,
+   10,
+   19
+  ],
+  [
+   -177,
+   11,
+   957
+  ],
+  [
+   -175,
+   11,
+   68
+  ],
+  [
+   -173,
+   11,
+   1
+  ],
+  [
+   -176,
+   12,
+   246
+  ],
+  [
+   -174,
+   12,
+   244
+  ],
+  [
+   -177,
+   13,
+   1
+  ],
+  [
+   -175,
+   13,
+   559
+  ],
+  [
+   -173,
+   13,
+   100
+  ],
+  [
+   -171,
+   13,
+   17
+  ],
+  [
+   -176,
+   14,
+   199
+  ],
+  [
+   -174,
+   14,
+   927
+  ],
+  [
+   -172,
+   14,
+   442
+  ],
+  [
+   -175,
+   15,
+   10
+  ],
+  [
+   -173,
+   15,
+   52
+  ],
+  [
+   -171,
+   15,
+   145
+  ],
+  [
+   -169,
+   15,
+   48
+  ],
+  [
+   -167,
+   15,
+   2531
+  ],
+  [
+   -165,
+   15,
+   1960
+  ],
+  [
+   -172,
+   16,
+   26
+  ],
+  [
+   -170,
+   16,
+   17
+  ],
+  [
+   -168,
+   16,
+   163
+  ],
+  [
+   -166,
+   16,
+   3269
+  ],
+  [
+   -164,
+   16,
+   212
+  ],
+  [
+   -162,
+   16,
+   10
+  ],
+  [
+   -160,
+   16,
+   1
+  ],
+  [
+   -171,
+   17,
+   54
+  ],
+  [
+   -169,
+   17,
+   75
+  ],
+  [
+   -167,
+   17,
+   68
+  ],
+  [
+   -165,
+   17,
+   222
+  ],
+  [
+   -163,
+   17,
+   24
+  ],
+  [
+   -161,
+   17,
+   55
+  ],
+  [
+   -170,
+   18,
+   10
+  ],
+  [
+   -168,
+   18,
+   43
+  ],
+  [
+   -166,
+   18,
+   419
+  ],
+  [
+   -164,
+   18,
+   198
+  ],
+  [
+   -162,
+   18,
+   680
+  ],
+  [
+   -160,
+   18,
+   175
+  ],
+  [
+   -158,
+   18,
+   3
+  ],
+  [
+   -165,
+   19,
+   243
+  ],
+  [
+   -163,
+   19,
+   11
+  ],
+  [
+   -161,
+   19,
+   460
+  ],
+  [
+   -159,
+   19,
+   603
+  ],
+  [
+   -157,
+   19,
+   83
+  ],
+  [
+   -164,
+   20,
+   28
+  ],
+  [
+   -162,
+   20,
+   27
+  ],
+  [
+   -160,
+   20,
+   28
+  ],
+  [
+   -158,
+   20,
+   1476
+  ],
+  [
+   -156,
+   20,
+   5
+  ],
+  [
+   -154,
+   20,
+   2
+  ],
+  [
+   -161,
+   21,
+   3
+  ],
+  [
+   -157,
+   21,
+   1
+  ],
+  [
+   -155,
+   21,
+   1
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "PER",
+ "hexagon_width": 10,
+ "hexagons": 61,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 0,
+ "keys": [
+  "4GVP8"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Phrygilus punensis"
+ ],
+ "records": 18506,
+ "records_beyond": 0,
+ "records_left_out": 0,
+ "scientific": "Phrygilus punensis",
+ "slug": "peruvian-sierra-finch",
+ "where": {
+  "countries": [
+   [
+    "Peru",
+    16121
+   ],
+   [
+    "Bolivia",
+    2382
+   ],
+   [
+    "Chile (main part)",
+    3
+   ]
+  ],
+  "records": 18506,
+  "sea": 0,
+  "states": [],
+  "states_of": null
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 61 hexagons hold 18,506 records. Most records lie in Peru (87%) and Bolivia (13%). The darker a hexagon, the more records it holds. The picture shows: 85° W to 65° W, 1° N to 19° S.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 110 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. A hexagon is about 110 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in Peru (87%) and Bolivia (13%)."
+ }
+}

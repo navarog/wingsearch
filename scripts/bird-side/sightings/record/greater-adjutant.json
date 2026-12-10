@@ -1,0 +1,350 @@
+{
+ "also": [
+  {
+   "date": "09 December 2026",
+   "doi": "10.15468/dl.32qqzb",
+   "file_sha256": "388487c1b72e6d1ee70fde7aabe726fa08b17959fd0700a0fb2c49fc14df3a7b",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  },
+  {
+   "date": "10 December 2026",
+   "doi": "10.15468/dl.9px928",
+   "file_sha256": "d187e265f27b0877a3e28c5081226a9ca101476e12d8f103effbd68ba2a2f124",
+   "licence": "CC BY-NC 4.0",
+   "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode"
+  }
+ ],
+ "bird": "Greater Adjutant",
+ "box": [
+  740.3,
+  -315.2,
+  226.7,
+  226.7
+ ],
+ "by_step": [
+  28,
+  3,
+  5,
+  2,
+  0
+ ],
+ "card": 397,
+ "date": "09 December 2026",
+ "doi": "10.15468/dl.ctxkh8",
+ "drawn": [
+  [
+   169,
+   -33,
+   6
+  ],
+  [
+   152,
+   -32,
+   2
+  ],
+  [
+   156,
+   -32,
+   1
+  ],
+  [
+   158,
+   -32,
+   1
+  ],
+  [
+   160,
+   -32,
+   61
+  ],
+  [
+   162,
+   -32,
+   7
+  ],
+  [
+   164,
+   -32,
+   1099
+  ],
+  [
+   166,
+   -32,
+   464
+  ],
+  [
+   168,
+   -32,
+   100
+  ],
+  [
+   170,
+   -32,
+   2
+  ],
+  [
+   151,
+   -31,
+   1
+  ],
+  [
+   157,
+   -31,
+   1
+  ],
+  [
+   159,
+   -31,
+   8
+  ],
+  [
+   161,
+   -31,
+   3124
+  ],
+  [
+   163,
+   -31,
+   218
+  ],
+  [
+   165,
+   -31,
+   2
+  ],
+  [
+   150,
+   -30,
+   5
+  ],
+  [
+   152,
+   -30,
+   331
+  ],
+  [
+   154,
+   -30,
+   4
+  ],
+  [
+   158,
+   -30,
+   1
+  ],
+  [
+   160,
+   -30,
+   3
+  ],
+  [
+   162,
+   -30,
+   2
+  ],
+  [
+   153,
+   -29,
+   1
+  ],
+  [
+   155,
+   -29,
+   1
+  ],
+  [
+   179,
+   -17,
+   1
+  ],
+  [
+   181,
+   -17,
+   1
+  ],
+  [
+   183,
+   -17,
+   3
+  ],
+  [
+   185,
+   -17,
+   5
+  ],
+  [
+   187,
+   -17,
+   1
+  ],
+  [
+   189,
+   -17,
+   1
+  ],
+  [
+   191,
+   -17,
+   6
+  ],
+  [
+   182,
+   -16,
+   1
+  ],
+  [
+   184,
+   -16,
+   74
+  ],
+  [
+   186,
+   -16,
+   3
+  ],
+  [
+   188,
+   -16,
+   25
+  ],
+  [
+   190,
+   -16,
+   1
+  ],
+  [
+   185,
+   -15,
+   936
+  ],
+  [
+   187,
+   -15,
+   8
+  ]
+ ],
+ "file_sha256": "184f1aa59c29aab45535e17b83ac20534cb48a6b1b121896ff17d33bc822ebab",
+ "frame": "pair-B00-MMR",
+ "hexagon_width": 10,
+ "hexagons": 38,
+ "hexagons_beyond": 0,
+ "hexagons_left_out": 5,
+ "keys": [
+  "6PHMB"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "licence_address": "http://creativecommons.org/licenses/by-nc/4.0/legalcode",
+ "lines_from": [
+  0
+ ],
+ "made_up": false,
+ "names": [
+  "Leptoptilos dubius"
+ ],
+ "records": 6511,
+ "records_beyond": 0,
+ "records_left_out": 5,
+ "scientific": "Leptoptilos dubius",
+ "slug": "greater-adjutant",
+ "where": {
+  "countries": [
+   [
+    "India",
+    5443
+   ],
+   [
+    "Cambodia",
+    1054
+   ],
+   [
+    "Thailand",
+    11
+   ],
+   [
+    "Nepal",
+    2
+   ],
+   [
+    "Laos",
+    1
+   ]
+  ],
+  "records": 6511,
+  "sea": 0,
+  "states": [
+   [
+    "India (main part)",
+    5443
+   ]
+  ],
+  "states_of": "India"
+ },
+ "words": {
+  "alt": "Map of recorded sightings since 2000. 38 hexagons hold 6,511 records. Most records lie in India (84%) and Cambodia (16%). The darker a hexagon, the more records it holds. Not drawn: 5 records in 5 hexagons. The picture shows: 85° E to 108° E, 31° N to 9° N.",
+  "credit": "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode). This site uses the counts for no commercial purpose. Counted by half-degree square. Coast: Natural Earth, public domain.",
+  "heading": "Recorded sightings since 2000",
+  "legend": [
+   "1 to 9",
+   "10 to 99",
+   "100 to 999",
+   "1,000 to 9,999",
+   "10,000 or more"
+  ],
+  "legend_title": "Records in a hexagon",
+  "line": "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there. The darker a hexagon, the more records it holds.",
+  "parts": {
+   "credit": [
+    [
+     "credit",
+     "Sightings: GBIF.org (09 December 2026) GBIF Occurrence Download https://doi.org/10.15468/dl.ctxkh8. Licence: CC BY-NC 4.0 (http://creativecommons.org/licenses/by-nc/4.0/legalcode)."
+    ],
+    [
+     "label",
+     "This site uses the counts for no commercial purpose."
+    ],
+    [
+     "label",
+     "Counted by half-degree square."
+    ],
+    [
+     "label",
+     "Coast: Natural Earth, public domain."
+    ]
+   ],
+   "heading": [
+    [
+     "label",
+     "Recorded sightings since 2000"
+    ]
+   ],
+   "line": [
+    [
+     "label",
+     "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there."
+    ],
+    [
+     "label",
+     "The darker a hexagon, the more records it holds."
+    ]
+   ],
+   "rule": [
+    [
+     "label",
+     "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show."
+    ],
+    [
+     "left-out",
+     "Left out here: 5 records in 5 hexagons."
+    ],
+    [
+     "hexagon",
+     "A hexagon is about 100 km wide in the middle of the map."
+    ]
+   ]
+  },
+  "rule": "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show. Left out here: 5 records in 5 hexagons. A hexagon is about 100 km wide in the middle of the map.",
+  "stamp": null,
+  "where": "Most records lie in India (84%) and Cambodia (16%)."
+ }
+}
