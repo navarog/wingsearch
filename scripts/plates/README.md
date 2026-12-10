@@ -1463,13 +1463,13 @@ colour than the card's picture is.
 45 and 70 is the pair that was taken, because it leaves room for later plates and for pictures an
 upscaler enlarges (below; sixteen such pictures, which the pack had for a time, added 1.1 MB);
 the pairs under 40 MB differ by little. With the fifteen plates that came later, without the cutter's
-pictures of the one hundred and seventeen that were edited after the cut, and with the thirty-seven larger
-pictures of edited plates, the pack's larger pictures are 31.6 MB. At these qualities no picture of the 456 is
+pictures of the one hundred and seventeen that were edited after the cut, and with the fifty-two larger
+pictures of edited plates, the pack's larger pictures are 32.4 MB. At these qualities no picture of the 456 is
 farther from the scan in brightness than the card's picture is, and the 27 that are farther in
 colour are so by 0.03 of 255 in the middle and 0.08 at the most. What staying under 40 MB gives up
 is the second row: 7.22 where the pack has 7.80, and at two device pixels 4.95 where it has 5.71.
 
-**When the 40 MB are full.** A larger picture is about 81 kB, so the pack has room for one hundred and four more.
+**When the 40 MB are full.** A larger picture is about 80 kB, so the pack has room for ninety-five more.
 A plate needs no larger picture: without one its page draws the card's picture, as every page did
 before. So when a new plate's larger picture would take the pack past 40 MB, leave it out (no
 `--large`, no `large` in the record) until the bound is raised or the qualities are lowered for
