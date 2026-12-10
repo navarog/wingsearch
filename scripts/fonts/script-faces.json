@@ -1,0 +1,20 @@
+{
+  "about": "The fonts the site serves for scripts that its own text families do not hold, one entry a family. scripts/fonts/script-subset.py makes a family's file from it, scripts/fonts/language-names.py the font of the languages' names, and test/fonts.test.mjs holds src/_fonts.scss and the files to it. src/assets/fonts/README.md says what each field is.",
+  "faces": [
+    {
+      "family": "Noto Sans JP",
+      "languages": ["ja"],
+      "file": "noto-sans-jp-ja-wght.woff2",
+      "package": "@fontsource-variable/noto-sans-jp",
+      "version": "5.3.2",
+      "from": "noto-sans-jp-*-wght-normal.woff2",
+      "cut": true,
+      "range": "U+3000-30FF, U+3400-4DBF, U+4E00-9FFF, U+FF00-FFEF"
+    }
+  ],
+  "names": {
+    "family": "Site Language Names",
+    "file": "site-language-names.woff2",
+    "licence": "SiteLanguageNames-OFL.txt"
+  }
+}

@@ -2,7 +2,8 @@
 
 Everything here is a maintainer tool. None of it runs during `npm start`, `npm run
 build-pages`, or in CI — the app ships the committed JSON under `src/assets/data/` and, from
-`fonts/`, three committed font files (the icon font and the two with Jost's Ukrainian letters),
+`fonts/`, five committed font files (the icon font, the two with Jost's Ukrainian letters, the
+font of the Japanese texts and the font of the languages' names),
 and those committed files are the only contract between this directory and the app. So a
 broken script here cannot break the site, and nothing here needs to be fast, hermetic, or
 free. The one exception is `images/index-extra-assets.sh`, which CI runs into a temp file to
@@ -275,6 +276,18 @@ same pinned fontTools and brotli it gives the same two files byte for byte, and
 `test/fonts.test.mjs` compares the committed files with the SHA-256 their README rows carry.
 What each letter is made of, the licence's conditions and the two commands are in
 [src/assets/fonts/README.md](../src/assets/fonts/README.md).
+
+`script-subset.py` makes the font of a script that the site's text families do not hold, for the
+languages that `script-faces.json` names for it: today `noto-sans-jp-ja-wght.woff2`, Noto Sans JP
+with the characters of the site's Japanese texts and no others. `language-names.py` makes
+`site-language-names.woff2`, the few characters of the languages' own names that are in such a
+script, for the language picker. `script_faces.py` is what the two share. Both read the files of
+an npm package from a folder you give them and fetch nothing, draw nothing (each compares every
+glyph it wrote with the package's before it writes the file), and with the same pinned fontTools
+and brotli give the same file byte for byte; `--check` writes nothing. `test/fonts.test.mjs` says
+when a file has to be made again: a text has a character that its script's file lacks. The
+record's fields, the commands and what a new script's first language brings are in
+[src/assets/fonts/README.md](../src/assets/fonts/README.md), "The fonts of other scripts".
 
 ## [docs/](docs/) — the lines of the two guide files
 

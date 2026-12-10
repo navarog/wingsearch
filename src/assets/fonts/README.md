@@ -53,6 +53,8 @@ address, and the font file carries the credit and the address.
 | `bird-side-signs-a.otf` | Bird Side Signs A, the signs → ■ ♀ ♂, made from Source Code Pro Light | Paul D. Hunt, Teo Tuominen | OFL-1.1 | `SourceCodePro-OFL.txt` | https://github.com/adobe-fonts/source-code-pro | the Linux package `adobe-source-code-pro-fonts` 2.030.1.050 | `SourceCodePro-Light.otf`, subset | `0800a4b3a601a848f42b3d866cde07a962f9ff218cb37ddcb94a1c9e267d9489` |
 | `bird-side-signs-b.otf` | Bird Side Signs B, the sign ⅓, made from Cantarell Light | Dave Crossland, Nikolaus Waxweiler, Florian Fecher, Jacques Le Bailly, Eben Sorkin, Alexei Vanyashin, Alexios Zavras, Emilios Theofanous, Irene Vlachou | OFL-1.1 | `Cantarell-OFL.txt` | https://gitlab.gnome.org/GNOME/cantarell-fonts | the Linux package `abattis-cantarell-fonts` 0.301 | `Cantarell-Light.otf`, subset | `2abd7845b033fd6c3e727831ac22bc969e9ef53396a27c9368c8b2f78f710da2` |
 | `bird-side-signs-c.otf` | Bird Side Signs C, the letters ἕ ἴ ὄ, made from Cantarell Regular | Dave Crossland, Nikolaus Waxweiler, Florian Fecher, Jacques Le Bailly, Eben Sorkin, Alexei Vanyashin, Alexios Zavras, Emilios Theofanous, Irene Vlachou | OFL-1.1 | `Cantarell-OFL.txt` | https://gitlab.gnome.org/GNOME/cantarell-fonts | the Linux package `abattis-cantarell-fonts` 0.301 | `Cantarell-Regular.otf`, subset | `c2980178e20bb9d388993ca24d843e9c1a2ad7f2b215120eae5829c5b0d61845` |
+| `noto-sans-jp-ja-wght.woff2` | Noto Sans JP, weights 400 to 700, the characters of the site's Japanese texts | Adobe, by the file's own copyright notice; the package names Google Inc. | OFL-1.1 | `NotoSansJP-OFL.txt` | https://github.com/google/fonts | `@fontsource-variable/noto-sans-jp` 5.3.2 | `files/noto-sans-jp-<number>-wght-normal.woff2`, the glyphs of the texts' characters put together | `9ef709ff7e098b40911fdcbf3ea34a8e5be1ae5222a1dd45e2cc4c91e89f1f52` |
+| `site-language-names.woff2` | Site Language Names, the characters of the languages' own names that are in no Latin, Cyrillic or Greek letters, made from Noto Sans JP at weight 400 | Adobe, by the file's own copyright notice; the package names Google Inc. | OFL-1.1 | `SiteLanguageNames-OFL.txt` | https://github.com/google/fonts | `@fontsource-variable/noto-sans-jp` 5.3.2 | `files/noto-sans-jp-<number>-wght-normal.woff2`, the glyphs of the names' characters put together | `b058a3afe3f001a3ef8a9c6487bef3e3f8067b2e87f1636840506af34f91f384` |
 
 What each one is used for:
 
@@ -76,8 +78,12 @@ What each one is used for:
   pages, which none of the fonts above holds: the old books' marks for female and male, an arrow
   and a square, a fraction, and three Greek letters with a breathing and an accent. See "The signs
   of the bird pages" below.
-
-Japanese text is not covered by any of these and uses the visitor's system font, as before.
+- **Noto Sans JP**: the Japanese text of a page that is in Japanese, at the weight of the text
+  around it, and a Japanese name where a Latin one stands in Cardenio Modern, at weight 700. Only
+  a page in Japanese asks for the file. See "The fonts of other scripts" below.
+- **Site Language Names**: a language's own name in the language picker and in the line that
+  offers a language, where the name is written in a script that has a font here. See the same
+  section.
 
 ## Jost, Open Sans, Pangolin and Material Icons
 
@@ -240,6 +246,131 @@ If a later Jost has these letters itself, drop the two files and their two rules
 stand before the `cyrillic` ones so that the designer's own letters would already be the ones
 drawn, and `test/jost-ukrainian.test.mjs` fails as soon as another Jost file has a glyph for one
 of them.
+
+## The fonts of other scripts
+
+Jost, Open Sans and Pangolin hold, between them, Latin, Cyrillic and Greek letters. Text in any
+other script used to be left to whatever font the visitor's device has, which is another font on
+every device and on some devices none. A language in such a script has a family of its own here,
+taken from an npm package like the fonts above, and a page asks for the family's file only when
+the page is in that language. Japanese is the first, with Noto Sans JP.
+
+| Package | Version | Licence file in the package | SHA-256 of the package tarball |
+|---|---|---|---|
+| `@fontsource-variable/noto-sans-jp` | 5.3.2 | `LICENSE` (OFL-1.1), here `NotoSansJP-OFL.txt` | `6086940bc1064b0359e8ffaa9d5d4dac0391c04597a4dd1a43bb90f935d7046a` |
+
+**The record** is `scripts/fonts/script-faces.json`, one entry a family. The two scripts that make
+the files read it, and `test/fonts.test.mjs` holds `src/_fonts.scss` and the files to it.
+
+| Field | What it says |
+|---|---|
+| `family` | the family's name: in the rules of `src/_fonts.scss` and in the file's own name table |
+| `languages` | the codes, as `i18n/languages.json` has them, of the languages whose pages are set in it |
+| `file` | the file in this folder |
+| `package`, `version` | the npm package the glyphs come from |
+| `from` | which files of the package's folder `files` are read |
+| `cut` | `true`: the file holds the characters of its languages' own texts and no others. `false`: the file is the package's one file for the script, with every letter and its layout tables |
+| `range` | the `unicode-range` of the family's rules: the part of Unicode this family draws on the site |
+| `names` | the font of the languages' names: its family, its file and its licence text |
+
+**A family that is cut.** A font for Japanese, Chinese or Korean has tens of thousands of
+characters. The package serves Noto Sans JP in 124 files, 120 of them numbered parts of the
+family's characters, so that a browser fetches the parts a page's text touches; the site's
+Japanese texts touch 42 of them, 954,744 bytes. So the site's file is cut to the texts instead:
+it holds every character above U+007F of `src/assets/data/i18n/ja.json`, of
+`src/assets/data/species/ja.json` and of the language's name in `i18n/languages.json` that lies
+in the family's range, each glyph taken from the part of the package that has it. On
+10 December 2026 that was 411 characters in 96,240 bytes.
+
+`scripts/fonts/script-subset.py` makes the file. It draws nothing: every outline, every width and
+how both vary with the weight are the package's, and the script compares each glyph it wrote with
+the package's at the weights 400, 550 and 700 before it writes the file. What it changes:
+
+- The weight axis is limited to 400 to 700, the weights the site sets text in. (A text at weight
+  300 is drawn at 400.)
+- Of the layout tables it keeps the kerning and the half widths of punctuation marks that stand
+  side by side (`kern` and `halt`, and `chws` where a family has it) of the part that gives the
+  most characters, which for Japanese is the part with nearly all the kana. A part of the package has the layout tables of
+  its own characters only, so the pairs between the characters of two parts are in no file of the
+  package either. The substitutions and the tables for text that is set downwards are left out:
+  the site sets no text downwards.
+- The file's name table keeps the copyright notice and the address of the licence, and says in its
+  description what was done. The licence allows modified versions; it reserves the font name
+  "Source", which the family's name does not hold.
+
+A family that is not cut (`"cut": false`, for a script of some hundred letters) is the package's
+one file for the script with the weight axis limited in the same way and nothing else changed: a
+script that joins or stacks its letters cannot be set without its layout tables. No family of the
+record is of that kind yet.
+
+```sh
+# in an empty folder, with the fontTools and brotli that scripts/requirements.txt pins
+mkdir pkg && tar -xzf "$(npm pack --silent @fontsource-variable/noto-sans-jp@5.3.2)" -C pkg
+scripts/fonts/script-subset.py ja pkg/package/files        # writes the file and its SHA-256 into the table above
+scripts/fonts/language-names.py pkg/package/files          # the font of the languages' names, below
+```
+
+Run again, each gives the same file byte for byte, and with `--check` each writes nothing and
+says whether the file in the repository is the one it makes. Neither makes a request.
+
+**A cut is made again only when the gate fails.** `test/fonts.test.mjs` reads every text of every
+language and fails on a character that no font the site serves for that language holds. It names
+the character, the file the text is in and the command to run. A text that loses a character
+leaves the character in the file until the file is next made; the test says so in a remark and
+does not fail.
+
+**How a page comes by the font** is the second part of `src/_fonts.scss`:
+
+- The family's rules name the one file, with the family's own name on the visitor's device before
+  it (`local('Noto Sans JP')`), so that a device that has the family downloads nothing.
+- A second family name, `Noto Sans JP Bold`, is the same file at weight 700 whatever weight its
+  text asks for. It stands where a name is set in a title face (Cardenio Modern, Amatic SC), which
+  is bold in the letters it has.
+- Each has an italic rule that names the same file, so that a Japanese text inside italics is
+  drawn upright and not slanted by the browser.
+- `:lang(ja)` sets two custom properties, `--script-face` and `--script-name-face`, to those two
+  names. Every list of families of the site's stylesheets that ends in a generic family names one
+  of the two before it: `font-family: Jost, var(--script-face, sans-serif), sans-serif`. On a page
+  in a language without such a family the property is not set, and the list ends as it always did.
+- The file is in no list that the service worker fetches ahead. A visitor who has read the site in
+  Japanese with a connection has it afterwards, like every font of a language.
+
+**The font of the languages' names.** The language picker lists every language by its own name,
+and a first visit can be offered a language in a sentence of that language. Both stand on a page
+that is in another language, and must not make that page fetch a script's font. So
+`site-language-names.woff2` holds the characters of every `name` and every `offer` of
+`i18n/languages.json` that lie in the range of the language's family, each glyph that family's at
+weight 400, and nothing else: today the three characters of 日本語, in 1,128 bytes.
+`scripts/fonts/language-names.py` makes it, writes `SiteLanguageNames-OFL.txt`, which names every
+family a glyph came from with its copyright notice, as the font's own name table does, and prints
+the `unicode-range` its rule has to have. The picker's rows, its button and the line that offers a
+language name this font in their own lists of families and never the two properties.
+
+### A new script's first language
+
+What a change that brings the first language of a script adds, in this order:
+
+1. One `npm pack` of the family's package, unpacked by hand as above; no script fetches a font.
+1. An entry in `scripts/fonts/script-faces.json` for the family, with the language's code.
+1. A row in the table of files at the top of this file for the family's file, with any 64 hex digits as its SHA-256, and a row in the table of packages of this section.
+1. The licence text of the package, in this folder, under a name that ends in `.txt`.
+1. One run of `scripts/fonts/script-subset.py <code> <the package's files>`, which writes the file and its SHA-256.
+1. In the second part of `src/_fonts.scss`: the family's face, which is the four rules that Noto Sans JP has, and one `:lang()` rule that sets `--script-face` and `--script-name-face`.
+1. One run of `scripts/fonts/language-names.py` with the folders of every family of the record, and the `unicode-range` it prints in the rule of `Site Language Names`.
+
+A second language of a script that has a family adds its code to the family's `languages` and to the `:lang()` rule, and for a family that is cut one run of the script.
+
+`npm run test:data` says what is missing, each time with the place:
+a character of a text without a glyph, with the command to run;
+a family of the record that `src/_fonts.scss` does not declare as the record says, or does not tie to its languages;
+a list of families in a stylesheet that ends in a generic family without the property before it;
+a file without its row, its licence text or its SHA-256;
+a script's font in a list that the service worker fetches ahead;
+and more than 5 MB of font files in the tree.
+`e2e/script-fonts.spec.ts` holds in a browser which font files a page asks for and which font drew a text.
+
+Thai and Devanagari stack marks over and under their letters, and a line of them is taller than a line of Latin letters of the same size.
+A language in either needs its line heights measured where the site sets them (the cards' texts are fitted to boxes of a fixed height), in the change that brings it: nothing here has measured them.
 
 ## The icon font
 
