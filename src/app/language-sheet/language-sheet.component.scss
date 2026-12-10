@@ -46,6 +46,33 @@
   }
 }
 
+// On the line of a card's note the button is as tall as the line, which the note's mark ends: it adds
+// no height to a page. A finger gets its 44 pixels around it, as it does around the mark.
+:host(.on-the-line) {
+  .sheet {
+    position: relative;
+    min-height: 28px;
+    padding: 2px 0;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.25;
+  }
+
+  .failed {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.25;
+  }
+
+  @media (max-width: 599px), (pointer: coarse) {
+    .sheet::after {
+      content: "";
+      position: absolute;
+      inset: -8px 0;
+    }
+  }
+}
+
 // In the language picker the button is a line of the panel's foot, as tall as the panel's rows and
 // with their room at its sides.
 :host(.in-panel) {

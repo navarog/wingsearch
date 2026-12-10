@@ -123,6 +123,11 @@ describe('TranslationNoteComponent', () => {
   const said = () => rows().map(row => row.querySelector('.row').textContent)
   const corrections = () => Array.from(box().querySelectorAll<HTMLButtonElement>('app-correction button'))
   const form = (address: string) => Object.fromEntries(new URL(address).searchParams.entries())
+  /**
+   * Leaves the button that begins the note's line out: for a note that a test shrinks to its mark,
+   * which a line of a page never is, so that the mark stands where the test puts the note.
+   */
+  const markAlone = () => { note().querySelector<HTMLElement>('app-language-sheet').style.display = 'none' }
   const mouse = (type: string, on: Element = note()) => {
     on.dispatchEvent(new PointerEvent(type, { pointerType: 'mouse', bubbles: type !== 'pointerenter' && type !== 'pointerleave' }))
     fixture.detectChanges()
@@ -392,6 +397,7 @@ describe('TranslationNoteComponent', () => {
 
     it('stands beside its mark, with nothing moved, where the window has no room under it and has room at its far side', () => {
       show(MACAW)
+      markAlone()
       // What holds the note ends 80px into the window, and the mark stands inside its edge.
       el.style.width = '80px'
       note().style.cssText = 'position: fixed; left: 20px; bottom: 30px'
@@ -419,6 +425,7 @@ describe('TranslationNoteComponent', () => {
 
     it('does not stand beside its mark where another part of the page stands there, as the column of a bird\'s plate does', () => {
       show(MACAW)
+      markAlone()
       // As above: what holds the note ends 80px into the window and the mark stands at the window's
       // foot. But the holder is not alone: a second part stands with it, in a column of its own
       // beside it, and a third under it, which ends where the holder ends.
@@ -556,16 +563,25 @@ describe('TranslationNoteComponent', () => {
   })
 
   describe('the way to every text of the language', () => {
-    const sheet = () => box().querySelector<HTMLButtonElement>('app-language-sheet button')
+    const sheet = () => note().querySelector<HTMLButtonElement>('app-language-sheet button')
+    const workbook = () => new Uint8Array([0x50, 0x4b, 0x03, 0x04, 1]).buffer
 
-    it('is the box\'s last line: a button, on every kind of card, that asks for nothing until it is pressed', () => {
+    it('begins the note\'s line on every kind of card: a button outside the box, which is as it was, and written after it', () => {
       for (const card of [MACAW, CUCKOO, WEAVER, BEHAVIORIST]) {
         show(card)
-        press()
         expect(sheet().textContent).withContext(`card ${card.id}`).toBe('All texts in this language as a spreadsheet')
         expect(sheet().getAttribute('type')).toBe('button')
-        expect(box().lastElementChild.contains(sheet())).withContext(`card ${card.id}`).toBeTrue()
-        expect(box().querySelectorAll('a, [href]').length).toBe(0)
+        expect(box().contains(sheet())).withContext(`card ${card.id}`).toBeFalse()
+        // The keyboard comes to the mark first, then to the box's buttons, then to this one.
+        expect(mark().compareDocumentPosition(sheet()) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
+        expect(box().compareDocumentPosition(sheet()) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
+        // The line begins with it and ends with the mark, which keeps its size.
+        expect(sheet().getBoundingClientRect().right).toBeLessThanOrEqual(mark().getBoundingClientRect().left - 12)
+        expect(mark().getBoundingClientRect().width).toBe(28)
+        expect(note().querySelectorAll('a, [href]').length).toBe(0)
+        // The box has a button for each of its rows and the one that shows the English text, and no other.
+        press()
+        expect(box().querySelectorAll('button').length).withContext(`card ${card.id}`).toBe(rows().length + 1)
         TestBed.inject(HttpTestingController).expectNone(() => true)
         fixture.destroy()
         el.remove()
@@ -573,29 +589,53 @@ describe('TranslationNoteComponent', () => {
       }
     })
 
-    it('fetches the workbook of the page\'s language when it is pressed, and the box stays open', () => {
+    it('fetches the workbook of the page\'s language when it is pressed, and opens no box', () => {
       show(MACAW)
-      press()
       sheet().click()
       fixture.detectChanges()
-      const bytes = new Uint8Array([0x50, 0x4b, 0x03, 0x04, 1]).buffer
+      const bytes = workbook()
       TestBed.inject(HttpTestingController).expectOne('translations/de.xlsx').flush(bytes)
       expect(saved).toHaveBeenCalledOnceWith(bytes, 'wingsearch-de.xlsx')
       expect(opened).not.toHaveBeenCalled()
-      expect(isOpen()).toBeTrue()
+      expect(isOpen()).toBeFalse()
       // The sentences that describe the mark are the note's own: the button's words are not among them.
       expect(el.querySelector(`#${mark().getAttribute('aria-describedby')}`).textContent).not.toContain('spreadsheet')
     })
 
-    it('says in the box when the file could not be had', () => {
+    it('says on the line when the file could not be had', () => {
       show(CUCKOO)
-      press()
       sheet().click()
       TestBed.inject(HttpTestingController).expectOne('translations/de.xlsx')
         .flush(new ArrayBuffer(0), { status: 504, statusText: 'Gateway Timeout' })
       fixture.detectChanges()
-      expect(box().querySelector('app-language-sheet [role="status"]').textContent).toBe('The spreadsheet could not be fetched.')
+      expect(note().querySelector('app-language-sheet [role="status"]').textContent).toBe('The spreadsheet could not be fetched.')
       expect(saved).not.toHaveBeenCalled()
+    })
+
+    it('is no part of the note: the keyboard on it opens no box, and the keyboard that goes to it from the mark closes the box', () => {
+      show(MACAW)
+      document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Tab' }))
+      sheet().dispatchEvent(new FocusEvent('focusin', { bubbles: true }))
+      expect(isOpen()).toBeFalse()
+      mark().dispatchEvent(new FocusEvent('focusin', { bubbles: true }))
+      expect(isOpen()).toBeTrue()
+      // Into the box the focus is still the note's, as before.
+      mark().dispatchEvent(new FocusEvent('focusout', { bubbles: true, relatedTarget: corrections()[0] }))
+      expect(isOpen()).toBeTrue()
+      // To the button on the line it has left the note.
+      corrections()[0].dispatchEvent(new FocusEvent('focusout', { bubbles: true, relatedTarget: sheet() }))
+      expect(isOpen()).toBeFalse()
+    })
+
+    it('a press on it is a press elsewhere on the page: it closes a box that a press on the mark opened', () => {
+      show(MACAW)
+      press()
+      expect(isOpen()).toBeTrue()
+      sheet().dispatchEvent(new PointerEvent('pointerdown', { bubbles: true }))
+      expect(isOpen()).toBeFalse()
+      // And a press inside the box keeps it, as before.
+      press()
+      box().dispatchEvent(new PointerEvent('pointerdown', { bubbles: true }))
       expect(isOpen()).toBeTrue()
     })
   })

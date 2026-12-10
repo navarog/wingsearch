@@ -109,16 +109,25 @@ describe('TranslationFooterComponent', () => {
     TestBed.inject(HttpTestingController).expectNone(() => true)
   })
 
-  it('and the second, on a line of its own, fetches every text of the language as a spreadsheet when it is pressed', () => {
+  it('and the second, on a line of its own under the sentence, fetches every text of the language as a spreadsheet', () => {
     show(MACHINE)
-    const sheet = el.querySelector<HTMLButtonElement>('.translated app-language-sheet button')
+    // The sentence's paragraph holds the button to the form and no other; the line after it holds this one.
+    expect(el.querySelectorAll('.translated button').length).toBe(1)
+    const line = el.querySelector('.translated').nextElementSibling
+    expect(line.classList.contains('all-texts')).toBeTrue()
+    const sheet = line.querySelector<HTMLButtonElement>('app-language-sheet button')
     expect(sheet.textContent).toBe('All texts in this language as a spreadsheet')
-    expect(sheet.closest('app-language-sheet').previousElementSibling.tagName).toBe('BR')
     TestBed.inject(HttpTestingController).expectNone(() => true)
     sheet.click()
     const bytes = new Uint8Array([0x50, 0x4b, 0x03, 0x04, 1]).buffer
     TestBed.inject(HttpTestingController).expectOne('translations/de.xlsx').flush(bytes)
     expect(saved).toHaveBeenCalledOnceWith(bytes, 'wingsearch-de.xlsx')
     expect(opened).not.toHaveBeenCalled()
+  })
+
+  it('has neither line in a language without a machine\'s text', () => {
+    show()
+    expect(el.querySelector('.all-texts')).toBeNull()
+    expect(el.querySelectorAll('button').length).toBe(0)
   })
 })

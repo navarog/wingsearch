@@ -9,6 +9,8 @@ $link: #33627a;
 $measure: 540px;
 // What a named text is tinted with while the box is open.
 $tint: #fff1b8;
+// The note's own face: the box's, and that of the button which begins the note's line.
+$face: Jost, sans-serif;
 
 :host {
     display: flex;
@@ -21,12 +23,26 @@ $tint: #fff1b8;
     line-height: 1;
 }
 
+// The button to every text of the language begins the line that the mark ends, and takes what room
+// the mark leaves it: the mark keeps its size and its place, and the room a finger has around it.
+.on-the-line {
+    order: -1;
+    flex: 0 1 auto;
+    min-width: 0;
+    margin-inline-end: auto;
+    padding-inline-end: 12px;
+    align-self: center;
+    // The line stands among the page's parts, which each set their own face: it has the note's.
+    font-family: $face;
+}
+
 .mark {
     position: relative;
     display: inline-flex;
     align-items: center;
     justify-content: center;
     box-sizing: border-box;
+    flex: none;
     width: 28px;
     height: 28px;
     margin: 0;
@@ -87,7 +103,7 @@ $tint: #fff1b8;
     background: #ffffff;
     box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
     color: $ink;
-    font-family: Jost, sans-serif;
+    font-family: $face;
     font-size: 15px;
     font-weight: 400;
     font-style: normal;
