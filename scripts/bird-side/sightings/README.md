@@ -256,19 +256,23 @@ Which names are asked and joined:
   is one changed cell, `confirmed on` and the day.
 - **A name of an old book says where it is printed and how it is tied to the card's bird.** A ground of
   its source reads `printed for the bird in <the book> (Internet Archive, <the item>, leaf <its number>:
-  "<the words>"); <the tie>`. The leaf is the leaf of the book's scan at the Internet Archive, and the
-  words are the scan's text as a machine read it, letter for letter with its misreadings, cut after 200
+  "<the words>"); <the tie>`. The leaf is the leaf of the book's scan at the Internet Archive. The words
+  are the scan's text as a machine read it, letter for letter with its misreadings, or, for a name that
+  was read on the picture of its page, the line as it was read there; either is cut after 200
   characters. The tie is a chain of steps from the printed name to the card's own name, each with its
-  place: a later book that lists the one name under the other (the item, the leaf and the words of both
-  lines), a page of Wikispecies (its title, its revision and the words), the form of a name (a name of
-  three words is a race of the species its first two words name), or the statement of the card's item at
-  Wikidata that gives the name as an original combination or a synonym (both items' revisions and the days
-  they were read). The tool refuses a source that names a book without a leaf and its words.
+  place: a later book whose account takes the one name under the other (the item, the leaf, and one or
+  two lines read on that leaf: the line that enters the plate or the earlier name, and the account's
+  heading or another of its lines; where the later name stands further down the leaf, the quoted lines
+  show the account and not that name), a page of Wikispecies (its title, its revision and the words), the
+  form of a name (a name of three words is a race of the species its first two words name), or the
+  statement of the card's item at Wikidata that gives the name as an original combination or a synonym
+  (both items' revisions and the days they were read). The tool refuses a source that names a book
+  without a leaf and its words.
   **Where every ground of such a name has a step that Wikispecies alone gives, the name waits for a
   person's yes** (`to be confirmed`), like a name that one list alone ties to its card; the tool's test
   names the names that do. The others are joined. No request asks for a name of an old book, so no line
   of a download carries one yet. Nobody has held a chain to the books themselves: each place was read in
-  the scan's text.
+  the scan's text or on the picture of its page.
 - **The whole species of a race is asked and never joined.** Where a card is one race of a species (a name
   of three words), the request asks for the species, because a download has no lines under a race's name;
   the lines are counted apart, and the card gets no map: a line of the species is not a line of the race.
@@ -354,6 +358,14 @@ the names the table joins, whatever they hold. `joined.tsv` has, for every card,
 that came under each name, and `sightings_names.py` proposes names for the cards that got no map for want
 of lines of their own; nothing compares a map with where the bird lives. That look is a person's, map by
 map, before a map is taken in.
+
+**A line without a name goes by its key, whatever the table says of the card's name.** A name that waits
+for a yes is held back by the name. A file without the column `species`, or a line whose cell there is
+empty, has no name to wait for: such a line is joined by a number of the table of keys, also for a card
+whose own name waits, and gives the card a square. A line without a name in one file and a named line of
+the same bird in another are added up, and the report then lists an empty name among the names the card's
+lines came under. A download as GBIF writes it has a name on every line, and `REPORT.md` says how many
+lines were joined by their key alone, so a run with such lines shows it.
 
 One far square with reports from two different years is drawn, and the frame goes round every drawn hexagon.
 So a few far records can widen a bird's frame and its hexagons, until fewer than eight are left and the bird has

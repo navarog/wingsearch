@@ -4528,7 +4528,7 @@ What is here is the tool that writes the request and draws the maps, the one way
   by the Internet Archive's item,
   the leaf and the words that were read there,
   with every step that ties the printed name to the card's bird and the place of each.
-  The words are the scan's text as a machine read it, and nobody has held a tie to the books themselves.
+  The words are the scan's text as a machine read it, or a line read on the picture of the page, and nobody has held a tie to the books themselves.
   A line whose name is no card's goes by its key where that is a number of the table of keys,
   and the report says how many lines went that way;
   every other line is no card's and is listed by key and name (`no-card.tsv`).
