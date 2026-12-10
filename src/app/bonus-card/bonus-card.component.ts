@@ -3,6 +3,9 @@ import { BonusCard, englishOnly } from '../store/app.interfaces'
 import { MatDialog } from '@angular/material/dialog'
 import { TranslatePipe } from '../translate.pipe'
 
+/** See `conditionLeastShare`. */
+export const CONDITION_LEAST_SHARE = 0.6
+
 @Component({
   standalone: false,
   selector: 'app-bonus-card',
@@ -46,8 +49,14 @@ export class BonusCardComponent {
     return `url(assets/icons/png/expansion-indicators/${this.card.Set}.webp)`
   }
 
-  // The condition gets no fitting pass, so two buckets carry it. `cqh` is 1% of the card's height,
-  // which is what the old `cardHeight * 0.052` measured -- the same number, without the JS.
+  /**
+   * The least size of the condition, as a share of the size the stylesheet asks for.
+   */
+  readonly conditionLeastShare = CONDITION_LEAST_SHARE
+
+  // The condition's size before it is fitted to the card: two buckets, by its length. `cqh` is 1% of
+  // the card's height, which is what the old `cardHeight * 0.052` measured -- the same number,
+  // without the JS. The fit only makes it smaller, and only on a card that cannot hold its texts.
   get descriptionFontSize(): string {
     const charCount = this.card.Condition.replace(/\[.*?\]/g, '1').length
     return charCount <= 100 ? '5.2cqh' : '4.5cqh'
