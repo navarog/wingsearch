@@ -12,8 +12,13 @@ export class FakeAddressBar implements AddressBar {
   private listeners: (() => void)[] = []
   private shown: (() => boolean)[] = []
 
-  constructor(search = '') {
+  /** `at` is the page the address names when the page opens, as the router writes it. */
+  constructor(search = '', private at = '/') {
     this.entries = [search]
+  }
+
+  path(): string {
+    return this.at
   }
 
   search(): string {
