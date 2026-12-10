@@ -17,5 +17,6 @@
   { "code": "sv", "name": "svenska", "english": "Swedish", "dir": "ltr", "state": "shipped", "offer": "Den här webbplatsen finns också på svenska, som maskinöversättning." },
   { "code": "et", "name": "eesti", "english": "Estonian", "dir": "ltr", "state": "listed" },
   { "code": "id", "name": "Indonesia", "english": "Indonesian", "dir": "ltr", "state": "listed" },
-  { "code": "lv", "name": "latviešu", "english": "Latvian", "dir": "ltr", "state": "listed" }
+  { "code": "lv", "name": "latviešu", "english": "Latvian", "dir": "ltr", "state": "listed" },
+  { "code": "nb", "name": "norsk bokmål", "english": "Norwegian Bokmål", "dir": "ltr", "state": "listed" }
 ]

@@ -19,7 +19,9 @@ const wordsOf = (code: string, text: string): string =>
 // there. A language whose names and mark are longer than a column is wide is named here with the
 // screens on which its row takes two lines, and is held to two there.
 type Screen = 'desktop' | 'phone'
-const TWO_LINES: { [code: string]: Screen[] } = {}
+const TWO_LINES: { [code: string]: Screen[] } = {
+  nb: ['desktop'],
+}
 const EDGE = 8
 
 test.beforeEach(async ({ context, baseURL }) => {

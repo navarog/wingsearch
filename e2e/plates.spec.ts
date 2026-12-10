@@ -676,6 +676,7 @@ const NAME_CUT: { [code: string]: number[] } = {
 // takes it out of the list.
 const RESET_UNDER: string[] = [
   'id', // "Atur ulang"
+  'nb', // "Tilbakestill"
 ]
 
 test('every language that has a name for the plates has one that is not the English name, and the names people wrote are each their own',
