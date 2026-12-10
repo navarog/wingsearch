@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Locator, Page } from '@playwright/test'
+import { RULES_PAGE } from '../src/app/store/rules-page'
 import { ZONE, answerOf, at, atRest, guess, guessBox, helpSheet, openDaily, reveal, rows, wrongGuesses } from './daily'
 import { VIEWS, VISITS, counted, leave as endVisit } from './count-stand-in'
 import { test, expect, expectPath, birdCount, birdTile, searchBox, tiles } from './fixtures'
@@ -202,6 +203,8 @@ async function expectQuestion(page: Page, rulings: string[]) {
 
 /** From the list to the question's results, as a visitor gets there. Says which rulings it found. */
 async function ask(page: Page) {
+  // Only while the site has the page: without it every test that asks a question is skipped.
+  test.skip(!RULES_PAGE, 'the site has no rules question page (src/app/store/rules-page.ts)')
   await page.goto('./')
   await expect(tiles(page).first()).toBeVisible()
   await page.getByRole('link', { name: /Rules question\?/ }).click()

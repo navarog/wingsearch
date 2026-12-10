@@ -1,10 +1,12 @@
 import { Page } from '@playwright/test'
+import { RULES_PAGE } from '../src/app/store/rules-page'
 import { test, expect, searchBox, tiles } from './fixtures'
 import { COUNTS, QUESTION } from './count-lines'
 
 // On a first visit the visit-counting question stands in the search form, and from 850px wide the room
-// under the closed panel is then as tall as the question, with the row of two links (to the rules
-// question page and to the daily puzzle) under it. The question leaves the form when the visitor
+// under the closed panel is then as tall as the question, with the row of links (to the daily
+// puzzle, and before it to the rules question page while the site has one) under it. The question
+// leaves the form when the visitor
 // answers it, and when they open "Cookie settings" in the footer before answering (it then floats in
 // the corner of the window). From that moment the room is the 300px every other visitor has, with the
 // links in its foot.
@@ -25,14 +27,16 @@ import { COUNTS, QUESTION } from './count-lines'
 // make the question taller still, and the tests on the German site hold the same there.
 // A build that counts nothing has no such line (count-lines.ts says which this build is): its English
 // question is the 200px again, and the same tests then hold the list to not moving at all.
-// On a phone (390x844), where the question and the two links, one under the other, stand between the
-// panel and the list, the first card goes up in one step, from 421 to 200. The first card starts 20px
-// under the list's top.
+// On a phone (390x844), where the question and the links, one under the other, stand between the
+// panel and the list, the first card goes up in one step (with both links from 421 to 200, while
+// the question was 200px tall). The first card starts 20px under the list's top.
 
 const WIDE = [[1280, 800], [1024, 768], [1920, 1080]]
 /** A question this tall, with the links under it, takes exactly what the room takes once it has left. */
 const FITS = 200
 const PHONE = [390, 844]
+/** The links of the row under the form: the puzzle's, and before it the rules question page's while the site has that page. */
+const LINKS = RULES_PAGE ? 2 : 1
 /** What the panel keeps under it from 850px wide when it is closed: `--room-below`. */
 const ROOM = 300
 const SIX_CHIPS = 'cheap forest birds with a bowl nest worth at least 5 points under 50cm that don\'t eat fish'
@@ -87,7 +91,7 @@ const listTop = (page: Page) => page.locator('app-display')
 const underPanel = (page: Page) => page.locator('mat-expansion-panel')
   .evaluate(panel => Math.round((panel.getBoundingClientRect().bottom + scrollY) * 10) / 10)
 
-/** Where the row of the two links ends (to the rules question page and to the daily puzzle), on the same scale. */
+/** Where the row of links ends (to the daily puzzle, and before it to the rules question page while the site has one), on the same scale. */
 const underLinks = (page: Page) => page.locator('.list-links')
   .evaluate(links => Math.round((links.getBoundingClientRect().bottom + scrollY) * 10) / 10)
 
@@ -251,7 +255,7 @@ test.describe('a first visit on a phone: the question leaves the search form', (
   test.use({ viewport: { width: PHONE[0], height: PHONE[1] } })
   test.skip(({ isMobile }) => !isMobile, 'a phone')
 
-  // The question stands between the panel and the two links there, in the flow, so the links and the
+  // The question stands between the panel and the links there, in the flow, so the links and the
   // list go up by the room the question took: in one step, as they always did.
   test('Decline, nothing typed: the list goes up to the panel and the links under it in one step', async ({ page }) => {
     await firstVisit(page, '')
@@ -265,8 +269,8 @@ test.describe('a first visit on a phone: the question leaves the search form', (
     expect(seen.before, 'the list started under the question').toBeGreaterThanOrEqual(question.y + question.height)
     expect(between(seen), `where the list started on the way from ${seen.before} to ${rest}px`).toEqual([])
     expect(seen.sliding, 'what slid on the row of chips').toEqual([])
-    expect(rest, 'the list, directly under the two links').toBe(await underLinks(page))
-    expect(rest, 'and the links one under the other, each 12px under what is above it and 36px tall').toBe(await underPanel(page) + 96)
+    expect(rest, 'the list, directly under the links').toBe(await underLinks(page))
+    expect(rest, 'and the links one under the other, each 12px under what is above it and 36px tall').toBe(await underPanel(page) + 48 * LINKS)
     expect(await answeredVisitor(page, ''), 'the list of a visitor who has answered').toBe(rest)
   })
 })

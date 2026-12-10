@@ -1,5 +1,6 @@
 import { Page } from '@playwright/test'
 import { RULES_PAGE } from '../src/app/store/rules-page'
+import { events, leave, visitor } from './analytics-stand-in'
 import { test, expect, tiles, searchBox, expectPath, pressesMissed } from './fixtures'
 import { QUESTION } from './count-lines'
 
@@ -12,6 +13,7 @@ import { QUESTION } from './count-lines'
 //   site leads to the rules question page. Its address, with a question or without, shows the list
 //   at the list's own address: no dialog, no question left in the address, no console error (the
 //   guard of fixtures.ts), and Back leads to where the visitor came from and not round again.
+//   Analytics, for a visitor who accepted it, is told nothing of the question such a link holds.
 // - with the page, the link is back before the puzzle's and the address shows the page;
 //   rules-question.spec.ts has the page's own tests, which run only then.
 //
@@ -217,6 +219,32 @@ test.describe('without the rules question page', () => {
     await expect(tiles(page)).toHaveCount(18)
     await expect(page.getByRole('dialog')).toHaveCount(0)
     expect(await entries(page)).toBe(length)
+  })
+
+  // The question in an old link is a visitor's words, as it was while the site had the page, and the
+  // tag reads the address of the page it is started on. So for a visitor who accepted Analytics the
+  // tag is answered by a stand-in here (analytics-stand-in.ts), and nothing it is told or asked may
+  // hold a word of the question.
+  test('an old link with a question tells Analytics nothing of the question', async ({ browser, baseURL }) => {
+    const WORD = 'zzyzxq'
+    const told = await visitor(browser, baseURL, 'granted')
+    const { page } = told
+    await page.goto(`./rulings?ask=${WORD}%20pile%20${WORD}&find=heron`)
+    await expect(tiles(page).first()).toBeVisible()
+    await expect.poll(() => address(page)).toBe('?find=heron')
+    await expect(page.getByRole('dialog')).toHaveCount(0)
+    await expect.poll(() => events(told)).toContain('page_view')
+    // An event of the list's own, sent from the address the list now has.
+    await tiles(page).first().click()
+    await expect(page.getByRole('dialog')).toBeVisible()
+    await expect.poll(() => events(told)).toContain('Bird detail')
+
+    expect(told.attempts.length, 'requests to an analytics host').toBeGreaterThan(1)
+    for (const url of told.attempts) expect(decodeURIComponent(url), 'a request to an analytics host').not.toMatch(/zzyzxq|pile|ask=/)
+    for (const referrer of told.referrers) expect(referrer, 'the Referer header of a request to an analytics host').not.toContain('?')
+    for (const hit of told.hits)
+      for (const [key, value] of hit) expect(value, `${hit.get('en')}: ${key}`).not.toMatch(/zzyzxq|pile|ask=/)
+    await leave(told)
   })
 
   // A first visit: the cookie question is in the room under the search panel from 850px, and above

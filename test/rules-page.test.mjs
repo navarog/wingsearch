@@ -90,7 +90,7 @@ test('the line stands once: the page tool and the browser tests read it, and not
     'the tool no longer asks the flag\'s line when it is told nothing')
 
   // A browser test takes the constant from the app's file.
-  const readers = filesUnder('e2e').filter(file => /\bRULES_PAGE\b/.test(read(file)))
+  const readers = filesUnder('e2e').filter(file => /\.(ts|js|mjs)$/.test(file) && /\bRULES_PAGE\b/.test(read(file)))
   assert.ok(readers.length >= 1, 'no browser test reads the flag')
   for (const file of readers)
     assert.match(read(file), /import \{[^}]*\bRULES_PAGE\b[^}]*\} from '(\.\.\/)+src\/app\/store\/rules-page'/,

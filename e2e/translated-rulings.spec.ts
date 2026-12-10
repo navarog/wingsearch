@@ -3,6 +3,7 @@ import { mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSyn
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { BrowserContext, Locator, Page } from '@playwright/test'
+import { RULES_PAGE } from '../src/app/store/rules-page'
 import { test, expect, searchBox, tiles, birdTile } from './fixtures'
 
 // A language's translated rulings: a file of its own, which the site asks for when a ruling is
@@ -136,6 +137,8 @@ const PLACES: { [name: string]: (page: Page, language: string) => Promise<{ text
     return { texts: rulings.locator('.ruling-text'), headings: rulings.locator('.ruling-header > h2') }
   },
   'the rules question page': async page => {
+    // A place only while the site has the page: without it the test of this place is skipped.
+    test.skip(!RULES_PAGE, 'the site has no rules question page (src/app/store/rules-page.ts)')
     await page.goto(`./rulings?ask=${encodeURIComponent(QUESTION)}`)
     const finder = page.getByRole('dialog', { name: 'Rules questions' })
     await expect(finder.locator('.finder-status')).not.toHaveClass(/waiting/)
@@ -323,7 +326,9 @@ test('the build has a rulings file for exactly the languages whose language file
 // or one a test. (One test walked all of them until there was a rule about a test's time: eighteen
 // pages, 18 to 22 s on a busy machine on 7 Dec 2026, and a page more with every language.)
 for (const code of ['en', ...LANGUAGES]) {
-  const places = ['en', 'de'].includes(code) ? Object.keys(PLACES) : ['a bird\'s page']
+  // The rules question page is one of the places only while the site has it.
+  const everywhere = Object.keys(PLACES).filter(place => RULES_PAGE || place !== 'the rules question page')
+  const places = ['en', 'de'].includes(code) ? everywhere : ['a bird\'s page']
   test(`the build, ${code}: the site asks for a rulings file exactly when the language's file says that it has one`, async ({
     page, context, baseURL, guard,
   }) => {

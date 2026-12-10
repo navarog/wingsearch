@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { BrowserContext, Locator, Page } from '@playwright/test'
+import { RULES_PAGE } from '../src/app/store/rules-page'
 import { COUNTS, LINE, MORE, PUZZLE_ROW, QUESTION, SAYS } from './count-lines'
 import { test, expect, openFilters } from './fixtures'
 import { fromOwnServer } from './own-server'
@@ -81,6 +82,7 @@ test('in German the chips of a search read as a sentence say which of their word
 test('in German a ruling of the rules question page and the note beside it say that they are English', async ({
   page, context, baseURL,
 }) => {
+  test.skip(!RULES_PAGE, 'the site has no rules question page (src/app/store/rules-page.ts); the note beside a ruling is held on a bird\'s page')
   await germanWith(context, {
     Summary: 'Zusammenfassung', 'About this text': null, 'This text is the site\'s summary of the ruling.': null,
     'It was drafted with a language model.': null, 'It was edited with a language model.': null, 'The original': null,
