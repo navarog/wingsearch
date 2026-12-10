@@ -875,9 +875,10 @@ describe('BirdSideComponent', () => {
       const inMap = textsIn(readPart(side.part).nodes).find(text => text.element.closest('section.sx-range > div.sx-map')
         && TEXT_MARKS.includes(text.mark) && /\p{L}/u.test(text.english) && !side.labels.includes(text.element.textContent)
         && !text.english.includes('<'))
-      const file: BirdTextsFile = {
+      // Made when a spec asks: without such a text the spec below says so, and the two after it have nothing to show.
+      const file = (): BirdTextsFile => ({
         bird: side.bird, rest: 5, texts: { [inMap.mark]: { [inMap.english]: { t: 'Zzz im Rahmen', m: true } } },
-      }
+      })
       const shown = () => Array.from(host.querySelectorAll('.map-frame .mf-range [lang="de"]')).map(element => element.textContent)
       const both = (to: BirdSightings | null) => {
         fixture.componentRef.setInput('side', side)
@@ -887,7 +888,7 @@ describe('BirdSideComponent', () => {
       const FILE = `assets/data/bird-texts/de/${side.slug}.json`
 
       it('has a text of the range map to show', () => {
-        expect(inMap).toBeDefined()
+        expect(inMap).withContext('a text in the shipped part’s range map that a translation can be shown for').toBeDefined()
       })
 
       it('shows a translated text in the range map the frame has moved, when the language’s file comes last', () => {
@@ -895,7 +896,7 @@ describe('BirdSideComponent', () => {
         both(seen(side))
         expect(host.querySelector('.map-frame')).not.toBeNull()
         expect(shown()).toEqual([])
-        http.expectOne(FILE).flush(file)
+        http.expectOne(FILE).flush(file())
         TestBed.tick()
         expect(shown()).toContain('Zzz im Rahmen')
         expect(mark()).not.toBeNull()
@@ -904,7 +905,7 @@ describe('BirdSideComponent', () => {
       it('shows it when the frame’s list comes last, and the part is drawn again with the frame', () => {
         speaks(inLanguage('de', [side.slug]))
         both(null)
-        http.expectOne(FILE).flush(file)
+        http.expectOne(FILE).flush(file())
         TestBed.tick()
         expect(host.querySelector('.map-frame')).toBeNull()
         expect(Array.from(host.querySelectorAll('section.sx-range [lang="de"]')).map(element => element.textContent))
