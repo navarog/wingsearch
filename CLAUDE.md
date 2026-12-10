@@ -5135,8 +5135,14 @@ On the English site nothing is different: the part's files are the same byte for
   It is plain Node with no package, reads files of the repository and makes no request.
   The folder is none of the take-in's, which owns its folders whole and takes out of them what a hand-over does not give; `test/bird-side.test.mjs` holds the two apart.
 - **A memory has a cap.**
-  The builder fails on a language whose files are together more than `BYTES_A_BIRD` bytes for each bird of the part's list, and says by how much.
+  The builder fails on a pages memory whose file is more than `BYTES_A_BIRD` bytes for each bird of the part's list, builds nothing of it and says both numbers.
   The number stands once, in `scripts/i18n/pages.mjs`.
+  A memory that has a line for every text of every page,
+  the citations among them,
+  was reckoned to come out over the cap,
+  and one without the citations under it;
+  neither was measured on a real memory,
+  because there is none.
 - **The language's own file says which birds have a file**:
   the parameter `Translated bird pages`,
   a list of the birds' file names,
