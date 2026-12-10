@@ -137,7 +137,8 @@ describe('ConsentComponent, one line and two choices', () => {
       shape: {
         widest: getComputedStyle(card).maxWidth,
         pictures: [element, card].map(el => getComputedStyle(el).backgroundImage),
-        choices: [...element.querySelectorAll('button')].map(button => [getComputedStyle(button).minHeight, getComputedStyle(button).whiteSpace]),
+        choices: [...element.querySelectorAll('button')].map(button => getComputedStyle(button))
+          .map(style => [style.minHeight, style.whiteSpace]),
       },
     }
   }
