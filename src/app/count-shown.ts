@@ -29,6 +29,12 @@ import { ViewAddressService } from './view-address.service'
  * way, the language told for a first visit says that the visitor's browser asks for it before
  * any other language the site has whole: something a browser says by itself in every request,
  * and from then on a figure of the count as well.
+ *
+ * A page view that opens off the list (a card's own address, the rules question page, the daily
+ * puzzle) holds the browser's language back and is English until the list is seen in it
+ * (`seeList` in view-address.service.ts). So on that day such a page load is told English at
+ * once, and the browser's language after it, when the list is seen and the language's file has
+ * arrived: two languages for one page load, with no choice made.
  */
 @Injectable({ providedIn: 'root' })
 export class CountShown {

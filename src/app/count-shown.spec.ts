@@ -1,5 +1,5 @@
 import { TestBed } from '@angular/core/testing'
-import { Router } from '@angular/router'
+import { NavigationEnd, Router } from '@angular/router'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { Subject } from 'rxjs'
 import { AnalyticsService } from './analytics.service'
@@ -100,19 +100,21 @@ describe('CountShown', () => {
 describe('CountShown, on a first visit', () => {
   let shownIn: jasmine.Spy
   let store: MockStore
+  let routerEvents: Subject<unknown>
 
-  /** A first visit by the plain address: nothing kept, the cookie question unanswered. */
-  function start(browser: string[], list: readonly Language[]) {
+  /** A first visit by the plain address of the list, or of the page at `path`: nothing kept, the cookie question unanswered. */
+  function start(browser: string[], list: readonly Language[], path = '/') {
     shownIn = jasmine.createSpy('shownIn')
+    routerEvents = new Subject<unknown>()
     TestBed.configureTestingModule({
       providers: [
         { provide: CountService, useValue: { shownIn } },
-        { provide: ADDRESS_BAR, useValue: new FakeAddressBar('') },
+        { provide: ADDRESS_BAR, useValue: new FakeAddressBar('', path) },
         { provide: CookiesService, useValue: { getCookie: () => '', hasConsent: () => false, setCookie: () => undefined } },
         { provide: BROWSER_LANGUAGES, useValue: browser },
         { provide: SITE_LANGUAGES, useValue: list },
         { provide: AnalyticsService, useValue: jasmine.createSpyObj('AnalyticsService', ['setLanguage', 'pageAddress']) },
-        { provide: Router, useValue: { events: new Subject<unknown>() } },
+        { provide: Router, useValue: { events: routerEvents } },
         provideMockStore({ initialState: { app: { language: 'en' } } }),
       ],
     })
@@ -120,6 +122,8 @@ describe('CountShown, on a first visit', () => {
     TestBed.inject(CountShown).follow()
     return TestBed.inject(ViewAddressService)
   }
+  /** The router arrives at `url`. */
+  const arrives = (url: string) => routerEvents.next(new NavigationEnd(1, url, url))
   const shows = (language: string) => store.setState({ app: { language } })
   const told = () => shownIn.calls.allArgs().map(([code]) => code)
   /** The site's list with one language said to have shipped. */
@@ -163,6 +167,51 @@ describe('CountShown, on a first visit', () => {
     const address = start(['pt-BR', 'pt'], shipped('pt'))
 
     expect(address.current.language).toBe('en')
+    expect(told()).toEqual(['en'])
+  })
+
+  // A page view that opens off the list holds the browser's language back until the list is seen
+  // (`seeList` in view-address.service.ts), so its one page load can be told two languages.
+  for (const [page, path] of [['a card', '/card/182'], ['the rules question page', '/rulings'], ['the daily puzzle', '/birdle']]) {
+    it(`tells English at once for a page view that opens on ${page}, and the browser's language once the list is seen in it`, () => {
+      const address = start(GERMAN_BROWSER, shipped('de'), path)
+      // The list's form listens for as long as it is drawn, which on the daily puzzle is once the puzzle is left.
+      const moved: string[] = []
+      const formDrawn = () => address.moved.subscribe(view => moved.push(view.language))
+      if (path !== '/birdle')
+        formDrawn()
+      arrives(path)
+
+      // Held back: the page is English, its words are on the page, and English is what is told.
+      expect(address.current.language).toBe('en')
+      expect(told()).toEqual(['en'])
+
+      // The page is left for the list. No choice was made: the site follows the browser from here on.
+      arrives('/')
+      if (path === '/birdle')
+        formDrawn()
+
+      expect(address.current.language).toBe('de')
+      expect(address.saidLanguage()).toBe(false)
+      expect(moved).toEqual(['de'])
+      // Nothing more until German's words are on the page.
+      expect(told()).toEqual(['en'])
+
+      shows('de')
+
+      expect(told()).toEqual(['en', 'de'])
+    })
+  }
+
+  it('tells English alone for such a page view on the site as it is: no language is held back', () => {
+    const address = start(GERMAN_BROWSER, LANGUAGES, '/card/182')
+    const moved: string[] = []
+    address.moved.subscribe(view => moved.push(view.language))
+    arrives('/card/182')
+    arrives('/')
+
+    expect(address.current.language).toBe('en')
+    expect(moved).toEqual([])
     expect(told()).toEqual(['en'])
   })
 })

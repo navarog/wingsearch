@@ -250,7 +250,9 @@ nothing for a language whose file does not arrive,
 the language a visitor picks,
 and with the real address service what a first visit is told as:
 English on the site as it is whatever the browser asks for,
-and the browser's language once a list has it shipped with an edition behind it.
+the browser's language once a list has it shipped with an edition behind it,
+and with such a list English and then the browser's language for a page view that opens off the list,
+once the list is seen in it.
 `src/app/count.directive.spec.ts` holds the directive a template counts a control with to stand-in controls of each kind:
 a click on a button,
 a link and a fold's line,
@@ -7298,7 +7300,9 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   tells the service the language whose words are on the page,
   as `<html lang>` says it:
   the one a visit starts in,
-  and another once a visitor has chosen it and its file has arrived.
+  and another once its file has arrived:
+  one a visitor has chosen,
+  or the browser's when the list is seen in a page view that held it back (below).
   The family's members are the codes of `i18n/languages.json`, which is the list the language picker shows.
   **A choice has no name of its own**:
   a row of the picker and the two buttons of a first visit's line about its language are not counted,
@@ -7313,6 +7317,11 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   Today English is the one language that has shipped, so a first visit starts in English whatever the browser asks for, and its language says nothing of the visitor.
   **On the day another language ships that way, `language-shown-<code>` of a first visit says that the visitor's browser asks for that language before any other the site has whole.**
   A browser says its languages by itself in every request (above), so the counter is handed nothing it was not handed before; what is new then is that a figure of the count says it.
+  **A page view that opens off the list is then told two languages.**
+  It holds the browser's language back and is English until the list is seen in it (see "A first visit's language, and what is kept of a choice").
+  So such a page load is told `language-shown-en` at once, and `language-shown-<code>` after it, when the list is seen and the language's file has arrived, with no choice made.
+  A visitor who opens a card's address and never sees the list is counted as English alone, whatever their browser asks for.
+  On the site as it is no language is held back, and nothing of this is sent.
   Another language at the start is otherwise the visitor's own choice:
   of an earlier visit,
   kept in a cookie once the cookie question was answered,
@@ -7413,8 +7422,8 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
 | `filter-rulings` | The switch that shows the rulings among the cards | The filter panel | `src/app/search/search.component.html` |
 | `filter-expansions` | A set switched on or off in the Expansions list | The filter panel | `src/app/search/search.component.html` |
 | `filter-packs` | A button of the row of promo packs | The filter panel | `src/app/search/search.component.html` |
-| `filter-card-kinds` | A count chip of a kind of card: birds, hummingbirds or bonus cards | The search panel's header, and the filter panel on a phone | `src/app/stats/stats.component.html` |
-| `filter-habitats` | A count chip of a habitat: forest, grassland or wetland | The search panel's header, and the filter panel on a phone | `src/app/stats/stats.component.html` |
+| `filter-card-kinds` | A count chip of a kind of card: birds, hummingbirds or bonus cards | The search panel's header, and the filter panel in a window too narrow for them there | `src/app/stats/stats.component.html` |
+| `filter-habitats` | A count chip of a habitat: forest, grassland or wetland | The search panel's header, and the filter panel in a window too narrow for them there | `src/app/stats/stats.component.html` |
 | `filter-reset` | The Reset button | The filter panel | `src/app/search/search.component.html` |
 | `language-opened` | The button of the language picker, which opens the picker | The filter panel | `src/app/language-picker/language-picker.component.html` |
 | `card-opened-bird` | The tile of a bird pressed | The list | `src/app/display/display.component.html` |
