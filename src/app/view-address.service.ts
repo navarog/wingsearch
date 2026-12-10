@@ -1,13 +1,15 @@
+import { Location } from '@angular/common'
 import { Injectable, InjectionToken, inject, signal } from '@angular/core'
 import { NavigationCancel, NavigationEnd, NavigationError, NavigationSkipped, Router } from '@angular/router'
-import { Subject } from 'rxjs'
+import { Observable, Subject } from 'rxjs'
 import { filter } from 'rxjs/operators'
 import { AnalyticsService } from './analytics.service'
 import { onBackOrForward, onShownAgain, ownHistory } from './browser-history'
 import { CookiesService } from './cookies.service'
+import { pageKind } from './count.service'
 import { isDailyUrl } from './daily/daily-route'
-import { Visitor, visitorOf } from './store/language-choice'
-import { LANGUAGES, Language, languageCode } from './store/languages'
+import { Visitor, hasLine, heldBack, visitorOf } from './store/language-choice'
+import { DEFAULT_LANGUAGE, LANGUAGES, Language, languageCode } from './store/languages'
 import { isRulingsUrl } from './store/router'
 import {
   AddressView, Home, QUESTION, changedFields, fromParams, languageIn, questionIn, searchWithView, searchWithoutView, toParams
@@ -37,6 +39,8 @@ const KEPT_FOR = 180
 
 /** The address bar, as far as the view needs it. A token so that specs can put a fake in its place. */
 export interface AddressBar {
+  /** The page the address names, as the router writes it: `/`, `/card/182`, `/rulings`, `/birdle`. */
+  path(): string
   /** The query string of the address: empty, or starting with a question mark. */
   search(): string
   /** Puts `search` in the address: as a new history entry, or in place of the current one. */
@@ -52,21 +56,26 @@ export interface AddressBar {
 
 export const ADDRESS_BAR = new InjectionToken<AddressBar>('ADDRESS_BAR', {
   providedIn: 'root',
-  factory: () => ({
-    search: () => location.search,
-    write: (search, how) => {
-      const url = location.pathname + search + location.hash
-      // Written with the browser's own functions (ownHistory), so a script that has wrapped the two
-      // on `history` is never called with a view in the address bar.
-      if (how === 'push')
-        ownHistory.push(null, url)
-      else
-        // The router keeps its own state on every entry it made.
-        ownHistory.replace(history.state, url)
-    },
-    onBack: listener => onBackOrForward(window, listener),
-    onShownAgain: listener => onShownAgain(window, listener),
-  }),
+  factory: () => {
+    // The app's own reading of the address: without the folder the site is served from.
+    const place = inject(Location)
+    return {
+      path: () => place.path(),
+      search: () => location.search,
+      write: (search, how) => {
+        const url = location.pathname + search + location.hash
+        // Written with the browser's own functions (ownHistory), so a script that has wrapped the two
+        // on `history` is never called with a view in the address bar.
+        if (how === 'push')
+          ownHistory.push(null, url)
+        else
+          // The router keeps its own state on every entry it made.
+          ownHistory.replace(history.state, url)
+      },
+      onBack: listener => onBackOrForward(window, listener),
+      onShownAgain: listener => onShownAgain(window, listener),
+    }
+  },
 })
 
 // Controls that are moved in many small changes: the letters of a search, the ticks of a slider.
@@ -93,6 +102,11 @@ const copy = (view: AddressView): AddressView => structuredClone(view)
  *   it is kept when the question is answered in the same page view (`answered`). Without a choice
  *   the plain address is shown in the language the site follows the browser to, or in English
  *   (store/language-choice.ts).
+ * - **A page view that opens off the list** (a card's own address, the rules question page, the
+ *   daily puzzle) has the first visit's line and the picker out of reach. There the language the
+ *   site would follow the browser to is held back, and the plain address is English, until the
+ *   list is seen in that page view (`seeList`). A choice that is kept and a language the address
+ *   names are followed on every page.
  * - **The rules question** (`/rulings?ask=…`) is written here too, though it is not part of the view:
  *   in place, on that page's entry only. The router does not know it any more than it knows the view.
  *   It goes the view's way so that everything in the next point holds for it without a line of its own.
@@ -126,6 +140,17 @@ export class ViewAddressService {
     stored: languageCode(this.cookies.getCookie('language')),
   })
 
+  /**
+   * The browser's language while this page view holds it back (`heldBack` in store/language-choice.ts):
+   * the page view opened off the list, for a visitor who has not said which language they want.
+   * Null in every other page view, and once the list has been seen or a language was picked.
+   */
+  private held: string | null = heldBack({
+    visitor: this.visitor,
+    page: pageKind(this.bar.path()),
+    said: !!languageIn(this.bar.search()),
+  })
+
   /** What the visitor keeps: read from the cookies, and updated by SearchComponent when they change one. */
   readonly home: Home = {
     expansion: {
@@ -144,7 +169,8 @@ export class ViewAddressService {
       promoUS: this.cookies.getCookie('expansion.promoUS') !== '0',
     },
     // The language they chose; without a choice the one the site follows their browser to, or English.
-    language: this.visitor.own,
+    // English while that one is held back.
+    language: this.held ? DEFAULT_LANGUAGE : this.visitor.own,
     // Nothing can be kept for a visitor who has not answered the cookie question, so a language the
     // address names stays in the address, whatever the plain address would show.
     carried: this.cookies.hasConsent() ? undefined : languageIn(this.bar.search()),
@@ -172,8 +198,17 @@ export class ViewAddressService {
   private otherQuestion = false
   private questionMovedTo = new Subject<string>()
 
-  /** The view the address asks for after a Back or Forward that changed it. */
-  readonly moved = this.movedTo.asObservable()
+  /**
+   * The view the address asks for after a Back or Forward that changed it. And, once, the view in
+   * the browser's language when the list is seen in a page view that held that language back
+   * (`seeList`). The list's form is what listens, for as long as it is on the page: so a listener
+   * that arrives is the form being drawn, which on the list's own address is the list being seen.
+   */
+  readonly moved = new Observable<AddressView>(listener => {
+    const listening = this.movedTo.subscribe(listener)
+    this.seeList()
+    return listening
+  })
 
   /**
    * The question after a Back or Forward from one entry of the rules question page to another, which
@@ -206,6 +241,7 @@ export class ViewAddressService {
           // history keeps them, so Back shows the list as it was left.
           if (isDailyUrl(this.routerUrl))
             this.view = fromParams('', this.home)
+          this.seeList()
         }
         this.write('replace')
         this.analytics.pageAddress()
@@ -242,6 +278,7 @@ export class ViewAddressService {
    */
   choose(language: string) {
     this.home.language = language
+    this.held = null
     this.languageSaid.set(true)
     if (this.cookies.hasConsent()) {
       this.cookies.setCookie('language', language, KEPT_FOR)
@@ -306,6 +343,32 @@ export class ViewAddressService {
 
   private onRulesPage(): boolean {
     return isRulingsUrl(this.routerUrl)
+  }
+
+  /**
+   * The list is seen: the router is at the list's own address and the list's form is on the page,
+   * so the first visit's line is in sight and the picker in reach, among the filters. In a page
+   * view that held the browser's language back, that language is the visitor's own from here on,
+   * as it is in a page view that opens on the list. The form is told the view in it and shows it,
+   * language file and all, as it shows the view of a Back or Forward; the line follows once the
+   * page is in that language.
+   *
+   * Asked when the router arrives somewhere and when the form begins to listen. Coming from a card
+   * or from the rules question page the form is there and the first is the moment; coming from the
+   * daily puzzle the form is drawn anew after the router has arrived, and the second is.
+   */
+  private seeList() {
+    if (!this.held || this.routerUrl === null || !hasLine(pageKind(this.routerUrl)) || !this.movedTo.observed)
+      return
+    // What the address says of the view, read again for a visitor whose own language is the browser's:
+    // filters alone are then in that language, and a search text is English as it was.
+    const said = new URLSearchParams(toParams(this.view, this.home))
+    const before = this.view.language
+    this.home.language = this.held
+    this.held = null
+    this.view = fromParams(said, this.home)
+    if (this.view.language !== before)
+      this.movedTo.next(this.current)
   }
 
   /**

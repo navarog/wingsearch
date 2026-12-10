@@ -75,17 +75,19 @@ test('switched off, the counts and the two switches of the filter panel can be r
   await openList(page, baseURL)
   const texts = await expectSwitchedOffReadable(page)
 
-  // From 600px the counts stand in the panel's header, and the keyboard that opened the panel is
-  // still on it: the header is darker then, and that is the ground the counts were just held to.
+  // In a window wide enough the counts stand in the panel's header, and the keyboard that opened the
+  // panel is still on it: the header is darker then, and that is the ground the counts were just
+  // held to.
   if (await page.locator('mat-expansion-panel-header app-stats').count())
     expect(at(texts, 'stats-entry.inactive')[0].ground).not.toBe(at(texts, 'rulings-toggle')[0].ground)
 })
 
-test.describe('at 700px wide, where the panel is white and the counts are in its header', () => {
-  test.use({ viewport: { width: 700, height: 800 } })
+test.describe('at 720px wide, where the panel is white and the counts are in its header', () => {
+  test.use({ viewport: { width: 720, height: 800 } })
 
   test('switched off, the counts and the two switches can be read', async ({ page, baseURL }) => {
     await openList(page, baseURL)
+    await expect(page.locator('mat-expansion-panel-header app-stats')).toHaveCount(1)
     await expectSwitchedOffReadable(page)
   })
 })
