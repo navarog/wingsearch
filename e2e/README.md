@@ -2300,7 +2300,15 @@ A page loaded again off the list is English again, a card and the puzzle alike, 
 "English" and "Keep German" are pressed on the list that is seen after a card; after "Keep German" a card loaded again is German, because the address says it.
 A card's address with filters alone is English and its list German with the filters, and one with a search text is English on both.
 A choice that is kept, German and English, and a language the address names are followed on the puzzle, a bird's page, a bonus card and the rules question page.
-A browser whose language is offered gets English off the list and the offer on it, and on the build as it is a German browser gets English everywhere.
+A browser whose language is offered gets English off the list and the offer on it.
+On the build as it is a test is made for the first language of the list that a first visit is shown,
+for the first that is offered and for the first that is only listed,
+as `test/languages-today.json` says:
+each is English off the list,
+and the list that is seen is the language with its line,
+English with the offer,
+or English with no line.
+The German names these tests expect are read from the build's German file as German's workbook alone has it, which is how their list answers that file.
 With the cookie question unanswered the line of a list that is seen after a card and everything beside it take their own presses at three sizes, a test a size.
 Each of those tests then opens the filters with `openFilters` and presses the picker's button there.
 A card's address that names a language is also opened with the question answered,

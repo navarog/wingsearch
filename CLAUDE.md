@@ -1890,7 +1890,11 @@ which is English again;
 a card's address with filters alone and with a search text;
 a choice that is kept and a language the address names on every kind of page;
 a language that is offered;
-the build as it is;
+the build as it is,
+in a test for the first language of the list that a first visit is shown,
+for the first that is offered and for the first that is only listed,
+as `test/languages-today.json` says,
+each English off the list and on the list what a first visit to the list gets;
 the line and everything beside it taking their own presses with the question unanswered at three sizes,
 and the picker's button its own in the filters once they are open;
 and what Analytics is told,
