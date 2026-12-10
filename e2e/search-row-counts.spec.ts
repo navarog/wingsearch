@@ -1,5 +1,5 @@
 import { Page } from '@playwright/test'
-import { test, expect, tiles } from './fixtures'
+import { test, expect, tiles, openFilters, birdCount } from './fixtures'
 import { QUESTION } from './count-lines'
 import { faults, header, row, start, widen, widestNumbers } from './search-row'
 import { STATS_IN_THE_ROW } from '../src/app/search/stats-in-the-row'
@@ -7,9 +7,9 @@ import { STATS_IN_THE_ROW } from '../src/app/search/stats-in-the-row'
 // The search row is the header of the filter panel: the search field, the six counts and the arrow.
 // The counts stand in it only in a window wide enough for the row to hold them
 // (src/app/search/stats-in-the-row.ts); in a narrower window they stand inside the open filters.
-// They used to stand in the row from 600px of window, where the row could not hold them: up to 640px
-// the three habitat counts were cut off at the row's end and took no press, and up to 673px the
-// last count lay under the arrow.
+// They used to stand in the row from 600px of window, where the row could not hold them: up to 671px
+// a part of each of the three habitat counts was cut off at the row's end, up to 643px none of the
+// three took a press at its middle, and up to 673px the last count lay under the arrow's drawing.
 
 /** The widths the row was broken at, the two beside the width the counts come into the row at, and some on either side. */
 const WIDTHS = [599, 600, 620, 640, 655, 671, STATS_IN_THE_ROW - 1, STATS_IN_THE_ROW, 700, 1280].sort((a, b) => a - b)
@@ -83,6 +83,36 @@ test.describe('for a visitor who has answered the cookie question', () => {
       // The numbers that were put there are no narrower than the list's own, or this test tries nothing.
       expect(end(now.inRow) - now.inRow[0].left, 'the counts with the widest numbers').toBeGreaterThanOrEqual(end(asLoaded.inRow) - asLoaded.inRow[0].left)
       expect(faults(now), `with ${widest.join(', ')}`).toEqual([])
+    })
+  }
+
+  // Inside the filters the counts take the same room whatever the list holds, so that no click moves
+  // the buttons under them: filter-buttons.spec.ts holds that from 320 to 599px, where the counts
+  // always stood there. These are widths at which they stand there since the row is held to its room.
+  for (const width of [640, STATS_IN_THE_ROW - 1]) {
+    test(`at ${width}px the counts inside the filters take the same room under the whole list, a short one and one without a bird`, async ({ page }) => {
+      await page.setViewportSize({ width, height: 844 })
+      await start(page)
+      await openFilters(page)
+      const button = (name: string) => page.getByRole('button', { name, exact: true })
+      const places = () => page.locator('mat-expansion-panel').evaluate(panel =>
+        Array.from(panel.querySelectorAll('.filter-row [role="button"], .packs [role="button"]')).map(el => {
+          const box = el.getBoundingClientRect()
+          return `${el.getAttribute('aria-label')} ${box.left} ${box.top + scrollY}`
+        }))
+      const room = () => page.locator('.mat-expansion-panel-body .stats-container').evaluate(el => el.getBoundingClientRect().height)
+      const [before, height, whole] = [await places(), await room(), await birdCount(page)]
+      expect(before.length).toBeGreaterThan(20)
+
+      await button('yellow power').click()
+      await expect.poll(() => birdCount(page)).toBeLessThan(whole)
+      expect(await room(), 'the counts over a short list').toBe(height)
+      expect(await places(), 'the buttons under a short list').toEqual(before)
+      await button('no nest').click()
+      await expect.poll(() => birdCount(page)).toBe(0)
+      expect(await room(), 'the counts over a list without a bird').toBe(height)
+      expect(await places(), 'the buttons under a list without a bird').toEqual(before)
+      expect(faults(await row(page))).toEqual([])
     })
   }
 

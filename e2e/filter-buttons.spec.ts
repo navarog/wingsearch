@@ -509,9 +509,10 @@ test('the way back shows its own tooltip, and the row its own, never the two tog
   }
 })
 
-// Below 600px the chips are inside the panel, above the rows. Whatever the list holds, they take
-// the same room, so no first click moves the buttons under it. (From 600px up they are in the
-// panel's header, which has one height.)
+// On a phone the chips are inside the panel, above the rows. Whatever the list holds, they take
+// the same room, so no first click moves the buttons under it. (In a window wide enough they are
+// in the panel's header, which has one height; search-row-counts.spec.ts has the widths from 600px
+// to there.)
 test('on a phone of any width the rows stand where they stood, however short the list gets', async ({ page }, testInfo) => {
   test.skip(testInfo.project.name !== 'phone', 'the widths below 600px are tried once, in the phone project')
   test.setTimeout(180_000)
