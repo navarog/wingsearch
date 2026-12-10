@@ -2596,7 +2596,17 @@ are skipped while the flag is off,
 so CI,
 whose one build is the site as the line has it,
 runs them only once the flag is set.
-As after any deploy, a visitor whose service worker has the site gets the page of the version before on the first load, which here still has the link and the page; that was not tried for this change.
+As after any deploy, a visitor whose service worker has the site gets the page of the version before until the worker has the new one, which here still has the link and the page.
+That was tried on a local server,
+with a build from before the flag and then a build with it at the same address:
+the next two loads,
+seconds apart,
+were the old page,
+where the old address opened the page with its question,
+and the third load was the new one.
+Through the new worker the old address with a question and a search shows the list at the list's own address with the search kept,
+one entry added and Back leading where the visitor came from,
+and without a connection it shows the list too.
 **The rest of this section describes the page as it is with the flag set.**
 
 `/rulings`: a question typed in plain words, and under it the rulings the site holds that come closest to it, best first.
