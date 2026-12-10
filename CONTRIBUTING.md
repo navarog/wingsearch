@@ -48,6 +48,28 @@ A picture of a bird that you made yourself is sent with the ["Bird art" form](ht
 
 The picture must show the bird of the card, be made by hand (drawn or painted, on paper or on a screen) and carry no watermark of another site. The maintainer reviews it, with the help of an AI assistant, and answers in the issue; a picture is shown only after it has passed. It stays yours under either licence, and it is not under the licence of this repository. Whichever you choose, what you upload to GitHub is under GitHub's own terms as well, which say in section D.4 (read on 4 December 2026): "You grant GitHub and our Affiliates the right to store, host, archive, parse, display, and make copies of Your Content as necessary to provide, develop, and improve the Service, including by training AI Features, and for the purpose of training, developing, and improving artificial intelligence and machine learning models and technologies of our Affiliates." Ask in the issue and the picture is taken off the site and out of the repository's files; the repository's history, which is public, keeps the copy it has. What happens to a picture on the maintainer's side is in [scripts/bird-art](./scripts/bird-art/README.md).
 
+## Bird pages
+
+The page of some birds ends with a part about the bird itself, "The bird": what Wikipedia, Wikidata and old books say of it, each statement with its source ([scripts/bird-side](./scripts/bird-side/README.md)). Many birds have no such part yet.
+
+### Proposing or correcting a bird's page
+
+Anyone can propose the part for a bird that has none, with the ["Propose a bird's page" form](https://github.com/navarog/wingsearch/issues/new?template=bird-page.yml), or say what is wrong or missing in one that is there, with the ["Correct or add to a bird's page" form](https://github.com/navarog/wingsearch/issues/new?template=bird-page-correction.yml). A bird's page on Wingsearch links to the form that fits it, with the bird filled in. Either form opens an issue, so it needs a GitHub account, and everything in it is public.
+
+The proposing form asks for:
+
+- the bird, and the number of its page on Wingsearch (the number at the end of the page's address) if you know it;
+- what you know of the bird, in a box for each of the ten parts of a page (the bird in a few lines, its size, habitat, food, nesting, behaviour, range, conservation, fun facts, its names): at least one of the ten, one fact a line, in your own words, with its source at the end of the line;
+- your sources, each with its kind: a Wikipedia article or a Wikidata item (its address), a book in the public domain (its title, its year, the page, and where its scan is), or another page (its address and the licence that page states: public domain, CC0, CC BY, CC BY-SA, or "I do not know");
+- if you like, an old plate or painting of the bird: the picture's address, who painted it, the work it is from and its year, where the scan is from, the licence as that page states it, and why the picture is free;
+- three statements, all of them needed: "The facts are in my own words, and no sentence is copied", "Each fact names where it is from", "I know that this issue is public".
+
+The correcting form asks for the bird, the part of the page (one of the ten, the sources, the map or the picture), what the page says now, what it should say and where that is from, and then for the same about a source of another kind and a plate, and for the same three statements.
+
+What can be used is free and open sources only: Wikipedia, Wikidata, a book in the public domain, or another page that is in the public domain or under CC0, CC BY or CC BY-SA. A fact goes into a page in other words than its source's, never as a copied sentence. A page under another licence, or one that forbids copying, can be named as a link, and nothing of it is copied; nothing of the Cornell Lab's sites (eBird, All About Birds) is on a page but links. Old plates and paintings are shown as they are, where they are in the public domain or under a free licence. A picture that you made yourself goes with the "Bird art" form, [above](#sending-your-own-picture).
+
+The maintainer reads what you send, with the help of an AI assistant. Each fact is checked against the source you name for it, and what holds is written into the format that every bird's page has. You get an answer in the issue, and nothing is shown on Wingsearch before that. What you send may be shortened, reworded or not used.
+
 ## Submit a pull request
 1. Make your change, add tests, and make sure the tests still pass.
 1. Make sure to test the app locally.
