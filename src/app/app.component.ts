@@ -14,6 +14,7 @@ import { HOME_TITLE } from './display/display.component'
 import { openPlateCredits } from './plates/plate-credits-dialog.component'
 import { DEFAULT_LANGUAGE, languageCode } from './store/languages'
 import { TranslatePipe } from './translate.pipe'
+import { ViewAddressService } from './view-address.service'
 
 @Component({
   standalone: false,
@@ -30,6 +31,7 @@ export class AppComponent implements OnInit {
   private dialog = inject(MatDialog)
   private tabTitle = inject(Title)
   private lookup = inject(TranslatePipe)
+  private address = inject(ViewAddressService)
 
   title = 'wingsearch'
   displayConsent = false
@@ -120,6 +122,8 @@ export class AppComponent implements OnInit {
 
   onConsentChange() {
     this.displayConsent = false
+    // A language picked before the answer could not be kept until now.
+    this.address.answered()
   }
 
   /** The footer link: show the banner again so the choice can be changed. */

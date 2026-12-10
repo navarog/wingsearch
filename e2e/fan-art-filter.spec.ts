@@ -1,6 +1,6 @@
 import { Page } from '@playwright/test'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
-import { test, expect, tiles, searchBox, openFilters } from './fixtures'
+import { test, expect, tiles, searchBox, openFilters, languageName } from './fixtures'
 import { QUESTION } from './count-lines'
 
 // The Fan Art Pack filter narrows the birds to the 255 that have a card in the publisher's Fan Art
@@ -215,14 +215,14 @@ test.describe('hidden, the Fan Art Pack filter', () => {
   test('is left out of a long link, and the rest of the view is kept: text, sets, a slider, a nest, the language', async ({ page }) => {
     const rest = '?find=reiher&nest=bowl,platform&eggs=2-5&expansion=base,european,oceania&promo=&lang=de'
     const without = await shownAt(page, rest)
-    await expect(page.locator('.language-select img').first()).toHaveAttribute('alt', 'Deutsch')
+    await expect(languageName(page)).toHaveText('Deutsch')
     expect(without.names.length).toBeGreaterThan(0)
 
     await page.goto('./?find=reiher&nest=bowl,platform&eggs=2-5&fanart=on&expansion=base,european,oceania&promo=&lang=de')
     await settled(page, rest)
     expect(await list(page)).toEqual(without)
     await expect(searchBox(page)).toHaveValue('reiher')
-    await expect(page.locator('.language-select img').first()).toHaveAttribute('alt', 'Deutsch')
+    await expect(languageName(page)).toHaveText('Deutsch')
     await openFilters(page)
     await expect(page.getByRole('button', { name: 'cavity nest', exact: true })).toHaveCount(1)
     expect(await page.getByRole('button', { name: 'cavity nest', exact: true }).evaluate(button => !!button.closest('.inactive'))).toBe(true)
@@ -378,8 +378,8 @@ test.describe('hidden, the Fan Art Pack filter', () => {
         }
         return { tried: controls.length, missed }
       })
-      // The rulings switch, two beaks, the language, the expansions, six promo packs, the "Bird display"
-      // field, eight slider handles and Reset.
+      // The rulings switch, two beaks, the expansions, six promo packs, the "Bird display" field,
+      // eight slider handles and Reset.
       expect(pressed.tried, 'controls pressed').toBeGreaterThanOrEqual(20)
       expect(pressed.missed).toEqual([])
       await expect(page.getByRole('region', { name: QUESTION })).toHaveCount(1)

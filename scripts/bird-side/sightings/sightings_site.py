@@ -9,7 +9,10 @@ A bird's map of sightings is on the site as two files, written by sightings_take
                                                        its map, its drawn hexagons with their records, its words,
                                                        and what the map rests on (the file of counts by its
                                                        SHA-256, the download by its DOI, its date, its licence and
-                                                       its key, the bird by the keys its lines were asked under)
+                                                       its key; the bird by the keys the file gave for its lines
+                                                       and the names they came under; and, where the lines came
+                                                       from several files read as one, every further file with
+                                                       its download, and which of them gave the bird's lines)
     src/assets/data/bird-sightings/<bird>.json         what the site serves: the piece of a page (`piece`), and
                                                        the fixed words in it (`labels`), which go through the
                                                        site's translation
@@ -20,7 +23,13 @@ with `src/assets/data/bird-sightings/index.json`, which says which birds have su
 problems_of() is the rule both the way in and the check go by. A bird's files pass when
 
     the record is of a download          `made_up` is false; it names the file of counts, the DOI, the date and
-                                         the licence, and the licence is one sightings_download.py knows
+                                         the licence, and the licence is one sightings_download.py knows; so it
+                                         does of every further file (`also`), and it says which files gave the
+                                         bird's lines (`lines_from`)
+    the bird's lines are named           by the keys the file gave for them, as text (a key of a download is a
+                                         code), and by the names they came under; a name that the table of names
+                                         joins for a region alone is said with its region (`filed_under`), and
+                                         the legend then says so in the one line the record makes
     the bird is a card of the site       by its scientific name (a card's number is a place in a list and moves)
     the piece is the record's            sightings.again() makes it from the record, byte for byte, with the map
                                          base of the repository: so a piece is made again from its record when a
@@ -28,12 +37,13 @@ problems_of() is the rule both the way in and the check go by. A bird's files pa
     every text of it is accounted for    a fixed word of labels-approved.txt (in an element marked `data-label`),
                                          or a text of this map's own that the record names (`data-seen`: left-out,
                                          beyond, hexagon, credit), or the picture's description (the record's `alt`);
-                                         the credit is the fixed sentence with the record's own DOI, date and licence
+                                         the credit is the fixed sentence with the record's own DOI, date and licence,
+                                         once for every download the bird's lines came from
     the markup is what the site lets in  the lists of scripts/bird-side/check.py, which are the app's
     the picture draws no line but the    its style gives a stroke to the coast's paths and to nothing else, and a
     coast's                              path has a class and a shape and nothing more
 
-and all the birds' records name one file of counts, one DOI, one date and one licence.
+and all the birds' records name one file of counts, one DOI, one date and one licence, and the same further files.
 
 Standard library only. No request.
 """
@@ -54,12 +64,14 @@ import sightings_download  # noqa: E402
 import sightings_draw  # noqa: E402
 import sightings_words  # noqa: E402
 from sightings_land import Land  # noqa: E402
+from sightings_region import REGIONS  # noqa: E402
 
 RECORDS = 'scripts/bird-side/sightings/record'
 SERVED = 'src/assets/data/bird-sightings'
 INDEX = SERVED + '/index.json'
 MANIFEST = 'scripts/bird-side/sightings/taken-in.json'
 APPROVED = 'scripts/bird-side/sightings/labels-approved.txt'
+NAMES = 'scripts/bird-side/sightings/names.tsv'
 MAP = 'scripts/bird-side/map'
 CARDS = ('src/assets/data/master.json', 'src/assets/data/hummingbirds.json')
 PARTS = 'src/assets/data/bird-side'
@@ -69,6 +81,9 @@ FOLDERS = (RECORDS, SERVED)
 NAMED_TEXTS = ('left-out', 'beyond', 'hexagon', 'credit')
 # What all the birds' records have to agree on: one download.
 ONE_DOWNLOAD = ('file_sha256', 'doi', 'date', 'licence', 'licence_address', 'download_key')
+# A record of lines from several files read as one names the further files here, each by these six; all the
+# birds' records agree on them too.
+ALSO = 'also'
 
 ABOUT_INDEX = ('The birds whose page has a map of recorded sightings, by scientific name, and the name of each one’s file '
                'in this folder. Written by scripts/bird-side/sightings/sightings_take_in.py.')
@@ -78,6 +93,10 @@ ABOUT_MANIFEST = ('What scripts/bird-side/sightings/sightings_take_in.py took in
 _SLUG = re.compile(r'^[a-z0-9]+(-[a-z0-9]+)*$')
 _SHA = re.compile(r'^[0-9a-f]{64}$')
 _DOI = re.compile(r'^10\.\d{4,9}/[A-Za-z0-9._;()/-]+$')
+# A key of a line as a record keeps it: a code of letters and figures, or a number, as text.
+_KEY_OF_A_LINE = re.compile(r'^[0-9A-Za-z][0-9A-Za-z._:-]{0,63}$')
+# A name a line came under: the words of a name, as the table of names or the file wrote them.
+_NAME_OF_A_LINE = re.compile(r'^[^\W\d_][\w .×\'-]{0,119}$')
 
 
 _lands = {}
@@ -110,6 +129,13 @@ class Site:
                     self.cards[card['Scientific name']] = card['Common name']
         with open(os.path.join(HERE, os.path.basename(APPROVED)), encoding='utf-8') as f:      # the list beside this file
             self.approved = [line for line in f.read().split('\n') if line]
+        self.regions = {}                                # the names the table of names joins for a region alone
+        with open(os.path.join(HERE, os.path.basename(NAMES)), encoding='utf-8') as f:         # the table beside this file
+            head = f.readline().rstrip('\n').split('\t')
+            for line in f:
+                row = dict(zip(head, line.rstrip('\n').split('\t')))
+                if row.get('region'):
+                    self.regions[row['name']] = row['region']
         sys.path.insert(0, os.path.join(root, 'scripts', 'bird-side'))
         import check  # the site's own check of what a page is made of
         self.markup_problems = check.markup_problems
@@ -216,6 +242,25 @@ def download_of(record):
     return {'date': record.get('date'), 'doi': record.get('doi'), 'licence': record.get('licence'), 'licence_address': record.get('licence_address')}
 
 
+def _download_problems(d, whose):
+    """What is wrong with the six fields that name a file of counts and its download, each in one sentence."""
+    bad = []
+    if not isinstance(d.get('file_sha256'), str) or not _SHA.match(d['file_sha256']):
+        bad.append('%s does not name the file of counts by its SHA-256 (`file_sha256`)' % whose)
+    if not isinstance(d.get('doi'), str) or not _DOI.match(d['doi']):
+        bad.append('%s does not name the download by its DOI (`doi`)' % whose)
+    if not isinstance(d.get('date'), str) or not d['date'].strip():
+        bad.append('%s does not say the day of the download (`date`)' % whose)
+    known = sightings_download.of_name(d['licence']) if isinstance(d.get('licence'), str) else None
+    if known is None:
+        bad.append('%s does not name the licence the download states (`licence`), or names one that is not known (%s)'
+                   % (whose, sightings_download.the_names()))
+    elif not isinstance(d.get('licence_address'), str) or sightings_download.licence_of(d['licence_address']) is None \
+            or sightings_download.licence_of(d['licence_address'])[0] != known[0]:
+        bad.append('%s\'s address of the licence (`licence_address`) is not the address of %s' % (whose, known[0]))
+    return bad
+
+
 def problems_of(record, piece, site):
     """What is wrong with a bird's record and its piece, each in one sentence. Nothing: they pass."""
     bad = []
@@ -228,20 +273,59 @@ def problems_of(record, piece, site):
     # ---- the record is of a download
     if record.get('made_up') is not False:
         no('the record says its counts are made up (`made_up`): made-up counts never come onto the site')
-    if not isinstance(record.get('file_sha256'), str) or not _SHA.match(record['file_sha256']):
-        no('the record does not name the file of counts by its SHA-256 (`file_sha256`)')
-    if not isinstance(record.get('doi'), str) or not _DOI.match(record['doi']):
-        no('the record does not name the download by its DOI (`doi`)')
-    if not isinstance(record.get('date'), str) or not record['date'].strip():
-        no('the record does not say the day of the download (`date`)')
-    known = sightings_download.of_name(record['licence']) if isinstance(record.get('licence'), str) else None
-    if known is None:
-        no('the record does not name the licence the download states (`licence`), or names one that is not known (%s)' % sightings_download.the_names())
-    elif not isinstance(record.get('licence_address'), str) or sightings_download.licence_of(record['licence_address']) is None \
-            or sightings_download.licence_of(record['licence_address'])[0] != known[0]:
-        no('the record\'s address of the licence (`licence_address`) is not the address of %s' % known[0])
-    if not isinstance(record.get('keys'), list) or not all(isinstance(k, int) and not isinstance(k, bool) for k in record['keys']):
-        no('the record does not say under which keys the bird\'s lines were asked (`keys`)')
+    for sentence in _download_problems(record, 'the record'):
+        no(sentence)
+    # lines from several files read as one: every further file with its download, and which files gave the bird's lines
+    also, lines_from = record.get(ALSO), record.get('lines_from')
+    downloads = [record]
+    if also is None and lines_from is None:
+        lines_from = [0]
+    elif not isinstance(also, list) or not also or not all(isinstance(a, dict) for a in also):
+        no('the record does not name every further file of counts with its download (`also`), or says which files gave the '
+           'bird\'s lines (`lines_from`) without naming them')
+        also, lines_from = [], [0]
+    else:
+        for i, further in enumerate(also):
+            for sentence in _download_problems(further, 'the record\'s further file %d (`also`)' % (i + 1)):
+                no(sentence)
+        downloads += also
+        shas = [d.get('file_sha256') for d in downloads]
+        if len(set(shas)) != len(shas):
+            no('the record names one file of counts twice (`file_sha256`, `also`)')
+        if not isinstance(lines_from, list) or not lines_from or lines_from != sorted(set(lines_from)) \
+                or not all(isinstance(i, int) and not isinstance(i, bool) and 0 <= i < len(downloads) for i in lines_from):
+            no('the record does not say which of its files gave the bird\'s lines (`lines_from`: the files\' places, counted from 0)')
+            lines_from = [0]
+    # the bird's lines: the keys the file of counts gave for them, as text (a key of a download is a code), and
+    # the names they came under. A record names at least one of the two
+    keys, names = record.get('keys'), record.get('names')
+    keys_said = isinstance(keys, list) and all(isinstance(k, str) and _KEY_OF_A_LINE.match(k) for k in keys)
+    names_said = isinstance(names, list) and all(isinstance(n, str) and _NAME_OF_A_LINE.match(n) for n in names)
+    if not keys_said:
+        no('the record does not say which keys the file of counts gave for the bird\'s lines (`keys`: each a code or a number, as text)')
+    if not names_said:
+        no('the record does not say which names the bird\'s lines came under (`names`)')
+    if keys_said and names_said and not keys and not names:
+        no('the record names neither a key nor a name of the bird\'s lines (`keys`, `names`)')
+    # a name that is the bird's in one region alone: the record says so, as the table of names does
+    filed, filed_lines = record.get('filed_under'), []
+    if filed is not None:
+        if not isinstance(filed, list) or not filed or not all(
+                isinstance(f, dict) and sorted(f) == ['name', 'region'] and isinstance(f['name'], str) and f.get('region') in REGIONS for f in filed):
+            no('the record does not say, of each name that is the bird\'s in one region alone, the name and a region this tool knows (`filed_under`)')
+            filed = []
+        else:
+            filed_lines = [sightings_words.filed_under_line(f['name'], f['region']) for f in filed]
+    for name in (names if names_said else []):
+        region = site.regions.get(name)
+        said = next((f['region'] for f in filed or [] if f['name'] == name), None)
+        if region != said:
+            no('the table of names joins the name %s %s, and the record says %s (`filed_under`)'
+               % (name, 'for the region "%s" alone' % region if region else 'everywhere',
+                  'the region "%s"' % said if said else 'nothing of a region'))
+    for f in filed or []:
+        if not names_said or f['name'] not in names:
+            no('the record names a region for %s, which is none of the names its lines came under (`filed_under`, `names`)' % f['name'])
 
     # ---- the bird is a card of the site
     if not isinstance(slug, str) or not _SLUG.match(slug):
@@ -274,11 +358,16 @@ def problems_of(record, piece, site):
         for kind, text in pieces:
             if kind in NAMED_TEXTS:
                 named.setdefault(kind, []).append(text)
+    if (words.get('filed_under') or []) != filed_lines:
+        no('the legend\'s lines on the names the records are filed under (`words.filed_under`) are not what the record\'s `filed_under` makes')
+    filed_under = sightings_words.FILED_UNDER.split('%s')[0]
     for (kind, name), text in texts:
         short = text if len(text) <= 60 else text[:57] + '…'
         if kind == 'label':
             if text not in site.approved:
                 no('“%s” is marked as a fixed word and is no line of %s' % (short, os.path.basename(APPROVED)))
+            if text.startswith(filed_under) and text not in filed_lines:
+                no('“%s” says under which name the records are filed, and the record does not say so (`filed_under`)' % short)
         elif kind == 'seen':
             if name not in NAMED_TEXTS:
                 no('“%s” stands under the name “%s”, which is none of a map\'s own texts (%s)' % (short, name, ', '.join(NAMED_TEXTS)))
@@ -292,9 +381,11 @@ def problems_of(record, piece, site):
                 no('the picture\'s style is not the tool\'s')
         else:
             no('“%s” is a text that nothing accounts for' % short.strip())
-    credit = sightings_words.sightings_credit(download_of(record))
-    if named.get('credit') != [credit]:
-        no('the credit is not the fixed sentence with the record\'s DOI, date and licence (“%s”)' % credit)
+    credits = [sightings_words.sightings_credit(download_of(downloads[i])) for i in lines_from]
+    if named.get('credit') != credits:
+        no('the credit is not the fixed sentence with the record\'s DOI, date and licence (“%s”)' % credits[0] if len(downloads) == 1 else
+           'the credit is not the fixed sentence with the DOI, the date and the licence of each download the bird\'s lines came from (%s)'
+           % ' '.join('“%s”' % c for c in credits))
 
     # ---- the markup is what the site lets in, and no id of it is one of the bird's own part
     for wrong in site.markup_problems(piece, ''):
@@ -318,11 +409,23 @@ def problems_of(record, piece, site):
     return bad
 
 
+def listed_download(records):
+    """What the list of the taken-in files says of the download the records rest on: the six fields of the first
+    record, and its further files where the lines came from several files read as one. None without a record."""
+    first = records[0] if records else None
+    if first is None:
+        return None
+    said = {key: first.get(key) for key in ONE_DOWNLOAD}
+    if first.get(ALSO):
+        said[ALSO] = first[ALSO]
+    return said
+
+
 def one_download(records):
     """What is wrong when the birds' records do not all name one download."""
     bad = []
-    for key in ONE_DOWNLOAD:
-        seen = sorted({json.dumps(r.get(key), ensure_ascii=False) for r in records})
+    for key in ONE_DOWNLOAD + (ALSO,):
+        seen = sorted({json.dumps(r.get(key), ensure_ascii=False, sort_keys=True) for r in records})
         if len(seen) > 1:
             bad.append('the records do not name one download: `%s` is %s' % (key, ' in some and '.join(seen[:3])))
     return bad

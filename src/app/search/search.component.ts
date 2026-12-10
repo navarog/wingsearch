@@ -7,7 +7,6 @@ import { search, bonusCardSearch, changeLanguage, resetLanguage, changeAssetPack
 import { AppState, BonusCard, SearchQuery, Understood, englishOnly } from '../store/app.interfaces'
 import { stillTyped } from '../store/sentence-search'
 import { AddressView, RANGE_STEPS, defaultQuery } from '../store/view-address'
-import { LANGUAGES } from '../store/languages'
 import { choose, everything, showsEverything } from '../store/filter-choice'
 import { ViewAddressService } from '../view-address.service'
 import { Observable } from 'rxjs'
@@ -18,13 +17,19 @@ import { hasModifierKey } from '@angular/cdk/keycodes'
 import { CookiesService } from '../cookies.service'
 import { LOCAL_PACKS } from '../store/local-packs'
 import { MatDialog } from '@angular/material/dialog'
-import { LanguageDialogComponent } from './language-dialog/language-dialog.component'
 import { AssetPackDialogComponent } from './asset-pack-dialog/asset-pack-dialog.component'
 import { AnalyticsService } from '../analytics.service'
 import { DEFAULT_ASSET_PACK, PLATES, SILHOUETTES } from '../store/asset-packs'
 import { fanArtFilter } from '../store/fan-art-filter'
 import { TranslatePipe, phrase } from '../translate.pipe'
 import { showsRow } from './understood/understood.component'
+
+/**
+ * The width from which the counts stand in the search row. Beside the field's label (216px) and the
+ * language's button they need a window of 640px. They stood there from 600px before the button, in a
+ * row that then had room for them only from 690px.
+ */
+export const STATS_IN_THE_ROW = 640
 
 @Component({
   standalone: false,
@@ -65,9 +70,6 @@ export class SearchComponent implements OnInit {
       this.onBonusChange()
     this.address.moved.pipe(takeUntilDestroyed()).subscribe(view => this.onMoved(view))
   }
-
-  // The site's languages, each under its own name (i18n/languages.json).
-  readonly supportedLanguages = LANGUAGES.map(language => ({ value: language.code, display: language.name }))
 
   // `display` is a text of the translators' sheet: the template hands it to the lookup.
   readonly supportedExpansions = [
@@ -280,7 +282,7 @@ export class SearchComponent implements OnInit {
   }
 
   ngOnInit(): void {
-    this.canFitStats = window.innerWidth >= 600
+    this.canFitStats = window.innerWidth >= STATS_IN_THE_ROW
     this.bonusControl.valueChanges.subscribe(() => this.onBonusChange())
     const stored = this.cookies.getCookie('assetPack')
     if (this.assetPacks.some(pack => pack.value === stored))
@@ -391,7 +393,7 @@ export class SearchComponent implements OnInit {
   }
 
   onResize() {
-    this.canFitStats = window.innerWidth >= 600
+    this.canFitStats = window.innerWidth >= STATS_IN_THE_ROW
   }
 
   onStatsChange(stats) {
@@ -532,22 +534,23 @@ export class SearchComponent implements OnInit {
     this.onQueryChange()
   }
 
+  /**
+   * The visitor picked a language: in the picker, or with a button of the first visit's line.
+   * English is a choice like any other. It is kept where the cookie question has an answer, and
+   * carried by the address until then (ViewAddressService.choose).
+   */
   languageChange(language: string) {
-    if (language === 'en')
-      this.cookies.deleteCookie('language')
-    else
-      this.cookies.setCookie('language', language, 180)
-    this.showLanguage(language)
+    // The visitor's own choice from here on, and not a step that Back should undo.
+    this.address.choose(language)
+    // "Keep German", and a pick of the language in use, are choices that show nothing new.
+    if (this.language !== language) {
+      this.language = language
+      this.showLanguage(language)
+    }
 
     this.analytics.setLanguage(language)
 
-    // The visitor's own choice from here on, and not a step that Back should undo.
-    this.address.home.language = language
     this.address.show({ query: this.query, language }, false)
-  }
-
-  openLanguageDialog() {
-    this.dialog.open(LanguageDialogComponent, { closeOnNavigation: true, maxWidth: 'min(700px, 80vw)' })
   }
 
   // Remembered like the language: only a choice that differs from the default is stored, so the
@@ -591,12 +594,8 @@ export class SearchComponent implements OnInit {
 
   readonly englishOnly = englishOnly
 
-  // The text alternatives of the icons in the language and expansion choices: the same names the
-  // open list prints beside each icon.
-  currentLanguageDisplay() {
-    return this.supportedLanguages.find(l => l.value === this.language)?.display ?? this.language
-  }
-
+  // The text alternative of an icon in the expansion choice: the same name the open list prints
+  // beside the icon.
   expansionDisplay(value: string) {
     return this.supportedExpansions.find(e => e.value === value)?.display ?? value
   }
