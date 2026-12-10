@@ -226,8 +226,9 @@ export async function list(page: Page, said: Walked) {
   // A search that lists a few rulings and, after them, a few birds.
   await page.goto('./?find=cowbird&rulings=on')
   await expect(tiles(page).first()).toBeVisible()
-  // The page scrolled to its end: no control, and Analytics is told of the scroll, once for a list this short.
-  said.press(null, 'Scroll cards')
+  // The page scrolled to its end: no control. A list this short shows every card it has, so it takes no
+  // next cards at the scroll, and Analytics, which is told of each time the list does, is told nothing either.
+  said.press(null)
   await page.mouse.wheel(0, 4000)
   await page.waitForTimeout(400)
   // A ruling among the cards: its source. Analytics is told the ruling's id with it, as it always was.

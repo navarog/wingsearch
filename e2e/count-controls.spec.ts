@@ -61,8 +61,9 @@ const sinceLoad = (told: Counted, which = false) => {
  * use stands alone in it: a control's or a screen's fixed name, small letters and hyphens, or
  * after such a name which one it was, where a digit stands only in the number of a card.
  */
-function expectOnlyNames(told: Counted) {
-  expect(told.counts.length, 'every request that arrived has been read').toBe(told.arrived.length)
+async function expectOnlyNames(told: Counted) {
+  // A request is in `arrived` the moment it comes and in `counts` once its headers are read: the newest may be between the two.
+  await expect.poll(() => told.counts.length, { message: 'every request that arrived has been read' }).toBe(told.arrived.length)
   for (const count of told.counts) {
     expect(count.method).toBe('POST')
     expect(count.body).toBeNull()
@@ -98,7 +99,7 @@ for (const [consent, who] of WHO) {
     await sent(told, names)
     await told.page.waitForTimeout(1500)
     expect(told.controls()).toEqual(names)
-    expectOnlyNames(told)
+    await expectOnlyNames(told)
     for (const count of told.counts.filter(({ to }) => to !== VISITS)) expect(count.fields.p, count.url).toMatch(/^wingsearch-view-(list|card|rulings|birdle)$/)
     // No cookie comes of the count: a visitor who has answered keeps the answer and the sets they switched, and one who has not keeps nothing.
     expect((await kept(told)).cookies.filter(cookie => !consent || !/^(consent|expansion\.[A-Za-z]+)=/.test(cookie)), 'cookies but the site\'s own').toEqual([])
@@ -209,7 +210,7 @@ test.describe('every button of a row says the row\'s name', () => {
         for (const name of which) expect(isMember(name), `${name} is a name the site's data makes`).toBe(true)
         await expect.poll(() => sinceLoad(told, true), { message: `which button number ${at + 1} of each row is`, timeout: 15_000 }).toEqual(which)
       }
-      expectOnlyNames(told)
+      await expectOnlyNames(told)
       await leave(told)
     })
 
@@ -283,7 +284,7 @@ test.describe('every button of a row says the row\'s name', () => {
       heard[kind] = sinceLoad(told)
     }
     expect(heard).toEqual(Object.fromEntries(kinds.map(([kind]) => [kind, ['link-source']])))
-    expectOnlyNames(told)
+    await expectOnlyNames(told)
     await leave(told)
   })
 })
@@ -313,7 +314,7 @@ test('every link to a card on the rules question page says the link\'s name afte
     heard[kind] = sinceLoad(told)
   }
   expect(heard).toEqual(Object.fromEntries(kinds.map(([kind]) => [kind, ['card-link']])))
-  expectOnlyNames(told)
+  await expectOnlyNames(told)
   await leave(told)
 })
 
@@ -349,7 +350,7 @@ test('the two links of a bird\'s page that lead to a form say nothing: the way t
   await part.locator('app-correct-page a').click()
   await part.locator('main a[target="_blank"]:not(nav.sx-links a):visible').last().click()
   await expect.poll(() => sinceLoad(told), { timeout: 10_000 }).toEqual(['link-source'])
-  expectOnlyNames(told)
+  await expectOnlyNames(told)
   await leave(told)
 })
 
@@ -394,7 +395,7 @@ test('Birdle\'s three buttons that open a sheet each say the sheet\'s name after
   await expect.poll(everything, { message: '"Your results"', timeout: 10_000 }).toEqual([...solved, ...loaded, 'birdle-sheet'])
   await page.waitForTimeout(1500)
   expect(everything()).toEqual([...solved, ...loaded, 'birdle-sheet'])
-  expectOnlyNames(told)
+  await expectOnlyNames(told)
   await leave(told)
 })
 
@@ -442,7 +443,7 @@ test('the two maps of a bird: a chip, an arrow or a finger that turns the frame 
 
   // The same after a page load whose first turn is the arrow's or the finger's: covered above by the
   // chip's. What a load starts anew is held by every walk of this file.
-  expectOnlyNames(told)
+  await expectOnlyNames(told)
   await leave(told)
 })
 
@@ -537,7 +538,7 @@ test.describe('what is never in a name', () => {
 
     // What was told of all that: which controls, and of the site's own things which one.
     expect(told.controls()).toEqual([...onTheList, 'link-source'])
-    expectOnlyNames(told)
+    await expectOnlyNames(told)
     // The bonus card that was picked, by its number, and what the typing in the search field came to: one of four words.
     const which = told.members()
     expect(which.filter(name => !name.startsWith('search-typed-'))).toEqual([member('bonus-filter', ANATOMIST)])
@@ -648,7 +649,7 @@ test.describe('what is never in a name', () => {
     await expect(sheet.locator('details.fold')).toHaveAttribute('open', '')
 
     await sent(told, ['filters-opened', 'filter-food', 'filter-nest', 'filter-points', 'card-opened-bird', 'card-words-fold'])
-    expectOnlyNames(told)
+    await expectOnlyNames(told)
     await leave(told)
   })
 })
@@ -687,7 +688,7 @@ test.describe('a finger', () => {
     await expect(page.getByRole('dialog').locator('.sheet')).toBeVisible()
 
     await sent(told, ['filters-opened', 'filter-habitats', 'filter-food', 'card-opened-bird'])
-    expectOnlyNames(told)
+    await expectOnlyNames(told)
     await leave(told)
   })
 })
@@ -781,6 +782,6 @@ test('twenty controls pressed in one moment: every name is sent, in the order of
   expect(after().slice(screens.length).filter(name => !isCard(name)), 'which one each control was, in the order of the presses').toEqual(which)
   for (let first = 0; first + 4 < left.length; first++)
     expect(left[first + 4].at - left[first].at, `between the request ${first} and the fourth after it`).toBeGreaterThanOrEqual(1000)
-  expectOnlyNames(told)
+  await expectOnlyNames(told)
   await leave(told)
 })

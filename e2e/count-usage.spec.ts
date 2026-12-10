@@ -55,8 +55,9 @@ const sorted = (names: string[]) => [...names].sort()
 const soon = { timeout: 15_000, intervals: [200] }
 
 /** Every request to the counter is a POST with the fields `p`, `e` and the mark of a test's browser, or a path; and only a view by kind is at the views address. */
-function expectOnlyNames(told: Counted) {
-  expect(told.counts.length, 'every request that arrived has been read').toBe(told.arrived.length)
+async function expectOnlyNames(told: Counted) {
+  // A request is in `arrived` the moment it comes and in `counts` once its headers are read: the newest may be between the two.
+  await expect.poll(() => told.counts.length, { message: 'every request that arrived has been read' }).toBe(told.arrived.length)
   for (const count of told.counts) {
     expect(count.method).toBe('POST')
     expect(count.body).toBeNull()
@@ -122,7 +123,7 @@ for (const [consent, who] of WHO) {
         expect(sinceVisit(told)).toEqual(sorted(expected))
         expect(told.views().filter(name => !/bird-part$/.test(name))).toEqual(['view-list', 'view-card-bird', 'view-rulings'])
         for (const name of told.views()) expect(VIEW_NAMES).toContain(name)
-        expectOnlyNames(told)
+        await expectOnlyNames(told)
         // Google Analytics is told nothing of it, whatever the visitor answered.
         for (const hit of told.hits) expect(hit.toString()).not.toMatch(/view-(list|card|rulings|bird-part|no-bird-part)|language-shown|count\.invalid/)
         expect(told.google.length > 0, 'Google is asked exactly when the visitor accepted').toBe(consent === 'granted')
@@ -163,7 +164,7 @@ for (const [consent, who] of WHO) {
         expect(told.members()).toEqual([])
         const everything = told.counts.map(count => decodeURIComponent(count.url)).join(' ')
         expect(everything).not.toMatch(new RegExp(`${WORD}|heron|fish|bowl|range|cowbird|99999`))
-        expectOnlyNames(told)
+        await expectOnlyNames(told)
         await leave(told)
       })
 
@@ -206,7 +207,7 @@ for (const [consent, who] of WHO) {
           await page.waitForTimeout(1500)
           expect(told.members()).toEqual(which)
           expect(told.controls()).toEqual(['filters-opened', ...half])
-          expectOnlyNames(told)
+          await expectOnlyNames(told)
           await leave(told)
         })
 
@@ -250,7 +251,7 @@ for (const [consent, who] of WHO) {
       await page.waitForTimeout(1500)
       expect(told.members()).toEqual(which)
       expect(told.controls()).toEqual(['bird-part-jump', 'bird-part-box'])
-      expectOnlyNames(told)
+      await expectOnlyNames(told)
       await leave(told)
     })
 
@@ -288,7 +289,7 @@ for (const [consent, who] of WHO) {
       // No word that was typed is in any request.
       const everything = told.counts.map(count => decodeURIComponent(count.url) + JSON.stringify(count.headers)).join(' ')
       expect(everything).not.toMatch(new RegExp(`${WORD}|osprey|ospray|heron|cheap|wetland|tuck`, 'i'))
-      expectOnlyNames(told)
+      await expectOnlyNames(told)
       await leave(told)
     })
 
@@ -330,7 +331,7 @@ for (const [consent, who] of WHO) {
       await page.waitForTimeout(1500)
       expect(told.members()).toEqual([member('search-typed', 'names')])
       expect(told.controls()).toEqual(['search-typed'])
-      expectOnlyNames(told)
+      await expectOnlyNames(told)
       await leave(told)
     })
 
@@ -367,7 +368,7 @@ for (const [consent, who] of WHO) {
       await expect.poll(() => sinceVisit(told), soon).toEqual(sorted(['language-shown-fr', 'view-list']))
       await page.waitForTimeout(1500)
       expect(sinceVisit(told)).toEqual(sorted(['language-shown-fr', 'view-list']))
-      expectOnlyNames(told)
+      await expectOnlyNames(told)
       await leave(told)
     })
   })
@@ -415,7 +416,7 @@ test.describe('by its number', () => {
     // No card's name, and nothing that was typed into the field.
     const everything = told.counts.map(count => decodeURIComponent(count.url)).join(' ')
     for (const card of sample) expect(everything.toLowerCase()).not.toContain(card['Bonus card'].toLowerCase())
-    expectOnlyNames(told)
+    await expectOnlyNames(told)
     await leave(told)
   })
 
@@ -451,7 +452,7 @@ test.describe('by its number', () => {
     expect(sinceVisit(told)).toEqual(sorted([...new Set(names)]))
     // A digit stands in a card's own name and nowhere else.
     for (const name of told.uses()) expect(name.replace(/^(view-card-[a-z]+)-[1-9][0-9]*$/, '$1'), name).not.toMatch(/[0-9]/)
-    expectOnlyNames(told)
+    await expectOnlyNames(told)
     await leave(told)
   })
 })
@@ -461,6 +462,8 @@ test.describe('the language', () => {
   const codes: string[] = json('i18n/languages.json').map((language: { code: string }) => language.code)
 
   test('a link that names a language is told by that language, once its words are on the page, and never by English first: every language of the list', async ({ browser, baseURL }) => {
+    // Twelve loads of the list, one for each language: about twenty seconds, and more on a machine that is busy.
+    test.setTimeout(60_000)
     const told = await counted(browser, baseURL)
     const { page } = told
     expect(codes.map(code => member('language-shown', code))).toEqual(membersOf('language-shown'))
@@ -469,6 +472,17 @@ test.describe('the language', () => {
       await expect(page.locator('html')).toHaveAttribute('lang', code)
       await expect.poll(() => sinceVisit(told), { message: code, ...soon }).toEqual(sorted([`language-shown-${code}`, 'view-list']))
     }
+    await page.waitForTimeout(1500)
+    expect(told.languages()).toEqual(codes.map(code => `language-shown-${code}`))
+    await expectOnlyNames(told)
+    await leave(told)
+  })
+
+  // A test of its own: with the twelve loads of the list before it, the fifteen were over the half
+  // minute a test has on a machine that is busy.
+  test('a link with a code a language had before is told by the code of today, and a word that names no language by English', async ({ browser, baseURL }) => {
+    const told = await counted(browser, baseURL)
+    const { page } = told
     // The codes two languages had before are read from a link, and are told by the code of today.
     for (const [old, code] of [['jp', 'ja'], ['dk', 'da']]) {
       await page.goto(`./?lang=${old}`)
@@ -480,9 +494,9 @@ test.describe('the language', () => {
     await expect(tiles(page)).toHaveCount(18)
     await expect.poll(() => sinceVisit(told), soon).toEqual(sorted(['language-shown-en', 'view-list']))
     await page.waitForTimeout(1500)
-    expect(told.languages()).toEqual([...codes, 'ja', 'da', 'en'].map(code => `language-shown-${code}`))
+    expect(told.languages()).toEqual(['ja', 'da', 'en'].map(code => `language-shown-${code}`))
     expect(told.counts.map(count => decodeURIComponent(count.url)).join(' ')).not.toMatch(new RegExp(`${WORD}|-jp|-dk`))
-    expectOnlyNames(told)
+    await expectOnlyNames(told)
     await leave(told)
   })
 
@@ -559,7 +573,7 @@ test.describe('Birdle', () => {
       expect(count.fields.p.replace(/^birdle-try-[12]-/, ''), `${count.fields.p}: a digit but the number of a guess`).not.toMatch(/[0-9]/)
       expect(count.to).toBe(VISITS)
     }
-    expectOnlyNames(told)
+    await expectOnlyNames(told)
     await leave(told)
   })
 
@@ -607,7 +621,7 @@ test.describe('Birdle', () => {
       await tiles(page).first().click()
       await expect(page).toHaveURL(/\/card\/\d+$/)
       await expect.poll(told.cards, soon).toEqual([own(cardAt(page))])
-      expectOnlyNames(told)
+      await expectOnlyNames(told)
       await leave(told)
     })
   }
@@ -662,7 +676,7 @@ test.describe('Birdle', () => {
     await tiles(tab).first().click()
     await expect(tab).toHaveURL(/\/card\/\d+$/)
     await expect.poll(told.cards, soon).toEqual([own(cardAt(tab))])
-    expectOnlyNames(told)
+    await expectOnlyNames(told)
     await leave(told)
   })
 })
@@ -772,7 +786,7 @@ for (const views of ['', VIEWS])
       window.dispatchEvent(new PopStateEvent('popstate'))
     }, dropped.number)
     await expect.poll(told.cards, soon).toEqual([...cards, own(dropped)])
-    expectOnlyNames(told)
+    await expectOnlyNames(told)
     await leave(told)
   })
 
