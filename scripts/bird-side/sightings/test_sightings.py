@@ -2071,6 +2071,9 @@ class TheTableOfNames(unittest.TestCase):
     # name is still the card's whole bird there, and is joined all the same.
     OWN_NAME_WAITS = ('Anthus novaeseelandiae', 'Campylorhynchus rufinucha', 'Setophaga petechia', 'Tyto alba')
     OWN_NAME_STAYS = ('Cinnyris jugularis',)
+    # The cards whose own name waits by another ground: the look at the first maps found another card's bird among what
+    # GBIF files under the name. The review of the species says nothing of such a name.
+    OWN_NAME_WAITS_BY_THE_LOOK = ('Phoenicopterus ruber',)
 
     def test_it_gives_every_card_its_own_name_and_a_name_to_one_card(self):
         cards, _ = sightings_read.read_keys(KEYS)
@@ -2078,7 +2081,7 @@ class TheTableOfNames(unittest.TestCase):
         rows = names_rows()
         self.assertEqual(rows[0], ['card_id', 'scientific_name', 'name', 'kind', 'asked', 'joined', 'region', 'source'])
         self.assertEqual(len(by_name), len(rows) - 1)                      # no name twice, in any case of its letters
-        waits = set(self.OWN_NAME_WAITS)                                   # (the test after the next holds these to the species' review)
+        waits = set(self.OWN_NAME_WAITS + self.OWN_NAME_WAITS_BY_THE_LOOK)  # (two tests below hold these to the species' review and to the look)
         for c in cards:
             own = [n for n in c['names'] if n['kind'] == 'card']
             self.assertEqual([(n['name'], n['request'], n['joined'], n['apart'], n['region']) for n in own],
@@ -2329,8 +2332,9 @@ class TheTableOfNames(unittest.TestCase):
         marked = sorted(name for name, said in review.items() if said['code'] is None or ('%s is now' % name) in said['reason'])
         self.assertEqual(marked, sorted(self.OWN_NAME_WAITS + self.OWN_NAME_STAYS))
         rows = {row[2]: row for row in names_rows()[1:] if row[3] == 'card'}
-        self.assertEqual(sorted(name for name, row in rows.items() if row[5] != 'yes'), sorted(self.OWN_NAME_WAITS))
-        self.assertEqual(sorted(name for name, row in rows.items() if row[7] != 'keys.tsv, the card\'s scientific name'), marked)
+        by_the_look = list(self.OWN_NAME_WAITS_BY_THE_LOOK)                    # (the next test holds those)
+        self.assertEqual(sorted(name for name, row in rows.items() if row[5] != 'yes'), sorted(list(self.OWN_NAME_WAITS) + by_the_look))
+        self.assertEqual(sorted(name for name, row in rows.items() if row[7] != 'keys.tsv, the card\'s scientific name'), sorted(marked + by_the_look))
         cards, _ = sightings_read.read_keys(KEYS)
         by_name = sightings_read.read_names(NAMES, cards)
         for name in marked:
@@ -2357,6 +2361,43 @@ class TheTableOfNames(unittest.TestCase):
             self.assertIn('(%s)' % todays, rows[own][7])
             entry = by_name[todays.lower()]
             self.assertEqual((entry['card'], entry['kind'], entry['apart']), (by_name[own.lower()]['card'], 'ebird', 'to be confirmed'))
+
+    def test_a_cards_own_name_waits_where_the_look_at_its_map_found_another_cards_bird_under_it(self):
+        cards, _ = sightings_read.read_keys(KEYS)
+        by_name = sightings_read.read_names(NAMES, cards)
+        of_name = {c['scientific']: c for c in cards}
+        rows = {row[2]: row for row in names_rows()[1:] if row[3] == 'card'}
+        with open(SPECIES_REVIEW, encoding='utf-8') as f:
+            review = json.load(f)
+        lines, others = [], []
+        for at, name in enumerate(self.OWN_NAME_WAITS_BY_THE_LOOK):
+            row = rows[name]
+            self.assertNotIn(name, review)                                     # the review does not speak of the name: the look does
+            self.assertEqual((row[4], row[6]), ('yes', ''), name)              # asked as before: the request is the one that ran
+            grounds = row[7].split(' | ')
+            self.assertEqual(grounds[0], 'keys.tsv, the card\'s scientific name', row)
+            self.assertEqual(len(grounds), 2, row)
+            # the ground says which look, where the records lie, and whose bird the others are: a card of the table of keys
+            said = re.fullmatch(r"waits for a person's yes: the look at the maps of the downloads of \d{1,2} [A-Z][a-z]{2} \d{4} found hexagons of this "
+                                r"name in [A-Z][A-Za-z ,]+ as well as in [A-Za-z ,]+; keys\.tsv has [a-z][A-Za-z ,]+ as another "
+                                r"card's bird \(card (\d+), ([A-Z][a-z]+ [a-z]+)\), so the lines under this name would draw two cards' birds on one map",
+                                grounds[1])
+            self.assertTrue(said, row[7])
+            other = of_name[said.group(2)]                                     # the other bird's name is a card's own, and the number is that card's
+            self.assertEqual(other['card'], int(said.group(1)), row)
+            self.assertNotEqual(other['card'], of_name[name]['card'])
+            self.assertEqual(rows[other['scientific']][5], 'yes')              # and the other card's own name is joined: its bird has its own lines
+            self.assertTrue(row[5] == 'to be confirmed' or re.fullmatch(r'confirmed on \d{4}-\d{2}-\d{2}', row[5]), row)
+            entry = by_name[name.lower()]
+            self.assertEqual((entry['joined'], entry['apart']), (False, 'to be confirmed') if row[5] == 'to be confirmed' else (True, None))
+            if row[5] == 'to be confirmed':
+                lines += ['LK%dA\t%s\t%d\t-160\t9\t3\t2' % (at, name, 40 + at), 'LK%dB\t%s\t%d\t20\t4\t2\t1' % (at, other['scientific'], 80 + at)]
+                others.append((of_name[name]['card'], name, 'LK%dA' % at, other['card'], other['scientific'], 'LK%dB' % at))
+        # the lines under such a name give its card no square, and the other card keeps its own
+        got = read(table(lines), KEYS)
+        self.assertEqual(sorted(got['rows']), sorted(o[3] for o in others))
+        self.assertEqual(got['apart'], {card: {(name, key): [1, 9, 'to be confirmed']} for card, name, key, _, _, _ in others})
+        self.assertEqual(got['joined'], {card: {(name, key): [1, 4, 'name']} for _, _, _, card, name, key in others})
 
     def test_a_cards_own_name_that_waits_gives_the_card_no_square_until_one_cell_says_yes(self):
         cards, _ = sightings_read.read_keys(KEYS)

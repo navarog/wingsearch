@@ -248,6 +248,12 @@ Which names are asked and joined:
   A fifth name the review speaks of, `Cinnyris jugularis` (the Olive-Backed Sunbird, 410), is joined: GBIF's
   list holds neither of the two names that were split from it, so the name is the card's whole bird there,
   and the row's source says so.
+  **A card's own name also waits where the look at its map found another card's bird under it.** One does:
+  `Phoenicopterus ruber` (the American Flamingo, 601). The maps of the first downloads had its hexagons in
+  Africa and Europe as well as in the Americas, and the flamingo of Africa and Europe is another card's bird
+  (the Greater Flamingo, 138, `Phoenicopterus roseus`): GBIF files birds of both cards under the one name.
+  The review of the species says nothing of it. The row's source says which look, where the hexagons lay
+  and which card the other bird is, and holds no count of a download.
   The request asks for a name that waits as for any card's own name: it is the request that ran.
 - A name of the card's Wikidata item is joined. It is asked, in a request that follows the full one, where
   GBIF's list of names holds it (the row's source says so, with the day of the list); the others are not
@@ -359,7 +365,8 @@ GBIF files under a name the table lacks is not seen by anything here: the map is
 the names the table joins, whatever they hold. `joined.tsv` has, for every card, the lines and the records
 that came under each name, and `sightings_names.py` proposes names for the cards that got no map for want
 of lines of their own; nothing compares a map with where the bird lives. That look is a person's, map by
-map, before a map is taken in.
+map, before a map is taken in, and what it finds is one changed cell of the table: the American Flamingo's
+own name waits by it (above).
 
 **A line without a name goes by its key, whatever the table says of the card's name.** A name that waits
 for a yes is held back by the name. A file without the column `species`, or a line whose cell there is

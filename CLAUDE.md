@@ -5110,6 +5110,11 @@ What is here is the tool that writes the request and draws the maps, the one way
   the Australasian Pipit's (264) and the Rufous-Naped Wren's (672),
   each row with the review's words.
   Such a card has no map until a person has said yes.
+  **A card's own name also waits where the look at its map found another card's bird under it**:
+  the American Flamingo's (601),
+  whose hexagons lay in Africa and Europe as well as in the Americas,
+  where the flamingo of Africa and Europe is another card's bird (the Greater Flamingo, 138).
+  Its row says which look, where the hexagons lay and which card the other bird is, and the review says nothing of the name.
   A name of an old book that Wikispecies alone ties to the card's bird waits in the same way.
   The tool's README has, under "What the rule does not stop", what nothing here sees: a split the review does not speak of, or a name under which GBIF files a second bird.
   **The lines of a whole species are never the lines of a card that is one race of it**: the request asks for the species, because a download has no line under a race's name, and such a card has no map.
