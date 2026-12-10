@@ -502,7 +502,16 @@ Every file of it is made by `scripts/images/pwa-icons.mjs` from one drawing, `sc
 So the test takes each file of the build as this browser decodes it (each icon, and each of the three pictures of `favicon.ico` as a file of its own) and the drawing as this browser draws it,
 and compares the two pixel for pixel.
 A browser smooths an edge in coarse steps, so it draws the drawing eight times as wide and a pixel is the average of its finer pixels; no channel of any pixel may then be more than 24 of 255 away.
+An icon of the installed app stands on the drawing's ground.
+The tab's icon has no ground: its three pictures are the drawing's shapes on nothing, with an outline about them that the script draws.
+So for those the browser draws the outline as well,
+each shape once more under the shapes with its line made wider and round joins,
+and the file and the browser's drawing are each laid on a light ground and on a dark one,
+which stand for a tab strip,
+before they are compared.
+Each of the three has to be clear in its four corners and over a third of its pixels.
 As a control it holds the same files against the drawing with its eye a quarter of a pixel off, without its beak and with its wing in the body's colour, and each has to be found.
+In each of the three pictures of the tab's icon, on the dark ground, it does the same without the outline and with an outline a quarter wider.
 It reads the files from the build's folder and asks the server for nothing:
 where a context has a route,
 as every test's has,
@@ -634,6 +643,38 @@ and Forward must then lead onto both again.
 At every step the one open dialog must show the card the address names;
 Back from the first card must close it onto the list with the search kept,
 the scroll position kept and the tile that opened it focused.
+
+[list-end.spec.ts](list-end.spec.ts) is about the list's end, where the list takes its next 18 cards.
+One scroll to the page's end must bring one page of cards and no more:
+the list has 36 cards,
+and still 36 three seconds later;
+the page stands where it stood when the cards came,
+with some of the new cards in the window,
+where the footer was;
+and a second scroll to the end brings 54,
+and no more in the second after it.
+It is tried at 390px wide in windows 568,
+667,
+700 and 844px tall and at 1280x800 and 1280x600,
+for a visitor who has not answered the cookie question,
+one who declined and one who accepted,
+each with the footer as it is and with the footer made 120px taller by a style the test adds,
+so that no test hangs on the height the footer has.
+In a window no taller than the footer the list used to go on by itself until every card was in the page:
+the browser kept its place by the footer,
+which the new cards moved down,
+so the page was at its end again after every page of cards (see "One reducer does everything" in [CLAUDE.md](../CLAUDE.md)).
+The three seconds are the page's own,
+and are not over before the page has drawn thirty frames:
+a list that goes on by itself takes a page of cards every few frames,
+so a machine that stands still for three seconds has shown nothing.
+The last two tests are a search that finds one card and one that finds none,
+for a visitor who accepted,
+with the analytics hosts answered by the stand-in of [analytics-stand-in.ts](analytics-stand-in.ts):
+scrolls to the end,
+to the top and to the end again must take nothing and tell Analytics nothing,
+because a list that shows every card it has does not listen for a scroll.
+Then the whole list is brought back and the same scroll must be told as `Scroll cards`, so the stand-in was listening.
 
 [card-page.spec.ts](card-page.spec.ts) is about the page a bird's or a hummingbird's card opens as.
 A visitor's first request for `/card/2` must be answered with status 200 and the card's own page,
@@ -2502,7 +2543,11 @@ which put the list in its place) and must hear nothing more.
 Leaving a card is a step back in the history that the site makes itself,
 or the list written in the card's place:
 in these walks and in the two of a filtered view above the stand-in must hear of neither.
-Both leave out the list's own `Scroll cards`, which a list shorter than the window sends once when a card is opened over it.
+Both leave out the list's own `Scroll cards`.
+A list that shows every card it has sends none ([list-end.spec.ts](list-end.spec.ts)),
+as the lists of these walks do;
+on a build from before that,
+such a list that was shorter than the window sent one when a card was opened over it.
 
 [daily.spec.ts](daily.spec.ts) plays Birdle, the daily puzzle, at `/birdle`, with the page's clock held at a day so the test knows the bird ([daily.ts](daily.ts) asks the schedule, as the page does).
 The page must be called Birdle where a visitor meets it:
