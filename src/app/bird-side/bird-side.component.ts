@@ -437,9 +437,13 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
    * and nothing of the control itself. A link to another place of the part, a small "i" (and
    * "About this map", which opens a box as an "i" does), and a link that leaves the site: one of
    * the row to the bird's pages elsewhere, or a source, a scan or a licence. A box's "Close" and
-   * the texts are nothing.
+   * the texts are nothing, and so is the line the page puts after the part (`after`): its link
+   * leads to a form, which is no source, and has no name in the count's list.
    */
   private pressed(on: Element) {
+    // What the page puts after the part is the site's and no control of the part: a press in it tells nothing.
+    if (this.followed?.rootNodes.some((node: Node) => node.contains(on)))
+      return
     const link = on.closest?.('a[href]')
     // The row at the part's end: the bird's pages on other sites.
     const species = !!link?.closest('nav.sx-links')

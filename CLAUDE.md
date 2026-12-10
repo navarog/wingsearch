@@ -263,6 +263,14 @@ a control that takes itself away at its click,
 which is counted because the directive hears the click first,
 the value of the site's data that a template hands over beside the name,
 and nothing of the control but the name it was written with and that value.
+`src/app/count-part.spec.ts` holds what the frame of the part about the bird tells the count of a press,
+on a made-up part with a line of the page's after it:
+a link to another place of the part and a small "i",
+each with its section,
+a link to the bird on another site and a link to a source,
+nothing for a box's "Close" or a text,
+and nothing for a press on the line the page puts after the part,
+on its link or beside it.
 `src/app/daily/daily-page.component.spec.ts` holds the puzzle's page,
 and among it what the page tells the count of a game:
 a guess once,
@@ -2017,6 +2025,11 @@ and in "Fan art" Robbie's credit,
 a player's name and a player's licence);
 each of the three links to a card of the rules question page,
 after a load of its own (the card a question names, the card that heads a ruling and a card a general ruling applies to);
+the two links of a bird's page that lead to a form,
+the way to propose the part about the bird and the way to correct it,
+which say nothing,
+with a source of the part pressed after the second,
+which is told;
 Birdle's three buttons that open a sheet,
 each after a load of its own,
 in one order with the visit,
@@ -6853,6 +6866,7 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   a small "i",
   a link to the bird on another site,
   any other link that leaves the site.
+  A press on the line the page puts after the part, inside the part's element, tells nothing: that line is the site's and no control of the part (below, "Not counted").
   The frame of a bird's two maps says that it was turned (`MapFrame.changed`), which only a chip, an arrow and a finger do.
   **A template is not checked against the list by the compiler** (`strictTemplates` is off), so a string that is no name is caught in two other places.
   The service sends nothing for it.
@@ -6904,6 +6918,13 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   and every "Suggest a better translation";
   a language that ships with such texts brings controls that are used and not counted,
   and a name for one of them is a change of its own;
+  the two links of a bird's page that lead to a form (see "A bird's page proposed by players"),
+  the way to propose the part about the bird and the way to correct it,
+  which have no name in the list:
+  the second stands inside the part's element,
+  where the part's one listener would take it for a link that leaves the site and count it as a source,
+  so that listener leaves alone what the page puts after the part;
+  a name for the two is a change of its own;
   a card opened over Birdle,
   of which nothing is told (below);
   the "+N" that shows the rest of the cards a ruling is filed under,
@@ -7150,7 +7171,7 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
 | `filter-card-kinds` | A count chip of a kind of card: birds, hummingbirds or bonus cards | The search panel's header, and the filter panel on a phone | `src/app/stats/stats.component.html` |
 | `filter-habitats` | A count chip of a habitat: forest, grassland or wetland | The search panel's header, and the filter panel on a phone | `src/app/stats/stats.component.html` |
 | `filter-reset` | The Reset button | The filter panel | `src/app/search/search.component.html` |
-| `language-opened` | The button of the language picker, which opens the picker | The search row | `src/app/language-picker/language-picker.component.html` |
+| `language-opened` | The button of the language picker, which opens the picker | The filter panel | `src/app/language-picker/language-picker.component.html` |
 | `card-opened-bird` | The tile of a bird pressed | The list | `src/app/display/display.component.html` |
 | `card-opened-hummingbird` | The tile of a hummingbird card pressed | The list | `src/app/display/display.component.html` |
 | `card-opened-bonus` | The tile of a bonus card pressed | The list | `src/app/display/display.component.html` |

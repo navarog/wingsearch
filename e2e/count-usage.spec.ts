@@ -354,8 +354,9 @@ for (const [consent, who] of WHO) {
       await expect.poll(told.languages, soon).toEqual(['language-shown-en', 'language-shown-de', 'language-shown-fr'])
       await page.waitForTimeout(1500)
       expect(told.languages()).toEqual(['language-shown-en', 'language-shown-de', 'language-shown-fr'])
-      // The picker was opened four times: its button's name, once. What was picked in it is told by the language that is then shown.
-      expect(told.controls()).toEqual(['language-opened'])
+      // The picker stands among the filters, which were opened for each pick, and it was opened four times: each of the two
+      // names once. What was picked in it is told by the language that is then shown.
+      expect(told.controls()).toEqual(['filters-opened', 'language-opened'])
       expect(told.members()).toEqual([])
 
       // A page loaded again is shown in the language that was picked last, for every visitor: a cookie keeps it for one who

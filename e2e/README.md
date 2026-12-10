@@ -256,6 +256,12 @@ and the pack has no such picture,
 so for those two presses the page is answered with the credit of a made-up one (made-up-licensed-plate.mjs) on the card that the made-up plates stand on.
 A press on a scan first reads which of the template's two lines it is on ("Scan:" or "Source:"), and the test tries all eleven and names together the ones that said something else.
 One presses the three links to a card of the rules question page, each after a load of its own: the card a question names, the card that heads a ruling and a card a general ruling applies to.
+One presses the two links of a bird's page that lead to a form,
+the way to propose the part about the bird and the way to correct it,
+and requires that neither says anything:
+the second stands inside the part's element,
+where a link that leaves the site is counted as a source,
+and a source of the part that is pressed after it is told.
 One presses Birdle's three buttons that open a sheet,
 "How to play",
 "Results" and "Your results" of a game that is over,

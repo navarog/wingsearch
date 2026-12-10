@@ -206,7 +206,7 @@ export async function panel(page: Page, said: Walked) {
     await chip(page, `${habitat} birds`).click()
   }
 
-  // The language picker, at the end of the search row: opened by its button, and closed again with nothing picked.
+  // The language picker, among the filters: opened by its button, and closed again with nothing picked.
   said.press('language-opened')
   await page.getByRole('button', { name: 'Language: English', exact: true }).click()
   await expect(languageRow(page, 'Deutsch')).toBeVisible()
@@ -368,9 +368,10 @@ export async function birdPart(page: Page, said: Walked) {
   }
 
   // A source in the list at the part's end, and the bird's pages on other sites. (A box that is
-  // closed holds links too, which nobody can press.)
+  // closed holds links too, which nobody can press. The last link inside the part's element is not
+  // the part's: the page puts the way to the form that corrects the part after it, which is not counted.)
   said.press('link-source')
-  await part.locator('a[target="_blank"]:not(nav.sx-links a):visible').last().click()
+  await part.locator('main a[target="_blank"]:not(nav.sx-links a):visible').last().click()
   said.press('link-species')
   await part.locator('nav.sx-links a').first().click()
 }

@@ -2,7 +2,7 @@ import { BrowserContext, Locator, Page } from '@playwright/test'
 import {
   ANATOMIST, AVOCET, HABITATS, KINDS, ROBIN, ROWS, SETS, SLIDERS, birdPage, birdPart, birdle, list, listens, panel, pickSets, slide, staysHere,
 } from './controls-walk'
-import { cardOf, isCard, isMember, isUse, isView, member } from './count-names'
+import { cardOf, cardsOf, isCard, isMember, isUse, isView, member } from './count-names'
 import { CONTROL_NAMES, COUNTER, Counted, VIEWS, VISITS, counted, kept, leave } from './count-stand-in'
 import { ZONE, answerOf, at, guess, guessBox, helpSheet, reveal } from './daily'
 import { test, expect, languagePanel, languageRow, openFilters, searchBox, tiles } from './fixtures'
@@ -313,6 +313,42 @@ test('every link to a card on the rules question page says the link\'s name afte
     heard[kind] = sinceLoad(told)
   }
   expect(heard).toEqual(Object.fromEntries(kinds.map(([kind]) => [kind, ['card-link']])))
+  expectOnlyNames(told)
+  await leave(told)
+})
+
+// A bird's page has two links to a form of the site's repository: on a bird without the part about
+// the bird the way to propose one, and after the part of a bird that has it the way to correct it.
+// Neither has a name in the list, so a press on either says nothing. The second stands inside the
+// part's own element, whose one listener tells the count of a press on a link of the part: left to
+// that listener it was a link that leaves the site, and was counted as a source.
+test('the two links of a bird\'s page that lead to a form say nothing: the way to propose the part about the bird, and the way to correct it, which stands inside the part', async ({ browser, baseURL }) => {
+  const told = await counted(browser, baseURL)
+  const { page } = told
+  await staysHere(told.context)
+  const [withPart, without] = [cardsOf('bird').find(card => card.part), cardsOf('bird').find(card => !card.part)]
+  const kinds: [string, number, Locator][] = [
+    ['the way to correct the part, after it', withPart.number, page.locator('app-bird-side app-correct-page a')],
+    ['the way to propose the part, on a bird without it', without.number, page.locator('app-propose-page a')],
+  ]
+  const heard: Record<string, string[]> = {}
+  for (const [kind, card, link] of kinds) {
+    await page.goto(`./card/${card}`)
+    await expect(link, kind).toBeVisible()
+    await link.click()
+    // A control's name leaves at its press, or a second and a tenth later where the page's own names have just left.
+    await page.waitForTimeout(2500)
+    heard[kind] = sinceLoad(told)
+  }
+  expect(heard).toEqual(Object.fromEntries(kinds.map(([kind]) => [kind, []])))
+
+  // The part's listener still hears the part: a source at its end, pressed after the line, is told.
+  await page.goto(`./card/${withPart.number}`)
+  const part = page.locator('app-bird-side')
+  await expect(part.locator('app-correct-page a')).toBeVisible()
+  await part.locator('app-correct-page a').click()
+  await part.locator('main a[target="_blank"]:not(nav.sx-links a):visible').last().click()
+  await expect.poll(() => sinceLoad(told), { timeout: 10_000 }).toEqual(['link-source'])
   expectOnlyNames(told)
   await leave(told)
 })
