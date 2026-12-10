@@ -1061,3 +1061,8 @@ card_id	what	address	log_time_utc	bytes	sha256
 514	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Blue_Winged_Magpie_ornithologyofstr00irbyrich_0102.jpg/960px-Blue_Winged_Magpie_ornithologyofstr00irbyrich_0102.jpg	2026-12-04T17:05:19Z	162030	fea546e43e3dcdf3ed3a533c019a6be1d4f60695aff639584e36ae5638648004
 -	person	https://commons.wikimedia.org/wiki/Creator:Archibald_Thorburn	2026-12-10T11:38:40Z	83901	39bd9fe3237b576777fc18a5258ba2f7abefdf21db4ad44fd92174e90a83d1d8
 -	book	https://archive.org/metadata/ornithologyofstr00irbyrich	2026-12-10T11:38:47Z	73931	aa4407968e80d31bc09667cf7862e1e86cc43043f1474ba475ee46e095214437
+273	page	https://commons.wikimedia.org/wiki/File:Anous_hawaiiensis_AvesHawaiienses00Wils_0282.jpg	2026-12-09T17:01:28Z	97283	10d52f886ac35cb293b17a676ec0969009d2fa8c407c01eea2797e997bae5119
+273	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Anous_hawaiiensis_AvesHawaiienses00Wils_0282.jpg/960px-Anous_hawaiiensis_AvesHawaiienses00Wils_0282.jpg	2026-12-09T17:02:54Z	96976	ee1c74bbe9560a2e109d48c8447332a842f2fc58c2dba91b500c1c80d43bb488
+706	page	https://commons.wikimedia.org/wiki/File:The_birds_of_South_America_(Pl._20)_(7822917800).jpg	2026-12-09T21:12:14Z	163593	ad55582f2c14659b4ffa41cf03c90eb915370186f9840f40bcb350ce6e164840
+706	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/The_birds_of_South_America_%28Pl._20%29_%287822917800%29.jpg/960px-The_birds_of_South_America_%28Pl._20%29_%287822917800%29.jpg	2026-12-04T17:41:54Z	140283	9f90cafb2deb0f1c414e152071816384d2eabec68b0af0033a353eb4cbda000f
+-	species	https://species.wikimedia.org/wiki/Leptotila_verreauxi	2026-12-10T11:38:58Z	85281	598defd441a1632dc9a8f377f784204f0362d7e1dfd19a95abe58848779c6961

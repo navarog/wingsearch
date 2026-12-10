@@ -73,10 +73,14 @@ const BARBET = 376
 // The next two are a bird and a hummingbird whose scan is under a licence that asks for credit,
 // which is one line more (plates-licence.spec.ts holds what that line says): the hummingbird's is
 // the longest of a hummingbird's page.
-// The last two have a sentence after their ground that came later: the longest ground with the
+// The next two have a sentence after their ground that came later: the longest ground with the
 // sentence that the source states no rights, and the sentence about a name that was first given to
 // another bird.
-const LONGEST = [497, 593, 95, 239, 580, 110, 376, 692, 2002, 2, 140, 401, 269, 2017, 656, 99]
+// The last is on the ground of the two years, whose sentence says both: its scan is under a licence
+// that asks for credit, it was edited after the cut, which its licence's line then says, and its
+// plate prints another name than its card's, which is a sentence more. In a column 270px wide it is
+// as tall as the longest credit before it.
+const LONGEST = [497, 593, 95, 239, 580, 110, 376, 692, 2002, 2, 140, 401, 269, 2017, 656, 99, 706]
 // The languages that have words of their own for the credit.
 const WORDED = ['en', 'de', 'da', 'es', 'fr', 'ja', 'nl', 'pl', 'pt', 'uk']
 // The four of them whose words take the most room on a phone.
@@ -1312,7 +1316,7 @@ for (const [width, height] of [[390, 844], [320, 568]]) {
           await page.evaluate(() => document.fonts.ready)
           await expect(credit(dialog).getByRole('button')).toHaveText(words(CREDITS_NAME))
           if (id < 2000) await expect(credit(dialog).locator('.note')).toHaveText(words(BEAK_NOTE))
-          await expect(facts(dialog)).toHaveCount(3 + (manifest[id].rights ? 1 : 0) + (manifest[id].nameOfAnother ? 1 : 0))
+          await expect(facts(dialog)).toHaveCount(3 + (manifest[id].rights ? 1 : 0) + (manifest[id].nameOfAnother ? 1 : 0) + (manifest[id].printedName ? 1 : 0))
           await expect(credit(dialog).locator('.also')).toHaveCount(manifest[id].also ? 1 : 0)
           await credit(dialog).getByRole('button').scrollIntoViewIfNeeded()
 

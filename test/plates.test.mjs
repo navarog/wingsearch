@@ -308,8 +308,9 @@ const FIRST_IMPORT = `3 6 7 8 9 10 11 12 13 14 15 17 18 21 22 23 24 25 26 27 28 
 2029 2030 2031 2032 2033 2034 2035 2036 2037 2038 2039`.split(/\s+/)
 const FIRST_IMPORT_KEPT_SHA256 = '74942c4255c9cb781bffe6224545373ef82600c85739a4ceeb35141addc04b5a'
 const FIRST_IMPORT_COUNTS = { plates: 402, good: 164, usable: 238, bytes: 12633504 }
-// The plate that left the list, as the first import had it, and the hash and the numbers of the list with it.
-const LEFT_THE_FIRST_IMPORT = {
+// The plates that left the list, each as the first import had it and with the plate it stood after, and the hash and
+// the numbers of the list with them.
+const LEFT_THE_FIRST_IMPORT = [{
     id: '4',
     after: '3',
     kept: {
@@ -325,8 +326,10 @@ const LEFT_THE_FIRST_IMPORT = {
         bytes: 22670,
         sha256: '21fcb4b3c8bab2893b287f3e7f32981581fb1627c966d7806cb87acc8e698805',
     },
-}
-const FIRST_IMPORT_WAS = { sha256: '6b587eac343e02573403fc651cfb85a9324e0a2f609c92b60a46b0b0c7428b7e', plates: 403, usable: 239, bytes: 12656174 }
+}]
+// The one of them whose bird had a plate in the pack all along: its record is of a wider scan of the same plate.
+const WIDER_SCAN = '4'
+const FIRST_IMPORT_WAS = { sha256: '6b587eac343e02573403fc651cfb85a9324e0a2f609c92b60a46b0b0c7428b7e', plates: 403, good: 164, usable: 239, bytes: 12656174 }
 
 // JSON as Python's json.dumps(value, ensure_ascii=False) writes it, which is how the survey's import wrote its files.
 const dump = value => Array.isArray(value) ? `[${value.map(dump).join(', ')}]`
@@ -362,17 +365,24 @@ test('the plates of the first import are the files and the pictures the first im
     // For a file on Wikimedia Commons the file page is both the source's page and the scan's.
     for (const [id, plate] of first) assert.equal(plate.scan.page, plate.source.page, id)
 
-    // The hash was renewed for card 4 alone: with its former line back in its place, the list is the first
-    // import's 403 again, hash and numbers. A second plate changed along with it would fail here.
+    // The hash was renewed for the plates that left alone: with the former line of each back in its place, the list
+    // is the first import's 403 again, hash and numbers. Another plate changed along with them would fail here.
     const left = LEFT_THE_FIRST_IMPORT
-    assert.ok(!FIRST_IMPORT.includes(left.id) && left.id in everything, 'the plate that left the list still has a record')
-    const before = kept.flatMap(line => line[0] === left.after ? [line, [left.id, left.kept]] : [line])
-    assert.equal(sha256(onePerLine(before)), FIRST_IMPORT_WAS.sha256, 'another plate of the first import than card 4 was changed')
-    assert.deepEqual({ plates: before.length, usable: FIRST_IMPORT_COUNTS.usable + 1, bytes: FIRST_IMPORT_COUNTS.bytes + left.kept.bytes },
-        { plates: FIRST_IMPORT_WAS.plates, usable: FIRST_IMPORT_WAS.usable, bytes: FIRST_IMPORT_WAS.bytes })
-    // And it left for the reason given: the record of card 4 is of another file now.
-    assert.notEqual(everything[left.id].scan.file, left.kept.file)
-    assert.notEqual(everything[left.id].picture.sha256, left.kept.sha256)
+    for (const { id } of left) assert.ok(!FIRST_IMPORT.includes(id) && id in everything, `${id}: a plate that left the list still has a record`)
+    const before = kept.flatMap(line => [line, ...left.filter(plate => plate.after === line[0]).map(plate => [plate.id, plate.kept])])
+    assert.equal(sha256(onePerLine(before)), FIRST_IMPORT_WAS.sha256, `another plate of the first import than ${left.map(plate => `card ${plate.id}`).join(', ')} was changed`)
+    const was = grade => left.filter(plate => plate.kept.grade === grade).length
+    assert.deepEqual({
+        plates: before.length,
+        good: FIRST_IMPORT_COUNTS.good + was('good'),
+        usable: FIRST_IMPORT_COUNTS.usable + was('usable'),
+        bytes: FIRST_IMPORT_COUNTS.bytes + left.reduce((sum, plate) => sum + plate.kept.bytes, 0),
+    }, { plates: FIRST_IMPORT_WAS.plates, good: FIRST_IMPORT_WAS.good, usable: FIRST_IMPORT_WAS.usable, bytes: FIRST_IMPORT_WAS.bytes })
+    // And each left for the reason given: its record is of another file now.
+    for (const { id, kept: had } of left) {
+        assert.notEqual(everything[id].scan.file, had.file, id)
+        assert.notEqual(everything[id].picture.sha256, had.sha256, id)
+    }
 })
 
 // ---- The plates found by the bird's name ----------------------------------------------------------
@@ -415,7 +425,7 @@ const olderNameProblems = (id, plate, ofThePage, line, entries) => {
 const CUT_ON_7_DECEMBER = ['173', '326', '413', '418', '443', '445', '528', '546', '564', '599', '615', '634', '639', '642', '681', '690']
 // The files that came on 10 Dec 2026, with the ground of the two years and with the page that speaks as the holder of
 // its file: their pictures were cut on that day, and what the table has of them that is not of 4 Dec is of 9 and 10 Dec.
-const CUT_ON_10_DECEMBER = ['448', '514']
+const CUT_ON_10_DECEMBER = ['273', '448', '514', '706']
 const nameProblems = (records, lines = decisions.species, entries = speciesEntries) => foundByName.flatMap(id => {
     const [plate, found] = [records[id], []]
     const ofThePage = (plate.read.name ?? []).filter(entry => entry.on === undefined && entry.in === undefined)
@@ -479,7 +489,7 @@ test('a plate found by the bird\'s name quotes its own page for the name of the 
 // lost the bird or kept a painted scene, and came into the pack later with an edit. The folder's README has
 // a section on them that names each by its bird and its card. The American Bittern's file is not one of
 // them: it is a wider scan of a plate of the first import, and the README has a section of its own on it.
-const cutLater = records => foundByName.filter(id => id !== LEFT_THE_FIRST_IMPORT.id && !(id in held) && records[id].edit !== undefined)
+const cutLater = records => foundByName.filter(id => id !== WIDER_SCAN && !(id in held) && records[id].edit !== undefined)
 const cutLaterProblems = (readme, records) => {
     const section = readme.replace(/\s+/g, ' ').match(/\*\*The files that were cut later, for an edit\.\*\*(.*?)What this section says of the nineteen/)?.[1]
     if (section === undefined) return ['the section "The files that were cut later, for an edit" is not in the folder\'s README']
@@ -3807,8 +3817,8 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     // The files that were found later by the bird's name, for birds that had no plate: every file of Wikimedia Commons
     // outside the first import but one, the wider scan of a plate that was in it (the American Bittern's), which is
     // held to the same rules and was cut a day later.
-    const forBirdsWithoutAPlate = foundByName.filter(id => id !== LEFT_THE_FIRST_IMPORT.id)
-    assert.equal(forBirdsWithoutAPlate.length, foundByName.length - 1, 'the plate that left the first import has no record of a file of Wikimedia Commons')
+    const forBirdsWithoutAPlate = foundByName.filter(id => id !== WIDER_SCAN)
+    assert.equal(forBirdsWithoutAPlate.length, foundByName.length - 1, 'the wider scan of a plate of the first import has no record of a file of Wikimedia Commons')
     // The pictures of the first nineteen of them were cut on 5 Dec 2026. The files that came after them, for plates
     // that enter the pack edited after the cut or are held back from the start, were cut on 7 Dec: no field of a
     // record holds the day of its cut, so those are named above, and a file that is added later is added to that list
