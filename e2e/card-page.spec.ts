@@ -835,6 +835,8 @@ const LONGEST_LABEL = LISTED
 // its language out of this list.
 const LEAST_LETTERS = 11
 const SMALLER: { [code: string]: { [width: number]: number } } = {
+  // "Wikipedia (englanniksi)"
+  fi: { 320: 10.25, 761: 10.5 },
 }
 const lettersOf = (code: string, width: number, letters: number, what: string) => {
   const smaller = SMALLER[code]?.[width]
