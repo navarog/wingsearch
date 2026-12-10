@@ -42,6 +42,11 @@ import { WORDS } from './words.directive'
 const WORD = 'zzyzxq'
 const PINK = '?ask=pink%20power'
 
+// The shell tells the address service when the cookie question is answered, and asks nothing else
+// of it, so the specs that draw the shell hand it a stand-in, as app.component.spec.ts does: the
+// service itself reads cookies, the router and Analytics, which those specs stand in for too.
+const addressToldOnly = () => ({ provide: ViewAddressService, useValue: jasmine.createSpyObj('ViewAddressService', ['answered']) })
+
 /** A page for the routes of the app's own table, in the place of the shell they name. */
 @Component({ standalone: false, template: '' })
 class PageComponent { }
@@ -76,6 +81,7 @@ describe('the rules question page behind its flag', () => {
           providers: [
             { provide: CookiesService, useValue: jasmine.createSpyObj('CookiesService', { getCookie: '', setCookie: undefined }) },
             { provide: AnalyticsService, useValue: analytics },
+            addressToldOnly(),
             {
               provide: CountService,
               useValue: jasmine.createSpyObj('CountService', ['visit', 'page'], { countsVisits: false, countsViews: false }),
@@ -314,6 +320,7 @@ describe('the rules question page behind its flag', () => {
           providers: [
             { provide: CookiesService, useValue: jasmine.createSpyObj('CookiesService', { getCookie: '', setCookie: undefined }) },
             { provide: AnalyticsService, useValue: analytics },
+            addressToldOnly(),
             { provide: CountService, useValue: count },
             { provide: TranslatePipe, useValue: { transform: (text: string) => text } },
           ],
