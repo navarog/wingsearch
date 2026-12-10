@@ -17,10 +17,18 @@ export const NEAR_THE_SCREEN = '100% 0px'
  * about twenty times as large, so a card of the list waits for its picture until it is near.
  *
  * One observer for every card: a list can hold some eight hundred of them.
+ *
+ * The observer speaks a frame or more after a card is drawn. A card that is near already when it
+ * is drawn, as the cards of the first screen are, does not wait for that: the service once looks
+ * where the new cards stand, when they are all in the page, and tells those that are near in the
+ * turn they were drawn in. So the first screen's pictures are asked for when they always were,
+ * with the rest of what the page draws, and only a card that is far is left to the observer.
  */
 @Injectable({ providedIn: 'root' })
 export class NearScreen {
   private readonly waiting = new Map<Element, () => void>()
+  /** The cards that were drawn in this turn and have not been looked at yet. */
+  private fresh: Element[] = []
   private observer: IntersectionObserver | null = null
 
   constructor() {
@@ -43,8 +51,23 @@ export class NearScreen {
         if (entry.isIntersecting) this.arrive(entry.target)
     }, { rootMargin: NEAR_THE_SCREEN })
     this.waiting.set(element, near)
-    this.observer.observe(element)
+    // A list draws its cards many at a time: one look for all of them, once this turn has drawn them.
+    if (this.fresh.push(element) === 1) queueMicrotask(() => this.look())
     return () => this.forget(element)
+  }
+
+  /**
+   * Where the cards of this turn stand, read once for all of them. A card within a window's height
+   * of the window is told now; any other, and one that has no place in the page yet, is the observer's.
+   */
+  private look() {
+    const height = window.innerHeight
+    const boxes = this.fresh.splice(0).filter(element => this.waiting.has(element))
+      .map(element => [element, element.getBoundingClientRect()] as const)
+    for (const [element, box] of boxes) {
+      if ((box.width > 0 || box.height > 0) && box.bottom > -height && box.top < 2 * height) this.arrive(element)
+      else this.observer.observe(element)
+    }
   }
 
   private arrive(element: Element) {

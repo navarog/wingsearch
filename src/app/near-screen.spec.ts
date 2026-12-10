@@ -25,10 +25,12 @@ const frames = (count: number) => new Promise<void>(resolve => {
 })
 
 // A card of the list asks for its bird's picture when the card comes near the screen. These run
-// with the browser's own observer, in a page made tall enough to have a place that is far away.
-// The specs' page is a frame inside the test runner's page, and a browser counts nothing of a frame
-// as near that the frame's own edge cuts off: here a card is near when it is in sight. That a card
-// up to a window's height away counts as near is held on the built site (e2e/near-screen.spec.ts).
+// in a page made tall enough to have a place that is far away. A card that is drawn is looked at
+// once, by where it stands: within a window's height of the window it is near. A card that was far
+// then is told by the browser's own observer when the page is scrolled. The specs' page is a frame
+// inside the test runner's page, and the observer counts nothing of a frame as near that the
+// frame's own edge cuts off: after a scroll a card is near here when it is in sight. That a scroll
+// brings the cards up to a window's height away is held on the built site (e2e/near-screen.spec.ts).
 describe('a card of the list and its bird\'s picture', () => {
   let spacer: HTMLElement
   let made: HTMLElement[]
@@ -76,6 +78,45 @@ describe('a card of the list and its bird\'s picture', () => {
       window.scrollTo(0, 0)
       await frames(5)
       expect(told).toBe(1)
+    })
+
+    it('tells a card that is drawn within a window\'s height below the window, at once and without the observer', async () => {
+      let told = 0
+      // Out of sight, and nearer than a window's height: the card's top is 1.6 windows down the page.
+      nearScreen.watch(boxAt(1.6), () => told++)
+      expect(told).toBe(0)
+
+      // In the turn the card was drawn in: no frame has passed.
+      await Promise.resolve()
+      expect(told).toBe(1)
+      expect(window.scrollY).toBe(0)
+      await frames(5)
+      expect(told).toBe(1)
+    })
+
+    it('leaves a card that is drawn just past a window\'s height below the window to wait', async () => {
+      let told = 0
+      nearScreen.watch(boxAt(2.1), () => told++)
+      await frames(5)
+      expect(told).toBe(0)
+
+      window.scrollTo(0, window.innerHeight * 1.8)
+      await until(() => told === 1, 'the card to be told that it is near')
+    })
+
+    it('looks once at the cards that are drawn together, and tells the near ones in the order they were drawn', async () => {
+      const told: string[] = []
+      const measured = spyOn(Element.prototype, 'getBoundingClientRect').and.callThrough()
+      nearScreen.watch(boxAt(0.1), () => told.push('first'))
+      nearScreen.watch(boxAt(6), () => told.push('far'))
+      nearScreen.watch(boxAt(1.2), () => told.push('third'))
+      const gone = nearScreen.watch(boxAt(0.5), () => told.push('gone'))
+      gone()
+
+      await Promise.resolve()
+      expect(told).toEqual(['first', 'third'])
+      // One reading for each card that still waits, all in the one look.
+      expect(measured).toHaveBeenCalledTimes(3)
     })
 
     it('tells a card that is far down the page nothing until the page is scrolled to it', async () => {
@@ -171,11 +212,14 @@ describe('a card of the list and its bird\'s picture', () => {
         await shown(fixture, `assets/cards/birds-plates/${bird.id}.webp`)
       })
 
-      it(`of a ${kind} in the list's first screen paints its bird without a scroll`, async () => {
+      it(`of a ${kind} in the list's first screen paints its bird in the turn it is drawn in, without a scroll`, async () => {
         const bird = card(name)
         const fixture = draw(component, bird, 0.3, true)
 
-        await shown(fixture, `assets/cards/birds-plates/${bird.id}.webp`)
+        // No frame and no timer has passed: the first screen's pictures are asked for with the rest of what the page draws.
+        await Promise.resolve()
+        fixture.detectChanges()
+        expect(art(fixture.nativeElement)).toContain(`assets/cards/birds-plates/${bird.id}.webp`)
         expect(window.scrollY).toBe(0)
       })
 
