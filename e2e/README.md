@@ -310,7 +310,16 @@ Every file of it is made by `scripts/images/pwa-icons.mjs` from one drawing, `sc
 So the test takes each file of the build as this browser decodes it (each icon, and each of the three pictures of `favicon.ico` as a file of its own) and the drawing as this browser draws it,
 and compares the two pixel for pixel.
 A browser smooths an edge in coarse steps, so it draws the drawing eight times as wide and a pixel is the average of its finer pixels; no channel of any pixel may then be more than 24 of 255 away.
+An icon of the installed app stands on the drawing's ground.
+The tab's icon has no ground: its three pictures are the drawing's shapes on nothing, with an outline about them that the script draws.
+So for those the browser draws the outline as well,
+each shape once more under the shapes with its line made wider and round joins,
+and the file and the browser's drawing are each laid on a light ground and on a dark one,
+which stand for a tab strip,
+before they are compared.
+Each of the three has to be clear in its four corners and over a third of its pixels.
 As a control it holds the same files against the drawing with its eye a quarter of a pixel off, without its beak and with its wing in the body's colour, and each has to be found.
+In each of the three pictures of the tab's icon, on the dark ground, it does the same without the outline and with an outline a quarter wider.
 It reads the files from the build's folder and asks the server for nothing:
 where a context has a route,
 as every test's has,
