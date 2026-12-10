@@ -5594,9 +5594,6 @@
     "Historical plates": {
       "Translated": "Historische Bildtafeln"
     },
-    "These pictures are plates from old bird books, all in the public domain. Open a bird to see its plate whole, with its credit under it.": {
-      "Translated": "Diese Bilder sind Tafeln aus alten Vogelb\u00fcchern und alle gemeinfrei. \u00d6ffne einen Vogel, um seine Tafel ganz zu sehen; der Nachweis steht darunter."
-    },
     "{plates} of the {birds} birds have a plate. The others keep their silhouette.": {
       "Translated": "{plates} der {birds} V\u00f6gel haben eine Tafel. Die anderen behalten ihre Silhouette."
     },
@@ -6222,15 +6219,6 @@
       "Translated": null
     },
     "What was measured:": {
-      "Translated": null
-    },
-    "Adapted (cut to the card) from a scan by {author} under {licence}.": {
-      "Translated": null
-    },
-    "This cut picture is offered under the same licence.": {
-      "Translated": null
-    },
-    "Where the page of a scan states a licence that asks for credit, the credit names the licence, with a link to its text, and whom the licence asks to be named. Such a picture is an adapted one: it was cut to the card from the scan, and nothing in it was redrawn, recoloured, flipped or retouched.": {
       "Translated": null
     },
     "Fan art": {
@@ -6986,9 +6974,6 @@
     "Birds of Canada": {
       "Translated": null
     },
-    "The bird pictures are plates from old bird books, all in the public domain. Each was cut to the card from a scan. On some, this site cut the plate again, took away a frame or a painted background, or softened a cut edge; the credit of such a plate says so. Where a background was taken away, a program marked the bird's outline and plain code removed the rest. Nothing was drawn, filled, repainted, recoloured or mirrored.": {
-      "Translated": null
-    },
     "Loading\u2026": {
       "Translated": null
     },
@@ -7242,6 +7227,39 @@
       "Translated": null
     },
     "Card names and texts come from the printed edition where one exists. Everything else is machine translation. Open a card: its {mark} says which texts.": {
+      "Translated": null
+    },
+    "These pictures are plates from old bird books and, where a credit says so, newer pictures by their makers, each in the public domain or under a free licence that its credit names. Open a bird to see its picture whole, with its credit under it.": {
+      "Translated": null
+    },
+    "The bird pictures are plates from old bird books and, where a credit says so, newer pictures by their makers, each in the public domain or under a free licence that its credit names. Each was cut to the card from the scan or the picture its credit links to. On some, this site cut the plate again, took away a frame or a painted background, or softened a cut edge; the credit of such a plate says so. Where a background was taken away, a program marked the bird's outline and plain code removed the rest. Nothing was drawn, filled, repainted, recoloured or mirrored.": {
+      "Translated": null
+    },
+    "Public domain: its maker waived all rights in it (CC0 1.0)": {
+      "Translated": null
+    },
+    "Adapted ({what}) from a scan by {author} under {licence}.": {
+      "Translated": null
+    },
+    "Adapted ({what}) from \"{title}\", a scan by {author}, under {licence}.": {
+      "Translated": null
+    },
+    "Adapted ({what}) from a picture by {author} under {licence}.": {
+      "Translated": null
+    },
+    "Adapted ({what}) from \"{title}\", a picture by {author}, under {licence}.": {
+      "Translated": null
+    },
+    "cut to the card": {
+      "Translated": null
+    },
+    "painted scene removed": {
+      "Translated": null
+    },
+    "This adapted picture is offered under {licence}.": {
+      "Translated": null
+    },
+    "Where the page of a scan or of a picture states a licence that asks for credit, the credit names the licence, with a link to its text, whom the licence asks to be named, and the title where the page gives one. Such a picture is an adapted one: it was cut to the card, and its credit says what else this site did to it. Nothing in it was drawn, filled, repainted, recoloured or mirrored. Where the licence is a ShareAlike licence, this site offers its adapted picture under the licence that the credit names for it, and nothing else of the site changes licence with it.": {
       "Translated": null
     },
     "All texts in this language as a spreadsheet": {

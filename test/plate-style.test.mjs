@@ -118,7 +118,6 @@ const problems = ({ records, held, credits, pack, masks }) => {
                 found.push(`${id}: "edit.ops": ${op.op} is not an operation of a ${edit.outcome}`)
         }
         if (same(edit.picture, plate.picture)) found.push(`${id}: "edit.picture" is the cutter's picture: an edit that changes nothing is no edit`)
-        if (plate.licence !== undefined) found.push(`${id}: a plate whose scan is under a licence that asks for credit is not edited`)
 
         // The credit: the tool's words for the operations, in the tool's order, in the record and on the site.
         const words = wordsOf(ops)
@@ -226,16 +225,25 @@ test('a planted fault is found: a picture without its edit, another picture, a m
     planted(({ credits }) => { delete credits[first].edited }, new RegExp(`^${first}: the credit does not say that the plate was edited`, 'm'))
     planted(({ credits }) => { credits[unedited].edited = ['edges softened'] }, new RegExp(`^${unedited}: the credit says that the plate was edited, and the record has no "edit"`, 'm'))
     planted(({ records }) => { records[first].edit.ops.unshift({ op: 'remove-frame', box: [0, 0, 10, 10] }) }, new RegExp(`^${first}: "edit.credit" is `, 'm'))
-    // What the pack does not take: a change of colour, an outcome that makes no picture, an edit on a licensed plate.
+    // What the pack does not take: a change of colour, an outcome that makes no picture.
     planted(({ records }) => { records[first].edit.ops.push({ op: 'levels', white: [240, 236, 220] }) }, new RegExp(`^${first}: "edit.ops" has a levels operation`, 'm'))
     planted(({ records }) => { records[first].edit.outcome = 'no-change' }, new RegExp(`^${first}: "edit.outcome" is no-change`, 'm'))
     planted(({ records }) => { records[first].edit.checks = {} }, new RegExp(`^${first}: "edit" has checks, which is no part of an edit`, 'm'))
+    // A plate under a licence that asks for credit may be edited as any other may (since 9 December 2026): the
+    // rules above hold it like every edited plate, and a change of colour is found on it too.
     assert.ok(licensed, 'no plate of the pack is under a licence')
-    planted(({ records, pack, credits }) => {
+    const asEdited = ({ records, pack, credits }) => {
         records[licensed].edit = structuredClone(records[first].edit)
+        for (const mask of Object.values(records[licensed].edit.masks ?? {})) mask.file = mask.file.replace(/^\d+\./, `${licensed}.`)
         pack[licensed] = records[licensed].edit.picture
         credits[licensed].edited = credits[first].edited
-    }, new RegExp(`^${licensed}: a plate whose scan is under a licence that asks for credit is not edited`, 'm'))
+    }
+    const withALicence = structuredClone(now)
+    asEdited(withALicence)
+    assert.deepEqual(problems(withALicence).filter(line => line.startsWith(`${licensed}: `) && !/scripts\/plates\/style\/masks/.test(line)), [],
+        'an edit beside a licence is a fault to this test')
+    planted(state => { asEdited(state); state.records[licensed].edit.ops.push({ op: 'levels', white: [240, 236, 220] }) },
+        new RegExp(`^${licensed}: "edit.ops" has a levels operation`, 'm'))
 })
 
 // ---- The import, which writes the credit -------------------------------------------------------------
@@ -285,10 +293,19 @@ test('the import takes an edited plate, writes what was done into its credit, an
     refused(record => { record.edit.outcome = 'hold' }, new RegExp(`^${id} [^\\n]*"edit\\.outcome"`, 'm'))
     refused(record => { delete record.edit.why }, new RegExp(`^${id} [^\\n]*"edit\\.why"`, 'm'))
     refused(record => { record.edit.masks = { bird: { file: 'bird.png', sha256: 'none' } } }, new RegExp(`^${id} [^\\n]*"edit\\.masks"`, 'm'))
-    // A plate whose scan is under a licence says in its credit that its picture was cut to the card, and nothing else.
+    // A plate under a licence that asks for credit is edited as any other is: the import takes this plate's edit on
+    // a licensed plate's record, with the edited picture as the pack's file, and writes what was done into its credit,
+    // which the site says in the licence's own line. A change of colour is refused on it as on every plate.
     const licensed = Object.keys(now.records).find(key => now.records[key].licence && now.pack[key])
-    const run = importOf({ [licensed]: { ...now.records[licensed], edit: { ...plate.edit, masks: {}, prompts: {} } } })
-    assert.match(run.stderr, new RegExp(`^${licensed} [^\\n]*"edit": a plate whose scan is under a licence that asks for credit is not edited`, 'm'))
+    const masks = Object.fromEntries(Object.entries(plate.edit.masks ?? {}).map(([name, mask]) => [name, { ...mask, file: mask.file.replace(/^\d+\./, `${licensed}.`) }]))
+    const underLicence = { ...now.records[licensed], edit: { ...structuredClone(plate.edit), masks, picture: now.records[licensed].picture } }
+    const taken = importOf({ [licensed]: underLicence }, { mode: [] })
+    assert.equal(taken.status, 0, taken.stderr)
+    assert.deepEqual(taken.written[licensed].edited, wordsOf(plate.edit.ops))
+    assert.deepEqual(taken.written[licensed].licence, now.credits[licensed].licence, 'the licence\'s entry is what it was')
+    const recoloured = structuredClone(underLicence)
+    recoloured.edit.ops.push({ op: 'levels', white: [240, 236, 220] })
+    assert.match(importOf({ [licensed]: recoloured }).stderr, new RegExp(`^${licensed} [^\\n]*"edit\\.ops": [^\\n]*levels`, 'm'))
 })
 
 // ---- The tool ----------------------------------------------------------------------------------------
@@ -415,12 +432,13 @@ test('what the list of all credits says about the edited plates is true of them'
     const done = Object.fromEntries(edited.map(id => [id, wordsOf(now.records[id].edit.ops)]))
     assert.ok(edited.length > 0, 'the list speaks of edited plates, and the pack has none')
 
-    // "Each was cut to the card from a scan. On some, this site cut the plate again, took away a
-    // frame or a painted background, or softened a cut edge; the credit of such a plate says so."
+    // "Each was cut to the card from the scan or the picture its credit links to. On some, this site
+    // cut the plate again, took away a frame or a painted background, or softened a cut edge; the
+    // credit of such a plate says so."
     // The four words a credit can add are the four things the sentence names, and each is true of
     // a plate. A plate that was only cut again is one of them: until the sentence named a new cut,
     // every edited plate had to have one of the other three.
-    says('Each was cut to the card from a scan. On some, this site cut the plate again, took away a frame or a painted background, '
+    says('Each was cut to the card from the scan or the picture its credit links to. On some, this site cut the plate again, took away a frame or a painted background, '
         + 'or softened a cut edge; the credit of such a plate says so.')
     const named = ['recut', 'frame removed', 'background removed', 'edges softened']
     assert.deepEqual(named, WORDS.map(([words]) => words), 'the list names other things than a credit can say')
