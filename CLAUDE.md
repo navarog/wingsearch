@@ -2340,6 +2340,11 @@ as it does in a taller window,
 where the list's own box is in view and is the anchor (its tiles are no anchor, for a reload's sake: `display.component.scss`).
 The new cards are where the footer was and the footer is under them.
 In a window lower than the footer the first of the new cards begin above the window's top, by what the footer is taller than the window.
+**What it costs**: while nothing but the footer is in view and the page is not at its end, the page no longer follows a change of height above the footer.
+One such change was found: the cookie question leaving the search form when the footer's "Cookie settings" is pressed before the question is answered.
+The footer then goes up in the window by what the page lacked to its end, where it used to stay in its place.
+That is at most what the footer is taller than the window (100px where the page was 100px short of its end at 390×700).
+With the page at its end, or with part of the list in view, nothing differs, and a phone turned on its side ends where it ended.
 **Whatever the shell's template puts under the list is covered by that rule; a thing put under the list in another way needs the same.**
 `e2e/list-end.spec.ts` holds both points.
 
