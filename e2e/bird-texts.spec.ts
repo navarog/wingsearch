@@ -54,6 +54,15 @@ const SENTENCES = {
 }
 
 const side = (page: Page) => page.locator('app-bird-side')
+/**
+ * The part as the page holds it, without the line the site puts after it: that line is the site's and no
+ * text of the part, and it says its own language once the language has its words.
+ */
+const partAsDrawn = (page: Page) => side(page).evaluate(part => {
+  const copy = part.cloneNode(true) as Element
+  copy.querySelectorAll(':scope > app-correct-page').forEach(line => line.remove())
+  return copy.innerHTML
+})
 const note = (page: Page) => side(page).locator('app-bird-texts-note')
 const mark = (page: Page) => note(page).locator('.texts-mark')
 const box = (page: Page) => note(page).locator('.texts-box')
@@ -191,15 +200,15 @@ test('a bird the language has no texts of, and the English site, ask for nothing
   await answered(context, baseURL)
   // English first: the part as every visitor has it today.
   await open(page, WITHOUT.id, false)
-  const passed = await side(page).evaluate(part => part.innerHTML)
+  const passed = await partAsDrawn(page)
   await open(page, THREE[0].id, false)
-  const swan = await side(page).evaluate(part => part.innerHTML)
+  const swan = await partAsDrawn(page)
 
   await reads(context, baseURL, MADE())
   await open(page, WITHOUT.id, false)
   expect(await page.evaluate(() => document.documentElement.lang)).toBe(IN_PLACE_OF)
   await page.waitForLoadState('networkidle')
-  expect(await side(page).evaluate(part => part.innerHTML), 'the part of a bird without texts, in the language').toBe(passed)
+  expect(await partAsDrawn(page), 'the part of a bird without texts, in the language').toBe(passed)
   await expect(note(page)).toHaveCount(0)
   expect(guard.requests.filter(url => ANY_TEXTS_FILE.test(url))).toEqual([])
 
@@ -208,7 +217,7 @@ test('a bird the language has no texts of, and the English site, ask for nothing
   await open(page, THREE[0].id, false)
   await page.waitForLoadState('networkidle')
   expect(await page.evaluate(() => document.documentElement.lang)).toBe('en')
-  expect(await side(page).evaluate(part => part.innerHTML)).toBe(swan)
+  expect(await partAsDrawn(page)).toBe(swan)
   expect(guard.requests.filter(url => ANY_TEXTS_FILE.test(url))).toEqual([])
 })
 

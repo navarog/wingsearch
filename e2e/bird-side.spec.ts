@@ -1256,7 +1256,11 @@ test('in a language of the site that has no texts of the part, the part stays En
   await expect(side(page).locator('#lead h2')).toHaveText(title)
   // Nothing of the part says another language but a fixed word the language has, the part has no mark of a
   // translation at its head, and no file of texts was asked for.
-  expect(await side(page).locator('[lang]').evaluateAll(all => all.filter(el => !el.hasAttribute('data-label')).map(el => el.outerHTML.slice(0, 80)))).toEqual([])
+  // (The line the site puts after the part is no text of the part: it says its own language once the language has its words.)
+  const marked = await side(page).locator('[lang]').evaluateAll(all => all
+    .filter(el => !el.hasAttribute('data-label') && !el.closest('app-correct-page'))
+    .map(el => el.outerHTML.slice(0, 80)))
+  expect(marked).toEqual([])
   await expect(side(page).locator('app-bird-texts-note')).toHaveCount(0)
   await page.waitForLoadState('networkidle')
   expect(guard.requests.filter(url => /\/bird-texts\//.test(url))).toEqual([])
