@@ -88,6 +88,10 @@ const NOT_WORDS = {
   'it is not one piece of a page': 'why a map of recorded sightings is not drawn, said in the console to whoever keeps the site',
   'it holds a link, a button or a picture': 'why a map of recorded sightings is not drawn, said in the console, as above',
   'an id of it is an id of the part about the bird': 'why a map of recorded sightings is not drawn, said in the console, as above',
+  'Translated bird pages': 'the name of a parameter of a language file, which names the birds whose part has texts in the language '
+    + '(HAS_PAGES in scripts/i18n/pages.mjs): never shown',
+  'The bird': 'the name of the part about the bird as the form for a better translation is told it, on GitHub, where the form is '
+    + 'English: part of an address, never shown. (On the page the words are the part\'s own, a fixed word that is a row of the sheet.)',
 };
 
 // Files of src/app that hold no text of the interface, each with its reason. They are not read.

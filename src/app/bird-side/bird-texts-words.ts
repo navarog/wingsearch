@@ -5,7 +5,7 @@ import type { Phrases } from '../phrase'
  * box behind the small mark at the part's head. The mark's name and the two buttons of the box are
  * the words of the note on a card's texts (`LANGUAGE_WORDS` in language-words.ts).
  *
- * Each is a row of the `Other` sheets, which scripts/bird-side/add-strings.py adds from this file.
+ * Each is a row of the `Other` sheets, which scripts/i18n/add-page-strings.py adds from this file.
  * The file imports nothing but a type, which is gone before the file runs, so that the script and
  * the data tests can read it as it is; `satisfies Phrases` says that every string of the table is a
  * text handed to the lookup.

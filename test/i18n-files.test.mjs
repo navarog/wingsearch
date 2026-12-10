@@ -1146,13 +1146,16 @@ test('a pages memory over the cap is refused whole', t => {
 })
 
 test('the builder writes a file a bird, the same bytes twice, and the language file names the birds', async t => {
-  const birds = [...new Set([plainFact.bird, taggedFact.bird, aPlace.bird])]
-  const some = withBirds(t, [...birds, ...allPages.filter(bird => !birds.includes(bird)).slice(0, 2)])
+  // The birds of three texts, a bird that has one line of its own, and a bird none of whose texts has a line.
+  const [lone, without] = allPages.filter(bird => ![plainFact.bird, taggedFact.bird, aPlace.bird].includes(bird))
+  const birds = [...new Set([plainFact.bird, taggedFact.bird, aPlace.bird]), lone]
+  const some = withBirds(t, [...birds, without])
   const folder = scratch(t)
   const memories = path.join(folder, 'tm'), out = path.join(folder, 'pages'), files = path.join(folder, 'language')
   fs.mkdirSync(memories)
   fs.writeFileSync(path.join(memories, 'zz.jsonl'), memoryOf([{ kind: 'name', en: first, t: 'Zzz Name', ...machine }]).text())
-  const lines = [lineFor(plainFact, { t: 'Zzz', ...machine }), lineFor(taggedFact, { t: zzz(taggedFact), ...machine }), lineFor(aPlace, { t: 'Zzz Ort', ...naturalEarth })]
+  const lines = [lineFor(lone.texts.find(text => canHaveALine(text, lone)), { ctx: lone.cards[0], t: 'Zzz allein', ...machine }),
+    lineFor(plainFact, { t: 'Zzz', ...machine }), lineFor(taggedFact, { t: zzz(taggedFact), ...machine }), lineFor(aPlace, { t: 'Zzz Ort', ...naturalEarth })]
   const write = rows => fs.writeFileSync(path.join(memories, 'zz.pages.jsonl'), pagesMemoryOf(rows).text())
   const builds = (options = {}) => runPages({ at: some, memories, out, ...options })
   const built = () => fs.existsSync(path.join(out, 'zz')) ? fs.readdirSync(path.join(out, 'zz')).sort() : []
@@ -1207,11 +1210,11 @@ test('the builder writes a file a bird, the same bytes twice, and the language f
   })
   await t.test('a bird whose texts have no line any more: its file goes, and its name with it', () => {
     write(lines.slice(1))
-    const stale = path.relative(root, path.join(out, 'zz', `${plainFact.bird.slug}.json`))
-    const gone = birds.filter(bird => !lines.slice(1).some(line => bird.texts.some(text => text.en === line.en)))
-    assert.deepEqual(builds({ check: true }).zz.differs.filter(name => name.startsWith(stale)).length, gone.includes(plainFact.bird) ? 1 : 0)
+    const stale = path.relative(root, path.join(out, 'zz', `${lone.slug}.json`))
+    assert.deepEqual(builds({ check: true }).zz.differs, [`${stale} (no pages memory builds it)`])
+    assert.equal(fs.existsSync(path.join(out, 'zz', `${lone.slug}.json`)), true, 'a check takes nothing away')
     builds()
-    assert.deepEqual(built(), birds.filter(bird => !gone.includes(bird)).map(bird => `${bird.slug}.json`).sort())
+    assert.deepEqual(built(), birds.filter(bird => bird !== lone).map(bird => `${bird.slug}.json`).sort())
     language()
     assert.deepEqual([...parameters()[HAS_PAGES].Value].sort(), built().map(name => name.slice(0, -'.json'.length)))
   })
