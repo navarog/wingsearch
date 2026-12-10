@@ -27,9 +27,10 @@ import re
 
 from sightings_read import Broken
 
-# The word GBIF's record gives a download that is finished and can be read. It was written here from memory
-# of GBIF's service and has not been read in GBIF's documents: if a finished download's record says another
-# word, this is the one line to change, and the sentence that stops the command prints the word the record has.
+# The word GBIF's record gives a download that is finished and can be read. It was read in the records of
+# finished downloads on 9 December 2026 (it had been written here from memory before that). If a finished
+# download's record says another word, this is the one line to change, and the sentence that stops the
+# command prints the word the record has.
 FINISHED = 'SUCCEEDED'
 
 # The licences a download of the request can state (the strictest among its datasets), each with the name a
@@ -165,10 +166,12 @@ def held_to(sql, ebird_counted):
     return said
 
 
-def read_meta(path, counts=None, ebird_counted=True):
+def read_meta(path, counts=None, ebird_counted=True, maps=True):
     """The download as its own record states it, held to what a credit needs.
 
     path: the record (`gbif-<key>.meta.json`). counts: the file of counts, whose name has to hold the same key.
+    maps: whether a map can be drawn from the file. From a table without squares none can, so nothing a map
+    says rests on its request: the request is then not held to a map's words (held_to), and the report says so.
     Gives {'key', 'doi', 'date', 'created', 'licence', 'licence_address', 'total_records', 'datasets',
            'request': [lines for the report]}; raises Broken with one plain sentence."""
     name = os.path.basename(path)
@@ -215,7 +218,8 @@ def read_meta(path, counts=None, ebird_counted=True):
         raise Broken('The download\'s own record (%s) does not hold the request (`request.sql`), so the maps\' heading ("since %d") '
                      'and what they say of eBird\'s records cannot be held to it: a run without the record states the download '
                      'with --date, --doi and --licence.' % (name, SINCE))
-    asked = held_to(sql, ebird_counted)
+    asked = held_to(sql, ebird_counted) if maps else [
+        'The request was not held to the words of a map (the first year, eBird\'s records): the table has no squares, and no map is drawn from it.']
     return {'key': key, 'doi': doi, 'date': date, 'created': doc['created'].strip(), 'licence': licence[0], 'licence_address': licence[1],
             'total_records': doc.get('totalRecords'), 'datasets': doc.get('numberDatasets'), 'request': asked}
 

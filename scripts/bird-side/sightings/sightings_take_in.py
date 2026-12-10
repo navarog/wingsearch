@@ -11,8 +11,8 @@ the birds (birds.tsv) and, for each bird that gets a map, the bird's record (<bi
 page (<bird>.html). This tool decides nothing about a bird. It
 
   1. holds every record and its piece to the rule (sightings_site.problems_of): a record of a download and
-     not of made-up counts, which names the file of counts, the DOI, the date and the licence; a bird that is
-     a card of the site; a piece that the record makes again, byte for byte, with the map of the repository;
+     not of made-up counts, which names the file of counts, the DOI, the date and the licence (of every file,
+     where the lines came from several files read as one); a bird that is a card of the site; a piece that the record makes again, byte for byte, with the map of the repository;
      every text accounted for; markup the site lets in; no line drawn but the coast's;
   2. holds the run to being whole: every bird its table gives a map has its record, and no record is there
      without its line; and all the records to one download;
@@ -152,10 +152,10 @@ def plan(entries, site):
 
 
 def manifest(files, entries):
-    first = entries[0][0] if entries else None
     return sightings_site.as_json({
         'about': sightings_site.ABOUT_MANIFEST,
-        'download': {key: first.get(key) for key in sightings_site.ONE_DOWNLOAD} if first else None,
+        # the download the maps rest on; and, where the lines came from several files read as one, every further one
+        'download': sightings_site.listed_download([entry[0] for entry in entries]),
         'birds': len(entries),
         'files': {rel: sha256(files[rel]) for rel in sorted(files)},
     }).encode('utf-8')

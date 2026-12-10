@@ -50,10 +50,11 @@ _made = {}
 
 
 def run_the_tool(counts, out, *more):
-    """A run of sightings.py for every card; gives what it printed."""
+    """A run of sightings.py for every card, on a file of counts or on several read as one; gives what it printed."""
     said = io.StringIO()
+    files = [counts] if isinstance(counts, str) else list(counts)
     with contextlib.redirect_stdout(said), contextlib.redirect_stderr(said):
-        code = sightings.main([counts, '--keys', T.KEYS, '--map', T.MAP, '--out', out, '--cards', 'all', '--index', PARTS_INDEX] + list(more))
+        code = sightings.main(files + ['--keys', T.KEYS, '--map', T.MAP, '--out', out, '--cards', 'all', '--index', PARTS_INDEX] + list(more))
     assert code == 0, said.getvalue()
     return said.getvalue()
 
@@ -86,6 +87,27 @@ def a_copy(run=None):
     to = os.path.join(T.scratch(), 'run')
     shutil.copytree(run or a_run(), to)
     return to
+
+
+REGION = 'mainland Australia and Tasmania'
+FILED = 'records filed under T. guttata, Australia only'
+SECOND = {'key': '0005678-261209123456789', 'doi': '10.15468/dl.xyz789', 'licence': 'http://creativecommons.org/licenses/by/4.0/legalcode'}
+SEVEN = ('acorn-woodpecker', 'australian-zebra-finch', 'coopers-hawk', 'red-cockaded-woodpecker', 'red-crossbill', 'sri-lanka-frogmouth',
+         'swainsons-hawk')
+
+
+def a_run_of_two():
+    """A run on two downloads read as one, whose keys are codes: the file of a full request and the file of a request
+    that follows it (made_up.py: codes, follow-up), each under a download's name and with a record of its own. One
+    bird's lines lie in both files, one bird's in the second alone, and one bird's name is joined for a region alone."""
+    if 'two' not in _made:
+        first = T.a_download_of(T.made('codes'), T.KEY, T.META['doi'], T.META['license'])
+        second = T.a_download_of(T.made('follow-up'), SECOND['key'], SECOND['doi'], SECOND['licence'], created='2026-12-09T08:00:00.000+00:00')
+        out = os.path.join(T.scratch(), 'run')
+        run_the_tool([first, second], out)
+        _made['two'] = out
+        _made['two-files'] = (first, second)
+    return _made['two']
 
 
 def a_made_up_run():
@@ -281,7 +303,8 @@ class TheWayIn(unittest.TestCase):
                                 ('doi', 'does not name the download by its DOI (`doi`)'),
                                 ('licence', 'does not name the licence the download states (`licence`)'),
                                 ('date', 'does not say the day of the download (`date`)'),
-                                ('keys', 'does not say under which keys the bird\'s lines were asked (`keys`)')):
+                                ('keys', 'does not say which keys the file of counts gave for the bird\'s lines (`keys`: each a code or a number, as text)'),
+                                ('names', 'does not say which names the bird\'s lines came under (`names`)')):
             for how in (lambda r: r.pop(field), lambda r: r.update({field: None})):
                 run = a_copy()
                 change(run, 'swainsons-hawk', how)
@@ -293,6 +316,23 @@ class TheWayIn(unittest.TestCase):
             run = a_copy()
             change(run, 'swainsons-hawk', lambda r: r.update({field: value}))
             self.refused(run, 'swainsons-hawk: ', sentence)
+        # the keys are what the file gave, as text: a download's key is a code, and a number is written as text too
+        with open(os.path.join(a_run(), 'swainsons-hawk.json'), encoding='utf-8') as f:
+            record = json.load(f)
+        number = next(c['keys'] for c in sightings_read.read_keys(T.KEYS)[0] if c['scientific'] == 'Buteo swainsoni')
+        self.assertEqual((record['keys'], record['names']), ([str(k) for k in number], ['Buteo swainsoni']))
+        for keys, names, sentence in (([2480487], None, 'does not say which keys the file of counts gave'),
+                                      (['a key with spaces'], None, 'does not say which keys the file of counts gave'),
+                                      (None, ['Buteo swainsoni', 7], 'does not say which names the bird\'s lines came under'),
+                                      ([], [], 'names neither a key nor a name of the bird\'s lines (`keys`, `names`)')):
+            run = a_copy()
+            change(run, 'swainsons-hawk', lambda r: r.update({k: v for k, v in (('keys', keys), ('names', names)) if v is not None}))
+            self.refused(run, 'swainsons-hawk: the record ' + sentence)
+        for keys, names in ((['2XY9', 'N7TQ'], ['Buteo swainsoni']), ([], ['Buteo swainsoni']), (['2XY9'], [])):
+            run = a_copy()
+            change(run, 'swainsons-hawk', lambda r: r.update(keys=keys, names=names))
+            code, said = take_in(run, '--into', T.scratch())
+            self.assertEqual(code, 0, said)
 
     def test_a_piece_has_to_be_what_its_record_makes_byte_for_byte(self):
         run = a_copy()
@@ -353,6 +393,99 @@ class TheWayIn(unittest.TestCase):
             shutil.copy(os.path.join(other, 'swainsons-hawk' + ext), os.path.join(run, 'swainsons-hawk' + ext))
         said = self.refused(run, 'the records do not name one download: `doi` is "10.15468/dl.abc123" in some and "10.15468/dl.zzz999"')
         self.assertEqual(said.count('\n'), 2, said)                 # and nothing else is said against them
+
+    def test_a_run_of_two_files_read_as_one_names_both_downloads(self):
+        run, into = a_run_of_two(), T.scratch()
+        code, said = take_in(run, '--into', into)
+        self.assertEqual(code, 0, said)
+        self.assertIn('the run names 747 cards and gives 7 of them a map', said)
+        self.assertIn('new (7): %s' % ', '.join(SEVEN), said)
+        files = files_in(into)
+        first, second = _made['two-files']
+        also = [{'file_sha256': sightings_read.sha256_of(second), 'doi': SECOND['doi'], 'date': '09 December 2026', 'licence': 'CC BY 4.0',
+                 'licence_address': SECOND['licence'], 'download_key': SECOND['key']}]
+        listed = json.loads(files[MANIFEST].decode('utf-8'))
+        self.assertEqual(listed['download'], {'file_sha256': sightings_read.sha256_of(first), 'doi': T.META['doi'], 'date': '08 December 2026',
+                                              'licence': 'CC BY-NC 4.0', 'licence_address': T.META['license'], 'download_key': T.KEY, 'also': also})
+        one, two = (sightings_words.sightings_credit(d) for d in (listed['download'], also[0]))
+        self.assertIn('https://doi.org/10.15468/dl.abc123. Licence: CC BY-NC 4.0', one)
+        self.assertIn('https://doi.org/10.15468/dl.xyz789. Licence: CC BY 4.0', two)
+        for name, lines_from, credits in (('acorn-woodpecker', [0], [one]), ('coopers-hawk', [1], [two]), ('red-cockaded-woodpecker', [0, 1], [one, two])):
+            record = json.loads(files['%s/%s.json' % (RECORDS, name)].decode('utf-8'))
+            self.assertEqual((record['also'], record['lines_from']), (also, lines_from), name)
+            piece = json.loads(files['%s/%s.json' % (SERVED, name)].decode('utf-8'))['piece']
+            self.assertEqual(re.findall(r'<span data-seen="credit">([^<]*)</span>', piece), credits, name)
+        # a key of a download is a code, and the record keeps it as the file gave it
+        record = json.loads(files['%s/acorn-woodpecker.json' % RECORDS].decode('utf-8'))
+        self.assertTrue(len(record['keys']) == 1 and re.fullmatch(r'[0-9A-Z]{4,5}', record['keys'][0]) and not record['keys'][0].isdigit(), record['keys'])
+        self.assertEqual(check(into)[0], 0)
+        self.assertEqual(take_in('--again', '--check', '--into', into)[0], 0)
+
+        # what a record says of a further file is held as what it says of the first
+        def further(how):
+            def change_it(r):
+                how(r)
+            return change_it
+
+        for name, how, sentences in (
+                ('acorn-woodpecker', lambda r: r['also'][0].update(doi='doi.org/10.1/x y'),
+                 ('acorn-woodpecker: the record\'s further file 1 (`also`) does not name the download by its DOI (`doi`)',)),
+                ('acorn-woodpecker', lambda r: r['also'][0].update(licence='CC BY-SA 4.0'),
+                 ('acorn-woodpecker: the record\'s further file 1 (`also`) does not name the licence the download states (`licence`), or names one that is not known',)),
+                ('acorn-woodpecker', lambda r: r['also'][0].update(file_sha256=r['file_sha256']),
+                 ('acorn-woodpecker: the record names one file of counts twice (`file_sha256`, `also`)',)),
+                ('acorn-woodpecker', lambda r: r.pop('also'),
+                 ('acorn-woodpecker: the record does not name every further file of counts with its download (`also`), or says which files gave the bird\'s lines (`lines_from`) without naming them',)),
+                ('acorn-woodpecker', lambda r: r.update(lines_from=[2]),
+                 ('acorn-woodpecker: the record does not say which of its files gave the bird\'s lines (`lines_from`: the files\' places, counted from 0)',)),
+                ('acorn-woodpecker', lambda r: r.update(lines_from=[1, 0]), ('does not say which of its files gave the bird\'s lines',)),
+                # the credit names every download the bird's lines came from, and no other
+                ('red-cockaded-woodpecker', lambda r: r.update(lines_from=[0]),
+                 ('red-cockaded-woodpecker: the credit is not the fixed sentence with the DOI, the date and the licence of each download the bird\'s lines came from (“%s”)' % one,)),
+                ('acorn-woodpecker', lambda r: r.update(lines_from=[0, 1]),
+                 ('acorn-woodpecker: the credit is not the fixed sentence with the DOI, the date and the licence of each download the bird\'s lines came from (“%s” “%s”)' % (one, two),)),
+                # every record names the same files
+                ('acorn-woodpecker', lambda r: r['also'][0].update(doi='10.15468/dl.zzz999'),
+                 ('the records do not name one download: `also` is ',))):
+            copy = a_copy(run)
+            change(copy, name, further(how))
+            self.refused(copy, *sentences)
+
+    def test_a_name_joined_for_a_region_is_said_by_the_record_as_the_table_of_names_says_it(self):
+        run = a_run_of_two()
+        with open(os.path.join(run, 'australian-zebra-finch.json'), encoding='utf-8') as f:
+            record = json.load(f)
+        self.assertEqual((record['filed_under'], record['words']['filed_under'], record['names']),
+                         ([{'name': 'Taeniopygia guttata', 'region': REGION}], [FILED], ['Taeniopygia guttata']))
+        into = taken_in(run)
+        doc = served(into, 'australian-zebra-finch')
+        self.assertEqual((doc['labels'][3:5], len(doc['labels'])), (['Records in a hexagon', FILED], 14))
+        self.assertEqual(len(served(into, 'acorn-woodpecker')['labels']), 13)
+        self.assertEqual(sightings_site.Site().regions, {'Taeniopygia guttata': REGION})
+        for name, how, sentences in (
+                # the table of names joins the name for the region alone: a record that does not say so is refused
+                ('australian-zebra-finch', lambda r: r.pop('filed_under'),
+                 ('australian-zebra-finch: the table of names joins the name Taeniopygia guttata for the region "%s" alone, and the record says nothing of a region (`filed_under`)' % REGION,
+                  'australian-zebra-finch: the legend\'s lines on the names the records are filed under (`words.filed_under`) are not what the record\'s `filed_under` makes',
+                  'australian-zebra-finch: “%s” says under which name the records are filed, and the record does not say so (`filed_under`)' % FILED)),
+                ('australian-zebra-finch', lambda r: r['words'].pop('filed_under'),
+                 ('australian-zebra-finch: the legend\'s lines on the names the records are filed under (`words.filed_under`) are not what the record\'s `filed_under` makes',)),
+                ('australian-zebra-finch', lambda r: r['filed_under'][0].update(region='the Moon'),
+                 ('australian-zebra-finch: the record does not say, of each name that is the bird\'s in one region alone, the name and a region this tool knows (`filed_under`)',)),
+                ('australian-zebra-finch', lambda r: r['filed_under'].append({'name': 'Taeniopygia castanotis', 'region': REGION}),
+                 ('australian-zebra-finch: the record names a region for Taeniopygia castanotis, which is none of the names its lines came under (`filed_under`, `names`)',)),
+                # and a record that says it of a name the table joins everywhere
+                ('acorn-woodpecker', lambda r: r.update(filed_under=[{'name': 'Melanerpes formicivorus', 'region': REGION}]),
+                 ('acorn-woodpecker: the table of names joins the name Melanerpes formicivorus everywhere, and the record says the region "%s" (`filed_under`)' % REGION,))):
+            copy = a_copy(run)
+            change(copy, name, how)
+            self.refused(copy, *sentences)
+        # the legend's line planted in the piece of a bird whose record says nothing of a region: the check names it
+        plant_piece(into, 'acorn-woodpecker', lambda piece: piece.replace(
+            'data-label>Records in a hexagon</p>', 'data-label>Records in a hexagon</p><p class="seen-key-title" data-label>%s</p>' % FILED, 1))
+        code, said = check(into)
+        self.assertEqual(code, 1, said)
+        self.assertIn('acorn-woodpecker: “%s” says under which name the records are filed, and the record does not say so (`filed_under`)' % FILED, said)
 
     def test_a_bird_has_the_view_from_eight_hexagons_on(self):
         self.assertEqual(sightings_rule.MIN_HEXAGONS, 8)
@@ -661,8 +794,15 @@ class TheApprovedWords(unittest.TestCase):
         of_a_piece = [sightings_words.HEADING, sightings_words.NOT_A_RANGE, sightings_words.SHADE, sightings_words.LEGEND_TITLE]
         of_a_piece += [words for _, words in sightings_words.legend()]
         of_a_piece += [sightings_words.RULE, sightings_words.NON_COMMERCIAL, sightings_words.COUNTED_BY, sightings_words.BASE_CREDIT]
+        # and last, the legend's line for each name the table of names joins for a region alone
+        filed = sorted(sightings_words.filed_under_line(name, region) for name, region in sightings_site.Site().regions.items())
+        self.assertEqual(filed, [FILED])
+        self.assertEqual(lines[-len(filed):], filed)
+        lines = lines[:-len(filed)]
         self.assertEqual(lines[-len(of_a_piece):], of_a_piece)
         self.assertEqual(lines[:-len(of_a_piece)], ['Sightings', 'Range (books)', 'Previous map', 'Next map', 'Map', 'Map shown: {view}'])
+        with open(os.path.join(a_run_of_two(), 'australian-zebra-finch.html'), encoding='utf-8', newline='') as f:
+            self.assertEqual(sightings_site.labels_of(f.read()), of_a_piece[:4] + filed + of_a_piece[4:])
         for name in FOUR:                                            # and a piece says them in this order
             with open(os.path.join(a_run(), name + '.html'), encoding='utf-8', newline='') as f:
                 self.assertEqual(sightings_site.labels_of(f.read()), of_a_piece)
