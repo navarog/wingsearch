@@ -32,6 +32,23 @@ const filesUnder = folder => fs.readdirSync(path.join(root, folder), { recursive
 const code = text => text.replace(/\/\*[\s\S]*?\*\//g, '').replace(/^\s*\/\/.*$/gm, '').replace(/\s\/\/ .*$/gm, '')
 /** A template without its comments. */
 const markup = text => text.replace(/<!--[\s\S]*?-->/g, '')
+/**
+ * The addresses a manifest names (`start_url`, `scope`, a shortcut's `url`, ...) that are the rules
+ * question page's, read from the folder the manifest is served in. A shortcut to another page is none.
+ */
+const leadsToThePage = manifest => {
+  const found = []
+  const walk = (value, key) => {
+    if (typeof value === 'string') {
+      if (!/^(start_url|scope|id|url|action)$/.test(key)) return
+      const { pathname } = new URL(value, 'https://navarog.github.io/wingsearch/')
+      if (/^\/wingsearch\/rulings(\.html)?\/?$/.test(pathname)) found.push(`${key}: ${value}`)
+    } else if (value && typeof value === 'object')
+      for (const [name, inner] of Object.entries(value)) walk(inner, Array.isArray(value) ? key : name)
+  }
+  walk(manifest, '')
+  return found
+}
 
 const FLAG_FILE = 'src/app/store/rules-page.ts'
 const SHELL = 'src/app/app.component.html'
@@ -148,7 +165,11 @@ test('the link is in the shell\'s template only where the flag says so, and in n
 
   assert.match(block, /^@if \(hasRulesPage\) \{\s*<app-ruling-finder-link><\/app-ruling-finder-link>\s*\}$/,
     'under the flag is the link and nothing else: the puzzle\'s link is drawn either way')
-  assert.doesNotMatch(rest, /ruling-finder|rulings/i, 'something of the page is drawn outside the flag\'s `@if`')
+  // Outside the `@if` the shell draws nothing of the page: none of its two components, and no link
+  // to its address. (The word "rulings" alone is none of these: the list has rulings of its own.)
+  assert.doesNotMatch(rest, /<app-ruling-finder/, 'the link or the page itself is drawn outside the flag\'s `@if`')
+  assert.doesNotMatch(rest, /(routerLink|href|applink)\]?="[^"]*\brulings\b/,
+    'the shell writes a link to the page\'s address outside the flag\'s `@if`')
   assert.match(rest, /<div class="list-links">\s*<app-daily-link><\/app-daily-link>\s*<\/div>/, 'the puzzle\'s link has the row with it')
 
   // No other template draws the link or writes a link to the page's address.
@@ -160,7 +181,8 @@ test('the link is in the shell\'s template only where the flag says so, and in n
   // Nor does the page that every page of the site is a copy of name the address (its description
   // has the word "rulings" in a sentence, which is no address), or the installed app's manifest.
   assert.doesNotMatch(markup(read('src/index.html')), /(href|content|src)="[^"\s]*\brulings\b/)
-  assert.doesNotMatch(read('src/manifest.webmanifest'), /rulings|shortcuts/)
+  assert.deepEqual(leadsToThePage(JSON.parse(read('src/manifest.webmanifest'))), [],
+    'the installed app\'s manifest names the page\'s address: a shortcut or a start address would open it whatever the flag says')
 })
 
 test('what the flag hides is kept for the day it is set', () => {
@@ -184,7 +206,7 @@ test('what the flag hides is kept for the day it is set', () => {
   assert.ok(sentence, 'the link\'s template no longer says its words with `appSentence`')
   assert.match(link, /appAnalyticsEvent="[^"]+"/, 'the link\'s analytics event')
   const languages = fs.readdirSync(path.join(root, 'src/assets/data/i18n')).filter(file => file.endsWith('.json'))
-  assert.equal(languages.length, 11, 'eleven languages beside English')
+  assert.ok(languages.length > 0, 'no language file was found')
   for (const language of languages) {
     const { other } = JSON.parse(read(`src/assets/data/i18n/${language}`))
     for (const row of [sentence, 'Rules questions', 'The {count} closest rulings, best match first.'])

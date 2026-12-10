@@ -178,11 +178,30 @@ test(`${state}: ${rulesPage ? 'only the page\'s own file names its address' : 'n
   const naming = pages.filter(page => leads(built(page)).length)
   assert.deepEqual(naming, rulesPage ? [RULINGS_FILE] : [])
 
-  // The installed app: no shortcut, and nothing else of the manifest, opens the page.
-  const manifest = JSON.parse(built('manifest.webmanifest'))
-  assert.equal(manifest.shortcuts, undefined, 'the manifest has shortcuts: none may open the rules question page')
-  assert.doesNotMatch(JSON.stringify(manifest), /rulings/)
-  // Nor does the service worker's list or robots.txt name it, with the page or without.
-  assert.doesNotMatch(built('ngsw.json'), /rulings/)
-  assert.doesNotMatch(built('robots.txt'), /rulings/)
+  // The page's own address and file, under the site's folder, and nothing else: a language's
+  // translated rulings are files of another folder (assets/data/rulings/) and are no way to the page.
+  const thePage = url => /^\/wingsearch\/rulings(\.html)?\/?$/.test(new URL(url, 'https://navarog.github.io' + base).pathname)
+
+  // The installed app: no shortcut, start address or other address of the manifest opens the page.
+  // (A shortcut to another page, such as the puzzle's, is none of this test's business.)
+  const named = []
+  const walk = (value, key) => {
+    if (typeof value === 'string') {
+      if (/^(start_url|scope|id|url|action)$/.test(key) && thePage(value)) named.push(`${key}: ${value}`)
+    } else if (value && typeof value === 'object')
+      for (const [name, inner] of Object.entries(value)) walk(inner, Array.isArray(value) ? key : name)
+  }
+  walk(JSON.parse(built('manifest.webmanifest')), '')
+  assert.deepEqual(named, [], 'the manifest names the page\'s address: the installed app would open the page whatever the flag says')
+
+  // Nor does the service worker keep the page's file, with the page or without: every file it
+  // lists, by group and by hash.
+  const worker = JSON.parse(built('ngsw.json'))
+  const listed = [...worker.assetGroups.flatMap(group => group.urls), ...Object.keys(worker.hashTable)]
+  assert.ok(listed.length > 100, `only ${listed.length} files read from the worker's lists`)
+  assert.deepEqual([...new Set(listed.filter(thePage))], [],
+    'the service worker lists the rules question page\'s file: it would keep the page and answer its address by itself')
+  // And robots.txt has no line about the address.
+  const robots = built('robots.txt').split('\n').filter(line => /\/rulings(\.html)?\/?\s*$/.test(line))
+  assert.deepEqual(robots, [], 'robots.txt has a line about the page\'s address')
 })
