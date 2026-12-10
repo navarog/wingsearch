@@ -2819,7 +2819,7 @@ The last press of each visit is on a link to the same file that the test puts in
 with a yes the stand-in reports it as `file_download`,
 which shows that it would have heard the buttons too,
 and without a yes nothing reaches an analytics host at all.
-The footer is brought into sight before the count begins, because the list tells Analytics that it was scrolled, as it always did.
+The footer is brought into sight before the count begins, because a list that still has cards to take tells Analytics that it was scrolled, and that event is none of a press's.
 
 [english-in-parts.spec.ts](english-in-parts.spec.ts) is the same question for the parts of the site that say their texts through their component: one view of each, in German.
 Each test answers the request for the German file itself, with the build's file and a few rows set: a text for a row the view is to show in German, nothing for a row the language is to lack.

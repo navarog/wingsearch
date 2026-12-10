@@ -438,7 +438,8 @@ for (const consent of [undefined, 'denied', 'granted'] as const) {
     told.context.on('request', request => { if (request.url() === address) asked.push(request.url()) })
 
     await openList(page)
-    // The list tells Analytics that it was scrolled, as it always did: the footer is brought into sight before the count begins.
+    // A list that still has cards to take tells Analytics that it was scrolled: the footer is brought into sight
+    // before the count begins, so that such an event is not taken for a press's.
     await underTheList(page).scrollIntoViewIfNeeded()
     await page.waitForLoadState('networkidle')
     await page.waitForTimeout(500)
