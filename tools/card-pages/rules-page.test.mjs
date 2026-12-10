@@ -93,14 +93,18 @@ test('without the page, the file of its address is the list\'s page: the shell, 
 })
 
 // The generator itself, on a stand-in build in a folder of temporary files: the shell above and
-// the repository's card data.
+// the data files of the repository that the generator reads, the index of the part about the bird
+// among them.
 test('the generator writes the page\'s file and the sitemap as it is told, and everything else the same', t => {
   const build = on => {
     const dir = mkdtempSync(join(tmpdir(), 'rules-page-'))
     t.after(() => rmSync(dir, { recursive: true, force: true }))
-    mkdirSync(join(dir, 'assets', 'data'), { recursive: true })
+    mkdirSync(join(dir, 'assets', 'data', 'bird-side'), { recursive: true })
     writeFileSync(join(dir, 'index.html'), SHELL)
-    for (const file of ['master.json', 'hummingbirds.json', 'bonus.json', 'community-art.json', 'extra-assets.json'])
+    for (const file of [
+      'master.json', 'hummingbirds.json', 'bonus.json', 'community-art.json', 'extra-assets.json',
+      join('bird-side', 'index.json'),
+    ])
       cpSync(join(root, 'src', 'assets', 'data', file), join(dir, 'assets', 'data', file))
     assert.equal(generate(dir, on), cards.length)
     return dir
