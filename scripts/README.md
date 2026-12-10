@@ -400,6 +400,16 @@ the sentences of `src/app/fan-art/fan-art-words.ts`. It only adds rows and write
 translation. `test/fan-art-section.test.mjs` fails while a string has no row. Both need Node
 22.18 or newer, which runs the part's TypeScript as it is.
 
+## [bird-page-forms/](bird-page-forms/) — the words of the links to the bird page forms
+
+`add-strings.py` puts the strings of the two places of a bird's page that lead to an issue form
+(the block of a bird without the part "The bird", and the line after that part) into the `Other`
+sheet of `i18n/template.xlsx`, has `transform/sync-i18n-sheets.py` copy them into every
+language's workbook and regenerates the language JSON; `--check` writes nothing and says what is
+missing. `list-strings.mjs` is where it gets them: what the two templates of
+`src/app/bird-page-forms/` hand to the translation. It only adds rows and writes no translation.
+`test/bird-page-forms.test.mjs` fails while a string has no row. Both need Node 22.18 or newer.
+
 ## [daily/](daily/) — the daily puzzle's schedule and words
 
 `pin-schedule.mjs` writes `src/app/daily/daily-schedule.pinned.json`: the bird of each of the

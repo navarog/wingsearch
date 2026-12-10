@@ -322,6 +322,15 @@ export class BirdCardDetailComponent implements OnInit, AfterViewChecked, OnDest
     return isHummingbirdCard(this.data.card)
   }
 
+  /**
+   * Whether the page says that there is no page about the bird yet and how to propose one: for a
+   * card the site has no part "The bird" for. The list of the birds that have the part is in the
+   * bundle, so this is known at once and nothing is asked for.
+   */
+  get proposable(): boolean {
+    return !this.birdSides.has(this.data.card['Scientific name'])
+  }
+
   // The heading the dialog always gave the general rulings a card shares with others.
   get relatedHeading(): string {
     return this.data.card.rulings?.length ? phrase('Additional related rulings') : phrase('Related rulings')
