@@ -1852,6 +1852,19 @@ an English word,
 which lists the cards it listed before in their order,
 and a Cyrillic word on the English site,
 which lists nothing.
+`e2e/list-end.spec.ts` holds the list's end (see "One reducer does everything"):
+at 390px wide in windows 568,
+667,
+700 and 844px tall and at 1280x800 and 1280x600,
+each with the footer as it is and with the footer made 120px taller by a style of the test's own,
+for a visitor who has not answered the cookie question,
+one who declined and one who accepted,
+one scroll to the page's end brings 18 more cards and no more in the three seconds after them,
+the page stands where it stood with some of the new cards in the window,
+and a second scroll to the end brings the next 18;
+and for a search that finds one card and one that finds none,
+a scroll takes nothing and tells Analytics nothing,
+with the same scroll over the whole list as the control.
 `e2e/translated-rulings.spec.ts` holds a language's translated rulings (see "The translation memory, and the files built from it"),
 with a language that is made up,
 built by the repository's builder when the test runs and answered in the place of German's files:
@@ -2530,6 +2543,29 @@ Pagination is manual: `SLICE_WINDOW = 18`.
 Results are split into `displayedCards` (rendered) and `displayedCardsHidden` (rest);
 `ngx-infinite-scroll` in [src/app/display/display.component.ts](src/app/display/display.component.ts) dispatches `scroll` to move the next 18 across,
 and `scrollDisabled` flips true when the hidden list empties.
+**The list listens for a scroll only while it has cards it does not show.**
+`applySearch` sets `scrollDisabled` by the same rule as `scroll` does, so a result that fits the first page, an empty one among them, is not armed.
+`search` used to arm whatever it found, and the next scroll over a list with nothing to take was still told to Analytics as `Scroll cards`, which `onScroll` sends for every page the list takes.
+**One arrival at the page's end is one page of cards, in every window.**
+The library takes a page when it hears a scroll within its distance of the list's end,
+once for each height the list has had,
+and it hears a scroll the browser makes by itself like one a visitor makes.
+A browser holds a page still by the first thing in view when something above it changes its height (its scroll anchor), and the list's next cards are such a change for everything under the list.
+In a window no taller than the footer nothing but the footer is in view at the page's end.
+There the browser moved the page down with the footer when the cards came, to its end again, and the list went on by itself until it held every card.
+So nothing under the list is what the browser keeps its place by: `app-display ~ *` in `app.component.scss` is `overflow-anchor: none`.
+The page then stays where it stood when the cards come,
+as it does in a taller window,
+where the list's own box is in view and is the anchor (its tiles are no anchor, for a reload's sake: `display.component.scss`).
+The new cards are where the footer was and the footer is under them.
+In a window lower than the footer the first of the new cards begin above the window's top, by what the footer is taller than the window.
+**What it costs**: while nothing but the footer is in view and the page is not at its end, the page no longer follows a change of height above the footer.
+One such change was found: the cookie question leaving the search form when the footer's "Cookie settings" is pressed before the question is answered.
+The footer then goes up in the window by what the page lacked to its end, where it used to stay in its place.
+That is at most what the footer is taller than the window (100px where the page was 100px short of its end at 390×700).
+With the page at its end, or with part of the list in view, nothing differs, and a phone turned on its side ends where it ended.
+**Whatever the shell's template puts under the list is covered by that rule; a thing put under the list in another way needs the same.**
+`e2e/list-end.spec.ts` holds both points.
 
 Step 1 goes through a lazy wrapper.
 `birdCardsSearch`/`bonusCardsSearch` in [src/app/store/cards-search.ts](src/app/store/cards-search.ts) no longer return a FlexSearch index — they return an object with a `search` method that builds one on first use,
