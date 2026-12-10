@@ -347,6 +347,8 @@ async function madeUpSite(context: BrowserContext) {
  * shown in translation there, with the ruling it stands in.
  */
 async function originals(page: Page, place: string) {
+  // The rules question page is a place only while the site has it: without it a test of that place is skipped.
+  test.skip(place === 'the rules question page' && !RULES_PAGE, 'the site has no rules question page (src/app/store/rules-page.ts)')
   await noTabs(page)
   await page.goto(WHERE[place])
   await expect(page.locator('html')).toHaveAttribute('lang', 'de')
@@ -904,14 +906,16 @@ test.describe('"English original"', () => {
 })
 
 // Analytics hears nothing of either: the rules question page is the place whose rulings report the
-// most (a source that is followed, a card's link), so it is the place that is walked.
+// most (a source that is followed, a card's link), so it is the place that is walked. While the site
+// has no such page the list is walked, the other place whose rulings report a source that is followed.
+const WALKED = RULES_PAGE ? 'the rules question page' : 'the list'
 for (const consent of [undefined, 'denied', 'granted'] as const) {
   test(`Analytics is told nothing of "English original" and of the note's button to the form: ${consent ?? 'unanswered'}`, async ({
     browser, baseURL,
   }) => {
     const told = await visitor(browser, baseURL, consent)
     await madeUpSite(told.context)
-    const { of } = await originals(told.page, 'the rules question page')
+    const { of } = await originals(told.page, WALKED)
     const { button, english, note } = of(0)
     await told.page.waitForLoadState('networkidle')
     const before = { attempts: told.attempts.length, events: events(told) }

@@ -1639,6 +1639,10 @@ on a ruling that is shown in translation and on one that is shown in English,
 a first visit with the cookie question unanswered at three sizes,
 the keyboard on a bird's page,
 and that Analytics is told nothing in each of the three states of the question.
+The rules question page is one of the four places only while the site has it (see "The rules question page"):
+without it the tests of that place are skipped,
+the mouse's among them,
+and the three walks that listen for Analytics go through the list's rulings.
 `e2e/translation-note.spec.ts` holds the note on a card's texts with a German that says of some texts who wrote them (`e2e/translated-cards.ts`; see "The note on a card's texts that are not printed"):
 for each kind of card the one mark,
 its rows,

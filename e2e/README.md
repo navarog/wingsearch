@@ -845,7 +845,8 @@ With the flag set one test runs in their place: the link before the puzzle's, an
 **While the flag is off these are skipped**,
 each with a message that names the flag:
 every test of [rules-question.spec.ts](rules-question.spec.ts);
-the rules question page as one of the places of [ruling-note.spec.ts](ruling-note.spec.ts) and of [translated-rulings.spec.ts](translated-rulings.spec.ts);
+the rules question page as one of the places of [ruling-note.spec.ts](ruling-note.spec.ts) and of [translated-rulings.spec.ts](translated-rulings.spec.ts),
+with that file's test of a mouse on the page;
 the test of a ruling of that page in [english-in-parts.spec.ts](english-in-parts.spec.ts);
 the four tests of [way-back.spec.ts](way-back.spec.ts) that open a card from a question;
 the tests of a rules question in [view-address.spec.ts](view-address.spec.ts);
@@ -853,6 +854,7 @@ and the test of [chips-and-links.spec.ts](chips-and-links.spec.ts) that puts the
 Other tests go on without the page:
 the walks of [count.spec.ts](count.spec.ts) leave the page out and hold its address to being counted as the list,
 [bonus-card-cross.spec.ts](bonus-card-cross.spec.ts) measures the one other cross,
+the three walks of [translated-rulings.spec.ts](translated-rulings.spec.ts) with the tag's stand-in go through the list's rulings,
 and the tests of the row of links hold the links the site has.
 The skipped tests were run with the flag set, on a build made that way, when the flag was added.
 
@@ -2586,6 +2588,7 @@ a test for a ruling that is shown in translation and one for a ruling that is sh
 For these the test gives the page a window's height more at its end, as a longer card's page has, so that every ruling can be scrolled up to the bar.
 On a bird's page the keyboard reaches the button after the ruling's note and opens and closes the English text with the focus staying on it.
 Three tests walk the rules question page with the stand-in for the tag, one for each state of the cookie question: nothing of it reaches an analytics host.
+While the site has no rules question page they walk the list with its rulings, the other place whose rulings tell Analytics of a source that is followed.
 
 [translation-note.spec.ts](translation-note.spec.ts) is about the note on a card's texts that are not a printed edition's.
 No language file of the site says of a text who wrote it,
