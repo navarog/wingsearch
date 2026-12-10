@@ -7347,6 +7347,12 @@
     },
     "Card names and texts come from the printed edition where one exists. Everything else is machine translation. Open a card: its {mark} says which texts.": {
       "Translated": null
+    },
+    "All texts in this language as a spreadsheet": {
+      "Translated": null
+    },
+    "The spreadsheet could not be fetched.": {
+      "Translated": null
     }
   },
   "parameters": {

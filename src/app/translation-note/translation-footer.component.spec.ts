@@ -1,7 +1,10 @@
+import { provideHttpClient } from '@angular/common/http'
+import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing'
 import { NO_ERRORS_SCHEMA } from '@angular/core'
 import { ComponentFixture, TestBed } from '@angular/core/testing'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { CorrectionComponent, NEW_TAB } from '../correction/correction.component'
+import { LanguageSheetComponent, SAVE_FILE } from '../language-sheet/language-sheet.component'
 import { AppState } from '../store/app.interfaces'
 import { hasMachineText } from '../store/machine-texts'
 import { TranslatePipe } from '../translate.pipe'
@@ -9,8 +12,8 @@ import { WORDS } from '../words.directive'
 import { TranslationFooterComponent } from './translation-footer.component'
 
 // The footer's sentence about where a language's texts come from. It is there only in a language
-// whose file has a text that a machine translated, and its button opens the form with the language
-// alone.
+// whose file has a text that a machine translated. Its first button opens the form with the language
+// alone, and its second fetches the language's texts as a spreadsheet.
 const state = (more: object = {}) => ({ app: { language: 'de', birdCards: [], bonusCards: [], translatedContent: {}, ...more } })
 
 describe('whether a language has a machine\'s text', () => {
@@ -39,12 +42,15 @@ describe('TranslationFooterComponent', () => {
   let el: HTMLElement
   let store: MockStore
   let opened: jasmine.Spy
+  let saved: jasmine.Spy
 
   const show = (more: object = {}) => {
     opened = jasmine.createSpy('new tab')
+    saved = jasmine.createSpy('save file')
     TestBed.configureTestingModule({
-      declarations: [TranslationFooterComponent, CorrectionComponent, ...WORDS],
-      providers: [provideMockStore({ initialState: state(more) }), TranslatePipe, { provide: NEW_TAB, useValue: opened }],
+      declarations: [TranslationFooterComponent, CorrectionComponent, LanguageSheetComponent, ...WORDS],
+      providers: [provideMockStore({ initialState: state(more) }), TranslatePipe, { provide: NEW_TAB, useValue: opened },
+        provideHttpClient(), provideHttpClientTesting(), { provide: SAVE_FILE, useValue: saved }],
       // mat-icon is left unrendered: the font's own test holds the icons' names to the font.
       schemas: [NO_ERRORS_SCHEMA],
     })
@@ -92,13 +98,27 @@ describe('TranslationFooterComponent', () => {
     expect(el.querySelector('.translated')).toBeNull()
   })
 
-  it('has one button, which opens the form with the language alone', () => {
+  it('has two buttons and no link: the first opens the form with the language alone', () => {
     show(MACHINE)
     const buttons = el.querySelectorAll<HTMLButtonElement>('button')
-    expect(buttons.length).toBe(1)
+    expect(buttons.length).toBe(2)
     expect(el.querySelectorAll('a, [href]').length).toBe(0)
     buttons[0].click()
     expect(opened).toHaveBeenCalledOnceWith(
       'https://github.com/navarog/wingsearch/issues/new?template=translation.yml&title=%5Bde%5D&language=de')
+    TestBed.inject(HttpTestingController).expectNone(() => true)
+  })
+
+  it('and the second, on a line of its own, fetches every text of the language as a spreadsheet when it is pressed', () => {
+    show(MACHINE)
+    const sheet = el.querySelector<HTMLButtonElement>('.translated app-language-sheet button')
+    expect(sheet.textContent).toBe('All texts in this language as a spreadsheet')
+    expect(sheet.closest('app-language-sheet').previousElementSibling.tagName).toBe('BR')
+    TestBed.inject(HttpTestingController).expectNone(() => true)
+    sheet.click()
+    const bytes = new Uint8Array([0x50, 0x4b, 0x03, 0x04, 1]).buffer
+    TestBed.inject(HttpTestingController).expectOne('translations/de.xlsx').flush(bytes)
+    expect(saved).toHaveBeenCalledOnceWith(bytes, 'wingsearch-de.xlsx')
+    expect(opened).not.toHaveBeenCalled()
   })
 })

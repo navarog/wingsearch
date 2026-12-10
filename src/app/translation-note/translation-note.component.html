@@ -29,4 +29,6 @@
     <button type="button" class="swap" [attr.aria-pressed]="english" [appWords]="english ? WORDS.hideEnglish : WORDS.showEnglish"
       (click)="toggle()"></button>
   </p>
+  <!-- Every text of the language, with who wrote it, as a file: the note names this card's alone. -->
+  <p class="actions"><app-language-sheet></app-language-sheet></p>
 </div>

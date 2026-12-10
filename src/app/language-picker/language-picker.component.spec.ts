@@ -1,7 +1,10 @@
+import { provideHttpClient } from '@angular/common/http'
+import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing'
 import { Component, NO_ERRORS_SCHEMA, signal } from '@angular/core'
 import { ComponentFixture, TestBed } from '@angular/core/testing'
 import { MatDialog } from '@angular/material/dialog'
 import { provideMockStore } from '@ngrx/store/testing'
+import { LanguageSheetComponent, SAVE_FILE } from '../language-sheet/language-sheet.component'
 import { LanguageDialogComponent } from '../search/language-dialog/language-dialog.component'
 import { Language } from '../store/languages'
 import { TranslatePipe } from '../translate.pipe'
@@ -91,11 +94,13 @@ describe('LanguagePickerComponent', () => {
   let fixture: ComponentFixture<RowComponent>
   let el: HTMLElement
   let opened: jasmine.Spy
+  let saved: jasmine.Spy
 
   const show = (browser: string[] = ['en-US'], translated: { [key: string]: string } = {}, inUse = 'de') => {
     opened = jasmine.createSpy('open')
+    saved = jasmine.createSpy('save file')
     TestBed.configureTestingModule({
-      declarations: [RowComponent, LanguagePickerComponent, ...WORDS],
+      declarations: [RowComponent, LanguagePickerComponent, LanguageSheetComponent, ...WORDS],
       providers: [
         provideMockStore({ initialState: { app: {
           language: inUse,
@@ -105,6 +110,10 @@ describe('LanguagePickerComponent', () => {
         { provide: SITE_LANGUAGES, useValue: LIST },
         { provide: BROWSER_LANGUAGES, useValue: browser },
         { provide: MatDialog, useValue: { open: opened } },
+        // The button to the language's spreadsheet asks no server and saves no file here.
+        provideHttpClient(),
+        provideHttpClientTesting(),
+        { provide: SAVE_FILE, useValue: saved },
       ],
       // mat-icon is left unrendered: the font's own test holds the icons' names to the font.
       schemas: [NO_ERRORS_SCHEMA],
@@ -393,12 +402,70 @@ describe('LanguagePickerComponent', () => {
   it('leads to the page about helping with a language, which the mark beside the old select opened', () => {
     show()
     press()
-    const about = el.querySelector<HTMLButtonElement>('.about button')
+    // The foot's own button: the one before it, to the language's spreadsheet, is inside its own element.
+    const about = el.querySelector<HTMLButtonElement>('.about > button')
     expect(about.querySelector('span').textContent).toBe('More about language support')
     expect(about.getAttribute('appAnalyticsEvent')).toBe('Show language support')
     about.click()
     expect(opened).toHaveBeenCalledWith(LanguageDialogComponent, jasmine.objectContaining({ closeOnNavigation: true }))
     expect(isOpen()).toBeFalse()
+  })
+
+  describe('the way to every text of the language in use', () => {
+    const sheet = () => el.querySelector<HTMLButtonElement>('.about app-language-sheet button')
+
+    it('is a button under the rows, before the way to the page about helping, and no row of the list', () => {
+      show()
+      press()
+      expect(sheet().textContent).toBe('All texts in this language as a spreadsheet')
+      expect(sheet().getAttribute('type')).toBe('button')
+      expect(sheet().classList.contains('row')).toBeFalse()
+      const foot = Array.from(el.querySelectorAll<HTMLElement>('.about button'))
+      expect(foot.map(button => button.textContent.trim()))
+        .toEqual(['All texts in this language as a spreadsheet', 'help_outlineMore about language support'])
+      // The foot comes after every row of the list.
+      const last = rows('all').at(-1)
+      expect(last.compareDocumentPosition(sheet()) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
+      // No element of the open picker holds an address, with the button there as without it.
+      expect(el.querySelectorAll('a, [href], [download]').length).toBe(0)
+      TestBed.inject(HttpTestingController).expectNone(() => true)
+    })
+
+    it('fetches the workbook of the language in use when it is pressed, hands no language on, and the panel stays open', () => {
+      show()
+      press()
+      sheet().click()
+      fixture.detectChanges()
+      const bytes = new Uint8Array([0x50, 0x4b, 0x03, 0x04, 1]).buffer
+      TestBed.inject(HttpTestingController).expectOne('translations/de.xlsx').flush(bytes)
+      expect(saved).toHaveBeenCalledOnceWith(bytes, 'wingsearch-de.xlsx')
+      expect(fixture.componentInstance.picked).toEqual([])
+      expect(opened).not.toHaveBeenCalled()
+      expect(isOpen()).toBeTrue()
+    })
+
+    it('is not there on an English page, which has no workbook, and the foot is as it was', () => {
+      show(['en-US'], {}, 'en')
+      press()
+      expect(sheet()).toBeNull()
+      const foot = Array.from(el.querySelectorAll<HTMLElement>('.about button'))
+      expect(foot.map(button => button.textContent.trim())).toEqual(['help_outlineMore about language support'])
+      expect(el.querySelector<HTMLElement>('.about app-language-sheet').getBoundingClientRect().height).toBe(0)
+    })
+
+    it('is no stop of the arrow keys, which go through the rows, and takes the keyboard by Tab like the button after it', () => {
+      show()
+      press()
+      const all = rows('all')
+      all.at(-1).focus()
+      key('ArrowDown')
+      expect(document.activeElement).toBe(all.at(-1))
+      expect(sheet().tabIndex).toBe(0)
+      sheet().focus()
+      expect(document.activeElement).toBe(sheet())
+      // The keyboard is still in the picker: the panel does not close for it.
+      expect(isOpen()).toBeTrue()
+    })
   })
 
   it('says its words in the visitor\'s language where it has them, and marks the others as English', () => {

@@ -1,7 +1,10 @@
+import { provideHttpClient } from '@angular/common/http'
+import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing'
 import { Component, NO_ERRORS_SCHEMA, signal } from '@angular/core'
 import { ComponentFixture, TestBed, fakeAsync, tick } from '@angular/core/testing'
 import { provideMockStore } from '@ngrx/store/testing'
 import { CorrectionComponent, NEW_TAB } from '../correction/correction.component'
+import { LanguageSheetComponent, SAVE_FILE } from '../language-sheet/language-sheet.component'
 import { LEAVE_DELAY } from '../note-box'
 import { BirdCard, BonusCard } from '../store/app.interfaces'
 import { initialState } from '../store/app.reducer'
@@ -74,11 +77,13 @@ describe('TranslationNoteComponent', () => {
   let fixture: ComponentFixture<PageComponent>
   let el: HTMLElement
   let opened: jasmine.Spy
+  let saved: jasmine.Spy
 
   const show = (card: BirdCard | BonusCard = MACAW, translated: { [key: string]: string } = {}, language = 'de') => {
     opened = jasmine.createSpy('new tab')
+    saved = jasmine.createSpy('save file')
     TestBed.configureTestingModule({
-      declarations: [PageComponent, TranslationNoteComponent, CorrectionComponent, ...WORDS],
+      declarations: [PageComponent, TranslationNoteComponent, CorrectionComponent, LanguageSheetComponent, ...WORDS],
       providers: [
         provideMockStore({ initialState: { app: {
           language,
@@ -86,6 +91,10 @@ describe('TranslationNoteComponent', () => {
         } } }),
         TranslatePipe,
         { provide: NEW_TAB, useValue: opened },
+        // The button to the language's spreadsheet asks no server and saves no file here.
+        provideHttpClient(),
+        provideHttpClientTesting(),
+        { provide: SAVE_FILE, useValue: saved },
       ],
       // mat-icon is left unrendered: the font's own test holds the icons' names to the font.
       schemas: [NO_ERRORS_SCHEMA],
@@ -543,6 +552,51 @@ describe('TranslationNoteComponent', () => {
       fixture.componentInstance.card.set({ ...MACAW, 'Common name': 'Blaugelber Ara' })
       fixture.detectChanges()
       expect(isOpen()).toBeFalse()
+    })
+  })
+
+  describe('the way to every text of the language', () => {
+    const sheet = () => box().querySelector<HTMLButtonElement>('app-language-sheet button')
+
+    it('is the box\'s last line: a button, on every kind of card, that asks for nothing until it is pressed', () => {
+      for (const card of [MACAW, CUCKOO, WEAVER, BEHAVIORIST]) {
+        show(card)
+        press()
+        expect(sheet().textContent).withContext(`card ${card.id}`).toBe('All texts in this language as a spreadsheet')
+        expect(sheet().getAttribute('type')).toBe('button')
+        expect(box().lastElementChild.contains(sheet())).withContext(`card ${card.id}`).toBeTrue()
+        expect(box().querySelectorAll('a, [href]').length).toBe(0)
+        TestBed.inject(HttpTestingController).expectNone(() => true)
+        fixture.destroy()
+        el.remove()
+        TestBed.resetTestingModule()
+      }
+    })
+
+    it('fetches the workbook of the page\'s language when it is pressed, and the box stays open', () => {
+      show(MACAW)
+      press()
+      sheet().click()
+      fixture.detectChanges()
+      const bytes = new Uint8Array([0x50, 0x4b, 0x03, 0x04, 1]).buffer
+      TestBed.inject(HttpTestingController).expectOne('translations/de.xlsx').flush(bytes)
+      expect(saved).toHaveBeenCalledOnceWith(bytes, 'wingsearch-de.xlsx')
+      expect(opened).not.toHaveBeenCalled()
+      expect(isOpen()).toBeTrue()
+      // The sentences that describe the mark are the note's own: the button's words are not among them.
+      expect(el.querySelector(`#${mark().getAttribute('aria-describedby')}`).textContent).not.toContain('spreadsheet')
+    })
+
+    it('says in the box when the file could not be had', () => {
+      show(CUCKOO)
+      press()
+      sheet().click()
+      TestBed.inject(HttpTestingController).expectOne('translations/de.xlsx')
+        .flush(new ArrayBuffer(0), { status: 504, statusText: 'Gateway Timeout' })
+      fixture.detectChanges()
+      expect(box().querySelector('app-language-sheet [role="status"]').textContent).toBe('The spreadsheet could not be fetched.')
+      expect(saved).not.toHaveBeenCalled()
+      expect(isOpen()).toBeTrue()
     })
   })
 })
