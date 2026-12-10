@@ -13,7 +13,7 @@
     "es": { "firstVisit": "english", "machineTexts": true, "heldBack": "the flavour text of Purple Sunbird (card 468) is cut at the card's lower edge on the card's page" },
     "fr": { "firstVisit": "english", "machineTexts": true, "heldBack": "the flavour texts of Cockatiel (card 280) and Purple Sunbird (card 468) are cut at the card's lower edge on the card's page, and the names of Long-Tailed Cuckoo (card 527), New Zealand Falcon (card 531), New Zealand Scaup (card 533) and Shore Plover (card 538) take two lines over the cards' native names and leave their name plates" },
     "ja": { "firstVisit": "english", "machineTexts": false },
-    "lt": { "firstVisit": "english", "machineTexts": false },
+    "lt": { "firstVisit": "english", "machineTexts": true, "heldBack": "the names of Fernbird (card 525), New Zealand Dabchick (card 529), New Zealand Falcon (card 531), New Zealand Scaup (card 533), Paradise Shelduck (card 535), Red-Crowned Parakeet (card 536) and Shore Plover (card 538) take two lines over the cards' native names and leave their name plates" },
     "nl": { "firstVisit": "english", "machineTexts": false },
     "pl": { "firstVisit": "english", "machineTexts": false },
     "pt-BR": { "firstVisit": "offered", "machineTexts": true },

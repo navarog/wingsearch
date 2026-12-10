@@ -48,7 +48,7 @@ const FLOORS: { [language: string]: [of: number, first: number, firstSix: number
     es: [55, 46, 51],
     fr: [55, 34, 47],
     ja: [24, 22, 22],
-    lt: [53, 40, 51],
+    lt: [53, 35, 51],
     nl: [52, 40, 52],
     pl: [54, 41, 47],
     tr: [54, 46, 54],

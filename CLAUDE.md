@@ -4308,7 +4308,16 @@ The other languages, in the order of the list:
   only listed,
   with the publisher of its printed edition recorded,
   so a browser that asks for it gets the English site and no line;
-  its files hold what its workbook has and nothing else.
+  its files hold a machine's texts beside the printed ones,
+  and it has a rulings file.
+  Its count of English card texts would make it shipped,
+  and it is held back:
+  the names of Fernbird (card 525),
+  New Zealand Dabchick (card 529),
+  New Zealand Falcon (card 531),
+  New Zealand Scaup (card 533),
+  Paradise Shelduck (card 535),
+  Red-Crowned Parakeet (card 536) and Shore Plover (card 538) take two lines over the cards' native names and leave their name plates.
 - Dutch (`nl`): only listed, with the publisher of its printed edition recorded, so a browser that asks for it gets the English site and no line; its files hold what its workbook has and nothing else.
 - Polish (`pl`): only listed, with the publisher of its printed edition recorded, so a browser that asks for it gets the English site and no line; its files hold what its workbook has and nothing else.
 - Brazilian Portuguese (`pt-BR`, which was `pt` while the site had one Portuguese):
