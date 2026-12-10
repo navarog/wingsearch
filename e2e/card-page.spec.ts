@@ -841,6 +841,8 @@ const SMALLER: { [code: string]: { [width: number]: number } } = {
   it: { 320: 10.5, 761: 10.75 },
   // "Vikipedija (engleski)"
   sr: { 320: 10.75 },
+  // "Wikipedia (engelska)"
+  sv: { 320: 10.75 },
 }
 const lettersOf = (code: string, width: number, letters: number, what: string) => {
   const smaller = SMALLER[code]?.[width]

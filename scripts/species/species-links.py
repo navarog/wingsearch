@@ -127,6 +127,7 @@ APP_LANGUAGES = {
     'fi': 'fi',
     'it': 'it',
     'sr': 'sr',
+    'sv': 'sv',
 }
 
 

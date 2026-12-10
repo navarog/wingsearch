@@ -21,6 +21,7 @@
     "uk": { "firstVisit": "english", "machineTexts": false },
     "fi": { "firstVisit": "offered", "machineTexts": true },
     "it": { "firstVisit": "offered", "machineTexts": true },
-    "sr": { "firstVisit": "offered", "machineTexts": true }
+    "sr": { "firstVisit": "offered", "machineTexts": true },
+    "sv": { "firstVisit": "offered", "machineTexts": true }
   }
 }
