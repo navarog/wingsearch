@@ -14,5 +14,6 @@
   { "code": "fi", "name": "suomi", "english": "Finnish", "dir": "ltr", "state": "shipped", "offer": "Tämä sivusto on myös suomeksi, konekäännöksenä." },
   { "code": "it", "name": "italiano", "english": "Italian", "dir": "ltr", "state": "shipped", "offer": "Questo sito è disponibile anche in italiano, con traduzione automatica." },
   { "code": "sr", "name": "srpski", "english": "Serbian", "dir": "ltr", "state": "shipped", "offer": "Ovaj sajt je takođe na srpskom, kao mašinski prevod." },
-  { "code": "sv", "name": "svenska", "english": "Swedish", "dir": "ltr", "state": "shipped", "offer": "Den här webbplatsen finns också på svenska, som maskinöversättning." }
+  { "code": "sv", "name": "svenska", "english": "Swedish", "dir": "ltr", "state": "shipped", "offer": "Den här webbplatsen finns också på svenska, som maskinöversättning." },
+  { "code": "et", "name": "eesti", "english": "Estonian", "dir": "ltr", "state": "listed" }
 ]

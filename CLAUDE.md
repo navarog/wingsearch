@@ -4326,6 +4326,13 @@ The other languages, in the order of the list:
   in Swedish;
   its texts are a machine's but for the birds' names that are Wikidata's,
   and it has a rulings file.
+- Estonian (`et`):
+  only listed,
+  because the list has no sentence that offers it,
+  so a browser that asks for it gets the English site and no line,
+  and the picker tags it as partly translated;
+  its texts are a machine's but for the birds' names that are Wikidata's,
+  and it has a rulings file.
 
 ### The note on a card's texts that are not printed
 
