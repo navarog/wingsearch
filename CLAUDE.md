@@ -7103,7 +7103,7 @@ Japanese is the first: Noto Sans JP, from `@fontsource-variable/noto-sans-jp` 5.
   every character above U+007F of the language's file,
   of its species links' file and of its name that lies in the family's range,
   each glyph taken from the part that has it.
-  On 10 December 2026 that was 411 characters in 96,240 bytes.
+  On 10 December 2026 that was 408 characters in 95,524 bytes.
   No outline is drawn or changed: the script compares every glyph it wrote with the package's at three weights and stops when one is more than a unit away.
   The weight axis is limited to 400 to 700, the weights the site sets text in; a text at weight 300 is drawn at 400.
   Of the layout tables the file keeps the kerning and the half widths of punctuation marks that stand side by side,
@@ -7161,7 +7161,7 @@ Japanese is the first: Noto Sans JP, from `@fontsource-variable/noto-sans-jp` 5.
   Its licence text names every family a glyph came from with its copyright notice, as the font's own name table does.
 - **Loading.**
   An English visit asks for the font files it asked for before, on the list and on a card's page, at both sizes; `e2e/script-fonts.spec.ts` holds it to the list of names and not to a count.
-  A page in Japanese asks for the script's file once more than before, 96 kB, and from 700px of window for the font of the names.
+  A page in Japanese asks for one file more than before, the script's, 95,524 bytes, and from 700px of window for the font of the names.
   **The file is in no list that the service worker fetches ahead**,
   or every visitor's worker would download it:
   it is a file of the lazy group,
