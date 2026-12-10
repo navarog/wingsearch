@@ -2870,6 +2870,10 @@ What it does not do:
 a sentence about what a power does is still a text search for its words (0.367 on 42 such queries),
 a vague wish (`good early game birds`) is not understood,
 and German and French sentences are no better than before (0.339 → 0.360 on 30).
+Those are the experiment's figures.
+A frozen list follows a language's file in the commit of a translation run that changes what a query of that language finds as text.
+The figures the spec holds for `before` follow it.
+Since German's run they are 0.322 for all 228 and 0.347 for German and French.
 `forest or wetland birds` shows the birds of both habitats,
 not of either,
 and `fish or rodent eaters` the birds that eat both:
@@ -4262,7 +4266,13 @@ unless the row came to the sheets after the run was made.
 English has shipped and is the language the site is written in.
 The other languages, in the order of the list:
 
-- German (`de`): only listed, with the publisher of its printed edition recorded, so a browser that asks for it gets the English site and no line; its files hold what its workbook has and nothing else.
+- German (`de`):
+  only listed,
+  with the publisher of its printed edition recorded,
+  so a browser that asks for it gets the English site and no line;
+  its files hold a machine's texts beside the printed ones,
+  and it has a rulings file.
+  Its count of English card texts would make it shipped, and it is held back: the name of Variable Oystercatcher (card 544) takes two lines over the card's native name and leaves the name plate.
 - Danish (`da`):
   only listed,
   with the publisher of its printed edition recorded,

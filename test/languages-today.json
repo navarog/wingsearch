@@ -9,7 +9,7 @@
   ],
   "languages": {
     "da": { "firstVisit": "english", "machineTexts": true, "heldBack": "the name of Tomtit (card 543) takes two lines over the card's native name and leaves the name plate" },
-    "de": { "firstVisit": "english", "machineTexts": false },
+    "de": { "firstVisit": "english", "machineTexts": true, "heldBack": "the name of Variable Oystercatcher (card 544) takes two lines over the card's native name and leaves the name plate" },
     "es": { "firstVisit": "english", "machineTexts": false },
     "fr": { "firstVisit": "english", "machineTexts": false },
     "ja": { "firstVisit": "english", "machineTexts": false },

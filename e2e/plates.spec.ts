@@ -678,6 +678,7 @@ const RESET_UNDER: string[] = [
   'id', // "Atur ulang"
   'nb', // "Tilbakestill"
   'ro', // "Resetează"
+  'de', // "Zurücksetzen"
 ]
 
 test('every language that has a name for the plates has one that is not the English name, and the names people wrote are each their own',

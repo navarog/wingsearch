@@ -1,5 +1,5 @@
 {
-  "about": "What each query of sentence-search.fixture.json showed, in order, before a search could be read as a sentence. A frozen snapshot: never regenerate it to make a spec pass.",
+  "about": "What each query of sentence-search.fixture.json showed, in order, before a search could be read as a sentence. A frozen snapshot: never regenerate it to make a spec pass. One entry was changed by hand when a translation run went through German and the language's file gained texts: d143 (\"Bonuskarten ziehen\") gained 517 and 538, which have the words in such a text.",
   "results": [
     {"id":"d001","ids":[182]},
     {"id":"d002","ids":[20]},
@@ -143,7 +143,7 @@
     {"id":"d140","ids":[]},
     {"id":"d141","ids":[]},
     {"id":"d142","ids":[]},
-    {"id":"d143","ids":[298,1040]},
+    {"id":"d143","ids":[517,538,298,1040]},
     {"id":"d144","ids":[182]},
     {"id":"d145","ids":[166]},
     {"id":"d146","ids":[22,24]},

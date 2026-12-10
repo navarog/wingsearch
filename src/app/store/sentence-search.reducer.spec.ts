@@ -654,10 +654,11 @@ describe('a search read as a sentence', () => {
         })
 
         it('leaves a translated title alone where the text search already answers it', () => {
-            // Two German power texts contain `Bei Aktivierung`, so that is what the query shows, as before.
+            // German power texts contain `Bei Aktivierung` (nine, since a translation run went through the
+            // language; two before it), so that is what the query shows, as before.
             const state = searchFrom(german, 'Bei Aktivierung')
 
-            expect(cardsOf(state).length).toBe(2)
+            expect(cardsOf(state).length).toBe(9)
             expect(state.understood).toBeNull()
         })
 
@@ -716,9 +717,12 @@ describe('a search read as a sentence', () => {
             const inGerman = toGerman(english)
             const back = appReducer(inGerman, appActions.resetLanguage({ expansion: FORM.expansion }))
 
-            // The German power texts say `unter`, not `tuck`; the six cards left are ones nobody has translated.
-            expect(readingOf(inGerman)).toEqual({ chips: ['cheap', 'wetland'], text: 'tuck', unused: '' })
-            expect(cardsOf(inGerman).length).toBe(6)
+            // The German power texts say `unter`, not `tuck`, and since a translation run went through German
+            // no card has an English text left for the word to find. It is one letter from `Duck`, and a card's
+            // English name is known in every language: the sentence is read with the word as a misspelt name,
+            // and shows the two cheap wetland birds with it in their English names (Musk Duck, Ruddy Duck).
+            expect(readingOf(inGerman)).toEqual({ chips: ['cheap', 'wetland'], text: '', unused: '' })
+            expect(idsOf(inGerman).slice().sort((a, b) => a - b)).toEqual([213, 315])
             expect(readingOf(back)).toEqual(readingOf(english))
             expect(idsOf(back)).toEqual(idsOf(english))
         })
