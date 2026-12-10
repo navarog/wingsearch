@@ -34,7 +34,7 @@ const LEFT_TO_THE_VISIT = new Map([
   // When Safari asks for the file, on a visit or when the site is added, is in no document that
   // was read. In the list, every visitor's worker would download an icon that no page of the site
   // draws.
-  ['/assets/icons/pwa/180-apple-touch-icon.png', 'the Home Screen icon for iOS: no page draws it'],
+  ['/assets/icons/pwa/180-apple-touch-icon-perch.png', 'the Home Screen icon for iOS: no page draws it'],
 ]);
 // The pictures of the birds, in the regular art and in each pack: one per card. A visitor keeps
 // the ones their own visits have shown, and a card without its picture is drawn without one.
