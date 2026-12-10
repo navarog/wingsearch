@@ -1595,7 +1595,8 @@ the plate's place has the larger picture of the same edit where the build's file
 and the card still has the pack's file.
 The three plates that were looked at with them and left as they are have no such line.
 The credits list has the line in the rows of those seven,
-in as many rows as the build's file of credits has edited plates and in none of the three,
+in as many rows as the build's file of credits has edited plates that are under no licence and in none of the three,
+with what was done said in the licence's line of an edited plate that is under one,
 and says above its rows what was done to some plates and how,
 and after that,
 in the same paragraph,
