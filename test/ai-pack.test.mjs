@@ -279,7 +279,9 @@ test('what the deploy publishes is the public build, after the check on its cont
   assert.ok(found.some(({ uploads }) => uploads > 0),
     'no workflow uploads a Pages artifact: if the site is published another way, this check has to follow it')
   // build-pages is the public build: it names no configuration but `production`.
-  assert.match(scripts['build-pages'], /^ng build --configuration production --base-href \/wingsearch\/ /)
+  // It begins with the builder of a language's texts of the part about the bird, which is plain Node and builds nothing of the app.
+  assert.match(scripts['build-pages'], /^npm run i18n:pages && ng build --configuration production --base-href \/wingsearch\/ /)
+  assert.equal(scripts['i18n:pages'], 'node scripts/i18n/pages.mjs')
   // And test:pages runs every test of that folder, the one on the pack's content among them.
   assert.equal(scripts['test:pages'], 'node --test tools/card-pages/*.test.mjs')
   assert.ok(existsSync(join(root, 'tools/card-pages/ai-pack.test.mjs')))
