@@ -572,9 +572,9 @@ describe('historical plates', () => {
 
       expect(withFact.length).toBeGreaterThan(0)
       const diedLately = (id: string) => !['artist', 'died-by-1955'].includes(credits[id].ground) && credits[id].died
-      expect(withFact.filter(id => !credits[id].rights && !credits[id].nameOfAnother && !credits[id].printedName && !diedLately(id))).toEqual([])
-      expect(Object.keys(credits).filter(id => (credits[id].rights || credits[id].nameOfAnother || credits[id].printedName) && !withFact.includes(id)))
-        .toEqual([])
+      const saysSo = (id: string) => credits[id].rights || credits[id].nameOfAnother || credits[id].printedName
+      expect(withFact.filter(id => !saysSo(id) && !diedLately(id))).toEqual([])
+      expect(Object.keys(credits).filter(id => saysSo(id) && !withFact.includes(id))).toEqual([])
       for (const id of Object.keys(credits).filter(key => credits[key].printedName))
         expect(groundFacts(credits[id], english).pop()).withContext(id).toBe(`The plate names this bird ${credits[id].printedName}.`)
       const named = Object.keys(credits).filter(id => credits[id].nameOfAnother)
