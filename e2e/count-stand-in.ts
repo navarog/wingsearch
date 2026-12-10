@@ -16,7 +16,10 @@ import { fromOwnServer } from './own-server'
 // the visit, of the views or of a game presses tiles, links and buttons on its way, and what it
 // lists (`said()`, `plain()`, `inOrder()`) is what the visit, the pages and the game say. What the
 // controls say is held by count-controls.spec.ts, and by every test that ends with `leave()`:
-// no name of a control twice between two visits, and none at the views address.
+// no name of a control twice between two visits, and none at the views address. So none of these
+// lists says where a control's name stands among the rest. One test of count-controls.spec.ts
+// reads `arrived` whole for that: a visit, Birdle's line, a control's name and a guess, in the
+// order they were made.
 //
 // The page is handed stand-in count addresses in place of the two lines of the build
 // (`<meta name="count-visits">` and `<meta name="count-views">` in src/index.html), so that a test
