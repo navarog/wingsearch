@@ -187,6 +187,58 @@ turns that one where it was turned,
 and lays the one over the other.
 The site sets Jost no heavier than regular, so a letter that is wrong only in the heavy weights (Jost's С with the bar of Э is) would show in no picture of a page.
 
+[script-fonts.spec.ts](script-fonts.spec.ts) is about the fonts of other scripts:
+a language that is written in no Latin,
+Cyrillic or Greek letters has a family of its own,
+which only a page in that language asks for,
+and Japanese is the first (Noto Sans JP, cut to the characters of the site's Japanese texts).
+Loading comes first.
+An English visit must ask for exactly the font files it asked for before there was such a font,
+on the list and on a card's page:
+the test holds the names of the files,
+which it has as a list,
+and never a count of answers.
+The open picker,
+which shows every language's own name,
+may add one file,
+the font of those names,
+and files of Jost;
+it must add no script's font,
+and the Japanese name in its row must be drawn by the font of the names.
+A line that offers Japanese on an English page,
+which the test brings about with a list of languages of its own ([made-up-languages.ts](made-up-languages.ts)) and a browser that asks for Japanese,
+must ask for no script's font either:
+its button is drawn by the font of the names,
+and so are the characters of its sentence that the names have.
+A page in Japanese must ask for the script's file once, on the list and then on a card's page, which sets Japanese at two weights and in italics through four rules that name the one file.
+And a visitor who has read the site in Japanese must have the font when they come back without a connection:
+the test lets the service worker register,
+waits until the worker has what it fetches by itself and what the page handed it,
+cuts the connection and loads the page again.
+The file must be in no list that the worker fetches ahead.
+Then drawing, by the browser's own account of the fonts it painted with.
+In Japanese,
+on a tile of the list,
+on a card's page with its folds open and on the open filter panel with the cookie question under it,
+every character of the script must be drawn by the script's family,
+and no other glyph by a font of the device,
+but for the words set in Material's own list of families,
+whose Latin letters no file of the site serves.
+The filter panel's own labels are English in Japanese today, which is why the cookie question is looked at with it.
+The look is tried on a tile whose lists of families are changed to leave Japanese to the device, and has to name the card's name.
+No text of the three views may end sideways past what cuts it off.
+That is a coarse look: the fit of a text to its line of a card is held by the cards' own specs.
+One test draws a line of Japanese on a canvas and counts its ink:
+weight 300 is drawn as 400 and weight 900 as 700,
+the family's second name is weight 700 whatever is asked for,
+and italics are the same picture as upright.
+The last test is about a language without such a font: the lists of families of a Ukrainian tile must end in the generic family, as they did.
+**No test rests on the fonts of the machine.**
+A device that has the family draws with its own copy and asks for no file,
+because the rule names the device's copy first,
+so each test asks the browser whether this one has it and expects no request where it has.
+On the machine the tests were written on it has not, and the other half was not tried.
+
 [marks-over-letters.spec.ts](marks-over-letters.spec.ts) is about where the mark of a letter is drawn.
 A reader of the Kea's page saw "Maōri" where the text says "Māori".
 Jost comes in several files, and the file of the plain Latin letters has no long vowel (ā ē ī ō ū).
