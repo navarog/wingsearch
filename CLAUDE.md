@@ -6795,7 +6795,7 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   A page load sent one request before a screen had a name, so several loads inside one second stayed under four between them.
   It sends up to four in its first moment now,
   so a second load inside that second is over the limit:
-  a bird's address that was loaded again at once sent five in one second in the test browser,
+  a bird's address that was loaded again at once sent five in one second in one of four takes in the test browser and four in the other three,
   where it sent one.
   What the counter refuses then is lost, with the browser's one line in the console.
   Of a page that is loaded again that is a name the first load has sent,
