@@ -468,9 +468,11 @@ test.describe('what Analytics is told', () => {
 
   /**
    * The events without the list's own 'Scroll cards', which it sends when it takes its next cards.
-   * On a wide screen a list shorter than the window does that once when a card is opened over it,
-   * and did before a card was a page; where a test is about a card's events, it is left out and
-   * counted: never more than one for each load of the page.
+   * A list that shows every card it has sends none (list-end.spec.ts), and the lists these tests
+   * open cards over are such lists. On a build from before that, such a list sent one on a wide
+   * screen when a card was opened over it, where it was shorter than the window; so that these
+   * tests give the same events on such a build, it is left out and counted where a test is about
+   * a card's events: never more than one for each load of the page.
    */
   const eventsOfCards = (told: Told) => {
     const all = events(told)
