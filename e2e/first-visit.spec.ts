@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { BrowserContext, Page } from '@playwright/test'
 import { events, heard, leave, visitor } from './analytics-stand-in'
-import { test, expect, tiles, birdTile, languageButton, languageName, pickLanguage, pressesMissed } from './fixtures'
+import { test, expect, tiles, birdTile, languageButton, languageName, openFilters, pickLanguage, pressesMissed } from './fixtures'
 import { manyLanguages, withLanguages } from './made-up-languages'
 
 // A first visit and its language. Without a choice the site goes by the browser's languages: a
@@ -301,6 +301,7 @@ test.describe('no line is shown', () => {
     await arrive(page, ['pl-PL'])
     await inEnglish(page)
     await expect(line(page)).toHaveCount(0)
+    await openFilters(page)
     await languageButton(page).click()
     const polish = page.locator('app-language-picker .rows.yours .row', { hasText: 'Polski' })
     await expect(polish.locator('.partly')).toHaveText('partly translated')
@@ -335,8 +336,9 @@ for (const [width, height] of SIZES) {
       await expect(banner(page)).toBeVisible()
       await page.evaluate(() => document.fonts.ready)
 
-      const presses = await pressesMissed(page,
-        'app-first-visit .way, app-consent button, .list-links a, app-language-picker .language-button')
+      // (The language picker's button is not beside the line: it stands in the filters, and
+      // language-picker.spec.ts presses it there with the question unanswered.)
+      const presses = await pressesMissed(page, 'app-first-visit .way, app-consent button, .list-links a')
       expect(presses.tried).toBeGreaterThanOrEqual(3 * 5)
       expect(presses.missed).toEqual([])
 

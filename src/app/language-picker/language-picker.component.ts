@@ -17,8 +17,12 @@ export const GAP = 6
  * few rows of all. With less room there it stands on the side of the button that has more.
  */
 export const LEAST = 320
-/** The panel's width and its greatest height, where it hangs from the button. */
-export const WIDE = 560
+/**
+ * The panel's width and its greatest height, where it hangs from the button. The width is what a
+ * row of one of its two columns needs for a flag, both names and the mark of a language that is
+ * only partly there, in one line.
+ */
+export const WIDE = 640
 export const TALL = 600
 /** A window narrower than this gets a sheet that rises from the bottom, over most of the window. */
 export const SHEET_UNDER = 600
@@ -62,19 +66,20 @@ export function place(button: Box, wide: number, tall: number): Place {
 let pickers = 0
 
 /**
- * The language picker: a button with a globe and the name of the language in use (its code where the
- * row is narrow), and the panel it opens.
+ * The language picker: a button with the flag and the name of the language in use, which stands
+ * among the filters, and the panel it opens.
  *
  * The panel has a search field on top, which takes the keyboard when the panel opens and finds a
  * language by its own name, its English name or its code. Under it "Your languages": the one in use,
  * the browser's languages the site has, and English, always. Then every language by its own name,
  * with its English name beside it, so that a name in a script the device cannot draw can still be
- * read. No flags: a language is not a country. A language that is only partly there says so.
+ * read. Every row begins with the language's flag, `assets/icons/i18n/<code>.webp`, which every
+ * language of the list has (test/languages.test.mjs). A language that is only partly there says so.
  *
  * On a wide window the panel hangs from the button, with two columns that read across and then down.
  * On a narrow one it is a sheet that rises from the bottom. Either way it is a `popover`, so the
- * browser draws it over everything else in the window's own coordinates, and nothing of the row the
- * button stands in can cut it off (`place()` says where it stands).
+ * browser draws it over everything else in the window's own coordinates, and nothing of the filters
+ * the button stands in can cut it off (`place()` says where it stands).
  *
  * The arrow keys go through the rows, Escape closes the panel and gives the keyboard back to the
  * button, and so does a pick. A row is a button and not a link: no element of the page holds an
@@ -132,8 +137,6 @@ export class LanguagePickerComponent implements OnDestroy {
 
   readonly current = computed(() => this.list.find(language => language.code === this.inUse())
     ?? this.list.find(language => language.code === DEFAULT_LANGUAGE))
-  /** The code as the narrow row shows it, in capitals that no language's own rules change. */
-  readonly code = computed(() => this.current().code.toUpperCase())
   /** Whether the page is in another language than the one whose name the button shows. */
   readonly elsewhere = computed(() => this.translate.language() !== this.current().code)
   /** "Your languages"; not shown while a search narrows the list. */
@@ -173,7 +176,7 @@ export class LanguagePickerComponent implements OnDestroy {
     return this.translate.inEnglish(text)
   }
 
-  // The button stands in the header of the filter panel, which opens on every click that reaches it.
+  // The picker's clicks are its own: nothing it stands in hears a press on its button, its veil or a row.
   @HostListener('click', ['$event'])
   onClick(event: Event) {
     event.stopPropagation()

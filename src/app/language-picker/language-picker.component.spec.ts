@@ -33,7 +33,7 @@ describe('where the language panel stands', () => {
   const button = (left: number, top: number, wide = 90, tall = 36) => ({ left, top, right: left + wide, bottom: top + tall })
 
   it('hangs under its button, its far edge at the button\'s, as tall as the window has room', () => {
-    // The search row at 1280x800: the button ends 950px across and 272px down.
+    // A button high in a window of 1280x800: it ends 950px across and 272px down.
     expect(place(button(860, 236), 1280, 800)).toEqual(
       { kind: 'panel', side: 'below', left: 950 - WIDE, width: WIDE, top: 272 + GAP, bottom: null, room: 800 - 272 - GAP - EDGE })
     // A tall window: the panel is no taller than it is made to be.
@@ -41,7 +41,7 @@ describe('where the language panel stands', () => {
   })
 
   it('stands above its button where less than it needs is free under it and more is free above', () => {
-    // The list scrolled, the row at the foot of the window.
+    // The open filters at 1280x800: the button stands low in the window.
     const where = place(button(860, 600), 1280, 800)
     expect(800 - 636 - GAP - EDGE).toBeLessThan(LEAST)
     expect(where).toEqual(
@@ -57,9 +57,9 @@ describe('where the language panel stands', () => {
     // A button near the left edge: the panel would begin outside the window.
     expect(place(button(100, 20), 900, 800)).toEqual(jasmine.objectContaining({ kind: 'panel', left: EDGE, width: WIDE }))
     // A button past the right edge of a narrow window.
-    expect(place(button(560, 20, 60), 620, 800)).toEqual(jasmine.objectContaining({ kind: 'panel', left: 620 - EDGE - WIDE, width: WIDE }))
-    // The narrowest window that has a panel: it has room for the panel and its two margins.
-    expect(place(button(500, 20, 60), 600, 800)).toEqual(jasmine.objectContaining({ kind: 'panel', left: EDGE, width: WIDE }))
+    expect(place(button(640, 20, 60), 700, 800)).toEqual(jasmine.objectContaining({ kind: 'panel', left: 700 - EDGE - WIDE, width: WIDE }))
+    // The narrowest window that has a panel: the panel is as wide as its two margins leave the window.
+    expect(place(button(500, 20, 60), 600, 800)).toEqual(jasmine.objectContaining({ kind: 'panel', left: EDGE, width: 600 - 2 * EDGE }))
     for (let wide = 600; wide <= 900; wide += 20) {
       const where = place(button(wide - 150, 20), wide, 800)
       if (where.kind !== 'panel')
@@ -150,17 +150,33 @@ describe('LanguagePickerComponent', () => {
   const press = () => { button().click(); fixture.detectChanges() }
 
   describe('the button', () => {
-    it('shows the language in use by its own name and by its code, and says both to a screen reader in one name', () => {
+    it('shows the language in use by its flag and its own name, whole, and says it to a screen reader in one name', () => {
       show()
       expect(button().querySelector('.name').textContent).toBe('Deutsch')
       // The page is in German: the name says nothing of its language.
       expect(button().querySelector('.name').getAttribute('lang')).toBeNull()
-      expect(button().querySelector('.code').textContent).toBe('DE')
+      // The name is the language's own at every width: the button has no code and no globe.
+      expect(button().querySelector('.code')).toBeNull()
+      expect(button().querySelector('mat-icon')).toBeNull()
+      expect(button().querySelector('.label').textContent).toBe('Language')
       expect(button().getAttribute('aria-label')).toBe('Language: Deutsch')
-      // The two spans are for the eye: the name says it once.
+      // The spans are for the eye: the name says it once.
       expect(Array.from(button().querySelectorAll('span')).every(span => span.getAttribute('aria-hidden') === 'true')).toBeTrue()
       expect(button().getAttribute('aria-expanded')).toBe('false')
       expect(button().getAttribute('aria-controls')).toBe(panel().id)
+    })
+
+    // The flag is named by the language's code, has no name of its own (the button's name says the
+    // language) and has its size before its picture is here.
+    it('draws the flag of the language in use before its name, and no other picture', () => {
+      show()
+      const flags = Array.from(button().querySelectorAll('img'))
+      expect(flags.map(flag => flag.getAttribute('src'))).toEqual(['assets/icons/i18n/de.webp'])
+      expect(flags[0].getAttribute('alt')).toBe('')
+      expect([flags[0].getAttribute('width'), flags[0].getAttribute('height')]).toEqual(['32', '16'])
+      expect(flags[0].compareDocumentPosition(button().querySelector('.name')) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
+      // A closed picker draws that one flag.
+      expect(el.querySelectorAll('img, picture, svg').length).toBe(1)
     })
 
     it('follows the language it is handed, and a language the list does not have is English', () => {
@@ -168,12 +184,14 @@ describe('LanguagePickerComponent', () => {
       fixture.componentInstance.language.set('ar')
       fixture.detectChanges()
       expect(button().querySelector('.name').textContent).toBe('العربية')
+      expect(button().querySelector('img').getAttribute('src')).toBe('assets/icons/i18n/ar.webp')
       // Picked, and its file not here yet: the page is still in German, and the name says what it is in.
       expect(button().querySelector('.name').getAttribute('lang')).toBe('ar')
       expect(button().querySelector('.name').getAttribute('dir')).toBe('rtl')
       fixture.componentInstance.language.set('xx')
       fixture.detectChanges()
       expect(button().querySelector('.name').textContent).toBe('English')
+      expect(button().querySelector('img').getAttribute('src')).toBe('assets/icons/i18n/en.webp')
     })
 
     it('says its name in the visitor\'s language where the language has it', () => {
@@ -244,10 +262,31 @@ describe('LanguagePickerComponent', () => {
       expect(el.querySelectorAll('[lang]').length).toBe(0)
     })
 
-    it('draws no flag, and no picture at all', () => {
+    it('begins every row with the flag of the row\'s language, in "Your languages" and among all', () => {
+      show(['fi-FI', 'ko-KR'])
+      press()
+      const all = [...rows('yours'), ...rows('all')]
+      expect(all.length).toBe(4 + 8)
+      for (const row of all) {
+        const code = row.dataset.code
+        const flags = Array.from(row.querySelectorAll('img'))
+        expect(flags.map(flag => flag.getAttribute('src'))).withContext(code).toEqual([`assets/icons/i18n/${code}.webp`])
+        // The name stands beside it, so the flag has none; and it has its size, so that no row moves when it arrives.
+        expect(flags[0].getAttribute('alt')).withContext(code).toBe('')
+        expect([flags[0].getAttribute('width'), flags[0].getAttribute('height')]).withContext(code).toEqual(['32', '16'])
+        expect(row.firstElementChild).withContext(code).toBe(flags[0])
+      }
+      // The flags are the panel's only pictures.
+      expect(panel().querySelectorAll('img, picture, svg').length).toBe(all.length)
+    })
+
+    it('keeps a row\'s box for a flag that has not arrived: the flag has its size from the stylesheet', () => {
       show()
       press()
-      expect(el.querySelectorAll('img, picture, svg').length).toBe(0)
+      const flag = rows('all')[0].querySelector('img')
+      // Whatever the picture's own shape and whether it is here or not, its box is 32 by 16.
+      expect([flag.getBoundingClientRect().width, flag.getBoundingClientRect().height]).toEqual([32, 16])
+      expect(getComputedStyle(flag).objectFit).toBe('contain')
     })
 
     it('tags a language that is only partly there, and no other', () => {

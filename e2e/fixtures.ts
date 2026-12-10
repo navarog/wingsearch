@@ -172,10 +172,25 @@ export async function openFilters(page: Page) {
     .evaluateAll(els => els.reduce((n, el) => n + el.getAnimations().length, 0))).toBe(0)
 }
 
-/** The language picker's button, at the end of the search row. Its name is "Language: " and the language's own name. */
+/** Closes the filter panel, the way `openFilters` opens it. */
+export async function closeFilters(page: Page) {
+  const header = page.locator('mat-expansion-panel-header')
+  if ((await header.getAttribute('aria-expanded')) === 'true') {
+    await header.focus()
+    await header.press('Enter')
+  }
+  await expect(header).toHaveAttribute('aria-expanded', 'false')
+  await expect.poll(() => page.locator('.mat-expansion-panel-content-wrapper, .mat-expansion-panel-content')
+    .evaluateAll(els => els.reduce((n, el) => n + el.getAnimations().length, 0))).toBe(0)
+}
+
+/**
+ * The language picker's button. It stands in the filters, where the language select stood, so it takes
+ * a press only while they are open. Its name is "Language: " and the language's own name.
+ */
 export const languageButton = (page: Page) => page.locator('app-language-picker .language-button')
 
-/** The name of the language in use, as the picker's button has it: its text, on every width of the row. */
+/** The name of the language in use, as the picker's button has it: its text, whole at every width, also while the filters are closed. */
 export const languageName = (page: Page) => languageButton(page).locator('.name')
 
 /** The picker's panel while it is open. */
@@ -185,9 +200,16 @@ export const languagePanel = (page: Page) => page.locator('app-language-picker .
 export const languageRow = (page: Page, name: string) => page.locator('app-language-picker .rows.all .row')
   .filter({ has: page.locator('.own', { hasText: new RegExp(`^${name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}$`) }) })
 
-/** Picks a language in the picker, by its own name ("Deutsch"). The panel closes with the pick. */
+/**
+ * Picks a language in the picker, by its own name ("Deutsch"). The panel closes with the pick. The
+ * filters are opened for it where they are closed, and closed again after it, so the page is left
+ * as it was found.
+ */
 export async function pickLanguage(page: Page, name: string) {
+  const closed = (await page.locator('mat-expansion-panel-header').getAttribute('aria-expanded')) !== 'true'
+  if (closed) await openFilters(page)
   await languageButton(page).click()
   await languageRow(page, name).click()
+  if (closed) await closeFilters(page)
   await expect(languagePanel(page)).toHaveCount(0)
 }
