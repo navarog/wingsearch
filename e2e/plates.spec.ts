@@ -49,10 +49,9 @@ const CONDOR = {
   ground: 'Public domain: published more than 140 years ago, and the source states that its author died more than 70 years ago',
   scan: 'https://commons.wikimedia.org/wiki/File:The_birds_of_America_(Pl._1)_BHL40383022.jpg',
 }
-// A plate was found for Black Vulture and is held back (scripts/plates/decisions.json): the
-// page of its scan states a licence without saying clearly whom it asks to be named. It keeps
-// its silhouette. (A plate whose licence the pack can credit is in plates-licence.spec.ts.)
-const VULTURE = { id: 32, scientific: 'Coragyps atratus', names: { en: 'Black Vulture', de: 'Rabengeier' } }
+// A plate was found for the Emu and is held back (scripts/plates/decisions.json): the page of
+// its scan says that the plate shows another bird than the card's. It keeps its silhouette.
+const EMU = { id: 286, scientific: 'Dromaius novaehollandiae', names: { en: 'Emu', de: 'Emu' } }
 const BOOBY = { id: 263, scientific: 'Papasula abbotti', names: { en: 'Abbott\'s Booby', de: 'Abbott-Tölpel' } }
 // The library of this scan asks to be named with the scan's shelf mark.
 const TOUCAN = { id: 692, scan: 'Scan: Typ 805L.34, Houghton Library, Harvard University, via Wikimedia Commons' }
@@ -559,12 +558,12 @@ for (const language of ['en', 'de'] as const) {
       await expect(dialog).toHaveCount(0)
 
       // A bird whose plate is held back: as a bird without one. Nothing of the plate is asked for.
-      const vulture = await find(page, VULTURE.scientific)
-      await expect(vulture.locator('.title')).toHaveText(VULTURE.names[language])
-      await expect(art(vulture)).toHaveAttribute('style', new RegExp(`assets/cards/birds/${VULTURE.id}\\.webp`))
-      await expect(vulture.locator('.beak')).toHaveCount(0)
-      await vulture.click()
-      await expect(dialog.locator('app-bird-card .title')).toHaveText(VULTURE.names[language])
+      const emu = await find(page, EMU.scientific)
+      await expect(emu.locator('.title')).toHaveText(EMU.names[language])
+      await expect(art(emu)).toHaveAttribute('style', new RegExp(`assets/cards/birds/${EMU.id}\\.webp`))
+      await expect(emu.locator('.beak')).toHaveCount(0)
+      await emu.click()
+      await expect(dialog.locator('app-bird-card .title')).toHaveText(EMU.names[language])
       await expect(dialog.locator('app-species-links').getByRole('navigation')).toBeVisible()   // the species links, so the page is drawn
       await scroller(page).evaluate(el => el.scrollTo(0, el.scrollHeight))
       await expect(pagePlate(dialog)).toHaveCount(0)
@@ -586,7 +585,7 @@ for (const language of ['en', 'de'] as const) {
       expect(seen.plates.map(url => PLATE.exec(url)[1]), 'a plate was requested for a bird that has none')
         .not.toContain(String(BOOBY.id))
       expect(seen.plates.map(url => PLATE.exec(url)[1]), 'a plate was requested for a bird whose plate is held back')
-        .not.toContain(String(VULTURE.id))
+        .not.toContain(String(EMU.id))
       expect(seen.credits.length, 'the credits file is fetched once').toBe(1)
       expect(seen.sources, 'requests the page made to the sources of the scans').toEqual([])
     })
@@ -1904,7 +1903,7 @@ test('the credits list names every plate, with its artist, who made its scan, it
     .toHaveText('The source notes a copyright of 1855 in its record of the book and says nothing else about rights.')
   await expect(fromABook.getByRole('link')).toHaveAttribute('href', WOODPECKER.scan)
   // A plate that is held back is not in the list.
-  await expect(dialog.locator('li').filter({ has: page.locator('.bird', { hasText: new RegExp(`^${VULTURE.names.en}$`) }) })).toHaveCount(0)
+  await expect(dialog.locator('li').filter({ has: page.locator('.bird', { hasText: new RegExp(`^${EMU.names.en}$`) }) })).toHaveCount(0)
 
   // Every row: the bird, who made the plate and when, the source by name with a link to the scan's
   // own page that opens in a new tab, and the ground. The link's text and address are the file's.

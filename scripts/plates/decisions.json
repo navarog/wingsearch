@@ -17,6 +17,7 @@
   ],
 
   "drop": {
+    "32":  { "bird": "Black Vulture", "why": "Not the card's plate. This file of Wikimedia Commons (François-Nicolas Martinet - Histoire des oiseaux - Vautour du Brésil.jpg) was the card's record, held back, until 10 December 2026. Its page states Creative Commons Attribution-Share Alike 4.0 International in the words \"I, the copyright holder of this work, hereby publish it under the following license\", names that holder nowhere but as the account that put the file there, and says in its source field that the file comes from Gallica Digital Library. The plate itself stands on a ground, so such a file can be credited on that ground with the library, the account and the licence. The bird has another print of the same engraving that stands on a plain ground, and among pictures as good a plain ground comes before a file that carries a licence." },
     "39":  { "bird": "Black-Necked Stilt", "why": "Another species leads: an avocet shares the plate and is as prominent as the stilt. The plate is also credited on Commons to the book's authors, not to an artist." },
     "55":  { "bird": "Bullfinch", "why": "Licence ground not shown. The file comes from the 1905 edition of Naumann's Naturgeschichte, whose plates are by later artists; Commons names only the book's author and tags it PD-Japan / PD-1996." },
     "68":  { "bird": "Cerulean Warbler", "why": "The cut-out keeps a patch of paper from the scan at the top right." },
@@ -88,7 +89,6 @@
       "the scene left out is not in the pack yet ('scenes', below, has every painted scene of the books and what",
       "became of it)."
     ],
-    "32": { "bird": "Black Vulture", "why": "The page states a licence without saying clearly whom it asks to be named. Its licensing section begins \"I, the copyright holder of this work, hereby publish it under the following license\" and names Creative Commons Attribution-Share Alike 4.0 International. The page names that holder nowhere but as the account that put the file there, while its source field says that the file comes from Gallica Digital Library and its permission field that the file is free of known restrictions under copyright law. So the page does not say whom the licence asks to be named, and its statements do not fit each other. Held back as a plate with an unclear licence, until the site owner decides.", "words": "I, the copyright holder of this work, hereby publish it under the following license", "licence": "CC-BY-SA-4.0" },
     "113": { "bird": "Eurasian Magpie", "why": "The file is not the scan as it was made. The page says so in the file history's entry for the current version, of 23:38, 4 September 2022: \"light levels, colour balance\". Held back until a file that was not changed is found.", "words": "light levels, colour balance" },
     "186": { "bird": "Peregrine Falcon", "why": "The file is not the scan as it was made. The page says so in the file history's entry for the current version, of 03:51, 16 September 2014: \"clean edges\". Held back until a file that was not changed is found.", "words": "clean edges" },
     "216": { "bird": "Savannah Sparrow", "why": "The file's embedded data names a photographer as the holder of a copyright of 2012, which does not fit the page's public-domain mark. Held back as a plate with an unclear licence.", "words": "©2012" },
@@ -115,10 +115,12 @@
   "again": {
     "about": [
       "Birds under 'drop' that have a record after all: the plate that was dropped was a file on Wikimedia Commons,",
-      "and the record is of another scan or another plate, from a book at the Internet Archive. Each entry says why",
+      "and the record is of another scan or another plate, from a book at the Internet Archive or, for a card whose record",
+      "was the dropped file until another print took its place, of another file of Wikimedia Commons. Each entry says why",
       "the reason under 'drop' does not hold for it, or that it holds again and the plate is held back for it.",
       "The entry under 'drop' stays: it is the review of the file that was dropped."
     ],
+    "32": { "bird": "Black Vulture", "why": "Another print of the same engraving: the one in the Iconographia Zoologica of the University of Amsterdam's Special Collections, a file of Wikimedia Commons. Its page states the public domain and no licence that asks for credit, names François-Nicolas Martinet with his year of death, and lists one version of the file." },
     "55":  { "bird": "Bullfinch", "why": "Another plate: the one in Gould's Birds of Great Britain as a library scanned it at the Internet Archive. The plate prints who drew it and put it on stone, and the year of death of each was read." },
     "68":  { "bird": "Cerulean Warbler", "why": "Another scan: the plate of the octavo edition of The Birds of America, in a library's scan at the Internet Archive. Its cut keeps no paper." },
     "82":  { "bird": "Common Goldeneye", "why": "The same plate in a library's scan of Gould's Birds of Europe at the Internet Archive. Its cut loses the drake's white flanks and breast as the first one did. The plate was edited after the cut: the birds' own mask stands, so those parts show as the scan has them." },
@@ -202,7 +204,6 @@
     "40":  { "bird": "Black-Tailed Godwit", "artist": "Cornelius Nozeman, Christiaan Andreas Sepp and others", "work": "Nederlandsche Vogelen", "why": "As 30." },
     "221": { "bird": "Short-Toed Treecreeper", "artist": "Cornelius Nozeman, Christiaan Andreas Sepp and others", "work": "Nederlandsche Vogelen", "why": "As 30." },
     "364": { "bird": "Black Stork", "artist": "Cornelius Nozeman, Christiaan Andreas Sepp and others", "work": "Nederlandsche Vogelen", "why": "As 30." },
-    "32":  { "bird": "Black Vulture", "book": "Martinet, Histoire des oiseaux", "why": "Commons files it under 'Histoire des oiseaux par François-Nicolas Martinet' (1796), not Buffon's Planches enluminées." },
     "87":  { "bird": "Common Merganser", "artist": "Unknown artist, printed by Johan Teyler", "why": "The Commons field is 'anoniem / Johan Teyler' (Rijksmuseum): an anonymous print from Teyler's workshop." },
     "123": { "bird": "European Turtle Dove", "book": "Gould, The Birds of Europe", "why": "Commons files it under The Birds of Europe (Gould), volume 4, and dates it 1832–1837; the survey had The Birds of Australia." },
     "216": { "bird": "Savannah Sparrow", "book": null, "why": "Not a plate from The Birds of America: Commons describes an 1831 watercolour by Audubon in the Speed Art Museum." },

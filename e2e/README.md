@@ -1332,7 +1332,7 @@ one line names the library the scan comes from and the source,
 whose name is the link to the scan,
 and the credit's button opens the list of every credit.
 The American Robin's credit, whose scan's page names nobody, has the source alone.
-Abbott's Booby, which has no plate, and the Black Vulture, whose plate is held back, keep their silhouettes and their pages have no plate.
+Abbott's Booby, which has no plate, and the Emu, whose plate is held back, keep their silhouettes and their pages have no plate.
 The note that opens when the plates are chosen says,
 in both languages,
 what the pictures are and how many birds have one,

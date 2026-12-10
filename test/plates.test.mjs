@@ -289,10 +289,17 @@ test('a credit under a licence names one the site owner allowed, the address of 
 // (the next section). The hash was renewed for that card alone: with the line the first import had for
 // card 4 put back in its place, the 403 lines still give the hash this test had before.
 //
+// Another was taken off on 10 Dec 2026: the Black Vulture (card 32), whose plate of the first import was held
+// back for its page, which offers the scan under a ShareAlike licence as the uploader's own work. The card's plate
+// is now another print of the same engraving, a file of Wikimedia Commons that states the public domain and no
+// licence; the file of the first import is under "drop" in decisions.json, and "again" says which print is the
+// card's. The hash was renewed in the same way: with the former line of each card that left put back in its place,
+// the 403 lines still give the first hash.
+//
 // A plate of this list that was edited after the cut (the Asian Koel's frame, a painted background) is
 // still the survey's file and the survey's cut: "picture" is that cut, and the edit is beside it.
 const GROUNDS = ['artist', 'before-1870', 'us-before-1929', 'old-publication', 'printed-by-1849', 'cc0', 'died-by-1955']
-const FIRST_IMPORT = `3 6 7 8 9 10 11 12 13 14 15 17 18 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 40 41 42 43 44 45 46 47 48 49 50
+const FIRST_IMPORT = `3 6 7 8 9 10 11 12 13 14 15 17 18 21 22 23 24 25 26 27 28 29 30 31 33 34 35 36 40 41 42 43 44 45 46 47 48 49 50
 51 53 54 56 58 59 62 63 64 67 69 72 73 75 76 77 78 79 80 81 83 84 86 87 88 89 90 91 92 93 94 95 96 97 100 101 102 103
 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 120 121 122 123 128 129 130 131 132 133 134 136 137 141
 144 145 146 148 149 150 152 153 155 157 161 162 163 166 167 169 172 175 176 178 179 180 181 182 183 184 185 186 188
@@ -306,8 +313,8 @@ const FIRST_IMPORT = `3 6 7 8 9 10 11 12 13 14 15 17 18 21 22 23 24 25 26 27 28 
 563 565 566 570 572 573 574 577 579 580 581 585 586 591 593 594 595 597 601 614 624 648 663 675 692 703 2000 2002 2003
 2004 2006 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026 2027 2028
 2029 2030 2031 2032 2033 2034 2035 2036 2037 2038 2039`.split(/\s+/)
-const FIRST_IMPORT_KEPT_SHA256 = '74942c4255c9cb781bffe6224545373ef82600c85739a4ceeb35141addc04b5a'
-const FIRST_IMPORT_COUNTS = { plates: 402, good: 164, usable: 238, bytes: 12633504 }
+const FIRST_IMPORT_KEPT_SHA256 = 'a53cd79e0df568f6c385a1382a0010c21e20d3535198a1e5e939be12bdb88e76'
+const FIRST_IMPORT_COUNTS = { plates: 401, good: 163, usable: 238, bytes: 12601408 }
 // The plates that left the list, each as the first import had it and with the plate it stood after, and the hash and
 // the numbers of the list with them.
 const LEFT_THE_FIRST_IMPORT = [{
@@ -325,6 +332,22 @@ const LEFT_THE_FIRST_IMPORT = [{
         printedFaces: 'R',
         bytes: 22670,
         sha256: '21fcb4b3c8bab2893b287f3e7f32981581fb1627c966d7806cb87acc8e698805',
+    },
+}, {
+    id: '32',
+    after: '31',
+    kept: {
+        bird: 'Black Vulture',
+        scientific: 'Coragyps atratus',
+        file: 'François-Nicolas Martinet - Histoire des oiseaux - Vautour du Brésil.jpg',
+        page: 'https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois-Nicolas_Martinet_-_Histoire_des_oiseaux_-_Vautour_du_Br%C3%A9sil.jpg',
+        original: 'https://upload.wikimedia.org/wikipedia/commons/8/8f/Fran%C3%A7ois-Nicolas_Martinet_-_Histoire_des_oiseaux_-_Vautour_du_Br%C3%A9sil.jpg',
+        grade: 'good',
+        speciesCheck: 'yes',
+        plateFaces: 'L',
+        printedFaces: 'R',
+        bytes: 32096,
+        sha256: '14dc536cd6293c2fa9e89f0945613eedc3efb0dc5a1c35c6455a2c3969cfc152',
     },
 }]
 // The one of them whose bird had a plate in the pack all along: its record is of a wider scan of the same plate.
@@ -425,7 +448,7 @@ const olderNameProblems = (id, plate, ofThePage, line, entries) => {
 const CUT_ON_7_DECEMBER = ['173', '326', '413', '418', '443', '445', '528', '546', '564', '599', '615', '634', '639', '642', '681', '690']
 // The files that came on 10 Dec 2026, with the ground of the two years and with the page that speaks as the holder of
 // its file: their pictures were cut on that day, and what the table has of them that is not of 4 Dec is of 9 and 10 Dec.
-const CUT_ON_10_DECEMBER = ['273', '448', '514', '641', '706']
+const CUT_ON_10_DECEMBER = ['32', '273', '448', '514', '641', '706']
 const nameProblems = (records, lines = decisions.species, entries = speciesEntries) => foundByName.flatMap(id => {
     const [plate, found] = [records[id], []]
     const ofThePage = (plate.read.name ?? []).filter(entry => entry.on === undefined && entry.in === undefined)
@@ -713,7 +736,7 @@ test('a fetch table that breaks the rule is told apart', () => {
     const anyone = ids.find(id => !fromABook(everything[id]))
     const FROM_A_BOOK = ids.find(id => fromABook(everything[id]))
     const row = what => table.find(entry => entry.card_id === anyone && entry.what === what)
-    const dropped = Object.keys(decisions.drop)[0]
+    const dropped = Object.keys(decisions.drop).find(id => !(id in everything))
     const broken = [
         ['a row for a card that has no record', [...table, { ...row('page'), card_id: dropped, address: 'https://commons.wikimedia.org/wiki/File:Another.jpg' }],
             new RegExp(`a row for card ${dropped}, which has no record`)],
@@ -1219,8 +1242,15 @@ test('a bird the review dropped has a record only for another scan, and the hand
         assert.equal(entry.bird, decisions.drop[id].bird, id)
         assert.ok(entry.why?.trim().length > 20, `${id} ${entry.bird}: no reason`)
         assert.ok(everything[id], `${id} ${entry.bird}: under "again" and without a record`)
-        // Every file the review dropped was one of Wikimedia Commons: the record is not of that file.
-        assert.equal(everything[id].source.name, ARCHIVE, `${id} ${entry.bird}: not another scan`)
+        // Every file the review dropped was one of Wikimedia Commons: the record is not of that file. It is of a leaf of
+        // a book at the Internet Archive, or, for a card whose record was the dropped file until another print took
+        // its place, of another file of Wikimedia Commons than the one the first import had for the card.
+        const was = LEFT_THE_FIRST_IMPORT.find(plate => plate.id === id)
+        if (everything[id].source.name !== ARCHIVE) {
+            assert.ok(was, `${id} ${entry.bird}: not another scan`)
+            assert.notEqual(everything[id].scan.file, was.kept.file, `${id} ${entry.bird}: the record is of the file that was dropped`)
+            assert.ok(decisions.drop[id].why.includes(`(${was.kept.file})`), `${id} ${entry.bird}: the line under "drop" does not name the file that was dropped`)
+        }
         // "Held back for that" is said of the plates that are, and of no other.
         assert.equal(/held back for that/.test(entry.why), id in held, `${id} ${entry.bird}: held back, or not`)
     }
@@ -3721,7 +3751,7 @@ test('a record with a licence is refused when its fetched page states the licenc
         assert.equal(plain.status, 0, plain.stderr)
         assert.match(plain.stdout, /1 pages of plates under a licence were read for the words of a copyright holder's own licence, and the 0 that have them are quoted with them\./)
 
-        // A record without a licence is not asked: its plate rests on a ground or is held back, as the Black Vulture's is.
+        // A record without a licence is not asked: its plate rests on a ground or is held back.
         const unlicensed = check(spoken, changed => { delete changed.licence; nameAlone(changed) })
         assert.equal(unlicensed.status, 0, unlicensed.stderr)
         assert.match(unlicensed.stdout, /0 pages of plates under a licence were read/)
@@ -3741,14 +3771,13 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     const licensed = Object.values(manifest).filter(credit => credit.licence)
     const under = title => licensed.filter(credit => titleOf(credit.licence) === title).length
     const underShareAlike = licensed.filter(credit => credit.licence.name === 'CC BY-SA').length
-    const said = readme.match(/The pack holds (\d+) plates: (\d+) birds and (\d+) hummingbirds; (\d+) are files of Wikimedia Commons and (\d+) are leaves of books at the Internet Archive\. The scans of (\d+) of them are under a licence that asks for credit, (\d+) under CC BY 2\.0 and (\d+) under a ShareAlike licence, and their credits name it\. (\d+) picture files of the pack are offered under a ShareAlike licence\. (\d+) of the leaves were cut with their painted scene left out, and their credits say that they were edited\. (\d+) more have a record and are held back: (\d+) whose file was changed after the scan was made, (\d+) whose file carries a copyright notice, (\d+) whose page states a licence without saying clearly whom it asks to be named, (\d+) whose page states a licence that its record does not credit yet, (\d+) whose page says that the plate shows another bird, (\d+) whose cut loses a pale bird with the paper, (\d+) whose bird cannot be taken out of its painted scene whole, and (\d+) whose cut with the painted scene left out is not in the pack yet\. (\d+) credits name who the scan comes from\./)
+    const said = readme.match(/The pack holds (\d+) plates: (\d+) birds and (\d+) hummingbirds; (\d+) are files of Wikimedia Commons and (\d+) are leaves of books at the Internet Archive\. The scans of (\d+) of them are under a licence that asks for credit, (\d+) under CC BY 2\.0 and (\d+) under a ShareAlike licence, and their credits name it\. (\d+) picture files of the pack are offered under a ShareAlike licence\. (\d+) of the leaves were cut with their painted scene left out, and their credits say that they were edited\. (\d+) more have a record and are held back: (\d+) whose file was changed after the scan was made, (\d+) whose file carries a copyright notice, (\d+) whose page states a licence that its record does not credit yet, (\d+) whose page says that the plate shows another bird, (\d+) whose cut loses a pale bird with the paper, (\d+) whose bird cannot be taken out of its painted scene whole, and (\d+) whose cut with the painted scene left out is not in the pack yet\. (\d+) credits name who the scan comes from\./)
     assert.ok(said, 'scripts/plates/README.md no longer has the paragraph with the pack\'s numbers')
     const from = source => Object.values(plates).filter(plate => plate.source.name === source).length
     assert.deepEqual(said.slice(1).map(Number), [
         total, total - hummingbirds, hummingbirds, from(COMMONS), from(ARCHIVE),
         licensed.length, under('CC BY 2.0'), underShareAlike, shareAlikeFiles(plates).length, scenesIn.length, Object.keys(held).length,
         why(/^The file is not the scan as it was made\./), why(/^The file's embedded data names .* copyright/),
-        why(/^The page states a licence without saying clearly whom it asks to be named\./),
         why(/^The page states a licence that asks for credit, and the record does not hold the credit yet:/), why(/^The plate shows another bird than the card's\./),
         why(/^The cut loses the bird\./), why(/^The plate is a painted scene, and its bird cannot be taken out of it whole\./), why(SCENE_WAITS),
         Object.values(manifest).filter(credit => credit.scan).length,
@@ -3802,7 +3831,6 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     const sameAsEnglish = string => Object.entries(listed.translations).filter(([language, texts]) => language !== 'about' && !texts[string]).length
     // The plates that are held back for the licence their page states, by the two reasons the held list gives.
     const heldFor = reason => Object.keys(held).filter(id => reason.test(held[id].why))
-    const unclear = heldFor(/^The page states a licence without saying clearly whom it asks to be named\./)
     const uncredited = heldFor(/^The page states a licence that asks for credit, and the record does not hold the credit yet:/)
     const shareAlike = Object.keys(held).filter(id => /^CC-BY-SA-/.test(held[id].licence ?? ''))
     // A plate under a licence "came in this way" where its record quotes the page's Flickr review for the licence and
@@ -3874,22 +3902,21 @@ test('the numbers the READMEs and the project notes give for the pack are the re
         ['why plates are held back', new RegExp('(\\d+) are held back: (\\d+) whose file was changed after the scan was made '
             + '\\(the page says so, in its file history or, for card (\\d+), in its "Other versions" field\\), '
             + '(\\d+) whose file carries a copyright notice in its embedded data \\([^)]*\\), '
-            + '(\\d+) whose page states a licence without saying clearly whom it asks to be named \\([^()]*, card (\\d+), [^()]*\\), '
             + '(\\d+) whose page states a licence that asks for credit while its record does not hold the credit yet \\([^()]*, card (\\d+), [^()]*\\), '
             + '(\\d+) whose page says that the plate shows another bird than the card\'s \\(the Emu\'s, card 286: .*?\\), '
             + '(\\d+) whose cut loses a pale bird with the paper, (\\d+) whose bird cannot be taken out of its painted scene whole, '
             + 'and (\\d+) whose cut with the painted scene left out is not in the pack yet \\([^()]*, card (\\d+)\\)\\.'), [
             Object.keys(held).length, why(/^The file is not the scan as it was made\./), ...otherVersions.map(Number),
             why(/^The file's embedded data names .* copyright/),
-            unclear.length, ...unclear.map(Number), uncredited.length, ...uncredited.map(Number),
+            uncredited.length, ...uncredited.map(Number),
             why(/^The plate shows another bird than the card's\./), why(/^The cut loses the bird\./),
             why(/^The plate is a painted scene, and its bird cannot be taken out of it whole\./), sceneWaits.length, ...sceneWaits.map(Number),
         ]],
         ['whose scans the plates under a licence are', /The (\d+) plates that came in this way are scans the Biodiversity Heritage Library put on Flickr under CC BY 2\.0,/,
             [fromFlickr.length]],
         ['for how many plates under a licence the records hold no other scan', /For the (\d+) under CC BY 2\.0 the records hold no other scan of the same plate,/, [under('CC BY 2.0')]],
-        ['how many plates are under CC BY-SA', /(\w+) plates? of the pack (?:is|are) under CC BY-SA today: the (\w+) candidates? \(card (\d+)\) (?:is|are) held back/,
-            [underShareAlike, shareAlike.length, ...shareAlike.map(Number)]],
+        ['how many plates are under CC BY-SA', /(\w+) plates? of the pack (?:is|are) under CC BY-SA today, and (\w+) plates? (?:is|are) held back for such a licence\./,
+            [underShareAlike, shareAlike.length]],
         ['what became of the painted scenes of the books', new RegExp('found (\\d+) such plates, .*? '
             + '(\\d+) are in the pack with the scene left out \\(`in`, with the batch\\), '
             + '(\\d+) were cut with the scene left out and are not in the pack yet \\(`waits`[^()]*\\), '
@@ -3958,12 +3985,12 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     assert.deepEqual(Object.keys(listed.translations).filter(language => language !== 'about' && !listed.translations[language].Scan), ['de', 'nl'])
     // "All of them files of Wikimedia Commons": the credits that show no work.
     assert.deepEqual(Object.keys(manifest).filter(id => !manifest[id].work && plates[id].source.name !== COMMONS), [])
-    // "The Black Vulture's, card 32, under CC BY-SA 4.0": each plate that is held back for its licence is named with
-    // its bird and with the licence its line of the held list states, and no other line of that list states one.
+    // "The Many-Colored Fruit-Dove's, card 312, under CC BY 2.0": each plate that is held back for its licence is named
+    // with its bird and with the licence its line of the held list states, and no other line of that list states one.
     const spoken = licence => licence.replace(/^CC-/, 'CC ').replace(/-(?=\d)/, ' ')
-    for (const id of [...unclear, ...uncredited])
+    for (const id of uncredited)
         assert.ok(notes.includes(`(the ${held[id].bird}'s, card ${id}, under ${spoken(held[id].licence)}`), `CLAUDE.md, the licence of the plate of card ${id}`)
-    assert.deepEqual(Object.keys(held).filter(id => held[id].licence), [...unclear, ...uncredited].sort((a, b) => a - b))
+    assert.deepEqual(Object.keys(held).filter(id => held[id].licence), uncredited)
 })
 
 // The README and the project notes say what the Emu's page says of its plate, and say it in the page's
