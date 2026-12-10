@@ -188,7 +188,9 @@ its half second by the stylesheet's clock,
 its line told to a screen reader once,
 and its name and its line saying when they are English.
 `search.component.spec.ts` also renders the real search template,
-to cover the toggle's keyboard handling and the rows of filter buttons,
+to cover the toggle's keyboard handling,
+the counts standing in the header from the width the row holds them at and inside the panel in a narrower window,
+and the rows of filter buttons,
 with the names of their buttons in a stand-in German (the language's where it has them, English that says so where not),
 and `src/app/store/filter-choice.spec.ts` holds what a click in such a row does (see "The rows of filter buttons").
 `src/app/analytics.service.spec.ts` pins the consent rules below against the test browser's real `document.cookie`.
@@ -1630,7 +1632,7 @@ the page a card's address is served with,
 in a browser that runs no script;
 and a bonus card's dialog,
 which has neither.
-`e2e/card-page-scrollbar.spec.ts` is the one spec that runs in a browser with its scrollbars drawn, and holds a page to one scrollbar and the list behind it to its width.
+`e2e/card-page-scrollbar.spec.ts` runs in a browser with its scrollbars drawn, and holds a page to one scrollbar and the list behind it to its width.
 `e2e/every-card.spec.ts` opens the page of every bird and every hummingbird card in English,
 of the cards with the longest strings in each other language and of the cards with the widest values at more widths between 320px and 1920px,
 and fails on anything that reaches sideways past its box,
@@ -1888,6 +1890,30 @@ before its name,
 in a row of one line,
 and a pick by its row showing the page in that language and its flag on the button,
 with the filters left open.
+`e2e/search-row-counts.spec.ts` holds the search row to what it has room for (see "The search field sits inside the filter panel's header"):
+at ten widths of window from 599 to 1280px,
+the width the counts come into the row at and the one before it among them,
+a test a width,
+no count cut off,
+none under the arrow's drawing or over the search field,
+each taking a press at its middle,
+the page no wider than its window,
+and a press at the arrow opening and closing the filters;
+the counts in the row from that width and inside the filters below it,
+on a page that is loaded so and on one whose window changes;
+the row with the widest numbers each count can show,
+at that width,
+at 849,
+850 and 1280px;
+a press on each count in the row being that count's own;
+the counts inside the filters taking the same room under the whole list,
+a short one and one without a bird,
+at 640px and at the last width at which they stand there;
+and on a first visit at 620 and 700px,
+with the cookie question unanswered,
+each count in the open filters and the arrow taking their presses.
+`e2e/search-row-scrollbar.spec.ts` holds that width in a browser that draws its scrollbars, where the row is narrower than the window, with the widest numbers.
+`e2e/search-row.ts` is the measure the two share: where the search field, the counts and the arrow's drawing lie, and what is wrong with a count's place.
 `e2e/first-visit.spec.ts` holds a first visit's language with lists of its own (see "A first visit's language, and what is kept of a choice"):
 a browser whose language the site shows by itself,
 with the line and its two ways,
@@ -4271,18 +4297,17 @@ A visitor who does not read English finds the button in the open filters, as the
   which is there while the filters are closed too.
 - **The header is the one the site had before the picker.**
   The search field is 300px wide, 70% of the window at the most, with 16px after it.
-  The counts are 16px apart and stand in the row from 600px of window (`STATS_IN_THE_ROW` in `search.component.ts`).
+  The counts are 16px apart and stand in the row where the row has room for them, which is from 706px of window (`STATS_IN_THE_ROW`; see "The search field sits inside the filter panel's header").
   On a build of the commit before the picker and on one with the picker in the filters,
   the header,
   the search field,
-  the counts and the arrow have the same boxes at 1280x800,
+  the counts and the arrow had the same boxes at 1280x800,
   1000x800,
   600x800,
   390x844 and 320x640.
-  That is also the row with what it cannot hold.
-  The six counts end 640px across the window,
-  so up to 671px of window they reach under the arrow,
-  and up to 640px the three counts of the habitats are cut off at the row's end and take no press (measured at 600, 620 and 640px; at 660px all six take one).
+  That was also the row with what it cannot hold:
+  the counts stood in it from 600px of window,
+  where the three counts of the habitats were cut off at the row's end and the last count lay under the arrow.
   While the button stood in the row the counts stood there from 640px, beside a search field that gave them room.
   The globe that the button showed in the row is no icon of the icon font any more (see "Fonts are files of the site").
 - **The panel** has a search field on top, which takes the keyboard when the panel opens and finds a language by its own name, by its English name or by the start of its code.
@@ -4838,7 +4863,7 @@ A bonus card keeps its dialog.
   which is what makes the browser put the list's scrollbar back while the list is still held.
   The rule is not tied to Material's own class,
   because a page reached from a bonus card's dialog through a ruling's link is open without it (Material pins the list once, for the dialog that was open first).
-  Playwright starts Chromium with `--hide-scrollbars`, so no other test and no screenshot sees a scrollbar; `e2e/card-page-scrollbar.spec.ts` starts it without.
+  Playwright starts Chromium with `--hide-scrollbars`, so no other test of a card's page and no screenshot sees a scrollbar; `e2e/card-page-scrollbar.spec.ts` starts it without.
 - **The page scrolls, not the dialog.**
   `.detail-container.card-page` (the `matDialogContent`) covers the pane and is the one scroller at every width; `app-card-page-bar` is `position: sticky` in it.
   Three things follow.
@@ -6478,7 +6503,7 @@ Under the card, a bird's and a hummingbird's page links to the real species: eBi
 
 ### The search field sits inside the filter panel's header
 
-`mat-expansion-panel-header` in `search.component.html` holds the search field, its clear button, and from 600px up the count chips.
+`mat-expansion-panel-header` in `search.component.html` holds the search field, its clear button, and in a window wide enough for them the count chips.
 It holds nothing of the language: the language picker's button stood at its end for a time and stands among the filters (see "The language picker").
 The header is a button:
 it opens or closes the panel on a click and on **every Enter and Space keydown that reaches it**,
@@ -6499,6 +6524,33 @@ The chips cannot take the keyboard focus; a click on one leaves the focus on the
 So an Enter or Space pressed after a click on a chip still opens the panel, as it always did; that goes away only when the chips become controls of their own, which take the focus themselves.
 **A control added to the header has to go inside the title and stop its own clicks**, or it will open the panel.
 And it takes its room from what opens the panel: the language picker's button was such a control, and is among the filters for that reason.
+**The counts stand in the header only where it has room for them**,
+which is from 706px of window (`STATS_IN_THE_ROW` in `src/app/search/stats-in-the-row.ts`, a file that imports nothing, so that the browser tests read the number).
+In a narrower window they stand inside the open panel, above the rows of filter buttons, as they always did on a phone.
+The number is a sum that was measured on a build.
+The header holds its two paddings of 24px,
+the search field's 300px with the 16px after it,
+the six counts,
+and the arrow,
+whose box is 8px wide and whose drawing reaches 1.7px past the box on either side.
+The counts are 299.81px wide with the numbers of the whole list,
+in every language of the site,
+and 314.81px with the widest numbers each of them can show:
+Pangolin draws `20` wider than `61` and `200` wider than `707`,
+so a list that a search has made shorter can need more of the row than the whole list.
+That is 689px of the header's own width, where the whole list's numbers need 674px.
+The form goes by the window's width (`window.innerWidth`),
+and a browser that draws its scrollbar as part of the window leaves the header that much less:
+15px in the tests' browser,
+and the other 17px of the number are for that.
+So with the widest numbers the last count ends 19px before the arrow's box at 706px, 4px in the tests' browser with its scrollbar drawn, and 13px in the 700px panel of a window from 850px.
+**Not covered:** a scrollbar wider than 17px, and a letter size that the visitor's own settings make larger; no scrollbar but the tests' browser's was measured.
+Until this the counts stood in the header from 600px of window,
+as they had before the picker:
+up to 671px a part of each of the three habitat counts was cut off at the header's end,
+up to 643px none of the three took a press at its middle,
+and up to 673px the last count lay under the arrow's drawing.
+**Whatever is added to the header, or made wider in it, changes that sum**, and `e2e/search-row-counts.spec.ts` fails until the number has followed.
 The search field's part of the header is larger than its box.
 The line under the field holds the field's hint,
 which is part of the field and keeps its clicks,
@@ -6724,7 +6776,10 @@ The three kinds:
   A new row of one-value buttons needs a `choose` call, a `...Filters()` getter for its mark and its way back, and an entry in `clearRow`.
 
 **On a phone the count chips stand above these rows, inside the panel, and must take the same room under every list.**
-They stand there below 600px (`STATS_IN_THE_ROW`), in two lines, the three kinds and under them the habitats (`.habitat-container.mobile` in `stats.component.scss`, `flex-basis: 100%`).
+They stand there in every window narrower than the search row needs to hold them,
+which is below 706px (`STATS_IN_THE_ROW`),
+in two lines,
+the three kinds and under them the habitats (`.habitat-container.mobile` in `stats.component.scss`, `flex-basis: 100%`).
 Left to wrap by themselves,
 the habitats joined the kinds' line whenever the numbers were short enough to fit (at 325 to 436px wide),
 and the first click in a row now makes the list short:
@@ -6734,6 +6789,7 @@ aimed at where a button had been,
 set the eggs slider or a food.
 From 437px the full list's chips used to fit on one line and are two lines now, so they take 33px more of the panel there.
 `e2e/filter-buttons.spec.ts` taps twice at the places the buttons had when the panel opened, and holds the rows in place at widths from 320 to 599px.
+`e2e/search-row-counts.spec.ts` holds them in place at 640px and at the last width at which the chips stand there.
 
 **The rows' rules are in a stylesheet of their own**,
 `src/app/search/filter-rows.scss`,
