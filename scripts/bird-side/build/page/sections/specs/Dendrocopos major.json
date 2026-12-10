@@ -448,7 +448,7 @@
     {
      "line": {
       "id": "voice1",
-      "say": "Its call is a sharp “kik”. When disturbed, a bird may repeat it as a wooden rattle.",
+      "say": "Its call is sharp. When disturbed, a bird may repeat it as a wooden rattle.",
       "on": [
        "wp:Voice/p1/s1"
       ]
@@ -858,7 +858,7 @@
    "on": [
     "voice1"
    ],
-   "why": "the article’s way of writing the call stands in the line; one is enough"
+   "why": "the line tells what kind of call it is"
   },
   {
    "say": "An 1899 book: in the wild it usually climbs upward slantwise or in a spiral; kept birds were seen to come down in jerks, tail first.",
