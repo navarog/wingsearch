@@ -6,6 +6,7 @@ import { cardOf, isCard, isMember, isUse, isView, member } from './count-names'
 import { CONTROL_NAMES, COUNTER, Counted, VIEWS, VISITS, counted, kept, leave } from './count-stand-in'
 import { ZONE, answerOf, at, guess, guessBox, helpSheet, reveal } from './daily'
 import { test, expect, languagePanel, languageRow, openFilters, searchBox, tiles } from './fixtures'
+import { LICENSED_CREDIT, LICENSED_ID } from './made-up-licensed-plate.mjs'
 import { serveMadeUp } from './made-up-sightings'
 
 // The controls a visitor uses, as the count without cookies is told of them (src/app/count.service.ts,
@@ -213,14 +214,17 @@ test.describe('every button of a row says the row\'s name', () => {
     })
 
   // The links that leave the site by way of a source: every one says `link-source`. Three templates
-  // put that name on three links each (the plate of a bird's page, a row of the list of plate
-  // credits, a picture of "Fan art"), and a name is sent once for a page load. So each of the nine
-  // is pressed after a load of its own, or nothing would notice a link that has lost its name
-  // beside one that has it. Each press first says which of a template's branches it is on.
-  test('every link to a source that shares its template with another: the scan with a holder and without, and the licence, under a plate and in the list of credits; Robbie\'s credit, a player\'s name and a player\'s licence', async ({ browser, baseURL }) => {
+  // put that name on several links (four under the plate of a bird's page, four in a row of the
+  // list of plate credits, three under a picture of "Fan art"), and a name is sent once for a page
+  // load. So each of the eleven is pressed after a load of its own, or nothing would notice a link
+  // that has lost its name beside one that has it. Each press first says which of a template's
+  // branches it is on. The fourth link of a plate's credit is the licence this site's picture is
+  // offered under, which only a picture under a ShareAlike licence has: the pack has none, so
+  // the page is answered with the credit of a made-up one (made-up-licensed-plate.mjs).
+  test('every link to a source that shares its template with another: the scan with a holder and without, the licence and the licence a picture is offered under, under a plate and in the list of credits; Robbie\'s credit, a player\'s name and a player\'s licence', async ({ browser, baseURL }) => {
     // A link that says nothing is waited for before the next is tried, so that the test reaches its
-    // end, where it names every such link: with all nine silent that is longer than a test's time.
-    test.setTimeout(120_000)
+    // end, where it names every such link: with all eleven silent that is longer than a test's time.
+    test.setTimeout(150_000)
     const told = await counted(browser, baseURL)
     const { page, context } = told
     await staysHere(context)
@@ -230,6 +234,12 @@ test.describe('every button of a row says the row\'s name', () => {
       date: '2026-12-01', issue: 12, changes: 'resized, WebP', sha256: '0'.repeat(64),
     } } } }))
     await context.route(/\/assets\/cards\/birds-community\/\d+\.webp$/, route => route.fulfill({ status: 404, body: '' }))
+    // The credit of a made-up picture under a ShareAlike licence, for the card that is opened for it and for no other.
+    // It stands on the card of the made-up plates, which has a plate of its own in the pack: the American Bittern's.
+    const SHARE_ALIKE = Number(LICENSED_ID)
+    const SHARE_ALIKE_BIRD = 'American Bittern'
+    let madeUp = false
+    await context.route(/\/assets\/data\/plates\.json$/, route => madeUp ? route.fulfill({ json: { plates: { [LICENSED_ID]: LICENSED_CREDIT } } }) : route.fallback())
     const sheet = page.getByRole('dialog')
     const under = sheet.locator('app-page-plate figcaption')
     const fanArt = sheet.locator('app-fan-art figcaption')
@@ -248,7 +258,8 @@ test.describe('every button of a row says the row\'s name', () => {
     const kinds: [string, number, () => Promise<unknown>][] = [
       ['the scan of a plate whose page names no holder, under the plate', ROBIN, () => pressScan(under.locator('.source'), /^Source: /)],
       ['the scan of a plate whose page names a holder, under the plate', AVOCET, () => pressScan(under.locator('.source'), /^Scan: /)],
-      ['the licence of a plate\'s scan, under the plate', AVOCET, () => under.locator('.licence a').click()],
+      ['the licence of a plate\'s scan, under the plate', AVOCET, () => under.locator('.licence a:not(.offered)').click()],
+      ['the licence a plate\'s picture is offered under, under the plate', SHARE_ALIKE, () => under.locator('.licence a.offered').click()],
       ['the credit of Robbie\'s drawing', AVOCET, async () => {
         await expect(fanArt.locator('a')).toHaveCount(1)
         await fanArt.locator('.by a').click()
@@ -257,11 +268,14 @@ test.describe('every button of a row says the row\'s name', () => {
       ['the licence of a player\'s picture', ROBIN, () => fanArt.locator('.terms a').click()],
       ['the scan of a plate whose page names a holder, in the list of credits', AVOCET, async () => pressScan((await rowOf('American Avocet')).locator('.source'), /^Scan: /)],
       ['the scan of a plate whose page names no holder, in the list of credits', AVOCET, async () => pressScan((await rowOf('American Robin')).locator('.source'), /^Source: /)],
-      ['the licence of a plate\'s scan, in the list of credits', AVOCET, async () => (await rowOf('American Avocet')).locator('.licence a').click()],
+      ['the licence of a plate\'s scan, in the list of credits', AVOCET, async () => (await rowOf('American Avocet')).locator('.licence a:not(.offered)').click()],
+      ['the licence a plate\'s picture is offered under, in the list of credits', SHARE_ALIKE,
+        async () => (await rowOf(SHARE_ALIKE_BIRD)).locator('.licence a.offered').click()],
     ]
     // Every kind is tried, and the kinds that said something else are named together.
     const heard: Record<string, string[]> = {}
     for (const [kind, card, press] of kinds) {
+      madeUp = card === SHARE_ALIKE
       await page.goto(`./card/${card}`)
       await expect(sheet.locator('.sheet')).toBeVisible()
       await press()

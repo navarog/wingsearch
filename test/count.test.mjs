@@ -435,8 +435,8 @@ test('every name a template or a component hands over is a name of the list, wri
 const SEVERAL_OF_ONE_NAME = [
   ['src/app/daily/daily-page.component.html', 'birdle-sheet', 2, 'three buttons that open a sheet each say the sheet'],
   ['src/app/fan-art/fan-art.component.html', 'link-source', 3, 'every link to a source that shares its template with another'],
-  ['src/app/page-plate/page-plate.component.html', 'link-source', 3, 'every link to a source that shares its template with another'],
-  ['src/app/plates/plate-credits-dialog.component.html', 'link-source', 3, 'every link to a source that shares its template with another'],
+  ['src/app/page-plate/page-plate.component.html', 'link-source', 4, 'every link to a source that shares its template with another'],
+  ['src/app/plates/plate-credits-dialog.component.html', 'link-source', 4, 'every link to a source that shares its template with another'],
   ['src/app/ruling-finder/ruling-finder.component.html', 'card-link', 3, 'every link to a card on the rules question page says the link'],
   ['src/app/search/search.component.html', 'bonus-filter', 2, 'a bonus card that is picked as a filter says which, by its number', 'e2e/count-usage.spec.ts'],
   ['src/app/stats/stats.component.html', 'filter-card-kinds', 3, 'the handles of the sliders, the count chips and the sets'],

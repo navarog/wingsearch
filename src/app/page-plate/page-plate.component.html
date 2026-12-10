@@ -39,13 +39,18 @@
           >{{plate.credit.source}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a></span>
       }
       <!-- A licence that asks for credit: its name, which is the link to its text, whom it asks to
-           be named, and that the picture was cut to the card. The same line as in the list of credits. -->
+           be named, the title where the page gives one, and what this site changed. For a ShareAlike
+           licence the licence this site's picture is offered under follows, its name a link too.
+           The same line as in the list of credits. -->
       @if (plate.credit.licence; as licence) {
-        <span class="licence" [appEnglish]="licenceInEnglish">{{licenceWords[0]}}<a [href]="licence.url" target="_blank" rel="noopener noreferrer" appCount="link-source"
-          >{{licenceName}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>{{licenceWords[1]}}</span>
+        <span class="licence" [appEnglish]="licenceInEnglish">{{licenceWords.before}}<a [href]="licence.url" target="_blank" rel="noopener noreferrer" appCount="link-source"
+          >{{licenceName}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>{{licenceWords.after}}@if (licence.offered; as offered) {<a
+          class="offered" [href]="offered.url" target="_blank" rel="noopener noreferrer" appCount="link-source"
+          >{{offeredName}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>}{{licenceWords.end}}</span>
       }
       <!-- A plate that this site edited after the cut says so, and what was done, in the words of
-           the tool that did it. The same line as in the list of credits. -->
+           the tool that did it. The same line as in the list of credits. (For a picture under a
+           licence the licence's line says it, and this one is not drawn.) -->
       @if (edited) {
         <span class="edited" [appEnglish]="editedInEnglish">{{edited}}</span>
       }

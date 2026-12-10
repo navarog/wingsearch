@@ -9,7 +9,7 @@
       {{aboutAScene | translate}}
     </p>
     <p appWords="The scans are files of Wikimedia Commons or pages of books at the Internet Archive. Where the page of a file names the library, museum or other holder that the scan comes from, the credit names it; for a book at the Internet Archive it is the library that the record of the book there names as its contributor. The repository of this site lists every file as it was fetched by a program that names itself to the server, with its address, the time of the request and its checksum."></p>
-    <p appWords="Where the page of a scan states a licence that asks for credit, the credit names the licence, with a link to its text, and whom the licence asks to be named. Such a picture is an adapted one: it was cut to the card from the scan, and nothing in it was redrawn, recoloured, flipped or retouched."></p>
+    <p appWords="Where the page of a scan or of a picture states a licence that asks for credit, the credit names the licence, with a link to its text, whom the licence asks to be named, and the title where the page gives one. Such a picture is an adapted one: it was cut to the card, and its credit says what else this site did to it. Nothing in it was drawn, filled, repainted, recoloured or mirrored. Where the licence is a ShareAlike licence, this site offers its adapted picture under the licence that the credit names for it, and nothing else of the site changes licence with it."></p>
     <p appWords="A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, where the file carries a recent copyright notice, where its page states a licence that this site cannot credit yet, where its page says that the plate shows another bird, where cutting the plate to the card loses a pale bird with the paper, where a bird cannot be taken out of its painted scene whole, or where a painted scene is not removed yet."></p>
     <ul>
       @for (row of rows; track row.id) {
@@ -30,8 +30,11 @@
               >{{row.source}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a></span>
           }
           @if (row.licence; as licence) {
-            <span class="licence" [appEnglish]="licenceInEnglish(row)">{{licenceLine(row)[0]}}<a [href]="licence.url" target="_blank" rel="noopener noreferrer" appCount="link-source"
-              >{{licenceName(licence)}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>{{licenceLine(row)[1]}}</span>
+            <span class="licence" [class.whole-names]="!!licence.offered" [appEnglish]="licenceInEnglish(row)">{{licenceLine(row).before}}<a
+              [href]="licence.url" target="_blank" rel="noopener noreferrer" appCount="link-source"
+              >{{licenceName(licence)}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>{{licenceLine(row).after}}@if (licence.offered; as offered) {<a
+              class="offered" [href]="offered.url" target="_blank" rel="noopener noreferrer" appCount="link-source"
+              >{{licenceName(offered)}}<mat-icon svgIcon="externalLink" aria-hidden="true"></mat-icon></a>}{{licenceLine(row).end}}</span>
           }
           @if (edited(row); as line) {
             <span class="edited" [appEnglish]="editedInEnglish(row)">{{line}}</span>
