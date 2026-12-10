@@ -321,8 +321,8 @@
           <mat-label appWords="Bird display"></mat-label>
           <mat-select [(ngModel)]="assetPack" (ngModelChange)="assetPackChange($event)">
             <!-- The name is the trigger's own text, with no element round it: the trigger lays its
-                 content out as a row (the flags of the two selects above), and a box in that row
-                 is not where a line of plain text is. -->
+                 content out as a row (the pictures of the Expansions select above), and a box in
+                 that row is not where a line of plain text is. -->
             <mat-select-trigger [appWords]="currentAssetPackDisplay()"></mat-select-trigger>
             @for (pack of assetPacks; track pack) {
               <mat-option class="assetPack-option"
