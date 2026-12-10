@@ -25,7 +25,7 @@
 }
 
 .stats-entry {
-    font-family: Pangolin, sans-serif;
+    font-family: Pangolin, var(--script-face, sans-serif), sans-serif;
     text-transform: uppercase;
     font-size: 28px;
     // Not the #666666 of the other counts on the page: from 600px these stand in the panel's header,

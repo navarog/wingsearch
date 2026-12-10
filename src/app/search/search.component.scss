@@ -124,7 +124,7 @@ mat-panel-title {
 .rulings-toggle {
     display: flex;
     align-items: center;
-    font-family: Pangolin, sans-serif;
+    font-family: Pangolin, var(--script-face, sans-serif), sans-serif;
     font-size: 20px;
     color: $switched-on;
 
@@ -149,7 +149,7 @@ mat-panel-title {
     display: flex;
     align-items: center;
     gap: 4px;
-    font-family: Pangolin, sans-serif;
+    font-family: Pangolin, var(--script-face, sans-serif), sans-serif;
     font-size: 18px;
     color: $switched-on;
 
@@ -232,7 +232,7 @@ mat-select-trigger {
     }
 
     .option-content {
-        font-family: CardenioModernBold, AmaticSCBold, sans-serif;
+        font-family: CardenioModernBold, AmaticSCBold, var(--script-name-face, sans-serif), sans-serif;
         font-size: 16px;
         color: $switched-on;
     }
