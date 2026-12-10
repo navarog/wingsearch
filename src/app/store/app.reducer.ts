@@ -273,9 +273,12 @@ const applySearch = (state: AppState, query: SearchQuery): AppState => {
     const displayedCardsHidden = displayedCards.slice(SLICE_WINDOW)
     displayedCards = displayedCards.slice(0, SLICE_WINDOW)
 
+    // The list takes its next cards on a scroll only while it has cards it does not show: a result
+    // that fits the first page, an empty one included, has nothing to take, and a scroll over it is
+    // none the list hears (DisplayComponent.onScroll tells Analytics of each one it does hear).
     return {
-        ...state, query, displayedCards, displayedCardsHidden, displayedStats, scrollDisabled: false, expansion: query.expansion,
-        suggestionsFor, understood,
+        ...state, query, displayedCards, displayedCardsHidden, displayedStats, scrollDisabled: !displayedCardsHidden.length,
+        expansion: query.expansion, suggestionsFor, understood,
     }
 }
 
