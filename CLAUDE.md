@@ -52,6 +52,29 @@ the `setLanguage`/`resetLanguage` round trip,
 what a language change does to an active bonus filter,
 and the rulings view (~91% statement coverage of the store).
 `src/app/store/carousel-bonuses.spec.ts` pins the detail dialogs' bonus carousels.
+`src/app/fittext.directive.spec.ts` holds the fit of a text to its box and of the texts of a column to the column (see "Cards size their own typography"),
+on a column of its own whose sums are in its comments:
+a column with room,
+left as the stylesheet has it,
+a condition that ends no further under the top of the points than the reach,
+left alone,
+one that ends further down,
+made smaller until it ends above them with nothing else changed,
+the reach of a small text,
+no reach beside a scoring line that the column has made smaller,
+a text that cannot help keeping its size,
+a note that is too long at its least size,
+which has no reach,
+the least share,
+the order of giving way,
+the same sizes whatever sizes were there before,
+a pass when a font has arrived and when a picture in a text has loaded,
+and one pass a frame.
+`src/app/bonus-card/bonus-card.component.spec.ts` holds what a bonus card hands the fit:
+the two sizes a condition starts from,
+every text with the card as its column,
+the order in which they give way,
+and the least sizes.
 `src/app/store/cards-search.spec.ts` holds the text search in every script (see "The index reads the letters of every script"):
 a Cyrillic word that is not searched as the Latin letter o,
 in any language,
@@ -1077,6 +1100,19 @@ at the note's end,
 and on a first visit at 1280,
 1000 and 390px on screen,
 with a press at the middle of each of its lines landing on the note.
+`e2e/room-on-a-bonus-card.spec.ts` holds every bonus card to holding its texts,
+in every language of `i18n/languages.json` and in the four places the site draws a bonus card (its tile in the list, its own page, the row beside that card and a bird's page):
+no text of a card on another text of it and none outside the card,
+by the boxes of the letters as a browser laid them (`e2e/card-texts.ts` is the measure and says what it cannot see);
+each English condition as it was drawn before the condition was fitted (no size of the fit's, the stylesheet's part of its card's height, its lines);
+a named list,
+which is empty,
+of the cards that do not fit at their least sizes;
+and made-up words,
+a condition longer than any language has and a table taller than any card's,
+each with its ground first,
+and the first of them at one size on a first visit,
+after a reload and from the list.
 `e2e/card-page.spec.ts` holds the page of a bird's or a hummingbird's card (see "A bird's page"):
 a visitor's first request for a card's address,
 what the first screen holds at 1280×800 and 1920×1080,
@@ -5761,6 +5797,68 @@ after a reload and from the grid and requires the same sizes each time,
 every line inside its box by rectangles,
 and nothing shrunk more than needed.
 Range rectangles and line counting were tried as the measure and are wrong on the scoring lines (icons, mixed line heights); a slack on `scrollHeight` depends on the font.
+
+**A bonus card's texts are fitted together, as one column.**
+A text's own box does not say whether it has room on a bonus card.
+The card is a column of a fixed height, and its condition (`.description`) has a least height of its own, `min-height: 14%`, which takes the place of the least height a flex item has from its lines.
+So a card that is too full squeezes the condition's box down to that height while the condition's lines run on,
+over the points under it,
+and what the column still cannot hold leaves the card at its lower edge.
+Until December 2026 the condition was also the one text of a card that was not fitted at all.
+A whole line of it lay on the points on eleven cards in three languages,
+on the card's own page (the Dutch Forest, Grassland and Wetland Ranger, the Ukrainian Forest, Grassland and Wetland Data Analyst, five Japanese cards),
+and on the Ukrainian and the Japanese ones wherever else the card is drawn,
+a scoring line of the Japanese Cartographer left the card,
+and on nine English tiles of the list the share of cards stood under the card's edge,
+where the tile cuts it off.
+Every text of a bonus card now names the card as its `fitColumn`,
+and `FitColumn` in `fittext.directive.ts` fits them in one pass a frame,
+whichever of them asked:
+first every text by its own box,
+from the top down,
+as before;
+then,
+only where a text's lines end further below the top of the next text than `REACH` or the last text ends below the card,
+the texts that say `givesWay` once more,
+the last to give way first,
+each with the texts that give way before it held at their least sizes.
+A bonus card's condition gives way first, then its share of cards, its explanation and, last, its scoring lines; its title never does.
+The scoring lines are in that order because the Japanese Cartographer needs them: its three scoring lines alone are taller than the room a card has for them.
+A text is made smaller only as far as that helps the column, so a text that cannot help (a condition whose box is already at its least height) keeps its size.
+**A card that holds its texts is left exactly as the texts' own fits leave it**,
+which at the two sizes the tests open is every English card in every place but those nine tiles,
+whose explanation is now smaller so that the share of cards is on the card.
+`REACH` is what sees to that:
+the English Forest,
+Grassland and Wetland Ranger's conditions end 2.4 to 3.5px below the top of their points wherever a card is drawn,
+and read clean,
+so a text that ends no further down than 4px,
+and three tenths of one of its lines,
+is left.
+One that ends further down is not fitted to that reach: it is fitted to end above the next text.
+So is one whose next text the column has made smaller: the reach was read beside points of the size the stylesheet asks for.
+And the reach is a squeezed box's alone:
+the explanation's box is held at a greatest height (`max-height: 9%`) under lines that are too long at their least size,
+and such a text has to end above the share of cards under it.
+The condition's least size is six tenths of the size the stylesheet asks for (`CONDITION_LEAST_SHARE` in `bonus-card.component.ts`),
+and 7px like every text of a card;
+the Japanese Cartographer's is the one condition that ends there.
+The pass starts from the stylesheet's sizes every time, so what it ends at depends on the texts and the card's size and not on what an earlier pass left.
+**The stylesheet did not change.**
+A layout in which the points begin under the condition's last line moves the English cards whose condition reaches into that gap,
+in every place,
+and no rule of a stylesheet gives a box "its lines' height, or less where the card is full, but never under the lines".
+`fittext.directive.spec.ts` holds the fit on a column of its own whose sums are in its comments,
+`bonus-card.component.spec.ts` holds what a bonus card hands the fit,
+and [e2e/room-on-a-bonus-card.spec.ts](e2e/room-on-a-bonus-card.spec.ts) reads every bonus card in every language where a browser draws it.
+**A text added to a bonus card names the card as its `fitColumn` and says when it gives way**, or it is fitted alone and the column does not know that it is there.
+**Left as it is:** a card can still be too full at its least sizes at a width the tests do not open.
+A sweep at 320, 768, 1000 and 1920px (9 Dec 2026) found seventeen such cards at 768 and 1000px, none English and none that the site before the fit did not have there (`e2e/README.md` names them).
+Most are an explanation that is too long at 7px for its box on the smallest cards the site draws, and that is the explanation's own fit, which the column does not change.
+At those widths the fit also moves sixteen English cards that it leaves alone at the two sizes (`e2e/README.md` names them too).
+And a card that is opened from its tile is fitted while its dialog is still growing,
+as every fitted text of a dialog is:
+there a text can end a px larger than by the card's address (the share of cards of five Dutch cards; `e2e/README.md` has them and what would mend it).
 
 The detail views are off measured heights too.
 In the bonus card's dialog the card wrapper's radius is `clamp(9.75px, 1.365vw, 15.6px)` (2.5% of a card that is `35vw * 1.56` clamped the way its width is;
