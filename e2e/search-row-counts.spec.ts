@@ -11,8 +11,11 @@ import { STATS_IN_THE_ROW } from '../src/app/search/stats-in-the-row'
 // a part of each of the three habitat counts was cut off at the row's end, up to 643px none of the
 // three took a press at its middle, and up to 673px the last count lay under the arrow's drawing.
 
+/** A width once, whatever the number is: a test's name has the width in it, and two tests of a file cannot have one name. */
+const each = (...widths: number[]) => [...new Set(widths)].sort((a, b) => a - b)
+
 /** The widths the row was broken at, the two beside the width the counts come into the row at, and some on either side. */
-const WIDTHS = [599, 600, 620, 640, 655, 671, STATS_IN_THE_ROW - 1, STATS_IN_THE_ROW, 700, 1280].sort((a, b) => a - b)
+const WIDTHS = each(599, 600, 620, 640, 655, 671, STATS_IN_THE_ROW - 1, STATS_IN_THE_ROW, 700, 1280)
 
 const answered = async ({ context, baseURL }) => {
   await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
@@ -69,7 +72,7 @@ test.describe('for a visitor who has answered the cookie question', () => {
   // The numbers of the whole list are not the widest the counts can show: the counts' face draws 20
   // wider than 61 and 200 wider than 707, so a list that a search has made shorter can need more of
   // the row. From 850px the panel is 700px wide, whatever the window.
-  for (const width of [STATS_IN_THE_ROW, 849, 850, 1280]) {
+  for (const width of each(STATS_IN_THE_ROW, 849, 850, 1280)) {
     test(`at ${width}px the row holds the counts with the widest numbers each of them can show`, async ({ page, isMobile }) => {
       test.skip(isMobile && width >= 850, 'a window this wide is tried once, in the desktop project')
       await page.setViewportSize({ width, height: 800 })
@@ -89,11 +92,12 @@ test.describe('for a visitor who has answered the cookie question', () => {
   // Inside the filters the counts take the same room whatever the list holds, so that no click moves
   // the buttons under them: filter-buttons.spec.ts holds that from 320 to 599px, where the counts
   // always stood there. These are widths at which they stand there since the row is held to its room.
-  for (const width of [640, STATS_IN_THE_ROW - 1]) {
+  for (const width of each(640, STATS_IN_THE_ROW - 1)) {
     test(`at ${width}px the counts inside the filters take the same room under the whole list, a short one and one without a bird`, async ({ page }) => {
       await page.setViewportSize({ width, height: 844 })
       await start(page)
       await openFilters(page)
+      await page.evaluate(() => document.fonts.ready)
       const button = (name: string) => page.getByRole('button', { name, exact: true })
       const places = () => page.locator('mat-expansion-panel').evaluate(panel =>
         Array.from(panel.querySelectorAll('.filter-row [role="button"], .packs [role="button"]')).map(el => {
