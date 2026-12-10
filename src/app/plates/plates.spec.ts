@@ -381,8 +381,13 @@ describe('historical plates', () => {
           expect(credits[id].edited.length).withContext(id).toBeGreaterThan(0)
           expect(credits[id].edited).withContext(id).toEqual(EDITED_WORDS.filter(words => credits[id].edited.includes(words)))
         }
-        // A plate whose scan is under a licence that asks for credit says that it was cut to the card, and nothing else was done to it.
-        expect(edited.filter(id => credits[id].licence)).toEqual([])
+        // A plate whose scan is under a licence that asks for credit may be edited like any other. It has no line of its
+        // own for the edit: what was done is said once, in the licence's line, after "cut to the card".
+        for (const id of edited.filter(key => credits[key].licence)) {
+          expect(editedLine(credits[id], text => text)).withContext(id).toBe('')
+          const changed = `(cut to the card, ${credits[id].edited.join(', ')})`
+          expect(licenceWords(credits[id], text => text).before).withContext(id).toContain(changed)
+        }
       })
     })
 
@@ -1661,10 +1666,16 @@ describe('historical plates', () => {
       expect(text(row('Andean Condor').querySelector('.edited'))).toBe('Edited for Wingsearch: background removed, edges softened')
       expect(row('American Robin').querySelector('.edited')).toBeNull()
       // How many plates were edited is the records' matter and is typed nowhere: the list has the line in as
-      // many rows as the credits file has edited plates, and in no other.
+      // many rows as the credits file has edited plates that are under no licence, and in no other. A plate under
+      // a licence that asks for credit says what was done in the licence's own line, after "cut to the card".
       const edited = Object.values(credits).filter(credit => credit.edited)
-      expect(edited.length).toBeGreaterThan(0)
-      expect(all.filter(found => found.querySelector('.edited')).length).toBe(edited.length)
+      const underALicence = edited.filter(credit => credit.licence)
+      expect(edited.length).toBeGreaterThan(underALicence.length)
+      expect(all.filter(found => found.querySelector('.edited')).length).toBe(edited.length - underALicence.length)
+      expect(all.filter(found => found.querySelector('.edited') && found.querySelector('.licence'))).toEqual([])
+      const more = Object.values(credits).filter(credit => credit.licence && (credit.edited || credit.scene))
+      const licenceLine = (found: Element) => found.querySelector('.licence')?.textContent ?? ''
+      expect(all.filter(found => /\(cut to the card, [^)]+\)/.test(licenceLine(found))).length).toBe(more.length)
     })
 
     it('says above the rows what the pictures are, what was done to some of them and how', () => {
