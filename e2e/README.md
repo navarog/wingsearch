@@ -3267,11 +3267,14 @@ Run it when a shard has become slow, after a pull request that adds a test with 
 
 In CI the tests run in a job of their own, `browser-tests`, once the build job has passed.
 The job runs as several copies at the same time,
-the shards (the `shard` list of the job in `.github/workflows/ci.yml` says how many: thirty-eight since 8 Dec 2026, nineteen from 7 Dec 2026 and six before).
+the shards (the `shard` list of the job in `.github/workflows/ci.yml` says how many:
+a hundred and forty for the list of 10 Dec 2026 with 568 birds,
+thirty-eight from 8 Dec 2026,
+nineteen from 7 Dec 2026 and six before).
 Each copy downloads the site the build job built and checked (the `wingsearch-site` artifact) into `dist/wingsearch` and runs its part of the tests on it, served as above:
 
 ```bash
-npm run test:e2e -- --shard=2/38   # the second of thirty-eight parts, as the second copy runs it
+npm run test:e2e -- --shard=2/140   # the second of a hundred and forty parts, as the second copy runs it
 ```
 
 Playwright cuts the list of tests into parts of about the same number of tests, so every test is in exactly one shard; a shard runs its tests two at a time, as the whole suite did.
@@ -3282,7 +3285,7 @@ To see that the shards together are the whole suite, list the tests of each and 
 
 ```bash
 npx playwright test --list | grep ' › ' | sort > all.txt
-for i in $(seq 38); do npx playwright test --list --shard=$i/38; done | grep ' › ' | sort > shards.txt
+for i in $(seq 140); do npx playwright test --list --shard=$i/140; done | grep ' › ' | sort > shards.txt
 cmp all.txt shards.txt && echo "$(wc -l < all.txt) tests, each in one shard"; rm all.txt shards.txt
 ```
 
@@ -3357,31 +3360,60 @@ One machine's times of a run of that list on 8 Dec 2026,
 laid on it and played the same way,
 made the slowest of nineteen shards 12.5 minutes of tests on that machine,
 and about 19 by the most the workflow's machines were measured to take.
-So the shards are thirty-eight since: by the same times the slowest of them took 8.9 minutes of tests on that machine and about 12 and a half by that most, with four more shards over 10 by it.
-The list of 9 Dec 2026 is about a tenth longer again, by the tests that other changes brought, and a test added anywhere moves every cut after it.
-In that list one of the thirty-eight shards holds every test of the maps on the phone and another every test of the maps on the desktop,
+So the shards were thirty-eight from then: by the same times the slowest of them took 8.9 minutes of tests on that machine and about 12 and a half by that most, with four more shards over 10 by it.
+The list of 9 Dec 2026 was about a tenth longer again, by the tests that other changes brought, and a test added anywhere moves every cut after it.
+In that list one of the thirty-eight shards held every test of the maps on the phone and another every test of the maps on the desktop,
 where the cuts of the day before had dealt each screen's over two shards.
 One machine's times of a run of that list,
 played the same way,
-make the first of the two the slowest:
+made the first of the two the slowest:
 12.8 minutes of tests on that machine and about 17 by that most,
 with three more shards over 10 by it.
-No run of the workflow has timed either list.
-Three of those four hold tests of `bird-side.spec.ts` and nothing else,
+No run of the workflow had timed either list when it was reckoned.
+Three of those four held tests of `bird-side.spec.ts` and nothing else,
 the tests of the maps on the phone,
 the tests of the maps on the desktop and the tests of the late credit in a language on the phone:
 short tests that stand together in the list by the hundred.
-The fourth holds the desktop tests of `plate-large.spec.ts` and of the files beside it in the list.
+The fourth held the desktop tests of `plate-large.spec.ts` and of the files beside it in the list.
 More shards make a shard of the first kind shorter only as the cuts fall:
-by the same times the slowest of forty-four takes about 13 and a half minutes by that most,
+by the same times the slowest of forty-four took about 13 and a half minutes by that most,
 of forty-eight 15,
 of fifty-two 11 and a half,
 of sixty 10 and a half and of seventy just under 10.
 Those tests standing apart in the list,
 a few among the tests a bird,
 would do more than more shards:
-by the same times the slowest of thirty-eight would then take about 13 minutes by that most,
+by the same times the slowest of thirty-eight would then have taken about 13 minutes by that most,
 of forty-eight 11 and of sixty 9 and a half.
+With 568 birds the list is a sixth longer again: 5,360 tests, where the list had 4,564 before the pages of 176 more birds came.
+The tests of `bird-side.spec.ts` are 1,325 on each screen, where they were 945.
+One machine's times of a run of that list on 10 Dec 2026 (four at a time, on a busy machine) come to 464 minutes of tests in all, 98 of them this file's on the desktop and 164 on the phone.
+Laid on the runner's own cut into thirty-eight (`npx playwright test --list --shard=k/38 --workers=2`, the workflow's two workers) and played two at a time,
+they make the slowest shard 17.9 minutes of tests on that machine and about 25 by that most,
+with fourteen more shards over 10 by it.
+That shard holds 141 tests of the maps on the phone and nothing else.
+Such a test takes 15 to 29 seconds on that machine, 21 in the middle, and 1.3 times as long by that most, so ten minutes hold about 43 of them, two at a time.
+Cut plainly into other numbers of shards,
+the same times make the slowest of forty-eight about 19 minutes by that most,
+of sixty 21,
+of seventy-six 17,
+of a hundred 13,
+of a hundred and twenty 11,
+of a hundred and thirty 10,
+of a hundred and thirty-six just under 10,
+and of a hundred and forty-four 10 again and of a hundred and forty-six 11,
+where a shard of `every-card.spec.ts` on the desktop is the slowest.
+So the shards are a hundred and forty.
+By the runner's own cut the slowest of them takes 7.2 minutes of tests on that machine and 9.4 by that most:
+a shard has 38 to 41 tests,
+three more shards are over 8 by that most (two more of the maps on the phone, with 8.6 and 8.5, and one of `every-card.spec.ts` on the desktop, with 8.1),
+and a hundred are under 3.
+No run of the workflow has timed that list.
+A shard has about a minute's set-up, so a hundred and forty shards take about a hundred minutes of machines more than thirty-eight did: about 560 minutes by that most where thirty-eight take 450.
+With twenty machines at once the last of a hundred and forty would end about 31 minutes after the build job and the last of thirty-eight about 34;
+with a machine for each,
+about 10 and a half minutes after it and about 26.
+Whether GitHub gives the repository that many machines at once was not checked.
 The job's limit is for a stuck run and is set well above all of that; the comment above the job has the numbers and says when to add shards.
 `test/ci-browser-shards.test.mjs` holds the workflow to the numbers (the shards are 1 to their number with none left out,
 the deploy needs them all,
