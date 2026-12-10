@@ -5808,6 +5808,12 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   On a bird's own address the card's own name is the fourth request and the language the fifth, which leaves a second and a tenth after the visit.
   So for a visitor in a hurry the members of a family can add up to less than its total, and a visit that ends within a second of a bird's address is counted without its language.
   There is no most for a page load beyond that: a visitor who reads through a hundred cards slowly sends a hundred names.
+  **What it costs** was measured on 9 Dec 2026 in the test browser, with the counter answered on the machine.
+  A request is its address and seven headers of the browser's, 363 to 393 bytes as HTTP/1.1 writes them, and has no body.
+  A page that is loaded sends three of them on the list, on the rules question page and on Birdle, four on a bonus card's address and five on a bird's, where each sent one and Birdle two.
+  One walk through every screen, seven page loads with the controls of each pressed, sent 91 requests, 34.6 kB, where it sent 49, 18.5 kB.
+  Fifty cards opened in under six seconds sent 38: three names of screens, 34 of the cards' own names and the name of a control that was pressed at the end.
+  The scripts of the first load are 4.8 kB larger, 0.5 kB gzipped.
 - **A click is heard before anything else on the control hears it.**
   `CountDirective` listens for a click and for a typed letter from the moment it is made, which is before Angular adds the element's other listeners.
   A link to a card on the rules question page closes the page it stands on at the click, and a listener of an element that is gone is not called.
@@ -5938,6 +5944,17 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   `inTurn` lets four leave in any second and a tenth and sends the rest when there is room; past sixteen that wait in one of its lists (above), the newest are dropped.
   It keeps the times in memory and nothing else.
   Twenty controls pressed in one moment are therefore twenty requests, the last of them 4.4 seconds after the first (`e2e/count-controls.spec.ts` presses them).
+  **The limit is one page's.**
+  The times are in the page's memory, so a page that is loaded again begins anew, and so does a second tab.
+  A page load sent one request before a screen had a name, so several loads inside one second stayed under four between them.
+  It sends up to four in its first moment now,
+  so a second load inside that second is over the limit:
+  a bird's address that was loaded again at once sent five in one second in the test browser,
+  where it sent one.
+  What the counter refuses then is lost, with the browser's one line in the console.
+  Of a page that is loaded again that is a name the first load has sent,
+  which the counter would count no second time;
+  of two tabs that are looked at inside one second it can be a name of the second tab's own.
 - **A counter that is down or blocked changes nothing for the visitor.**
   The request is not awaited, its failure is caught and nothing is sent again.
   The one trace is the browser's own:
