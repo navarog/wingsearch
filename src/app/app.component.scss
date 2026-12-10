@@ -14,6 +14,20 @@ footer {
     margin-top: auto;
 }
 
+// What stands under the list is never what the browser keeps the page's place by. When something
+// above the window's content changes its height, a browser holds the page still by the first thing
+// in view (its scroll anchor), and the list's next cards are such a change for everything under the
+// list. At the page's end in a window no taller than the footer nothing but the footer is in view:
+// the browser then moved the page down with the footer, to its end again, and the list, which takes
+// its next cards when it hears a scroll near its end, went on by itself until it held every card.
+// With no anchor under the list the page stays where it is when the cards come, as it does in a
+// taller window, where the list's own box is in view and is the anchor: the new cards are where the
+// footer was, and the footer under them. (The daily puzzle's page has no list, and its footer is as
+// it was.)
+app-display ~ * {
+    overflow-anchor: none;
+}
+
 .image-wrapper {
     max-width: 400px;
     margin: 0 -10px 0 20px;
