@@ -1,7 +1,7 @@
 # The map of recorded sightings
 
 A bird's page can show where the bird has been reported since 2000: the map base that the range maps use,
-and hexagons on it, darker for more records. The counts come from GBIF, as one download that the site's
+and hexagons on it, darker for more records. The counts come from GBIF, as a download that the site's
 owner makes (how many records of a bird each half-degree square of the world holds).
 
 This folder holds the tool that draws the maps, the one way they come into the repository, the check that
@@ -9,13 +9,28 @@ holds the repository to it, and the maps' records. [RULES.md](RULES.md) says wha
 it may say. The page's side of it, one frame for a bird's two maps, is in `src/app/bird-sightings/`, and
 `CLAUDE.md` has a section on it ("The map of recorded sightings").
 
-**No bird has such a map yet**: the download has not been made. The tool, the way in and the frame are
+**No bird has such a map yet**: no download has been taken in. The tool, the way in and the frame are
 built and tested on made-up counts, which never come in.
 
 Standard library of Python 3.9 or later. No package. Nothing here asks GBIF, `doi.org` or any other host
 for anything, in a command, a test or a check.
 
-## From a download to the site, in order
+## From a request to the site, in order
+
+**0. The request.** The counts are asked for in GBIF's SQL for downloads, and the tool writes the request:
+
+    python3 -I -B scripts/bird-side/sightings/sightings_request.py --json                  # the full request
+    python3 -I -B scripts/bird-side/sightings/sightings_request.py --other-names --json    # the request that follows it
+
+A person sends it; the tool sends nothing. The request asks for every bird **by its name** (`species IN
+(…)`): the names are the ones the table of names marks as asked ("How a line finds its card" below). The
+full request asks every card's own name and a few beside; the request that follows it asks the names GBIF
+files a card's bird under that are not the card's own, and no name of the full one. `--cards 95,99` writes
+either request for those cards alone. The text is the request the tool's first download was made from, with
+two changes. It asked for records whose status is `PRESENT`; in a download a record's status is `DETECTED`
+or `NOT_DETECTED` (the two words were read in a download that counted its records by their status), so
+the word is `DETECTED`. And it asked for the birds by the numbers of the table of keys, which a download's
+keys are not.
 
 A download comes as two files: `gbif-<key>.zip`, the counts, and `gbif-<key>.meta.json`, GBIF's own record
 of the download, saved as it came. Keep both outside the repository.
@@ -26,10 +41,31 @@ of the download, saved as it came. Keep both outside the repository.
         --keys scripts/bird-side/sightings/keys.tsv --map scripts/bird-side/map \
         --index src/assets/data/bird-side/index.json --cards all --out <run>
 
-It reads the date, the DOI and the licence from the download's own record, so nobody types them, and
-writes into `<run>`: `REPORT.md`, `birds.tsv` (a line for each of the 747 cards), `no-card.tsv`, and for
+**The file of the request that follows the full one is read with it**, as one: name both files, the full
+run's first, and a record for each in the same order (`--meta` twice; or no `--meta`, where each record
+lies beside its file under the download's own name):
+
+    python3 -I -B scripts/bird-side/sightings/sightings.py gbif-<key>.zip gbif-<second key>.zip \
+        --keys scripts/bird-side/sightings/keys.tsv --map scripts/bird-side/map \
+        --index src/assets/data/bird-side/index.json --cards all --out <run>
+
+The files have to be of one shape. **A name's lines are read from one file**: the tool refuses two files
+that both hold lines of one name, in a sentence that names the name and both files, because a square's
+records of that name would be counted twice. (It does not take the newer file's lines in the older one's
+place: which of two files is the newer is not something a file says.) A card whose lines came under two
+names, one in each file, has its squares added up, as under two names in one file.
+Lines that carry no name are held the same way by their key: two files that both hold lines of one key
+without a name are refused, with the key and both files named.
+
+It reads the date, the DOI and the licence from each download's own record, so nobody types them, and
+writes into `<run>`: `REPORT.md`, `birds.tsv` (a line for each of the 747 cards), `joined.tsv` (every name
+and key a card's lines came under), `no-card.tsv` (the lines of no card, by key and name), and for
 each bird that gets a map `<bird>.json` (its record), `<bird>.html` (the piece of a page), `<bird>.svg`
-(the picture alone), and `seen.css`. `REPORT.md` has the table of what the pages will show:
+(the picture alone), and `seen.css`. `REPORT.md` says how every line found its card: the lines joined by
+their name and by their key alone, the cards without a line, the cards found under another name than their
+own, the names that came under two keys, the lines that are counted apart and why, the lines whose name is
+no card's, and, where the table has such columns, the records by licence and by kind. It also has the table
+of what the pages will show:
 
 | What the page shows | |
 |---|---|
@@ -42,9 +78,8 @@ It stops with one plain sentence, and writes nothing, on a file that is not what
 of the line), and on a record of the download
 
 - that lacks `key`, `doi`, `license`, `created` or `status`;
-- whose `status` is not a finished download's (`FINISHED` in `sightings_download.py`: the word was written
-  from memory and has not been read in GBIF's documents; the sentence prints the word the record has, and
-  that constant is the one line to change);
+- whose `status` is not a finished download's (`FINISHED` in `sightings_download.py`: `SUCCEEDED`, the
+  word that was read in the record of a finished download; the sentence prints the word the record has);
 - whose `key` is not the key in the name of the file of counts;
 - whose licence is none the tool has a name for (`LICENCES` there: CC0 1.0, CC BY 4.0 and CC BY-NC 4.0,
   the three the request asks records under);
@@ -79,7 +114,10 @@ It takes out what an earlier run of its own left and this run does not give, and
 It refuses the run whole, saying why bird by bird, when
 
 - a record says that its counts are made up, or does not name the SHA-256 of the file of counts, the DOI,
-  the date or the licence;
+  the date or the licence, of its first file or of a further one, or does not say which keys the file gave
+  for the bird's lines and which names they came under;
+- a record's lines came under a name that the table of names joins for a region alone and the record does
+  not say so, or the other way round;
 - a bird is no card of the site;
 - a piece is not what its record makes again, byte for byte, with the repository's map (`sightings.again()`);
 - a text of a piece is neither a line of `labels-approved.txt` nor one of the record's named texts
@@ -87,7 +125,7 @@ It refuses the run whole, saying why bird by bird, when
 - the markup holds anything the site's lists do not let in (the lists are `scripts/bird-side/check.py`'s,
   as they are), or a line that is not the coast's;
 - a bird with fewer than eight drawn hexagons has a map;
-- the run's table and its records do not fit, or the records are not all of one download.
+- the run's table and its records do not fit, or the records do not all name the same file or files.
 
 **3. Look**, then commit. `npm run test:data` holds every file to its hash and to the rule
 (`sightings_check.py`, through `test/bird-sightings.test.mjs`).
@@ -133,7 +171,10 @@ They are for the tests and for pictures, and never reach the site.
 | File | What it does |
 |---|---|
 | `sightings.py` | the command: reads, plans, draws, reports; `again()` makes a bird's piece from its record alone |
-| `sightings_read.py` | reads the file (zip or table, either form), checks it, joins every line to a card |
+| `sightings_read.py` | reads the file or files (zip or table, either form), checks them, joins every line to a card by its name; reads the table of names |
+| `sightings_region.py` | the regions a name can be joined for, as boxes in whole and half degrees, each edge with its reason |
+| `sightings_request.py` | writes the request, and the request that follows it; sends nothing |
+| `sightings_names.py` | for the cards a run found no line for: the names of GBIF's own list that could be theirs; joins nothing |
 | `sightings_download.py` | reads the download's own record: the date, the DOI, the licence, and what is held of the request |
 | `sightings_grid.py` | the projection; the hexagons, fixed in the map's units; how wide a hexagon is for a frame |
 | `sightings_rule.py` | **every number of the rule**: the steps of shade and their colours, what is not drawn, the frame, the fallback |
@@ -143,31 +184,137 @@ They are for the tests and for pictures, and never reach the site.
 | `sightings_site.py` | the rule the way in and the check go by, and the file the site serves |
 | `sightings_take_in.py` | the one way in |
 | `sightings_check.py` | holds the repository to what the way in wrote |
-| `labels-approved.txt` | the fixed words: the frame's own first, then every word the tool writes under a map; each is a row of the translation workbooks (`../add-labels.py` adds them) |
+| `labels-approved.txt` | the fixed words: the frame's own first, then every word the tool writes under a map, each a row of the translation workbooks (`../add-labels.py` adds them); last, the legend's line for each name that is joined for a region alone, which is a name and a place and no row |
 | `taken-in.json`, `record/` | what was taken in: every file with its SHA-256, and each bird's record |
-| `keys.tsv` | the 747 cards with their keys at GBIF (a copy of the table the request was made from; see "Where the keys are from") |
+| `keys.tsv` | the 747 cards, each with its scientific name and the number Wikidata states as its "GBIF taxon ID" (see "The table of keys") |
+| `names.tsv` | the table of names: every name a line may carry for a card, where it comes from, whether a request asks for it and whether a line under it is the card's |
 | `made_up.py`, `made_up_site.py`, `made-up-lists/` | made-up counts, for tests and pictures |
 | `test_sightings.py`, `test_take_in.py` | the tests of the tool, and of the way in and the check |
 | `red_run.py` | shows every test of the two files red, each with a fault planted for it |
 | `sample/` | puts a piece into a copy of a handed-over page, and takes pictures of local pages, to look at |
 
-## Where the keys are from
+## How a line finds its card
 
-`keys.tsv` is, byte for byte, the table the request for the download was made from. A key
+**By its name.** A line of the file carries a key (`specieskey`) and a name (`species`). The name decides:
+the table of names, `names.tsv`, has a row for every name a line may carry for a card, and a line whose
+name stands there is that card's. **A key's form never stops the reading.** In a download a key is a code
+of capital letters and figures, and on some lines a whole number; either is kept as text, as the file
+wrote it, and a bird's record keeps the keys its lines came under and the names. A line whose name is no
+card's (or a table without the column `species`) goes by its key where that is a number the table of keys
+has; the report says how many lines were joined that way, and every other line is counted as no card's
+(`no-card.tsv`, by key and name). A name under two keys, and a card whose lines came under two names, are
+said in the report; their squares are added up.
+
+`names.tsv` has, for each row:
+
+| Column | |
+|---|---|
+| `card_id`, `scientific_name` | the card, as the table of keys has it |
+| `name` | a name a line may carry: two or three words |
+| `kind` | what the name is to the card (below) |
+| `asked` | `yes`: the full request asks for it. `follow-up`: a request that follows the full one does. `no`: no request does |
+| `joined` | whether a line under the name is the card's: `yes`; `no`; `to be confirmed`; `confirmed on <day>` |
+| `region` | empty, or the one region the name is joined for (`sightings_region.py`) |
+| `source` | where the name comes from: a file of this repository, or a document that was read, with the statement. No name is written from memory |
+
+**A name belongs to exactly one card**, and the tool refuses a table that says otherwise, naming both
+cards. The kinds, and where each comes from:
+
+| Kind | The name | Its source |
+|---|---|---|
+| `card` | the card's own scientific name | `keys.tsv`; where the name waits for a yes, or the species' review speaks of it, a second ground with that review's words (below) |
+| `earlier-request` | a name the tool's first request asked a card by | that request's own list |
+| `species-of-race` | the first two words of a card's name of three: the whole species of a card that is one race of it | `keys.tsv` |
+| `wikidata-taxon-name`, `wikidata-alias`, `wikidata-synonym` | the taxon name of the card's item at Wikidata, an English alias of it that is a scientific name, or the taxon name of an item it names as a synonym | the statement, with the item, its revision and the day it was read |
+| `gbif-list` | the name GBIF's own list of names files the bird under, tied to the card by that list alone | the list, and the day a person confirmed it |
+| `ebird` | the name eBird's taxonomy has for the card's bird | `scripts/species/ebird-match.json` |
+| `old-book` | a name an old book prints for the card's bird | where the name is printed, and every step that ties it to the card's bird (below) |
+
+Which names are asked and joined:
+
+- A card's own name is asked by the full request. It is joined, with one exception.
+  **Where the repository's review of the species (`scripts/species/overrides.json`) says that a card's
+  printed name is another bird's today, or names a species as it was before a split, and GBIF's list of
+  names holds another name of that split, the card's own name waits for a person's yes**: its lines would
+  draw another bird, or a part of the card's bird. Its cell says `to be confirmed`, its lines are read and
+  counted apart, and the card gets no square and no map until the cell says `confirmed on` and the day.
+  Four names wait: `Tyto alba` (the Barn Owl, card 22), `Setophaga petechia` (the Yellow Warbler, 707),
+  `Anthus novaeseelandiae` (the Australasian Pipit, 264) and `Campylorhynchus rufinucha` (the Rufous-Naped
+  Wren, 672). Each row's source quotes the review's words and says which other names of the split GBIF's
+  list holds. For the first two the review names the card's bird of today (`Tyto furcata`, `Setophaga
+  aestiva`); that name is a row of the kind `ebird`, asked by no request yet, and waits for its own yes.
+  A fifth name the review speaks of, `Cinnyris jugularis` (the Olive-Backed Sunbird, 410), is joined: GBIF's
+  list holds neither of the two names that were split from it, so the name is the card's whole bird there,
+  and the row's source says so.
+  The request asks for a name that waits as for any card's own name: it is the request that ran.
+- A name of the card's Wikidata item is joined. It is asked, in a request that follows the full one, where
+  GBIF's list of names holds it (the row's source says so, with the day of the list); the others are not
+  asked.
+- **A name tied to its card by GBIF's list alone, or by eBird's taxonomy alone, is joined by a person's
+  yes and in no other way.** Until then its cell says `to be confirmed`: its lines are read, counted apart
+  in the report under the card the name is proposed for, and give the card no square and no map. The yes
+  is one changed cell, `confirmed on` and the day.
+- **A name of an old book says where it is printed and how it is tied to the card's bird.** A ground of
+  its source reads `printed for the bird in <the book> (Internet Archive, <the item>, leaf <its number>:
+  "<the words>"); <the tie>`. The leaf is the leaf of the book's scan at the Internet Archive. The words
+  are the scan's text as a machine read it, letter for letter with its misreadings, or, for a name that
+  was read on the picture of its page, the line as it was read there; either is cut after 200
+  characters. The tie is a chain of steps from the printed name to the card's own name, each with its
+  place: a later book whose account takes the one name under the other (the item, the leaf, and one or
+  two lines read on that leaf: the line that enters the plate or the earlier name, and the account's
+  heading or another of its lines; where the later name stands further down the leaf, the quoted lines
+  show the account and not that name), a page of Wikispecies (its title, its revision and the words), the
+  form of a name (a name of three words is a race of the species its first two words name), or the
+  statement of the card's item at Wikidata that gives the name as an original combination or a synonym
+  (both items' revisions and the days they were read). The tool refuses a source that names a book
+  without a leaf and its words.
+  **Where every ground of such a name has a step that Wikispecies alone gives, the name waits for a
+  person's yes** (`to be confirmed`), like a name that one list alone ties to its card; the tool's test
+  names the names that do. The others are joined. No request asks for a name of an old book, so no line
+  of a download carries one yet. Nobody has held a chain to the books themselves: each place was read in
+  the scan's text or on the picture of its page.
+- **The whole species of a race is asked and never joined.** Where a card is one race of a species (a name
+  of three words), the request asks for the species, because a download has no lines under a race's name;
+  the lines are counted apart, and the card gets no map: a line of the species is not a line of the race.
+  Where the species is another card's own name, it is that card's and is not asked for the race.
+- **A name can be joined for a region alone.** GBIF files the Australian Zebra Finch under a name that
+  also holds another finch, of the Lesser Sundas, and introduced birds elsewhere; the name is the card's
+  inside "mainland Australia and Tasmania" and nowhere else. Squares of the name outside the region are
+  read, counted apart in the report ("outside the card's region") and never drawn or added to the card's
+  numbers. The legend of such a map has one line more, `records filed under T. guttata, Australia only`:
+  the name by its first letter and its second word, and the region's short word. A region is boxes in whole
+  and half degrees, each edge with its reason, in `sightings_region.py`; nothing of it is drawn.
+  That line is a fixed word of `labels-approved.txt` and no row of the translators' sheets yet: every
+  language shows it as it is written, a name and a place. (`../add-labels.py` makes a row of every line of
+  the list, so its next run makes one of this line too; a language without a translation of it goes on
+  showing it as written.)
+
+**GBIF's own list of names** is a small download (a line for every name GBIF files records of birds under:
+`specieskey, species, genus, family, records`). With it and a run's folder,
+
+    python3 -I -B scripts/bird-side/sightings/sightings_names.py <the list> --run <run> --out <a table>
+
+writes, for every card the run found no line for, the card's names that the list holds and the list's
+names in the card's genus that are no card's, each with its records. It is a proposal for a person to
+read: it joins nothing and changes no table.
+
+## The table of keys
+
+`keys.tsv` is, byte for byte, the table the tool's first request was made from. Its number
 (`gbif_taxon_id_on_wikidata`) is the statement "GBIF taxon ID" of the bird's item at Wikidata
 (`wikidata_item`; Wikidata's statements are CC0). It was read from Wikidata and not from GBIF: from copies
-of the items that were at hand when the request was written, and no request was made for the table.
+of the items that were at hand when that request was written, and no request was made for the table.
 **The day those copies were fetched and the query they came from are written down nowhere in this
 repository** (`scripts/species/wikidata.json`, which holds other statements of the cards' species at
 Wikidata, says both of its own data and holds no such id).
 
-Of the 747 cards 742 have one key, two have two (the Spotted Sandpiper and the Lesser Spotted Woodpecker;
-both keys are asked for, and a square under both is added up) and three have none (the Northern Goshawk and
-the Neotropic Cormorant, whose items have no such statement, and the Green Pheasant, which has no item);
-the request asks for those three by name, and the tool finds them by name.
-**No key was checked against GBIF**: whether it is the key GBIF files the species' records under. A key that
-GBIF treats as a synonym brings no lines, and that bird has no map; the run's report lists the cards
-without a line.
+**These numbers are Wikidata's statements and not the keys of a download.** A download's `specieskey` is a
+code, or a number of another kind, so no request asks by them any more and a line is not looked up by
+them first. The table stays as the list of the cards with their scientific names, which the table of names
+is held to, and as what a line without a card's name falls back on.
+Of the 747 cards 742 have one number, two have two (the Spotted Sandpiper and the Lesser Spotted
+Woodpecker) and three have none (the Northern Goshawk and the Neotropic Cormorant, whose items have no such
+statement, and the Green Pheasant, which has no item).
 
 ## The tests
 
@@ -178,10 +325,15 @@ without a line.
 
 `npm run test:data` runs the first three (`test/bird-sightings.test.mjs`); the last is run by hand after a
 change to the tool, and ends with 1 when a test stays green under a fault of its own.
+The tests' files are made up (`made_up.py`): the five birds with the numbers of the table of keys, the same
+birds with codes for keys and with a case of every way a line can find or miss its card (`codes`), the
+file of a request that follows it (`follow-up`), a table without squares (`probe`) and a list of names
+(`names-list`).
 The tests read the repository's map (`scripts/bird-side/map`, or `BIRD_MAP_DIR`), the birds' lists for
 their range maps (`scripts/bird-side/record/map`, or `BIRD_MAP_LISTS`) and the range maps' own rule
 (`scripts/bird-side/build/tools/map_rule.py`, or `BIRD_MAP_RULE`): the frame of a map of sightings is held
-to that rule.
+to that rule. They also read the repository's review of the species the cards name
+(`scripts/species/overrides.json`, or `BIRD_SPECIES_REVIEW`), which the table of names is held to.
 
 ## What is assumed of the file
 
@@ -190,9 +342,30 @@ to that rule.
 - The second form's column `cell`: a code such as `E010N52A`. How the degrees and the letter are read is an
   assumption, written out in `sightings_read.cell_square`, with a switch for each (`--cell-degrees`,
   `--cell-letters`); the report says what the file itself shows of it.
-- One line for a key and a square. A square under two keys of one card is added up.
+- One line for a key, a name and a square. A square under two keys or two names of one card is added up.
+- A table without squares (no `lat_cell` and `lon_cell`, no `cell`) that counts its records by a column such
+  as `license` or `basisofrecord` is read for its names and its counts: the report and the tables are
+  written, and no map.
 
 ## What the rule does not stop
+
+**A card's own name can hold more than the card's bird, or less of it.** The table holds a card's own
+name back only where the repository's review of the species says that the name is another bird's today or
+a part of the card's bird, and GBIF's list holds another name of the split (the four names above). A split
+that the review does not speak of, a name under which GBIF files a second bird, or a bird whose records
+GBIF files under a name the table lacks is not seen by anything here: the map is drawn from the lines of
+the names the table joins, whatever they hold. `joined.tsv` has, for every card, the lines and the records
+that came under each name, and `sightings_names.py` proposes names for the cards that got no map for want
+of lines of their own; nothing compares a map with where the bird lives. That look is a person's, map by
+map, before a map is taken in.
+
+**A line without a name goes by its key, whatever the table says of the card's name.** A name that waits
+for a yes is held back by the name. A file without the column `species`, or a line whose cell there is
+empty, has no name to wait for: such a line is joined by a number of the table of keys, also for a card
+whose own name waits, and gives the card a square. A line without a name in one file and a named line of
+the same bird in another are added up, and the report then lists an empty name among the names the card's
+lines came under. A download as GBIF writes it has a name on every line, and `REPORT.md` says how many
+lines were joined by their key alone, so a run with such lines shows it.
 
 One far square with reports from two different years is drawn, and the frame goes round every drawn hexagon.
 So a few far records can widen a bird's frame and its hexagons, until fewer than eight are left and the bird has

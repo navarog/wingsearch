@@ -879,6 +879,11 @@ test('the site asks for a rulings file where the builder writes it, in a languag
     assert.equal(count(/\[appEnglish\]="rulingTexts\.headingInEnglish\((\w+)\.name\)" \[innerHTML\]="rulingTexts\.heading\(\1\.name\) \| iconize"/g), headings, `${template}: a ruling's heading`)
     // And none draws a ruling's text or heading past the service.
     assert.equal(count(/\[innerHTML\]="(?:ruling|card|entry)\.(?:text|name) /g), 0, `${template}: a ruling drawn without the service`)
+    // Under a ruling that is shown in translation, and under no other, the way to its English text,
+    // which is the official one: the same ruling's text, handed over as the card data has it.
+    assert.equal(count(/@if \(!rulingTexts\.inEnglish\((\w+)\.text\)\) \{\s*<app-ruling-original \[text\]="\1\.text"><\/app-ruling-original>\s*\}/g), texts,
+      `${template}: "English original" under a ruling that is not shown in English`)
+    assert.equal(count(/<app-ruling-original/g), texts, `${template}: "English original" in no other place`)
   }
 })
 

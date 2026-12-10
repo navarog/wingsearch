@@ -1,0 +1,67 @@
+:host {
+    display: block;
+}
+
+// A lower edge of the search panel, as the row of chips is, and in its letters: white below 850px
+// and off-white above, as the panel is.
+.first-visit {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 16px;
+    box-sizing: border-box;
+    padding: 8px 24px;
+    border-radius: 0 0 4px 4px;
+    background-color: #ffffff;
+    box-shadow: 0 3px 1px -2px rgba(0, 0, 0, .2), 0 2px 2px 0 rgba(0, 0, 0, .14), 0 1px 5px 0 rgba(0, 0, 0, .12);
+    font-family: Pangolin, sans-serif;
+    font-size: 15px;
+    line-height: 1.35;
+    color: #555555;
+}
+
+@media screen and (min-width: 850px) {
+    .first-visit {
+        background-color: #f5f6f1;
+    }
+}
+
+// With chips under it the line is no lower edge: the row of chips is.
+:host-context(app-search.with-chips) .first-visit {
+    border-radius: 0;
+}
+
+p {
+    flex: 1 1 220px;
+    margin: 0;
+    // A long word of a language's sentence breaks before it reaches out of the row.
+    overflow-wrap: anywhere;
+}
+
+.ways {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-inline-start: auto;
+}
+
+// A finger's size on every screen: the line is read once, and its buttons are the whole of it.
+.way {
+    min-height: 44px;
+    padding: 0 16px;
+    border: 0;
+    border-radius: 22px;
+    background-color: #e8e8e8;
+    color: #444444;
+    font: inherit;
+    cursor: pointer;
+
+    &:hover {
+        background-color: #dcdcdc;
+    }
+
+    &:focus-visible {
+        outline: 2px solid #555555;
+        outline-offset: 2px;
+    }
+}

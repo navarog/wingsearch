@@ -1,6 +1,6 @@
 import { Browser, BrowserContext, Page } from '@playwright/test'
 import { ZONE, answerOf, at, guess, helpSheet, reveal, wrongGuesses } from './daily'
-import { test, expect, searchBox, tiles, birdTile, birdCount, openFilters, pressesMissed } from './fixtures'
+import { test, expect, searchBox, tiles, birdTile, birdCount, openFilters, pressesMissed, pickLanguage } from './fixtures'
 import { QUESTION } from './count-lines'
 
 // A search read as a sentence (src/app/store/sentence-search.ts) in the real build: the chips under
@@ -339,9 +339,7 @@ test.describe('a sentence and the address', () => {
   test('a sentence in a translated label carries its language, and the link opens the same chips for a visitor whose site is English',
     async ({ page, browser, baseURL }) => {
       await page.goto('./')
-      await openFilters(page)
-      await page.getByRole('combobox', { name: 'Language' }).click()
-      await page.getByRole('option', { name: 'Deutsch' }).click()
+      await pickLanguage(page, 'Deutsch')
       await expect(tiles(page).first().locator('.title')).toHaveText('Abbott-Tölpel')
       await searchBox(page).fill('1x zwischen deinen Zügen')
       await expect(chip(page, 'pink power')).toBeVisible()
