@@ -1,11 +1,15 @@
-<div class="content-wrapper" [ngClass]="card.Set" [style.background-image]="expansionIndicator">
+<!-- The card's texts are fitted together (`fitColumn`): when the card cannot hold them, the condition
+     gives way first, then the share of cards, the explanation and, last, the scoring lines. -->
+<div class="content-wrapper" #column [ngClass]="card.Set" [style.background-image]="expansionIndicator">
   <div class="title" [innerHTML]="card['Bonus card'] | iconize" [appEnglish]="englishOnly(card, 'Bonus card')"
-    [appFitText]="card['Bonus card']" [minFontSize]="7"></div>
+    [appFitText]="card['Bonus card']" [minFontSize]="7" [fitColumn]="column"></div>
   <div class="description" [innerHTML]="card['Condition'] | iconize" [appEnglish]="englishOnly(card, 'Condition')"
-    [style.--description-font-size]="descriptionFontSize"></div>
+    [style.--description-font-size]="descriptionFontSize"
+    [appFitText]="card['Condition']" [minFontSize]="7" [minFontShare]="conditionLeastShare" [fitColumn]="column" [givesWay]="1"></div>
   <div class="points">
     @for (condition of getPointConditions(); track condition; let i = $index; let c = $count) {
-      <div class="condition c{{c}}-{{i}}" [appFitText]="card.VP" [minFontSize]="7" [appEnglish]="englishOnly(card, 'VP')">
+      <div class="condition c{{c}}-{{i}}" [appFitText]="card.VP" [minFontSize]="7" [fitColumn]="column" [givesWay]="4"
+        [appEnglish]="englishOnly(card, 'VP')">
         @for (part of condition; track part) {
           <div class="part" [ngClass]="{point: part.point}"
           [innerHTML]="part.value | iconize"></div>
@@ -15,12 +19,13 @@
   </div>
   @if (card['Explanatory text']) {
     <div class="explanation" [innerHTML]="card['Explanatory text'] | iconize" [appEnglish]="englishOnly(card, 'Explanatory text')"
-      [appFitText]="card['Explanatory text']" [minFontSize]="7"></div>
+      [appFitText]="card['Explanatory text']" [minFontSize]="7" [fitColumn]="column" [givesWay]="3"></div>
   }
   @if (card['%'] !== '-') {
     <!-- One run of text, as the card's other lines are: the line is fitted to the card by its own
          box, and an element inside it would reach past that box. -->
-    <div class="percentage" [appFitText]="card['%']" [minFontSize]="7" [appEnglish]="ofCardsInEnglish">
+    <div class="percentage" [appFitText]="card['%']" [minFontSize]="7" [fitColumn]="column" [givesWay]="2"
+      [appEnglish]="ofCardsInEnglish">
       ({{card['%']}}% {{ofCards}})
     </div>
   }

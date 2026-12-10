@@ -1242,6 +1242,76 @@
    "rests_on": [
     "habitat2"
    ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "981",
+   "verdict": "true",
+   "line": "A courting male’s call is like a cat’s; the female’s is rasping. In flight the female gives a harsh call. At other times the bird is largely silent.",
+   "key_sha256": "64a02e07736d6f47c0aa6cca9e9d1298d55a9685f6f188573f534989bc39c996",
+   "note": "The grounds say \"During courtship, the […]\" and \"At other times […]\". The line keeps the hedge \"largely\" and adds nothing.",
+   "rests_on": [
+    "wp:Voice/p1/s1",
+    "wp:Voice/p1/s2",
+    "wp:Voice/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "981",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "5f6236bdc21d0b35af07598c7807a1cb98e5d95d501eb80d985f42ff65e7cbad",
+   "note": "Under the title stand fast flight, the courtship display, mate choice and calls. All of these are behaviour or voice, so \"Behaviour and voice\" claims nothing beyond them.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s2",
+    "wp:Display/p1/s1",
+    "wp:Display/p1/s1",
+    "wp:Voice/p1/s1",
+    "wp:Voice/p1/s2",
+    "wp:Voice/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "983",
+   "verdict": "true",
+   "line": "A courting male’s call is like a cat’s meow; the female’s is rasping. In flight the female gives a harsh call. At other times the bird is largely silent.",
+   "key_sha256": "daeeb7c02ff02bb2852a28eb9ca8d3a78cae80f35ff0fa1481b3e8bf8d149aa7",
+   "note": "The line matches 'During courtship, the […]' and 'At other times […]'. The hedge 'largely' is kept.",
+   "rests_on": [
+    "wp:Voice/p1/s1",
+    "wp:Voice/p1/s2",
+    "wp:Voice/p1/s3"
+   ]
+  },
+  {
+   "bird": "Mergus serrator",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "983",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "95ee2409ae2f6366cda42bd55453557e7599147d929b97421913d411224b149a",
+   "note": "The lines under the title are about flight speed, the courtship display, the mate choice of the females and the calls. These are all behaviour or voice, so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s2",
+    "wp:Display/p1/s1",
+    "wp:Display/p1/s1",
+    "wp:Voice/p1/s1",
+    "wp:Voice/p1/s2",
+    "wp:Voice/p1/s3"
+   ]
   }
  ]
 }
