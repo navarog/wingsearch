@@ -84,6 +84,11 @@
     // still move while the first cards are drawn: a list at 600px came back at 604px, 700px at 723px,
     // and 300px at 294px on a phone. Anchored to the grid instead, every position checked came back
     // exactly (e2e/back-forward.spec.ts).
+    // So wherever a part of the list is in view, the list's own box is what the browser holds the
+    // page by, and its top does not move when the list takes its next cards at its end: the page
+    // stays where it is. Where nothing of the list is in view, at the page's end in a window no
+    // taller than the footer, nothing under the list may be the anchor either: see
+    // `app-display ~ *` in app.component.scss (e2e/list-end.spec.ts).
     overflow-anchor: none;
     display: flex;
     align-items: center;

@@ -20,6 +20,7 @@ import { WORDS } from '../words.directive'
 import { MatDialog } from '@angular/material/dialog'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { SearchComponent } from './search.component'
+import { STATS_IN_THE_ROW } from './stats-in-the-row'
 import { UnderstoodComponent } from './understood/understood.component'
 import { CookiesService } from '../cookies.service'
 import { AnalyticsService } from '../analytics.service'
@@ -1004,6 +1005,55 @@ describe('SearchComponent template', () => {
   // The search field and its clear button are inside the panel's header, and the header opens or
   // closes the panel on every Enter and Space keydown that reaches it, cancelling the key as it
   // does. A cancelled key is one the browser does nothing with: no space typed, no button pressed.
+  // The counts stand in the panel's header only in a window wide enough for the header to hold them.
+  // stats-in-the-row.ts has the width and its sum, and e2e/search-row-counts.spec.ts measures the
+  // row on a build; this holds the form to going by that width, when it is made and when the window
+  // changes.
+  describe('the counts', () => {
+    const counts = () => ({
+      header: fixture.nativeElement.querySelectorAll('mat-panel-title app-stats').length,
+      panel: fixture.nativeElement.querySelectorAll('.mat-expansion-panel-body app-stats').length,
+    })
+    let wide: jasmine.Spy<() => number>
+    const windowIs = (width: number) => {
+      wide.and.returnValue(width)
+      window.dispatchEvent(new Event('resize'))
+      fixture.detectChanges()
+    }
+
+    beforeEach(() => {
+      wide = spyOnProperty(window, 'innerWidth').and.returnValue(STATS_IN_THE_ROW)
+    })
+
+    it('stand in the header from the width the row holds them at, and inside the panel in a narrower window', () => {
+      windowIs(STATS_IN_THE_ROW)
+      expect(counts()).toEqual({ header: 1, panel: 0 })
+
+      windowIs(STATS_IN_THE_ROW - 1)
+      expect(counts()).toEqual({ header: 0, panel: 1 })
+
+      // 600px is where they used to come into the header, which holds them only from 674px.
+      for (const width of [600, 640, 673, 320]) {
+        windowIs(width)
+        expect(counts()).withContext(`${width}px`).toEqual({ header: 0, panel: 1 })
+      }
+
+      windowIs(1280)
+      expect(counts()).toEqual({ header: 1, panel: 0 })
+    })
+
+    it('stand where the window\'s width puts them in a form that is made at that width', () => {
+      const made = [[STATS_IN_THE_ROW - 1, { header: 0, panel: 1 }], [STATS_IN_THE_ROW, { header: 1, panel: 0 }]] as const
+      for (const [width, where] of made) {
+        wide.and.returnValue(width)
+        fixture.destroy()
+        fixture = TestBed.createComponent(SearchComponent)
+        fixture.detectChanges()
+        expect(counts()).withContext(`${width}px`).toEqual(where)
+      }
+    })
+  })
+
   describe('keys in the panel header', () => {
     let header: HTMLElement
     let input: HTMLInputElement
@@ -1076,7 +1126,7 @@ describe('SearchComponent template', () => {
     // stop at the header's title all the same, so a control that one day can is covered.
     it('keeps Enter and Space from anywhere else in the title away from the header', () => {
       const stats = fixture.nativeElement.querySelector('mat-panel-title app-stats') as HTMLElement
-      expect(stats).withContext('the count chips are in the header from 600px up').not.toBeNull()
+      expect(stats).withContext('the count chips are in the header in a window as wide as the specs\' browser\'s').not.toBeNull()
 
       for (const key of ['Enter', ' '] as const) {
         const event = keydown(stats, key)
