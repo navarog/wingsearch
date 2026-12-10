@@ -57,23 +57,28 @@ app-display ~ * {
         }
 
         // The one line about the count without cookies and the link after it, above the button that
-        // opens the question about the rest. No wider than the lines above it, so that it does not
-        // widen the footer's text. Where it takes two rows, on a phone, they are made alike in
-        // length (a browser that does not know `balance` breaks it where the width ends).
-        .counted {
+        // opens the question about the rest, and the line about the painted birds. Neither is wider
+        // than the lines above it, so that it does not widen the footer's text. Where one takes two
+        // rows, on a phone, they are made alike in length (a browser that does not know `balance`
+        // breaks it where the width ends).
+        .counted,
+        .pictures {
             display: inline-block;
             max-width: 38em;
             text-wrap: balance;
-
-            // The footer's links are told by their place in a sentence. This one stands after a
-            // sentence, so it is underlined as the button under it is.
-            a {
-                text-decoration: underline;
-                text-decoration-style: dotted;
-            }
         }
 
-        .cookie-settings {
+        // The footer's links are told by their place in a sentence. The count's link stands after
+        // a sentence, so it is underlined as the button under it is.
+        .counted a {
+            text-decoration: underline;
+            text-decoration-style: dotted;
+        }
+
+        // The line about the painted birds ends with the way to the list of their credits, a button
+        // that looks like the one that opens the cookie question.
+        .cookie-settings,
+        .plate-credits {
             padding: 0;
             border: none;
             background: none;

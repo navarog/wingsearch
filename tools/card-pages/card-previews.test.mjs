@@ -97,7 +97,9 @@ test('on the longest name, the longest power text and the longest bonus cards, a
 // a picture of an art pack. What it looks at is the card in the picture. It used to refuse on any
 // request for such a picture while a card was drawn, and a bird's page asks for one of its own
 // accord: the "Fan art" part of the page shows Robbie's drawing of the bird whatever pictures are
-// chosen for the cards. The Acorn Woodpecker is one of the birds he has drawn.
+// chosen for the cards, and the page shows the bird's historical plate. The Acorn Woodpecker is one
+// of the birds he has drawn, and it has a plate, which a visitor who has chosen nothing is shown on
+// the card: the preview's card is the silhouette all the same.
 test('a preview is refused for a card drawn with an art pack, and not for the fan art on the page around it', async () => {
   const site = 'http://wingsearch.invalid/wingsearch/assets/'
   assert.deepEqual(otherArt([`${site}cards/birds/2.webp`, `${site}icons/png/seed.webp`, `${site}cards/birds-robbie/2.webp`,
@@ -107,6 +109,7 @@ test('a preview is refused for a card drawn with an art pack, and not for the fa
 
   const woodpecker = cards.find(card => card['Common name'] === 'Acorn Woodpecker')
   assert.ok(existsSync(join(dist, 'assets', 'cards', 'birds-robbie', `${woodpecker.id}.webp`)), 'the build has Robbie\'s drawing of the bird')
+  assert.ok(existsSync(join(dist, 'assets', 'cards', 'birds-plates', `${woodpecker.id}.webp`)), 'the build has a historical plate of the bird')
   const results = new Map()
   await renderPreviews(dist, [woodpecker], { workers: 1, onCard: (card, result) => results.set(card.id, result) })
   const { image, metrics } = results.get(woodpecker.id)

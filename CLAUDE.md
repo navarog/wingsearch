@@ -414,7 +414,46 @@ the beak icon of a page's card that shows none,
 for every bird and so for every mark the card data has,
 and that a card subscribes to the chosen pack once;
 `search.component.spec.ts` covers the "Bird display" select that offers them,
-and `src/app/search/asset-pack-dialog/asset-pack-dialog.component.spec.ts` the note that opens when a pack is chosen there.
+which is in the panel whatever the search text is,
+after the language's button,
+the Expansions list and the promo packs and before Reset,
+and `src/app/search/asset-pack-dialog/asset-pack-dialog.component.spec.ts` the note that opens when a pack is chosen there that is neither the silhouettes nor the plates,
+under the pack's name.
+`src/app/store/default-display.spec.ts` holds who is shown which birds,
+by what the visitor's browser has stored (see "The display a visitor starts with"),
+against the test browser's real `document.cookie`:
+the plates for a visitor who never chose,
+with the cookie question unanswered and answered either way,
+with nothing opened and nothing stored;
+a stored choice of the plates or of Robbie's birds kept and honoured;
+the plates for a visitor who chose the plates and went back to the silhouettes while the silhouettes were what nothing stored meant;
+the plates for a stored pack the site no longer has,
+which is taken away;
+the silhouettes chosen before an answer,
+which last as long as the page,
+and after one,
+which are stored and are the next page's display;
+the plates chosen again,
+which takes the stored choice away;
+and the note opening for Robbie's birds alone.
+`src/app/near-screen.spec.ts` holds the wait of a list's card for its bird's picture (see "A card of the list asks for its picture when it is near"):
+a card in sight told once,
+a card that is drawn within a window's height below the window told in the turn it is drawn in,
+one just past that left to wait,
+the cards that are drawn together looked at once,
+a card far down the page told when the page is scrolled to it,
+a wait that was ended,
+every waiting card told when the page goes to paper,
+a bird's and a hummingbird's card that paint no bird while they wait and print their beak direction all the same,
+a card of the list's first screen painting its bird in the turn it is drawn in,
+a card that is not the list's painting its bird at once,
+and a card that follows a change of the display once it paints.
+`src/app/app.component.spec.ts` holds the footer's line about the painted birds:
+its sentence,
+which is said whatever the display,
+its place,
+the button that ends it opening the list of plate credits,
+and in another language the sentence saying that it is English beside a button that is translated.
 
 These specs deliberately **pin current behaviour, including where it is wrong**.
 Known-buggy behaviour is pinned with a comment naming the issue rather than corrected, so a fix is always a deliberate test change.
@@ -781,6 +820,20 @@ the switch's template is under the flag's `@if`,
 and the card data's three columns,
 the strings in every language file,
 the switch's analytics event and its icon are still there.
+`test/bird-display.test.mjs` holds what the display a visitor starts with has in files beside the app (see "The display a visitor starts with"):
+the footer's line about the painted birds,
+said through the lookup and ended by the button to the list of plate credits,
+is a row of every workbook and every language file,
+and `scripts/bird-display/strings.py` names it;
+the title that spoke of a hidden pack is gone from the workbooks,
+the language files,
+the translation memories and the app;
+the pack's note is headed by the chosen pack's name;
+the "Bird display" select stands under no condition and the form's template does not name the word `images`,
+with the reading tried on a planted condition;
+only the list hands its bird and hummingbird cards the wish to wait for their picture until they are near;
+and the link previews are drawn for a visitor whose stored choice is the silhouettes,
+which the store's first state honours.
 `test/card-page.test.mjs` holds three things about a bird's page that are about files beside the app:
 every word the page hands to the translation is a row of `other` in every language file,
 with the fold's line translated in all eleven and the tiles handing over no word of their own,
@@ -1243,7 +1296,8 @@ removable by tap and by keyboard,
 never over the cards) and that sentence beside the rest of the form (in the address and in a link,
 with Enter,
 with a misspelt name,
-with the panel's filters and with the word `images`),
+with the panel's filters and with the word `images`,
+which is a word like any other),
 the species links in a bird's dialog (the addresses, a new tab, and no request to those sites),
 Back/Forward between cards (the dialog shows the card the address names, the list keeps its scroll position and focus returns to the tile),
 the keyboard and screen-reader names (Enter and Space open each kind of card from its tile, the dialog takes the focus and is named after the card, and the icon-only controls have names),
@@ -1273,19 +1327,25 @@ Back and Forward through filters,
 a card over a filtered list,
 and nothing of the view or of a rules question in any request to an analytics host),
 and the historical plates (with nothing chosen,
-or another pack chosen:
+in two languages:
+the plate on a bird that has one,
+with the printed beak direction,
+and the silhouette on every other card of the list,
+nothing opened and nothing stored,
+the "Bird display" field saying "Historical plates",
+and on the bird's page the plate whole with its credit under it,
+with the library the scan comes from named before the source where the scan's page names one,
+and a page without a plate for a bird that has no plate or whose plate is held back;
+with the silhouettes or Robbie's birds chosen:
 no plate on a card of the list and nothing of the pack requested by the list,
 and on the page of a bird that has a plate the plate with its credit,
 beside a card that is painted as chosen;
-chosen in the "Bird display" list,
-in two languages:
-the plate on a bird that has one and,
-on its page,
-the plate whole with its credit under it,
-with the library the scan comes from named before the source where the scan's page names one,
-the silhouette and a page without a plate for a bird that has no plate or whose plate is held back,
-and the pack's note with its count and its way to the credits list,
+no note for the plates or the silhouettes picked in the list and the note of Robbie's birds under the pack's name;
+the footer's line about the painted birds and its way to the credits list,
 which names where each scan comes from in the same words;
+a choice of the silhouettes stored and the plates stored as nothing,
+a stored choice of the plates or of Robbie's birds kept,
+and a choice made before the cookie question is answered lasting as long as the page;
 the select's names and the credit's words following the language when it is changed in the panel or its file arrives after they are drawn;
 the select's closed field showing each pack's name whole at 1280,
 390 and 320px;
@@ -1371,16 +1431,17 @@ no such line for the three plates that were looked at and left;
 as many rows of the list with the line as the build's file of credits has edited plates;
 the list's first paragraph;
 the line following the language file under the plate and in the list;
-and for a visitor who has not chosen the plates the edited plate on the bird's page,
+and for a visitor who chose the silhouettes the edited plate on the bird's page,
 which on a screen with more device pixels is the larger picture of the same edit where the build has one,
 asked for as that page's one file of the pack,
 with the line that says what was done,
 beside a card that stays the silhouette.
-`e2e/display-and-plate.spec.ts` holds the plate of a bird's page for the visitors who have not chosen the plates (see "The historical plates"):
-the plate with its credit beside a card that is painted as the visitor chose,
+`e2e/display-and-plate.spec.ts` holds the plate of a bird's page by who the visitor is (see "The historical plates"):
+the plate with its credit beside a card that is painted with the visitor's display,
 for one who has not answered the cookie question,
-one who chose nothing,
-one who chose Robbie's birds and one whose stored choice is a pack the site no longer has,
+one who chose nothing and one whose stored choice is a pack the site no longer has,
+whose cards are painted with the plates,
+and for one who chose the silhouettes and one who chose Robbie's birds,
 with the pack asked for the credits,
 the boxes and that bird's picture and the list painting no plate;
 a card without a plate,
@@ -1388,11 +1449,12 @@ whose page asks the pack for nothing;
 the place given up when the credits cannot be fetched,
 and the next page asking again;
 the place given up in sight when the credits fail once the page is shown,
-which from 1200px takes the sheet from three columns to two;
+which from 1200px takes the sheet from three columns to two,
+each of the three for a visitor who chose nothing and for one who chose the silhouettes;
 nothing in the page moving when the credit and the boxes arrive after the page is drawn,
 at six widths,
-with the cookie question answered and unanswered,
-and on every sixth bird whose page goes on with the part about the bird;
+for a visitor who chose the silhouettes and on a first visit with the cookie question unanswered,
+and for a visitor who chose the silhouettes on every sixth bird whose page goes on with the part about the bird;
 on a first visit,
 at 1280,
 1000 and 390px,
@@ -1402,8 +1464,11 @@ the link to its scan and "Plate credits" taking a press at the middle,
 the link and the button then pressed,
 and no cookie written;
 a bird that faces neither way,
-whose card has no beak icon unless the plates are chosen while its credit speaks of one;
-and in every other language of the site the longest credit of a plate that was edited after the cut and of one whose painted scene was left out,
+whose card has no beak icon for a visitor who chose the silhouettes while its credit speaks of one,
+and has both icons struck through for a visitor who chose nothing;
+and in every other language of the site,
+for a visitor who chose the silhouettes,
+the longest credit of a plate that was edited after the cut and of one whose painted scene was left out,
 in the language's words,
 with nothing wider than the plate's column,
 nothing cut and nothing over another thing.
@@ -1594,11 +1659,13 @@ or does not tell it where the bird has one;
 on the page of a card that has a historical plate it also holds the frame of the plate to its bird (in the middle,
 up to the margin,
 and no taller than the bird takes) and the credit to the room the page keeps for it,
-and it fails on a plate on the page of a card that has none and on a card that is painted with a plate nobody chose;
+and it fails on a plate on the page of a card that has none and on a card of such a page that is not painted with its plate,
+which a visitor who has chosen nothing is shown there as well;
 then,
-with the historical plates chosen,
-the page of every card that has one once more,
-whose card is then painted with the plate as well.
+with the silhouettes chosen,
+the page of every card that has a plate once more,
+whose card is then the silhouette beside the plate;
+and the plates with the longest credits at more widths.
 On a bird whose page ends with the part about the bird itself it waits for that part and for the part's pictures, which are asked for when their places come near, so the part is held to the same.
 `e2e/de-bonus-cards.spec.ts` opens three German bonus cards of the Asia expansion in German,
 from the list and at their own address (see "Internationalization"):
@@ -1643,7 +1710,6 @@ that the plate follows a screen whose device pixels change under an open page,
 with each file in its own place;
 that the list,
 the card on its page,
-the pack's note,
 the list of credits and the daily puzzle ask for the card's pictures only,
 at three device pixels;
 that the line "Upscaled for Wingsearch" and everything else of such a credit take a tap at their middle on a first visit;
@@ -1790,14 +1856,37 @@ the open panel has no switch,
 no room for one,
 no Tab stop and no word of it,
 at five widths;
-Reset ends its line at every width up to 460px,
-with the "Bird display" field in the row too;
+the "Bird display" field follows the promo packs and Reset follows the field,
+which is the one Tab stop between the packs and Reset;
+Reset ends its line at every width up to 460px;
 a link,
 a card's link,
 Back and Forward and the typed words `fan art` each narrow nothing,
 and the address is put right where it stands;
 and on a first visit the foot of the panel takes its own presses.
 Shown: the switch with its count, the address and the typed phrase.
+`e2e/default-display.spec.ts` holds a first visit to the display a visitor starts with (see "The display a visitor starts with"),
+with the cookie question unanswered,
+at 1280x800,
+1000x800 and 390x844:
+the first card on the first screen,
+cards painted with plates,
+no dialog put into the page since its first script and nothing stored,
+and under a list of one card the footer's line about the painted birds inside the footer,
+with a press at the middle of each of its lines landing on it,
+its button taking a press at its middle and just inside either end,
+and the button then pressed,
+which opens the list of plate credits,
+the one dialog of the visit.
+`e2e/near-screen.spec.ts` holds on the build that a card of the list asks for its bird's picture when it comes near the screen (see "A card of the list asks for its picture when it is near"):
+a first visit asking for the pictures of the cards within a window's height of the window and for no other,
+at four sizes of the window,
+with a card that waits whole but for its bird;
+a scroll bringing the pictures of the cards that come near,
+each asked for once,
+and moving no card;
+a visitor who chose the silhouettes asked to wait the same way and sent no plate;
+and a page on its way to paper painting every card that still waits.
 `e2e/languages.spec.ts` is about the languages:
 `<html lang>` and `<html dir>` at the start and after a switch,
 the mark on what is English inside another language and none on the English site,
@@ -2143,13 +2232,15 @@ which is known and held to that;
 and after one visit the first screen,
 the open filter panel and a card opened from the list come back with every picture and no failed request,
 which they also do when the worker has only what it fetched by itself (then without the birds' own pictures, and with nothing broken in their place);
-and the page of a bird that has a historical plate,
-for a visitor who chose nothing:
-the page of a bird without a plate where the worker has neither the credits nor the boxes,
+and the page of a bird that has a historical plate:
+for a visitor who chose nothing the page of a bird without a plate,
+beside a card that is painted with the plate,
+where the worker has neither the credits nor the boxes,
 the page as with a connection where a visit has read it down to its plate,
-and the plate's frame,
+and the plate drawn from the picture the bird's card in the list was painted with where the page was not read;
+and for a visitor who chose the silhouettes the plate's frame,
 empty,
-over its credit for a bird whose picture the worker does not have.
+over its credit for a bird whose page was not read.
 In CI they run in a job of their own,
 `browser-tests`,
 on the site the build job built,
@@ -2487,11 +2578,11 @@ Things that hold this together:
     and the files of the bird's historical plate,
     whatever the choice,
     and a renderer that refused every request for an art pack stopped the build at the first such bird.
-    Without that,
-    changing `DEFAULT_ASSET_PACK` (see "The historical plates") would redraw every preview of a bird that has a plate;
-    tried with the default set to plates,
-    all 808 came out byte for byte the same.
-    `card-previews.test.mjs` draws the preview of a bird that has one of Robbie's drawings and holds the card in it to the silhouette.
+    The cookie is the one a visitor's own choice of the silhouettes is stored in, and the store's first state honours a stored choice (`displayFor` in `asset-packs.ts`).
+    So the previews did not change when `DEFAULT_ASSET_PACK` became the plates (see "The display a visitor starts with"):
+    the 808 of the build that first had the plates as the default are byte for byte those of the build before it.
+    The card of a preview is the card of a bird's page, which paints its bird at once: only a card of the list waits until it is near the screen.
+    `card-previews.test.mjs` draws the preview of a bird that has one of Robbie's drawings and a historical plate, and holds the card in it to the silhouette.
   - 808 pictures take ~33 s with four pages on four cores.
     **English only**,
     like the pages:
@@ -2784,7 +2875,12 @@ The Fan Art Pack's phrase is one it knows only while the site has that filter (s
   so it is one of `VIEW_PARAMS` and is kept from Analytics with the rest of the view;
   `e2e/view-address.spec.ts` types a sentence,
   removes a chip and fails if a word of either reaches the stand-in tag.
-  A misspelt name alone (`?find=ospray`) is still answered by the name guess and `images` alone still only shows the pack select: neither is read as a sentence, from a link either.
+  A misspelt name alone (`?find=ospray`) is still answered by the name guess,
+  and `images` alone,
+  the word that used to draw the pack select,
+  finds no card and names no filter:
+  neither is read as a sentence,
+  from a link either.
 - **A card's name beats the vocabulary.**
   `Forest Owlet`, `White Stork` and `Fish Crow` are made of filter words.
   `nameIndex` holds every run of two or more words of a bird's name that has a telling word in it (longer than three letters and not grammar) and that neither starts nor ends on grammar or a word of one or two letters,
@@ -4864,6 +4960,11 @@ A bonus card keeps its dialog.
   with nothing requested,
   for a card without one (`plateOf()` is the one place that decides who is shown a plate on a page; see "The historical plates").
   The choice paints the cards, the page's own card among them (`showsPlate` and `cardArtUrl` in `asset-packs.ts`): the plate stands beside that card or after what it says and never in its place.
+  A visitor who has chosen nothing has the plates on the cards too (see "The display a visitor starts with"),
+  so on the page of a bird that has a plate that visitor's card is painted with the plate,
+  cut to the card,
+  and the plate stands whole beside it;
+  the card is another picture for a visitor who chose the silhouettes or Robbie's birds.
   Which cards have a plate is the `plates` entry of `extra-assets.json`,
   the pictures are `assets/cards/birds-plates/<id>.webp` and the credits `assets/data/plates.json`,
   fetched when the first plate is shown (`PlatesService`, which the credits list reads too).
@@ -4885,13 +4986,14 @@ A bonus card keeps its dialog.
     from 1200px the sheet goes from three columns to two,
     and the card and the text beside it grow wider under the reader (at 1280px the card from 330 to 380px and the text's column from 496 to 640px);
     below 1200px nothing above the plate moves.
-    A visitor who had chosen the plates always had that, and every visitor has it now: the place cannot be kept for a credit that never comes, and the page does not wait for the file.
+    The place cannot be kept for a credit that never comes, and the page does not wait for the file.
+    The card beside the place is painted all the same, with the plate for a visitor whose display is the plates: a card's picture needs no file of credits.
     `app-page-plate` holds the picture's place,
     a frame of the shape of what the plate shows (next point),
     and puts the `<img>` in only when the credit is there and that place comes into view:
     a picture is never shown without its credit.
-    For a visitor who has chosen the plates the file is the one the card above is painted with, and is downloaded for the card either way.
-    For every other visitor it is a download of the page's plate alone,
+    For a visitor whose cards are painted with the plates, which is one who has chosen nothing, the file is the one the card above is painted with, and is downloaded for the card either way.
+    For a visitor who chose the silhouettes or Robbie's birds it is a download of the page's plate alone,
     and putting the `<img>` in late saves it on a page whose plate never comes into view:
     below 1200px that is a page that is not read down to its plate.
   - **The frame has the shape of the bird, not of the picture.**
@@ -5004,7 +5106,7 @@ A bonus card keeps its dialog.
     and nothing moves when the larger file arrives:
     the frame has its height before any picture.
     **A larger picture that does not arrive is given up** (`onLost()`):
-    a visitor without a connection who has chosen the plates has the card's file,
+    a visitor without a connection whose cards are painted with the plates has the card's file,
     which the card above the plate is painted with,
     and may never have asked for the larger one,
     and the frame would stay empty on exactly the screens the larger picture is for.
@@ -5534,7 +5636,10 @@ The pages come in batches, and nothing here is written for a number of them: a t
   for every bird at the widths of each layout in English,
   and in every other language for one bird of every twenty on a screen 320px wide,
   where the test then goes on to the other birds of its twenty and holds each credit to the room that page held before its credit came.
-  Those tests choose the plates; `e2e/display-and-plate.spec.ts` holds a late credit for a visitor who chose nothing, on every sixth of those birds.
+  The visitor of those tests has the plates stored as their choice,
+  so their cards are painted as the cards of a visitor who chose nothing;
+  `e2e/display-and-plate.spec.ts` holds a late credit for a visitor who chose the silhouettes,
+  on every sixth of those birds.
 - **On paper.**
   A card's page is a dialog the size of the window with a scroller in it, so a printer gets its first screen; that is still so for a page without the part.
   Where a page has it,
@@ -6192,17 +6297,17 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   the silhouette otherwise,
   as the list's tiles do it.
   The reveal has no picture of its own: it draws the day's bird's card (below), which is painted by the same choice (`cardArtUrl` in `asset-packs.ts`).
-  **The puzzle itself sends a historical plate to nobody who has not chosen the plates** (see "The historical plates"):
-  with nothing chosen,
-  or another pack,
-  its rows and its reveal ask for no plate's file and not for `plates.json`,
-  on a day whose bird has a plate too.
-  The bird's page that a row or the reveal's card opens is a bird's page like any other, and shows the bird's plate with its credit to every visitor (see "A bird's page").
-  With the plates chosen the reveal's card is painted with the bird's plate and prints the beak's direction under it,
+  **With nothing chosen that display is the historical plates** (see "The display a visitor starts with"):
+  a row shows the plate of a guessed bird that has one,
+  cut to the card,
+  and the reveal's card is painted with the day's bird's plate where it has one and prints the beak's direction under it,
   as a tile of the list does,
   without the plate's credit:
   the credit is on the bird's page,
   which the card opens.
+  The puzzle itself never asks for `plates.json`.
+  **It sends a historical plate to nobody who chose the silhouettes or Robbie's birds**: for such a visitor its rows and its reveal ask for no plate's file, on a day whose bird has a plate too.
+  The bird's page that a row or the reveal's card opens is a bird's page like any other, and shows the bird's plate with its credit to every visitor (see "A bird's page").
   `daily-picture.spec.ts` holds the rule to this build's own index, for every bird the pack has, and `e2e/daily.spec.ts` plays the first day whose bird has a plate both ways.
 - **A guessed bird's card opens over the puzzle**, from the one button of its row.
   The button holds the bird's picture and the name beside it is its `<label>`,
@@ -6466,8 +6571,8 @@ a bird's page with the credit under its plate,
 and the line about another beak on the page of a bird that has one.
 Nothing else is held by it:
 not the rules question page,
-not the note of the historical plates' pack,
-which a visitor who chooses the plates is shown,
+not the note of a pack,
+which a visitor who chooses Robbie's birds is shown,
 and not the list of plate credits,
 which the page of every bird that has a plate opens.
 The credit under the plate of the bird's page it opens is text of that page for every visitor, and is held with it.
@@ -6631,6 +6736,10 @@ The three kinds:
   the row's comes back when the mouse has left the row and entered it again.
   Where it always stood, a row's tooltip still lies over some buttons of the row below (at 1280px the colours' over nectar, wild food and no food, the foods' over the button for no nest).
   Letting clicks through a tooltip is a setting for the whole site (`disableTooltipInteractivity` in `MAT_TOOLTIP_DEFAULT_OPTIONS`), and is not set.
+  A promo pack's tooltip lies the same way on what stands under the packs from 461px, which is the "Bird display" field: on its top 24px, and on its top 40px where the pack's name takes two lines.
+  With the mouse brought straight down from "Birds of Continental Europe" a press at the field's middle lands on that tooltip and the list stays shut until the mouse has left the tooltip;
+  from the five other packs the list opens (read with a mouse at 1280, 1000, 860, 700 and 500px wide).
+  While the field was hidden the same tooltips lay on Reset, which stood in that place.
 - **The names are texts of the translators' sheet**, like every other name in this panel (the tooltips, the sliders' handles; see "Internationalization").
   A button's `name` in the component's lists is marked `phrase()` and the template hands it to `appLabel`,
   so the button says the name in the visitor's language,
@@ -7763,7 +7872,6 @@ So without a connection the page of a bird that has a plate is one of three page
 Where the worker has neither file, the two requests fail at once, the place is given up before the page is shown, and the page is the page of a bird without a plate.
 Where it has the files and the bird's picture, the page is what it is with a connection.
 Where it has the files and not the picture,
-which for a visitor who chose nothing is every bird with a plate whose page was not read down to the plate,
 the plate's frame stands empty over the plate's whole credit:
 the worker answers the picture with 504 (a screen that is given the larger picture asks for that first, gives it up and asks for the card's),
 the `<img>` stays in the frame without a picture,
@@ -7774,7 +7882,19 @@ as a place of the "Fan art" part whose picture did not arrive keeps its credit;
 whether the place should be given up then is for the site's owner to rule,
 and giving it up would move the page in sight from 1200px,
 as a file of credits that fails late does.
-Until 8 December 2026 only a visitor who had chosen the plates could meet these pages; now every visitor can.
+**Which visitor meets the empty frame follows the display.**
+A visitor who has chosen nothing is shown the plates on the cards of the list,
+and the picture a card is painted with is the file the page's plate is drawn from on a screen with one device pixel,
+and the file it falls back on where the larger picture does not arrive.
+The page hands the worker the pictures of the cards it has loaded, and the worker keeps a plate in its group of data as it keeps a silhouette in its lazy group.
+So for that visitor the plate of every bird whose card a visit with a connection was near is drawn on the bird's page without a connection,
+from the card's picture,
+with its credit,
+once a visit has asked for the two files;
+on a screen with more device pixels the larger picture is asked for first,
+in vain.
+The frame is empty only for a bird whose card no such visit was near: a card further down the list, or one that a search without a connection brings up.
+A visitor who chose the silhouettes or Robbie's birds has the picture only of a page that was read down to its plate, and meets the empty frame on every other.
 `/card/<id>` opens as it does with a connection: the worker answers the address from its `index.html`.
 So does `/birdle`, and the puzzle is played to its end: its code is one of the scripts the worker fetches by itself.
 The picture of a bird beside a guess is an `<img>`, which hides itself when it does not arrive (`pictureLost` in the row).
@@ -7871,27 +7991,36 @@ Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
     the tests of the other state are skipped,
     so the browser tests of the filter shown run only on a build made with the flag set,
     which CI does not make.
-  - **In the panel** the switch's row goes and nothing takes its place.
-    From 461px the open panel is 42px shorter and Reset stands 42px further up;
-    the nest symbols and the four sliders share the left-hand column's height,
-    so each slider stands 10.5px closer to what is above it.
-    The promo packs stand 8px nearer to the Expansions list there: the room under their marks is then taken from their row's own margin (see "The rows of filter buttons").
-    Up to 460px the right-hand column is a row that wraps, and Reset goes up beside the promo packs wherever it fits there.
-    It fits from 379 to 435px, so at 390px, and from 452 to 460px: the panel is 40px shorter, and the packs stay where they stood, in a line that is as tall as their row with the room under their marks.
-    It does not fit up to 378px, or from 436 to 451px, where the Expansions list and the packs share one line.
-    There Reset keeps the line it shared with the switch, at its right end, so nothing moves and the switch's place is empty.
-    `margin-left: auto` keeps it at the right end of whichever line it is on, because a lone item of that row stands at the left.
+  - **In the panel** the switch's row goes, and what follows the promo packs is the "Bird display" field, with Reset after it (see "Asset packs").
+    Until the field was in the panel for every search text,
+    nothing took the row's place:
+    from 461px the open panel was 42px shorter without the switch and Reset stood 42px further up,
+    and up to 460px Reset went up beside the promo packs wherever it fitted there.
+    With the field,
+    from 461px the field stands under the promo packs and Reset under the field,
+    and the nest symbols and the four sliders,
+    which share the left-hand column's height,
+    stand further apart for it (at 1280x800 each slider 16.6px further from what is above it than while the field was hidden).
+    The promo packs stand 8px nearer to the Expansions list there than with the switch drawn: the room under their marks is then taken from their row's own margin (see "The rows of filter buttons").
+    Up to 460px the right-hand column is a row that wraps:
+    up to 435px the field starts the line that Reset ends,
+    and from 436 to 460px the field fits beside the promo packs and Reset is alone on the line under it.
+    `margin-left: auto` keeps Reset at the right end of whichever line it is on, because a lone item of that row stands at the left.
     Reset stood there at some widths while the switch was drawn:
     from 454 to 460px,
     alone under the line of the packs and the switch,
-    and with `images` typed up to 417px,
-    alone under the switch and the "Bird display" field.
+    and up to 417px,
+    alone under the switch and the "Bird display" field,
+    which was then drawn only for one search text.
     At those widths it now ends its line like everywhere else, which at 454 to 460px is 307 to 313px further right.
     The widths were read in the test browser at every pixel from 320 to 470px and follow the fonts.
-    They were read while the language select stood in the panel's right-hand column.
+    Those with the switch drawn were read while the language select stood in the panel's right-hand column.
     The language picker's button stands there now and is as wide as the name of the language in use,
-    so the widths follow the language as well,
+    so those widths follow the language as well,
     and they were not read again;
+    the two of the field without the switch were read again with the button there,
+    in English,
+    and were 451 and 452px while the select stood there;
     `e2e/fan-art-filter.spec.ts` holds the rule,
     Reset at the right end of its line up to 460px,
     and not the widths.
@@ -8105,29 +8234,33 @@ Last, always, comes the link "Submit your art" and one line under it about what 
   The repository is in one of the two states at a time, so the test's last part tries its rule on both.
   Nothing fails as the pack grows: whether many such pictures stay files of the `assets` group or become a data group, as the plates are, is still to be decided.
 
-### Asset packs (hidden feature)
+### Asset packs
 
-Default art is `silhouette` (`assets/cards/birds/<id>.webp`).
-The public site has two alternative packs:
+A card's bird is painted from one of the packs.
+The silhouettes are `assets/cards/birds/<id>.webp`, one for every card.
+The public site has two more packs:
 Robbie's hand-drawn birds in `assets/cards/birds-robbie/` and the historical plates in `assets/cards/birds-plates/` (which have a section of their own below);
 `src/assets/data/extra-assets.json` indexes which ids a pack actually covers,
 and `getBirdSilhouette()` falls back to the silhouette when a pack lacks the id.
+**A visitor who has chosen nothing is shown the historical plates** (`DEFAULT_ASSET_PACK`; see "The display a visitor starts with").
 Robbie's drawing of a bird is also on that bird's page, in its "Fan art" part, whatever is chosen here (see "The Fan art part of a bird's page").
 So is the bird's historical plate, where the site has one, with its credit under it (see "The historical plates").
-A third pack, `src/assets/cards/birds-diffusion/`, is AI-made and only a local build has it (next section); its index is `src/ai-pack/pictures.json`.
+A third pack, `src/assets/cards/birds-diffusion/`, is AI-made and only a local build has it ("The AI-made pack is for a local build only", below); its index is `src/ai-pack/pictures.json`.
 Regenerate both indexes with `scripts/images/index-extra-assets.sh` after adding art;
 it rebuilds every pack listed in its `PACKS` from the `.webp` files,
 and writes the packs of its `LOCAL_ONLY` to the second file.
 Until it was fixed it dropped the first file of the listing, which kept the hand-drawn American Redstart (id 10) out of the index, and it knew only `robbie`, so a run would have deleted `diffusion`.
-The pack selector, the "Bird display" select, is only rendered when the search box contains exactly `images` (see `search.component.html`).
-The search text is kept in the address (see "View in the address"),
-so a page opened or loaded again at `?find=images` draws the select at once,
-before the language file is there,
+The pack selector, the "Bird display" select, stands at the foot of the filter panel, between the promo packs and Reset, whatever the search text is (see `search.component.html`).
+Until December 2026 it was drawn only while the search box held exactly the word `images`; that word is a search text like any other now.
+The select is part of the panel from the start,
+so it is drawn before the language file is there,
 which is why its names are said with `appWords`,
 which follows the file when it arrives (see "Internationalization").
 The pack itself is not in the address.
 On the public site it lists Silhouettes, Robbie's birds and Historical plates, in that order; a pack that only a local build has comes after them.
-Choosing any but the silhouettes opens `AssetPackDialogComponent`, which says what the pack is and, for every pack, that it is not the game's art.
+Choosing a pack that is neither the silhouettes nor the plates opens `AssetPackDialogComponent`,
+which says under the pack's name what the pack is and that it is not the game's art:
+on the public site that is Robbie's birds.
 The field is 144px wide (`.assetPack-wrapper`), which shows the longest name there is whole ("Historische Bildtafeln", 131px); at 94px it cut every name but "Silhouettes" short.
 Up to 460px of screen it takes what the row has left beside the Fan Art toggle (`flex: 1 1 94px`),
 which on a 320px screen is 95px:
@@ -8137,9 +8270,17 @@ so the field's box in the row is as tall as with a short name and nothing beside
 That rule is the field's only beside the Fan Art toggle (`.fan-art-wrapper + .assetPack-wrapper`):
 while the toggle is not drawn (see "The Fan Art Pack") the field has its 144px on every screen,
 with the name on one line.
-Up to 451px it starts the line that Reset ends.
-From 452 to 460px it fits beside the promo packs and stands there, and Reset is alone on the line under it, at the right end; the open panel is then 3px shorter than with the toggle drawn.
-(Those two widths were read while the language select stood in that column, and were not read again since the language picker's button stands there.)
+Up to 435px it starts the line that Reset ends.
+From 436 to 460px it fits beside the promo packs and stands there, and Reset is alone on the line under it, at the right end; the open panel is then 3px shorter than at 435px.
+(Those two widths were read in English with the language picker's button in that column; while the language select stood there they were 451 and 452px.)
+**With the field in it the open panel is taller than it was while the field was hidden**: by 66px at 1280x800 and at 390x844 and by 26px at 320x568, measured on a first visit.
+From 461px the field stands where Reset stood, under the promo packs, and Reset under the field.
+The right-hand column holds the language picker's button too and is the taller of the panel's two columns there, so the panel grows by the field's whole row.
+**At 1280x800 Reset then ends 24px under the window's lower edge while the page is at its top**, where it ended 43px above it: the page has to be scrolled that far for the whole button.
+(While the language's control stood in the search row the left-hand column was the taller one, the panel grew by 35px, and Reset ended 26px above that edge.)
+From 379 to 460px Reset stood beside the promo packs while the field was hidden and is on the line under them now,
+so the panel is taller by more there (66px up to 435px, 63px from 436px) than up to 378px (26px).
+The closed panel and the first card are where they were.
 `e2e/plates.spec.ts` holds each pack's name,
 in every language that has one,
 to being whole at 1280,
@@ -8149,8 +8290,127 @@ Reset and the panel to standing where they stand with "Silhouettes" chosen,
 and the field's box at 320px to being as tall as at 390px,
 where the name has one line.
 
-`src/app/store/asset-packs.ts` is the one place that knows where a card's art is (`cardArtUrl`) and which pack a visitor gets before choosing (`DEFAULT_ASSET_PACK`).
+`src/app/store/asset-packs.ts` is the one place that knows where a card's art is (`cardArtUrl`),
+which pack a visitor gets before choosing (`DEFAULT_ASSET_PACK`) and which display a stored choice asks for (`displayFor`).
 `SearchComponent` deletes the `assetPack` cookie rather than writing it when the choice equals the default, so the cookie only ever records a deliberate other choice.
+
+### The display a visitor starts with
+
+A visitor who has chosen nothing is shown the historical plates:
+a card that has a plate is painted with it,
+in the list,
+on the card of its page and in the daily puzzle,
+and a card without one keeps its silhouette (see "The historical plates" for how many cards have one).
+Until December 2026 it was the silhouettes, and the plates were a pack to be chosen.
+`DEFAULT_ASSET_PACK` in `asset-packs.ts` is the one constant that says so.
+
+- **A choice is stored only when it is not what nothing stored means.**
+  `SearchComponent` writes the `assetPack` cookie for a choice that differs from the default and deletes it for the default.
+  So "Silhouettes" is a choice like any other: stored as `silhouette` for 180 days, once the cookie question has been answered, either way, and honoured when it is found stored.
+  Choosing "Historical plates" stores nothing and takes a stored choice away.
+  Before the question is answered a choice lasts as long as the page, as every preference does, and an answer given afterwards does not store it.
+- **`displayFor(stored)` is the display a stored value asks for**: the stored pack where the build has it, the silhouettes where they are stored, and otherwise the default.
+  The store's first state reads the cookie through it (`app.reducer.ts`), so a page that draws no search form, the daily puzzle's, is not handed a pack the build lacks either.
+- **Who is shown what.**
+  One who never chose: the plates.
+  One who chose the plates while they were a pack among others: the plates, with the stored choice left as it is, to run out.
+  One who chose Robbie's birds: Robbie's birds.
+  One who chooses the silhouettes: the silhouettes.
+  One whose stored choice is a pack the site no longer has: the plates, and the stored value is taken away at the list.
+  **A visitor who chose the plates and went back to the silhouettes before the plates were the default has nothing stored, and cannot be told from one who never chose**: both are shown the plates.
+  The way back to the silhouettes is the "Bird display" list at the foot of the filter panel.
+  `default-display.spec.ts` has a spec for each of these.
+- **Nothing opens for it.**
+  No note opens on a first visit, and none when the plates or the silhouettes are picked in the list.
+  What the pictures are is said in the footer,
+  in one line:
+  "The painted birds are plates from old bird books, not the game's art.",
+  which ends with the button "Plate credits",
+  the way to the list of every plate's credit (`openPlateCredits`).
+  The sentence is a row of the `Other` sheets that `scripts/bird-display/strings.py` added,
+  translated in no language yet,
+  so every other language shows it in English and says so;
+  the button's name is the row the credit under a plate already had.
+  A plate's own credit is under the plate on the bird's page, one press from the bird's card in the list (see "A bird's page").
+  **The line is drawn whatever the display.**
+  A visitor who chose the silhouettes has no painted bird on a card,
+  and one who chose Robbie's birds has Robbie's drawings there,
+  of which the line says nothing:
+  the plates such a visitor is shown are those of the birds' pages.
+  Whether the line should follow the display is for the site's owner to rule.
+  **The plates' own note is shown by nothing while the plates are the default**: the part of `AssetPackDialogComponent` that says what the plates are, how many birds have one and where the credits are.
+  Its strings are still rows of the sheets and its spec still holds what it says.
+  The note opens for a pack that is neither the silhouettes nor the default, so it is one condition in `SearchComponent.assetPackChange` to show it when the plates are picked by hand.
+  The title the note had,
+  which spoke of a hidden pack,
+  is gone:
+  the note is headed by the chosen pack's name,
+  and the script took the old title's row out of the template and of every language's workbook,
+  where no language had translated it.
+- **The link previews are still the silhouettes** (see "A real page for every card"), and the page of a bird still shows its plate whole to every visitor (see "A bird's page").
+  The card on that page is painted with the plate for a visitor who has chosen nothing,
+  with the printed beak direction under it,
+  so the credit's sentence about the beak icon is about an icon that visitor's card has (see "Beak direction" under "The historical plates").
+
+### A card of the list asks for its picture when it is near
+
+A plate is a file some twenty times the size of a silhouette, and the list draws eighteen cards at a time, most of them below the first screen on a phone.
+So a bird or a hummingbird card of the list paints its bird when the card comes within a window's height of the window, above or below, and not before.
+`NearScreen` ([src/app/near-screen.ts](src/app/near-screen.ts)) is the one observer for every card that waits (`rootMargin: '100% 0px'`).
+
+- **A card that is near when it is drawn does not wait for the observer.**
+  The observer speaks a frame or more after a card is drawn.
+  Left to it, the pictures of the first screen were asked for later than everything else the page draws.
+  On a first visit that could be after the service worker had taken control of the page:
+  the worker then held each such request until it had fetched its own lists,
+  which it does at once at a local address,
+  and the browser tests of a visit without a connection,
+  which wait for the network to rest before the worker is there,
+  waited for ever on a busy machine (5 of 12 visits of a test made for it, against none of 12 on the build before the wait).
+  So the service looks once where the cards of a turn stand,
+  when they are all in the page (`look()`, one reading of each card's box in one microtask),
+  and tells those within a window's height of the window at once.
+  The first screen's pictures are asked for when they always were, and only a card that is far is left to the observer.
+
+- **Only the list says so**: `[artWhenNear]="true"` on the two cards in `display.component.html`.
+  The card of a bird's page, of the daily puzzle's reveal and of a link's preview picture is handed no such wish and paints its bird at once.
+- **A card that waits has no picture at all**, so the browser asks for nothing.
+  Everything else of the card is drawn: its name, its numbers, its symbols, and the printed beak direction of a card that will show a plate.
+  The bird is a background of the card, so its arrival moves nothing.
+- **Once it is told, a card paints for good** and follows the chosen display from then on; a card that is taken out of the list ends its wait.
+- **It holds for every display**: the silhouettes and Robbie's birds wait the same way.
+- A browser without `IntersectionObserver` paints every card at once, and a page on its way to paper (`beforeprint`) paints every card that still waits.
+- **A test that reads the picture of a tile brings the tile near first**, and a count of requests for card pictures is a count of the cards that were near.
+  The Karma specs run in a frame of the test runner's page,
+  where the browser's observer counts nothing as near that the frame's edge cuts off:
+  the first look at a card is by where it stands and is held there to the window's height,
+  after a scroll a card is near there when it is in sight,
+  and `e2e/near-screen.spec.ts` holds what a scroll brings on the built site.
+- **What a first visit asks for** was measured on 10 Dec 2026, on local builds at a server that answers as Pages does, with the cookie question unanswered and the service worker kept out.
+  At 1280×800 the first eighteen cards are all within a window's height of the window,
+  and the list asks for their 18 pictures as it did before:
+  460 kB where the silhouettes were 26 kB,
+  15 of them plates.
+  At 390×844 it asks for 10 pictures (226 kB) and for 4 more when the page is scrolled one screen down, and at 320×568 for 2 (34 kB) and then for 1 more.
+  Without the wait each of the three sizes asked for all 18.
+  With the worker, a second load inside the ten minutes for which a browser may keep a file of Pages asks the server for no picture.
+  After them the worker asks the server again for each plate the list shows, because the plates are a `freshness` group, and is answered with a 304; a silhouette it has kept is not asked for again.
+- **So a returning visitor's plates wait for the server, where a kept silhouette is drawn at once.**
+  The worker draws a plate it has kept only when the server has answered or the group's four seconds are over.
+  Measured the same day at 1280×800 with the worker in place,
+  on loads that come later than a browser may keep a file:
+  with a server that answers at once each of the 15 plates of the first screen took 51 to 81 ms and each of the 3 silhouettes 16 ms or less;
+  with one that answers a card's picture 1.5 s late each plate took 1.5 to 4.0 s;
+  and with one that never answers a card's picture every plate took those four seconds,
+  the last of them there 4.5 s after the load began.
+  On the build before, the 18 silhouettes took 15 ms or less each in all three.
+  Without a connection at all the worker's request fails and the kept plate is drawn, which `e2e/offline-pictures.spec.ts` holds; how soon was not timed.
+  The group's strategy was chosen for the pack before the plates were what a visitor starts with (see "Offline" under "The historical plates"),
+  and was left as it is:
+  whether the worker should answer a plate from what it has kept first is for the site's owner to rule.
+- **Not done.**
+  The list behind an open card's page is painted like any list: its cards near the window are covered by the page and ask for their pictures all the same, on a card's own address too.
+  On a first visit that starts on a card's own address those were 18 pictures at 1280×800 (460 kB, where the silhouettes were 26 kB) and 10 at 390×844 (226 kB), in the same measure.
 
 ### The AI-made pack is for a local build only
 
@@ -8193,13 +8453,13 @@ What keeps them out of the site, and in a local build:
   and deletes the cookie:
   on the page's own folder and on the base path,
   because the select wrote it at the list's address and a visit can start at a card's.
-  Left in place,
-  the value made the select throw as soon as it was shown (`currentAssetPackDisplay()`);
-  the cards were never the problem,
-  since the index has no such pack and they fall back to the silhouette.
+  Left in place, the value made the select throw as soon as it was shown (`currentAssetPackDisplay()`).
+  The cards are painted as for a visitor who has chosen nothing,
+  with the plate where the bird has one and the silhouette otherwise:
+  the store's first state takes a stored value the build does not have for no choice (`displayFor`; see "The display a visitor starts with").
   The daily puzzle's page does not draw the search form,
   so there the cookie stays until the visitor is at the list;
-  the puzzle's pictures fall back the same way (`daily-picture.ts`),
+  the puzzle's pictures are those of a visitor who has chosen nothing as well,
   and `e2e/ai-pack.spec.ts` plays a game with the stored choice to hold it.
 - **The proof is by content.**
   `tools/card-pages/ai-pack.test.mjs`,
@@ -8218,13 +8478,13 @@ What keeps them out of the site, and in a local build:
   the ones the worker had kept are shown,
   the others answer 404 and their cards are drawn without a bird,
   with nothing broken in their place and no error thrown.
-  The next load is the new page: silhouettes, and the cookie gone.
+  The next load is the new page: the display of a visitor who has chosen nothing, and the cookie gone.
   The caches of the version before, with the pictures it had kept, are deleted the next time the worker starts.
   A visitor who never chose the pack sees no difference at any point.
 
 ### The historical plates
 
-One more asset pack, `plates`: "Historical plates", the last option of the public site's "Bird display" select, and like the other packs offered only while the search text is `images`.
+The asset pack `plates`: "Historical plates", the last option of the public site's "Bird display" select, and what a visitor who has chosen nothing is shown (see "The display a visitor starts with").
 509 public-domain plates from old bird books (473 birds, 36 hummingbirds) in `assets/cards/birds-plates/<id>.webp`,
 14.6 MB,
 listed in `extra-assets.json` like the other packs (`test/plates.test.mjs` holds these numbers to the records):
@@ -8236,9 +8496,9 @@ which no list names and only that page asks for ("The larger picture" below).
 423 are files of Wikimedia Commons and 86 are leaves of books at the Internet Archive ("A plate from a book at the Internet Archive" below).
 The scans of 35 of them are under a licence that asks for credit, which their credits name ("A licence that asks for credit" below).
 Another 22 plates have a record and are held back ("A plate can be held back" below).
-Chosen, a bird that has a plate is painted with it in the list and on its card, and every other card keeps its silhouette.
+With the plates as the display, a bird that has a plate is painted with it in the list and on its card, and every other card keeps its silhouette.
 **The page of a bird that has a plate shows the plate whole with its credit under it to every visitor, whatever is chosen**, and the page of a card without one has no plate.
-With the silhouettes or another pack chosen the list and the cards ask for nothing of the pack, and the page of a bird that has a plate asks for the credits, the boxes and that plate's picture.
+With the silhouettes or Robbie's birds chosen the list and the cards ask for nothing of the pack, and the page of a bird that has a plate asks for the credits, the boxes and that plate's picture.
 While the pack was being built it had a switch of its own in the filter panel.
 That is gone, and the panel is the one the site had before the plates.
 The credits' service and the credits list are in [src/app/plates/](src/app/plates/),
@@ -8246,31 +8506,35 @@ the plate of a card's page in [src/app/page-plate/](src/app/page-plate/) (see "A
 tooling in [scripts/plates/](scripts/plates/README.md).
 
 - **It is the `assetPack` state, not a new one.**
-  Choosing "Historical plates" sets `assetPack` to `plates` through the same action and cookie as the other packs, and choosing "Silhouettes" sets it back.
+  Choosing "Historical plates" sets `assetPack` to `plates` through the same action as the other packs, and choosing "Silhouettes" sets it to the silhouettes.
   It is a display option, not a filter: it is not in `SearchQuery`, Reset leaves it alone, and it changes no result.
-  Like every preference it is only stored once the cookie banner has been answered, either way; until then the choice lasts as long as the page does.
-- **Off by default,** by `DEFAULT_ASSET_PACK`.
-  Turning it on for everyone is that one constant;
-  the cookie logic and the link previews (pinned to the silhouettes in `card-previews.mjs`) already allow for it,
-  `asset-packs.spec.ts`,
-  `search.component.spec.ts` and the first test of `e2e/plates.spec.ts` are the ones that would need to say so.
+  Like every preference a choice is only stored once the cookie banner has been answered, either way; until then the choice lasts as long as the page does.
+- **On for everyone who has chosen nothing,** by `DEFAULT_ASSET_PACK` (see "The display a visitor starts with").
+  It was off by default until December 2026.
+  Putting the silhouettes back for everyone is that one constant:
+  the cookie logic stores whichever choice is not the default,
+  the link previews are pinned to the silhouettes in `card-previews.mjs`,
+  and `asset-packs.spec.ts`,
+  `default-display.spec.ts`,
+  `search.component.spec.ts`,
+  the first test of `e2e/plates.spec.ts` and `e2e/display-and-plate.spec.ts` are the ones that say which it is.
 - **The page's plate does not follow the choice.**
   The page of a card shows the card's plate to every visitor, whatever pictures they have chosen for the cards.
   `PagePlates.plateOf()` reads no choice, and it is the one place that decides who is shown a plate on a page.
   Until 8 December 2026 it asked `pageShowsPlate(assetPack)` (in `asset-packs.ts`, gone since), and only a visitor who had chosen the plates was shown one.
-  The choice goes on painting the cards:
+  The display goes on painting the cards:
   the list's,
-  the page's own card and the daily puzzle's rows and reveal are painted with a plate for a visitor who has chosen the plates and for nobody else (`showsPlate`, `cardArtUrl`),
+  the page's own card and the daily puzzle's rows and reveal are painted with a plate for a visitor whose display is the plates and for nobody else (`showsPlate`, `cardArtUrl`),
   and none of them asks for anything of the pack otherwise.
-  So a visitor who chose nothing is sent,
+  So a visitor who chose the silhouettes or Robbie's birds is sent,
   by the first page of a visit that has a plate,
   the file of credits and the file of boxes,
   and by each such page the plate's picture when the plate's place comes into view.
   The page of a card without a plate asks for nothing.
-  The pack is still an option of the hidden "Bird display" list and off by default there.
   The link previews did not change: their renderer sets the silhouettes and fails only when the card it copies into a picture is drawn with an art pack, which the page's plate is not.
-  `e2e/display-and-plate.spec.ts` holds the page for the visitors who have not chosen the plates.
-  **What it costs a visitor who chose nothing** was measured on 8 Dec 2026,
+  `e2e/display-and-plate.spec.ts` holds the page by who the visitor is.
+  **What the page's plate costs a visitor whose cards are no plates** was measured on 8 Dec 2026,
+  when that was a visitor who had chosen nothing,
   on local builds from before the change and after it,
   at a server that answers as Pages does (gzip, `max-age=600`),
   on a first visit that opens the Demoiselle Crane's page by its address with the cookie question unanswered.
@@ -8284,6 +8548,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   which on that screen is the larger picture (79 kB for this bird).
   The scripts of the first load are about 50 bytes smaller, gzipped.
 - **The pack's note.**
+  It is shown by nothing while the plates are what a visitor starts with (see "The display a visitor starts with"): the note opens for a pack that is neither the silhouettes nor the default.
   For the plates,
   `AssetPackDialogComponent` says what the pictures are,
   that a bird's page shows its plate whole with the credit under it,
@@ -8293,7 +8558,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   The sentence is one translatable string with `{plates}` and `{birds}` where the numbers go,
   so that a language can put them in its own order;
   `test/plates.test.mjs` fails on a translation that loses one.
-  The other packs' texts and the dialog's title are as they were.
+  The other packs' texts are as they were, and the note is headed by the chosen pack's name.
 - **The credit is under the plate on the bird's page.**
   `assets/data/plates.json` (176 kB, 16 kB gzipped) is not in the bundle.
   `PlatesService` fetches it the first time a page shows a plate or the credits list opens, the way `SpeciesLinksService` does.
@@ -8319,7 +8584,11 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   so the button,
   its icon in the icon font and its string are gone,
   and the credit has one place.
-  `PlateCreditsDialogComponent` is the list, every plate with the same things and the link, generated from the manifest; the button in the pack's note opens it too.
+  `PlateCreditsDialogComponent` is the list,
+  every plate with the same things and the link,
+  generated from the manifest;
+  the button that ends the footer's line about the painted birds opens it too,
+  and so does the one in the plates' note.
   Above its rows the list says what the pictures are,
   what this site did to some of them after the cut and how,
   that a painted scene was left out by the cut where a credit says "painted scene removed",
@@ -8424,9 +8693,14 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   beside the eggs (`.beak.printed`; both icons, struck through, for a bird that faces neither way),
   in the grid and on the card of the bird's page,
   and the credit under the page's plate says so in words.
-  **That sentence of the credit was written for a visitor who has chosen the plates, and the page's plate is shown to every visitor.**
-  The card of a visitor who has not chosen them shows no plate, so it has the beak icon a card on its page always had, under the eggs, and that icon is drawn for a beak that faces left, right or both.
-  On the pages of 21 birds that have a plate the card then draws no beak icon (counted on 8 Dec 2026: the birds with a plate whose beak faces neither way),
+  **That sentence of the credit is about a card that is painted with the plate, and the page's plate is shown to every visitor.**
+  The card of a visitor who has chosen nothing is such a card, and for that visitor the sentence is true of every bird.
+  The card of a visitor who chose the silhouettes or Robbie's birds shows no plate,
+  so it has the beak icon a card on its page always had,
+  under the eggs,
+  and that icon is drawn for a beak that faces left,
+  right or both.
+  On the pages of 21 birds that have a plate such a visitor's card then draws no beak icon (counted on 8 Dec 2026: the birds with a plate whose beak faces neither way),
   and the credit's "The beak icon shows the printed direction." speaks of an icon that is not there;
   the direction is under the fold "The card in words".
   The Great Crested Grebe's page is not one of them: its mark, `LL`, counts as facing left and only left (`LeftBeakDirections`), and its card draws the icon that faces left.
