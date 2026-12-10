@@ -3869,7 +3869,7 @@ A visitor who does not read English finds the button in the open filters, as the
   whole at every width,
   and a line under them.
   It is a button and no `mat-select`.
-  Its box is 50px high, as the select's field was, so the open filters are as tall at 1280px as they were with the select.
+  Its box is 50px high, as the select's field was, so the open filters are as tall as they were with the select (measured at 1280x800 and at 390x844).
   From 461px of window it is at least 144px wide, as wide as the Expansions field under it; in a narrower window that column is a row that wraps, and the button takes the room of its words.
   A finger has its 44 by 44px on it at every width.
   Its name for a screen reader is one sentence, `Language: Deutsch` (a row with the place `{name}`), so its label and its name are not read, and its flag has an empty `alt`.
