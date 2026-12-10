@@ -293,7 +293,14 @@ test('a credit under a licence names one the site owner allowed, the address of 
 // back for its page, which offers the scan under a ShareAlike licence as the uploader's own work. The card's plate
 // is now another print of the same engraving, a file of Wikimedia Commons that states the public domain and no
 // licence; the file of the first import is under "drop" in decisions.json, and "again" says which print is the
-// card's. The hash was renewed in the same way: with the former line of each card that left put back in its place,
+// card's.
+//
+// A third was taken off on the same day: the Crimson Topaz (card 2032), whose file of the first import was held back
+// because it was changed after the scan was made ("colours and contrasts", in its file history). The card's plate is
+// now another print, a file of Wikimedia Commons whose history lists one version; the file of the first import is
+// under "drop", and "again" says which print is the card's.
+//
+// The hash was renewed in the same way for each: with the former line of each card that left put back in its place,
 // the 403 lines still give the first hash.
 //
 // A plate of this list that was edited after the cut (the Asian Koel's frame, a painted background) is
@@ -312,9 +319,9 @@ const FIRST_IMPORT = `3 6 7 8 9 10 11 12 13 14 15 17 18 21 22 23 24 25 26 27 28 
 513 516 518 520 521 524 525 526 527 531 535 536 538 539 540 541 542 547 548 549 550 551 553 554 555 556 557 560 561
 563 565 566 570 572 573 574 577 579 580 581 585 586 591 593 594 595 597 601 614 624 648 663 675 692 703 2000 2002 2003
 2004 2006 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026 2027 2028
-2029 2030 2031 2032 2033 2034 2035 2036 2037 2038 2039`.split(/\s+/)
-const FIRST_IMPORT_KEPT_SHA256 = 'a53cd79e0df568f6c385a1382a0010c21e20d3535198a1e5e939be12bdb88e76'
-const FIRST_IMPORT_COUNTS = { plates: 401, good: 163, usable: 238, bytes: 12601408 }
+2029 2030 2031 2033 2034 2035 2036 2037 2038 2039`.split(/\s+/)
+const FIRST_IMPORT_KEPT_SHA256 = 'de81706887001b6e5ce8b10adbd2719fc387f89cdaa06c9e4e0bc7799e2a31f1'
+const FIRST_IMPORT_COUNTS = { plates: 400, good: 163, usable: 237, bytes: 12567906 }
 // The plates that left the list, each as the first import had it and with the plate it stood after, and the hash and
 // the numbers of the list with them.
 const LEFT_THE_FIRST_IMPORT = [{
@@ -348,6 +355,22 @@ const LEFT_THE_FIRST_IMPORT = [{
         printedFaces: 'R',
         bytes: 32096,
         sha256: '14dc536cd6293c2fa9e89f0945613eedc3efb0dc5a1c35c6455a2c3969cfc152',
+    },
+}, {
+    id: '2032',
+    after: '2031',
+    kept: {
+        bird: 'Crimson Topaz',
+        scientific: 'Topaza pella',
+        file: 'Topaza pella.jpg',
+        page: 'https://commons.wikimedia.org/wiki/File:Topaza_pella.jpg',
+        original: 'https://upload.wikimedia.org/wikipedia/commons/6/6b/Topaza_pella.jpg',
+        grade: 'usable',
+        speciesCheck: 'yes',
+        plateFaces: 'U',
+        printedFaces: 'L',
+        bytes: 33502,
+        sha256: '846f809d8c65bb3cd2420e6ce0303a25c781904e94d37f875f82bd39b8e943c0',
     },
 }]
 // The one of them whose bird had a plate in the pack all along: its record is of a wider scan of the same plate.
@@ -448,7 +471,7 @@ const olderNameProblems = (id, plate, ofThePage, line, entries) => {
 const CUT_ON_7_DECEMBER = ['173', '326', '413', '418', '443', '445', '528', '546', '564', '599', '615', '634', '639', '642', '681', '690']
 // The files that came on 10 Dec 2026, with the ground of the two years and with the page that speaks as the holder of
 // its file: their pictures were cut on that day, and what the table has of them that is not of 4 Dec is of 9 and 10 Dec.
-const CUT_ON_10_DECEMBER = ['32', '256', '273', '448', '514', '603', '641', '706']
+const CUT_ON_10_DECEMBER = ['32', '256', '273', '448', '514', '603', '641', '706', '2032']
 const nameProblems = (records, lines = decisions.species, entries = speciesEntries) => foundByName.flatMap(id => {
     const [plate, found] = [records[id], []]
     const ofThePage = (plate.read.name ?? []).filter(entry => entry.on === undefined && entry.in === undefined)
