@@ -1169,6 +1169,9 @@ with a word left out,
 with a word changed and with a line a pixel lower,
 on a card's link preview and on a file that is no JPEG,
 and fails on a fault that is not found.
+It tries the check's mean on a picture whose ground is 8 of 255 from the drawing's and on one whose words are 24 lighter, each of which puts too few pixels far off for their count to find it.
+It pins what neither of the check's bounds sees, a dark square of 12 by 12 pixels in a corner.
+It holds the script to stopping at a line of words that is too wide for the picture's margins and at one that reaches past its lower edge.
 `e2e/logo.spec.ts` holds each file of the logo in the build to what the tests' browser draws of the drawing:
 the browser decodes each icon and each picture of the tab's icon and draws the drawing itself,
 and no channel of any pixel may be more than 24 of 255 away;
@@ -7275,7 +7278,14 @@ The home page, the rules question page and Birdle show it; a card's page shows t
   and the two lines in Jost,
   both files of `src/assets/fonts`,
   in the drawing's brown.
-  The script stops where the words' colour is no colour of the drawing, where a face did not load and where a line is nearer to an edge of the picture than its margin.
+  The script stops where the words' colour is no colour of the drawing,
+  where a face did not load and where a line is nearer to the left or the right edge of the picture than its margin or reaches past its top or its lower edge.
+  It does not look at where the mark stands, at how near a line is to the top or the lower edge or at whether one thing lies on another.
+  Where the mark and each line stand is in the script's tables,
+  and `test/share-picture.test.mjs` holds those:
+  the lines one under the other,
+  the last of them above the lower margin,
+  and the mark in the middle square above the name.
   The brown is 4.25 to 1 on the ground.
   They are no words of the interface and no rows of the translators' sheets:
   the picture is English in every language,
@@ -7303,23 +7313,38 @@ The home page, the rules question page and Birdle show it; a card's page shows t
   The mark's pixels are the script's own and the same on every machine; the letters are the browser's.
   The script starts the browser with its font hinting off (`--font-render-hinting=none`), because hinting moves a letter's edges by a setting of each machine.
   On the machine the picture was made on, two runs gave the same bytes, in one process of the browser and in two (10 Dec 2026); no other machine and no other version of the browser was tried.
-  So the file is held to a new run by a bound and not by its bytes, as the browser decodes the two.
-  At most 300 of the picture's 756,000 pixels may differ from a new run by more than 32 of 255 in a channel (`BOUND`).
-  At most 60 of the mark's 121,104 pixels may differ from the script's own mark by more than 48 (`MARK_BOUND`):
+  So the file is held to a new run by bounds and not by its bytes, as the browser decodes the two.
+  At most 300 of the picture's 756,000 pixels may differ from a new run by more than 32 of 255 in a channel, and the channels of all its pixels by 0.3 of 255 in the mean (`BOUND`).
+  At most 60 of the mark's 121,104 pixels may differ from the script's own mark by more than 48,
+  and all of them by 2 in the mean (`MARK_BOUND`):
   a JPEG keeps colour at half the sharpness,
   so a pixel on an edge between two colours can be well off,
-  and in the file as made 18 are.
+  and in the file as made 18 are,
+  and the mean is 1.44.
   Measured the same day:
   the mark a pixel to the side puts 1,698 pixels over its step,
   and the mark with the outline of the tab's icon 23,639;
   the small line a pixel lower puts 793 pixels of the picture over its step,
   its last word left out 1,943,
   and the browser's hinting left on 607 to 4,056.
+  **The count finds what is somewhere else or not there, and the mean what is a little off over a wide area.**
+  The drawing's ground 8 of 255 lighter than the picture's,
+  which is a file left as it was after a colour of the logo was changed a little,
+  puts no pixel of the picture over its step and 29 of the mark's over theirs,
+  where 60 may be.
+  It is 7.31 in the mean over the picture and 5.68 over the mark, and a ground 1 lighter is still 0.95 over the picture.
+  The words 24 lighter put 198 pixels over and are 0.59 in the mean.
+  The counts alone pass both.
+  **Neither bound sees everything.**
+  A thing of fewer than 300 pixels passes whatever its colour: a dark square of 16 by 16 pixels in a corner puts 256 over and is 0.04 in the mean, and one of 17 by 17 is found.
+  The words up to about 8 lighter pass (0.23 in the mean, and 0.32 at 12 lighter).
+  So does one small shape of the mark a few shades off: the wing 8 lighter is 1.65 in the mean, with 29 pixels over.
   The mark's eye a quarter of a unit to the side puts 38 pixels over,
-  which the bound does not see:
+  which passes too:
   the picture is held to showing the script's mark,
   and `e2e/logo.spec.ts` is what holds a file of the logo that closely.
   **A browser that does not take the switch, or that sets type another way, fails the check as a changed word does**: the picture is then made again with that browser, looked at, and committed.
+  So does a browser whose JPEG differs as much as one of quality 88 or 92 differs from one of 90: such a run is 0.39 to 0.40 in the mean, with no pixel over the step.
 - **The file keeps its name, so its address is the one in links that are already shared.**
   An app that has shown a link keeps the picture it fetched for a time of its own, so such a link can go on showing the screenshot; how long was not checked.
   No validator of link previews and no chat app was asked what it shows.

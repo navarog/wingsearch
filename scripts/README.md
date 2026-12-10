@@ -249,8 +249,8 @@ node scripts/images/share-picture.mjs --check   # writes nothing; says what is w
 
 Run it after a change of the drawing, of a face it sets or of the tables at its top, and commit
 the file. The mark's pixels are the same on every machine and the letters are the browser's, so
-a file is held to a new run by a bound and not by its bytes: the script's comments say what was
-measured for it. `test/share-picture.test.mjs` holds what the file's bytes and the script's page
+a file is held to a new run by bounds and not by its bytes: the script's comments say what was
+measured for them and what they do not see. `test/share-picture.test.mjs` holds what the file's bytes and the script's page
 show without a browser, and `tools/card-pages/share-picture.test.mjs` (in `npm run test:pages`)
 has the script draw the picture anew and holds the build's file to it.
 
