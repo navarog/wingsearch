@@ -27,6 +27,23 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
     async ({ page, context, hasTouch, isMobile, guard }) => {
       test.skip(isMobile !== width < 600, 'a phone\'s screen on the phone, the two wide ones on the desktop')
       await page.setViewportSize({ width, height })
+      // Every dialog that is put into the page is counted, from before the page's first script:
+      // one that opens while the page starts and is closed again at once would be gone by the first look.
+      await page.addInitScript(() => {
+        // Material's dialogs and the CDK's, by their element: its role is written a moment after it is put in.
+        const DIALOG = 'mat-dialog-container, cdk-dialog-container'
+        const dialogs = new Set<Element>()
+        const seen = window as unknown as { dialogsPutIn: () => number }
+        seen.dialogsPutIn = () => dialogs.size
+        new MutationObserver(records => {
+          for (const record of records) {
+            for (const node of record.addedNodes) {
+              if (!(node instanceof Element)) continue
+              for (const dialog of [...(node.matches(DIALOG) ? [node] : []), ...node.querySelectorAll(DIALOG)]) dialogs.add(dialog)
+            }
+          }
+        }).observe(document, { childList: true, subtree: true })
+      })
       await page.goto('./')
       await expect(tiles(page)).toHaveCount(18)
       const question = page.getByRole('region', { name: QUESTION })
@@ -38,6 +55,7 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       expect(first.y, 'where the first card begins').toBeLessThan(height)
       await expect(tiles(page).first().locator('.content-wrapper').first()).toHaveAttribute('style', /assets\/cards\/birds/)
       await expect(page.getByRole('dialog')).toHaveCount(0)
+      expect(await page.evaluate(() => (window as unknown as { dialogsPutIn: () => number }).dialogsPutIn()), 'dialogs put into the page since it began').toBe(0)
       expect(await context.cookies()).toEqual([])
 
       // The footer, under a list of one card.
@@ -83,6 +101,8 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       await list.getByRole('button', { name: 'Close' }).click()
       await expect(page.getByRole('dialog')).toHaveCount(0)
       await expect(line).toBeVisible()
+      // The list of credits was the one dialog of the visit.
+      expect(await page.evaluate(() => (window as unknown as { dialogsPutIn: () => number }).dialogsPutIn()), 'dialogs put into the page in the whole visit').toBe(1)
 
       // The question is still there to answer, nothing was stored, and nobody was told.
       await expect(page.locator('app-consent button')).toHaveCount(2)

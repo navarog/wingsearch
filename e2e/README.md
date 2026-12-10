@@ -1555,6 +1555,7 @@ with the cookie question unanswered,
 at 1280x800,
 1000x800 and 390x844 (the two wide sizes in the desktop project, the phone's in the phone project).
 The first card must begin on the first screen, cards must be painted with plates, no dialog may have opened and no cookie may be written.
+The page counts every dialog that is put into it, from before its first script, so a note that opens while the page starts and is closed again by the first navigation fails the test too.
 Then the list is narrowed to one card,
 so that the footer is in reach:
 its line about the painted birds must read as one sentence and the button "Plate credits",
@@ -1563,7 +1564,8 @@ a press at the middle of each line of the sentence must land on the sentence,
 and a press at the middle of the button and 4px inside either end on the button.
 The button is then pressed,
 with a finger on the phone,
-and must open the list of plate credits;
+and must open the list of plate credits,
+the one dialog of the visit;
 closed,
 the question must still be there with its two buttons,
 with no cookie written and nothing sent to an analytics host.
