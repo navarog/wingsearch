@@ -2786,7 +2786,7 @@ English or German;
 after the end the page shows the bird by its German name and the hits still hold none.
 
 [translated-rulings.spec.ts](translated-rulings.spec.ts) is about a language's translated rulings: a file of their own, which the site asks for when a ruling is first shown.
-No language of the site has one, so the language of these tests is made up.
+The language of these tests is made up, so that they hold whatever the site's own languages have.
 Its memory is a few lines written in the test,
 the repository's own builder (`scripts/i18n/build.mjs`, run as the command it is) makes its language file and its rulings file from them when the test starts,
 and the test answers the requests for the German files with the two.
