@@ -1746,6 +1746,7 @@ The tests of the row of links under the search panel hold the links the site has
 `e2e/chips-first-visit.spec.ts`,
 `e2e/sentence-search.spec.ts`,
 `e2e/question-leaves.spec.ts`,
+`e2e/first-visit.spec.ts`,
 `e2e/daily.spec.ts` and `e2e/count.spec.ts`.
 `e2e/languages.spec.ts` is about the languages:
 `<html lang>` and `<html dir>` at the start and after a switch,
