@@ -5131,8 +5131,16 @@ On the English site nothing is different: the part's files are the same byte for
   A line with `ctx`, the card's English name, is that bird's own and is taken first, but a person's line is taken before a machine's whichever of the two it is.
   `node scripts/i18n/pages.mjs --texts` lists every text a line can be written for, in that form, one a line.
 - **What never has a line.**
-  The source's own words (`NEVER`): a passage of Wikipedia, a book's exact words, the name of a licence, the card's words.
+  The source's own words (`NEVER`): a passage of Wikipedia or of a book, a book's exact words where they stand as a statement, and the name of a licence.
   They are shown as they were written, in every language.
+  **A word or two of Wikipedia's under a food picture or in a map's legend can have a line**,
+  and so can the word the game card prints,
+  for the printed card's own word in the language (the record's kinds `wpw` and `card`).
+  In a map's legend such a word of Wikipedia's stands in quotation marks,
+  and its translation then stands in them too,
+  under a box that says that quoted words are the sources' own:
+  whether such a word should have a line is for the site's owner to rule,
+  and refusing it is one word of `NEVER.facts` in the builder.
   The site's fixed words in a part, which are rows of the `Other` sheet and are translated there.
   And a text without a letter, the "1,000" of a scale: a figure is shown as it was written.
   The builder fails on a line for any of the three, and names it, where no bird's page has the line's English as a text that can have one.

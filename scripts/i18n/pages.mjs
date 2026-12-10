@@ -95,6 +95,9 @@ export const MARKS = ['fact', 'label', 'source', 'credit', 'whose', 'conv', 'num
 /**
  * The source's own words, which are shown as they were written in every language: the marks of such a
  * text, and the kinds of a statement that is one (the record says of each statement what it is).
+ * Not among them: a word or two of Wikipedia's under a food picture or in a map's legend (`wpw`), and
+ * the word the game card prints (`card`). Each can have a line. In a legend the first stands in
+ * quotation marks; refusing it is one word here.
  */
 export const NEVER = { marks: ['passage', 'licence', 'card'], facts: ['quote', 'word', 'wpq'] }
 
