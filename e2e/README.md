@@ -249,6 +249,7 @@ and the licence;
 and in "Fan art" the credit of Robbie's drawing,
 a player's name and a player's licence.
 Each press first reads which of the template's lines it is on ("Scan:" or "Source:"), and the test tries all nine and names together the ones that said something else.
+One presses the three links to a card of the rules question page, each after a load of its own: the card a question names, the card that heads a ruling and a card a general ruling applies to.
 One presses Birdle's three buttons that open a sheet,
 "How to play",
 "Results" and "Your results" of a game that is over,

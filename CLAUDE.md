@@ -1608,6 +1608,8 @@ after a load of its own (under a plate and in the list of plate credits the scan
 the scan without one and the licence,
 and in "Fan art" Robbie's credit,
 a player's name and a player's licence);
+each of the three links to a card of the rules question page,
+after a load of its own (the card a question names, the card that heads a ruling and a card a general ruling applies to);
 Birdle's three buttons that open a sheet,
 each after a load of its own,
 in one order with the visit,
@@ -5779,6 +5781,9 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   `e2e/count-controls.spec.ts` then wants the control pressed in one of its walks (`e2e/controls-walk.ts`), and fails until the walks send every name of the list between them.
   **Where the control's template already has an element with the same name, the walk is not enough**: a name leaves once after a load, so the walk holds whichever of the two it presses first.
   `test/count.test.mjs` fails on such a template until it is in that test's list, and the test of `e2e/count-controls.spec.ts` that the list names presses each of the elements after a load of its own.
+  The list and the options of the bonus field are two such elements that one press reaches together:
+  the list hears that a card was picked and the option says which card it was,
+  so the test the list names for them picks a card and holds the field's name and the card's number after it.
 - **A family says which one of the site's own things it was.**
   A family is a fixed name and the values the site's data has for it, 17 families in [src/app/count-families.ts](src/app/count-families.ts) (the third table below).
   A member's name is the fixed name, a hyphen and the member in small letters, digits and hyphens (`wild (food)` is `wild-food`, `promoCA` is `promo-ca`).
