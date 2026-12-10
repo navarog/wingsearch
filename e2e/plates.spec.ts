@@ -10,13 +10,13 @@ import { watchThePage } from './page-watch'
 import { QUESTION } from './count-lines'
 
 // The historical plates in the real build (src/app/plates/, src/app/page-plate/, scripts/plates/):
-// one more option of the "Bird display" select, which the filter panel shows only while the search
-// text is `images`. Chosen, a bird that has a plate is painted with it in the list and on its card;
-// a bird without one keeps its silhouette. The page of a bird that has a plate shows the plate whole
+// what a visitor who has chosen nothing is shown, and the last option of the "Bird display" select
+// in the filter panel. A bird that has a plate is painted with it in the list and on its card; a
+// bird without one keeps its silhouette. The page of a bird that has a plate shows the plate whole
 // with its credit under it whatever is chosen, and a bird without one has no plate on its page. With
 // the silhouettes or another pack chosen the list and the cards ask for nothing of the pack, and a
 // bird's page for its own plate and the credits (display-and-plate.spec.ts holds that page for the
-// visitor who chose nothing). Each test runs at 1280x800 and at 390x844, and the
+// visitors who chose another display). Each test runs at 1280x800 and at 390x844, and the
 // guard in fixtures.ts applies here too: no test reaches the sources the credits link to, which
 // are Wikimedia Commons and the Internet Archive.
 
@@ -211,9 +211,8 @@ const ROBIN = {
 
 // The pack's strings, as keys of the language files' `other` section.
 const PLATES_NAME = 'Historical plates'
-const PLATES_ABOUT = 'These pictures are plates from old bird books, all in the public domain. '
-  + 'Open a bird to see its plate whole, with its credit under it.'
-const PLATES_COVERAGE = '{plates} of the {birds} birds have a plate. The others keep their silhouette.'
+// The footer's line about the pictures a visitor is shown without having chosen them.
+const PICTURES_LINE = 'The painted birds are plates from old bird books, not the game\'s art.'
 const CREDITS_NAME = 'Plate credits'
 const BEAK_NOTE = 'The plate may face the other way than the printed card. The beak icon shows the printed direction.'
 // The line of a credit that says where the scan is from: who made it and the source, or the source alone.
@@ -272,14 +271,19 @@ function watch(context: BrowserContext) {
   return seen
 }
 
-/** The "Bird display" select. It is in the filter panel only while the search text is `images`. */
+/** The "Bird display" select, at the foot of the filter panel. */
 const packSelect = (page: Page) => page.locator('.assetPack-select mat-select')
 /** The name of the chosen pack in the closed field. The field cuts a long name short on screen; its text is whole. */
 const packField = (page: Page) => page.locator('.assetPack-select .mat-mdc-select-value-text')
 /** The language the site is shown in, as the filter panel's language select names it. */
 const languageShown = (page: Page) => page.getByRole('combobox', { name: 'Language' }).locator('img')
-/** The dialog that opens when a pack other than the silhouettes is chosen. */
-const packDialog = (page: Page) => page.getByRole('dialog').filter({ hasText: 'You just selected a hidden asset pack!' })
+/**
+ * The note that opens when a pack is chosen that is neither the silhouettes nor the plates, which
+ * are what a visitor who chose nothing sees: of the site's packs, Robbie's birds.
+ */
+const packNote = (page: Page) => page.getByRole('dialog').filter({ has: page.locator('app-asset-pack-dialog') })
+/** The footer's button to the list of every plate's credit, after the line that says what the painted birds are. */
+const footerCredits = (page: Page) => page.locator('footer').getByRole('button', { name: CREDITS_NAME })
 /** The list of every plate's credit. */
 const creditsList = (page: Page) => page.getByRole('dialog').filter({ has: page.locator('.plate-credits') })
 /**
@@ -313,36 +317,39 @@ const platesInGrid = (page: Page) => page.locator('.card-grid .content-wrapper[s
 /** The picture a tile or the dialog's card paints, as the address in its style. */
 const art = (card: Locator) => card.locator('.content-wrapper').first()
 
-/** Opens the list of packs the way a visitor does: the search text `images`, the filter panel, the select. */
+/** Opens the list of packs the way a visitor does: the filter panel, the select at its foot. */
 async function openPackList(page: Page) {
-  await searchBox(page).fill('images')
   await openFilters(page)
   await packSelect(page).click()
   await expect(page.getByRole('option').first()).toBeVisible()
 }
 
-/** Chooses a pack by the name the list prints. Every pack but the silhouettes then opens its dialog. */
+/**
+ * Chooses a pack by the name the list prints. The silhouettes and the plates open nothing; a pack
+ * that is neither opens its note.
+ */
 async function choosePack(page: Page, name: string) {
   await openPackList(page)
   await page.getByRole('option', { name, exact: true }).click()
   await expect(page.getByRole('option')).toHaveCount(0)
 }
 
-/** Chooses the historical plates and closes the dialog that says what they are. */
-async function choosePlates(page: Page, name = PLATES_NAME) {
-  await choosePack(page, name)
-  await expect(packDialog(page)).toBeVisible()
-  await packDialog(page).getByRole('button', { name: 'Close' }).click()
-  await expect(packDialog(page)).toHaveCount(0)
+/** A visitor who has answered the cookie question and whose stored choice of a display is `pack`. */
+async function chose(context: BrowserContext, baseURL: string, pack: string) {
+  const { hostname } = new URL(baseURL)
+  await context.addCookies(Object.entries({ consent: 'denied', assetPack: pack })
+    .map(([name, value]) => ({ name, value, domain: hostname, path: '/wingsearch' })))
 }
 
+/** The display the browser has stored, or nothing. */
+const storedDisplay = async (context: BrowserContext) => (await context.cookies()).find(cookie => cookie.name === 'assetPack')?.value
+
 /**
- * The next visit to the whole list: the same page, loaded again without a search text. The text
- * is kept in the address, and `images`, which shows the select, matches no card. (A reload
- * with it has a test of its own further down.) A reloaded page also comes back scrolled to where
- * it was, and the select sits at the lower edge of the open panel, so the page is a little way
- * down when a pack has just been chosen. Coming back there, the list can load its second page of
- * cards at once: 36 cards where a visit shows 18. So the page goes back to its top first.
+ * The next visit to the whole list: the same page, loaded again without a search text. A reloaded
+ * page comes back scrolled to where it was, and the select sits at the lower edge of the open
+ * panel, so the page is a little way down when a pack has just been chosen. Coming back there, the
+ * list can load its second page of cards at once: 36 cards where a visit shows 18. So the page goes
+ * back to its top first.
  */
 async function visitAgain(page: Page) {
   await searchBox(page).fill('')
@@ -374,14 +381,112 @@ async function find(page: Page, scientific: string) {
   return tiles(page).first()
 }
 
-test('with nothing chosen, the list asks for nothing of the pack and the panel has no control for the plates; '
-  + 'a bird\'s page asks for its own plate', async ({ page, context }) => {
+/** The picture each of the first `count` tiles is painted with once it is near the screen: its folder and its card's id. */
+async function paintedWith(page: Page, count: number) {
+  const pictures: { folder: string, id: string, printedBeak: boolean }[] = []
+  for (let at = 0; at < count; at++) {
+    const tile = tiles(page).nth(at)
+    await tile.scrollIntoViewIfNeeded()
+    await expect(art(tile)).toHaveAttribute('style', /assets\/cards\/birds[^/]*\/\d+\.webp/)
+    const [, folder, id] = /assets\/cards\/(birds[^/]*)\/(\d+)\.webp/.exec(await art(tile).getAttribute('style'))
+    pictures.push({ folder, id, printedBeak: await tile.locator('.beak.printed').count() > 0 })
+  }
+  return pictures
+}
+
+test('with nothing chosen, a bird that has a plate is painted with it and every other card keeps its silhouette; '
+  + 'nothing opens, nothing is stored, and the "Bird display" field says "Historical plates"', async ({ page, context, request }) => {
+  const seen = watch(context)
+  const withPlate = new Set(Object.keys((await (await request.get('assets/data/plates.json')).json()).plates))
+  await page.goto('./')
+  await expect(tiles(page)).toHaveCount(18)
+  const question = page.getByRole('region', { name: QUESTION })
+  await expect(question).toBeVisible()
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+
+  // The first 18 cards, each looked at where it stands: the plate where the bird has one, with the
+  // printed beak direction a card has under a plate, and the silhouette where it has none.
+  const pictures = await paintedWith(page, 18)
+  expect(pictures.map(({ folder }) => folder)).toEqual(pictures.map(({ id }) => withPlate.has(id) ? 'birds-plates' : 'birds'))
+  expect(pictures.map(({ printedBeak }) => printedBeak), 'the printed beak direction, on the cards that show a plate')
+    .toEqual(pictures.map(({ id }) => withPlate.has(id)))
+  expect(pictures.filter(({ id }) => withPlate.has(id)).length, 'cards of the first 18 that show a plate').toBeGreaterThan(3)
+  expect(pictures.filter(({ id }) => !withPlate.has(id)).length, 'cards of the first 18 that keep their silhouette').toBeGreaterThan(0)
+  // Of the pack the list asks for pictures of birds that have one, each once, and for nothing else:
+  // not for the credits, and not for a larger picture, which is a page's.
+  await page.waitForLoadState('networkidle')
+  const asked = seen.plates.map(url => PLATE.exec(url)[1])
+  expect(asked.filter(id => !withPlate.has(id)), 'plates asked for of birds that have none').toEqual([])
+  expect(asked.length, 'a plate was asked for twice').toBe(new Set(asked).size)
+  expect(seen.larger, 'larger plate pictures requested by the list').toEqual([])
+  expect(seen.credits, 'credits file requested by the list').toEqual([])
+
+  // The panel's field names what is shown, and its list has it chosen. Nothing has opened by itself.
+  await page.evaluate(() => window.scrollTo(0, 0))
+  await openFilters(page)
+  await expect(packField(page)).toHaveText(PLATES_NAME)
+  await packSelect(page).click()
+  await expect(page.getByRole('option', { selected: true })).toHaveText(PLATES_NAME)
+  await page.keyboard.press('Escape')
+  await expect(page.getByRole('option')).toHaveCount(0)
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+
+  // The page of a bird that has a plate: its card is painted with the plate, with the printed beak
+  // under it, and the plate stands whole in its own place with its credit under it.
+  const grackle = await find(page, GRACKLE.scientific)
+  await expect(art(grackle)).toHaveAttribute('style', new RegExp(`assets/cards/birds-plates/${GRACKLE.id}\\.webp`))
+  await expect(grackle.locator('.beak.printed img')).toHaveAttribute('alt', 'beak_pointing_left')
+  await grackle.click()
+  const dialog = page.getByRole('dialog')
+  await expect(dialog.locator('app-bird-card .title')).toHaveText(GRACKLE.names.en)
+  await expect(art(dialog)).toHaveAttribute('style', new RegExp(`assets/cards/birds-plates/${GRACKLE.id}\\.webp`))
+  await expect(dialog.locator('app-bird-card .beak.printed')).toHaveCount(1)
+  await pagePlate(dialog).locator('.frame').scrollIntoViewIfNeeded()
+  const whole = pagePlate(dialog).getByRole('img')
+  await expect(whole).toHaveAttribute('src', await pageSrc(page, GRACKLE.id))
+  await expect.poll(() => whole.evaluate(drawnFile)).toMatch(pageFile(GRACKLE.id))
+  await expect(facts(dialog)).toHaveText(
+    [GRACKLE.credit, scanLine(text => text, GRACKLE.scanBy), GRACKLE.ground + GRACKLE.detail])
+  await expect(credit(dialog).locator('.note')).toHaveText(BEAK_NOTE)
+  // And a bird the site has no plate for: its silhouette in the list and on its page, which has no
+  // plate down to its end, where a plate would stand on a phone.
+  await page.keyboard.press('Escape')
+  await expect(dialog).toHaveCount(0)
+  const booby = await find(page, BOOBY.scientific)
+  await expect(art(booby)).toHaveAttribute('style', new RegExp(`assets/cards/birds/${BOOBY.id}\\.webp`))
+  await expect(booby.locator('.beak')).toHaveCount(0)
+  await booby.click()
+  await expect(dialog.locator('app-bird-card .title')).toHaveText(BOOBY.names.en)
+  await expect(art(dialog)).toHaveAttribute('style', new RegExp(`assets/cards/birds/${BOOBY.id}\\.webp`))
+  await expect(dialog.locator('app-species-links').getByRole('navigation')).toBeVisible()   // the species links, so the page is drawn
+  await scroller(page).evaluate(el => el.scrollTo(0, el.scrollHeight))
+  await expect(pagePlate(dialog)).toHaveCount(0)
+  await expect(page.locator('.card-page.with-plate')).toHaveCount(0)
+  await page.keyboard.press('Escape')
+  await expect(dialog).toHaveCount(0)
+
+  await page.waitForLoadState('networkidle')
+  expect(seen.plates.map(url => PLATE.exec(url)[1]), 'a plate was requested for a bird that has none').not.toContain(String(BOOBY.id))
+  expect(seen.credits.length, 'the credits file is fetched once, by the page of the bird that has a plate').toBe(1)
+  expect(seen.sources).toEqual([])
+  // The question is still there to answer, and nothing was kept.
+  await expect(question).toBeVisible()
+  expect(await context.cookies()).toEqual([])
+})
+
+// The silhouettes are a choice like any other, and for a visitor who made it the pack is what it was
+// while the silhouettes were what everyone started with.
+test('with the silhouettes chosen, the list asks for nothing of the pack; a bird\'s page asks for its own plate', async ({
+  page, context, baseURL,
+}) => {
+  await chose(context, baseURL, 'silhouette')
   const seen = watch(context)
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
   await openFilters(page)
-  // The plates had a switch and a question mark of their own here; the select is not shown either.
-  await expect(page.locator('.plates-toggle, .plates-credits, .assetPack-select')).toHaveCount(0)
+  await expect(packField(page)).toHaveText('Silhouettes')
+  // The plates had a switch and a question mark of their own here.
+  await expect(page.locator('.plates-toggle, .plates-credits')).toHaveCount(0)
   await expect(page.locator('mat-expansion-panel')).not.toContainText(/historical plates|(picture|plate) credits/i)
 
   // More than the first screen: three more pages of the grid. No card of them is painted with a
@@ -392,9 +497,9 @@ test('with nothing chosen, the list asks for nothing of the pack and the panel h
   }
   await expect(platesInGrid(page)).toHaveCount(0)
   await page.waitForLoadState('networkidle')
-  expect(seen.plates, 'plate pictures requested by the list with nothing chosen').toEqual([])
-  expect(seen.larger, 'larger plate pictures requested by the list with nothing chosen').toEqual([])
-  expect(seen.credits, 'credits file requested by the list with nothing chosen').toEqual([])
+  expect(seen.plates, 'plate pictures requested by the list with the silhouettes chosen').toEqual([])
+  expect(seen.larger, 'larger plate pictures requested by the list with the silhouettes chosen').toEqual([])
+  expect(seen.credits, 'credits file requested by the list with the silhouettes chosen').toEqual([])
 
   // The page of a bird that has a plate: its card is the silhouette, without the printed beak a
   // card has under a plate, and the plate stands in its own place with its credit under it.
@@ -433,26 +538,30 @@ test('with nothing chosen, the list asks for nothing of the pack and the panel h
   expect(seen.sources).toEqual([])
 })
 
-test('the "Bird display" list offers the silhouettes first and the historical plates last', async ({ page }) => {
+test('the "Bird display" list offers the silhouettes first and the historical plates last, which is what is chosen', async ({ page }) => {
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
   await openPackList(page)
 
   await expect(page.getByRole('option')).toHaveText(['Silhouettes', 'Robbie\'s birds', PLATES_NAME])
-  await expect(page.getByRole('option', { selected: true })).toHaveText('Silhouettes')
+  await expect(page.getByRole('option', { selected: true })).toHaveText(PLATES_NAME)
 })
 
 test('with another pack chosen, the list asks for nothing of the pack, '
   + 'and a bird\'s page shows the plate beside a card in the chosen pack\'s picture', async ({ page, context }) => {
-  const seen = watch(context)
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
   await choosePack(page, 'Robbie\'s birds')
-  // That pack's dialog is as it was: nothing about plates in it.
-  await expect(packDialog(page)).toContainText('This fan art is drawn by Robbie')
-  await expect(packDialog(page)).toContainText(NOT_OFFICIAL)
-  await expect(packDialog(page).getByRole('button', { name: CREDITS_NAME })).toHaveCount(0)
-  await packDialog(page).getByRole('button', { name: 'Close' }).click()
+  // That pack's note is headed by the pack's name, and has nothing about plates in it.
+  await expect(packNote(page).getByRole('heading', { level: 2 })).toHaveText('Robbie\'s birds')
+  await expect(packNote(page)).toContainText('This fan art is drawn by Robbie')
+  await expect(packNote(page)).toContainText(NOT_OFFICIAL)
+  await expect(packNote(page).getByRole('button', { name: CREDITS_NAME })).toHaveCount(0)
+  await packNote(page).getByRole('button', { name: 'Close' }).click()
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+  // What the page asks for from here on: the plates of the first cards were asked for before the choice.
+  await page.waitForLoadState('networkidle')
+  const seen = watch(context)
 
   // Two pages of every bird, so the count is over more than one card: no card is painted with a
   // plate and nothing of the pack is asked for.
@@ -492,7 +601,7 @@ test('with another pack chosen, the list asks for nothing of the pack, '
 })
 
 for (const language of ['en', 'de'] as const) {
-  test(`chosen in the list: the plate on a bird that has one and, on its page, the plate with its credit; none for the rest (${language})`,
+  test(`with nothing chosen: the plate on a bird that has one and, on its page, the plate with its credit; none for the rest (${language})`,
     async ({ page, context, baseURL, request }) => {
       const seen = watch(context)
       // The pack's words are in the workbooks for translators. Until one fills a string in it
@@ -501,7 +610,9 @@ for (const language of ['en', 'de'] as const) {
       await setLanguage(context, baseURL, language)
       await page.goto('./')
       await expect(tiles(page)).toHaveCount(18)
-      await choosePlates(page, words(PLATES_NAME))
+      // The field of the panel names what is shown, in the site's language.
+      await openFilters(page)
+      await expect(packField(page)).toHaveText(words(PLATES_NAME))
 
       // In the grid: the plate, loaded from the site itself, and the printed beak direction beside it.
       const grackle = await find(page, GRACKLE.scientific)
@@ -585,11 +696,9 @@ for (const language of ['en', 'de'] as const) {
     })
 }
 
-// The select stays on screen while the language file arrives and while the language is changed,
-// so its names have to follow both. The search text is kept in the address: a visitor who has
-// chosen the plates and loads the page again is still at the search for `images`, and the select
-// is drawn at once, before the language file is there.
-test('after a reload at the search for `images`, the field and the list name the plates in the site\'s language',
+// The select is part of the panel from the start, so it is drawn before the language file is
+// there, and it stays on screen while the language is changed: its names have to follow both.
+test('after a reload, the field and the list name the plates in the site\'s language',
   async ({ page, context, baseURL, request }) => {
     const words = await wordsOf(request, 'de')
     expect(words(PLATES_NAME), 'the German name of the plates').not.toBe(PLATES_NAME)
@@ -597,11 +706,11 @@ test('after a reload at the search for `images`, the field and the list name the
     await setLanguage(context, baseURL, 'de')
     await page.goto('./')
     await expect(tiles(page)).toHaveCount(18)
-    await choosePlates(page, words(PLATES_NAME))
+    await openFilters(page)
     await expect(packField(page)).toHaveText(words(PLATES_NAME))
 
     await page.reload()
-    await expect(searchBox(page)).toHaveValue('images')
+    await expect(tiles(page)).toHaveCount(18)
     await openFilters(page)
     await expect(languageShown(page)).toHaveAttribute('alt', 'Deutsch')
     await expect(packField(page)).toHaveText(words(PLATES_NAME))
@@ -628,7 +737,7 @@ test('the field and the list follow a change of language made in the same panel'
   }
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
-  await choosePlates(page)
+  await openFilters(page)
   await expect(packField(page)).toHaveText(PLATES_NAME)
 
   await chooseLanguage('Deutsch')
@@ -660,7 +769,7 @@ for (const [width, height] of [[1280, 800], [390, 844], [320, 568]]) {
       const show = async (pack: string, language: string) => {
         await context.clearCookies()
         await context.addCookies([cookie('consent', 'denied'), cookie('assetPack', pack)])
-        // An address with a search text and no language is in English, so the language is named.
+        // The language is named in the address. The text finds no card, so the page is the panel and little else.
         await page.goto(`./?find=images${language === 'en' ? '' : `&lang=${language}`}`)
         await openFilters(page)
         await expect(packSelect(page)).toBeVisible()
@@ -1086,8 +1195,7 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
       await expect(tiles(page)).toHaveCount(18)
       const question = page.getByRole('region', { name: QUESTION })
       await expect(question).toBeVisible()
-      // Nothing is kept before the question is answered, so the plates are chosen the way a visitor chooses them.
-      await choosePlates(page)
+      // A visitor who has chosen nothing is shown the plates.
       const tile = await find(page, bird.scientific)
       await expect(art(tile)).toHaveAttribute('style', new RegExp(`assets/cards/birds-plates/${bird.id}\\.webp`))
       await tile.click()
@@ -1356,39 +1464,50 @@ for (const [width, height] of [[390, 844], [320, 568]]) {
   }
 }
 
-// The dialog that every pack but the silhouettes opens when it is chosen. For the plates it says
-// what they are, how many birds have one (counted, so the numbers are compared with the build's
-// own data here) and leads to the credits list; its last line is the same for every pack.
+// The plates are what a visitor is shown without having chosen, so nothing opens to say what they
+// are: not on a first visit, and not when the plates or the silhouettes are picked in the list. What
+// the pictures are is said in the footer, in one line that ends with the way to the list of every
+// plate's credit (counted, so the number is compared with the build's own data here). The note that
+// a pack opens when it is chosen is left for a pack that is neither: Robbie's birds, under the
+// pack's name. (The plates' own note, with how many birds have a plate, is shown by nothing now;
+// asset-pack-dialog.component.spec.ts holds what it says.)
 for (const language of ['en', 'de'] as const) {
-  test(`the dialog of the plates says what they are, how many birds have one, and leads to the credits list (${language})`,
+  test(`the footer says what the painted birds are and leads to the credits list; no note opens for the plates (${language})`,
     async ({ page, context, baseURL, request }) => {
       const words = await wordsOf(request, language)
-      const data = async (file: string) => (await request.get(`assets/data/${file}`)).json()
-      const plates = Object.keys((await data('plates.json')).plates).length
-      const birds = (await data('master.json')).length + (await data('hummingbirds.json')).length
+      const plates = Object.keys((await (await request.get('assets/data/plates.json')).json()).plates).length
       expect(plates).toBeGreaterThan(300)
-      expect(birds).toBeGreaterThan(plates)
 
       await setLanguage(context, baseURL, language)
       await page.goto('./')
       await expect(tiles(page)).toHaveCount(18)
+      await expect(page.getByRole('dialog')).toHaveCount(0)
+
+      // The silhouettes and the plates, each picked by hand: no note. Robbie's birds: their note.
+      await choosePack(page, 'Silhouettes')
+      await expect(packField(page)).toHaveText('Silhouettes')
+      await expect(page.getByRole('dialog')).toHaveCount(0)
       await choosePack(page, words(PLATES_NAME))
+      await expect(packField(page)).toHaveText(words(PLATES_NAME))
+      await expect(page.getByRole('dialog')).toHaveCount(0)
+      await choosePack(page, 'Robbie\'s birds')
+      const note = packNote(page)
+      await expect(note.getByRole('heading', { level: 2 })).toHaveText('Robbie\'s birds')
+      await expect(note).toContainText('This fan art is drawn by Robbie')
+      await expect(note.getByRole('heading', { level: 3 })).toHaveText(NOT_OFFICIAL)
+      await expect(note).not.toContainText(/hidden/i)
+      await note.getByRole('button', { name: 'Close' }).click()
+      await expect(page.getByRole('dialog')).toHaveCount(0)
 
-      const dialog = packDialog(page)
-      await expect(dialog).toBeVisible()
-      await expect(dialog.locator('p').nth(0)).toHaveText(words(PLATES_ABOUT))
-      await expect(dialog.locator('p').nth(1)).toHaveText(
-        words(PLATES_COVERAGE).replace('{plates}', String(plates)).replace('{birds}', String(birds)))
-      await expect(dialog.locator('p').nth(1)).not.toContainText(/[{}]/)
-      await expect(dialog.getByRole('heading', { level: 3 })).toHaveText(NOT_OFFICIAL)
-
-      await dialog.getByRole('button', { name: words(CREDITS_NAME) }).click()
+      // The footer, under a list of one card: the line, and the button that ends it.
+      await find(page, BOOBY.scientific)
+      const line = page.locator('footer .pictures')
+      await line.scrollIntoViewIfNeeded()
+      await expect(line).toHaveText(`${words(PICTURES_LINE)} ${words(CREDITS_NAME)}`)
+      await line.getByRole('button', { name: words(CREDITS_NAME) }).click()
       await expect(creditsList(page).getByRole('heading', { name: words(CREDITS_NAME) })).toContainText(`(${plates})`)
       await expect(creditsList(page).locator('li')).toHaveCount(plates)
       await creditsList(page).getByRole('button', { name: 'Close' }).click()
-      await expect(creditsList(page)).toHaveCount(0)
-      // Back on the pack's dialog, which closes as before.
-      await dialog.getByRole('button', { name: 'Close' }).click()
       await expect(page.getByRole('dialog')).toHaveCount(0)
     })
 }
@@ -1398,7 +1517,6 @@ for (const language of ['en', 'de'] as const) {
 test('the printed beak direction stays clear of the eggs, the wingspan and the power text on a bird with six eggs', async ({ page }) => {
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
-  await choosePlates(page)
 
   const tit = await find(page, COAL_TIT.scientific)
   await expect(art(tit)).toHaveAttribute('style', new RegExp(`assets/cards/birds-plates/${COAL_TIT.id}\\.webp`))
@@ -1423,7 +1541,6 @@ test('the printed beak direction stays clear of the eggs, the wingspan and the p
 test('a bird that faces neither way shows both beak icons, faded, under a stroke thick enough to see', async ({ page }) => {
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
-  await choosePlates(page)
 
   const owl = await find(page, BARN_OWL.scientific)
   await expect(art(owl)).toHaveAttribute('style', new RegExp(`assets/cards/birds-plates/${BARN_OWL.id}\\.webp`))
@@ -1444,45 +1561,77 @@ test('a bird that faces neither way shows both beak icons, faded, under a stroke
   expect(look.icon, 'the icons are faded').toBeLessThan(0.6)
 })
 
-// Kept the way the other packs' choice is: in the `assetPack` cookie, which like every preference
-// is only written once the cookie question has been answered, either way.
+// Kept in the `assetPack` cookie, which like every preference is only written once the cookie
+// question has been answered, either way. What is stored is a choice that is not what a visitor
+// who chose nothing sees: the silhouettes are stored like any other pack, and the plates are not.
 test('the choice is remembered on the device, both ways', async ({ page, context }) => {
   await page.goto('./')
   await page.getByRole('region', { name: QUESTION }).getByRole('button', { name: 'Decline' }).click()
-  await choosePlates(page)
-  expect((await context.cookies()).find(cookie => cookie.name === 'assetPack')?.value).toBe('plates')
+  await expect(platesInGrid(page).first()).toBeVisible()
+  // The silhouettes: no note, no plate left on the page, and the choice is kept.
+  await choosePack(page, 'Silhouettes')
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+  await expect(platesInGrid(page)).toHaveCount(0)
+  expect(await storedDisplay(context)).toBe('silhouette')
 
+  // The next visit: silhouettes from the first screen on, and nothing of the pack asked for.
+  await page.waitForLoadState('networkidle')
+  const seen = watch(context)
+  await visitAgain(page)
+  await page.waitForLoadState('networkidle')
+  await expect(platesInGrid(page)).toHaveCount(0)
+  expect(seen.plates, 'plates asked for on a visit with the silhouettes stored').toEqual([])
+  await openPackList(page)
+  await expect(page.getByRole('option', { selected: true })).toHaveText('Silhouettes')
+
+  // The plates again: no note, the plates on the page, and nothing kept, because the plates are
+  // what a visitor with nothing stored is shown.
+  await page.getByRole('option', { name: PLATES_NAME, exact: true }).click()
+  await expect(page.getByRole('option')).toHaveCount(0)
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+  await expect(platesInGrid(page).first()).toBeVisible()
+  expect(await storedDisplay(context)).toBeUndefined()
   await visitAgain(page)
   // Painted with plates from the first screen on, before anything is clicked.
   await expect(platesInGrid(page).first()).toBeVisible()
   await openPackList(page)
   await expect(page.getByRole('option', { selected: true })).toHaveText(PLATES_NAME)
-
-  // The silhouettes again: no dialog, no plate left on the page, and nothing kept.
-  await page.getByRole('option', { name: 'Silhouettes', exact: true }).click()
-  await expect(page.getByRole('option')).toHaveCount(0)
-  await expect(page.getByRole('dialog')).toHaveCount(0)
-  await searchBox(page).fill('')
-  await expect(tiles(page)).toHaveCount(18)
-  await expect(platesInGrid(page)).toHaveCount(0)
-  expect((await context.cookies()).find(cookie => cookie.name === 'assetPack')).toBeUndefined()
-  const seen = watch(context)
-  await visitAgain(page)
-  await page.waitForLoadState('networkidle')
-  expect(seen.plates).toEqual([])
 })
+
+// A choice that was stored while the plates were one pack among others is kept and honoured.
+for (const [pack, name, folder] of [['plates', PLATES_NAME, 'birds-plates'], ['robbie', 'Robbie\'s birds', 'birds-robbie']]) {
+  test(`a visitor whose stored choice is "${name}" is shown it, with nothing opened and the choice left as it is`, async ({
+    page, context, baseURL,
+  }) => {
+    await chose(context, baseURL, pack)
+    await page.goto('./')
+    await expect(tiles(page)).toHaveCount(18)
+    await expect(page.getByRole('dialog')).toHaveCount(0)
+    // American Robin has a plate and one of Robbie's drawings.
+    const robin = await find(page, ROBIN.scientific)
+    await expect(art(robin)).toHaveAttribute('style', new RegExp(`assets/cards/${folder}/${ROBIN.id}\\.webp`))
+    await openFilters(page)
+    await expect(packField(page)).toHaveText(name)
+    expect(await storedDisplay(context)).toBe(pack)
+  })
+}
 
 test('before the cookie question is answered, the choice lasts for the visit only', async ({ page, context }) => {
   await page.goto('./')
   await expect(page.getByRole('region', { name: QUESTION })).toBeVisible()
-  await choosePlates(page)
-  await searchBox(page).fill('')
-  await expect(tiles(page)).toHaveCount(18)
   await expect(platesInGrid(page).first()).toBeVisible()
+  await choosePack(page, 'Silhouettes')
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+  await expect(tiles(page)).toHaveCount(18)
+  await expect(platesInGrid(page)).toHaveCount(0)
   expect(await context.cookies()).toEqual([])
 
+  // The next visit is a visit of someone who has chosen nothing.
   await visitAgain(page)
-  await expect(platesInGrid(page)).toHaveCount(0)
+  await expect(platesInGrid(page).first()).toBeVisible()
+  await openFilters(page)
+  await expect(packField(page)).toHaveText(PLATES_NAME)
+  expect(await context.cookies()).toEqual([])
 })
 
 // On a first visit the cookie question is part of the page: under the search panel, and from 850px
@@ -1491,11 +1640,12 @@ test('before the cookie question is answered, the choice lasts for the visit onl
 // question first, or press where it is not. So this walks, with the question unanswered, the way a
 // visitor goes through everything the pack adds or moves: the "Bird display" field with Reset beside
 // it (and the Fan Art toggle, while the site has that filter: src/app/store/fan-art-filter.ts), the
-// three options, the pack's note, the list of credits, the cards that show a plate with the printed
-// beak direction on them, the page's plate with its credit (the link to the scan's page and, where
-// the scan is under a licence that asks for credit, the link to the licence's text, each in the
-// list of credits too), and the question's own two buttons, under the open panel and again at the
-// end. For each it asks the browser what a press would land on, at the part's middle and just
+// three options, the note of Robbie's birds, the cards that show a plate with the printed beak
+// direction on them, the page's plate with its credit (the link to the scan's page and, where the
+// scan is under a licence that asks for credit, the link to the licence's text), the list of
+// credits, which the page leads to, with the same links in its rows, and the question's own two
+// buttons, under the open panel and again at the end. (The footer's line about the pictures and its
+// button are tried in default-display.spec.ts.) For each it asks the browser what a press would land on, at the part's middle and just
 // inside each of its four edges (two things that overlap by a part can each still own their
 // middle: a question that stood too low would lie over a strip along the upper edge of the first
 // row of cards), as the part stands and again scrolled to the lower edge of the window, which is
@@ -1663,12 +1813,11 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
   const underLicence = Object.keys(credits).filter(id => credits[id].licence)
 
   // The field, in the open panel, with what stands beside it. It counts as its whole form field:
-  // a press on its label is a press on the field. Reset empties the search text, and the field
-  // goes with the word `images`. While the site has the Fan Art Pack filter its toggle stands
-  // before the field: it is pressed on, and Reset puts it back. Hidden, it is not in the panel.
+  // a press on its label is a press on the field. Reset leaves the field where it is and what it
+  // says as it is. While the site has the Fan Art Pack filter its toggle stands before the field:
+  // it is pressed on, and Reset puts it back. Hidden, it is not in the panel.
   const field = page.locator('.assetPack-select')
   const fanArt = page.locator('.fan-art-toggle')
-  await searchBox(page).fill('images')
   await openFilters(page)
   await page.evaluate(() => document.fonts.ready)
   await reach(field, 'the "Bird display" field')
@@ -1683,13 +1832,12 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
   }
   await press(page.getByRole('button', { name: 'Reset all filters' }), 'Reset')
   if (FAN_ART_FILTER) await expect(fanArt).toHaveAttribute('aria-pressed', 'false')
-  await expect(field).toHaveCount(0)
-  await searchBox(page).fill('images')
+  await expect(packField(page)).toHaveText(PLATES_NAME)
 
-  // Its list. Each option is chosen by a press of its own: the silhouettes open nothing, each
-  // of the two packs opens its note.
+  // Its list. Each option is chosen by a press of its own: the silhouettes and the plates open
+  // nothing, Robbie's birds open their note.
   const options = page.getByRole('option')
-  const note = packDialog(page)
+  const note = packNote(page)
   const names = ['Silhouettes', 'Robbie\'s birds', PLATES_NAME]
   for (const name of names) {
     await press(field, 'the "Bird display" field')
@@ -1701,49 +1849,31 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
     await press(page.getByRole('option', { name, exact: true }), `the option "${name}"`)
     await expect(options).toHaveCount(0)
     await expect(packField(page)).toHaveText(name)
-    if (name === 'Silhouettes') await expect(page.getByRole('dialog')).toHaveCount(0)
     if (name === 'Robbie\'s birds') {
       await expect(note).toContainText('This fan art is drawn by Robbie')
+      await reach(note.getByRole('button', { name: 'Close' }), 'the note of Robbie\'s birds: Close')
+      await picture('note')
       await press(note.getByRole('button', { name: 'Close' }), 'the note of Robbie\'s birds: Close')
       await expect(note).toHaveCount(0)
     }
+    await expect(page.getByRole('dialog')).toHaveCount(0)
   }
-
-  // The note of the plates, and the list of credits it leads to: the links to the scans' pages
-  // in its first two rows, which a press must find and must not follow, and Close. A row whose
-  // scan is under a licence has a link to the licence's text as well: the list has one for
-  // every such credit, and the first of them is pressed the same way.
-  await expect(note).toContainText(PLATES_ABOUT)
-  await reach(note.getByRole('button', { name: 'Close' }), 'the note of the plates: Close')
-  await picture('note')
-  await press(note.getByRole('button', { name: CREDITS_NAME }), 'the note of the plates: "Plate credits"')
   const list = creditsList(page)
-  await expect(list.locator('li').nth(1)).toBeVisible()
-  await picture('credits')
-  for (const row of [0, 1]) {
-    await press(list.locator('li').nth(row).locator('.source').getByRole('link'), `the list of credits: the link of row ${row + 1}`, true)
-  }
-  const licences = list.locator('li .licence').getByRole('link')
-  await expect(licences, 'links to a licence\'s text in the list of credits').toHaveCount(underLicence.length)
-  if (underLicence.length) await press(licences.first(), 'the list of credits: the first link to a licence\'s text', true)
-  await press(list.getByRole('button', { name: 'Close' }), 'the list of credits: Close')
-  await expect(list).toHaveCount(0)
-  await press(note.getByRole('button', { name: 'Close' }), 'the note of the plates: Close')
-  await expect(page.getByRole('dialog')).toHaveCount(0)
 
-  // The cards, with the search emptied and the panel closed again, as a visit begins: every card
-  // of the first 18 that shows a plate, and the printed beak direction on it. All of them as they
-  // stand first, because scrolling to one moves the others.
-  await searchBox(page).fill('')
+  // The cards, with the panel closed again, as a visit begins: every card of the first 18 that
+  // shows a plate, and the printed beak direction on it. All of them as they stand first, because
+  // scrolling to one moves the others.
   await page.locator('mat-expansion-panel-header').press('Enter')
   await expect(page.locator('mat-expansion-panel-header')).toHaveAttribute('aria-expanded', 'false')
   await expect.poll(() => page.locator('.mat-expansion-panel-content-wrapper, .mat-expansion-panel-content')
     .evaluateAll(els => els.reduce((n, el) => n + el.getAnimations().length, 0))).toBe(0)
   await page.evaluate(() => window.scrollTo(0, 0))
-  await expect(tiles(page)).toHaveCount(18)
   await expect(platesInGrid(page).first()).toBeVisible()
   await page.evaluate(() => document.fonts.ready)
-  const withPlate = tiles(page).locator('mat-card').filter({ has: page.locator('.content-wrapper[style*="birds-plates/"]') })
+  // Of the first 18, which a visit begins with (the list may have grown on the way here), the cards
+  // that are painted with a plate: a card of the list is painted once it has been near the screen.
+  const withPlate = page.locator('.card-grid .card-tile:nth-child(-n+18) mat-card')
+    .filter({ has: page.locator('.content-wrapper[style*="birds-plates/"]') })
   const cards = await Promise.all((await withPlate.all()).map(async card => ({
     card,
     marker: card.locator('.beak.printed'),
@@ -1777,8 +1907,19 @@ async function expectEverythingOfThePackTakesItsPress(page: Page, context: Brows
   await expect(page.getByRole('dialog')).toHaveCount(1)
   await press(credit(sheet).locator('.source').getByRole('link'), 'the page: the link to the scan\'s page', true)
   await picture('page')
+  // The list of credits the page leads to: the links to the scans' pages in its first two rows,
+  // which a press must find and must not follow, and Close. A row whose scan is under a licence
+  // has a link to the licence's text as well: the list has one for every such credit, and the
+  // first of them is pressed the same way.
   await press(credit(sheet).getByRole('button', { name: CREDITS_NAME }), 'the page: "Plate credits"')
   await expect(list.locator('li').nth(1)).toBeVisible()
+  await picture('credits')
+  for (const row of [0, 1]) {
+    await press(list.locator('li').nth(row).locator('.source').getByRole('link'), `the list of credits: the link of row ${row + 1}`, true)
+  }
+  const licences = list.locator('li .licence').getByRole('link')
+  await expect(licences, 'links to a licence\'s text in the list of credits').toHaveCount(underLicence.length)
+  if (underLicence.length) await press(licences.first(), 'the list of credits: the first link to a licence\'s text', true)
   await press(list.getByRole('button', { name: 'Close' }), 'the list of credits over the page: Close')
   await expect(list).toHaveCount(0)
   // Behind the page the question is still there. Not asked for by its role: behind an open dialog
@@ -1822,15 +1963,16 @@ for (const [width, height] of [[1280, 800], [900, 800], [390, 844]]) {
       expect(checked.asItStands, 'parts with a point on screen as they stood').toBeGreaterThanOrEqual(15)
       expect(checked.atTheLowerEdge, 'parts tried at the lower edge of the window').toBeGreaterThanOrEqual(40)
       // One of the presses is the Fan Art toggle's, while the site has that filter.
-      expect(checked.pressed, 'real presses').toBeGreaterThanOrEqual(FAN_ART_FILTER ? 22 : 21)
+      expect(checked.pressed, 'real presses').toBeGreaterThanOrEqual(FAN_ART_FILTER ? 20 : 19)
     })
 }
 
 // A display option, not a filter: the same cards in the same order, and Reset does not undo it.
-test('choosing the plates changes no search result, and Reset leaves the choice alone', async ({ page }) => {
+test('choosing another display changes no search result, and Reset leaves the choice alone', async ({ page }) => {
   const titles = () => tiles(page).locator('.title').allTextContents()
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
+  await expect(platesInGrid(page).first()).toBeVisible()
   const before = { titles: await titles(), birds: await birdCount(page) }
   const hawks = async () => {
     await searchBox(page).fill('hawk')
@@ -1839,33 +1981,34 @@ test('choosing the plates changes no search result, and Reset leaves the choice 
   }
   const hawksBefore = await hawks()
 
-  await choosePlates(page)
+  await choosePack(page, 'Silhouettes')
   expect(await hawks()).toEqual(hawksBefore)
   await searchBox(page).fill('')
   await expect(tiles(page)).toHaveCount(18)
   expect({ titles: await titles(), birds: await birdCount(page) }).toEqual(before)
-  await expect(platesInGrid(page).first()).toBeVisible()
+  await expect(platesInGrid(page)).toHaveCount(0)
 
   await openFilters(page)
   await page.getByRole('button', { name: 'Reset all filters' }).click()
   await expect(tiles(page)).toHaveCount(18)
-  await expect(platesInGrid(page).first()).toBeVisible()
+  await expect(platesInGrid(page)).toHaveCount(0)
+  await expect(packField(page)).toHaveText('Silhouettes')
   await openPackList(page)
-  await expect(page.getByRole('option', { selected: true })).toHaveText(PLATES_NAME)
+  await expect(page.getByRole('option', { selected: true })).toHaveText('Silhouettes')
 })
 
 test('the credits list names every plate, with its artist, who made its scan, its source, its ground and its scan\'s page', async ({
   page, context, request,
 }) => {
-  const seen = watch(context)
   const manifest = (await (await request.get('assets/data/plates.json')).json()).plates
   const count = Object.keys(manifest).length
   expect(count).toBeGreaterThan(300)
 
-  await page.goto('./')
-  await expect(tiles(page)).toHaveCount(18)
-  await choosePack(page, PLATES_NAME)
-  await packDialog(page).getByRole('button', { name: CREDITS_NAME }).click()
+  // A list of one card, of a bird without a plate: the footer is in reach, and no card behind the list shows a plate.
+  const seen = watch(context)
+  await page.goto(`./?find=${encodeURIComponent(BOOBY.scientific)}`)
+  await expect(tiles(page)).toHaveCount(1)
+  await footerCredits(page).click()
 
   const dialog = creditsList(page)
   await expect(dialog.getByRole('heading', { name: CREDITS_NAME })).toContainText(`(${count})`)
@@ -1944,7 +2087,7 @@ test('the credits list names every plate, with its artist, who made its scan, it
   expect(new Set(rows.map(r => r.href)).size, 'one scan per bird').toBe(count)
 
   await page.waitForLoadState('networkidle')
-  // The search text is still `images`, which matches no card, so the page behind the list shows no plate.
+  // The one card behind the list is of a bird without a plate.
   expect(seen.plates, 'the list is text: it loads no picture').toEqual([])
   expect(seen.sources).toEqual([])
 })
