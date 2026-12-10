@@ -54,8 +54,11 @@
 //     it has (a problem: the command fails and names the line);
 //   - a line for the source's own words: a passage of Wikipedia, a book's exact words, the name of a
 //     licence (NEVER, below; a problem too). They are shown as they were written, in every language;
-//   - a line for one of the site's fixed words in a part. Those are rows of the `Other` sheet and are
-//     translated there.
+//   - a line for one of the site's fixed words in a part (a problem too). Those are rows of the
+//     `Other` sheet and are translated there.
+//     A text can be the site's statement on one bird's page and a source's own word on another's
+//     ("insects"): its line is built on the first page and not on the second, and is a problem only
+//     where no page has the text as one that can be translated.
 //
 // A language's pages memory may be no larger than BYTES_A_BIRD for each bird of the list (the cap): a
 // memory over it is refused whole, and nothing is built of it.
@@ -251,6 +254,11 @@ export const buildPages = (birds, memory, stays = new Set()) => {
   const counted = { official: 0, community: 0, machine: 0, rest: 0, unused: 0 }
   const used = new Set()
   const refused = new Set()
+  // A text can be a statement in the site's words on one bird's page and the source's own word on
+  // another's ("insects"): its line is built on the first and not on the second. A line is refused
+  // where no page has its text as one that can be translated.
+  const fits = new Set()
+  const never = new Map()
   const say = line => `${line.kind}${line.ctx ? ` on ${line.ctx}` : ''} ${short(line.en)}`
   const refuse = (line, why) => {
     const key = `${line.kind}\u0000${line.en}\u0000${line.ctx ?? ''}`
@@ -280,15 +288,15 @@ export const buildPages = (birds, memory, stays = new Set()) => {
       const candidates = lines(mark, en)
       candidates.forEach(line => used.add(line))
       if (!MARKS.includes(mark)) continue
-      if (own) {
-        for (const line of candidates) refuse(line, `the text is the source’s own words on the page of ${bird.name}, which are shown as they were written`)
-        continue
-      }
       // The site's own words in a part are rows of the Other sheet, and are translated there.
-      if (mark === 'label' && bird.labels.has(plain(en))) {
-        for (const line of candidates) refuse(line, 'the text is one of the site’s fixed words, which is a row of the Other sheet and is translated there')
+      const why = own ? `the text is the source’s own words on the page of ${bird.name}, which are shown as they were written`
+        : mark === 'label' && bird.labels.has(plain(en)) ? `the text is one of the site’s fixed words on the page of ${bird.name}, which is a row of the Other sheet and is translated there`
+          : ''
+      if (why) {
+        for (const line of candidates) if (!never.has(line)) never.set(line, why)
         continue
       }
+      candidates.forEach(line => fits.add(line))
       const stand = candidates.filter(line => !line.orphan && !refused.has(`${line.kind}\u0000${line.en}\u0000${line.ctx ?? ''}`)
         && !(line.from === 'machine' && stays.has(`${line.kind}\u0000${line.en}`)))
         .filter(line => {
@@ -309,6 +317,7 @@ export const buildPages = (birds, memory, stays = new Set()) => {
     counted.rest += rest
     if (parts.size) files.set(bird.slug, new Map([['bird', bird.name], ['rest', rest], ['texts', parts]]))
   }
+  for (const [line, why] of never) if (!fits.has(line)) refuse(line, why)
   counted.unused = [...memory.lines.values()].filter(line => !used.has(line) && !refused.has(`${line.kind}\u0000${line.en}\u0000${line.ctx ?? ''}`)).length
   return { files, problems, counted }
 }
