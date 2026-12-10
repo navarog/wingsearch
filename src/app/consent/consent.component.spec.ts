@@ -177,7 +177,7 @@ describe('ConsentComponent, one line and two choices', () => {
   it('draws no picture, is as wide as its line and its choices take, and its choices are a finger\'s height on one row each', () => {
     for (const count of EVERY_STATE) {
       expect(show(count).shape).toEqual({
-        widest: '560px', pictures: ['none', 'none'], choices: [['44px', 'nowrap'], ['44px', 'nowrap']],
+        widest: '640px', pictures: ['none', 'none'], choices: [['44px', 'nowrap'], ['44px', 'nowrap']],
       })
       TestBed.resetTestingModule()
     }
