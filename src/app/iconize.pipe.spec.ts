@@ -36,7 +36,8 @@ describe('IconizePipe', () => {
     })
   }
 
-  for (const [what, next] of [['a letter', 'を'], ['a space', ' '], ['a bracket that opens', '「'], ['a parenthesis that opens', '（'], ['a digit', '１']]) {
+  const NO_MARKS = [['a letter', 'を'], ['a space', ' '], ['a bracket that opens', '「'], ['a parenthesis that opens', '（'], ['a digit', '１']]
+  for (const [what, next] of NO_MARKS) {
     it(`ties a symbol to nothing before ${what}`, () => {
       const host = drawn(`[egg]${next}２個`)
       expect(host.querySelectorAll('span.nobr').length).toBe(0)
@@ -47,7 +48,8 @@ describe('IconizePipe', () => {
 
   it('ties each symbol of a text to its own mark', () => {
     const host = drawn('[fish]、[rodent]。[seed]')
-    expect(Array.from(host.querySelectorAll('span.nobr')).map(tied => [tied.querySelector('img').getAttribute('alt'), read(tied as HTMLElement)]))
+    const tied = Array.from(host.querySelectorAll('span.nobr'))
+    expect(tied.map(pair => [pair.querySelector('img').getAttribute('alt'), read(pair as HTMLElement)]))
       .toEqual([['fish', '、'], ['rodent', '。']])
     expect(host.querySelectorAll('img').length).toBe(3)
   })

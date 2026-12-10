@@ -359,7 +359,7 @@ mat-select-trigger {
     .custom-slider .ngx-slider .ngx-slider-tick-value {
         top: unset;
         color: #666666;
-        font-family: Pangolin;
+        font-family: Pangolin, var(--script-face, sans-serif), sans-serif;
     }
 
     .custom-slider .ngx-slider .ngx-slider-tick.ngx-slider-selected {

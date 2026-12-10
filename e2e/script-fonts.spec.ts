@@ -45,6 +45,9 @@ const ENGLISH_CARD = 'jost-latin-wght-italic.woff2'
 // A bird of the Asia expansion, whose card has a Japanese name, power text and a plate with a credit.
 const CARD = 358
 const NAME = 'キンバト'
+// A bonus card, and its Japanese name, as the Japanese file of the source has it.
+const BONUS = 1000
+const BONUS_NAME: string = JSON.parse(readFileSync(join('src', 'assets', 'data', 'i18n', 'ja.json'), 'utf8')).bonuses[BONUS]['Name']
 
 const FONT = /\/media\/([^/?]+\.(?:woff2?|otf|ttf))(?:\?.*)?$/
 /** The different font files the page has asked for, by name. */
@@ -219,14 +222,16 @@ const VIEWS: { name: string, scope: string, open: (page: Page) => Promise<void> 
     },
   },
   {
-    // The panel's own labels are English in Japanese today; the cookie question under it is Japanese.
+    // The panel's own labels are English in Japanese today. Its Japanese is the name of a bonus card
+    // that is chosen as a filter, on the chip in the panel, and the cookie question under the panel.
     name: 'the open filter panel and the cookie question under it',
     scope: 'app-search',
     open: async page => {
-      await page.goto('./?lang=ja')
+      await page.goto(`./?lang=ja&bonus=${BONUS}`)
       await expect(page.locator('html')).toHaveAttribute('lang', 'ja')
-      await expect(tiles(page)).toHaveCount(18)
+      await expect(tiles(page).first()).toBeVisible()
       await openFilters(page)
+      await expect(page.locator('app-search mat-chip-row.custom-chip')).toHaveText(new RegExp(BONUS_NAME))
       await expect(page.locator('app-search app-consent')).toBeVisible()
     },
   },
