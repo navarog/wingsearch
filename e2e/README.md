@@ -396,6 +396,38 @@ At every step the one open dialog must show the card the address names;
 Back from the first card must close it onto the list with the search kept,
 the scroll position kept and the tile that opened it focused.
 
+[list-end.spec.ts](list-end.spec.ts) is about the list's end, where the list takes its next 18 cards.
+One scroll to the page's end must bring one page of cards and no more:
+the list has 36 cards,
+and still 36 three seconds later;
+the page stands where it stood when the cards came,
+with some of the new cards in the window,
+where the footer was;
+and a second scroll to the end brings 54,
+and no more in the second after it.
+It is tried at 390px wide in windows 568,
+667,
+700 and 844px tall and at 1280x800 and 1280x600,
+for a visitor who has not answered the cookie question,
+one who declined and one who accepted,
+each with the footer as it is and with the footer made 120px taller by a style the test adds,
+so that no test hangs on the height the footer has.
+In a window no taller than the footer the list used to go on by itself until every card was in the page:
+the browser kept its place by the footer,
+which the new cards moved down,
+so the page was at its end again after every page of cards (see "One reducer does everything" in [CLAUDE.md](../CLAUDE.md)).
+The three seconds are the page's own,
+and are not over before the page has drawn thirty frames:
+a list that goes on by itself takes a page of cards every few frames,
+so a machine that stands still for three seconds has shown nothing.
+The last two tests are a search that finds one card and one that finds none,
+for a visitor who accepted,
+with the analytics hosts answered by the stand-in of [analytics-stand-in.ts](analytics-stand-in.ts):
+scrolls to the end,
+to the top and to the end again must take nothing and tell Analytics nothing,
+because a list that shows every card it has does not listen for a scroll.
+Then the whole list is brought back and the same scroll must be told as `Scroll cards`, so the stand-in was listening.
+
 [card-page.spec.ts](card-page.spec.ts) is about the page a bird's or a hummingbird's card opens as.
 A visitor's first request for `/card/2` must be answered with status 200 and the card's own page,
 summary and title included,
@@ -2238,6 +2270,29 @@ nothing reaches an analytics host before an answer and after Decline,
 and after Accept no request holds a language,
 the tag hears of no change of the address and the title is the one title.
 
+[first-visit-off-list.spec.ts](first-visit-off-list.spec.ts) is about a first visit that does not start on the list.
+The line stands under the list's search panel and the picker among the list's filters, so a page view that opens anywhere else is English until the list is seen in it.
+These tests bring a list of their own too, in which German has shipped and Arabic is offered, and a German browser.
+The daily puzzle, a bird's page, a bonus card's dialog and the rules question page are each English as a first visit, and ask for no language file.
+The tests wait until the network rests before they read a page's language: a language file that was on its way would otherwise still be on its way.
+When a card is closed, the rules question page is closed or the puzzle is left for the list, the list is German with its line, and the language file is asked for then.
+The puzzle after the list is German, with the birds that were guessed under their German names, through Back as well.
+A page loaded again off the list is English again, a card and the puzzle alike, and nothing is kept.
+"English" and "Keep German" are pressed on the list that is seen after a card; after "Keep German" a card loaded again is German, because the address says it.
+A card's address with filters alone is English and its list German with the filters, and one with a search text is English on both.
+A choice that is kept, German and English, and a language the address names are followed on the puzzle, a bird's page, a bonus card and the rules question page.
+A browser whose language is offered gets English off the list and the offer on it, and on the build as it is a German browser gets English everywhere.
+With the cookie question unanswered the line of a list that is seen after a card and everything beside it take their own presses at three sizes, a test a size.
+Each of those tests then opens the filters with `openFilters` and presses the picker's button there.
+A card's address that names a language is also opened with the question answered,
+in German and in English:
+the address then says the language only where it is not the visitor's own,
+and a rule that held a named language back would show there.
+Two tests walk such a visit with the stand-in for the tag:
+nothing reaches an analytics host before an answer and after Decline,
+and after Accept the tag is told English until "Keep German" is pressed and German after it,
+with no language in any address.
+
 [view-address.spec.ts](view-address.spec.ts) is about the view kept in the address.
 It filters the list and reloads;
 opens the copied address in a second browser profile and compares the figures and the cards in order;
@@ -2322,7 +2377,11 @@ which put the list in its place) and must hear nothing more.
 Leaving a card is a step back in the history that the site makes itself,
 or the list written in the card's place:
 in these walks and in the two of a filtered view above the stand-in must hear of neither.
-Both leave out the list's own `Scroll cards`, which a list shorter than the window sends once when a card is opened over it.
+Both leave out the list's own `Scroll cards`.
+A list that shows every card it has sends none ([list-end.spec.ts](list-end.spec.ts)),
+as the lists of these walks do;
+on a build from before that,
+such a list that was shorter than the window sent one when a card was opened over it.
 
 [daily.spec.ts](daily.spec.ts) plays Birdle, the daily puzzle, at `/birdle`, with the page's clock held at a day so the test knows the bird ([daily.ts](daily.ts) asks the schedule, as the page does).
 The page must be called Birdle where a visitor meets it:

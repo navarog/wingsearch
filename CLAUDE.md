@@ -254,6 +254,12 @@ one that is offered and one that is only listed,
 a choice that counts only once the cookie question has an answer,
 when the first visit's line is there,
 and what the picker lists and finds.
+It also holds what a page view that opens off the list holds back (`heldBack`):
+on each kind of page,
+for a visitor who never chose,
+one who keeps a choice,
+an address that names a language,
+and a browser the site shows English to.
 `src/app/language-picker/language-picker.component.spec.ts` holds the language picker (see "The language picker"):
 where its panel stands for a button anywhere in a window of any size,
 the button's two names,
@@ -332,6 +338,16 @@ The specs of a bird's page and of a bonus card's dialog also hold where the note
 and the rules question kept there with it:
 what is written and read,
 and when (see "View in the address").
+`src/app/view-address.service.spec.ts` also holds a page view that opens off the list (see "A first visit's language, and what is kept of a choice"):
+English on a card,
+on the rules question page and on the daily puzzle,
+the browser's language told to the list's form once,
+when the router is at the list's own address and the form listens,
+which coming from the puzzle is after the router has arrived,
+a choice that is kept,
+a language the address names and a pick followed on every page,
+filters alone and a search text,
+and a reload off the list.
 `src/app/browser-history.spec.ts` covers what keeps that view from a script that follows the address:
 the writes that go through the browser's own history functions,
 the mark that says an entry was written by the site,
@@ -580,6 +596,56 @@ the rulings files to the rulings memories,
 the four templates that draw a ruling to asking for its text in the visitor's language,
 and the English rulings to a hash,
 whose message says what a changed ruling does to its translations.
+`test/flags.test.mjs` holds the flag pictures that came in with their source on record to that record,
+`scripts/flags/flags.json` (see "Flag pictures"):
+every flag of the record has its two files,
+each 80 px high,
+as wide as the proportions of the fetched file make that,
+and the file its entry pins;
+a code has the flag of the country the test names for it;
+no flag file is in the folder without an entry,
+but for the files that were there before the record,
+which the test names by their twelve codes and holds to being the files they were,
+so that no flag and no other picture comes in under them;
+an entry names a file page of Wikimedia Commons and the file of that page as it was uploaded,
+each with the time of its request,
+its size and its SHA-256,
+and quotes words of the page that say public domain,
+with every licence box of the page named public domain or CC0,
+and the two lines about rights of the page's structured data;
+what an entry says of its page is held to a mark of what was read there,
+so that a changed word fails until it was held to the fetched page again;
+the one entry whose page says something else than public domain in its structured data is named,
+with the words (Serbia's, whose page says "copyrighted" there beside its statements of public domain);
+and the table of the folder's README is the record's,
+row for row.
+It tries the check of `scripts/flags/flags.mjs` on copies with one fault each (an entry taken out,
+a file missing,
+a file of another size,
+a file that was encoded again,
+a file without an entry,
+a page under a licence,
+a rendition in the file's place,
+a host that only looks like the file host and others) and fails on a fault that is not found.
+A record that is not in order ends the script with what is wrong there, by name, also when it is handed the fetched files, which it then leaves alone.
+So do a record that is no record and a folder of fetched files that is not there.
+It starts the script by a path that has a link in it, where the script once did nothing and ended without a word, and holds it to checking there as well.
+It holds the script's readers to made-up pages and drawings:
+a picture's size from its own header,
+a page's words,
+the names of its licence boxes,
+its notices and the lines of its structured data,
+a page that writes its structured data in a way the reader does not know,
+which is named and not read as a page without the lines,
+and what an SVG holds that could run or fetch while it is drawn.
+With `FLAGS_FETCHED=<folder>` it runs the script on a folder that holds the fetched pages and files,
+which are not in the repository:
+every quoted word is looked up on its page,
+every box a page sets as a notice has to be quoted,
+and the two lines of the structured data have to be the page's.
+A test of its own is about the pictures, which are made again there; on a machine whose ImageMagick is not the one the record names it is skipped and says so.
+It runs the making with a folder of temporary files of its own and holds it to leaving nothing there, also no link of ImageMagick's.
+Which flags a build ships is not that test's: `test/languages.test.mjs` holds the folder to the list of languages and to the build.
 `test/i18n-markers.test.mjs` holds the language files to the symbols the site has pictures of (see "Internationalization").
 `test/languages.test.mjs` holds the list of languages (see "Internationalization"):
 the files to the list in both directions,
@@ -589,7 +655,8 @@ every language to saying whether it has shipped,
 a language that would be offered to having its sentence,
 today's state by name (English alone has shipped),
 and that every language has its flag,
-which the picker names by the language's code and every build ships.
+which the picker names by the language's code and every build ships,
+and that no build copies a flag of the folder whose language is not in the list.
 `test/translation-form.test.mjs` holds the form for a better translation to the address the site opens it with (see "The form for a better translation"):
 the form's fields,
 their kinds,
@@ -1807,6 +1874,30 @@ in a window from 850px wide;
 and what Analytics is told,
 which is nothing before an answer and after Decline and no language after Accept.
 `e2e/made-up-languages.ts` is how those two bring a list of languages the build does not have: it answers the request for the site's script with the script as it was built but for that list.
+`e2e/first-visit-off-list.spec.ts` holds a first visit that opens off the list (see "A first visit's language, and what is kept of a choice"),
+with a list of its own in which German has shipped,
+brought the same way,
+and a German browser:
+the daily puzzle,
+a bird's page,
+a bonus card's dialog and the rules question page in English,
+with no language file asked for;
+the list in German with its line when a card or the rules question page is closed and when the puzzle is left for it,
+with the language file asked for then;
+the puzzle after the list in German,
+with the birds that were guessed under their German names;
+a page loaded again off the list,
+which is English again;
+"English" and "Keep German" on the list that is seen after a card;
+a card's address with filters alone and with a search text;
+a choice that is kept and a language the address names on every kind of page;
+a language that is offered;
+the build as it is;
+the line and everything beside it taking their own presses with the question unanswered at three sizes,
+and the picker's button its own in the filters once they are open;
+and what Analytics is told,
+which is nothing before an answer and after Decline,
+and after Accept the language it was always told and no address with a language in it.
 `e2e/search-scripts.spec.ts` types what the cards print in Ukrainian and in Japanese and reads the three figures of the stats bar and the tiles:
 the first word of several Ukrainian names,
 the second word of one of them,
@@ -1819,6 +1910,19 @@ an English word,
 which lists the cards it listed before in their order,
 and a Cyrillic word on the English site,
 which lists nothing.
+`e2e/list-end.spec.ts` holds the list's end (see "One reducer does everything"):
+at 390px wide in windows 568,
+667,
+700 and 844px tall and at 1280x800 and 1280x600,
+each with the footer as it is and with the footer made 120px taller by a style of the test's own,
+for a visitor who has not answered the cookie question,
+one who declined and one who accepted,
+one scroll to the page's end brings 18 more cards and no more in the three seconds after them,
+the page stands where it stood with some of the new cards in the window,
+and a second scroll to the end brings the next 18;
+and for a search that finds one card and one that finds none,
+a scroll takes nothing and tells Analytics nothing,
+with the same scroll over the whole list as the control.
 `e2e/translated-rulings.spec.ts` holds a language's translated rulings (see "The translation memory, and the files built from it"),
 with a language that is made up,
 built by the repository's builder when the test runs and answered in the place of German's files:
@@ -2475,6 +2579,29 @@ Pagination is manual: `SLICE_WINDOW = 18`.
 Results are split into `displayedCards` (rendered) and `displayedCardsHidden` (rest);
 `ngx-infinite-scroll` in [src/app/display/display.component.ts](src/app/display/display.component.ts) dispatches `scroll` to move the next 18 across,
 and `scrollDisabled` flips true when the hidden list empties.
+**The list listens for a scroll only while it has cards it does not show.**
+`applySearch` sets `scrollDisabled` by the same rule as `scroll` does, so a result that fits the first page, an empty one among them, is not armed.
+`search` used to arm whatever it found, and the next scroll over a list with nothing to take was still told to Analytics as `Scroll cards`, which `onScroll` sends for every page the list takes.
+**One arrival at the page's end is one page of cards, in every window.**
+The library takes a page when it hears a scroll within its distance of the list's end,
+once for each height the list has had,
+and it hears a scroll the browser makes by itself like one a visitor makes.
+A browser holds a page still by the first thing in view when something above it changes its height (its scroll anchor), and the list's next cards are such a change for everything under the list.
+In a window no taller than the footer nothing but the footer is in view at the page's end.
+There the browser moved the page down with the footer when the cards came, to its end again, and the list went on by itself until it held every card.
+So nothing under the list is what the browser keeps its place by: `app-display ~ *` in `app.component.scss` is `overflow-anchor: none`.
+The page then stays where it stood when the cards come,
+as it does in a taller window,
+where the list's own box is in view and is the anchor (its tiles are no anchor, for a reload's sake: `display.component.scss`).
+The new cards are where the footer was and the footer is under them.
+In a window lower than the footer the first of the new cards begin above the window's top, by what the footer is taller than the window.
+**What it costs**: while nothing but the footer is in view and the page is not at its end, the page no longer follows a change of height above the footer.
+One such change was found: the cookie question leaving the search form when the footer's "Cookie settings" is pressed before the question is answered.
+The footer then goes up in the window by what the page lacked to its end, where it used to stay in its place.
+That is at most what the footer is taller than the window (100px where the page was 100px short of its end at 390×700).
+With the page at its end, or with part of the list in view, nothing differs, and a phone turned on its side ends where it ended.
+**Whatever the shell's template puts under the list is covered by that rule; a thing put under the list in another way needs the same.**
+`e2e/list-end.spec.ts` holds both points.
 
 Step 1 goes through a lazy wrapper.
 `birdCardsSearch`/`bonusCardsSearch` in [src/app/store/cards-search.ts](src/app/store/cards-search.ts) no longer return a FlexSearch index — they return an object with a `search` method that builds one on first use,
@@ -4080,6 +4207,10 @@ A visitor who does not read English finds the button in the open filters, as the
   The flag is `src/assets/icons/i18n/<code>.webp`, one for each language of the list.
   They are the pictures the language select showed: none was chosen or drawn anew.
   (The `.jpg` beside each is its master and is not shipped; see "The app serves WebP only".)
+  **No build ships a flag of the folder whose language is not in the list yet** (see "Flag pictures"):
+  `angular.json` leaves each such flag out of both of its copies of `src/assets`,
+  by a line of its own (`"icons/i18n/<code>.*"`),
+  so no visitor's worker fetches it.
   The picker draws the flag of the language in use on its button and each language's flag at the start of its row, before the language's own name.
   A flag is drawn 16px high, as the select's options drew it, whole in a box of 32 by 16px: the files are 80 or 81px high and 107 to 160px wide, so the flags are not of one shape.
   The `<img>` has its `width` and `height`, so the box is there before the picture and no row moves when it arrives.
@@ -4089,10 +4220,11 @@ A visitor who does not read English finds the button in the open filters, as the
   `ngsw-config.json` takes every `.webp` under `assets/icons/` into `first-screen-pictures`,
   so each visitor's worker fetches the twelve flags by itself with every version (6.9 kB together).
   `test/languages.test.mjs` holds every language of the list to its flag file,
-  the folder to holding no other flag,
   the picker's template to naming a flag by its language's code,
-  and `angular.json` to shipping the folder in every one of its copies of `src/assets`.
+  `angular.json` to shipping the flag of every language of the list in every one of its copies of `src/assets`,
+  and to leaving out of every one of them a flag of the folder that is no language's of the list.
   **A language that joins the list needs its flag**: the test fails until the file is there, and says its name.
+  Where the flag is in the folder already, the test fails until its two lines are out of `angular.json`, and names the language.
   A browser test that brings a made-up list answers the flags of its made-up languages with the build's flag of English (`e2e/made-up-languages.ts`).
 - **Analytics hears what it heard**: the language as `site_language`, for a visitor who accepted, as the select told it (`AnalyticsService.setLanguage`).
   The service is started with the language that is kept, or with English where none is, and is told again at a choice.
@@ -4147,6 +4279,32 @@ the browser's languages and the choice;
   a pick in this page view,
   or an address that named the language when the page opened.
   From 850px the list stays where it is when the line goes; below, the line is in the flow and the list moves up by it, as it does when the question is answered.
+- **A page view that opens off the list is English until the list is seen.**
+  The line and the picker stand in the list's form: the line under the search panel, and the picker among the filters, which a visitor opens for it (see "The language picker").
+  The daily puzzle is drawn in that form's place, and a card's page and the rules question page lie over it, so a page view that opens there has neither in reach.
+  Shown in the browser's language, a visitor who followed a link to a card or opened the puzzle had the site in a language they had not asked for, with no way to English on the page.
+  So where no choice is kept and the address names no language,
+  a page view that opens on a card's address,
+  on the rules question page or on the puzzle holds the browser's language back (`heldBack()` in `language-choice.ts`) and is English.
+  It asks for no language file.
+  **The list is seen when the router is at the list's own address and the list's form is on the page** (`seeList()` in `ViewAddressService`).
+  From then on the page view is as one that opened on the list: in the browser's language, with the line.
+  The form is told through `moved`, as it is told the view of a Back or Forward, and the language file is asked for then.
+  Coming from a card or from the rules question page that is when the router arrives at the list.
+  Coming from the puzzle the form is drawn after the router has arrived, so it is when the form begins to listen.
+  A page that is opened later in the same page view is in the browser's language:
+  a card from the list,
+  and the puzzle,
+  where the birds that were guessed stand under their names in that language from then on.
+  **Nothing is kept for it**: no cookie, no store and no mark in the history.
+  So a page that is loaded again off the list is a page view that opens off the list, and is English again until the list is seen once more.
+  "Keep German" and a pick in the picker are a choice, and once one is made the page view holds nothing back.
+  A choice that is kept and a language the address names are followed on every page, as they always were.
+  A pick that is made before the cookie question is answered is held by the address alone, and the puzzle's address carries nothing: the puzzle loaded again after such a pick is English.
+  A card's address with filters alone is English, and the list behind it is in the browser's language, with the filters, once the card is closed.
+  One with a search text is English on the list too, as a link with a text always was.
+  A card's address that names no card shows the list at that address: English, with the picker among its filters and no line, until the list's own address is opened.
+  A language that is offered was never shown by itself, on the list or off it, and nothing changed for it.
 - **A choice is a pick in the picker, "English", or "Keep German"**, and all three go through `ViewAddressService.choose()`.
   English is a choice like any other: before, no cookie meant English, and now no cookie means "never chose".
   Once the cookie question has an answer the choice is kept in the `language` cookie for 180 days.
@@ -9223,6 +9381,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
 `rulings/` (the official-rulings pipeline),
 `species/` (the species links),
 `images/` (card art),
+`flags/` (the flag pictures of the languages, each with where it is from),
 `plates/` (the historical plates pack),
 `ci/` (what a run of the workflow's browser tests took, from its log) — with Python deps in `scripts/requirements.txt` and an orientation map in [scripts/README.md](scripts/README.md).
 **None of it runs during a build or in CI** (the exceptions are data tests that run a script to hold it to something,
@@ -9236,6 +9395,9 @@ with `--check` and on copies in a temp folder,
 `pwa-icons.test.mjs` runs `images/pwa-icons.mjs`,
 which needs Node and nothing else,
 in memory,
+`flags.test.mjs` runs the check of `flags/flags.mjs`,
+which needs Node and nothing else,
+on the committed record and on changed copies in a temp folder,
 `slow-browser-tests.test.mjs` runs `ci/slow-browser-tests.mjs` on the log of a run that it makes up in a temp folder,
 `plates.test.mjs` and `plates-large.test.mjs` run `plates/import-plates.py`,
 plain Python with no package to install,
@@ -9435,6 +9597,64 @@ reads the logo's drawing,
 `logo.svg` beside it,
 and writes the installed app's icons into `src/assets/icons/pwa/` and the tab's icon,
 `src/favicon.ico` (see "The site's logo").
+
+### Flag pictures
+
+`src/assets/icons/i18n/` holds a flag for a language, two files a code, `<code>.webp` and `<code>.jpg`.
+The language picker draws the `.webp` of every language of the site's list, and a build ships those flags and no other (see "The language picker").
+Twelve of them are the pictures the language select showed, and no file of the repository says where they are from.
+The others are there for languages that are being added, and each came in with its source on record.
+**Until its language is in the list such a flag is copied by no build**:
+`angular.json` leaves its files out of both of its copies of `src/assets`,
+by a line of its own in each (`"icons/i18n/<code>.*"`),
+so no build holds it and no visitor's service worker fetches it.
+`test/languages.test.mjs` fails on a build that would copy it, and once the language is in the list it fails until the flag's two lines are taken out.
+No build copies a `.jpg`, and nothing of the site reads the `.jpg` of a flag: it is in the folder because the flags from before stand in both forms.
+`scripts/flags/flags.json` is the record:
+for each flag the country,
+the title and the address of the file's page on Wikimedia Commons,
+what that page states about the file's rights,
+quoted,
+the address of the file that was fetched,
+the time of each request,
+the size and the SHA-256 of what came,
+and the two pictures made of it.
+The twelve from before are listed there by their codes and nothing else is said of them.
+The test names those twelve and holds each of their files to being the file it was, so the list never grows.
+**A flag comes in only where its page states that the file is in the public domain or under CC0**: every licence box of the page is named so, and the entry quotes the page's words.
+An entry also quotes the two lines about rights of the page's part "Structured data", "copyright status" and "copyright license", which volunteers and programs fill in apart from the page's own text.
+**Serbia's page says "copyrighted" there**, as a second value beside "copyrighted, dedicated to the public domain by copyright holder", while its licence box and its licence line say public domain.
+The flag is in the folder with that on record: the check says it at every run, and the test names it, so that a second such page is looked at before its flag comes in.
+What a page says beside that about laws other than copyright (most say that the use of a flag is restricted in many countries, whatever its copyright) is quoted in the entry as well,
+under `also`,
+and keeps no flag out.
+A flag stands for a country and a language is not one,
+so which flag a language has is a choice:
+the flag of the country the language is named after,
+and Brazil's and Portugal's for the two kinds of Portuguese.
+The pictures are 80 px high and as wide as the fetched file's own proportions make that, with no border, no rounded corner, no shadow and nothing drawn on them.
+`node scripts/flags/flags.mjs make <folder>` makes them from the fetched files,
+which are SVGs,
+with ImageMagick,
+in the versions the record names:
+the file drawn large,
+on white,
+and averaged down,
+the `.webp` lossless and the `.jpg` at quality 95.
+No model draws or changes a pixel.
+`node scripts/flags/flags.mjs --check` holds the record to the files and needs Node and nothing else; `npm run test:data` runs it (`test/flags.test.mjs`).
+The script asks no server for anything,
+and the fetched pages and files are not in the repository;
+with a folder that holds them,
+`--check <folder>` looks every quoted word up on its page,
+holds the page's notices and the two lines of its structured data to the entry,
+names a page whose structured data its reader cannot read,
+and makes every picture again.
+The pictures are drawn in a scratch folder that the script makes among the temporary files and takes away again whatever stops it;
+ImageMagick is handed that folder as its own,
+because it leaves a link for every SVG it reads where it keeps its temporary files.
+**A flag file that is put into the folder needs its entry**, or the test fails, and so does another picture under the name of one of the twelve from before.
+[scripts/flags/README.md](scripts/flags/README.md) has the table of the flags, how to read an entry and how to add one.
 
 ### Bird art sent by players
 

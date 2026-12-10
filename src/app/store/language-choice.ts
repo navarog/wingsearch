@@ -1,3 +1,4 @@
+import type { PageKind } from '../count.service'
 import { DEFAULT_LANGUAGE, Language } from './languages'
 
 /**
@@ -14,6 +15,9 @@ import { DEFAULT_LANGUAGE, Language } from './languages'
  *   that says so and offers English. Any other language that has shipped is offered in one line
  *   while the page stays English. A language that is only listed is neither: it is in the picker,
  *   tagged "partly translated".
+ * - The line and the picker stand on the list: the line under the search panel, the picker among
+ *   the filters. A page view that opens anywhere else has neither in reach, so there the browser's
+ *   language is held back, and the page is English, until the list is seen (`heldBack`).
  */
 
 /** Whether the site shows a language by itself to a visitor whose browser asks for it. */
@@ -81,6 +85,28 @@ export const visitorOf = ({ list, browser, answered, stored }: {
     const offered = first && first.code !== DEFAULT_LANGUAGE && !shownByItself(first) ? first : null
     return { chosen, followed, offered, own: chosen || followed || DEFAULT_LANGUAGE }
 }
+
+/**
+ * Whether a page has the first visit's line and the picker in reach. Both stand in the list's form,
+ * the line under its search panel and the picker among its filters, so the list alone has: the
+ * daily puzzle is drawn in the form's place, and a card's page and the rules question page lie
+ * over it.
+ */
+export const hasLine = (page: PageKind): boolean => page === 'list'
+
+/**
+ * The language a page view holds back when it opens on `page`, or null where it holds none back.
+ *
+ * The site shows a browser's language by itself only where it can say so and offer the way out,
+ * which is on the list. A page view that opens on a card's own address, on the rules question page
+ * or on the daily puzzle would be in that language with no line and no picker to be found: a
+ * shared link to a card, or the puzzle with every bird under a name the player never asked for.
+ * So such a page view is English for a visitor who has not said which language they want (`said`:
+ * the address names one; a choice they keep counts by itself), and the language is shown, with
+ * its line, from the moment the list is seen in that page view (ViewAddressService).
+ */
+export const heldBack = ({ visitor, page, said }: { visitor: Visitor, page: PageKind, said: boolean }): string | null =>
+    hasLine(page) || said || visitor.chosen ? null : visitor.followed
 
 /** The one line of a first visit: which kind it is, and the language it is about. */
 export interface FirstVisit {
