@@ -425,7 +425,7 @@ const olderNameProblems = (id, plate, ofThePage, line, entries) => {
 const CUT_ON_7_DECEMBER = ['173', '326', '413', '418', '443', '445', '528', '546', '564', '599', '615', '634', '639', '642', '681', '690']
 // The files that came on 10 Dec 2026, with the ground of the two years and with the page that speaks as the holder of
 // its file: their pictures were cut on that day, and what the table has of them that is not of 4 Dec is of 9 and 10 Dec.
-const CUT_ON_10_DECEMBER = ['273', '448', '514', '706']
+const CUT_ON_10_DECEMBER = ['273', '448', '514', '641', '706']
 const nameProblems = (records, lines = decisions.species, entries = speciesEntries) => foundByName.flatMap(id => {
     const [plate, found] = [records[id], []]
     const ofThePage = (plate.read.name ?? []).filter(entry => entry.on === undefined && entry.in === undefined)
