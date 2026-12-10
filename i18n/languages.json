@@ -22,5 +22,6 @@
   { "code": "id", "name": "Indonesia", "english": "Indonesian", "dir": "ltr", "state": "listed" },
   { "code": "lv", "name": "latviešu", "english": "Latvian", "dir": "ltr", "state": "listed" },
   { "code": "nb", "name": "norsk bokmål", "english": "Norwegian Bokmål", "dir": "ltr", "state": "listed" },
-  { "code": "ro", "name": "română", "english": "Romanian", "dir": "ltr", "state": "listed" }
+  { "code": "ro", "name": "română", "english": "Romanian", "dir": "ltr", "state": "listed" },
+  { "code": "bg", "name": "български", "english": "Bulgarian", "dir": "ltr", "state": "listed" }
 ]

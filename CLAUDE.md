@@ -4448,6 +4448,17 @@ The other languages, in the order of the list:
   and the picker tags it as partly translated;
   its texts are a machine's but for the birds' names that are Wikidata's,
   and it has a rulings file.
+- Bulgarian (`bg`):
+  only listed,
+  because the list has no sentence that offers it,
+  so a browser that asks for it gets the English site and no line,
+  and the picker tags it as partly translated;
+  its texts are a machine's but for the birds' names that are Wikidata's,
+  and it has a rulings file.
+  It is held back as well:
+  the flavour texts of Purple Sunbird (card 468),
+  Taiwan Blue-Magpie (card 471),
+  Northern Pintail (card 486) and Garden Warbler (card 557) are cut at the lower edge of the card's tile on a phone.
 
 ### The note on a card's texts that are not printed
 

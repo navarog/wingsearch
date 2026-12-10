@@ -29,6 +29,7 @@ import RoJson from '../../assets/data/i18n/ro.json'
 import CsJson from '../../assets/data/i18n/cs.json'
 import HuJson from '../../assets/data/i18n/hu.json'
 import PtPtJson from '../../assets/data/i18n/pt-PT.json'
+import BgJson from '../../assets/data/i18n/bg.json'
 
 /**
  * The closest-rulings search, held to the questions in ruling-finder.fixture.json: 70 rules questions
@@ -535,6 +536,7 @@ describe('the rulings a rules question finds', () => {
             ['cs', CsJson, 284],
             ['hu', HuJson, 284],
             ['pt-PT', PtPtJson, 284],
+            ['bg', BgJson, 284],
         ]
         languages.forEach(([language, payload, sameByName]) => describe(`(${language})`, () => {
             const site = translate(payload, language)

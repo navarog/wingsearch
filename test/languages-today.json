@@ -30,6 +30,7 @@
     "id": { "firstVisit": "english", "machineTexts": true },
     "lv": { "firstVisit": "english", "machineTexts": true },
     "nb": { "firstVisit": "english", "machineTexts": true },
-    "ro": { "firstVisit": "english", "machineTexts": true }
+    "ro": { "firstVisit": "english", "machineTexts": true },
+    "bg": { "firstVisit": "english", "machineTexts": true, "heldBack": "the flavour texts of Purple Sunbird (card 468), Taiwan Blue-Magpie (card 471), Northern Pintail (card 486) and Garden Warbler (card 557) are cut at the lower edge of the card's tile on a phone" }
   }
 }

@@ -669,6 +669,8 @@ const NAMES_SHOWN_WHOLE = WORDED
 // window: the field then ends the name with an ellipsis, and the open list has it whole. Such a
 // language is named here and held to it, so that a shorter name takes it out of the list.
 const NAME_CUT: { [code: string]: number[] } = {
+  // "Исторически илюстрации"
+  bg: [1280, 390, 320],
 }
 // A language whose word on Reset is too long for Reset to end the field's line on a screen 320px
 // wide, while the Fan Art toggle is not drawn: Reset is then on a line of its own under the field,
