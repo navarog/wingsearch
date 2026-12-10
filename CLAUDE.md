@@ -4280,7 +4280,13 @@ The other languages, in the order of the list:
   its files hold a machine's texts beside the printed ones,
   and it has a rulings file.
   Its count of English card texts would make it shipped, and it is held back: the name of Tomtit (card 543) takes two lines over the card's native name and leaves the name plate.
-- Spanish (`es`): only listed, with the publisher of its printed edition recorded, so a browser that asks for it gets the English site and no line; its files hold what its workbook has and nothing else.
+- Spanish (`es`):
+  only listed,
+  with the publisher of its printed edition recorded,
+  so a browser that asks for it gets the English site and no line;
+  its files hold a machine's texts beside the printed ones,
+  and it has a rulings file.
+  Its count of English card texts would make it shipped, and it is held back: the flavour text of Purple Sunbird (card 468) is cut at the card's lower edge on the card's page.
 - French (`fr`): only listed, with the publisher of its printed edition recorded, so a browser that asks for it gets the English site and no line; its files hold what its workbook has and nothing else.
 - Japanese (`ja`):
   only listed,

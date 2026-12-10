@@ -10,7 +10,7 @@
   "languages": {
     "da": { "firstVisit": "english", "machineTexts": true, "heldBack": "the name of Tomtit (card 543) takes two lines over the card's native name and leaves the name plate" },
     "de": { "firstVisit": "english", "machineTexts": true, "heldBack": "the name of Variable Oystercatcher (card 544) takes two lines over the card's native name and leaves the name plate" },
-    "es": { "firstVisit": "english", "machineTexts": false },
+    "es": { "firstVisit": "english", "machineTexts": true, "heldBack": "the flavour text of Purple Sunbird (card 468) is cut at the card's lower edge on the card's page" },
     "fr": { "firstVisit": "english", "machineTexts": false },
     "ja": { "firstVisit": "english", "machineTexts": false },
     "lt": { "firstVisit": "english", "machineTexts": false },
