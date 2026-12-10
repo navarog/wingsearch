@@ -1,7 +1,7 @@
 import { HttpClient } from '@angular/common/http'
 import { Injectable, inject, signal, untracked } from '@angular/core'
 import { Store } from '@ngrx/store'
-import { AppState } from './store/app.interfaces'
+import { AppState, Writer } from './store/app.interfaces'
 
 /** A failed request for a rulings file is made again when a ruling is drawn this much later. */
 export const RETRY_AFTER = 10_000
@@ -103,6 +103,18 @@ export class RulingTexts {
   /** Whether `text(english)` is the English text. */
   inEnglish(english: string): boolean {
     return !this.translated('rulings', english)
+  }
+
+  /**
+   * Who wrote the translation that `text(english)` shows: a machine, or people, with their credit.
+   * Null where the file names nobody for it, and where the ruling is shown in English. No ruling is
+   * printed in another language, so a translation without a writer is one whose writer is not known.
+   */
+  writer(english: string): Writer | null {
+    const translation = this.translated('rulings', english)
+    if (typeof translation?.c === 'string' && translation.c)
+      return { by: 'people', credit: translation.c }
+    return translation?.m ? { by: 'machine' } : null
   }
 
   /**

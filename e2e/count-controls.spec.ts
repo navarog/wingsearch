@@ -4,7 +4,7 @@ import {
 } from './controls-walk'
 import { CONTROL_NAMES, COUNTER, Counted, VIEWS, VISITS, counted, kept, leave } from './count-stand-in'
 import { ZONE, answerOf, at, guess, guessBox, helpSheet, reveal } from './daily'
-import { test, expect, openFilters, searchBox, tiles } from './fixtures'
+import { test, expect, languagePanel, languageRow, openFilters, searchBox, tiles } from './fixtures'
 import { serveMadeUp } from './made-up-sightings'
 
 // The controls a visitor uses, as the count without cookies is told of them (src/app/count.service.ts,
@@ -366,9 +366,14 @@ test.describe('what is never in a name', () => {
     await expect(page.locator('mat-chip-row')).toHaveText(/Anatomist/)
     await page.getByRole('button', { name: 'Reset all filters', exact: true }).click()
 
-    // A language picked: German.
-    await page.getByRole('combobox', { name: 'Language' }).click()
-    await page.getByRole('option', { name: 'Deutsch' }).click()
+    // The language picker: the word typed into its search field, and a language picked, German.
+    await page.getByRole('button', { name: 'Language: English', exact: true }).click()
+    const languages = languagePanel(page).getByRole('searchbox', { name: 'Search languages' })
+    await languages.pressSequentially(WORD)
+    await expect(languagePanel(page).locator('.none')).toBeVisible()
+    await languages.fill('deu')
+    await languageRow(page, 'Deutsch').click()
+    await expect(languagePanel(page)).toHaveCount(0)
     await expect(page.locator('html')).toHaveAttribute('lang', 'de')
 
     // A card opened from its tile, by its German name, and a link in a ruling to another card.
@@ -598,9 +603,9 @@ test('twenty controls pressed in one moment: every name is sent, in the order of
       ['filter-wingspan', () => key(one('[role="slider"][aria-label="Smallest wingspan"]'), 39)],
       ['filter-food-cost', () => key(one('[role="slider"][aria-label="Lowest food cost"]'), 39)],
       ['filter-expansions', () => Array.from(document.querySelectorAll<HTMLElement>('mat-option.expansion-option')).pop().click()],
-      ['search-typed', () => one('mat-expansion-panel-header input').dispatchEvent(new InputEvent('input', { bubbles: true }))],
+      ['search-typed', () => one('mat-expansion-panel-header mat-form-field input').dispatchEvent(new InputEvent('input', { bubbles: true }))],
       ['filter-reset', () => one('button[aria-label="Reset all filters"]').click()],
-      ['language-opened', () => one('.language-select .mat-mdc-select-trigger').click()],
+      ['language-opened', () => one('app-language-picker .language-button').click()],
     ]
     const began = performance.now()
     for (const [name, go] of press) {

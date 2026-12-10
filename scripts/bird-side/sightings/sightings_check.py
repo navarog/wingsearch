@@ -121,9 +121,7 @@ def problems(site):
             index = None
         if index != data[INDEX]:
             bad.append('%s does not name exactly the birds that have a record' % INDEX)
-    first = records[0] if records else None
-    download = {key: first.get(key) for key in sightings_site.ONE_DOWNLOAD} if first else None
-    if listed.get('download') != download or listed.get('birds') != len(records):
+    if listed.get('download') != sightings_site.listed_download(records) or listed.get('birds') != len(records):
         bad.append('%s does not say the download and the number of birds that the records say' % MANIFEST)
     return bad, len(records)
 

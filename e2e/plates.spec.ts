@@ -3,7 +3,7 @@ import { join } from 'node:path'
 import { APIRequestContext, BrowserContext, Locator, Page } from '@playwright/test'
 import { DENSE_SCREEN } from '../src/app/page-plate/plate-frame'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
-import { test, expect, searchBox, tiles, birdCount, openFilters } from './fixtures'
+import { test, expect, searchBox, tiles, birdCount, openFilters, languageName, pickLanguage } from './fixtures'
 import { MADE_UP_CREDIT, MADE_UP_FACTS_CREDIT, MADE_UP_ID, flatPicture } from './made-up-plate.mjs'
 import { goOnTo, resizeTo, shows } from './open-page'
 import { watchThePage } from './page-watch'
@@ -276,8 +276,6 @@ function watch(context: BrowserContext) {
 const packSelect = (page: Page) => page.locator('.assetPack-select mat-select')
 /** The name of the chosen pack in the closed field. The field cuts a long name short on screen; its text is whole. */
 const packField = (page: Page) => page.locator('.assetPack-select .mat-mdc-select-value-text')
-/** The language the site is shown in, as the filter panel's language select names it. */
-const languageShown = (page: Page) => page.getByRole('combobox', { name: 'Language' }).locator('img')
 /** The dialog that opens when a pack other than the silhouettes is chosen. */
 const packDialog = (page: Page) => page.getByRole('dialog').filter({ hasText: 'You just selected a hidden asset pack!' })
 /** The list of every plate's credit. */
@@ -603,7 +601,7 @@ test('after a reload at the search for `images`, the field and the list name the
     await page.reload()
     await expect(searchBox(page)).toHaveValue('images')
     await openFilters(page)
-    await expect(languageShown(page)).toHaveAttribute('alt', 'Deutsch')
+    await expect(languageName(page)).toHaveText('Deutsch')
     await expect(packField(page)).toHaveText(words(PLATES_NAME))
     await packSelect(page).click()
     await expect(page.getByRole('option')).toHaveText(names)
@@ -614,10 +612,8 @@ test('the field and the list follow a change of language made in the same panel'
   const german = (await wordsOf(request, 'de'))(PLATES_NAME)
   expect(german, 'the German name of the plates').not.toBe(PLATES_NAME)
   const chooseLanguage = async (name: string) => {
-    await page.getByRole('combobox', { name: 'Language' }).click()
-    await page.getByRole('option', { name, exact: true }).click()
-    await expect(page.getByRole('option')).toHaveCount(0)
-    await expect(languageShown(page)).toHaveAttribute('alt', name)
+    await pickLanguage(page, name)
+    await expect(languageName(page)).toHaveText(name)
   }
   const namesInList = async () => {
     await packSelect(page).click()
@@ -664,7 +660,7 @@ for (const [width, height] of [[1280, 800], [390, 844], [320, 568]]) {
         await page.goto(`./?find=images${language === 'en' ? '' : `&lang=${language}`}`)
         await openFilters(page)
         await expect(packSelect(page)).toBeVisible()
-        if (language !== 'en') await expect(languageShown(page)).not.toHaveAttribute('alt', 'English')
+        if (language !== 'en') await expect(languageName(page)).not.toHaveText('English')
         await page.evaluate(() => document.fonts.ready)
       }
       /** The field as it is drawn now. */

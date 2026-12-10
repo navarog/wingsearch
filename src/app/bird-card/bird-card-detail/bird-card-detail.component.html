@@ -10,7 +10,8 @@
   <app-card-page-bar class="page-bar" [name]="data.card['Common name']" [named]="nameInBar()"
     [english]="englishOnly(data.card, 'Common name')" (left)="leave($event)"></app-card-page-bar>
 
-  <article class="sheet" [class.hummingbird]="hummingbird" [attr.aria-busy]="arriving() ? 'true' : null">
+  <article class="sheet" [class.hummingbird]="hummingbird" [attr.aria-busy]="arriving() ? 'true' : null"
+    [attr.data-names]="names() || null">
     <!-- The card as the app draws it. What stands under the picture is a line each, inside the card's
          wrapper: the links to the species, and room for more lines above them. The links' place is
          held until they are known, and for a card that was drawn before they were. -->
@@ -50,14 +51,26 @@
         </details>
         <app-pack-beak [card]="data.card"></app-pack-beak>
       }
+      <!-- A hummingbird's page has no texts beside its card but these, and the note on them ends them. -->
+      @if (hummingbird && hasNote) {
+        <ng-container [ngTemplateOutlet]="about"></ng-container>
+      }
     </div>
 
-    @if (data.card.Note) {
+    @if (data.card.Note || (hasNote && !hummingbird)) {
       <div class="how">
-        <div class="note">
-          <h2 appWords="Appendix entry"></h2>
-          <div [innerHTML]="data.card.Note | iconize | safe" appLinkWatcher [appEnglish]="englishOnly(data.card, 'Note')"></div>
-        </div>
+        @if (data.card.Note) {
+          <div class="note">
+            <h2 appWords="Appendix entry"></h2>
+            <div [innerHTML]="data.card.Note | iconize | safe" appLinkWatcher [appEnglish]="englishOnly(data.card, 'Note')"></div>
+          </div>
+        }
+        <!-- The last line of what the card says: the note on the texts that are not a printed
+             edition's. Its box opens downward from here, over what follows the card's texts and
+             over none of them. A card that is printed throughout has no such line. -->
+        @if (hasNote) {
+          <ng-container [ngTemplateOutlet]="about"></ng-container>
+        }
       </div>
     }
 
@@ -156,5 +169,16 @@
       }
       <app-ruling-note [ruling]="ruling"></app-ruling-note>
     </span>
+    <!-- Under a ruling that is shown in translation: the way to the English text, which is the official one. -->
+    @if (!rulingTexts.inEnglish(ruling.text)) {
+      <app-ruling-original [text]="ruling.text"></app-ruling-original>
+    }
   </div>
+</ng-template>
+
+<!-- The note on the card's texts that are not a printed edition's. It is handed the card as the
+     language has it, also while the page shows those texts in English. -->
+<ng-template #about>
+  <app-translation-note [card]="noted" [english]="showsEnglish" (englishChange)="showEnglish($event)"
+    (names)="names.set($event)"></app-translation-note>
 </ng-template>
