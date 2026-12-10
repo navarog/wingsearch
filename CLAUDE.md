@@ -593,7 +593,8 @@ the map and the picture;
 both forms to what GitHub documents of issue forms,
 to the label `bird page`,
 and every form but the "Bird art" form to not carrying the label `bird art`;
-both to saying what can be used in the words of the pages' rules,
+both to saying what can be used,
+and of the Cornell Lab's sites in the words of the pages' rules,
 what happens next and no more,
 to asking for the source of every fact with its kind,
 for the licence of a source of another kind and for what the credit of an old plate needs,
@@ -606,7 +607,11 @@ with nothing handed to Analytics;
 the page's template to the block's place and to handing the line to the frame of the part;
 every string of the two places to being a row of every language file;
 the pages written at build time to the app's link and words for every card without the part and to nothing for any other;
-and CONTRIBUTING.md and the forms to linking each other.
+CONTRIBUTING.md and the forms to linking each other;
+CONTRIBUTING.md to giving no share and no count of the birds that have the part,
+and to saying that some birds have it and some have none only while the data says so;
+the guides to naming only files the repository has where they speak of the forms;
+and this guide to saying which kind of source the forms take that the pages' rules do not know.
 `test/plate-boxes.test.mjs` holds the two files a card's page frames its plate with to the pictures (see "The page frames the bird" under "The historical plates"):
 it reads every picture of the pack again,
 from the file's own bytes,
@@ -4687,12 +4692,15 @@ a template or a language file.
   what it should say and where that is from.
 - **Both ask the same of sources, licences and pictures.**
   For a source that is neither Wikipedia, Wikidata nor a book in the public domain they ask for its licence as that page states it: public domain, CC0, CC BY, CC BY-SA or "I do not know".
-  Both say what can be used,
-  in the words of the pages' own rules (`scripts/bird-side/build/RULES-SECTIONS.md`):
+  Both say what can be used:
   free and open sources only,
   a fact in the sender's own words and never a copied sentence,
   a page under another licence named as a link and not copied,
   and nothing of the Cornell Lab's sites but links.
+  The last of these is in the words of the pages' own rules (`scripts/bird-side/RULES-SECTIONS.md`).
+  **The forms take one kind of source that those rules do not know**: another page that is in the public domain or under CC0, CC BY or CC BY-SA.
+  The rules say that a page rests on four kinds of source and on nothing else: an old book, Wikipedia, Wikidata and the game card.
+  So a fact that names such a page is material like any other, and becomes a line of a page only where one of the four has it, or once the rules know a fifth kind.
   An optional box takes an old plate or painting with what a credit needs:
   the picture's address,
   who painted it,

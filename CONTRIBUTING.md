@@ -50,7 +50,7 @@ The picture must show the bird of the card, be made by hand (drawn or painted, o
 
 ## Bird pages
 
-The page of some birds ends with a part about the bird itself, "The bird": what Wikipedia, Wikidata and old books say of it, each statement with its source ([scripts/bird-side](./scripts/bird-side/README.md)). Most birds have no such part yet.
+The page of some birds ends with a part about the bird itself, "The bird": what Wikipedia, Wikidata and old books say of it, each statement with its source ([scripts/bird-side](./scripts/bird-side/README.md)). Many birds have no such part yet.
 
 ### Proposing or correcting a bird's page
 

@@ -12,7 +12,11 @@
 //   correcting form's list of parts. A change of the format fails here until the forms follow.
 // - The label. Both forms carry "bird page". No form but the "Bird art" form carries "bird art":
 //   issues with that label are read as pictures.
-// - CONTRIBUTING.md, which links each form and which each form links.
+// - CONTRIBUTING.md, which links each form and which each form links, and which gives no share and
+//   no count of the birds that have the part: the next batch of pages would make it untrue.
+// - The guides (CLAUDE.md, e2e/README.md, CONTRIBUTING.md, scripts/README.md): where one speaks of
+//   the forms, every file it names is a file of the repository, and CLAUDE.md says which kind of
+//   source the forms take that the rules of a bird's page do not know.
 // - The language files: every string of the two links is a row of the `Other` sheet in every language.
 // - The pages written at build time (tools/card-pages), which say what the app says of a bird
 //   without the part, with the app's address.
@@ -421,4 +425,89 @@ test('CONTRIBUTING.md links each form, and each form links its section there', (
     assert.ok(linked, `${file} does not link CONTRIBUTING.md`)
     assert.ok(anchors.includes(linked), `${file} links #${linked}, and CONTRIBUTING.md has no such heading: ${anchors.join(', ')}`)
   }
+})
+
+// The guide gives no share and no count of the birds that have the part. Pages come in batches:
+// "Most birds have no such part yet" was true when it was written, with 193 of the 747 birds and
+// hummingbirds having the part, and untrue one batch later, with 392, and no text had changed. What the section does say of the birds, that some have the
+// part and that some have none, is held to the data.
+test('CONTRIBUTING.md gives no share and no count of the birds that have a page, and says what it says of them only while that is so', () => {
+  const guide = read('CONTRIBUTING.md')
+  const start = guide.indexOf('\n## Bird pages\n')
+  assert.ok(start >= 0, 'CONTRIBUTING.md has no section "Bird pages"')
+  const end = guide.indexOf('\n### ', start + 1)
+  const lead = guide.slice(start, end < 0 ? guide.length : end)
+  assert.match(lead, /"The bird"/, 'the section no longer begins with what the part is')
+  assert.doesNotMatch(lead, /\b(?:most|few|fewer|half|majority|minority|a third|a quarter|per ?cent)\b|%|\b\d[\d,.]*\s+(?:of\s+the\s+)?(?:birds?|cards?|hummingbirds?)\b/i,
+    'the section gives a share or a count of the birds that have the part, which the next batch of pages makes untrue')
+  const without = birds.filter(card => !withPart.has(card['Scientific name'])).length
+  const withIt = birds.length - without
+  if (/\bsome birds\b/i.test(lead)) assert.ok(withIt > 0, 'CONTRIBUTING.md says that some birds have the part "The bird", and none has')
+  if (/\bno such part\b|\bhave none\b/i.test(lead)) assert.ok(without > 0, 'CONTRIBUTING.md says that birds have no part "The bird" yet, and every bird has one')
+})
+
+// Where a guide speaks of the two forms, every file it names is a file of the repository. The
+// guide named the pages' rules in a folder they are not in, and nothing said so.
+const TOP_FOLDERS = ['.github', 'e2e', 'i18n', 'scripts', 'src', 'test', 'tools']
+
+// The files a text names. A name in backquotes counts from one of the repository's own folders on.
+// The target of a link counts from the guide's own folder on, unless it is an address or a place of
+// the same file. A name with a place in it (`<id>`, `*`, `${…}`) names no one file and is left out.
+function filesNamed(text, folder = '') {
+  const named = new Set()
+  for (const [, quoted] of text.matchAll(/`([^`\s]+)`/g)) {
+    const path = quoted.replace(/[.,;:]+$/, '')
+    if (path.includes('/') && TOP_FOLDERS.includes(path.split('/')[0])) named.add(path)
+  }
+  for (const [, target] of text.matchAll(/\]\(([^)\s]+)\)/g)) {
+    const path = target.replace(/#.*$/, '')
+    if (path && !/^[a-z][a-z0-9+.-]*:/i.test(path)) named.add(join(folder, path))
+  }
+  return [...named].filter(path => !/[<>*{}$]/.test(path))
+}
+
+// The guide's section about the forms: from its heading to the next heading of its level or above.
+function guideSection() {
+  const guide = read('CLAUDE.md')
+  const start = guide.indexOf('\n### A bird\'s page proposed by players\n')
+  assert.ok(start >= 0, 'CLAUDE.md has no section "A bird\'s page proposed by players"')
+  const end = guide.slice(start + 1).search(/\n#{1,3} /)
+  return guide.slice(start, end < 0 ? guide.length : start + 1 + end)
+}
+
+test('where a guide speaks of the two forms, every file it names is a file of the repository', () => {
+  const ABOUT_THE_FORMS = /bird-page-forms|bird-page(?:-correction)?\.yml/
+  const contributing = read('CONTRIBUTING.md')
+  const birdPages = contributing.slice(contributing.indexOf('\n## Bird pages\n')).split(/\n## /)[1] ?? ''
+  const named = [
+    ...filesNamed(guideSection()).map(path => ['CLAUDE.md', path]),
+    ...filesNamed(birdPages).map(path => ['CONTRIBUTING.md', path]),
+  ]
+  for (const guide of ['CLAUDE.md', 'e2e/README.md', 'CONTRIBUTING.md', 'scripts/README.md']) {
+    const lines = read(guide).split('\n').filter(line => ABOUT_THE_FORMS.test(line)).join('\n')
+    named.push(...filesNamed(lines, dirname(guide)).map(path => [guide, path]))
+  }
+  // The reading is not empty: these are named today, each by the guide that is said.
+  for (const [guide, path] of [
+    ['CLAUDE.md', '.github/ISSUE_TEMPLATE/'], ['CLAUDE.md', 'scripts/bird-side/build/page/sections.py'],
+    ['CLAUDE.md', 'scripts/bird-side/RULES-SECTIONS.md'], ['CLAUDE.md', 'scripts/bird-art/issue-form.mjs'],
+    ['CLAUDE.md', 'test/bird-page-forms.test.mjs'], ['CONTRIBUTING.md', 'scripts/bird-side/README.md'],
+    ['e2e/README.md', 'e2e/bird-page-forms.spec.ts'], ['scripts/README.md', 'scripts/bird-page-forms/'],
+  ]) {
+    assert.ok(named.some(([by, file]) => by === guide && file === path), `${guide} no longer names ${path} where it speaks of the forms, or this test no longer reads it`)
+  }
+  const missing = named.filter(([, path]) => !existsSync(join(root, path))).map(([guide, path]) => `${guide} names ${path}`)
+  assert.deepEqual([...new Set(missing)], [], 'a guide names a file the repository does not have')
+})
+
+// The forms take one kind of source that the rules of a bird's page do not know: another page under
+// a free licence. The guide says so, for whoever reads an issue, and has to stop saying it on the
+// day the rules know such a source.
+test('the guide says which kind of source the forms take that the rules of a bird\'s page do not know', () => {
+  for (const [file, read] of BOTH) assert.match(above(read), /or another page that is in the public domain or under CC0, CC BY or CC BY-SA/, file)
+  const four = /A page rests on four kinds of source and on nothing else\./.test(read('scripts/bird-side/RULES-SECTIONS.md'))
+  const says = /The forms take one kind of source that those rules do not know/.test(guideSection())
+  assert.equal(says, four, four
+    ? 'the rules of a bird\'s page know four kinds of source, the forms take a fifth, and CLAUDE.md does not say so'
+    : 'the rules of a bird\'s page no longer say that a page rests on four kinds of source: read them, and say in CLAUDE.md what the forms take beyond them now')
 })
