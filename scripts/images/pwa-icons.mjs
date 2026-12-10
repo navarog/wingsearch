@@ -27,8 +27,9 @@
 //   https://developer.chrome.com/docs/lighthouse/pwa/apple-touch-icon).
 //
 // It gives the same bytes on every machine: the drawing's numbers are whole, a pixel is tried at
-// points that are whole sixteenths of them, the sums are whole numbers, and the PNG is written
-// here, with a compression of its own that does not depend on the zlib a Node is built with.
+// the middles of the sixteenths of a unit of the drawing (odd thirty-seconds, which a machine
+// holds exactly), the sums are whole numbers, and the PNG is written here, with a compression of
+// its own that does not depend on the zlib a Node is built with.
 // test/pwa-icons.test.mjs holds the committed files to what this makes.
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
@@ -73,7 +74,7 @@ export function colour(text) {
 
 // ---- The drawing, read ----
 
-/** The drawing's side in its own units. A pixel is tried at whole sixteenths of a unit, which this number makes exact. */
+/** The drawing's side in its own units. A pixel is tried at the middle of each sixteenth of a unit, which this number makes exact. */
 const SIDE = 512
 /** What a shape of each kind may say. Anything else in the file stops the script: it draws no more than this. */
 const MAY_SAY = {

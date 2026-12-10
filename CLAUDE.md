@@ -5768,7 +5768,8 @@ Until then the logo was a black magnifying glass with a hummingbird on no ground
   It needs Node and nothing else.
   It gives the same bytes on every machine:
   the drawing's numbers are whole,
-  a pixel is tried at points that are whole sixteenths of them,
+  a pixel is tried at the middles of the sixteenths of a unit of the drawing,
+  which are odd thirty-seconds and numbers a machine holds exactly,
   the sums are whole numbers,
   and it writes the PNG and the `.ico` itself,
   with a compression of its own,
@@ -5892,6 +5893,17 @@ What is here follows the documents, and they leave open which colour a given lau
   The icons of the new logo have `-perch` in their names for that reason.
   The manifest itself is never renamed or moved, which the same page of web.dev warns against.
   A shortcut on an Android home screen and an app on an iPhone's Home Screen keep the icon they were added with: it has to be removed and added again (web.dev, Learn PWA, "Update").
+  **A new file name costs one load.**
+  A visitor whose service worker has the site gets the page and the manifest of the version before on the first load after the deploy, and the icons those name are no longer files of the site.
+  The worker keeps an icon only once a request for it has passed through it, so it asks the server, and the server answers 404.
+  The next load has the new page, the new manifest and the new icons.
+  So an install that is begun in that one load finds no icon, and a deploy that renames an icon is looked at in the load after it.
+  Measured on 10 Dec 2026 on a local server that answered with a build from before the new logo and then, at the same address, with one that has it, in the tests' browser and in the whole Chromium.
+  In the first load after the change each of the five addresses the old page and manifest name answered 404,
+  and the whole Chromium,
+  asked through its debugging interface,
+  handed back no icon and held `no-acceptable-icon` against installing.
+  In the load after it the five new icons answered 200 and it held nothing of the kind.
 - **The service worker fetches the manifest with every version and no icon by itself.**
   The manifest is a file of the `app` group.
   The icons are files of the lazy `assets` group: no page draws one, and a phone asks for them when the site is installed, with a connection.
