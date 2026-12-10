@@ -347,10 +347,11 @@ export class ViewAddressService {
 
   /**
    * The list is seen: the router is at the list's own address and the list's form is on the page,
-   * so the first visit's line and the picker are in reach. In a page view that held the browser's
-   * language back, that language is the visitor's own from here on, as it is in a page view that
-   * opens on the list. The form is told the view in it and shows it, language file and all, as it
-   * shows the view of a Back or Forward; the line follows once the page is in that language.
+   * so the first visit's line is in sight and the picker in reach, among the filters. In a page
+   * view that held the browser's language back, that language is the visitor's own from here on,
+   * as it is in a page view that opens on the list. The form is told the view in it and shows it,
+   * language file and all, as it shows the view of a Back or Forward; the line follows once the
+   * page is in that language.
    *
    * Asked when the router arrives somewhere and when the form begins to listen. Coming from a card
    * or from the rules question page the form is there and the first is the moment; coming from the

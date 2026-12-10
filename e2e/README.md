@@ -2171,7 +2171,7 @@ and after Accept no request holds a language,
 the tag hears of no change of the address and the title is the one title.
 
 [first-visit-off-list.spec.ts](first-visit-off-list.spec.ts) is about a first visit that does not start on the list.
-The line and the picker stand in the list's form, so a page view that opens anywhere else is English until the list is seen in it.
+The line stands under the list's search panel and the picker among the list's filters, so a page view that opens anywhere else is English until the list is seen in it.
 These tests bring a list of their own too, in which German has shipped and Arabic is offered, and a German browser.
 The daily puzzle, a bird's page, a bonus card's dialog and the rules question page are each English as a first visit, and ask for no language file.
 The tests wait until the network rests before they read a page's language: a language file that was on its way would otherwise still be on its way.
@@ -2183,6 +2183,11 @@ A card's address with filters alone is English and its list German with the filt
 A choice that is kept, German and English, and a language the address names are followed on the puzzle, a bird's page, a bonus card and the rules question page.
 A browser whose language is offered gets English off the list and the offer on it, and on the build as it is a German browser gets English everywhere.
 With the cookie question unanswered the line of a list that is seen after a card and everything beside it take their own presses at three sizes, a test a size.
+Each of those tests then opens the filters with `openFilters` and presses the picker's button there.
+A card's address that names a language is also opened with the question answered,
+in German and in English:
+the address then says the language only where it is not the visitor's own,
+and a rule that held a named language back would show there.
 Two tests walk such a visit with the stand-in for the tag:
 nothing reaches an analytics host before an answer and after Decline,
 and after Accept the tag is told English until "Keep German" is pressed and German after it,

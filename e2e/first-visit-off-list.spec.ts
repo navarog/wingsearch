@@ -3,17 +3,18 @@ import { join } from 'node:path'
 import { BrowserContext, Page } from '@playwright/test'
 import { events, heard, leave, visitor } from './analytics-stand-in'
 import { at, birdNamed, drawn, guess, guessBox, helpSheet, rows, wrongGuesses, ZONE } from './daily'
-import { test, expect, tiles, languageButton, languageName, pressesMissed } from './fixtures'
+import { test, expect, tiles, languageButton, languageName, openFilters, pressesMissed } from './fixtures'
 import { manyLanguages, withLanguages } from './made-up-languages'
 
 // A first visit that does not start on the list. The site shows a browser's language by itself
 // where the language has shipped with a printed edition behind it, and says so in one line with
-// the way to English. That line and the language picker stand in the list's form. The daily
-// puzzle is drawn in the form's place, and a card's page and the rules question page lie over it:
-// a page view that opens there has neither in reach. So such a page view is English, for a
-// visitor who keeps no choice at an address that names no language, and the browser's language is
-// shown, with its line, from the moment the list is seen in that page view. A choice that is kept
-// and a language the address names are followed on every page.
+// the way to English. That line stands under the search panel of the list's form, and the language
+// picker among that form's filters. The daily puzzle is drawn in the form's place, and a card's
+// page and the rules question page lie over it: a page view that opens there has neither in
+// reach. So such a page view is English, for a visitor who keeps no choice at an address that
+// names no language, and the browser's language is shown, with its line, from the moment the
+// list is seen in that page view. A choice that is kept and a language the address names are
+// followed on every page.
 //
 // Of the site's own languages none but English has shipped, so these tests show the build with a
 // list of their own (made-up-languages.ts): German shipped, which has an edition behind it, and
@@ -160,7 +161,7 @@ test.describe('a first visit that opens off the list, in a browser whose languag
 
       await expect(html(page)).toHaveAttribute('lang', 'en')
       expect(await shown(page, BIRD.path)).toBe(BIRD.english)
-      // The line is not on the page while the page is English, and the picker's button is under the card.
+      // The line is not on the page while the page is English, and the picker is among the list's filters, under the card.
       await expect(line(page)).toHaveCount(0)
       await expect(banner(page)).toHaveCount(answered ? 0 : 1)
 
@@ -486,8 +487,9 @@ for (const [width, height] of SIZES) {
     await expect(banner(page)).toBeVisible()
     await page.evaluate(() => document.fonts.ready)
 
-    const presses = await pressesMissed(page,
-      'app-first-visit .way, app-consent button, .list-links a, app-language-picker .language-button')
+    // (The language picker's button is not beside the line: it stands in the filters, and is
+    // pressed there at the end of this test.)
+    const presses = await pressesMissed(page, 'app-first-visit .way, app-consent button, .list-links a')
     expect(presses.tried).toBeGreaterThanOrEqual(3 * 5)
     expect(presses.missed).toEqual([])
 
@@ -511,6 +513,13 @@ for (const [width, height] of SIZES) {
     expect(boxes.line.right).toBeLessThanOrEqual(boxes.wide)
     expect(boxes.line.bottom, 'the line ends above the cards').toBeLessThanOrEqual(boxes.cards.top)
     expect(boxes.overflow).toBe(0)
+
+    // The picker is in reach on this list as on any: among the filters, once they are open.
+    await openFilters(page)
+    await expect(languageName(page)).toHaveText('Deutsch')
+    const picker = await pressesMissed(page, 'app-language-picker .language-button')
+    expect(picker.tried).toBe(3)
+    expect(picker.missed).toEqual([])
     await expect(banner(page)).toHaveCount(1)
   })
 }

@@ -1785,7 +1785,8 @@ a card's address with filters alone and with a search text;
 a choice that is kept and a language the address names on every kind of page;
 a language that is offered;
 the build as it is;
-the line and everything beside it taking their own presses with the question unanswered at three sizes;
+the line and everything beside it taking their own presses with the question unanswered at three sizes,
+and the picker's button its own in the filters once they are open;
 and what Analytics is told,
 which is nothing before an answer and after Decline,
 and after Accept the language it was always told and no address with a language in it.
@@ -4131,7 +4132,7 @@ the browser's languages and the choice;
   or an address that named the language when the page opened.
   From 850px the list stays where it is when the line goes; below, the line is in the flow and the list moves up by it, as it does when the question is answered.
 - **A page view that opens off the list is English until the list is seen.**
-  The line and the picker stand in the list's form.
+  The line and the picker stand in the list's form: the line under the search panel, and the picker among the filters, which a visitor opens for it (see "The language picker").
   The daily puzzle is drawn in that form's place, and a card's page and the rules question page lie over it, so a page view that opens there has neither in reach.
   Shown in the browser's language, a visitor who followed a link to a card or opened the puzzle had the site in a language they had not asked for, with no way to English on the page.
   So where no choice is kept and the address names no language,
@@ -4149,11 +4150,12 @@ the browser's languages and the choice;
   where the birds that were guessed stand under their names in that language from then on.
   **Nothing is kept for it**: no cookie, no store and no mark in the history.
   So a page that is loaded again off the list is a page view that opens off the list, and is English again until the list is seen once more.
-  "Keep German" and a pick in the picker are a choice, and a choice is followed on every page.
+  "Keep German" and a pick in the picker are a choice, and once one is made the page view holds nothing back.
   A choice that is kept and a language the address names are followed on every page, as they always were.
+  A pick that is made before the cookie question is answered is held by the address alone, and the puzzle's address carries nothing: the puzzle loaded again after such a pick is English.
   A card's address with filters alone is English, and the list behind it is in the browser's language, with the filters, once the card is closed.
   One with a search text is English on the list too, as a link with a text always was.
-  A card's address that names no card shows the list at that address: English, with the picker in reach and no line, until the list's own address is opened.
+  A card's address that names no card shows the list at that address: English, with the picker among its filters and no line, until the list's own address is opened.
   A language that is offered was never shown by itself, on the list or off it, and nothing changed for it.
 - **A choice is a pick in the picker, "English", or "Keep German"**, and all three go through `ViewAddressService.choose()`.
   English is a choice like any other: before, no cookie meant English, and now no cookie means "never chose".

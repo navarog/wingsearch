@@ -15,9 +15,9 @@ import { DEFAULT_LANGUAGE, Language } from './languages'
  *   that says so and offers English. Any other language that has shipped is offered in one line
  *   while the page stays English. A language that is only listed is neither: it is in the picker,
  *   tagged "partly translated".
- * - The line and the picker stand on the list. A page view that opens anywhere else has neither in
- *   reach, so there the browser's language is held back, and the page is English, until the list
- *   is seen (`heldBack`).
+ * - The line and the picker stand on the list: the line under the search panel, the picker among
+ *   the filters. A page view that opens anywhere else has neither in reach, so there the browser's
+ *   language is held back, and the page is English, until the list is seen (`heldBack`).
  */
 
 /** Whether the site shows a language by itself to a visitor whose browser asks for it. */
@@ -88,8 +88,9 @@ export const visitorOf = ({ list, browser, answered, stored }: {
 
 /**
  * Whether a page has the first visit's line and the picker in reach. Both stand in the list's form,
- * so the list alone has: the daily puzzle is drawn in the form's place, and a card's page and the
- * rules question page lie over it.
+ * the line under its search panel and the picker among its filters, so the list alone has: the
+ * daily puzzle is drawn in the form's place, and a card's page and the rules question page lie
+ * over it.
  */
 export const hasLine = (page: PageKind): boolean => page === 'list'
 
