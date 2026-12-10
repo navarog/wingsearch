@@ -1,0 +1,782 @@
+{
+  "about": "The flag pictures of src/assets/icons/i18n that came in with their source on record. Each is the national flag of the country its language is known by, made from a file of Wikimedia Commons whose page calls it public domain. scripts/flags/README.md says how to read an entry; scripts/flags/flags.mjs holds the entries to the files and makes the pictures.",
+  "height": 80,
+  "tool": "ImageMagick 6.9.13-60 Q16 x86_64, librsvg 2.59.2, libwebp 1.2.4, libjpeg-turbo 2.1.4",
+  "before": [
+    "da",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "ja",
+    "lt",
+    "nl",
+    "pl",
+    "pt",
+    "tr",
+    "uk"
+  ],
+  "flags": [
+    {
+      "code": "bg",
+      "country": "Bulgaria",
+      "page": {
+        "title": "File:Flag of Bulgaria.svg",
+        "address": "https://commons.wikimedia.org/wiki/File:Flag_of_Bulgaria.svg",
+        "fetched": "2026-12-10T16:05:04Z",
+        "bytes": 175446,
+        "sha256": "68559b2792b358a83740626725651b04bfb1e5597d047de208eac1c39786bc8e"
+      },
+      "rights": {
+        "named": [
+          "Public domain"
+        ],
+        "states": [
+          "This image of simple geometry is ineligible for copyright and therefore in the public domain, because it consists entirely of information that is common property and contains no original authorship."
+        ],
+        "also": [
+          "This image shows a flag, a coat of arms, a seal or some other official insignia. The use of such symbols is restricted in many countries. These restrictions are independent of the copyright status."
+        ],
+        "structured": {
+          "copyright status": [
+            "copyrighted, dedicated to the public domain by copyright holder",
+            "public domain"
+          ],
+          "copyright license": [
+            "released into the public domain by the copyright holder"
+          ]
+        }
+      },
+      "file": {
+        "address": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Flag_of_Bulgaria.svg",
+        "fetched": "2026-12-10T16:08:42Z",
+        "bytes": 288,
+        "sha256": "9c023198075538da242eeb7c16192d6aed8757e4e954ed974822c24637e4cc7f",
+        "width": 1000,
+        "height": 600
+      },
+      "pictures": {
+        "width": 133,
+        "height": 80,
+        "webp": {
+          "bytes": 72,
+          "sha256": "0dd2802cf500aff302fc6e97d474435628c8e5e1f8c2cfb4372ceb050d67992f"
+        },
+        "jpg": {
+          "bytes": 1089,
+          "sha256": "60abdaf6e533f7b9056d90986aa3f84c6986df47e60e848f3baf133563e18e41"
+        }
+      }
+    },
+    {
+      "code": "cs",
+      "country": "Czech Republic",
+      "page": {
+        "title": "File:Flag of the Czech Republic.svg",
+        "address": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Czech_Republic.svg",
+        "fetched": "2026-12-10T16:04:02Z",
+        "bytes": 198618,
+        "sha256": "bbb98d7dd64b905cd45f97d21b7ef575a6f6eb87d41939dfd509896ef245e1dc"
+      },
+      "rights": {
+        "named": [
+          "Public domain"
+        ],
+        "states": [
+          "According to the Czech Copyright Act, this work is in the public domain.",
+          "(Law No. 121/2000, Article 3, Section a)",
+          "“Protection pursuant to this Act shall not apply to",
+          "a state symbol and symbol of a regional self-governing unit,",
+          "Hence it is assumed that this work has been released into the public domain."
+        ],
+        "also": [
+          "However, in some instances the use of this work might be regulated by other laws.",
+          "This image contains a symbol prohibited by law in some nations, owing to it being a representation of communism, socialism, or a similar governmental structure; or of an associated political party/organization:"
+        ],
+        "structured": {
+          "copyright status": [
+            "copyrighted, dedicated to the public domain by copyright holder"
+          ],
+          "copyright license": [
+            "released into the public domain by the copyright holder"
+          ]
+        }
+      },
+      "file": {
+        "address": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Flag_of_the_Czech_Republic.svg",
+        "fetched": "2026-12-10T16:09:48Z",
+        "bytes": 275,
+        "sha256": "b68e2109de7e1ead469214b96e3c9ee8b69a7e6e4e6ac1096998500ab7b02d1c",
+        "width": 900,
+        "height": 600
+      },
+      "pictures": {
+        "width": 120,
+        "height": 80,
+        "webp": {
+          "bytes": 206,
+          "sha256": "0212e074de57f5bcf4fad2394352c8cd2ed64f7226e81d948110d93eccb05c0b"
+        },
+        "jpg": {
+          "bytes": 2054,
+          "sha256": "3fe7f4a61389f7c6d2f27019df8fc583c2fba7430fb3828a188ef3bdff1f0dac"
+        }
+      }
+    },
+    {
+      "code": "el",
+      "country": "Greece",
+      "page": {
+        "title": "File:Flag of Greece.svg",
+        "address": "https://commons.wikimedia.org/wiki/File:Flag_of_Greece.svg",
+        "fetched": "2026-12-10T16:05:09Z",
+        "bytes": 173389,
+        "sha256": "c15fc134bf8cf65b43806bcfb244a33b64f6fde22088c45fd1efdd545789de47"
+      },
+      "rights": {
+        "named": [
+          "Public domain"
+        ],
+        "states": [
+          "This work is ineligible for copyright and therefore in the public domain because it consists entirely of information that is common property and contains no original authorship."
+        ],
+        "also": [
+          "This image shows a flag, a coat of arms, a seal or some other official insignia. The use of such symbols is restricted in many countries. These restrictions are independent of the copyright status."
+        ],
+        "structured": {
+          "copyright status": [
+            "public domain"
+          ],
+          "copyright license": []
+        }
+      },
+      "file": {
+        "address": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Flag_of_Greece.svg",
+        "fetched": "2026-12-10T16:08:57Z",
+        "bytes": 284,
+        "sha256": "d65b82614f0cd167a767abfda1abc1ef99e87ef48e5755f3d33e4526e3cad365",
+        "width": 600,
+        "height": 400
+      },
+      "pictures": {
+        "width": 120,
+        "height": 80,
+        "webp": {
+          "bytes": 180,
+          "sha256": "329aea1cf7287c6c0caf7499af7f58519031f44d65fc7b1f18501d0a72a47c78"
+        },
+        "jpg": {
+          "bytes": 3897,
+          "sha256": "2d5deef9e01abc708b050f7f74022cdf50c396df0a02f00a2e50b3aa044adb9c"
+        }
+      }
+    },
+    {
+      "code": "et",
+      "country": "Estonia",
+      "page": {
+        "title": "File:Flag of Estonia.svg",
+        "address": "https://commons.wikimedia.org/wiki/File:Flag_of_Estonia.svg",
+        "fetched": "2026-12-10T16:01:40Z",
+        "bytes": 170618,
+        "sha256": "456b59c122e6167f16a3a64e56aea0887ac31b5a195e0e4120f69f93af0a3853"
+      },
+      "rights": {
+        "named": [
+          "Public domain"
+        ],
+        "states": [
+          "This image of a flag is ineligible for copyright and therefore in the public domain, because it consists entirely of information that is common property and contains no original authorship.",
+          "According to the Republic of Estonia Copyright Act (passed on November 11, 1992; consolidated text May 2006):",
+          "§ 5. Results of intellectual activities to which this Act does not apply",
+          "5) official symbols of the state and insignia of organisations (flags, coats of arms, orders, medals, badges, etc.);",
+          "Hence it is assumed that this image has been released into the public domain."
+        ],
+        "also": [
+          "However, in some instances the use of this image might be regulated by other laws.",
+          "This image shows a flag, a coat of arms, a seal or some other official insignia. The use of such symbols is restricted in many countries. These restrictions are independent of the copyright status."
+        ],
+        "structured": {
+          "copyright status": [],
+          "copyright license": []
+        }
+      },
+      "file": {
+        "address": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Flag_of_Estonia.svg",
+        "fetched": "2026-12-10T16:08:47Z",
+        "bytes": 183,
+        "sha256": "2ec2c11b0dc6c410a21bb1275930ee5403ffde4084b6733a3847a7027290119d",
+        "width": 990,
+        "height": 630
+      },
+      "pictures": {
+        "width": 126,
+        "height": 80,
+        "webp": {
+          "bytes": 62,
+          "sha256": "77a97190fedcf9f54dac945363816f53d6edd72f08f9e238e402e29053ee8829"
+        },
+        "jpg": {
+          "bytes": 909,
+          "sha256": "0ed39d735e35c2b5cfaa8c3aafcf1c33033e72eb2f0ce57d2e627ad21381b3e4"
+        }
+      }
+    },
+    {
+      "code": "fi",
+      "country": "Finland",
+      "page": {
+        "title": "File:Flag of Finland.svg",
+        "address": "https://commons.wikimedia.org/wiki/File:Flag_of_Finland.svg",
+        "fetched": "2026-12-10T16:04:07Z",
+        "bytes": 168449,
+        "sha256": "bb66699c4e1f9a1ef0efa3d9935363b3682700952ba094d86334479e5760558e"
+      },
+      "rights": {
+        "named": [
+          "Public domain"
+        ],
+        "states": [
+          "This image of simple geometry is ineligible for copyright and therefore in the public domain, because it consists entirely of information that is common property and contains no original authorship.",
+          "This file is in the public domain in Finland because it is a part of a decision or a statement issued by a public authority or other public body in Finland and is not an independent work. Section 9 of the Finnish Copyright Act specifies that no copyright exists in such material."
+        ],
+        "also": [
+          "This image shows a flag, a coat of arms, a seal or some other official insignia. The use of such symbols is restricted in many countries. These restrictions are independent of the copyright status."
+        ],
+        "structured": {
+          "copyright status": [
+            "public domain"
+          ],
+          "copyright license": []
+        }
+      },
+      "file": {
+        "address": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Flag_of_Finland.svg",
+        "fetched": "2026-12-10T16:08:52Z",
+        "bytes": 241,
+        "sha256": "644a2d69b1a97f4e71b4a8341916a321ef9b2666774d3e12a7c0d95f56e7f2b3",
+        "width": 1800,
+        "height": 1100
+      },
+      "pictures": {
+        "width": 131,
+        "height": 80,
+        "webp": {
+          "bytes": 106,
+          "sha256": "8a4029a1a0f6e75171074ba9e38cacaf4e08e76cb7f606e1247842856f80bfb9"
+        },
+        "jpg": {
+          "bytes": 1862,
+          "sha256": "61c6b8273e85b7ee4cb122d741ce841fd1813cb5a2c1289a5aa10c91893ab2ab"
+        }
+      }
+    },
+    {
+      "code": "hu",
+      "country": "Hungary",
+      "page": {
+        "title": "File:Flag of Hungary.svg",
+        "address": "https://commons.wikimedia.org/wiki/File:Flag_of_Hungary.svg",
+        "fetched": "2026-12-10T16:04:12Z",
+        "bytes": 199247,
+        "sha256": "0d14bfb34be3532b6285b010f3c3adef72337cd48c1f9599dff74126217675ee"
+      },
+      "rights": {
+        "named": [
+          "Public domain"
+        ],
+        "states": [
+          "This file depicts the official coat of arms or flag of a Hungarian municipality. According to 1.§ (4) of the Hungarian copyright law (1999./LXXVI.), copyright protection does not cover \"legal provisions, other means of state direction, court and other official resolutions, announcements and documents issued by an authority or other official organ, as well as standards made obligatory by law and other similar regulations.\"",
+          "Official coat of arms and flags, being defined in such a regulation, are thus in the public domain in Hungary, and also in the US, according to § 313.6(C)(2) Compendium of U.S. Copyright Office Practices, 3rd ed. 2014 (Compendium (Third)):",
+          "This work is ineligible for copyright and therefore in the public domain because it consists entirely of information that is common property and contains no original authorship."
+        ],
+        "also": [
+          "Note: The usage of coats of arms and flags is governed by legal restrictions, independent of the copyright status of the depiction shown here.",
+          "This image shows a flag, a coat of arms, a seal or some other official insignia. The use of such symbols is restricted in many countries. These restrictions are independent of the copyright status."
+        ],
+        "structured": {
+          "copyright status": [
+            "public domain"
+          ],
+          "copyright license": []
+        }
+      },
+      "file": {
+        "address": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Flag_of_Hungary.svg",
+        "fetched": "2026-12-10T16:09:02Z",
+        "bytes": 197,
+        "sha256": "2e52f26ef457b26f2b9c7716ba3e0b86ddbcd952052e04da38123a2c2ffbd870",
+        "width": 1200,
+        "height": 600
+      },
+      "pictures": {
+        "width": 160,
+        "height": 80,
+        "webp": {
+          "bytes": 76,
+          "sha256": "cc3d164133eb39a8ad4d5aeba5ee45cfc489acbee96a13628778d4bc06168a28"
+        },
+        "jpg": {
+          "bytes": 1149,
+          "sha256": "7f5a110f5c127f3eff4da47b1722e879ad55f0db4c4b616c97ef54487548a885"
+        }
+      }
+    },
+    {
+      "code": "id",
+      "country": "Indonesia",
+      "page": {
+        "title": "File:Flag of Indonesia.svg",
+        "address": "https://commons.wikimedia.org/wiki/File:Flag_of_Indonesia.svg",
+        "fetched": "2026-12-10T16:04:17Z",
+        "bytes": 159084,
+        "sha256": "8c811fd495ed4579569f596b649ccef53bb82a1564165744c29558e9aef19a99"
+      },
+      "rights": {
+        "named": [
+          "Public domain"
+        ],
+        "states": [
+          "This image of simple geometry is ineligible for copyright and therefore in the public domain, because it consists entirely of information that is common property and contains no original authorship.",
+          "This file is in the public domain in Indonesia because its copyright has expired, according to Articles 30 and 31 of the Indonesia Copyright Law No 19, 2002."
+        ],
+        "also": [
+          "This image shows a flag, a coat of arms, a seal or some other official insignia. The use of such symbols is restricted in many countries. These restrictions are independent of the copyright status."
+        ],
+        "structured": {
+          "copyright status": [
+            "public domain"
+          ],
+          "copyright license": []
+        }
+      },
+      "file": {
+        "address": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Flag_of_Indonesia.svg",
+        "fetched": "2026-12-10T16:09:07Z",
+        "bytes": 148,
+        "sha256": "2ab57d2d418baba7b0ff55729435d0c780ca52a98b754f92d44e96cd1399dae5",
+        "width": 900,
+        "height": 600
+      },
+      "pictures": {
+        "width": 120,
+        "height": 80,
+        "webp": {
+          "bytes": 46,
+          "sha256": "085a4c84517d72f76f60643ef7bb862a06025387c9bb3777b1ee4f7707971a5d"
+        },
+        "jpg": {
+          "bytes": 406,
+          "sha256": "673e846850ddb3891a3b0229ff805dcb696bb49bdb21afb0fb643fd8ce6e3f32"
+        }
+      }
+    },
+    {
+      "code": "it",
+      "country": "Italy",
+      "page": {
+        "title": "File:Flag of Italy.svg",
+        "address": "https://commons.wikimedia.org/wiki/File:Flag_of_Italy.svg",
+        "fetched": "2026-12-10T16:04:23Z",
+        "bytes": 162099,
+        "sha256": "cad4389fa4147b85ca280231e56ff1c9a51700de91c9953b9f475650c4db4ff2"
+      },
+      "rights": {
+        "named": [
+          "Public domain"
+        ],
+        "states": [
+          "This image of simple geometry is ineligible for copyright and therefore in the public domain, because it consists entirely of information that is common property and contains no original authorship."
+        ],
+        "also": [
+          "This image shows a flag, a coat of arms, a seal or some other official insignia. The use of such symbols is restricted in many countries. These restrictions are independent of the copyright status."
+        ],
+        "structured": {
+          "copyright status": [
+            "public domain"
+          ],
+          "copyright license": []
+        }
+      },
+      "file": {
+        "address": "https://upload.wikimedia.org/wikipedia/commons/0/03/Flag_of_Italy.svg",
+        "fetched": "2026-12-10T16:09:12Z",
+        "bytes": 273,
+        "sha256": "c939e50605c5a08df1aaf19818f74d2919a9d3c3b7aa7cd90520b8bfc9c5dddc",
+        "width": 1500,
+        "height": 1000
+      },
+      "pictures": {
+        "width": 120,
+        "height": 80,
+        "webp": {
+          "bytes": 64,
+          "sha256": "655e661a5adf54f7de1cf2bc300bd3a53b5bf7d9ee02b13f4c044b14f26c8d49"
+        },
+        "jpg": {
+          "bytes": 510,
+          "sha256": "572037f674b876fe54ba18110a0a584666e6c01a82b7e9e94e6647e19145dce7"
+        }
+      }
+    },
+    {
+      "code": "lv",
+      "country": "Latvia",
+      "page": {
+        "title": "File:Flag of Latvia.svg",
+        "address": "https://commons.wikimedia.org/wiki/File:Flag_of_Latvia.svg",
+        "fetched": "2026-12-10T16:04:28Z",
+        "bytes": 168776,
+        "sha256": "be714d58ba08726baa4b026ec97300f6c436933879d8fa512a9a6907ea63a022"
+      },
+      "rights": {
+        "named": [
+          "Public domain"
+        ],
+        "states": [
+          "Public domain",
+          "Copyright Law of the Republic of Latvia: of April 6, 2000",
+          "Section 6. Non-Protected Works",
+          "The following shall not be protected by copyright:",
+          "State approved, as well as internationally recognised official symbols and signs (flags, Coats of Arms, anthems, and awards), the use of which is subject to specific regulatory enactments;"
+        ],
+        "also": [
+          "This image shows a flag, a coat of arms, a seal or some other official insignia. The use of such symbols is restricted in many countries. These restrictions are independent of the copyright status."
+        ],
+        "structured": {
+          "copyright status": [
+            "copyrighted, dedicated to the public domain by copyright holder"
+          ],
+          "copyright license": [
+            "released into the public domain by the copyright holder"
+          ]
+        }
+      },
+      "file": {
+        "address": "https://upload.wikimedia.org/wikipedia/commons/8/84/Flag_of_Latvia.svg",
+        "fetched": "2026-12-10T16:09:17Z",
+        "bytes": 161,
+        "sha256": "cf4a4e4291180ebb8c4af4970a3f74a6bd9693eed357c032be210c8d36f94b7b",
+        "width": 1200,
+        "height": 600
+      },
+      "pictures": {
+        "width": 160,
+        "height": 80,
+        "webp": {
+          "bytes": 50,
+          "sha256": "6f10ab3ad16b311ee584c7d42b4c4df66da934185baca24831b224c2f3cdc47f"
+        },
+        "jpg": {
+          "bytes": 446,
+          "sha256": "ccdfc437261fe7ceb88e3e89642a7c2cc8738b9ac18d61bf1662a73b9e3f7e29"
+        }
+      }
+    },
+    {
+      "code": "nb",
+      "country": "Norway",
+      "page": {
+        "title": "File:Flag of Norway.svg",
+        "address": "https://commons.wikimedia.org/wiki/File:Flag_of_Norway.svg",
+        "fetched": "2026-12-10T16:04:33Z",
+        "bytes": 175890,
+        "sha256": "a4ec91ba2689bb3dea38c8972fce59058cb7edb968342b5f4d61e89a32005ea0"
+      },
+      "rights": {
+        "named": [
+          "Public domain"
+        ],
+        "states": [
+          "This image of simple geometry is ineligible for copyright and therefore in the public domain, because it consists entirely of information that is common property and contains no original authorship."
+        ],
+        "also": [
+          "This image shows a flag, a coat of arms, a seal or some other official insignia. The use of such symbols is restricted in many countries. These restrictions are independent of the copyright status."
+        ],
+        "structured": {
+          "copyright status": [
+            "public domain"
+          ],
+          "copyright license": []
+        }
+      },
+      "file": {
+        "address": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Flag_of_Norway.svg",
+        "fetched": "2026-12-10T16:09:22Z",
+        "bytes": 319,
+        "sha256": "be906b906b9063a909154d9bae757ef6aa5927c67f678200d4e846101b1adc09",
+        "width": 22,
+        "height": 16
+      },
+      "pictures": {
+        "width": 110,
+        "height": 80,
+        "webp": {
+          "bytes": 88,
+          "sha256": "c7f14fd29e2a2896faff70b62fcd0a57cb56985dac824318c5c7f6f578fd25ae"
+        },
+        "jpg": {
+          "bytes": 3070,
+          "sha256": "ddf70cd62ed57deab2311ef0b08378cc2665663bb3d332f90ce0747494353f82"
+        }
+      }
+    },
+    {
+      "code": "pt-BR",
+      "country": "Brazil",
+      "page": {
+        "title": "File:Flag of Brazil.svg",
+        "address": "https://commons.wikimedia.org/wiki/File:Flag_of_Brazil.svg",
+        "fetched": "2026-12-10T16:04:38Z",
+        "bytes": 165183,
+        "sha256": "09b05578e30220cc6f2a9f2c1cfc10377907d17482440ca76563fd505bf5d56e"
+      },
+      "rights": {
+        "named": [
+          "Public domain"
+        ],
+        "states": [
+          "This work is in the public domain in Brazil for one of the following reasons:",
+          "It is a work published or commissioned by a Brazilian government (federal, state, or municipal) prior to 1983. (Law 3071/1916, art. 662; Law 5988/1973, art. 46; Law 9610/1998, art. 115)",
+          "It is the text of a treaty, convention, law, decree, regulation, judicial decision, or other official enactment. (Law 9610/1998, art. 8)",
+          "It is a work whose authors' rights belong to the Brazilian government (federal, state, or municipal), for which the economic rights shall be protected for a period of 70 years from the first of January of the year following that of their disclosure or that of the author's demise, whichever is later."
+        ],
+        "also": [
+          "This image shows a flag, a coat of arms, a seal or some other official insignia. The use of such symbols is restricted in many countries. These restrictions are independent of the copyright status."
+        ],
+        "structured": {
+          "copyright status": [
+            "public domain"
+          ],
+          "copyright license": []
+        }
+      },
+      "file": {
+        "address": "https://upload.wikimedia.org/wikipedia/commons/0/05/Flag_of_Brazil.svg",
+        "fetched": "2026-12-10T16:08:37Z",
+        "bytes": 4243,
+        "sha256": "041479c6a955990d32c8e45b7283afcd62eacc3592eba9bbf0162299ad77ff01",
+        "width": 1000,
+        "height": 700
+      },
+      "pictures": {
+        "width": 114,
+        "height": 80,
+        "webp": {
+          "bytes": 1826,
+          "sha256": "8782e0c84ac984cec31f0ffeee2ffc54cffafcedcb4b25451a86eee10eaffc03"
+        },
+        "jpg": {
+          "bytes": 5550,
+          "sha256": "ec3c8f41e1acdded535a7b4e65601fd2b9230908b7b1555576826766c7109f57"
+        }
+      }
+    },
+    {
+      "code": "pt-PT",
+      "country": "Portugal",
+      "page": {
+        "title": "File:Flag of Portugal.svg",
+        "address": "https://commons.wikimedia.org/wiki/File:Flag_of_Portugal.svg",
+        "fetched": "2026-12-10T16:04:43Z",
+        "bytes": 167203,
+        "sha256": "35bc792845d74d743a7c0dac0c9f05a8d82bd78e1feca912b50170897ebc8a1e"
+      },
+      "rights": {
+        "named": [
+          "Public domain",
+          "PDM"
+        ],
+        "states": [
+          "The original of this vector set was contracted by the Portuguese Presidential Office in June 2004 to Vítor Luís Rodrigues and António Martins-Tuválkin expressly to be released in public domain.",
+          "The author died in 1929, so this work is in the public domain in its country of origin and other countries and areas where the copyright term is the author's life plus 95 years or fewer.",
+          "This work is in the public domain in the United States because it was published (or registered with the U.S. Copyright Office) before January 1, 1931.",
+          "This file has been identified as being free of known restrictions under copyright law, including all related and neighboring rights.",
+          "This file is in the public domain in most EU countries (including Germany, Austria, Sweden, Spain, the Netherlands, Poland and Greece) because it has been published in the Official Journal of the European Union."
+        ],
+        "also": [
+          "This image shows a flag, a coat of arms, a seal or some other official insignia. The use of such symbols is restricted in many countries. These restrictions are independent of the copyright status."
+        ],
+        "structured": {
+          "copyright status": [
+            "public domain"
+          ],
+          "copyright license": []
+        }
+      },
+      "file": {
+        "address": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Flag_of_Portugal.svg",
+        "fetched": "2026-12-10T16:09:27Z",
+        "bytes": 13091,
+        "sha256": "20ddeda8a3c2960f6d8d7cf88cec827aad537143431a0828e789f55d0cd923ce",
+        "width": 600,
+        "height": 400
+      },
+      "pictures": {
+        "width": 120,
+        "height": 80,
+        "webp": {
+          "bytes": 2424,
+          "sha256": "a878688f42fbe68d83ba2539a1d7a026978c43dbb3314d1449f01c1499fe547d"
+        },
+        "jpg": {
+          "bytes": 4026,
+          "sha256": "3c559f5f9d88fbd13fd6f9454e3af6cd241ee36694698e8a2623c8fc094504d2"
+        }
+      }
+    },
+    {
+      "code": "ro",
+      "country": "Romania",
+      "page": {
+        "title": "File:Flag of Romania.svg",
+        "address": "https://commons.wikimedia.org/wiki/File:Flag_of_Romania.svg",
+        "fetched": "2026-12-10T16:04:59Z",
+        "bytes": 180235,
+        "sha256": "9ec3a6c487b51d4791b64b4feafb85a18c69c405ce3346a24127e81ea77fa9e5"
+      },
+      "rights": {
+        "named": [
+          "Public domain"
+        ],
+        "states": [
+          "This image of simple geometry is ineligible for copyright and therefore in the public domain, because it consists entirely of information that is common property and contains no original authorship.",
+          "According to the Romanian Law on Copyright and Neighboring Rights Law no. 8/1996 of March 14, 1996 with further amendments, last updated on May 1st, 2022, Title 1 Part 1 Chapter 3 Article 9 the following documents shall not benefit from the legal protection accorded to copyright:",
+          "(c) official symbols of the State, public authorities and organizations, such as armorial bearings, seals, flags, emblems, shields, badges and medals;",
+          "Therefore this image is assumed to be in the public domain worldwide, although some of the above categories may be subject to usage restrictions within Romania."
+        ],
+        "also": [
+          "This image shows a flag, a coat of arms, a seal or some other official insignia. The use of such symbols is restricted in many countries. These restrictions are independent of the copyright status."
+        ],
+        "structured": {
+          "copyright status": [
+            "public domain"
+          ],
+          "copyright license": []
+        }
+      },
+      "file": {
+        "address": "https://upload.wikimedia.org/wikipedia/commons/7/73/Flag_of_Romania.svg",
+        "fetched": "2026-12-10T16:09:32Z",
+        "bytes": 297,
+        "sha256": "57e1c4d27feec8e7a459e2dc522b9e6ec3eec996d9504733a9a17d9b4fce3026",
+        "width": 600,
+        "height": 400
+      },
+      "pictures": {
+        "width": 120,
+        "height": 80,
+        "webp": {
+          "bytes": 66,
+          "sha256": "787e6a009e4713287df484fe95ec6cdfcf9677a46b9df3c676b3b88b9120e11f"
+        },
+        "jpg": {
+          "bytes": 521,
+          "sha256": "9407cf5ed6b05386a8806ad11d806026e67b7dd4c557a43d7ea22e9b5c564517"
+        }
+      }
+    },
+    {
+      "code": "sr",
+      "country": "Serbia",
+      "page": {
+        "title": "File:Flag of Serbia.svg",
+        "address": "https://commons.wikimedia.org/wiki/File:Flag_of_Serbia.svg",
+        "fetched": "2026-12-10T16:04:48Z",
+        "bytes": 170367,
+        "sha256": "177432d5233f30fa8c5f38ef8d11743c2bdbc21344c97fb2c2e44889f7431430"
+      },
+      "rights": {
+        "named": [
+          "Public domain"
+        ],
+        "states": [
+          "This work is in the public domain because according to the Copyright Law of Serbia (details), \"Work is not copyrighted if the work is:",
+          "Official materials of state bodies and bodies performing public functions;"
+        ],
+        "also": [
+          "A source should be included so that the status can be verified.",
+          "This image shows a flag, a coat of arms, a seal or some other official insignia. The use of such symbols is restricted in many countries. These restrictions are independent of the copyright status."
+        ],
+        "structured": {
+          "copyright status": [
+            "copyrighted, dedicated to the public domain by copyright holder",
+            "copyrighted"
+          ],
+          "copyright license": [
+            "released into the public domain by the copyright holder"
+          ]
+        }
+      },
+      "file": {
+        "address": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Flag_of_Serbia.svg",
+        "fetched": "2026-12-10T16:09:37Z",
+        "bytes": 37943,
+        "sha256": "e0a8bff6ee5445d6676a788c3761b412275688196abdd4bd149d74d6c723040c",
+        "width": 1350,
+        "height": 900
+      },
+      "pictures": {
+        "width": 120,
+        "height": 80,
+        "webp": {
+          "bytes": 3180,
+          "sha256": "27a686fb08c91a89223bf29644883e01bfaeee199599bbe0d9f212212f552386"
+        },
+        "jpg": {
+          "bytes": 4416,
+          "sha256": "f08f53a3aedf0bc070d32515f0da6759b67c061da95dd261c08a8394b03d192b"
+        }
+      }
+    },
+    {
+      "code": "sv",
+      "country": "Sweden",
+      "page": {
+        "title": "File:Flag of Sweden.svg",
+        "address": "https://commons.wikimedia.org/wiki/File:Flag_of_Sweden.svg",
+        "fetched": "2026-12-10T16:04:54Z",
+        "bytes": 157267,
+        "sha256": "bf79ef97bec7eeb96480d57418935804ce3ebb455c05958664333348c13ef92f"
+      },
+      "rights": {
+        "named": [
+          "Public domain"
+        ],
+        "states": [
+          "This image of simple geometry is ineligible for copyright and therefore in the public domain, because it consists entirely of information that is common property and contains no original authorship."
+        ],
+        "also": [
+          "This flag is regulated by Swedish Law, Act 1970:498, which states that \"in commercial activities, the coats of arms, the flag or other official insignia of Sweden may not be used in a trademark or other insignia for products or services without proper authorization. This includes any mark or text referring to the Swedish government which thus can give the commercial mark a sign of official endorsement. This includes municipal coats of arms which are registered.\"",
+          "This image shows a flag, a coat of arms, a seal or some other official insignia. The use of such symbols is restricted in many countries. These restrictions are independent of the copyright status."
+        ],
+        "structured": {
+          "copyright status": [
+            "public domain"
+          ],
+          "copyright license": []
+        }
+      },
+      "file": {
+        "address": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Flag_of_Sweden.svg",
+        "fetched": "2026-12-10T16:09:42Z",
+        "bytes": 193,
+        "sha256": "350fa9d5023de2ed2fd7fd0f9d0de04e25551d6154aab859949bb7c81543f10b",
+        "width": 1600,
+        "height": 1000
+      },
+      "pictures": {
+        "width": 128,
+        "height": 80,
+        "webp": {
+          "bytes": 58,
+          "sha256": "14df70318174675cd042c8b40685bb27e79025541eff75806975a98335551c20"
+        },
+        "jpg": {
+          "bytes": 485,
+          "sha256": "d0dfc63cdc94e620db9b679d64feb09066cfa2fdb30ee8f7084c35a90b702bae"
+        }
+      }
+    }
+  ]
+}
