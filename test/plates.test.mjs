@@ -3178,7 +3178,9 @@ test('what the list of all credits says about the pack is true of it', () => {
 // under the plates' own. So a sentence that only the listed files are under such a licence, or that
 // nothing else of the site is, is untrue of this site. The three texts that speak of it (the third
 // paragraph of the list of credits, the head of the list beside the pictures, the front README's
-// "License") say that nothing else changes licence, and no more.
+// "License") say that nothing else changes licence, and no more. Two comments speak of it as well, the
+// import's own description and the head of the build's test of the list: nobody is shown them, and they
+// are held to the same.
 test('no text says that nothing else of the site is under a ShareAlike licence: it says that nothing else changes licence', () => {
     const said = {
         'the third paragraph of the list of credits (scripts/plates/strings.json)': strings.filter(string => /ShareAlike licence, this site offers/.test(string)).join(' '),
@@ -3187,11 +3189,23 @@ test('no text says that nothing else of the site is under a ShareAlike licence: 
         'the head of the list of ShareAlike files (share-alike.txt)': readFileSync(join(packDir, SHARE_ALIKE_LIST), 'utf8').split('\nWritten by')[0],
         'the front README, "License"': read('README.md').split(/^## License$/m)[1]?.split(/\n\n/).find(part => part.includes(SHARE_ALIKE_LIST)) ?? '',
     }
-    // The words that claim more: "only these files are under ...", "nothing else ... is under ...".
-    const more = /\b[Oo]nly (?:these|those|the) (?:image )?files\b[^.]*\b(?:is|are) under\b|\bnothing else\b[^.]*\b(?:is|are) under\b/
+    // The words that claim more: "only these files are under ...", "only such a file is", "nothing else ... is under ...",
+    // at the start of a sentence too.
+    const more = /\b[Oo]nly (?:these|those|the) (?:image )?files\b[^.]*\b(?:is|are) under\b|\b[Oo]nly such (?:a file|files) (?:is|are)\b|\b[Nn]othing else\b[^.]*\b(?:is|are) under\b/
     for (const [where, words] of Object.entries(said)) {
         const flat = words.replace(/\s+/g, ' ')
         assert.match(flat, /nothing else of the site(?: or of (?:its|this) repository)? changes licence with/, `${where} does not say that nothing else changes licence`)
+        assert.doesNotMatch(flat, more, `${where} says that nothing else of the site is under such a licence`)
+    }
+    // The two comments, each as one run of words without the marks of a comment.
+    const comments = {
+        'the import\'s own description (scripts/plates/import-plates.py)': read('scripts/plates/import-plates.py').split('"""')[1] ?? '',
+        'the head of the build\'s test of the list (tools/card-pages/share-alike.test.mjs)':
+            read('tools/card-pages/share-alike.test.mjs').split(/^import /m)[0].replace(/^\/\/ ?/gm, ''),
+    }
+    for (const [where, words] of Object.entries(comments)) {
+        const flat = words.replace(/\s+/g, ' ')
+        assert.match(flat, /[Nn]othing else of the site changes licence with/, `${where} does not say that nothing else changes licence`)
         assert.doesNotMatch(flat, more, `${where} says that nothing else of the site is under such a licence`)
     }
     // Why: what else of the site is under one. If the birds' pages ever hold no such block, this test's
