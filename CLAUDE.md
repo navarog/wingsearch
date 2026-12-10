@@ -4328,7 +4328,13 @@ The other languages, in the order of the list:
   and it is held back:
   the flavour text of Eurasian Kestrel (card 384) is cut at the card's lower edge on the card's page,
   and the name of Variable Oystercatcher (card 544) takes two lines over the card's native name and leaves the name plate.
-- Polish (`pl`): only listed, with the publisher of its printed edition recorded, so a browser that asks for it gets the English site and no line; its files hold what its workbook has and nothing else.
+- Polish (`pl`):
+  only listed,
+  with the publisher of its printed edition recorded,
+  so a browser that asks for it gets the English site and no line;
+  its files hold a machine's texts beside the printed ones,
+  and it has a rulings file.
+  Its count of English card texts would make it shipped, and it is held back: the name of Red-Crowned Parakeet (card 536) takes two lines over the card's native name and leaves the name plate.
 - Brazilian Portuguese (`pt-BR`, which was `pt` while the site had one Portuguese):
   shipped,
   with no printed edition and no reader recorded,

@@ -586,6 +586,9 @@ describe('the text search in every script', () => {
             nl: {
                 dobbelstenen: 'more cards: a translation run gave the language a name or a text for them',
             },
+            pl: {
+                Złotogłowy: 'more cards: a translation run gave the language a name or a text for them',
+            },
         }
         const languages: { [language: string]: { kind: string, query: string, ids: number[] }[] } = Controls.languages
 

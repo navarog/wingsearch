@@ -15,7 +15,7 @@
     "ja": { "firstVisit": "english", "machineTexts": false },
     "lt": { "firstVisit": "english", "machineTexts": true, "heldBack": "the names of Fernbird (card 525), New Zealand Dabchick (card 529), New Zealand Falcon (card 531), New Zealand Scaup (card 533), Paradise Shelduck (card 535), Red-Crowned Parakeet (card 536) and Shore Plover (card 538) take two lines over the cards' native names and leave their name plates" },
     "nl": { "firstVisit": "english", "machineTexts": true, "heldBack": "the flavour text of Eurasian Kestrel (card 384) is cut at the card's lower edge on the card's page, and the name of Variable Oystercatcher (card 544) takes two lines over the card's native name and leaves the name plate" },
-    "pl": { "firstVisit": "english", "machineTexts": false },
+    "pl": { "firstVisit": "english", "machineTexts": true, "heldBack": "the name of Red-Crowned Parakeet (card 536) takes two lines over the card's native name and leaves the name plate" },
     "pt-BR": { "firstVisit": "offered", "machineTexts": true },
     "tr": { "firstVisit": "shown", "machineTexts": true },
     "uk": { "firstVisit": "english", "machineTexts": false },
