@@ -359,6 +359,12 @@ which leaves Birdle for a card's address whose page is counted by its kind and n
 at Back and Forward too,
 and a card opened from the list after it,
 which is counted by its number again;
+a name of the row of the part about the bird,
+opened in a tab of its own from a guessed bird's card,
+which is a page load of the bird's own address that was loaded from Birdle:
+its page is counted by its kind and never by its number,
+also when the tab is loaded again,
+and a card opened from the tab's list after it is counted by its number;
 and fifty cards opened in five seconds,
 with never more than four requests in a second,
 every fixed name sent,

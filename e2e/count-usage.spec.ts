@@ -24,9 +24,9 @@ import { test, expect, openFilters, pickLanguage, searchBox, tiles } from './fix
 // name; a sample of the bonus cards and of the cards of each kind by their numbers (every card's
 // name is made and sent in count.service.spec.ts); every section of the part about the bird;
 // what a typed search came to; every language; that a card opened over Birdle tells nothing, and
-// that a card reached from Birdle by a link in such a card is counted by its kind and never by
-// its number; and that fifty cards in a hurry leave four requests a second, with the cards' own
-// names giving way.
+// that a card reached from Birdle by a link in such a card, in the same tab or in a tab of its
+// own, is counted by its kind and never by its number; and that fifty cards in a hurry leave four
+// requests a second, with the cards' own names giving way.
 // count-controls.spec.ts holds the controls' fixed names and what is never in a name.
 
 const visit = `${VISITS} p=/`
@@ -516,6 +516,8 @@ test.describe('Birdle', () => {
   const WRONG = wrongGuessThat(bird => linked(bird as Row))
   /** A bird to guess wrong whose own page has a ruling that links to the bird itself: 162 birds have one. */
   const ITSELF = wrongGuessThat(bird => ((bird as Row).rulings ?? []).some(ruling => ruling.text.includes(`applink="/card/${(bird as Row).id}"`)))
+  /** A bird to guess wrong whose page ends with the part about the bird, whose row of names are links to the card's own address. */
+  const WITH_PART = wrongGuessThat(bird => cardOf((bird as Row).id).part)
 
   test('a game played to its end, with the card of a guessed bird and the card of the reveal opened: Birdle\'s line and the game\'s names as they were, and no card', async ({ browser, baseURL }) => {
     const told = await counted(browser, baseURL, { more: ZONE })
@@ -607,6 +609,60 @@ test.describe('Birdle', () => {
       await leave(told)
     })
   }
+
+  // A card that is open over Birdle holds links to the card's own address as well: the names of
+  // the row of the part about the bird, for a reader who opens one in a tab of its own. That tab
+  // is a page load of the guessed bird's own address. The page it was loaded from is Birdle, so
+  // its card is counted by its kind too, and is still when the tab is loaded again.
+  test('a name of the row of the part about the bird, opened in a tab of its own from a guessed bird\'s card, is a page load of the bird\'s own address: counted by its kind and never by its number', async ({ browser, baseURL }) => {
+    const told = await counted(browser, baseURL, { more: ZONE })
+    const { page } = told
+    const guessed = birdNamed(WITH_PART)
+    const led = cardOf(guessed.id)
+    const visits = () => told.arrived.filter(address => new URL(address).searchParams.get('p') === '/').length
+    await openDaily(page)
+    await guess(page, WITH_PART)
+    await rows(page).getByRole('button', { name: `Open the card of ${WITH_PART}`, exact: true }).click()
+    await expect(cardPage(page).locator('h1')).toHaveText(WITH_PART)
+    await expect(cardPage(page).locator('.card-page')).not.toHaveClass(/arriving/)
+
+    const name = cardPage(page).locator('app-bird-side nav.sx-jump a').nth(1)
+    await expect(name).toHaveAttribute('href', new RegExp(`card/${guessed.id}#`))
+    const [tab] = await Promise.all([told.context.waitForEvent('page'), name.click({ modifiers: ['ControlOrMeta'] })])
+    tab.on('pageerror', error => told.errors.push(error.message))
+    await expect(tab).toHaveURL(new RegExp(`/card/${guessed.id}#`))
+    await expect(tab.locator('.card-page-panel h1')).toHaveText(WITH_PART)
+    expect(await tab.evaluate(() => new URL(document.referrer).pathname), 'the page the tab was loaded from').toMatch(/\/birdle$/)
+    // The tab's page load: the visit, the kind of its page, whether it has the part, the language. No number.
+    const byKind = sorted(['language-shown-en', ...pageOf(led).filter(said => said !== own(led))])
+    await expect.poll(visits, soon).toBe(2)
+    await expect.poll(() => sinceVisit(told), soon).toEqual(byKind)
+    // The press on the name is counted in the puzzle's tab, as on any card's page: the row's name and the section, nothing of the bird.
+    expect(told.controls()).toEqual(['bird-part-jump'])
+    expect(told.members()).toHaveLength(1)
+
+    // Loaded again, the tab is still a page that was loaded from Birdle.
+    await tab.reload()
+    await expect(tab.locator('.card-page-panel h1')).toHaveText(WITH_PART)
+    await expect.poll(visits, soon).toBe(3)
+    await expect.poll(() => sinceVisit(told), soon).toEqual(byKind)
+    await tab.waitForTimeout(1500)
+    expect(sinceVisit(told)).toEqual(byKind)
+    expect(told.cards()).toEqual([])
+    for (const count of told.counts) {
+      expect(decodeURIComponent(count.url).toLowerCase(), count.url).not.toContain(WITH_PART.toLowerCase())
+      expect(count.fields.p.replace(/^birdle-try-1-/, ''), `${count.fields.p}: a digit but the number of a guess`).not.toMatch(/[0-9]/)
+    }
+
+    // From the list a card is counted by its number again: the tab's card is left for the list, and a tile is pressed.
+    await tab.locator('.card-page-panel').getByRole('button', { name: 'Close', exact: true }).click()
+    await expect(tiles(tab)).toHaveCount(18)
+    await tiles(tab).first().click()
+    await expect(tab).toHaveURL(/\/card\/\d+$/)
+    await expect.poll(told.cards, soon).toEqual([own(cardAt(tab))])
+    expectOnlyNames(told)
+    await leave(told)
+  })
 })
 
 // The counter takes four requests a second from one browser. Fifty cards opened in five seconds

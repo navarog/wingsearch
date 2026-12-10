@@ -191,7 +191,8 @@ enum Turn { Pressed, Drawn, Which, Shown }
  * it solved the puzzle and how a game ended otherwise, of a control its name, one of the list's,
  * and with it a value of the site's data, which is sent only if the data has it. Of the
  * page's own address it reads the host name and the origin, to tell the published site from a
- * build somewhere else, and of the page the visitor came from it keeps the host. It sets no
+ * build somewhere else, and of the page the visitor came from it keeps the host, and reads
+ * whether it was this site's Birdle, which it neither keeps nor sends. It sets no
  * cookie and writes nothing in the browser, and the
  * request is made so that the browser sends no cookie with it, keeps none from the answer, and
  * names no page in a `Referer` header. What the browser adds by itself is the internet address
@@ -235,8 +236,11 @@ export class CountService {
   private counted = new Set<string>()
   /** What the router is at, and the code of the words the site is shown in: each is told when it is known and the page has been seen. */
   private at: { kind: PageKind, card?: number, own: boolean } | null = null
-  /** The router has been at Birdle and at nothing but cards since: such a card is of the game, and is not counted by its number. */
-  private fromPuzzle = false
+  /**
+   * The router has been at Birdle and at nothing but cards since: such a card is of the game, and
+   * is not counted by its number. So is the card of a page that was loaded from Birdle.
+   */
+  private fromPuzzle = this.cameFromPuzzle()
   private words: string | null = null
 
   /**
@@ -371,6 +375,11 @@ export class CountService {
    * and for every card gone on to from there, until the router is at the list or at the rules
    * question page. Nothing is kept for it but this one flag in memory, so a page that is loaded
    * again at such a card's address is a page load of a card's address like any other.
+   *
+   * A card that is open over the puzzle also holds links to the card's own address, the names of
+   * the row of the part about the bird, for a reader who opens one in a tab of its own. That tab
+   * is a page load of a card's address, and the page it came from is Birdle (`cameFromPuzzle`):
+   * its card is counted by its kind as well, also when the tab is loaded again.
    */
   drawn(kind: PageKind, card?: number) {
     // An address that names no card shows the list, and is the list here too.
@@ -478,6 +487,22 @@ export class CountService {
     if (first === SITE)
       return ''
     return SITES.includes(first) ? `${from.origin}/${first}/` : from.origin
+  }
+
+  /**
+   * The page this one was loaded from is this site's Birdle: a link of a card that is open over
+   * the puzzle, opened in a tab of its own. Read from the path of the referring page, of which
+   * nothing is kept or sent but this yes or no.
+   */
+  private cameFromPuzzle(): boolean {
+    const { document, location } = this.window
+    try {
+      const from = new URL(document.referrer)
+      const [, site, page] = from.pathname.split('/')
+      return from.origin === location.origin && site === SITE && `/${page}` === PUZZLE_PATH
+    } catch {
+      return false
+    }
   }
 
   /** Sends a request in its turn, and says whether it will be sent: not from another host or a frame, and not behind too many others. */

@@ -1470,13 +1470,42 @@ describe('CountService', () => {
       }
     })
 
-    it('counts a card that a page load opened by its number, whatever the page before that load was', () => {
-      const { count, sent, pass } = browse()
-      count.visit('card')
-      count.drawn('card', A.birdWithPart)
-      pass(2000)
+    it('counts a card that a page load opened by its number, whatever the page before that load was but Birdle', () => {
+      const befores = ['', 'https://www.example.com/wingsearch/birdle', 'https://navarog.github.io/wingsearch/',
+        `https://navarog.github.io/wingsearch/card/${A.birdWithPart}`, 'https://navarog.github.io/wingsearch/rulings',
+        'https://navarog.github.io/wyrmsearch/birdle', 'https://navarog.github.io/birdle', 'https://navarog.github.io/wingsearch/birdles']
+      for (const referrer of befores) {
+        const { count, sent, pass } = browse({ referrer, address: `https://navarog.github.io/wingsearch/card/${A.birdWithPart}` })
+        count.visit('card')
+        count.drawn('card', A.birdWithPart)
+        pass(2000)
 
-      expect(names(sent)).toEqual(['/', 'view-card-bird', 'view-bird-part', `view-card-bird-${A.birdWithPart}`])
+        expect(names(sent)).withContext(referrer).toEqual(['/', 'view-card-bird', 'view-bird-part', `view-card-bird-${A.birdWithPart}`])
+      }
+    })
+
+    it('counts a card that a page load opened from Birdle by its kind, never by its number: a link of a card over it, in a new tab', () => {
+      const befores = ['https://navarog.github.io/wingsearch/birdle', 'https://navarog.github.io/wingsearch/birdle?lang=de',
+        'https://navarog.github.io/wingsearch/birdle/', 'https://navarog.github.io/wingsearch/birdle#top']
+      for (const referrer of befores) {
+        const { count, sent, pass } = browse({ referrer, address: `https://navarog.github.io/wingsearch/card/${A.birdWithPart}` })
+        count.visit('card')
+        count.drawn('card', A.birdWithPart)
+        pass(2000)
+        // A card gone on to from there is of the game too.
+        count.drawn('card', A.bonus)
+        pass(2000)
+
+        expect(names(sent)).withContext(referrer).toEqual(['/', 'view-card-bird', 'view-bird-part', 'view-card-bonus'])
+        // The site the visitor came from is this site itself, which is nothing, as before.
+        expect(sent[0].fields).withContext(referrer).toEqual({ p: '/' })
+
+        // Once the router has been at the list, a card is the visitor's own choice of the list again.
+        count.drawn('list')
+        count.drawn('card', A.birdWithPart)
+        pass(4000)
+        expect(names(sent).slice(4)).withContext(referrer).toEqual(['view-list', `view-card-bird-${A.birdWithPart}`])
+      }
     })
 
     it('is not counted before the page has been seen, and then for what is drawn at that moment', () => {

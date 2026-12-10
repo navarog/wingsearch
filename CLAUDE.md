@@ -198,7 +198,7 @@ a screen that is drawn,
 by its fixed name,
 without a press and before no page was seen,
 a card's page by the card's number,
-and by its kind alone where the router came to it from Birdle,
+and by its kind alone where the router came to it from Birdle or its page was loaded from Birdle,
 until the router has been at the list or at the rules question page,
 the language by the site's code,
 after the visit and last of a page load,
@@ -1834,6 +1834,9 @@ a ruling's link in a guessed bird's card,
 to the guessed bird itself and to another card,
 whose page is counted by its kind and never by its number,
 with a card from the list counted by its number again after it;
+a name of the row of the part about the bird that is opened in a tab of its own from a guessed bird's card,
+whose page is counted by its kind as well,
+also when the tab is loaded again;
 and fifty cards opened in five seconds,
 which leave four requests a second with every fixed name sent and the cards' own names giving way.
 `e2e/count-names.ts` reads the lists of the fixed names from the service's own file and each family's members from the site's data, so no browser test writes either a second time.
@@ -6372,6 +6375,7 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   Of the page the visitor came from it keeps the host (`https://www.example.com`),
   nothing where that is this site itself,
   and the plain address of a sister site on the same host (`https://navarog.github.io/wyrmsearch/`).
+  It also reads whether that page was this site's Birdle, which it neither keeps nor sends: a card of a page that was loaded from Birdle is not counted by its number (below).
   It sets no cookie and writes to no store.
   `count.service.spec.ts` hands it a stand-in browser that writes down every property the service reads and everything it touches,
   and `e2e/count.spec.ts` puts a made-up word wherever a visitor's words can stand (`find`,
@@ -6584,8 +6588,17 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   until the router is at the list or at the rules question page (`fromPuzzle` in the service).
   Such a page is counted by the link (`card-link`), by its kind (`view-card-bird`) and by whether it ends with the part about the bird.
   That a bird has that part is what a press on the part in a card over Birdle says already, by its control's name.
-  **A page that is loaded again at such a card's address is counted by the card's number**:
-  it is a page load of a card's address like any other,
+  **So is a card whose page was loaded from Birdle.**
+  A card over Birdle also holds links to the card's own address, the names of the row of the part about the bird, for a reader who opens one in a tab of its own (see "The bird side of a bird's page").
+  That tab is a page load of the guessed bird's own address, or of the day's bird's.
+  The page it was loaded from is Birdle,
+  which the service reads from the path of the referring page (`cameFromPuzzle`) and of which it keeps and sends nothing:
+  the tab's card is counted by its kind,
+  and is still when the tab is loaded again,
+  because a browser keeps the referring page of a tab.
+  **A page that the router came to from Birdle and that is then loaded again is counted by the card's number**,
+  and so is a tab that is opened from such a page:
+  each is a page load of a card's address like any other,
   and nothing is kept that could say where the card was reached from.
   **Nothing of this goes to the views address**, which gets what it got: one of four names for a page that is opened, where the address is set.
 - **The language the site is shown in is counted by the site's code for it** (`language-shown-de`),
