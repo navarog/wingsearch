@@ -1,0 +1,12 @@
+<!-- One line after the part "The bird": the way to say that something in it is wrong or missing.
+     It leaves the site, so the link opens in a tab of its own and is told nothing of the page it
+     came from. The part around it says English; a text the language has says the site's language.
+     The link is underlined, as the part's own links are, and has no arrow: the arrow's picture
+     carries an id, the same picture stands elsewhere on the page, and no id inside the part's
+     element may stand twice in a page (the lands of a map are found by theirs). -->
+<p class="correct-page">
+  <span class="correct-ask" [attr.lang]="spoken('Something wrong or missing here?')">{{words('Something wrong or missing here?')}}</span>
+  <a class="correct-link" [href]="correctUrl" target="_blank" rel="noopener noreferrer" [attr.lang]="spoken('Correct or add to this page')"
+    [attr.aria-label]="words('Correct or add to this page') + ' (' + words('opens GitHub in a new tab') + ')'"
+    >{{words('Correct or add to this page')}}</a>
+</p>
