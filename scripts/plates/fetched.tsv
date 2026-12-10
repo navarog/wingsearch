@@ -1055,3 +1055,9 @@ card_id	what	address	log_time_utc	bytes	sha256
 445	rendition	https://upload.wikimedia.org/wikipedia/commons/e/ed/Nederlandsche_vogelen_%28KB%29_-_Poecile_montanus_%28046b%29.jpg	2026-12-05T02:34:22Z	419917	1a8c66a003bbcabf8181624b3e26081abd594748004bf629d9da8657285b20de
 599	page	https://commons.wikimedia.org/wiki/File:Chloroceryle_amazona_Keulemans.jpg	2026-12-04T17:50:27Z	86158	9d194611ba701456299598ea4b4373f1cd8e97ced4f572994ae2f1eff58d2ec1
 599	rendition	https://upload.wikimedia.org/wikipedia/commons/2/25/Chloroceryle_amazona_Keulemans.jpg	2026-12-05T02:34:27Z	62907	dc2cbefd650868275b5bd8078114708a78a87131ffc97db046dd0c457aee1b9c
+448	page	https://commons.wikimedia.org/wiki/File:Leucopsar_rothschildi_%26_Acridotheres_melanopterus_tertius_1912.jpg	2026-12-09T21:12:41Z	108114	4df81be1b99885c8ebfe4021fc23818a3f2b262c7c6eda3a87913ffb9e331b04
+448	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Leucopsar_rothschildi_%26_Acridotheres_melanopterus_tertius_1912.jpg/500px-Leucopsar_rothschildi_%26_Acridotheres_melanopterus_tertius_1912.jpg	2026-12-04T16:31:44Z	78597	349207421bfed6c5065a1393e4d21be0d3d770799cb0703d286176645696dcbf
+514	page	https://commons.wikimedia.org/wiki/File:Blue_Winged_Magpie_ornithologyofstr00irbyrich_0102.jpg	2026-12-09T21:19:31Z	92412	7d7bc1e2bec83cf441244e9667e883be8bda73ff09554d2ccaec9b398669a17c
+514	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Blue_Winged_Magpie_ornithologyofstr00irbyrich_0102.jpg/960px-Blue_Winged_Magpie_ornithologyofstr00irbyrich_0102.jpg	2026-12-04T17:05:19Z	162030	fea546e43e3dcdf3ed3a533c019a6be1d4f60695aff639584e36ae5638648004
+-	person	https://commons.wikimedia.org/wiki/Creator:Archibald_Thorburn	2026-12-10T11:38:40Z	83901	39bd9fe3237b576777fc18a5258ba2f7abefdf21db4ad44fd92174e90a83d1d8
+-	book	https://archive.org/metadata/ornithologyofstr00irbyrich	2026-12-10T11:38:47Z	73931	aa4407968e80d31bc09667cf7862e1e86cc43043f1474ba475ee46e095214437

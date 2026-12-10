@@ -34,10 +34,12 @@ import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, 
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { MADE_UP_CREDIT, MADE_UP_FACTS_CREDIT, MADE_UP_FACTS_RECORD, MADE_UP_ID, MADE_UP_RECORD, flatPicture } from '../e2e/made-up-plate.mjs'
+import {
+    MADE_UP_1955_CREDIT, MADE_UP_1955_RECORD, MADE_UP_CREDIT, MADE_UP_FACTS_CREDIT, MADE_UP_FACTS_RECORD, MADE_UP_ID, MADE_UP_RECORD, flatPicture,
+} from '../e2e/made-up-plate.mjs'
 import {
     ATTRIBUTION_CREDIT, ATTRIBUTION_RECORD, BY_ACCOUNT_CREDIT, BY_ACCOUNT_RECORD, EDITED_CREDIT, LICENSED_CREDIT, LICENSED_ID, LICENSED_RECORD,
-    OWN_WORK_CREDIT, OWN_WORK_RECORD, WAIVED_CREDIT, WAIVED_RECORD, editedRecord,
+    OWN_WORK_CREDIT, OWN_WORK_RECORD, SPEAKS_AS_HOLDER_CREDIT, SPEAKS_AS_HOLDER_RECORD, WAIVED_CREDIT, WAIVED_RECORD, editedRecord,
 } from '../e2e/made-up-licensed-plate.mjs'
 
 const root = fileURLToPath(new URL('../', import.meta.url))
@@ -114,6 +116,9 @@ const painterOf = plate => plate.ground === 'artist' ? undefined : plate.evidenc
 // page names him as its author), and he is counted only where the record names no one who drew the plate:
 // where the credit ends "and others". The line names the one who died last of those it counts.
 const ARTIST_DIED_BY = 1925
+// The ground of the two years (died-by-1955): who painted the plate died by the first, and it was published before the second.
+const PAINTER_DIED_BY = 1955
+const PUBLISHED_BEFORE = 1929
 const drewThePlate = artist => {
     const names = (artist ?? '').split(/, | and /).map(name => name.trim())
     return !artist?.trim() || artist === 'artist not named' || names.at(-1) === 'others' ? undefined : names
@@ -172,6 +177,9 @@ const licenceOf = plate => ({
     ...(plate.licence.notice === undefined ? {} : { notice: plate.licence.notice }),
     ...(LICENCES[titleOf(plate.licence)]?.offered ? { offered: LICENCES[titleOf(plate.licence)].offered } : {}),
 })
+// The two grounds that rest on a year of death: the line about the ground then names who died last of those who
+// drew the plate, with the year.
+const DIED_BY_A_YEAR = ['artist', 'died-by-1955']
 const creditOf = plate => ({
     artist: plate.artist,
     ...(plate.work === undefined ? {} : { work: plate.work }),
@@ -180,11 +188,12 @@ const creditOf = plate => ({
     ...(scanOf(plate) === undefined ? {} : { scan: scanOf(plate) }),
     page: plate.scan.page,
     ...(plate.ground === undefined ? {} : { ground: plate.ground }),
-    ...(plate.ground === 'artist' ? { last: plate.evidence.last, died: plate.evidence.died } : {}),
+    ...(DIED_BY_A_YEAR.includes(plate.ground) ? { last: plate.evidence.last, died: plate.evidence.died } : {}),
     ...(painterOf(plate) ? { last: painterOf(plate).who, died: painterOf(plate).died } : {}),
     ...(plate.pageSays.rights === undefined ? {} : { rights: plate.pageSays.rights }),
     ...(plate.pageSays.copyrightNotice === undefined ? {} : { noticeYear: plate.pageSays.copyrightNotice.year }),
     ...(plate.nameOfAnother === undefined ? {} : { nameOfAnother: plate.nameOfAnother }),
+    ...(plate.printedName === undefined ? {} : { printedName: plate.printedName }),
     ...(plate.licence === undefined ? {} : { licence: licenceOf(plate) }),
     ...(plate.also === undefined ? {} : { also: plate.also }),
     ...(plate.scene === undefined ? {} : { scene: plate.scene }),
@@ -404,6 +413,9 @@ const olderNameProblems = (id, plate, ofThePage, line, entries) => {
 // The files found by the bird's name whose pictures were cut on 7 Dec 2026 (the others were cut on 5 Dec, and the
 // American Bittern's wider scan on 6 Dec): the test of the typed numbers holds the project notes to it.
 const CUT_ON_7_DECEMBER = ['173', '326', '413', '418', '443', '445', '528', '546', '564', '599', '615', '634', '639', '642', '681', '690']
+// The files that came on 10 Dec 2026, with the ground of the two years and with the page that speaks as the holder of
+// its file: their pictures were cut on that day, and what the table has of them that is not of 4 Dec is of 9 and 10 Dec.
+const CUT_ON_10_DECEMBER = ['448', '514']
 const nameProblems = (records, lines = decisions.species, entries = speciesEntries) => foundByName.flatMap(id => {
     const [plate, found] = [records[id], []]
     const ofThePage = (plate.read.name ?? []).filter(entry => entry.on === undefined && entry.in === undefined)
@@ -590,6 +602,8 @@ const WIKISPECIES_PAGE = /^https:\/\/species\.wikimedia\.org\/wiki\/[^\s?#]+$/
 // The Internet Archive's own page of a book, at the address under which the file page of a scan at Wikimedia Commons
 // links the book (the Archive answers it with its page of the item), and the text of the book's scan as that page links it.
 const BOOK_PAGE = /^https:\/\/archive\.org\/stream\/([\w.-]+)(?:\/\1_djvu\.txt)?$/
+// The Internet Archive's record of a book (the page of a plate from that book, and a page another record may quote).
+const BOOK_RECORD = /^https:\/\/archive\.org\/metadata\/[\w.-]+$/
 
 /** What is wrong with a fetch table, held against the records and the hand review; nothing for a table that is whole. */
 function tableProblems(rows, records, review) {
@@ -745,20 +759,23 @@ test('what a credit shows is in the words its record quotes', () => {
         for (const entry of Object.values(plate.read).flat()) {
             assert.ok(entry.words?.trim(), `${id}: a quote without words`)
             // Another fetched page: one of Wikimedia Commons, the text of the scan of a book at the Internet Archive, the
-            // Archive's own page of a book with the text of its scan as that page links it (BOOK_PAGE), or the page that
-            // Wikispecies has for a species (which the test of the fetch table holds to a bird's name).
+            // Archive's own page of a book with the text of its scan as that page links it (BOOK_PAGE), the Archive's record
+            // of a book (BOOK_RECORD: a file of Wikimedia Commons that is a leaf of that book quotes its year from it), or
+            // the page that Wikispecies has for a species (which the test of the fetch table holds to a bird's name).
             assert.ok(entry.in === undefined || /^https:\/\/commons\.wikimedia\.org\/wiki\/[^?#]+$/.test(entry.in)
                 || /^https:\/\/(?:ia|dn)\d+\.(?:us|ca)\.archive\.org\/\d+\/items\/([\w.-]+)\/\1_[\w.]+$/.test(entry.in)
-                || BOOK_PAGE.test(entry.in) || WIKISPECIES_PAGE.test(entry.in), `${id}: ${entry.in}`)
+                || BOOK_PAGE.test(entry.in) || BOOK_RECORD.test(entry.in) || WIKISPECIES_PAGE.test(entry.in), `${id}: ${entry.in}`)
             // Words printed on the plate itself are read on its picture, so they name no page.
             assert.ok(entry.on === undefined || (entry.on === 'plate' && entry.in === undefined), `${id}: "on"`)
         }
         // They are quoted for a plate from a book, which the survey did not read. A file of Wikimedia Commons has them
         // only where it was found later by the bird's name, for the lettering that says who drew the print, or that
-        // nobody is named, and for the name the print is lettered with.
+        // nobody is named, and for the name the print is lettered with; and, on the ground that rests on the year of
+        // publication as it was read (died-by-1955), for the year the plate itself prints.
         const lettered = Object.entries(plate.read).filter(([, entries]) => entries.some(entry => entry.on === 'plate')).map(([what]) => what)
+        const mayBeLettered = ['artist', 'name', ...(plate.ground === 'died-by-1955' ? ['date'] : [])]
         if (!fromABook(plate))
-            assert.ok(lettered.length === 0 || (foundByName.includes(id) && lettered.every(what => ['artist', 'name'].includes(what))),
+            assert.ok(lettered.length === 0 || (foundByName.includes(id) && lettered.every(what => mayBeLettered.includes(what))),
                 `${id}: words read on the plate, for ${lettered.join(' and ')}`)
         // Each name of the credit: its last word is in the words quoted for the artist.
         const artistWords = plain(wordsOf(plate, 'artist').join(' | '))
@@ -785,22 +802,35 @@ test('what a credit shows is in the words its record quotes', () => {
         assert.ok(years.length ? years.every((year, i) => dateWords.includes(year) || (i > 0 && short(year))) : dateWords.includes(plate.date),
             `${id}: "${plate.date}" is not in "${dateWords}"`)
 
-        if (plate.ground === 'artist') {
+        if (DIED_BY_A_YEAR.includes(plate.ground)) {
             const last = plate.read.died.filter(entry => entry.who === plate.evidence.last)
             assert.equal(last.length, 1, `${id}: ${plate.evidence.last}`)
             assert.ok(last[0].died === plate.evidence.died && last[0].words.includes(String(plate.evidence.died)), `${id}: the year of death`)
             // Whom of them the credit's line names is the next test's. Nobody a record has a year for died less
-            // than 100 years ago, whether that line counts them or not.
+            // than 100 years ago, whether that line counts them or not; on the ground of the two years, later than 1955.
+            const diedBy = plate.ground === 'artist' ? ARTIST_DIED_BY : PAINTER_DIED_BY
             for (const entry of plate.read.died) {
                 assert.ok(entry.who?.trim() && Number.isInteger(entry.died) && entry.words.includes(String(entry.died)), `${id}: ${entry.who}`)
-                assert.ok(entry.died <= ARTIST_DIED_BY, `${id}: ${entry.who} died in ${entry.died}, less than 100 years ago`)
+                assert.ok(entry.died <= diedBy, `${id}: ${entry.who} died in ${entry.died}, later than ${diedBy}`)
             }
             // Where the page links the names to life dates, those are the people, one quote each.
             if (['linked', 'printed'].includes(plate.evidence.names))
                 assert.deepEqual(plate.read.died.map(entry => [entry.who, entry.died]), plate.pageSays.people, id)
-            // Where the names are those the plate prints, its line is quoted, and it is the line the record keeps.
+            // Where the names are those the plate prints, its line is quoted: for a plate from a book it is the line the
+            // record keeps as the source's, and a file of Wikimedia Commons keeps its page's artist field there.
             if (plate.evidence.names === 'printed')
-                assert.ok(plate.read.artist.some(entry => entry.on === 'plate' && entry.words === plate.pageSays.artist), `${id}: the plate's line`)
+                assert.ok(plate.read.artist.some(entry => entry.on === 'plate' && (!fromABook(plate) || entry.words === plate.pageSays.artist)), `${id}: the plate's line`)
+            // The ground of the two years: the year of publication is a year or a span that ends before 1929, each of
+            // the two years says where it was read, and who else the plate prints is named with no year made up.
+            if (plate.ground === 'died-by-1955') {
+                assert.match(plate.date, /^(?:\d{4}–)?\d{4}$/, `${id}: the year of publication`)
+                assert.ok(plate.evidence.latest === Number(plate.date.slice(-4)) && plate.evidence.latest < PUBLISHED_BEFORE, `${id}: published before ${PUBLISHED_BEFORE}`)
+                for (const entry of [...plate.read.died, ...plate.read.date])
+                    assert.ok(entry.field?.trim() || entry.in?.trim() || entry.on === 'plate', `${id}: where "${entry.words}" was read`)
+                for (const other of plate.evidence.others ?? [])
+                    assert.ok(other.who?.trim() && other.what?.trim() && other.died === 'year not read'
+                        && plate.read.artist.some(entry => entry.on === 'plate' && plain(entry.words).includes(plain(other.who.split(' ').pop()))), `${id}: ${other.who}`)
+            } else assert.equal(plate.evidence.others, undefined, `${id}: "evidence.others" is for the ground died-by-1955`)
         } else if (plate.evidence.painter) {
             const { who, died } = plate.evidence.painter
             assert.ok(plate.read.died.some(entry => entry.who === who && entry.died === died && entry.words.includes(String(died))), `${id}: ${who}`)
@@ -1341,7 +1371,7 @@ const REFUSED = [
     ['a Commons plate without the file\'s address', changed(ONE, plate => delete plate.scan.original), /"scan\.original"/],
     ['no statement of the source that the plate is in the public domain', changed(ONE, plate => { plate.pageSays.licence = 'CC-BY-SA-4.0' }),
         /"pageSays\.licence": the source's own statement that the plate is in the public domain/],
-    ['no ground', changed(ONE, plate => delete plate.ground), /"ground": None is none of artist, before-1870, us-before-1929, old-publication, printed-by-1849, cc0/],
+    ['no ground', changed(ONE, plate => delete plate.ground), /"ground": None is none of artist, before-1870, us-before-1929, old-publication, printed-by-1849, cc0, died-by-1955/],
     ['a ground nobody decided', changed(ONE, plate => { plate.ground = 'old' }), /"ground": 'old' is none of/],
     ['no word on where the evidence was read', changed(ONE, plate => delete plate.evidence.read), /"evidence\.read"/],
 
@@ -1654,10 +1684,10 @@ const REFUSED = [
     ['a line about freer pictures that says nothing', underLicence(licence => { licence.freer = ' ' }), /"licence\.freer": empty; leave the field out/],
     // Whose work the licence is of, the title and the notice.
     ['licence: of something the site has no words for', underLicence(licence => { licence.of = 'photograph' }), /"licence\.of": whose work the licence is of: "picture" for a person's own picture/],
-    // A library's scan that is said to be an account's own: the page's words for the licence are not the holder's, its
-    // source field says nothing of an own work, and its public-domain mark and the library it names speak against it.
-    ['licence: an account as the holder, on a page that names a library', underLicence(licence => { licence.holder = 'account' }),
-        /"read\.licence": the page's words "I, the copyright holder of this work"[^]*"read\.ownWork": the words of the page's source field[^]*"pageSays\.licence": the page states beside the licence that the picture is in the public domain\. That speaks against the file being the account's own to license[^]*"scan\.by": the page names somebody else the file comes from/],
+    // A library's scan that is said to be an account's: the page's words for the licence are not the holder's. (The
+    // plate stands on a ground, so its public-domain mark and the library it names do not speak against the record.)
+    ['licence: an account as the holder, on a page whose licence does not stand in the holder\'s own words', underLicence(licence => { licence.holder = 'account' }),
+        /"read\.licence": the page's words "I, the copyright holder of this work", in which the licence stands where the page names the holder only as the account that put the file there/],
     ['licence: a holder that is no account', underLicence(licence => { licence.holder = 'library' }), /"licence\.holder": "account", where the page names the holder of the copyright only as the account that put the file there; left out otherwise/],
     ['licence: a title without the page\'s words for it', underLicence(licence => { licence.title = 'Plate 353' }), /"read\.licenceTitle": the words of a fetched page that state it/],
     ['licence: a title that is not in the words quoted', underLicence((licence, plate) => {
@@ -2029,7 +2059,7 @@ test('a plate that rests on a licence alone passes, and a ShareAlike licence is 
         const run = await runImport({ [LICENSED_ID]: licensed }, { pictures, mode: [] })
         assert.equal(run.code, 0, run.stderr)
         assert.deepEqual(run.written.credits, { [LICENSED_ID]: LICENSED_CREDIT })
-        assert.match(run.stderr, /^1 plates pass: 0 artist, 0 before-1870, 0 us-before-1929, 0 old-publication, 0 printed-by-1849, 0 cc0; 1 under a licence that asks for credit, 1 CC BY-SA 4\.0; 1 picture files offered under a ShareAlike licence; /m)
+        assert.match(run.stderr, /^1 plates pass: 0 artist, 0 before-1870, 0 us-before-1929, 0 old-publication, 0 printed-by-1849, 0 cc0, 0 died-by-1955; 1 under a licence that asks for credit, 1 CC BY-SA 4\.0; 1 picture files offered under a ShareAlike licence; /m)
         assert.equal(manifest[LICENSED].licence.offered, undefined, 'CC BY 2.0 asks for no licence on a changed picture')
 
         // It is held to the rule for licences: without whom to name, or under NC, it is refused.
@@ -2367,8 +2397,9 @@ test('a page that states CC0 beside a licence is refused, however the page write
 // account's name as the page prints it is the name, if nothing else on the page speaks against it. The
 // record says that it is so ("licence.holder"), and is then held to three things: the licence stands
 // in the words "I, the copyright holder of this work", the page's source field says "Own work", and
-// the page states no public domain and names nobody else the file comes from. The page of the Black
-// Vulture's plate (card 32) fails the last two, which is why that plate is held back.
+// the page states no public domain and names nobody else the file comes from. That is the rule for a
+// record without a ground. Where the plate itself stands on a ground, the last two fall: that is the
+// test of a page that speaks as the holder of the file, further down.
 test('a picture whose page names its holder only as an account is credited to the account, if nothing on the page speaks against it', needsPython, async () => {
     const flat = flatPicture()
     const pictures = picturesOf({ [`${LICENSED_ID}.webp`]: flat })
@@ -2412,21 +2443,18 @@ test('a picture whose page names its holder only as an account is credited to th
         assert.notEqual(whose.code, 0)
         assert.match(whose.stderr, /"read\.licenceAuthor": the words of the page's author field that name Reedpainter \(with "field": "Author", or whatever the page calls that field\)\. A file whose licence stands in the words "I, the copyright holder of this work" is credited to whom that field names/)
 
-        // The page of the plate that is held back for this, as its record and its held line have it: written as a
-        // record that credits the account, it is refused twice over.
-        const vulture = structuredClone(everything['32'])
-        vulture.licence = { name: 'CC BY-SA', version: '4.0', url: LICENCES['CC BY-SA 4.0'].url, author: 'Reedpainter', holder: 'account', offered: 'CC BY-SA 4.0', freer: 'None was looked for: the record is made up.' }
-        Object.assign(vulture.read, {
-            licence: [{ field: 'Licensing', words: 'I, the copyright holder of this work, hereby publish it under the following license: Creative Commons Attribution-Share Alike 4.0 International' }],
-            licenceAuthor: [{ field: 'File history', words: 'Uploaded by Reedpainter' }], ownWork: [{ field: 'Source', words: 'Own work' }],
+        // A page that fails the last two, as the page of a library's scan that an account put there does: it states
+        // the public domain beside the licence and gives the library the file comes from. Without a ground it is
+        // refused twice over.
+        const fromALibrary = await tried(plate => {
+            delete plate.licence.of
+            plate.pageSays.licence += ' | CC-PD-Mark'
+            plate.scan.by = 'Gallica Digital Library'
+            plate.read.scanBy = [{ field: 'Source/Photographer', words: 'This file comes from Gallica Digital Library' }]
         })
-        const asItsPageIs = await runImport({ 32: vulture })
-        assert.notEqual(asItsPageIs.code, 0)
-        assert.match(asItsPageIs.stderr, /"pageSays\.licence": the page states beside the licence that the picture is in the public domain\. That speaks against the file being the account's own to license/)
-        assert.match(asItsPageIs.stderr, /"scan\.by": the page names somebody else the file comes from\. That speaks against the file being the account's own to license/)
-        assert.match(held['32'].why, /names that holder nowhere but as the account that put the file there, while its source field says that the file comes from Gallica Digital Library and its permission field that the file is free of known restrictions/)
-        assert.match(everything['32'].pageSays.licence, /CC-BY-SA-4\.0 \| CC-PD-Mark/)
-        assert.equal(everything['32'].scan.by, 'Gallica Digital Library')
+        assert.notEqual(fromALibrary.code, 0)
+        assert.match(fromALibrary.stderr, /"pageSays\.licence": the page states beside the licence that the picture is in the public domain\. That speaks against the file being the account's own to license/)
+        assert.match(fromALibrary.stderr, /"scan\.by": the page names somebody else the file comes from\. That speaks against the file being the account's own to license/)
     } finally {
         rmSync(pictures, { recursive: true, force: true })
     }
@@ -2498,7 +2526,7 @@ test('a person\'s own picture under CC BY 4.0 passes without the marks of ShareA
         assert.equal(cc0.code, 0, cc0.stderr)
         assert.deepEqual(cc0.written.credits, { [LICENSED_ID]: WAIVED_CREDIT })
         assert.deepEqual(creditOf(waived), WAIVED_CREDIT)
-        assert.match(cc0.stderr, /^1 plates pass: 0 artist, 0 before-1870, 0 us-before-1929, 0 old-publication, 0 printed-by-1849, 1 cc0; 0 under a licence that asks for credit; /m)
+        assert.match(cc0.stderr, /^1 plates pass: 0 artist, 0 before-1870, 0 us-before-1929, 0 old-publication, 0 printed-by-1849, 1 cc0, 0 died-by-1955; 0 under a licence that asks for credit; /m)
 
         const refused = [
             ['no words of the page for CC0', plate => delete plate.read.cc0, /"read\.cc0": the words of the page that state CC0 1\.0, with its version or the address of its text/],
@@ -2634,6 +2662,274 @@ test('a made-up plate with both facts beside its ground: the credit says who die
         const { last, died, ...rest } = MADE_UP_FACTS_CREDIT
         assert.deepEqual(without.written.credits, { [MADE_UP_ID]: rest })
         assert.ok(last && died)
+    } finally {
+        rmSync(pictures, { recursive: true, force: true })
+    }
+})
+
+// The seventh ground, 'died-by-1955' (answered on 10 December 2026): a plate is in the public domain where
+// everyone the credit names as having painted or drawn it died in 1955 or earlier, and so did everyone else the
+// record has a year of death for, and where it was published before 1929. Both years are years that were read,
+// each quoted with the page it was read on, and the credit carries both, which the site says in one line. No plate
+// of the first import stands on it, so the rule is shown on a made-up plate (e2e/made-up-plate.mjs): its painter
+// died in 1941, its book is of 1912, and its plate also prints who put it on stone, whose year of death no fetched
+// page gives. That one is named in the record with "year not read"; the one who drew the picture decides.
+test('a made-up plate whose painter died by 1955 and that was published before 1929 passes, and its credit carries both years', needsPython, async () => {
+    const flat = flatPicture()
+    const pictures = picturesOf({ [`${MADE_UP_ID}.webp`]: flat })
+    const madeUp = { ...structuredClone(MADE_UP_1955_RECORD), picture: pinned(flat) }
+    const tried = change => { const plate = structuredClone(madeUp); change(plate); return runImport({ [MADE_UP_ID]: plate }, { pictures }) }
+    try {
+        const run = await runImport({ [MADE_UP_ID]: madeUp }, { pictures, mode: [] })
+        assert.equal(run.code, 0, run.stderr)
+        assert.deepEqual(run.written.credits, { [MADE_UP_ID]: MADE_UP_1955_CREDIT })
+        assert.deepEqual(creditOf(madeUp), MADE_UP_1955_CREDIT)
+        assert.equal(MADE_UP_1955_CREDIT.died, 1941)
+        assert.equal(MADE_UP_1955_CREDIT.year, '1912')
+        const listed = await runImport({ [MADE_UP_ID]: madeUp }, { pictures })
+        assert.match(listed.stdout, /died-by-1955: Cora Example died in 1941 \(names: printed\), published in 1912; W\. Sample \(put the plate on stone\): year not read$/m)
+        assert.match(listed.stderr, /^1 plates pass: 0 artist, 0 before-1870, 0 us-before-1929, 0 old-publication, 0 printed-by-1849, 0 cc0, 1 died-by-1955; /m)
+
+        // The latest years the ground takes: a painter who died in 1955 and a plate of a span that ends in 1928.
+        const atTheEdge = await tried(plate => {
+            plate.evidence.died = 1955
+            plate.read.died[0] = { ...plate.read.died[0], died: 1955, words: 'Example, Cora, 1868-1955' }
+            plate.pageSays.people = [['Cora Example', 1955]]
+            plate.date = '1925–1928'
+            plate.evidence.latest = 1928
+            plate.read.date = [{ field: 'date', words: '1925-1928' }]
+        })
+        assert.equal(atTheEdge.code, 0, atTheEdge.stderr)
+
+        const died = (plate, year) => {
+            plate.evidence.died = year
+            plate.read.died[0] = { ...plate.read.died[0], died: year, words: `Example, Cora, 1868-${year}` }
+            plate.pageSays.people = [['Cora Example', year]]
+        }
+        const published = (plate, date, latest, words = date) => {
+            plate.date = date
+            plate.evidence.latest = latest
+            plate.read.date = [{ field: 'date', words }]
+        }
+        const refused = [
+            // The year of death.
+            ['the year of death is missing', plate => delete plate.evidence.died, /"evidence\.last" and "evidence\.died": who of the artists died last, and the year/],
+            ['the painter died in 1956', plate => died(plate, 1956), /"evidence\.died": Cora Example died in 1956, which is later than 1955/],
+            ['the year of death is quoted by no words', plate => delete plate.read.died, /"read\.died": the words of a fetched page that state it/],
+            ['the words quoted do not give the year of death', plate => { plate.read.died[0].words = 'Example, Cora' },
+                /"read\.died": the words that give the year in "evidence\.died" for the person in "evidence\.last"/],
+            ['the year of death is read on no page that is named', plate => delete plate.read.died[0].field,
+                /"read\.died": where each year was read: the field of the plate's own page \("field"\), the address of another fetched page \("in"\), or the plate itself \("on": "plate"\)/],
+            ['a second person under "read.died" died in 1960', plate => {
+                plate.read.died.push({ who: 'Dora Sample', died: 1960, field: 'creator', words: 'Sample, Dora, 1880-1960' })
+                plate.evidence.names = 'review'
+            }, /"read\.died": Dora Sample died in 1960, which is later than 1955/],
+            ['the one who put the plate on stone has a year that was read, and it is 1960', plate => {
+                delete plate.evidence.others
+                plate.read.died.push({ who: 'W. Sample', died: 1960, field: 'description', words: 'Lithographed by W. Sample (died 1960)' })
+                plate.evidence.names = 'review'
+            }, /"read\.died": W\. Sample died in 1960, which is later than 1955/],
+            // The year of publication.
+            ['the year of publication is missing', plate => { delete plate.date; delete plate.read.date }, /"date": the year the plate was published, which the ground died-by-1955 rests on/],
+            ['published in 1929', plate => published(plate, '1929', 1929), /"evidence\.latest": published in 1929, not before 1929/],
+            ['"c. 1910"', plate => published(plate, 'c. 1910', 1910),
+                /"date": 'c\. 1910' is not a year, or a span of years, of publication that was read: the ground died-by-1955 takes no "c\.", no year in brackets and no "before"/],
+            ['a year in brackets', plate => published(plate, '[1910]', 1910), /"date": '\[1910\]' is not a year, or a span of years, of publication that was read/],
+            ['"before 1920"', plate => published(plate, 'before 1920', 1920), /"date": 'before 1920' is not a year, or a span of years, of publication that was read/],
+            ['a span that ends in 1930', plate => published(plate, '1925–1930', 1930, '1925-1930'), /"evidence\.latest": published in 1930, not before 1929/],
+            ['the year of publication is quoted by no words', plate => delete plate.read.date, /"read\.date": the words of a fetched page that state it/],
+            ['the words quoted do not give the year of publication', plate => { plate.read.date = [{ field: 'date', words: '1921' }] },
+                /"read\.date": the words quoted do not give 1912, which the credit shows/],
+            ['the year of publication is read on no page that is named', plate => delete plate.read.date[0].field, /"read\.date": where each year was read/],
+            ['the latest year is not the record\'s', plate => { plate.evidence.latest = 1911 }, /"evidence\.latest": 1911 is not the latest year of '1912', which is 1912/],
+            // Who painted it.
+            ['nobody who drew the plate', plate => { plate.artist = 'artist not named' }, /"ground": a plate whose credit says "artist not named" cannot stand on the ground died-by-1955/],
+            // Who else the plate prints.
+            ['someone else the plate prints, with a year that is made up', plate => { plate.evidence.others[0].died = 1930 },
+                /"evidence\.others": who else the plate prints, as \[\{"who": \.\.\., "what": \.\.\., "died": "year not read"\}\]; a year of death that was read goes under "read\.died"/],
+            ['someone else whom the plate\'s lettering does not name', plate => { plate.evidence.others[0].who = 'J. Nobody' },
+                /"read\.artist": the lettering of the plate, marked "on": "plate", does not name J\. Nobody, whom "evidence\.others" names/],
+            ['someone else who is the one the credit names', plate => { plate.evidence.others[0].who = 'Cora Example' },
+                /"evidence\.others": Cora Example has a year of death under "read\.died" or is named in the credit as one who drew the plate/],
+        ]
+        const runs = []
+        for (let at = 0; at < refused.length; at += 8)
+            runs.push(...await Promise.all(refused.slice(at, at + 8).map(([, change]) => tried(change))))
+        refused.forEach(([what, , message], at) => {
+            assert.notEqual(runs[at].code, 0, `${what}: the import took it`)
+            assert.match(runs[at].stderr, message, what)
+            assert.match(runs[at].stderr, /nothing written\.\n$/, what)
+        })
+
+        // The older grounds do not take what this one names: someone whose year was not read stands in the plate's
+        // people there, with a year.
+        const onTheArtist = await runImport({ [MADE_UP_ID]: { ...structuredClone(MADE_UP_RECORD), picture: pinned(flat),
+            evidence: { ...MADE_UP_RECORD.evidence, others: [{ who: 'Ann Example', what: 'put the plate on stone', died: 'year not read' }] } } }, { pictures })
+        assert.notEqual(onTheArtist.code, 0)
+        assert.match(onTheArtist.stderr, /"evidence\.others": for the ground died-by-1955; beside artist everyone the plate prints is in "pageSays\.people"/)
+    } finally {
+        rmSync(pictures, { recursive: true, force: true })
+    }
+})
+
+// A plate can print another name for its bird than the card has: an older name, or the name of a race. The record
+// then says it ("printedName"), and the credit carries it, which the site says in a sentence of its own, "The
+// plate names this bird ...". The record quotes the name as the plate prints it, and the words of a fetched page
+// that give the card's scientific name for the plate. (A name that was first given to another bird is another
+// field, "nameOfAnother", and a credit says one of the two.)
+test('a name the plate prints that is not the card\'s is in the credit, and the record quotes it and what ties it to the card\'s name', needsPython, async () => {
+    const flat = flatPicture()
+    const pictures = picturesOf({ [`${MADE_UP_ID}.webp`]: flat })
+    const named = { ...structuredClone(MADE_UP_1955_RECORD), picture: pinned(flat), printedName: 'Ardea minor' }
+    named.read.name = [
+        { on: 'plate', words: 'ARDEA MINOR.' },
+        { in: 'https://species.wikimedia.org/wiki/Botaurus_lentiginosus', words: 'Botaurus lentiginosus … Synonyms … Ardea minor' },
+    ]
+    const tried = change => { const plate = structuredClone(named); change(plate); return runImport({ [MADE_UP_ID]: plate }, { pictures }) }
+    try {
+        const run = await runImport({ [MADE_UP_ID]: named }, { pictures, mode: [] })
+        assert.equal(run.code, 0, run.stderr)
+        assert.deepEqual(run.written.credits, { [MADE_UP_ID]: { ...MADE_UP_1955_CREDIT, printedName: 'Ardea minor' } })
+        assert.deepEqual(creditOf(named), { ...MADE_UP_1955_CREDIT, printedName: 'Ardea minor' })
+        const listed = await runImport({ [MADE_UP_ID]: named }, { pictures })
+        assert.match(listed.stdout, /; the plate names the bird Ardea minor$/m)
+        const refused = [
+            ['the name is the card\'s own', plate => { plate.printedName = 'Botaurus lentiginosus' },
+                /"printedName": the name the plate prints is the card's own scientific name, and the credit says nothing of it: leave the field out/],
+            ['an empty name', plate => { plate.printedName = ' ' }, /"printedName": the name the plate prints for its bird, where it is an older name or a race's; left out otherwise/],
+            ['the plate\'s words do not hold the name', plate => { plate.read.name[0].words = 'AMERICAN BITTERN.' },
+                /"read\.name": the words the plate prints that hold the name in "printedName", marked "on": "plate"/],
+            ['no words of a fetched page tie the plate to the card\'s name', plate => { plate.read.name.pop() },
+                /"read\.name": the words of a fetched page that give the card's scientific name for this plate, with the field of the file's own page \("field"\) or the address of the other page \("in"\)/],
+            ['the words that tie it name no page', plate => delete plate.read.name[1].in, /"read\.name": the words of a fetched page that give the card's scientific name for this plate/],
+            ['beside a name that was first another bird\'s', plate => { plate.nameOfAnother = 'Ardea minor' },
+                /"printedName": the credit says one thing of the plate's name: "nameOfAnother" where the name was first another bird's, "printedName" otherwise/],
+        ]
+        const runs = await Promise.all(refused.map(([, change]) => tried(change)))
+        refused.forEach(([what, , message], at) => {
+            assert.notEqual(runs[at].code, 0, `${what}: the import took it`)
+            assert.match(runs[at].stderr, message, what)
+        })
+    } finally {
+        rmSync(pictures, { recursive: true, force: true })
+    }
+})
+
+// A page that speaks as the holder of the file (answered on 10 December 2026). The licence stands in the words "I,
+// the copyright holder of this work", the page names that holder only as the account that put the file there, and
+// the plate itself is in the public domain on a ground the record shows, by years or words that were read. The
+// record then holds the ground and the licence together: the ground carries the plate, and the credit names the
+// library the page gives as the scan's source, where it gives one, the account as the page prints it, and the
+// licence the page states, with its version and the address of its text. Everything else that is asked of a
+// licensed picture holds. Without a ground such a page is refused as it always was: that is the test above.
+test('a plate whose page speaks as the holder of the file passes with its ground and its licence together, and the credit names the library, the account and the licence', needsPython, async () => {
+    const flat = flatPicture()
+    const pictures = picturesOf({ [`${LICENSED_ID}.webp`]: flat })
+    const speaks = { ...structuredClone(SPEAKS_AS_HOLDER_RECORD), picture: pinned(flat) }
+    const tried = change => { const plate = structuredClone(speaks); change(plate); return runImport({ [LICENSED_ID]: plate }, { pictures }) }
+    try {
+        const run = await runImport({ [LICENSED_ID]: speaks }, { pictures, mode: [] })
+        assert.equal(run.code, 0, run.stderr)
+        assert.deepEqual(run.written.credits, { [LICENSED_ID]: SPEAKS_AS_HOLDER_CREDIT })
+        assert.deepEqual(creditOf(speaks), SPEAKS_AS_HOLDER_CREDIT)
+        // The three names and the licence's address, in the credit the site is given.
+        const credit = run.written.credits[LICENSED_ID]
+        assert.equal(credit.scan, 'Example National Library')
+        assert.equal(credit.licence.author, 'Platekeeper')
+        assert.deepEqual([credit.licence.name, credit.licence.version, credit.licence.url], ['CC BY-SA', '3.0', LICENCES['CC BY-SA 3.0'].url])
+        assert.deepEqual(credit.licence.offered, { name: 'CC BY-SA', version: '4.0', url: LICENCES['CC BY-SA 4.0'].url })
+        assert.equal(credit.ground, 'artist')
+        // Its two picture files are files of the generated list, under the licence this site's picture is offered under.
+        assert.match(run.written.shareAlike, new RegExp(`^${LICENSED_ID}\\.webp\\t`, 'm'))
+        const listed = await runImport({ [LICENSED_ID]: speaks }, { pictures })
+        assert.match(listed.stdout, /artist: Ann Example died in 1890 \(names: one\) \| CC BY-SA 3\.0, credit to Platekeeper, adapted, offered under CC BY-SA 4\.0$/m)
+
+        const passes = [
+            // A page that gives no library and says that the file is the uploader's own work: the credit names the
+            // account and the licence, and no library.
+            ['the page gives no library and says "Own work"', plate => {
+                delete plate.scan.by
+                delete plate.read.scanBy
+                plate.read.ownWork = [{ field: 'Source', words: 'Own work' }]
+            }],
+            // The ground rests on years that were read, so the page need not state the public domain itself.
+            ['the page states the licence and no public domain', plate => { plate.pageSays.licence = 'CC-BY-SA-3.0' }],
+            ['on the ground of a painter who died by 1955 and a plate of before 1929', plate => {
+                plate.ground = 'died-by-1955'
+                plate.evidence = { last: 'Ann Example', died: 1941, names: 'one', latest: 1912, read: 'the page\'s artist and date fields' }
+                plate.read.artist = [{ field: 'Artist', words: 'Ann Example (1868–1941)' }]
+                plate.read.died = [{ who: 'Ann Example', died: 1941, field: 'Artist', words: 'Ann Example (1868–1941)' }]
+                plate.date = '1912'
+                plate.pageSays.date = '1912'
+                plate.read.date = [{ field: 'Date', words: '1912' }]
+            }],
+        ]
+        const taken = await Promise.all(passes.map(([, change]) => tried(change)))
+        passes.forEach(([what], at) => assert.equal(taken[at].code, 0, `${what}: ${taken[at].stderr}`))
+
+        const withoutGround = plate => { delete plate.ground; delete plate.evidence; delete plate.read.died }
+        const refused = [
+            // Without a ground it is refused as before, for both things that speak against the account's own licence.
+            ['without a ground', withoutGround,
+                /"pageSays\.licence": the page states beside the licence that the picture is in the public domain\. That speaks against the file being the account's own to license[^]*"scan\.by": the page names somebody else the file comes from\. That speaks against the file being the account's own to license/],
+            ['without a ground: the source field does not say that it is the uploader\'s own work either', withoutGround,
+                /"read\.ownWork": the words of the page's source field that say that the file is the uploader's own work/],
+            // With one, what the credit has to name.
+            ['without the library, on a page that does not say that the file is the uploader\'s own work', plate => { delete plate.scan.by; delete plate.read.scanBy },
+                /"scan\.by": the library the page gives as the scan's source, quoted under "read\.scanBy" \(or "read\.ownWork": the words of the page's source field that say that the file is the uploader's own work, where the page gives no library\)/],
+            ['a library that no words of the page name', plate => { plate.read.scanBy = [{ field: 'Source', words: 'This file comes from a library' }] },
+                /"read\.scanBy": the words quoted do not hold "scan\.by", which the credit shows/],
+            ['without the account\'s name', plate => delete plate.licence.author, /"licence\.author": whom the licence asks to be named, in the words of the scan's page/],
+            ['an account that the page\'s words do not name', plate => { plate.licence.author = 'Somebody' },
+                /"read\.licenceAuthor": the words of the page that name Somebody, whom the record says the licence asks to be named/],
+            ['without the word that the holder is an account', plate => delete plate.licence.holder,
+                /"read\.licenceAuthor": the words of the page's author field that name Platekeeper[^]*A file whose licence stands in the words "I, the copyright holder of this work" is credited to whom that field names/],
+            ['the licence does not stand in the holder\'s own words', plate => { plate.read.licence = [{ field: 'Licensing', words: sentenceOf('CC BY-SA', '3.0') }] },
+                /"read\.licence": the page's words "I, the copyright holder of this work", in which the licence stands where the page names the holder only as the account/],
+            // The licence: a listed version, and no port.
+            ['a version that is not listed', plate => {
+                plate.licence.version = '1.0'
+                plate.licence.url = 'https://creativecommons.org/licenses/by-sa/1.0/'
+                plate.pageSays.licence = 'CC-BY-SA-1.0 | PD-old-100'
+                plate.read.licence[0].words = plate.read.licence[0].words.replace('3.0 Unported', '1.0')
+            }, /"licence": CC BY-SA 1\.0 is not a licence the site owner has allowed, which are /],
+            ['a port', plate => {
+                plate.pageSays.licence = 'CC-BY-SA-3.0-DE | PD-old-100'
+                plate.read.licence[0].words = plate.read.licence[0].words.replace('3.0 Unported', '3.0 Germany')
+            }, /"pageSays\.licence": the page states CC BY-SA 3\.0 DE, and the record says CC BY-SA 3\.0\.[^]*A ported licence is the licence as the law of one country has it/],
+            ['another address than that of the licence\'s text', plate => { plate.licence.url = 'https://creativecommons.org/licenses/by-sa/4.0/' },
+                /"licence\.url": the text of CC BY-SA 3\.0 is at https:\/\/creativecommons\.org\/licenses\/by-sa\/3\.0\//],
+            ['offered under the source\'s own version', plate => { plate.licence.offered = 'CC BY-SA 3.0' },
+                /"licence\.offered": "CC BY-SA 4\.0", the licence this site's picture is offered under/],
+            ['no line on freer pictures', plate => delete plate.licence.freer, /"licence\.freer": one line on which freer pictures of the bird were looked at/],
+            ['an NC licence on the page', plate => { plate.pageSays.licence = 'CC-BY-NC-SA-3.0 | PD-old-100' }, /"pageSays\.licence": the page states CC BY-NC-SA 3\.0\. A licence that keeps commercial use back/],
+            ['CC0 beside the licence', plate => { plate.pageSays.licence += ' | CC0' }, /"pageSays\.licence": the page states CC0 beside CC BY-SA 3\.0/],
+            // The ground is held as on any plate: here the painter's year.
+            ['a painter who died in 1926 on the artist ground', plate => {
+                plate.evidence.died = 1926
+                plate.read.died[0] = { ...plate.read.died[0], died: 1926, words: 'Ann Example (1815–1926)' }
+            }, /"evidence\.died": Ann Example died in 1926, less than 100 years ago/],
+            // A ground that rests on the source's own word still asks for that word.
+            ['on a ground that rests on the source\'s word, with no such word on the page', plate => {
+                plate.ground = 'old-publication'
+                plate.evidence = { latest: 1862, read: 'the page\'s date field' }
+                delete plate.read.died
+                plate.pageSays.licence = 'CC-BY-SA-3.0'
+            }, /"pageSays\.licence": the source's own statement that the plate is in the public domain/],
+            // A person's own picture is no old plate: it rests on its licence alone.
+            ['said to be a person\'s own picture', plate => { plate.licence.of = 'picture' },
+                /"ground": a person's own picture \("licence\.of": "picture"\) rests on its licence alone, and this record names a ground on which it would be in the public domain/],
+        ]
+        const ownWorkToo = change => plate => { change(plate); plate.read.ownWork = [{ field: 'Source', words: 'Scanned from a book' }] }
+        refused[1][1] = ownWorkToo(withoutGround)
+        const runs = []
+        for (let at = 0; at < refused.length; at += 8)
+            runs.push(...await Promise.all(refused.slice(at, at + 8).map(([, change]) => tried(change))))
+        refused.forEach(([what, , message], at) => {
+            assert.notEqual(runs[at].code, 0, `${what}: the import took it`)
+            assert.match(runs[at].stderr, message, what)
+            assert.match(runs[at].stderr, /nothing written\.\n$/, what)
+        })
     } finally {
         rmSync(pictures, { recursive: true, force: true })
     }
@@ -3031,8 +3327,8 @@ const places = text => (text.match(/\{[^{}]*\}/g) ?? []).sort()
 
 test('a translation keeps the places for the numbers and the names', () => {
     const withPlaces = strings.filter(string => places(string).length > 0)
-    assert.deepEqual(withPlaces.map(places), [['{birds}', '{plates}'], ['{institution}', '{source}'], ['{year}'], ['{artist}', '{year}'],
-        ['{name}'], ['{author}', '{licence}', '{what}'], ['{author}', '{licence}', '{title}', '{what}'], ['{author}', '{licence}', '{what}'],
+    assert.deepEqual(withPlaces.map(places), [['{birds}', '{plates}'], ['{institution}', '{source}'], ['{artist}', '{died}', '{year}'], ['{year}'],
+        ['{artist}', '{year}'], ['{name}'], ['{name}'], ['{author}', '{licence}', '{what}'], ['{author}', '{licence}', '{title}', '{what}'], ['{author}', '{licence}', '{what}'],
         ['{author}', '{licence}', '{title}', '{what}'], ['{licence}'], ['{what}']], 'the strings with places')
     for (const string of withPlaces) {
         for (const language of languages) {
@@ -3518,10 +3814,16 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     // record holds the day of its cut, so those are named above, and a file that is added later is added to that list
     // or gets a day of its own in the sentence.
     assert.deepEqual(difference(CUT_ON_7_DECEMBER, forBirdsWithoutAPlate), [], 'a plate cut on 7 December that is no file found by the bird\'s name')
-    const cutOn5December = difference(forBirdsWithoutAPlate, CUT_ON_7_DECEMBER)
+    assert.deepEqual(difference(CUT_ON_10_DECEMBER, forBirdsWithoutAPlate), [], 'a plate cut on 10 December that is no file found by the bird\'s name')
+    const cutOn5December = difference(forBirdsWithoutAPlate, [...CUT_ON_7_DECEMBER, ...CUT_ON_10_DECEMBER])
     // The files of Wikimedia Commons, renditions and file pages, that the table has of another day than the first.
     const commonsFiles = table.filter(row => ['rendition', 'page'].includes(row.what) && /^https:\/\/(commons|upload)\.wikimedia\.org\//.test(row.address))
     const fetchedLater = commonsFiles.filter(row => !row.log_time_utc.startsWith('2026-12-04T'))
+    // Of 5 December, and of 9 and 10 December: the second are files of the plates that came on the 10th and of no other.
+    const fetchedOn5 = fetchedLater.filter(row => row.log_time_utc.startsWith('2026-12-05T'))
+    const fetchedForThe10th = fetchedLater.filter(row => !row.log_time_utc.startsWith('2026-12-05T'))
+    assert.deepEqual(fetchedForThe10th.filter(row => !CUT_ON_10_DECEMBER.includes(row.card_id) || !/^2026-12-(?:09|10)T/.test(row.log_time_utc)).map(row => row.address), [],
+        'a file of Wikimedia Commons of another day than 4 or 5 December that is not of a plate that came on 10 December, or not of 9 or 10 December')
     // The days of December 2026 on which the files of the Internet Archive were fetched, in their order.
     const archiveFiles = table.filter(row => /^https:\/\/(?:[a-z0-9]+\.)*archive\.org\//.test(row.address))
     assert.deepEqual(archiveFiles.filter(row => !row.log_time_utc.startsWith('2026-12-')).map(row => row.address), [], 'a file of the Internet Archive of another month')
@@ -3550,12 +3852,14 @@ test('the numbers the READMEs and the project notes give for the pack are the re
             [foundByName.filter(id => ['threshold', 'holeArea'].some(setting => setting in (everything[id].cut ?? {}))).length]],
         ['on which day the files of Wikimedia Commons were fetched', new RegExp('were fetched on 4 December 2026 '
             + '\\((\\w+) files on 5 December: the Red Avadavat\'s rendition, the file page and the rendition of the American Bittern\'s wider scan, '
-            + 'and of the files found after the first nineteen [^()]*\\),'),
-            [fetchedLater.length]],
+            + 'and of the files found after the first nineteen [^()]*; '
+            + '(\\w+) files on 9 and 10 December, of the (\\w+) plates that came on the 10th\\),'),
+            [fetchedOn5.length, fetchedForThe10th.length, CUT_ON_10_DECEMBER.length]],
         ['when the pictures were cut', new RegExp('\\(the pictures of the first (\\d+) were cut on 3 December [^;]*; '
             + 'those of the first (\\d+) files found later were cut on 5 December [^,]*, the American Bittern\'s, from its wider scan, on 6 December, '
-            + 'and those of the files found after these (\\d+), (\\d+) in all, on 7 December\\)'),
-            [FIRST_IMPORT.length, cutOn5December.length, cutOn5December.length, CUT_ON_7_DECEMBER.length]],
+            + 'and those of the files found after these (\\d+), (\\d+) in all, on 7 December, '
+            + 'and those of the (\\w+) that came on 10 December on that day\\)'),
+            [FIRST_IMPORT.length, cutOn5December.length, cutOn5December.length, CUT_ON_7_DECEMBER.length, CUT_ON_10_DECEMBER.length]],
         ['how many plates the review left out', /\((\d+) left out for good,/, [Object.keys(decisions.drop).length]],
         ['why plates are held back', new RegExp('(\\d+) are held back: (\\d+) whose file was changed after the scan was made '
             + '\\(the page says so, in its file history or, for card (\\d+), in its "Other versions" field\\), '
@@ -3592,7 +3896,7 @@ test('the numbers the READMEs and the project notes give for the pack are the re
         ['how many plates say that the source states no rights', /(\w+) plates? of the pack ha(?:s|ve) the first:/,
             [credits.filter(credit => credit.rights === 'none').length]],
         ['how many plates say when their painter died', /(\w+) plates? of the pack ha(?:s|ve) the third today:/,
-            [credits.filter(credit => credit.ground !== 'artist' && credit.last && credit.died).length]],
+            [credits.filter(credit => !DIED_BY_A_YEAR.includes(credit.ground) && credit.last && credit.died).length]],
         ['how many records name a painter who died less than 100 years ago',
             /the (\w+) records? with such a painter (?:is|are) held back,/,
             [Object.values(everything).filter(plate => plate.evidence?.painter).length]],
@@ -3616,7 +3920,7 @@ test('the numbers the READMEs and the project notes give for the pack are the re
     }
     // The files of 5 December, and which: every other rendition and file page of Wikimedia Commons is of 4 December.
     assert.ok(commonsFiles.length > 800, 'the table no longer has the files of Wikimedia Commons')
-    assert.deepEqual(fetchedLater.map(row => `${row.log_time_utc.slice(0, 10)}: ${everything[row.card_id].bird}, ${row.what}`).sort(),
+    assert.deepEqual(fetchedOn5.map(row => `${row.log_time_utc.slice(0, 10)}: ${everything[row.card_id].bird}, ${row.what}`).sort(),
         ['2026-12-05: Amazon Kingfisher, rendition', '2026-12-05: American Bittern, page', '2026-12-05: American Bittern, rendition', '2026-12-05: Red Avadavat, rendition', '2026-12-05: Willow Tit, rendition'],
         'CLAUDE.md names the files of Wikimedia Commons that were not fetched on 4 December: these are the ones the table has')
     // "One plate of the pack has the first", and which: the notes name each plate whose source states no rights by its

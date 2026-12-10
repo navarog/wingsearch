@@ -522,7 +522,7 @@ def ground_problems(record):
         if not field:
             found.append('"pageSays.artist": who the source names as the artist, in its own words')
         if evidence.get('painter') is not None:
-            found.append(f'"evidence.painter": the ground {ground} has "evidence.last" and "evidence.died" for this')
+            found.append(f'"evidence.painter": the {ground} ground has "evidence.last" and "evidence.died" for this')
         if ground == DIED_BY_1955:
             found += published_problems(record)
             found += others_problems(record)
@@ -1188,7 +1188,7 @@ def edit_problems(key, record):
 # stays out. One kind of second version changes nothing of the picture: a bot's turn of the file by a
 # quarter or a half, which the file history enters in fixed words. A record whose page lists more than
 # one version may say that every version after the first is such a turn, by quoting the words of each
-# entry ("pageSays.turned", the newest first); check-fetched.py reads them on the fetched page. Any
+# entry ("pageSays.turned", the newest first); the check of the fetched files reads them on the fetched page. Any
 # other words ("Uncrop", "higher resolution", "lightened") are no turn, and the plate is held back.
 TURNED_BY_A_BOT = re.compile(r'Bot: Image rotated by (?:90|180|270)°')
 

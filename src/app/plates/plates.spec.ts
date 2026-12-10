@@ -19,10 +19,10 @@ import { PagePlateComponent } from '../page-plate/page-plate.component'
 import { PagePlates, Plate } from '../page-plate/page-plates.service'
 import { ABOUT_A_SCENE, ABOUT_THE_PICTURES, PlateCreditsDialogComponent } from './plate-credits-dialog.component'
 import {
-  ARTIST_DIED, CUT_TO_THE_CARD, EDITED_LINE, EDITED_WORDS, GROUND_TEXT, LICENCE_LINES, NAME_OF_ANOTHER, OFFERED_UNDER, PlateCredit,
-  PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
-  SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, licenceInEnglish, licenceKey, licenceName,
-  licenceWords,
+  ARTIST_DIED, CUT_TO_THE_CARD, EDITED_LINE, EDITED_WORDS, GROUND_TEXT, LICENCE_LINES, NAME_OF_ANOTHER, OFFERED_UNDER, PRINTED_NAME,
+  PlateCredit, PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
+  SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, groundFill, licenceInEnglish, licenceKey,
+  licenceName, licenceWords,
   scanWords, sceneWords, shownGroundFacts,
 } from './plates.service'
 import PlatesFile from '../../assets/data/plates.json'
@@ -70,6 +70,24 @@ const SCENE_OWN_LINE = OWN_LINE.replace('(cut to the card)', '(cut to the card, 
 const SCENE_AND_EDIT: PlateCredit = { ...SCENE_PICTURE, edited: ['edges softened'] }
 const SCENE_AND_EDIT_LINE = OWN_LINE.replace('(cut to the card)', '(cut to the card, painted scene removed, edges softened)')
 // A picture whose maker gave up their rights in it.
+// A made-up plate on the ground that rests on two years that were read: its painter died in 1941 and its book
+// is of 1912. And a made-up old plate whose page speaks as the holder of the file: the ground and the licence
+// together, with the library the scan comes from, the account and the licence the page states.
+const DIED_BY_1955: PlateCredit = {
+  artist: 'Cora Example', work: 'A Made-Up Book of the Birds of the Straits', year: '1912', source: 'Internet Archive',
+  scan: 'Example Town Library', page: 'https://archive.org/details/madeupbirdsofthestraits/page/n77/mode/1up',
+  ground: 'died-by-1955', last: 'Cora Example', died: 1941,
+}
+const DIED_BY_1955_LINE = 'Public domain: Cora Example died in 1941, more than 70 years ago, '
+  + 'and the plate was published in 1912, before 1929'
+const SPEAKS_AS_HOLDER: PlateCredit = {
+  artist: 'Ann Example', work: 'A Made-Up History of Shore Birds', year: '1862', source: 'Example Picture Commons',
+  scan: 'Example National Library', page: 'https://pictures.example/file/shore-birds-plate-12',
+  ground: 'artist', last: 'Ann Example', died: 1890,
+  licence: { name: 'CC BY-SA', version: '3.0', url: BY_SA_3_TEXT, author: 'Platekeeper', offered: BY_SA_4 },
+}
+const SPEAKS_AS_HOLDER_LINE = 'Adapted (cut to the card) from a scan by Platekeeper under CC BY-SA 3.0. '
+  + 'This adapted picture is offered under CC BY-SA 4.0.'
 const WAIVED: PlateCredit = {
   artist: 'Pat Sample', year: '2022', source: 'Example Bird Art', page: 'https://birdart.example/pictures/bittern-in-winter', ground: 'cc0',
 }
@@ -120,6 +138,18 @@ describe('historical plates', () => {
     it('names the artist who died last after the ground that rests on it, and nothing after the others', () => {
       expect(groundDetail(plate)).toBe(' (Edward Lear, 1888)')
       expect(groundDetail({ ...plate, ground: 'before-1870', last: undefined, died: undefined })).toBe('')
+    })
+
+    // The ground that rests on two years names them in its own line, which has three places for them.
+    it('fills the line of the ground that rests on two years with who died last, that year and the year of publication', () => {
+      const late: PlateCredit = { ...plate, ground: 'died-by-1955', last: 'Archibald Thorburn', died: 1935, year: '1895' }
+      expect(groundFill(late)).toEqual({ artist: 'Archibald Thorburn', died: 1935, year: '1895' })
+      expect(groundFill({ ...late, year: '1890–1899' }).year).toBe('1890–1899')
+      expect(groundDetail(late)).toBe('')
+      expect(groundFill(plate)).toBeUndefined()
+      expect(GROUND_TEXT['died-by-1955'].match(/\{\w+\}/g)).toEqual(['{artist}', '{died}', '{year}'])
+      for (const [ground, words] of Object.entries(GROUND_TEXT))
+        if (ground !== 'died-by-1955') expect(words).withContext(ground).not.toContain('{')
     })
 
     it('has words for every ground the manifest uses', () => {
@@ -390,6 +420,33 @@ describe('historical plates', () => {
       expect(groundFacts({ ...published, died: 1927 }, english)).toEqual([])
     })
 
+    // The ground that rests on two years says who died when in its own line, as the `artist` ground does.
+    it('has no sentence about the artist\'s death beside the ground that names it with the year of publication', () => {
+      expect(groundFacts({ ...published, ground: 'died-by-1955', last: 'Ben Example', died: 1941 }, english)).toEqual([])
+    })
+
+    it('says which name the plate prints for the bird, where the credit names one, after everything else', () => {
+      const named: PlateCredit = { ...published, printedName: 'Sterna hawaiiensis' }
+      const sentence = 'The plate names this bird Sterna hawaiiensis.'
+
+      expect(groundFacts(named, english)).toEqual([sentence])
+      expect(groundFacts({ ...named, rights: 'none' }, english))
+        .toEqual(['The source states no rights in its record of the book.', sentence])
+      expect(groundFacts({ ...named, ground: 'died-by-1955', last: 'Ben Example', died: 1941 }, english)).toEqual([sentence])
+      expect(groundFacts({ ...published, printedName: '' }, english)).toEqual([])
+      // In a language's own order, and not in a translation that has lost the name's place.
+      const into = (translated: string) => groundFacts(named, words => words === PRINTED_NAME ? translated : words)
+      expect(into('Die Tafel nennt diesen Vogel {name}.')).toEqual(['Die Tafel nennt diesen Vogel Sterna hawaiiensis.'])
+      expect(into('Die Tafel nennt ihn anders.')).toEqual([sentence])
+      // A name is not a pattern.
+      expect(groundFacts({ ...published, printedName: '$& $1' }, english)).toEqual(['The plate names this bird $& $1.'])
+      // And it says whether it is English inside another language.
+      const german = (words: string) => words === PRINTED_NAME ? 'Die Tafel nennt diesen Vogel {name}.' : words
+      expect(shownGroundFacts(named, english, true)).toEqual([{ words: sentence, english: true }])
+      expect(shownGroundFacts(named, german, true)).toEqual([{ words: 'Die Tafel nennt diesen Vogel Sterna hawaiiensis.', english: false }])
+      expect(shownGroundFacts(named, english, false)).toEqual([{ words: sentence, english: false }])
+    })
+
     it('says that the source states no rights, where the credit says so', () => {
       expect(groundFacts({ ...published, rights: 'none' }, english)).toEqual(['The source states no rights in its record of the book.'])
     })
@@ -506,15 +563,20 @@ describe('historical plates', () => {
     })
 
     // The credits the site ships: the six plates of the one book whose record says nothing about
-    // rights but "Copyright 1855 by John Cassin", a plate whose source states no rights, and a
-    // plate whose book gives the bird a name that was first another bird's.
+    // rights but "Copyright 1855 by John Cassin", a plate whose source states no rights, a
+    // plate whose book gives the bird a name that was first another bird's, and the plates that
+    // print another name than their card's. The line of the ground of the two years names who
+    // died last and when itself, so such a plate has no sentence for that.
     it('has a sentence for the shipped plates whose credit has one, and for no other', () => {
       const withFact = Object.keys(credits).filter(id => groundFacts(credits[id], english).length)
 
       expect(withFact.length).toBeGreaterThan(0)
-      const diedLately = (id: string) => credits[id].ground !== 'artist' && credits[id].died
-      expect(withFact.filter(id => !credits[id].rights && !credits[id].nameOfAnother && !diedLately(id))).toEqual([])
-      expect(Object.keys(credits).filter(id => (credits[id].rights || credits[id].nameOfAnother) && !withFact.includes(id))).toEqual([])
+      const diedLately = (id: string) => !['artist', 'died-by-1955'].includes(credits[id].ground) && credits[id].died
+      expect(withFact.filter(id => !credits[id].rights && !credits[id].nameOfAnother && !credits[id].printedName && !diedLately(id))).toEqual([])
+      expect(Object.keys(credits).filter(id => (credits[id].rights || credits[id].nameOfAnother || credits[id].printedName) && !withFact.includes(id)))
+        .toEqual([])
+      for (const id of Object.keys(credits).filter(key => credits[key].printedName))
+        expect(groundFacts(credits[id], english).pop()).withContext(id).toBe(`The plate names this bird ${credits[id].printedName}.`)
       const named = Object.keys(credits).filter(id => credits[id].nameOfAnother)
       expect(named.length).toBeGreaterThan(0)
       for (const id of named)
@@ -824,6 +886,69 @@ describe('historical plates', () => {
       expect(el.querySelector('figcaption .edited')).toBeNull()
       expect(text(el.querySelector('figcaption'))).not.toMatch(/Edited for Wingsearch/)
       expect(text(el.querySelector('figcaption .licence'))).toContain('(cut to the card, painted scene removed)')
+    })
+
+    // A plate whose painter died by 1955 and that was published before 1929: one line says both years.
+    it('says under a plate that rests on two years who painted it, when the painter died and when the plate was published', () => {
+      const robin = card('American Robin')
+      const el = show(robin, { plates: { [robin.id]: DIED_BY_1955 } }, false)
+
+      expect(caption(el)).toEqual([
+        'Cora Example · A Made-Up Book of the Birds of the Straits · 1912',
+        'Scan: Example Town Library, via Internet Archive',
+        DIED_BY_1955_LINE,
+      ])
+      expect(el.querySelector('figcaption .fact')).toBeNull()
+      const link = el.querySelector<HTMLAnchorElement>('figcaption .source a')
+      expect(text(link)).toBe('Internet Archive')
+      expect(link.href).toBe(DIED_BY_1955.page)
+    })
+
+    // A span of years is said as the credit's first line has it, and the name the plate prints after the ground.
+    it('says a span of years of publication as the credit has it, and after the ground which name the plate prints', () => {
+      const robin = card('American Robin')
+      const years: PlateCredit = { ...DIED_BY_1955, year: '1890–1899', printedName: 'Sterna hawaiiensis' }
+      const el = show(robin, { plates: { [robin.id]: years } }, false)
+
+      expect(caption(el).slice(2)).toEqual([
+        'Public domain: Cora Example died in 1941, more than 70 years ago, and the plate was published in 1890–1899, before 1929',
+        'The plate names this bird Sterna hawaiiensis.',
+      ])
+    })
+
+    it('follows a late language file in the line of the ground that rests on two years, and keeps the name and both years', () => {
+      const robin = card('American Robin')
+      const el = show(robin, { plates: { [robin.id]: DIED_BY_1955 } }, false)
+
+      store.setState(state(PLATES, { translatedContent: {
+        [GROUND_TEXT['died-by-1955']]: { Translated: 'Gemeinfrei: Die Tafel erschien {year}, vor 1929, und {artist} starb {died}' },
+      } }))
+      fixture.detectChanges()
+
+      expect(text(el.querySelector('figcaption .ground')))
+        .toBe('Gemeinfrei: Die Tafel erschien 1912, vor 1929, und Cora Example starb 1941')
+    })
+
+    // An old plate whose page speaks as the holder of the file: the library the scan comes from, the account and
+    // the licence the page states, each with its link, and the ground on which the plate itself stands.
+    it('credits an old plate whose page speaks as the holder: the library, the account, the licence with its link, and the ground', () => {
+      const robin = card('American Robin')
+      const el = show(robin, { plates: { [robin.id]: SPEAKS_AS_HOLDER } }, false)
+
+      expect(caption(el)).toEqual([
+        'Ann Example · A Made-Up History of Shore Birds · 1862',
+        'Scan: Example National Library, via Example Picture Commons',
+        SPEAKS_AS_HOLDER_LINE,
+        'Public domain: the artist died more than 100 years ago (Ann Example, 1890)',
+      ])
+      const links = Array.from(el.querySelectorAll<HTMLAnchorElement>('figcaption a'))
+      expect(links.map(text)).toEqual(['Example Picture Commons', 'CC BY-SA 3.0', 'CC BY-SA 4.0'])
+      expect(links.map(link => link.href)).toEqual([SPEAKS_AS_HOLDER.page, BY_SA_3_TEXT, BY_SA_4.url])
+      for (const link of links) {
+        expect(link.target).toBe('_blank')
+        expect(link.rel).toBe('noopener noreferrer')
+      }
+      expect(text(el.querySelector('figcaption'))).not.toContain('same licence')
     })
 
     // A picture whose maker gave up their rights in it: a ground of its own, and no line about a licence.
@@ -1456,6 +1581,35 @@ describe('historical plates', () => {
 
       expect(line('California Condor')).toBe('Skan: Biodiversity Heritage Library, za pośrednictwem Wikimedia Commons')
       expect(line('American Robin')).toBe('Źródło: Wikimedia Commons')
+    })
+
+    // The same two credits in the list: the line of the ground that rests on two years, filled, and the row of a
+    // plate whose page speaks as the holder of the file.
+    it('says both years in the row of a plate that rests on them, and credits a page that speaks as the holder as under the plate', () => {
+      const robin = card('American Robin')
+      const crow = card('American Crow')
+      const named: PlateCredit = { ...DIED_BY_1955, printedName: 'Turdus migratorius propinquus' }
+      const all = rows(open({}, { plates: { [robin.id]: named, [crow.id]: SPEAKS_AS_HOLDER } }))
+      const row = (name: string) => all.find(found => text(found.querySelector('.bird')) === name)
+
+      expect(Array.from(row('American Robin').querySelectorAll('span')).map(text)).toEqual([
+        'American Robin',
+        'Cora Example · A Made-Up Book of the Birds of the Straits · 1912',
+        'Scan: Example Town Library, via Internet Archive',
+        DIED_BY_1955_LINE,
+        'The plate names this bird Turdus migratorius propinquus.',
+      ])
+      expect(row('American Robin').querySelector<HTMLAnchorElement>('.source a').href).toBe(DIED_BY_1955.page)
+      expect(Array.from(row('American Crow').querySelectorAll('span')).map(text)).toEqual([
+        'American Crow',
+        'Ann Example · A Made-Up History of Shore Birds · 1862',
+        'Scan: Example National Library, via Example Picture Commons',
+        SPEAKS_AS_HOLDER_LINE,
+        'Public domain: the artist died more than 100 years ago (Ann Example, 1890)',
+      ])
+      const links = Array.from(row('American Crow').querySelectorAll<HTMLAnchorElement>('a'))
+      expect(links.map(text)).toEqual(['Example Picture Commons', 'CC BY-SA 3.0', 'CC BY-SA 4.0'])
+      expect(links.map(link => link.href)).toEqual([SPEAKS_AS_HOLDER.page, BY_SA_3_TEXT, BY_SA_4.url])
     })
 
     it('states a ground for every plate', () => {

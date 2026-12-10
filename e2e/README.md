@@ -1537,6 +1537,16 @@ One serves a person's own picture under CC BY 4.0,
 whose credit names no offered licence,
 and then a picture under CC0,
 whose credit and row say that its maker waived all rights in it and have no line about a licence.
+One serves a plate that rests on two years ([made-up-plate.mjs](made-up-plate.mjs)):
+under the plate and in the bird's row the credit names who painted it,
+says in one line the year the painter died and the year the plate was published,
+and has the link to its source,
+with no word past the credit or the row and no sentence about a death beside the ground.
+One serves an old plate whose page speaks as the holder of the file:
+the credit and the row name the library the scan comes from,
+the account and the licence,
+whose address is read from its link,
+beside the ground of the plate itself.
 A licensed plate's credit has a line more than any other,
 so with the file of credits held back the pages of the bird and the hummingbird whose licensed credits are the tallest are measured before and after it arrives,
 at 1200 and 1424px:

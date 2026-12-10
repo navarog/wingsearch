@@ -58,8 +58,8 @@ const WORDS = [...new Set([...TEMPLATES.flatMap(wordsOf), ...powerTitles, signLi
 const plateService = read('src/app/plates/plates.service.ts');
 const grounds = [...plateService.match(/GROUND_TEXT[^=]*=\s*\{([\s\S]+?)\n\}/)[1].matchAll(/:\s*(?:phrase\()?((?:'(?:[^'\\]|\\.)*'\s*\+?\s*)+)/g)]
   .map(([, joined]) => [...joined.matchAll(/'((?:[^'\\]|\\.)*)'/g)].map(([, part]) => part).join(''));
-// And the four sentences a ground can have after it, which the credit takes from four constants.
-const facts = [...plateService.matchAll(/export const (?:RIGHTS_NONE|RIGHTS_NOTICE|ARTIST_DIED|NAME_OF_ANOTHER) = (?:phrase\()?'((?:[^'\\]|\\.)+)'/g)]
+// And the five sentences a ground can have after it, which the credit takes from five constants.
+const facts = [...plateService.matchAll(/export const (?:RIGHTS_NONE|RIGHTS_NOTICE|ARTIST_DIED|NAME_OF_ANOTHER|PRINTED_NAME) = (?:phrase\()?'((?:[^'\\]|\\.)+)'/g)]
   .map(([, text]) => text);
 const PLATE_WORDS = [...new Set([...wordsOf(PLATE_TEMPLATE), ...grounds, ...facts])];
 // Whether the site has plates: the entry of extra-assets.json the page reads.
@@ -73,11 +73,11 @@ test('the page takes its words from the translation, and the test finds them', (
   for (const word of ['Source', 'Also on the plate', 'Public domain: the artist died more than 100 years ago',
     'Public domain: published more than 140 years ago, and the source states that its author died more than 70 years ago'])
     assert.ok(PLATE_WORDS.includes(word), `"${word}" is no longer among the words of a plate's credit: ${PLATE_WORDS.join(' | ')}`);
-  assert.equal(grounds.length, 6, `the six grounds: ${grounds.join(' | ')}`);
+  assert.equal(grounds.length, 7, `the seven grounds: ${grounds.join(' | ')}`);
   assert.deepEqual(facts, ['The source states no rights in its record of the book.',
     'The source notes a copyright of {year} in its record of the book and says nothing else about rights.', '{artist} died in {year}.',
-    'The book names this bird {name}, a name that was first given to another bird.'],
-    'the four sentences a ground can have after it');
+    'The book names this bird {name}, a name that was first given to another bird.', 'The plate names this bird {name}.'],
+    'the five sentences a ground can have after it');
   // A word written into a template as plain text would be English for everyone
   // (test/interface-words.test.mjs holds every template to that; this holds the page's to the pipe).
   for (const file of [...TEMPLATES, PLATE_TEMPLATE]) {

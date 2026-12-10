@@ -93,7 +93,7 @@ One entry per plate, by card id:
 | `source.name`, `source.page` | what the source is called, and the address of its page for the plate. For a book: the book's record |
 | `scan.page` | the address of the scan's own page. For a book: the leaf. For a file on Wikimedia Commons the file page is both, and `scan.file` and `scan.original` are the file's name and address |
 | `scan.by`, `scan.cite` | the library, museum or other holder the scan comes from, where the scan's page names one (below); and the citation it asks for, which the credit then prints in the place of the name |
-| `ground` | why the plate is in the public domain: one of the six grounds below. A plate that rests on a licence alone has none |
+| `ground` | why the plate is in the public domain: one of the seven grounds below. A plate that rests on a licence alone has none |
 | `evidence` | what the ground rests on, and `evidence.read`: where that was read |
 | `licence` | the licence that asks for credit, where the page of the scan or of the picture states one, beside the ground or in its place: `name` and `version` ("CC BY", "2.0"), `url` (the address of its text) and `author` (whom it asks to be named, as the page names them); `of`, `holder`, `title` and `notice` where they apply; and for a ShareAlike licence `offered` (the licence this site's picture is offered under) and `freer` (which freer pictures of the bird were looked at). "A licence that asks for credit", below, has each |
 | `fetched` | the two files the plate rests on, by address and SHA-256: the scan's page, and the rendition the picture is cut from. Both are rows of `fetched.tsv`. For a plate from a book the page is the book's record, one row that the plates of the book share |
@@ -274,7 +274,7 @@ The years of death of the artists these plates print (John and Elizabeth Gould, 
 Henry Constantine Richter, William Matthew Hart, John Gerrard Keulemans) are quoted from the
 people's own pages on Wikimedia Commons, which the table already had.
 
-## The six grounds
+## The seven grounds
 
 The ground says what must be true. The record says where that was read.
 
@@ -286,6 +286,7 @@ The ground says what must be true. The record says where that was read.
 | `old-publication` | the plate was published more than 140 years ago, and the source states that its author died more than 70 years ago | 21 | a `date` that is a year, or a span of years, ending in 1885 or earlier, the same year in `evidence.latest`, and that statement in `pageSays.licence` |
 | `printed-by-1849` | the plate was in print by 1849, so its artist cannot have died after 1955, which is more than 70 years ago | 9 | a `date` that is one year, 1849 or earlier, quoted from the volume (its record or its title page) or, where a volume binds the numbers of several years, from the plate's own line and the foot of its text, and the same year in `evidence.latest` |
 | `cc0` | whoever made the picture gave up their rights in it with CC0 1.0 | 0 | `evidence.maker`: who made the picture, one of the names the credit gives as its artist; `pageSays.licence`: the page's statement of CC0; `read.cc0`: the page's words that state CC0 1.0, with its version or the address of its text; no `licence`, and no `scan.by` |
+| `died-by-1955` | everyone who painted or drew the plate died in 1955 or earlier, and so did everyone else the record has a year of death for, and the plate was published before 1929 | 2 | `evidence.last` and `evidence.died`: who died last of those the credit names as having painted or drawn the plate, and the year, 1955 or earlier; `evidence.names`, as for `artist`; a `date` that is a year, or a span of years, whose latest year is before 1929, and the same year in `evidence.latest`; `read.died` and `read.date`: the words that give each year, each with the page it was read on |
 
 **`printed-by-1849` is arithmetic, and it is there for plates whose artist's year of death was
 read nowhere.** Someone whose plate was in print in 1849 was by then no younger than 16, and nobody
@@ -317,11 +318,44 @@ import holds the record to naming the maker among those the credit names, and re
 whose page names somebody else the file comes from, or that states a licence which asks for credit
 beside CC0. That the one who stated CC0 on the page is the maker is for whoever writes the record.
 
-On the five other grounds the source itself has to say that the plate is in the public domain
-(`pageSays.licence`), with one exception: a book whose record gives no statement of rights
+**`died-by-1955` rests on two years that were read.** It is there since 10 December 2026, when
+it was answered that a plate may come into the pack where everyone who painted or drew it died in
+1955 or earlier, which is more than 70 years ago, and it was published before 1929, wherever that
+was. The first year is the one `printed-by-1849` ends at (`PAINTER_DEAD_BY` in the import) and the
+second the year of `us-before-1929` (`PUBLISHED_BEFORE`), so the import has no new number. Both
+years are read and quoted, and the credit prints both: "Public domain: Archibald Thorburn died in
+1935, more than 70 years ago, and the plate was published in 1895, before 1929". The record holds
+what the `artist` ground holds (`evidence.last`, `evidence.died`, `evidence.names`, a year of death
+under `read.died` for everyone the credit names), and the import refuses a year of death that is
+missing, that is later than 1955 or that no quoted words give, and a year later than 1955 of
+anyone else under `read.died`, counted in the credit's line or not. The year of publication is a
+year, or a span of years whose latest year is before 1929 (`evidence.latest`): not "c. 1910", not
+a year in brackets and not "before", and `read.date` quotes it. **Each entry of `read.died` and of
+`read.date` says where it was read**: a field of the plate's own page (`field`), another fetched
+page (`in`, its address: the painter's page or category at Wikimedia Commons, the record of the
+book at the Internet Archive), or the plate itself (`"on": "plate"`). The source's own word is
+asked for as on the other grounds that rest on years.
+
+**The ground is for plates that none of the older grounds carries.** A plate of the pack keeps
+the ground it has, and a new plate that an older ground carries is written on that one: a painter
+who died in 1925 or earlier is the `artist` ground's. One kind of plate is the new ground's all
+the same although its painter died long ago: a plate that prints, beside the one who drew it,
+somebody who put it on stone or engraved it and whose year of death no fetched page gives. The
+`artist` ground asks for a year of everyone the plate prints as its artist. On `died-by-1955` the
+one who painted or drew the picture decides, and the other is named in the record with what the
+plate says of them and that the year was not read (`evidence.others`:
+`[{"who": ..., "what": ..., "died": "year not read"}]`, a name the lettering quoted under
+`read.artist` has to hold). Nothing is made up for the year, and the credit names the painter
+alone. A year that was read goes under `read.died` like anyone's, and one later than 1955 keeps
+the plate out. The firm that printed a plate ("imp.") is no artist of it and is not named.
+
+On the six other grounds the source itself has to say that the plate is in the public domain
+(`pageSays.licence`), with two exceptions. One is a book whose record gives no statement of rights
 (`pageSays.rights`). The grounds that rest on years that were read allow that (`artist`,
-`us-before-1929`, `printed-by-1849`), and the two that rest on the source's word about its author
-do not. Where such a record holds a copyright notice, the import takes it beside `us-before-1929`
+`us-before-1929`, `printed-by-1849`, `died-by-1955`), and the two that rest on the source's word
+about its author do not. The other is a page that speaks as the holder of the file and states a
+licence and nothing else of rights ("A page that speaks as the holder of the file", below): its
+record holds the ground and the licence together, and the same four grounds allow it. Where such a record holds a copyright notice, the import takes it beside `us-before-1929`
 only and only for a year before 1929: there the notice cannot matter, because a copyright of such
 a year has run out in the United States, and it is one more word that the book was published
 there. Beside another ground a notice is for the site owner to rule on, and the import says so.
@@ -488,7 +522,7 @@ is how the import, the record and the credit hold that. Every rule of it is show
 
 Each address is the one the licence's own text prints as its "Canonical URL". CC BY-SA 1.0 is not
 listed: its text lets a changed work go out under 1.0 alone (below). CC0 asks for no credit and is
-no licence of this table: it is a ground ("The six grounds", above).
+no licence of this table: it is a ground ("The seven grounds", above).
 
 Another version is another text: read it, then list it, with the address of its text. So is a
 port, the licence as the law of one country has it (`CC-BY-2.0-DE`, "Creative Commons Attribution
@@ -686,8 +720,31 @@ the record and no page: that the page's author field names nobody else is for wh
 record. That the words "I, the copyright holder of this work" are quoted wherever the page has
 them is held where the fetched files are: `check-fetched.py` reads the fetched page of every
 record that has a licence and refuses one whose page has those words while the record does not
-quote them (`test/plates.test.mjs` shows it on a made-up page). No page of the 35 licensed plates
-has them.
+quote them (`test/plates.test.mjs` shows it on a made-up page). No page of the plates that a
+library offers under CC BY 2.0 has them.
+
+**A page that speaks as the holder of the file.** Somebody scans or photographs an old plate,
+puts the file on Wikimedia Commons and licenses it there in the words "I, the copyright holder of
+this work". Where the plate itself stands on a ground, such a file may be in the pack since
+10 December 2026, when that was answered: the record holds **the ground and the licence
+together**, and the credit names the library the file comes from, where the page gives one, the
+account, and the licence with its version and a link to its text. The account is credited by the
+name the page prints for it, in its author field or in the entry of its file history
+(`read.licenceAuthor`), with `"holder": "account"`; `"of"` is left out, because what the account
+licenses is its scan and the plate is not its work. For such a record the import no longer asks
+that the page states no public domain and names no other source: a public-domain mark for the
+plate fits the ground, and the library is named in the credit (`scan.by`, quoted under
+`read.scanBy`). It still asks for the licence in the holder's own words, for a listed version
+that is no port, for the account's name whole, and for the library the page gives as the scan's
+source or, where the page gives none, for the words of its source field that say that the file
+is the uploader's own work (`read.ownWork`).
+Where the page states nothing of rights but the licence, the ground has to be one that rests on
+years that were read (`artist`, `us-before-1929`, `printed-by-1849`, `died-by-1955`); `before-1870`
+and `old-publication` still ask for the source's own word that the author died long ago. **The
+refusal stands where the record has no ground**: an account's own work that rests on its licence
+alone is held to the four things above, as before. A ShareAlike licence of the account makes this
+site's picture a file of `share-alike.txt`, by the rule below.
+`test/plates.test.mjs` shows the shape on a made-up record, with the refusals.
 
 **A page with more than one offer.** Wikimedia Commons writes `CC-BY-SA-4.0,3.0,2.5,2.0,1.0` for
 a file that is offered under each of those versions, and in words "3.0 Unported, 2.5 Generic, 2.0
@@ -722,7 +779,7 @@ quoted under `read.licence`, state CC0, however the page writes it (`CC0`, `CC-Z
 Universal Public Domain Dedication", "Creative Commons Zero", the address of CC0's text): a
 person's own picture, an account's own work and a scan alike, under CC BY as under CC BY-SA. The
 other way round is refused too: a record on the ground `cc0` whose page states a licence that asks
-for credit ("The six grounds"). Before this rule such a picture came in under the less free of the
+for credit ("The seven grounds"). Before this rule such a picture came in under the less free of the
 two, and a ShareAlike one stood in the list of files. And a public-domain statement beside a
 person's own picture or an account's own work is read however the page writes its capitals
 ("Public Domain Dedication"). The rule reads CC0 and the Creative Commons BY licences; a licence of
@@ -2081,9 +2138,14 @@ in the file history of every fetched file page and refuses a record whose `pageS
 says another number (a record gives the number where there is more than one). And
 `test/plates.test.mjs` fails on a plate found by the bird's name whose file has more than one
 version, unless it is held back by a line that quotes the entry of the current version: the hand
-review read those entries for the first import, and nobody reviewed these plates by hand. A
-newer version that changes nothing of the picture (a quarter turn, say) would need that rule
-changed first, on purpose.
+review read those entries for the first import, and nobody reviewed these plates by hand.
+**One kind of newer version changes nothing of the picture, and a plate with it may be in the
+pack** since 10 December 2026: a bot's quarter turn of the file, which the file history enters as
+"Bot: Image rotated by 90°". Such a record says how many versions the file has and quotes the
+words of every entry after the first, the newest first (`pageSays.turned`). The import takes
+those words and no others, `check-fetched.py` finds each at the end of its row of the fetched
+page's file history, and the test then asks for no line under `held`. A file that was changed in
+any other way after the scan was made stays out, whatever is true of its ground.
 
 **The cut.** The pictures were cut on 5 December 2026 by `cut-plate.py`, from the renditions in
 the table; eleven of the twenty with settings, which are in the record's `cut` ("The cut", above),
