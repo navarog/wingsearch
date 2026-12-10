@@ -891,6 +891,23 @@ describe('SearchComponent template', () => {
       ])
     })
 
+    // The language's button stands among the filters, in the column that ends with the "Bird
+    // display" select and Reset. From the beaks down the column holds the language, the sets, the
+    // promo packs, the bird display and Reset, and the panel's header holds neither of the two.
+    it('holds the language\'s button, the Expansions list, the promo packs, the "Bird display" select and Reset in that order', () => {
+      const column: HTMLElement = form().querySelector('.assetPack-wrapper').parentElement
+      const part = (child: Element) => child.tagName.toLowerCase() === 'app-language-picker' ? 'language'
+        : child.classList.contains('expansion-wrapper') ? 'expansions'
+        : child.classList.contains('packs') ? 'promo packs'
+        : child.classList.contains('assetPack-wrapper') ? 'bird display'
+        : child.getAttribute('aria-label') === 'Reset all filters' ? 'reset' : null
+
+      expect(Array.from(column.children).map(part).filter(Boolean))
+        .toEqual(['language', 'expansions', 'promo packs', 'bird display', 'reset'])
+      expect(form().querySelector('mat-expansion-panel-header app-language-picker, mat-expansion-panel-header .assetPack-wrapper'))
+        .toBeNull()
+    })
+
     // The select used to be drawn only while the search text was `images`. That word is a search
     // like any other now, and the select stands where it stood with it.
     it('keeps the "Bird display" select between the promo packs and Reset whatever the search text is', () => {

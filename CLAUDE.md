@@ -396,6 +396,8 @@ for every bird and so for every mark the card data has,
 and that a card subscribes to the chosen pack once;
 `search.component.spec.ts` covers the "Bird display" select that offers them,
 which is in the panel whatever the search text is,
+after the language's button,
+the Expansions list and the promo packs and before Reset,
 and `src/app/search/asset-pack-dialog/asset-pack-dialog.component.spec.ts` the note that opens when a pack is chosen there that is neither the silhouettes nor the plates,
 under the pack's name.
 `src/app/store/default-display.spec.ts` holds who is shown which birds,
