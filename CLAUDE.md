@@ -4340,6 +4340,13 @@ The other languages, in the order of the list:
   and the picker tags it as partly translated;
   its texts are a machine's but for the birds' names that are Wikidata's,
   and it has a rulings file.
+- Latvian (`lv`):
+  only listed,
+  because the list has no sentence that offers it,
+  so a browser that asks for it gets the English site and no line,
+  and the picker tags it as partly translated;
+  its texts are a machine's but for the birds' names that are Wikidata's,
+  and it has a rulings file.
 
 ### The note on a card's texts that are not printed
 
@@ -7494,6 +7501,12 @@ The cards' title fonts (Cardenio Modern, Amatic SC, Yellowtail) were always the 
   Only a long vowel that was the whole of its text was drawn right, by `latin-ext`: a plain letter, a digit, a space or a full stop beside it brought the `latin` face.
   Open Sans draws such a letter in parts in the same way and places the bar by the anchors its files have.
   Pangolin's files have no anchors: they class the bar as a mark, its outline lies before the pen, and it is drawn over the letter it follows (measured, like the rest).
+  That is right over a small letter.
+  Over a capital the bar stands where it stands over a small letter:
+  Latvian's `Ē` between two plain letters has it inside the top stroke of the E and reads as a plain E. It is left as it is and pinned (`KNOWN` in `e2e/marks-over-letters.spec.ts`);
+  taking the bar out of the range of Pangolin's `latin` face,
+  as was done for Jost,
+  would have `latin-ext` draw the letter whole.
   The cards' names are set in Cardenio Modern, one file that has the letters whole.
   Without the two marks the `latin` face cannot draw such a letter in parts, and `latin-ext`, which has each as one glyph, is asked.
   The same was true of `Ÿ Ẅ ẅ`, with the two dots.

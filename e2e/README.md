@@ -241,7 +241,13 @@ Where a script writes a letter's mark beside the letter (in Czech and Slovak the
 the letter is held to being the family's own with a mark that is drawn,
 and where the stroke stands is the face's to say (`BESIDE_BY_RULE`).
 And whatever else a family is known to draw wrong is a line of `KNOWN`, with what is seen: a line whose letter is drawn right fails, so it goes with the mend.
-A letter that a family draws itself in a word and leaves to a font of the device alone is named in `IN_A_WORD_ONLY`, with why, and is held to that from both sides.
+It has one line,
+which Latvian brought:
+between two plain letters Pangolin draws `Ē` in parts,
+with the bar inside the top stroke of the E,
+and the letter reads as a plain E. A letter that a family draws itself in a word and leaves to a font of the device alone is named in `IN_A_WORD_ONLY`,
+with why,
+and is held to that from both sides.
 
 [icons.spec.ts](icons.spec.ts) is about the icon font, which holds only the icons the site uses (`src/assets/fonts/material-icons.list`).
 A name the font does not have is drawn as its letters,

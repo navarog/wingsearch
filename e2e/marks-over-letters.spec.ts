@@ -54,7 +54,17 @@ const BESIDE_BY_RULE = new Set(['ď', 'ť', 'ľ', 'Ľ'])
  * A letter that a family is known to draw wrong, held to that until it is mended, each with what is
  * seen and why. A line here whose letter is drawn right fails, so it goes with the mend.
  */
-const KNOWN: { family: string, letter: string, where: string, state: Place['state'], seen: string }[] = []
+const KNOWN: { family: string, letter: string, where: string, state: Place['state'], seen: string }[] = [
+  // Latvian brought the letter. Pangolin's `latin` file has no Ē: it has an E and the bar, and its
+  // range holds the bar (U+0304), so between plain letters that face draws the letter in parts,
+  // with the bar where it stands over a small letter, which is inside the top stroke of the E.
+  // Alone the letter is the one glyph the `latin-ext` file has. Jost's `latin` range left the bar
+  // out for such letters (src/_fonts.scss); Pangolin's is the range Google gave it.
+  {
+    family: 'Pangolin', letter: 'Ē', where: 'between two of its plain letters', state: 'unreadable',
+    seen: 'the bar is drawn inside the top stroke of the E, and the letter reads as a plain E',
+  },
+]
 
 /**
  * Letters that a family draws itself in a word and leaves to a font of the device where the letter
