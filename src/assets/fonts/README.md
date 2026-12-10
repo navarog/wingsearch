@@ -101,6 +101,9 @@ each with Google's `unicode-range`, so a browser downloads only the subsets whos
 page sets. Jost has three subsets (latin, latin-ext, cyrillic), Pangolin five (those and
 vietnamese, cyrillic-ext), Open Sans ten (those five and greek, greek-ext, hebrew, math, symbols).
 Jost has a fourth here, `ukrainian`, which is the site's own and not Google's.
+Jost and Pangolin have no Greek letter, and neither has Cardenio Modern: each of the three has a face
+more, for Google's `greek` range, which is Open Sans' Greek file of that style (no file is added;
+the head of `src/_fonts.scss` says how the face is declared).
 The ranges are Google's, read from the production build of the site as it was. For three subsets
 (latin-ext, math, symbols) Google's range is a few code points wider than the range in the
 package's own stylesheet, which is why the packages' stylesheets are not used.

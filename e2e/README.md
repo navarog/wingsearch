@@ -166,6 +166,20 @@ be fetched from there,
 and be what the browser actually painted the text with (its own account of the fonts it drew, the one DevTools shows as "Rendered Fonts").
 In Polish and in Ukrainian the subset files for those letters must come from the site too, with no Open Sans or Pangolin text left to a system font.
 
+[greek-letters.spec.ts](greek-letters.spec.ts) is about the Greek letters, which Jost, Pangolin and Cardenio Modern do not have and draw from Open Sans' Greek files.
+On the Greek site it sets every Greek letter of the build's Greek file alone,
+in each family a card sets a text in and in each weight and style the site asks for,
+and asks the browser what it painted:
+each letter is one glyph of a file the site served (a failure names the letter, the family and the font of the device that drew it).
+It opens the page of the first bird and the dialog of the first bonus card whose texts the Greek file has in Greek,
+and no text of either may come from a font of the device:
+the name on the card,
+the power,
+the flavour text,
+the page's heading and the appendix entry of the bird,
+the condition and the appendix entry of the bonus card.
+And a bird's page in English asks for no Greek file.
+
 [ukrainian-letters.spec.ts](ukrainian-letters.spec.ts) is about the six letters Jost does not have, Є І Ї є і ї, which the site serves in two small files of its own.
 In Ukrainian it opens a bonus card with its note,
 a bird's note and the rulings with the birds they apply to,

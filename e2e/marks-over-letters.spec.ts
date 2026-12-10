@@ -73,7 +73,15 @@ const KNOWN: { family: string, letter: string, where: string, state: Place['stat
  * alone the browser takes the whole letter from another font. A line here whose letters are drawn
  * one way in both places fails, so it goes with the mend.
  */
-const IN_A_WORD_ONLY: { family: string, letters: string, why: string }[] = []
+const IN_A_WORD_ONLY: { family: string, letters: string, why: string }[] = [
+  // Cardenio Modern is looked at since it has a second file, Open Sans' Greek letters. Its own
+  // file has none of these three. No text of the site sets one in it: they stand in calls that
+  // old books write out, in three pages of the part about the bird, whose words are set in Jost.
+  {
+    family: 'CardenioModernBold', letters: 'ĕĭŭ',
+    why: 'its file has the plain letter and the breve and not the letter; no text of the site sets one in this family',
+  },
+]
 
 const codes = (letter: string) => [...letter].map(ch => `U+${ch.codePointAt(0).toString(16).toUpperCase().padStart(4, '0')}`).join(' ')
 /** Unicode has no single character for it: it stays a letter and its mark however it is written. */

@@ -424,6 +424,10 @@ but for Jost's two `latin` faces,
 whose range is Google's less exactly the two marks U+0304 and U+0308;
 no face of Jost can draw in parts a letter that another face of Jost has whole (see "Fonts are files of the site");
 every Latin and Cyrillic letter the language files use has a glyph in all three (for Jost that takes the site's own two `ukrainian` files);
+every Greek letter of the language files and of the rulings files has a glyph in each family a text is set in,
+which Jost,
+Pangolin and Cardenio Modern have from a face that is Open Sans' Greek file,
+under Open Sans' range and with the family's own weight (see "Fonts are files of the site");
 and `ngsw-config.json` has the service worker fetch the first screen's fonts with every version (see "Fonts are files of the site").
 `test/icon-font.test.mjs` holds the icon font to the list of icons beside it: every icon a template asks for is in the list, every listed icon is used, and the file holds exactly the list.
 `test/jost-ukrainian.test.mjs` holds Jost's two `ukrainian` files to the six letters Jost lacks and nothing else,
@@ -2015,6 +2019,10 @@ in Polish and Ukrainian too),
 `e2e/ukrainian-letters.spec.ts` checks that in Ukrainian no text set in Jost outside the footer is left to a system font (the footer has a heart in it, which no text font has),
 that each of the six letters the site adds is drawn as the letter of Jost it was made from (`І і Ї ї` as its `I i Ï ï`, `Є є` as its `Э э` turned half a turn),
 and that no other language downloads the two files that see to it,
+`e2e/greek-letters.spec.ts` checks that in Greek every Greek letter of the site's texts is drawn from a file the site served,
+in each family a card sets a text in and in each weight and style the site asks for,
+that no text of a bird's page and of a bonus card's dialog is left to a font of the device,
+and that a page in English asks for no Greek file,
 `e2e/marks-over-letters.spec.ts` checks that a letter with a mark has the mark over itself and not over the letter after it (every such letter of the build's data files,
 in every text family the build serves in several files,
 in each style and weight the site asks for,
@@ -4459,6 +4467,15 @@ The other languages, in the order of the list:
   the flavour texts of Purple Sunbird (card 468),
   Taiwan Blue-Magpie (card 471),
   Northern Pintail (card 486) and Garden Warbler (card 557) are cut at the lower edge of the card's tile on a phone.
+- Greek (`el`):
+  only listed,
+  because the list has no sentence that offers it,
+  so a browser that asks for it gets the English site and no line,
+  and the picker tags it as partly translated;
+  its texts are a machine's but for the birds' names that are Wikidata's,
+  and it has a rulings file.
+  It is held back as well: the flavour texts of Eurasian Treecreeper (card 386) and Tree Pipit (card 521) are cut at the lower edge of the card's tile on a phone.
+  Its letters in Jost, Pangolin and Cardenio Modern are drawn by Open Sans' Greek files (see "Fonts are files of the site").
 
 ### The note on a card's texts that are not printed
 
@@ -7556,7 +7573,7 @@ before the cookie banner had been answered.
 The cards' title fonts (Cardenio Modern, Amatic SC, Yellowtail) were always the site's own and are declared in `styles.scss` as before.
 
 - **[src/_fonts.scss](src/_fonts.scss) is Google's stylesheet with the addresses changed**,
-  plus two faces of the site's own (next point):
+  plus two faces of the site's own (next point) and three for the Greek letters that are Open Sans' files (the point after it):
   the same 31 faces in the same order (Jost in 3 subsets × upright and italic, Open Sans in 10 × 2, Pangolin in 5),
   each with the `unicode-range` Google gave it (but for two marks in Jost's `latin` faces, the point after the next),
   plus Material Icons and the `.material-icons` class `<mat-icon>` relies on.
@@ -7590,6 +7607,34 @@ The cards' title fonts (Cardenio Modern, Amatic SC, Yellowtail) were always the 
   A range that narrow means no other language ever downloads them; `e2e/ukrainian-letters.spec.ts` checks both halves.
   It is a modified version of the font, which the OFL allows (Jost reserves no font name); the files are named "Jost Ukrainian Letters" inside and keep the copyright notice.
   Letters from two files are not kerned against each other, which costs `І і Ї ї` nothing (Jost has no pairs for `I i Ï ï`) and costs `Є є` the pairs Jost has for `С с`.
+- **Jost, Pangolin and Cardenio Modern have no Greek letter, so each has a face of Open Sans' for them.**
+  A Greek text set in one of the three was drawn by whatever font the visitor's device has: other letters on every device, beside the family's own digits and Latin words.
+  Open Sans has every Greek letter the site's texts use, and the site serves its Greek files already.
+  So Jost,
+  upright and italic,
+  and Pangolin each have a face more in `_fonts.scss`,
+  after their `cyrillic` face,
+  and Cardenio Modern has one in `styles.scss`:
+  Open Sans' Greek file of that style,
+  for Google's `greek` range alone.
+  **The face says the weight its family's other faces say** (`100 900` in Jost, `400` in Pangolin, none in Cardenio Modern).
+  A browser puts the faces of a family together by what they say of themselves,
+  and a face that says another weight or width is left out when a page asks for the family:
+  tried with Open Sans' own weight and width on the face,
+  Jost's Greek text stayed the device's.
+  No file is added, and a page without a Greek letter asks for none.
+  The letters are Open Sans' regular weight at its narrow width whatever weight the text is set in, so a Greek heading in Jost is not bold where a Latin one is.
+  The part about the bird sets its text in Jost before Open Sans,
+  and eleven of its pages quote Greek words of an old book:
+  the plain Greek letters there are now Jost's face of the same file,
+  and the letters with a breathing are the part's own signs or Open Sans' `greek-ext`,
+  as they were.
+  The cards' scientific names are Latin, so Yellowtail has no such face.
+  `test/fonts.test.mjs` holds every Greek letter of the data to a glyph in each family,
+  the three faces to being Open Sans' Greek files under Open Sans' range and to their family's weight,
+  and fails when a file of one of the three families has a Greek letter itself,
+  which is the day the face can go;
+  `e2e/greek-letters.spec.ts` asks a browser which font drew the letters.
 - **Jost's two `latin` faces leave two marks out of Google's range: U+0304, the bar over a long vowel, and U+0308, the two dots.**
   A reader of the Kea's page saw "Maōri" where the text says "Māori".
   Jost's `latin` file has no `ā`; it has an `a`, and it has the bar as a glyph of its own.

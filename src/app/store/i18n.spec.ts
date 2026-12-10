@@ -26,6 +26,7 @@ import CsJson from '../../assets/data/i18n/cs.json'
 import HuJson from '../../assets/data/i18n/hu.json'
 import PtPtJson from '../../assets/data/i18n/pt-PT.json'
 import BgJson from '../../assets/data/i18n/bg.json'
+import ElJson from '../../assets/data/i18n/el.json'
 import Today from '../../../test/languages-today.json'
 
 /**
@@ -170,6 +171,7 @@ describe('the committed i18n files', () => {
             ['hu', HuJson],
             ['pt-PT', PtPtJson],
             ['bg', BgJson],
+            ['el', ElJson],
         ]
 
         it('are the files of every language the list has but English', () => {

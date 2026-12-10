@@ -304,7 +304,7 @@ function fontFaces() {
         return [parseInt(m[1], 16), parseInt(m[2] || m[1], 16)];
       });
       faces.push({ family: value('font-family').replace(/^['"]|['"]$/g, ''), style: value('font-style') || 'normal',
-        file: path.resolve(path.dirname(sheet), url), ranges });
+        weight: value('font-weight') || 'normal', file: path.resolve(path.dirname(sheet), url), ranges });
     }
   }
   return faces;
@@ -318,12 +318,14 @@ const hasGlyph = (faces, c) => faces.some(f => (!f.ranges || f.ranges.some(([a, 
 // 2026). Dropping one would send a script back to a system font. Jost has one more, `ukrainian`,
 // which is the site's own: the six letters Jost lacks (test/jost-ukrainian.test.mjs holds the two
 // files to that). It stands first, so that the `cyrillic` face, whose range covers those letters
-// too, is asked before it.
+// too, is asked before it. Jost and Pangolin each have a `greek` face that Google's stylesheet did
+// not give them: neither family has a Greek letter, and the face is Open Sans' Greek file (the test
+// of the Greek letters below holds it to that).
 const SUBSETS = {
-  Jost: { styles: ['normal', 'italic'], subsets: ['ukrainian', 'cyrillic', 'latin-ext', 'latin'] },
+  Jost: { styles: ['normal', 'italic'], subsets: ['ukrainian', 'cyrillic', 'greek', 'latin-ext', 'latin'] },
   'Open Sans': { styles: ['normal', 'italic'],
     subsets: ['cyrillic-ext', 'cyrillic', 'greek-ext', 'greek', 'hebrew', 'math', 'symbols', 'vietnamese', 'latin-ext', 'latin'] },
-  Pangolin: { styles: ['normal'], subsets: ['cyrillic-ext', 'cyrillic', 'vietnamese', 'latin-ext', 'latin'] },
+  Pangolin: { styles: ['normal'], subsets: ['cyrillic-ext', 'cyrillic', 'greek', 'vietnamese', 'latin-ext', 'latin'] },
 };
 
 // Each subset's unicode-range as Google's stylesheet gave it: how many ranges, how many code
@@ -497,6 +499,64 @@ test('every Latin and Cyrillic letter of every language has a glyph in Jost, Ope
       const missing = [...letters.keys()].filter(ch => !hasGlyph(mine, ch.codePointAt(0))).sort();
       assert.deepEqual(missing.map(ch => `${ch} (${letters.get(ch)})`), [...NO_GLYPH[family]].sort().map(ch => `${ch} (${letters.get(ch)})`),
         `${family} ${style}: letters without a glyph`);
+    }
+  }
+});
+
+// Greek. None of Jost, Pangolin and Cardenio Modern has a Greek letter, so a Greek text set in one
+// of them was a text in whatever font the visitor's device has. Each of the three has one face more,
+// for Google's `greek` range alone, and that face is Open Sans' Greek file of the same style
+// (src/_fonts.scss says how it is declared and why). Held here: every Greek letter of the card data,
+// of the language files and of the rulings files has a glyph in each family the site sets a text
+// in; the Greek face of a family that has no Greek letter of its own is Open Sans' Greek file and
+// no other, under the range Open Sans has for it; and it says the weight the family's other faces
+// say, because a browser puts the faces of a family together by what they say of themselves and
+// leaves out one that says something else. e2e/greek-letters.spec.ts asks a browser which font drew
+// the letters.
+const GREEK_FROM_OPEN_SANS = { Jost: ['normal', 'italic'], Pangolin: ['normal'], CardenioModernBold: ['normal'] };
+
+test('every Greek letter of every language has a glyph in each family a text is set in, from Open Sans\' Greek files', () => {
+  const data = path.join(root, 'src/assets/data');
+  const folder = name => fs.existsSync(path.join(data, name))
+    ? fs.readdirSync(path.join(data, name)).filter(f => f.endsWith('.json')).map(f => path.join(data, name, f)) : [];
+  const sources = ['master.json', 'hummingbirds.json', 'bonus.json', 'general.json'].map(f => path.join(data, f))
+    .concat(folder('i18n'), folder('rulings'));
+  const letters = new Map(); // letter -> a file that uses it
+  for (const file of sources) {
+    // A file writes a letter beyond ASCII as an escape: read, and written again, it is the letter.
+    for (const ch of JSON.stringify(JSON.parse(fs.readFileSync(file, 'utf8'))).match(/\p{Script=Greek}/gu) || [])
+      if (!letters.has(ch)) letters.set(ch, rel(file));
+  }
+  assert.ok(letters.size > 40, `only ${letters.size} Greek letters found: the Greek language file has more`);
+
+  const faces = fontFaces();
+  const named = (face, subset) => path.basename(face.file).includes(`-${subset}-`);
+  const openSans = style => faces.filter(f => f.family === 'Open Sans' && f.style === style && named(f, 'greek') && !named(f, 'greek-ext'));
+  const without = (mine, family, style) => assert.deepEqual(
+    [...letters.keys()].filter(ch => !hasGlyph(mine, ch.codePointAt(0))).sort().map(ch => `${ch} (${letters.get(ch)})`), [],
+    `${family} ${style}: Greek letters without a glyph, which a font of the device would draw`);
+  for (const style of SUBSETS['Open Sans'].styles) {
+    assert.equal(openSans(style).length, 1, `Open Sans ${style}: its one greek face`);
+    without(faces.filter(f => f.family === 'Open Sans' && f.style === style), 'Open Sans', style);
+  }
+  for (const [family, styles] of Object.entries(GREEK_FROM_OPEN_SANS)) {
+    const all = faces.filter(f => f.family === family);
+    assert.deepEqual([...new Set(all.map(f => f.style))].sort(), [...styles].sort(), `${family}: the styles it is declared in`);
+    for (const style of styles) {
+      const mine = all.filter(f => f.style === style);
+      const own = mine.filter(f => !path.basename(f.file).startsWith('open-sans-'));
+      const greek = mine.filter(f => path.basename(f.file).startsWith('open-sans-'));
+      assert.ok(own.length > 0, `${family} ${style}: the family's own faces`);
+      for (const face of own) {
+        assert.deepEqual([...letters.keys()].filter(ch => hasGlyph([face], ch.codePointAt(0))), [],
+          `${rel(face.file)} draws a Greek letter itself: the letter is the family's own then, and the Greek face can go`);
+      }
+      assert.equal(greek.length, 1, `${family} ${style}: one face of Open Sans' in it, for the Greek letters`);
+      assert.equal(greek[0].file, openSans(style)[0].file, `${family} ${style}: its Greek face is Open Sans' Greek file of that style`);
+      assert.deepEqual(fingerprint(greek[0].ranges), RANGES.greek, `${family} ${style}: its Greek face has Open Sans' range for that file`);
+      assert.deepEqual([...new Set(own.map(f => f.weight))], [greek[0].weight],
+        `${family} ${style}: the Greek face says the weight the family's other faces say, or a browser leaves it out of the family`);
+      without(mine, family, style);
     }
   }
 });
