@@ -427,8 +427,18 @@ written so that `<base href>` puts it under the site's own folder,
 and its `theme-color` is the manifest's `theme_color`;
 the page names the tab's icon once,
 as `favicon.ico`,
-which holds three opaque pictures of 16,
-32 and 48 px;
+which holds three pictures of 16,
+32 and 48 px,
+each without a ground:
+its four corners are clear,
+and the drawing's outer edge is 3 to 1 or more from what is around it as the picture is seen on a light tab,
+a light tab strip,
+a dark tab and a dark tab strip;
+the outline of the tab's icon has a colour of the drawing's own,
+and with it the drawing fills its tile and stays inside it;
+the icons of the installed app and the manifest are,
+by their SHA-256,
+the files they were when the tab's icon lost its ground;
 the manifest's `background_color` is the ground of the drawing;
 every named file is one the build copies,
 no PNG of the folder that the build copies is named by nothing,
@@ -454,10 +464,18 @@ beak,
 wing and tail,
 the search field,
 its rim,
-the word typed into it and the magnifying glass) and nothing but the ground beside the drawing;
+the word typed into it and the magnifying glass) and nothing but the ground beside the drawing,
+or in the tab's icon nothing at all beside the drawing and its outline;
 and no PNG or `.ico` under `src` or beside the script is a file of the logo the site had before (`scripts/images/logo-before.json` has their SHA-256).
-It tries the check on copies with one fault each (a transparent pixel in an icon and in the tab's icon,
-an icon and a tab's icon on no ground,
+It tries the check on copies with one fault each (a transparent pixel in an icon,
+an icon on no ground,
+the tab's icon on its square ground,
+which is the file the site had,
+one of its three pictures left on that ground,
+a corner of it that shows something,
+the tab's icon without its outline,
+which is told on a light strip and not on a dark one,
+and as a black shape on nothing,
 a dark pixel past the safe zone,
 a ground as dark as the drawing's lines,
 a ground that is not the drawing's,
@@ -1051,8 +1069,14 @@ is a file of the logo the site had before or the drawing itself.
 `e2e/logo.spec.ts` holds each file of the logo in the build to what the tests' browser draws of the drawing:
 the browser decodes each icon and each picture of the tab's icon and draws the drawing itself,
 and no channel of any pixel may be more than 24 of 255 away;
+a picture of the tab's icon,
+which has no ground,
+is compared as it is seen on a light ground and on a dark one,
+with its outline drawn by the browser as a line made wider,
+and has to be clear in its four corners;
 it tries that look on the drawing with its eye a quarter of a pixel off,
-without its beak and with its wing in the body's colour.
+without its beak and with its wing in the body's colour,
+and on the tab's icon without its outline and with an outline a quarter wider.
 `src/app/store/local-packs.spec.ts` covers the select's list,
 the dialog and the visitor whose stored choice is a pack the build does not have;
 `src/ai-pack/ai-pack.spec.ts` what the local build's pack says about itself.
@@ -6618,8 +6642,9 @@ The one real download saved is the bonus-card expansion indicators, which had no
 
 ### The site's logo
 
-The logo is a round bird sitting on a search field, on a teal ground.
+The logo is a round bird sitting on a search field, drawn on a teal ground.
 It is one drawing, `scripts/images/logo.svg`, 512 units wide.
+The icons of the installed app show it on that ground, and the tab's icon shows it on nothing.
 The logo was drawn as code by an AI model for this site in December 2026; it is original work, not modelled on the game's art or logo or on another brand; the site's owner chose it on 9 Dec 2026.
 It is the one picture of the public site that a model made (see "The AI-made pack is for a local build only").
 Until then the logo was a black magnifying glass with a hummingbird on no ground, a PNG of 512 px, and no file of the repository says who drew it.
@@ -6628,7 +6653,11 @@ Until then the logo was a black magnifying glass with a hummingbird on no ground
   The head of every page names both, because every page of the build is a copy of the shell.
   The picture that a shared link shows (`src/assets/ogimage.jpg`) never was the logo and is as it was: a screenshot of the list under a plain magnifying glass, beside the site's name.
 - **`node scripts/images/pwa-icons.mjs` makes every file of the logo from the drawing, and no file is made another way.**
-  The script reads the drawing's shapes and draws them itself: a ground of the drawing's own colour, and on it the shapes as the file gives them, scaled as a whole about the middle.
+  The script reads the drawing's shapes and draws them itself,
+  as the file gives them,
+  scaled as a whole about the middle:
+  on a ground of the drawing's own colour for an icon of the installed app,
+  and on nothing for the tab's icon.
   No shape is changed, left out or recoloured, and a pixel is the plain average of what the shapes cover of it.
   It needs Node and nothing else.
   It gives the same bytes on every machine:
@@ -6651,20 +6680,59 @@ Until then the logo was a black magnifying glass with a hummingbird on no ground
   which is what the script's pixel is:
   drawn at the file's own size the browser's picture was up to 64 of 255 away at single pixels along the curves,
   and drawn finer 13 at the most (9 Dec 2026).
+  A picture of the tab's icon is clear in places, so the spec lays the file and the browser's drawing each on a light ground and on a dark one and compares what is seen: 8 of 255 at the most.
 - **The drawing does not ship.**
   It lies beside the script and not under `src/assets`: an SVG there is copied into the build, where nothing would ask for it, and is one more line of the list every visitor's service worker downloads.
   The build has the pictures made of it.
   The data test fails on a file under `src` that has the drawing's bytes, whatever its name, and the build test on such a file in a build.
 - **How large the drawing is in a file goes by who shows it** (`ICONS` and `TAB` in the script).
   In a `maskable` icon it has the size it was drawn in, and in an icon for `any` purpose and in the one for iOS it is a quarter larger (next section).
-  In the tab's icon it is three eighths larger and reaches the tile's sides:
+  In the tab's icon it is five sixteenths larger and reaches,
+  with the outline about it,
+  the tile's sides:
   a tab shows that picture whole and 16 pixels wide,
   where the bird,
   from its back to the tip of its beak,
   is then seven pixels wide and not five.
 - **The tab's icon keeps its address and its three sizes**: `favicon.ico`, with pictures of 16, 32 and 48 px, each a bitmap of 32 bits a pixel, as the file before had them.
-  It stands on the drawing's ground like the icons.
-  Without a ground the drawing's brown lines would stand on the tab strip's own colour, and against a dark one they hardly show (1.8 to 1 against `#202124`).
+  The fourth byte of a pixel says how much of it shows.
+- **The tab's icon has no ground.**
+  What is beside the drawing's shapes is clear, and the tab strip shows there.
+  It stood on a square of the drawing's ground at first, like the icons, and that square was a teal tile on every tab strip, a light one and a dark one.
+  Without a ground the drawing's brown lines stand on the tab strip's own colour, and against a dark one they hardly show (1.8 to 1 against `#202124`, 1.3 to 1 against `#35363a`).
+  **So the shapes have an outline about them**:
+  every shape once more,
+  under the shapes,
+  20 units of the drawing larger all round,
+  in the light colour the drawing has,
+  `#f5f6f1`,
+  which is the search field's and the eye's (`TAB.outline` and `outlined()` in the script).
+  It is as wide as the rim of the search field: 0.8 of a pixel in the picture of 16 px, 1.6 in the one of 32 px and 2.5 in the one of 48 px.
+  On a light strip it hardly shows (1.1 to 1 on white, 1.2 to 1 on `#dee1e6`), and on a dark one it is the light edge that the bird is told by (14.8 to 1 on `#202124`).
+  **No shape is redrawn for it and no colour is new.**
+  A shape made larger all round is what a browser paints when the shape's line is made that much wider on either side with round joins,
+  which is how `e2e/logo.spec.ts` has the browser draw it,
+  and the script stops at an outline's colour that no shape of the drawing has.
+  **Three pictures were drawn and measured,
+  and this one was built**:
+  the shapes on nothing,
+  with an outline and without,
+  the shapes on a round ground of the drawing's teal,
+  and the shapes on a rounded square of it.
+  The measure is the drawing's outer edge in the picture of 16 px as it is seen on a strip:
+  for every pair of neighbouring pixels of which one is the shapes' and the other is not,
+  how far apart the two are,
+  and of those numbers the middle one.
+  On its square the icon was at 2.7 to 1.
+  Without a ground and without an outline it is at 3.6 to 4.5 to 1 on a light strip and at 1.1 to 1.7 to 1 on a dark one, where the bird is not told at all.
+  With the outline it is at 3.4 to 3.5 to 1 on a light strip and at 3.1 to 3.3 to 1 on a dark one.
+  On a round ground, where the drawing has to be smaller to stay inside the circle, it was at 1.9 to 2.4 to 1, and on a rounded square at 2.1 to 2.7 to 1, by the corners' radius and the drawing's size.
+  The light strips were white, `#dee1e6` and `#f0f0f4`, and the dark ones `#35363a`, `#42414d`, `#202124` and `#1c1b22`: approximations of two browsers' themes.
+  **No real tab strip was measured or photographed**, and the icon was not looked at in a browser's own tab.
+  The data test holds each picture to 3 to 1 or more on two of the light grounds and two of the dark ones.
+  At 16 px the lower rim of the search field falls across two lines of pixels and is softer than it was on the square,
+  where the drawing was three eighths larger and each rim lay on a line of pixels of its own;
+  the outline needs the room.
   The service worker fetches `favicon.ico` with every version (it is a file of the `app` group), so a visitor whose worker has the site gets the new picture with the new version.
   **No browser test and no screenshot of the visual comparison loads the tab's icon.**
   The tests' headless browser asks for no tab's icon by itself,

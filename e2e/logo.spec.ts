@@ -11,14 +11,23 @@ import { test, expect } from './fixtures'
 // of the build, as this browser decodes it, and the drawing, as this browser draws it, and holds
 // the two to each other pixel for pixel.
 //
+// An icon of the installed app is the drawing's shapes on the drawing's ground. The tab's icon
+// has no ground: it is the shapes on nothing, with an outline about them that the script draws
+// (every shape once more, under the shapes, so many units larger all round, in one colour). A
+// browser paints the same when a shape's line is made twice that much wider with round joins,
+// so that is what this has the browser draw for the tab's icon. A picture that is clear in
+// places is compared as it is seen: the file and the browser's drawing are each laid on a light
+// ground and on a dark one, which stand for a tab strip.
+//
 // A browser smooths an edge in coarse steps: drawn at the file's own size, its picture is up to
 // 64 of 255 away from the script's at single pixels along the curves, and nowhere else. So the
 // browser draws the drawing FINER times as wide and a pixel is the plain average of its finer
 // pixels, which is what the script's pixel is as well. Measured that way on 9 Dec 2026, the
 // largest difference of any channel at any pixel was 13 (in the icon of 512 px for any purpose)
-// and 7 or less in the seven other pictures. LIMIT is less than twice that. A shape that the
-// script drew a quarter of a pixel off, left out or gave another colour is past it: the test
-// tries that on itself below.
+// and 7 or less in the four other icons. In the three pictures of the tab's icon as they are
+// now, on either ground, it is 8 or less. LIMIT is less than twice the 13. A shape that the
+// script drew a quarter of a pixel off, left out or gave another colour is past it, and so is
+// the tab's icon without its outline or with a wider one: the test tries that on itself below.
 //
 // It asks the tests' server for nothing: the files are read from the build's folder and handed to
 // the page as bytes. A page under test cannot fetch the tab's icon at all: where a context has a
@@ -27,16 +36,21 @@ const ROOT = join(__dirname, '..')
 const SITE = resolve(ROOT, process.env.E2E_SITE || 'dist/wingsearch')
 const FINER = 8
 const LIMIT = 24
+// What the tab's icon is laid on: a light ground and a dark one. A tab strip is one or the other.
+const STRIPS = ['#ffffff', '#202124']
 
 // The script's own names and numbers, so that nothing is written down twice.
+interface Outline { width: number, colour: string }
 interface Script {
-  logo: string, folder: string, tab: string, tabSizes: number[], tabScale: [number, number]
+  logo: string, folder: string, tab: string, tabSizes: number[], tabScale: [number, number], tabOutline: Outline
   icons: { name: string, size: number, scale: [number, number] }[]
 }
 const SCRIPT: Script = JSON.parse(execFileSync(process.execPath, ['--input-type=module', '-e', `
   import { FAVICON, FOLDER, ICONS, LOGO, TAB } from './scripts/images/pwa-icons.mjs'
   const inBuild = path => path.replace(/^src\\//, '')
-  const script = { logo: LOGO, folder: inBuild(FOLDER), tab: inBuild(FAVICON), tabSizes: TAB.sizes, tabScale: TAB.scale, icons: ICONS }
+  const script = {
+    logo: LOGO, folder: inBuild(FOLDER), tab: inBuild(FAVICON), tabSizes: TAB.sizes, tabScale: TAB.scale, tabOutline: TAB.outline, icons: ICONS,
+  }
   console.log(JSON.stringify(script))
 `], { cwd: ROOT, encoding: 'utf8' }))
 
@@ -56,14 +70,17 @@ function tabPictures(ico: Buffer): { size: number, bytes: Buffer }[] {
   })
 }
 
-interface Look { file: string, type: string, shapes: string, ground: string, k: number, finer: number }
-interface Seen { width: number, height: number, clear: number, largest: number }
+interface Look { file: string, type: string, shapes: string, ground: string, k: number, finer: number, outline: Outline | null, laid: boolean }
+interface Seen { width: number, height: number, clear: number, corners: number[], largest: number }
 
 /**
  * In the page: a file as the browser decodes it, against the drawing's shapes as it draws them
- * on their ground, `k` times their size about the middle.
+ * on a ground, `k` times their size about the middle. With `outline`, the browser draws each
+ * shape once more under the shapes, in the outline's colour and with a line that much wider on
+ * either side. With `laid`, the file is laid on the ground as well before the two are compared:
+ * that is a picture which is clear in places, as it is seen on that ground.
  */
-async function look({ file, type, shapes, ground, k, finer }: Look): Promise<Seen> {
+async function look({ file, type, shapes, ground, k, finer, outline, laid }: Look): Promise<Seen> {
   const picture = async (src: string) => {
     const image = new Image()
     image.src = src
@@ -76,20 +93,46 @@ async function look({ file, type, shapes, ground, k, finer }: Look): Promise<See
     return made.getContext('2d', { willReadFrequently: true })
   }
   const theirs = await picture(`data:${type};base64,${file}`), size = theirs.naturalWidth
+  // The file by itself: how many of its pixels are not opaque, and how much shows in its four corners.
+  const bare = canvas(size)
+  bare.drawImage(theirs, 0, 0)
+  const own = bare.getImageData(0, 0, size, size).data
+  let clear = 0
+  for (let at = 3; at < own.length; at += 4) if (own[at] !== 255) clear++
+  const corners = [[0, 0], [size - 1, 0], [0, size - 1], [size - 1, size - 1]].map(([x, y]) => own[(y * size + x) * 4 + 3])
+  // The file as it is compared.
   const shown = canvas(size)
+  if (laid) {
+    shown.fillStyle = ground
+    shown.fillRect(0, 0, size, size)
+  }
   shown.drawImage(theirs, 0, 0)
   const pixels = shown.getImageData(0, 0, size, size).data
+  // The drawing, with the outline where one is asked for.
+  let text = shapes
+  if (outline) {
+    const parsed = new DOMParser().parseFromString(shapes, 'image/svg+xml'), root = parsed.documentElement, first = root.firstElementChild
+    for (const shape of Array.from(root.children)) {
+      const about = shape.cloneNode() as Element, stroke = shape.getAttribute('stroke')
+      const line = stroke && stroke !== 'none' ? Number(shape.getAttribute('stroke-width')) : 0
+      if (shape.getAttribute('fill') !== 'none') about.setAttribute('fill', outline.colour)
+      about.setAttribute('stroke', outline.colour)
+      about.setAttribute('stroke-width', String(line + 2 * outline.width))
+      about.setAttribute('stroke-linejoin', 'round')
+      root.insertBefore(about, first)
+    }
+    text = new XMLSerializer().serializeToString(parsed)
+  }
   const wide = size * finer, fine = canvas(wide)
   fine.fillStyle = ground
   fine.fillRect(0, 0, wide, wide)
-  const drawing = await picture('data:image/svg+xml;charset=utf-8,' + encodeURIComponent(shapes))
+  const drawing = await picture('data:image/svg+xml;charset=utf-8,' + encodeURIComponent(text))
   fine.drawImage(drawing, (wide - wide * k) / 2, (wide - wide * k) / 2, wide * k, wide * k)
   const drawn = fine.getImageData(0, 0, wide, wide).data
-  let largest = 0, clear = 0
+  let largest = 0
   for (let y = 0; y < size; y++) {
     for (let x = 0; x < size; x++) {
       const at = (y * size + x) * 4
-      if (pixels[at + 3] !== 255) clear++
       for (let c = 0; c < 3; c++) {
         let sum = 0
         for (let dy = 0; dy < finer; dy++) {
@@ -100,7 +143,7 @@ async function look({ file, type, shapes, ground, k, finer }: Look): Promise<See
       }
     }
   }
-  return { width: theirs.naturalWidth, height: theirs.naturalHeight, clear, largest }
+  return { width: theirs.naturalWidth, height: theirs.naturalHeight, clear, corners, largest }
 }
 
 test('each file of the logo in the build is what this browser draws of the drawing', async ({ page, isMobile }) => {
@@ -115,22 +158,32 @@ test('each file of the logo in the build is what this browser draws of the drawi
   expect(inTab.map(picture => picture.size), `the pictures of ${SCRIPT.tab}`).toEqual(SCRIPT.tabSizes)
   const pictures = [
     ...SCRIPT.icons.map(({ name, size, scale }) => ({
-      what: `${SCRIPT.folder}/${name}`, type: 'image/png', bytes: readFileSync(join(SITE, SCRIPT.folder, name)), size, scale,
+      what: `${SCRIPT.folder}/${name}`, type: 'image/png', bytes: readFileSync(join(SITE, SCRIPT.folder, name)), size, scale, ofTab: false,
     })),
     ...inTab.map(({ size, bytes }) => ({
-      what: `${SCRIPT.tab}, its picture of ${size} px`, type: 'image/x-icon', bytes, size, scale: SCRIPT.tabScale,
+      what: `${SCRIPT.tab}, its picture of ${size} px`, type: 'image/x-icon', bytes, size, scale: SCRIPT.tabScale, ofTab: true,
     })),
   ]
-  const seenIn = (picture: typeof pictures[number], drawing: string) => page.evaluate(look, {
-    file: picture.bytes.toString('base64'), type: picture.type, shapes: drawing, ground,
-    k: picture.scale[0] / picture.scale[1], finer: FINER,
-  })
+  // An icon stands on the drawing's ground. The tab's icon is laid on a ground, and the browser draws the outline as well.
+  const seenIn = (picture: typeof pictures[number], drawing: string, on = ground, outline: Outline | null = picture.ofTab ? SCRIPT.tabOutline : null) =>
+    page.evaluate(look, {
+      file: picture.bytes.toString('base64'), type: picture.type, shapes: drawing, ground: on,
+      k: picture.scale[0] / picture.scale[1], finer: FINER, outline, laid: picture.ofTab,
+    })
   for (const picture of pictures) {
-    const seen = await seenIn(picture, shapes)
-    expect([seen.width, seen.height], `${picture.what}: its size as the browser decodes it`).toEqual([picture.size, picture.size])
-    expect(seen.clear, `${picture.what}: pixels that are not opaque`).toBe(0)
-    expect(seen.largest, `${picture.what}: the largest difference of a channel at one pixel from what the browser draws of ${SCRIPT.logo}`)
-      .toBeLessThanOrEqual(LIMIT)
+    for (const on of picture.ofTab ? STRIPS : [ground]) {
+      const seen = await seenIn(picture, shapes, on)
+      expect([seen.width, seen.height], `${picture.what}: its size as the browser decodes it`).toEqual([picture.size, picture.size])
+      if (picture.ofTab) {
+        // No square ground: the four corners show nothing, and a good part of the picture is clear.
+        expect(seen.corners, `${picture.what}: how much shows in its four corners`).toEqual([0, 0, 0, 0])
+        expect(seen.clear, `${picture.what}: pixels that are not opaque`).toBeGreaterThan(picture.size * picture.size / 3)
+      } else {
+        expect(seen.clear, `${picture.what}: pixels that are not opaque`).toBe(0)
+      }
+      expect(seen.largest, `${picture.what}, on ${on}: the largest difference of a channel at one pixel from what the browser draws of ${SCRIPT.logo}`)
+        .toBeLessThanOrEqual(LIMIT)
+    }
   }
 
   // The look finds a file that is not the drawing's: the same files against the drawing with its
@@ -145,5 +198,10 @@ test('each file of the logo in the build is what this browser draws of the drawi
   expect((await seenIn(large, moved)).largest, 'the eye a quarter of a pixel off').toBeGreaterThan(LIMIT)
   expect((await seenIn(small, noBeak)).largest, 'no beak').toBeGreaterThan(2 * LIMIT)
   expect((await seenIn(small, brownWing)).largest, 'a wing in the body\'s colour').toBeGreaterThan(2 * LIMIT)
-  expect((await seenIn(tab, noBeak)).largest, 'no beak, in the tab\'s icon').toBeGreaterThan(2 * LIMIT)
+  // And in the tab's icon, on the dark ground: no beak, no outline, and an outline a quarter wider.
+  // The dark ground is the one that tells: on a light one the outline hardly shows, and neither would its loss.
+  const dark = STRIPS[1], { width, colour } = SCRIPT.tabOutline
+  expect((await seenIn(tab, noBeak, dark)).largest, 'no beak, in the tab\'s icon').toBeGreaterThan(2 * LIMIT)
+  expect((await seenIn(tab, shapes, dark, null)).largest, 'no outline, in the tab\'s icon').toBeGreaterThan(2 * LIMIT)
+  expect((await seenIn(tab, shapes, dark, { width: width * 5 / 4, colour })).largest, 'an outline a quarter wider, in the tab\'s icon').toBeGreaterThan(2 * LIMIT)
 })
