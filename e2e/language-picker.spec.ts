@@ -4,9 +4,10 @@ import { manyLanguages, withLanguages } from './made-up-languages'
 import { QUESTION } from './count-lines'
 
 // The language picker: a button at the end of the search row, before the arrow that opens the
-// filters, and the panel it opens. It is made for sixty languages and more, and the site's own list
-// has twelve, so these tests show the build with a list of 72 (made-up-languages.ts): the site's
-// twelve as they are and sixty more that are only listed.
+// filters, and the panel it opens. It is made for sixty languages and more, so these tests show the
+// build with a list of 72 (made-up-languages.ts), whatever the site's own list holds: the twelve
+// languages the site had when the picker was built, as they were listed then, and sixty more that
+// are only listed.
 //
 // A size has a test of its own, so that a size more is a test more and no test gets longer
 // (README, "How long a test may take").

@@ -233,9 +233,13 @@ It also holds the part about the bird, which is the other way round: the part sa
 which of the site's languages a browser asks for,
 a language that is shown by itself,
 one that is offered and one that is only listed,
+a tag whose first part is a code that a language used to have,
 a choice that counts only once the cookie question has an answer,
 when the first visit's line is there,
-and what the picker lists and finds.
+what the picker lists and finds,
+and the site's own list:
+every language of it but English is shown,
+offered or only listed as `test/languages-today.json` says.
 `src/app/language-picker/language-picker.component.spec.ts` holds the language picker (see "The language picker"):
 where its panel stands for a button anywhere in a window of any size,
 the button's two names,
@@ -487,7 +491,14 @@ every code to being one `Intl` has a language for,
 the two old codes to staying readable,
 every language to saying whether it has shipped,
 a language that would be offered to having its sentence,
-today's state by name (English alone has shipped),
+today's state by name,
+which is written in `test/languages-today.json` (see "The languages today"):
+what a first visit gets in each language,
+and whether a language's built files hold a machine's texts,
+which the built files are held to in both directions,
+with a rulings file for exactly those languages;
+that the footer's sentence that the site is no official app of the publisher's has a text in no language file,
+so that it is said in English in every language;
 and that no file of the site names a flag and no build ships one.
 `test/translation-form.test.mjs` holds the form for a better translation to the address the site opens it with (see "The form for a better translation"):
 the form's fields,
@@ -578,6 +589,14 @@ and American Wigeon's beak,
 which counts both ways),
 each with the text it replaced,
 and looks for the same kinds of slip in all 150 cards of the six packs.
+`test/retired-lines.test.mjs` holds the tool that takes the lines of a retired sentence about the count out of a translation memory (`scripts/count/retired-lines.mjs`;
+see "The translation memory, and the files built from it"):
+no memory of the repository holds such a line,
+and on a memory made for the test the tool names the line with `--check` and writes nothing,
+takes out that line and no other,
+leaves a line of another kind with the same English,
+does not write a memory that holds none,
+and stops at a language that has no memory.
 `test/count.test.mjs` holds the count without cookies as far as files show it:
 the two lines of `src/index.html` that hold the count addresses and that no other file names a host of the counter's,
 that no script comes from another host,
@@ -591,8 +610,10 @@ and that no browser test writes the cookie question's heading itself (see "The c
 `test/de-asia-bonus-cards.test.mjs` holds the German bonus cards of the Asia expansion (ids 1039 to 1049) to their two fields (see "Internationalization"):
 the card's entry in the German appendix is its `Note`,
 character for character,
-and `VP` is a points line only where one was read on a German card (two cards, each with where) and is empty on the other nine,
-which then show the English line;
+and `VP` is the card's printed points line only where one was read on a German card (two cards, each with where);
+on the other nine it is empty,
+and the card then shows the English line,
+or it is a line that the file marks as a machine's or as another card's printed line;
 it tries the check on copies of the file with one fault each,
 and runs `scripts/transform/de-asia-bonus-cards.py`,
 the script that changed the workbook,
@@ -608,7 +629,7 @@ the strings in every language file,
 the switch's analytics event and its icon are still there.
 `test/card-page.test.mjs` holds three things about a bird's page that are about files beside the app:
 every word the page hands to the translation is a row of `other` in every language file,
-with the fold's line translated in all eleven and the tiles handing over no word of their own,
+with the fold's line translated in every language and the tiles handing over no word of their own,
 no group the worker fetches by itself reaches a plate or the plates' credits,
 and the plates' pictures are kept as a data group and not as hashed files (see "A bird's page"),
 and every colour and the measure that the stylesheet of a part of the page names as the page's own does has the page's value.
@@ -1296,7 +1317,8 @@ whose card is then painted with the plate as well.
 On a bird whose page ends with the part about the bird itself it waits for that part and for the part's pictures, which are asked for when their places come near, so the part is held to the same.
 `e2e/de-bonus-cards.spec.ts` opens three German bonus cards of the Asia expansion in German,
 from the list and at their own address (see "Internationalization"):
-the two whose points line was read on a German card and one of the nine that show the English line in its place,
+the two whose points line was read on a German card and one of the nine whose line was read on none,
+which shows the line the German file has for it from elsewhere and the English line where the file has none,
 each with those scoring lines and no other,
 the German appendix entry under "Appendix entry" and nothing of the card outside the card.
 `e2e/plate-frame.spec.ts` holds the frame of the page's plate on the build:
@@ -1519,15 +1541,41 @@ links with a text,
 with filters and with a language;
 a language that is offered,
 in its own words and in English;
-no line for a browser set to English,
-for a language that is only listed,
-and on the build as it is;
+no line for a browser set to English and for a language that is only listed;
+on the build as it is,
+in a test for every language of the list,
+what `test/languages-today.json` says a first visit gets in it (the language by itself with its line, the English site with the line that offers the language, or the English site and no line);
 every part beside the line taking its own presses with the question unanswered at three sizes;
 the list standing still when the line goes,
 in a window from 850px wide;
 and what Analytics is told,
 which is nothing before an answer and after Decline and no language after Accept.
 `e2e/made-up-languages.ts` is how those two bring a list of languages the build does not have: it answers the request for the site's script with the script as it was built but for that list.
+Its list of 72 is made of the twelve languages the site had when the picker was built, as they were listed then, and sixty more, so it is the same list whatever the site's own holds.
+`e2e/languages-today.ts` hands the browser tests `test/languages-today.json` and the list of languages:
+a test of the build as it is is made for each language from what the file says of it,
+so that a language that changes its state changes no browser test.
+`e2e/workbook-only.ts` gives a language file of the build as the language's workbook alone has it,
+without the texts the file marks as a machine's,
+other people's or another card's (see "The languages today").
+The tests that show what the site does with a text a language lacks take German and read its file through that,
+so they hold whatever a translation run has added to German:
+`e2e/first-visit.spec.ts`,
+`e2e/english-in-parts.spec.ts`,
+`e2e/daily-languages.spec.ts`,
+`e2e/languages.spec.ts`,
+which takes Turkish that way too,
+and every language file that `e2e/made-up-languages.ts` answers.
+So do the tests that use a language for something else than its translation (`workbooksAlone()` of that file):
+the address that carries a language in `e2e/view-address.spec.ts`,
+`e2e/sentence-search.spec.ts` and `e2e/fan-art-filter.spec.ts`,
+the card links of the rules question page in `e2e/rules-question.spec.ts`,
+and the card around the made-up words of `e2e/room-on-a-bonus-card.spec.ts`.
+**A test of the build as it is reads the words it expects from the build's language file**,
+and finds a control whose name follows the language by its place:
+the search field is `searchBox` of `e2e/fixtures.ts`,
+which names no language's label,
+and `e2e/keyboard-and-names.spec.ts` holds its English name.
 `e2e/search-scripts.spec.ts` types what the cards print in Ukrainian and in Japanese and reads the three figures of the stats bar and the tiles:
 the first word of several Ukrainian names,
 the second word of one of them,
@@ -1603,8 +1651,14 @@ on the page as the browser leaves it and on a page that stands with the mark hal
 the open box closing when the page is scrolled until its mark is under the page's bar,
 and the cross leaving the card after it;
 no mark on a card that is printed throughout,
-none on a tile,
-and none on the build as it is;
+none on a tile;
+on the build as it is,
+in a test for every language of the list,
+no mark and no footer sentence in a language whose files are its workbook's,
+and in a language whose files hold a machine's texts the mark on a bird's page and in a bonus card's dialog,
+with a row for each text the file names,
+the footer's sentence,
+and no mark on a card that is printed throughout;
 "Show the English text" on a bird's page and in a bonus card's dialog;
 the keyboard,
 the mouse and a finger in both;
@@ -2184,7 +2238,11 @@ and the file's note says so;
 one entry was changed with the index,
 `fr:œuf`,
 when `œ` became a letter to it),
-and the hit rate on 1152 generated misspellings (`typo-search.fixture.json`, from `scripts/search/typo-fixture.mjs`) must not fall.
+and the hit rate on 1152 generated misspellings (`typo-search.fixture.json`, from `scripts/search/typo-fixture.mjs`) must not fall,
+in any language:
+the spec holds the misspellings of each language's names to floors of their own (`FLOORS`),
+because a language's figures follow from its own file,
+which gains names when a translation run goes through the language.
 An exact name match (an English name on a translated site) is shown without the note.
 
 Pagination is manual: `SLICE_WINDOW = 18`.
@@ -2571,6 +2629,13 @@ Photographer — match on the bird's *name*,
 so the flag is per-language data:
 every `i18n/*.json` carries its own `Anatomist`/`Cartographer`/`Historian`/`Photographer` value per bird,
 and `translateBirds` overwrites the English one (absent means the bird stops qualifying).
+That holds for every bird the language file has an entry for, and a flag is a cell of the workbook.
+**A bird that the workbook says nothing of has the English card's four flags in the built file** (`entry()` in `scripts/i18n/build.mjs`):
+before a translation run such a bird had no entry and counted by its English name,
+with a run's texts it has an entry,
+and without the rule it would count for none of the four cards.
+A bird of the workbook has the workbook's flags and no other, and a bird without a text and without a flag of the workbook has no entry, as before.
+`test/i18n-files.test.mjs` holds the rule with a made-up language.
 A language change therefore changes *which birds match a bonus filter*, and a text query means something different against the translated index.
 
 Both handlers used to translate the previous result set card by card,
@@ -2688,7 +2753,7 @@ An offline experiment on the publisher's FAQ threads settled that before any of 
   the corpus follows the cards,
   which every language sorts by its own names,
   and a shared link has to show the same rulings whatever the reader's language.
-  `ruling-finder.spec.ts` asks every fixture question in all eleven languages and requires the English page, and asks about each of the 284 cards by its translated name.
+  `ruling-finder.spec.ts` asks every fixture question in every language of its table and requires the English page, and asks about each of the 284 cards by its translated name.
 - **Tried and left out**,
   each because it moved at most two of 154 forum questions:
   counting card names twice,
@@ -2863,7 +2928,7 @@ An offline experiment on the publisher's FAQ threads settled that before any of 
   The rulings are English in the card data, and the search ranks those English texts in every language.
   A result is drawn through `RulingTexts` like every ruling:
   in a language that has a translation of it,
-  which none has yet,
+  which a language has once a translation run has gone through it (see "The languages today"),
   it is shown in that language,
   and otherwise it says that it is English (see "The translation memory, and the files built from it").
   The three example questions are questions to those rulings and are asked as written,
@@ -2931,11 +2996,11 @@ So every ruling, in every place the site shows one, has a small mark after its s
   The words are `NOTE_WORDS` in `ruling-note-words.ts`,
   rows of the `Other` sheet (`scripts/rulings/add-strings.py` adds them),
   read through `words()` because a card's page can be drawn before its language file is there.
-  None of the rows the note brought is translated.
+  No workbook has a translation of the rows the note brought.
   `Source`,
   the word before a document's name,
-  is an older row that the plates' credit reads too and that eight languages have translated,
-  so in German such a note says "Quelle: Oceania Expansion rulebook" under an English sentence.
+  is an older row that the plates' credit reads too and that eight workbooks have translated,
+  so with the texts of the German workbook alone such a note says "Quelle: Oceania Expansion rulebook" under an English sentence.
   **That the texts older than the pipeline are the site's own wording is not something the repository shows**:
   the file arrived whole,
   139 rows,
@@ -3218,6 +3283,11 @@ There is no compile-time locale build.
   and takes a word that names no language as none.
   `test/languages.test.mjs` holds the files to the list in both directions, every code to being one `Intl` has a language for, and the two old codes to staying readable.
   Adding a language is a line in the list, the three files, the memory that `npm run i18n` makes of the workbook, and nothing in the app.
+  Beside them it has a line in `APP_LANGUAGES` of `scripts/species/species-links.py`,
+  with which `--from-record <code>` makes its file of species links from what is committed (see "Species mapping"),
+  a line in `test/languages-today.json`,
+  an import and a line in `src/app/store/i18n.spec.ts`,
+  and a row in "The languages today".
   It needs no flag: the picker draws none (see "The language picker").
 - **A renamed file starts again in the service worker.**
   The worker carries a file from one version of the site to the next under its own address only,
@@ -3251,8 +3321,10 @@ There is no compile-time locale build.
   The entries are in `Note` now.
   Two of the eleven have the points line their German card prints,
   each read on a German card;
-  the other nine have an empty `VP` and show the English line under their German name and condition,
-  because a line that somebody made up is not a printed one.
+  the other nine have no points line in the workbook,
+  because a line that somebody made up is not a printed one:
+  such a card shows the English line under its German name and condition,
+  or a line that the built file marks as a machine's or as another card's printed line.
   `test/de-asia-bonus-cards.test.mjs` holds the eleven to that and says where the two lines were read,
   and `scripts/transform/de-asia-bonus-cards.py` is how the workbook was changed (a workbook cannot be merged, so it is a script that can be run again).
   The bonus search reads `VP` and not `Note`, so a word that stands only in a card's appendix entry does not find the card.
@@ -3370,7 +3442,7 @@ There is no compile-time locale build.
   `setLanguage` notes on each card which texts the file had (`translated`),
   and the templates ask `[appEnglish]="englishOnly(card, 'Power text')"`.
   A ruling is English unless the language has a translation of it,
-  which none has yet,
+  which a language has once a translation run has gone through it,
   and its element asks `[appEnglish]="rulingTexts.inEnglish(ruling.text)"` (see "The translation memory, and the files built from it").
   Three things cannot carry the mark and are said in English without it:
   a tooltip (Material draws it in a layer of its own that takes a class and nothing else, so it gets the class `words-in-english`, which holds it left to right),
@@ -3419,7 +3491,7 @@ There is no compile-time locale build.
   on what a member of the component that asks the lookup answers,
   whatever the member is called,
   in an element that does not say whether it is English,
-  on a text that has no row in one of the eleven language files,
+  on a text that has no row in one of the language files,
   and on a translation that lost one of its text's places.
   Which members ask the lookup it reads from the component beside the template: a member that uses the field the lookup is injected into, or another such member.
   It holds such an element to saying something of its language, not to saying the right thing; the specs hold that.
@@ -3486,7 +3558,7 @@ There is no compile-time locale build.
   `test/sentence-search-rows.test.mjs` reads the workbooks and the language files and fails on a key that stands twice in an `Other` sheet,
   which a sheet that got those words from two sides would have,
   and on a workbook or a language file that lacks one of the chips' rows.
-  None of the chips' rows is translated in any language today.
+  No workbook has a translation of one of the chips' rows.
 - Card text embeds icon markers like `[forest]`, `[wetland]`, `[card]`; `IconizePipe` expands them into `<picture>` elements pointing at `assets/icons/png/<name>.webp`, with `dark`/`glow` variant maps.
   (The directory really is called `icons/png` and holds `.webp` files — see "The app serves WebP only" below.)
   Translators must preserve these markers — see [i18n/README.md](i18n/README.md) for the full icon table and sheet-by-sheet field docs.
@@ -3541,7 +3613,7 @@ Two things guard it now:
   `--check` reports drift and exits non-zero; it is idempotent, so a second run is a clean no-op.
   Run it after regenerating card data.
   It is maintainer tooling — like everything in `scripts/`, it never runs in CI.
-- `src/app/store/i18n.spec.ts` asserts, for all eleven committed language files, that the `English name` stored against each id is the name that id actually has in the card data.
+- `src/app/store/i18n.spec.ts` asserts, for every committed language file, that the `English name` stored against each id is the name that id actually has in the card data.
   This is the one thing about these files that no other spec can catch, and it runs in CI, which the script does not.
 
 `English name` is kept in the generated JSON (the builder writes no `Expansion` and no `Scientific name`) precisely so that check is possible, and so a diff of a generated language file is readable.
@@ -3562,7 +3634,16 @@ i18n/<code>.xlsx  --import.mjs-->  i18n/tm/<code>.jsonl  --build.mjs-->  src/ass
 `npm run i18n` runs both tools ([scripts/i18n/](scripts/i18n/)); they are plain Node with no package, make no request and call no model.
 The memory has one line for every text, and a line says who wrote it: a printed edition (`official`), people (`community`) or a machine (`machine`).
 That is what the memory is for: the workbooks can only hold printed text and the site's own labels, and a text from anywhere else has no place in them.
-Today every line of the eleven memories is made from a workbook, and no language has a line by a machine.
+A memory that was made from a workbook alone has no other line.
+A language that a translation run has gone through has a machine's lines beside them,
+for the texts its workbook lacks,
+and the first line of its memory names the English the run was made against (`english`).
+"The languages today" says which languages those are.
+**A sentence of the count that was retired after a run was made is taken out of the run's memories by hand**:
+`node scripts/count/retired-lines.mjs` takes the lines of the sentences that `scripts/count/strings.json` lists as retired out of the memories,
+whoever wrote them,
+because the importer takes such a line out only where it was made from a workbook,
+and `test/count.test.mjs` fails on a memory that holds one.
 
 - **The workbook stays the way in for printed text, and the memory follows it.**
   The importer makes a line of every cell that holds a text and puts those lines in the place of every line the memory had from a workbook (a line's `source` names the workbook it is from).
@@ -3583,11 +3664,17 @@ Today every line of the eleven memories is made from a workbook, and no language
   The translation that stands on the most cards is the plain line (on a tie the one whose first card's English name sorts first), and every other card has a line of its own.
   `import.mjs --check` prints for each language how many lines its memory has, how many such texts on how many card fields, and how many lines of a card's own.
   Where a text was typed in for some of the cards that print it and not for the others, the plain line names the cards it was typed for (`on`).
-  **The builder gives a card the texts that were typed in for it and no other**, so a card whose cell is empty stays English, as it was.
-  `build.mjs --shared` gives a printed text to every card that prints its English and marks such a field `o`; that would change what today's languages show, and nothing runs it.
+  **In a language whose memory is its workbook's, the builder gives a card the texts that were typed in for it and no other**, so a card whose cell is empty stays English, as it was.
+  **In a language that a translation run has gone through, a printed text is given to every card that prints its English**, and such a field is marked `o` on a card it was not typed in for.
+  The run made no line for those cards, because the language has the printed text, and without it they would be English beside cards that print the same words in the language.
+  The builder knows such a language by the first line of its memory, which names the English the run was made against (`sharesPrinted()` in `build.mjs`).
+  `build.mjs --shared` does the same in every language; nothing runs it, and it would change the files of the languages no run has gone through.
 - **A built file says who wrote what is not printed, in a short form.**
   On an entry of `birds` or `bonuses`,
   `m` lists the fields a machine translated and `c` names the people for each field that is theirs (`"c": {"Common name": "Wikidata"}`);
+  `o` lists the fields whose printed text was typed in for another card that prints the same English,
+  which the site reads for nothing:
+  such a text is shown as the printed text it is;
   a row of `other` that a machine translated says `"m": true`.
   A field in none of them is the printed text of that card, and the labels of the site's own pages that the workbook's translators wrote carry no mark either.
   The few points lines whose numbers a script set to the English card's (`i18n/aligned-with-english.json`, see "Internationalization") are the exception:
@@ -3604,7 +3691,7 @@ Today every line of the eleven memories is made from a workbook, and no language
   in this order:
   the printed text that was typed in for the card,
   a line by people,
-  with `--shared` the printed text that was typed in for another card with the same English,
+  where printed texts are shared (above) the printed text that was typed in for another card with the same English,
   a machine's line;
   and of two of one kind the card's own before the plain one.
   An `orphan` (a line whose English no card has any more) is never built, and neither is a machine's line of a text that `i18n/tm/<code>.english.jsonl` says stays English.
@@ -3641,7 +3728,8 @@ Today every line of the eleven memories is made from a workbook, and no language
 **A language's rulings are a memory and a file of their own.**
 The rulings are English in the card data.
 `i18n/tm/<code>.rulings.jsonl` holds a language's translations of them (kinds `ruling`, `ruling.general` and `ruling.heading`), and the builder makes `src/assets/data/rulings/<code>.json` of it.
-No language has one yet, so the folder is not there, and every ruling is shown in English as before.
+A language has one once a translation run has gone through it (see "The languages today"), and the folder is there from the first such language on.
+In every other language each ruling is shown in English, as before.
 
 - **The file holds translations by their English text**: `{"rulings": {"<English text>": {"t": "…", "m": true}}, "headings": {"<English heading>": {…}}}`, with `m` and `c` as in a language file.
   Not by a ruling's id:
@@ -3673,7 +3761,7 @@ No language has one yet, so the folder is not there, and every ruling is shown i
   the parameter `Translated rulings`,
   which the builder writes when the rulings memory builds anything,
   and takes out again when it does not.
-  The site asks for the rulings file of no other language, so in today's eleven no visit makes a request it did not make before.
+  The site asks for the rulings file of no other language, so a visit in a language without one makes no request for it.
 - **A ruling is drawn as the markup it holds, and a link in it is followed** (`applink`, which `ApplinkDirective` also follows to another site).
   The element is drawn with `| safe`,
   and the site has no Content-Security-Policy,
@@ -3792,15 +3880,11 @@ the browser's languages and the choice;
   `test/languages.test.mjs` fails on a language that would be offered and has no `offer`.
 - **A language that is only listed is neither.**
   It is in the picker, tagged "partly translated", and the site never picks it.
-- **Today English is the one language that has shipped.**
-  The other eleven are `listed`,
-  ten of them with the publisher of their printed edition recorded,
-  so no first visit is shown or offered another language and no visitor sees the line:
-  a browser set to German gets the English site,
-  as before.
+- **What each language is today is written in one place** (see "The languages today").
   `test/languages.test.mjs` holds that state by name, and it changes one language at a time, with the list.
 - **Which language a browser asks for** is `ofBrowser()`:
   a tag is matched whole and then by its first part,
+  a first part that is a code a language used to have (`formerly`) is that language,
   Chinese by its script or its region (Taiwan, Hong Kong and Macao write the traditional script),
   and Norwegian Bokmål and `no` are one.
   The site goes by the first of the browser's languages that it has whole, and English is one of those: a browser that asks for English before German is shown English and no line.
@@ -3831,11 +3915,69 @@ the browser's languages and the choice;
   After Accept no request holds an address with a language in it (`lang` is one of `VIEW_PARAMS`), the tag hears of no change of the address, and the page's title is the one title in every language.
   The count without cookies is never handed an address.
 
+### The languages today
+
+What each language of the list is today is written in one file, `test/languages-today.json`, and the tests of today's state read it there.
+A language's line says what a first visit gets whose browser asks for the language (`firstVisit`):
+the site in that language with the line that says so (`shown`),
+the English site with the line that offers the language (`offered`),
+or the English site and no line (`english`).
+It says whether the language's built files hold a text that a machine translated (`machineTexts`).
+And it names the letters of the language's texts that a text family of the site has no glyph for, where there are any (`noGlyph`).
+Where a language is only listed although its count of English card texts would make it shipped,
+the line says why (`heldBack`):
+the cards on which one of its texts leaves its box or is cut,
+as they were measured when its texts came in.
+Such a language keeps what stands behind it in the list, its edition or the sentence that offers it.
+**When those cards are whole, `heldBack` goes and the language's state follows its count**, in its line of the list, its line of that file and its row below.
+`test/languages.test.mjs` holds the list of languages and the built files to the file, `test/fonts.test.mjs` the letters, and the Karma specs and the browser tests of today's state are made from it.
+**A language that changes its state changes its line of the list, its line of that file and its row below, and no line of a test.**
+What a language's own commit changes beside them is its place in the tests:
+its import in `src/app/store/i18n.spec.ts`,
+and what the search specs hold of its own file (its floors in `typo-search.spec.ts`,
+its queries in `cards-search.spec.ts` and in the two frozen files of results,
+its number in `ruling-finder.spec.ts`).
+A language's files hold a machine's texts once a translation run has gone through it (see "The translation memory, and the files built from it"):
+its cards then carry the mark of the note on texts that are not printed,
+its footer has the sentence about them,
+and it has a rulings file.
+**Where this guide says of a row or a text that no workbook has it,
+a language whose files are its workbook's shows it in English,
+and a language that a translation run has gone through shows the machine's line of it**,
+unless the row came to the sheets after the run was made.
+English has shipped and is the language the site is written in.
+The other languages, in the order of the list:
+
+- German (`de`): only listed, with the publisher of its printed edition recorded, so a browser that asks for it gets the English site and no line; its files hold what its workbook has and nothing else.
+- Danish (`da`): only listed, with the publisher of its printed edition recorded, so a browser that asks for it gets the English site and no line; its files hold what its workbook has and nothing else.
+- Spanish (`es`): only listed, with the publisher of its printed edition recorded, so a browser that asks for it gets the English site and no line; its files hold what its workbook has and nothing else.
+- French (`fr`): only listed, with the publisher of its printed edition recorded, so a browser that asks for it gets the English site and no line; its files hold what its workbook has and nothing else.
+- Japanese (`ja`):
+  only listed,
+  with the publisher of its printed edition recorded,
+  so a browser that asks for it gets the English site and no line;
+  its files hold what its workbook has and nothing else.
+- Lithuanian (`lt`):
+  only listed,
+  with the publisher of its printed edition recorded,
+  so a browser that asks for it gets the English site and no line;
+  its files hold what its workbook has and nothing else.
+- Dutch (`nl`): only listed, with the publisher of its printed edition recorded, so a browser that asks for it gets the English site and no line; its files hold what its workbook has and nothing else.
+- Polish (`pl`): only listed, with the publisher of its printed edition recorded, so a browser that asks for it gets the English site and no line; its files hold what its workbook has and nothing else.
+- Portuguese (`pt`): only listed, so a browser that asks for it gets the English site and no line; its files hold what its workbook has and nothing else.
+- Turkish (`tr`): only listed, with the publisher of its printed edition recorded, so a browser that asks for it gets the English site and no line; its files hold what its workbook has and nothing else.
+- Ukrainian (`uk`):
+  only listed,
+  with the publisher of its printed edition recorded,
+  so a browser that asks for it gets the English site and no line;
+  its files hold what its workbook has and nothing else.
+
 ### The note on a card's texts that are not printed
 
 A language file says of each text that is not a printed edition's who wrote it (`m`, `c`; see "The translation memory, and the files built from it").
 A card's own view tells the reader: one mark, and a box that names each such text ([src/app/translation-note/](src/app/translation-note/)).
-No language file of the site has such a text today, so no card of today's eleven languages has the mark; `i18n.spec.ts` holds each language file to that.
+A language whose files hold a machine's texts has such texts and its cards the mark, and a language whose files are its workbook's has none (see "The languages today").
+`i18n.spec.ts` holds each language file to what `test/languages-today.json` says of its language.
 
 - **`setLanguage` carries the marks onto the card**:
   `m`,
@@ -3968,7 +4110,7 @@ No language file of the site has such a text today, so no card of today's eleven
   It is one row with the place `{mark}`, which is drawn as the icon of the note's mark and named as the mark is.
   Material hides an icon from a screen reader unless it is told otherwise, so this one says `aria-hidden="false"`: without it the sentence was read with a hole in it.
   Beside the sentence is the button to the form with the language alone filled in.
-  In English and in today's eleven languages the footer is as it was.
+  In English and in a language whose files are its workbook's the footer is as it was.
 - **Analytics hears nothing of the note**, of "Show the English text" or of a button to the form.
 
 ### The form for a better translation
@@ -4297,7 +4439,7 @@ A bonus card keeps its dialog.
   so a page that waited for its files could not be left by it.
   The cross is drawn with the bar, from the bar's first frame.
   A screen reader is told `Close`, a row of the `Other` sheet, said with `appLabel`.
-  No language has that row translated, so in another language the name is English and the cross says so (`lang="en" dir="ltr"`).
+  No workbook has that row translated, so in a language whose files are its workbook's the name is English and the cross says so (`lang="en" dir="ltr"`).
   The cross in the corner of a bonus card's dialog is named the same way.
   The bar closes nothing: it tells the page that the cross was pressed (`left`), and the page leaves the card (see "Leaving a card").
   The cross is a box of 48px above 760px and of 44px up to there, where the bar is 48px tall, and takes touches over Material's 48px either way.
@@ -4680,7 +4822,10 @@ A bonus card keeps its dialog.
   13.5px on a phone 320px wide,
   14px at 761px,
   the stylesheet's 15 or 16px wherever the line fits,
-  and 11px for the longest line there is (a "Wikipedia (English)" after the other two, in another language, on the narrowest card).
+  and 11px for the longest line there is with the English label (a "Wikipedia (English)" after the other two, in another language, on the narrowest card).
+  A language whose own label for the English article is longer has that line set smaller on the narrowest cards,
+  never under the 9px at which the fit stops:
+  `e2e/card-page.spec.ts` names each such language with the size (`SMALLER`) and holds every language's longest line at 320 and at 761px.
   A card that was drawn before its links were known keeps the place whether or not it turns out to have links (`.rail.links-late`):
   three birds have none,
   and so has every card when the file cannot be fetched,
@@ -4852,7 +4997,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   the workbooks are binary and do not merge,
   so after a merge that brings other rows take the other side's workbooks and language files and run it once more).
   The component hands the translation only what a bird's file names under `labels`, and follows the language when its file arrives late or is changed.
-  None is translated today.
+  No workbook has one translated.
   Three lines of the list are words of the frame a page was made in and are drawn nowhere on the site; the test names them.
   The list is the build's, for every page it can make, so a line can be a row before a page draws it (a unit no figure has yet); the test says how many such lines there are and pins none.
   A page's own texts,
@@ -5642,8 +5787,8 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   The two sheets say so in `countedAll` of `daily-words.ts`, before the sentence about Analytics, wherever visits are counted.
 - **Words** (`daily-words.ts`):
   every sentence goes through the lookup and is a row of the `Other` sheets (`scripts/daily/add-strings.py`);
-  none is translated yet,
-  so every language shows English there,
+  no workbook has one translated,
+  so a language whose files are its workbook's shows English there,
   **and each says that it is English** (`lang="en" dir="ltr"`),
   as English does everywhere else on the site (see "Internationalization").
   A template writes `{{ w(words.heading) }}` and puts `[appEnglish]="w.english(words.heading)"` on the same element;
@@ -5706,6 +5851,13 @@ Under the card, a bird's and a hummingbird's page links to the real species: eBi
   A failed fetch shows no links and is retried by the next dialog.
 - **Keyed by `Scientific name`, not `id`,** because ids are positional (see below).
   A card whose scientific name changes loses its links until `scripts/species/species-links.py` is re-run, and `test/species-links.test.mjs` fails until it is.
+- **A language's file is what the committed record gives.**
+  `python3 -I scripts/species/species-links.py --from-record <code>` makes it from the three files beside the script (the matches, Wikidata's titles and the guide's pages),
+  reads no taxonomy and makes no request,
+  and `--check` writes nothing.
+  So a language that joins the site has its file once it has a line in the script's `APP_LANGUAGES`, which names the Wikipedia the language reads.
+  Where the committed titles have none of that Wikipedia, every bird's article is the English one, labelled as English, until `wikidata.json` is refreshed with the edition in the script's `WIKIS`.
+  `test/species-links.test.mjs` holds every language's file to that rule, byte for byte, and writes the rule a second time for a machine without Python.
 - The language comes from `AppState.language`, which `setLanguage`/`resetLanguage` set; it exists only for this.
   The two UI strings are in the `Other` sheet.
 - **A split species is the trap.**
@@ -5952,7 +6104,7 @@ The three kinds:
   A group of buttons, and the group of the packs, has content of its own, so its name is the language's without a mark (`[attr.aria-label]="words('…')"`).
   The way back of a row is an icon and no word, so its name and its tooltip are `appLabel` and `appTip`.
   In English every name is what it was, which the tests of the rows ask for letter by letter.
-  No language has translated the rows that came with the rows of buttons (`Show all power colors` to `Birds of Canada` in the sheet).
+  No workbook has a translation of the rows that came with the rows of buttons (`Show all power colors` to `Birds of Canada` in the sheet).
 - **Analytics hears what it heard**:
   the same event and label for each click (five of the six packs have always sent an empty label),
   a key press goes through `click()` (`press`),
@@ -6260,7 +6412,7 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   **Each sentence of the line is an element of its own** (`countLines()`),
   in the question and in the footer,
   so that each says for itself whether it is English:
-  nine languages have the sentence about visits and none has the two others,
+  nine workbooks have the sentence about visits and none has the two others,
   and a mark on the whole line would call the translated sentence English,
   or the English ones the language's.
   With no visits address the question has the heading it always had, and its size (see "Cookies, consent, and preferences"), and no page speaks of a count.
@@ -6285,13 +6437,13 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   and nothing of who can see the counts.
   The script does not write that file.
   **A merge that takes the workbooks and the language files from `master` takes those 23 files and not the folder**, or the notes go with it, as they did once; `test/count.test.mjs` fails then.
-  The heading and the sentence about visits are translated in the nine languages that have the rest of the question translated,
+  The heading and the sentence about visits are translated in the nine workbooks that have the rest of the question translated,
   by machine,
   read by no native speaker;
-  Lithuanian and Turkish show them in English,
-  as they show the question's other paragraph.
+  the Lithuanian and the Turkish workbook have neither,
+  as they lack the question's other paragraph.
   The sentence about kinds of pages and the sentence about Birdle are English in every language, and say so, until a translator has their rows.
-  Birdle's sentence in its sheets is English in every language, like every sentence of Birdle.
+  Birdle's sentence in its sheets is English in every language.
   It is two lines of the how-to-play sheet on a phone 390px wide, and with them the sheet still shows all it says on a screen 844px tall.
   A third line, which a longer sentence was, cut the sheet's last sentence off behind its button there; on a smaller phone the sheet scrolls with or without the sentence.
   The question and the footer read them through a method (`heading()`, `counted()`), not `| translate`, because both are on screen before the language file arrives.
@@ -7219,7 +7371,7 @@ Last, always, comes the link "Submit your art" and one line under it about what 
 - **Its words go through `words()`**, like the page's.
   The part's strings are rows of the `Other` sheets (`scripts/fan-art/add-strings.py` adds the rows to every workbook and makes the language files again;
   `scripts/fan-art/list-strings.mjs` reads them from the template and `fan-art-words.ts`).
-  None is translated yet, so every language shows them in English.
+  No workbook has one translated.
   The three sentences with a place in them (`{bird}`, `{artist}`, `{name}`) are filled in after the translation, and a translation that has lost a place is not used.
   `fan-art-words.ts` imports nothing, so that the tests under `node --test` and the strings' script can read it as it is.
 - **The pages written at build time have the same part** (`renderFanArt` in `tools/card-pages/card-pages.mjs`):
@@ -7303,6 +7455,8 @@ the Fan Art toggle (while it is drawn),
 Reset and the panel to standing where they stand with "Silhouettes" chosen,
 and the field's box at 320px to being as tall as at 390px,
 where the name has one line.
+A language whose name for the plates is longer than the 144px hold is named in that spec with the width (`NAME_CUT`), and the field ends its name with an ellipsis there.
+A language whose word on Reset is too long for Reset to end the field's line at 320px is named there too (`RESET_UNDER`), and Reset then ends a line of its own under the field.
 
 `src/app/store/asset-packs.ts` is the one place that knows where a card's art is (`cardArtUrl`) and which pack a visitor gets before choosing (`DEFAULT_ASSET_PACK`).
 `SearchComponent` deletes the `assetPack` cookie rather than writing it when the choice equals the default, so the cookie only ever records a deliberate other choice.
@@ -7511,7 +7665,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     a card's own address opens the page at once,
     and the credits file is smaller than a language file,
     so it can be there first.
-    Where Lithuanian and Turkish show them in English, they say so (`lang="en"`).
+    Where a language shows them in English, as the Lithuanian and the Turkish workbook leave them, they say so (`lang="en"`).
     The line that names where a scan comes from is put together in the component (`scanLead`, with `scanWords()`),
     because the source's name in the middle of it is a link and the line up to the link has to stay one run of text;
     it is marked as English only where the language has neither "Scan" nor the sentence.
@@ -7916,7 +8070,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the California Scrub-Jay's,
   was given up at its second cut for the painter's initials and cut a third time once the cutter had `leaveOut`).
   A cut is never repaired by hand, and a new plate of this kind goes the same way: a row under `scenes`, the settings in the record, `scene` in the record, and a second look at the cut beside its scan.
-  The sentence about the edit is English in every language until a translator has written it.
+  No workbook has the sentence about the edit.
 - **The page frames the bird**, and for that every picture is measured.
   `node scripts/plates/plate-boxes.mjs` reads each picture of the pack and writes `src/assets/data/plate-boxes.json`,
   the box around the pixels of each picture that are not fully transparent (left, top, width, height),
@@ -8430,19 +8584,18 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the sentence about the beak,
   the credits list's second paragraph,
   the five grounds,
-  the three sentences a ground can have beside it and the sentence about a name that was first another bird's) is translated in German,
+  the three sentences a ground can have beside it and the sentence about a name that was first another bird's) is translated in the German,
   Danish,
   Spanish,
   French,
   Japanese,
   Dutch,
   Polish,
-  Portuguese and Ukrainian,
+  Portuguese and Ukrainian workbooks,
   except where the word is the same as the English one ("Scan" in German and Dutch, "via" in four languages);
   no native speaker has read those translations.
-  Lithuanian and Turkish show them in English.
-  The three strings about a licence (the credit's line, the sentence about the same licence and the list's third paragraph) came later and without translations:
-  every language shows them in English until its translators have them.
+  The Lithuanian and the Turkish workbook have none of them.
+  The three strings about a licence (the credit's line, the sentence about the same licence and the list's third paragraph) came later and without translations: no workbook has them.
   So did the six about a plate that was edited after the cut: the line `Edited for Wingsearch: {what}`, the four things that can have been done and the list's first paragraph as it read then.
   That paragraph was reworded once more, and again without translations, when the first plate came that was only cut again: it now names a new cut among the things this site did to some plates.
   And so did the three that came with the painted scenes:
@@ -8450,7 +8603,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the sentence about such plates that follows the list's first paragraph,
   and the list's last paragraph,
   which was reworded then.
-  "Upscaled for Wingsearch" is a row of the sheets like the others and is translated in no language yet.
+  "Upscaled for Wingsearch" is a row of the sheets like the others and is translated in no workbook yet.
   Names of artists, works, libraries, sources and licences are not translated.
   **A sentence that is reworded gets a new key, never a new meaning under the old one**, and the old key has to leave the workbooks.
   One that `master`'s workbooks never had leaves by taking them as `master` has them and running the script again,
@@ -8460,7 +8613,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   with the translations in it:
   the list's first paragraph went that way when "is otherwise shown as it was drawn" stopped being true,
   and its last paragraph when "are held back for now" did,
-  and nine languages that had them translated read the new ones in English until their translators have them.
+  and the nine workbooks that had them translated have no translation of the new ones.
   The list's second paragraph went that way as well,
   when files that were fetched on a later day came into the record:
   it named the two days on which the files were fetched,
@@ -8484,7 +8637,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
 **None of it runs during a build or in CI** (the exceptions are data tests that run a script to hold it to something,
 and write nothing in the tree:
 `extra-assets.test.mjs` runs `index-extra-assets.sh` into a temp file to check it reproduces the committed index,
-`species-links.test.mjs` runs `species/species-links.py` as far as its refusal to make a request,
+`species-links.test.mjs` runs `species/species-links.py` as far as its refusal to make a request and with `--from-record --check`,
+`retired-lines.test.mjs` runs `count/retired-lines.mjs` with `--check` and on a memory in a temp folder,
 `docs-lines.test.mjs` runs `docs/sentence-lines.mjs` on this file and `e2e/README.md`,
 `i18n-files.test.mjs` runs `i18n/import.mjs` and `i18n/build.mjs`,
 which need Node and nothing else,

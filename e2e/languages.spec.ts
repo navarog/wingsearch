@@ -1,14 +1,17 @@
-import { readFileSync } from 'node:fs'
-import { join } from 'node:path'
 import { Locator } from '@playwright/test'
 import { test, expect, tiles, birdTile, searchBox, openFilters, pickLanguage } from './fixtures'
 import { PUZZLE, PUZZLE_ROW, QUESTION, SAYS } from './count-lines'
+import { workbookFile, workbooksAlone } from './workbook-only'
 
 // The languages, in a browser. The page says which language it is shown in (`<html lang>` and
 // `<html dir>`), and what is English inside another language says so of itself. A link and a cookie
 // from before Danish and Japanese took the codes browsers know them by still show their language:
 // the site wrote `dk` and `jp` for years, into links people have kept and into a cookie that lasts
 // 180 days.
+//
+// What is English inside another language is shown with a language as its workbook has it
+// (workbook-only.ts): German lacks the search field's label there and Turkish the words under a
+// slider, whatever a translation run has added to either since.
 
 /** The language file a visit asked for, by its name: `de.json`. */
 const languageFiles = (requests: string[]) =>
@@ -21,8 +24,7 @@ const languageFiles = (requests: string[]) =>
  * and the build: it is no sentence on a site that counts nothing, and none once German has them all.
  */
 function englishInTheGermanQuestion(): string[] {
-  const { other }: { other: Record<string, { Translated: string | null }> } =
-    JSON.parse(readFileSync(join(__dirname, '..', 'src', 'assets', 'data', 'i18n', 'de.json'), 'utf8'))
+  const { other } = workbookFile('de')
   return SAYS.sentences.filter(sentence => {
     const row = sentence === PUZZLE ? PUZZLE_ROW : sentence
     const translated = other[row]?.Translated
@@ -31,7 +33,8 @@ function englishInTheGermanQuestion(): string[] {
   })
 }
 
-test('the page says which language it is shown in, and marks what is English inside another one', async ({ page }) => {
+test('the page says which language it is shown in, and marks what is English inside another one', async ({ page, context }) => {
+  await workbooksAlone(context, 'de')
   const html = page.locator('html')
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
@@ -89,6 +92,7 @@ test('a name is set in the capitals of the language it is in', async ({ page, co
   // Turkish has two letters i, and the capital of the dotted one keeps its dot. A browser makes
   // capitals by the language a text is said to be in, so the page has to say Turkish, and a name the
   // cards have in English only has to say English. `innerText` is the text as it is drawn.
+  await workbooksAlone(context, 'tr')
   await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }, { name: 'language', value: 'tr', url: baseURL }])
   const name = page.locator('#bird-dialog-title')
   const drawn = () => name.evaluate((el: HTMLElement) => el.innerText)
@@ -114,6 +118,7 @@ test('an English word under a slider keeps English capitals on the Turkish site'
   // The two ends of the wingspan slider are words set in capitals, and the Turkish file has a word
   // for neither. The slider draws them as plain text, which cannot say it is English, so capitals
   // made by the stylesheet followed the page's language: `MİN`.
+  await workbooksAlone(context, 'tr')
   await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }, { name: 'language', value: 'tr', url: baseURL }])
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)

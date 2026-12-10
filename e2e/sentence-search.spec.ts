@@ -2,6 +2,7 @@ import { Browser, BrowserContext, Page } from '@playwright/test'
 import { ZONE, answerOf, at, guess, helpSheet, reveal, wrongGuesses } from './daily'
 import { test, expect, searchBox, tiles, birdTile, birdCount, openFilters, pressesMissed, pickLanguage } from './fixtures'
 import { QUESTION } from './count-lines'
+import { workbooksAlone } from './workbook-only'
 
 // A search read as a sentence (src/app/store/sentence-search.ts) in the real build: the chips under
 // the search box, what they are called, and what removing one does. The second half is the sentence
@@ -38,8 +39,14 @@ async function freshVisitor(browser: Browser, baseURL: string): Promise<BrowserC
   const { viewport, deviceScaleFactor, isMobile, hasTouch } = test.info().project.use
   const context = await browser.newContext({ viewport, deviceScaleFactor, isMobile, hasTouch, serviceWorkers: 'block', baseURL })
   await context.route(url => !url.href.startsWith(new URL(baseURL).origin), route => route.abort('blockedbyclient'))
+  await workbooksAlone(context, 'de')
   return context
 }
+
+// German is here for what an address carries of a language and for the names the cards print, not for
+// how much of the site is translated: every visitor of these tests gets the language as its workbook
+// has it (workbook-only.ts), so the tests are the same whatever a translation run has added.
+test.beforeEach(({ context }) => workbooksAlone(context, 'de'))
 
 /** Opens `url` as someone else would, and hands back what they see once the list has `cards` cards. */
 async function seenBySomeoneElse(browser: Browser, baseURL: string, url: string, cards: number) {

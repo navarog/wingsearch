@@ -117,8 +117,11 @@ export { expect }
 export const expectPath = (page: Page, path: string) =>
   expect(page).toHaveURL(url => url.pathname === `/wingsearch/${path}`)
 
-/** The search box in the panel header. */
-export const searchBox = (page: Page) => page.getByRole('textbox', { name: 'Search birds and bonus cards' })
+/**
+ * The search box in the panel header: the text box of the header's form field, whatever language
+ * names it (the language picker's own search field is in that header too, and is in no form field).
+ */
+export const searchBox = (page: Page) => page.locator('mat-expansion-panel-header mat-form-field').getByRole('textbox')
 
 /** Card tiles in the result grid (birds, hummingbirds, bonus cards; not rulings). */
 export const tiles = (page: Page) => page.locator('.card-grid .card-tile')

@@ -222,7 +222,7 @@ test('every string of the part is a row of every language file', () => {
     PERMISSION_CREDIT]) {
     assert.ok(strings.includes(string), `"${string}" is no longer among the part's strings: ${strings.join(' | ')}`)
   }
-  assert.equal(languages.length, 11)
+  assert.equal(languages.length, JSON.parse(read('i18n/languages.json')).length - 1, 'a language file for every language of the list but English')
   for (const language of languages) {
     const other = new Set(Object.keys(JSON.parse(read(`src/assets/data/i18n/${language}`)).other).map(plain))
     assert.deepEqual(strings.filter(string => !other.has(string)), [], `${language} has no row for these; run scripts/fan-art/add-strings.py`)

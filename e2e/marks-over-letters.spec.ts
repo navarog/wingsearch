@@ -31,11 +31,39 @@ import {
 // their stress (а and U+0301). No file can hold such a letter whole, so only a file that places
 // marks draws it right. Open Sans and Pangolin do. Jost draws the stress after its letter, as it
 // drew the bar. The texts are as the cards print them, and Jost's files are the designer's.
+//
+// Two more kinds are named below: the letters whose mark stands beside them by the rule of their
+// script (`BESIDE_BY_RULE`), whatever else a family is known to draw wrong (`KNOWN`), and the letters a
+// family draws in a word and not alone (`IN_A_WORD_ONLY`).
 
 const LETTERS = lettersOfTheBuild()
 const FAMILIES = familiesInFiles()
 /** The family whose files place no mark over a letter (see above). */
 const PLACES_NO_MARK = 'Jost'
+
+/**
+ * Letters whose mark stands beside the letter by the rule of their script. In Czech and Slovak the
+ * mark of a d, a t and an l, and of a capital L, is written as a small stroke at the letter's upper
+ * right, in every face, and that stroke reaches over where the next letter begins. A face draws
+ * each as one glyph of its designer's. So they are held to being the family's own, in a word and
+ * alone, with a mark that is drawn, and where the stroke stands is the face's to say.
+ */
+const BESIDE_BY_RULE = new Set(['ď', 'ť', 'ľ', 'Ľ'])
+
+/**
+ * A letter that a family is known to draw wrong, held to that until it is mended, each with what is
+ * seen and why. A line here whose letter is drawn right fails, so it goes with the mend.
+ */
+const KNOWN: { family: string, letter: string, where: string, state: Place['state'], seen: string }[] = []
+
+/**
+ * Letters that a family draws itself in a word and leaves to a font of the device where the letter
+ * stands alone, held to that with why. The family's files have no such letter. In a word the
+ * browser's shaper draws it as its plain letter and its mark, which a file of the family has, and
+ * alone the browser takes the whole letter from another font. A line here whose letters are drawn
+ * one way in both places fails, so it goes with the mend.
+ */
+const IN_A_WORD_ONLY: { family: string, letters: string, why: string }[] = []
 
 const codes = (letter: string) => [...letter].map(ch => `U+${ch.codePointAt(0).toString(16).toUpperCase().padStart(4, '0')}`).join(' ')
 /** Unicode has no single character for it: it stays a letter and its mark however it is written. */
@@ -70,10 +98,14 @@ for (const { family, style, weights } of FAMILIES) {
           }
           continue
         }
+        const inAWordOnly = IN_A_WORD_ONLY.some(pin => pin.family === family && [...pin.letters].includes(letter))
         if (word.byFamily !== alone.byFamily) {
-          fault(`${name}: ${family} draws it ${word.byFamily ? 'in a word and not alone' : 'alone and not in a word'}, and a font of the device the other`, weight)
+          if (!(inAWordOnly && word.byFamily)) {
+            fault(`${name}: ${family} draws it ${word.byFamily ? 'in a word and not alone' : 'alone and not in a word'}, and a font of the device the other`, weight)
+          }
           continue
         }
+        if (inAWordOnly) fault(`${name}: ${family} draws it in a word as it does alone. Take the letter out of IN_A_WORD_ONLY`, weight)
         if (!word.byFamily) {
           // A font of the device draws it both ways. Which font that is, is not this test's to say.
           devices.add(letter)
@@ -81,8 +113,14 @@ for (const { family, style, weights } of FAMILIES) {
         }
         judged++
         for (const [where, place] of places) {
-          if (place.state === 'unreadable') fault(`${name}, ${where}: the measure cannot read it (${place.why})`, weight)
-          else if (place.state !== 'over') fault(`${name}, ${where}: its mark stands after it, where the next letter is`, weight)
+          const known = KNOWN.find(pin => pin.family === family && pin.letter === letter && pin.where === where)
+          if (known) {
+            if (place.state !== known.state) {
+              fault(`${name}, ${where}: the measure says "${place.state}". This test expects "${known.state}" of ${family} (${known.seen}). `
+                + 'If that is mended, take the letter out of KNOWN', weight)
+            }
+          } else if (place.state === 'unreadable') fault(`${name}, ${where}: the measure cannot read it (${place.why})`, weight)
+          else if (place.state !== 'over' && !BESIDE_BY_RULE.has(letter)) fault(`${name}, ${where}: its mark stands after it, where the next letter is`, weight)
         }
       }
     }

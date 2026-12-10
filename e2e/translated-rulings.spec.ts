@@ -147,7 +147,8 @@ const PLACES: { [name: string]: (page: Page, language: string) => Promise<{ text
   },
   'the rules question page': async page => {
     await page.goto(`./rulings?ask=${encodeURIComponent(QUESTION)}`)
-    const finder = page.getByRole('dialog', { name: 'Rules questions' })
+    // The page's dialog, by what it holds: its name follows the language.
+    const finder = page.getByRole('dialog').filter({ has: page.locator('app-ruling-finder') })
     await expect(finder.locator('.finder-status')).not.toHaveClass(/waiting/)
     const rulings = finder.locator('li.ruling')
     await expect(rulings.first()).toBeAttached()

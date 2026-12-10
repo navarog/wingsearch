@@ -116,7 +116,7 @@ test('what the flag hides is kept for the day it is set', () => {
 
   // The strings, as rows of every language file: the switch's two and the three of a bird's page.
   const languages = fs.readdirSync(path.join(root, 'src/assets/data/i18n')).filter(file => file.endsWith('.json'))
-  assert.equal(languages.length, 11, 'eleven languages beside English')
+  assert.equal(languages.length, JSON.parse(read('i18n/languages.json')).length - 1, 'a language file for every language of the list but English')
   for (const language of languages) {
     const { other } = JSON.parse(read(`src/assets/data/i18n/${language}`))
     for (const row of ['Fan Art Pack', 'Birds with a Fan Art Pack card', 'Fan Art card', 'Regular card', 'The beak filter uses the regular card.'])

@@ -852,7 +852,7 @@ test('the reader finds the texts the site hands to the lookup', () => {
   assert.ok(KEYS.size > 150, `${KEYS.size} texts`);
   for (const name of ['forest', 'point', 'no-food', 'beak_pointing_left', 'egg', 'wild'])
     assert.ok(SYMBOLS.includes(name), `"${name}" is no longer among the symbols: ${SYMBOLS.join(' ')}`);
-  assert.equal(LANGUAGES.length, 11, 'eleven languages beside English');
+  assert.equal(LANGUAGES.length, JSON.parse(read('i18n/languages.json')).length - 1, 'a language file for every language of the list but English');
 });
 
 test('every text handed to the lookup is a row of the Other sheet in every language', () => {

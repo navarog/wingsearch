@@ -33,9 +33,27 @@ import UkJson from '../../assets/data/i18n/uk.json'
  * every card, so no name was guessed for it: 14 of the 30 Ukrainian misspellings showed their card
  * first, and 29 do now.
  *
- * The two floors below are the last row as counts. A change that lowers either fails here; one that
- * raises them should raise the floor in the same commit.
+ * The floors below are the last row as counts, a language at a time: of the misspellings of a
+ * language's names, how many show the intended card first and how many in the first six. A language's
+ * figures follow from its own names and from nothing of another language, so a change of one
+ * language's file moves one line. A change that lowers a figure fails here; one that raises it should
+ * raise the floor in the same commit.
  */
+
+/** By language: the misspellings of its names, how many show their card first, and how many in the first six. */
+const FLOORS: { [language: string]: [of: number, first: number, firstSix: number] } = {
+    en: [674, 516, 618],
+    de: [48, 48, 48],
+    da: [53, 41, 41],
+    es: [55, 53, 53],
+    fr: [55, 37, 50],
+    ja: [24, 22, 22],
+    lt: [53, 40, 51],
+    nl: [52, 40, 52],
+    pl: [54, 41, 47],
+    tr: [54, 50, 54],
+    uk: [30, 29, 30],
+}
 
 const OSPREY = 182
 const GREAT_CORMORANT = 393
@@ -285,19 +303,27 @@ describe('name suggestions', () => {
             ]))
         })
 
-        it('shows the intended card first at least 917 times in 1152, and in the first six at least 1066', () => {
-            let first = 0
-            let firstSix = 0
-            typos.forEach(typo => {
-                const at = resultIds(searchIn(typo.language, typo.query)).indexOf(typo.id)
-                if (at === 0) first++
-                if (at >= 0 && at < 6) firstSix++
-            })
-
+        it('has a floor for every language it has misspellings of, and the floors are of all 1152', () => {
+            expect(Object.keys(FLOORS).sort()).toEqual(Array.from(new Set(typos.map(typo => typo.language))).sort())
             expect(typos.length).toBe(1152)
-            expect(first).toBeGreaterThanOrEqual(917)
-            expect(firstSix).toBeGreaterThanOrEqual(1066)
+            expect(Object.values(FLOORS).reduce((sum, [of]) => sum + of, 0)).toBe(1152)
         })
+
+        Object.entries(FLOORS).forEach(([language, [of, floor, floorOfSix]]) =>
+            it(`${language}: shows the intended card first at least ${floor} times in ${of}, and in the first six ${floorOfSix}`, () => {
+                const mine = typos.filter(typo => typo.language === language)
+                let first = 0
+                let firstSix = 0
+                mine.forEach(typo => {
+                    const at = resultIds(searchIn(typo.language, typo.query)).indexOf(typo.id)
+                    if (at === 0) first++
+                    if (at >= 0 && at < 6) firstSix++
+                })
+
+                expect(mine.length).toBe(of)
+                expect(first).toBeGreaterThanOrEqual(floor)
+                expect(firstSix).toBeGreaterThanOrEqual(floorOfSix)
+            }))
 
         it('returns exactly what it returned before for every control query that found something', () => {
             const changed = Controls.results

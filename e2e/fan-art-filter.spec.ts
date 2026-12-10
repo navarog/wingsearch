@@ -2,6 +2,7 @@ import { Page } from '@playwright/test'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
 import { test, expect, tiles, searchBox, openFilters, languageName } from './fixtures'
 import { QUESTION } from './count-lines'
+import { workbooksAlone } from './workbook-only'
 
 // The Fan Art Pack filter narrows the birds to the 255 that have a card in the publisher's Fan Art
 // Pack. It is hidden behind one flag (src/app/store/fan-art-filter.ts), because the site has no
@@ -213,6 +214,9 @@ test.describe('hidden, the Fan Art Pack filter', () => {
   })
 
   test('is left out of a long link, and the rest of the view is kept: text, sets, a slider, a nest, the language', async ({ page }) => {
+    // German as its workbook has it: the language is here for the address to carry, and the panel's
+    // buttons are asked for by the names they have without a translation.
+    await workbooksAlone(page.context(), 'de')
     const rest = '?find=reiher&nest=bowl,platform&eggs=2-5&expansion=base,european,oceania&promo=&lang=de'
     const without = await shownAt(page, rest)
     await expect(languageName(page)).toHaveText('Deutsch')

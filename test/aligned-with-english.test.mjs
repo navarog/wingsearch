@@ -478,10 +478,19 @@ test('the script writes the lines of the record again into workbooks that are as
 // the first two workbooks, and the last bonus card that has a points line in both and is on no
 // line of the record. Its English line and both translated lines are made up, in copies.
 const standIn = () => {
-  const languages = readdirSync(join(root, 'i18n')).map(name => /^([a-z]{2})\.xlsx$/.exec(name)?.[1]).filter(Boolean).sort().slice(0, 2)
+  // A points line that was typed into the language's workbook: the cell the script is to write is
+  // there. A line that a machine translated, or the line of another card, is in no cell (the language
+  // file marks both: `m`, `o`), and a workbook that is a copy of the template has no such cell at all.
+  const typed = (language, id) => {
+    const card = languageFile(language)?.bonuses?.[id]
+    return !!card?.VP && ![...(card.m ?? []), ...(card.o ?? [])].includes('VP')
+  }
   const onRecord = new Set(record.lines.map(line => line.card))
-  const card = Object.keys(ENGLISH).map(Number).sort((a, b) => b - a)
-    .find(id => !onRecord.has(id) && languages.every(language => languageFile(language)?.bonuses?.[id]?.VP))
+  const cards = Object.keys(ENGLISH).map(Number).sort((a, b) => b - a).filter(id => !onRecord.has(id))
+  // The first two workbooks, by name, that have such a line.
+  const languages = readdirSync(join(root, 'i18n')).map(name => /^([A-Za-z-]+)\.xlsx$/.exec(name)?.[1]).filter(name => name && name !== 'template').sort()
+    .filter(language => cards.some(id => typed(language, id))).slice(0, 2)
+  const card = cards.find(id => languages.every(language => typed(language, id)))
   assert.ok(languages.length === 2 && card, 'the made-up record needs two workbooks and a bonus card with a points line in both')
   const english = '2 to 3 things: 5[point]; 4+ things: 9[point]'
   const says = [(first, second) => `2 - 3 Dinge: ${first}[point]; 4+ Dinge: ${second}[point]`, (first, second) => `2–3 daiktai: ${first}[point]; 4+ daiktai: ${second}[point]`]

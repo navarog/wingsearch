@@ -3,7 +3,8 @@
 // A language file (src/assets/data/i18n/<code>.json) has five parts:
 //     birds        id -> English name, Common name, Power text, Flavor text, Note, and the four flags
 //                  Anatomist, Cartographer, Historian, Photographer ("X" where the bird counts for that
-//                  bonus card in this language's edition)
+//                  bonus card in this language's edition; the English card's flags for a bird that
+//                  the workbook says nothing of, see entry() in build.mjs)
 //     bonuses      id -> English name, Name, Condition, Explanatory text, VP, Note
 //     goals        id -> English name, Name, Condition, Explanatory Text     (the site shows no goal)
 //     other        English text of the interface -> Translated

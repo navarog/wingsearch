@@ -3,7 +3,9 @@ import { join } from 'node:path'
 import { BrowserContext, Page } from '@playwright/test'
 import { events, heard, leave, visitor } from './analytics-stand-in'
 import { test, expect, tiles, birdTile, languageButton, languageName, pickLanguage, pressesMissed } from './fixtures'
+import { LISTED, TODAY } from './languages-today'
 import { manyLanguages, withLanguages } from './made-up-languages'
+import { workbookOnly } from './workbook-only'
 
 // A first visit and its language. Without a choice the site goes by the browser's languages: a
 // language that has shipped with a printed edition or a reader behind it is shown by itself, with
@@ -12,11 +14,13 @@ import { manyLanguages, withLanguages } from './made-up-languages'
 // a choice, English like any other, in the `language` cookie once the cookie question has an
 // answer, and in the address until then.
 //
-// Of the site's own languages none but English has shipped, so these tests show the build with a
-// list of their own (made-up-languages.ts): German shipped, which has an edition behind it; Arabic
-// shipped as a machine translation, with the sentence that offers it; Finnish the same without the
-// sentence. The build has German's files; an Arabic or Finnish page is the site with an empty
-// language file.
+// Which of the site's own languages is of which kind today changes a language at a time, so these
+// tests show the build with a list of their own (made-up-languages.ts): German shipped, which has
+// an edition behind it; Arabic shipped as a machine translation, with the sentence that offers it;
+// Finnish the same without the sentence. The build has German's files, and the tests read German as
+// its workbook alone has it (workbook-only.ts), which has no word of the line; an Arabic or Finnish
+// page is the site with an empty language file. The last tests are of the build as it is: what a
+// browser that asks for each of the site's languages gets today (test/languages-today.json).
 
 const OFFER = 'هذا الموقع متاح أيضًا بالعربية، بترجمة آلية.'
 const LIST = manyLanguages({
@@ -27,6 +31,11 @@ const LIST = manyLanguages({
 const SITE = process.env.E2E_SITE || 'dist/wingsearch'
 /** The title every page of the list has, in every language. */
 const TITLE = /<title>([^<]*)<\/title>/.exec(readFileSync(join(SITE, 'index.html'), 'utf8'))[1]
+
+/** A language file of the build. */
+const fileOf = (code: string) => JSON.parse(readFileSync(join(SITE, 'assets', 'data', 'i18n', `${code}.json`), 'utf8'))
+/** German as its workbook alone has it, which is what these tests take for German. */
+const GERMAN = workbookOnly(fileOf('de'))
 
 const GERMAN_BROWSER = ['de-DE', 'de', 'en']
 // The first card of the list, by its name: the lists are sorted by the names of their language.
@@ -89,7 +98,7 @@ test.describe('a browser whose language the site shows by itself', () => {
   })
 
   test('is told so in its own language where the language has the words', async ({ page }) => {
-    const german = JSON.parse(readFileSync(join(SITE, 'assets', 'data', 'i18n', 'de.json'), 'utf8'))
+    const german = structuredClone(GERMAN)
     german.other['Shown in {language}, the language of your browser.'] = { Translated: 'Angezeigt auf {language}, der Sprache deines Browsers.' }
     german.other['Keep {language}'] = { Translated: '{language} behalten' }
     await arrive(page, GERMAN_BROWSER, './', { de: JSON.stringify(german) })
@@ -305,16 +314,81 @@ test.describe('no line is shown', () => {
     const polish = page.locator('app-language-picker .rows.yours .row', { hasText: 'Polski' })
     await expect(polish.locator('.partly')).toHaveText('partly translated')
   })
+})
 
-  test('on the build as it is, to a German browser: its languages are all listed, so the site is English', async ({ page, context }) => {
-    await page.addInitScript(languages => Object.defineProperty(navigator, 'languages', { get: () => languages }), GERMAN_BROWSER)
+// ---- the build as it is ----
+//
+// What a browser that asks for one of the site's languages gets today, a test a language. Which of
+// the three it is, is said by name in test/languages-today.json, so a language that ships changes
+// its line there and no line here.
+test.describe('on the build as it is', () => {
+  /** The build in a browser that asks for `code` and then for English, on a first visit. */
+  async function firstVisitOf(page: Page, code: string) {
+    await page.addInitScript(languages => Object.defineProperty(navigator, 'languages', { get: () => languages }), [code, 'en'])
     await page.goto('./')
-    await inEnglish(page)
-    await expect(line(page)).toHaveCount(0)
-    await expect(page.locator('app-root [lang]')).toHaveCount(0)
-    expect(await kept(context)).toEqual({})
-    expect(address(page)).toBe('')
-  })
+    await expect(tiles(page).first()).toBeVisible()
+  }
+  /** A sentence of the line as the language's file has it, or in English where it has none: its words, and whether they are English. */
+  const said = (code: string, text: string, language: { name: string, english: string }) => {
+    const translated = fileOf(code).other[text]?.Translated?.trim()
+    return { words: (translated || text).replace('{language}', translated ? language.name : language.english), english: !translated }
+  }
+
+  for (const language of LISTED.filter(one => one.code !== 'en')) {
+    const { firstVisit } = TODAY[language.code]
+
+    if (firstVisit === 'english') {
+      test(`to a browser that asks for ${language.english} (${language.code}): the language is only listed, so the site is English and says nothing of it`, async ({ page, context }) => {
+        await firstVisitOf(page, language.code)
+        await inEnglish(page)
+        await expect(line(page)).toHaveCount(0)
+        await expect(page.locator('app-root [lang]')).toHaveCount(0)
+        expect(await kept(context)).toEqual({})
+        expect(address(page)).toBe('')
+      })
+    }
+
+    if (firstVisit === 'shown') {
+      test(`to a browser that asks for ${language.english} (${language.code}): the site is shown in it by itself, with the line that says so`, async ({ page, context }) => {
+        await firstVisitOf(page, language.code)
+        await expect(html(page)).toHaveAttribute('lang', language.code)
+        const shown = said(language.code, 'Shown in {language}, the language of your browser.', language)
+        const keep = said(language.code, 'Keep {language}', language)
+        const sentence = line(page).locator('p')
+        await expect(sentence).toHaveText(shown.words)
+        expect(await sentence.getAttribute('lang')).toBe(shown.english ? 'en' : null)
+        await expect(line(page).getByRole('button')).toHaveText(['English', keep.words])
+        await expect(languageName(page)).toHaveText(language.name)
+        // Nothing is kept and the address says nothing: the visitor has not chosen.
+        await expect(banner(page)).toBeVisible()
+        expect(await kept(context)).toEqual({})
+        expect(address(page)).toBe('')
+        // The way back to English is one press, and it is kept in the address until the question is answered.
+        await way(page, 'English').click()
+        await inEnglish(page)
+        await expect(line(page)).toHaveCount(0)
+        await expect.poll(() => address(page)).toBe('?lang=en')
+      })
+    }
+
+    if (firstVisit === 'offered') {
+      test(`to a browser that asks for ${language.english} (${language.code}): the site is English and offers the language in its own sentence`, async ({ page, context }) => {
+        await firstVisitOf(page, language.code)
+        await inEnglish(page)
+        expect(language.offer, 'the sentence of the list').toBeTruthy()
+        await expect(line(page)).toHaveAttribute('lang', language.code)
+        await expect(line(page).locator('p')).toHaveText(language.offer)
+        await expect(line(page).getByRole('button')).toHaveText([language.name])
+        await expect(banner(page)).toBeVisible()
+        expect(await kept(context)).toEqual({})
+        expect(address(page)).toBe('')
+        // One press shows the site in the language.
+        await way(page, language.name).click()
+        await expect(html(page)).toHaveAttribute('lang', language.code)
+        await expect(line(page)).toHaveCount(0)
+      })
+    }
+  }
 })
 
 // The line stands in the row under the search panel: beside the cookie question on a wide window,

@@ -1,6 +1,7 @@
 import { Locator, Page } from '@playwright/test'
 import { test, expect, searchBox, tiles, birdTile } from './fixtures'
 import { QUESTION } from './count-lines'
+import { workbooksAlone } from './workbook-only'
 
 // The rules question page: a question in plain words, and the closest rulings the site holds, each
 // with its cards and its source. It is a dialog over the list at /rulings, with the question in the
@@ -711,7 +712,10 @@ test('the card search is as it was before, during and after a rules question', a
   await expect(searchBox(page)).toHaveValue('Osprey')
 })
 
-test('in another language the rulings stay as they are and the card links take the translated names', async ({ page, context, baseURL }) => {
+test('in a language without translated rulings the rulings stay as they are and the card links take the translated names', async ({ page, context, baseURL }) => {
+  // German as its workbook has it: the names of the cards, no ruling and none of the page's words
+  // (translated-rulings.spec.ts is about a language that has the rulings too).
+  await workbooksAlone(context, 'de')
   await context.addCookies([
     { name: 'consent', value: 'denied', url: baseURL },
     { name: 'language', value: 'de', url: baseURL },

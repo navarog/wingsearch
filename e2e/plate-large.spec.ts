@@ -4,6 +4,7 @@ import { Browser, BrowserContext, Page } from '@playwright/test'
 import { QUESTION } from './count-lines'
 import { ZONE, answerOf, at, guess, openDaily, reveal, rows, wrongGuessThat } from './daily'
 import { test, expect, openFilters, searchBox, tiles } from './fixtures'
+import { LISTED } from './languages-today'
 import { fromOwnServer } from './own-server'
 import { goOnTo, resizeTo, shows } from './open-page'
 import { watchThePage } from './page-watch'
@@ -982,7 +983,8 @@ for (const [width, height] of [[1280, 800], [1000, 800], [390, 844]]) {
 // the same page with the window made the other size (open-page.ts says why those are the same looks
 // as a load for each).
 const COLUMNS = [[1200, 800, 270], [1424, 900, 320]]
-const OTHER_LANGUAGES = ['de', 'da', 'es', 'fr', 'ja', 'lt', 'nl', 'pl', 'pt', 'tr', 'uk']
+// The site's languages without English, in the order of the list (i18n/languages.json).
+const OTHER_LANGUAGES = LISTED.map(language => language.code).filter(code => code !== 'en')
 const LANGUAGES_A_TEST = 4
 test.describe('a window with two device pixels to a CSS pixel', () => {
   test.use({ deviceScaleFactor: 2 })

@@ -2,11 +2,14 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import type { BrowserContext, Page } from '@playwright/test'
 import { fromOwnServer } from './own-server'
+import { workbookOnly } from './workbook-only'
 
 // The site's list of languages is i18n/languages.json, which the build puts into its script. The
 // picker is made for sixty languages and more, and a first visit goes by what a language's entry
-// says of it (`state`, `edition`, `read`, `offer`), and the list of today has twelve languages, none
-// of which has shipped but English. So these tests bring a list of their own.
+// says of it (`state`, `edition`, `read`, `offer`). What the site's own languages are today changes
+// a language at a time (test/languages-today.json), and these tests are about the picker and about
+// each kind of first visit, whichever languages are of that kind today. So they bring a list of
+// their own, which is the same list whatever the site's list says.
 //
 // The build has no door for one: a door would be a way for an address or a stored value to change
 // the site's languages. The test answers the request for the site's script itself, with the script
@@ -31,6 +34,24 @@ const SITE = process.env.E2E_SITE || 'dist/wingsearch'
 /** The list as the repository has it: the languages the build under test has files for. */
 export const SITE_LANGUAGES: Language[] = JSON.parse(readFileSync(join('i18n', 'languages.json'), 'utf8'))
 
+// The twelve languages the site had when the picker was built, as its list had them then: English
+// shipped and the others only listed, ten of them with the publisher of their printed edition. A
+// language that has shipped since, or has another code since, is still this entry here.
+const THE_TWELVE: Language[] = [
+  { code: 'de', name: 'Deutsch', english: 'German', dir: 'ltr', state: 'listed', edition: 'Feuerland' },
+  { code: 'da', name: 'dansk', english: 'Danish', dir: 'ltr', formerly: ['dk'], state: 'listed', edition: 'Asmodee Nordics' },
+  { code: 'en', name: 'English', english: 'English', dir: 'ltr', state: 'shipped' },
+  { code: 'es', name: 'Español', english: 'Spanish', dir: 'ltr', state: 'listed', edition: 'Maldito Games' },
+  { code: 'fr', name: 'Français', english: 'French', dir: 'ltr', state: 'listed', edition: 'Matagot' },
+  { code: 'ja', name: '日本語', english: 'Japanese', dir: 'ltr', formerly: ['jp'], state: 'listed', edition: 'Arclight' },
+  { code: 'lt', name: 'lietuvių', english: 'Lithuanian', dir: 'ltr', state: 'listed', edition: 'Brain Games' },
+  { code: 'nl', name: 'Nederlands', english: 'Dutch', dir: 'ltr', state: 'listed', edition: '999 Games' },
+  { code: 'pl', name: 'Polski', english: 'Polish', dir: 'ltr', state: 'listed', edition: 'Rebel' },
+  { code: 'pt', name: 'Português', english: 'Portuguese', dir: 'ltr', state: 'listed' },
+  { code: 'tr', name: 'Türkçe', english: 'Turkish', dir: 'ltr', state: 'listed', edition: 'Troy Games' },
+  { code: 'uk', name: 'українська', english: 'Ukrainian', dir: 'ltr', state: 'listed', edition: 'Igromag/Tower Rex' },
+]
+
 // Languages a wave of translations could bring, by their codes. Their names come from the test
 // machine's own tables, as a browser has them, so nothing here is a list of names typed by hand.
 const MORE = [
@@ -51,12 +72,12 @@ export const languageOf = (code: string, more: Partial<Language> = {}): Language
 })
 
 /**
- * A list of 72 languages: the site's twelve as they are, and sixty more that are only listed.
+ * A list of 72 languages: the twelve above, and sixty more that are only listed.
  * `change` says something else of a language, by its code (`{ de: { state: 'shipped' } }`), and a
  * code that is not in the list joins it.
  */
 export function manyLanguages(change: { [code: string]: Partial<Language> } = {}): Language[] {
-  const list = [...SITE_LANGUAGES, ...MORE.filter(code => !SITE_LANGUAGES.some(language => language.code === code)).map(code => languageOf(code))]
+  const list = [...THE_TWELVE.map(language => ({ ...language })), ...MORE.map(code => languageOf(code))]
   for (const [code, more] of Object.entries(change)) {
     const at = list.findIndex(language => language.code === code)
     if (at < 0) list.push(languageOf(code, more))
@@ -82,14 +103,25 @@ function endOfList(script: string, start: number): number {
 /** A language file with no text in it: every card and every word of the site stays English. */
 const EMPTY_FILE = JSON.stringify({ birds: {}, bonuses: {}, goals: {}, other: {}, parameters: { 'Show bonus cards match symbols': { Value: false } } })
 
+/** The code under which the build has the files of one of the twelve: its code today, which can be another than it had then. */
+const filesOf = (code: string): string | undefined =>
+  THE_TWELVE.some(language => language.code === code)
+    ? SITE_LANGUAGES.find(language => language.code === code || language.formerly?.includes(code))?.code
+    : undefined
+const built = (folder: string, code: string) => readFileSync(join(SITE, 'assets', 'data', folder, `${code}.json`), 'utf8')
+
 /**
- * Shows the build with `list` in the place of its list of languages. A language the build has no
- * files for is answered with `files[code]` as its language file, or with one that holds no text, and
- * with the English species links.
+ * Shows the build with `list` in the place of its list of languages, and answers the files of every
+ * language of that list by one rule, whatever the site's own list holds today:
+ *   - `files[code]` as its language file, where the test gives one;
+ *   - for one of the twelve languages above, the build's language file as the language's workbook
+ *     alone has it (workbook-only.ts), and the build's species links of that language;
+ *   - for any other language a language file that holds no text, and the English species links,
+ *     also where the site has come to have files under that code.
  *
  * Call it before the page is loaded. The answer says how often the list was put in: a test asks it
  * once the page is there (`await expect.poll(made.times).toBe(1)`), because a build whose script
- * holds the list in another form would otherwise be tested with its own twelve languages.
+ * holds the list in another form would otherwise be tested with its own languages.
  */
 export async function withLanguages(context: BrowserContext | Page, list: Language[], files: { [code: string]: string } = {}) {
   const opening = `[{code:${JSON.stringify(SITE_LANGUAGES[0].code)},name:`
@@ -104,16 +136,14 @@ export async function withLanguages(context: BrowserContext | Page, list: Langua
     times++
     await route.fulfill({ response, body: script.slice(0, start) + JSON.stringify(list) + script.slice(endOfList(script, start)) })
   })
-  const has = (code: string) => SITE_LANGUAGES.some(language => language.code === code)
+  const json = { contentType: 'application/json; charset=utf-8' }
   for (const { code } of list) {
-    if (code in files || !has(code)) {
-      await context.route(new RegExp(`/assets/data/i18n/${code}\\.json(\\?|$)`), route =>
-        route.fulfill({ contentType: 'application/json; charset=utf-8', body: files[code] ?? EMPTY_FILE }))
-    }
-    if (!has(code)) {
-      await context.route(new RegExp(`/assets/data/species/${code}\\.json(\\?|$)`), route =>
-        route.fulfill({ contentType: 'application/json; charset=utf-8', body: readFileSync(join(SITE, 'assets', 'data', 'species', 'en.json'), 'utf8') }))
-    }
+    if (code === 'en') continue
+    const has = filesOf(code)
+    const file = files[code] ?? (has ? JSON.stringify(workbookOnly(JSON.parse(built('i18n', has)))) : EMPTY_FILE)
+    const links = built('species', has ?? 'en')
+    await context.route(new RegExp(`/assets/data/i18n/${code}\\.json(\\?|$)`), route => route.fulfill({ ...json, body: file }))
+    await context.route(new RegExp(`/assets/data/species/${code}\\.json(\\?|$)`), route => route.fulfill({ ...json, body: links }))
   }
   return { times: () => times }
 }
@@ -129,13 +159,14 @@ export interface FileChange {
 }
 
 /**
- * The build's language file of `code` with `change` laid over it, entry by entry and field by
- * field: a card's other texts stay what the build has. A word of `other` can be written as its
- * translation alone. For a language file that says of some texts who wrote them (`m`, `c`), which
- * no file of the build does.
+ * The build's language file of `code`, as the language's workbook alone has it (workbook-only.ts),
+ * with `change` laid over it, entry by entry and field by field: a card's other texts stay what the
+ * workbook has. A word of `other` can be written as its translation alone. For a language file that
+ * says of exactly the texts a test names who wrote them (`m`, `c`), whatever the build's own file
+ * says of its texts today.
  */
 export function languageFile(code: string, change: FileChange): string {
-  const file = JSON.parse(readFileSync(join(SITE, 'assets', 'data', 'i18n', `${code}.json`), 'utf8'))
+  const file = workbookOnly(JSON.parse(readFileSync(join(SITE, 'assets', 'data', 'i18n', `${code}.json`), 'utf8')))
   for (const sheet of ['birds', 'bonuses'] as const) {
     for (const [id, entry] of Object.entries(change[sheet] ?? {})) file[sheet][id] = { ...file[sheet][id], ...entry }
   }

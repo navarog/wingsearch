@@ -1,5 +1,6 @@
 import { Page } from '@playwright/test'
 import { test, expect, tiles, searchBox, openFilters } from './fixtures'
+import { LISTED } from './languages-today'
 
 // Jost, the face of the site's running text, has the Russian alphabet but not the letters
 // Ukrainian adds to it that the site's text uses: Є І Ї є і ї. A browser took those six from a
@@ -15,8 +16,9 @@ import { test, expect, tiles, searchBox, openFilters } from './fixtures'
 // was made from, and a page in another language never asks for the two files.
 
 const UKRAINIAN_FILE = /\/media\/jost-ukrainian-wght-(normal|italic)\.woff2$/
-// The site's languages other than Ukrainian; '' is English, which has no cookie.
-const OTHER_LANGUAGES = ['', 'de', 'da', 'es', 'fr', 'ja', 'lt', 'nl', 'pl', 'pt', 'tr']
+// The site's languages other than Ukrainian, in the order of the list (i18n/languages.json); '' is
+// English, which has no cookie.
+const OTHER_LANGUAGES = ['', ...LISTED.map(language => language.code).filter(code => !['en', 'uk'].includes(code))]
 
 interface Use { char: string, weight: string, style: string }
 

@@ -14,7 +14,7 @@ const data = (file: string) => JSON.parse(readFileSync(`${SITE}/assets/data/${fi
 
 type Translated = { [id: string]: { [field: string]: string } }
 
-/** The birds a language's file has a name for, each with its name and its text. */
+/** The birds and hummingbirds a language's file has a name for, each with its name and its text. */
 const birds = (language: string): { name: string, text: string }[] =>
   Object.values(data(`i18n/${language}.json`).birds as Translated)
     .map(bird => ({ name: (bird['Common name'] || '').trim(), text: bird['Power text'] || '' })).filter(bird => bird.name)
@@ -100,7 +100,8 @@ async function askInUkrainian(page: Page, query: string, ...parts: string[]): Pr
     return {
       'named and not listed': named.filter(name => !listed.includes(name)),
       'listed without it': listed.filter(name => !holders.includes(name)),
-      figures: figures.birds === listed.length && !figures.hummingbirds && !figures.bonus ? 'the tiles' : figures,
+      // A hummingbird has a name too where the language has one for it, and is a tile like a bird.
+      figures: figures.birds + figures.hummingbirds === listed.length && !figures.bonus ? 'the tiles' : figures,
     }
   }, `the list for "${query}"`).toEqual({ 'named and not listed': [], 'listed without it': [], figures: 'the tiles' })
   // What is listed is what was found: no note that says the cards are a guess, and no sentence read.

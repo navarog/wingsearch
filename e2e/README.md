@@ -236,6 +236,12 @@ One kind of letter is still drawn wrong, and the tests hold it to that: a letter
 No file can hold such a letter whole.
 Open Sans and Pangolin place the mark, and Jost draws it after its letter, as it drew the bar.
 The test expects that of Jost and fails on the day such a letter is drawn right, so that the expectation goes with the mend.
+Two more kinds of letter are named in the test.
+Where a script writes a letter's mark beside the letter (in Czech and Slovak the mark of a d, a t and an l is a small stroke at the letter's upper right, in every face),
+the letter is held to being the family's own with a mark that is drawn,
+and where the stroke stands is the face's to say (`BESIDE_BY_RULE`).
+And whatever else a family is known to draw wrong is a line of `KNOWN`, with what is seen: a line whose letter is drawn right fails, so it goes with the mend.
+A letter that a family draws itself in a word and leaves to a font of the device alone is named in `IN_A_WORD_ONLY`, with why, and is held to that from both sides.
 
 [icons.spec.ts](icons.spec.ts) is about the icon font, which holds only the icons the site uses (`src/assets/fonts/material-icons.list`).
 A name the font does not have is drawn as its letters,
@@ -453,7 +459,17 @@ with a card's address opened in Polish,
 the language file held back until the page is shown and the faces the Polish words ask for held back after it,
 no frame may be without the sheet's content once the page is shown.
 When an open page moves to another card, the focus that was on the cross must be there afterwards, and the focus that was on a link of the sheet must still be in the page.
-The links themselves must be a title and one line inside the card's width, in English and with the longest line another language has.
+The links themselves must be a title and one line inside the card's width,
+in English and with the longest line another language has:
+the test reads the build's files for the language whose label of an English article is the longest,
+among the languages that link the bird's English article.
+A test for every language holds that language's longest line where the card is narrowest,
+on a phone 320px wide and in a window 761px wide,
+on the first bird of the language's file of species links that has the two other links and the English article.
+The letters of such a line are 11px or more, which is what the English label comes to.
+A language whose own label is longer is named in the test with the size its line is set in (`SMALLER`),
+and is held to it from both sides,
+so that a label that is made shorter takes the language out of the list.
 The bar names the card only once the page's heading has left the screen (on a phone, the name printed on the card), without moving anything, and without a transition when reduced motion is asked for.
 The bar must hold the card's name and one control,
 the cross at its right end,
@@ -761,11 +777,12 @@ The power the drawn card shows must be in words once beside the card, as the las
 The cards are opened one after another in one page, the way Back and Forward move between cards, and a failure names the card.
 A page that ends with the part about the bird itself is looked at with the part there and its pictures loaded: they are asked for when their places come near, so the test scrolls to each.
 Then,
-in each of the other eleven languages,
-the cards with the longest translated name,
+in each of the site's other languages (the list of `i18n/languages.json`, so a language that joins it brings its test),
+the birds with the longest translated name,
 the longest single word in a name,
 the longest power and the longest appendix entry;
-the hummingbird cards are translated in no language.
+a hummingbird card has a name and no other text of its own,
+and its page is the page English covers.
 And at 320,
 360,
 761,
@@ -846,7 +863,7 @@ the card lists open and the focus on the link that was followed;
 Tab stays inside the dialog and Escape returns the focus to the link;
 the card search holds its query and results before,
 during and after;
-in German the card links take the German names while the rulings stay English;
+in a German that has no translated rulings (its workbook's alone) the card links take the German names while the rulings stay English;
 and on a first visit,
 with the cookie banner unanswered,
 the link starts below the banner and the first card below the link,
@@ -1037,7 +1054,8 @@ each with its exact address and `target="_blank"` with `rel="noopener"`,
 and no request from the page to any of those three sites.
 
 [bonus-points.spec.ts](bonus-points.spec.ts) opens two bonus cards at their own addresses and reads the scoring lines the card draws,
-each number with its point symbol:
+each number with its point symbol,
+which it tells by the picture's file because a symbol's name follows the language:
 Photographer's 3 points for 4 to 5 birds and 6 for 6+ birds,
 where the site said 7 until December 2026,
 and Anatomist's 3 and 7.
@@ -1157,11 +1175,14 @@ each with what the measure says of it;
 a card that is on the list and fits fails as one that does not fit and is not on it does.
 It is empty.
 The last tests are about made-up words,
-given by answering the request for a language's file with that file and one condition changed:
-a condition half as long again as the longest any language has,
+given by answering the request for a language's file with that file,
+as the language's workbook alone has it,
+and one condition changed:
+a condition half as long again as the longest any language's workbook has,
 on the Forest Ranger,
 which has three scoring lines,
 and a table of four times the rows of the tallest on the Avid Asian Avian Admirer.
+The words are measured by the workbooks so that they do not grow with a translation run, and a test of their own holds them to being longer than every condition of every language file as it is.
 Each shows its ground first (at the size the stylesheet asks for the condition lies on the card's first scoring line),
 then the card fitted,
 in a narrower window and back at its width,
@@ -1189,6 +1210,11 @@ Grassland and Wetland Ranger at 1280px (11px for 10px),
 and the Grassland and Wetland Population Monitor at 390px (10px for 9px),
 which the site had before the condition was fitted as well.
 A text's own fit compares in the same way.
+The made-up condition meets it once it is a word longer:
+with ten made-up words,
+where the workbooks give nine,
+the Forest Ranger's share of cards is 7px by the card's address and 8px from its tile at 1280px,
+and at 390px it is the same both ways (10 Dec 2026, on a build from before any language had a machine's texts and on one with them).
 Fitting a card once more when its dialog has opened would mend it for every fitted text, and is not done.
 On a busy machine with two workers, in two runs, the list with the birds' pages took 4 to 7.5 s, the own pages of 31 cards with their rows 8.4 to 15.6 s, and a test of made-up words 2.2 to 6.2 s.
 Two rules of the fit are finer than the measure,
@@ -1220,7 +1246,11 @@ On the Rangers' tiles at 1000px the condition is 11px where the stylesheet asks 
 [de-bonus-cards.spec.ts](de-bonus-cards.spec.ts) opens three bonus cards of the Asia expansion in German,
 each from the list and at its own address:
 the two whose points line was read on a German card (Bewahrer gefährdeter Arten, Gewölleanalytiker) and Vogelzüchter,
-one of the nine that have no German line and show the English one.
+one of the nine whose line was read on no German card:
+it shows the line the German file has for it,
+which the file then marks as a machine's or as another card's printed line,
+and the English line where the file has none.
+The list is opened with the bonus cards alone, because a German word finds birds too.
 Each has to show its scoring lines and no other,
 every number with the point symbol,
 its condition with the symbols the card prints,
@@ -1337,7 +1367,18 @@ at 1280,
 and with a long name chosen the Fan Art toggle,
 Reset and the panel stand where they stand with "Silhouettes".
 The field's box is as tall with two lines as it is on a 390px screen with one.
+That is a test a language and a width, because with every language in one test a width took a minute.
+A language whose name for the plates is longer than the field holds,
+at a width,
+is named in the test (`NAME_CUT`):
+the field ends such a name with an ellipsis,
+and the test holds it to being cut and to moving nothing,
+so that a shorter name takes the language out of the list.
 While the Fan Art Pack filter is hidden its toggle is not in the row: the test then requires that, and on a phone holds the field to sharing its line with Reset.
+A language whose word on Reset is too long for that on a screen 320px wide is named in the test as well (`RESET_UNDER`):
+Reset then has a line of its own under the field,
+and the test holds it to that and to ending its line,
+so that a shorter word takes the language out of the list.
 
 On a card's own address, with the language file held back until the credit is on screen, the credit's words follow it, on a plate whose page names a library and on one whose page names nobody.
 With the file of credits held back instead,
@@ -1642,7 +1683,7 @@ The link leaves the site,
 so that test opens a browser profile of its own in which every address of another host is answered by the test,
 as the licence's link is followed in `plates-licence.spec.ts`:
 nothing reaches the scan's host.
-In each of the site's other languages (the test counts eleven in `i18n/languages.json`),
+In each of the site's other languages (a test for each language of `i18n/languages.json`, which has to be the languages `test/languages-today.json` names),
 at both sizes,
 the Greater Roadrunner's page (the longest credit of a bird's page, of a plate that was edited after the cut) and the Ruff's (the longest of the plates whose painted scene was left out) are opened:
 the credit's lines must read as the language file has them,
@@ -1809,7 +1850,9 @@ the second word of one of them,
 four letters from inside that word and both words,
 and after each reads the three figures of the stats bar and the names of the tiles:
 every bird whose name has what was typed,
-and no card whose name and text are both without it.
+and no card whose name and text are both without it;
+a hummingbird that the language has a name for is a tile like a bird,
+and the figures are held to the tiles.
 The second word has the Cyrillic о in it, which the search used to take for the Latin letter o: it listed 692 birds, 38 of the 40 hummingbirds and every bonus card but one.
 In Japanese it types a name whole,
 its first three letters,
@@ -1968,9 +2011,10 @@ The page says which one it is shown in:
 German's after a switch and English's again,
 and on the English site no element says a language of its own.
 In German a text the language file has is unmarked and one it has not says `lang="en" dir="ltr"`.
-Of the cookie question that is each sentence about the count that the German file has no row for,
+German is taken as its workbook alone has it ([workbook-only.ts](workbook-only.ts), below), so the test is the same whatever a translation run has added to German.
+Of the cookie question that is each sentence about the count that the German workbook has no row for,
 and nothing else:
-the test reads the German file and the build's two count lines for which those are,
+the test reads that file and the build's two count lines for which those are,
 so it does not change when a translator writes one.
 A link from before Japanese took the code `ja` (`?lang=jp`) opens in Japanese, and a cookie from before Danish took `da` (`language=dk`) shows Danish, each from the one file under today's code.
 In Turkish a card's page sets a Turkish name in Turkish capitals (the dotted `İ`) and an English name,
@@ -1978,10 +2022,36 @@ which says it is English,
 in English ones;
 `innerText` is the text as it is drawn,
 capitals included.
-The two words under the wingspan slider, `min` and `max`, which the Turkish file does not have, are in English capitals there too.
+The two words under the wingspan slider, `min` and `max`, which the Turkish workbook does not have, are in English capitals there too.
+Turkish is taken as its workbook alone has it in both tests.
+
+[workbook-only.ts](workbook-only.ts) gives a language file of the build as the language's workbook alone has it:
+without the texts the file marks as a machine's,
+as other people's or as another card's printed text,
+and without the word that the language has a rulings file.
+For a language that no translation run has gone through that is the file as it is.
+A test that shows what the site does with a text a language lacks,
+or that uses a language for something else than its translation (an address that carries it, a name the cards print),
+takes the language that way (`workbooksAlone(context, 'de')`, or `workbookOnly()` on a file it answers itself),
+and is then the same test whatever a run has added to the language.
+A test of the build as it is does not, and reads the words it expects from the build's language file.
+[languages-today.ts](languages-today.ts) hands the tests `test/languages-today.json`,
+which says of each language what a first visit gets in it and whether its built files hold a machine's texts,
+and the list of languages:
+a test of the build as it is is made for each language from what the file says of it,
+so a language that changes its state changes its line of that file and no test.
+The search field is found by its place in the panel's header (`searchBox` in `fixtures.ts`),
+because its name follows the language;
+[keyboard-and-names.spec.ts](keyboard-and-names.spec.ts) holds its English name.
 
 [language-picker.spec.ts](language-picker.spec.ts) is about the language picker, the button at the end of the search row and the panel it opens.
-The site's own list has twelve languages and the picker is made for sixty and more, so the tests bring a list of 72 ([made-up-languages.ts](made-up-languages.ts)).
+The picker is made for sixty languages and more,
+so the tests bring a list of 72 ([made-up-languages.ts](made-up-languages.ts)):
+the twelve languages the site had when the picker was built,
+as they were listed then,
+and sixty more.
+It is the same list whatever the site's own holds.
+A language of it that is one of the twelve is answered with the build's file as its workbook alone has it, and every other one with a file that has no text.
 The build has no door for a list,
 so that file answers the request for the site's script itself,
 with the script as it was built but for the one list in it,
@@ -2021,7 +2091,7 @@ the button and every part of the open picker taking a press at their middle at 1
 1000x800 and 390x844.
 
 [first-visit.spec.ts](first-visit.spec.ts) is about the language of a first visit and what is kept of a choice.
-No language of the site but English has shipped,
+What each language of the site is today changes with the languages,
 so these tests bring a list of their own as well:
 German has shipped in it,
 with its printed edition behind it;
@@ -2038,7 +2108,12 @@ a visitor who never answers and comes back by the plain address gets the browser
 A pick in the picker is a choice too.
 A link with a search text and no language is read in English, a link with filters alone is shown in the browser's language with the line, and a link that names a language is shown in it with no line.
 A browser whose language has shipped without an edition gets the English site and one line that offers the language, in that language where the list has the sentence and in English where not.
-No line is shown to a browser set to English, to one whose language is only listed, and, on the build as it is, to a German browser.
+No line is shown to a browser set to English and to one whose language is only listed.
+On the build as it is there is a test for every language of the list,
+made from what `test/languages-today.json` says a first visit gets in it:
+the language by itself with its line,
+the English site with the line that offers the language,
+or the English site and no line.
 With the cookie question unanswered each kind of line and everything beside it take their own presses at three sizes, a test a size and kind.
 From 850px the list stays where it is when the line goes; below, the line is in the flow and the list moves up by it, as it does when the question is answered, and the test is a desktop's.
 Two tests walk a first visit with the stand-in for the tag:
@@ -2408,8 +2483,10 @@ nothing that is laid out may change its place after the first frame that shows t
 and for a visitor who asked for reduced motion nothing may animate.
 A finished game that is loaded again shows the same reveal, there at once.
 
-[daily-languages.spec.ts](daily-languages.spec.ts) plays the puzzle in German, a language that has none of its sentences yet.
-The tests answer the request for the German file themselves, with the build's own file and every row of the puzzle empty, so that they stay what they are on the day a translation arrives.
+[daily-languages.spec.ts](daily-languages.spec.ts) plays the puzzle in a German that has none of its sentences.
+The tests answer the request for the German file themselves,
+with the build's own file as the German workbook alone has it ([workbook-only.ts](workbook-only.ts)) and every row of the puzzle empty,
+so that they stay what they are whatever translation has arrived.
 The row of the cross of a card's page, "Close", is emptied with them.
 Everything the page says in English must say that it is English (`lang="en" dir="ltr"`): "How to play", the board, a row with its seven tiles, the results and the solved page.
 The test walks every run of text on the page and allows only these to be unmarked: the puzzle's name, a bird's German name, the Latin name, the German sentence about the bird and the score.
@@ -2472,9 +2549,12 @@ no picture in a ruling but a symbol's,
 nothing of the tag in the page,
 no request in its name and nothing run.
 The last tests are about the build as it is: a language asks for a rulings file exactly when its language file says that it has one.
-One reads the build's files alone: the rulings files it has are those of the languages whose language file says so, which today are none.
+One reads the build's files alone: the rulings files it has are those of the languages whose language file says so.
 The others are a test a language, read from the build's language files when the tests are listed, so that a language more is a test more and no test gets longer.
-Each opens its language (English and German in the four places, every other language on a bird's page) and lists the rulings files asked for, which today are none.
+Each opens its language (English and German in the four places, every other language on a bird's page) and lists the rulings files asked for:
+the language's own where its file says that it has one,
+and none otherwise.
+The rules question page's dialog is found by what it holds, because its name follows the language.
 
 The same file holds what a translated ruling has beside and under it, a place a test.
 "English original" is under each ruling that is shown in translation and under no other:
@@ -2541,8 +2621,8 @@ On a bird's page the keyboard reaches the button after the ruling's note and ope
 Three tests walk the rules question page with the stand-in for the tag, one for each state of the cookie question: nothing of it reaches an analytics host.
 
 [translation-note.spec.ts](translation-note.spec.ts) is about the note on a card's texts that are not a printed edition's.
-No language file of the site says of a text who wrote it,
-so the tests answer the request for the German file with one that does ([translated-cards.ts](translated-cards.ts)):
+Which texts of which card a language's file marks changes with the language,
+so the tests answer the request for the German file with one of their own ([translated-cards.ts](translated-cards.ts)):
 a card of each kind,
 with texts by a machine,
 by players and from Wikidata beside printed ones.
@@ -2553,7 +2633,14 @@ the tint on the named texts while the box is open,
 the box whole,
 inside the window and over none of the card's texts,
 and what each row's button hands to the form.
-A card that is printed throughout has no mark, a tile of the list has none, and on the build as it is German has neither a mark nor the footer's sentence.
+A card that is printed throughout has no mark, and a tile of the list has none.
+On the build as it is there is a test for every language of the list,
+made from what `test/languages-today.json` says of it:
+a language whose files are its workbook's has neither a mark nor the footer's sentence,
+and a language whose files hold a machine's texts has the mark on a bird's page and in a bonus card's dialog,
+with a row for each text the file names,
+the footer's sentence,
+and no mark on a card that is printed throughout.
 "Show the English text" shows the named texts in English, in place and marked, and back, with the box open and the focus on the button, on a bird's page and in a bonus card's dialog.
 In both places the keyboard opens the note and reaches its buttons,
 Escape closes the note and not the card,
@@ -2600,7 +2687,10 @@ One test lets the browser open the tab itself, in a browser profile of its own w
 Three tests hold that Analytics is told nothing of the note, one for each state of the cookie question.
 
 [english-in-parts.spec.ts](english-in-parts.spec.ts) is the same question for the parts of the site that say their texts through their component: one view of each, in German.
-Each test answers the request for the German file itself, with the build's file and a few rows set: a text for a row the view is to show in German, nothing for a row the language is to lack.
+Each test answers the request for the German file itself,
+with the build's file as the German workbook alone has it ([workbook-only.ts](workbook-only.ts)) and a few rows set:
+a text for a row the view is to show in German,
+nothing for a row the language is to lack.
 So every view has a text the language has,
 which must carry no mark,
 beside texts it lacks,
@@ -2623,7 +2713,7 @@ a plate that was edited after the cut,
 one whose painted scene was left out and one under a licence,
 with the historical plates chosen,
 under the plate and in the list of credits,
-whose first paragraph no language has yet;
+whose first paragraph the German workbook does not have;
 the sentence that a plate's book names its bird by a name first given to another bird and the list's second paragraph,
 which German has,
 first as the build's German file has them,

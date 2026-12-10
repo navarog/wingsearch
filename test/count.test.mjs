@@ -128,7 +128,7 @@ test('the app shows the strings of scripts/count/strings.json, letter for letter
 })
 
 test('every string is a row of every language file', () => {
-  assert.equal(LANGUAGES.length, 11)
+  assert.equal(LANGUAGES.length, JSON.parse(read('i18n/languages.json')).length - 1, 'a language file for every language of the list but English')
   for (const language of LANGUAGES) {
     const missing = Object.keys(strings).filter(text => !(text in other(language)))
     assert.deepEqual(missing, [], `${language} has no row for these; run scripts/count/add-strings.py`)

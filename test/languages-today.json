@@ -1,0 +1,23 @@
+{
+  "about": [
+    "What each language of i18n/languages.json is today, by name, for every language but English.",
+    "The tests that hold today's state read it here: the list (test/languages.test.mjs), a first visit (src/app/store/language-choice.spec.ts, e2e/first-visit.spec.ts), the marks on a card (src/app/store/i18n.spec.ts, e2e/translation-note.spec.ts), the letters a face lacks (test/fonts.test.mjs). So a language that changes its state changes its line here, beside its line of the list, and no line of a test.",
+    "firstVisit: what a visitor whose browser asks for the language gets on a first visit. \"shown\": the site in that language, by itself, and one line that says so. \"offered\": the English site, and one line that offers the language. \"english\": the English site and no line, because the language is only listed.",
+    "machineTexts: whether the language's built files hold a text that a machine translated. Its cards then carry the mark of the note on texts that are not printed, its footer has the sentence about them, and it has a rulings file.",
+    "noGlyph: where there is one, the letters of the language's texts that a text family of the site has no glyph for, by family. A browser takes such a letter from a font of the device, in another face than its neighbours.",
+    "heldBack: where there is one, why the language is only listed although its count of English card texts would make it shipped: the cards on which one of its texts leaves its box or is cut, by their English names, as they were measured when its texts came in. Such a language keeps what stands behind it in the list (its edition, or the sentence that offers it). When those cards are whole, this goes, and the language's state follows its count."
+  ],
+  "languages": {
+    "da": { "firstVisit": "english", "machineTexts": false },
+    "de": { "firstVisit": "english", "machineTexts": false },
+    "es": { "firstVisit": "english", "machineTexts": false },
+    "fr": { "firstVisit": "english", "machineTexts": false },
+    "ja": { "firstVisit": "english", "machineTexts": false },
+    "lt": { "firstVisit": "english", "machineTexts": false },
+    "nl": { "firstVisit": "english", "machineTexts": false },
+    "pl": { "firstVisit": "english", "machineTexts": false },
+    "pt": { "firstVisit": "english", "machineTexts": false },
+    "tr": { "firstVisit": "english", "machineTexts": false },
+    "uk": { "firstVisit": "english", "machineTexts": false }
+  }
+}

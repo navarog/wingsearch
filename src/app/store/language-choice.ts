@@ -29,6 +29,12 @@ const entryOf = (list: readonly Language[], code: string | null | undefined): La
 const codeOf = (list: readonly Language[], word: string): string | undefined =>
     list.find(language => language.code.toLowerCase() === word)?.code
 
+// A code the site once had for a language (`formerly`). Where the site has since given a language a
+// region, the code without it is such a code, and it is what a browser set to that language without
+// a region asks for: `pt` is the language that was `pt`.
+const formerOf = (list: readonly Language[], word: string): string | undefined =>
+    list.find(language => language.formerly?.includes(word))?.code
+
 // Chinese is asked for by script or by region: Taiwan, Hong Kong and Macao write the traditional script.
 const chinese = (parts: string[]): string =>
     parts.includes('hant') ? 'zh-hant'
@@ -38,7 +44,9 @@ const chinese = (parts: string[]): string =>
 /**
  * The languages a browser asks for (`navigator.languages`) that the site has, as the site's codes
  * in the browser's order. A tag is matched whole, then by its first part; Chinese by its script or
- * its region; Norwegian Bokmål and `no` are one.
+ * its region; Norwegian Bokmål and `no` are one. A first part that is no code of the list and is
+ * a code a language once had (`formerly`) is that language: where the site has a language under
+ * two regions, the one that had the plain code is the one a tag of any other region gets.
  */
 export const ofBrowser = (wanted: readonly string[] | null | undefined, list: readonly Language[]): string[] => {
     const found: string[] = []
@@ -49,6 +57,7 @@ export const ofBrowser = (wanted: readonly string[] | null | undefined, list: re
             ?? (first === 'zh' ? codeOf(list, chinese(rest)) : undefined)
             ?? (first === 'nb' || first === 'no' ? codeOf(list, 'nb') ?? codeOf(list, 'no') : undefined)
             ?? codeOf(list, first)
+            ?? formerOf(list, first)
         if (code && !found.includes(code))
             found.push(code)
     }

@@ -449,17 +449,25 @@ test('Jost, Open Sans and Pangolin keep every subset, each under its own unicode
 });
 
 // Letters of the Latin and Cyrillic alphabets that the text families cannot draw, so that a
-// browser takes them from a system font. There are none. Jost's own files have no Є І Ї є і ї,
-// and until the `ukrainian` faces a browser took those six from a system font; that was so when
-// Google served Jost, too. An addition here means a letter is drawn in another face than its
-// neighbours.
+// browser takes them from a system font. The card data has none. Jost's own files have no
+// Є І Ї є і ї, and until the `ukrainian` faces a browser took those six from a system font; that
+// was so when Google served Jost, too. A language whose texts bring such a letter names it, by
+// family, in its line of test/languages-today.json (`noGlyph`): an addition there means a letter is
+// drawn in another face than its neighbours, and the test below fails on a letter that is named and
+// is in no text of that language, or has a glyph by now.
+const TODAY = JSON.parse(fs.readFileSync(path.join(root, 'test/languages-today.json'), 'utf8')).languages;
 const NO_GLYPH = { Jost: '', 'Open Sans': '', Pangolin: '' };
+for (const language of Object.values(TODAY))
+  for (const [family, letters] of Object.entries(language.noGlyph ?? {})) NO_GLYPH[family] = [...new Set(NO_GLYPH[family] + letters)].join('');
 
 test('every Latin and Cyrillic letter of every language has a glyph in Jost, Open Sans and Pangolin', () => {
   const data = path.join(root, 'src/assets/data');
+  // The rulings in a language are files of a folder of their own, which is there once a language has some.
+  const folder = name => fs.existsSync(path.join(data, name))
+    ? fs.readdirSync(path.join(data, name)).filter(f => f.endsWith('.json')).map(f => path.join(data, name, f)) : [];
   const sources = ['master.json', 'hummingbirds.json', 'bonus.json', 'general.json'].map(f => path.join(data, f))
-    .concat(fs.readdirSync(path.join(data, 'i18n')).filter(f => f.endsWith('.json')).map(f => path.join(data, 'i18n', f)));
-  assert.ok(sources.length >= 15, 'the card data and the eleven language files');
+    .concat(folder('i18n'), folder('rulings'));
+  assert.ok(sources.length >= 15, 'the card data and the language files');
   const letters = new Map(); // letter -> a file that uses it
   const walk_ = (node, file) => {
     if (typeof node === 'string') {
@@ -470,6 +478,17 @@ test('every Latin and Cyrillic letter of every language has a glyph in Jost, Ope
   };
   for (const file of sources) walk_(JSON.parse(fs.readFileSync(file, 'utf8')), file);
   assert.ok(letters.size > 150, `only ${letters.size} letters found`);
+
+  // A letter that a language names as one without a glyph is a letter of that language's own file.
+  for (const [code, language] of Object.entries(TODAY)) {
+    // The file writes a letter beyond ASCII as an escape: read, and written again, it is the letter.
+    const text = ['i18n', 'rulings'].map(name => path.join(data, name, `${code}.json`)).filter(file => fs.existsSync(file))
+      .map(file => JSON.stringify(JSON.parse(fs.readFileSync(file, 'utf8')))).join('\n');
+    for (const [family, named] of Object.entries(language.noGlyph ?? {})) {
+      assert.ok(family in NO_GLYPH, `${code}: noGlyph names ${family}, which is none of ${Object.keys(NO_GLYPH).join(', ')}`);
+      for (const ch of named) assert.ok(text.includes(ch), `${code}: noGlyph names "${ch}" for ${family}, and no file of ${code} has such a letter`);
+    }
+  }
 
   const faces = fontFaces();
   for (const [family, { styles }] of Object.entries(SUBSETS)) {

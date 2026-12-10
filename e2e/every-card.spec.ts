@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { Page } from '@playwright/test'
 import { test, expect } from './fixtures'
+import { LISTED } from './languages-today'
 import { partFaults, PartRule } from '../src/app/fan-art/part-rule'
 
 // Every bird and every hummingbird card has a page, and each one is opened here, in English, at
@@ -67,8 +68,8 @@ const SIDES: Record<string, string> = data('bird-side/index.json').birds
 const sideOf = (id: number) => SIDES[String(MASTER.find(card => Number(card.id) === id)?.['Scientific name'])] ?? null
 // Where the bird is in each plate's picture of 446 by 684 pixels: left, top, width, height. The page frames the bird.
 const BOXES: Record<string, number[]> = data('plate-boxes.json').boxes
-// The languages of the language select, without English.
-const LANGUAGES = ['de', 'da', 'es', 'fr', 'ja', 'lt', 'nl', 'pl', 'pt', 'tr', 'uk']
+// The site's languages without English, in the order of the list (i18n/languages.json).
+const LANGUAGES = LISTED.map(language => language.code).filter(code => code !== 'en')
 // So many cards to a test: the tests run side by side, and one that fails names few cards.
 const CHUNK = 101
 
@@ -463,7 +464,8 @@ test.describe('every card\'s page, in English', () => {
 // language the cards opened are: the bird with the longest translated name, the one whose name
 // has the longest single word (which cannot be broken at a space), the one with the longest
 // translated power, and the one with the longest translated appendix entry where the language
-// has any. The hummingbird cards are not translated in any language, so English covers them.
+// has any. The rows are the birds': a hummingbird card has a name and no other text of its own,
+// and its page is the page English covers.
 test.describe('the cards with the longest strings, in each other language', () => {
   const longest = (rows: [string, Record<string, string>][], measure: (row: Record<string, string>) => number) =>
     rows.reduce((best, row) => measure(row[1]) > measure(best[1]) ? row : best)

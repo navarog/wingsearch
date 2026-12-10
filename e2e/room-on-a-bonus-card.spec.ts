@@ -3,6 +3,7 @@ import { join } from 'node:path'
 import { Page } from '@playwright/test'
 import { test, expect } from './fixtures'
 import { goOnTo, shows } from './open-page'
+import { workbookOnly } from './workbook-only'
 import {
   atRest, BONUS, Drawn, factsOf, inLanguage, judge, LANGUAGES, linesOf, OWN_CARD, readCards, ROW_CARDS, showBonusCard, STRIP_CARDS, TILES,
 } from './card-texts'
@@ -232,13 +233,27 @@ for (const language of LANGUAGES) {
 const STAND_IN = LANGUAGES.find(code => code !== 'en')
 const fileOf = (code: string) => JSON.parse(readFileSync(join(__dirname, '..', `src/assets/data/i18n/${code}.json`), 'utf8'))
 
-/** The most letters a condition has in any language of the site, its markup and its symbols left out. */
-const MOST_LETTERS = Math.max(...LANGUAGES.flatMap(code => {
-  const bonuses = code === 'en' ? {} : fileOf(code).bonuses || {}
-  return BONUS.map(card => String(bonuses[card.id]?.Condition || card.Condition).replace(/<[^>]*>|\[.*?\]/g, '').length)
-}))
+/** The letters of a condition, its markup and its symbols left out. */
+const lettersOf = (condition: unknown) => String(condition).replace(/<[^>]*>|\[.*?\]/g, '').length
 
-/** A condition of made-up words, half as long again as the longest any language has. */
+/** The most letters a condition has in any language of the site, in the files that `read` gives. */
+const mostLetters = (read: (code: string) => { bonuses?: { [id: string]: { Condition?: unknown } } }) =>
+  Math.max(...LANGUAGES.flatMap(code => {
+    const bonuses = code === 'en' ? {} : read(code).bonuses || {}
+    return BONUS.map(card => lettersOf(bonuses[card.id]?.Condition || card.Condition))
+  }))
+
+/**
+ * The most letters a condition has in any language as its workbook alone has it (workbook-only.ts):
+ * the measure of the made-up words, which is then the same whatever a translation run has added to
+ * a language, as the card around them is.
+ */
+const MOST_LETTERS = mostLetters(code => workbookOnly(fileOf(code)))
+
+/** The most letters a condition has in any language file as it is, a machine's texts among them. */
+const MOST_LETTERS_SHOWN = mostLetters(fileOf)
+
+/** A condition of made-up words, half as long again as the longest any language's workbook has. */
 const LONG_WORDS = (() => {
   let words = 'Made-up words for a test, more of them than any card has:'
   for (let n = 1; words.length < MOST_LETTERS * 1.5; n++) words += ` made-up word ${n},`
@@ -272,9 +287,13 @@ const MADE_UP: MadeUp[] = [
   { what: 'a table taller than any card has', id: 1050, condition: LONG_TABLE, ground: 'condition on points 1' },
 ]
 
-/** Answers the stand-in language's file with one card's condition changed. */
+/**
+ * Answers the stand-in language's file with one card's condition changed. The file is the language's
+ * as its workbook alone has it (workbook-only.ts), so the card around the made-up words is the same
+ * card whatever a translation run has added to the language.
+ */
 async function withCondition(page: Page, { id, condition }: MadeUp) {
-  const file = fileOf(STAND_IN)
+  const file = workbookOnly(fileOf(STAND_IN))
   file.bonuses[id] = { ...file.bonuses[id], Condition: condition }
   await page.route(`**/assets/data/i18n/${STAND_IN}.json`, route => route.fulfill({ json: file }))
 }
@@ -285,6 +304,18 @@ const sizesOf = (card: Drawn) => Object.fromEntries(card.texts.map(text => [text
 test.describe('bonus cards with made-up words', () => {
   test.beforeEach(async ({ context, baseURL }) => {
     await context.addCookies(cookies(STAND_IN, baseURL))
+  })
+
+  // The made-up words are measured by the workbooks, so they do not grow with a translation run.
+  // They are still to be worse than every card there is: a language file whose longest condition
+  // comes up to them fails here, and the words are then made longer by hand.
+  // They do not follow the language files themselves because of what the fit is known not to do
+  // (README, "Room on a bonus card"): a card opened from its tile is fitted while its dialog still
+  // grows. With ten made-up words, where the workbooks give nine, the share of cards of this card
+  // is 7px by the card's address and 8px from its tile in the desktop window, on the site as it was
+  // before any language had a machine's texts.
+  test('the made-up condition is longer than every condition of every language file', () => {
+    expect(lettersOf(LONG_WORDS)).toBeGreaterThan(MOST_LETTERS_SHOWN)
   })
 
   for (const madeUp of MADE_UP) {
