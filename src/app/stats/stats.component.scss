@@ -28,8 +28,9 @@
     font-family: Pangolin, sans-serif;
     text-transform: uppercase;
     font-size: 28px;
-    // Not the #666666 of the other counts on the page: from 600px these stand in the panel's header,
-    // which turns #dbdcd8 while the keyboard is on it, and the small ones were 4.17 to 1 there.
+    // Not the #666666 of the other counts on the page: in a window wide enough these stand in the
+    // panel's header, which turns #dbdcd8 while the keyboard is on it, and the small ones were 4.17
+    // to 1 there.
     color: #606060;
     display: flex;
     align-items: center;
