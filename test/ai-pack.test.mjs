@@ -5,6 +5,9 @@
 // the `ai-pack` configuration of angular.json copies them and starts at the entry file that adds
 // the pack to the "Bird display" select (src/ai-pack/main.ts). `npm run build`, the pull-request
 // check and the deploy use no such configuration.
+// One picture of the public site was made by an AI model, and it is the only one: the site's
+// logo, which is no picture of this pack. test/pwa-icons.test.mjs holds it (see "The site's logo"
+// in CLAUDE.md).
 //
 // This holds the source to that, before anything is built: what the public build copies, what it
 // can reach, which commands turn the switch on, and that no workflow runs one of them.

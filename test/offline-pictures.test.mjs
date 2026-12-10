@@ -34,7 +34,7 @@ const LEFT_TO_THE_VISIT = new Map([
   // When Safari asks for the file, on a visit or when the site is added, is in no document that
   // was read. In the list, every visitor's worker would download an icon that no page of the site
   // draws.
-  ['/assets/icons/pwa/180-apple-touch-icon.png', 'the Home Screen icon for iOS: no page draws it'],
+  ['/assets/icons/pwa/180-apple-touch-icon-perch.png', 'the Home Screen icon for iOS: no page draws it'],
 ]);
 // The pictures of the birds, in the regular art and in each pack: one per card. A visitor keeps
 // the ones their own visits have shown, and a card without its picture is drawn without one.
@@ -250,11 +250,13 @@ test('every line of the list names a file, and every line that takes one out tak
 // the folder, so the check above cannot tell a symbol that is drawn from one that is only there.
 // A symbol is taken as drawn when its name is written somewhere the page gets names from: as
 // [name] in a text of a card, a ruling or a translation; in quotes in a component; as a value of
-// a card; or in a template, in full.
+// a card or of the list of languages (a flag is named after its language's code); or in a template,
+// in full.
 const DATA = path.join(root, 'src/assets/data');
 const texts = [
   ...['master.json', 'bonus.json', 'hummingbirds.json', 'general.json', 'parameters.json'].map(f => read(path.join(DATA, f))),
   ...fs.readdirSync(path.join(DATA, 'i18n')).filter(f => f.endsWith('.json')).map(f => read(path.join(DATA, 'i18n', f))),
+  read(path.join(root, 'i18n/languages.json')),
 ].join('\n');
 // One file writes names that are not a symbol's: src/app/store/view-address.ts holds the words of
 // the address bar (`?fanart=on`, `?promo=uk`), in quotes like every name, and two of them are also

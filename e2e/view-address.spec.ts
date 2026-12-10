@@ -2,7 +2,7 @@ import { Browser, BrowserContext, Page } from '@playwright/test'
 import { STAND_IN, Told, device, events, heard, leave, visitor } from './analytics-stand-in'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
 import { RULES_PAGE } from '../src/app/store/rules-page'
-import { test, expect, searchBox, tiles, birdTile, openFilters, languageButton, pickLanguage } from './fixtures'
+import { test, expect, searchBox, tiles, birdTile, openFilters, languageName, pickLanguage } from './fixtures'
 import { QUESTION } from './count-lines'
 
 // The view in the address: the search text and every filter are kept in the query string, so a
@@ -354,7 +354,7 @@ test.describe('what the visitor has stored', () => {
     // Someone's link: the base game alone, no promo packs, in French.
     await page.goto('./?fanart=on&expansion=base&promo=&lang=fr')
     await settled(page, `?${FAN_ART}expansion=base&promo=&lang=fr`)
-    await expect(languageButton(page)).toHaveAccessibleName('Language: Français')
+    await expect(languageName(page)).toHaveText('Français')
     expect(await figures(page)).not.toEqual(home.figures)
     expect(await stored(page)).toEqual(mine)
 
@@ -377,7 +377,7 @@ test.describe('what the visitor has stored', () => {
     await banner(page).getByRole('button', { name: 'Decline' }).click()
     await page.goto('./?fanart=on&expansion=base&promo=&lang=de')
     await settled(page, `?${FAN_ART}expansion=base&promo=&lang=de`)
-    await expect(languageButton(page)).toHaveAccessibleName('Language: Deutsch')
+    await expect(languageName(page)).toHaveText('Deutsch')
     await page.reload()
     await settled(page, `?${FAN_ART}expansion=base&promo=&lang=de`)
 

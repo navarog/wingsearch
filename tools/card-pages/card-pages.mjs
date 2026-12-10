@@ -248,6 +248,50 @@ export function submitArtUrl(englishName, id) {
     + `&bird=${escaped(englishName)}&card=${escaped(String(id))}`
 }
 
+// ---- the way to propose the page about a bird ----
+//
+// The page of a bird or a hummingbird the site has no part "The bird" for says so in the app, before
+// its fan art, and links to the form anyone can propose one with (src/app/bird-page-forms).
+// The page written here says the same, before the fan art: the sentence, the link and the line
+// under it, in the app's words and with the app's address; test/bird-page-forms.test.mjs holds the
+// two to each other. It has no heading of its own here. A bird that has the part gets nothing: the
+// page written here holds nothing of the part, so it has nothing to correct.
+
+export const PAGE_FORMS = 'https://github.com/navarog/wingsearch/issues/new'
+export const PROPOSE_TEMPLATE = 'bird-page.yml'
+export const PROPOSE_TITLE = 'Bird page: '
+
+export const PROPOSE_WORDS = {
+  none: 'There is no page about this bird yet. Anyone can propose one.',
+  propose: 'Propose a page for this bird',
+  leaves: 'opens GitHub in a new tab',
+  note: 'You need a GitHub account. Write the facts in your own words and say where each is from.',
+}
+
+// The address that opens the proposing form for one bird, with the bird's English name and the
+// card's id filled in. It holds the card and nothing else.
+export function proposePageUrl(englishName, id) {
+  return `${PAGE_FORMS}?template=${escaped(PROPOSE_TEMPLATE)}&title=${escaped(PROPOSE_TITLE + englishName)}`
+    + `&bird=${escaped(englishName)}&card=${escaped(String(id))}`
+}
+
+// What the summary of one card says of proposing its page: the form's address for a bird or a
+// hummingbird that has no part "The bird", and `null` for one that has it and for a bonus card.
+// `sides` is what loadBirdSides read: the scientific names of the birds that have the part.
+// Without it nothing is known of the part, and nothing is said.
+export function describePropose(card, sides = null) {
+  if (!sides || card.CardType === 'Bonus' || sides.has(card['Scientific name'])) return null
+  return { propose: proposePageUrl(card['Common name'], card.id) }
+}
+
+export function renderPropose({ propose }) {
+  const words = PROPOSE_WORDS
+  return [
+    `<p>${words.none} ${outsideLink(propose, words.propose)} (${words.leaves})</p>`,
+    `<p class="card-summary-note">${words.note}</p>`,
+  ]
+}
+
 // Which way a beak counts as facing, the way the beak filter reads a card's code.
 function faces(direction) {
   return { left: ['L', 'LL', 'LR'].includes(direction), right: ['LR', 'R'].includes(direction) }
@@ -300,9 +344,10 @@ export const NO_FAN_ART = { robbie: {}, pictures: {} }
 // One card, described three ways: a title, a one-paragraph description for the meta tags, and the
 // rows of the visible summary. Every value is plain text here; renderSummary escapes it.
 // `art` is the fan art the build has (loadFanArt); without it a bird has the part with no credits.
-export function describeCard(card, art = NO_FAN_ART) {
+// `sides` is the birds that have the part "The bird" (loadBirdSides); without it nothing is said of proposing one.
+export function describeCard(card, art = NO_FAN_ART, sides = null) {
   const info = describeWithoutFanArt(card)
-  return { ...info, fanArt: describeFanArt(card, art) }
+  return { ...info, propose: describePropose(card, sides), fanArt: describeFanArt(card, art) }
 }
 
 function describeWithoutFanArt(card) {
@@ -397,6 +442,8 @@ export function renderSummary(info) {
   // <div>, not <p>: two bonus cards' conditions are a <table>, which a <p> cannot contain.
   for (const p of info.paragraphs) lines.push(`<div class="card-summary-text">${p}</div>`)
   if (info.flavor) lines.push(`<p class="card-summary-flavor">${info.flavor}</p>`)
+  // Where the app's page has it: after what the card says and before the fan art.
+  if (info.propose) lines.push(...renderPropose(info.propose))
   if (info.fanArt) lines.push(...renderFanArt(info.fanArt))
   lines.push('<p><a href="./">Search all Wingspan cards</a></p>')
   lines.push('</article>')
@@ -653,17 +700,28 @@ export function loadFanArt(dataDir) {
   return { robbie: read('extra-assets.json').robbie ?? {}, pictures }
 }
 
+// The birds the build has the part "The bird" for, by their scientific names: the keys of the part's
+// index, the file the app has in its bundle.
+export function loadBirdSides(dataDir) {
+  const birds = JSON.parse(readFileSync(join(dataDir, 'bird-side', 'index.json'), 'utf8')).birds
+  if (!birds || typeof birds !== 'object' || Array.isArray(birds)) {
+    throw new Error('card-pages: bird-side/index.json has no list of birds; update tools/card-pages')
+  }
+  return new Set(Object.keys(birds))
+}
+
 export function generate(outDir, rulesPage = readRulesPage()) {
   const shell = readFileSync(join(outDir, 'index.html'), 'utf8')
   const cards = loadCards(join(outDir, 'assets', 'data'))
   const art = loadFanArt(join(outDir, 'assets', 'data'))
+  const sides = loadBirdSides(join(outDir, 'assets', 'data'))
   const ids = new Set()
   mkdirSync(join(outDir, 'card'), { recursive: true })
 
   for (const card of cards) {
     if (!Number.isInteger(card.id) || ids.has(card.id)) throw new Error(`card-pages: bad or duplicate id ${card.id}`)
     ids.add(card.id)
-    const page = renderPage(shell, describeCard(card, art))
+    const page = renderPage(shell, describeCard(card, art, sides))
     writeFileSync(join(outDir, 'card', `${card.id}.html`), page)
   }
 
