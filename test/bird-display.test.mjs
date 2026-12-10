@@ -107,6 +107,26 @@ test('the "Bird display" select is drawn whatever the search text is', () => {
     'a block stands before the select and is closed there')
 })
 
+// A plate is a file some twenty times the size of a silhouette, and the list draws eighteen cards at
+// a time, most of them below the window on a phone. So a card of the list asks for its bird's
+// picture when it comes near the screen (src/app/near-screen.ts). Only the list says so: the card
+// of a bird's page, of the puzzle's reveal and of a link's preview picture paints its bird at once.
+test('the list has its bird and hummingbird cards wait for their pictures until they are near the screen, and nothing else does', () => {
+  const list = withoutComments(read('src/app/display/display.component.html'))
+  assert.match(list, /<app-bird-card \[card\]="card" \[artWhenNear\]="true"><\/app-bird-card>/)
+  assert.match(list, /<app-hummingbird-card \[card\]="card" \[artWhenNear\]="true"><\/app-hummingbird-card>/)
+  const templates = fs.readdirSync(path.join(root, 'src/app'), { recursive: true }).filter(file => file.endsWith('.html')).map(file => `src/app/${file}`)
+  assert.ok(templates.length > 30, `the templates of the app, found ${templates.length}`)
+  assert.deepEqual(templates.filter(file => read(file).includes('artWhenNear')), ['src/app/display/display.component.html'])
+  // A card that is made by its class, as the puzzle's reveal makes it, is handed no such wish either.
+  const code = fs.readdirSync(path.join(root, 'src/app'), { recursive: true })
+    .filter(file => file.endsWith('.ts') && !file.endsWith('.spec.ts')).map(file => `src/app/${file}`)
+  assert.deepEqual(code.filter(file => read(file).includes('artWhenNear')).sort(),
+    ['src/app/bird-card/bird-card.component.ts', 'src/app/hummingbird-card/hummingbird-card.component.ts'])
+  // The renderer of the link previews draws a card from a card's page, which is no card of the list.
+  assert.doesNotMatch(read('tools/card-pages/card-previews.mjs'), /card-tile|card-grid/)
+})
+
 // The pictures a link shows are drawn from the app's own cards. They stay the silhouettes whatever
 // a visitor is shown first, because the renderer stores the choice of the silhouettes as a visitor
 // who chose them has it stored, and the app honours a stored choice.

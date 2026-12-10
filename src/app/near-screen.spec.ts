@@ -1,0 +1,216 @@
+import { NO_ERRORS_SCHEMA } from '@angular/core'
+import { ComponentFixture, TestBed } from '@angular/core/testing'
+import { MockStore, provideMockStore } from '@ngrx/store/testing'
+import { BirdCardComponent } from './bird-card/bird-card.component'
+import { HummingbirdCardComponent } from './hummingbird-card/hummingbird-card.component'
+import { IconizePipe } from './iconize.pipe'
+import { NEAR_THE_SCREEN, NearScreen } from './near-screen'
+import { initialState } from './store/app.reducer'
+import { BirdCard } from './store/app.interfaces'
+import { displayFor } from './store/asset-packs'
+import { TranslatePipe } from './translate.pipe'
+import { WORDS } from './words.directive'
+
+const until = async (done: () => boolean, what: string) => {
+  for (let i = 0; i < 200; i++) {
+    if (done())
+      return
+    await new Promise(resolve => setTimeout(resolve, 25))
+  }
+  throw new Error(`waited 5 s for ${what}`)
+}
+const frames = (count: number) => new Promise<void>(resolve => {
+  const next = (left: number) => left ? requestAnimationFrame(() => next(left - 1)) : resolve()
+  next(count)
+})
+
+// A card of the list asks for its bird's picture when the card comes near the screen. These run
+// with the browser's own observer, in a page made tall enough to have a place that is far away.
+// The specs' page is a frame inside the test runner's page, and a browser counts nothing of a frame
+// as near that the frame's own edge cuts off: here a card is near when it is in sight. That a card
+// up to a window's height away counts as near is held on the built site (e2e/near-screen.spec.ts).
+describe('a card of the list and its bird\'s picture', () => {
+  let spacer: HTMLElement
+  let made: HTMLElement[]
+
+  /** A box of a card's size, `down` window heights below the top of the page. */
+  const boxAt = (down: number): HTMLElement => {
+    const box = document.createElement('div')
+    box.style.cssText = `position: absolute; left: 0; top: ${Math.round(down * window.innerHeight)}px; width: 200px; height: 300px`
+    document.body.append(box)
+    made.push(box)
+    return box
+  }
+
+  beforeEach(() => {
+    made = []
+    // The page is as tall as ten windows, so that a place can be far from the one in sight.
+    spacer = document.createElement('div')
+    spacer.style.cssText = `position: absolute; left: 0; top: 0; width: 1px; height: ${window.innerHeight * 10}px`
+    document.body.append(spacer)
+    window.scrollTo(0, 0)
+  })
+
+  afterEach(() => {
+    made.forEach(element => element.remove())
+    spacer.remove()
+    window.scrollTo(0, 0)
+  })
+
+  describe('NearScreen', () => {
+    let nearScreen: NearScreen
+
+    beforeEach(() => nearScreen = TestBed.inject(NearScreen))
+
+    it('counts a window\'s height above and below the window as near', () => {
+      expect(NEAR_THE_SCREEN).toBe('100% 0px')
+    })
+
+    it('tells a card that is in sight, and tells it once', async () => {
+      let told = 0
+      nearScreen.watch(boxAt(0.2), () => told++)
+
+      await until(() => told === 1, 'the card to be told')
+      window.scrollTo(0, window.innerHeight * 3)
+      await frames(5)
+      window.scrollTo(0, 0)
+      await frames(5)
+      expect(told).toBe(1)
+    })
+
+    it('tells a card that is far down the page nothing until the page is scrolled to it', async () => {
+      let told = 0
+      nearScreen.watch(boxAt(5), () => told++)
+      await frames(5)
+      expect(told).toBe(0)
+
+      // Two windows above the card.
+      window.scrollTo(0, window.innerHeight * 2)
+      await frames(5)
+      expect(told).toBe(0)
+
+      window.scrollTo(0, window.innerHeight * 4.6)
+      await until(() => told === 1, 'the card to be told that it is near')
+      window.scrollTo(0, window.innerHeight * 6)
+      await frames(5)
+      expect(told).toBe(1)
+    })
+
+    it('tells a card nothing once its wait is ended', async () => {
+      let told = 0
+      const end = nearScreen.watch(boxAt(5), () => told++)
+      end()
+
+      window.scrollTo(0, window.innerHeight * 5)
+      await frames(8)
+      expect(told).toBe(0)
+    })
+
+    it('tells every card that still waits when the page goes to paper', async () => {
+      const told: string[] = []
+      nearScreen.watch(boxAt(5), () => told.push('fifth window'))
+      nearScreen.watch(boxAt(8), () => told.push('eighth window'))
+      const end = nearScreen.watch(boxAt(9), () => told.push('gone'))
+      end()
+      await frames(5)
+      expect(told).toEqual([])
+
+      window.dispatchEvent(new Event('beforeprint'))
+      expect(told).toEqual(['fifth window', 'eighth window'])
+
+      // Each once: the page scrolled to them afterwards tells them nothing more.
+      window.scrollTo(0, window.innerHeight * 7)
+      await frames(8)
+      expect(told).toEqual(['fifth window', 'eighth window'])
+    })
+  })
+
+  describe('the card', () => {
+    const card = (name: string): BirdCard => initialState.birdCards.find(bird => bird['Common name'] === name)
+    const art = (el: HTMLElement) => el.querySelector<HTMLElement>('.content-wrapper').style.backgroundImage
+    // The display of a visitor who has chosen nothing: the plate where the bird has one.
+    const chosen = displayFor('')
+
+    /** A card drawn `down` window heights below the top of the page, as the list draws it or as a page does. */
+    type Card = typeof BirdCardComponent | typeof HummingbirdCardComponent
+    const draw = (component: Card, bird: BirdCard, down: number, whenNear: boolean): ComponentFixture<unknown> => {
+      TestBed.configureTestingModule({
+        declarations: [component, ...WORDS, IconizePipe, TranslatePipe],
+        providers: [provideMockStore({ initialState: { app: { ...initialState, assetPack: chosen } } }), TranslatePipe],
+        schemas: [NO_ERRORS_SCHEMA],
+      })
+      const fixture: ComponentFixture<unknown> = TestBed.createComponent<unknown>(component)
+      boxAt(down).append(fixture.nativeElement)
+      fixture.componentRef.setInput('card', bird)
+      if (whenNear) fixture.componentRef.setInput('artWhenNear', true)
+      fixture.detectChanges()
+      return fixture
+    }
+    const shown = async (fixture: ComponentFixture<unknown>, picture: string) => until(() => {
+      fixture.detectChanges()
+      return art(fixture.nativeElement).includes(picture)
+    }, `the card to paint ${picture}`)
+
+    for (const [kind, component, name] of [
+      ['bird', BirdCardComponent, 'American Robin'], ['hummingbird', HummingbirdCardComponent, 'Amethyst Woodstar'],
+    ] as const) {
+      it(`of a ${kind} far down the list paints no bird, and paints its plate once the list is scrolled near it`, async () => {
+        const bird = card(name)
+        const fixture = draw(component, bird, 6, true)
+        await frames(5)
+        fixture.detectChanges()
+
+        // No picture, so nothing for the browser to ask for. What the card says is all there.
+        expect(art(fixture.nativeElement)).toBe('')
+        expect(fixture.nativeElement.querySelector('.content-wrapper').getAttribute('style') ?? '').not.toContain('url(')
+        expect(fixture.nativeElement.textContent).toContain(bird['Common name'])
+        // The printed beak direction of a card that shows a plate does not wait for the picture.
+        expect(fixture.nativeElement.querySelector('.beak.printed')).not.toBeNull()
+
+        window.scrollTo(0, window.innerHeight * 5.5)
+        await shown(fixture, `assets/cards/birds-plates/${bird.id}.webp`)
+      })
+
+      it(`of a ${kind} in the list's first screen paints its bird without a scroll`, async () => {
+        const bird = card(name)
+        const fixture = draw(component, bird, 0.3, true)
+
+        await shown(fixture, `assets/cards/birds-plates/${bird.id}.webp`)
+        expect(window.scrollY).toBe(0)
+      })
+
+      // The card of a bird's page, of the puzzle's reveal and of a link's preview picture.
+      it(`of a ${kind} that is not the list's paints its bird at once, wherever it stands`, () => {
+        const bird = card(name)
+        const fixture = draw(component, bird, 6, false)
+
+        expect(art(fixture.nativeElement)).toContain(`assets/cards/birds-plates/${bird.id}.webp`)
+      })
+    }
+
+    it('keeps the silhouette, when it is near, for a bird that has no plate', async () => {
+      const booby = card('Abbott\'s Booby')
+      const fixture = draw(BirdCardComponent, booby, 0.3, true)
+
+      await shown(fixture, `assets/cards/birds/${booby.id}.webp`)
+    })
+
+    it('follows a change of the display once it paints, and waits no second time', async () => {
+      const robin = card('American Robin')
+      const fixture = draw(BirdCardComponent, robin, 0.3, true)
+      await shown(fixture, `assets/cards/birds-plates/${robin.id}.webp`)
+
+      TestBed.inject(MockStore).setState({ app: { ...initialState, assetPack: 'silhouette' } })
+      fixture.detectChanges()
+      expect(art(fixture.nativeElement)).toContain(`assets/cards/birds/${robin.id}.webp`)
+    })
+
+    it('ends its wait when it is taken out of the list before it was near', async () => {
+      const fixture = draw(BirdCardComponent, card('American Robin'), 6, true)
+      const end = spyOn(fixture.componentInstance as unknown as { endWait: () => void }, 'endWait').and.callThrough()
+
+      fixture.destroy()
+      expect(end).toHaveBeenCalledTimes(1)
+    })
+  })
+})
