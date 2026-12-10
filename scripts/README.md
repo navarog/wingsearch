@@ -216,18 +216,24 @@ need ImageMagick, `cwebp` and OpenCV, and are the least load-bearing thing here.
 | `index-extra-assets.sh` | regenerate `extra-assets.json` (every pack the site has) and `src/ai-pack/pictures.json` (the pack only a local build has) from the `.webp` files; checked in CI by `test/extra-assets.test.mjs` |
 | `ai-bird-art/` | made the AI-generated pictures in `src/assets/cards/birds-diffusion/`, which the public site does not have (a local build does: `npm run start:ai-pack`); has its own `requirements.txt` |
 
-One tool here is of another kind. `pwa-icons.mjs` makes the icons of the installed app (the
-manifest's four and the `apple-touch-icon` for iOS) from the logo file,
-`src/assets/icons/pwa/original.png`, by plain compositing on the manifest's `background_color`.
-It needs Node and `pngjs` and nothing else, and gives the same bytes on every machine:
+One tool here is of another kind. `pwa-icons.mjs` makes every picture of the site's logo: the
+icons of the installed app (the manifest's four and the `apple-touch-icon` for iOS) and the tab's
+icon, `src/favicon.ico`. It makes them from one drawing, `logo.svg` beside it: it reads the
+drawing's shapes and draws them itself, on the drawing's own ground, which is also the manifest's
+`background_color`. It needs Node and nothing else, and gives the same bytes on every machine:
 
 ```bash
-node scripts/images/pwa-icons.mjs           # writes the five files into src/assets/icons/pwa/
+node scripts/images/pwa-icons.mjs           # writes the five icons into src/assets/icons/pwa/, and src/favicon.ico
 node scripts/images/pwa-icons.mjs --check   # writes nothing; names a file that is not what it makes
 ```
 
-Run it after a change of the logo file, of the manifest's `background_color` or of the table at
-its top, and commit the files; `test/pwa-icons.test.mjs` holds them to what it makes.
+Run it after a change of the drawing or of the tables at its top, and commit the files;
+`test/pwa-icons.test.mjs` holds them to what it makes. `logo.svg` is a plain drawing (rects,
+circles and paths in flat colours) and the script stops at anything else in it. It was drawn as
+code by an AI model for this site in December 2026; it is original work, not modelled on the
+game's art or logo or on another brand; the site's owner chose it on 9 Dec 2026.
+`logo-before.json` lists, by SHA-256, the files of the logo the site had before; the tests fail
+on one of them under `src` or in a build.
 
 ## [plates/](plates/) — the historical plates
 
