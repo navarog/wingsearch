@@ -21,7 +21,8 @@ import { ABOUT_A_SCENE, ABOUT_THE_PICTURES, PlateCreditsDialogComponent } from '
 import {
   ARTIST_DIED, CUT_TO_THE_CARD, EDITED_LINE, EDITED_WORDS, GROUND_TEXT, LICENCE_LINES, NAME_OF_ANOTHER, OFFERED_UNDER, PlateCredit,
   PlateCredits, RIGHTS_NONE, RIGHTS_NOTICE,
-  SCAN_VIA, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, licenceInEnglish, licenceKey, licenceName, licenceWords,
+  SCAN_VIA, SCENE_CHANGED, SCENE_TEXT, creditLine, editedLine, groundDetail, groundFacts, licenceInEnglish, licenceKey, licenceName,
+  licenceWords,
   scanWords, sceneWords, shownGroundFacts,
 } from './plates.service'
 import PlatesFile from '../../assets/data/plates.json'
@@ -62,6 +63,12 @@ const OWN_PICTURE: PlateCredit = {
 }
 // The same picture, edited after the cut.
 const EDITED_PICTURE: PlateCredit = { ...OWN_PICTURE, edited: ['background removed', 'edges softened'] }
+// The same picture where the cut left a painted scene out, and that one edited after the cut as well: what
+// this site changed is everything in the brackets, in the order it was done.
+const SCENE_PICTURE: PlateCredit = { ...OWN_PICTURE, scene: 'removed' }
+const SCENE_OWN_LINE = OWN_LINE.replace('(cut to the card)', '(cut to the card, painted scene removed)')
+const SCENE_AND_EDIT: PlateCredit = { ...SCENE_PICTURE, edited: ['edges softened'] }
+const SCENE_AND_EDIT_LINE = OWN_LINE.replace('(cut to the card)', '(cut to the card, painted scene removed, edges softened)')
 // A picture whose maker gave up their rights in it.
 const WAIVED: PlateCredit = {
   artist: 'Pat Sample', year: '2022', source: 'Example Bird Art', page: 'https://birdart.example/pictures/bittern-in-winter', ground: 'cc0',
@@ -148,7 +155,7 @@ describe('historical plates', () => {
           name: 'CC BY', version: '2.0', url: 'https://creativecommons.org/licenses/by/2.0/', author: 'Biodiversity Heritage Library',
         },
       }
-      const whole = (credit: Pick<PlateCredit, 'licence' | 'edited'>, words = english) => {
+      const whole = (credit: Pick<PlateCredit, 'licence' | 'edited' | 'scene'>, words = english) => {
         const { before, after, end } = licenceWords(credit, words)
         const offered = credit.licence.offered ? `[${licenceName(credit.licence.offered)}]` : ''
         return `${before}[${licenceName(credit.licence)}]${after}${offered}${end}`
@@ -218,6 +225,27 @@ describe('historical plates', () => {
         // And one that has lost the name's place is not used.
         expect(licenceWords(SHARED_ALIKE, text => text === OFFERED_UNDER ? 'Dieses Bild steht unter derselben Lizenz.' : text))
           .toEqual(licenceWords(SHARED_ALIKE, english))
+      })
+
+      // A painted scene that the cut left out is a change of the picture too. Under a licence it is said
+      // where everything this site changed is said, in the brackets, and the sentence a plate without a
+      // licence has for it ("Edited for Wingsearch: painted scene removed.") is not said beside it: the
+      // credit would say in two lines what the licence asks to be said, and the licence's line less than was done.
+      it('says in the brackets that a painted scene was left out of a licensed picture, and gives the scene no line of its own', () => {
+        expect(SCENE_CHANGED.removed).toBe('painted scene removed')
+        expect(whole(SCENE_PICTURE)).toBe(SCENE_OWN_LINE.replace(/CC BY-SA \d\.0/g, name => `[${name}]`))
+        expect(sceneWords(SCENE_PICTURE, english)).toBe('')
+        // The order is the order it was done in: the cut, the scene the cut left out, the edit after the cut.
+        expect(whole(SCENE_AND_EDIT)).toBe(SCENE_AND_EDIT_LINE.replace(/CC BY-SA \d\.0/g, name => `[${name}]`))
+        expect(editedLine(SCENE_AND_EDIT, english)).toBe('')
+        // Without a licence the same plate has its sentence, and no brackets to say it in.
+        expect(sceneWords({ scene: 'removed' }, english)).toBe('Edited for Wingsearch: painted scene removed.')
+        // In the reader's language, each thing by its own row; and marked as English where every row is.
+        const german: Record<string, string> = { 'painted scene removed': 'gemalte Szene entfernt' }
+        expect(licenceWords(SCENE_PICTURE, text => german[text] ?? text).before)
+          .toBe('Adapted (cut to the card, gemalte Szene entfernt) from "Bittern in the Reeds", a picture by Pat Sample, under ')
+        expect(licenceInEnglish(SCENE_PICTURE, text => german[text] ?? text, true)).toBe(false)
+        expect(licenceInEnglish(SCENE_PICTURE, english, true)).toBe(true)
       })
 
       it('says what was done to an edited picture in the brackets, in the tool\'s words, and gives the edit no line of its own', () => {
@@ -527,6 +555,8 @@ describe('historical plates', () => {
       // What was done to a plate after the cut is another field, and this sentence does not follow it.
       const editedAfterTheCut: PlateCredit = { ...drawn, edited: ['background removed'] }
       expect(sceneWords(editedAfterTheCut, english)).toBe('')
+      // And a picture under a licence says it in the licence's own line, with everything else this site changed.
+      expect(sceneWords({ ...drawn, scene: 'removed', licence: OWN_PICTURE.licence }, english)).toBe('')
     })
 
     it('says it in the reader\'s language', () => {
@@ -781,6 +811,19 @@ describe('historical plates', () => {
         expect(link.rel).toBe('noopener noreferrer')
       }
       expect(el.querySelector<HTMLAnchorElement>('figcaption .source a').href).toBe(EDITED_PICTURE.page)
+    })
+
+    // A licensed picture whose painted scene the cut left out: the scene is in the brackets of the licence's
+    // line, and the caption has no line "Edited for Wingsearch" of any kind.
+    it('says under a licensed picture whose painted scene was left out what was changed once, in the licence\'s line', () => {
+      const robin = card('American Robin')
+      const el = show(robin, { plates: { [robin.id]: SCENE_PICTURE } }, false)
+
+      expect(caption(el)).toEqual(['Pat Sample · 2011', 'Source: Example Bird Art', SCENE_OWN_LINE])
+      expect(el.querySelector('figcaption .scene-removed')).toBeNull()
+      expect(el.querySelector('figcaption .edited')).toBeNull()
+      expect(text(el.querySelector('figcaption'))).not.toMatch(/Edited for Wingsearch/)
+      expect(text(el.querySelector('figcaption .licence'))).toContain('(cut to the card, painted scene removed)')
     })
 
     // A picture whose maker gave up their rights in it: a ground of its own, and no line about a licence.
@@ -1515,7 +1558,7 @@ describe('historical plates', () => {
         + 'Such a picture is an adapted one: it was cut to the card, and its credit says what else this site did to it. '
         + 'Nothing in it was drawn, filled, repainted, recoloured or mirrored. '
         + 'Where the licence is a ShareAlike licence, this site offers its adapted picture under the licence that the credit names for it, '
-        + 'and nothing else of the site is under that licence.')
+        + 'and nothing else of the site changes licence with it.')
     })
 
     it('lists a plate that rests on a licence alone without a ground, and with the licence its picture is offered under', () => {
@@ -1561,6 +1604,22 @@ describe('historical plates', () => {
       expect(Array.from(avocet.querySelectorAll('span')).map(text)).toEqual([
         'American Avocet', 'Pat Sample · 2022', 'Source: Example Bird Art', 'Public domain: its maker waived all rights in it (CC0 1.0)',
       ])
+    })
+
+    // The row of a licensed picture whose painted scene was left out says what its credit under the plate says.
+    it('lists a licensed picture whose painted scene was left out with the scene in the licence\'s line, and no line of its own', () => {
+      configure(SILHOUETTES, [PlateCreditsDialogComponent])
+      const fixture = TestBed.createComponent(PlateCreditsDialogComponent)
+      fixture.detectChanges()
+      http.expectOne(MANIFEST).flush({ plates: { [card('American Robin').id]: SCENE_AND_EDIT } })
+      fixture.detectChanges()
+      const [robin] = rows(fixture.nativeElement)
+
+      expect(Array.from(robin.querySelectorAll('span')).map(text))
+        .toEqual(['American Robin', 'Pat Sample · 2011', 'Source: Example Bird Art', SCENE_AND_EDIT_LINE])
+      expect(robin.querySelector('.scene-removed')).toBeNull()
+      expect(robin.querySelector('.edited')).toBeNull()
+      expect(text(robin)).not.toMatch(/Edited for Wingsearch/)
     })
 
     it('follows a language file that arrives after the list is drawn, in the line about the licence', () => {

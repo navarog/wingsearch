@@ -568,6 +568,36 @@ wherever the older text allows a later version, and it does for each of the thre
   copy or phonorecord of each Derivative Work". A picture from such a source could go out under
   1.0 alone, which the answer does not name, so 1.0 is not listed.
 
+**What an adaptation is.** Each of those clauses is about a changed work. Of the unchanged one
+the same texts say something else (CC BY-SA 3.0, section 4(a): "You may Distribute or Publicly
+Perform the Work only under the terms of this License."). So a later version is allowed exactly
+where this site's picture is what the source's licence calls an Adaptation (3.0), a Derivative Work
+(2.5, 2.0) or Adapted Material (4.0), and the texts say what that is:
+
+- CC BY-SA 3.0, section 1(a), an Adaptation: "a work based upon the Work, or upon the Work and
+  other pre-existing works, such as a translation, adaptation, derivative work, arrangement of
+  music or other alterations of a literary or artistic work, or phonogram or performance and
+  includes cinematographic adaptations or any other form in which the Work may be recast,
+  transformed, or adapted including in any form recognizably derived from the original".
+- CC BY-SA 2.5 and CC BY-SA 2.0, section 1(b), in the same words in both, a Derivative Work: "a
+  work based upon the Work or upon the Work and other pre-existing works, such as a translation,
+  musical arrangement, dramatization, fictionalization, motion picture version, sound recording,
+  art reproduction, abridgment, condensation, or any other form in which the Work may be recast,
+  transformed, or adapted".
+- CC BY-SA 4.0, section 1(a), Adapted Material: "material subject to Copyright and Similar Rights
+  that is derived from or based upon the Licensed Material and in which the Licensed Material is
+  translated, altered, arranged, transformed, or otherwise modified in a manner requiring
+  permission under the Copyright and Similar Rights held by the Licensor".
+
+**This site holds its picture for such a work.** The bird is taken out of its picture and laid into
+the card's box, and where the credit says so its ground is taken away or a cut edge fades: the
+picture is altered, and it is recognizably derived from its source. That is this site's reading of
+those words, and no sentence of any of the texts says it of a cut-out; whether a change makes an
+adaptation is in the end a matter of the copyright law that applies, which nothing here settles. A
+reader who holds that the picture is the unchanged work finds the licence that then applies in the
+same credit: it names the source's own licence, with the address of its text, before the licence
+the picture is offered under.
+
 That 4.0 has "the same License Elements" as the older versions is read from the texts' own words:
 4.0 says "The License Elements of this Public License are Attribution and ShareAlike", and the
 older ones name "Attribution, ShareAlike". The rule is `offered_under()` in the import
@@ -684,6 +714,21 @@ the page that speaks against it; a title or a notice that is not in the page's q
 licence without `freer`. Each message names the field, and `test/plates.test.mjs` shows each
 refusal on a changed copy of a record.
 
+**A page that states CC0 beside a licence is out, whichever way its record is written.** CC0 is its
+maker's waiver of every right in the picture, and the answer of 9 December puts public domain and
+CC0 before every licence. A page that states both does not say clearly which of the two the
+picture is under. So a record with a `licence` is refused where `pageSays.licence`, or the words
+quoted under `read.licence`, state CC0, however the page writes it (`CC0`, `CC-Zero`, "CC0 1.0
+Universal Public Domain Dedication", "Creative Commons Zero", the address of CC0's text): a
+person's own picture, an account's own work and a scan alike, under CC BY as under CC BY-SA. The
+other way round is refused too: a record on the ground `cc0` whose page states a licence that asks
+for credit ("The six grounds"). Before this rule such a picture came in under the less free of the
+two, and a ShareAlike one stood in the list of files. And a public-domain statement beside a
+person's own picture or an account's own work is read however the page writes its capitals
+("Public Domain Dedication"). The rule reads CC0 and the Creative Commons BY licences; a licence of
+another family beside them (a Free Art License, say) is not seen, and is for whoever writes the
+record: a page with two licences that are not one offer stays out.
+
 **What the site shows.** The credit under the plate and the plate's row in the list of credits
 have the same line, after the line with the link to the source's page. For a library's scan it is
 what it was:
@@ -699,10 +744,13 @@ was changed, the title, the author and the licence; the notice is printed as the
 and the sentence about the offered licence (`OFFERED_UNDER`) follows for a ShareAlike licence.
 "Adapted" is said of every licensed plate, because every picture of the pack is cut to the card
 from its source: the paper around the bird is taken out and the picture is cropped and resized, by
-plain code. What stands in the brackets is everything this site did: "cut to the card", and after
-it the words of the edit where the plate was edited after the cut, in the edit tool's fixed words
-and order ("The edit", below). A licensed plate has no separate line "Edited for Wingsearch", so
-that what was changed is said once, where the licence asks for it. In the cut and in an edit
+plain code. What stands in the brackets is everything this site did, in the order it was done:
+"cut to the card"; "painted scene removed" where the cut left a painted scene out (`scene` in the
+record); and the words of the edit where the plate was edited after the cut, in the edit tool's
+fixed words and order ("The edit", below). A licensed plate has no separate line "Edited for
+Wingsearch", neither the one of an edit nor the one of a painted scene that was left out, so that
+what was changed is said once, where the licence asks for it; the list of ShareAlike files says it
+in the same words (`changed_words()` in the import, `changedWords()` on the site). In the cut and in an edit
 nothing is drawn, filled, repainted, recoloured or mirrored, and the list of credits says so of
 these plates above its rows. The 35 licensed plates of the pack are cut and not edited, and their
 credits read as they did.
@@ -2265,9 +2313,10 @@ every Artist field. Its outcome is in `records.json`, and the test holds the two
 The option's name, the text of the note that opens when it is chosen,
 the credit's words, the sentence that a plate's painted scene was left out, the four paragraphs
 of the list of credits (the first is two strings), the six grounds, the three sentences a ground
-can have beside it, the sentence about a name that was first another bird's, the six about a
-licence (four forms of the credit's line, "cut to the card" and the sentence about the licence a
-picture is offered under), and the line of an edited plate with its four words
+can have beside it, the sentence about a name that was first another bird's, the seven about a
+licence (four forms of the credit's line, "cut to the card", "painted scene removed" and the
+sentence about the licence a picture is offered under), and the line of an edited plate with its
+four words
 are in `strings.json`, under `strings`. `add-strings.py` appends any that are missing to the
 `Other` sheet of `i18n/template.xlsx`, runs `scripts/transform/sync-i18n-sheets.py` to copy them
 into every language's workbook, and regenerates `src/assets/data/i18n/*.json`. It adds nothing
@@ -2281,8 +2330,8 @@ wording. A string without a translation shows in English until a translator fill
 every string of the feature is translated in nine languages (German, Danish, Spanish, French,
 Japanese, Dutch, Polish, Portuguese, Ukrainian), except where the word is the same as the English
 one; no native speaker has read those translations. Lithuanian and Turkish are still in English.
-The strings about a licence (the four forms of the credit's line, "cut to the card", the sentence
-about the licence a picture is offered under and the list's paragraph) came later and without
+The strings about a licence (the four forms of the credit's line, "cut to the card", "painted
+scene removed", the sentence about the licence a picture is offered under and the list's paragraph) came later and without
 translations, and show in English in every language. So does the sixth ground, CC0.
 So do the six about a plate that was edited after the cut: the line "Edited for Wingsearch:
 {what}", the four things that can have been done ("recut", "frame removed", "background removed",

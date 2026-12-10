@@ -174,9 +174,21 @@ export const SCENE_TEXT: Record<PlateScene, string> = {
   removed: 'Edited for Wingsearch: painted scene removed.',
 }
 
-/** That sentence in the reader's language, or nothing for a plate whose scene was not left out. */
-export const sceneWords = (credit: Pick<PlateCredit, 'scene'>, words: (text: string) => string): string =>
-  credit.scene && SCENE_TEXT[credit.scene] ? words(SCENE_TEXT[credit.scene]) : ''
+/**
+ * The same thing as the brackets of a licence's line say it, after "cut to the card": a key of the
+ * `Other` translation sheet, and the words the import writes into the list of ShareAlike files.
+ */
+export const SCENE_CHANGED: Record<PlateScene, string> = {
+  removed: phrase('painted scene removed'),
+}
+
+/**
+ * That sentence in the reader's language, or nothing for a plate whose scene was not left out. And
+ * nothing for a picture under a licence that asks for credit: what this site changed in such a
+ * picture is said once, in the licence's own line (`changedWords()`).
+ */
+export const sceneWords = (credit: Pick<PlateCredit, 'scene' | 'licence'>, words: (text: string) => string): string =>
+  credit.scene && !credit.licence && SCENE_TEXT[credit.scene] ? words(SCENE_TEXT[credit.scene]) : ''
 
 /**
  * The facts a ground can have beside it, each a sentence of its own after the ground and a key of
@@ -264,11 +276,14 @@ export const licenceKey = (licence: PlateLicence): string =>
   LICENCE_LINES[licence.of === 'picture' ? 'picture' : 'scan'][licence.title ? 'titled' : 'plain']
 
 /**
- * What this site changed in a licensed picture, as the brackets of its line say it: "cut to the
- * card", and after it what was done after the cut, in the tool's fixed words and order.
+ * Everything this site changed in a licensed picture, as the brackets of its line say it, in the
+ * order it was done: "cut to the card", a painted scene that the cut left out, and what was done
+ * after the cut, in the tool's fixed words and order. The import writes the same words into the
+ * list of ShareAlike files (`changed_words()` in scripts/plates/import-plates.py).
  */
-export const changedWords = (credit: Pick<PlateCredit, 'edited'>, words: (text: string) => string): string =>
-  [CUT_TO_THE_CARD, ...credit.edited ?? []].map(word => words(word)).join(', ')
+export const changedWords = (credit: Pick<PlateCredit, 'edited' | 'scene'>, words: (text: string) => string): string =>
+  [CUT_TO_THE_CARD, ...(credit.scene && SCENE_CHANGED[credit.scene] ? [SCENE_CHANGED[credit.scene]] : []), ...credit.edited ?? []]
+    .map(word => words(word)).join(', ')
 
 /** The words of a licence's line around its links, which cannot be part of a text. */
 export interface LicenceWords {
@@ -286,7 +301,7 @@ export interface LicenceWords {
  * is the translation. One that has lost a place is not used: the credit a licence asks for would
  * be short of a name, of the title or of what was changed.
  */
-export const licenceWords = (credit: Pick<PlateCredit, 'licence' | 'edited'>, words: (text: string) => string): LicenceWords => {
+export const licenceWords = (credit: Pick<PlateCredit, 'licence' | 'edited' | 'scene'>, words: (text: string) => string): LicenceWords => {
   const licence = credit.licence
   const key = licenceKey(licence)
   const places = ['{licence}', '{author}', '{what}', ...(licence.title ? ['{title}'] : [])]
@@ -390,11 +405,13 @@ export const shownGroundFacts = (credit: PlateCredit, words: (text: string) => s
  * translation lost a place and was not used. A line of which a language has one part and not
  * another is marked as neither.
  */
-export const sceneInEnglish = (credit: Pick<PlateCredit, 'scene'>, words: (text: string) => string, elsewhere: boolean): boolean =>
+export const sceneInEnglish = (
+  credit: Pick<PlateCredit, 'scene' | 'licence'>, words: (text: string) => string, elsewhere: boolean,
+): boolean =>
   elsewhere && !!sceneWords(credit, words) && sceneWords(credit, words) === sceneWords(credit, text => text)
 
 export const licenceInEnglish = (
-  credit: Pick<PlateCredit, 'licence' | 'edited'>, words: (text: string) => string, elsewhere: boolean,
+  credit: Pick<PlateCredit, 'licence' | 'edited' | 'scene'>, words: (text: string) => string, elsewhere: boolean,
 ): boolean => {
   const said = (lookup: (text: string) => string) => Object.values(licenceWords(credit, lookup)).join('|')
   return elsewhere && !!credit.licence && said(words) === said(text => text)

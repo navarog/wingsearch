@@ -244,7 +244,7 @@ const LIST_ABOUT = [
     + 'Such a picture is an adapted one: it was cut to the card, and its credit says what else this site did to it. '
     + 'Nothing in it was drawn, filled, repainted, recoloured or mirrored. '
     + 'Where the licence is a ShareAlike licence, this site offers its adapted picture under the licence that the credit names for it, '
-    + 'and nothing else of the site is under that licence.',
+    + 'and nothing else of the site changes licence with it.',
   'A plate is held back, and its bird keeps its silhouette, where the file was changed after the scan was made, '
     + 'where the file carries a recent copyright notice, where its page states a licence that this site cannot credit yet, '
     + 'where its page says that the plate shows another bird, where cutting the plate to the card loses a pale bird '

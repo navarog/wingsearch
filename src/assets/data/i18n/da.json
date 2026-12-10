@@ -6085,10 +6085,13 @@
     "cut to the card": {
       "Translated": null
     },
+    "painted scene removed": {
+      "Translated": null
+    },
     "This adapted picture is offered under {licence}.": {
       "Translated": null
     },
-    "Where the page of a scan or of a picture states a licence that asks for credit, the credit names the licence, with a link to its text, whom the licence asks to be named, and the title where the page gives one. Such a picture is an adapted one: it was cut to the card, and its credit says what else this site did to it. Nothing in it was drawn, filled, repainted, recoloured or mirrored. Where the licence is a ShareAlike licence, this site offers its adapted picture under the licence that the credit names for it, and nothing else of the site is under that licence.": {
+    "Where the page of a scan or of a picture states a licence that asks for credit, the credit names the licence, with a link to its text, whom the licence asks to be named, and the title where the page gives one. Such a picture is an adapted one: it was cut to the card, and its credit says what else this site did to it. Nothing in it was drawn, filled, repainted, recoloured or mirrored. Where the licence is a ShareAlike licence, this site offers its adapted picture under the licence that the credit names for it, and nothing else of the site changes licence with it.": {
       "Translated": null
     }
   },

@@ -652,6 +652,9 @@ the cutter asks no server for anything and mirrors nothing,
 a script that the folder's README starts by its path has its `#!` line and its executable bit,
 the numbers the folder's README and this file give for the pack are the records',
 what the two say of the Emu's page is what the held list quotes of it,
+no text says that nothing else of the site is under a ShareAlike licence,
+which the words of Wikipedia on the birds' pages are,
+and the three texts that speak of it say that nothing else changes licence,
 and the feature's strings are in every language file.
 It also runs `scripts/plates/import-plates.py`,
 which is the rule:
@@ -686,6 +689,11 @@ on an edited picture under a licence,
 which passes with what was done in its credit and is refused with a change of colour or an upscaled larger picture,
 on a made-up person's own picture under CC BY 4.0 and on one under CC0,
 which passes on its maker's word and is refused beside a licence or without the page's words for CC0,
+on four made-up licensed records whose page states CC0 beside the licence,
+in each way a page writes CC0,
+which are refused,
+on a licensed picture whose painted scene was left out,
+which passes with the scene in the list of files' words for what was changed,
 on a plate that is held back by one line and brought back by taking the line out,
 on a plate whose painted scene was left out whose record does not say so and on a record that says so of a plate that is none,
 on two made-up plates from a book at the Internet Archive with a picture made by the test,
@@ -7484,6 +7492,13 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   A person's own picture is credited to whom the page's author field names (`read.licenceAuthor` has to quote a field called Author, Artist, Creator or Photographer),
   has no ground,
   and is refused where its page states a public domain beside the licence or names somebody else the file comes from.
+  **A page that states CC0 beside a licence is out whichever way its record is written**:
+  a record with a `licence` is refused where the page's statement or the words quoted for the licence state CC0,
+  however the page writes it,
+  for a person's own picture,
+  an account's own work and a scan alike,
+  and a record on the ground `cc0` is refused where its page states a licence that asks for credit.
+  CC0 comes before every licence, and a page that states both does not say clearly which the picture is under.
   The same author-field rule holds for any file, a scan too, whose licence stands in the words "I, the copyright holder of this work".
   Where the page names that holder only as the account that put the file there,
   the record says `"holder": "account"` and credits the account's name as the page prints it,
@@ -7535,11 +7550,18 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   `{title}`,
   `{author}` and `{licence}` where what was changed and the names go;
   a translation that has lost one of its places is not used.
-  What stands in the brackets is everything this site did: "cut to the card" (`CUT_TO_THE_CARD`), and after it the words of the edit where the picture was edited after the cut.
+  What stands in the brackets is everything this site did,
+  in the order it was done:
+  "cut to the card" (`CUT_TO_THE_CARD`),
+  "painted scene removed" where the cut left a painted scene out (`SCENE_CHANGED`),
+  and the words of the edit where the picture was edited after the cut.
   **A licensed picture may be edited by the pack's tool** (the import no longer refuses an `edit` beside a `licence`),
   and then has no separate line "Edited for Wingsearch":
   what was changed is said once,
   in the licence's line.
+  A licensed picture whose painted scene was left out has no line "Edited for Wingsearch: painted scene removed." either,
+  for the same reason;
+  the list of ShareAlike files says what was changed in the same words and the same order.
   A change of colour (`levels`) stays refused for every plate, and an upscaled larger picture for every licensed one.
   The page's copyright notice is printed after the sentence as the page writes it.
   For a ShareAlike licence the line ends "This adapted picture is offered under CC BY-SA 4.0."
@@ -7865,6 +7887,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   Lithuanian and Turkish show them in English.
   The strings about a licence (the four forms of the credit's line,
   "cut to the card",
+  "painted scene removed",
   the sentence about the licence a picture is offered under and the list's third paragraph) came later and without translations:
   every language shows them in English until its translators have them.
   So does the sixth ground, "Public domain: its maker waived all rights in it (CC0 1.0)".

@@ -4,8 +4,9 @@ Each file listed below was made by Wingsearch from a picture that its author off
 Creative Commons Attribution-ShareAlike licence. It was cut to the card, and changed further
 where its line says so; nothing in it was drawn, filled, repainted, recoloured or mirrored.
 Wingsearch offers each of these files, as it is here, under the licence that its line names
-as "offered under", with the credit in its line. Only these files are under that licence:
-no other picture of this folder, and nothing else of the site or of its repository.
+as "offered under", with the credit in its line. No other picture of this folder is offered
+under such a licence, and nothing else of the site or of its repository changes licence with
+these files.
 
 Written by scripts/plates/import-plates.py from scripts/plates/records.json; do not edit by hand.
 A line a file, its fields separated by tabs:

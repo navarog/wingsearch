@@ -253,6 +253,9 @@ LICENCE_BESIDES = ('of', 'holder', 'title', 'notice', 'offered', 'freer')
 # (PD-old-100, PD-old-70); a library says it in a sentence, or in the status field of its record
 # ("Not in copyright", "NOT_IN_COPYRIGHT"). "No known copyright restrictions" alone is not it.
 PUBLIC_DOMAIN = re.compile(r'PD|[Pp]ublic domain|[Nn]ot in copyright|NOT_IN_COPYRIGHT')
+# The same statement where it speaks against a licence: beside a person's own picture or an account's own
+# work it is read however the page writes its capitals ("Public Domain Dedication", "PUBLIC DOMAIN").
+PUBLIC_DOMAIN_BESIDE_A_LICENCE = re.compile(r'public[ -]domain|not in copyright', re.I)
 # What the record of a book can say that is no statement about the plate's rights either way. The
 # library that scanned the book says that it knows of no copyright issue ("No Known Copyright
 # Issues", in the status field of some records at the Internet Archive). That is not the source's
@@ -699,6 +702,15 @@ def licence_problems(record, held=False):
                          f'{title(mine)}. A page that states another licence, or a second one beside it, does not say '
                          f'clearly which one the plate is under, and such a plate stays out of the pack'
                          + (another_text if any(map(ported, stated)) else ''))
+        # CC0 beside the licence. The maker's waiver of every right and a licence that asks for credit are
+        # two answers to what the picture is under. A picture under CC0 comes in on that ground, which
+        # stands before every licence ("Public domain first"), and cc0_problems() refuses its page for a
+        # licence beside it; so the page is unclear whichever way the record is written.
+        if CC0_STATED.search(statement) or any(CC0_STATED.search(words) for words in quoted_licence):
+            found.append(f'"pageSays.licence": the page states CC0 beside {title(mine)}. A picture whose maker gave up their '
+                         f'rights in it with CC0 is under no licence that asks for credit, and comes in on the ground "cc0" '
+                         f'before any licence; a page that states both does not say clearly what the picture is under, and '
+                         f'such a plate stays out of the pack')
         if GFDL.search(statement) and not any(GFDL.search(words) for words in quoted_licence):
             found.append(f'"read.licence": the page also offers the picture under the GNU Free Documentation License '
                          f'("pageSays.licence"). It is taken under {title(mine)}, and the record quotes both statements: the '
@@ -759,7 +771,8 @@ def licence_problems(record, held=False):
         if of == 'picture' and record.get('ground') is not None:
             found.append('"ground": a person\'s own picture ("licence.of": "picture") rests on its licence alone, and this '
                          'record names a ground on which it would be in the public domain' + unclear)
-        elif PUBLIC_DOMAIN.search(statement):
+        elif ((PUBLIC_DOMAIN.search(statement) or PUBLIC_DOMAIN_BESIDE_A_LICENCE.search(statement))
+              and not CC0_STATED.search(statement)):
             found.append('"pageSays.licence": the page states beside the licence that the picture is in the public domain' + unclear)
         if 'by' in (record.get('scan') or {}):
             found.append('"scan.by": the page names somebody else the file comes from' + unclear)
@@ -1294,8 +1307,9 @@ def share_alike_text(records):
         'Creative Commons Attribution-ShareAlike licence. It was cut to the card, and changed further',
         'where its line says so; nothing in it was drawn, filled, repainted, recoloured or mirrored.',
         'Wingsearch offers each of these files, as it is here, under the licence that its line names',
-        'as "offered under", with the credit in its line. Only these files are under that licence:',
-        'no other picture of this folder, and nothing else of the site or of its repository.',
+        'as "offered under", with the credit in its line. No other picture of this folder is offered',
+        'under such a licence, and nothing else of the site or of its repository changes licence with',
+        'these files.',
         '',
         'Written by scripts/plates/import-plates.py from scripts/plates/records.json; do not edit by hand.',
         'A line a file, its fields separated by tabs:',
