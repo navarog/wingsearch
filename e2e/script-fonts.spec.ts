@@ -269,6 +269,7 @@ test.describe('loading', () => {
     const before = fontFiles(guard)
     expect(before).not.toContain(NAMES.file)
 
+    await openFilters(page)
     await languageButton(page).click()
     await expect(languagePanel(page)).toBeVisible()
     await settled(page)

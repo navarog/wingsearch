@@ -929,7 +929,7 @@ test('the picker\'s names and the line that offers a language are drawn from the
   assert.equal(stack('src/app/language-picker/language-picker.component.scss', '.own'), `Jost, '${names.family}', sans-serif`);
   assert.equal(stack('src/app/first-visit/first-visit.component.scss', '.first-visit[lang]'), `Pangolin, '${names.family}', sans-serif`);
   assert.equal(stack('src/app/first-visit/first-visit.component.scss', '.way[lang]'), `Pangolin, '${names.family}', sans-serif`);
-  // The button has the search row's letters, which are Material's: the same list, with the font of
+  // The button has the filters' letters, which are Material's: the same list, with the font of
   // the names where that list has the script's property.
   const material = /\$font-family:\s*'([^']+)'/.exec(uncomment(fs.readFileSync(path.join(root, 'src/styles.scss'), 'utf8')));
   assert.ok(material, 'src/styles.scss gives Material its list of families');

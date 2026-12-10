@@ -7442,14 +7442,15 @@ Japanese is the first: Noto Sans JP, from `@fontsource-variable/noto-sans-jp` 5.
   Its rule has a `unicode-range` of exactly those characters,
   so no page asks for it but one that shows such a name:
   the open picker,
-  the button of a page in Japanese from 700px of window,
+  the picker's button of a page in Japanese,
+  which stands among the filters and is laid out while they are closed,
   and the line that offers such a language.
   The picker's rows, its button and that line name the font in lists of their own and never the two properties; the data test holds them to it.
   Its weight is 400; a row of the picker that is set heavier is made bold by the browser.
   Its licence text names every family a glyph came from with its copyright notice, as the font's own name table does.
 - **Loading.**
   An English visit asks for the font files it asked for before, on the list and on a card's page, at both sizes; `e2e/script-fonts.spec.ts` holds it to the list of names and not to a count.
-  A page in Japanese asks for one file more than before, the script's, 95,524 bytes, and from 700px of window for the font of the names.
+  A page in Japanese asks for two files more than before: the script's, 95,524 bytes, and the font of the names, for the name on the picker's button.
   **The file is in no list that the service worker fetches ahead**,
   or every visitor's worker would download it:
   it is a file of the lazy group,
