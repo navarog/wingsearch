@@ -655,11 +655,15 @@ test('the legend says under which name the records are filed on the map of a car
   const rows = namesOfTheTable()
   const birds = takenIn()
   const withLine = birds.filter(bird => /records filed under/.test(bird.served.piece))
-  const without = birds.find(bird => !/records filed under/.test(bird.served.piece))
+  // The look is tried on birds the table chooses: a card that is due the line and has it, and one that is due none
+  // and has none. So a line on another bird's map is named by the look, with the bird, and not by a trial gone wrong.
+  const dueALine = bird => rows.some(row => row.region && row.scientific_name === bird.scientific && bird.record.names.includes(row.name))
+  const due = withLine.find(dueALine)
+  const without = birds.find(bird => !dueALine(bird) && !/records filed under/.test(bird.served.piece))
   const tried = []
-  if (withLine.length)
-    tried.push(['a map of such a card without its line', legendFaults(faulted(withLine[0], bird => bird.served.piece = bird.served.piece.replace(/<p class="seen-key-title" data-label>records filed under [^<]*<\/p>/, '')), rows), 'the legend lacks the line'],
-      ['another name in the line', legendFaults(faulted(withLine[0], bird => bird.served.piece = bird.served.piece.replace(/records filed under [A-Z]\. /, 'records filed under X. ')), rows), 'the legend lacks the line'])
+  if (due)
+    tried.push(['a map of such a card without its line', legendFaults(faulted(due, bird => bird.served.piece = bird.served.piece.replace(/<p class="seen-key-title" data-label>records filed under [^<]*<\/p>/, '')), rows), 'the legend lacks the line'],
+      ['another name in the line', legendFaults(faulted(due, bird => bird.served.piece = bird.served.piece.replace(/records filed under [A-Z]\. /, 'records filed under X. ')), rows), 'the legend lacks the line'])
   if (without)
     tried.push(['the line on a map of another card', legendFaults(faulted(without, bird => bird.served.piece = bird.served.piece.replace('<ul class="seen-key"', '<p class="seen-key-title" data-label>records filed under A. ignota, Australia only</p><ul class="seen-key"')), rows), 'joins no name of the bird’s lines for a region'],
       ['the words outside the legend', legendFaults(faulted(without, bird => bird.served.piece = bird.served.piece.replace('<p class="seen-rule">', '<p class="seen-rule">records filed under A. ignota ')), rows), 'outside the legend'])
