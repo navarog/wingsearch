@@ -25,6 +25,10 @@ const BONUS: Row[] = data('bonus.json')
 // The birds whose page ends with the part about the bird itself, by their scientific names.
 const SIDES: Record<string, unknown> = data('bird-side/index.json').birds
 const PLATES: Record<string, unknown> = data('extra-assets.json').plates
+// The birds whose page has a map of recorded sightings. Without the part such a page ends with the map
+// alone, in the element a part would stand in, and asks for what a map is drawn with.
+const SEEN: Record<string, unknown> = data('bird-sightings/index.json').birds
+const hasMap = (card: Card) => String(ROWS.find(row => row.id === card.id)?.['Scientific name']) in SEEN
 const nameOf = (row: Row) => String(row['Common name'])
 const hasPart = (row: Row) => String(row['Scientific name']) in SIDES
 const first = (fits: (row: Row) => boolean): Card | null => {
@@ -144,15 +148,19 @@ for (const [what, card] of WITHOUT) {
       })
       // A screen reader hears what the link does.
       await expect(link).toHaveAccessibleName(`${PROPOSE} (${OPENS})`)
-      // Nothing of the other form, and nothing of a part the site does not have.
+      // Nothing of the other form, and nothing of a part the site does not have: where the bird has a
+      // map of recorded sightings, the part's element is there for the map alone, under its own heading.
       await expect(page.locator('.card-page app-correct-page')).toHaveCount(0)
-      await expect(side(page)).toHaveCount(0)
+      await expect(side(page)).toHaveCount(hasMap(card) ? 1 : 0)
+      await expect(side(page).locator('#sources, main.bird > :not(section.sx-seen)')).toHaveCount(0)
 
       const at = await places(page)
-      // After what the card says and before the fan art, which the plate follows where the page has one.
+      // After what the card says and before the fan art, which the plate follows where the page has one,
+      // and then the map of the bird's recorded sightings where it has one.
       const here = at.parts.indexOf('app-propose-page')
       expect(here).toBeGreaterThanOrEqual(2)
-      expect(at.parts.slice(here + 1)).toEqual(card.id in PLATES ? ['app-fan-art', 'app-page-plate'] : ['app-fan-art'])
+      expect(at.parts.slice(here + 1)).toEqual(
+        ['app-fan-art', ...(card.id in PLATES ? ['app-page-plate'] : []), ...(hasMap(card) ? ['app-bird-side'] : [])])
       expect(at.block.top).toBeGreaterThanOrEqual(at.above.bottom - 0.5)
       expect(at.fanArt.top).toBeGreaterThanOrEqual(at.block.bottom - 0.5)
       // On no part of the page, inside the sheet's margins, and the page does not scroll sideways.
@@ -268,7 +276,11 @@ test('the block is drawn with the page, stays where it is, and asks for nothing'
   // The block is at one place in every frame that shows the page.
   expect([...new Set(shown.map(frame => frame.block))].length, 'the places the block was drawn at').toBe(1)
   // The block is known from the list in the bundle: no file of the part about the bird, and nothing of a form.
-  expect(asked.filter(url => /bird-side|part\.css|map-base|bird-page|issues|github/.test(url))).toEqual([])
+  // A bird with a map of recorded sightings asks for what its map is drawn with, the part's style sheet
+  // and the lands of the world, and still for no bird's file of the part.
+  const forThePart = hasMap(OTHER_LETTER)
+    ? /data\/bird-side\/|bird-page|issues|github/ : /bird-side|part\.css|map-base|bird-page|issues|github/
+  expect(asked.filter(url => forThePart.test(url))).toEqual([])
 })
 
 test('the line comes with the part: no frame has one without the other', async ({ page, context, baseURL }) => {

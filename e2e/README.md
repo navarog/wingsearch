@@ -745,6 +745,13 @@ it must open a tab of its own,
 tell the other site nothing of the page,
 and be named for a screen reader with what it does.
 The block must stand inside the sheet's margins and clear of the plate, the page must not scroll sideways, and the link must be 44px tall.
+After the block come the fan art,
+the plate where the page has one,
+and where the bird has a map of recorded sightings the map alone,
+under its own heading,
+in the element a part would stand in,
+with none of a part's sources;
+the test reads the build's list of sightings for that (`hasMap()`).
 A bird with the part,
 with a plate and without,
 must have one line as the last thing in the part's element,
@@ -752,7 +759,8 @@ after the part's own markup and under its sources,
 with the link to the correcting form read the same way,
 and no block.
 The line must bring no id into the part, and no id of the part may stand twice in the page.
-The block must be in every frame of the shown page, at one place, and the page must ask for no file of the part; the line must come in the frame the part comes in.
+The block must be in every frame of the shown page, at one place, and the page must ask for no bird's file of the part; the line must come in the frame the part comes in.
+A bird with a map asks for the part's style sheet and the lands of the world, which its map is drawn with, and a bird without a map for neither.
 In a German that the test gives two of the rows,
 the texts the language lacks must be English and say so,
 the ones it has must say nothing in the block and German in the line,
@@ -3162,6 +3170,8 @@ the map's lands arrive when it comes near,
 and a picture of the fan art that comes late pushes the map down,
 as it pushes down whatever stands under the part.
 In `display-and-plate.spec.ts` the page that ends with its plate (`ENDS_WITH_ITS_PLATE`) is the page of a card with a plate, without the part and without a map.
+In `bird-page-forms.spec.ts` the page of a bird without the part goes on after its fan art and its plate with the map where the bird has one (`hasMap()`),
+and the test of what the block asks for leaves the part's style sheet and the lands to such a bird's map.
 In `map-two-views.spec.ts` the page that a page of made-up maps is held against is opened without sightings, and the test of a bird the list does not name takes such birds from the lists.
 In `every-card.spec.ts` a page is looked at with its map:
 on a card the list of sightings names,

@@ -1480,12 +1480,17 @@ and a hummingbird,
 each with the block before the fan art,
 the address read letter for letter,
 the link's name for a screen reader,
-nothing reaching sideways and the link a finger's height;
+nothing reaching sideways and the link a finger's height,
+and after the fan art and the plate nothing but the map of the bird's recorded sightings,
+alone,
+where the bird has one;
 a bird with the part,
 with a plate and without,
 with the one line after the part's sources as the last thing in the part's element;
 the block in every frame of the shown page at one place,
-with no request for a file of the part;
+with no request for a bird's file of the part,
+and none for the part's style sheet or the lands but where the bird has a map,
+which is drawn with them;
 the line in the same frame as the part;
 a German that has some of the rows,
 and every other language of the site as the build has it,
