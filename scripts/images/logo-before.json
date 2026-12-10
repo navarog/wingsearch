@@ -1,0 +1,19 @@
+{
+  "about": "The SHA-256 of every file that was the site's logo until December 2026 (a black magnifying glass with a hummingbird, on no ground) or was made of it and published: the logo's own file, the tab's icon, and the icons of the installed app in both sets the site had. No picture under src and no file of a build may be one of them: every place shows the drawing of scripts/images/logo.svg. test/pwa-icons.test.mjs and tools/card-pages/pwa-icons.test.mjs read this list.",
+  "files": {
+    "1edd3cbbfad77370edc9fdb9f6063b364900acba40e7fcc51356a7e46910cb63": "the logo's own file (src/assets/icons/pwa/original.png, 512 px)",
+    "e104f8a533d6780b1607b3a020e0fb6cc5a52a82f055ed0e972c7de31b81b509": "the tab's icon made of it (src/favicon.ico, 16, 32 and 48 px)",
+    "744c5ebb26e64367a3cb804ab4ae5cbe9d37fec37a9d867f1c8007b3b105de4a": "the Home Screen icon for iOS made of it (180-apple-touch-icon.png)",
+    "242f685e3fd1e444837ac94e04fbedb1783b5b1e279d86c603118c757f8b96ba": "an icon of the installed app made of it (192-any.png)",
+    "37223b55b79b82232da2612e35dfa362b1689a72975b6125177bb8c8132804ad": "an icon of the installed app made of it (192-maskable.png)",
+    "7daf74f765f75a15ee6223670aed325604af22f41d913997e9920ccf215f852c": "an icon of the installed app made of it (512-any.png)",
+    "976b509263c8fa75778f6d09a44586c88e8738149ca1d82950a2285cf9df309f": "an icon of the installed app made of it (512-maskable.png)",
+    "34bcde9415d678728d5f22437e21f27b69bc33b413a4f910a62ad0b06db62767": "an icon of the installed app, the logo on no ground (72x72.png)",
+    "0fcb02ea5cd5a08668e0dbb7cec8ca886d939c643609184bd26cd2bb6a89a8b7": "an icon of the installed app, the logo on no ground (96x96.png)",
+    "f532ce435bc61acfaccc1f80d5cdebf325deb34075e1f277153c57a465356702": "an icon of the installed app, the logo on no ground (128x128.png)",
+    "315b03dcdf388e6b9606a925dccd938552832f8a154320130231b495f04549c6": "an icon of the installed app, the logo on no ground (144x144.png)",
+    "9feac72556142233a307af929544c1a67c8d99f8ef25f1d3255a07c3441c785e": "an icon of the installed app, the logo on no ground (152x152.png)",
+    "7c329a3bc35e5f2c25d699e1f734c25c118ba3898e32ac5bad753b2072487971": "an icon of the installed app, the logo on no ground (192x192.png)",
+    "5d6d88f2ae4747a900cbff501ca1cfabe70bc8d8fa80befc78e66dbd3bcd6558": "an icon of the installed app, the logo on no ground (512x512.png)"
+  }
+}

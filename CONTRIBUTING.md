@@ -27,7 +27,7 @@ They write straight into [src/assets/data](./src/assets/data/) (and, for a trans
 
 The public site shows the birds as silhouettes ([src/assets/cards/birds](./src/assets/cards/birds)), as Robbie's hand-drawn pictures ([src/assets/cards/birds-robbie](./src/assets/cards/birds-robbie)) or as plates from old bird books that are in the public domain ([src/assets/cards/birds-plates](./src/assets/cards/birds-plates), see [scripts/plates](./scripts/plates/README.md)). The choice is the "Bird display" select, which the filter panel shows while the search text is `images`. It says how the cards are painted. A bird's page shows the bird's plate, where there is one, with its credit under it, whatever is chosen there.
 
-The repository also holds a pack of AI-made pictures ([src/assets/cards/birds-diffusion](./src/assets/cards/birds-diffusion), made with Stable Diffusion by the scripts in [scripts/images/ai-bird-art](./scripts/images/ai-bird-art)). It is for local builds only. Stonemaier Games' [page of fan projects](https://stonemaiergames.com/games/wingspan/wingspan-fan-creations/), which lists this site, says: "No AI-generated content of any kind is allowed." So the build that is published leaves the pack out: none of its pictures, and no entry in the select. To see it on your own machine:
+The repository also holds a pack of AI-made pictures ([src/assets/cards/birds-diffusion](./src/assets/cards/birds-diffusion), made with Stable Diffusion by the scripts in [scripts/images/ai-bird-art](./scripts/images/ai-bird-art)). It is for local builds only. Stonemaier Games' [page of fan projects](https://stonemaiergames.com/games/wingspan/wingspan-fan-creations/), which lists this site, says: "No AI-generated content of any kind is allowed." So the build that is published leaves the pack out: none of its pictures, and no entry in the select. One picture of the published build was made by an AI model, and it is the only one: the site's logo, which is the tab's icon and the icon of the installed app. The logo was drawn as code by an AI model for this site in December 2026; it is original work, not modelled on the game's art or logo or on another brand; the site's owner chose it on 9 Dec 2026. Its drawing is [scripts/images/logo.svg](./scripts/images/logo.svg), and [scripts/images/pwa-icons.mjs](./scripts/images/pwa-icons.mjs) makes every file of it. To see the pack on your own machine:
 
 ```bash
 npm run start:ai-pack   # the dev server, with the pack as one more choice: "AI-made (Stable Diffusion)"
@@ -47,6 +47,28 @@ A picture of a bird that you made yourself is sent with the ["Bird art" form](ht
 - three statements, all of them needed: "I made this myself", "It is not AI-generated", "I'm 13 or over".
 
 The picture must show the bird of the card, be made by hand (drawn or painted, on paper or on a screen) and carry no watermark of another site. The maintainer reviews it, with the help of an AI assistant, and answers in the issue; a picture is shown only after it has passed. It stays yours under either licence, and it is not under the licence of this repository. Whichever you choose, what you upload to GitHub is under GitHub's own terms as well, which say in section D.4 (read on 4 December 2026): "You grant GitHub and our Affiliates the right to store, host, archive, parse, display, and make copies of Your Content as necessary to provide, develop, and improve the Service, including by training AI Features, and for the purpose of training, developing, and improving artificial intelligence and machine learning models and technologies of our Affiliates." Ask in the issue and the picture is taken off the site and out of the repository's files; the repository's history, which is public, keeps the copy it has. What happens to a picture on the maintainer's side is in [scripts/bird-art](./scripts/bird-art/README.md).
+
+## Bird pages
+
+The page of some birds ends with a part about the bird itself, "The bird": what Wikipedia, Wikidata and old books say of it, each statement with its source ([scripts/bird-side](./scripts/bird-side/README.md)). Many birds have no such part yet.
+
+### Proposing or correcting a bird's page
+
+Anyone can propose the part for a bird that has none, with the ["Propose a bird's page" form](https://github.com/navarog/wingsearch/issues/new?template=bird-page.yml), or say what is wrong or missing in one that is there, with the ["Correct or add to a bird's page" form](https://github.com/navarog/wingsearch/issues/new?template=bird-page-correction.yml). A bird's page on Wingsearch links to the form that fits it, with the bird filled in. Either form opens an issue, so it needs a GitHub account, and everything in it is public.
+
+The proposing form asks for:
+
+- the bird, and the number of its page on Wingsearch (the number at the end of the page's address) if you know it;
+- what you know of the bird, in a box for each of the ten parts of a page (the bird in a few lines, its size, habitat, food, nesting, behaviour, range, conservation, fun facts, its names): at least one of the ten, one fact a line, in your own words, with its source at the end of the line;
+- your sources, each with its kind: a Wikipedia article or a Wikidata item (its address), a book in the public domain (its title, its year, the page, and where its scan is), or another page (its address and the licence that page states: public domain, CC0, CC BY, CC BY-SA, or "I do not know");
+- if you like, an old plate or painting of the bird: the picture's address, who painted it, the work it is from and its year, where the scan is from, the licence as that page states it, and why the picture is free;
+- three statements, all of them needed: "The facts are in my own words, and no sentence is copied", "Each fact names where it is from", "I know that this issue is public".
+
+The correcting form asks for the bird, the part of the page (one of the ten, the sources, the map or the picture), what the page says now, what it should say and where that is from, and then for the same about a source of another kind and a plate, and for the same three statements.
+
+What can be used is free and open sources only: Wikipedia, Wikidata, a book in the public domain, or another page that is in the public domain or under CC0, CC BY or CC BY-SA. A fact goes into a page in other words than its source's, never as a copied sentence. A page under another licence, or one that forbids copying, can be named as a link, and nothing of it is copied; nothing of the Cornell Lab's sites (eBird, All About Birds) is on a page but links. Old plates and paintings are shown as they are, where they are in the public domain or under a free licence. A picture that you made yourself goes with the "Bird art" form, [above](#sending-your-own-picture).
+
+The maintainer reads what you send, with the help of an AI assistant. Each fact is checked against the source you name for it, and what holds is written into the format that every bird's page has. You get an answer in the issue, and nothing is shown on Wingsearch before that. What you send may be shortened, reworded or not used.
 
 ## Submit a pull request
 1. Make your change, add tests, and make sure the tests still pass.

@@ -1,6 +1,6 @@
 // The site's languages are one list, i18n/languages.json, and every file that is named after a language
 // goes by the codes in it: the workbook a translator fills in, the language file made from it, the
-// species links.
+// species links, the flag in the language picker.
 //
 //   npm run test:data
 //
@@ -11,7 +11,7 @@
 // wherever a visitor may bring one, and name no file any more.
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { readFileSync, readdirSync } from 'node:fs'
+import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { dirname, join } from 'node:path'
 
@@ -93,7 +93,7 @@ test('a code the site once used names no language of today, and one language onl
   assert.deepEqual(languages.find(language => language.code === 'ja').formerly, ['jp'])
 })
 
-test('the workbooks, the language files and the species links are named by the list, and nothing else is', () => {
+test('the workbooks, the language files, the species links and the flags are named by the list, and nothing else is', () => {
   assert.deepEqual(named('i18n', '.xlsx').filter(name => name !== 'template'), [...translated].sort(),
     'i18n/<code>.xlsx: one workbook for every language but English, beside the template')
   assert.deepEqual(named('src/assets/data/i18n', '.json'), [...translated].sort(),
@@ -102,18 +102,41 @@ test('the workbooks, the language files and the species links are named by the l
     'src/assets/data/species/<code>.json: made by scripts/species/species-links.py')
 })
 
-// A flag stands for a country, and a language is not one: the picker names a language in its own
-// letters and draws no flag. The pictures the select used to show (src/assets/icons/i18n) are still
-// in the repository, for the twelve languages the select listed, and no build ships them. So a language
-// that joins the list needs no flag, and a flag that is drawn again fails here.
-test('no flag is drawn for a language, and none is shipped', () => {
-  const walk = folder => readdirSync(join(root, folder), { withFileTypes: true }).flatMap(entry =>
-    entry.isDirectory() ? walk(join(folder, entry.name)) : [join(folder, entry.name)])
-  const names = walk('src').filter(name => !name.startsWith(join('src', 'assets')) && /\.(ts|html|s?css)$/.test(name))
-    .filter(name => /icons\/i18n/.test(readFileSync(join(root, name), 'utf8')))
-  assert.deepEqual(names, [], 'a file of the site names a flag: the picker shows a language by its name')
+// Every language has its flag. The picker draws it on its button and at the start of every row of its
+// list (src/app/language-picker), from `assets/icons/i18n/<code>.webp`, so a language without the file
+// is a broken picture there. The flags are the pictures the language select showed, 80px high and
+// drawn 16px high; the `.jpg` beside each is its master and is not shipped.
+// The folder can hold a flag before its language is in the list (scripts/flags/flags.json is the record
+// of those, and test/flags.test.mjs holds every file of the folder to where it is from). Such a flag is
+// no file of the site yet: a build ships a flag for every language of the list and for nothing else.
+const FLAGS = 'src/assets/icons/i18n'
 
-  // A build configuration replaces a list whole, so every list of copied assets has to leave them out.
+/** Whether `name`, a path inside src/assets, is one that the glob `pattern` of angular.json fits. */
+const fits = (pattern, name) => new RegExp('^' + pattern.split('**/').map(part => part.split('**').map(piece =>
+  piece.split('*').map(text => text.replace(/[.+?^${}()|[\]\\]/g, '\\$&')).join('[^/]*')).join('.*')).join('(?:.*/)?') + '$').test(name)
+
+test('every language has its flag, the picker draws it by the language\'s code, and every build ships it', () => {
+  for (const { code, english } of languages) {
+    const file = `${FLAGS}/${code}.webp`
+    assert.ok(existsSync(join(root, file)), `${english} (${code}) has no flag: add ${file}, a WebP picture 80px high like the flags beside it. `
+      + 'The language picker draws it on its button and in the language\'s row')
+    const bytes = readFileSync(join(root, file))
+    assert.ok(bytes.subarray(0, 4).toString('latin1') === 'RIFF' && bytes.subarray(8, 12).toString('latin1') === 'WEBP', `${file} is not a WebP picture`)
+  }
+  const waiting = named(FLAGS, '.webp').filter(code => !codes.includes(code))
+
+  // The picker names the flag in two places, each by the code of the language it stands for, with no
+  // name of its own (the language's name stands beside it) and with its size.
+  const template = readFileSync(join(root, 'src/app/language-picker/language-picker.component.html'), 'utf8')
+  const drawn = [...template.matchAll(/<img\b[^>]*>/g)].map(match => match[0])
+  assert.deepEqual(drawn.map(img => /\bsrc="assets\/icons\/i18n\/\{\{ ([\w.()]+) \}\}\.webp"/.exec(img)?.[1]), ['current().code', 'language.code'],
+    'the picker draws a flag on its button, for the language in use, and one in a row, for the row\'s language')
+  for (const img of drawn) {
+    assert.match(img, /\balt=""/, `${img}: a flag has an empty alt`)
+    assert.match(img, /\bwidth="\d+" height="\d+"/, `${img}: a flag has its width and its height, so that nothing moves when it arrives`)
+  }
+
+  // A build configuration replaces a list whole, so every list of copied assets has to take the flags.
   const copies = []
   const look = value => {
     if (Array.isArray(value)) value.forEach(look)
@@ -124,8 +147,20 @@ test('no flag is drawn for a language, and none is shipped', () => {
   }
   look(JSON.parse(readFileSync(join(root, 'angular.json'), 'utf8')))
   assert.ok(copies.length >= 2, 'the copies of src/assets were not found in angular.json')
-  for (const copy of copies)
-    assert.ok(copy.ignore?.includes('icons/i18n/**'), 'a build copies the flags: leave icons/i18n/** out of this copy of src/assets')
+  for (const copy of copies) {
+    for (const code of codes) {
+      const left = (copy.ignore ?? []).filter(pattern => fits(pattern, `icons/i18n/${code}.webp`))
+      assert.deepEqual(left, [], `a build does not copy the flag of ${code}: this copy of src/assets leaves it out`)
+    }
+    // A build ships every flag it copies, and every visitor's service worker fetches it.
+    for (const code of waiting) {
+      assert.ok((copy.ignore ?? []).some(pattern => fits(pattern, `icons/i18n/${code}.webp`)),
+        `a build copies ${FLAGS}/${code}.webp, the flag of no language of the list: leave it out of this copy of src/assets with the line "icons/i18n/${code}.*" until the language is in the list`)
+    }
+  }
+  // The measure itself: it knows a pattern that leaves the flags out, and one that leaves out their masters only.
+  assert.ok(fits('icons/i18n/**', 'icons/i18n/de.webp') && fits('**/*.webp', 'icons/i18n/de.webp') && fits('icons/*/de.webp', 'icons/i18n/de.webp'))
+  assert.ok(!fits('**/*.jpg', 'icons/i18n/de.webp') && !fits('fonts/**', 'icons/i18n/de.webp') && !fits('icons/*.webp', 'icons/i18n/de.webp'))
 })
 
 test('the app has no list of languages of its own', () => {

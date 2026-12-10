@@ -84,8 +84,10 @@ const EMPTY_FILE = JSON.stringify({ birds: {}, bonuses: {}, goals: {}, other: {}
 
 /**
  * Shows the build with `list` in the place of its list of languages. A language the build has no
- * files for is answered with `files[code]` as its language file, or with one that holds no text, and
- * with the English species links.
+ * files for is answered with `files[code]` as its language file, or with one that holds no text,
+ * with the English species links, and with the build's flag of English in the place of the flag
+ * the picker asks for: a language that joins the site's list brings its own (test/languages.test.mjs),
+ * and a made-up one has none.
  *
  * Call it before the page is loaded. The answer says how often the list was put in: a test asks it
  * once the page is there (`await expect.poll(made.times).toBe(1)`), because a build whose script
@@ -113,6 +115,8 @@ export async function withLanguages(context: BrowserContext | Page, list: Langua
     if (!has(code)) {
       await context.route(new RegExp(`/assets/data/species/${code}\\.json(\\?|$)`), route =>
         route.fulfill({ contentType: 'application/json; charset=utf-8', body: readFileSync(join(SITE, 'assets', 'data', 'species', 'en.json'), 'utf8') }))
+      await context.route(new RegExp(`/assets/icons/i18n/${code}\\.webp(\\?|$)`), route =>
+        route.fulfill({ contentType: 'image/webp', body: readFileSync(join(SITE, 'assets', 'icons', 'i18n', 'en.webp')) }))
     }
   }
   return { times: () => times }

@@ -24,6 +24,7 @@ import { DEFAULT_ASSET_PACK, PLATES, SILHOUETTES } from '../store/asset-packs'
 import { fanArtFilter } from '../store/fan-art-filter'
 import { TranslatePipe, phrase } from '../translate.pipe'
 import { showsRow } from './understood/understood.component'
+import { STATS_IN_THE_ROW } from './stats-in-the-row'
 import { enterOnce, stateLine } from './three-states'
 import { enterPressesOnce } from '../held-enter'
 
@@ -33,13 +34,6 @@ const HABITAT_NAMES = {
   grassland: phrase('grassland birds'),
   wetland: phrase('wetland birds'),
 }
-
-/**
- * The width from which the counts stand in the search row. Beside the field's label (216px) and the
- * language's button they need a window of 640px. They stood there from 600px before the button, in a
- * row that then had room for them only from 690px.
- */
-export const STATS_IN_THE_ROW = 640
 
 @Component({
   standalone: false,

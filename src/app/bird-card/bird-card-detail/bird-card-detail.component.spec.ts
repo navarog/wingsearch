@@ -1557,7 +1557,8 @@ describe('BirdCardDetailComponent', () => {
         seenOf = bird => of(bird === ROBIN.bird ? ROBIN : null)
         const el = open(byName('American Robin'))
 
-        expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'app-fan-art', 'app-page-plate', 'app-bird-side'])
+        // The bird has no part, so its page also says how to propose one, before the fan art; the map is still the last.
+        expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'app-propose-page', 'app-fan-art', 'app-page-plate', 'app-bird-side'])
         expect(drawnSide().properties['side']).toBeNull()
         expect(drawnSide().properties['seen']).toEqual(ROBIN)
         expect(drawnSide().properties['card']).toBe(byName('American Robin').id)

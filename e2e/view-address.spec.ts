@@ -1,7 +1,7 @@
 import { Browser, BrowserContext, Page } from '@playwright/test'
 import { STAND_IN, Told, device, events, heard, leave, visitor } from './analytics-stand-in'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
-import { test, expect, searchBox, tiles, birdTile, openFilters, languageButton, pickLanguage } from './fixtures'
+import { test, expect, searchBox, tiles, birdTile, openFilters, languageName, pickLanguage } from './fixtures'
 import { QUESTION } from './count-lines'
 
 // The view in the address: the search text and every filter are kept in the query string, so a
@@ -353,7 +353,7 @@ test.describe('what the visitor has stored', () => {
     // Someone's link: the base game alone, no promo packs, in French.
     await page.goto('./?fanart=on&expansion=base&promo=&lang=fr')
     await settled(page, `?${FAN_ART}expansion=base&promo=&lang=fr`)
-    await expect(languageButton(page)).toHaveAccessibleName('Language: Français')
+    await expect(languageName(page)).toHaveText('Français')
     expect(await figures(page)).not.toEqual(home.figures)
     expect(await stored(page)).toEqual(mine)
 
@@ -376,7 +376,7 @@ test.describe('what the visitor has stored', () => {
     await banner(page).getByRole('button', { name: 'Decline' }).click()
     await page.goto('./?fanart=on&expansion=base&promo=&lang=de')
     await settled(page, `?${FAN_ART}expansion=base&promo=&lang=de`)
-    await expect(languageButton(page)).toHaveAccessibleName('Language: Deutsch')
+    await expect(languageName(page)).toHaveText('Deutsch')
     await page.reload()
     await settled(page, `?${FAN_ART}expansion=base&promo=&lang=de`)
 
@@ -468,9 +468,11 @@ test.describe('what Analytics is told', () => {
 
   /**
    * The events without the list's own 'Scroll cards', which it sends when it takes its next cards.
-   * On a wide screen a list shorter than the window does that once when a card is opened over it,
-   * and did before a card was a page; where a test is about a card's events, it is left out and
-   * counted: never more than one for each load of the page.
+   * A list that shows every card it has sends none (list-end.spec.ts), and the lists these tests
+   * open cards over are such lists. On a build from before that, such a list sent one on a wide
+   * screen when a card was opened over it, where it was shorter than the window; so that these
+   * tests give the same events on such a build, it is left out and counted where a test is about
+   * a card's events: never more than one for each load of the page.
    */
   const eventsOfCards = (told: Told) => {
     const all = events(told)
