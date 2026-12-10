@@ -23,12 +23,7 @@ import { DEFAULT_ASSET_PACK, PLATES, SILHOUETTES } from '../store/asset-packs'
 import { fanArtFilter } from '../store/fan-art-filter'
 import { TranslatePipe, phrase } from '../translate.pipe'
 import { showsRow } from './understood/understood.component'
-
-/**
- * The width from which the counts stand in the search row, beside the search field. In a narrower
- * window they stand inside the open panel.
- */
-export const STATS_IN_THE_ROW = 600
+import { STATS_IN_THE_ROW } from './stats-in-the-row'
 
 @Component({
   standalone: false,
