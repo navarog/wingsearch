@@ -166,7 +166,7 @@ test(`${state}: the sitemap ${rulesPage ? 'lists' : 'does not list'} the page's 
 
 // A link is an address in an attribute of a page that a browser, a crawler or a link preview
 // follows or reads as the page's own: `href`, `src`, and `content` (the canonical address, og:url).
-// The app's own links are drawn when it runs; the browser tests hold those (e2e/rules-page-off.spec.ts).
+// The app's own links are drawn when it runs; the browser tests hold those (e2e/rules-page.spec.ts).
 test(`${state}: ${rulesPage ? 'only the page\'s own file names its address' : 'no page, manifest or list of the build leads to the page'}`, () => {
   const pages = ['index.html', '404.html', RULINGS_FILE, DAILY_FILE, ...readdirSync(join(dist, 'card')).map(file => `card/${file}`)]
   assert.ok(pages.length > cards.length, `only ${pages.length} pages looked through`)
