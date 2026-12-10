@@ -23,6 +23,7 @@
     "fi": { "firstVisit": "offered", "machineTexts": true },
     "hu": { "firstVisit": "english", "machineTexts": true, "heldBack": "the name of Red-Crowned Parakeet (card 536) takes two lines over the card's native name and leaves the name plate" },
     "it": { "firstVisit": "offered", "machineTexts": true },
+    "pt-PT": { "firstVisit": "english", "machineTexts": true, "heldBack": "the flavour text of Black Rosy Finch (card 576) is cut at the lower edge of the card's tile on a phone" },
     "sr": { "firstVisit": "offered", "machineTexts": true },
     "sv": { "firstVisit": "offered", "machineTexts": true },
     "et": { "firstVisit": "english", "machineTexts": true },

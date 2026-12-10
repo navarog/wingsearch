@@ -4391,6 +4391,14 @@ The other languages, in the order of the list:
   in Italian;
   its texts are a machine's but for the birds' names that are Wikidata's,
   and it has a rulings file.
+- European Portuguese (`pt-PT`):
+  only listed,
+  with the sentence that offers it kept in the list,
+  so a browser that asks for it gets the English site and no line,
+  and the picker tags it as partly translated;
+  its texts are a machine's but for the birds' names that are Wikidata's,
+  and it has a rulings file.
+  Its count of English card texts would make it shipped, and it is held back: the flavour text of Black Rosy Finch (card 576) is cut at the lower edge of the card's tile on a phone.
 - Serbian (`sr`):
   shipped,
   with no printed edition and no reader recorded,

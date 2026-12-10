@@ -135,6 +135,7 @@ APP_LANGUAGES = {
     'ro': 'ro',
     'cs': 'cs',
     'hu': 'hu',
+    'pt-PT': 'pt',
 }
 
 

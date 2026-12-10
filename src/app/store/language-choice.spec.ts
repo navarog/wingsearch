@@ -246,7 +246,7 @@ describe('the language a visitor is shown', () => {
         const TAGS: [tag: string, language: string][] = [
             ['pt', 'pt-BR'],
             ['pt-BR', 'pt-BR'],
-            ['pt-PT', 'pt-BR'],
+            ['pt-PT', 'pt-PT'],
             ['pt-AO', 'pt-BR'],
             ['sr-RS', 'sr'],
             ['sr-Latn-RS', 'sr'],

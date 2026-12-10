@@ -21,6 +21,7 @@ const wordsOf = (code: string, text: string): string =>
 type Screen = 'desktop' | 'phone'
 const TWO_LINES: { [code: string]: Screen[] } = {
   nb: ['desktop'],
+  'pt-PT': ['desktop', 'phone'],
 }
 const EDGE = 8
 
