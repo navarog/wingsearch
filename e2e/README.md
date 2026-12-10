@@ -3048,7 +3048,7 @@ read from the repository's files with the selectors of the part's own style shee
 and fails when the file of the headings' second face is asked for:
 an English part asks for the fonts it asked for before that face joined the list,
 and a page a bird would be hundreds of loads.
-The whole file, 38 tests of which 3 are for one of the two screens alone, took 58 s on four workers on a busy machine on 10 Dec 2026, and its longest test 13 s.
+The whole file took 58 s on four workers on a busy machine on 10 Dec 2026, and its longest test 13 s.
 **With the first pages memory of a language of the build**,
 the tests of other files that open a bird's page in that language speak of a part that is English there,
 and none of them was tried against a part that is not:
