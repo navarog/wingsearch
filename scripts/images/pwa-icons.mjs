@@ -7,14 +7,18 @@
 //   node scripts/images/pwa-icons.mjs           writes the files into src/assets/icons/pwa/ and src/favicon.ico
 //   node scripts/images/pwa-icons.mjs --check   writes nothing; fails on a file that is not what this makes
 //
-// The script reads the drawing's shapes and draws them itself: a ground of one opaque colour, the
-// drawing's own, and on it the shapes as the file gives them, scaled as a whole about the middle.
-// No shape is changed, left out or recoloured. A pixel is the plain average of what the shapes
-// cover of it. The repository holds no other program that draws an SVG but a browser, and
-// e2e/logo.spec.ts holds each file to what the tests' browser draws of the same file.
-// The ground is also the manifest's `background_color`, so the icon and the splash have one ground.
+// The script reads the drawing's shapes and draws them itself, as the file gives them, scaled as a
+// whole about the middle. No shape is changed, left out or recoloured. A pixel is the plain average
+// of what the shapes cover of it. The repository holds no other program that draws an SVG but a
+// browser, and e2e/logo.spec.ts holds each file to what the tests' browser draws of the same file.
 //
-// Why the icons are opaque, and why there are two kinds:
+// An icon of the installed app is the shapes on a ground of one opaque colour, the drawing's own,
+// which is also the manifest's `background_color`, so the icon and the splash have one ground.
+// The tab's icon is the shapes on nothing: a tab strip is light in one browser and dark in the
+// next, and a square of the drawing's ground sits on neither. What it has in the ground's place
+// is an outline about the shapes, in the light colour the drawing has (TAB, below, says why).
+//
+// Why the icons of the installed app are opaque, and why there are two kinds:
 // - A browser lays a `maskable` icon that has transparent pixels "onto a solid fill (e.g., white)
 //   of the user agent's choice" (W3C, Web Application Manifest, "Icon masks and safe zone",
 //   https://www.w3.org/TR/appmanifest/), so a transparent icon's ground is the platform's choice.
@@ -60,10 +64,22 @@ export const ICONS = [
 
 /**
  * The tab's icon: one file of three pictures, in the sizes it always had. Its address does not change.
- * A tab shows it 16 pixels wide and whole, so there the shapes are three eighths larger (11/8) and
- * reach to 0.46 of the width at either side: at 16 pixels the bird is then seven pixels wide, not five.
+ * It has no ground: what is beside the shapes is clear, and the tab strip shows there.
+ * The drawing's lines are brown, and on a dark strip brown hardly shows (1.8 to 1 on #202124). So
+ * the shapes have an outline about them: every shape once more, under the shapes, `width` units
+ * of the drawing larger all round, in one colour. The colour is the light one of the drawing, the
+ * search field's and the eye's, and the script stops at a colour the drawing does not have. On a
+ * light strip the outline hardly shows (1.1 to 1 on white); on a dark one it is the light edge
+ * that the bird is told by (14.8 to 1 on #202124). It is as wide as the rim of the search field.
+ * A tab shows the icon 16 pixels wide and whole, so there the shapes are 21/16 of their size and
+ * reach, with their outline, to 0.49 of the width at either side: at 16 pixels the bird is then
+ * seven pixels wide and its outline 0.8 of a pixel.
+ * These two numbers are close to a line. test/pwa-icons.test.mjs holds the drawing's outer edge
+ * to 3 to 1 or more on a light and on a dark strip, and at 16 pixels it is at 3.11 on the dark
+ * strip (#202124) and at 2.96 on pure black, which is darker than the strips the test has. A step
+ * of the scale or of the outline's width meets that line, and the test then says where.
  */
-export const TAB = { sizes: [16, 32, 48], scale: [11, 8] }
+export const TAB = { sizes: [16, 32, 48], scale: [21, 16], outline: { width: 20, colour: '#f5f6f1' } }
 
 /** `#rrggbb` as three numbers. */
 export function colour(text) {
@@ -89,6 +105,8 @@ const PIECES = 64
  * The drawing as this script draws it: `ground`, the colour of the square it lies on, and `areas`,
  * what is painted on the ground in the file's order, each with its colour, the box it lies in and
  * `holds(x, y)`. A shape is filled first and then stroked, as a browser does it.
+ * An area also has `grown(more)`: its box and its `holds` when it is `more` units larger all round,
+ * which is what a browser paints when the shape's line is made 2 * `more` wider with round joins.
  * The file is a plain drawing or the script stops: a square ground, then rects, circles and paths
  * in flat colours. No picture, script, text, style, link or address has a place in it.
  */
@@ -128,7 +146,11 @@ export function drawing(text) {
   if (!isGround) stop(`has to begin with its ground: <rect width="${SIDE}" height="${SIDE}" fill="#rrggbb"/>`)
 
   const areas = []
-  const area = (rgb, [left, top, right, bottom], holds) => areas.push({ colour: rgb, box: [left, top, right, bottom], holds })
+  /** `at(more)` gives a painted part of a shape, `more` units larger all round, as its box and its `holds`. */
+  const area = (rgb, at) => {
+    const grown = more => { const [box, holds] = at(more); return { box, holds } }
+    areas.push({ colour: rgb, ...grown(0), grown })
+  }
   for (const shape of others) {
     const fill = paint(shape, 'fill'), stroke = paint(shape, 'stroke')
     const pen = stroke ? number(shape, 'stroke-width', 0) / 2 : 0
@@ -136,28 +158,41 @@ export function drawing(text) {
     if (shape.kind === 'rect') {
       const x = number(shape, 'x'), y = number(shape, 'y'), width = number(shape, 'width', 0), height = number(shape, 'height', 0)
       const corner = Math.min(number(shape, 'rx', 0), width / 2, height / 2)
-      if (fill) area(fill, [x, y, x + width, y + height], cornered(x, y, width, height, corner))
+      if (fill) {
+        area(fill, more => [[x - more, y - more, x + width + more, y + height + more],
+          cornered(x - more, y - more, width + 2 * more, height + 2 * more, corner + more)])
+      }
       if (stroke) {
         // Along a rounded rect, a line of even width ends at two rounded rects: one outside it, one inside.
-        const outer = cornered(x - pen, y - pen, width + 2 * pen, height + 2 * pen, corner ? corner + pen : 0)
-        const inner = width > 2 * pen && height > 2 * pen
-          ? cornered(x + pen, y + pen, width - 2 * pen, height - 2 * pen, Math.max(0, corner - pen)) : () => false
-        area(stroke, [x - pen, y - pen, x + width + pen, y + height + pen], (px, py) => outer(px, py) && !inner(px, py))
+        area(stroke, more => {
+          const reach = pen + more
+          const outer = cornered(x - reach, y - reach, width + 2 * reach, height + 2 * reach, (corner ? corner + pen : 0) + more)
+          const inner = width > 2 * reach && height > 2 * reach
+            ? cornered(x + reach, y + reach, width - 2 * reach, height - 2 * reach, Math.max(0, corner - reach)) : () => false
+          return [[x - reach, y - reach, x + width + reach, y + height + reach], (px, py) => outer(px, py) && !inner(px, py)]
+        })
       }
     } else if (shape.kind === 'circle') {
       const cx = number(shape, 'cx'), cy = number(shape, 'cy'), r = number(shape, 'r', 0)
       const within = (radius, px, py) => (px - cx) * (px - cx) + (py - cy) * (py - cy) <= radius * radius
-      if (fill) area(fill, [cx - r, cy - r, cx + r, cy + r], (px, py) => within(r, px, py))
+      if (fill) area(fill, more => [[cx - r - more, cy - r - more, cx + r + more, cy + r + more], (px, py) => within(r + more, px, py)])
       if (stroke) {
-        area(stroke, [cx - r - pen, cy - r - pen, cx + r + pen, cy + r + pen],
-          (px, py) => within(r + pen, px, py) && !(r > pen && within(r - pen, px, py)))
+        area(stroke, more => {
+          const reach = pen + more
+          return [[cx - r - reach, cy - r - reach, cx + r + reach, cy + r + reach],
+            (px, py) => within(r + reach, px, py) && !(r > reach && within(r - reach, px, py))]
+        })
       }
     } else {
       const { lines, straight, closed } = outline(shape.d ?? '', why => stop(`has a path that ${why}`))
       if (fill) {
         if (stroke || !closed) stop('has a filled path that is stroked as well or is not closed with Z: this script draws neither')
         const xs = lines.flat().map(point => point[0]), ys = lines.flat().map(point => point[1])
-        area(fill, [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)], wound(lines))
+        area(fill, more => {
+          const inside = wound(lines), beside = more ? near(lines, more) : () => false
+          return [[Math.min(...xs) - more, Math.min(...ys) - more, Math.max(...xs) + more, Math.max(...ys) + more],
+            (px, py) => inside(px, py) || beside(px, py)]
+        })
       }
       if (stroke) {
         // The one stroked path this script draws: a single straight line with round ends.
@@ -165,13 +200,16 @@ export function drawing(text) {
           stop('has a stroked path that is not one straight line with stroke-linecap="round" and fill="none"')
         }
         const [[x1, y1], [x2, y2]] = lines[0]
-        area(stroke, [Math.min(x1, x2) - pen, Math.min(y1, y2) - pen, Math.max(x1, x2) + pen, Math.max(y1, y2) + pen],
-          (px, py) => {
-            const along = ((px - x1) * (x2 - x1) + (py - y1) * (y2 - y1)) / ((x2 - x1) * (x2 - x1) + (y2 - y1) * (y2 - y1))
-            const at = along < 0 ? 0 : along > 1 ? 1 : along
-            const dx = px - (x1 + at * (x2 - x1)), dy = py - (y1 + at * (y2 - y1))
-            return dx * dx + dy * dy <= pen * pen
-          })
+        area(stroke, more => {
+          const reach = pen + more
+          return [[Math.min(x1, x2) - reach, Math.min(y1, y2) - reach, Math.max(x1, x2) + reach, Math.max(y1, y2) + reach],
+            (px, py) => {
+              const along = ((px - x1) * (x2 - x1) + (py - y1) * (y2 - y1)) / ((x2 - x1) * (x2 - x1) + (y2 - y1) * (y2 - y1))
+              const at = along < 0 ? 0 : along > 1 ? 1 : along
+              const dx = px - (x1 + at * (x2 - x1)), dy = py - (y1 + at * (y2 - y1))
+              return dx * dx + dy * dy <= reach * reach
+            }]
+        })
       } else if ('stroke-linecap' in shape) stop('has a path with a stroke-linecap and no stroke')
       if (!fill && !stroke) stop('has a path that paints nothing')
     }
@@ -253,13 +291,42 @@ function wound(lines) {
   }
 }
 
+/** Whether a point lies no further than `more` from closed lines, on either side of them. */
+function near(lines, more) {
+  const pieces = lines.flatMap(line => line.map((point, i) => [...point, ...line[i + 1 < line.length ? i + 1 : 0]]))
+  // The points are asked for row by row, so the pieces that come near a row are found once for it.
+  let row = NaN, close = []
+  return (px, py) => {
+    if (py !== row) {
+      row = py
+      close = pieces.filter(([, y1, , y2]) => py >= Math.min(y1, y2) - more && py <= Math.max(y1, y2) + more)
+    }
+    for (const [x1, y1, x2, y2] of close) {
+      const length = (x2 - x1) * (x2 - x1) + (y2 - y1) * (y2 - y1)
+      const along = length ? ((px - x1) * (x2 - x1) + (py - y1) * (y2 - y1)) / length : 0
+      const at = along < 0 ? 0 : along > 1 ? 1 : along
+      const dx = px - (x1 + at * (x2 - x1)), dy = py - (y1 + at * (y2 - y1))
+      if (dx * dx + dy * dy <= more * more) return true
+    }
+    return false
+  }
+}
+
+/**
+ * The areas with an outline about them: each area once more, `width` units larger all round and
+ * in the one colour `rgb`, and on those the areas as they are. No area is changed by it.
+ */
+export function outlined(areas, width, rgb) {
+  return [...areas.map(area => ({ colour: rgb, ...area.grown(width) })), ...areas]
+}
+
 // ---- The drawing, drawn ----
 
 /** The shapes are first drawn MASTER pixels wide, and each of those pixels is tried at TRIES by TRIES points. */
 const MASTER = 2048, TRIES = 4
 
 /**
- * The drawing's shapes without their ground, MASTER pixels wide: RGBA, as a PNG reader would give it.
+ * Areas of the drawing without a ground, MASTER pixels wide: RGBA, as a PNG reader would give it.
  * A pixel's alpha is the share of its points that a shape holds, and its colour the average of
  * the colours at those points: at each point, the colour of the last shape that holds it.
  */
@@ -325,14 +392,17 @@ function shares(size, logo, source) {
   })
 }
 
-/** A picture of the logo (RGBA, square) made `logo` pixels wide, on the middle of a square of `size` pixels of the ground: RGB. */
-export function compose(picture, size, logo, ground) {
+/**
+ * A picture of the logo (RGBA, square) made `logo` pixels wide, on the middle of a square of `size`
+ * pixels: for each pixel of that square, `put(at, alpha, red, green, blue, whole)` is told how much
+ * of it the picture covers (`alpha` of `whole`) and the sums of the colours there, each times its cover.
+ */
+function laid(picture, size, logo, put) {
   const source = picture.width
   if (picture.height !== source) throw new Error('pwa-icons: the logo\'s picture has to be square')
   if (logo > source) throw new Error('pwa-icons: the logo\'s picture is only ever made smaller, never larger')
   const axis = shares(size, logo, source)
   const whole = 4 * source * source * 255 // every share of one pixel of the icon, times a full alpha
-  const rgb = new Uint8Array(size * size * 3)
   for (let y = 0; y < size; y++) {
     for (let x = 0; x < size; x++) {
       let alpha = 0, red = 0, green = 0, blue = 0
@@ -345,11 +415,33 @@ export function compose(picture, size, logo, ground) {
           blue += weight * picture.data[at + 2]
         }
       }
-      const sums = [red, green, blue]
-      for (let c = 0; c < 3; c++) rgb[(y * size + x) * 3 + c] = rounded(sums[c] + ground[c] * (whole - alpha), whole)
+      put(y * size + x, alpha, red, green, blue, whole)
     }
   }
+}
+
+/** A picture of the logo (RGBA, square) made `logo` pixels wide, on the middle of a square of `size` pixels of the ground: RGB. */
+export function compose(picture, size, logo, ground) {
+  const rgb = new Uint8Array(size * size * 3)
+  laid(picture, size, logo, (at, alpha, red, green, blue, whole) => {
+    const sums = [red, green, blue]
+    for (let c = 0; c < 3; c++) rgb[at * 3 + c] = rounded(sums[c] + ground[c] * (whole - alpha), whole)
+  })
   return rgb
+}
+
+/**
+ * A picture of the logo (RGBA, square) made `logo` pixels wide, on the middle of a square of `size`
+ * pixels of nothing: RGBA. A pixel's alpha is how much of it the picture covers, and its colour is
+ * the picture's own there, not mixed with a ground. A pixel the picture does not reach is all 0.
+ */
+export function onNothing(picture, size, logo) {
+  const rgba = new Uint8Array(size * size * 4)
+  laid(picture, size, logo, (at, alpha, red, green, blue, whole) => {
+    const shows = rounded(255 * alpha, whole)
+    if (shows) rgba.set([rounded(red, alpha), rounded(green, alpha), rounded(blue, alpha), shows], at * 4)
+  })
+  return rgba
 }
 
 /** `above / below` to the nearest whole number, in whole numbers only. */
@@ -431,11 +523,12 @@ function packed(bytes) {
 }
 
 /**
- * Pictures (RGB, square, each with its width) as one .ico file. Each is a bitmap of 32 bits a pixel
- * with nothing see-through, the form the tab's icon always had, which every reader of such a file knows.
+ * Pictures (RGBA, square, each with its width) as one .ico file. Each is a bitmap of 32 bits a pixel,
+ * the form the tab's icon always had, which every reader of such a file knows: the fourth byte of a
+ * pixel says how much of it shows, and the mask after the colours marks the pixels that show nothing.
  */
 export function ico(pictures) {
-  const images = pictures.map(([size, rgb]) => {
+  const images = pictures.map(([size, rgba]) => {
     const header = Buffer.alloc(40)
     header.writeUInt32LE(40, 0)
     header.writeInt32LE(size, 4)
@@ -444,13 +537,15 @@ export function ico(pictures) {
     header.writeUInt16LE(32, 14)
     header.writeUInt32LE(size * size * 4, 20)
     const colours = Buffer.alloc(size * size * 4)
+    const maskLine = Math.ceil(size / 32) * 4
+    const mask = Buffer.alloc(size * maskLine) // one bit a pixel, from the highest bit of a byte on: 1 where nothing shows
     for (let y = 0; y < size; y++) { // the lowest line first, and blue before red
       for (let x = 0; x < size; x++) {
-        const from = ((size - 1 - y) * size + x) * 3, to = (y * size + x) * 4
-        colours.set([rgb[from + 2], rgb[from + 1], rgb[from], 255], to)
+        const from = ((size - 1 - y) * size + x) * 4, to = (y * size + x) * 4
+        colours.set([rgba[from + 2], rgba[from + 1], rgba[from], rgba[from + 3]], to)
+        if (!rgba[from + 3]) mask[y * maskLine + (x >> 3)] |= 0x80 >> (x & 7)
       }
     }
-    const mask = Buffer.alloc(size * Math.ceil(size / 32) * 4) // one bit a pixel, all 0: every pixel shows
     return Buffer.concat([header, colours, mask])
   })
   const head = Buffer.alloc(6 + 16 * images.length)
@@ -497,7 +592,10 @@ export function tabPictures(bytes) {
   })
 }
 
-/** The drawing's shapes as a picture, kept for each text they were read from: drawing them takes the longest. */
+/**
+ * The drawing's shapes as pictures, kept for each text they were read from: drawing them takes the
+ * longest. `shapes` are the shapes alone, and `tab` the shapes with the outline of the tab's icon.
+ */
 const pictures = new Map()
 
 /**
@@ -506,14 +604,25 @@ const pictures = new Map()
  */
 export function make(root = ROOT, text = readFileSync(join(root, LOGO), 'utf8')) {
   const logo = drawing(text)
-  if (!pictures.has(text)) pictures.set(text, drawn(logo.areas))
-  const ground = colour(logo.ground)
-  const tile = (size, [above, below]) => {
-    if (size * above % below) throw new Error(`pwa-icons: ${size} pixels times ${above}/${below} is no whole number of pixels`)
-    return compose(pictures.get(text), size, size * above / below, ground)
+  if (!pictures.has(text)) {
+    const light = colour(TAB.outline.colour)
+    if (!logo.areas.some(area => area.colour.join() === light.join())) {
+      throw new Error(`pwa-icons: the outline of the tab's icon is ${TAB.outline.colour}, and no shape of ${LOGO} has that colour: the outline brings no colour of its own`)
+    }
+    const withOutline = outlined(logo.areas, TAB.outline.width, light)
+    // The furthest the outline reaches from the middle, along either axis, at the size the shapes have in the tab's icon.
+    const reach = Math.max(...withOutline.flatMap(area => area.box).map(edge => Math.abs(edge - SIDE / 2))) * TAB.scale[0] / TAB.scale[1]
+    if (reach > SIDE / 2) throw new Error(`pwa-icons: the shapes of the tab's icon reach ${reach} units from the middle with their outline, and the tile ends at ${SIDE / 2}`)
+    pictures.set(text, { shapes: drawn(logo.areas), tab: drawn(withOutline) })
   }
-  const made = new Map(ICONS.map(({ name, size, scale }) => [`${FOLDER}/${name}`, png(size, tile(size, scale))]))
-  made.set(FAVICON, ico(TAB.sizes.map(size => [size, tile(size, TAB.scale)])))
+  const ground = colour(logo.ground)
+  const width = (size, [above, below]) => {
+    if (size * above % below) throw new Error(`pwa-icons: ${size} pixels times ${above}/${below} is no whole number of pixels`)
+    return size * above / below
+  }
+  const made = new Map(ICONS.map(({ name, size, scale }) =>
+    [`${FOLDER}/${name}`, png(size, compose(pictures.get(text).shapes, size, width(size, scale), ground))]))
+  made.set(FAVICON, ico(TAB.sizes.map(size => [size, onNothing(pictures.get(text).tab, size, width(size, TAB.scale))])))
   return made
 }
 
