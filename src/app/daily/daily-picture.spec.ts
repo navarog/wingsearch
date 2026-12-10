@@ -13,7 +13,7 @@ describe('daily pictures', () => {
     expect(guessPicture(10, 'robbie', withPlates)).toEqual({ url: 'assets/cards/birds-robbie/10.webp', pack: 'robbie' })
     expect(guessPicture(20, 'robbie', withPlates)).toEqual({ url: 'assets/cards/birds/20.webp', pack: 'silhouette' })
     expect(guessPicture(20, 'sketches', withPlates)).toEqual({ url: 'assets/cards/birds-sketches/20.webp', pack: 'sketches' })
-    // A guess is never drawn as a plate unless the visitor chose the plates as their display.
+    // A guess is never drawn as a plate unless the visitor's display is the plates.
     expect(guessPicture(30, 'silhouette', withPlates).pack).toBe('silhouette')
     expect(guessPicture(30, PLATES, withPlates)).toEqual({ url: 'assets/cards/birds-plates/30.webp', pack: PLATES })
   })
@@ -31,21 +31,22 @@ describe('daily pictures', () => {
   })
 
   // This build's own index, which has the historical plates. The puzzle draws its birds in the
-  // display the visitor chose, beside a guess as on the card of the reveal, and a plate is never
-  // drawn without its credit: neither a row nor the reveal has a place for one. So for every bird
-  // the pack has, no display but the plates names the plate's file, beside a guess (`guessPicture`)
-  // or on the card the reveal draws, which is the list's own and takes its picture from
-  // `cardArtUrl`. The two name the same file for every bird and display. (A bird's page is another
-  // matter: it shows the bird's plate with its credit to every visitor, and the puzzle's card opens it.)
-  it('names a plate of this build for a visitor who chose the plates, and for nobody else', () => {
+  // display the visitor has, beside a guess as on the card of the reveal. Neither a row nor the
+  // reveal has a place for a plate's credit: the credit is on the bird's page, which both open and
+  // which shows the bird's plate with its credit to every visitor. So for every bird the pack has,
+  // the plates name the plate's file and no other display does, beside a guess (`guessPicture`) or
+  // on the card the reveal draws, which is the list's own and takes its picture from `cardArtUrl`.
+  // The two name the same file for every bird and display. The plates are what a visitor who chose
+  // nothing has, so such a visitor's rows and reveal are plates where the pack has one.
+  it('names a plate of this build for a visitor whose display is the plates, chosen or not, and for nobody else', () => {
     const publicBuild = ExtraAssets as PackIndex
     const withPlate = Object.keys(publicBuild[PLATES]).map(Number)
     expect(withPlate.length).toBeGreaterThan(0)
-    expect(DEFAULT_ASSET_PACK).not.toBe(PLATES)
+    expect(DEFAULT_ASSET_PACK).toBe(PLATES)
     for (const chosen of [DEFAULT_ASSET_PACK, 'silhouette', 'robbie', 'gone', PLATES]) {
       for (const picture of [(id: number) => guessPicture(id, chosen, publicBuild).url, (id: number) => cardArtUrl(chosen, id)]) {
         const plates = withPlate.filter(id => picture(id).includes('/birds-plates/'))
-        // Every plate for the visitor who chose the plates as their display, and none for any other.
+        // Every plate for the visitor whose display is the plates, and none for any other.
         expect(plates.length).withContext(chosen).toBe(chosen === PLATES ? withPlate.length : 0)
       }
       const every = [...new Set([...withPlate, ...Object.keys(publicBuild.robbie).map(Number), 1, 2, 3])]
@@ -53,7 +54,10 @@ describe('daily pictures', () => {
         expect(cardArtUrl(chosen, id)).withContext(`${chosen}, ${id}`).toBe(guessPicture(id, chosen, publicBuild).url)
     }
     const id = withPlate[0]
-    expect(guessPicture(id, DEFAULT_ASSET_PACK, publicBuild)).toEqual({ url: `assets/cards/birds/${id}.webp`, pack: 'silhouette' })
-    expect(guessPicture(id, PLATES, publicBuild)).toEqual({ url: `assets/cards/birds-plates/${id}.webp`, pack: PLATES })
+    expect(guessPicture(id, DEFAULT_ASSET_PACK, publicBuild)).toEqual({ url: `assets/cards/birds-plates/${id}.webp`, pack: PLATES })
+    expect(guessPicture(id, 'silhouette', publicBuild)).toEqual({ url: `assets/cards/birds/${id}.webp`, pack: 'silhouette' })
+    // A bird the pack has no plate of is a silhouette beside a guess, for the visitor who chose nothing too.
+    const none = [1, 2, 3, 263].find(other => !withPlate.includes(other))
+    expect(guessPicture(none, DEFAULT_ASSET_PACK, publicBuild)).toEqual({ url: `assets/cards/birds/${none}.webp`, pack: 'silhouette' })
   })
 })
