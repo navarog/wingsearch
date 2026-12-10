@@ -1,6 +1,6 @@
 // The site's languages are one list, i18n/languages.json, and every file that is named after a language
 // goes by the codes in it: the workbook a translator fills in, the language file made from it, the
-// species links, the flag in the select.
+// species links.
 //
 //   npm run test:data
 //
@@ -20,6 +20,9 @@ const languages = JSON.parse(readFileSync(join(root, 'i18n/languages.json'), 'ut
 const codes = languages.map(language => language.code)
 const translated = codes.filter(code => code !== 'en')
 
+/** What the site reads of a language (src/app/store/languages.ts). */
+const FIELDS = ['code', 'name', 'english', 'dir', 'formerly', 'state', 'edition', 'read', 'offer']
+
 /** The names in `folder` that end in `ending`, without it. */
 const named = (folder, ending) => readdirSync(join(root, folder))
   .filter(file => file.endsWith(ending)).map(file => file.slice(0, -ending.length)).sort()
@@ -30,11 +33,36 @@ test('every language has a code, its own name, its English name and a direction'
     assert.match(language.code, /^[a-z]{2,3}(-[A-Za-z0-9]+)*$/, JSON.stringify(language))
     assert.ok(language.name?.trim() && language.english?.trim(), `${language.code} has no name`)
     assert.ok(['ltr', 'rtl'].includes(language.dir), `${language.code}: dir is ${language.dir}`)
-    assert.deepEqual(Object.keys(language).filter(key => !['code', 'name', 'english', 'dir', 'formerly'].includes(key)), [],
+    assert.deepEqual(Object.keys(language).filter(key => !FIELDS.includes(key)), [],
       `${language.code} has a field the site does not read`)
   }
   assert.equal(new Set(codes).size, codes.length, 'a code is in the list twice')
   assert.ok(codes.includes('en'), 'English is a language of the list: it is the one the others fall back to')
+})
+
+// What a first visit goes by (src/app/store/language-choice.ts). A language that has shipped is shown by
+// itself to a visitor whose browser asks for it, where a printed edition or a reader stands behind it
+// (`edition`, `read`), and is offered in one line otherwise. A language that is only listed is in the
+// picker, tagged "partly translated", and the site never picks it.
+test('every language says whether it has shipped, and what stands behind it is text', () => {
+  for (const language of languages) {
+    assert.ok(['shipped', 'listed'].includes(language.state), `${language.code}: state is ${language.state}`)
+    for (const field of ['edition', 'read', 'offer']) {
+      if (field in language) assert.ok(typeof language[field] === 'string' && language[field].trim(), `${language.code}: ${field} is empty`)
+    }
+    // The line that offers a language is drawn on an English page, where the language's own file is not
+    // loaded: the sentence has to come with the list.
+    const offered = language.state === 'shipped' && language.code !== 'en' && !language.edition && !language.read
+    if (offered) assert.ok(language.offer, `${language.code} has shipped without an edition or a reader, so it is offered: it needs its sentence (offer)`)
+  }
+  assert.equal(languages.find(language => language.code === 'en').state, 'shipped', 'English is the language every other falls back to')
+})
+
+// The state of the list today, which a wave of translations changes one language at a time. Until a
+// language ships, a visitor whose browser asks for it gets the English page with no line, as before.
+test('today no language but English has shipped, so no first visit is shown or offered another language', () => {
+  assert.deepEqual(languages.filter(language => language.state === 'shipped').map(language => language.code), ['en'])
+  assert.deepEqual(languages.filter(language => language.read || language.offer).map(language => language.code), [])
 })
 
 test('every code is one a browser knows the language by', () => {
@@ -65,15 +93,39 @@ test('a code the site once used names no language of today, and one language onl
   assert.deepEqual(languages.find(language => language.code === 'ja').formerly, ['jp'])
 })
 
-test('the workbooks, the language files, the species links and the flags are named by the list, and nothing else is', () => {
+test('the workbooks, the language files and the species links are named by the list, and nothing else is', () => {
   assert.deepEqual(named('i18n', '.xlsx').filter(name => name !== 'template'), [...translated].sort(),
     'i18n/<code>.xlsx: one workbook for every language but English, beside the template')
   assert.deepEqual(named('src/assets/data/i18n', '.json'), [...translated].sort(),
     'src/assets/data/i18n/<code>.json: made from the workbooks by the language notebook')
   assert.deepEqual(named('src/assets/data/species', '.json'), [...codes].sort(),
     'src/assets/data/species/<code>.json: made by scripts/species/species-links.py')
-  assert.deepEqual(named('src/assets/icons/i18n', '.webp'), [...codes].sort(),
-    'src/assets/icons/i18n/<code>.webp: the flag the select shows')
+})
+
+// A flag stands for a country, and a language is not one: the picker names a language in its own
+// letters and draws no flag. The pictures the select used to show (src/assets/icons/i18n) are still
+// in the repository, for the twelve languages the select listed, and no build ships them. So a language
+// that joins the list needs no flag, and a flag that is drawn again fails here.
+test('no flag is drawn for a language, and none is shipped', () => {
+  const walk = folder => readdirSync(join(root, folder), { withFileTypes: true }).flatMap(entry =>
+    entry.isDirectory() ? walk(join(folder, entry.name)) : [join(folder, entry.name)])
+  const names = walk('src').filter(name => !name.startsWith(join('src', 'assets')) && /\.(ts|html|s?css)$/.test(name))
+    .filter(name => /icons\/i18n/.test(readFileSync(join(root, name), 'utf8')))
+  assert.deepEqual(names, [], 'a file of the site names a flag: the picker shows a language by its name')
+
+  // A build configuration replaces a list whole, so every list of copied assets has to leave them out.
+  const copies = []
+  const look = value => {
+    if (Array.isArray(value)) value.forEach(look)
+    else if (value && typeof value === 'object') {
+      if (value.glob === '**/*' && value.input === 'src/assets') copies.push(value)
+      Object.values(value).forEach(look)
+    }
+  }
+  look(JSON.parse(readFileSync(join(root, 'angular.json'), 'utf8')))
+  assert.ok(copies.length >= 2, 'the copies of src/assets were not found in angular.json')
+  for (const copy of copies)
+    assert.ok(copy.ignore?.includes('icons/i18n/**'), 'a build copies the flags: leave icons/i18n/** out of this copy of src/assets')
 })
 
 test('the app has no list of languages of its own', () => {

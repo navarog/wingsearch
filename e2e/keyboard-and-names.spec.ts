@@ -1,5 +1,5 @@
 import { Locator, Page } from '@playwright/test'
-import { test, expect, expectPath, searchBox, openFilters, tiles } from './fixtures'
+import { test, expect, expectPath, searchBox, openFilters, tiles, languageButton } from './fixtures'
 
 // A player using only the keyboard can reach every card tile with Tab. Enter and Space have to
 // open it, the dialog has to take the focus and be named after the card, and closing it has to
@@ -89,8 +89,10 @@ test('the filter panel names its icons, the bonus card field and the sliders', a
   const unnamed = await panel.locator('img:not([alt])').evaluateAll(imgs => imgs.map(img => img.getAttribute('src')))
   expect.soft(unnamed).toEqual([])
 
-  const language = page.getByRole('combobox', { name: 'Language' })
-  await expect.soft(language.getByRole('img', { name: 'English', exact: true })).toBeVisible()
+  // The language picker's button, in the panel's header: a globe and a name or a code to the eye,
+  // one sentence to a screen reader.
+  const language = languageButton(page)
+  await expect.soft(language).toHaveAccessibleName('Language: English')
   const expansions = page.getByRole('combobox', { name: 'Expansions' })
   for (const name of ['Base game', 'European expansion', 'Oceania expansion', 'Asia', 'Americas expansion'])
     await expect.soft(expansions.getByRole('img', { name, exact: true })).toBeVisible()
@@ -103,13 +105,18 @@ test('the filter panel names its icons, the bonus card field and the sliders', a
     'Smallest wingspan', 'Largest wingspan', 'Lowest food cost', 'Highest food cost',
   ])
 
-  // The open language list: each flag is beside its language's name, so it is decoration there.
+  // The open picker: a dialog with a name, the keyboard in its named search field, and each
+  // language a button named by its own name and its English one. It holds no picture to name.
   await language.focus()
   await page.keyboard.press('Enter')
-  const german = page.getByRole('option', { name: 'Deutsch' })
-  await expect.soft(german).toBeVisible()
-  await expect.soft(german.locator('img')).toHaveAttribute('alt', '')
+  const picker = page.getByRole('dialog', { name: 'Language', exact: true })
+  await expect.soft(picker).toBeVisible()
+  await expect.soft(picker.getByRole('searchbox', { name: 'Search languages' })).toBeFocused()
+  await expect.soft(picker.getByRole('button', { name: /^Deutsch German/ })).toBeVisible()
+  await expect.soft(picker.locator('img, picture, svg')).toHaveCount(0)
   await page.keyboard.press('Escape')
+  await expect.soft(picker).toHaveCount(0)
+  await expect.soft(language).toBeFocused()
 })
 
 test('ruling source links say where the ruling was published', async ({ page }) => {

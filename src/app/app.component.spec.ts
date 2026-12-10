@@ -12,7 +12,13 @@ import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { DAILY_TITLE, SHELL_WORDS, dailyTitle, isDailyUrl } from './daily/daily-route'
 import { HOME_TITLE } from './display/display.component'
 import { TranslatePipe } from './translate.pipe'
+import { ViewAddressService } from './view-address.service'
 import { WORDS } from './words.directive'
+
+// The shell tells the address service when the cookie question is answered, and asks nothing else
+// of it. The service itself reads cookies, the router and Analytics, which these specs stand in
+// for with a few members each; so it is a stand-in here too.
+const address = () => ({ provide: ViewAddressService, useValue: jasmine.createSpyObj('ViewAddressService', ['answered']) })
 
 // AppComponent's template is just the app-search / app-display / app-consent
 // shell, so NO_ERRORS_SCHEMA lets us assert on the component without pulling in
@@ -37,6 +43,7 @@ describe('AppComponent', () => {
       providers: [
         { provide: CookiesService, useValue: cookies },
         { provide: AnalyticsService, useValue: analytics },
+        address(),
         provideMockStore({ initialState: { app: { translatedContent: {} } } }),
         TranslatePipe,
       ],
@@ -93,6 +100,16 @@ describe('AppComponent', () => {
       component.onConsentChange()
 
       expect(component.displayConsent).toBe(false)
+    })
+
+    it('tells the address service of the answer, which can keep a language only from then on', () => {
+      const told = TestBed.inject(ViewAddressService) as jasmine.SpyObj<ViewAddressService>
+      component.ngOnInit()
+      expect(told.answered).not.toHaveBeenCalled()
+
+      component.onConsentChange()
+
+      expect(told.answered).toHaveBeenCalledTimes(1)
     })
 
     it('comes back from the footer link, so the answer can be changed', () => {
@@ -234,6 +251,7 @@ describe('AppComponent, started at an address', () => {
       providers: [
         { provide: CookiesService, useValue: jasmine.createSpyObj('CookiesService', { getCookie: '', setCookie: undefined }) },
         { provide: AnalyticsService, useValue: analytics },
+        address(),
         { provide: TranslatePipe, useValue: { transform: (text: string) => text } },
       ],
       schemas: [NO_ERRORS_SCHEMA],
@@ -281,6 +299,7 @@ describe('AppComponent and the count without cookies', () => {
       providers: [
         { provide: CookiesService, useValue: jasmine.createSpyObj('CookiesService', { getCookie: '', setCookie: undefined }) },
         { provide: AnalyticsService, useValue: analytics },
+        address(),
         { provide: CountService, useValue: count },
         { provide: TranslatePipe, useValue: { transform: (text: string) => text } },
       ],
@@ -390,6 +409,7 @@ describe('AppComponent with the real count service', () => {
       providers: [
         { provide: CookiesService, useValue: jasmine.createSpyObj('CookiesService', { getCookie: '', setCookie: undefined }) },
         { provide: AnalyticsService, useValue: analytics },
+        address(),
         { provide: TranslatePipe, useValue: { transform: (text: string) => text } },
       ],
       schemas: [NO_ERRORS_SCHEMA],
@@ -419,6 +439,7 @@ describe('AppComponent, in another language', () => {
       providers: [
         { provide: CookiesService, useValue: jasmine.createSpyObj('CookiesService', { getCookie: '', setCookie: undefined }) },
         { provide: AnalyticsService, useValue: analytics },
+        address(),
         provideMockStore({ initialState: { app: { language, translatedContent } } }),
         TranslatePipe,
       ],

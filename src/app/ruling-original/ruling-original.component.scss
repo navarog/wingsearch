@@ -1,0 +1,53 @@
+// "English original" under a translated ruling: a line of text that can be pressed, as tall as a
+// finger needs where a finger presses, and under it the English text, set off by a rule at its
+// near side. It takes its face and its size from the ruling it stands under.
+:host {
+    display: block;
+}
+
+.toggle {
+    min-height: 32px;
+    margin: 0;
+    padding: 4px 0;
+    border: 0;
+    background: transparent;
+    color: #1d5f8a;
+    font: inherit;
+    font-size: 0.9em;
+    text-align: start;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    cursor: pointer;
+
+    &:hover,
+    &[aria-expanded="true"] {
+        color: #134563;
+    }
+
+    &:focus-visible {
+        outline: 2px solid #1d5f8a;
+        outline-offset: 2px;
+        border-radius: 2px;
+    }
+
+    @media (max-width: 599px), (pointer: coarse) {
+        min-height: 44px;
+    }
+}
+
+.english {
+    margin: 2px 0 4px;
+    padding-inline-start: 12px;
+    border-inline-start: 3px solid #c7c1b3;
+
+    p {
+        margin: 0;
+    }
+
+    // The brown of the page's small headings: 4.5 to 1 on the page, the panel and the folds' ground.
+    .official {
+        margin-bottom: 4px;
+        font-size: 0.9em;
+        color: #5e554c;
+    }
+}

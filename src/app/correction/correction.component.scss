@@ -1,0 +1,32 @@
+// "Suggest a better translation": a line of text that can be pressed, as tall as a finger needs where
+// a finger presses. It takes its face and its size from where it stands.
+:host {
+  display: inline-block;
+}
+
+.correction {
+  min-height: 32px;
+  margin: 0;
+  padding: 4px 0;
+  border: 0;
+  background: transparent;
+  color: #1d5f8a;
+  font: inherit;
+  text-align: start;
+  text-decoration: underline;
+  cursor: pointer;
+
+  &:hover {
+    color: #134563;
+  }
+
+  &:focus-visible {
+    outline: 2px solid #1d5f8a;
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+
+  @media (max-width: 599px), (pointer: coarse) {
+    min-height: 44px;
+  }
+}
