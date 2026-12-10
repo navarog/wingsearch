@@ -25,6 +25,7 @@ npm test               # specs in watch mode
 npm run lint           # eslint (angular-eslint); clean, and blocking in CI — keep it that way
 npm run docs:lines     # put CLAUDE.md and e2e/README.md back into one sentence a line (see "Conventions")
 npm run i18n           # read the translators' workbooks into the translation memory and build the language files from it (see "The translation memory, and the files built from it")
+npm run i18n:pages     # build a language's texts of the part about the bird from its pages memory; `start` and the builds begin with it (see "The part's texts in a language")
 node scripts/images/pwa-icons.mjs   # makes the installed app's icons from the logo file; `--check` writes nothing (see "The icons of the installed app")
 npm run preview        # build + serve an exact production replica (see below)
 npm run build-pages    # production build into dist/wingsearch, plus the card pages and their preview pictures (what CI deploys)
@@ -324,10 +325,38 @@ that a bird's file and the part's style sheet are fetched once and asked for aga
 that the markup of three parts the site ships is let in whole (the browser tests open every one),
 that a part with anything out of the lists is refused whole and runs nothing while it is read,
 that the lands of the map come between their two marks and only when the map is near,
-that the site's own words follow the language and a page's own texts do not,
+that the site's own words follow the language and a page's own texts do not in a language that has no translation of them,
 what a link to another place of the part and a link that leaves the site do,
 when a picture is asked for,
 and that Escape is kept by an open box and left alone otherwise.
+It also holds the part's texts in a language (see "The part's texts in a language"),
+with a language's file of its own:
+that nothing is asked for in English or for a bird the language's file does not name,
+that a bird's texts are asked for with its file and once,
+that a part waits for them no longer than the page's three seconds,
+which texts a piece of a part's markup has and which translations of a text fit (`bird-texts.fixture.json`, the list the builder is held to as well),
+that every text of three parts the site ships is one the reader finds,
+a text shown in the language with its `lang` and `dir` inside the part that says English,
+a translation with tags read by the part's reader,
+one that does not fit,
+which stays English,
+a file that fails and is asked for again by the next page,
+a language file that arrives late and a language that changes,
+the fixed words beside the texts,
+the mark at the part's head (there for a machine's text and for nothing else, what it is told, the English texts in place and back),
+and a text of the range map in the frame that a bird's two maps share,
+whichever comes last.
+`src/app/bird-side/bird-texts-note.component.spec.ts` holds that mark and its box:
+the sentences,
+with the one about texts left in English only where the part has such,
+the site's language on the note inside a part that says English and the mark on each word the language lacks,
+the button that asks for the English texts and back,
+what the button to the form hands over,
+and the mouse,
+the keyboard,
+a press,
+Escape,
+a press elsewhere and another language in its place.
 `src/app/bird-sightings/bird-sightings.spec.ts` holds the map of recorded sightings and the frame it shares with the range map (see "The map of recorded sightings"):
 that the list of the birds is asked for once in a visit and a bird's file once,
 with the part's style sheet,
@@ -480,6 +509,21 @@ the rulings files to the rulings memories,
 the four templates that draw a ruling to asking for its text in the visitor's language,
 and the English rulings to a hash,
 whose message says what a changed ruling does to its translations.
+And it holds a pages memory to the files it is built into (see "The part's texts in a language"),
+with a language that is made up and lines about the repository's own pages:
+the builder to the list of examples the site's own reader is held to (`src/app/bird-side/bird-texts.fixture.json`),
+a bird's file by kind and English text,
+with who made each translation and how many texts are left,
+a plain line on every page that has its English and a card's own line before it,
+a person's line before a machine's,
+a line that is not built (a reworded text, an orphan, a text that stays English),
+each fault the builder fails on (a tag or a symbol its English lacks, a missing tag, the source's own words, a fixed word, a figure, a kind that is none, a memory of another language),
+the cap,
+the command (the files it writes, the same bytes twice, the language file naming the birds, a file changed by hand, a file no memory makes any more, a memory that is gone),
+and the repository to having no built file committed,
+the package's build scripts to beginning with the builder,
+and every language file to naming birds exactly where its language has a pages memory,
+which today is no language.
 `test/i18n-markers.test.mjs` holds the language files to the symbols the site has pictures of (see "Internationalization").
 `test/languages.test.mjs` holds the list of languages (see "Internationalization"):
 the files to the list in both directions,
@@ -850,6 +894,12 @@ and the part's browser tests to having no hook for all the tests of their file,
 with which the runner would hand them to its workers and the workflow's shards in a few large pieces.
 It holds the check to writing the passed pages that are asked for and no others, each the page of its SHA-256, and the browser tests to asking for them bird by bird.
 And it holds the room the page keeps for a plate's credit above the part to the room of the plate's narrowest column, to the pixel.
+For the part's texts in a language (see "The part's texts in a language") it holds every English text that a bird's file of texts can hold to being a text of that bird's record,
+with planted texts,
+the folder of the built texts and the builder's writes to being none of the take-in's,
+the service worker's lists to naming no file of the texts,
+and the headings' list of faces to naming the site's second face after the part's own space.
+Those tests run no script of Python, so they run in the build job too.
 `test/bird-side-sources.test.mjs` runs `scripts/bird-side/with-sources.py`,
 the checks that need the pinned sources,
 and is skipped without `BIRD_SIDE_SOURCES`:
@@ -874,6 +924,10 @@ part of `npm run test:pages`,
 holds the build to serving the repository's files of the part byte for byte,
 to naming none of them in any page,
 and to a service worker that lists none and fetches none by itself.
+It also holds the build to a language's texts of the part exactly as the builder makes them of the pages memories,
+which today is no file,
+to no page that names one,
+and to a service worker that lists none and keeps them as a data group.
 `test/bird-sightings.test.mjs` holds the maps of recorded sightings (see "The map of recorded sightings"):
 it runs the tool's own tests (`scripts/bird-side/sightings/test_sightings.py`),
 the tests of the way in and of the check (`test_take_in.py`, which makes its runs in folders of temporary files and plants its faults there),
@@ -1361,7 +1415,8 @@ that every bird's map draws no stroke but the coast's and passes the build's own
 in a test for every five birds;
 that the measure of a map's pixels sees a land a shade off its colour,
 and the look at a map's lines an area that is given a stroke;
-another language of the site;
+a language of the site that has no texts of the part,
+answered as such whatever the build has;
 a device that asks for a dark page;
 a file with a script,
 a handler or a link that runs one,
@@ -1430,6 +1485,35 @@ paper;
 and the build as it is,
 where no bird has a frame and the list asks for nothing of the sightings.
 It needs `python3`, for the made-up maps.
+`e2e/bird-texts.spec.ts` holds the part about the bird in a language that has its texts (see "The part's texts in a language"),
+with a language that is made up,
+built by the repository's builders when a test first asks and answered in the place of German's files (`e2e/made-up-bird-texts.ts`),
+on three birds:
+every text the bird's file has shown in its place and saying its language,
+and every other text as the part was passed;
+one request for a bird's texts,
+and none for a bird the language has no texts of or on the English site,
+whose part is then the part to the letter;
+the mark at the part's head,
+its box,
+the keyboard,
+the button to the form and the way out by Escape and by a press beside the sheet;
+the English texts in place and back,
+with nothing asked for;
+texts that come after the part is drawn,
+a language file that comes after it,
+and texts that cannot be had,
+which the next page asks for again;
+nothing past its box at the widths where the part's layout changes;
+a first visit at 1280,
+1000 and 390px,
+with the mark and each control of its box taking a press at the middle and no cookie written;
+that Analytics is told nothing in each of the three states of the cookie question;
+which face draws the letters of each alphabet in a statement and in a heading,
+with the alphabets that are ready in one list;
+and that no bird's English part sets a character in the headings' faces that the first of them lacks,
+so that none asks for the site's second face.
+`e2e/part-layout.ts` is the look for things that reach past their box, which that spec shares with `e2e/bird-side.spec.ts`.
 `e2e/open-page.ts` is the road some tests of `e2e/plates.spec.ts`,
 `e2e/plate-large.spec.ts` and `e2e/bird-side.spec.ts` take from one look to the next without a load:
 the next card inside the open page,
@@ -3616,6 +3700,11 @@ Today every line of the eleven memories is made from a workbook, and no language
 - **After a merge**, a memory can hold the marks of a conflict, and the tools say so.
   Take one side's workbooks whole (a workbook cannot be merged) with that side's memories and language files, bring the other side's rows in with the script that adds them, and run `npm run i18n`.
 
+**A language's texts of the part about the bird are a memory of their own as well**,
+`i18n/tm/<code>.pages.jsonl`,
+built into a file a bird that is not committed;
+no language has one (see "The part's texts in a language").
+
 **A language's rulings are a memory and a file of their own.**
 The rulings are English in the card data.
 `i18n/tm/<code>.rulings.jsonl` holds a language's translations of them (kinds `ruling`, `ruling.general` and `ruling.heading`), and the builder makes `src/assets/data/rulings/<code>.json` of it.
@@ -4722,6 +4811,10 @@ The pages come in batches, and nothing here is written for a number of them: a t
   and a page's picture and a folder of sources where neither list speaks,
   and requires each refusal.
   **Never write a sentence about a bird into a template, a stylesheet, TypeScript, a bird's file or a language file**: it is changed in the build, where the sources are, read again, and taken in.
+  A translation of a text of a part is no sentence of the site's own:
+  it is shown only in the place of a text that the take-in wrote,
+  it is found by that text,
+  and it is changed in the language's pages memory (see "The part's texts in a language").
   [scripts/bird-side/README.md](scripts/bird-side/README.md) has the files, the tools and the licences.
   **A batch whose pages quote a book that no page quoted before brings that book into the front README's list**,
   which is written by hand and which a take-in does not write:
@@ -4822,7 +4915,7 @@ The pages come in batches, and nothing here is written for a number of them: a t
   A handed-over page turns dark with the visitor's device.
   The site has one theme, a light one, so `take-in.py` leaves the dark rules out of the style sheet the site serves; a dark part inside a light page cannot happen.
   A dark theme would be the whole site's, and is not this part's to bring.
-- **The fixed words are rows of the sheets; a page's own texts are not.**
+- **The fixed words are rows of the sheets; a page's own texts are lines of a pages memory.**
   The site's own words in a part (a section's name, "Close", "About this map") are the lines of `scripts/bird-side/build/page/sections/labels-approved.txt`.
   Each is a row of the `Other` sheet and of every language file (`scripts/bird-side/add-labels.py` adds them,
   and after them the words of the maps of recorded sightings,
@@ -4833,13 +4926,14 @@ The pages come in batches, and nothing here is written for a number of them: a t
   None is translated today.
   Three lines of the list are words of the frame a page was made in and are drawn nowhere on the site; the test names them.
   The list is the build's, for every page it can make, so a line can be a row before a page draws it (a unit no figure has yet); the test says how many such lines there are and pins none.
-  A page's own texts,
-  its titles among them,
-  are English in every language of the site,
+  A page's own texts, its titles among them, are no rows.
+  They are English in a language that has no translation of them,
+  which today is every language of the site,
   and nothing a visitor sees says so:
   the element carries `lang="en"`,
   for a screen reader and a translating browser.
-  A fixed word that the language has is then the one text of the part that is not English, so its element says the site's language (`lang="de"`) for as long as the word is shown in it (`relabel()`).
+  A language gets translations of them with a pages memory, and a text that has one is shown in it (the next section).
+  A fixed word that the language has is not English either, so its element says the site's language (`lang="de"`) for as long as the word is shown in it (`relabel()`).
   A translated name of a control or of a region (`aria-label`) cannot say it: its element holds texts of the part.
 - **The small "i" opens the browser's own popover; no script of the site opens or closes a box.**
   A box is an element with `popover` and its "i" a button with `popovertarget`, as on the handed-over page.
@@ -4984,6 +5078,160 @@ The pages come in batches, and nothing here is written for a number of them: a t
   the frame declares the same file once more for that one character (`Bird Side Head Space`),
   or the space came from a font of the device.
 - **Analytics hears nothing of it**, and no page of the site asks another host for anything because of it.
+
+### The part's texts in a language
+
+A part "The bird" is English.
+A language can have translations of a part's texts, and the site then shows each text that has one in the place of its English text, with one small mark at the part's head.
+**No language has any.**
+No language has a pages memory, so every language shows every part in English, as before, and asks for nothing it did not ask for.
+What is here is the door: the form of the memory, its builder, the files it makes, what the site does with them and the mark, built and held with a language that is made up.
+On the English site nothing is different: the part's files are the same byte for byte and a page asks for the same files.
+
+- **A translation is no sentence of the site's own about a bird.**
+  It stands in the language's pages memory,
+  `i18n/tm/<code>.pages.jsonl`,
+  beside the English text it was made from;
+  the site shows it only in the place of that text,
+  which the take-in wrote,
+  and finds it by that text.
+  So a statement that a later hand-over rewords is shown in English until its line has followed, and no word of a part is changed for a language: a translation is changed in the memory.
+  A line is a line like any other of a memory (see "The translation memory, and the files built from it").
+  Its kind is `page.` and the mark of the text's element,
+  without `data-`:
+  `page.fact` a statement,
+  `page.label` a title of the page's own,
+  `page.area` a place of the map,
+  `page.source` a citation,
+  and so on (`MARKS` in `scripts/i18n/pages.mjs`).
+  Its English is what the element holds, written one way: the text with `&amp;`, `&lt;` and `&gt;`, and the tags inside it as they are (`<small class="q">about </small>12–26<small>°</small>`).
+  A line without `ctx` is the text of every bird's page that has that English.
+  A line with `ctx`, the card's English name, is that bird's own and is taken first, but a person's line is taken before a machine's whichever of the two it is.
+  `node scripts/i18n/pages.mjs --texts` lists every text a line can be written for, in that form, one a line.
+- **What never has a line.**
+  The source's own words (`NEVER`): a passage of Wikipedia, a book's exact words, the name of a licence, the card's words.
+  They are shown as they were written, in every language.
+  The site's fixed words in a part, which are rows of the `Other` sheet and are translated there.
+  And a text without a letter, the "1,000" of a scale: a figure is shown as it was written.
+  The builder fails on a line for any of the three, and names it, where no bird's page has the line's English as a text that can have one.
+  It fails as well on a translation with a tag or a symbol that its English text does not have,
+  on one without a tag that it has,
+  and on a `<` that is no part of such a tag:
+  a tag is what makes a unit's sign small,
+  and the site puts a translation through the part's own reader of markup.
+  Not built, and no fault: a line whose English no bird's page has, an `orphan`, and a machine's line of a text that `i18n/tm/<code>.english.jsonl` says stays English.
+  **The builder does not hold a translation's figures or names to its English text's**: that a translation says what its English text says is for whoever makes the memory.
+- **The built files are a file a bird and a language, and they are not committed.**
+  `src/assets/data/bird-texts/<code>/<bird>.json` holds the bird's English texts that have a line,
+  by kind and by English,
+  each with its translation and who made it (`m` a machine, `c` the people, as in a language file),
+  and `rest`,
+  how many of the page's texts that can have a line have none.
+  `npm run i18n:pages` builds them from the memories, and `start`, `build`, `build-local`, `build-pages` and `build-preview` begin with it.
+  So a build has the files its memories make, and a file that no memory makes any more is taken out.
+  The folder is in `.gitignore`: the memory is the committed copy, and a second copy would be megabytes a language in every pull request that changes a translation.
+  With no pages memory the command says so and writes nothing.
+  **It is the one script of `scripts/` that a build runs.**
+  It is plain Node with no package, reads files of the repository and makes no request.
+  The folder is none of the take-in's, which owns its folders whole and takes out of them what a hand-over does not give; `test/bird-side.test.mjs` holds the two apart.
+- **A memory has a cap.**
+  The builder fails on a language whose files are together more than `BYTES_A_BIRD` bytes for each bird of the part's list, and says by how much.
+  The number stands once, in `scripts/i18n/pages.mjs`.
+- **The language's own file says which birds have a file**:
+  the parameter `Translated bird pages`,
+  a list of the birds' file names,
+  which the builder of the language files writes from the pages memory and leaves out where the memory builds nothing.
+  So the site asks for a file of texts only in a language that has them and only for a bird it has them of.
+  In English, in a language without a pages memory and for every other bird no request is made.
+- **The texts are asked for with the bird's file** (`BirdTexts` in `src/app/bird-side/bird-texts.service.ts`, from `BirdSideService.sideOf()`), once for a bird and a language in a visit.
+  A part waits for them no longer than the page's own three seconds (`TEXTS_WITHIN`) and is then drawn in English.
+  The request goes on, and the texts are shown where they stand when it answers: nothing above the part moves for them.
+  A file that cannot be had leaves the part English, with no mark, and the next page asks again.
+  What the service hands out are signals.
+  On a card's own address the language's file arrives after the part is drawn, and a language can be changed with a page open: the part's texts are then drawn again (`retext()` in `BirdSideComponent`).
+- **A text that has a translation is shown in it and says its language.**
+  The part's element goes on saying `lang="en"`.
+  Each element whose text is shown in the language says the language and its direction (`lang`, `dir`), as a fixed word that the language has does.
+  A translation is read as the part itself is (`readPart()`): by the browser's reader into a document of its own, held to the tags of its English text, and moved into the page as nodes.
+  Nothing is written with `innerHTML`.
+  A translation that does not fit is not shown, and its text stays English (`fitsText()` in `bird-texts.ts`).
+  `src/app/bird-side/bird-texts.fixture.json` is one list of examples for the builder and for the site: which texts a piece of a part's markup has, and which translations of a text fit.
+  **A new way for a translation to bring markup goes into that list first.**
+  **Only what an element holds is translated.**
+  A name for a screen reader (`aria-label`, "Where this is from: …"), a picture's `alt` and a map's `<title>` stay English.
+- **The mark** is `app-bird-texts-note` (`src/app/bird-side/bird-texts-note.component.ts`): the site's `info_outline` icon, once a part, at the end of the part's first line.
+  It is the site's frame's and stands in no part's markup: `BirdSideComponent` makes it and puts it before the part's first element.
+  It is there only while the part has a machine's text to show, so a part that is English has no such element.
+  It floats at the end of the line that holds the part's first word and is no taller than that line, so every text of the part stands where it stands without the mark.
+  Its box says "A machine translated these texts about the bird.
+  They may be wrong.
+  Names,
+  quoted words and figures are the sources' own.",
+  then,
+  only where the part also shows texts in English,
+  "Texts not yet translated are shown in English.",
+  and "The English texts were checked against their sources;
+  the translation was checked against the English only,
+  by machines."
+  Under them is a button that shows the English texts in place, and back.
+  Nothing is asked for then: the English text is the part's own.
+  Beside it is the button to the form for a better translation,
+  which is handed the language,
+  the card's English name and number,
+  and "The bird" as the name of the text (see "The form for a better translation").
+  How the box opens and closes is `NoteBox` (see "The note beside a ruling").
+  So Escape closes the open box and the page stays,
+  and the next Escape leaves the card;
+  a press on the page's ground beside the sheet closes the box and leaves the card in the one press,
+  as with the site's two other notes,
+  because a press anywhere else closes a note before the page hears of the click.
+  The note's words are the site's and go through the lookup.
+  Three are rows of the `Other` sheet that came with the note (`BIRD_TEXTS_WORDS` in `bird-texts-words.ts`;
+  `scripts/i18n/add-page-strings.py` adds them to the workbooks,
+  only adds,
+  and can be run again),
+  and the others are rows the sheets had,
+  the names of the note on a card's texts.
+  The note's element says the site's language inside the part that says English, and a word of the note that the language lacks says that it is English.
+  A finger has 44 by 44 pixels around the mark.
+  On paper there is no mark.
+- **The headings' faces.**
+  A part sets its headings in the cards' title face, which has Latin letters.
+  After it,
+  and after the part's own space,
+  the frame's list names the site's second face for headings,
+  Amatic SC,
+  which has Cyrillic ones (`--head` in `bird-side.component.scss`; the part's style sheet is the take-in's and was not changed).
+  The second face stands after the space on purpose: it is declared for every character, so before the space it took the space, and that cost every visitor its file.
+  After it an English part asks for the files it asked for before.
+  `e2e/bird-texts.spec.ts` draws every character that any bird's English part sets in those faces, on one page, and fails when the second face's file is asked for.
+  **Which alphabets the site's own faces draw is one list**, `READY_ALPHABETS` in `e2e/made-up-bird-texts.ts`.
+  Latin letters, with their marks, are drawn by Jost in a statement and by the cards' title face in a heading.
+  Cyrillic letters,
+  with the ones Ukrainian adds,
+  are drawn by Jost and its two `ukrainian` files in a statement and by Amatic SC in a heading;
+  `ґ` alone is no letter of Jost's files and is drawn by Open Sans,
+  in another shape among its neighbours.
+  **Greek is not on the list**: a statement's Greek letters are drawn by Open Sans, and a heading's by a font of the visitor's device, because neither face for headings has them.
+  `e2e/bird-texts.spec.ts` asks the browser which face drew each letter of the made-up texts,
+  fails on a letter of a listed alphabet that the device draws,
+  and fails as well when the site's faces have come to draw an alphabet that is not listed,
+  so that the list is put right.
+  **A language whose alphabet is not on the list is not ready for a pages memory.**
+- **In the frame that a bird's two maps share** a translated text of the range map is shown whichever comes last,
+  the frame or the language's texts:
+  the frame moves the part's own element,
+  texts and all,
+  and the texts are found again in it.
+- **Offline.**
+  No list of the service worker names a file of the texts:
+  `ngsw-config.json` takes `/assets/data/bird-texts/**` out of the files it lists by hash and keeps it as a data group of its own (`freshness`),
+  as it keeps the part's own files.
+  A visitor without a connection has the texts of the pages they have read in the language.
+  That was not tried with a worker: no language has texts.
+- **The page written at build time for a card is English**, like everything in it.
+- **Analytics hears nothing of it.**
+  No event is sent for the mark, its box or its buttons, and no page asks another host for anything because of the texts.
 
 ### The map of recorded sightings
 
@@ -6751,6 +6999,7 @@ Two things keep the pictures now, the same two as for the fonts:
   the worker keeps them as a data group of their own,
   and a visitor keeps those of the pages they have read.
   The files of the maps of recorded sightings (`assets/data/bird-sightings/`): a data group of their own as well, with room for every bird's file and the list.
+  A language's texts of the part about the bird (`assets/data/bird-texts/`): a data group of their own too, and a visitor keeps those of the pages they have read in the language.
   The cookie question's two pictures (112 kB): only a visitor who has not answered sees them.
   The icons of the installed app (`assets/icons/pwa/`):
   no page draws them,
@@ -8350,7 +8599,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
 `images/` (card art),
 `plates/` (the historical plates pack),
 `ci/` (what a run of the workflow's browser tests took, from its log) — with Python deps in `scripts/requirements.txt` and an orientation map in [scripts/README.md](scripts/README.md).
-**None of it runs during a build or in CI** (the exceptions are data tests that run a script to hold it to something,
+**But for one script,
+none of it runs during a build or in CI** (the one is `i18n/pages.mjs`,
+below;
+the other exceptions are data tests that run a script to hold it to something,
 and write nothing in the tree:
 `extra-assets.test.mjs` runs `index-extra-assets.sh` into a temp file to check it reproduces the committed index,
 `species-links.test.mjs` runs `species/species-links.py` as far as its refusal to make a request,
@@ -8380,6 +8632,10 @@ the icon font and the two `jost-ukrainian` files (see "Fonts are files of the si
 which are committed as well (see "The icons of the installed app");
 and `plates/plate-boxes.mjs` writes the heights of the plates' frames into `src/app/page-plate/plate-frames.json`,
 which is part of the bundle (see "A bird's page").
+**One script is run by a build**: `i18n/pages.mjs` (`npm run i18n:pages`), with which `start`, `build`, `build-local`, `build-pages` and `build-preview` begin.
+It makes a language's texts of the part about the bird from the language's pages memory, into `src/assets/data/bird-texts/`, which is not committed (see "The part's texts in a language").
+It is plain Node with no package and makes no request, and with no pages memory, which is today's state, it writes nothing.
+The two `*:ai-pack` scripts do not run it.
 `scripts/bird-side/` is of another kind:
 its check and the faults it plants are plain Python with no dependency and make no request,
 and CI runs both,

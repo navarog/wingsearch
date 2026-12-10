@@ -3011,6 +3011,53 @@ a test that takes a bird without the part for a page that asks for nothing of th
 and the tests that go by the part's list to know which pages end with `app-bird-side`,
 wait for it or go to paper whole (`every-card.spec.ts`, `plate-large.spec.ts`).
 
+[bird-texts.spec.ts](bird-texts.spec.ts) is about the part "The bird" in a language that has its texts (see "The part's texts in a language" in [CLAUDE.md](../CLAUDE.md)).
+No language of the build has such texts: a language gets them with a pages memory, and the repository has none.
+So the language of these tests is made up ([made-up-bird-texts.ts](made-up-bird-texts.ts)).
+Its lines are written when a test first asks,
+one for each text of three birds' pages as the repository's own builder lists them (`scripts/i18n/pages.mjs --texts`);
+the two builders,
+run as the commands they are on a folder of temporary files,
+make its language file and a file for each bird;
+and a test answers the requests for German's files with those.
+A made-up text is its English text with made-up words among its words,
+about a third longer,
+as a translation is,
+with letters of three alphabets:
+Latin letters with marks,
+Cyrillic letters with the ones Ukrainian adds,
+and Greek.
+What stands in a tag stays in its tag.
+A place of the map is a line by people, and every other line a machine's.
+The three birds are the three that `bird-side.spec.ts` takes for the others: a long page, a page with a plate and a short one.
+On the first two the citations have no line, so those parts show both languages and the mark's box says so; the third has a line for every text.
+A worker makes the language once, when its first test asks, in a fraction of a second, and needs Node and nothing else for it.
+**No test is a test a language**: a language more adds no test here.
+The tests of the texts read every marked text of the part the way a line of a pages memory has it,
+with the English texts in place and with the language's,
+and hold each to the bird's file:
+a text the file has is shown as its translation and says the language,
+and every other text is the passed one and says nothing.
+The test of the letters asks the browser which face drew each letter of the made-up words, in a statement and in a heading (`CSS.getPlatformFontsForNode`, as the part's own test of its fonts does).
+`READY_ALPHABETS` in `made-up-bird-texts.ts` is the list of the alphabets that the site's own faces draw in both places,
+and the test fails where the list says more than the browser and where it says less.
+The last test draws,
+on one page,
+every character that any bird's English part sets in the headings' faces,
+read from the repository's files with the selectors of the part's own style sheet,
+and fails when the file of the headings' second face is asked for:
+an English part asks for the fonts it asked for before that face joined the list,
+and a page a bird would be hundreds of loads.
+The whole file, 38 tests of which 3 are for one of the two screens alone, took 58 s on four workers on a busy machine on 10 Dec 2026, and its longest test 13 s.
+**With the first pages memory of a language of the build**,
+the tests of other files that open a bird's page in that language speak of a part that is English there,
+and none of them was tried against a part that is not:
+the part about the bird in German (`english-in-parts.spec.ts`),
+the late credit of a plate in every other language (`bird-side.spec.ts`),
+and the cards with the longest strings of each language (`every-card.spec.ts`).
+The German test of `bird-side.spec.ts` is not one of them: it answers German's file without the list of the birds whose part has texts, so it goes on holding a language that has none.
+[part-layout.ts](part-layout.ts) is the look for things of the part that reach past their box, which `bird-side.spec.ts` and this file share.
+
 [bird-art.spec.ts](bird-art.spec.ts) is not about the site:
 it runs the maintainer's tool for bird pictures that players send,
 `scripts/bird-art/bird-art.mjs`,

@@ -155,7 +155,11 @@ python scripts/bird-side/add-labels.py --check   # writes nothing; says what is 
 It needs the transform group of `scripts/requirements.txt`. It only adds, so it can be run again: the
 workbooks are binary and do not merge, so after a merge that brings other rows, take the other side's
 workbooks and language files and run it once more. A page's own texts, its titles among them, are
-English in every language and are no rows.
+no rows, and are English in every language that has no translation of them. A translation is no
+sentence of the site's own: the site shows one only in the place of a text that the take-in wrote,
+finds it by that text, and it is changed in the language's pages memory (`i18n/tm/<code>.pages.jsonl`,
+built by `scripts/i18n/pages.mjs`) and never in a file of this folder. No language has such a memory
+today.
 
 ## What never comes into the repository
 

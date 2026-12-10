@@ -1210,8 +1210,12 @@ test('the look at the map’s lines finds an area that is given a stroke', async
 
 // ---- another language ----
 
-test('in another language of the site the part stays English, marked so for a screen reader, and its fixed words follow a translation', async ({
-  page, context, baseURL,
+// A language can have texts of the part (a pages memory, built into a file a bird: bird-texts.spec.ts shows a part
+// in such a language, a made-up one). This test is about a language that has none, which today is every language of
+// the site. So that it stays about that on the day German gets its texts, the language's file is answered here without
+// the list of the birds whose part has a file: to the site, German then has texts of no bird.
+test('in a language of the site that has no texts of the part, the part stays English, marked so for a screen reader, and its fixed words follow a translation', async ({
+  page, context, baseURL, guard,
 }) => {
   await visitor(context, baseURL, false, 'de')
   // A translator's row for two of the part's fixed words, and for a title of the bird's own page, which is no
@@ -1224,6 +1228,7 @@ test('in another language of the site the part stays English, marked so for a sc
     const file = await answer.json()
     const title = await side(page).locator('#lead h2').textContent()
     Object.assign(file.other, { Close: { Translated: 'Schließen' }, Range: { Translated: 'Verbreitung' }, [title]: { Translated: 'NICHT' } })
+    delete file.parameters?.['Translated bird pages']
     await held
     await route.fulfill({ response: answer, json: file })
   })
@@ -1249,6 +1254,12 @@ test('in another language of the site the part stays English, marked so for a sc
   const lines = new Set(table(`scripts/bird-side/record/facts/${slug}.tsv`).map(row => row.shown.replace(/\s+/g, ' ').trim()))
   expect(statements.filter(text => !lines.has(text))).toEqual([])
   await expect(side(page).locator('#lead h2')).toHaveText(title)
+  // Nothing of the part says another language but a fixed word the language has, the part has no mark of a
+  // translation at its head, and no file of texts was asked for.
+  expect(await side(page).locator('[lang]').evaluateAll(all => all.filter(el => !el.hasAttribute('data-label')).map(el => el.outerHTML.slice(0, 80)))).toEqual([])
+  await expect(side(page).locator('app-bird-texts-note')).toHaveCount(0)
+  await page.waitForLoadState('networkidle')
+  expect(guard.requests.filter(url => /\/bird-texts\//.test(url))).toEqual([])
   expect(await layoutFaults(page)).toEqual([])
 })
 

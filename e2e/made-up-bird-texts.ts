@@ -26,10 +26,18 @@ export const HAS_PAGES = 'Translated bird pages'
 export const PLACES_BY = 'Natural Earth'
 
 export const LETTERS = {
-  latin: ['größer', 'schön', 'über', 'weiß', 'Äste', 'Öl', 'Übung'],
+  latin: ['größer', 'später', 'über', 'weiß', 'Äste', 'Öl', 'Übung'],
   cyrillic: ['птах', 'їжак', 'єдність', 'ґанок', 'іній', 'жовтий', 'щука'],
   greek: ['πουλί', 'ωραία', 'άνθος', 'ψάρι', 'ήλιος'],
 }
+/** The alphabets the made-up texts hold letters of. */
+export const ALPHABETS = Object.keys(LETTERS) as (keyof typeof LETTERS)[]
+/**
+ * The alphabets whose letters the site's own faces draw, in a statement of the part and in a heading
+ * (bird-texts.spec.ts measures it). This is the one place that says which they are: a language whose
+ * alphabet is not here has letters of the part that a font of the visitor's device draws.
+ */
+export const READY_ALPHABETS: (keyof typeof LETTERS)[] = ['latin', 'cyrillic']
 const WORDS = [0, 1, 2, 3, 4, 5, 6].flatMap(k => [LETTERS.latin[k], LETTERS.cyrillic[k], LETTERS.greek[k % LETTERS.greek.length]])
 
 /** A text of a bird's page that can have a line, as the builder lists it. */
@@ -127,9 +135,13 @@ export const ANY_TEXTS_FILE = /\/assets\/data\/bird-texts\//
 /**
  * A visitor who reads the site in the made-up language: the requests for German's language file and for
  * German's texts of a bird are answered with the made-up ones. `texts` answers the second in another
- * way, where a test holds a file back or has it fail.
+ * way, where a test holds a file back or has it fail. The language is the visitor's kept choice, but
+ * where `kept` is false: a visitor who has not answered the cookie question has nothing kept, and the
+ * test then names the language in the address.
  */
-export async function reads(context: BrowserContext, baseURL: string, made: MadeUp, texts?: (route: Route, file: string | undefined) => unknown) {
+export async function reads(
+  context: BrowserContext, baseURL: string, made: MadeUp, texts?: (route: Route, file: string | undefined) => unknown, kept = true,
+) {
   const { hostname } = new URL(baseURL)
   await context.route(LANGUAGE_FILE, route => route.fulfill({ contentType: 'application/json', body: made.language }))
   await context.route(TEXTS_FILE, route => {
@@ -137,5 +149,5 @@ export async function reads(context: BrowserContext, baseURL: string, made: Made
     if (texts) return texts(route, file)
     return file ? route.fulfill({ contentType: 'application/json', body: file }) : route.fulfill({ status: 404, body: '' })
   })
-  await context.addCookies([{ name: 'language', value: IN_PLACE_OF, domain: hostname, path: '/wingsearch' }])
+  if (kept) await context.addCookies([{ name: 'language', value: IN_PLACE_OF, domain: hostname, path: '/wingsearch' }])
 }

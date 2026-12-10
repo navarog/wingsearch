@@ -59,7 +59,8 @@
     // where a language has the part's texts. The order matters. The second face is declared for every
     // character, so before the space it took the space, and that cost every visitor its file. After it,
     // an English part asks for the files it asked for without it: nothing of an English part is left
-    // for that face (e2e/bird-side.spec.ts holds every bird's English part to that).
+    // for that face (e2e/bird-texts.spec.ts draws every character that any bird's English part sets
+    // in these faces and fails when that face's file is asked for).
     --head: CardenioModernBold, 'Bird Side Head Space', AmaticSCBold, sans-serif;
     --text: Jost, 'Bird Side Signs', 'Open Sans', sans-serif;
     // A handed-over page's sheet is 1152px at its widest, and the part 1064px. The site's sheet is
