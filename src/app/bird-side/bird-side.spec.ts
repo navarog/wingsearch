@@ -9,6 +9,7 @@ import { ATTRIBUTES, ELEMENTS, MAP_PROPERTIES, readBase, readPart } from './bird
 import { BIRD_SIDES, BirdSide, BirdSideService, MAP_BASE, PART_SHEET_LOADER } from './bird-side.service'
 import { BirdTextsFile, INLINE, NEVER_MARKS, TEXT_MARKS, fitsText, readTexts, textsIn } from './bird-texts'
 import { BirdTextsNoteComponent } from './bird-texts-note.component'
+import { WHOLE_WITHIN } from '../bird-card/bird-card-detail/bird-card-detail.component'
 import { BirdTexts, HAS_PAGES, TEXTS_WITHIN } from './bird-texts.service'
 import { BIRD_TEXTS_WORDS } from './bird-texts-words'
 import Fixture from './bird-texts.fixture.json'
@@ -204,6 +205,8 @@ describe('BirdSideService', () => {
     })
 
     it('does not wait for the texts longer than a page waits for anything, and has them when they come', fakeAsync(() => {
+      // One length: a page shows what it has after its three seconds, and the part is not kept from it longer.
+      expect(TEXTS_WITHIN).toBe(WHOLE_WITHIN)
       store.setState(inLanguage('de'))
       const answers: (BirdSide | null)[] = []
       sides.sideOf('Avis ficta').subscribe(side => answers.push(side))

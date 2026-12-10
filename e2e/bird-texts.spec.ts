@@ -338,10 +338,11 @@ test('the mark’s box under the mouse and under a press, on paper, and a press 
 
 // ---- a file that comes late, and one that does not come ----
 
-test('texts that come after the part is drawn are shown where they stand, and nothing above the part moves', async ({ page, context, baseURL }) => {
-  // The part waits three seconds for its texts and is then drawn without them.
+test('a part waits three seconds for its texts and is then drawn in English, and texts that come later are shown where they stand', async ({
+  page, context, baseURL,
+}) => {
   test.setTimeout(60_000)
-  const { id } = THREE[1]
+  const { id, slug, name } = THREE[1]
   await answered(context, baseURL)
   let arrive = () => {}
   const held = new Promise<void>(done => { arrive = done })
@@ -349,11 +350,28 @@ test('texts that come after the part is drawn are shown where they stand, and no
     await held
     await route.fulfill({ contentType: 'application/json', body: file })
   })
-  await open(page, id, false)
+  // A page inside a visit that reads the language: the language's file is here, so the bird's texts are asked for
+  // with the bird's file and the part waits for them. (On a card's own address the language's file comes after the
+  // part was asked for, and the part is drawn in English at once: the next test.)
+  await open(page, WITHOUT.id, false)
+  expect(await page.evaluate(() => document.documentElement.lang)).toBe(IN_PLACE_OF)
+  const asked = Date.now()
+  await page.evaluate(path => {
+    history.pushState(null, '', path)
+    dispatchEvent(new PopStateEvent('popstate', { state: null }))
+  }, `card/${id}`)
+  await expect(page.locator('.card-page .sheet .card-content .title')).toHaveText(name)
+  // The part of this bird, by the id of one of its boxes: there after the page's three seconds, and not much later.
+  await expect(side(page).locator(`[id^="p-${slug}-"]`).first()).toBeAttached({ timeout: 8_000 })
+  const waited = Date.now() - asked
+  expect(waited, 'how long the part waited for its texts, in ms').toBeGreaterThan(2_900)
+  await expect(page.locator('.card-page.arriving')).toHaveCount(0)
   // In English, as it was passed, and without the mark.
   await expect(side(page).locator(`[lang="${IN_PLACE_OF}"]`)).toHaveCount(0)
   await expect(note(page)).toHaveCount(0)
   const title = await side(page).locator('#lead h2').textContent()
+  await page.evaluate(() => document.fonts.ready)
+  await twoFrames(page)
   const above = await places(page, '.card-page .sheet > :not(app-bird-side)')
   expect(above.length).toBeGreaterThan(50)
 
@@ -363,6 +381,7 @@ test('texts that come after the part is drawn are shown where they stand, and no
   expect(await side(page).locator('#lead h2').textContent()).not.toBe(title)
   await page.evaluate(() => document.fonts.ready)
   await twoFrames(page)
+  // Nothing above the part moves for them.
   expect(await places(page, '.card-page .sheet > :not(app-bird-side)')).toEqual(above)
   expect(await layoutFaults(page)).toEqual([])
 })

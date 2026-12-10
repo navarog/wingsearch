@@ -3031,7 +3031,7 @@ What stands in a tag stays in its tag.
 A place of the map is a line by people, and every other line a machine's.
 The three birds are the three that `bird-side.spec.ts` takes for the others: a long page, a page with a plate and a short one.
 On the first two the citations have no line, so those parts show both languages and the mark's box says so; the third has a line for every text.
-A worker makes the language once, when its first test asks, in a fraction of a second, and needs Node and nothing else for it.
+A worker makes the language once, when its first test asks, in two or three seconds (the builder reads every bird's page), and needs Node and nothing else for it.
 **No test is a test a language**: a language more adds no test here.
 The tests of the texts read every marked text of the part the way a line of a pages memory has it,
 with the English texts in place and with the language's,

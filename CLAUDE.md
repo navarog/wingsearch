@@ -5131,6 +5131,12 @@ On the English site nothing is different: the part's files are the same byte for
   So a build has the files its memories make, and a file that no memory makes any more is taken out.
   The folder is in `.gitignore`: the memory is the committed copy, and a second copy would be megabytes a language in every pull request that changes a translation.
   With no pages memory the command says so and writes nothing.
+  It writes a file only where the file is not what the memory makes.
+  **With `docker compose up` the container has `src/` read-only**,
+  so there the builder can write nothing:
+  once a language has a pages memory its files have to be built outside the container first,
+  or the container's `npm start` stops at the builder.
+  That was not tried in a container.
   **It is the one script of `scripts/` that a build runs.**
   It is plain Node with no package, reads files of the repository and makes no request.
   The folder is none of the take-in's, which owns its folders whole and takes out of them what a hand-over does not give; `test/bird-side.test.mjs` holds the two apart.
