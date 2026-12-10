@@ -23,6 +23,7 @@
     "it": { "firstVisit": "offered", "machineTexts": true },
     "sr": { "firstVisit": "offered", "machineTexts": true },
     "sv": { "firstVisit": "offered", "machineTexts": true },
-    "et": { "firstVisit": "english", "machineTexts": true }
+    "et": { "firstVisit": "english", "machineTexts": true },
+    "id": { "firstVisit": "english", "machineTexts": true }
   }
 }

@@ -675,6 +675,7 @@ const NAME_CUT: { [code: string]: number[] } = {
 // at that line's right end. Such a language is named here and held to it, so that a shorter word
 // takes it out of the list.
 const RESET_UNDER: string[] = [
+  'id', // "Atur ulang"
 ]
 
 test('every language that has a name for the plates has one that is not the English name, and the names people wrote are each their own',

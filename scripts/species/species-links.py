@@ -129,6 +129,7 @@ APP_LANGUAGES = {
     'sr': 'sr',
     'sv': 'sv',
     'et': 'et',
+    'id': 'id',
 }
 
 

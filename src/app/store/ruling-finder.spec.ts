@@ -22,6 +22,7 @@ import ItJson from '../../assets/data/i18n/it.json'
 import SrJson from '../../assets/data/i18n/sr.json'
 import SvJson from '../../assets/data/i18n/sv.json'
 import EtJson from '../../assets/data/i18n/et.json'
+import IdJson from '../../assets/data/i18n/id.json'
 
 /**
  * The closest-rulings search, held to the questions in ruling-finder.fixture.json: 70 rules questions
@@ -521,6 +522,7 @@ describe('the rulings a rules question finds', () => {
             ['sr', SrJson, 284],
             ['sv', SvJson, 284],
             ['et', EtJson, 284],
+            ['id', IdJson, 284],
         ]
         languages.forEach(([language, payload, sameByName]) => describe(`(${language})`, () => {
             const site = translate(payload, language)
