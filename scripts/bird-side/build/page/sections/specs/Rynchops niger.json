@@ -363,7 +363,7 @@
     {
      "line": {
       "id": "voice1",
-      "say": "“Kak-kak-kak”: its call is like a bark.",
+      "say": "Its call is like a bark.",
       "on": [
        "wp:Description/p1/s7"
       ]
