@@ -1569,11 +1569,10 @@ describe('SearchComponent template', () => {
     })
   })
 
-  // The rulings switch and the question mark beside the language were a `div` with a click on it:
-  // the keyboard did not reach them, and a screen reader was told a number and nothing else.
-  describe('the rulings switch and the help about languages', () => {
+  // The rulings switch was a `div` with a click on it: the keyboard did not reach it, and a screen
+  // reader was told a number and nothing else.
+  describe('the rulings switch', () => {
     const rulings = () => fixture.nativeElement.querySelector('.rulings-toggle') as HTMLButtonElement
-    const help = () => fixture.nativeElement.querySelector('.language-help') as HTMLButtonElement
     const key = (target: HTMLElement, name: 'Enter' | ' ', init: KeyboardEventInit = {}) => {
       const event = new KeyboardEvent('keydown', { key: name, cancelable: true, bubbles: true, ...init })
       target.dispatchEvent(event)
@@ -1581,15 +1580,13 @@ describe('SearchComponent template', () => {
     }
     const tip = (selector: string) => fixture.debugElement.query(By.css(selector)).injector.get(MatTooltip)
 
-    it('are buttons, which the keyboard reaches and Space and Enter press', () => {
-      for (const button of [rulings(), help()]) {
-        expect(button.tagName).toBe('BUTTON')
-        expect(button.type).toBe('button')
-        expect(button.hasAttribute('tabindex')).toBe(false)
-      }
+    it('is a button, which the keyboard reaches and Space and Enter press', () => {
+      expect(rulings().tagName).toBe('BUTTON')
+      expect(rulings().type).toBe('button')
+      expect(rulings().hasAttribute('tabindex')).toBe(false)
     })
 
-    it('names the rulings switch by its count and "Official rulings", and says whether it is on', () => {
+    it('is named by its count and "Official rulings", and says whether it is on', () => {
       // The count, then the symbol, which is an icon of the icon font and kept from a screen reader,
       // then the words, which are not drawn.
       expect(rulings().firstChild.textContent.trim()).toBe('0')
@@ -1615,33 +1612,21 @@ describe('SearchComponent template', () => {
       expect(rulings().getAttribute('aria-checked')).toBe('false')
     })
 
-    it('names the help after what it opens, and opens it', () => {
-      expect(help().getAttribute('aria-label')).toBe('More about language support')
-      expect(help().querySelector('mat-icon').getAttribute('aria-hidden')).toBe('true')
-
-      help().click()
-
-      expect(TestBed.inject(MatDialog).open).toHaveBeenCalledTimes(1)
-    })
-
     // The browser clicks a button at Enter and at Space by itself, so neither is cancelled; it also
     // clicks at every repeat of an Enter that is held, and those are.
-    it('leave Enter and Space to the browser, and cancel the repeats of an Enter that is held', () => {
-      for (const button of [rulings(), help()]) {
-        expect(key(button, 'Enter').defaultPrevented).toBe(false)
-        expect(key(button, ' ').defaultPrevented).toBe(false)
-        expect(key(button, 'Enter', { repeat: true }).defaultPrevented).toBe(true)
-      }
+    it('leaves Enter and Space to the browser, and cancels the repeats of an Enter that is held', () => {
+      expect(key(rulings(), 'Enter').defaultPrevented).toBe(false)
+      expect(key(rulings(), ' ').defaultPrevented).toBe(false)
+      expect(key(rulings(), 'Enter', { repeat: true }).defaultPrevented).toBe(true)
     })
 
-    it('tell Analytics what a click on them always told it', () => {
+    it('tells Analytics what a click on it always told it', () => {
       rulings().click()
-      help().click()
 
-      expect(sendEvent.calls.allArgs().map(([name]) => name)).toEqual(['Toggle rulings', 'Show language support'])
+      expect(sendEvent.calls.allArgs().map(([name]) => name)).toEqual(['Toggle rulings'])
     })
 
-    it('say their names in the language once it has them, and that they are English until then', () => {
+    it('says its name in the language once it has it, and that it is English until then', () => {
       const says = (element: Element) => [element.getAttribute('lang'), element.getAttribute('dir')]
       const speak = (translated: { [text: string]: string }) => {
         const translatedContent = Object.fromEntries(Object.entries(translated).map(([text, Translated]) => [text, { Translated }]))
@@ -1653,13 +1638,10 @@ describe('SearchComponent template', () => {
 
       speak({})
       expect(says(rulings().querySelector('.visually-hidden'))).toEqual(['en', 'ltr'])
-      expect(says(help())).toEqual(['en', 'ltr'])
 
-      speak({ 'Official rulings': 'Offizielle Regelklärungen', 'More about language support': 'Mehr zu den Sprachen' })
+      speak({ 'Official rulings': 'Offizielle Regelklärungen' })
       expect(rulings().querySelector('.visually-hidden').textContent).toBe('Offizielle Regelklärungen')
       expect(says(rulings().querySelector('.visually-hidden'))).toEqual([null, null])
-      expect(help().getAttribute('aria-label')).toBe('Mehr zu den Sprachen')
-      expect(says(help())).toEqual([null, null])
     })
   })
 

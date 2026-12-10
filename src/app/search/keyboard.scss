@@ -1,17 +1,18 @@
-// What the keyboard needs of the search form: the two controls that became buttons, drawn as what
-// they were, and the ring that shows where the keyboard is. The component lists this file last.
+// What the keyboard needs of the search form: the rulings switch, which became a button, drawn as
+// what it was, and the ring that shows where the keyboard is. The component lists this file last.
 // It is a file of its own because search.component.scss is at the size at which the build warns
 // about a component's stylesheet.
 
-// The rulings switch and the help about languages are buttons, so that the keyboard reaches them
-// and a screen reader is told what they are, with nothing of a button's looks. What a button does
-// not take from around it by itself (its font, its line, its colour, its cursor) it is told to
-// take, so that each stands and looks as the span and the box it was.
-.rulings-toggle,
-.language-help {
+// The rulings switch is a button, so that the keyboard reaches it and a screen reader is told what
+// it is, with nothing of a button's looks. What a button does not take from around it by itself
+// (its font's weight and style, its line, its letter spacing) it is told to take, so that it
+// stands and looks as the box it was.
+.rulings-toggle {
     appearance: none;
+    margin: 0;
     padding: 0;
     border: 0;
+    border-radius: 4px;
     background: none;
     font-weight: inherit;
     font-style: inherit;
@@ -19,29 +20,11 @@
     letter-spacing: inherit;
 }
 
-.rulings-toggle {
-    margin: 0;
-    border-radius: 4px;
-}
-
-.language-help {
-    border-radius: 50%;
-    font-family: inherit;
-    font-size: inherit;
-    color: inherit;
-    cursor: inherit;
-}
-
 // Up to 460px every button of the form's last column stands 4px lower (search.component.scss),
-// which was written for Reset. These two stand where they stood: the switch with no margin, and
-// the help on the flag's line, by the measure the stylesheet beside this one has for it.
+// which was written for Reset. The switch stands where it stood, with no margin.
 @media screen and (max-width: 460px) {
     .flex-column:last-child .rulings-toggle {
         margin-top: 0;
-    }
-
-    .flex-column:last-child .language-help {
-        margin-top: calc(2.59375em - 12px);
     }
 }
 
@@ -55,7 +38,6 @@ $ring: #555555;
 
 span[role="button"]:focus-visible,
 .rulings-toggle:focus-visible,
-.language-help:focus-visible,
 .row-clear button:focus-visible,
 button[mat-raised-button]:focus-visible,
 button[mat-icon-button]:focus-visible,

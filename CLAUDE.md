@@ -174,8 +174,7 @@ and its name and its line saying when they are English.
 to cover the toggle's keyboard handling and the rows of filter buttons,
 with the names of their buttons in a stand-in German (the language's where it has them, English that says so where not),
 and `src/app/store/filter-choice.spec.ts` holds what a click in such a row does (see "The rows of filter buttons").
-It holds the rulings switch and the question mark beside the language to being buttons with a name,
-the switch to saying whether it is on,
+It holds the rulings switch to being a button with a name and to saying whether it is on,
 a food to the line that describes each of its three states,
 and the form to telling a press on a food or on a habitat's count,
 once,
@@ -6030,21 +6029,21 @@ the lists a newcomer's clicks give;
 
 ### Every control of the panel takes the keyboard
 
-The search bar and the open panel hold 49 controls before anything is filtered:
+The search bar and the open panel hold 48 controls before anything is filtered:
 the panel's header,
 the two text fields,
 the six counts of the list,
+the language picker's button,
 the 27 buttons of the rows,
 the eight handles of the sliders,
 the rulings switch,
-the question mark beside the language,
-the two lists and Reset.
+the list of expansions and Reset.
 The Fan Art Pack's switch is one more, between the promo packs and Reset, while the site has that filter (see "The Fan Art Pack").
 Tab reaches each of them, in the order of the screen, and each shows where the keyboard is.
-Eight were elements with a click on them until 8 December 2026: the six counts (`StatsComponent`), the rulings switch and the question mark.
+Seven were elements with a click on them until 8 December 2026: the six counts (`StatsComponent`) and the rulings switch.
 Tab passed them by, and a screen reader was told a number and nothing else.
 
-- **Those eight are `<button type="button">`.**
+- **Those seven are `<button type="button">`.**
   A browser gives a button the keyboard, clicks it at Enter and at Space and says that it is a button, so none of them has a `tabindex`, a `role="button"` or a handler that clicks.
   The one handler for a key is `enterOnce()` in [src/app/search/three-states.ts](src/app/search/three-states.ts):
   a browser clicks a button again at every repeat of an Enter that is held,
@@ -6058,7 +6057,7 @@ Tab passed them by, and a screen reader was told a number and nothing else.
   1000 and 390px wide.
 - **Names.**
   A count is named by what it holds, its number and its picture's `alt`: "707 birds", "403 forest birds".
-  The rulings switch is its count and "Official rulings", in a span that is not drawn, and the question mark is "More about language support".
+  The rulings switch is its count and "Official rulings", in a span that is not drawn.
   The cross of a chosen bonus card's chip is "Remove"; it was "cancel", the name of its icon.
   Every one of those words is a row the sheets had.
 - **States.**
@@ -6112,11 +6111,12 @@ Tab passed them by, and a screen reader was told a number and nothing else.
   A text field and a list keep the line Material draws under them, 8 to 1 on the panel.
   The counts' ring is in `stats.component.scss`.
   **Up to 460px a rule of `search.component.scss` sets `margin-top` on every `button` of the right-hand column.**
-  It was written for Reset and reaches the rulings switch and the question mark now that they are buttons; `keyboard.scss` puts both back where they stood.
+  It was written for Reset and reaches the rulings switch now that it is a button; `keyboard.scss` puts it back where it stood.
   The rules are in a file of their own because `search.component.scss` is at the size at which the build warns.
 - **In an open list the option the keyboard is on has the ring too, and only while the keyboard works the list.**
   Material shows that option by a shade of its ground, 1.27 to 1 beside the options around it, whether a key or a pointer opened the list.
-  The two lists' rule asks whether the list's field shows the keyboard (`mat-select:focus-visible`), which it does not after a press with a pointer.
+  The rule for a list of the form (Expansions, and "Bird display" while the form shows it) asks whether the list's field shows the keyboard (`mat-select:focus-visible`),
+  which it does not after a press with a pointer.
   The bonus cards field is a text field, and a text field shows the keyboard however it was reached.
   So the form says on that field whether the keyboard works it (the class `by-keys`, `bonusByKeys` in `search.component.ts`):
   when a key brought the focus to it and from the first key pressed in it,
@@ -6151,12 +6151,16 @@ Tab passed them by, and a screen reader was told a number and nothing else.
   Space clicks when it is let go and is left alone, and the Enter after the one that was let go is a press of its own, which chooses the marked card as it does when Tab came to the field.
 - **A press on a count in the header is the count's.**
   The click stops at the count and the key stops at the header's title (see "The search field sits inside the filter panel's header"), so neither opens or closes the panel as well.
-- **Below 600px the counts stand in the panel, and from 600px in its header** (`canFitStats`), and they are made anew when a window crosses that width.
+- **Below 640px the counts stand in the panel, and from 640px in the search row** (`STATS_IN_THE_ROW`, `canFitStats`), and they are made anew when a window crosses that width.
+  In the row they come before the language picker's button and in the panel after it, so Tab reaches them before the button in a wide window and after it in a narrow one.
   The keyboard's place on a count is lost then, as it is on any element that leaves the page.
   A picture of the whole page makes the headless browser of the tests report a window of 1 by 1 for a moment,
   which is such a crossing:
   a test that takes one loses its counts,
   so `e2e/filters-keyboard.spec.ts` takes pictures of the window only.
+- **The language picker's button is a stop of the walk, and the picker's own in everything else** (see "The language picker").
+  It shows the keyboard by a ring of its own, 2px of the picker's ink.
+  `controls()` holds it to its place in the order of the screen, to its role and name and to showing the keyboard; what it opens is held by the picker's tests.
 - **A control added to the panel** is a real button or input where the markup allows,
   is named by a row of the sheets,
   says its state,

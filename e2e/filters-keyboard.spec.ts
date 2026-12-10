@@ -1,17 +1,21 @@
 import { Locator, Page } from '@playwright/test'
 import { PNG } from 'pngjs'
-import { test, expect, tiles, pressesMissed } from './fixtures'
+import { test, expect, tiles, pressesMissed, languageButton } from './fixtures'
 import { contrast } from './contrast'
 import { QUESTION } from './count-lines'
 import { THREE_STATES } from '../src/app/search/three-states'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
 
-// The search bar and the filter panel with the keyboard alone. Eight controls of the panel were
-// elements with a click on them: the six counts of the list, the rulings switch and the question
-// mark beside the language. Tab passed them by, and a screen reader was told a number. These tests
-// walk the panel as a visitor without a mouse does: Tab to every control, in the order of the
-// screen; Space and Enter on it; and the list's counts read before and after. Each walk is made
-// twice, on a first visit, with the cookie question unanswered, and with the question answered.
+// The search bar and the filter panel with the keyboard alone. Seven controls of the panel were
+// elements with a click on them: the six counts of the list and the rulings switch. Tab passed
+// them by, and a screen reader was told a number. These tests walk the panel as a visitor without
+// a mouse does: Tab to every control, in the order of the screen; Space and Enter on it; and the
+// list's counts read before and after. Each walk is made twice, on a first visit, with the cookie
+// question unanswered, and with the question answered.
+//
+// The language picker's button stands in the search row and is a stop of the walk: these tests
+// hold it to its place among the others and to showing the keyboard, and nothing else of it
+// (e2e/language-picker.spec.ts is the picker's own).
 //
 // A control of three states (a food, a habitat's count) is held to saying its state and what the
 // next press does, and to telling a press when it happens.
@@ -43,7 +47,6 @@ const count = (page: Page, of: string) => page.getByRole('button', { name: new R
 const rulings = (page: Page) => page.getByRole('switch', { name: /^\d+ Official rulings$/ })
 /** The Fan Art Pack's switch, which the panel has only while the site has that filter. */
 const fanArt = (page: Page) => page.getByRole('button', { name: /^Fan Art Pack \d+$/ })
-const help = (page: Page) => button(page, 'More about language support')
 const slider = (page: Page, name: string) => page.getByRole('slider', { name, exact: true })
 const select = (page: Page, name: string) => page.getByRole('combobox', { name, exact: true })
 const searchField = (page: Page) => page.getByRole('textbox', { name: 'Search birds and bonus cards' })
@@ -58,29 +61,36 @@ type State = [attribute: string, values: RegExp] | null
 const PRESSED: State = ['aria-pressed', /^(true|false)$/]
 const OPEN: State = ['aria-expanded', /^(true|false)$/]
 
+type Control = { name: string, at: Locator, state: State, field?: boolean }
+
 /**
  * Every control of the search bar and of the open panel, in the order of the screen, with the way it
  * says its state. The Fan Art Pack's switch is one of them while the site has that filter
  * (src/app/store/fan-art-filter.ts), and no test here names how many controls there are: a build
  * with the flag set is held to its own panel by the same tests.
+ *
+ * The six counts stand in the search row where the window has room for them, before the language's
+ * button, and in the open panel where it has not, after it: the page is asked which.
  */
-const controls = (page: Page): { name: string, at: Locator, state: State, field?: boolean }[] => [
-  { name: 'the panel\'s header', at: header(page), state: OPEN },
-  { name: 'the search field', at: searchField(page), state: null, field: true },
-  ...KINDS.map(of => ({ name: `the count of ${of}`, at: count(page, of), state: PRESSED })),
-  ...HABITATS.map(of => ({ name: `the count of ${of}`, at: count(page, of), state: PRESSED })),
-  { name: 'the bonus cards field', at: bonusField(page), state: OPEN, field: true },
-  ...[...POWERS, ...FOODS, ...NESTS].map(name => ({ name, at: button(page, name), state: PRESSED })),
-  ...SLIDERS.map(name => ({ name, at: slider(page, name), state: ['aria-valuenow', /^\d+$/] as State })),
-  { name: 'the rulings switch', at: rulings(page), state: ['aria-checked', /^(true|false)$/] },
-  ...BEAKS.map(name => ({ name, at: button(page, name), state: PRESSED })),
-  { name: 'the help about languages', at: help(page), state: null },
-  { name: 'the language', at: select(page, 'Language'), state: OPEN, field: true },
-  { name: 'the expansions', at: select(page, 'Expansions'), state: OPEN, field: true },
-  ...PACKS.map(name => ({ name, at: button(page, name), state: PRESSED })),
-  ...(FAN_ART_FILTER ? [{ name: 'the Fan Art Pack switch', at: fanArt(page), state: PRESSED }] : []),
-  { name: 'Reset', at: reset(page), state: null },
-]
+async function controls(page: Page): Promise<Control[]> {
+  const sixCounts: Control[] = [...KINDS, ...HABITATS].map(of => ({ name: `the count of ${of}`, at: count(page, of), state: PRESSED }))
+  const language: Control = { name: 'the language\'s button', at: languageButton(page), state: OPEN }
+  const inTheRow = await page.locator('mat-panel-title app-stats').count() > 0
+  return [
+    { name: 'the panel\'s header', at: header(page), state: OPEN },
+    { name: 'the search field', at: searchField(page), state: null, field: true },
+    ...(inTheRow ? [...sixCounts, language] : [language, ...sixCounts]),
+    { name: 'the bonus cards field', at: bonusField(page), state: OPEN, field: true },
+    ...[...POWERS, ...FOODS, ...NESTS].map(name => ({ name, at: button(page, name), state: PRESSED })),
+    ...SLIDERS.map(name => ({ name, at: slider(page, name), state: ['aria-valuenow', /^\d+$/] as State })),
+    { name: 'the rulings switch', at: rulings(page), state: ['aria-checked', /^(true|false)$/] },
+    ...BEAKS.map(name => ({ name, at: button(page, name), state: PRESSED })),
+    { name: 'the expansions', at: select(page, 'Expansions'), state: OPEN, field: true },
+    ...PACKS.map(name => ({ name, at: button(page, name), state: PRESSED })),
+    ...(FAN_ART_FILTER ? [{ name: 'the Fan Art Pack switch', at: fanArt(page), state: PRESSED }] : []),
+    { name: 'Reset', at: reset(page), state: null },
+  ]
+}
 
 /** The page as a visit opens it, with the question answered beforehand or not. Nothing is pressed yet. */
 async function visit(page: Page, baseURL: string, answered: boolean, at = './') {
@@ -137,7 +147,7 @@ for (const { name, answered } of VISITS) {
         await visit(page, baseURL, answered)
         await openWithKeys(page)
 
-        const all = controls(page)
+        const all = await controls(page)
         await expect(all[0].at).toBeFocused()
         for (const [index, { name: what, at, state }] of all.entries()) {
           if (index) await page.keyboard.press('Tab')
@@ -310,7 +320,7 @@ for (const { name, answered } of VISITS) {
       }
     })
 
-    test('Space and Enter each switch the rulings on and off, and open the help about languages', async ({ page, baseURL }) => {
+    test('Space and Enter each switch the rulings on and off', async ({ page, baseURL }) => {
       await visit(page, baseURL, answered)
       await openWithKeys(page)
 
@@ -329,18 +339,9 @@ for (const { name, answered } of VISITS) {
         await expect(page.locator('app-ruling-card')).toHaveCount(0)
         await expect(rulings(page)).toBeFocused()
       }
-
-      await tabTo(page, help(page))
-      for (const key of ['Space', 'Enter']) {
-        await page.keyboard.press(key)
-        await expect(page.getByRole('dialog'), `the note after ${key}`).toBeVisible()
-        await page.keyboard.press('Escape')
-        await expect(page.getByRole('dialog')).toHaveCount(0)
-        await expect(help(page), 'the keyboard is back on the question mark').toBeFocused()
-      }
     })
 
-    test('a key that is held presses a count, the rulings switch and the help once', async ({ page, baseURL }) => {
+    test('a key that is held presses a count and the rulings switch once', async ({ page, baseURL }) => {
       await visit(page, baseURL, answered)
       await openWithKeys(page)
       // A browser sends a key that is held again and again, and clicks a button at every Enter it is
@@ -364,41 +365,23 @@ for (const { name, answered } of VISITS) {
       await tabTo(page, rulings(page))
       await hold('Enter')
       await expect(rulings(page)).toHaveAttribute('aria-checked', 'true')
-
-      await tabTo(page, help(page))
-      await hold('Enter')
-      await expect(page.getByRole('dialog')).toHaveCount(1)
     })
 
-    test('the keyboard opens the two lists, and picks a language and an expansion in them', async ({ page, baseURL }) => {
+    test('the keyboard opens the list of expansions, and switches a set off and on in it', async ({ page, baseURL }) => {
       await visit(page, baseURL, answered)
       await openWithKeys(page)
-
-      const language = select(page, 'Language')
-      await tabTo(page, language)
-      await page.keyboard.press('Enter')
-      await expect(language).toHaveAttribute('aria-expanded', 'true')
-      await expect(page.getByRole('option', { name: 'English', exact: true })).toHaveAttribute('aria-selected', 'true')
-      // The option the keyboard is on has the ring, and it goes with the keyboard.
-      await expect.poll(() => ringedOptions(page), 'the option the list opens on').toEqual(['English'])
-      await page.keyboard.press('ArrowDown')
-      await expect.poll(() => ringedOptions(page), 'one arrow further').toEqual(['Español'])
-      await page.keyboard.press('Enter')
-      await expect(language).toHaveAttribute('aria-expanded', 'false')
-      await expect(page.locator('html')).toHaveAttribute('lang', 'es')
-      await expect(language, 'the keyboard is still on the field').toBeFocused()
-      await page.keyboard.press('Space')
-      await expect(language).toHaveAttribute('aria-expanded', 'true')
-      await page.keyboard.press('ArrowUp')
-      await page.keyboard.press('Enter')
-      await expect(page.locator('html')).toHaveAttribute('lang', 'en')
 
       const expansions = select(page, 'Expansions')
       await tabTo(page, expansions)
       const everything = await counts(page)
       await page.keyboard.press('Space')
       await expect(expansions).toHaveAttribute('aria-expanded', 'true')
+      // The option the keyboard is on has the ring, and it goes with the keyboard.
       await expect.poll(() => ringedOptions(page), 'the set the list opens on').toEqual(['Base game'])
+      await page.keyboard.press('ArrowDown')
+      await expect.poll(() => ringedOptions(page), 'one arrow further').toEqual(['European expansion'])
+      await page.keyboard.press('ArrowUp')
+      await expect.poll(() => ringedOptions(page), 'and back').toEqual(['Base game'])
       // The list opens on its first set, which is switched on: Space switches it off, and Enter on again.
       await page.keyboard.press('Space')
       await expect.poll(() => counts(page), 'the list without the first set').not.toEqual(everything)
@@ -577,7 +560,7 @@ for (const { name, answered } of VISITS) {
     // text field and a list keep the line Material draws under them, which is as wide as the field.
     // Two tests, so that neither is long: the header to the foods, and the nests to Reset, which is
     // the last control however many the panel has.
-    for (const [part, from, to] of [['from the header to the foods', 0, 22], ['from the nests to Reset', 22, undefined]] as const) {
+    for (const [part, from, to] of [['from the header to the foods', 0, 23], ['from the nests to Reset', 23, undefined]] as const) {
       test(`every control ${part} shows where the keyboard is, by a ring or a line that is 3 to 1 against what was there`,
         async ({ page, baseURL }) => {
           await visit(page, baseURL, answered)
@@ -585,8 +568,8 @@ for (const { name, answered } of VISITS) {
           // A tooltip comes up beside a control that the keyboard is on, and is not what is measured.
           await page.addStyleTag({ content: 'mat-tooltip-component { visibility: hidden !important }' })
 
-          const all = controls(page)
-          expect(all[22].name, 'the two tests are about every control between them: the second begins at the nests').toBe(NESTS[0])
+          const all = await controls(page)
+          expect(all[23].name, 'the two tests are about every control between them: the second begins at the nests').toBe(NESTS[0])
           expect(all[all.length - 1].name, 'and ends at the last control').toBe('Reset')
           await tabTo(page, all[from].at)
           for (const [index, { name: what, at, field }] of all.slice(from, to).entries()) {
@@ -605,7 +588,7 @@ for (const { name, answered } of VISITS) {
         })
     }
 
-    test('a press with the pointer leaves no ring on the counts, the rulings switch and the help', async ({ page, baseURL }) => {
+    test('a press with the pointer leaves no ring on the counts and the rulings switch', async ({ page, baseURL }) => {
       await visit(page, baseURL, answered)
       await openWithKeys(page)
       // Put down by the keyboard above; a pointer takes it from here.
@@ -619,26 +602,21 @@ for (const { name, answered } of VISITS) {
       await rulings(page).click()
       await expect(rulings(page)).toHaveAttribute('aria-checked', 'true')
       expect(await ringed(rulings(page)), 'the rulings switch').toBe(false)
-      await help(page).click()
-      await expect(page.getByRole('dialog')).toBeVisible()
-      await page.keyboard.press('Escape')
-      await expect(page.getByRole('dialog')).toHaveCount(0)
     })
 
     test('a list that a pointer opened shows what it always showed: no ring on an option', async ({ page, baseURL }) => {
       await visit(page, baseURL, answered)
       await openWithKeys(page)
 
-      for (const name of ['Language', 'Expansions']) {
-        await select(page, name).click()
-        await expect(select(page, name)).toHaveAttribute('aria-expanded', 'true')
-        // The list still opens on an option, in Material's shade: that is not the keyboard's place.
-        await expect(page.locator('mat-option.mat-mdc-option-active'), name).toHaveCount(1)
-        expect(await ringedOptions(page), name).toEqual([])
-        // Put away by the pointer as well: a press beside the list, which the layer behind an open list takes.
-        await page.mouse.click(2, 2)
-        await expect(select(page, name)).toHaveAttribute('aria-expanded', 'false')
-      }
+      const expansions = select(page, 'Expansions')
+      await expansions.click()
+      await expect(expansions).toHaveAttribute('aria-expanded', 'true')
+      // The list still opens on an option, in Material's shade: that is not the keyboard's place.
+      await expect(page.locator('mat-option.mat-mdc-option-active')).toHaveCount(1)
+      expect(await ringedOptions(page), 'the expansions, opened by a press').toEqual([])
+      // Put away by the pointer as well: a press beside the list, which the layer behind an open list takes.
+      await page.mouse.click(2, 2)
+      await expect(expansions).toHaveAttribute('aria-expanded', 'false')
 
       // A press on the field, where a visitor presses it: on a narrow screen that is on its label, which lies over its middle.
       await page.locator('mat-form-field.long-field').click()
@@ -727,8 +705,8 @@ async function ringOf(page: Page, target: Locator) {
 // The buttons that were no buttons take a tap at their middle and just inside either end, with the
 // question still unanswered: at the two usual sizes and at a width between, where the question stands
 // beside the panel's column.
-test.describe('on a first visit, the counts, the rulings switch and the help about languages take their own presses', () => {
-  const BUTTONS = '.stats-entry, .rulings-toggle, .language-help'
+test.describe('on a first visit, the counts and the rulings switch take their own presses', () => {
+  const BUTTONS = '.stats-entry, .rulings-toggle'
 
   async function everyButtonIsHit(page: Page) {
     await page.goto('./')
@@ -743,7 +721,7 @@ test.describe('on a first visit, the counts, the rulings switch and the help abo
     await expect.poll(() => page.locator('.mat-expansion-panel-content-wrapper, .mat-expansion-panel-content')
       .evaluateAll(els => els.reduce((n, el) => n + el.getAnimations().length, 0))).toBe(0)
 
-    expect(await pressesMissed(page, BUTTONS), 'with the panel open').toEqual({ tried: 24, missed: [] })
+    expect(await pressesMissed(page, BUTTONS), 'with the panel open').toEqual({ tried: 21, missed: [] })
     await expect(question(page)).toHaveCount(1)
   }
 

@@ -531,8 +531,8 @@ export class SearchComponent implements OnInit {
     return stateLine(state)
   }
 
-  // The rulings switch and the help about languages are real buttons, which Enter and Space press
-  // by themselves; a held Enter is one press, as on the buttons of the rows.
+  // The rulings switch is a real button, which Enter and Space press by themselves; a held Enter
+  // is one press, as on the buttons of the rows.
   once(event: Event) {
     enterOnce(event)
   }

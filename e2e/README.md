@@ -969,9 +969,10 @@ One test goes from the panel's header to Reset by Tab and holds every control (`
 to being found by its role and its name,
 to showing where the keyboard is and to saying its state where it has one.
 The list reads the flag of the Fan Art Pack filter and has that switch while the build draws it, and no test names how many controls there are.
+The language picker's button is one of the stops: the counts stand before it where they are in the search row and after it where they are in the panel, and the list asks the page which.
+Nothing else of the picker is held here; [language-picker.spec.ts](language-picker.spec.ts) is its own.
 The others press:
-Space and Enter on the counts of the three kinds of card,
-on the rulings switch and on the question mark beside the language;
+Space and Enter on the counts of the three kinds of card and on the rulings switch;
 a habitat's count and a food through their three states,
 each held to its name,
 to "pressed",
@@ -980,8 +981,9 @@ every button of the power colours,
 the nests,
 the beaks and the promo packs;
 the arrow keys on every handle of the sliders;
-the two lists,
-opened and picked in;
+the list of expansions,
+opened,
+with a set switched off and on in it;
 a search typed and cleared,
 with the keyboard in the search box after its cross;
 a bonus card chosen and taken away by the cross of its chip,
@@ -1000,7 +1002,7 @@ and the next Enter chooses the marked card;
 the way back of every row and Reset.
 Each press reads the list's counts, the six of the bar and the rulings switch's: they have to be other counts after the first press and the counts of before after the last.
 Space goes first on one control and Enter on the next, so each key makes each step somewhere.
-A key that is held presses a count, the switch and the question mark once.
+A key that is held presses a count and the switch once.
 **The ring is read from the pixels**:
 a picture of the control with the keyboard on it and one without,
 and the pixels that differ between the two by 3 to 1 or more,
@@ -1012,15 +1014,16 @@ The measure is two tests, from the header to the foods and from the nests to Res
 A press with the pointer on a count or on the rulings switch must leave no ring.
 **In an open list the option the keyboard is on has the ring**,
 which `ringedOptions()` reads from the option's own style:
-the two lists opened by Enter and by Space,
-one arrow further,
+the list of expansions opened by Space,
+one arrow further and back,
 and the suggestions of the bonus cards field when the keyboard comes to it and after typing.
 A list that a pointer opened must show no ring on any option, the suggestions too, until a key is pressed in their field.
 **No picture in this file is of the whole page**:
 such a picture makes the headless browser report a window of 1 by 1 for a moment,
 the form then moves the counts out of the header and back,
 and the counts are other elements than the ones a test holds.
-The last group is the first visit of the eight buttons that were no buttons:
+The last group is the first visit of the seven buttons that were no buttons,
+the six counts and the rulings switch:
 at the two usual sizes and at 1000px wide,
 with the question unanswered,
 each takes a press at its middle and just inside either end,
