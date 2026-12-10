@@ -25,7 +25,7 @@ npm test               # specs in watch mode
 npm run lint           # eslint (angular-eslint); clean, and blocking in CI — keep it that way
 npm run docs:lines     # put CLAUDE.md and e2e/README.md back into one sentence a line (see "Conventions")
 npm run i18n           # read the translators' workbooks into the translation memory and build the language files from it (see "The translation memory, and the files built from it")
-node scripts/images/pwa-icons.mjs   # makes the installed app's icons from the logo file; `--check` writes nothing (see "The icons of the installed app")
+node scripts/images/pwa-icons.mjs   # makes every file of the site's logo, the installed app's icons and the tab's icon, from its drawing; `--check` writes nothing (see "The site's logo")
 npm run preview        # build + serve an exact production replica (see below)
 npm run build-pages    # production build into dist/wingsearch, plus the card pages and their preview pictures (what CI deploys)
 npm run test:pages     # node --test over that build: card pages, preview pictures, sitemap.xml, robots.txt, the fonts' licence texts (build first)
@@ -138,6 +138,22 @@ and the part's rule on every bird and hummingbird card of the site:
 nothing in the part under no picture,
 and on a bird without a picture the sentence that it has no fan art,
 followed by the link (`src/app/fan-art/part-rule.ts` is the rule as a function of the part as it is drawn, and the spec plants a fault of each kind to see that the rule finds it).
+`src/app/bird-page-forms/bird-page-forms.spec.ts` holds the two places of a bird's page that lead to an issue form (see "A bird's page proposed by players"):
+the address of each form for every card,
+with the card's English name and its id and nothing of the visitor;
+the block of a card without the part "The bird" and the line after the part of a bird that has it,
+what each says,
+how its link opens and what each text says of its language in a stand-in German that has some of the rows;
+a card's page with the frame of the part drawn for real,
+where the block stands after what the card says and before the fan art,
+on a hummingbird's page too,
+the line stands after the part's markup inside the part's element,
+an open page goes on from a bird with the part to one without it and back,
+a part that is refused leaves neither,
+and a bird with a map of sightings and no part has the block;
+and a bonus card's dialog,
+which has neither.
+Its specs of a card's page go by a list of their own of the birds that have the part, with one bird in it, so none of them changes when a bird gets its page.
 `src/app/bird-card/pack-beak/pack-beak.component.spec.ts` holds the line about the beak of a bird's Fan Art Pack card to the birds whose pack card faces another way, and to its words and symbols.
 `bird-card-detail.component.spec.ts` also renders the page of a bird's card (its parts and their order, what is left out, the fold, the click beside the sheet, the plate's place),
 `src/app/bird-card/card-tiles/card-tiles.component.spec.ts` holds the tiles under that fold and the power in words as their last row,
@@ -245,8 +261,12 @@ and a browser the site shows English to.
 `src/app/language-picker/language-picker.component.spec.ts` holds the language picker (see "The language picker"):
 where its panel stands for a button anywhere in a window of any size,
 the button's two names,
+the flag of the language in use on the button,
 the rows and their marks,
-that it draws no flag and holds no address,
+the flag that begins every row,
+by the language's code,
+with an empty `alt` and its box before the picture is there,
+that it holds no address,
 the search field,
 the arrow keys and Escape,
 what a pick hands on,
@@ -430,26 +450,53 @@ nothing in it is drawn by nothing,
 and no group the worker fetches by itself reaches a bird picture,
 a link-preview picture,
 a card's page or the card data (see "What the service worker keeps for a visit without a connection").
-`test/pwa-icons.test.mjs` holds the icons of the installed app (see "The icons of the installed app"):
+`test/pwa-icons.test.mjs` holds the site's logo in every place it stands,
+the icons of the installed app and the tab's icon (see "The site's logo" and "The icons of the installed app"):
 every icon the manifest names and the page's `apple-touch-icon` is an opaque PNG of the size its entry says,
 on the manifest's `background_color`,
-with a logo that stands out from that ground,
+with a drawing that stands out from that ground,
 and a maskable one has nothing but the ground outside the safe zone;
 the manifest has an icon of 192 and of 512 px for `any` and for `maskable`,
 one purpose an entry;
 the page has one `apple-touch-icon` link,
 written so that `<base href>` puts it under the site's own folder,
 and its `theme-color` is the manifest's `theme_color`;
+the page names the tab's icon once,
+as `favicon.ico`,
+which holds three opaque pictures of 16,
+32 and 48 px;
+the manifest's `background_color` is the ground of the drawing;
 every named file is one the build copies,
 no PNG of the folder that the build copies is named by nothing,
-and each file is,
+each file is,
 byte for byte,
-what `scripts/images/pwa-icons.mjs` makes,
-which gives the same bytes twice and writes nothing but the ground beside the logo's picture.
-It tries the check on copies with one fault each (a transparent pixel,
-the logo as it was,
+what `scripts/images/pwa-icons.mjs` makes of `scripts/images/logo.svg`,
+which gives the same bytes twice;
+the drawing is the one that was chosen,
+by its SHA-256,
+and lies outside `src`,
+where no file has its bytes under any name;
+it is a plain drawing by the test's own reading of its text:
+rects,
+circles and paths in flat colours,
+with no picture,
+script,
+text,
+style,
+font or address;
+each picture has the drawing's colours at its places (the bird's body,
+eye,
+beak,
+wing and tail,
+the search field,
+its rim,
+the word typed into it and the magnifying glass) and nothing but the ground beside the drawing;
+and no PNG or `.ico` under `src` or beside the script is a file of the logo the site had before (`scripts/images/logo-before.json` has their SHA-256).
+It tries the check on copies with one fault each (a transparent pixel in an icon and in the tab's icon,
+an icon and a tab's icon on no ground,
 a dark pixel past the safe zone,
-a ground as dark as the logo,
+a ground as dark as the drawing's lines,
+a ground that is not the drawing's,
 a missing purpose,
 a missing size,
 two purposes on one entry,
@@ -459,7 +506,33 @@ no link,
 two links,
 a link with a slash before it,
 a file that was encoded again,
-a file left in the folder) and fails on a fault that is not found.
+a file left in the folder,
+the tab's icon under another address,
+named twice or not at all,
+with two pictures and with one byte changed,
+an icon and a tab's icon that the same script made of a drawing with one colour a shade off,
+a changed drawing with the script not run,
+a file of the logo before back under `src`,
+one of its icons named again,
+and a copy of the drawing under `src`) and fails on a fault that is not found.
+It holds its search for such a copy to a folder it makes, with the drawing under its own name and under another, some folders down, and with two files that are nearly the drawing.
+It plants in the drawing,
+one at a time,
+a picture,
+a script,
+a handler,
+text,
+a style sheet with a font,
+a font,
+a style,
+a link,
+a `<use>`,
+a `<foreignObject>`,
+a paint from elsewhere,
+a named colour,
+an entity,
+an instruction and a second namespace,
+and holds its own reading and the script's reader to refusing each.
 `test/i18n-files.test.mjs` holds the three copies of a language's texts to each other (see "The translation memory, and the files built from it"):
 the cells of every workbook to the lines of its memory,
 by reading each workbook again with the importer,
@@ -504,7 +577,8 @@ the two old codes to staying readable,
 every language to saying whether it has shipped,
 a language that would be offered to having its sentence,
 today's state by name (English alone has shipped),
-and that no file of the site names a flag and no build ships one.
+and that every language has its flag,
+which the picker names by the language's code and every build ships.
 `test/translation-form.test.mjs` holds the form for a better translation to the address the site opens it with (see "The form for a better translation"):
 the form's fields,
 their kinds,
@@ -645,6 +719,37 @@ and the sentence that there is no fan art wherever there is no picture;
 every string of the part is a row of every language file;
 the pages written at build time have the app's link and say the part in the app's words;
 and the line about the beak of the Fan Art Pack's card is said there in the app's words too.
+`test/bird-page-forms.test.mjs` holds the two forms a bird's page links to,
+and the links,
+to the files beside the app (see "A bird's page proposed by players"):
+the proposing form to a box for each of the ten parts of a page,
+in the format's order,
+with the format's ids and under the format's names,
+which the test reads from the build of the pages;
+the correcting form's list to the same ten and after them the sources,
+the map and the picture;
+both forms to what GitHub documents of issue forms,
+to the label `bird page`,
+and every form but the "Bird art" form to not carrying the label `bird art`;
+both to saying what can be used,
+and of the Cornell Lab's sites in the words of the pages' rules,
+what happens next and no more,
+to asking for the source of every fact with its kind,
+for the licence of a source of another kind and for what the credit of an old plate needs,
+and to three statements that each have to be ticked;
+each link to naming the bird and the card and nothing else,
+for every card,
+to opening a form the repository has under the title that form has and to filling in two of its fields;
+each link to a tab of its own,
+with nothing handed to Analytics;
+the page's template to the block's place and to handing the line to the frame of the part;
+every string of the two places to being a row of every language file;
+the pages written at build time to the app's link and words for every card without the part and to nothing for any other;
+CONTRIBUTING.md and the forms to linking each other;
+CONTRIBUTING.md to giving no share and no count of the birds that have the part,
+and to saying that some birds have it and some have none only while the data says so;
+the guides to naming only files the repository has where they speak of the forms;
+and this guide to saying which kind of source the forms take that the pages' rules do not know.
 `test/plate-boxes.test.mjs` holds the two files a card's page frames its plate with to the pictures (see "The page frames the bird" under "The historical plates"):
 it reads every picture of the pack again,
 from the file's own bytes,
@@ -732,6 +837,9 @@ the cutter asks no server for anything and mirrors nothing,
 a script that the folder's README starts by its path has its `#!` line and its executable bit,
 the numbers the folder's README and this file give for the pack are the records',
 what the two say of the Emu's page is what the held list quotes of it,
+no text says that nothing else of the site is under a ShareAlike licence,
+which the words of Wikipedia on the birds' pages are,
+and the three texts that speak of it say that nothing else changes licence,
 and the feature's strings are in every language file.
 It also runs `scripts/plates/import-plates.py`,
 which is the rule:
@@ -748,6 +856,29 @@ a licence that is not listed,
 a ported one,
 and a page whose statement of a licence is unclear or names two among them,
 on a licensed plate whose page is changed into one that offers several versions of the licence with one tag,
+which is taken under 4.0 where that is among them and under the newest of them otherwise,
+on a made-up record of every listed licence,
+beside a ground and alone,
+whose credit has to name the licence its picture is offered under exactly where the licence is a ShareAlike one,
+on three plates at once whose files of a ShareAlike licence have to be the rows of the list beside the pictures and no other file,
+with `--check` failing on a list that lacks one or has one too many,
+on a made-up person's own picture under CC BY-SA 3.0 whose page also offers the GNU Free Documentation License,
+with its title and its copyright notice,
+refused with another offered licence than the rule gives,
+without the line on the freer pictures that were looked at,
+with an author that its page's author field does not name and with a public-domain statement or another source beside it,
+on a picture and a scan whose page names the holder only as an account,
+and on the Black Vulture's record written that way,
+which is refused for its public-domain mark and for the library its page names,
+on an edited picture under a licence,
+which passes with what was done in its credit and is refused with a change of colour or an upscaled larger picture,
+on a made-up person's own picture under CC BY 4.0 and on one under CC0,
+which passes on its maker's word and is refused beside a licence or without the page's words for CC0,
+on four made-up licensed records whose page states CC0 beside the licence,
+in each way a page writes CC0,
+which are refused,
+on a licensed picture whose painted scene was left out,
+which passes with the scene in the list of files' words for what was changed,
 on a plate that is held back by one line and brought back by taking the line out,
 on a plate whose painted scene was left out whose record does not say so and on a record that says so of a plate that is none,
 on two made-up plates from a book at the Internet Archive with a picture made by the test,
@@ -759,6 +890,7 @@ a plate's record that says the source states no rights passes while the fetched 
 and is refused when a copyright notice stands in the words of any of its fields,
 until the plate's record quotes it.
 It runs it again with a made-up file page of Wikimedia Commons: a record that says nothing of a second version of its file is refused when the page's file history lists two.
+And with the made-up page of a picture whose licence stands in the words "I, the copyright holder of this work": a record with a licence that does not quote those words is refused.
 With `PLATES_FETCHED=<folder>` it runs `check-fetched.py` on a folder that holds the fetched files and,
 where numpy,
 pillow and scipy are installed in the versions the cutter pins,
@@ -771,13 +903,21 @@ a painted wash and a named rectangle are left out,
 a pale part of the bird that is named is kept,
 no kept pixel differs from the drawn one,
 and the same settings give the same bytes twice.
+`tools/card-pages/share-alike.test.mjs`,
+part of `npm run test:pages`,
+holds the build to serving the list of the picture files that are offered under a ShareAlike licence as the repository has it,
+to every file the list names being a file of the build,
+to the list's rows being the pictures of the plates whose credit names an offered licence,
+and to a service worker that fetches the list for nobody ahead of time.
 
 `test/plate-style.test.mjs` holds the plates that were edited after the cut (see "A plate can be edited after the cut" under "The historical plates").
 Without the scans it holds what can be held from the files of the repository:
 a picture of the pack that is not the cutter's has an `edit` in its record that pins it and no other picture has one,
 every mask is the 1-bit file its record pins and no mask is left over,
 every credit says what the record's operations make and nothing else,
-no edit has an operation that changes a colour and no licensed plate has an edit,
+no edit has an operation that changes a colour,
+on a licensed plate either,
+which may be edited like any other,
 the three plates that were looked at and left are the files they were,
 a plate that the folder's README lists as looked at and left in a later batch,
 or as not mended,
@@ -946,6 +1086,7 @@ an arrow or a second map,
 and to a service worker that lists none of the files.
 
 The public build holds nothing of the AI-made picture pack, and these tests keep it so (see "The AI-made pack is for a local build only").
+The one picture of the public build that a model made is the site's logo, which is no picture of that pack (see "The site's logo").
 `test/ai-pack.test.mjs` reads the source:
 no copy of one of the pack's pictures elsewhere under `src`,
 what `angular.json` copies with and without the `ai-pack` configuration,
@@ -964,12 +1105,22 @@ holds every page of the build to the two lines of `src/index.html` that say wher
 and every other file of the build to holding no such address.
 `tools/card-pages/pwa-icons.test.mjs`,
 part of `npm run test:pages` as well,
-holds the build to the installed app's icons (see "The icons of the installed app"):
+holds the build to the site's logo (see "The site's logo" and "The icons of the installed app"):
 the manifest and every icon it names are the source's files,
-every page of the build names the manifest,
+and so is the tab's icon;
+every page of the build names the tab's icon,
+the manifest,
 the `apple-touch-icon` and the theme colour as `src/index.html` does,
-each at an address that is a file of the build under the page's own `<base href>`,
-and the service worker fetches the manifest with every version and no icon by itself.
+each at an address that is a file of the build under the page's own `<base href>`;
+the service worker fetches the manifest and the tab's icon with every version and no icon of the installed app by itself;
+and no file of the build,
+whatever its name or folder,
+is a file of the logo the site had before or the drawing itself.
+`e2e/logo.spec.ts` holds each file of the logo in the build to what the tests' browser draws of the drawing:
+the browser decodes each icon and each picture of the tab's icon and draws the drawing itself,
+and no channel of any pixel may be more than 24 of 255 away;
+it tries that look on the drawing with its eye a quarter of a pixel off,
+without its beak and with its wing in the body's colour.
 `src/app/store/local-packs.spec.ts` covers the select's list,
 the dialog and the visitor whose stored choice is a pack the build does not have;
 `src/ai-pack/ai-pack.spec.ts` what the local build's pack says about itself.
@@ -1090,7 +1241,28 @@ that link followed,
 in a browser profile of the test's own where the address is answered by the test,
 with nothing leaving the site before the press;
 a made-up plate that rests on a licence alone,
-whose credit names no ground and says that the cut picture is under the same licence;
+whose credit names no ground and names the licence its picture is offered under,
+with a link to that licence's text;
+a made-up person's own picture under CC BY-SA 3.0,
+as it is cut and edited after the cut,
+whose credit names its maker,
+its title,
+its licence,
+its page's copyright notice,
+what this site changed and CC BY-SA 4.0 as the licence its picture is offered under,
+under the plate and in the bird's row,
+with each address read from its link,
+nothing cut off,
+each licence's name on one line and never the words "the same licence";
+a made-up picture under CC BY 4.0,
+which names no offered licence,
+and one under CC0,
+whose credit says that its maker waived all rights in it;
+on a first visit at 1280,
+1000 and 390px,
+with the cookie question unanswered,
+a press at the middle of each line of both licence links of such a credit,
+under the plate and in the list;
 nothing in the page moving when such a credit,
 the longest there is,
 arrives after the page is drawn;
@@ -1290,6 +1462,33 @@ with the app's scripts held back:
 the drawing with its credit,
 no wider than it is drawn with the stylesheet held back too,
 and asked for once by the served page and the app's part together.
+`e2e/bird-page-forms.spec.ts` holds the two places of a bird's page that lead to an issue form (see "A bird's page proposed by players"),
+on birds it finds by the files of the build:
+a bird without the part "The bird" whose name has an apostrophe,
+one whose name has a letter outside the plain Latin ones and whose page has a plate,
+and a hummingbird,
+each with the block before the fan art,
+the address read letter for letter,
+the link's name for a screen reader,
+nothing reaching sideways and the link a finger's height;
+a bird with the part,
+with a plate and without,
+with the one line after the part's sources as the last thing in the part's element;
+the block in every frame of the shown page at one place,
+with no request for a file of the part;
+the line in the same frame as the part;
+a German that has some of the rows,
+and every other language of the site as the build has it,
+with the same addresses;
+the keyboard;
+a first visit at 1280,
+1000 and 390px,
+where each link takes a press at its middle and just inside each end and no cookie is written;
+that pressing the links tells Analytics nothing;
+the page a card's address is served with,
+in a browser that runs no script;
+and a bonus card's dialog,
+which has neither.
 `e2e/card-page-scrollbar.spec.ts` is the one spec that runs in a browser with its scrollbars drawn, and holds a page to one scrollbar and the list behind it to its width.
 `e2e/every-card.spec.ts` opens the page of every bird and every hummingbird card in English,
 of the cards with the longest strings in each other language and of the cards with the widest values at more widths between 320px and 1920px,
@@ -1514,17 +1713,40 @@ the mark on what is English inside another language and none on the English site
 a link with `lang=jp` and a cookie `language=dk` showing Japanese and Danish from the files under their codes of today,
 and a Turkish name in Turkish capitals beside an English one in English capitals.
 `e2e/language-picker.spec.ts` holds the language picker with a list of 72 languages (see "The language picker"):
-the button at the end of the search row and its name,
-the search field's label whole beside the button on phones from 320px wide,
-the panel hung from the button with two columns and the sheet on a phone,
+the button among the filters,
+with its flag and its name,
+the button a finger's size with its name whole on phones from 320px wide,
+and the search field's label whole in the header there,
+the panel hung from the button with two columns,
+a flag at the start of every row,
+and the sheet on a phone,
 "Your languages",
 the search field,
 the tag of a language that is only partly there,
 the keyboard,
 that no element of the list holds an address with a language in it,
 the way to the dialog about helping with a language,
-the panel inside the window at eighteen sizes of the window and above its button where the room is there,
-and with the cookie question unanswered every part of the open picker taking a press at its middle at three sizes.
+the panel inside the window at eighteen sizes of the window,
+above its button where the room is there and under it where it is there,
+and with the cookie question unanswered the button,
+the beaks and the Expansions field beside it and every part of the open picker taking a press at its middle at three sizes.
+`e2e/language-in-filters.spec.ts` holds the build as it is to the picker's place (see "The language picker"):
+the header of the filter panel holding the search field,
+that field's own button and the arrow and nothing of the language,
+twenty presses in a row at the arrow and at three more places of the header outside the search field each opening or closing the filters,
+with a mouse and with a finger,
+the picker after the beaks and before the Expansions field,
+no page wider than its window with the filters closed,
+open and with the picker open,
+at 1280x800,
+390x844 and 320x640,
+the open panel inside the window at those sizes,
+and under its button and going with it where the page is scrolled,
+every language's flag loaded in the open picker,
+before its name,
+in a row of one line,
+and a pick by its row showing the page in that language and its flag on the button,
+with the filters left open.
 `e2e/first-visit.spec.ts` holds a first visit's language with lists of its own (see "A first visit's language, and what is kept of a choice"):
 a browser whose language the site shows by itself,
 with the line and its two ways,
@@ -1739,7 +1961,7 @@ and that nothing of a game goes to a views address.
 `e2e/own-origin.spec.ts` checks the fonts (a first visit asks no other host for anything while the banner waits,
 but,
 under the published name,
-the counter for the count of the visit,
+the counters for what the build's two count lines count of the visit (with a views address the view of each page that is loaded beside the visit itself),
 and each of Jost,
 Open Sans,
 Pangolin and Material Icons is drawn from a file the site served,
@@ -2157,6 +2379,11 @@ and nothing else (the test prints how many pages show a picture and how many say
 that each picture a page names is a file of the build,
 that the beak of the pack's card is told with the card's facts on the birds where it counts another way,
 and that no bonus card's page has the part.
+[tools/card-pages/bird-page-forms.test.mjs](tools/card-pages/bird-page-forms.test.mjs) holds the build's pages to the way to propose a bird's page (see "A bird's page proposed by players"):
+the page of every bird and hummingbird without the part "The bird" has the sentence,
+the link with that card's address and the line under it once,
+before its fan art,
+and no other page of the build names either form (the test prints how many pages say the sentence).
 `PAGES_DIR=.preview/wingsearch npm run test:pages` checks a preview build instead.
 Note `npm run preview` serves with http-server, which answers an unknown path under `/wingsearch/` with an empty 404 instead of `wingsearch/404.html`; Pages serves the project's `404.html`.
 
@@ -2535,7 +2762,7 @@ the room is as tall as the question there,
 the row of links follows the form in the flow (it is not pulled up while the form holds the question, or it would lie on the question on a window 850 to 1500px wide),
 and only a row taller than the question pushes the links and the cards down.
 The room for everyone else is 300px, which is a question 200px tall with its margin and the links' 64px.
-The question is 254px tall there,
+Without a views address the question is 254px tall there,
 in every language of the site (see "Cookies, consent, and preferences" for its size),
 so the cards of a first visit start 670px down the page at 1280×800 and those of a visitor who has answered 616px.
 Until the question had its line about the count without cookies it was 200px tall in English, and the two started alike; in German it was 240px.
@@ -2544,7 +2771,9 @@ With a views address the question has a sentence more and is 274px tall, 254px i
 **When the question leaves the form** (it is answered, or the footer's Cookie settings is opened before it is) the room is the 300px again with the links in its foot,
 and the cards are where every other visitor has them in one step:
 54px further up,
-in every language.
+in every language,
+or with a views address 74px and in Danish,
+Spanish and Portuguese 54px.
 Only the panel's opening and closing slide the room.
 That is why the row's `min-height` on a first visit with the panel closed is the keyword `auto` and not `0`: a transition runs from one length to another and never from a keyword.
 With `0` there the room slid from nothing to 300px when the question left, and the cards jumped up to the panel and came down again over 225 ms.
@@ -3256,8 +3485,8 @@ There is no compile-time locale build.
   which is a link (`?lang=jp`) and a cookie (`language=dk`, which lasts 180 days from the visitor's last choice),
   and takes a word that names no language as none.
   `test/languages.test.mjs` holds the files to the list in both directions, every code to being one `Intl` has a language for, and the two old codes to staying readable.
-  Adding a language is a line in the list, the three files, the memory that `npm run i18n` makes of the workbook, and nothing in the app.
-  It needs no flag: the picker draws none (see "The language picker").
+  Adding a language is a line in the list, the three files, the memory that `npm run i18n` makes of the workbook, its flag, and nothing in the app.
+  The flag is `src/assets/icons/i18n/<code>.webp`, which the picker draws (see "The language picker").
 - **A renamed file starts again in the service worker.**
   The worker carries a file from one version of the site to the next under its own address only,
   so the version that renamed `dk.json` and `jp.json` had neither language kept,
@@ -3735,42 +3964,77 @@ No language has one yet, so the folder is not there, and every ruling is shown i
 
 ### The language picker
 
-The language is chosen in the search row: a button at the row's end, before the arrow that opens the filters, and the panel it opens ([src/app/language-picker/](src/app/language-picker/)).
-It took the place of the select in the filter panel, which showed a flag for each language and its name only in the open list.
-A flag stands for a country and a language is not one,
-a list of flags is nothing to find one of sixty languages in,
-and a visitor who does not read English had to open the filters to find the select at all.
+The language is chosen among the filters: a button in the open filter panel, where the language select stood, and the panel it opens ([src/app/language-picker/](src/app/language-picker/)).
+The picker took the place of that select, which showed a flag for each language and its name only in the open list.
+For a time its button stood in the search row, at the row's end before the arrow that opens the filters.
+The search row is the header of the filter panel, and the header is one button that opens and closes the filters (see "The search field sits inside the filter panel's header").
+With the language's button in it, less of the row was left for that.
+On a phone 390px wide a finger's tap opened the filters on 44px of the row's width,
+and does on 98px without the button (a tap every 2px across the row's middle in the tests' browser, which gives a tap that lands a few pixels beside the search field to the field).
+**So the header holds nothing of the language**:
+the search field,
+the counts where they fit,
+and the arrow,
+and a press on it outside the search field and the counts opens or closes the filters,
+every time.
+A visitor who does not read English finds the button in the open filters, as they found the select.
 
-- **The button** is the globe of the icon font (`language`) and the name of the language in use, in the language itself.
-  Below 700px of window it shows the language's code in the name's place (`DE`), and below 344px the globe alone.
-  Its name for a screen reader is one sentence, `Language: Deutsch` (a row with the place `{name}`), so its two spans are not read.
+- **The button** stands in the filters' right-hand column, after the beaks and before the Expansions field, at every width (`search.component.html`).
+  It is drawn as a field of the filters,
+  like the Expansions field under it:
+  the word "Language" (the row the picker's panel is named by),
+  under it the flag of the language in use and the language's own name,
+  whole at every width,
+  and a line under them.
+  It is a button and no `mat-select`.
+  Its box is 50px high, as the select's field was, so the open filters are as tall as they were with the select (measured at 1280x800 and at 390x844).
+  From 461px of window it is at least 144px wide, as wide as the Expansions field under it; in a narrower window that column is a row that wraps, and the button takes the room of its words.
+  A finger has its 44 by 44px on it at every width.
+  Its name for a screen reader is one sentence, `Language: Deutsch` (a row with the place `{name}`), so its label and its name are not read, and its flag has an empty `alt`.
   The name on the button says its own language (`lang`, `dir`) only while the page is not in it yet: its file is on the way, or could not be fetched.
-  Below 600px and on a coarse pointer the button is 44 by 44px.
-  It stands inside the panel's title, so it stops its own clicks, and the title stops the two keys (see "The search field sits inside the filter panel's header").
-- **The row was laid out anew for it.**
-  The search field is 300px where the row has them and gives room where it has not (`flex: 0 1 300px`).
-  The counts stand at the row's end before the button, 12px apart where they were 16px.
-  And they stand in the row from 640px of window (`STATS_IN_THE_ROW` in `search.component.ts`) where it was 600px: beside the field's label and the button they need that much.
-  From 600 to 639px they therefore stand inside the open panel, as on a phone, where they stood in the row before.
-  Up to 343px of window the title and the search field have no margin at their end.
-  The button is the globe alone there, in a finger's 44px, and its own padding keeps the globe clear of the field and of the arrow.
-  The field's label needs 216px and has 220px at 320px; with the margins the field was 204px wide and the label was cut short ("Search birds and bonus carc").
+  A press on it opens the picker and leaves the filters open.
+  While the filters are closed the button is hidden with them and takes no press:
+  `pickLanguage` in `e2e/fixtures.ts` opens the filters for a pick and closes them after it,
+  and a test that only reads the language in use reads the button's text (`languageName`),
+  which is there while the filters are closed too.
+- **The header is the one the site had before the picker.**
+  The search field is 300px wide, 70% of the window at the most, with 16px after it.
+  The counts are 16px apart and stand in the row from 600px of window (`STATS_IN_THE_ROW` in `search.component.ts`).
+  On a build of the commit before the picker and on one with the picker in the filters,
+  the header,
+  the search field,
+  the counts and the arrow have the same boxes at 1280x800,
+  1000x800,
+  600x800,
+  390x844 and 320x640.
+  That is also the row with what it cannot hold.
+  The six counts end 640px across the window,
+  so up to 671px of window they reach under the arrow,
+  and up to 640px the three counts of the habitats are cut off at the row's end and take no press (measured at 600, 620 and 640px; at 660px all six take one).
+  While the button stood in the row the counts stood there from 640px, beside a search field that gave them room.
+  The globe that the button showed in the row is no icon of the icon font any more (see "Fonts are files of the site").
 - **The panel** has a search field on top, which takes the keyboard when the panel opens and finds a language by its own name, by its English name or by the start of its code.
   Under it are "Your languages": the one in use, the browser's languages that the site has, and English, always.
   Then every language by its own name, with its English name beside it, so that a name in a script the device cannot draw can still be read.
   They are sorted by the root collation, which keeps each script together whatever language the page is in; sorted by the page's language, the list would be in another order for every visitor.
   A row's own name says its language and its direction, and the English name beside it says `lang="en"`.
-  No row has a flag, and the panel holds no picture at all.
+  **Every row begins with the language's flag**, in both lists (the point about the flags, below, says which file).
   A language that is only partly there (`state: "listed"`, next section) is tagged "partly translated".
   At the panel's foot is the way to the dialog about helping with a language, which the `help_outline` mark beside the select used to open: the same dialog and the same analytics event.
   The rows are drawn only while the panel is open, so a closed picker adds no `lang` to a page.
-  The panel's search field is in the page while the panel is closed too, and the panel is written inside the search row's header.
-  So that header holds two `input` elements,
-  and a test that means the site's own search field names it by its form field (`mat-expansion-panel-header mat-form-field input`) or by its role and name (`searchBox` in `e2e/fixtures.ts`).
-- **It is a `popover`**, placed by the component in the window's coordinates (`place()`), so nothing of the row it stands in can cut it off.
-  From 600px of window it hangs under the button, its far edge at the button's, 560px wide with two columns that read across and then down.
-  It is no taller than the window has room under the button, and 600px at the most, so it scrolls by itself and not with the page.
+  The panel's search field is in the page while the panel is closed too, among the filters.
+  So the page holds two search fields,
+  and a test that means the site's own names it by its form field (`mat-expansion-panel-header mat-form-field input`) or by its role and name (`searchBox` in `e2e/fixtures.ts`).
+- **It is a `popover`**, placed by the component in the window's coordinates (`place()`), so nothing of the filters it stands in can cut it off.
+  From 600px of window it hangs from the button, its far edge at the button's, 640px wide with two columns that read across and then down.
+  The width is what a row of a column needs for its flag, both names and the tag "partly translated" in one line; it was 560px while a row had no flag.
+  In a window narrower than 656px it is as wide as its two margins leave the window.
+  It is no taller than the window has room on its side of the button, and 600px at the most, so it scrolls by itself and not with the page.
   Where less than 320px are free under the button and more above, it stands above.
+  The button stands at the foot of the open filters,
+  so that is where the panel stands in a window 800px tall with the page at its top;
+  with the page scrolled until the button is near the window's top it hangs under the button,
+  and it goes with the button when the page is scrolled under it.
   It is never nearer than 8px to an edge of the window.
   In a narrower window,
   and in one too low for a panel on either side of the button,
@@ -3795,10 +4059,24 @@ and a visitor who does not read English had to open the filters to find the sele
   A spec hands the picker a list the site does not have and is a browser of another language.
   A browser test cannot provide a token, and the build has no door for a list: a door would be a way for an address or a stored value to change the site's languages.
   So `e2e/made-up-languages.ts` answers the request for the site's script with the script as the build made it but for the one list in it, and a test fails where the list is not found exactly once.
-- **No flag is shipped.**
-  The pictures the select showed (`src/assets/icons/i18n/`) are still in the repository, one for each of the twelve languages the select listed.
-  `angular.json` leaves the folder out of both of its copies of `src/assets`, and `test/languages.test.mjs` fails on a file of the site that names one and on a copy that would ship them.
-  A language that joins the list needs no flag.
+- **Every language has a flag, and the build ships it.**
+  The flag is `src/assets/icons/i18n/<code>.webp`, one for each language of the list.
+  They are the pictures the language select showed: none was chosen or drawn anew.
+  (The `.jpg` beside each is its master and is not shipped; see "The app serves WebP only".)
+  The picker draws the flag of the language in use on its button and each language's flag at the start of its row, before the language's own name.
+  A flag is drawn 16px high, as the select's options drew it, whole in a box of 32 by 16px: the files are 80 or 81px high and 107 to 160px wide, so the flags are not of one shape.
+  The `<img>` has its `width` and `height`, so the box is there before the picture and no row moves when it arrives.
+  Its `alt` is empty: a flag stands for a country and not for a language, so it never stands alone, and the name beside it is what says the language.
+  The flags are the panel's only pictures.
+  **Without a connection the flags are there**:
+  `ngsw-config.json` takes every `.webp` under `assets/icons/` into `first-screen-pictures`,
+  so each visitor's worker fetches the twelve flags by itself with every version (6.9 kB together).
+  `test/languages.test.mjs` holds every language of the list to its flag file,
+  the folder to holding no other flag,
+  the picker's template to naming a flag by its language's code,
+  and `angular.json` to shipping the folder in every one of its copies of `src/assets`.
+  **A language that joins the list needs its flag**: the test fails until the file is there, and says its name.
+  A browser test that brings a made-up list answers the flags of its made-up languages with the build's flag of English (`e2e/made-up-languages.ts`).
 - **Analytics hears what it heard**: the language as `site_language`, for a visitor who accepted, as the select told it (`AnalyticsService.setLanguage`).
   The service is started with the language that is kept, or with English where none is, and is told again at a choice.
   So a visitor who is shown a language by itself is handed to the tag as `en` until they pick a language or keep the one they are shown.
@@ -4241,7 +4519,7 @@ or the card before this one.
 - **The count without cookies is told what it is told at Back.**
   A step back from a card to the card before it shows a card again, so with a views address it is one view of a card, by the cross and by Escape as by Back.
   A card that is left for the list, the rules question or the puzzle it was opened over is none: that page never left (see "The count without cookies").
-  The build ships without a views address and sends none of it.
+  A build without a views address sends none of it.
 
 ### A bird's page
 
@@ -4293,6 +4571,7 @@ A bonus card keeps its dialog.
   `.how` (the appendix entry),
   `app-bonus-strip`,
   `.rulings`,
+  on a card the site has no part "The bird" for `app-propose-page` (the way to propose one; see "A bird's page proposed by players"),
   `app-fan-art` (the one part every page has; see "The Fan art part of a bird's page"),
   the plate,
   and for some birds `app-bird-side` at the end (the next two sections).
@@ -4589,10 +4868,12 @@ A bonus card keeps its dialog.
     for a plate whose painted scene was left out,
     the sentence that it was edited ("A painted scene is left out, and the credit says so" under "The historical plates");
     one line for where the scan is from (`Scan:` with the holder the scan's page names, then the source, or `Source:` alone; the source's name is the link to the scan's page);
-    where the scan is under a licence that asks for credit,
-    one line that says the picture was cut to the card and names whom the licence asks to be named and the licence,
-    whose name is the link to its text (`LICENCE_LINE`; see "The historical plates");
-    where this site edited the plate after the cut,
+    where the scan or the picture is under a licence that asks for credit,
+    one line that says what this site changed in it and names whom the licence asks to be named and the licence,
+    whose name is the link to its text,
+    and for a ShareAlike licence the licence this site's picture is offered under,
+    a link too (`LICENCE_LINES`, `OFFERED_UNDER`; see "The historical plates");
+    where this site edited a plate without a licence after the cut,
     one line that says so and what was done (`EDITED_LINE`, `editedLine()`);
     the ground on which the plate is in the public domain (`GROUND_TEXT`);
     the other species on the plate;
@@ -4999,6 +5280,24 @@ The pages come in batches, and nothing here is written for a number of them: a t
   a batch can bring small maps to stand together in a test,
   which then falls under a floor with no pixel wrong and says nothing against a map (`e2e/README.md` has the numbers).
   It tries the measure with a land a shade off its colour, never with a drawn line, and the look at the lines with a stroke as clear as glass.
+- **After the part comes one line of the site's own**: "Something wrong or missing here?" and the link to the form that corrects a page (`app-correct-page`; see "A bird's page proposed by players").
+  It is no part of the part's markup, which is a page that was passed elsewhere and of which the repository changes no word.
+  The page hands the frame a template (`after`),
+  and the frame puts what the template draws after the part's nodes,
+  inside its own element,
+  in the step that draws the part,
+  and takes it away with the part.
+  So no frame has the part without the line, the part's element is still the last of the sheet, and the record's checks read what they read before: a bird's file, where the line is not.
+  A map that stands alone and a part that is refused are followed by nothing.
+  A text of the line that the language has says the site's language on its own element, as a fixed word of the part does (`relabel()`), and a text it lacks is English like the part around it.
+  **Its link is underlined, as the links of the part's sources are, and has no arrow of a link that leaves the site.**
+  That arrow is a picture whose file carries an id,
+  a page draws it elsewhere (under the card, in the fan art),
+  and no id inside the part's element may stand twice in a page:
+  the lands of a map are found by theirs.
+  `e2e/map-two-views.spec.ts` looks for such an id, and found the arrow's while the line had one.
+  **Whatever else the frame is handed to put after the part brings no id that the page has elsewhere.**
+  The line is not printed.
 - **What a page with the part costs** (measured on 6 Dec 2026 at a server that answers as Pages does, gzip and `max-age=600`, for the Trumpeter Swan, the Red Junglefowl and the Sri Lanka Frogmouth):
   opened and not scrolled,
   15 to 21 kB more than a page without the part (the bird's file and the style sheet);
@@ -5317,6 +5616,112 @@ What is here is the tool that writes the request and draws the maps, the one way
   A visitor without a connection has the maps of the pages they have read.
 - **Analytics hears nothing of it**, and no page asks another host for anything because of it: the DOI in a credit is text, not a link.
 
+### A bird's page proposed by players
+
+Anyone can propose the part "The bird" for a bird that has none, or say what is wrong or missing in one, through two issue forms, and a bird's page links to the form that fits it.
+The forms are in `.github/ISSUE_TEMPLATE/`, and [src/app/bird-page-forms/](src/app/bird-page-forms/) has the two places of the page and the forms' addresses.
+**What comes in through a form is material for a page and never a page.**
+A page is made where its pinned sources are,
+read and passed there,
+and taken in by the one way in (see "The bird side of a bird's page"):
+nothing a form brings is written by hand into a bird's file,
+a template or a language file.
+
+- **`bird-page.yml`,
+  "Propose a bird's page"**,
+  has a box for each of the ten parts of a page,
+  in the page's order,
+  each with the format's own id and under the format's own name (`ORDER` and `PARTS` in `scripts/bird-side/build/page/sections.py`).
+  The lead has no name in the format, so its label is the form's own.
+  None of the ten is required: GitHub can require a field and cannot require one of several, so the form's text asks for at least one, and an issue with none of them filled in can still be sent.
+  After the ten it asks for every source with its kind,
+  and that box is required:
+  a Wikipedia article,
+  a Wikidata item,
+  a book in the public domain with its title,
+  its year,
+  the page and where its scan is,
+  or another page with the licence that page states.
+- **`bird-page-correction.yml`,
+  "Correct or add to a bird's page"**,
+  asks which part (a list of the ten, then the sources, the map and the picture),
+  what the page says now,
+  what it should say and where that is from.
+- **Both ask the same of sources, licences and pictures.**
+  For a source that is neither Wikipedia, Wikidata nor a book in the public domain they ask for its licence as that page states it: public domain, CC0, CC BY, CC BY-SA or "I do not know".
+  Both say what can be used:
+  free and open sources only,
+  a fact in the sender's own words and never a copied sentence,
+  a page under another licence named as a link and not copied,
+  and nothing of the Cornell Lab's sites but links.
+  The last of these is in the words of the pages' own rules (`scripts/bird-side/RULES-SECTIONS.md`).
+  **The forms take one kind of source that those rules do not know**: another page that is in the public domain or under CC0, CC BY or CC BY-SA.
+  The rules say that a page rests on four kinds of source and on nothing else: an old book, Wikipedia, Wikidata and the game card.
+  So a fact that names such a page is material like any other, and becomes a line of a page only where one of the four has it, or once the rules know a fifth kind.
+  An optional box takes an old plate or painting with what a credit needs:
+  the picture's address,
+  who painted it,
+  the work and its year,
+  where the scan is from,
+  the licence as that page states it and why the picture is free.
+  A picture the sender made does not go there: both forms name the "Bird art" form for it (see "Bird art sent by players").
+  Both end with three statements that each have to be ticked:
+  the facts are in the sender's own words and no sentence is copied,
+  each fact names where it is from,
+  and the sender knows that the issue is public.
+  Each begins with what happens next and promises no more than that:
+  the maintainer reads what was sent,
+  with the help of an AI assistant,
+  each fact is checked against its source,
+  and the sender gets an answer in the issue.
+- **The forms are written in the small part of YAML that `scripts/bird-art/issue-form.mjs` reads**, as the "Bird art" form is, and that reader holds them to what GitHub documents of issue forms.
+  **Not checked, because it needs the forms on GitHub:** whether GitHub takes them and how it draws them, and whether a link's two fields arrive filled.
+- **A link fills two fields of each form by their ids, `bird` and `card`.**
+  So those two are one-line fields with exactly those ids in both forms, and no field may take the id of a parameter GitHub reads from that address for itself.
+- **The label of both is `bird page`, and the repository has to have it.**
+  GitHub's "Syntax for issue forms" says of a form's labels: "If a label does not already exist in the repository, it will not be automatically added to the issue."
+  (read on 9 December 2026).
+  No file of the repository makes a label, so until the label is made on GitHub an issue from either form comes in without one.
+  The label `bird art` is the "Bird art" form's alone, and the data test fails on another form that carries it.
+- **A card without the part has a block of its own**: `app-propose-page`, a part of the sheet after what the card says and before the fan art.
+  It is the part's own heading, "The bird", the sentence "There is no page about this bird yet.
+  Anyone can propose one.", the link "Propose a page for this bird" and one line about what that takes.
+  Every bird and every hummingbird without the part has it, and a bonus card's dialog has nothing.
+  Which cards those are is the list in the bundle (`BirdSideService.has()`), so the block is drawn with the page, asks for nothing and never arrives later.
+  **It stands before the fan art because everything from the fan art on can move under a reader.**
+  The fan art grows when the players' file comes after the page is shown with a picture of the bird,
+  and `e2e/fan-art-section.spec.ts` holds everything outside that part to its place then;
+  the block stood after the fan art at first and that test went red,
+  the block 352px lower.
+  A plate's credit arrives after the page is drawn, and below 1200px a page that ends with its plate holds no room for it.
+  Nothing that the page asks for its parts arrives above the block after the page is shown, so in English the block never moves.
+  In another language the words above it can change when the language file arrives after the page is shown (see "A bird's page"), and the block then begins somewhere else.
+  That was measured with the language file held back until the page was shown, in German, Polish and Japanese, at 1280px and on a phone 390px wide.
+  On a build without the block the fan art, which begins there, moved by the same amount.
+  On a page that has the part, the part begins after the fan art and the plate, at the end of the sheet, where its arrival moves nothing; a block there would be moved by either of the two.
+  Its element draws no box of its own (`display: contents`) and its one section is laid out as a part of the sheet,
+  so a test that names the parts of the sheet that have a box (`e2e/fan-art-section.spec.ts`) reads the list it read before.
+  **A test that measures every child of the sheet measures the block by its section**: asked for its own place, an element without a box is at the window's corner wherever the page is scrolled to.
+  `e2e/plate-frame.spec.ts` does, since a look after a scroll put the block 1,883px from where it had been.
+  **A bird that has the part by the list and whose file cannot be had, or is refused, has neither the block nor the line**: the site has a page about it, and the next page opened asks for it again.
+- **A bird with the part has one line after the part's sources**: `app-correct-page`, "Something wrong or missing here?" and the link "Correct or add to this page".
+  The frame of the part puts it there (see "The bird side of a bird's page").
+- **Each address is made as the fan art's is** (`proposePageUrl` and `correctPageUrl` in `bird-page-forms.ts`): the form's file, the title, the card's English name and its id, each escaped the same way.
+  The name is the English one in every language, so the address holds the card and nothing of the visitor.
+  Each link opens a tab of its own with `rel="noopener noreferrer"` and says so to a screen reader.
+  Neither sends an event: nothing in either place carries `appAnalyticsEvent`, and the count without cookies is told nothing of them.
+- **The words are rows of the `Other` sheets.**
+  `scripts/bird-page-forms/add-strings.py` adds them to every workbook and makes the language files again, and `list-strings.mjs` beside it reads them from the two templates.
+  The block's heading and "opens GitHub in a new tab" are rows the sheets had.
+  None of the new rows is translated, so every language shows them in English.
+  The block's texts say so (`[appEnglish]`); the line stands inside the part, which says English as a whole, and follows the part's own rule.
+- **The pages written at build time say the block's sentence,
+  its link and its line**,
+  in the app's words,
+  before their fan art and without a heading,
+  for every card that has the block (`renderPropose` in `tools/card-pages/card-pages.mjs`, which reads the list of the birds with the part from the build's own data).
+  The page of a bird with the part holds nothing of the part, so it has no link to either form.
+
 ### View in the address
 
 The search text and every filter of the panel are kept in the query string,
@@ -5475,7 +5880,7 @@ Everything is in [src/app/daily/](src/app/daily/); the files are small and each 
   and takes away the 12px a link keeps above itself (without that the cards started 12px lower once the question was answered).
   While the search form shows chips under its panel the row is not pulled up: it follows the form in the flow, 12px under the chips (see "Reading a search as a sentence").
   On a first visit the cookie question is in that room, as content of the form, and the row follows the form in the flow instead: pulled up behind the question, a link would lie on it.
-  The question is 54px taller than the room has for it,
+  The question is 54px taller than the room has for it (with a views address 74px, and 54px in Danish, Spanish and Portuguese),
   so in a window from 850px wide the cards start that much lower on a first visit than once the question is answered,
   and go up by it in one step at the answer (see "Reading a search as a sentence").
   On a phone the question stands in the flow above the links, and the links and the cards move up when it is answered, as the cards always did there.
@@ -5782,10 +6187,8 @@ Under the card, a bird's and a hummingbird's page links to the real species: eBi
 
 ### The search field sits inside the filter panel's header
 
-`mat-expansion-panel-header` in `search.component.html` holds the search field,
-its clear button,
-from 640px up the count chips,
-and at its end the language picker's button (see "The language picker").
+`mat-expansion-panel-header` in `search.component.html` holds the search field, its clear button, and from 600px up the count chips.
+It holds nothing of the language: the language picker's button stood at its end for a time and stands among the filters (see "The language picker").
 The header is a button:
 it opens or closes the panel on a click and on **every Enter and Space keydown that reaches it**,
 its own or one from anything inside it,
@@ -5804,6 +6207,11 @@ the count chips in `StatsComponent`.
 The chips cannot take the keyboard focus; a click on one leaves the focus on the header, as a click on the header does.
 So an Enter or Space pressed after a click on a chip still opens the panel, as it always did; that goes away only when the chips become controls of their own, which take the focus themselves.
 **A control added to the header has to go inside the title and stop its own clicks**, or it will open the panel.
+And it takes its room from what opens the panel: the language picker's button was such a control, and is among the filters for that reason.
+The search field's part of the header is larger than its box.
+The line under the field holds the field's hint,
+which is part of the field and keeps its clicks,
+and a finger's tap that lands within a few pixels of the field is given to the field by the browser (measured in the tests' browser as a phone).
 
 Enter in the field does nothing on a desktop, because the list already follows the typing.
 Where the main pointer is a finger (`(pointer: coarse)`) the field also gives up the focus, which is what puts an on-screen keyboard away so that the list shows.
@@ -6025,9 +6433,7 @@ The three kinds:
   A new row of one-value buttons needs a `choose` call, a `...Filters()` getter for its mark and its way back, and an entry in `clearRow`.
 
 **On a phone the count chips stand above these rows, inside the panel, and must take the same room under every list.**
-They stand there below 640px (`STATS_IN_THE_ROW`; it was 600px until the language's button came into the search row),
-in two lines,
-the three kinds and under them the habitats (`.habitat-container.mobile` in `stats.component.scss`, `flex-basis: 100%`).
+They stand there below 600px (`STATS_IN_THE_ROW`), in two lines, the three kinds and under them the habitats (`.habitat-container.mobile` in `stats.component.scss`, `flex-basis: 100%`).
 Left to wrap by themselves,
 the habitats joined the kinds' line whenever the numbers were short enough to fit (at 325 to 436px wide),
 and the first click in a row now makes the list short:
@@ -6108,10 +6514,10 @@ The things worth knowing before touching it:
   On a site that counts nothing it has no such line and is the box it was: 347px at the most and, in English, 200px tall, so that the list does not move at the answer.
   Everything below is about the question with its line.
   At 347px that line took three lines of text, four in the longest languages, and the question grew by as much.
-  At 460px the line is three lines in every language of the site,
+  At 460px the line without a views address is three lines in every language of the site,
   the sentence about visits and after it the sentence about Birdle,
   and the sentence under it at most four,
-  so from 850px the question is one height in all of them:
+  so from 850px the question is then one height in all of them:
   254px,
   where it was 200px in English and up to 240px in translation.
   (With the sentence about visits alone the line was two lines and the question 234px.)
@@ -6131,8 +6537,10 @@ The things worth knowing before touching it:
   From 850px the room under the closed panel is then the 300px it is for every other visitor,
   with the two links in its foot,
   which has 200px for the question;
-  the question is 254px tall there in every language,
-  and the list goes up by those 54px;
+  the question is 254px tall there in every language without a views address,
+  and the list goes up by those 54px,
+  or with one by 74px and in Danish,
+  Spanish and Portuguese by 54px;
   the list is at its place in one step,
   as it was when the question was a sibling of the form.
   On a phone the links and the list go up to the panel in one step.
@@ -6157,14 +6565,15 @@ for every visitor,
 whatever they answered about Google Analytics:
 [src/app/count.service.ts](src/app/count.service.ts) sends one request to GoatCounter's `/count` address when a page is first seen.
 Birdle is counted on a line of its own, and of a game of Birdle a guess and how the game ended, by requests of the same kind to the same address.
+The kind of each page that is opened is counted by one more such request, to a second address.
 Those requests are the whole count: no script of the counter's is loaded, and Google's tag and this service know nothing of each other.
 
 - **The addresses are two lines of `src/index.html`, and stand nowhere else.**
   `<meta name="count-visits">` holds this site's own counter, which counts visits, Birdle and what is told of a game.
   With its "Sessions" on, one browser name behind one internet address is one visit in eight hours, and is counted once in that time for each other name it sends.
   `<meta name="count-views">` is for a second counter, one that several sites share and that counts every request it is sent: page views by kind.
-  **It ships empty, so nothing is sent for a page view.**
-  Putting `https://navarog.goatcounter.com/count` into it switches those on.
+  **It holds `https://navarog.goatcounter.com/count`, so a request is sent for a page view.**
+  Emptying it switches those off and nothing else.
   **Nothing of Birdle's own line or of a game goes to it**, set or empty.
   Emptying `count-visits` switches the whole count off, whatever the other line says, and the pages then say nothing about a count.
   **Either line is the whole change: nothing else in the repository names the state a build is in.**
@@ -6553,14 +6962,80 @@ It did **not** make the page lighter for current visitors:
 and the `.no-webpalpha` CSS fallbacks had been dead since `8d16d71 Remove Modernizr` deleted the only thing that set that class.
 The one real download saved is the bonus-card expansion indicators, which had no WebP variant in the SCSS at all.
 
+### The site's logo
+
+The logo is a round bird sitting on a search field, on a teal ground.
+It is one drawing, `scripts/images/logo.svg`, 512 units wide.
+The logo was drawn as code by an AI model for this site in December 2026; it is original work, not modelled on the game's art or logo or on another brand; the site's owner chose it on 9 Dec 2026.
+It is the one picture of the public site that a model made (see "The AI-made pack is for a local build only").
+Until then the logo was a black magnifying glass with a hummingbird on no ground, a PNG of 512 px, and no file of the repository says who drew it.
+
+- **Two places show it, and no page draws it**: the tab's icon, `src/favicon.ico`, and the icons of the installed app (next section).
+  The head of every page names both, because every page of the build is a copy of the shell.
+  The picture that a shared link shows (`src/assets/ogimage.jpg`) never was the logo and is as it was: a screenshot of the list under a plain magnifying glass, beside the site's name.
+- **`node scripts/images/pwa-icons.mjs` makes every file of the logo from the drawing, and no file is made another way.**
+  The script reads the drawing's shapes and draws them itself: a ground of the drawing's own colour, and on it the shapes as the file gives them, scaled as a whole about the middle.
+  No shape is changed, left out or recoloured, and a pixel is the plain average of what the shapes cover of it.
+  It needs Node and nothing else.
+  It gives the same bytes on every machine:
+  the drawing's numbers are whole,
+  a pixel is tried at the middles of the sixteenths of a unit of the drawing,
+  which are odd thirty-seconds and numbers a machine holds exactly,
+  the sums are whole numbers,
+  and it writes the PNG and the `.ico` itself,
+  with a compression of its own,
+  so that the bytes do not follow the zlib a Node is built with.
+  **Run it by hand after a change of the drawing or of its tables, and commit the files**; `--check` writes nothing and says which file is not what it makes.
+  `test/pwa-icons.test.mjs` fails until the committed files are the script's.
+- **The drawing is a plain one, and the script stops at anything else**: an `<svg>` of rects, circles and paths in flat colours, its ground first.
+  No picture, script, text, style, font or address has a place in it, so nothing in it can run, fetch or change with the device it is drawn on.
+  The script draws what the drawing uses (a rect with round corners, a circle, a filled path of lines and curves, one straight line with round ends) and refuses the rest,
+  so that it never draws something else than the file says.
+  The repository has no other program that draws an SVG but a browser, and `e2e/logo.spec.ts` holds each file of the build to what the tests' browser draws of the drawing.
+  A browser smooths an edge in coarse steps,
+  so that spec has the browser draw the drawing eight times as wide and takes a pixel as the average of its finer pixels,
+  which is what the script's pixel is:
+  drawn at the file's own size the browser's picture was up to 64 of 255 away at single pixels along the curves,
+  and drawn finer 13 at the most (9 Dec 2026).
+- **The drawing does not ship.**
+  It lies beside the script and not under `src/assets`: an SVG there is copied into the build, where nothing would ask for it, and is one more line of the list every visitor's service worker downloads.
+  The build has the pictures made of it.
+  The data test fails on a file under `src` that has the drawing's bytes, whatever its name, and the build test on such a file in a build.
+- **How large the drawing is in a file goes by who shows it** (`ICONS` and `TAB` in the script).
+  In a `maskable` icon it has the size it was drawn in, and in an icon for `any` purpose and in the one for iOS it is a quarter larger (next section).
+  In the tab's icon it is three eighths larger and reaches the tile's sides:
+  a tab shows that picture whole and 16 pixels wide,
+  where the bird,
+  from its back to the tip of its beak,
+  is then seven pixels wide and not five.
+- **The tab's icon keeps its address and its three sizes**: `favicon.ico`, with pictures of 16, 32 and 48 px, each a bitmap of 32 bits a pixel, as the file before had them.
+  It stands on the drawing's ground like the icons.
+  Without a ground the drawing's brown lines would stand on the tab strip's own colour, and against a dark one they hardly show (1.8 to 1 against `#202124`).
+  The service worker fetches `favicon.ico` with every version (it is a file of the `app` group), so a visitor whose worker has the site gets the new picture with the new version.
+  **No browser test and no screenshot of the visual comparison loads the tab's icon.**
+  The tests' headless browser asks for no tab's icon by itself,
+  and where a context has a route,
+  as every test's has,
+  Playwright ends a request for a `favicon.ico` before it is sent (tried on 9 Dec 2026: the page's own `fetch` of it failed and the server was not asked).
+  So the spec above is handed the file's bytes.
+- **The two colours.**
+  The manifest's `background_color` is the drawing's ground, `#67c1b8`, so the icons and the splash have one ground; the script's `--check` and the test fail where the two differ.
+  The `theme_color`, and with it the page's `<meta name="theme-color">`, is `#62430f`, the brown of the drawing's lines, which is the brown of the site's own palette (`src/styles.scss`).
+  Until the new logo they were `#fafafa` and `#936e39`.
+- **`scripts/images/logo-before.json` lists the files of the logo before**, by SHA-256: its own file, the tab's icon made of it and the icons of the installed app in both sets the site had.
+  The data test fails on one of them under `src`, and the build test on one in a build, whatever its name.
+  A picture made anew of the old logo has another hash and is not seen by the list; it is seen where the manifest or a page names it, because it is then not what the script makes.
+
 ### The icons of the installed app
 
 The site can be installed,
 and what a phone then puts on its home screen and on its splash are files of `src/assets/icons/pwa/`:
 four that `src/manifest.webmanifest` names and one that the `apple-touch-icon` link of `src/index.html` names for iOS.
 **Every one of them is opaque**, the logo on one ground, the manifest's `background_color`.
-The logo (`original.png` in that folder) is black on nothing.
-Until December 2026 the manifest's seven icons were that logo on a transparent ground, each with `"purpose": "maskable"` and no other.
+The logo is the drawing of the section above, and each icon is made of it.
+Until December 2026 the logo was a black shape on nothing (`original.png` in that folder),
+and the manifest's seven icons were that logo on a transparent ground,
+each with `"purpose": "maskable"` and no other.
 A browser lays the transparent pixels of a maskable icon "onto a solid fill (e.g., white) of the user agent's choice" (W3C,
 Web Application Manifest,
 "Icon masks and safe zone",
@@ -6577,31 +7052,37 @@ and the page named no `apple-touch-icon`.
 **Nothing of this was seen on a phone.**
 What is here follows the documents, and they leave open which colour a given launcher fills with and what an iPhone showed for the site before.
 
-- **`node scripts/images/pwa-icons.mjs` makes the five files, and no icon is made another way.**
-  It is plain compositing: a square of the manifest's `background_color`, and the logo's picture, scaled as a whole, on its middle.
-  No pixel of the logo is drawn anew, recoloured or cut: each pixel written is the average of the logo's pixels it covers, laid over the ground by their alpha.
-  It needs Node and `pngjs`, which the repository has, and nothing else.
-  It gives the same bytes on every machine: its sums are whole numbers, and it writes the PNG itself, with a compression of its own, so that the bytes do not follow the zlib a Node is built with.
-  **Run it by hand after a change of the logo file, of `background_color` or of its table, and commit the files**; `--check` writes nothing and says which file is not what it makes.
+- **`node scripts/images/pwa-icons.mjs` makes the five files, and no icon is made another way** (see "The site's logo" for how it draws them).
+  **Run it by hand after a change of the drawing or of its tables, and commit the files**; `--check` writes nothing and says which file is not what it makes.
   `test/pwa-icons.test.mjs` fails until the committed files are the script's.
 - **Two kinds for the manifest, each in 192 and 512 px**, the sizes Chromium asks for (web.dev, "Add a web app manifest").
-  An icon for `any` purpose is shown as it is, so its logo is three quarters of the icon's width.
   A `maskable` icon may be cut down to the safe zone,
   a circle about the middle with a radius of two fifths of the width,
-  so its logo is 19/32 of the width:
-  the logo's farthest drawn pixel is then 0.38 of the width from the middle.
+  so there the drawing has the size it was drawn in:
+  its shapes take 67% of the tile's width and half of its height,
+  and its farthest drawn pixel is 0.39 of the width from the middle.
+  An icon for `any` purpose is shown as it is,
+  so there the drawing is a quarter larger:
+  its shapes take 84% of the width,
+  and its farthest drawn pixel is 0.49 of the width from the middle,
+  inside the circle that touches the tile's edges.
+  The numbers were measured on the files, to the far corner of the farthest pixel.
   An entry says one purpose.
-  `"any maskable"` on one file is what web.dev advises against ("Adaptive icon support in PWAs with maskable icons"): a maskable picture shown unmasked is a small logo with a wide margin.
+  `"any maskable"` on one file is what web.dev advises against ("Adaptive icon support in PWAs with maskable icons"): a maskable picture shown unmasked is a small drawing with a wide margin.
 - **For iOS, a 180 px `apple-touch-icon`.**
   Safari takes such a link before the manifest's icons (MDN, CycleTracker tutorial, "Manifest and iconography"),
   and its picture should have no transparent ground (Chrome for Developers, Lighthouse, "Does not provide a valid apple-touch-icon").
   The link is in `src/index.html`, so every page of the build has it: the card pages, `rulings.html`, `birdle.html` and `404.html` are copies of the shell.
   Its address is written from `assets/` on, without a slash before it, so that `<base href="/wingsearch/">` puts it under the site's own folder on a card's page too.
 - **A file's name begins with a digit**, or the build does not copy it (`icons/pwa/[0-9]*.png` in `angular.json`; see "The app serves WebP only").
-  That is why the file for iOS is `180-apple-touch-icon.png`.
+  That is why the file for iOS is `180-apple-touch-icon-perch.png`.
   A PNG of the folder that the build copies and that nothing names fails the test, so an icon that is no longer named is taken out.
-- **The ground is `background_color`**, so the icon and the splash have one ground: Chrome makes the splash of the manifest's name, `background_color` and icons (web.dev, "Add a web app manifest").
-  A change of that colour changes every icon, and the test fails until the script was run.
+- **The ground is the drawing's,
+  and `background_color` is the same colour**,
+  so the icon and the splash have one ground:
+  Chrome makes the splash of the manifest's name,
+  `background_color` and icons (web.dev, "Add a web app manifest").
+  The script's `--check` and the test fail where the two colours differ.
 - **One theme colour.**
   The page's `<meta name="theme-color">` is the manifest's `theme_color`.
   The page said `#1976d2` until December 2026,
@@ -6612,6 +7093,7 @@ What is here follows the documents, and they leave open which colour a given lau
   "on some browsers, like Safari on macOS and Chrome on Android, the theme-color meta element value is used to style the browser UI too" (the same page).
   So a visitor in such a browser has the brown around the page where the blue was, with nothing installed; the pages' own pixels are what they were.
   The test holds the two to each other.
+  With the new logo both are `#62430f` (see "The site's logo").
 - **An installed copy gets the icons by the platform's own rules.**
   Chrome on Android looks at the manifest of an installed app when the app is opened,
   at most once a day,
@@ -6619,13 +7101,25 @@ What is here follows the documents, and they leave open which colour a given lau
   A browser should take an icon for changed when its `src` has changed (the specification, "Updating the manifest"),
   which is why the new icons have new names:
   **an icon that is changed gets a new file name.**
+  The icons of the new logo have `-perch` in their names for that reason.
   The manifest itself is never renamed or moved, which the same page of web.dev warns against.
   A shortcut on an Android home screen and an app on an iPhone's Home Screen keep the icon they were added with: it has to be removed and added again (web.dev, Learn PWA, "Update").
+  **A new file name costs one load.**
+  A visitor whose service worker has the site gets the page and the manifest of the version before on the first load after the deploy, and the icons those name are no longer files of the site.
+  The worker keeps an icon only once a request for it has passed through it, so it asks the server, and the server answers 404.
+  The next load has the new page, the new manifest and the new icons.
+  So an install that is begun in that one load finds no icon, and a deploy that renames an icon is looked at in the load after it.
+  Measured on 10 Dec 2026 on a local server that answered with a build from before the new logo and then, at the same address, with one that has it, in the tests' browser and in the whole Chromium.
+  In the first load after the change each of the five addresses the old page and manifest name answered 404,
+  and the whole Chromium,
+  asked through its debugging interface,
+  handed back no icon and held `no-acceptable-icon` against installing.
+  In the load after it the five new icons answered 200 and it held nothing of the kind.
 - **The service worker fetches the manifest with every version and no icon by itself.**
   The manifest is a file of the `app` group.
   The icons are files of the lazy `assets` group: no page draws one, and a phone asks for them when the site is installed, with a connection.
   A browser that can offer the install asks for one on a plain visit as well, to see whether the site can be installed.
-  Measured at the server, Chromium with a profile of its own asked for `192-any.png` (11 kB) and for no other icon, and the tests' browser for none.
+  Measured at the server, Chromium with a profile of its own asked for `192-any-perch.png` (11 kB) and for no other icon, and the tests' browser for none.
   When Safari asks for the `apple-touch-icon`, on a visit or when the site is added, is in no document that was read, and it was not measured.
   The page names the `apple-touch-icon`,
   so `test/offline-pictures.test.mjs` would ask for it in the list the worker fetches by itself;
@@ -6635,7 +7129,6 @@ What is here follows the documents, and they leave open which colour a given lau
   a page names one picture for each size of window with `apple-touch-startup-image`,
   more than 25 of them for all devices (web.dev, Learn PWA, "Enhancements"),
   and the site names none.
-  The favicon is as it was.
 
 ### Raster sizes are capped to what the layout actually paints
 
@@ -7108,9 +7601,10 @@ Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
     alone under the switch and the "Bird display" field.
     At those widths it now ends its line like everywhere else, which at 454 to 460px is 307 to 313px further right.
     The widths were read in the test browser at every pixel from 320 to 470px and follow the fonts.
-    They were read while the language select stood in the panel's right-hand column,
-    which it has left for the search row,
-    and were not read again;
+    They were read while the language select stood in the panel's right-hand column.
+    The language picker's button stands there now and is as wide as the name of the language in use,
+    so the widths follow the language as well,
+    and they were not read again;
     `e2e/fan-art-filter.spec.ts` holds the rule,
     Reset at the right end of its line up to 460px,
     and not the widths.
@@ -7358,7 +7852,7 @@ while the toggle is not drawn (see "The Fan Art Pack") the field has its 144px o
 with the name on one line.
 Up to 451px it starts the line that Reset ends.
 From 452 to 460px it fits beside the promo packs and stands there, and Reset is alone on the line under it, at the right end; the open panel is then 3px shorter than with the toggle drawn.
-(Those two widths were read while the language select stood in that column, and were not read again since it left for the search row.)
+(Those two widths were read while the language select stood in that column, and were not read again since the language picker's button stands there.)
 `e2e/plates.spec.ts` holds each pack's name,
 in every language that has one,
 to being whole at 1280,
@@ -7378,6 +7872,9 @@ and the public site must not have them:
 Stonemaier Games' page of fan projects,
 which lists the site,
 says "No AI-generated content of any kind is allowed" (read 4 Dec 2026).
+One picture of the public site was made by an AI model, and it is the only one: the site's logo (see "The site's logo").
+The logo was drawn as code by an AI model for this site in December 2026; it is original work, not modelled on the game's art or logo or on another brand; the site's owner chose it on 9 Dec 2026.
+Nothing else of this section changes for it: no picture of the pack is published.
 The pictures and the scripts that made them (`scripts/images/ai-bird-art/`) stay in the repository.
 What keeps them out of the site, and in a local build:
 
@@ -7701,9 +8198,13 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   files of Wikimedia Commons and leaves of books at the Internet Archive,
   and a plate from another source passes with the same record;
   `test/plates.test.mjs` runs the import on two made-up plates from a book.
-  A plate passes on one of the five public-domain grounds,
+  A plate passes on one of the six public-domain grounds,
   on a licence the script's `ALLOWED_LICENCES` lists,
   or on both;
+  the sixth ground,
+  `cc0`,
+  is for a picture whose maker gave up their rights in it with CC0 1.0,
+  and no plate of the pack stands on it;
   a plate whose page states a licence that asks for credit,
   and whose record has none,
   is refused ("A licence that asks for credit" below).
@@ -8114,7 +8615,10 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     At that size a checker of single pixels and fine hatching look alike.
     A look at eight times the size, at the places where the enlarged picture has the most fine texture that the cut-out lacks, found the same change in all sixteen, and they were taken out.
     `test/plates-large.test.mjs` names the 49 and fails on an enlarged picture of one of them, so that one comes back only with a new look.
-    A plate whose scan is under a licence that asks for credit is never enlarged, and the import refuses a record that says it was: its credit says that the picture was cut and nothing else.
+    A plate under a licence that asks for credit is never enlarged,
+    and the import refuses a record that says it was:
+    its credit says what this site changed and that nothing in it was drawn,
+    and an enlarged picture holds pixels that are no pixel of its source.
     `cut-plate.py --check` holds an enlarged picture without the network:
     by its SHA-256,
     by its outline and by the two numbers measured again;
@@ -8141,12 +8645,20 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   the credit in both places (under the page's plate and in the credits list),
   "adapted" in the credit where the picture was cut,
   and nothing under a licence with NC or ND or under a licence that is not clear.
-  A record can therefore hold a `licence`: its short name, its version, the address of its text and the `author` the licence asks to be named.
+  **Since 9 December 2026 the pack can also take a picture under an older version of the ShareAlike licence,
+  a person's own picture of our own time and a licensed picture that is edited after the cut;
+  no plate came in with that.**
+  Asked on that day, for every bird's page: free bird art in the plates' painted style, edited to the plates' standard, with the credit line the plates have, and never anything whose licence is unclear.
+  Answered the same day: bird art under CC BY-SA, yes.
+  Each such plate carries its own credit and "CC BY-SA 4.0" with a link, and this site's cut or edit of it is marked as published under CC BY-SA 4.0 too.
+  Only those image files carry it, and nothing else on the site changes licence.
+  Public domain, CC0 and CC BY stay first choice where a bird has both.
+  No model-made pictures, nothing painted in, the bird not altered.
+  A record can hold a `licence`: its short name, its version, the address of its text and the `author` the licence asks to be named.
   It stands beside a `ground` where the page states both, a public-domain mark for the plate and a licence for the scan, and in the place of one where the page states the licence alone.
-  `ALLOWED_LICENCES` lists licences by version,
-  CC BY 2.0 and CC BY-SA 4.0 today,
-  and a licence joins it only once its text has been read:
-  the folder's README says what each of the two asks and where the credit meets it.
+  `ALLOWED_LICENCES` lists licences by version: CC BY 2.0, 2.5, 3.0 and 4.0 and CC BY-SA 2.0, 2.5, 3.0 and 4.0.
+  A licence joins it only once its text has been read: the folder's README has the table of the texts as they were fetched and quotes, for each thing a credit must say, the clause that asks for it.
+  CC BY-SA 1.0 is not listed, because its text lets a changed work go out under 1.0 alone.
   The import refuses,
   each with a message that names the field:
   a licence that is not listed;
@@ -8172,34 +8684,115 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   which is how Wikimedia Commons writes the short name of a port (`CC BY-SA 3.0 de`),
   where the statement ends with it,
   and in brackets (`CC BY 2.0 (DE)`).
-  One tag that offers several versions (`CC-BY-SA-4.0,3.0,2.5,2.0,1.0`) states the record's version where that is among them.
-  The rule reads Creative Commons BY licences, by their tag, their name in words or the address of their text, and no other licence that asks for credit.
+  **A page with more than one offer.**
+  One tag that offers several versions (`CC-BY-SA-4.0,3.0,2.5,2.0,1.0`) is one offer:
+  the picture is taken under 4.0 where that is among them and under the newest of them otherwise,
+  and a record that names another of them is refused.
+  A page that offers the GNU Free Documentation License beside a Creative Commons licence is taken under the Creative Commons one, and the record quotes the page's words for both.
+  Two licences of different names on one page (CC BY beside CC BY-SA) are refused as unclear.
+  The rule reads Creative Commons BY licences,
+  by their tag,
+  their name in words or the address of their text,
+  CC0,
+  and the GNU Free Documentation License only to require its quote;
+  no other licence that asks for credit.
   The 35 plates that came in this way are scans the Biodiversity Heritage Library put on Flickr under CC BY 2.0, of plates that are in the public domain themselves.
   The author their credit names is that library, in the words of each page's Credit field and Flickr review; the artist stays in the credit's first line.
-  **The licence's line** is `LICENCE_LINE` in `plates.service.ts`,
+  **Whose work, and whom to name.**
+  `licence.of` is `"picture"` for a person's own picture and left out for a scan.
+  A person's own picture is credited to whom the page's author field names (`read.licenceAuthor` has to quote a field called Author, Artist, Creator or Photographer),
+  has no ground,
+  and is refused where its page states a public domain beside the licence or names somebody else the file comes from.
+  **A page that states CC0 beside a licence is out whichever way its record is written**:
+  a record with a `licence` is refused where the page's statement or the words quoted for the licence state CC0,
+  however the page writes it,
+  for a person's own picture,
+  an account's own work and a scan alike,
+  and a record on the ground `cc0` is refused where its page states a licence that asks for credit.
+  CC0 comes before every licence, and a page that states both does not say clearly which the picture is under.
+  The same author-field rule holds for any file, a scan too, whose licence stands in the words "I, the copyright holder of this work".
+  Where the page names that holder only as the account that put the file there,
+  the record says `"holder": "account"` and credits the account's name as the page prints it,
+  **if nothing else on the page speaks against it**:
+  the import then asks for those words of the page (`read.licence`),
+  for the source field's "Own work" (`read.ownWork`),
+  and refuses a public-domain statement beside the licence and another source (`scan.by`).
+  That is what keeps the Black Vulture's page (card 32) out, and what lets in an old plate that somebody scanned and offers as their own work with nothing else on its page.
+  The import reads the record and no page, so that the page's author field names nobody else is for whoever writes the record.
+  That the holder's words are quoted wherever the page has them is held where the fetched files are: `check-fetched.py` refuses a record with a licence whose fetched page has them unquoted.
+  `licence.title` and `licence.notice` hold the title the page gives the picture and the copyright notice it carries,
+  each quoted (`read.licenceTitle`, `read.licenceNotice`) and left out where the page has none.
+  **ShareAlike: under which licence this site's picture goes out.**
+  `licence.offered` says it,
+  and it is the import's rule (`offered_under()`),
+  never typed freely:
+  CC BY-SA 4.0 for a source under CC BY-SA 2.0,
+  2.5,
+  3.0 or 4.0,
+  because the text of each older version lets a changed work go out under a later version (the README quotes each clause).
+  The import refuses a record whose `offered` is anything else, and an `offered` on a licence without ShareAlike.
+  **The list of the files.**
+  The import writes `src/assets/cards/birds-plates/share-alike.txt`:
+  every picture file that is offered under a ShareAlike licence (the pack's file of such a plate, which for an edited plate is the edited picture, and its larger picture),
+  with its card,
+  its author,
+  its title,
+  its source,
+  the source's licence,
+  the licence it is offered under and what was changed.
+  It is generated from the records and from nothing else,
+  `--check` and `test/plates.test.mjs` fail on a list that is not what the records give,
+  the build serves it beside the pictures (`tools/card-pages/share-alike.test.mjs`),
+  and the front README names it under "License" with the sentence that nothing else changes licence.
+  **It lists no file today.**
+  **The order of choice.**
+  Public domain and CC0 first, then CC BY, and a ShareAlike licence only where none of those fits the bird.
+  The import sees one record a card and cannot look,
+  so a ShareAlike record holds `licence.freer`,
+  one line on which freer pictures of the bird were looked at and why none was taken,
+  and is refused without it.
+  For the 35 under CC BY 2.0 the records hold no other scan of the same plate, and nobody searched the sources for one.
+  **The licence's line** is one of four sentences,
+  `LICENCE_LINES` in `plates.service.ts` (a scan or a picture, with a title or without),
   "Adapted (cut to the card) from a scan by Biodiversity Heritage Library under CC BY 2.0.",
   with the licence's name as the link to its text.
   It is the same line under the page's plate and in the plate's row of the credits list (`licenceWords()` writes both),
-  and a translatable string with `{licence}` and `{author}` where the names go,
-  like the scan's line;
-  a translation that has lost one of the two places is not used.
-  "Adapted" is said of every licensed plate and means cut to the card and nothing else:
-  no such picture is redrawn,
-  recoloured,
-  flipped or retouched,
-  none is edited after the cut (the import refuses an `edit` beside a `licence`),
-  and the list's third paragraph says so.
-  None of them is a plate whose painted scene was left out either (above), and `test/plates.test.mjs` fails on the first that is: its credit and that paragraph would then have to say more.
-  **CC BY-SA** asks that a changed picture is offered under the same licence.
-  Such a credit ends with the sentence that the cut picture is offered under the same licence (`SAME_LICENCE`, for a credit with `sameLicence` in `plates.json`),
-  and the repository's README says for the files that a picture cut from a scan under a Creative Commons licence is under that licence and not under the repository's.
+  and a translatable string with `{what}`,
+  `{title}`,
+  `{author}` and `{licence}` where what was changed and the names go;
+  a translation that has lost one of its places is not used.
+  What stands in the brackets is everything this site did,
+  in the order it was done:
+  "cut to the card" (`CUT_TO_THE_CARD`),
+  "painted scene removed" where the cut left a painted scene out (`SCENE_CHANGED`),
+  and the words of the edit where the picture was edited after the cut.
+  **A licensed picture may be edited by the pack's tool** (the import no longer refuses an `edit` beside a `licence`),
+  and then has no separate line "Edited for Wingsearch":
+  what was changed is said once,
+  in the licence's line.
+  A licensed picture whose painted scene was left out has no line "Edited for Wingsearch: painted scene removed." either,
+  for the same reason;
+  the list of ShareAlike files says what was changed in the same words and the same order.
+  A change of colour (`levels`) stays refused for every plate, and an upscaled larger picture for every licensed one.
+  The page's copyright notice is printed after the sentence as the page writes it.
+  For a ShareAlike licence the line ends "This adapted picture is offered under CC BY-SA 4.0."
+  (`OFFERED_UNDER`), with that licence's name as the link to its text.
+  **It never says "the same licence"**: for a source under 3.0 that would be untrue.
+  "Adapted" is said of every licensed plate.
+  No such picture is drawn in, filled, repainted, recoloured or mirrored, and the list's third paragraph says so.
+  None of the 35 is edited after the cut, and none is a plate whose painted scene was left out.
   No plate of the pack is under CC BY-SA today: the one candidate (card 32) is held back because its page does not say clearly whom the licence asks to be named.
-  The tests show such a credit with a made-up plate (`e2e/made-up-licensed-plate.mjs`), which also rests on its licence alone.
-  **Public domain first.**
-  Where the records hold a public-domain scan of the same plate, the licensed one stays held back.
-  They hold none for these 35, and nobody searched the sources for another scan.
-  The pack's note and the list's first paragraph still say "all in the public domain".
-  That is true while every plate has a ground: `test/plates.test.mjs` fails on the first plate of the pack that rests on a licence alone, and the two sentences are then reworded.
+  The tests show such credits with made-up plates (`e2e/made-up-licensed-plate.mjs`):
+  a museum's scan that rests on its licence alone,
+  a person's own picture under CC BY-SA 3.0,
+  the same edited,
+  one whose page names only an account,
+  one under CC BY 4.0 and one under CC0.
+  **The pack's note and the list's first paragraph are worded for both kinds**:
+  "plates from old bird books and, where a credit says so, newer pictures by their makers, each in the public domain or under a free licence that its credit names".
+  They said "all in the public domain" until 9 December 2026.
+  `test/plates.test.mjs` holds every plate to a ground or a listed licence and every credit to naming the one it rests on.
+  **A painting of our own time stands under the option's name "Historical plates"**, which was not changed: that is the site owner's to rule on before the first such picture comes in.
 - **Every value a credit shows is quoted from a fetched file.**
   The files of Wikimedia Commons,
   renditions and file pages,
@@ -8379,10 +8972,8 @@ tooling in [scripts/plates/](scripts/plates/README.md).
     which is the pack's file.
     The import and the tests compare the pack's file with `edit.picture` where a record has an `edit`.
     `plate_style.py check --scans <folder>` makes every edited picture again and compares the bytes.
-    A plate whose scan is under a licence that asks for credit is not edited,
-    and the import refuses an `edit` beside a `licence`:
-    such a credit says that the picture was cut to the card,
-    and the list says that nothing else was done to it.
+    A plate under a licence that asks for credit may be edited like any other since 9 December 2026: its credit then says what was done in the licence's own line ("A licence that asks for credit" above).
+    None of the 35 licensed plates of the pack is edited.
   - **The credit says it.**
     The import writes what was done into the plate's credit (`edited` in `plates.json`), in the tool's fixed words and order: "recut", "frame removed", "background removed", "edges softened".
     The page's plate and the plate's row of the credits list print "Edited for Wingsearch: " and those words, after the line where the scan is from (`editedLine()` in `plates.service.ts`).
@@ -8493,7 +9084,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   "Also on the plate",
   the sentence about the beak,
   the credits list's second paragraph,
-  the five grounds,
+  the five grounds that rest on an age,
   the three sentences a ground can have beside it and the sentence about a name that was first another bird's) is translated in German,
   Danish,
   Spanish,
@@ -8505,8 +9096,18 @@ tooling in [scripts/plates/](scripts/plates/README.md).
   except where the word is the same as the English one ("Scan" in German and Dutch, "via" in four languages);
   no native speaker has read those translations.
   Lithuanian and Turkish show them in English.
-  The three strings about a licence (the credit's line, the sentence about the same licence and the list's third paragraph) came later and without translations:
+  The strings about a licence (the four forms of the credit's line,
+  "cut to the card",
+  "painted scene removed",
+  the sentence about the licence a picture is offered under and the list's third paragraph) came later and without translations:
   every language shows them in English until its translators have them.
+  So does the sixth ground, "Public domain: its maker waived all rights in it (CC0 1.0)".
+  Five wordings were retired on 9 December 2026:
+  the note's first paragraph and the list's first paragraph ("all in the public domain"),
+  the list's third paragraph ("nothing in it was redrawn, recoloured, flipped or retouched"),
+  the credit's line with "cut to the card" as fixed words,
+  and "This cut picture is offered under the same licence.".
+  The note's paragraph had nine translations, which went with it: the note's and the list's first paragraphs show in English in every language until a translator has the new rows.
   So did the six about a plate that was edited after the cut: the line `Edited for Wingsearch: {what}`, the four things that can have been done and the list's first paragraph as it read then.
   That paragraph was reworded once more, and again without translations, when the first plate came that was only cut again: it now names a new cut among the things this site did to some plates.
   And so did the three that came with the painted scenes:
@@ -8554,7 +9155,7 @@ and write nothing in the tree:
 which need Node and nothing else,
 with `--check` and on copies in a temp folder,
 `pwa-icons.test.mjs` runs `images/pwa-icons.mjs`,
-which needs Node and `pngjs`,
+which needs Node and nothing else,
 in memory,
 `slow-browser-tests.test.mjs` runs `ci/slow-browser-tests.mjs` on the log of a run that it makes up in a temp folder,
 `plates.test.mjs` and `plates-large.test.mjs` run `plates/import-plates.py`,
@@ -8571,8 +9172,8 @@ with three additions:
 the two scripts in `fonts/` make three font files,
 which are committed too:
 the icon font and the two `jost-ukrainian` files (see "Fonts are files of the site");
-`images/pwa-icons.mjs` makes the five icons of the installed app,
-which are committed as well (see "The icons of the installed app");
+`images/pwa-icons.mjs` makes the five icons of the installed app and the tab's icon,
+which are committed as well (see "The site's logo");
 and `plates/plate-boxes.mjs` writes the heights of the plates' frames into `src/app/page-plate/plate-frames.json`,
 which is part of the bundle (see "A bird's page").
 `scripts/bird-side/` is of another kind:
@@ -8750,9 +9351,11 @@ requires ImageMagick / cwebp / OpenCV and operates on the gitignored `new_assets
 `ai-bird-art/`.
 
 `pwa-icons.mjs` is of another kind:
-it needs Node and `pngjs` and nothing else,
-reads the logo file and the manifest of the repository,
-and writes the installed app's icons into `src/assets/icons/pwa/` (see "The icons of the installed app").
+it needs Node and nothing else,
+reads the logo's drawing,
+`logo.svg` beside it,
+and writes the installed app's icons into `src/assets/icons/pwa/` and the tab's icon,
+`src/favicon.ico` (see "The site's logo").
 
 ### Bird art sent by players
 

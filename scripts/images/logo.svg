@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#67c1b8"/>
+  <!-- the search field -->
+  <rect x="94" y="290" width="324" height="92" rx="46" fill="#f5f6f1" stroke="#62430f" stroke-width="20"/>
+  <circle cx="150" cy="334" r="20" fill="none" stroke="#62430f" stroke-width="16"/>
+  <path fill="none" stroke="#62430f" stroke-width="16" stroke-linecap="round" d="M165 349 L174 358"/>
+  <path fill="none" stroke="#26a69a" stroke-width="18" stroke-linecap="round" d="M216 336 H296"/>
+  <!-- the bird on it: tail, body, beak, wing, eye -->
+  <path fill="none" stroke="#62430f" stroke-width="32" stroke-linecap="round" d="M272 196 L226 150"/>
+  <circle cx="318" cy="214" r="68" fill="#62430f"/>
+  <path fill="#ff9439" d="M372 184 L420 204 L372 226 Z"/>
+  <path fill="#26a69a" d="M272 222 C294 190 346 200 356 234 C328 272 284 262 272 222 Z"/>
+  <circle cx="346" cy="190" r="13" fill="#f5f6f1"/>
+</svg>

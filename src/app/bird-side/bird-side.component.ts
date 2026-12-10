@@ -1,4 +1,7 @@
-import { Component, ElementRef, HostBinding, HostListener, Input, OnChanges, OnDestroy, effect, inject } from '@angular/core'
+import {
+  Component, ElementRef, EmbeddedViewRef, HostBinding, HostListener, Input, OnChanges, OnDestroy, TemplateRef, ViewContainerRef, effect,
+  inject,
+} from '@angular/core'
 import { Subscription } from 'rxjs'
 import { DEFAULT_LANGUAGE } from '../store/languages'
 import { TranslatePipe } from '../translate.pipe'
@@ -26,7 +29,9 @@ const A_FIGURE = /^[a-z0-9-]+$/
  *   - the site's own words in it (the ones its file names under `labels`) go through the translation;
  *   - a link to another place of the part scrolls the page there, under the page's bar, and changes
  *     nothing in the address; a link that leaves the site opens a tab of its own;
- *   - Escape closes an open box and not the page with it.
+ *   - Escape closes an open box and not the page with it;
+ *   - what the page hands it as `after` stands after the part, inside this element, for as long as
+ *     the part is drawn. It is the site's and no part of the part's markup.
  *
  * A bird can also have a map of recorded sightings (`seen`, see `BirdSightingsService`), a piece that
  * is read and held to the same lists. Where the page has both, the two maps share one frame in the
@@ -45,12 +50,15 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
   private host = inject<ElementRef<HTMLElement>>(ElementRef).nativeElement
   private translate = inject(TranslatePipe)
   private sides = inject(BirdSideService)
+  private beside = inject(ViewContainerRef)
 
   @Input() side: BirdSide | null
   /** The bird's map of recorded sightings, where it has one. */
   @Input() seen: BirdSightings | null = null
   /** The id of the card whose page the part ends: the card's address is `card/<id>`, from the site's base. */
   @Input() card: number | null = null
+  /** What the page has to say after the part: drawn after it when the part is drawn, and taken away with it. */
+  @Input() after: TemplateRef<unknown> | null = null
 
   // The part's own texts are English in every language of the site.
   @HostBinding('attr.lang') readonly lang = 'en'
@@ -72,6 +80,7 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
   private maps: Partial<Record<View, Element>> = {}
   private frame: MapFrame | null = null
   private base: Subscription | null = null
+  private followed: EmbeddedViewRef<unknown> | null = null
 
   constructor() {
     // The words follow the language: its file can arrive after the part is drawn, and it can be changed.
@@ -96,6 +105,8 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
   }
 
   private clear() {
+    this.followed?.destroy()
+    this.followed = null
     this.watcher?.disconnect()
     this.watcher = null
     this.base?.unsubscribe()
@@ -146,8 +157,22 @@ export class BirdSideComponent implements OnChanges, OnDestroy {
     this.map = this.maps[this.frame?.on ?? 'range'] ?? null
 
     this.host.replaceChildren(nodes)
+    if (side)
+      this.follow()
     this.relabel()
     this.watch()
+  }
+
+  /**
+   * What the page says after the part, put after it in the same step as the part itself, so that no
+   * frame has one without the other. A view is made beside this element, as every view of a container
+   * is, and its nodes are moved into the element at once. A map that stands alone is followed by nothing.
+   */
+  private follow() {
+    if (!this.after)
+      return
+    this.followed = this.beside.createEmbeddedView(this.after)
+    this.host.append(...this.followed.rootNodes)
   }
 
   /**

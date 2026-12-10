@@ -89,10 +89,11 @@ test('the filter panel names its icons, the bonus card field and the sliders', a
   const unnamed = await panel.locator('img:not([alt])').evaluateAll(imgs => imgs.map(img => img.getAttribute('src')))
   expect.soft(unnamed).toEqual([])
 
-  // The language picker's button, in the panel's header: a globe and a name or a code to the eye,
-  // one sentence to a screen reader.
+  // The language picker's button, among the filters: a flag and the language's name to the eye,
+  // one sentence to a screen reader. The flag has no name of its own.
   const language = languageButton(page)
   await expect.soft(language).toHaveAccessibleName('Language: English')
+  await expect.soft(language.locator('img')).toHaveAttribute('alt', '')
   const expansions = page.getByRole('combobox', { name: 'Expansions' })
   for (const name of ['Base game', 'European expansion', 'Oceania expansion', 'Asia', 'Americas expansion'])
     await expect.soft(expansions.getByRole('img', { name, exact: true })).toBeVisible()
@@ -106,14 +107,17 @@ test('the filter panel names its icons, the bonus card field and the sliders', a
   ])
 
   // The open picker: a dialog with a name, the keyboard in its named search field, and each
-  // language a button named by its own name and its English one. It holds no picture to name.
+  // language a button named by its own name and its English one. Each flag is beside its
+  // language's name, so it is decoration there.
   await language.focus()
   await page.keyboard.press('Enter')
   const picker = page.getByRole('dialog', { name: 'Language', exact: true })
   await expect.soft(picker).toBeVisible()
   await expect.soft(picker.getByRole('searchbox', { name: 'Search languages' })).toBeFocused()
-  await expect.soft(picker.getByRole('button', { name: /^Deutsch German/ })).toBeVisible()
-  await expect.soft(picker.locator('img, picture, svg')).toHaveCount(0)
+  const german = picker.getByRole('button', { name: /^Deutsch German/ })
+  await expect.soft(german).toBeVisible()
+  await expect.soft(german.locator('img')).toHaveAttribute('alt', '')
+  expect.soft(await picker.locator('img:not([alt=""])').count(), 'pictures of the open picker that have a name').toBe(0)
   await page.keyboard.press('Escape')
   await expect.soft(picker).toHaveCount(0)
   await expect.soft(language).toBeFocused()
