@@ -452,6 +452,38 @@ At every step the one open dialog must show the card the address names;
 Back from the first card must close it onto the list with the search kept,
 the scroll position kept and the tile that opened it focused.
 
+[list-end.spec.ts](list-end.spec.ts) is about the list's end, where the list takes its next 18 cards.
+One scroll to the page's end must bring one page of cards and no more:
+the list has 36 cards,
+and still 36 three seconds later;
+the page stands where it stood when the cards came,
+with some of the new cards in the window,
+where the footer was;
+and a second scroll to the end brings 54,
+and no more in the second after it.
+It is tried at 390px wide in windows 568,
+667,
+700 and 844px tall and at 1280x800 and 1280x600,
+for a visitor who has not answered the cookie question,
+one who declined and one who accepted,
+each with the footer as it is and with the footer made 120px taller by a style the test adds,
+so that no test hangs on the height the footer has.
+In a window no taller than the footer the list used to go on by itself until every card was in the page:
+the browser kept its place by the footer,
+which the new cards moved down,
+so the page was at its end again after every page of cards (see "One reducer does everything" in [CLAUDE.md](../CLAUDE.md)).
+The three seconds are the page's own,
+and are not over before the page has drawn thirty frames:
+a list that goes on by itself takes a page of cards every few frames,
+so a machine that stands still for three seconds has shown nothing.
+The last two tests are a search that finds one card and one that finds none,
+for a visitor who accepted,
+with the analytics hosts answered by the stand-in of [analytics-stand-in.ts](analytics-stand-in.ts):
+scrolls to the end,
+to the top and to the end again must take nothing and tell Analytics nothing,
+because a list that shows every card it has does not listen for a scroll.
+Then the whole list is brought back and the same scroll must be told as `Scroll cards`, so the stand-in was listening.
+
 [card-page.spec.ts](card-page.spec.ts) is about the page a bird's or a hummingbird's card opens as.
 A visitor's first request for `/card/2` must be answered with status 200 and the card's own page,
 summary and title included,
@@ -836,9 +868,10 @@ the link and the line before the fan art,
 and the address of a bird with the part and of a bonus card must name no form.
 A bonus card's dialog must have neither place.
 
-[card-page-scrollbar.spec.ts](card-page-scrollbar.spec.ts) is the one spec that runs in a browser with its scrollbars drawn:
+[card-page-scrollbar.spec.ts](card-page-scrollbar.spec.ts) runs in a browser with its scrollbars drawn:
 Playwright starts Chromium with `--hide-scrollbars`,
 and this file starts it without (`launchOptions` at the top of the file, which gives it a browser of its own).
+[search-row-scrollbar.spec.ts](search-row-scrollbar.spec.ts) is the other file that does.
 With a card's page open the window must have one scrollbar,
 the page's,
 at the window's edge,
@@ -2209,6 +2242,64 @@ in a box of 32 by 16px,
 and every row is one line.
 A pick by its row shows the page in that language and its flag on the button, and leaves the filters open.
 
+[search-row-counts.spec.ts](search-row-counts.spec.ts) is about what the search row has room for.
+The row is the header of the filter panel: the search field, the six counts and the arrow.
+The counts stand in it from the width of window at which it holds them (`STATS_IN_THE_ROW` in `src/app/search/stats-in-the-row.ts`, which the tests read),
+and inside the open filters in a narrower window.
+They stood in the row from 600px,
+where it could not hold them:
+up to 671px a part of each of the three habitat counts was cut off at the row's end,
+up to 643px none of the three took a press at its middle,
+and up to 673px the last count lay under the arrow's drawing.
+At 599,
+600,
+620,
+640,
+655,
+671,
+700 and 1280px,
+at the width the counts come into the row at and at the one before it,
+a test a width,
+no count may be cut off,
+reach under the arrow or lie over the search field,
+the element at each count's middle has to be the count,
+the page may not be wider than its window,
+and a press at the arrow's middle has to open the filters and a second one close them,
+with a mouse and,
+below 850px,
+with a finger too.
+The same is asked of the counts inside the open filters, where they stand there.
+"Under the arrow" goes by the arrow's drawing and not by its box:
+the arrow is a square piece turned an eighth of a turn,
+so its drawing reaches 1.7px past the box of its element on either side,
+and [search-row.ts](search-row.ts),
+the measure of these tests,
+works that out from the piece's own style.
+One test loads the page a pixel under that width and makes the window wider and narrower: the counts have to go with it, into the row and back among the filters.
+The numbers of the whole list are not the widest the counts can show (their face draws `20` wider than `61`),
+so at that width,
+at 849,
+850 and 1280px a test puts the widest number each count can show into its place and asks the same of the row;
+which number that is,
+it measures in the count's own font.
+A press on each of the six counts in the row has to change that count and leave the filters closed.
+At 640px and a pixel under that width the counts inside the filters have to take the same room,
+and every filter button under them the same place,
+under the whole list,
+a short one and one without a bird;
+[filter-buttons.spec.ts](filter-buttons.spec.ts) holds that from 320 to 599px.
+And on a first visit at 620 and 700px,
+with the cookie question unanswered,
+the arrow opens the filters,
+a press on the first count there switches the bonus cards off,
+the question's two choices take a press at their middle,
+and no cookie is written.
+
+[search-row-scrollbar.spec.ts](search-row-scrollbar.spec.ts) is the same row in a browser that draws its scrollbars as part of the window.
+The site goes by the window's width, and beside a scrollbar the row is narrower than the window, by 15px in the tests' browser.
+So at the width the counts come into the row at, the row has to hold them there too, with the widest numbers each can show, and a pixel narrower they have to be among the filters.
+It runs on the desktop only: a phone draws its scrollbars over the page.
+
 [first-visit.spec.ts](first-visit.spec.ts) is about the language of a first visit and what is kept of a choice.
 No language of the site but English has shipped,
 so these tests bring a list of their own as well:
@@ -2234,6 +2325,29 @@ Two tests walk a first visit with the stand-in for the tag:
 nothing reaches an analytics host before an answer and after Decline,
 and after Accept no request holds a language,
 the tag hears of no change of the address and the title is the one title.
+
+[first-visit-off-list.spec.ts](first-visit-off-list.spec.ts) is about a first visit that does not start on the list.
+The line stands under the list's search panel and the picker among the list's filters, so a page view that opens anywhere else is English until the list is seen in it.
+These tests bring a list of their own too, in which German has shipped and Arabic is offered, and a German browser.
+The daily puzzle, a bird's page, a bonus card's dialog and the rules question page are each English as a first visit, and ask for no language file.
+The tests wait until the network rests before they read a page's language: a language file that was on its way would otherwise still be on its way.
+When a card is closed, the rules question page is closed or the puzzle is left for the list, the list is German with its line, and the language file is asked for then.
+The puzzle after the list is German, with the birds that were guessed under their German names, through Back as well.
+A page loaded again off the list is English again, a card and the puzzle alike, and nothing is kept.
+"English" and "Keep German" are pressed on the list that is seen after a card; after "Keep German" a card loaded again is German, because the address says it.
+A card's address with filters alone is English and its list German with the filters, and one with a search text is English on both.
+A choice that is kept, German and English, and a language the address names are followed on the puzzle, a bird's page, a bonus card and the rules question page.
+A browser whose language is offered gets English off the list and the offer on it, and on the build as it is a German browser gets English everywhere.
+With the cookie question unanswered the line of a list that is seen after a card and everything beside it take their own presses at three sizes, a test a size.
+Each of those tests then opens the filters with `openFilters` and presses the picker's button there.
+A card's address that names a language is also opened with the question answered,
+in German and in English:
+the address then says the language only where it is not the visitor's own,
+and a rule that held a named language back would show there.
+Two tests walk such a visit with the stand-in for the tag:
+nothing reaches an analytics host before an answer and after Decline,
+and after Accept the tag is told English until "Keep German" is pressed and German after it,
+with no language in any address.
 
 [view-address.spec.ts](view-address.spec.ts) is about the view kept in the address.
 It filters the list and reloads;
@@ -2319,7 +2433,11 @@ which put the list in its place) and must hear nothing more.
 Leaving a card is a step back in the history that the site makes itself,
 or the list written in the card's place:
 in these walks and in the two of a filtered view above the stand-in must hear of neither.
-Both leave out the list's own `Scroll cards`, which a list shorter than the window sends once when a card is opened over it.
+Both leave out the list's own `Scroll cards`.
+A list that shows every card it has sends none ([list-end.spec.ts](list-end.spec.ts)),
+as the lists of these walks do;
+on a build from before that,
+such a list that was shorter than the window sent one when a card was opened over it.
 
 [daily.spec.ts](daily.spec.ts) plays Birdle, the daily puzzle, at `/birdle`, with the page's clock held at a day so the test knows the bird ([daily.ts](daily.ts) asks the schedule, as the page does).
 The page must be called Birdle where a visitor meets it:

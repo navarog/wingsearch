@@ -15,7 +15,8 @@ has a check that CI runs, in plain Python, to hold a part of some birds' pages t
 [docs/](docs/) is run by a data test as well, on the two guide files, and [ci/](ci/) on the log
 of a run that the test makes up. So is [i18n/](i18n/), which needs Node and nothing else: a data
 test runs its two tools with `--check`, to hold the translation memory to the workbooks and the
-language files to the memory.
+language files to the memory. And [flags/](flags/): a data test runs its check, which needs Node
+and nothing else, to hold the flag pictures to the record of where each is from.
 
 Python 3.12, dependencies in [requirements.txt](requirements.txt):
 
@@ -233,6 +234,20 @@ code by an AI model for this site in December 2026; it is original work, not mod
 game's art or logo or on another brand; the site's owner chose it on 9 Dec 2026.
 `logo-before.json` lists, by SHA-256, the files of the logo the site had before; the tests fail
 on one of them under `src` or in a build.
+
+## [flags/](flags/) — flag pictures, and where each is from
+
+`src/assets/icons/i18n/` holds a flag for a language, two files a code. The language picker
+draws the flag of every language of the site's list, and a build ships those and no other.
+Twelve were there before there was a record. The others are for languages that are being added,
+and each is made from the file "Flag of <country>" of Wikimedia Commons, whose page states that
+it is in the public domain; until its language is in the list, `angular.json` keeps such a flag
+out of every build. [flags/README.md](flags/README.md) has the detail.
+
+| | |
+|---|---|
+| `flags.json` | the record: for each flag the country, the file's page on Wikimedia Commons, what that page states about the file's rights, quoted, the file that was fetched (address, time, size, SHA-256) and the two pictures made of it; and the codes of the twelve from before |
+| `flags.mjs` | `--check` holds the record to the files (Node and nothing else; `test/flags.test.mjs` runs it), `--check <folder>` also to the fetched pages and files, and `make <folder>` makes the pictures with ImageMagick: 80 px high, a lossless `.webp` and a `.jpg`. It asks no server for anything |
 
 ## [plates/](plates/) — the historical plates
 
