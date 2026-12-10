@@ -4376,6 +4376,14 @@ The other languages, in the order of the list:
   in Finnish;
   its texts are a machine's but for the birds' names that are Wikidata's,
   and it has a rulings file.
+- Hungarian (`hu`):
+  only listed,
+  with the sentence that offers it kept in the list,
+  so a browser that asks for it gets the English site and no line,
+  and the picker tags it as partly translated;
+  its texts are a machine's but for the birds' names that are Wikidata's,
+  and it has a rulings file.
+  Its count of English card texts would make it shipped, and it is held back: the name of Red-Crowned Parakeet (card 536) takes two lines over the card's native name and leaves the name plate.
 - Italian (`it`):
   shipped,
   with no printed edition and no reader recorded,

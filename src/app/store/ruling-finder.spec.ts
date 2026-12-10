@@ -27,6 +27,7 @@ import LvJson from '../../assets/data/i18n/lv.json'
 import NbJson from '../../assets/data/i18n/nb.json'
 import RoJson from '../../assets/data/i18n/ro.json'
 import CsJson from '../../assets/data/i18n/cs.json'
+import HuJson from '../../assets/data/i18n/hu.json'
 
 /**
  * The closest-rulings search, held to the questions in ruling-finder.fixture.json: 70 rules questions
@@ -531,6 +532,7 @@ describe('the rulings a rules question finds', () => {
             ['nb', NbJson, 284],
             ['ro', RoJson, 284],
             ['cs', CsJson, 284],
+            ['hu', HuJson, 284],
         ]
         languages.forEach(([language, payload, sameByName]) => describe(`(${language})`, () => {
             const site = translate(payload, language)

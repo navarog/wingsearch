@@ -21,6 +21,7 @@
     "uk": { "firstVisit": "english", "machineTexts": true, "noGlyph": { "Jost": "ґ" }, "heldBack": "the flavour text of Greater Snow Goose (card 481) is cut at the lower edge of the card's tile on a phone, and the name of Variable Oystercatcher (card 544) takes two lines over the card's native name and leaves the name plate" },
     "cs": { "firstVisit": "english", "machineTexts": true, "heldBack": "the name of Fernbird (card 525) takes two lines over the card's native name and leaves the name plate" },
     "fi": { "firstVisit": "offered", "machineTexts": true },
+    "hu": { "firstVisit": "english", "machineTexts": true, "heldBack": "the name of Red-Crowned Parakeet (card 536) takes two lines over the card's native name and leaves the name plate" },
     "it": { "firstVisit": "offered", "machineTexts": true },
     "sr": { "firstVisit": "offered", "machineTexts": true },
     "sv": { "firstVisit": "offered", "machineTexts": true },

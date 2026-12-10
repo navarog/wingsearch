@@ -681,6 +681,7 @@ const RESET_UNDER: string[] = [
   'de', // "Zurücksetzen"
   'fr', // "Réinitialiser"
   'nl', // "Opnieuw instellen"
+  'hu', // "Visszaállítás"
 ]
 
 test('every language that has a name for the plates has one that is not the English name, and the names people wrote are each their own',
