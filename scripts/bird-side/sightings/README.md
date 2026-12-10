@@ -266,8 +266,9 @@ Which names are asked and joined:
   they were read). The tool refuses a source that names a book without a leaf and its words.
   **Where every ground of such a name has a step that Wikispecies alone gives, the name waits for a
   person's yes** (`to be confirmed`), like a name that one list alone ties to its card; the tool's test
-  names the names that do. The others are joined. No request asks for a name of an old book, so no line of a download carries one
-  yet. Nobody has held a chain to the books themselves: each place was read in the scan's text.
+  names the names that do. The others are joined. No request asks for a name of an old book, so no line
+  of a download carries one yet. Nobody has held a chain to the books themselves: each place was read in
+  the scan's text.
 - **The whole species of a race is asked and never joined.** Where a card is one race of a species (a name
   of three words), the request asks for the species, because a download has no lines under a race's name;
   the lines are counted apart, and the card gets no map: a line of the species is not a line of the race.
@@ -349,9 +350,10 @@ name back only where the repository's review of the species says that the name i
 a part of the card's bird, and GBIF's list holds another name of the split (the four names above). A split
 that the review does not speak of, a name under which GBIF files a second bird, or a bird whose records
 GBIF files under a name the table lacks is not seen by anything here: the map is drawn from the lines of
-the names the table joins, whatever they hold. `REPORT.md` says for every card how many lines and records
-came under each name, and `sightings_names.py` proposes names for the cards without a line; nothing
-compares a map with where the bird lives. That look is a person's, map by map, before a map is taken in.
+the names the table joins, whatever they hold. `joined.tsv` has, for every card, the lines and the records
+that came under each name, and `sightings_names.py` proposes names for the cards that got no map for want
+of lines of their own; nothing compares a map with where the bird lives. That look is a person's, map by
+map, before a map is taken in.
 
 One far square with reports from two different years is drawn, and the frame goes round every drawn hexagon.
 So a few far records can widen a bird's frame and its hexagons, until fewer than eight are left and the bird has
