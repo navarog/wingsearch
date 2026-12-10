@@ -3,7 +3,8 @@
 // pixels, which the page's head names as its og:image and twitter:image (src/index.html).
 //
 //   node scripts/images/share-picture.mjs           writes the file
-//   node scripts/images/share-picture.mjs --check   writes nothing; fails on a file that is not what this makes
+//   node scripts/images/share-picture.mjs --check   writes nothing; fails on a file that is further from what this
+//                                                   makes than BOUND and MARK_BOUND allow
 //
 // The picture holds four things on one ground and nothing else: the logo's mark, the site's name,
 // one line that says what the site is, and a small line that says it is a fan's.
@@ -30,7 +31,8 @@
 // letters are the browser's. Two runs on one machine gave the same bytes, in one browser and in
 // two. With another version of the browser the edges of the letters may differ, so a file is held
 // to a new run by BOUND and its mark to this script's mark by MARK_BOUND, and each says where it
-// stands what was measured for it. No other machine was tried.
+// stands what was measured for it. So the check does not hold a file to being this script's
+// picture to the pixel: each bound also says what it does not see. No other machine was tried.
 // test/share-picture.test.mjs holds what a file's bytes and this script's page show without a
 // browser, and tools/card-pages/share-picture.test.mjs holds the build's file to a new run.
 import { chromium } from '@playwright/test'
@@ -77,28 +79,48 @@ export const LINES = [
   { words: 'Search every Wingspan card', family: 'Jost', weight: 500, size: 40, top: 462, spacing: 0 },
   { words: 'An unofficial fan site', family: 'Jost', weight: 400, size: 25, top: 552, spacing: 0 },
 ]
-/** No letter and no shape is nearer to an edge of the picture than this many pixels. */
+/**
+ * No line of words may be nearer to the left or the right edge of the picture than this many
+ * pixels: drawnBy() stops at one that is. In the picture as it is, nothing is nearer to any edge:
+ * the shapes begin 52 pixels under the top and the small line ends 53 above the lower edge. Those
+ * two are the tables' (MARK, LINES), and test/share-picture.test.mjs holds them there.
+ */
 export const MARGIN = 48
 
 /**
- * How far a file may be from a new run of this script, as the browser decodes the two: a pixel
- * is far off when a channel of it differs by more than `step` of 255, and at most `most` pixels
- * may be far off. Measured on 10 Dec 2026: two runs differ nowhere. The small line a pixel lower
- * puts 793 pixels far off, and its last word left out 1,943. The browser's hinting, which
- * launch() switches off, puts 607 (slight) to 4,056 (full) far off. So a browser that does not
- * take that switch fails the check as a changed word does: the picture is then made again, and
- * looked at.
+ * How far a file may be from a new run of this script, as the browser decodes the two. It is two
+ * bounds, because each finds what the other does not.
+ * A pixel is far off when a channel of it differs by more than `step` of 255, and at most `most`
+ * pixels may be far off: that finds a thing that is somewhere else or not there. Measured on
+ * 10 Dec 2026: two runs differ nowhere. The small line a pixel lower puts 793 pixels far off, and
+ * its last word left out 1,943. The browser's hinting, which launch() switches off, puts 607
+ * (slight) to 4,056 (full) far off. So a browser that does not take that switch fails the check
+ * as a changed word does: the picture is then made again, and looked at.
+ * And the channels of all the pixels may differ by `mean` of 255 at the most, taken together:
+ * that finds colours that are a little off over a wide area, which put no pixel far off. Two
+ * runs differ by 0. The drawing's ground 1 of 255 lighter than the picture's is 0.95 in the mean
+ * and 8 lighter 7.31, with no pixel far off; the words 24 lighter are 0.59, with 198 far off,
+ * and 12 lighter 0.32. A run at another JPEG quality, 88 or 92 for 90, is 0.39 to 0.40 with no
+ * pixel far off: so an encoder that differs by as much fails the check as well.
+ * What neither sees: a thing of fewer than `most` pixels, whatever its colour (a dark square of
+ * 16 by 16 pixels in a corner puts 256 far off and is 0.04 in the mean; one of 17 by 17 is
+ * found), and the words up to about 8 of 255 lighter (0.23 in the mean).
  */
-export const BOUND = { step: 32, most: 300 }
+export const BOUND = { step: 32, most: 300, mean: 0.3 }
 /**
- * How far the mark in a file may be from this script's own mark. The file is a JPEG, which keeps
- * colour at half the sharpness, so along an edge between two colours a pixel can be well off,
- * and nowhere else. At most `most` of the mark's 121,104 pixels may differ by more than `step`.
- * Measured on 10 Dec 2026: in the file as made 18 do, and the largest difference is 67. The mark
- * a pixel to the side puts 1,698 over, without its beak 1,030 and with its eye a unit to the
- * side 106. The eye a quarter of a unit to the side puts 38 over, which this does not see.
+ * How far the mark in a file may be from this script's own mark, by the same two bounds. The file
+ * is a JPEG, which keeps colour at half the sharpness, so along an edge between two colours a
+ * pixel can be well off, and nowhere else. At most `most` of the mark's 121,104 pixels may differ
+ * by more than `step`. Measured on 10 Dec 2026: in the file as made 18 do, and the largest
+ * difference is 67. The mark a pixel to the side puts 1,698 over, without its beak 1,030 and with
+ * its eye a unit to the side 106.
+ * In the mean the file as made is 1.44 from the mark, which is the JPEG's own doing (1.90 at
+ * quality 80), and `mean` is the most. The drawing's ground 8 lighter than the picture's is 5.68,
+ * with 29 pixels over; the first brown shape 8 lighter is 2.17, with 18 over.
+ * What neither sees: the eye a quarter of a unit to the side (38 pixels over), and one shape a
+ * few shades off where it is small (the wing 8 lighter is 1.65 in the mean, with 29 pixels over).
  */
-export const MARK_BOUND = { step: 48, most: 60 }
+export const MARK_BOUND = { step: 48, most: 60, mean: 2 }
 
 /** Width and height from a JPEG's start-of-frame segment, or null for anything else. */
 export function jpegSize(bytes) {
@@ -196,7 +218,10 @@ async function opened(browser) {
 /**
  * The picture as a JPEG file, drawn by `browser` from `html` (this script's page, or a test's).
  * It fails where a face did not load, where the page asked for anything, and where a line of
- * words or the mark is nearer to an edge of the picture than MARGIN or lies on another.
+ * words is nearer to the left or the right edge of the picture than MARGIN or reaches past the
+ * picture's top or its lower edge. It does not look at where the mark stands, at how near a line
+ * is to the top or the lower edge, or at whether one thing lies on another: MARK and LINES say
+ * where each stands, and test/share-picture.test.mjs holds those tables.
  */
 export async function drawnBy(browser, html, { lines = LINES } = {}) {
   const { context, sheet, asked } = await opened(browser)
@@ -283,9 +308,18 @@ export async function differ(browser, kept, { bytes, type }, { left = 0, top = 0
   }
 }
 
+/** What of a comparison is past its `bound`, in words: the count of pixels that are far off, the mean, or both; nothing where it is within. */
+function past(of, bound, whose) {
+  const said = []
+  if (of.far > bound.most) said.push(`${of.far} of ${whose} ${of.pixels} pixels differ by more than ${bound.step} (the most is ${bound.most})`)
+  if (of.mean > bound.mean) said.push(`${whose} pixels differ by ${of.mean.toFixed(2)} in the mean (the most is ${bound.mean})`)
+  return said.join(', and ')
+}
+
 /**
- * What is wrong with a file that is to be the picture, as sentences; none where it is the picture
- * this script makes. `kept` is the file's bytes. It draws the picture anew, with `browser`.
+ * What is wrong with a file that is to be the picture, as sentences; none where it is, within
+ * BOUND and MARK_BOUND, the picture this script makes. `kept` is the file's bytes. It draws the
+ * picture anew, with `browser`.
  */
 export async function faults(browser, kept, root = ROOT) {
   const size = jpegSize(kept)
@@ -294,16 +328,12 @@ export async function faults(browser, kept, root = ROOT) {
   if (kept.length > MOST_BYTES) found.push(`it is ${kept.length} bytes, and the most is ${MOST_BYTES}`)
   const made = mark(root)
   const ofMark = await differ(browser, kept, { bytes: made.png, type: 'image/png' }, { left: MARK.left, top: MARK.top, step: MARK_BOUND.step })
-  if (ofMark.far > MARK_BOUND.most) {
-    found.push(`its mark is not this script's mark: ${ofMark.far} of the mark's ${ofMark.pixels} pixels differ by more than ${MARK_BOUND.step}, `
-      + `and the most is ${MARK_BOUND.most}`)
-  }
+  const markPast = past(ofMark, MARK_BOUND, 'the mark\'s')
+  if (markPast) found.push(`its mark is not this script's mark: ${markPast}`)
   const anew = await drawnBy(browser, page(made, { root }))
   const ofRun = await differ(browser, kept, { bytes: anew, type: 'image/jpeg' }, { step: BOUND.step })
-  if (ofRun.far > BOUND.most) {
-    found.push(`it is not the picture a new run makes: ${ofRun.far} of its ${ofRun.pixels} pixels differ by more than ${BOUND.step}, `
-      + `and the most is ${BOUND.most}`)
-  }
+  const runPast = past(ofRun, BOUND, 'its')
+  if (runPast) found.push(`it is not the picture a new run makes: ${runPast}`)
   return found
 }
 
