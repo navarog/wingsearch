@@ -1995,8 +1995,7 @@ a rulings file with a tag that is opened and not closed,
 whose ruling stays English with nothing of the tag on the page;
 and,
 on the build as it is,
-that a language asks for a rulings file exactly when its language file says that it has one,
-which today is no language.
+that a language asks for a rulings file exactly when its language file says that it has one.
 It also holds "English original" and the note of a translated ruling in the four places (see "English original" under a translated ruling):
 the button under each ruling that is shown in translation and under no other,
 the English text it opens and the next ruling's staying closed,
@@ -3562,7 +3561,7 @@ So every ruling, in every place the site shows one, has a small mark after its s
   The sentence is a row of the languages' words (`src/app/language-words.ts`) and not of `NOTE_WORDS`,
   so the template asks for it through `translationLine()` and `translationInEnglish()`:
   `test/ruling-notes.test.mjs` holds every `words()` of the template to the note's own table.
-  A ruling that is shown in English, which is every ruling of the site today, has neither the sentence nor the button.
+  A ruling that is shown in English has neither the sentence nor the button.
   Under such a ruling's text stands "English original" (see that section).
 - **The box of a translated ruling's note lies over none of that ruling** (`around` of `NoteBox`, `ruled()` in the component).
   The mark stands at the end of the ruling's text and "English original" is the line under it.
@@ -4315,7 +4314,7 @@ A visitor who does not read English finds the button in the open filters, as the
   The flags are the panel's only pictures.
   **Without a connection the flags are there**:
   `ngsw-config.json` takes every `.webp` under `assets/icons/` into `first-screen-pictures`,
-  so each visitor's worker fetches the twelve flags by itself with every version (6.9 kB together).
+  so each visitor's worker fetches the flags a build ships by itself with every version (about half a kilobyte a flag).
   `test/languages.test.mjs` holds every language of the list to its flag file,
   the picker's template to naming a flag by its language's code,
   `angular.json` to shipping the flag of every language of the list in every one of its copies of `src/assets`,
@@ -4743,7 +4742,7 @@ So under every ruling that is shown in translation there is a line that can be p
   It is a line of text and has no icon.
   Below 600px and on a coarse pointer it is 44px high.
 - **The four places that draw a ruling have it**, under the ruling's text and its marks: `@if (!rulingTexts.inEnglish(ruling.text)) { <app-ruling-original [text]="ruling.text"> }`.
-  A ruling that is shown in English has no such element at all, which is every ruling of the site today.
+  A ruling that is shown in English has no such element at all.
   `test/i18n-files.test.mjs` holds each of the four templates to having it once for every ruling's text it draws.
   **A new place that shows a ruling's text puts it under the text**, as it puts the note beside it.
 - The note beside such a ruling says that the text is a translation, and by whom (see "The note beside a ruling").
