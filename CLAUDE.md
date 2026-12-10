@@ -5553,7 +5553,10 @@ a template or a language file.
   the block stood after the fan art at first and that test went red,
   the block 352px lower.
   A plate's credit arrives after the page is drawn, and below 1200px a page that ends with its plate holds no room for it.
-  Nothing above the block arrives after the page is shown, so the block never moves.
+  Nothing that the page asks for its parts arrives above the block after the page is shown, so in English the block never moves.
+  In another language the words above it can change when the language file arrives after the page is shown (see "A bird's page"), and the block then begins somewhere else.
+  That was measured with the language file held back until the page was shown, in German, Polish and Japanese, at 1280px and on a phone 390px wide.
+  On a build without the block the fan art, which begins there, moved by the same amount.
   On a page that has the part, the part begins after the fan art and the plate, at the end of the sheet, where its arrival moves nothing; a block there would be moved by either of the two.
   Its element draws no box of its own (`display: contents`) and its one section is laid out as a part of the sheet,
   so a test that names the parts of the sheet that have a box (`e2e/fan-art-section.spec.ts`) reads the list it read before.
