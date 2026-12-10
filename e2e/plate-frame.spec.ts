@@ -28,13 +28,14 @@ const STEP = 1 / 80
 // `faint` is for a plate this site edited so that a cut edge fades to nothing: so many rows of the box at
 // that side are too faint for a screenshot to tell from the frame's white, and by the pixels the bird ends there.
 interface Framed { id: number, name: string, box: number[], tall: number, faint?: { bottom: number } }
-// The three widest birds of the pack. The first is wider than the lowest frame, which is twice
-// as wide as tall: it stands in it with more room above and below. The second is one of the edited
-// plates: it was the widest, in the lowest frame too, until its painted scene was taken away.
+// The three widest birds of the pack. The first two are wider than the lowest frame, which is twice
+// as wide as tall: they stand in it with more room above and below. The first and the third are edited
+// plates. The first, which came later than the others, is a dove on a soft patch of ground. The third was
+// the widest, in the lowest frame too, until its painted scene was taken away.
 const WIDEST: Framed[] = [
+  { id: 706, name: 'White-Tipped Dove', box: [73, 203, 355, 136], tall: 40 },
   { id: 229, name: 'Sprague\'s Pipit', box: [73, 192, 355, 157], tall: 40 },
   { id: 140, name: 'Greater Roadrunner', box: [73, 189, 355, 163], tall: 42 },
-  { id: 462, name: 'Indian Courser', box: [73, 188, 355, 166], tall: 42 },
 ]
 // The three narrowest. All are taller than the tallest frame, which is the last step under the
 // picture's own shape: they stand in it with more room at their sides. The second is one of the
@@ -53,8 +54,8 @@ const TALLEST: Framed[] = [
 const WOODPECKER: Framed = { id: 2, name: 'Acorn Woodpecker', box: [139, 101, 223, 339], tall: 118, faint: { bottom: 3 } }
 const GRACKLE: Framed = { id: 83, name: 'Common Grackle', box: [73, 141, 355, 258], tall: 61, faint: { bottom: 4 } }
 const WOODSTAR: Framed = { id: 2000, name: 'Amethyst Woodstar', box: [88, 101, 326, 340], tall: 84 }
-const PIPIT = WIDEST[0]
-const ROADRUNNER = WIDEST[1]
+const PIPIT = WIDEST[1]
+const ROADRUNNER = WIDEST[2]
 const SHOWN = [...WIDEST, GRACKLE, WOODSTAR, WOODPECKER, ...TALLEST]
 
 const BOXES = /\/assets\/data\/plate-boxes\.json$/

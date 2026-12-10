@@ -1072,3 +1072,6 @@ card_id	what	address	log_time_utc	bytes	sha256
 256	page	https://commons.wikimedia.org/wiki/File:216_Wood_Ibiss.jpg	2026-12-09T15:42:11Z	105678	d717909cabf792dbc00a0578af0cde5cdb1f3bf89e8c300a267441a79fb80914
 256	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/216_Wood_Ibiss.jpg/960px-216_Wood_Ibiss.jpg	2026-12-09T15:47:55Z	297706	7f567edf1a2dbbc5b4d141dd3845b50ba9e3575d8691a41457183db3498f7e74
 -	species	https://species.wikimedia.org/wiki/Mycteria_americana	2026-12-10T11:39:24Z	92067	937bc699e1a2469004ac6b794e8c12aa52016f5c5528677c38cf5601f46ae0e5
+603	page	https://commons.wikimedia.org/wiki/File:Exotic_ornithology_(Ex._Orn._XV)_(6794897774).jpg	2026-12-10T11:16:57Z	134626	4edd6d28be6d777cd7b815d44fd053028469326105d2eaa4c81093de452f16ad
+603	rendition	https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Exotic_ornithology_%28Ex._Orn._XV%29_%286794897774%29.jpg/960px-Exotic_ornithology_%28Ex._Orn._XV%29_%286794897774%29.jpg	2026-12-10T00:17:02Z	110585	e8548444a38f4830d44dff75524a126bcc0d14a51ef1785c4ddbff0a79247ef0
+-	species	https://species.wikimedia.org/wiki/Rupicola_peruvianus	2026-12-10T11:39:03Z	89261	a0f02ed6c9652f5fed90034787df7b45518390450a921100e7e890fe27fa237e
