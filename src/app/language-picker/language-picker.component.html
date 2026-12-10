@@ -1,0 +1,71 @@
+<!-- The button: a globe and the name of the language in use; its code where the row is narrow. Its
+     name for a screen reader is one sentence, "Language: Deutsch", so the two spans are not read.
+     The name is in the language the page is in, so it says its language only where the page is not
+     in it yet (its file is on the way, or could not be fetched). -->
+<button #button type="button" class="language-button" [attr.aria-label]="words(WORDS.name, { name: current().name })"
+  aria-haspopup="dialog" [attr.aria-expanded]="open()" [attr.aria-controls]="id" (click)="toggle()">
+  <mat-icon aria-hidden="true">language</mat-icon>
+  <span class="name" aria-hidden="true" [attr.lang]="elsewhere() ? current().code : null"
+    [attr.dir]="elsewhere() ? current().dir : null">{{ current().name }}</span>
+  <span class="code" aria-hidden="true">{{ code() }}</span>
+</button>
+
+<!-- Under the sheet, over the page: it takes a press whole, so that nothing under it is pressed too.
+     The press must not move the keyboard's focus: the veil stands in the search row, which can take
+     it, and a picker that closed for that would let the click through to the row. -->
+<div #veil class="veil" popover="manual" (mousedown)="$event.preventDefault()" (click)="toggle()"></div>
+
+<div #panel class="panel" popover="manual" role="dialog" tabindex="-1" [id]="id" [attr.aria-label]="words(WORDS.panel)"
+  (keydown)="onKey($event)">
+  <div class="find">
+    <input #find type="search" autocomplete="off" spellcheck="false" [attr.placeholder]="words(WORDS.find)"
+      [attr.aria-label]="words(WORDS.find)" (input)="typed(find.value)">
+    <button type="button" class="close" [appLabel]="WORDS.close" (click)="toggle()">
+      <mat-icon aria-hidden="true">close</mat-icon>
+    </button>
+  </div>
+  <!-- The rows are drawn while the panel is open: each says its own language, and a closed picker
+       adds no such mark to a page. -->
+  <div class="scroll" tabindex="-1">
+    @if (open()) {
+    @if (mine().length) {
+      <h3 [id]="id + '-yours'" [appWords]="WORDS.yours"></h3>
+      <ul class="rows yours" [attr.aria-labelledby]="id + '-yours'">
+        @for (language of mine(); track language.code) {
+          <li><ng-container [ngTemplateOutlet]="row" [ngTemplateOutletContext]="{ $implicit: language }"></ng-container></li>
+        }
+      </ul>
+    }
+    <h3 [id]="id + '-all'"><span [appWords]="WORDS.all"></span> <span class="count">{{ all().length }}</span></h3>
+    <ul class="rows all" [attr.aria-labelledby]="id + '-all'">
+      @for (language of all(); track language.code) {
+        <li><ng-container [ngTemplateOutlet]="row" [ngTemplateOutletContext]="{ $implicit: language }"></ng-container></li>
+      }
+    </ul>
+    @if (!all().length) {
+      <p class="none" role="status" [appWords]="WORDS.none"></p>
+    }
+    <!-- The page about helping with a language, which the mark beside the select used to open. -->
+    <p class="about">
+      <button type="button" appAnalyticsEvent="Show language support" (click)="about()">
+        <mat-icon aria-hidden="true">help_outline</mat-icon><span [appWords]="WORDS.about"></span>
+      </button>
+    </p>
+    }
+  </div>
+</div>
+
+<!-- A row: the language's own name, in its own letters and direction, its English name where that is
+     another word, and the tag of a language that is only partly there. A button, not a link. -->
+<ng-template #row let-language>
+  <button type="button" class="row" [attr.data-code]="language.code" [attr.aria-current]="language.code === current().code ? 'true' : null"
+    (click)="choose(language)">
+    <span class="own" [attr.lang]="language.code" [attr.dir]="language.dir">{{ language.name }}</span>
+    @if (language.english !== language.name) {
+      <span class="english" lang="en" dir="ltr">{{ language.english }}</span>
+    }
+    @if (partly(language)) {
+      <span class="partly" [appWords]="WORDS.partly"></span>
+    }
+  </button>
+</ng-template>

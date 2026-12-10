@@ -12,7 +12,7 @@ describe('the language the page says it is in', () => {
 
   // Every language of the site runs left to right, so one that does not is put on the list for the
   // length of a spec: the code a browser knows Arabic by, which the site does not have.
-  const RIGHT_TO_LEFT: Language = { code: 'ar', name: 'العربية', english: 'Arabic', dir: 'rtl' }
+  const RIGHT_TO_LEFT: Language = { code: 'ar', name: 'العربية', english: 'Arabic', dir: 'rtl', state: 'listed' }
 
   const start = (language: string | undefined) => {
     TestBed.configureTestingModule({ providers: [provideMockStore({ initialState: { app: { language } } })] })

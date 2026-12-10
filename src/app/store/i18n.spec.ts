@@ -1,6 +1,7 @@
 import { appReducer, initialState } from './app.reducer'
 import * as appActions from './app.actions'
-import { AppState, BirdCard } from './app.interfaces'
+import { AppState, BirdCard, notPrinted } from './app.interfaces'
+import { hasMachineText } from './machine-texts'
 import DeJson from '../../assets/data/i18n/de.json'
 import DaJson from '../../assets/data/i18n/da.json'
 import EsJson from '../../assets/data/i18n/es.json'
@@ -167,6 +168,18 @@ describe('the committed i18n files', () => {
                 .map(([id, row]) => `${id} is ${row['English name']} here`)
 
             expect(misfiled).toEqual([])
+        }))
+
+        // The note on a card's page and the sentence in the footer are for texts that no printed
+        // edition has. Today's files hold printed texts and the translators' own labels, so no card
+        // of theirs gets the mark and no footer the sentence. A file that gains such a text moves
+        // this spec, on purpose: from then on that language shows both.
+        all.forEach(([lang, json]) => it(`has in ${lang}.json no text that is not a printed edition's: no card gets a mark`, () => {
+            const state = translate(json, lang)
+            const marked = [...state.birdCards, ...state.bonusCards].filter(card => notPrinted(card).length).map(card => card.id)
+
+            expect(marked).toEqual([])
+            expect(hasMachineText({ app: state })).toBe(false)
         }))
     })
 })

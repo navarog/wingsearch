@@ -1,0 +1,373 @@
+// The language picker: its button in the search row, and the panel the button opens. The panel and
+// the veil under its sheet are popovers, so they are drawn in the window's own coordinates.
+$ink: #2b2b2b;
+$soft: #595959;
+$line: #d5d5d5;
+$hover: #e9eef1;
+
+:host {
+    display: block;
+    flex: 0 0 auto;
+    // In the middle of the row's height, where the arrow after it is.
+    align-self: center;
+}
+
+.language-button {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    box-sizing: border-box;
+    min-height: 36px;
+    max-width: 100%;
+    padding: 4px 6px;
+    border: 0;
+    border-radius: 4px;
+    background: none;
+    color: #606060;
+    font: inherit;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: normal;
+    white-space: nowrap;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+
+    mat-icon {
+        flex: 0 0 auto;
+        width: 20px;
+        height: 20px;
+        font-size: 20px;
+        line-height: 20px;
+    }
+
+    &:hover,
+    &[aria-expanded="true"] {
+        background-color: rgba(0, 0, 0, 0.06);
+        color: $ink;
+    }
+
+    &:focus-visible {
+        outline: 2px solid $ink;
+        outline-offset: 2px;
+    }
+}
+
+.name,
+.own,
+.english {
+    unicode-bidi: isolate;
+}
+
+// A name that is longer than the row has room for is cut; the button's name for a screen reader and
+// the panel have it whole. The room is what the search field's label leaves of the row at its
+// narrowest, in the 700px panel.
+.name {
+    max-width: 5.5em;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+// The code is what a narrow row has room for.
+.code {
+    display: none;
+    letter-spacing: 0.03em;
+}
+
+@media (max-width: 699px) {
+    .name {
+        display: none;
+    }
+
+    .code {
+        display: inline;
+    }
+}
+
+// On the narrowest phones the search field's label needs the code's room too.
+@media (max-width: 343px) {
+    .code {
+        display: none;
+    }
+}
+
+// A finger gets 44 by 44 pixels.
+@media (max-width: 599px), (pointer: coarse) {
+    .language-button {
+        min-width: 44px;
+        min-height: 44px;
+        justify-content: center;
+    }
+}
+
+// ---- The veil under the sheet
+
+.veil {
+    position: fixed;
+    inset: 0;
+    width: auto;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+// ---- The panel: hung from the button, 560px wide, two columns
+
+.panel {
+    // A popover is in the middle of the window unless told otherwise; the component says where it is.
+    position: fixed;
+    inset: auto;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    width: 560px;
+    max-width: calc(100vw - 16px);
+    max-height: 600px;
+    border: 0;
+    border-radius: 6px;
+    background: #ffffff;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.12), 0 8px 24px rgba(0, 0, 0, 0.3);
+    color: $ink;
+    font-family: Jost, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.3;
+    letter-spacing: normal;
+    text-align: start;
+    cursor: auto;
+    overflow: hidden;
+
+    // Where the browser has no popover the panel is drawn by this class alone.
+    &:not(.shown) {
+        display: none;
+    }
+
+    &.shown {
+        display: flex;
+        flex-direction: column;
+        z-index: 1100;
+    }
+
+    &:focus {
+        outline: none;
+    }
+}
+
+.find {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 12px 8px;
+    border-bottom: 1px solid $line;
+
+    input {
+        flex: 1 1 auto;
+        box-sizing: border-box;
+        min-width: 0;
+        height: 44px;
+        padding: 0 12px;
+        border: 1px solid #767676;
+        border-radius: 4px;
+        background: #ffffff;
+        color: inherit;
+        font: inherit;
+
+        &:focus-visible {
+            outline: 2px solid $ink;
+            outline-offset: 1px;
+        }
+    }
+}
+
+// Only the sheet has a button that closes it: a panel under its button is closed by the button.
+.close {
+    display: none;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 0;
+    border-radius: 4px;
+    background: none;
+    color: inherit;
+    cursor: pointer;
+
+    &:focus-visible {
+        outline: 2px solid $ink;
+        outline-offset: 2px;
+    }
+}
+
+.scroll {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 2px 8px 10px;
+
+    &:focus {
+        outline: none;
+    }
+}
+
+h3 {
+    margin: 10px 6px 4px;
+    color: $soft;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.count {
+    margin-inline-start: 6px;
+    font-weight: 400;
+    letter-spacing: 0;
+}
+
+// Two columns filled row by row: reading in order is scrolling one way.
+.rows {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0 8px;
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 40px;
+    padding: 8px;
+    // Room for the bar that marks the language in use.
+    border: 0;
+    border-inline-start: 3px solid transparent;
+    border-radius: 4px;
+    background: none;
+    color: inherit;
+    font: inherit;
+    text-align: start;
+    cursor: pointer;
+
+    &:hover,
+    &:focus-visible {
+        background-color: $hover;
+    }
+
+    &:focus-visible {
+        outline: 2px solid $ink;
+        outline-offset: -2px;
+    }
+
+    // The language in use: a bar and heavier letters, not a colour alone.
+    &[aria-current="true"] {
+        border-inline-start-color: $ink;
+        background-color: $hover;
+
+        .own {
+            font-weight: 600;
+        }
+    }
+}
+
+.own {
+    overflow-wrap: anywhere;
+}
+
+.english,
+.partly {
+    color: $soft;
+    font-size: 13px;
+}
+
+.partly {
+    padding: 0 6px;
+    border: 1px solid #b9b9b9;
+    border-radius: 10px;
+    white-space: nowrap;
+}
+
+.none {
+    margin: 4px 8px 8px;
+    color: $soft;
+}
+
+.about {
+    margin: 10px 0 0;
+    padding-top: 8px;
+    border-top: 1px solid $line;
+
+    button {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        min-height: 40px;
+        padding: 4px 8px;
+        border: 0;
+        border-radius: 4px;
+        background: none;
+        color: $soft;
+        font: inherit;
+        font-size: 14px;
+        text-align: start;
+        cursor: pointer;
+
+        &:hover,
+        &:focus-visible {
+            background-color: $hover;
+            color: $ink;
+        }
+
+        &:focus-visible {
+            outline: 2px solid $ink;
+            outline-offset: -2px;
+        }
+    }
+
+    mat-icon {
+        flex: 0 0 auto;
+        width: 18px;
+        height: 18px;
+        font-size: 18px;
+        line-height: 18px;
+    }
+}
+
+// ---- The sheet: from the bottom of a narrow window, over most of it, one column
+
+.panel[data-kind="sheet"] {
+    inset: auto 0 0 0;
+    width: auto;
+    max-width: none;
+    height: 86%;
+    max-height: none;
+    border-radius: 12px 12px 0 0;
+
+    .close {
+        display: flex;
+    }
+
+    .rows {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .row {
+        min-height: 46px;
+        padding: 10px 8px;
+    }
+
+    .about button {
+        min-height: 46px;
+    }
+}

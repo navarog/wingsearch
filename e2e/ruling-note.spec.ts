@@ -595,6 +595,48 @@ test.describe('at 900px wide', () => {
   }
 })
 
+// A bird's page has a bar that stays over its top, and a mark that the bar hides has no box. A
+// browser brings what takes the keyboard into view and stops as soon as it is inside what scrolls,
+// whose top is under the bar: a mark that Shift+Tab came up to stood there, with the keyboard on it
+// and no box. Each mark keeps the bar's room free over itself when it is brought into view, so
+// every mark the keyboard comes to is in sight under the bar and shows its box.
+test.describe('at 1000x600', () => {
+  test.use({ viewport: { width: 1000, height: 600 } })
+
+  test('a bird\'s page: Tab down the page and Shift+Tab back up never leave the keyboard on a mark that the page\'s bar hides', async ({
+    page, isMobile,
+  }) => {
+    test.skip(isMobile, 'a window of this width is a desktop\'s')
+    await PLACES['a bird\'s page'](page)
+    await settled(page)
+    for (const [key, way] of [['Tab', 'down the page'], ['Shift+Tab', 'back up']]) {
+      let marks = 0
+      for (let press = 0; press < 80; press++) {
+        await page.keyboard.press(key)
+        const at = await page.evaluate(async () => {
+          await new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done)))
+          const mark = document.activeElement
+          if (!mark?.matches('app-ruling-note button.mark')) return null
+          const bar = document.querySelector('app-card-page-bar').getBoundingClientRect().bottom
+          const icon = (mark.querySelector('mat-icon') ?? mark).getBoundingClientRect()
+          const box = mark.closest('app-ruling-note').querySelector('.box')
+          const open = box.matches(':popover-open')
+          return {
+            // By how much the mark's symbol begins above the bar's foot, and the open box.
+            underTheBar: Math.max(0, Math.round(bar - icon.top)),
+            open,
+            boxOverTheBar: open ? Math.max(0, Math.round(bar - box.getBoundingClientRect().top)) : 0,
+          }
+        })
+        if (!at) continue
+        marks++
+        expect(at, `mark ${marks} that takes the keyboard on the way ${way}`).toEqual({ underTheBar: 0, open: true, boxOverTheBar: 0 })
+      }
+      expect(marks, `marks that took the keyboard on the way ${way}`).toBeGreaterThanOrEqual(BIRD.rulings)
+    }
+  })
+})
+
 test('the list: for a visitor who has answered the cookie question the marks lie as clear', async ({ page, context, baseURL }) => {
   await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }])
   await expectMarksLieClearAnswered(page)

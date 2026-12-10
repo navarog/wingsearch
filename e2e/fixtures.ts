@@ -171,3 +171,23 @@ export async function openFilters(page: Page) {
   await expect.poll(() => page.locator('.mat-expansion-panel-content-wrapper, .mat-expansion-panel-content')
     .evaluateAll(els => els.reduce((n, el) => n + el.getAnimations().length, 0))).toBe(0)
 }
+
+/** The language picker's button, at the end of the search row. Its name is "Language: " and the language's own name. */
+export const languageButton = (page: Page) => page.locator('app-language-picker .language-button')
+
+/** The name of the language in use, as the picker's button has it: its text, on every width of the row. */
+export const languageName = (page: Page) => languageButton(page).locator('.name')
+
+/** The picker's panel while it is open. */
+export const languagePanel = (page: Page) => page.locator('app-language-picker .panel.shown')
+
+/** A row of the open picker among all languages, by the language's own name. */
+export const languageRow = (page: Page, name: string) => page.locator('app-language-picker .rows.all .row')
+  .filter({ has: page.locator('.own', { hasText: new RegExp(`^${name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}$`) }) })
+
+/** Picks a language in the picker, by its own name ("Deutsch"). The panel closes with the pick. */
+export async function pickLanguage(page: Page, name: string) {
+  await languageButton(page).click()
+  await languageRow(page, name).click()
+  await expect(languagePanel(page)).toHaveCount(0)
+}

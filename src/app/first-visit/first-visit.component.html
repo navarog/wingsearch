@@ -1,0 +1,25 @@
+@if (line(); as line) {
+  @if (line.kind === 'shown') {
+    <!-- The page is in the browser's language by itself. The sentence names the language by its own
+         name where the language has the sentence, and by its English name where it is said in English. -->
+    <div class="first-visit" role="status">
+      <p [appEnglish]="english(WORDS.shown)">{{ words(WORDS.shown, line.language) }}</p>
+      <div class="ways">
+        <button type="button" class="way" data-way="en" lang="en" dir="ltr" (click)="choose(ENGLISH.code)">{{ ENGLISH.name }}</button>
+        <button type="button" class="way" [attr.data-way]="line.language.code" [appEnglish]="english(WORDS.keep)"
+          (click)="choose(line.language.code)">{{ words(WORDS.keep, line.language) }}</button>
+      </div>
+    </div>
+  } @else {
+    <!-- The page is English and offers the browser's language: in that language where the list of
+         languages has the sentence (`offer`), which then says whose words and which way they run. -->
+    <div class="first-visit" role="status" [attr.lang]="line.language.offer ? line.language.code : null"
+      [attr.dir]="line.language.offer ? line.language.dir : null">
+      <p [appEnglish]="!line.language.offer && english(WORDS.offered)">{{ line.language.offer || words(WORDS.offered, line.language) }}</p>
+      <div class="ways">
+        <button type="button" class="way" [attr.data-way]="line.language.code" [attr.lang]="line.language.code"
+          [attr.dir]="line.language.dir" (click)="choose(line.language.code)">{{ line.language.name }}</button>
+      </div>
+    </div>
+  }
+}
