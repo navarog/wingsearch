@@ -879,6 +879,7 @@ it runs the tool's own tests (`scripts/bird-side/sightings/test_sightings.py`),
 the tests of the way in and of the check (`test_take_in.py`, which makes its runs in folders of temporary files and plants its faults there),
 and `sightings_check.py` on the repository;
 it names the tests of the tool that must go on being tried:
+a record that names no download by its key and no file by its name,
 a file whose keys are codes,
 every line of which is joined to its card by the bird's name,
 a line whose name is no card's,
@@ -886,6 +887,7 @@ which goes by a number of the table of keys,
 the table of names (every card's own name, a name for one card and no second, a table that says otherwise, which is refused, and the one changed cell that joins a name that waits for a person's yes),
 a card's own name that waits where the repository's review of the species says it is another bird's today or a part of the card's bird,
 which gives its card no square until one cell says yes,
+a card's own name that waits where the look at its map found another card's bird under it,
 a name of an old book,
 which names its leaf,
 the words read there and every step of its tie,
@@ -897,6 +899,7 @@ which joins nothing;
 it names the tests of the way in that must go on being tried:
 made-up counts,
 a record that does not name what its map rests on,
+a record that names its download by its key or a file by its name,
 a piece that is not what its record makes,
 a bird that is no card,
 the eight hexagons,
@@ -918,6 +921,25 @@ but for the legend's line of a name that is joined for a region,
 which it holds to standing last in the list and to a row of the table of names,
 the service worker's lists to naming no file of the sightings,
 and what the site serves to saying nothing of made-up counts.
+Its last tests read the maps that were taken in,
+as plain data and with no Python:
+the list,
+the records and the served files name the same birds,
+each a card of the site;
+a record and a served file say what the tool's rules name and nothing else,
+with no key of a download,
+no name of a file and no path of a machine in any text;
+every hexagon of a map lies inside its frame and has a whole count above 0,
+and a map has the least the rule asks for;
+the credit under a map names each download its lines came from as GBIF asks,
+a licence the tool has a name for,
+and no commercial purpose;
+no map is drawn from the lines of a name that waits for a person's yes,
+or of a name the table of names does not join for the card,
+and no card that is a race of a species has a map;
+the legend's line of a name that is joined for a region stands on that card's map and on no other;
+and no element of a map has a stroke but the coast's.
+Each of those looks is tried first on copies it makes in memory with one fault each, and fails on a fault it does not name.
 The scripts are plain Python with no package and make no request; on a machine without `python3` their tests are skipped and say so, and in the workflow they are never skipped.
 `tools/card-pages/bird-sightings.test.mjs`,
 part of `npm run test:pages`,
@@ -1109,6 +1131,7 @@ whose page asks the pack for nothing;
 the place given up when the credits cannot be fetched,
 and the next page asking again;
 the place given up in sight when the credits fail once the page is shown,
+on a page that ends with its plate (a card with a plate and with neither the part about the bird nor a map of its sightings),
 which from 1200px takes the sheet from three columns to two;
 nothing in the page moving when the credit and the boxes arrive after the page is drawn,
 at six widths,
@@ -1254,7 +1277,8 @@ that pressing the part's links tells Analytics nothing;
 a first visit at three sizes of the window,
 with every link taking a press at the middle of each of its lines;
 nothing of the part over anything else at five widths and the page's parts in their order,
-with the part about the bird itself after it on a bird that has one;
+with the part about the bird itself after it on a bird that has one,
+or the map of the bird's recorded sightings alone;
 that nothing moves when the pictures arrive,
 with the card's place measured;
 the page waiting for the players' file,
@@ -1294,6 +1318,7 @@ with the historical plates chosen,
 the page of every card that has one once more,
 whose card is then painted with the plate as well.
 On a bird whose page ends with the part about the bird itself it waits for that part and for the part's pictures, which are asked for when their places come near, so the part is held to the same.
+On a card that has a map of recorded sightings it waits for the map too, and holds a shape in a map to the map, which cuts what reaches out of its box, and the map to the sheet.
 `e2e/de-bonus-cards.spec.ts` opens three German bonus cards of the Asia expansion in German,
 from the list and at their own address (see "Internationalization"):
 the two whose points line was read on a German card and one of the nine that show the English line in its place,
@@ -1390,7 +1415,7 @@ a handler or a link that runs one,
 which is refused whole;
 which fonts the part alone asks for;
 that analytics is told nothing;
-that a bird without the part asks for nothing of it;
+that a bird without the part and without a map of sightings asks for nothing of it;
 that with the historical plates chosen nothing under a page's plate moves when the plate's credit arrives,
 on every bird that has the part and a plate,
 read from the two files the build ships;
@@ -1400,13 +1425,20 @@ that every text of the part and of its boxes stands out from its ground as the p
 and the page on paper.
 It needs `python3`, for the passed pages and for the map's measure.
 On a bird that also has a map of recorded sightings its tests go to the range map first, by the frame's own chip (`rangeFirst()`), whichever bird it is.
+Nearly every bird of the part has such a map,
+so what its tests compare there is said in `e2e/README.md`:
+the range map's own words against the record,
+an arrow of the frame held to the sheet itself,
+and the passed page against the page of a visitor to a site whose list of sightings names no bird,
+because a passed page has no frame.
 `e2e/map-two-views.spec.ts` holds the frame that a bird's two maps share (see "The map of recorded sightings"),
 with made-up maps that the tests make when they run and answer the page with themselves (`e2e/made-up-sightings.ts`),
 each under the words "Made-up counts, not data":
 a bird of eight hexagons with both views and the sightings first,
 and one of seven with the range map alone;
 a bird with the range map alone,
-whose part is today's to the letter;
+whose part is the part of a page without sightings,
+to the letter;
 one frame where the range map stood,
 the chips saying which view is on,
 the map of either view at one place,
@@ -1450,8 +1482,37 @@ a dark device;
 a visitor who asked for less motion;
 paper;
 and the build as it is,
-where no bird has a frame and the list asks for nothing of the sightings.
+where a bird the list of sightings does not name has no frame and the list page asks for nothing of the sightings.
+A page it compares with "the page without sightings" is opened for that with the list of sightings answered as an empty one: the build's own page of most birds has a map.
 It needs `python3`, for the made-up maps.
+`e2e/sightings-maps.spec.ts` holds the maps of recorded sightings on the build as it is,
+with nothing answered in the build's place,
+on birds it chooses by rule from the build's own lists,
+so that another download changes the birds and no line of it:
+the first and the last bird with both maps and with the sightings alone,
+the first with the range map alone and the first with neither,
+every card whose name is joined for a region,
+and every card whose own name waits while its map is drawn from another name of its bird.
+A bird with both maps opens with its sightings in one frame in the Range section;
+the view of sightings is the markup of the file the build serves and the range view the markup of the bird's own file;
+the part around the frame is the part of a page without sightings,
+with every element as wide and as far from the left as there,
+and the range view as large as the range map was alone;
+the chips turn the frame there and back,
+with the lands of the world in the map that is shown;
+the credit is text and no link,
+names each download as GBIF asks and says that the site uses the counts for no commercial purpose;
+and the page asks for the list and the bird's file and nothing of another host.
+A bird without the part ends with its map alone under the heading "Sightings",
+with no chip and no arrow;
+a bird whose sightings give no map has its part to the letter and asks for the list alone;
+a card with neither has the page it had,
+read to its end,
+with the same requests;
+the legend's line of a name that is joined for a region stands on that card's map,
+whole inside the window,
+and on no other bird's;
+and the last test says which kinds of page the build's lists give.
 `e2e/open-page.ts` is the road some tests of `e2e/plates.spec.ts`,
 `e2e/plate-large.spec.ts` and `e2e/bird-side.spec.ts` take from one look to the next without a load:
 the next card inside the open page,
@@ -4705,7 +4766,7 @@ in ten sections in one order (a lead, size and look, habitat, food, nesting, beh
 Some have fewer, because their sources say nothing for a section: most of those have nine, and a few have eight or seven.
 Every statement has what it rests on behind a small "i".
 Every other card's page is as it was and asks for nothing of the part.
-A bird's page can also show a map of recorded sightings, in one frame with the range map of the part (the next section); no bird has one yet.
+A bird's page can also show a map of recorded sightings, in one frame with the range map of the part (the next section): 385 of the birds that have the part have one.
 The first layout of this part, for three birds and from old books alone, is gone: the same three birds have the part in sections now.
 The pages come in batches, and nothing here is written for a number of them: a test that goes over the birds reads the index, so a batch adds tests and no line.
 
@@ -5010,10 +5071,24 @@ The pages come in batches, and nothing here is written for a number of them: a t
 ### The map of recorded sightings
 
 A bird's page can show where the bird has been reported since 2000: hexagons on the base the range maps use, darker for more records, drawn from the downloads of one request for GBIF's counts.
-**No bird has such a map yet.**
-No download has been taken in, `src/assets/data/bird-sightings/index.json` names no bird, and for a visitor every page is what it was.
-What is here is the tool that writes the request and draws the maps, the one way they come in, the check, and the frame a page shows them in, built and held on made-up counts.
-**With the first maps some browser tests of other files go red**, because they speak of a bird's page as it is without one: `e2e/README.md` names them, after the frame's own tests.
+**724 of the 747 bird and hummingbird cards have such a map**, from the downloads of 9 and 10 December 2026: three files of counts, which one run of the tool over every card read as one.
+385 of them are birds that have the part "The bird": their page has the frame in the Range section, with the sightings first and the range map one press away.
+The other 339 have no part, and their page ends with the map alone.
+23 cards have no map: 18 fall back by the rule, with too few hexagons or too few records in them, 3 have lines only under a name that waits for a person's yes, and 2 are a race of a species.
+7 of the 23 have the part and show their range map alone, as before, and the pages of the other 16 are what they were.
+What is here is the tool that writes the request and draws the maps,
+the one way they come in,
+the check,
+the maps' records,
+and the frame a page shows them in,
+whose own tests are held on made-up counts.
+**Every map was looked at before it was taken in**:
+the run's pictures on sheets of 24,
+beginning with the maps whose records lie furthest from the lands of their range map,
+and each map of a name that the table of names joins by a person's yes or for a region by itself.
+One map drew another card's bird, and its name waits (the American Flamingo's, below).
+The look was made by a language model from the run's pictures and tables; no person has looked at the maps.
+**The browser tests of other files that spoke of a bird's page as it was without a map say what is so with one**: `e2e/README.md` names them, after the frame's own tests.
 [scripts/bird-side/sightings/README.md](scripts/bird-side/sightings/README.md) is the guide, in the order of a download, and [RULES.md](scripts/bird-side/sightings/RULES.md) beside it has the rules.
 
 - **GBIF's counts are a fifth kind of source.**
@@ -5025,6 +5100,11 @@ What is here is the tool that writes the request and draws the maps, the one way
   and the keys and the names the bird's lines came under,
   as the file gave them,
   and the map is made from the record alone.
+  **A record names a download by its DOI and a file of counts by its SHA-256,
+  and never by the download's key at GBIF or by a file's name**:
+  the key is also the name of the download's two files,
+  which never come into the repository.
+  The tool writes neither into a record, and the way in and the check refuse a record that has a field a record does not keep.
   The credit under every map names the download as GBIF asks, names the licence as the download states it, and says that this site uses the counts for no commercial purpose.
   That sentence has to stay true: the licence to expect is CC BY-NC 4.0.
   **No program of the repository asks GBIF or the DOI's host for anything**: not the tool, not a test, not a check of a link (`test/bird-sightings.test.mjs` holds the folder's programs to it).
@@ -5153,6 +5233,7 @@ What is here is the tool that writes the request and draws the maps, the one way
   one that does not name the file of counts,
   the DOI,
   the date or the licence,
+  one that has a field a record does not keep,
   a bird that is no card,
   a piece that its record does not make again byte for byte,
   a text that is neither a fixed word nor a named text of the record,
@@ -5177,7 +5258,7 @@ What is here is the tool that writes the request and draws the maps, the one way
   and for a bird's file when its page opens.
   With every one of the 747 cards on it the list is 32.6 kB (11.3 kB gzipped).
   In the bundle it would be about as much more for every first load, the list's as well, where the part's own list of 392 birds is 6.6 kB gzipped.
-  Today it is 215 bytes, and that request is the one thing a card's page asks for that it did not ask for before.
+  With the 724 birds it names it is 31.7 kB (11.2 kB gzipped), and that request is the one thing the page of a card without a map asks for that it did not ask for before there were maps.
   A list or a file that cannot be had leaves the page as it is without the map, and the next page asks again.
 - **One frame, two views** (`MapFrame` in `map-frame.ts`).
   On a page that has the part,
