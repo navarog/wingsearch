@@ -5692,7 +5692,9 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   For a visitor who accepted, Google Analytics is told the name of a card that is opened from the list (`Bird detail`), as it was before; the question's next paragraph is the one about Analytics.
   `e2e/count-controls.spec.ts` then wants the control pressed in one of its walks (`e2e/controls-walk.ts`), and fails until the walks send every name of the list between them.
   **Where the control's template already has an element with the same name, the walk is not enough**: a name leaves once after a load, so the walk holds whichever of the two it presses first.
-  `test/count.test.mjs` fails on such a template until it is in that test's list, and the test of `e2e/count-controls.spec.ts` that the list names presses each of the elements after a load of its own.
+  `test/count.test.mjs` fails on such a template until that test's list has it with the number of its elements,
+  and the test of `e2e/count-controls.spec.ts` that the list names presses each of the elements after a load of its own.
+  The data test reads no press: its list is changed only once the new element is pressed that way.
 
 | Name | What sends it | Where | Handed over in |
 | --- | --- | --- | --- |

@@ -348,7 +348,8 @@ test('every name a template or a component hands over is a name of the list, wri
 // after another of them, an element that has lost the name, or has another's, sends nothing either
 // way. So every such template stands here, with the number of its elements that carry the name and
 // the browser test that presses each of them after a load of its own. An element that joins one of
-// them, or a template that becomes one, fails here until that test presses it too.
+// them, or a template that becomes one, fails here. This test cannot see a press, so the list is
+// changed by whoever has made that test press the element too.
 const SEVERAL_OF_ONE_NAME = [
   ['src/app/daily/daily-page.component.html', 'birdle-sheet', 2, 'three buttons that open a sheet each say the sheet'],
   ['src/app/fan-art/fan-art.component.html', 'link-source', 3, 'every link to a source that shares its template with another'],

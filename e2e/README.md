@@ -205,9 +205,10 @@ A name leaves once after a load, so an element that is pressed after another of 
 An element is held to its name by a press that is the name's first use after a load.
 Where a template has one element of a name, `test/count.test.mjs` holds the element, by the files that hand each name over.
 Where a template has several,
-a test of this file presses each of them after a load of its own,
-and `test/count.test.mjs` has the list of those templates with the number of such elements in each:
-**an element that joins one of them fails there until it is pressed after a load of its own.**
+a test of count-controls.spec.ts presses each of them after a load of its own,
+and `test/count.test.mjs` has the list of those templates with the number of such elements in each.
+**An element that joins one of them fails there.**
+That test reads no press, so its list is changed only once the element is pressed after a load of its own.
 A row has one name:
 two tests press every button of each row of the panel,
 every handle of the sliders,
@@ -222,7 +223,7 @@ the scan where it names none,
 and the licence;
 and in "Fan art" the credit of Robbie's drawing,
 a player's name and a player's licence.
-Each press first reads which of the template's lines it is on ("Scan:" or "Source:"), and the test tries all nine and names together the ones that said something else.
+A press on a scan first reads which of the template's two lines it is on ("Scan:" or "Source:"), and the test tries all nine and names together the ones that said something else.
 One presses Birdle's three buttons that open a sheet,
 "How to play",
 "Results" and "Your results" of a game that is over,
