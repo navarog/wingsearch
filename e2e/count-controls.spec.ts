@@ -195,6 +195,9 @@ test.describe('every button of a row says the row\'s name', () => {
   // is pressed after a load of its own, or nothing would notice a link that has lost its name
   // beside one that has it. Each press first says which of a template's branches it is on.
   test('every link to a source that shares its template with another: the scan with a holder and without, and the licence, under a plate and in the list of credits; Robbie\'s credit, a player\'s name and a player\'s licence', async ({ browser, baseURL }) => {
+    // A link that says nothing is waited for before the next is tried, so that the test reaches its
+    // end, where it names every such link: with all nine silent that is longer than a test's time.
+    test.setTimeout(120_000)
     const told = await counted(browser, baseURL)
     const { page, context } = told
     await staysHere(context)
@@ -239,7 +242,7 @@ test.describe('every button of a row says the row\'s name', () => {
       await page.goto(`./card/${card}`)
       await expect(sheet.locator('.sheet')).toBeVisible()
       await press()
-      await expect.poll(() => sinceLoad(told), { timeout: 10_000 }).toEqual(['link-source']).catch(() => undefined)
+      await expect.poll(() => sinceLoad(told), { timeout: 5_000 }).toEqual(['link-source']).catch(() => undefined)
       heard[kind] = sinceLoad(told)
     }
     expect(heard).toEqual(Object.fromEntries(kinds.map(([kind]) => [kind, ['link-source']])))
