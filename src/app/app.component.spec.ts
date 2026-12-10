@@ -11,6 +11,7 @@ import { AnalyticsService, ConsentChoice } from './analytics.service'
 import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { DAILY_TITLE, SHELL_WORDS, dailyTitle, isDailyUrl } from './daily/daily-route'
 import { HOME_TITLE } from './display/display.component'
+import { tryRulesPage } from './store/rules-page'
 import { TranslatePipe } from './translate.pipe'
 import { WORDS } from './words.directive'
 
@@ -301,6 +302,10 @@ describe('AppComponent and the count without cookies', () => {
   }
 
   afterEach(() => TestBed.inject(Title).setTitle(HOME_TITLE))
+  // The kinds of page below include the rules question page: these are about the site that has it
+  // (store/rules-page.ts). What the count is told without it is in rules-page.spec.ts.
+  beforeEach(() => tryRulesPage(true))
+  afterEach(() => tryRulesPage())
 
   for (const [path, kind] of [
     ['', 'list'], [`/?find=${WORD}`, 'list'], ['/card/182', 'card'], [`/card/182?find=${WORD}`, 'card'],

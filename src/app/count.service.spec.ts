@@ -5,6 +5,7 @@ import {
 import { GUESS_LIMIT } from './daily/daily-clues'
 import { DAILY_PATH } from './daily/daily-route'
 import { RULINGS_PATH } from './store/router'
+import { tryRulesPage } from './store/rules-page'
 
 /** Stand-ins for the two count addresses. No request leaves a spec: `fetch` is the stand-in browser's. */
 const VISITS = 'https://visits.count.invalid/count'
@@ -158,6 +159,11 @@ const EVERY_NAME = ['/', '/birdle', ...TRIES, ...ENDS]
 const EVERY_VIEW = ['list', 'card', 'rulings', 'birdle'].map(kind => `wingsearch-view-${kind}`)
 
 describe('CountService', () => {
+  // The kinds of page below include the rules question page: these are about the site that has it
+  // (store/rules-page.ts). What the count is told without it is in rules-page.spec.ts.
+  beforeEach(() => tryRulesPage(true))
+  afterEach(() => tryRulesPage())
+
   describe('the request', () => {
     it('is one POST to the visits address with the path / and nothing else, made so that no cookie and no referrer travels', () => {
       const { count, sent } = browse()
@@ -962,6 +968,10 @@ describe('CountService', () => {
 })
 
 describe('pageKind', () => {
+  // With the rules question page, as above.
+  beforeEach(() => tryRulesPage(true))
+  afterEach(() => tryRulesPage())
+
   it('knows the router\'s three pages by their paths, and the list', () => {
     expect(pageKind('/card/182')).toBe('card')
     expect(pageKind(`/${RULINGS_PATH}`)).toBe('rulings')

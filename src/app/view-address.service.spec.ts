@@ -4,6 +4,7 @@ import { Subject } from 'rxjs'
 import { AnalyticsService } from './analytics.service'
 import { CookiesService } from './cookies.service'
 import { tryFanArtFilter } from './store/fan-art-filter'
+import { tryRulesPage } from './store/rules-page'
 import { AddressView, defaultQuery } from './store/view-address'
 import { FakeAddressBar } from './view-address.fake'
 import { ADDRESS_BAR, ViewAddressService } from './view-address.service'
@@ -713,6 +714,10 @@ describe('ViewAddressService, for the rules question', () => {
   const PINK = '?ask=pink%20power'
 
   afterEach(() => tryFanArtFilter())
+  // These are about the site that has the rules question page (store/rules-page.ts). What becomes
+  // of a question in the address without it is in rules-page.spec.ts.
+  beforeEach(() => tryRulesPage(true))
+  afterEach(() => tryRulesPage())
 
   function open(search = ''): ViewAddressService {
     bar = new FakeAddressBar(search)
