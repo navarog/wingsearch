@@ -6781,7 +6781,8 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   A name is sent once for a page load, so a visitor's second page load in those eight hours sends it again and the counter counts it no second time.
   That is how the counter is described; nothing in the repository has tried it against a counter.
 - **Never more than the limit, and a name that says which one is what gives way.**
-  A page that is loaded sends the visit, the name of its screen and the language: three requests where it sent one, and five on a bird's own address.
+  A page that is loaded sends the visit, the view of its page, the name of its screen and the language: four requests where it sent two, and six on a bird's own address.
+  Without a views address it is one fewer of each.
   The limit of four a second holds for all of it (below).
   **What waits for its turn waits in one of four lists, and a list is sent from only when the lists before it are empty** (`Turn` in the service).
   The first is what was counted before a name said which screen or which one: the visit, Birdle's line, a game's names, a control's name, a view by kind.
@@ -6797,19 +6798,52 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   The screens' fixed names are seven and the languages twelve, so neither of their lists is ever full.
   **What is dropped is a name that says which one.**
   Of fifty cards opened in a hurry, every control and every kind of page is counted, and of the cards those the limit let through: the ones that left meanwhile and the sixteen that waited.
+  **With a views address the view of every card that is opened is a request of the first list**, as it was before a screen had a name.
+  In such a hurry the views take the turns:
+  sixteen of them wait and the rest is dropped,
+  nothing that says which screen or which card leaves before the last of them,
+  and a control that is pressed while sixteen views wait finds no room,
+  as it found none before,
+  and is counted at its next press.
+  Fifty cards at ten a second are 33 views, and after them the sixteen cards that waited (`count.service.spec.ts`, by the spec's clock).
   A name that was dropped is not held to be sent: its card is counted the next time its page is drawn, and its button the next time it is pressed.
   **A member never leaves without its control's name**: a control whose own name finds no room in the first list is dropped whole, with which one it was (`used()`).
   **A name that still waits when its page is left is lost**: at a reload, a closed tab, or a link that leaves the site in the same tab.
-  A control's name waits a second and a tenth at the most, where four requests have just left.
-  On a bird's own address the card's own name is the fourth request and the language the fifth, which leaves a second and a tenth after the visit.
-  So for a visitor in a hurry the members of a family can add up to less than its total, and a visit that ends within a second of a bird's address is counted without its language.
+  A control's name waits a second and a tenth where four requests have just left,
+  and longer only behind what is before it in its own list:
+  controls that were pressed before it,
+  and with a views address the views of cards that were opened in a hurry.
+  On a bird's own address the visit, the view of the page and the two fixed names of its screen leave at once, and the card's own name and the language a second and a tenth after them.
+  Without a views address the card's own name is the fourth request and the language alone waits.
+  On a bonus card's address the language is the fifth request, and waits.
+  So for a visitor in a hurry the members of a family can add up to less than its total,
+  and a visit that ends within a second of a card's address is counted without its language,
+  and on a bird's address without the card's number.
   There is no most for a page load beyond that: a visitor who reads through a hundred cards slowly sends a hundred names.
   **What it costs** was measured on 10 Dec 2026 in the test browser, with the counter answered on the machine.
   A request is its address and seven headers of the browser's, 363 to 393 bytes as HTTP/1.1 writes them, and has no body.
-  A page that is loaded sends three of them on the list, on the rules question page and on Birdle, four on a bonus card's address and five on a bird's, where each sent one and Birdle two.
-  One walk through every screen, seven page loads with the controls of each pressed, sent 93 requests, 35.4 kB, where it sent 49, 18.5 kB.
-  Fifty cards opened in about six seconds sent 39: three names of screens, 35 of the cards' own names and the name of a control that was pressed at the end.
-  The scripts of the first load are 4.9 kB larger, 0.8 kB gzipped.
+  With the views address the site has,
+  a page that is loaded sends four of them on the list,
+  on the rules question page and on Birdle,
+  five on a bonus card's address and six on a bird's,
+  where each sent two and Birdle three.
+  One walk through every screen, seven page loads with the controls of each pressed, sent 110 requests, 42.0 kB, where it sent 64, 24.4 kB.
+  Fifty cards opened in about six seconds sent 57 where they sent 38:
+  37 views of a card,
+  as before,
+  three names of screens and 17 of the cards' own names,
+  and not the name of a control that was pressed at the end,
+  which found the sixteen places taken;
+  on the phone's screen it found one and was sent.
+  Without a views address a page that is loaded sends one fewer,
+  the walk sent 93 requests,
+  35.4 kB,
+  where it sent 49,
+  18.5 kB,
+  and the fifty cards 39:
+  three names of screens,
+  35 of the cards' own names and the control's.
+  The scripts of the first load are 5.1 kB larger, 1.4 kB gzipped.
 - **A click is heard before anything else on the control hears it.**
   `CountDirective` listens for a click and for a typed letter from the moment it is made, which is before Angular adds the element's other listeners.
   A link to a card on the rules question page closes the page it stands on at the click, and a listener of an element that is gone is not called.
@@ -6940,16 +6974,18 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   `inTurn` lets four leave in any second and a tenth and sends the rest when there is room; past sixteen that wait in one of its lists (above), the newest are dropped.
   The sixteen of the first list are of everything that was counted before a name said which screen or which one,
   so a guess of Birdle that is made while sixteen names of controls wait is dropped and is not told later.
-  That takes twenty controls, each used for the first time since the page loaded, inside the second before the guess.
+  That takes twenty controls,
+  each used for the first time since the page loaded,
+  inside the second before the guess,
+  or with a views address cards opened in such a hurry that sixteen of their views still wait.
   It keeps the times in memory and nothing else.
   Twenty controls pressed in one moment are therefore twenty requests, the last of them 4.4 seconds after the first (`e2e/count-controls.spec.ts` presses them).
   **The limit is one page's.**
   The times are in the page's memory, so a page that is loaded again begins anew, and so does a second tab.
-  A page load sent one request before a screen had a name, so several loads inside one second stayed under four between them.
-  It sends up to four in its first moment now,
-  so a second load inside that second is over the limit:
-  a bird's address that was loaded again at once sent five in one second in one of four takes in the test browser and four in the other three,
-  where it sent one.
+  A page load sent one request before a screen had a name, or two with a views address, so two loads inside one second stayed under four between them.
+  It sends four in its first moment now (three on the list without a views address), so a second load inside that second is over the limit.
+  Without a views address a bird's address that was loaded again at once sent five in one second in one of four takes in the test browser and four in the other three, where it sent one.
+  With one, the two takes that were made each sent four in a second, where they sent two: the second load took longer than a second to come.
   What the counter refuses then is lost, with the browser's one line in the console.
   Of a page that is loaded again that is a name the first load has sent,
   which the counter would count no second time;
