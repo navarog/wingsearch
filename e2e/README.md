@@ -720,6 +720,57 @@ with the stylesheet it must stand over its credit;
 and once the app has started and drawn its part,
 the drawing must have been asked for once in all.
 
+[bird-page-forms.spec.ts](bird-page-forms.spec.ts) is about the two places of that page that lead to an issue form:
+the block of a card the site has no part "The bird" for,
+and the line after the part of a bird that has it.
+It names no bird:
+which birds have the part changes with every batch of pages,
+so each test takes the first bird of its kind by the files of the build,
+and is not run,
+saying which kind,
+where the build has none.
+A bird without the part whose name has an apostrophe and whose page has no plate,
+one whose name has a letter outside the plain Latin ones and whose page has a plate,
+and a hummingbird must each have the block after what the card says and before the fan art:
+the part's heading,
+the sentence,
+one link and the line under it,
+with no picture.
+The link's address is read letter for letter and taken apart:
+the form's file,
+the title,
+the card's English name and its id,
+and no other parameter;
+it must open a tab of its own,
+tell the other site nothing of the page,
+and be named for a screen reader with what it does.
+The block must stand inside the sheet's margins and clear of the plate, the page must not scroll sideways, and the link must be 44px tall.
+A bird with the part,
+with a plate and without,
+must have one line as the last thing in the part's element,
+after the part's own markup and under its sources,
+with the link to the correcting form read the same way,
+and no block.
+The line must bring no id into the part, and no id of the part may stand twice in the page.
+The block must be in every frame of the shown page, at one place, and the page must ask for no file of the part; the line must come in the frame the part comes in.
+In a German that the test gives two of the rows,
+the texts the language lacks must be English and say so,
+the ones it has must say nothing in the block and German in the line,
+which stands inside a part that says English,
+and the addresses must be the ones of the English site.
+In every other language of the site, as the build has it, each text of the block must be the language's where its file has it and English, saying so, where it has not.
+The link that proposes a page must be the keyboard's stop before the first link of the fan art,
+and Tab must go on from it to that link,
+and Tab must go from the last control of the part to the line's link;
+each must show the keyboard's place and take Enter,
+which the test keeps from opening anything.
+On a first visit, with the cookie question unanswered, at 1280x800, 1000x800 and 390x844, each link must take a press at its middle and just inside each end, and no cookie may be written.
+Both links are pressed with the stand-in for the analytics tag listening, and the tag must hear of two page views and nothing else.
+In a browser that runs no script the address of a card without the part must say the sentence,
+the link and the line before the fan art,
+and the address of a bird with the part and of a bonus card must name no form.
+A bonus card's dialog must have neither place.
+
 [card-page-scrollbar.spec.ts](card-page-scrollbar.spec.ts) is the one spec that runs in a browser with its scrollbars drawn:
 Playwright starts Chromium with `--hide-scrollbars`,
 and this file starts it without (`launchOptions` at the top of the file, which gives it a browser of its own).
