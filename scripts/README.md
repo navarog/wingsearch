@@ -220,8 +220,11 @@ need ImageMagick, `cwebp` and OpenCV, and are the least load-bearing thing here.
 One tool here is of another kind. `pwa-icons.mjs` makes every picture of the site's logo: the
 icons of the installed app (the manifest's four and the `apple-touch-icon` for iOS) and the tab's
 icon, `src/favicon.ico`. It makes them from one drawing, `logo.svg` beside it: it reads the
-drawing's shapes and draws them itself, on the drawing's own ground, which is also the manifest's
-`background_color`. It needs Node and nothing else, and gives the same bytes on every machine:
+drawing's shapes and draws them itself. An icon of the installed app is the shapes on the
+drawing's own ground, which is also the manifest's `background_color`. The tab's icon is the
+shapes on nothing, so that a tab strip, light or dark, shows beside them, with an outline about
+them in the drawing's light colour, which is what tells the brown bird from a dark strip. It
+needs Node and nothing else, and gives the same bytes on every machine:
 
 ```bash
 node scripts/images/pwa-icons.mjs           # writes the five icons into src/assets/icons/pwa/, and src/favicon.ico
