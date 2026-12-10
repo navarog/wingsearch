@@ -4361,6 +4361,14 @@ The other languages, in the order of the list:
   the flavour text of Greater Snow Goose (card 481) is cut at the lower edge of the card's tile on a phone,
   and the name of Variable Oystercatcher (card 544) takes two lines over the card's native name and leaves the name plate.
   One letter of its texts, ґ, has no glyph in Jost and is drawn by a font of the device.
+- Czech (`cs`):
+  only listed,
+  with the sentence that offers it kept in the list,
+  so a browser that asks for it gets the English site and no line,
+  and the picker tags it as partly translated;
+  its texts are a machine's but for the birds' names that are Wikidata's,
+  and it has a rulings file.
+  Its count of English card texts would make it shipped, and it is held back: the name of Fernbird (card 525) takes two lines over the card's native name and leaves the name plate.
 - Finnish (`fi`):
   shipped,
   with no printed edition and no reader recorded,
