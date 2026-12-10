@@ -379,7 +379,8 @@ test.describe('hidden, the Fan Art Pack filter', () => {
         return { tried: controls.length, missed }
       })
       // The rulings switch, two beaks, the expansions, six promo packs, the "Bird display" field,
-      // eight slider handles and Reset.
+      // eight slider handles and Reset. The language's button stands between the beaks and the
+      // expansions and is not one of these: e2e/language-picker.spec.ts presses it on a first visit.
       expect(pressed.tried, 'controls pressed').toBeGreaterThanOrEqual(20)
       expect(pressed.missed).toEqual([])
       await expect(page.getByRole('region', { name: QUESTION })).toHaveCount(1)
