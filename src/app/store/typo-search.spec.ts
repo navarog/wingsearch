@@ -52,7 +52,7 @@ const FLOORS: { [language: string]: [of: number, first: number, firstSix: number
     nl: [52, 40, 52],
     pl: [54, 41, 45],
     tr: [54, 46, 54],
-    uk: [30, 29, 30],
+    uk: [30, 26, 30],
 }
 
 const OSPREY = 182

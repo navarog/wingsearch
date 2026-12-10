@@ -559,7 +559,7 @@ describe('the text search in every script', () => {
                 'Гіла чорновола': 'the one bird, where every card with a Latin o in it was shown',
                 орно: 'the birds with these letters in their name, where every card with a Latin o in it was shown',
                 гравця: 'found: a word of the texts, where there was nothing',
-                Бджолоїдка: 'the one bird, where every card with a Latin o in it was shown',
+                Бджолоїдка: 'the birds with the word in their name, where every card with a Latin o in it was shown',
             },
             'pt-BR': {
                 jogadores: 'more cards, the old in another order: a translation run gave the language a text for them',

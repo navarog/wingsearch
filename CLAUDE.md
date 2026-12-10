@@ -4354,7 +4354,13 @@ The other languages, in the order of the list:
   only listed,
   with the publisher of its printed edition recorded,
   so a browser that asks for it gets the English site and no line;
-  its files hold what its workbook has and nothing else.
+  its files hold a machine's texts beside the printed ones,
+  and it has a rulings file.
+  Its count of English card texts would make it shipped,
+  and it is held back:
+  the flavour text of Greater Snow Goose (card 481) is cut at the lower edge of the card's tile on a phone,
+  and the name of Variable Oystercatcher (card 544) takes two lines over the card's native name and leaves the name plate.
+  One letter of its texts, ґ, has no glyph in Jost and is drawn by a font of the device.
 - Finnish (`fi`):
   shipped,
   with no printed edition and no reader recorded,
