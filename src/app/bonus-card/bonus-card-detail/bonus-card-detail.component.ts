@@ -1,10 +1,11 @@
 import { DOCUMENT } from '@angular/common'
-import { ChangeDetectorRef, Component, ElementRef, OnInit, ViewChild, inject } from '@angular/core'
+import { ChangeDetectorRef, Component, ElementRef, OnInit, ViewChild, inject, signal } from '@angular/core'
 import { MAT_DIALOG_DATA } from '@angular/material/dialog'
 import { select, Store } from '@ngrx/store'
 import { Observable } from 'rxjs'
 import { first, flatMap, tap } from 'rxjs/operators'
-import { AppState, BirdCard, BonusCard, englishOnly } from '../../store/app.interfaces'
+import { AppState, BirdCard, BonusCard, englishOnly, notPrinted } from '../../store/app.interfaces'
+import { withEnglish } from '../../store/english-card'
 import { compatibleBirdIdsFor, RelatedBonusCard, relatedBonusCards } from '../../store/carousel-bonuses'
 import { enterPressesOnce } from '../../held-enter'
 import { RulingTexts } from '../../ruling-texts.service'
@@ -59,6 +60,9 @@ export class BonusCardDetailComponent implements OnInit {
   // view for a check: the dialog kept the previous card whenever the change came from the address
   // (Back, Forward) rather than from a click inside the dialog, which marks it as a side effect.
   showCard(card: BonusCard) {
+    // Another card, or this one with other texts: it is shown as the language has it.
+    this.own = null
+    this.names.set('')
     this.data = { card }
     this.initBonuses()
     this.changeDetector.markForCheck()
@@ -89,6 +93,38 @@ export class BonusCardDetailComponent implements OnInit {
     this.cardWrapper?.nativeElement.scroll(0, 0)
     this.carousel?.nativeElement.scroll(0, 0)
     this.content?.nativeElement.scroll(0, 0)
+  }
+
+  /**
+   * The card as the language has it, while the dialog shows its texts that are not a printed
+   * edition's in English ("Show the English text" in the note on those texts). `data.card` is then
+   * the card with those texts in English, which is what the dialog draws.
+   */
+  private own: BonusCard | null = null
+
+  /** The texts the open note names, which are tinted while it is open (`data-names` on the card's wrapper). */
+  readonly names = signal('')
+
+  /** The card the note on its texts is about: the language's own, whatever the dialog shows. */
+  get noted(): BonusCard {
+    return this.own ?? this.data.card
+  }
+
+  /** Whether the card has a text that is not a printed edition's, and so a note. */
+  get hasNote(): boolean {
+    return notPrinted(this.noted).length > 0
+  }
+
+  get showsEnglish(): boolean {
+    return this.own !== null
+  }
+
+  /** Shows the texts the note names in English, in place, or in the language again. */
+  showEnglish(english: boolean) {
+    const card = this.noted
+    this.own = english ? card : null
+    this.data = { card: english ? withEnglish(card) : card }
+    this.changeDetector.markForCheck()
   }
 
   /** A text of the interface in the site's language, where the template needs it as a string. */

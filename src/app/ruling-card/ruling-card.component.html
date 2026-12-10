@@ -28,6 +28,10 @@
     <app-ruling-note class="in-row" [ruling]="card" [counted]="true"></app-ruling-note>
   </div>
   <div class="ruling-text" [appEnglish]="rulingTexts.inEnglish(card.text)" [innerHTML]="rulingTexts.text(card.text) | iconize | safe" appLinkWatcher></div>
+  <!-- Under a ruling that is shown in translation: the way to the English text, which is the official one. -->
+  @if (!rulingTexts.inEnglish(card.text)) {
+    <app-ruling-original [text]="card.text"></app-ruling-original>
+  }
   @if (card.cards.length) {
     <div class="ruling-cards">
       <span class="label" appWords="Applies to" after=":"></span>

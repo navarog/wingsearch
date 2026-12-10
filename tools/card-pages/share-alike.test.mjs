@@ -6,8 +6,8 @@
 //   PAGES_DIR=.preview/wingsearch npm run test:pages
 //
 // A picture that was cut from a source under a ShareAlike licence is offered by this site under a
-// ShareAlike licence too, and only such a file is: nothing else of the site changes licence. So the
-// files are named one by one, in src/assets/cards/birds-plates/share-alike.txt, which
+// ShareAlike licence too. No other picture of the pack is, and nothing else of the site changes
+// licence with such a file. So the files are named one by one, in src/assets/cards/birds-plates/share-alike.txt, which
 // scripts/plates/import-plates.py writes from the records (test/plates.test.mjs holds it to them).
 // A licence goes where its file goes, so the list is served beside the pictures. Here the build is
 // held to it: the build serves the repository's list byte for byte, every file the list names is a

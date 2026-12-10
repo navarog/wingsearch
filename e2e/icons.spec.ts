@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { Page } from '@playwright/test'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
-import { test, expect, tiles, openFilters, searchBox } from './fixtures'
+import { test, expect, tiles, openFilters, searchBox, languageButton, languagePanel } from './fixtures'
 
 // The icon font holds only the icons the site uses (src/assets/fonts/material-icons.list, and
 // the README beside it). A page draws an icon by writing its name, and the font turns the name
@@ -96,11 +96,20 @@ test('the icons of the search form, of a bonus card and of a bird\'s page are ea
   await bonus.press('Enter')
   await expect(page.locator('mat-chip-row')).toHaveCount(1)
   const inPanel = await shown()
-  // The six places this test was written against are still looked at; a seventh may join them.
-  // One of the six is the Fan Art Pack switch, which is drawn only while the site has that filter.
-  expect(inPanel).toEqual(expect.arrayContaining(['cancel', 'close', 'filter_alt', 'gavel', 'help_outline',
+  // The places this test was written against are still looked at; another may join them. One is
+  // the globe of the language picker's button, and one the Fan Art Pack switch, which is drawn
+  // only while the site has that filter.
+  expect(inPanel).toEqual(expect.arrayContaining(['cancel', 'close', 'filter_alt', 'gavel', 'language',
     ...(FAN_ART_FILTER ? ['palette'] : [])]))
   if (!FAN_ART_FILTER) expect(inPanel).not.toContain('palette')
+
+  // The open language picker: the mark of the way to the page about helping with a language.
+  await languageButton(page).click()
+  await expect(languagePanel(page)).toBeVisible()
+  const inPicker = await shown()
+  expect(inPicker).toContain('help_outline')
+  await page.keyboard.press('Escape')
+  await expect(languagePanel(page)).toHaveCount(0)
 
   // What a card's dialog or page draws with the icon font, each of them one glyph of it.
   const onCard = async () => {
@@ -129,7 +138,7 @@ test('the icons of the search form, of a bonus card and of a bird\'s page are ea
   const onPage = await onCard()
   expect(onPage).toEqual(['info_outline'])
 
-  // Every icon these three views show is in the list. (The list may hold more: an icon of a view
+  // Every icon these four views show is in the list. (The list may hold more: an icon of a view
   // this test does not open is covered by the test above.)
-  for (const name of [...inPanel, ...inDialog, ...onPage]) expect(ICONS).toContain(name)
+  for (const name of [...inPanel, ...inPicker, ...inDialog, ...onPage]) expect(ICONS).toContain(name)
 })

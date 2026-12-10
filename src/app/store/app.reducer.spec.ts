@@ -2,7 +2,7 @@ import { appReducer, initialState } from './app.reducer'
 import * as appActions from './app.actions'
 import {
   AppState, BirdCard, BonusCard, CardType, RulingCard,
-  englishOnly, isBonusCard, isBirdOrHummingbirdCard, isRulingCard
+  englishOnly, notPrinted, writerOf, isBonusCard, isBirdOrHummingbirdCard, isRulingCard
 } from './app.interfaces'
 import { bonusSearchMap } from './bonus-search-map'
 import { tryFanArtFilter } from './fan-art-filter'
@@ -761,6 +761,73 @@ describe('appReducer', () => {
       expect(englishOnly(killdeer, 'Common name')).toBe(true)
       expect(anatomist.translated).toEqual(['Bonus card'])
       expect(englishOnly(anatomist, 'Condition')).toBe(true)
+    })
+
+    // The builder of the language files says beside a text who wrote it, where that is no printed
+    // edition: `m` for a machine, `c` for people with their credit. The card carries both, under its
+    // own names for the texts, for the note that says which of its texts are not printed.
+    describe('of a file that says who wrote a text', () => {
+      const marked = {
+        ...payload,
+        birds: {
+          // The name is the bird's usual one from Wikidata, the power a machine's, the flavour printed.
+          182: {
+            'Common name': 'Fischadler', 'Power text': 'Kraft', 'Flavor text': 'Druck', Note: '',
+            m: ['Power text', 'Note'], c: { 'Common name': 'Wikidata' },
+          },
+          // Printed throughout.
+          157: { 'Common name': 'Keilschwanz-Regenpfeifer', 'Power text': 'Gedruckt' },
+        },
+        bonuses: {
+          1000: { Name: 'Anatom', Condition: 'Bedingung', 'Explanatory text': '', VP: '', Note: '', m: ['Name'], c: { Condition: 'Ada' } },
+        },
+      }
+      const inGerman = (file: object) =>
+        appReducer(initialState, appActions.setLanguage({ payload: file, language: 'de', expansion: allExpansions() } as any))
+      const withMarks = () => inGerman(marked)
+
+      it('carries the marks onto the bird, for the texts the card takes from the file', () => {
+        const osprey = withMarks().birdCards.find(card => card.id === 182)
+
+        expect(osprey.translated).toEqual(['Common name', 'Power text', 'Flavor text'])
+        // The appendix entry is marked in the file and empty there: the card shows the English one, which no machine wrote.
+        expect(osprey.m).toEqual(['Power text'])
+        expect(osprey.c).toEqual({ 'Common name': 'Wikidata' })
+        expect(writerOf(osprey, 'Common name')).toEqual({ by: 'people', credit: 'Wikidata' })
+        expect(writerOf(osprey, 'Power text')).toEqual({ by: 'machine' })
+        expect(writerOf(osprey, 'Flavor text')).toBeNull()
+        expect(writerOf(osprey, 'Note')).toBeNull()
+        expect(notPrinted(osprey)).toEqual(['Common name', 'Power text'])
+      })
+
+      it('carries a bonus card\'s marks under the card\'s own names for its texts', () => {
+        const anatomist = withMarks().bonusCards.find(card => card.id === 1000)
+
+        expect(anatomist.translated).toEqual(['Bonus card', 'Condition'])
+        expect(anatomist.m).toEqual(['Bonus card'])
+        expect(anatomist.c).toEqual({ Condition: 'Ada' })
+        expect(notPrinted(anatomist)).toEqual(['Bonus card', 'Condition'])
+      })
+
+      it('puts no mark on a card that is printed throughout, and none is left when the site is English again', () => {
+        const state = withMarks()
+        const killdeer = state.birdCards.find(card => card.id === 157)
+
+        expect(killdeer.translated).toEqual(['Common name', 'Power text'])
+        expect('m' in killdeer || 'c' in killdeer).toBe(false)
+        expect(notPrinted(killdeer)).toEqual([])
+        const english = appReducer(state, appActions.resetLanguage({ expansion: allExpansions() } as any))
+        expect(notPrinted(english.birdCards.find(card => card.id === 182))).toEqual([])
+        expect('m' in english.birdCards.find(card => card.id === 182)).toBe(false)
+      })
+
+      it('takes a text that the file marks both ways as the people\'s', () => {
+        const both = { ...marked, birds: { 182: { 'Common name': 'Fischadler', m: ['Common name'], c: { 'Common name': 'Wikidata' } } } }
+        const osprey = inGerman(both).birdCards.find(card => card.id === 182)
+
+        expect(osprey.m).toBeUndefined()
+        expect(writerOf(osprey, 'Common name')).toEqual({ by: 'people', credit: 'Wikidata' })
+      })
     })
 
     it('notes nothing on the English cards, before a language and after one', () => {

@@ -34,8 +34,9 @@ holds the title and the copyright notice where the page gives them. A ShareAlike
 a changed picture goes out under ShareAlike too: the record says under which licence this site's
 picture is offered ("licence.offered", which offered_under() gives and nobody types freely) and
 which freer pictures of the bird were looked at first ("licence.freer"), and this script writes
-the list of every picture file that is under such a licence (SHARE_ALIKE_LIST, beside the pictures).
-Nothing else of the site is under it.
+the list of every picture file that is offered under such a licence (SHARE_ALIKE_LIST, beside the
+pictures). No other picture of the pack is offered under one, and nothing else of the site changes
+licence with those files.
 
 A plate can be edited after the cutter has cut it ("edit" in the record): a frame or a painted
 background taken away, a cut edge softened, by scripts/plates/style/plate_style.py. "picture" is

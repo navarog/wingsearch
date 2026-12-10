@@ -53,15 +53,35 @@ $switched-off-symbol: #8e8e8e;
     display: flow-root;
 }
 
+// The field is 300px where the row has them, and gives the room that the counts and the language's
+// button after it need: the row had 18px to spare before the button came.
 mat-panel-title > mat-form-field {
     margin-bottom: 20px;
-    width: 300px;
+    flex: 0 1 300px;
+    min-width: 0;
     max-width: 70vw;
-    margin-right: 16px;
+    margin-right: 8px;
+}
+
+// The counts stand at the row's end, before the language's button, however short their numbers are.
+mat-panel-title > app-stats {
+    margin-left: auto;
 }
 
 mat-panel-title {
     justify-content: space-between;
+    // Material keeps 16px between the title and the arrow. The language's button is the last thing
+    // in the title and brings its own padding.
+    margin-right: 8px;
+}
+
+// On the narrowest phones the field's label needs those margins too: the button is the globe in a
+// finger's 44px there, and its own padding keeps the globe clear of the field and of the arrow.
+@media (max-width: 343px) {
+    mat-panel-title,
+    mat-panel-title > mat-form-field {
+        margin-right: 0;
+    }
 }
 
 .long-field {
@@ -146,64 +166,17 @@ mat-panel-title {
     }
 }
 
-.language-wrapper {
-    max-height: 50px;
-    max-width: 132px;
-    flex: 1 1 0;
-    display: flex;
-    justify-content: flex-end;
-    top: 12px;
-
-    div {
-        // The help icon belongs on the flag's line, not in the middle of the form field beside it:
-        // MDC stacks the floated label above the control and reserves subscript room below, so the
-        // field's centre is ~10px above where the flag sits. 2.59375em is that line's centre --
-        // the flex's 0.75em padding, the infix's 1.28125em, and half a 1.125 line -- and the icon
-        // is 24px tall.
-        margin: calc(2.59375em - 12px) 4px auto 0;
-
-        mat-icon {
-            cursor: pointer;
-            color: #555555;
-        }
-    }
-}
-
-// Back to v9's 50px, which is the flag (28px) plus MDC's arrow (10px) plus slack. It had to be
-// 100px before the field's own padding was zeroed out, when MDC spent ~42px of the width on
-// padding and the arrow and left 8px for the value; at 100px the flag then sat in a field that
-// was two thirds empty. The floated "Language" label is wider than the field and overflows it,
-// exactly as it does in v9.
-.language-select {
-    // The flag is 28px and MDC's arrow 10px, so v9's 50px would do for the control -- but MDC
-    // clips the floated label, which v9 let overflow: `text-overflow: ellipsis` inside
-    // `max-width: calc(133.333% - 24px)` of the infix, so at 50px it printed "Lan...". "Language"
-    // lays out at 62px before the 0.75 scale, and 1.3333 * 68 - 24 is 66.7.
-    max-width: 68px;
-    flex: 1 1 0;
-    max-height: 50px;
-}
-
 // Material 22 wraps option content in `.mdc-list-item__primary-text`, which is `display: block`
 // -- the `.mat-option-text` these rules used to flex was deleted in v15, so the icon and the
 // label stacked and were clipped to the option's height. Flexing our own wrapper keeps the
-// layout out of the framework's class names. Both selects also need `panelWidth: null`: the
-// default matches the panel to the trigger, which is far narrower than "Português (Brasil)".
+// layout out of the framework's class names. The select also needs `panelWidth: null`: the
+// default matches the panel to the trigger, which is far narrower than an expansion's name.
 .option-content {
     display: flex;
     align-items: center;
     white-space: nowrap;
 }
 
-.language-option .option-icon {
-    width: 2.5em;
-    display: flex;
-    justify-content: center;
-
-    img {
-        max-height: 1em;
-    }
-}
 
 mat-select-trigger {
     display: flex;
@@ -283,19 +256,10 @@ mat-select-trigger {
 @media screen and (max-width: 460px) {
     // No fixed widths here: the row wraps, so both fields can take the same width they have on
     // desktop instead of being squeezed to 80px/48px and clipping their contents.
-    .language-wrapper {
-        top: 4px;
-        flex: 0 0 auto;
-    }
-
     .expansion-wrapper {
         top: 4px;
         position: relative;
         flex: 0 0 auto;
-    }
-
-    .language-select {
-        margin: 0 8px 0 0;
     }
 
     .row {

@@ -1,0 +1,3 @@
+<!-- A button, and no link: nothing of the page holds the form's address (correction.component.ts). -->
+<button type="button" class="correction" [attr.aria-describedby]="about || null" [appEnglish]="english()"
+  (click)="open()">{{ words() }}</button>

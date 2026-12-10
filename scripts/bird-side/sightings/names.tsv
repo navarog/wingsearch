@@ -1,0 +1,951 @@
+card_id	scientific_name	name	kind	asked	joined	region	source
+2	Melanerpes formicivorus	Melanerpes formicivorus	card	yes	yes		keys.tsv, the card's scientific name
+3	Recurvirostra americana	Recurvirostra americana	card	yes	yes		keys.tsv, the card's scientific name
+4	Botaurus lentiginosus	Botaurus lentiginosus	card	yes	yes		keys.tsv, the card's scientific name
+5	Fulica americana	Fulica americana	card	yes	yes		keys.tsv, the card's scientific name
+6	Corvus brachyrhynchos	Corvus brachyrhynchos	card	yes	yes		keys.tsv, the card's scientific name
+7	Spinus tristis	Spinus tristis	card	yes	yes		keys.tsv, the card's scientific name
+7	Spinus tristis	Carduelis tristis	wikidata-synonym	no	yes		Wikidata Q27075861 names Q477206 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2577849086, read on 2026-12-05; Q477206 at revision 2538983599, read on 2026-12-08
+7	Spinus tristis	Fringilla tristis	wikidata-synonym	no	yes		Wikidata Q27075861 names Q28530187 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2577849086, read on 2026-12-05; Q28530187 at revision 2533984842, read on 2026-12-08
+8	Falco sparverius	Falco sparverius	card	yes	yes		keys.tsv, the card's scientific name
+9	Haematopus palliatus	Haematopus palliatus	card	yes	yes		keys.tsv, the card's scientific name
+10	Setophaga ruticilla	Setophaga ruticilla	card	yes	yes		keys.tsv, the card's scientific name
+11	Turdus migratorius	Turdus migratorius	card	yes	yes		keys.tsv, the card's scientific name
+12	Pelecanus erythrorhynchos	Pelecanus erythrorhynchos	card	yes	yes		keys.tsv, the card's scientific name
+12	Pelecanus erythrorhynchos	Pelecanus erythrorhynchus	wikidata-alias	no	yes		Wikidata Q735190: English alias, revision 2577183182, read on 2026-12-05
+13	Scolopax minor	Scolopax minor	card	yes	yes		keys.tsv, the card's scientific name
+14	Anhinga anhinga	Anhinga anhinga	card	yes	yes		keys.tsv, the card's scientific name
+15	Calypte anna	Calypte anna	card	yes	yes		keys.tsv, the card's scientific name
+16	Myiarchus cinerascens	Myiarchus cinerascens	card	yes	yes		keys.tsv, the card's scientific name
+17	Fratercula arctica	Fratercula arctica	card	yes	yes		keys.tsv, the card's scientific name
+18	Ichthyaetus audouinii	Ichthyaetus audouinii	card	yes	yes		keys.tsv, the card's scientific name
+19	Ammodramus bairdii	Ammodramus bairdii	card	yes	yes		keys.tsv, the card's scientific name
+19	Ammodramus bairdii	Centronyx bairdii	wikidata-alias	follow-up	yes		Wikidata Q1593784: English alias, revision 2534033563, read on 2026-12-05 | scripts/species/ebird-match.json: `ebirdSci` of the card (eBird's taxonomy v2025-4, matched by English name) | in GBIF's list of names of 9 Dec 2026
+20	Haliaeetus leucocephalus	Haliaeetus leucocephalus	card	yes	yes		keys.tsv, the card's scientific name
+21	Icterus galbula	Icterus galbula	card	yes	yes		keys.tsv, the card's scientific name
+22	Tyto alba	Tyto alba	card	yes	to be confirmed		keys.tsv, the card's scientific name | waits for a person's yes: scripts/species/overrides.json says of this name "Tyto alba is now the Western Barn Owl of Europe and Africa, which does not occur in North America", and that the card's bird is the "American Barn Owl (Tyto furcata)"; GBIF's list of names of 9 Dec 2026 holds Tyto furcata beside this name
+22	Tyto alba	Strix alba	wikidata-alias	no	yes		Wikidata Q25317: English alias, revision 2567770650, read on 2026-12-05
+22	Tyto alba	Tyto furcata	ebird	no	to be confirmed		scripts/species/ebird-match.json: `ebirdSci` of the card (eBird's taxonomy v2025-4, a hand decision of that file) | in GBIF's list of names of 9 Dec 2026
+23	Hirundo rustica	Hirundo rustica	card	yes	yes		keys.tsv, the card's scientific name
+24	Strix varia	Strix varia	card	yes	yes		keys.tsv, the card's scientific name
+25	Bucephala islandica	Bucephala islandica	card	yes	yes		keys.tsv, the card's scientific name
+26	Vireo bellii	Vireo bellii	card	yes	yes		keys.tsv, the card's scientific name
+27	Megaceryle alcyon	Megaceryle alcyon	card	yes	yes		keys.tsv, the card's scientific name
+27	Megaceryle alcyon	Ceryle alcyon	wikidata-synonym	no	yes		Wikidata Q736052 names Q41214407 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2575440681, read on 2026-12-05; Q41214407 at revision 2534000111, read on 2026-12-08
+28	Thryomanes bewickii	Thryomanes bewickii	card	yes	yes		keys.tsv, the card's scientific name
+29	Phoenicurus ochruros	Phoenicurus ochruros	card	yes	yes		keys.tsv, the card's scientific name
+30	Rynchops niger	Rynchops niger	card	yes	yes		keys.tsv, the card's scientific name
+30	Rynchops niger	Rynchops nigra	wikidata-alias	no	yes		Wikidata Q516662: English alias, revision 2568961150, read on 2026-12-05
+31	Chlidonias niger	Chlidonias niger	card	yes	yes		keys.tsv, the card's scientific name
+32	Coragyps atratus	Coragyps atratus	card	yes	yes		keys.tsv, the card's scientific name
+33	Dryocopus martius	Dryocopus martius	card	yes	yes		keys.tsv, the card's scientific name
+34	Dendrocygna autumnalis	Dendrocygna autumnalis	card	yes	yes		keys.tsv, the card's scientific name
+35	Pica hudsonia	Pica hudsonia	card	yes	yes		keys.tsv, the card's scientific name
+36	Archilochus alexandri	Archilochus alexandri	card	yes	yes		keys.tsv, the card's scientific name
+37	Nycticorax nycticorax	Nycticorax nycticorax	card	yes	yes		keys.tsv, the card's scientific name
+38	Chroicocephalus ridibundus	Chroicocephalus ridibundus	card	yes	yes		keys.tsv, the card's scientific name
+39	Himantopus mexicanus	Himantopus mexicanus	card	yes	yes		keys.tsv, the card's scientific name
+40	Limosa limosa	Limosa limosa	card	yes	yes		keys.tsv, the card's scientific name
+41	Gavia arctica	Gavia arctica	card	yes	yes		keys.tsv, the card's scientific name
+42	Passerina caerulea	Passerina caerulea	card	yes	yes		keys.tsv, the card's scientific name
+43	Cyanocitta cristata	Cyanocitta cristata	card	yes	yes		keys.tsv, the card's scientific name
+44	Polioptila caerulea	Polioptila caerulea	card	yes	yes		keys.tsv, the card's scientific name
+45	Vermivora cyanoptera	Vermivora cyanoptera	card	yes	yes		keys.tsv, the card's scientific name
+45	Vermivora cyanoptera	Vermivora pinus	wikidata-synonym	no	yes		Wikidata Q25679108 names Q145204 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2574714840, read on 2026-12-05; Q145204 at revision 2569200264, read on 2026-12-08
+46	Luscinia svecica	Luscinia svecica	card	yes	yes		keys.tsv, the card's scientific name
+46	Luscinia svecica	Cyanecula svecica	wikidata-synonym	no	yes		Wikidata Q26578 names Q28856408 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2578834971, read on 2026-12-07; Q28856408 at revision 2534031737, read on 2026-12-06
+46	Luscinia svecica	Erithacus svecicus	wikidata-synonym	no	yes		Wikidata Q26578 names Q40654550 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2578834971, read on 2026-12-07; Q40654550 at revision 2534030579, read on 2026-12-06
+47	Dolichonyx oryzivorus	Dolichonyx oryzivorus	card	yes	yes		keys.tsv, the card's scientific name
+48	Aquila fasciata	Aquila fasciata	card	yes	yes		keys.tsv, the card's scientific name
+48	Aquila fasciata	Hieraaetus fasciatus	wikidata-synonym	no	yes		Wikidata Q234722 names Q26822131 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2569181885, read on 2026-12-05; Q26822131 at revision 2533967417, read on 2026-12-08 | Wikidata Q234722: English alias, revision 2569181885, read on 2026-12-05
+49	Branta bernicla	Branta bernicla	card	yes	yes		keys.tsv, the card's scientific name
+50	Euphagus cyanocephalus	Euphagus cyanocephalus	card	yes	yes		keys.tsv, the card's scientific name
+51	Buteo platypterus	Buteo platypterus	card	yes	yes		keys.tsv, the card's scientific name
+52	Molothrus aeneus	Molothrus aeneus	card	yes	yes		keys.tsv, the card's scientific name
+53	Pelecanus occidentalis	Pelecanus occidentalis	card	yes	yes		keys.tsv, the card's scientific name
+54	Molothrus ater	Molothrus ater	card	yes	yes		keys.tsv, the card's scientific name
+55	Pyrrhula pyrrhula	Pyrrhula pyrrhula	card	yes	yes		keys.tsv, the card's scientific name
+55	Pyrrhula pyrrhula	Pyrrhula vulgaris	old-book	no	yes		printed for the bird in Gould, The Birds of Europe (Internet Archive, birdsEuropeIIIGoul, leaf 250: "BULLFINCH Pyrrhula vulgaris, Temm. Le Bouvreuil commun."); tied to the card's bird: Pyrrhula vulgaris is Pyrrhula europaea in the British Museum's Catalogue of the Birds (vol. 12, 1888) (Internet Archive, catalogueofbirds12brit, leaf 467: "Pyrrhula vulgaris, Temm. Man. d'Orn. i. p. 338 (1820) ; Naum. Voy. Deutschl. iv. pi. Ill (1824); Werner, Atlas, Granivores, pi. 34 (1827); Gould, B. Eur. iii. pi. 209 (1837)" and "2. Pyrrhula europaea."); Pyrrhula europaea is Pyrrhula pyrrhula europaea in the British Museum's Catalogue of the Birds (vol. 12, 1888) (Internet Archive, catalogueofbirds12brit, leaf 467: "2. Pyrrhula europaea." and leaf 468: "Pyrrhula pyrrhula europasa, Stejn. Proc. U.S. Nat. Mus. 1887, p. 105."); Pyrrhula pyrrhula europaea is Pyrrhula pyrrhula by the form of the name: a three-word name is a race of the species its first two words name | printed for the bird in Gould, The Birds of Great Britain (Internet Archive, birdsgreatbrita3goul, leaf 170: "PYRRHULA VULGARIS. Bullfinch."); tied to the card's bird: Pyrrhula vulgaris is Pyrrhula europaea in the British Museum's Catalogue of the Birds (vol. 12, 1888) (Internet Archive, catalogueofbirds12brit, leaf 467: "2. Pyrrhula europaea." and leaf 468: "Keid. Onze Vogels, i. pi. 36 (1869) ; Gould, B. Gt. Br. iii. pi. 41 (1870)"); Pyrrhula europaea is Pyrrhula pyrrhula europaea in the British Museum's Catalogue of the Birds (vol. 12, 1888) (Internet Archive, catalogueofbirds12brit, leaf 467: "2. Pyrrhula europaea." and leaf 468: "Pyrrhula pyrrhula europasa, Stejn. Proc. U.S. Nat. Mus. 1887, p. 105."); Pyrrhula pyrrhula europaea is Pyrrhula pyrrhula by the form of the name: a three-word name is a race of the species its first two words name
+56	Athene cunicularia	Athene cunicularia	card	yes	yes		keys.tsv, the card's scientific name
+57	Psaltriparus minimus	Psaltriparus minimus	card	yes	yes		keys.tsv, the card's scientific name
+58	Gymnogyps californianus	Gymnogyps californianus	card	yes	yes		keys.tsv, the card's scientific name
+59	Callipepla californica	Callipepla californica	card	yes	yes		keys.tsv, the card's scientific name
+59	Callipepla californica	Lophortyx californica	wikidata-synonym	no	yes		Wikidata Q830385 names Q28778221 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2575442074, read on 2026-12-05; Q28778221 at revision 2578542457, read on 2026-12-08 | Wikidata Q830385: English alias, revision 2575442074, read on 2026-12-05
+59	Callipepla californica	Tetrao californicus	wikidata-synonym	no	yes		Wikidata Q830385 names Q28778220 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2575442074, read on 2026-12-05; Q28778220 at revision 2561691164, read on 2026-12-08
+60	Branta canadensis	Branta canadensis	card	yes	yes		keys.tsv, the card's scientific name
+61	Aythya valisineria	Aythya valisineria	card	yes	yes		keys.tsv, the card's scientific name
+62	Poecile carolinensis	Poecile carolinensis	card	yes	yes		keys.tsv, the card's scientific name
+63	Thryothorus ludovicianus	Thryothorus ludovicianus	card	yes	yes		keys.tsv, the card's scientific name
+64	Corvus corone	Corvus corone	card	yes	yes		keys.tsv, the card's scientific name
+65	Haemorhous cassinii	Haemorhous cassinii	card	yes	yes		keys.tsv, the card's scientific name
+65	Haemorhous cassinii	Carpodacus cassinii	wikidata-alias	no	yes		Wikidata Q27075783: English alias, revision 2571390949, read on 2026-12-05
+66	Peucaea cassinii	Peucaea cassinii	card	yes	yes		keys.tsv, the card's scientific name
+66	Peucaea cassinii	Aimophila cassinii	wikidata-synonym	no	yes		Wikidata Q2229803 names Q137969897 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2533995619, read on 2026-12-05; Q137969897 at revision 2534020371, read on 2026-12-08
+67	Bombycilla cedrorum	Bombycilla cedrorum	card	yes	yes		keys.tsv, the card's scientific name
+68	Setophaga cerulea	Setophaga cerulea	card	yes	yes		keys.tsv, the card's scientific name
+68	Setophaga cerulea	Dendroica cerulea	wikidata-synonym	no	yes		Wikidata Q25066647 names Q1066928 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2547722420, read on 2026-12-05; Q1066928 at revision 2534029177, read on 2026-12-08
+69	Cettia cetti	Cettia cetti	card	yes	yes		keys.tsv, the card's scientific name
+70	Calcarius ornatus	Calcarius ornatus	card	yes	yes		keys.tsv, the card's scientific name
+70	Calcarius ornatus	Plectrophanes ornatus	old-book	no	yes		printed for the bird in Audubon, The Birds of America, octavo edition (1840-44) (Internet Archive, birdsofamericafr03audu, leaf 117: "CHESTNUT-COLLARED LARK-BUNTING. 4+ PLECTROPHANES ORNATUS, Towns. PLATE CLIV."); tied to the card's bird: Plectrophanes ornatus is Calcarius ornatus in the British Museum's Catalogue of the Birds (vol. 12, 1888) (Internet Archive, catalogueofbirds12brit, leaf 606: "Audub. B. Amer. 8vo, iii. p. 53, pi. 154 (1841)" and "3. Calcarius ornatus.")
+71	Corvus cryptoleucus	Corvus cryptoleucus	card	yes	yes		keys.tsv, the card's scientific name
+72	Chaetura pelagica	Chaetura pelagica	card	yes	yes		keys.tsv, the card's scientific name
+73	Spizella passerina	Spizella passerina	card	yes	yes		keys.tsv, the card's scientific name
+74	Aechmophorus clarkii	Aechmophorus clarkii	card	yes	yes		keys.tsv, the card's scientific name
+75	Nucifraga columbiana	Nucifraga columbiana	card	yes	yes		keys.tsv, the card's scientific name
+76	Periparus ater	Periparus ater	card	yes	yes		keys.tsv, the card's scientific name
+76	Periparus ater	Parus ater	wikidata-synonym	no	yes		Wikidata Q191096 names Q40657440 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2569004788, read on 2026-12-05; Q40657440 at revision 2534025118, read on 2026-12-08
+77	Turdus merula	Turdus merula	card	yes	yes		keys.tsv, the card's scientific name
+78	Buteo buteo	Buteo buteo	card	yes	yes		keys.tsv, the card's scientific name
+79	Fringilla coelebs	Fringilla coelebs	card	yes	yes		keys.tsv, the card's scientific name
+80	Phylloscopus collybita	Phylloscopus collybita	card	yes	yes		keys.tsv, the card's scientific name
+81	Cuculus canorus	Cuculus canorus	card	yes	yes		keys.tsv, the card's scientific name
+82	Bucephala clangula	Bucephala clangula	card	yes	yes		keys.tsv, the card's scientific name
+83	Quiscalus quiscula	Quiscalus quiscula	card	yes	yes		keys.tsv, the card's scientific name
+84	Alcedo atthis	Alcedo atthis	card	yes	yes		keys.tsv, the card's scientific name
+85	Ixobrychus minutus	Ixobrychus minutus	card	yes	yes		keys.tsv, the card's scientific name
+85	Ixobrychus minutus	Botaurus minutus	wikidata-taxon-name	follow-up	yes		Wikidata Q25587867: taxon name (P225), revision 2572476694, read on 2026-12-05 | Wikidata Q25587867: English alias, revision 2572476694, read on 2026-12-05 | scripts/species/ebird-match.json: `ebirdSci` of the card (eBird's taxonomy v2025-4, a hand decision of that file) | in GBIF's list of names of 9 Dec 2026
+86	Gavia immer	Gavia immer	card	yes	yes		keys.tsv, the card's scientific name
+87	Mergus merganser	Mergus merganser	card	yes	yes		keys.tsv, the card's scientific name
+88	Gallinula chloropus	Gallinula chloropus	card	yes	yes		keys.tsv, the card's scientific name
+89	Chordeiles minor	Chordeiles minor	card	yes	yes		keys.tsv, the card's scientific name
+90	Luscinia megarhynchos	Luscinia megarhynchos	card	yes	yes		keys.tsv, the card's scientific name
+91	Corvus corax	Corvus corax	card	yes	yes		keys.tsv, the card's scientific name
+92	Sturnus vulgaris	Sturnus vulgaris	card	yes	yes		keys.tsv, the card's scientific name
+93	Apus apus	Apus apus	card	yes	yes		keys.tsv, the card's scientific name
+93	Apus apus	Micropus apus	wikidata-synonym	no	yes		Wikidata Q25377 names Q40656528 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2576727321, read on 2026-12-05; Q40656528 at revision 2533963435, read on 2026-12-08
+94	Geothlypis trichas	Geothlypis trichas	card	yes	yes		keys.tsv, the card's scientific name
+95	Accipiter cooperii	Accipiter cooperii	card	yes	yes		keys.tsv, the card's scientific name
+95	Accipiter cooperii	Astur cooperii	gbif-list	follow-up	confirmed on 2026-12-09		the name GBIF's list files the bird under; confirmed by a person on 9 Dec 2026 | scripts/species/ebird-match.json: `ebirdSci` of the card (eBird's taxonomy v2025-4, matched by English name)
+96	Sitta whiteheadi	Sitta whiteheadi	card	yes	yes		keys.tsv, the card's scientific name
+97	Junco hyemalis	Junco hyemalis	card	yes	yes		keys.tsv, the card's scientific name
+98	Spiza americana	Spiza americana	card	yes	yes		keys.tsv, the card's scientific name
+98	Spiza americana	Emberiza americana	old-book	no	yes		printed for the bird in Audubon, The Birds of America, octavo edition (1840-44) (Internet Archive, birdsofamericafr03audu, leaf 126: "BLACK-THROATED BUNTING. EmBerizA AMERICANA, Gel. PLATE CLVI."); tied to the card's bird: Emberiza americana is Spiza americana in the British Museum's Catalogue of the Birds (vol. 12, 1888) (Internet Archive, catalogueofbirds12brit, leaf 790: "Emheriza americana, Gm. Syst. Nat. i. p. 872(1788); Wilson, Amer. Orn. i. p. 54, pi. 3. fig. 2 (1808) ; Audub. B. Amer. pi. 384; id. Orn. Biogr. iv. p. 579 (1838); id. B. Amer. 8vo, iii. p. 58, pi. 15 …" and "1. Spiza americana.")
+99	Phalacrocorax auritus	Phalacrocorax auritus	card	yes	yes		keys.tsv, the card's scientific name
+99	Phalacrocorax auritus	Nannopterum auritum	gbif-list	follow-up	confirmed on 2026-12-09		the name GBIF's list files the bird under; confirmed by a person on 9 Dec 2026 | scripts/species/ebird-match.json: `ebirdSci` of the card (eBird's taxonomy v2025-4, matched by English name)
+100	Picoides pubescens	Picoides pubescens	card	yes	yes		keys.tsv, the card's scientific name
+100	Picoides pubescens	Dryobates pubescens	wikidata-taxon-name	follow-up	yes		Wikidata Q27074911: taxon name (P225), revision 2577576998, read on 2026-12-05 | Wikidata Q27074911: English alias, revision 2577576998, read on 2026-12-05 | scripts/species/ebird-match.json: `ebirdSci` of the card (eBird's taxonomy v2025-4, matched by English name) | in GBIF's list of names of 9 Dec 2026
+100	Picoides pubescens	Picus pubescens	wikidata-synonym	no	yes		Wikidata Q27074911 names Q27927447 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2577576998, read on 2026-12-05; Q27927447 at revision 2533994783, read on 2026-12-08
+101	Prunella modularis	Prunella modularis	card	yes	yes		keys.tsv, the card's scientific name
+101	Prunella modularis	Accentor modularis	wikidata-synonym	no	yes		Wikidata Q26698 names Q40650836 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2572535843, read on 2026-12-05; Q40650836 at revision 2534032520, read on 2026-12-08
+102	Sialia sialis	Sialia sialis	card	yes	yes		keys.tsv, the card's scientific name
+103	Aquila heliaca	Aquila heliaca	card	yes	yes		keys.tsv, the card's scientific name
+104	Tyrannus tyrannus	Tyrannus tyrannus	card	yes	yes		keys.tsv, the card's scientific name
+105	Sayornis phoebe	Sayornis phoebe	card	yes	yes		keys.tsv, the card's scientific name
+106	Megascops asio	Megascops asio	card	yes	yes		keys.tsv, the card's scientific name
+106	Megascops asio	Otus asio	wikidata-synonym	no	yes		Wikidata Q251939 names Q40657257 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2570204419, read on 2026-12-05; Q40657257 at revision 2533966519, read on 2026-12-08 | Wikidata Q251939: English alias, revision 2570204419, read on 2026-12-05
+107	Falco eleonorae	Falco eleonorae	card	yes	yes		keys.tsv, the card's scientific name
+108	Streptopelia decaocto	Streptopelia decaocto	card	yes	yes		keys.tsv, the card's scientific name
+109	Oriolus oriolus	Oriolus oriolus	card	yes	yes		keys.tsv, the card's scientific name
+110	Picus viridis	Picus viridis	card	yes	yes		keys.tsv, the card's scientific name
+111	Falco subbuteo	Falco subbuteo	card	yes	yes		keys.tsv, the card's scientific name
+112	Garrulus glandarius	Garrulus glandarius	card	yes	yes		keys.tsv, the card's scientific name
+113	Pica pica	Pica pica	card	yes	yes		keys.tsv, the card's scientific name
+114	Nucifraga caryocatactes	Nucifraga caryocatactes	card	yes	yes		keys.tsv, the card's scientific name
+115	Sitta europaea	Sitta europaea	card	yes	yes		keys.tsv, the card's scientific name
+116	Accipiter nisus	Accipiter nisus	card	yes	yes		keys.tsv, the card's scientific name
+117	Passer montanus	Passer montanus	card	yes	yes		keys.tsv, the card's scientific name
+118	Merops apiaster	Merops apiaster	card	yes	yes		keys.tsv, the card's scientific name
+119	Carduelis carduelis	Carduelis carduelis	card	yes	yes		keys.tsv, the card's scientific name
+119	Carduelis carduelis	Carduelis elegans	old-book	no	yes		printed for the bird in Gould, The Birds of Great Britain (Internet Archive, birdsgreatbrita3goul, leaf 150: "CARDUELIS ELEGANS. Goldfinch."); tied to the card's bird: Carduelis elegans is Carduelis carduelis in the British Museum's Catalogue of the Birds (vol. 12, 1888) (Internet Archive, catalogueofbirds12brit, leaf 205: "1. Carduelis carduelis." and leaf 206: "Gould, B. Gt. Br. iii. pi. 36 (c. 1870)") | printed for the bird in Gould, The Birds of Europe (Internet Archive, birdsEuropeIIIGoul, leaf 198: "GOLDFINCH. Carduelis elegans, Steph. Le Gros-bec Chardonneret."); tied to the card's bird: Carduelis elegans is Carduelis carduelis in the British Museum's Catalogue of the Birds (vol. 12, 1888) (Internet Archive, catalogueofbirds12brit, leaf 205: "1. Carduelis carduelis." and leaf 206: "Carduelis elegans, Steph. in Shaw's Gen. Zool. xiv. p. 30 (1826); Gould, B. Eur. iii. pi. 196 (1837)")
+120	Pernis apivorus	Pernis apivorus	card	yes	yes		keys.tsv, the card's scientific name
+121	Erithacus rubecula	Erithacus rubecula	card	yes	yes		keys.tsv, the card's scientific name
+122	Coracias garrulus	Coracias garrulus	card	yes	yes		keys.tsv, the card's scientific name
+123	Streptopelia turtur	Streptopelia turtur	card	yes	yes		keys.tsv, the card's scientific name
+124	Buteo regalis	Buteo regalis	card	yes	yes		keys.tsv, the card's scientific name
+124	Buteo regalis	Archibuteo ferrugineus	old-book	no	to be confirmed		printed for the bird in Cassin, Illustrations of the Birds of California, Texas, Oregon, British and Russian America (Internet Archive, illustrationsofb00cass, leaf 311: "ARCHI BUTEO FERRUGINEUS. — (Lichtensteik) . The Ferruginous Buzzard. PLATE XXVI.— Adult and Young."); tied to the card's bird: Archibuteo ferrugineus is Archibuteo regalis in Cassin, Illustrations of the Birds of California, Texas, Oregon, British and Russian America (Internet Archive, illustrationsofb00cass, leaf 315: "Archibuteo ferrugineus. (Lichtenstein.) BuTEO FERRUGINEUS. Licht. Trans. Berlin Academy, 1838, p. 428." and "Archibuteo regalis. Gray, Genera of Birds, 1 pi. 6 (1849, plate only)."); Archibuteo regalis is Buteo regalis by Wikispecies alone (page Buteo regalis, revision 9810918: "Archibuteo regalis (protonym)") | printed for the bird in Fisher, The hawks and owls of the United States (Internet Archive, hawksowlsofunite00fish, leaf 145: "FERRUGINOUS ROUGH-LEG. Archibuteo ferrugineus. [Plate 12—Adult.]"); tied to the card's bird: Archibuteo ferrugineus is Archibuteo regalis in the British Museum's Catalogue of the Birds (vol. 1, 1874) (Internet Archive, catalogueofbirds01brit, leaf 217: "Archibuteo ferrugineus. Gray, Gen. B. p. 12 (1849)" and "4. Archibuteo ferrugiaeiis."); Archibuteo regalis is Buteo regalis by Wikispecies alone (page Buteo regalis, revision 9810918: "Archibuteo regalis (protonym)")
+125	Corvus ossifragus	Corvus ossifragus	card	yes	yes		keys.tsv, the card's scientific name
+126	Sterna forsteri	Sterna forsteri	card	yes	yes		keys.tsv, the card's scientific name
+127	Leucophaeus pipixcan	Leucophaeus pipixcan	card	yes	yes		keys.tsv, the card's scientific name
+127	Leucophaeus pipixcan	Larus pipixcan	wikidata-alias	no	yes		Wikidata Q756795: English alias, revision 2569341375, read on 2026-12-05
+127	Leucophaeus pipixcan	Larus franklini	old-book	no	yes		printed for the bird in The Book of Birds (National Geographic Society, 1918) (Internet Archive, bookofbirdscommo00nati, leaf 85: "FRANKLIN’S GULL (Larus franklini)"); tied to the card's bird: Larus franklini is Larus pipixcan in the British Museum's Catalogue of the Birds (vol. 25, 1896) (Internet Archive, catalogueofbirds25brit, leaf 211: "7. Larus franklini." and "Larus pipixcau, Wagl. Isis, 1831, p. 515 ; Gray, Gen. B. iii. p. 654 (1846)."); Larus pipixcan is the card's bird by Wikidata Q756795 names Q25264608 as original combination (P1403), and this is that item's taxon name (P225); revision 2569341375, read on 2026-12-05; Q25264608 at revision 2533962105, read on 2026-12-05
+128	Regulus regulus	Regulus regulus	card	yes	yes		keys.tsv, the card's scientific name
+129	Aquila chrysaetos	Aquila chrysaetos	card	yes	yes		keys.tsv, the card's scientific name
+129	Aquila chrysaetos	Falco fulvus	wikidata-synonym	no	yes		Wikidata Q41181 names Q122578465 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2568875234, read on 2026-12-05; Q122578465 at revision 2533975633, read on 2026-12-08
+130	Ammodramus savannarum	Ammodramus savannarum	card	yes	yes		keys.tsv, the card's scientific name
+130	Ammodramus savannarum	Coturniculus savannarum	wikidata-synonym	no	yes		Wikidata Q1588210 names Q109671252 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2534022968, read on 2026-12-05; Q109671252 at revision 2533980304, read on 2026-12-08
+131	Dumetella carolinensis	Dumetella carolinensis	card	yes	yes		keys.tsv, the card's scientific name
+132	Ardea herodias	Ardea herodias	card	yes	yes		keys.tsv, the card's scientific name
+133	Myiarchus crinitus	Myiarchus crinitus	card	yes	yes		keys.tsv, the card's scientific name
+134	Podiceps cristatus	Podiceps cristatus	card	yes	yes		keys.tsv, the card's scientific name
+135	Ardea alba	Ardea alba	card	yes	yes		keys.tsv, the card's scientific name
+135	Ardea alba	Egretta alba	wikidata-alias	no	yes		Wikidata Q130730: English alias, revision 2578527047, read on 2026-12-06
+136	Bubo virginianus	Bubo virginianus	card	yes	yes		keys.tsv, the card's scientific name
+137	Parus major	Parus major	card	yes	yes		keys.tsv, the card's scientific name
+138	Phoenicopterus roseus	Phoenicopterus roseus	card	yes	yes		keys.tsv, the card's scientific name
+139	Tympanuchus cupido	Tympanuchus cupido	card	yes	yes		keys.tsv, the card's scientific name
+139	Tympanuchus cupido	Tetrao cupido	old-book	no	yes		printed for the bird in John James Audubon, The Birds of America, from Drawings made in the United States and their Territories (octavo edition), vol. 5, Plate 296 (Internet Archive, birdsofamericafr05audu, leaf 130: "TETRAO CUPIDO, Linn."); tied to the card's bird by Wikidata Q19630 names Q109563530 as original combination (P1403), and this is that item's taxon name (P225); revision 2577178602, read on 2026-12-05; Q109563530 at revision 2533950249, read on 2026-12-08
+140	Geococcyx californianus	Geococcyx californianus	card	yes	yes		keys.tsv, the card's scientific name
+141	Butorides virescens	Butorides virescens	card	yes	yes		keys.tsv, the card's scientific name
+142	Ardea cinerea	Ardea cinerea	card	yes	yes		keys.tsv, the card's scientific name
+143	Anser anser	Anser anser	card	yes	yes		keys.tsv, the card's scientific name
+144	Gyps fulvus	Gyps fulvus	card	yes	yes		keys.tsv, the card's scientific name
+145	Coccothraustes coccothraustes	Coccothraustes coccothraustes	card	yes	yes		keys.tsv, the card's scientific name
+146	Catharus guttatus	Catharus guttatus	card	yes	yes		keys.tsv, the card's scientific name
+147	Corvus cornix	Corvus cornix	card	yes	yes		keys.tsv, the card's scientific name
+148	Lophodytes cucullatus	Lophodytes cucullatus	card	yes	yes		keys.tsv, the card's scientific name
+148	Lophodytes cucullatus	Mergus cucullatus	wikidata-alias	no	yes		Wikidata Q241349: English alias, revision 2569103755, read on 2026-12-05
+149	Setophaga citrina	Setophaga citrina	card	yes	yes		keys.tsv, the card's scientific name
+150	Eremophila alpestris	Eremophila alpestris	card	yes	yes		keys.tsv, the card's scientific name
+151	Haemorhous mexicanus	Haemorhous mexicanus	card	yes	yes		keys.tsv, the card's scientific name
+151	Haemorhous mexicanus	Carpodacus mexicanus	wikidata-alias	no	yes		Wikidata Q25170208: English alias, revision 2563900893, read on 2026-12-05
+151	Haemorhous mexicanus	Carpodacus familiaris	old-book	no	yes		printed for the bird in Cassin, Illustrations of the Birds of California, Texas, Oregon, British and Russian America (Internet Archive, illustrationsofb00cass, leaf 157: "CARPODACUS FAMILIARIS.— M'Call. The American House-Finch. PLATE XIII.— Male and Female."); tied to the card's bird: Carpodacus familiaris is Carpodacus mexicanus frontalis in Ridgway's Birds of North and Middle America (part 1, 1901) (Internet Archive, cu31924090256870, leaf 172: "CARPODACUS MEXICANUS FRONTALIS (Say). HOUSE FINCH." and leaf 175: "Cassrn, Illustr. Birds Cal., Tex., etc., 1854, 73, pl. 13."); Carpodacus mexicanus frontalis is Carpodacus mexicanus by the form of the name: a three-word name is a race of the species its first two words name; Carpodacus mexicanus is Fringilla mexicana in the British Museum's Catalogue of the Birds (vol. 12, 1888) (Internet Archive, catalogueofbirds12brit, leaf 442: "20. Carpodacus mexicanus." and leaf 443: "Carpodacus mexicanus, Ridgw. Proc. Biol. Soc. ii. p. Ill (1884)"); Fringilla mexicana is the card's bird by Wikidata Q25170208 names Q25170206 as original combination (P1403), and this is that item's taxon name (P225); revision 2563900893, read on 2026-12-05; Q25170206 at revision 2533984805, read on 2026-12-05
+151	Haemorhous mexicanus	Carpodacus mexicanus frontalis	old-book	no	yes		printed for the bird in The Book of Birds (National Geographic Society, 1918) (Internet Archive, bookofbirdscommo00nati, leaf 50: "HOUSE FINCH (Carpodacus mexicanus frontalis)"); tied to the card's bird: Carpodacus mexicanus frontalis is Carpodacus mexicanus by the form of the name: a three-word name is a race of the species its first two words name; Carpodacus mexicanus is Fringilla mexicana in the British Museum's Catalogue of the Birds (vol. 12, 1888) (Internet Archive, catalogueofbirds12brit, leaf 442: "20. Carpodacus mexicanus." and leaf 443: "Carpodacus mexicanus, Ridgw. Proc. Biol. Soc. ii. p. Ill (1884)"); Fringilla mexicana is the card's bird by Wikidata Q25170208 names Q25170206 as original combination (P1403), and this is that item's taxon name (P225); revision 2563900893, read on 2026-12-05; Q25170206 at revision 2533984805, read on 2026-12-05
+151	Haemorhous mexicanus	Pyrrhula frontalis	old-book	no	yes		printed for the bird in Bonaparte, American Ornithology (Internet Archive, americanornitho1bona, leaf 75: "49 CRIMSON-NECKED BULLFINCH. PYRRHULA FRONTALIS. Plate VI. Fig. 1, Male; Fig. 2, Female."); tied to the card's bird: Pyrrhula frontalis is Carpodacus mexicanus frontalis in Ridgway's Birds of North and Middle America (part 1, 1901) (Internet Archive, cu31924090256870, leaf 172: "CARPODACUS MEXICANUS FRONTALIS (Say). HOUSE FINCH." and leaf 173: "Pyrrhula frontalis Boxavarte, Am. Orn., i, 1825, 49, pl. 6, figs. 1, 2."); Carpodacus mexicanus frontalis is Carpodacus mexicanus by the form of the name: a three-word name is a race of the species its first two words name; Carpodacus mexicanus is Fringilla mexicana in the British Museum's Catalogue of the Birds (vol. 12, 1888) (Internet Archive, catalogueofbirds12brit, leaf 442: "20. Carpodacus mexicanus." and leaf 443: "Carpodacus mexicanus, Ridgw. Proc. Biol. Soc. ii. p. Ill (1884)"); Fringilla mexicana is the card's bird by Wikidata Q25170208 names Q25170206 as original combination (P1403), and this is that item's taxon name (P225); revision 2563900893, read on 2026-12-05; Q25170206 at revision 2533984805, read on 2026-12-05
+152	Passer domesticus	Passer domesticus	card	yes	yes		keys.tsv, the card's scientific name
+153	Troglodytes aedon	Troglodytes aedon	card	yes	yes		keys.tsv, the card's scientific name
+154	Columbina inca	Columbina inca	card	yes	yes		keys.tsv, the card's scientific name
+154	Columbina inca	Scardafella inca	wikidata-alias	no	yes		Wikidata Q680708: English alias, revision 2569319146, read on 2026-12-05 | printed for the bird in Elliot, The new and heretofore unfigured species of the birds of North America (Internet Archive, newheretoforeun2elli, leaf 40: "SCARDAFELLA INCA. LITTLE DOVE."); tied to the card's bird: Scardafella inca is Columbina inca by Wikispecies alone (page Columbina inca, revision 9833049: "Scardafella inca")
+155	Passerina cyanea	Passerina cyanea	card	yes	yes		keys.tsv, the card's scientific name
+156	Baeolophus ridgwayi	Baeolophus ridgwayi	card	yes	yes		keys.tsv, the card's scientific name
+157	Charadrius vociferus	Charadrius vociferus	card	yes	yes		keys.tsv, the card's scientific name
+158	Rallus elegans	Rallus elegans	card	yes	yes		keys.tsv, the card's scientific name
+159	Passerina amoena	Passerina amoena	card	yes	yes		keys.tsv, the card's scientific name
+160	Sylvia curruca	Sylvia curruca	card	yes	yes		keys.tsv, the card's scientific name
+160	Sylvia curruca	Curruca curruca	wikidata-taxon-name	follow-up	yes		Wikidata Q110257504: taxon name (P225), revision 2573316856, read on 2026-12-05 | scripts/species/ebird-match.json: `ebirdSci` of the card (eBird's taxonomy v2025-4, matched by English name) | in GBIF's list of names of 9 Dec 2026
+161	Melospiza lincolnii	Melospiza lincolnii	card	yes	yes		keys.tsv, the card's scientific name
+162	Tetrax tetrax	Tetrax tetrax	card	yes	yes		keys.tsv, the card's scientific name
+163	Athene noctua	Athene noctua	card	yes	yes		keys.tsv, the card's scientific name
+164	Lanius ludovicianus	Lanius ludovicianus	card	yes	yes		keys.tsv, the card's scientific name
+165	Aegithalos caudatus	Aegithalos caudatus	card	yes	yes		keys.tsv, the card's scientific name
+166	Anas platyrhynchos	Anas platyrhynchos	card	yes	yes		keys.tsv, the card's scientific name
+167	Ictinia mississippiensis	Ictinia mississippiensis	card	yes	yes		keys.tsv, the card's scientific name
+168	Sylvia subalpina	Sylvia subalpina	card	yes	yes		keys.tsv, the card's scientific name
+168	Sylvia subalpina	Curruca subalpina	wikidata-taxon-name	follow-up	yes		Wikidata Q110257513: taxon name (P225), revision 2561065600, read on 2026-12-05 | scripts/species/ebird-match.json: `ebirdSci` of the card (eBird's taxonomy v2025-4, matched by English name) | in GBIF's list of names of 9 Dec 2026
+169	Circus pygargus	Circus pygargus	card	yes	yes		keys.tsv, the card's scientific name
+170	Sialia currucoides	Sialia currucoides	card	yes	yes		keys.tsv, the card's scientific name
+171	Poecile gambeli	Poecile gambeli	card	yes	yes		keys.tsv, the card's scientific name
+171	Poecile gambeli	Parus gambelli	wikidata-alias	no	yes		Wikidata Q973320: English alias, revision 2569613339, read on 2026-12-05
+172	Zenaida macroura	Zenaida macroura	card	yes	yes		keys.tsv, the card's scientific name
+173	Cygnus olor	Cygnus olor	card	yes	yes		keys.tsv, the card's scientific name
+174	Colinus virginianus	Colinus virginianus	card	yes	yes		keys.tsv, the card's scientific name
+175	Cardinalis cardinalis	Cardinalis cardinalis	card	yes	yes		keys.tsv, the card's scientific name
+176	Colaptes auratus	Colaptes auratus	card	yes	yes		keys.tsv, the card's scientific name
+177	Morus bassanus	Morus bassanus	card	yes	yes		keys.tsv, the card's scientific name
+177	Morus bassanus	Sula bassana	old-book	no	yes		printed for the bird in Audubon, The Birds of America, octavo edition (1840-44) (Internet Archive, birdsofamericafr07audu, leaf 66: "COMMON GANNETT. SULA BASSANA, Linn. PLATE CCCCXXV."); tied to the card's bird: Sula bassana is Morus bassanus in the British Museum's Catalogue of the Birds (vol. 26, 1898) (Internet Archive, catalogueofbirds26brit, leaf 449: "Aud. Orn. Biog. iv. p. 222, pi. 326 (1838); id. B. Amer. vii. p. 203, pl. 425 (1839)" and "1. Sula bassana.") | printed for the bird in Gould, The Birds of Great Britain (Internet Archive, birdsgreatbrita5goul, leaf 224: "SULA BASSANA. Gannet, or Solan Goose."); tied to the card's bird: Sula bassana is Morus bassanus in the British Museum's Catalogue of the Birds (vol. 26, 1898) (Internet Archive, catalogueofbirds26brit, leaf 449: "1. Sula bassana." and leaf 450: "Morus bassanus, Vieill. N. Diet. d'Hisf. Nat. xii. p. 39 (1817).") | printed for the bird in Gould, The Birds of Europe (Internet Archive, birdsEuropeVGoul, leaf 278: "SOLAN GANNET. Sula Bassana, Briss. La Fou blane ou de Bassan."); tied to the card's bird: Sula bassana is Morus bassanus in the British Museum's Catalogue of the Birds (vol. 26, 1898) (Internet Archive, catalogueofbirds26brit, leaf 449: "Gould, B. Eur. V. pl. 412 (1837)" and "1. Sula bassana.")
+178	Accipiter gentilis	Accipiter gentilis	card	yes	yes		keys.tsv, the card's scientific name
+178	Accipiter gentilis	Astur gentilis	earlier-request	yes	yes		the tool's first request asked the card by this name (NAMES_OF_CARDS_WITHOUT_A_KEY in sightings_read.py, before this table) | Wikidata Q137474876: taxon name (P225), revision 2577686776, read on 2026-12-05 | Wikidata Q137474876: English alias, revision 2577686776, read on 2026-12-05 | scripts/species/ebird-match.json: `ebirdSci` of the card (eBird's taxonomy v2025-4, a hand decision of that file)
+179	Circus hudsonius	Circus hudsonius	card	yes	yes		keys.tsv, the card's scientific name
+180	Mimus polyglottos	Mimus polyglottos	card	yes	yes		keys.tsv, the card's scientific name
+181	Spatula clypeata	Spatula clypeata	card	yes	yes		keys.tsv, the card's scientific name
+182	Pandion haliaetus	Pandion haliaetus	card	yes	yes		keys.tsv, the card's scientific name
+183	Passerina ciris	Passerina ciris	card	yes	yes		keys.tsv, the card's scientific name
+184	Myioborus pictus	Myioborus pictus	card	yes	yes		keys.tsv, the card's scientific name
+185	Loxia pytyopsittacus	Loxia pytyopsittacus	card	yes	yes		keys.tsv, the card's scientific name
+186	Falco peregrinus	Falco peregrinus	card	yes	yes		keys.tsv, the card's scientific name
+187	Podilymbus podiceps	Podilymbus podiceps	card	yes	yes		keys.tsv, the card's scientific name
+188	Dryocopus pileatus	Dryocopus pileatus	card	yes	yes		keys.tsv, the card's scientific name
+189	Spinus pinus	Spinus pinus	card	yes	yes		keys.tsv, the card's scientific name
+189	Spinus pinus	Carduelis pinus	wikidata-synonym	no	yes		Wikidata Q26847063 names Q1299813 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2533995882, read on 2026-12-05; Q1299813 at revision 2533997218, read on 2026-12-08
+190	Protonotaria citrea	Protonotaria citrea	card	yes	yes		keys.tsv, the card's scientific name
+191	Porphyrio martinicus	Porphyrio martinicus	card	yes	yes		keys.tsv, the card's scientific name
+191	Porphyrio martinicus	Porphyrio martinica	wikidata-taxon-name	follow-up	yes		Wikidata Q27074644: taxon name (P225), revision 2533956210, read on 2026-12-05 | Wikidata Q27074644: English alias, revision 2533956210, read on 2026-12-05 | scripts/species/ebird-match.json: `ebirdSci` of the card (eBird's taxonomy v2025-4, matched by English name) | in GBIF's list of names of 9 Dec 2026
+191	Porphyrio martinicus	Fulica martinica	wikidata-alias	no	yes		Wikidata Q27074644: English alias, revision 2533956210, read on 2026-12-05
+191	Porphyrio martinicus	Gallinula martinica	old-book	no	yes		printed for the bird in Audubon, The Birds of America, octavo edition (1840-44) (Internet Archive, birdsofamericafr05audu, leaf 222: "PURPLE GALLINULE. +~GALLINULA MARTINICA, Linn. PLATE CCCIII."); tied to the card's bird: Gallinula martinica is Porphyrio martinicus in the British Museum's Catalogue of the Birds (vol. 23, 1894) (Internet Archive, catalogueofbirds23brit, leaf 207: "Por])hyrio martinicus, And. B. Amer. 8vo, v. p. 12'^, pi. 303 (1842)" and "2. Porphyriola martinica.")
+192	Progne subis	Progne subis	card	yes	yes		keys.tsv, the card's scientific name
+193	Sitta pygmaea	Sitta pygmaea	card	yes	yes		keys.tsv, the card's scientific name
+194	Loxia curvirostra	Loxia curvirostra	card	yes	yes		keys.tsv, the card's scientific name
+195	Milvus milvus	Milvus milvus	card	yes	yes		keys.tsv, the card's scientific name
+196	Calidris canutus	Calidris canutus	card	yes	yes		keys.tsv, the card's scientific name
+197	Lanius collurio	Lanius collurio	card	yes	yes		keys.tsv, the card's scientific name
+198	Melanerpes carolinus	Melanerpes carolinus	card	yes	yes		keys.tsv, the card's scientific name
+199	Mergus serrator	Mergus serrator	card	yes	yes		keys.tsv, the card's scientific name
+200	Sitta canadensis	Sitta canadensis	card	yes	yes		keys.tsv, the card's scientific name
+201	Picoides borealis	Picoides borealis	card	yes	yes		keys.tsv, the card's scientific name
+201	Picoides borealis	Leuconotopicus borealis	wikidata-taxon-name	follow-up	yes		Wikidata Q27074917: taxon name (P225), revision 2556889403, read on 2026-12-05 | scripts/species/ebird-match.json: `ebirdSci` of the card (eBird's taxonomy v2025-4, matched by English name) | in GBIF's list of names of 9 Dec 2026
+201	Picoides borealis	Dendrocopos borealis	wikidata-alias	no	yes		Wikidata Q27074917: English alias, revision 2556889403, read on 2026-12-05
+201	Picoides borealis	Dendrocopos borealis borealis	wikidata-alias	no	yes		Wikidata Q27074917: English alias, revision 2556889403, read on 2026-12-05
+201	Picoides borealis	Dendrocopos borealis hylonomus	wikidata-alias	no	yes		Wikidata Q27074917: English alias, revision 2556889403, read on 2026-12-05
+201	Picoides borealis	Dryobates borealis	wikidata-alias	no	yes		Wikidata Q27074917: English alias, revision 2556889403, read on 2026-12-05
+201	Picoides borealis	Picoides borealis hylonomus	wikidata-alias	no	yes		Wikidata Q27074917: English alias, revision 2556889403, read on 2026-12-05
+201	Picoides borealis	Picus borealis	wikidata-alias	no	yes		Wikidata Q27074917: English alias, revision 2556889403, read on 2026-12-05
+202	Vireo olivaceus	Vireo olivaceus	card	yes	yes		keys.tsv, the card's scientific name
+203	Melanerpes erythrocephalus	Melanerpes erythrocephalus	card	yes	yes		keys.tsv, the card's scientific name
+204	Alectoris rufa	Alectoris rufa	card	yes	yes		keys.tsv, the card's scientific name
+204	Alectoris rufa	Caccabis rubra	old-book	no	yes		printed for the bird in Gould, The Birds of Great Britain (Internet Archive, birdsgreatbrita4goul, leaf 62: "CACCABIS RUBRA. Red-legged Partridge."); tied to the card's bird: Caccabis rubra is Tetrao rufus in Gould, The Birds of Great Britain (Internet Archive, birdsgreatbrita4goul, leaf 62: "CACCABIS RUBRA. Red-legged Partridge." and "Tetrao rufus, Linn. Syst. Nat., tom. i. p. 276."); Tetrao rufus is Alectoris rufa rufa in Hartert's Vögel der paläarktischen Fauna (vol. 3, 1921-22) (Internet Archive, dievgelderpal03hart, leaf 174: "Tetrao rufus Linnaeus, Syst. Nat, Ed. X, I, p.160 (1758—" and "3084. Alectoris rufa rufa (L.)."); Alectoris rufa rufa is Alectoris rufa by the form of the name: a three-word name is a race of the species its first two words name
+204	Alectoris rufa	Perdix rubra	old-book	no	yes		printed for the bird in Gould, The Birds of Europe (Internet Archive, birdsEuropeIVGoul, leaf 82: "RED-LEGGED PARTRIDGE. Perdix rubra, Ray. Le Perdrix rou ge."); tied to the card's bird: Perdix rubra is Tetrao rufus in the British Museum's Catalogue of the Birds (vol. 22, 1893) (Internet Archive, catalogueofbirds22brit, leaf 142: "Gould, B. Europe, iv. pi. 260 [text] (1837)" and "2. Caccabis rufa."); Tetrao rufus is Alectoris rufa rufa in Hartert's Vögel der paläarktischen Fauna (vol. 3, 1921-22) (Internet Archive, dievgelderpal03hart, leaf 174: "Tetrao rufus Linnaeus, Syst. Nat, Ed. X, I, p.160 (1758—" and "3084. Alectoris rufa rufa (L.)."); Alectoris rufa rufa is Alectoris rufa by the form of the name: a three-word name is a race of the species its first two words name
+205	Buteo lineatus	Buteo lineatus	card	yes	yes		keys.tsv, the card's scientific name
+206	Buteo jamaicensis	Buteo jamaicensis	card	yes	yes		keys.tsv, the card's scientific name
+207	Agelaius phoeniceus	Agelaius phoeniceus	card	yes	yes		keys.tsv, the card's scientific name
+208	Larus delawarensis	Larus delawarensis	card	yes	yes		keys.tsv, the card's scientific name
+209	Pheucticus ludovicianus	Pheucticus ludovicianus	card	yes	yes		keys.tsv, the card's scientific name
+210	Platalea ajaja	Platalea ajaja	card	yes	yes		keys.tsv, the card's scientific name
+211	Regulus calendula	Regulus calendula	card	yes	yes		keys.tsv, the card's scientific name
+211	Regulus calendula	Corthylio calendula	wikidata-taxon-name	follow-up	yes		Wikidata Q117266977: taxon name (P225), revision 2538775849, read on 2026-12-05 | Wikidata Q117266977: English alias, revision 2538775849, read on 2026-12-05 | scripts/species/ebird-match.json: `ebirdSci` of the card (eBird's taxonomy v2025-4, matched by English name) | in GBIF's list of names of 9 Dec 2026
+212	Archilochus colubris	Archilochus colubris	card	yes	yes		keys.tsv, the card's scientific name
+213	Oxyura jamaicensis	Oxyura jamaicensis	card	yes	yes		keys.tsv, the card's scientific name
+213	Oxyura jamaicensis	Fuligula rubida	old-book	no	to be confirmed		printed for the bird in Audubon, The Birds of America, octavo edition (1840-44) (Internet Archive, birdsofamericafr06audu, leaf 522: "RUDDY DUCK. + Furievta rusipa, Wils. PLATE CCCXCIX."); tied to the card's bird: Fuligula rubida is Anas jamaicensis in the British Museum's Catalogue of the Birds (vol. 27, 1895) (Internet Archive, catalogueofbirds27brit, leaf 467: "id. B. Am. vi. p. 324, pi. 399 (1843)" and "2. Erismatura jamaicensis."); Anas jamaicensis is Oxyura jamaicensis by Wikispecies alone (page Oxyura jamaicensis, revision 9658573: "Anas jamaicensis (protonym)")
+214	Calidris pugnax	Calidris pugnax	card	yes	yes		keys.tsv, the card's scientific name
+214	Calidris pugnax	Philomachus pugnax	wikidata-synonym	no	yes		Wikidata Q28122714 names Q26411 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2548445874, read on 2026-12-05; Q26411 at revision 2568711165, read on 2026-12-08 | Wikidata Q28122714: English alias, revision 2548445874, read on 2026-12-05
+214	Calidris pugnax	Tringa pugnax	wikidata-synonym	no	yes		Wikidata Q28122714 names Q28122716 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2548445874, read on 2026-12-05; Q28122716 at revision 2533956455, read on 2026-12-08
+215	Antigone canadensis	Antigone canadensis	card	yes	yes		keys.tsv, the card's scientific name
+215	Antigone canadensis	Grus canadensis	wikidata-taxon-name	no	yes		Wikidata Q503804: taxon name (P225), revision 2549044176, read on 2026-12-05
+216	Passerculus sandwichensis	Passerculus sandwichensis	card	yes	yes		keys.tsv, the card's scientific name
+217	Locustella luscinioides	Locustella luscinioides	card	yes	yes		keys.tsv, the card's scientific name
+218	Sayornis saya	Sayornis saya	card	yes	yes		keys.tsv, the card's scientific name
+219	Callipepla squamata	Callipepla squamata	card	yes	yes		keys.tsv, the card's scientific name
+220	Tyrannus forficatus	Tyrannus forficatus	card	yes	yes		keys.tsv, the card's scientific name
+221	Certhia brachydactyla	Certhia brachydactyla	card	yes	yes		keys.tsv, the card's scientific name
+222	Plectrophenax nivalis	Plectrophenax nivalis	card	yes	yes		keys.tsv, the card's scientific name
+222	Plectrophenax nivalis	Plectrophanes nivalis	old-book	no	yes		printed for the bird in Audubon, The Birds of America, octavo edition (1840-44) (Internet Archive, birdsofamericafr03audu, leaf 123: "SNOW LARK-BUNTING. +PLECTROPHANES NIVALIs, Linn. PLATE CLV."); tied to the card's bird: Plectrophanes nivalis is Plectrophenax nivalis in the British Museum's Catalogue of the Birds (vol. 12, 1888) (Internet Archive, catalogueofbirds12brit, leaf 592: "1. Plectrophenax nivalis." and leaf 593: "Audub. B. Amer. iii. p. 55, pi. 156 (1841)") | printed for the bird in Gould, The Birds of Europe (Internet Archive, birdsEuropeIIIGoul, leaf 94: "SNOW BUNTING. Plectrophanes nivalis, Meyer. Le Bruant de neige."); tied to the card's bird: Plectrophanes nivalis is Plectrophenax nivalis in the British Museum's Catalogue of the Birds (vol. 12, 1888) (Internet Archive, catalogueofbirds12brit, leaf 592: "1. Plectrophenax nivalis." and leaf 593: "Plectropbanes nivalis, Meyer, Zus. u. Bericht. Meyer u. Wolf, Taschenb. p. 57 (1822) ; Boie, Isis, 1822, p. 554 ; Gould, B. Eur. iii. pi. 170 (1837)") | printed for the bird in Gould, The Birds of Great Britain (Internet Archive, birdsgreatbrita3goul, leaf 130: "PLECTROPHANES NIVALIS. Snow-Bunting, or Snowflake."); tied to the card's bird: Plectrophanes nivalis is Plectrophenax nivalis in the British Museum's Catalogue of the Birds (vol. 12, 1888) (Internet Archive, catalogueofbirds12brit, leaf 592: "1. Plectrophenax nivalis." and leaf 593: "Plectropbanes nivalis, Meyer, Zus. u. Bericht. Meyer u. Wolf, Taschenb. p. 57 (1822)")
+223	Egretta thula	Egretta thula	card	yes	yes		keys.tsv, the card's scientific name
+224	Bubo scandiacus	Bubo scandiacus	card	yes	yes		keys.tsv, the card's scientific name
+224	Bubo scandiacus	Strix nyctea	wikidata-synonym	no	yes		Wikidata Q170177 names Q122583715 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2568724819, read on 2026-12-05; Q122583715 at revision 2533962616, read on 2026-12-08
+224	Bubo scandiacus	Nyctea scandiaca	wikidata-alias	no	yes		Wikidata Q170177: English alias, revision 2568724819, read on 2026-12-05
+225	Melospiza melodia	Melospiza melodia	card	yes	yes		keys.tsv, the card's scientific name
+226	Strix occidentalis	Strix occidentalis	card	yes	yes		keys.tsv, the card's scientific name
+227	Actitis macularius	Actitis macularius	card	yes	yes		keys.tsv, the card's scientific name
+227	Actitis macularius	Tringa macularia	old-book	no	yes		printed for the bird in John James Audubon, The Birds of America, from Drawings made in the United States and their Territories (octavo edition), vol. 5, Plate 342 (Internet Archive, birdsofamericafr05audu, leaf 440: "Tringa macularia, Wils."); tied to the card's bird by Wikidata Q389691 names Q14575705 as original combination (P1403), and this is that item's taxon name (P225); revision 2557198457, read on 2026-12-05; Q14575705 at revision 2533956429, read on 2026-12-08
+228	Pipilo maculatus	Pipilo maculatus	card	yes	yes		keys.tsv, the card's scientific name
+229	Anthus spragueii	Anthus spragueii	card	yes	yes		keys.tsv, the card's scientific name
+230	Ardeola ralloides	Ardeola ralloides	card	yes	yes		keys.tsv, the card's scientific name
+231	Cyanocitta stelleri	Cyanocitta stelleri	card	yes	yes		keys.tsv, the card's scientific name
+232	Buteo swainsoni	Buteo swainsoni	card	yes	yes		keys.tsv, the card's scientific name
+233	Galerida theklae	Galerida theklae	card	yes	yes		keys.tsv, the card's scientific name
+234	Tachycineta bicolor	Tachycineta bicolor	card	yes	yes		keys.tsv, the card's scientific name
+235	Cygnus buccinator	Cygnus buccinator	card	yes	yes		keys.tsv, the card's scientific name
+236	Baeolophus bicolor	Baeolophus bicolor	card	yes	yes		keys.tsv, the card's scientific name
+236	Baeolophus bicolor	Parus bicolor	wikidata-alias	no	yes		Wikidata Q738534: English alias, revision 2569528764, read on 2026-12-05
+237	Cathartes aura	Cathartes aura	card	yes	yes		keys.tsv, the card's scientific name
+237	Cathartes aura	Catharista atrata	wikidata-alias	no	yes		Wikidata Q245181: English alias, revision 2576974539, read on 2026-12-05
+238	Chaetura vauxi	Chaetura vauxi	card	yes	yes		keys.tsv, the card's scientific name
+239	Tachycineta thalassina	Tachycineta thalassina	card	yes	yes		keys.tsv, the card's scientific name
+240	Sturnella neglecta	Sturnella neglecta	card	yes	yes		keys.tsv, the card's scientific name
+241	Piranga ludoviciana	Piranga ludoviciana	card	yes	yes		keys.tsv, the card's scientific name
+242	Ciconia ciconia	Ciconia ciconia	card	yes	yes		keys.tsv, the card's scientific name
+243	Motacilla alba	Motacilla alba	card	yes	yes		keys.tsv, the card's scientific name
+244	Dendrocopos leucotos	Dendrocopos leucotos	card	yes	yes		keys.tsv, the card's scientific name
+244	Dendrocopos leucotos	Dendrocopos leucotos lilfordi	wikidata-alias	no	yes		Wikidata Q207290: English alias, revision 2575910852, read on 2026-12-05
+245	Sitta carolinensis	Sitta carolinensis	card	yes	yes		keys.tsv, the card's scientific name
+246	Zonotrichia leucophrys	Zonotrichia leucophrys	card	yes	yes		keys.tsv, the card's scientific name
+247	Plegadis chihi	Plegadis chihi	card	yes	yes		keys.tsv, the card's scientific name
+248	Cinclus cinclus	Cinclus cinclus	card	yes	yes		keys.tsv, the card's scientific name
+249	Aeronautes saxatalis	Aeronautes saxatalis	card	yes	yes		keys.tsv, the card's scientific name
+250	Grus americana	Grus americana	card	yes	yes		keys.tsv, the card's scientific name
+251	Meleagris gallopavo	Meleagris gallopavo	card	yes	yes		keys.tsv, the card's scientific name
+252	Tringa semipalmata	Tringa semipalmata	card	yes	yes		keys.tsv, the card's scientific name
+252	Tringa semipalmata	Catoptrophorus semipalmatus	wikidata-synonym	no	yes		Wikidata Q831611 names Q25664334 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2575553062, read on 2026-12-05; Q25664334 at revision 2533960810, read on 2026-12-08 | Wikidata Q831611: English alias, revision 2575553062, read on 2026-12-05
+252	Tringa semipalmata	Scolopax semipalmata	wikidata-synonym	no	yes		Wikidata Q831611 names Q43184015 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2575553062, read on 2026-12-05; Q43184015 at revision 2533958774, read on 2026-12-08
+253	Gallinago delicata	Gallinago delicata	card	yes	yes		keys.tsv, the card's scientific name
+253	Gallinago delicata	Scolopax wilsonii	old-book	no	yes		printed for the bird in Audubon, The Birds of America, octavo edition (1840-44) (Internet Archive, birdsofamericafr05audu, leaf 623: "WILSON’S SNIPE.—COMMON SNIPE. + Scotopax Witsont1, Temm. PLATE CCCL."); tied to the card's bird: Scolopax wilsonii is Gallinago delicata in the British Museum's Catalogue of the Birds (vol. 24, 1896) (Internet Archive, catalogueofbirds24brit, leaf 658: "Audub. Orn. Biogr. iii. p. 322, pi. 243 (1835), v. p. 583 (1839) ; id. B. Amer. 8vo, v. p. 339, pi. cccl. (1842)" and "6. Gallinago delicata.")
+254	Oceanites oceanicus	Oceanites oceanicus	card	yes	yes		keys.tsv, the card's scientific name
+255	Aix sponsa	Aix sponsa	card	yes	yes		keys.tsv, the card's scientific name
+256	Mycteria americana	Mycteria americana	card	yes	yes		keys.tsv, the card's scientific name
+257	Sphyrapicus varius	Sphyrapicus varius	card	yes	yes		keys.tsv, the card's scientific name
+258	Coccyzus americanus	Coccyzus americanus	card	yes	yes		keys.tsv, the card's scientific name
+259	Icteria virens	Icteria virens	card	yes	yes		keys.tsv, the card's scientific name
+260	Xanthocephalus xanthocephalus	Xanthocephalus xanthocephalus	card	yes	yes		keys.tsv, the card's scientific name
+261	Setophaga coronata	Setophaga coronata	card	yes	yes		keys.tsv, the card's scientific name
+262	Emberiza citrinella	Emberiza citrinella	card	yes	yes		keys.tsv, the card's scientific name
+263	Papasula abbotti	Papasula abbotti	card	yes	yes		keys.tsv, the card's scientific name
+264	Anthus novaeseelandiae	Anthus novaeseelandiae	card	yes	to be confirmed		keys.tsv, the card's scientific name | waits for a person's yes: scripts/species/overrides.json says "eBird split Australasian Pipit into New Zealand Pipit (Anthus novaeseelandiae) and Australian Pipit (Anthus australis)", and that the card "names the pre-split species; nothing on it picks one"; GBIF's list of names of 9 Dec 2026 holds Anthus australis beside this name, so GBIF files a part of the card's bird under the other name
+264	Anthus novaeseelandiae	Alauda novaeseelandiae	old-book	no	yes		printed for the bird in Sir Walter Lawry Buller, A History of the Birds of New Zealand, second edition, vol. 1, the plate carries no number (Internet Archive, historybirdsnew1bull, leaf 164: "Alauda novæ seelandiæ, Gm."); tied to the card's bird by Wikidata Q782023 names Q40979006 as original combination (P1403), and this is that item's taxon name (P225); revision 2569489498, read on 2026-12-05; Q40979006 at revision 2534000843, read on 2026-12-08
+265	Spatula rhynchotis	Spatula rhynchotis	card	yes	yes		keys.tsv, the card's scientific name
+265	Spatula rhynchotis	Anas rhynchotis	wikidata-synonym	no	yes		Wikidata Q28106912 names Q259701 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2533972217, read on 2026-12-05; Q259701 at revision 2568920566, read on 2026-12-08
+266	Threskiornis moluccus	Threskiornis moluccus	card	yes	yes		keys.tsv, the card's scientific name
+266	Threskiornis moluccus	Threskiornis molucca	wikidata-taxon-name	follow-up	yes		Wikidata Q667540: taxon name (P225), revision 2569578060, read on 2026-12-05 | Wikidata Q667540: English alias, revision 2569578060, read on 2026-12-05 | scripts/species/ebird-match.json: `ebirdSci` of the card (eBird's taxonomy v2025-4, matched by English name) | in GBIF's list of names of 9 Dec 2026
+267	Gymnorhina tibicen	Gymnorhina tibicen	card	yes	yes		keys.tsv, the card's scientific name
+268	Aegotheles cristatus	Aegotheles cristatus	card	yes	yes		keys.tsv, the card's scientific name
+269	Corvus coronoides	Corvus coronoides	card	yes	yes		keys.tsv, the card's scientific name
+270	Acrocephalus australis	Acrocephalus australis	card	yes	yes		keys.tsv, the card's scientific name
+271	Tadorna tadornoides	Tadorna tadornoides	card	yes	yes		keys.tsv, the card's scientific name
+272	Taeniopygia castanotis	Taeniopygia castanotis	card	yes	yes		keys.tsv, the card's scientific name
+272	Taeniopygia castanotis	Taeniopygia guttata	gbif-list	follow-up	confirmed on 2026-12-09	mainland Australia and Tasmania	the name GBIF's list files the bird under, together with the Timor Zebra Finch of the Lesser Sundas and introduced birds elsewhere; confirmed by a person on 9 Dec 2026 for mainland Australia and Tasmania alone | scripts/species/ebird-match.json: `ebirdSci` of the card (eBird's taxonomy v2025-4, a hand decision of that file)
+273	Anous minutus	Anous minutus	card	yes	yes		keys.tsv, the card's scientific name
+274	Cygnus atratus	Cygnus atratus	card	yes	yes		keys.tsv, the card's scientific name
+275	Elanus axillaris	Elanus axillaris	card	yes	yes		keys.tsv, the card's scientific name
+276	Rhyticeros plicatus	Rhyticeros plicatus	card	yes	yes		keys.tsv, the card's scientific name
+276	Rhyticeros plicatus	Aceros plicatus	wikidata-synonym	no	yes		Wikidata Q1193728 names Q25653858 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2533990247, read on 2026-12-05; Q25653858 at revision 2533982008, read on 2026-12-08
+276	Rhyticeros plicatus	Buceros plicatus	wikidata-synonym	no	yes		Wikidata Q1193728 names Q109406502 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2533990247, read on 2026-12-05; Q109406502 at revision 2533982835, read on 2026-12-08
+277	Antigone rubicunda	Antigone rubicunda	card	yes	yes		keys.tsv, the card's scientific name
+278	Falco berigora	Falco berigora	card	yes	yes		keys.tsv, the card's scientific name
+279	Melopsittacus undulatus	Melopsittacus undulatus	card	yes	yes		keys.tsv, the card's scientific name
+280	Nymphicus hollandicus	Nymphicus hollandicus	card	yes	yes		keys.tsv, the card's scientific name
+281	Paradisaea raggiana	Paradisaea raggiana	card	yes	yes		keys.tsv, the card's scientific name
+282	Ocyphaps lophotes	Ocyphaps lophotes	card	yes	yes		keys.tsv, the card's scientific name
+283	Epthianura tricolor	Epthianura tricolor	card	yes	yes		keys.tsv, the card's scientific name
+284	Platycercus eximius	Platycercus eximius	card	yes	yes		keys.tsv, the card's scientific name
+285	Psophodes olivaceus	Psophodes olivaceus	card	yes	yes		keys.tsv, the card's scientific name
+286	Dromaius novaehollandiae	Dromaius novaehollandiae	card	yes	yes		keys.tsv, the card's scientific name
+287	Eolophus roseicapilla	Eolophus roseicapilla	card	yes	yes		keys.tsv, the card's scientific name
+287	Eolophus roseicapilla	Eolophus roseicapillus	wikidata-alias	no	yes		Wikidata Q1253755: English alias, revision 2577851345, read on 2026-12-05
+288	Cisticola exilis	Cisticola exilis	card	yes	yes		keys.tsv, the card's scientific name
+289	Erythrura gouldiae	Erythrura gouldiae	card	yes	yes		keys.tsv, the card's scientific name
+289	Erythrura gouldiae	Chloebia gouldiae	wikidata-taxon-name	no	yes		Wikidata Q752146: taxon name (P225), revision 2576341305, read on 2026-12-05 | scripts/species/ebird-match.json: `ebirdSci` of the card (eBird's taxonomy v2025-4, a hand decision of that file)
+290	Nettapus pulchellus	Nettapus pulchellus	card	yes	yes		keys.tsv, the card's scientific name
+291	Cracticus torquatus	Cracticus torquatus	card	yes	yes		keys.tsv, the card's scientific name
+292	Colluricincla harmonica	Colluricincla harmonica	card	yes	yes		keys.tsv, the card's scientific name
+293	Anas gracilis	Anas gracilis	card	yes	yes		keys.tsv, the card's scientific name
+294	Gerygone igata	Gerygone igata	card	yes	yes		keys.tsv, the card's scientific name
+295	Lonchura caniceps	Lonchura caniceps	card	yes	yes		keys.tsv, the card's scientific name
+296	Chrysococcyx basalis	Chrysococcyx basalis	card	yes	yes		keys.tsv, the card's scientific name
+296	Chrysococcyx basalis	Chalcites basalis	wikidata-taxon-name	follow-up	yes		Wikidata Q28108874: taxon name (P225), revision 2568211762, read on 2026-12-05 | scripts/species/ebird-match.json: `ebirdSci` of the card (eBird's taxonomy v2025-4, matched by English name) | in GBIF's list of names of 9 Dec 2026
+297	Mirafra javanica	Mirafra javanica	card	yes	yes		keys.tsv, the card's scientific name
+298	Nestor notabilis	Nestor notabilis	card	yes	yes		keys.tsv, the card's scientific name
+299	Larus dominicanus	Larus dominicanus	card	yes	yes		keys.tsv, the card's scientific name
+300	Hemiphaga novaeseelandiae	Hemiphaga novaeseelandiae	card	yes	yes		keys.tsv, the card's scientific name
+301	Anthornis melanura	Anthornis melanura	card	yes	yes		keys.tsv, the card's scientific name
+302	Strigops habroptila	Strigops habroptila	card	yes	yes		keys.tsv, the card's scientific name
+302	Strigops habroptila	Strigops habroptilus	wikidata-alias	no	yes		Wikidata Q179959: English alias, revision 2578714786, read on 2026-12-07 | scripts/species/ebird-match.json: `ebirdSci` of the card (eBird's taxonomy v2025-4, a hand decision of that file)
+303	Dacelo novaeguineae	Dacelo novaeguineae	card	yes	yes		keys.tsv, the card's scientific name
+304	Fregata ariel	Fregata ariel	card	yes	yes		keys.tsv, the card's scientific name
+304	Fregata ariel	Attagen ariel	old-book	no	yes		printed for the bird in Gould, The Birds of Australia (folio, 1840-48) (Internet Archive, birdsAustraliav7Goul, leaf 296: "ATTAGEN ARIEL, Gowa. Small Frigate Bird."); tied to the card's bird: Attagen ariel is Fregata ariel in the British Museum's Catalogue of the Birds (vol. 26, 1898) (Internet Archive, catalogueofbirds26brit, leaf 471: "Attagen ariel, Goidd, in Gray's Gen. B. iii. p. 6fi9 (1845) ; id. B. Attstr. vii. pi. 72 (1848)" and "2. Pregata ariel.")
+305	Meliphaga lewinii	Meliphaga lewinii	card	yes	yes		keys.tsv, the card's scientific name
+306	Eudyptula minor	Eudyptula minor	card	yes	yes		keys.tsv, the card's scientific name
+307	Microcarbo melanoleucos	Microcarbo melanoleucos	card	yes	yes		keys.tsv, the card's scientific name
+307	Microcarbo melanoleucos	Phalacrocorax melanoleucos	wikidata-synonym	no	yes		Wikidata Q783177 names Q25649159 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2565230306, read on 2026-12-05; Q25649159 at revision 2533957733, read on 2026-12-08 | Wikidata Q783177: English alias, revision 2565230306, read on 2026-12-05 | printed for the bird in John Gould, The Birds of Australia (folio), vol. 7, Vol. VII, Plate 70 (the folio's own list; the plate's number is not on the page picture) (Internet Archive, birdsAustraliav7Goul, leaf 288: "PHALACROCORAX MELANOLEUCUS, Vieill."); an old spelling of Phalacrocorax melanoleucos; tied to the card's bird by the statement of Wikidata that is this row's first ground
+308	Grallina cyanoleuca	Grallina cyanoleuca	card	yes	yes		keys.tsv, the card's scientific name
+309	Lophochroa leadbeateri	Lophochroa leadbeateri	card	yes	yes		keys.tsv, the card's scientific name
+309	Lophochroa leadbeateri	Cacatua leadbeateri	wikidata-taxon-name	follow-up	yes		Wikidata Q644135: taxon name (P225), revision 2571205933, read on 2026-12-05 | Wikidata Q644135: English alias, revision 2571205933, read on 2026-12-05 | scripts/species/ebird-match.json: `ebirdSci` of the card (eBird's taxonomy v2025-4, a hand decision of that file) | in GBIF's list of names of 9 Dec 2026
+310	Leipoa ocellata	Leipoa ocellata	card	yes	yes		keys.tsv, the card's scientific name
+311	Chenonetta jubata	Chenonetta jubata	card	yes	yes		keys.tsv, the card's scientific name
+312	Ptilinopus perousii	Ptilinopus perousii	card	yes	yes		keys.tsv, the card's scientific name
+313	Vanellus miles	Vanellus miles	card	yes	yes		keys.tsv, the card's scientific name
+314	Dicaeum hirundinaceum	Dicaeum hirundinaceum	card	yes	yes		keys.tsv, the card's scientific name
+315	Biziura lobata	Biziura lobata	card	yes	yes		keys.tsv, the card's scientific name
+316	Phylidonyris novaehollandiae	Phylidonyris novaehollandiae	card	yes	yes		keys.tsv, the card's scientific name
+316	Phylidonyris novaehollandiae	Meliphaga novaehollandiae	old-book	no	to be confirmed		printed for the bird in Gould, The Birds of Australia (folio, 1840-48) (Internet Archive, birdsAustraliav4Goul, leaf 104: "Meliphaga Nove-Hollandie, Vig. and Horsf. in Linn. Trans., vol. xv. p. 311."); tied to the card's bird: Meliphaga novaehollandiae is Certhia novaehollandiae in the British Museum's Catalogue of the Birds (vol. 9, 1884) (Internet Archive, catalogueofbirds09brit, leaf 269: "Melipliaga novse hollandiae, Vic;. 8^ Horsf. Linn. Trans, xv. (1826), p. 311 ; Guuld, Ii. Austr. iv. pi. 23" and "2. Meliornis novae hollandiae."); Certhia novaehollandiae is Phylidonyris novaehollandiae by Wikispecies alone (page Phylidonyris novaehollandiae, revision 10517038: "Certhia novaehollandiae (protonym)")
+317	Manorina melanocephala	Manorina melanocephala	card	yes	yes		keys.tsv, the card's scientific name
+318	Apteryx mantelli	Apteryx mantelli	card	yes	yes		keys.tsv, the card's scientific name
+319	Megapodius reinwardt	Megapodius reinwardt	card	yes	yes		keys.tsv, the card's scientific name
+319	Megapodius reinwardt	Megapodius affinis	wikidata-synonym	no	yes		Wikidata Q1047217 names Q1270453 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2533950716, read on 2026-12-05; Q1270453 at revision 2533950757, read on 2026-12-08
+320	Anas superciliosa	Anas superciliosa	card	yes	yes		keys.tsv, the card's scientific name
+321	Geopelia placida	Geopelia placida	card	yes	yes		keys.tsv, the card's scientific name
+322	Psittrichas fulgidus	Psittrichas fulgidus	card	yes	yes		keys.tsv, the card's scientific name
+323	Centropus phasianinus	Centropus phasianinus	card	yes	yes		keys.tsv, the card's scientific name
+323	Centropus phasianinus	Centropus phasianus	old-book	no	to be confirmed		printed for the bird in Gould, The Birds of Australia (folio, 1840-48) (Internet Archive, birdsAustraliav4Goul, leaf 380: "CENTROPUS PHASIANUS. Pheasant Cuckoo."); tied to the card's bird: Centropus phasianus is Cuculus phasianus in Gould, The Birds of Australia (folio, 1840-48) (Internet Archive, birdsAustraliav4Goul, leaf 380: "CENTROPUS PHASIANUS. Pheasant Cuckoo." and "Cuculus Phasianus, Lath. Ind. Orn. Supp., p. xxx."); Cuculus phasianus is Centropus phasianinus by Wikispecies alone (page Centropus phasianinus, revision 10926287: "Cuculus phasianus (protonym)")
+324	Malacorhynchus membranaceus	Malacorhynchus membranaceus	card	yes	yes		keys.tsv, the card's scientific name
+325	Pedionomus torquatus	Pedionomus torquatus	card	yes	yes		keys.tsv, the card's scientific name
+326	Astrapia stephaniae	Astrapia stephaniae	card	yes	yes		keys.tsv, the card's scientific name
+327	Porphyrio melanotus	Porphyrio melanotus	card	yes	yes		keys.tsv, the card's scientific name
+328	Trichoglossus moluccanus	Trichoglossus moluccanus	card	yes	yes		keys.tsv, the card's scientific name
+329	Anthochaera carunculata	Anthochaera carunculata	card	yes	yes		keys.tsv, the card's scientific name
+330	Malurus melanocephalus	Malurus melanocephalus	card	yes	yes		keys.tsv, the card's scientific name
+330	Malurus melanocephalus	Malurus brownii	wikidata-synonym	no	yes		Wikidata Q420379 names Q41004527 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2569118793, read on 2026-12-05; Q41004527 at revision 2533980562, read on 2026-12-08
+330	Malurus melanocephalus	Sylvia dorsalis	wikidata-synonym	no	yes		Wikidata Q420379 names Q137988720 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2569118793, read on 2026-12-05; Q137988720 at revision 2534029096, read on 2026-12-08
+331	Petroica goodenovii	Petroica goodenovii	card	yes	yes		keys.tsv, the card's scientific name
+332	Recurvirostra novaehollandiae	Recurvirostra novaehollandiae	card	yes	yes		keys.tsv, the card's scientific name
+333	Aprosmictus erythropterus	Aprosmictus erythropterus	card	yes	yes		keys.tsv, the card's scientific name
+334	Sericulus chrysocephalus	Sericulus chrysocephalus	card	yes	yes		keys.tsv, the card's scientific name
+335	Platalea regia	Platalea regia	card	yes	yes		keys.tsv, the card's scientific name
+336	Nycticorax caledonicus	Nycticorax caledonicus	card	yes	yes		keys.tsv, the card's scientific name
+337	Ninox rufa	Ninox rufa	card	yes	yes		keys.tsv, the card's scientific name
+338	Conopophila albogularis	Conopophila albogularis	card	yes	yes		keys.tsv, the card's scientific name
+339	Todiramphus sanctus	Todiramphus sanctus	card	yes	yes		keys.tsv, the card's scientific name
+340	Zosterops lateralis	Zosterops lateralis	card	yes	yes		keys.tsv, the card's scientific name
+341	Petroica australis	Petroica australis	card	yes	yes		keys.tsv, the card's scientific name
+342	Casuarius casuarius	Casuarius casuarius	card	yes	yes		keys.tsv, the card's scientific name
+343	Dicrurus bracteatus	Dicrurus bracteatus	card	yes	yes		keys.tsv, the card's scientific name
+344	Malurus splendens	Malurus splendens	card	yes	yes		keys.tsv, the card's scientific name
+345	Zapornia tabuensis	Zapornia tabuensis	card	yes	yes		keys.tsv, the card's scientific name
+345	Zapornia tabuensis	Porzana tabuensis	wikidata-synonym	no	yes		Wikidata Q28122937 names Q930738 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2563714969, read on 2026-12-05; Q930738 at revision 2539002658, read on 2026-12-08 | printed for the bird in Sir Walter Lawry Buller, A History of the Birds of New Zealand, second edition, vol. 2, the plate carries no number (Internet Archive, historybirdsnew2bull, leaf 140: "Porzana tabuensis, Hartl."); tied to the card's bird by the statement of Wikidata that is this row's first ground
+346	Coturnix pectoralis	Coturnix pectoralis	card	yes	yes		keys.tsv, the card's scientific name
+347	Cacatua galerita	Cacatua galerita	card	yes	yes		keys.tsv, the card's scientific name
+348	Menura novaehollandiae	Menura novaehollandiae	card	yes	yes		keys.tsv, the card's scientific name
+348	Menura novaehollandiae	Menura superba	wikidata-alias	no	yes		Wikidata Q757013: English alias, revision 2569612385, read on 2026-12-05
+349	Podargus strigoides	Podargus strigoides	card	yes	yes		keys.tsv, the card's scientific name
+350	Prosthemadera novaeseelandiae	Prosthemadera novaeseelandiae	card	yes	yes		keys.tsv, the card's scientific name
+351	Aquila audax	Aquila audax	card	yes	yes		keys.tsv, the card's scientific name
+352	Hirundo neoxena	Hirundo neoxena	card	yes	yes		keys.tsv, the card's scientific name
+353	Haliaeetus leucogaster	Haliaeetus leucogaster	card	yes	yes		keys.tsv, the card's scientific name
+353	Haliaeetus leucogaster	Haliaeetus sphenurus	wikidata-synonym	no	yes		Wikidata Q45974 names Q138776063 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2568881444, read on 2026-12-05; Q138776063 at revision 2484066999, read on 2026-12-08
+353	Haliaeetus leucogaster	Icthyophaga leucogaster	gbif-list	follow-up	confirmed on 2026-12-09		the name GBIF's list files the bird under; confirmed by a person on 9 Dec 2026 | scripts/species/ebird-match.json: `ebirdSci` of the card (eBird's taxonomy v2025-4, matched by English name)
+354	Artamus leucoryn	Artamus leucoryn	card	yes	yes		keys.tsv, the card's scientific name
+354	Artamus leucoryn	Artamus leucorynchus	wikidata-taxon-name	no	yes		Wikidata Q795046: taxon name (P225), revision 2569383825, read on 2026-12-05 | Wikidata Q795046: English alias, revision 2569383825, read on 2026-12-05 | scripts/species/ebird-match.json: `ebirdSci` of the card (eBird's taxonomy v2025-4, matched by English name)
+355	Egretta novaehollandiae	Egretta novaehollandiae	card	yes	yes		keys.tsv, the card's scientific name
+355	Egretta novaehollandiae	Ardea novaehollandiae	old-book	no	to be confirmed		printed for the bird in Gould, The Birds of Australia (folio, 1840-48) (Internet Archive, birdsAustraliav6Goul, leaf 220: "Ardea Nove-Hollandie, Lath. Ind. Orn., vol. ii. p. 701."); tied to the card's bird: Ardea novaehollandiae is Egretta novaehollandiae by Wikispecies alone (page Egretta novaehollandiae, revision 10519707: "Egretta novaehollandiae (Latham, 1790: 701) [org. comb. Ardea novaehollandiae]")
+356	Rhipidura leucophrys	Rhipidura leucophrys	card	yes	yes		keys.tsv, the card's scientific name
+357	Anarhynchus frontalis	Anarhynchus frontalis	card	yes	yes		keys.tsv, the card's scientific name
+358	Chalcophaps indica	Chalcophaps indica	card	yes	yes		keys.tsv, the card's scientific name
+359	Eudynamys scolopaceus	Eudynamys scolopaceus	card	yes	yes		keys.tsv, the card's scientific name
+360	Cyanistes cyanus	Cyanistes cyanus	card	yes	yes		keys.tsv, the card's scientific name
+361	Ploceus philippinus	Ploceus philippinus	card	yes	yes		keys.tsv, the card's scientific name
+362	Panurus biarmicus	Panurus biarmicus	card	yes	yes		keys.tsv, the card's scientific name
+363	Dicrurus macrocercus	Dicrurus macrocercus	card	yes	yes		keys.tsv, the card's scientific name
+364	Ciconia nigra	Ciconia nigra	card	yes	yes		keys.tsv, the card's scientific name
+365	Oriolus chinensis	Oriolus chinensis	card	yes	yes		keys.tsv, the card's scientific name
+366	Monticola solitarius	Monticola solitarius	card	yes	yes		keys.tsv, the card's scientific name
+367	Haliastur indus	Haliastur indus	card	yes	yes		keys.tsv, the card's scientific name
+368	Fringilla montifringilla	Fringilla montifringilla	card	yes	yes		keys.tsv, the card's scientific name
+369	Lanius cristatus	Lanius cristatus	card	yes	yes		keys.tsv, the card's scientific name
+370	Cissa chinensis	Cissa chinensis	card	yes	yes		keys.tsv, the card's scientific name
+371	Aegithina tiphia	Aegithina tiphia	card	yes	yes		keys.tsv, the card's scientific name
+372	Acridotheres tristis	Acridotheres tristis	card	yes	yes		keys.tsv, the card's scientific name
+373	Actitis hypoleucos	Actitis hypoleucos	card	yes	yes		keys.tsv, the card's scientific name
+374	Orthotomus sutorius	Orthotomus sutorius	card	yes	yes		keys.tsv, the card's scientific name
+375	Anas crecca	Anas crecca	card	yes	yes		keys.tsv, the card's scientific name
+376	Psilopogon haemacephalus	Psilopogon haemacephalus	card	yes	yes		keys.tsv, the card's scientific name
+376	Psilopogon haemacephalus	Megalaima haemacephala	wikidata-synonym	no	yes		Wikidata Q27074872 names Q1074928 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2541232676, read on 2026-12-05; Q1074928 at revision 2533990911, read on 2026-12-08
+377	Nipponia nippon	Nipponia nippon	card	yes	yes		keys.tsv, the card's scientific name
+378	Galerida cristata	Galerida cristata	card	yes	yes		keys.tsv, the card's scientific name
+379	Rhodospiza obsoleta	Rhodospiza obsoleta	card	yes	yes		keys.tsv, the card's scientific name
+379	Rhodospiza obsoleta	Rhodopechys obsolete	wikidata-alias	no	yes		Wikidata Q900715: English alias, revision 2569272473, read on 2026-12-05
+380	Oenanthe deserti	Oenanthe deserti	card	yes	yes		keys.tsv, the card's scientific name
+381	Fulica atra	Fulica atra	card	yes	yes		keys.tsv, the card's scientific name
+382	Bubo bubo	Bubo bubo	card	yes	yes		keys.tsv, the card's scientific name
+383	Upupa epops	Upupa epops	card	yes	yes		keys.tsv, the card's scientific name
+384	Falco tinnunculus	Falco tinnunculus	card	yes	yes		keys.tsv, the card's scientific name
+385	Circus aeruginosus	Circus aeruginosus	card	yes	yes		keys.tsv, the card's scientific name
+386	Certhia familiaris	Certhia familiaris	card	yes	yes		keys.tsv, the card's scientific name
+387	Serinus pusillus	Serinus pusillus	card	yes	yes		keys.tsv, the card's scientific name
+388	Athene blewitti	Athene blewitti	card	yes	yes		keys.tsv, the card's scientific name
+389	Chrysolophus pictus	Chrysolophus pictus	card	yes	yes		keys.tsv, the card's scientific name
+390	Prinia gracilis	Prinia gracilis	card	yes	yes		keys.tsv, the card's scientific name
+391	Grandala coelicolor	Grandala coelicolor	card	yes	yes		keys.tsv, the card's scientific name
+392	Motacilla cinerea	Motacilla cinerea	card	yes	yes		keys.tsv, the card's scientific name
+393	Phalacrocorax carbo	Phalacrocorax carbo	card	yes	yes		keys.tsv, the card's scientific name
+394	Buceros bicornis	Buceros bicornis	card	yes	yes		keys.tsv, the card's scientific name
+395	Ardeotis nigriceps	Ardeotis nigriceps	card	yes	yes		keys.tsv, the card's scientific name
+395	Ardeotis nigriceps	Eupodotis edwardsi	old-book	no	to be confirmed		printed for the bird in Hume and Marshall, The Game Birds of India, Burmah and Ceylon (Internet Archive, gamebirdsofindia01hume, leaf 27: "THE GREAT INDIAN BUSTARD. Eupodotis edwardsi, J. L. Gray."); tied to the card's bird: Eupodotis edwardsi is Otis nigriceps in the British Museum's Catalogue of the Birds (vol. 23, 1894) (Internet Archive, catalogueofbirds23brit, leaf 343: "3. Eupodotis edwardsi." and leaf 344: "Hume Sf Marsh. Game B. Ind, i. p. 7, pi. 3 (1878)"); Otis nigriceps is Ardeotis nigriceps by Wikispecies alone (page Ardeotis nigriceps, revision 10549764: "Otis nigriceps (protonym)")
+395	Ardeotis nigriceps	Otis nigriceps	old-book	no	to be confirmed		printed for the bird in Gould, A Century of Birds from the Himalaya Mountains (Internet Archive, centurybirdsfro00Goul, leaf 292: "Tas. LX XII. OTIS NIGRICEPS."); tied to the card's bird: Otis nigriceps is Ardeotis nigriceps by Wikispecies alone (page Ardeotis nigriceps, revision 10549764: "Otis nigriceps (protonym)")
+396	Dendrocopos major	Dendrocopos major	card	yes	yes		keys.tsv, the card's scientific name
+396	Dendrocopos major	Picoides major	wikidata-alias	no	yes		Wikidata Q26209: English alias, revision 2578527343, read on 2026-12-06
+397	Leptoptilos dubius	Leptoptilos dubius	card	yes	yes		keys.tsv, the card's scientific name
+398	Merops orientalis	Merops orientalis	card	yes	yes		keys.tsv, the card's scientific name
+399	Phasianus colchicus versicolor	Phasianus colchicus versicolor	card	yes	yes		keys.tsv, the card's scientific name
+399	Phasianus colchicus versicolor	Phasianus versicolor	earlier-request	yes	yes		the tool's first request asked the card by this name (NAMES_OF_CARDS_WITHOUT_A_KEY in sightings_read.py, before this table) | scripts/species/ebird-match.json: `ebirdSci` of the card (eBird's taxonomy v2025-4, matched by English name)
+400	Lophophorus impejanus	Lophophorus impejanus	card	yes	yes		keys.tsv, the card's scientific name
+401	Corvus splendens	Corvus splendens	card	yes	yes		keys.tsv, the card's scientific name
+402	Ibidorhyncha struthersii	Ibidorhyncha struthersii	card	yes	yes		keys.tsv, the card's scientific name
+403	Pavo cristatus	Pavo cristatus	card	yes	yes		keys.tsv, the card's scientific name
+404	Gyps indicus	Gyps indicus	card	yes	yes		keys.tsv, the card's scientific name
+405	Corvus macrorhynchos	Corvus macrorhynchos	card	yes	yes		keys.tsv, the card's scientific name
+406	Egretta garzetta	Egretta garzetta	card	yes	yes		keys.tsv, the card's scientific name
+407	Tachybaptus ruficollis	Tachybaptus ruficollis	card	yes	yes		keys.tsv, the card's scientific name
+407	Tachybaptus ruficollis	Podiceps minor	old-book	no	yes		printed for the bird in Gould, The Birds of Europe (Internet Archive, birdsEuropeVGoul, leaf 198: "LITTLE GREBE, or DABCHICK. Podiceps minor, Lenn. Le Grébe custagneux."); tied to the card's bird: Podiceps minor is Colymbus minor in the British Museum's Catalogue of the Birds (vol. 26, 1898) (Internet Archive, catalogueofbirds26brit, leaf 531: "Gould, B. Enr. v. pi. 392 (1837)" and "1. Podicipes fluviatilis."); Colymbus minor is Colymbus ruficollis in Hartert's Vögel der paläarktischen Fauna (vol. 2, 1912-21) (Internet Archive, dievgelderpal02hart, leaf 675: "Colymbus minor Gmelin, Syst. Nat. I, 2, p. 591 (1789 Europa)." and "1797. Podiceps ruficollis ruficollis (Pall.)."); Colymbus ruficollis is the card's bird by Wikidata Q25421 names Q109578081 as original combination (P1403), and this is that item's taxon name (P225); revision 2575759907, read on 2026-12-05; Q109578081 at revision 2533957445, read on 2026-12-05
+408	Charadrius dubius	Charadrius dubius	card	yes	yes		keys.tsv, the card's scientific name
+408	Charadrius dubius	Thinornis dubius	wikidata-alias	no	yes		Wikidata Q18851: English alias, revision 2569009930, read on 2026-12-05 | scripts/species/ebird-match.json: `ebirdSci` of the card (eBird's taxonomy v2025-4, matched by English name)
+409	Aix galericulata	Aix galericulata	card	yes	yes		keys.tsv, the card's scientific name
+410	Cinnyris jugularis	Cinnyris jugularis	card	yes	yes		keys.tsv, the card's scientific name | joined all the same: scripts/species/overrides.json says "eBird split Olive-backed Sunbird; Cinnyris jugularis is now Garden Sunbird", with "Ornate Sunbird (Cinnyris ornatus)" and "Sahul Sunbird (Cinnyris frenatus)" split off, and that the card lists "the range of all three together"; GBIF's list of names of 9 Dec 2026 holds neither of those two names, so this name is the whole bird of the card there
+410	Cinnyris jugularis	Nectarinia jugularis	wikidata-synonym	no	yes		Wikidata Q766717 names Q22085036 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2572598060, read on 2026-12-05; Q22085036 at revision 2578550265, read on 2026-12-08
+411	Phodilus badius	Phodilus badius	card	yes	yes		keys.tsv, the card's scientific name
+412	Copsychus saularis	Copsychus saularis	card	yes	yes		keys.tsv, the card's scientific name
+413	Pithecophaga jefferyi	Pithecophaga jefferyi	card	yes	yes		keys.tsv, the card's scientific name
+414	Phoenicurus fuliginosus	Phoenicurus fuliginosus	card	yes	yes		keys.tsv, the card's scientific name
+414	Phoenicurus fuliginosus	Rhyacornis fuliginosa	gbif-list	follow-up	confirmed on 2026-12-09		the name GBIF's list files the bird under; confirmed by a person on 9 Dec 2026
+415	Ardea purpurea	Ardea purpurea	card	yes	yes		keys.tsv, the card's scientific name
+416	Amandava amandava	Amandava amandava	card	yes	yes		keys.tsv, the card's scientific name
+417	Gallus gallus	Gallus gallus	card	yes	yes		keys.tsv, the card's scientific name
+418	Grus japonensis	Grus japonensis	card	yes	yes		keys.tsv, the card's scientific name
+419	Pycnonotus cafer	Pycnonotus cafer	card	yes	yes		keys.tsv, the card's scientific name
+420	Vanellus indicus	Vanellus indicus	card	yes	yes		keys.tsv, the card's scientific name
+421	Cerorhinca monocerata	Cerorhinca monocerata	card	yes	yes		keys.tsv, the card's scientific name
+422	Columba livia	Columba livia	card	yes	yes		keys.tsv, the card's scientific name
+423	Corvus frugilegus	Corvus frugilegus	card	yes	yes		keys.tsv, the card's scientific name
+424	Psittacula krameri	Psittacula krameri	card	yes	yes		keys.tsv, the card's scientific name
+425	Pastor roseus	Pastor roseus	card	yes	yes		keys.tsv, the card's scientific name
+425	Pastor roseus	Sturnus roseus	wikidata-synonym	no	yes		Wikidata Q20823352 names Q231297 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2570460148, read on 2026-12-05; Q231297 at revision 2568869684, read on 2026-12-08
+426	Tadorna ferruginea	Tadorna ferruginea	card	yes	yes		keys.tsv, the card's scientific name
+427	Antigone antigone	Antigone antigone	card	yes	yes		keys.tsv, the card's scientific name
+427	Antigone antigone	Grus antigone	wikidata-synonym	no	yes		Wikidata Q28114126 names Q333166 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2552147872, read on 2026-12-05; Q333166 at revision 2538982789, read on 2026-12-06
+428	Tragopan satyra	Tragopan satyra	card	yes	yes		keys.tsv, the card's scientific name
+429	Lonchura punctulata	Lonchura punctulata	card	yes	yes		keys.tsv, the card's scientific name
+430	Pericrocotus cinnamomeus	Pericrocotus cinnamomeus	card	yes	yes		keys.tsv, the card's scientific name
+431	Mergellus albellus	Mergellus albellus	card	yes	yes		keys.tsv, the card's scientific name
+431	Mergellus albellus	Mergus albellus	wikidata-alias	no	yes		Wikidata Q200646: English alias, revision 2569198772, read on 2026-12-05
+432	Calidris pygmaea	Calidris pygmaea	card	yes	yes		keys.tsv, the card's scientific name
+432	Calidris pygmaea	Eurynorhynchus pygmeus	wikidata-synonym	no	yes		Wikidata Q28065684 names Q844897 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2533956444, read on 2026-12-05; Q844897 at revision 2538997813, read on 2026-12-08
+433	Streptopelia chinensis	Streptopelia chinensis	card	yes	yes		keys.tsv, the card's scientific name
+433	Streptopelia chinensis	Spilopelia chinensis	wikidata-taxon-name	follow-up	yes		Wikidata Q116686: taxon name (P225), revision 2578483576, read on 2026-12-07 | Wikidata Q116686: English alias, revision 2578483576, read on 2026-12-07 | scripts/species/ebird-match.json: `ebirdSci` of the card (eBird's taxonomy v2025-4, matched by English name) | in GBIF's list of names of 9 Dec 2026
+434	Urocissa ornata	Urocissa ornata	card	yes	yes		keys.tsv, the card's scientific name
+435	Batrachostomus moniliger	Batrachostomus moniliger	card	yes	yes		keys.tsv, the card's scientific name
+436	Pelargopsis capensis	Pelargopsis capensis	card	yes	yes		keys.tsv, the card's scientific name
+437	Bucanetes githagineus	Bucanetes githagineus	card	yes	yes		keys.tsv, the card's scientific name
+437	Bucanetes githagineus	Rhodopechys githaginea	wikidata-alias	no	yes		Wikidata Q559883: English alias, revision 2576266550, read on 2026-12-05
+438	Linaria flavirostris	Linaria flavirostris	card	yes	yes		keys.tsv, the card's scientific name
+438	Linaria flavirostris	Acanthis flavirostris	wikidata-synonym	no	yes		Wikidata Q10965357 names Q40650823 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2561336549, read on 2026-12-05; Q40650823 at revision 2534002091, read on 2026-12-08
+438	Linaria flavirostris	Carduelis flavirostris	wikidata-synonym	no	yes		Wikidata Q10965357 names Q206648 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2561336549, read on 2026-12-05; Q206648 at revision 2568962464, read on 2026-12-08
+438	Linaria flavirostris	Fringilla flavirostris	wikidata-synonym	no	yes		Wikidata Q10965357 names Q28504932 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2561336549, read on 2026-12-05; Q28504932 at revision 2533984839, read on 2026-12-08
+439	Eumyias thalassinus	Eumyias thalassinus	card	yes	yes		keys.tsv, the card's scientific name
+440	Chrysococcyx xanthorhynchus	Chrysococcyx xanthorhynchus	card	yes	yes		keys.tsv, the card's scientific name
+441	Leptopoecile sophiae	Leptopoecile sophiae	card	yes	yes		keys.tsv, the card's scientific name
+442	Garrulax leucolophus	Garrulax leucolophus	card	yes	yes		keys.tsv, the card's scientific name
+442	Garrulax leucolophus	Garrulus leucolophus	old-book	no	yes		printed for the bird in Gould, A Century of Birds from the Himalaya Mountains (Internet Archive, centurybirdsfro00Goul, leaf 87: "GARRULUS LEUCOLOPHUS."); tied to the card's bird: Garrulus leucolophus is Garrulax leucolophus in the British Museum's Catalogue of the Birds (vol. 7, 1883) (Internet Archive, catalogueofbirds07brit, leaf 457: "Garrulus leucolophus, Gould. Cent. B. Himal. Mis. pi. 18 (18.32)." and "1. Garrulax leucolophus.")
+443	Oxyura leucocephala	Oxyura leucocephala	card	yes	yes		keys.tsv, the card's scientific name
+443	Oxyura leucocephala	Undina leucocephala	old-book	no	yes		printed for the bird in Gould, The Birds of Europe (Internet Archive, birdsEuropeVGoul, leaf 162: "WHITE-HEADED DUCK. Undina leucocephala, Mzhi. Anas leucocephala, Linn. Le Canard couronné."); tied to the card's bird: Undina leucocephala is Oxyura leucocephala in Hartert's Vögel der paläarktischen Fauna (vol. 2, 1912-21) (Internet Archive, dievgelderpal02hart, leaf 595: "Undina Gould, B. Europe V, Taf. 383 (1837.— Monotyp: U. leucocephala)." and "1734. Oxyura leucocephala (Scop.).")
+444	Halcyon smyrnensis	Halcyon smyrnensis	card	yes	yes		keys.tsv, the card's scientific name
+445	Poecile montanus	Poecile montanus	card	yes	yes		keys.tsv, the card's scientific name
+446	Ixobrychus sinensis	Ixobrychus sinensis	card	yes	yes		keys.tsv, the card's scientific name
+446	Ixobrychus sinensis	Botaurus sinensis	wikidata-alias	follow-up	yes		Wikidata Q888536: English alias, revision 2569354345, read on 2026-12-05 | scripts/species/ebird-match.json: `ebirdSci` of the card (eBird's taxonomy v2025-4, matched by English name) | in GBIF's list of names of 9 Dec 2026
+447	Geopelia striata	Geopelia striata	card	yes	yes		keys.tsv, the card's scientific name
+448	Leucopsar rothschildi	Leucopsar rothschildi	card	yes	yes		keys.tsv, the card's scientific name
+449	Houbaropsis bengalensis	Houbaropsis bengalensis	card	yes	yes		keys.tsv, the card's scientific name
+450	Eurylaimus ochromalus	Eurylaimus ochromalus	card	yes	yes		keys.tsv, the card's scientific name
+451	Ithaginis cruentus	Ithaginis cruentus	card	yes	yes		keys.tsv, the card's scientific name
+452	Sturnia pagodarum	Sturnia pagodarum	card	yes	yes		keys.tsv, the card's scientific name
+452	Sturnia pagodarum	Sturnus pagodarum	wikidata-synonym	no	yes		Wikidata Q1076571 names Q25660634 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2533993724, read on 2026-12-05; Q25660634 at revision 2533976428, read on 2026-12-08
+453	Chrysolophus amherstiae	Chrysolophus amherstiae	card	yes	yes		keys.tsv, the card's scientific name
+454	Tragopan temminckii	Tragopan temminckii	card	yes	yes		keys.tsv, the card's scientific name
+455	Coloeus dauuricus	Coloeus dauuricus	card	yes	yes		keys.tsv, the card's scientific name
+455	Coloeus dauuricus	Corvus dauuricus	wikidata-taxon-name	no	yes		Wikidata Q201461: taxon name (P225), revision 2574266525, read on 2026-12-05 | Wikidata Q201461: English alias, revision 2574266525, read on 2026-12-05
+456	Grus virgo	Grus virgo	card	yes	yes		keys.tsv, the card's scientific name
+456	Grus virgo	Anthropoides virgo	wikidata-taxon-name	no	yes		Wikidata Q191683: taxon name (P225), revision 2568703879, read on 2026-12-05
+457	Ketupa blakistoni	Ketupa blakistoni	card	yes	yes		keys.tsv, the card's scientific name
+458	Argusianus argus	Argusianus argus	card	yes	yes		keys.tsv, the card's scientific name
+459	Lyncornis macrotis	Lyncornis macrotis	card	yes	yes		keys.tsv, the card's scientific name
+460	Dicrurus paradiseus	Dicrurus paradiseus	card	yes	yes		keys.tsv, the card's scientific name
+461	Clanga clanga	Clanga clanga	card	yes	yes		keys.tsv, the card's scientific name
+461	Clanga clanga	Aquila clanga	wikidata-synonym	no	yes		Wikidata Q21090684 names Q228009 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2578527323, read on 2026-12-08; Q228009 at revision 2533973959, read on 2026-12-08 | Wikidata Q21090684: English alias, revision 2578527323, read on 2026-12-08
+462	Cursorius coromandelicus	Cursorius coromandelicus	card	yes	yes		keys.tsv, the card's scientific name
+463	Terpsiphone paradisi	Terpsiphone paradisi	card	yes	yes		keys.tsv, the card's scientific name
+464	Gallicolumba luzonica	Gallicolumba luzonica	card	yes	yes		keys.tsv, the card's scientific name
+465	Caloenas nicobarica	Caloenas nicobarica	card	yes	yes		keys.tsv, the card's scientific name
+466	Haliaeetus pelagicus	Haliaeetus pelagicus	card	yes	yes		keys.tsv, the card's scientific name
+467	Urocynchramus pylzowi	Urocynchramus pylzowi	card	yes	yes		keys.tsv, the card's scientific name
+468	Cinnyris asiaticus	Cinnyris asiaticus	card	yes	yes		keys.tsv, the card's scientific name
+468	Cinnyris asiaticus	Nectarinia asiatica	wikidata-synonym	no	yes		Wikidata Q1797393 names Q22081851 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2533973975, read on 2026-12-05; Q22081851 at revision 2578550571, read on 2026-12-08 | Wikidata Q1797393: English alias, revision 2533973975, read on 2026-12-05
+469	Aquila nipalensis	Aquila nipalensis	card	yes	yes		keys.tsv, the card's scientific name
+470	Anthracoceros montani	Anthracoceros montani	card	yes	yes		keys.tsv, the card's scientific name
+471	Urocissa caerulea	Urocissa caerulea	card	yes	yes		keys.tsv, the card's scientific name
+472	Hemiprocne comata	Hemiprocne comata	card	yes	yes		keys.tsv, the card's scientific name
+473	Poecile atricapillus	Poecile atricapillus	card	yes	yes		keys.tsv, the card's scientific name
+474	Setophaga striata	Setophaga striata	card	yes	yes		keys.tsv, the card's scientific name
+474	Setophaga striata	Dendroica striata	wikidata-synonym	no	yes		Wikidata Q27075924 names Q536690 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2552624960, read on 2026-12-05; Q536690 at revision 2538984726, read on 2026-12-08
+475	Perisoreus canadensis	Perisoreus canadensis	card	yes	yes		keys.tsv, the card's scientific name
+476	Cardellina canadensis	Cardellina canadensis	card	yes	yes		keys.tsv, the card's scientific name
+476	Cardellina canadensis	Wilsonia canadensis	wikidata-synonym	no	yes		Wikidata Q27076004 names Q1443838 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2576281304, read on 2026-12-05; Q1443838 at revision 2534027456, read on 2026-12-08
+477	Alle alle	Alle alle	card	yes	yes		keys.tsv, the card's scientific name
+478	Hesperiphona vespertina	Hesperiphona vespertina	card	yes	yes		keys.tsv, the card's scientific name
+478	Hesperiphona vespertina	Coccothraustes vespertinus	wikidata-synonym	no	yes		Wikidata Q25167830 names Q318913 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2551293236, read on 2026-12-05; Q318913 at revision 2569123248, read on 2026-12-08
+479	Strix nebulosa	Strix nebulosa	card	yes	yes		keys.tsv, the card's scientific name
+479	Strix nebulosa	Syrnium cinereum	old-book	no	yes		printed for the bird in Audubon, The Birds of America, octavo edition (1840-44) (Internet Archive, birdsofamericafr01audu, leaf 272: "GREAT CINEREOUS OWL. ~ SyRNIuM cINEREUM, Linn. PLATE XXXV."); tied to the card's bird: Syrnium cinereum is Strix nebulosa in Ridgway's Birds of North and Middle America (part 6, 1914) (Internet Archive, cu31924022528081, leaf 660: "SCOTIAPTEX NEBULOSA NEBULOSA (Forster). GREAT GRAY OWL." and leaf 663: "Syrnium cinereum Bonaparte, Geog. and Comp. List, 1838, 6.—Aupuson, Syn- opsis, 1839, 26; Birds Am., oct. ed., i, 1840, 130, pl. 35.")
+480	Aythya marila	Aythya marila	card	yes	yes		keys.tsv, the card's scientific name
+481	Anser caerulescens atlanticus	Anser caerulescens atlanticus	card	yes	yes		keys.tsv, the card's scientific name
+481	Anser caerulescens atlanticus	Anser caerulescens	species-of-race	yes	no		keys.tsv: the first two words of the card's name, which is a race's | Wikidata Q27074540: taxon name (P225), revision 2549238152, read on 2026-12-05 | Wikidata Q27074540: English alias, revision 2549238152, read on 2026-12-05 | scripts/species/ebird-match.json: `ebirdSci` of the card (eBird's taxonomy v2025-4, a hand decision of that file)
+482	Falco rusticolus	Falco rusticolus	card	yes	yes		keys.tsv, the card's scientific name
+482	Falco rusticolus	Falco gyrfalco	wikidata-synonym	no	yes		Wikidata Q177688 names Q122583352 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2569094177, read on 2026-12-05; Q122583352 at revision 2533975690, read on 2026-12-08
+483	Histrionicus histrionicus	Histrionicus histrionicus	card	yes	yes		keys.tsv, the card's scientific name
+484	Pagophila eburnea	Pagophila eburnea	card	yes	yes		keys.tsv, the card's scientific name
+485	Somateria spectabilis	Somateria spectabilis	card	yes	yes		keys.tsv, the card's scientific name
+486	Anas acuta	Anas acuta	card	yes	yes		keys.tsv, the card's scientific name
+487	Aegolius acadicus	Aegolius acadicus	card	yes	yes		keys.tsv, the card's scientific name
+488	Seiurus aurocapilla	Seiurus aurocapilla	card	yes	yes		keys.tsv, the card's scientific name
+488	Seiurus aurocapilla	Seiurus aurocapillus	wikidata-alias	no	yes		Wikidata Q796672: English alias, revision 2573936821, read on 2026-12-05
+489	Pinicola enucleator	Pinicola enucleator	card	yes	yes		keys.tsv, the card's scientific name
+490	Charadrius melodus	Charadrius melodus	card	yes	yes		keys.tsv, the card's scientific name
+491	Zonotrichia querula	Zonotrichia querula	card	yes	yes		keys.tsv, the card's scientific name
+492	Lagopus muta	Lagopus muta	card	yes	yes		keys.tsv, the card's scientific name
+493	Selasphorus rufus	Selasphorus rufus	card	yes	yes		keys.tsv, the card's scientific name
+494	Euphagus carolinus	Euphagus carolinus	card	yes	yes		keys.tsv, the card's scientific name
+495	Tympanuchus phasianellus	Tympanuchus phasianellus	card	yes	yes		keys.tsv, the card's scientific name
+495	Tympanuchus phasianellus	Pediocaetes columbianus	old-book	no	to be confirmed		printed for the bird in Elliot, Monograph of the Tetraoninae (Internet Archive, monographtetrao00elli, leaf 83: "PEDIAECAETES OOLUMBIANUS. Elliot. SHARP-TAILED GROUSE."); tied to the card's bird: Pediocaetes columbianus is Tetrao phasianellus in the British Museum's Catalogue of the Birds (vol. 22, 1893) (Internet Archive, catalogueofbirds22brit, leaf 107: "Subsp. X. Pediocaetes columbianus." and leaf 108: "Pedisecretes columbianus, Elliot, Mon. Tetr. pi. xiv. (1865)."); Tetrao phasianellus is Tympanuchus phasianellus by Wikispecies alone (page Tympanuchus phasianellus, revision 9820986: "Tetrao phasianellus (protonym)")
+496	Fratercula cirrhata	Fratercula cirrhata	card	yes	yes		keys.tsv, the card's scientific name
+497	Ixoreus naevius	Ixoreus naevius	card	yes	yes		keys.tsv, the card's scientific name
+498	Tachymarptis melba	Tachymarptis melba	card	yes	yes		keys.tsv, the card's scientific name
+498	Tachymarptis melba	Apus melba	wikidata-synonym	no	yes		Wikidata Q321267 names Q40651640 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2569068111, read on 2026-12-05; Q40651640 at revision 2533958555, read on 2026-12-08
+499	Podiceps nigricollis	Podiceps nigricollis	card	yes	yes		keys.tsv, the card's scientific name
+500	Grus grus	Grus grus	card	yes	yes		keys.tsv, the card's scientific name
+501	Somateria mollissima	Somateria mollissima	card	yes	yes		keys.tsv, the card's scientific name
+502	Uria aalge	Uria aalge	card	yes	yes		keys.tsv, the card's scientific name
+503	Phasianus colchicus	Phasianus colchicus	card	yes	yes		keys.tsv, the card's scientific name
+504	Gallinago gallinago	Gallinago gallinago	card	yes	yes		keys.tsv, the card's scientific name
+505	Sterna hirundo	Sterna hirundo	card	yes	yes		keys.tsv, the card's scientific name
+506	Columba palumbus	Columba palumbus	card	yes	yes		keys.tsv, the card's scientific name
+507	Lophophanes cristatus	Lophophanes cristatus	card	yes	yes		keys.tsv, the card's scientific name
+507	Lophophanes cristatus	Parus cristatus	wikidata-synonym	no	yes		Wikidata Q207831 names Q20823397 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2568922824, read on 2026-12-05; Q20823397 at revision 2534024961, read on 2026-12-08
+508	Numenius arquata	Numenius arquata	card	yes	yes		keys.tsv, the card's scientific name
+509	Spinus spinus	Spinus spinus	card	yes	yes		keys.tsv, the card's scientific name
+509	Spinus spinus	Carduelis spinus	wikidata-synonym	no	yes		Wikidata Q27075864 names Q168881 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2565779636, read on 2026-12-05; Q168881 at revision 2568970980, read on 2026-12-08
+509	Spinus spinus	Chrysomitris spinus	wikidata-synonym	no	yes		Wikidata Q27075864 names Q48993950 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2565779636, read on 2026-12-05; Q48993950 at revision 2533995535, read on 2026-12-08
+510	Troglodytes troglodytes	Troglodytes troglodytes	card	yes	yes		keys.tsv, the card's scientific name
+511	Jynx torquilla	Jynx torquilla	card	yes	yes		keys.tsv, the card's scientific name
+512	Larus argentatus	Larus argentatus	card	yes	yes		keys.tsv, the card's scientific name
+513	Serinus serinus	Serinus serinus	card	yes	yes		keys.tsv, the card's scientific name
+514	Cyanopica cooki	Cyanopica cooki	card	yes	yes		keys.tsv, the card's scientific name
+515	Passer italiae	Passer italiae	card	yes	yes		keys.tsv, the card's scientific name
+516	Poecile palustris	Poecile palustris	card	yes	yes		keys.tsv, the card's scientific name
+517	Puffinus yelkouan	Puffinus yelkouan	card	yes	yes		keys.tsv, the card's scientific name
+518	Falco columbarius	Falco columbarius	card	yes	yes		keys.tsv, the card's scientific name
+519	Falco vespertinus	Falco vespertinus	card	yes	yes		keys.tsv, the card's scientific name
+520	Sturnus unicolor	Sturnus unicolor	card	yes	yes		keys.tsv, the card's scientific name
+521	Anthus trivialis	Anthus trivialis	card	yes	yes		keys.tsv, the card's scientific name
+522	Delichon urbicum	Delichon urbicum	card	yes	yes		keys.tsv, the card's scientific name
+522	Delichon urbicum	Delichon urbica	wikidata-alias	no	yes		Wikidata Q26055: English alias, revision 2568926179, read on 2026-12-05
+522	Delichon urbicum	Chelidon urbica	old-book	no	to be confirmed		printed for the bird in Gould, The Birds of Great Britain (Internet Archive, birdsgreatbrita2goul, leaf 32: "CHELIDON URBICA. House-Martin."); tied to the card's bird: Chelidon urbica is Hirundo urbica in Gould, The Birds of Great Britain (Internet Archive, birdsgreatbrita2goul, leaf 32: "CHELIDON URBICA. House-Martin." and "Hirundo urbica, Linn. Faun. Suec., p. 98."); Hirundo urbica is Delichon urbicum by Wikispecies alone (page Delichon urbicum, revision 11187556: "Hirundo urbica (original combination)")
+522	Delichon urbicum	Hirundo urbica	old-book	no	to be confirmed		printed for the bird in Gould, The Birds of Europe (Internet Archive, birdsEuropeIIGoul, leaf 40: "MARTIN. Hirundo urbica, Lenn."); tied to the card's bird: Hirundo urbica is Delichon urbicum by Wikispecies alone (page Delichon urbicum, revision 11187556: "Hirundo urbica (original combination)")
+523	Petroica traversi	Petroica traversi	card	yes	yes		keys.tsv, the card's scientific name
+524	Hymenolaimus malacorhynchos	Hymenolaimus malacorhynchos	card	yes	yes		keys.tsv, the card's scientific name
+525	Poodytes punctatus	Poodytes punctatus	card	yes	yes		keys.tsv, the card's scientific name
+525	Poodytes punctatus	Megalurus punctatus	gbif-list	follow-up	confirmed on 2026-12-09		the name GBIF's list files the bird under; confirmed by a person on 9 Dec 2026
+526	Apteryx maxima	Apteryx maxima	card	yes	yes		keys.tsv, the card's scientific name
+526	Apteryx maxima	Apteryx haastii	wikidata-taxon-name	follow-up	yes		Wikidata Q730091: taxon name (P225), revision 2563822489, read on 2026-12-05 | Wikidata Q730091: English alias, revision 2563822489, read on 2026-12-05 | in GBIF's list of names of 9 Dec 2026
+527	Urodynamis taitensis	Urodynamis taitensis	card	yes	yes		keys.tsv, the card's scientific name
+528	Pterodroma magentae	Pterodroma magentae	card	yes	yes		keys.tsv, the card's scientific name
+529	Poliocephalus rufopectus	Poliocephalus rufopectus	card	yes	yes		keys.tsv, the card's scientific name
+530	Sternula nereis davisae	Sternula nereis davisae	card	yes	yes		keys.tsv, the card's scientific name
+530	Sternula nereis davisae	Sternula nereis	species-of-race	yes	no		keys.tsv: the first two words of the card's name, which is a race's | Wikidata Q76328: taxon name (P225), revision 2568959612, read on 2026-12-05 | Wikidata Q76328: English alias, revision 2568959612, read on 2026-12-05 | scripts/species/ebird-match.json: `ebirdSci` of the card (eBird's taxonomy v2025-4, a hand decision of that file)
+531	Falco novaeseelandiae	Falco novaeseelandiae	card	yes	yes		keys.tsv, the card's scientific name
+532	Xenicus gilviventris	Xenicus gilviventris	card	yes	yes		keys.tsv, the card's scientific name
+533	Aythya novaeseelandiae	Aythya novaeseelandiae	card	yes	yes		keys.tsv, the card's scientific name
+533	Aythya novaeseelandiae	Anas novaeseelandiae	old-book	no	yes		printed for the bird in Sir Walter Lawry Buller, A History of the Birds of New Zealand, second edition, vol. 2, the plate carries no number (Internet Archive, historybirdsnew2bull, leaf 336: "Anas novæ seelandiæ, Gm."); tied to the card's bird by Wikidata Q646096 names Q40980316 as original combination (P1403), and this is that item's taxon name (P225); revision 2569270705, read on 2026-12-05; Q40980316 at revision 2533971434, read on 2026-12-08
+534	Callaeas wilsoni	Callaeas wilsoni	card	yes	yes		keys.tsv, the card's scientific name
+535	Tadorna variegata	Tadorna variegata	card	yes	yes		keys.tsv, the card's scientific name
+536	Cyanoramphus novaezelandiae	Cyanoramphus novaezelandiae	card	yes	yes		keys.tsv, the card's scientific name
+537	Acanthisitta chloris	Acanthisitta chloris	card	yes	yes		keys.tsv, the card's scientific name
+538	Thinornis novaeseelandiae	Thinornis novaeseelandiae	card	yes	yes		keys.tsv, the card's scientific name
+539	Philesturnus carunculatus	Philesturnus carunculatus	card	yes	yes		keys.tsv, the card's scientific name
+540	Porphyrio hochstetteri	Porphyrio hochstetteri	card	yes	yes		keys.tsv, the card's scientific name
+541	Phalacrocorax punctatus	Phalacrocorax punctatus	card	yes	yes		keys.tsv, the card's scientific name
+541	Phalacrocorax punctatus	Stictocarbo punctatus	wikidata-synonym	no	yes		Wikidata Q27074616 names Q510464 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2542001027, read on 2026-12-05; Q510464 at revision 2569122794, read on 2026-12-08 | Wikidata Q27074616: English alias, revision 2542001027, read on 2026-12-05
+542	Notiomystis cincta	Notiomystis cincta	card	yes	yes		keys.tsv, the card's scientific name
+543	Petroica macrocephala	Petroica macrocephala	card	yes	yes		keys.tsv, the card's scientific name
+544	Haematopus unicolor	Haematopus unicolor	card	yes	yes		keys.tsv, the card's scientific name
+545	Gallirallus australis	Gallirallus australis	card	yes	yes		keys.tsv, the card's scientific name
+545	Gallirallus australis	Ocydromus australis	old-book	no	to be confirmed		printed for the bird in Buller, A History of the Birds of New Zealand, 2nd edition (Internet Archive, historybirdsnew2bull, leaf 159: "SOUTH-ISLAND WOOD HEN. OCYDROMUS AUSTRALIS"); tied to the card's bird: Ocydromus australis is Rallus australis in Buller, A History of the Birds of New Zealand, 2nd edition (Internet Archive, historybirdsnew2bull, leaf 158: "Troglodyte Rail, Lath. Gen. Syn. v. p. 229 (1785). Rallus australis, Sparrm. Mus. Carls, t. 14 (1786). Rallus troglodytes, Gm. Syst. Nat. i. p. 713 (1788)." and leaf 159: "SOUTH-ISLAND WOOD HEN. OCYDROMUS AUSTRALIS"); Rallus australis is Gallirallus australis by Wikispecies alone (page Gallirallus australis, revision 11088576: "Rallus australis (protonym)")
+546	Megadyptes antipodes	Megadyptes antipodes	card	yes	yes		keys.tsv, the card's scientific name
+546	Megadyptes antipodes	Eudyptes antipodum	old-book	no	yes		printed for the bird in Buller, A History of the Birds of New Zealand, 2nd edition (Internet Archive, historybirdsnew2bull, leaf 359: "YELLOW- CROWNED PENGUIN. EUDYPTES ANTIPODUM. BLACK PENGUIN E UDYPTES ATRATUS."); tied to the card's bird: Eudyptes antipodum is Megadyptes antipodes in the British Museum's Catalogue of the Birds (vol. 26, 1898) (Internet Archive, catalogueofbirds26brit, leaf 668: "Buller, B. N'. Zeal. 2nd ed. ii. p. 294, pi. xlvi. fig. 1 (1888) [South Island, N. Zealand]" and "1. Megadyptes antipodum.")
+547	Mohoua ochrocephala	Mohoua ochrocephala	card	yes	yes		keys.tsv, the card's scientific name
+548	Curruca undata	Curruca undata	card	yes	yes		keys.tsv, the card's scientific name
+548	Curruca undata	Sylvia undata	wikidata-synonym	no	yes		Wikidata Q110257524 names Q752545 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2534031911, read on 2026-12-05; Q752545 at revision 2538992588, read on 2026-12-08
+549	Sylvia atricapilla	Sylvia atricapilla	card	yes	yes		keys.tsv, the card's scientific name
+550	Cyanistes caeruleus	Cyanistes caeruleus	card	yes	yes		keys.tsv, the card's scientific name
+550	Cyanistes caeruleus	Parus caeruleus	wikidata-alias	no	yes		Wikidata Q25404: English alias, revision 2577449028, read on 2026-12-05
+551	Alauda arvensis	Alauda arvensis	card	yes	yes		keys.tsv, the card's scientific name
+552	Mareca penelope	Mareca penelope	card	yes	yes		keys.tsv, the card's scientific name
+552	Mareca penelope	Anas penelope	wikidata-synonym	no	yes		Wikidata Q28106837 names Q26459 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2577966250, read on 2026-12-05; Q26459 at revision 2569053603, read on 2026-12-08
+553	Pluvialis apricaria	Pluvialis apricaria	card	yes	yes		keys.tsv, the card's scientific name
+554	Chloris chloris	Chloris chloris	card	yes	yes		keys.tsv, the card's scientific name
+555	Gulosus aristotelis	Gulosus aristotelis	card	yes	yes		keys.tsv, the card's scientific name
+555	Gulosus aristotelis	Phalacrocorax aristotelis	wikidata-synonym	no	yes		Wikidata Q83020448 names Q115452 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2556067974, read on 2026-12-05; Q115452 at revision 2568701399, read on 2026-12-08
+556	Saxicola rubicola	Saxicola rubicola	card	yes	yes		keys.tsv, the card's scientific name
+557	Sylvia borin	Sylvia borin	card	yes	yes		keys.tsv, the card's scientific name
+558	Dryobates minor	Dryobates minor	card	yes	yes		keys.tsv, the card's scientific name
+558	Dryobates minor	Dendrocopos minor	wikidata-alias	no	yes		Wikidata Q184518: English alias, revision 2573998772, read on 2026-12-05
+558	Dryobates minor	Picoides minor	wikidata-alias	no	yes		Wikidata Q184518: English alias, revision 2573998772, read on 2026-12-05
+559	Puffinus puffinus	Puffinus puffinus	card	yes	yes		keys.tsv, the card's scientific name
+560	Acrocephalus palustris	Acrocephalus palustris	card	yes	yes		keys.tsv, the card's scientific name
+561	Anthus pratensis	Anthus pratensis	card	yes	yes		keys.tsv, the card's scientific name
+562	Arenaria interpres	Arenaria interpres	card	yes	yes		keys.tsv, the card's scientific name
+563	Riparia riparia	Riparia riparia	card	yes	yes		keys.tsv, the card's scientific name
+564	Thalasseus sandvicensis	Thalasseus sandvicensis	card	yes	yes		keys.tsv, the card's scientific name
+564	Thalasseus sandvicensis	Sterna sandvicensis	wikidata-synonym	no	yes		Wikidata Q27547 names Q20782441 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2568883805, read on 2026-12-05; Q20782441 at revision 2533959030, read on 2026-12-05
+564	Thalasseus sandvicensis	Sterna cantiaca	old-book	no	yes		printed for the bird in Gould, The Birds of Europe (Internet Archive, birdsEuropeVGoul, leaf 290: "SANDWICH TERN. Sterna cantiaca, Gmel. L’Hirondelle de Mer caugek."); tied to the card's bird: Sterna cantiaca is Sterna sandvicensis in the British Museum's Catalogue of the Birds (vol. 25, 1896) (Internet Archive, catalogueofbirds25brit, leaf 95: "Gould, B. Eur. v. pi. 415 (1837)" and "12. Sterna cantiaca."); Sterna sandvicensis is the card's bird by Wikidata Q27547 names Q20782441 as original combination (P1403), and this is that item's taxon name (P225); revision 2568883805, read on 2026-12-05; Q20782441 at revision 2533959030, read on 2026-12-05
+565	Turdus philomelos	Turdus philomelos	card	yes	yes		keys.tsv, the card's scientific name
+566	Strix aluco	Strix aluco	card	yes	yes		keys.tsv, the card's scientific name
+566	Strix aluco	Strix stridula	wikidata-synonym	no	yes		Wikidata Q25756 names Q122583734 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2569023018, read on 2026-12-05; Q122583734 at revision 2533962629, read on 2026-12-08
+567	Cygnus columbianus	Cygnus columbianus	card	yes	yes		keys.tsv, the card's scientific name
+567	Cygnus columbianus	Cygnus bewickii	wikidata-synonym	no	yes		Wikidata Q26603 names Q50407533 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2531931308, read on 2026-12-05; Q50407533 at revision 2533984034, read on 2026-12-08
+568	Tetrao urogallus	Tetrao urogallus	card	yes	yes		keys.tsv, the card's scientific name
+569	Coloeus monedula	Coloeus monedula	card	yes	yes		keys.tsv, the card's scientific name
+570	Motacilla flava	Motacilla flava	card	yes	yes		keys.tsv, the card's scientific name
+571	Cygnus cygnus	Cygnus cygnus	card	yes	yes		keys.tsv, the card's scientific name
+572	Phylloscopus trochilus	Phylloscopus trochilus	card	yes	yes		keys.tsv, the card's scientific name
+573	Empidonax virescens	Empidonax virescens	card	yes	yes		keys.tsv, the card's scientific name
+574	Petrochelidon pyrrhonota	Petrochelidon pyrrhonota	card	yes	yes		keys.tsv, the card's scientific name
+575	Mareca americana	Mareca americana	card	yes	yes		keys.tsv, the card's scientific name
+575	Mareca americana	Anas americana	wikidata-synonym	no	yes		Wikidata Q28106685 names Q703790 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2533972170, read on 2026-12-05; Q703790 at revision 2569320637, read on 2026-12-08 | printed for the bird in Joseph Grinnell, Harold Child Bryant and Tracy Irwin Storer, The Game Birds of California, Plate 3 (Internet Archive, gamebirdsofcalif00grin, leaf 129: "Anas americana"); tied to the card's bird by Wikidata Q28106685 names Q703790 as original combination (P1403), and this is that item's taxon name (P225); revision 2533972170, read on 2026-12-05; Q703790 at revision 2569320637, read on 2026-12-08
+576	Leucosticte atrata	Leucosticte atrata	card	yes	yes		keys.tsv, the card's scientific name
+577	Mniotilta varia	Mniotilta varia	card	yes	yes		keys.tsv, the card's scientific name
+578	Spatula discors	Spatula discors	card	yes	yes		keys.tsv, the card's scientific name
+579	Quiscalus major	Quiscalus major	card	yes	yes		keys.tsv, the card's scientific name
+580	Certhia americana	Certhia americana	card	yes	yes		keys.tsv, the card's scientific name
+581	Toxostoma rufum	Toxostoma rufum	card	yes	yes		keys.tsv, the card's scientific name
+582	Campylorhynchus brunneicapillus	Campylorhynchus brunneicapillus	card	yes	yes		keys.tsv, the card's scientific name
+583	Aphelocoma californica	Aphelocoma californica	card	yes	yes		keys.tsv, the card's scientific name
+584	Sturnella magna	Sturnella magna	card	yes	yes		keys.tsv, the card's scientific name
+585	Antrostomus vociferus	Antrostomus vociferus	card	yes	yes		keys.tsv, the card's scientific name
+586	Leucophaeus atricilla	Leucophaeus atricilla	card	yes	yes		keys.tsv, the card's scientific name
+586	Leucophaeus atricilla	Larus atricilla	wikidata-alias	no	yes		Wikidata Q528764: English alias, revision 2574495452, read on 2026-12-05
+587	Tympanuchus pallidicinctus	Tympanuchus pallidicinctus	card	yes	yes		keys.tsv, the card's scientific name
+588	Oreortyx pictus	Oreortyx pictus	card	yes	yes		keys.tsv, the card's scientific name
+588	Oreortyx pictus	Oreortyx picta	wikidata-alias	no	yes		Wikidata Q594810: English alias, revision 2568922048, read on 2026-12-05
+589	Phainopepla nitens	Phainopepla nitens	card	yes	yes		keys.tsv, the card's scientific name
+590	Falco mexicanus	Falco mexicanus	card	yes	yes		keys.tsv, the card's scientific name
+590	Falco mexicanus	Falco polyagrus	old-book	no	yes		printed for the bird in Cassin, Illustrations of the Birds of California, Texas, Oregon, British and Russian America (Internet Archive, illustrationsofb00cass, leaf 219: "FALCO POLYAGRUS.— Cassin. The American Lanier Falcon. PLATE XVL"); tied to the card's bird: Falco polyagrus is Falco mexicanus in the British Museum's Catalogue of the Birds (vol. 1, 1874) (Internet Archive, catalogueofbirds01brit, leaf 440: "Falco polyagrus, Cass. B. Calif, p. 88 (1853)" and "6. Hierofalco mexicanus.")
+591	Haemorhous purpureus	Haemorhous purpureus	card	yes	yes		keys.tsv, the card's scientific name
+591	Haemorhous purpureus	Carpodacus purpureus	wikidata-synonym	no	yes		Wikidata Q27075782 names Q854694 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2563120997, read on 2026-12-05; Q854694 at revision 2569287370, read on 2026-12-08
+592	Cardinalis sinuatus	Cardinalis sinuatus	card	yes	yes		keys.tsv, the card's scientific name
+592	Cardinalis sinuatus	Pyrrhuloxia sinuatus	wikidata-alias	no	yes		Wikidata Q166985: English alias, revision 2576336474, read on 2026-12-05
+593	Piranga olivacea	Piranga olivacea	card	yes	yes		keys.tsv, the card's scientific name
+594	Calidris virgata	Calidris virgata	card	yes	yes		keys.tsv, the card's scientific name
+594	Calidris virgata	Aphriza virgata	wikidata-synonym	no	yes		Wikidata Q28070835 names Q1274741 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2567851576, read on 2026-12-05; Q1274741 at revision 2533959555, read on 2026-12-08 | Wikidata Q28070835: English alias, revision 2567851576, read on 2026-12-05
+595	Rallus limicola	Rallus limicola	card	yes	yes		keys.tsv, the card's scientific name
+596	Megascops kennicottii	Megascops kennicottii	card	yes	yes		keys.tsv, the card's scientific name
+596	Megascops kennicottii	Otus kennicotti	wikidata-alias	no	yes		Wikidata Q1264818: English alias, revision 2557068358, read on 2026-12-05
+597	Pica nuttallii	Pica nuttallii	card	yes	yes		keys.tsv, the card's scientific name
+597	Pica nuttallii	Pica nutallii	gbif-list	follow-up	confirmed on 2026-12-09		the name GBIF's list files the bird under; confirmed by a person on 9 Dec 2026
+597	Pica nuttallii	Pica nuttalli	ebird	no	to be confirmed		scripts/species/ebird-match.json: `ebirdSci` of the card (eBird's taxonomy v2025-4, matched by English name)
+598	Icterus gularis	Icterus gularis	card	yes	yes		keys.tsv, the card's scientific name
+599	Chloroceryle amazona	Chloroceryle amazona	card	yes	yes		keys.tsv, the card's scientific name
+600	Nannopsittaca dachilleae	Nannopsittaca dachilleae	card	yes	yes		keys.tsv, the card's scientific name
+601	Phoenicopterus ruber	Phoenicopterus ruber	card	yes	yes		keys.tsv, the card's scientific name
+602	Pluvialis dominica	Pluvialis dominica	card	yes	yes		keys.tsv, the card's scientific name
+602	Pluvialis dominica	Charadrius marmoratus	old-book	no	yes		printed for the bird in Audubon, The Birds of America, octavo edition (1840-44) (Internet Archive, birdsofamericafr05audu, leaf 351: "AMERICAN GOLDEN PLOVER. +CHARADRIUS MARMORATUS, Wagler. PLATE CCCXVI."); tied to the card's bird: Charadrius marmoratus is Charadrius dominicus in the British Museum's Catalogue of the Birds (vol. 24, 1896) (Internet Archive, catalogueofbirds24brit, leaf 211: "2. Charadrius dominions." and leaf 216: "Charadrius marnioratus, Wagl. Syst. Av., Charadrius, p. 70, sp. 42 (1827, ex Temm. MSS.) ; Audub. Orn. Biogr. v. p. 575 (1839) ; id. B. Amer. 8vo, v. p. 203, pi. 316 (1842)"); Charadrius dominicus is the card's bird by Wikidata Q216836 names Q106447096 as original combination (P1403), and this is that item's taxon name (P225); revision 2569138338, read on 2026-12-05; Q106447096 at revision 2533956857, read on 2026-12-05
+603	Rupicola peruvianus	Rupicola peruvianus	card	yes	yes		keys.tsv, the card's scientific name
+603	Rupicola peruvianus	Rupicola peruviana	wikidata-alias	no	yes		Wikidata Q490393: English alias, revision 2578843366, read on 2026-12-08
+604	Vultur gryphus	Vultur gryphus	card	yes	yes		keys.tsv, the card's scientific name
+605	Atlapetes blancae	Atlapetes blancae	card	yes	yes		keys.tsv, the card's scientific name
+606	Coereba flaveola	Coereba flaveola	card	yes	yes		keys.tsv, the card's scientific name
+607	Thamnophilus doliatus	Thamnophilus doliatus	card	yes	yes		keys.tsv, the card's scientific name
+608	Falco rufigularis	Falco rufigularis	card	yes	yes		keys.tsv, the card's scientific name
+609	Laterallus jamaicensis	Laterallus jamaicensis	card	yes	yes		keys.tsv, the card's scientific name
+609	Laterallus jamaicensis	Ortygometra jamaicensis	old-book	no	to be confirmed		printed for the bird in Audubon, The Birds of America, octavo edition (1840-44) (Internet Archive, birdsofamericafr05audu, leaf 273: "~+ORTYGOMETRA JAMAICENSIS, Briss. PLATE CCCVIII."); tied to the card's bird: Ortygometra jamaicensis is Rallus jamaicensis in Audubon, The Birds of America, octavo edition (1840-44) (Internet Archive, birdsofamericafr05audu, leaf 273: "~+ORTYGOMETRA JAMAICENSIS, Briss. PLATE CCCVIII." and leaf 274: "RA wuus JAMAICENSIS, Briss. Suppl., p. 140. Least Water Ratt, Rallus jamaicensis, Aud. Orn. Biog., vol. iv. p. 359."); Rallus jamaicensis is Laterallus jamaicensis by Wikispecies alone (page Laterallus jamaicensis, revision 9877212: "original combination: Rallus jamaicensis")
+610	Volatinia jacarina	Volatinia jacarina	card	yes	yes		keys.tsv, the card's scientific name
+611	Sula nebouxii	Sula nebouxii	card	yes	yes		keys.tsv, the card's scientific name
+612	Thraupis episcopus	Thraupis episcopus	card	yes	yes		keys.tsv, the card's scientific name
+613	Pionus menstruus	Pionus menstruus	card	yes	yes		keys.tsv, the card's scientific name
+614	Ara ararauna	Ara ararauna	card	yes	yes		keys.tsv, the card's scientific name
+615	Cochlearius cochlearius	Cochlearius cochlearius	card	yes	yes		keys.tsv, the card's scientific name
+616	Mergus octosetaceus	Mergus octosetaceus	card	yes	yes		keys.tsv, the card's scientific name
+617	Amazonetta brasiliensis	Amazonetta brasiliensis	card	yes	yes		keys.tsv, the card's scientific name
+618	Mareca sibilatrix	Mareca sibilatrix	card	yes	yes		keys.tsv, the card's scientific name
+619	Turdus grayi	Turdus grayi	card	yes	yes		keys.tsv, the card's scientific name
+620	Ardea cocoi	Ardea cocoi	card	yes	yes		keys.tsv, the card's scientific name
+621	Nyctidromus albicollis	Nyctidromus albicollis	card	yes	yes		keys.tsv, the card's scientific name
+621	Nyctidromus albicollis	Hydropsalis albicolis	wikidata-alias	no	yes		Wikidata Q1122212: English alias, revision 2550904454, read on 2026-12-05
+621	Nyctidromus albicollis	Hydropsalis albicollis	wikidata-alias	no	yes		Wikidata Q1122212: English alias, revision 2550904454, read on 2026-12-05
+622	Anthus correndera	Anthus correndera	card	yes	yes		keys.tsv, the card's scientific name
+623	Psarocolius decumanus	Psarocolius decumanus	card	yes	yes		keys.tsv, the card's scientific name
+624	Trogon elegans	Trogon elegans	card	yes	yes		keys.tsv, the card's scientific name
+625	Glaucidium brasilianum	Glaucidium brasilianum	card	yes	yes		keys.tsv, the card's scientific name
+626	Anumbius annumbi	Anumbius annumbi	card	yes	yes		keys.tsv, the card's scientific name
+627	Ceratopipra erythrocephala	Ceratopipra erythrocephala	card	yes	yes		keys.tsv, the card's scientific name
+628	Ammodramus humeralis	Ammodramus humeralis	card	yes	yes		keys.tsv, the card's scientific name
+628	Ammodramus humeralis	Myospiza humeralis	wikidata-alias	no	yes		Wikidata Q3314713: English alias, revision 2557103733, read on 2026-12-05
+629	Crax rubra	Crax rubra	card	yes	yes		keys.tsv, the card's scientific name
+630	Pitangus sulphuratus	Pitangus sulphuratus	card	yes	yes		keys.tsv, the card's scientific name
+631	Nyctibius grandis	Nyctibius grandis	card	yes	yes		keys.tsv, the card's scientific name
+632	Quiscalus mexicanus	Quiscalus mexicanus	card	yes	yes		keys.tsv, the card's scientific name
+633	Rhea americana	Rhea americana	card	yes	yes		keys.tsv, the card's scientific name
+634	Harpia harpyja	Harpia harpyja	card	yes	yes		keys.tsv, the card's scientific name
+635	Opisthocomus hoazin	Opisthocomus hoazin	card	yes	yes		keys.tsv, the card's scientific name
+636	Spinus magellanicus	Spinus magellanicus	card	yes	yes		keys.tsv, the card's scientific name
+637	Oreophasis derbianus	Oreophasis derbianus	card	yes	yes		keys.tsv, the card's scientific name
+638	Larosterna inca	Larosterna inca	card	yes	yes		keys.tsv, the card's scientific name
+639	Jabiru mycteria	Jabiru mycteria	card	yes	yes		keys.tsv, the card's scientific name
+640	Ramphastos sulfuratus	Ramphastos sulfuratus	card	yes	yes		keys.tsv, the card's scientific name
+641	Sarcoramphus papa	Sarcoramphus papa	card	yes	yes		keys.tsv, the card's scientific name
+642	Thinocorus rumicivorus	Thinocorus rumicivorus	card	yes	yes		keys.tsv, the card's scientific name
+643	Aramus guarauna	Aramus guarauna	card	yes	yes		keys.tsv, the card's scientific name
+644	Dryocopus lineatus	Dryocopus lineatus	card	yes	yes		keys.tsv, the card's scientific name
+645	Egretta caerulea	Egretta caerulea	card	yes	yes		keys.tsv, the card's scientific name
+645	Egretta caerulea	Ardea coerulea	old-book	no	to be confirmed		printed for the bird in Audubon, The Birds of America, octavo edition (1840-44) (Internet Archive, birdsofamericafr06audu, leaf 247: "Buive Heron, Ardea cerulea, Aud. Orn. Biog., vol. iv. p. 58."); tied to the card's bird: Ardea coerulea is Ardea caerulea in the British Museum's Catalogue of the Birds (vol. 26, 1898) (Internet Archive, catalogueofbirds26brit, leaf 122: "Audtib. B. Amer. 8vo, vi. p. 148, pi. 372 (1843)" and "1. Florida caerulea."); Ardea caerulea is Egretta caerulea by Wikispecies alone (page Egretta caerulea, revision 11171291: "Original combination: Ardea caerulea")
+646	Crypturellus soui	Crypturellus soui	card	yes	yes		keys.tsv, the card's scientific name
+647	Cephalopterus penduliger	Cephalopterus penduliger	card	yes	yes		keys.tsv, the card's scientific name
+648	Fregata magnificens	Fregata magnificens	card	yes	yes		keys.tsv, the card's scientific name
+649	Sporophila palustris	Sporophila palustris	card	yes	yes		keys.tsv, the card's scientific name
+650	Myiopsitta monachus	Myiopsitta monachus	card	yes	yes		keys.tsv, the card's scientific name
+650	Myiopsitta monachus	Mylopsitta monachus	wikidata-alias	no	yes		Wikidata Q724987: English alias, revision 2575768149, read on 2026-12-05
+651	Cairina moschata	Cairina moschata	card	yes	yes		keys.tsv, the card's scientific name
+652	Aratinga nenday	Aratinga nenday	card	yes	yes		keys.tsv, the card's scientific name
+652	Aratinga nenday	Nandayus nenday	wikidata-synonym	no	yes		Wikidata Q27074973 names Q1260739 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2569983120, read on 2026-12-05; Q1260739 at revision 2533998497, read on 2026-12-08 | Wikidata Q27074973: English alias, revision 2569983120, read on 2026-12-05
+653	Nannopterum brasilianum	Nannopterum brasilianum	card	yes	yes		keys.tsv, the card's scientific name
+653	Nannopterum brasilianum	Nannopterum brasilianus	earlier-request	yes	yes		the tool's first request asked the card by this name (NAMES_OF_CARDS_WITHOUT_A_KEY in sightings_read.py, before this table)
+653	Nannopterum brasilianum	Phalacrocorax brasilianus	earlier-request	yes	yes		the tool's first request asked the card by this name (NAMES_OF_CARDS_WITHOUT_A_KEY in sightings_read.py, before this table) | Wikidata Q117254632 names Q849173 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2568695786, read on 2026-12-05; Q849173 at revision 2551934935, read on 2026-12-05
+653	Nannopterum brasilianum	Carbo brasilianus	old-book	no	yes		printed for the bird in Spix, Avium species novae (Internet Archive, AviumspeciesnovIISpix, leaf 96: "CAR BO BRASILIANUS."); tied to the card's bird: Carbo brasilianus is Phalacrocorax brasilianus in the British Museum's Catalogue of the Birds (vol. 26, 1898) (Internet Archive, catalogueofbirds26brit, leaf 402: "Carbo brasilianus, Spiv, Av. Bras. ii. p. 83, pi. cvi. (1825)." and "IS. Phalacrocorax vigua."); Phalacrocorax brasilianus is the card's bird by Wikidata Q117254632 names Q849173 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2568695786, read on 2026-12-05; Q849173 at revision 2551934935, read on 2026-12-05
+654	Meleagris ocellata	Meleagris ocellata	card	yes	yes		keys.tsv, the card's scientific name
+655	Steatornis caripensis	Steatornis caripensis	card	yes	yes		keys.tsv, the card's scientific name
+656	Passerina leclancherii	Passerina leclancherii	card	yes	yes		keys.tsv, the card's scientific name
+657	Neochen jubata	Neochen jubata	card	yes	yes		keys.tsv, the card's scientific name
+657	Neochen jubata	Neochen jubatus	wikidata-alias	no	yes		Wikidata Q905268: English alias, revision 2569450644, read on 2026-12-05
+657	Neochen jubata	Oressochen jubatus	ebird	no	to be confirmed		scripts/species/ebird-match.json: `ebirdSci` of the card (eBird's taxonomy v2025-4, matched by English name)
+658	Tangara chilensis	Tangara chilensis	card	yes	yes		keys.tsv, the card's scientific name
+658	Tangara chilensis	Tangara chiliensis	wikidata-alias	no	yes		Wikidata Q1543890: English alias, revision 2565234882, read on 2026-12-05
+659	Phrygilus punensis	Phrygilus punensis	card	yes	yes		keys.tsv, the card's scientific name
+660	Ortalis vetula	Ortalis vetula	card	yes	yes		keys.tsv, the card's scientific name
+661	Campylorhamphus trochilirostris	Campylorhamphus trochilirostris	card	yes	yes		keys.tsv, the card's scientific name
+662	Leistes militaris	Leistes militaris	card	yes	yes		keys.tsv, the card's scientific name
+663	Paroaria coronata	Paroaria coronata	card	yes	yes		keys.tsv, the card's scientific name
+664	Eubucco bourcierii	Eubucco bourcierii	card	yes	yes		keys.tsv, the card's scientific name
+665	Cariama cristata	Cariama cristata	card	yes	yes		keys.tsv, the card's scientific name
+665	Cariama cristata	Dicholophus cristatus	old-book	no	yes		printed for the bird in Temminck and Laugier, Nouveau recueil de planches coloriées d'oiseaux (Internet Archive, Nouveaurecueild5Temm, leaf 294: "CARIAMA DE MARCGRAVE. DICHOLOPHUS CRISTATUS.. TErices, Le Mäle adulte. — Planche 237."); tied to the card's bird: Dicholophus cristatus is Cariama cristata in the British Museum's Catalogue of the Birds (vol. 1, 1874) (Internet Archive, catalogueofbirds01brit, leaf 60: "1. Cariama cristata." and leaf 61: "Dicholophus cristatus, Illiger, Prodr. p. 253 (1811) ; Tetnm. PI. Col. i. pi. 237 (1823)")
+666	Pharomachrus mocinno	Pharomachrus mocinno	card	yes	yes		keys.tsv, the card's scientific name
+667	Rupornis magnirostris	Rupornis magnirostris	card	yes	yes		keys.tsv, the card's scientific name
+667	Rupornis magnirostris	Buteo magnirostris	wikidata-synonym	no	yes		Wikidata Q426708 names Q107055610 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2568960624, read on 2026-12-05; Q107055610 at revision 2533967538, read on 2026-12-08 | Wikidata Q426708: English alias, revision 2568960624, read on 2026-12-05
+667	Rupornis magnirostris	Falco magnirostris	old-book	no	yes		printed for the bird in C. J. Temminck and M. Laugier de Chartrouse, Nouveau recueil de planches coloriées d'oiseaux, pour servir de suite et de complément aux planches enluminées de Buffon, vol. 1, Planche 86 (Internet Archive, Nouveaurecueild1Temm, leaf 524: "FALCO MAGNIROSTRIS, LATH."); tied to the card's bird by Wikidata Q426708 names Q106447726 as original combination (P1403), and this is that item's taxon name (P225); revision 2568960624, read on 2026-12-05; Q106447726 at revision 2533975514, read on 2026-12-08
+668	Columbina talpacoti	Columbina talpacoti	card	yes	yes		keys.tsv, the card's scientific name
+669	Tigrisoma lineatum	Tigrisoma lineatum	card	yes	yes		keys.tsv, the card's scientific name
+670	Furnarius rufus	Furnarius rufus	card	yes	yes		keys.tsv, the card's scientific name
+671	Zonotrichia capensis	Zonotrichia capensis	card	yes	yes		keys.tsv, the card's scientific name
+671	Zonotrichia capensis	Zonotrichia capenensis	wikidata-alias	no	yes		Wikidata Q587505: English alias, revision 2569084893, read on 2026-12-05
+672	Campylorhynchus rufinucha	Campylorhynchus rufinucha	card	yes	to be confirmed		keys.tsv, the card's scientific name | waits for a person's yes: scripts/species/overrides.json says "eBird split Rufous-naped Wren into Veracruz Wren (Campylorhynchus rufinucha), Sclater's Wren and Rufous-backed Wren", and that the card "names the pre-split species; nothing on it picks one"; GBIF's list of names of 9 Dec 2026 holds more names of the genus that are no card's (which of them are the two other wrens, no file of this repository says)
+673	Buteogallus meridionalis	Buteogallus meridionalis	card	yes	yes		keys.tsv, the card's scientific name
+673	Buteogallus meridionalis	Heterospizias meridionalis	wikidata-alias	no	yes		Wikidata Q600791: English alias, revision 2569183683, read on 2026-12-05
+674	Eudocimus ruber	Eudocimus ruber	card	yes	yes		keys.tsv, the card's scientific name
+674	Eudocimus ruber	Ibis rubra	old-book	no	yes		printed for the bird in Audubon, The Birds of America, octavo edition (1840-44) (Internet Archive, birdsofamericafr06audu, leaf 95: "SCARLET IBIS. +Ipis rupRA, Linn. PLATE CCCLIX."); tied to the card's bird: Ibis rubra is Eudocimus ruber in the British Museum's Catalogue of the Birds (vol. 26, 1898) (Internet Archive, catalogueofbirds26brit, leaf 63: "Ibis rubra, rieill. N. Diet. d'Hist. Nat. xvi. p. 22 (1817) ; Jard. ed. Wilsons Amer. Orn. iii. p. 63, pi. 66. fig. 2 (1832) ; Audub. Orn. Bioyr. V. p. 62 (1839); D'Orbiyn. in Bamon de la Sayra, Hist. …" and "2. Eudocimus ruber.")
+675	Ara macao	Ara macao	card	yes	yes		keys.tsv, the card's scientific name
+676	Lipaugus vociferans	Lipaugus vociferans	card	yes	yes		keys.tsv, the card's scientific name
+677	Molothrus bonariensis	Molothrus bonariensis	card	yes	yes		keys.tsv, the card's scientific name
+678	Crotophaga ani	Crotophaga ani	card	yes	yes		keys.tsv, the card's scientific name
+679	Diomedea exulans	Diomedea exulans	card	yes	yes		keys.tsv, the card's scientific name
+680	Vanellus chilensis	Vanellus chilensis	card	yes	yes		keys.tsv, the card's scientific name
+680	Vanellus chilensis	Vanellus chiliensis	wikidata-alias	no	yes		Wikidata Q855348: English alias, revision 2569370918, read on 2026-12-05
+681	Stelgidopteryx ruficollis	Stelgidopteryx ruficollis	card	yes	yes		keys.tsv, the card's scientific name
+682	Chauna torquata	Chauna torquata	card	yes	yes		keys.tsv, the card's scientific name
+683	Pulsatrix perspicillata	Pulsatrix perspicillata	card	yes	yes		keys.tsv, the card's scientific name
+684	Nothura maculosa	Nothura maculosa	card	yes	yes		keys.tsv, the card's scientific name
+685	Bucco tamatia	Bucco tamatia	card	yes	yes		keys.tsv, the card's scientific name
+686	Piaya cayana	Piaya cayana	card	yes	yes		keys.tsv, the card's scientific name
+687	Alectrurus risora	Alectrurus risora	card	yes	yes		keys.tsv, the card's scientific name
+688	Aratinga solstitialis	Aratinga solstitialis	card	yes	yes		keys.tsv, the card's scientific name
+689	Eurypyga helias	Eurypyga helias	card	yes	yes		keys.tsv, the card's scientific name
+690	Heliornis fulica	Heliornis fulica	card	yes	yes		keys.tsv, the card's scientific name
+691	Rollandia microptera	Rollandia microptera	card	yes	yes		keys.tsv, the card's scientific name
+691	Rollandia microptera	Rollandia micropterum	wikidata-alias	no	yes		Wikidata Q933705: English alias, revision 2574032011, read on 2026-12-05
+692	Ramphastos toco	Ramphastos toco	card	yes	yes		keys.tsv, the card's scientific name
+693	Tyrannus melancholicus	Tyrannus melancholicus	card	yes	yes		keys.tsv, the card's scientific name
+694	Setophaga pitiayumi	Setophaga pitiayumi	card	yes	yes		keys.tsv, the card's scientific name
+695	Onychorhynchus coronatus	Onychorhynchus coronatus	card	yes	yes		keys.tsv, the card's scientific name
+696	Eumomota superciliosa	Eumomota superciliosa	card	yes	yes		keys.tsv, the card's scientific name
+697	Cyanoloxia brissonii	Cyanoloxia brissonii	card	yes	yes		keys.tsv, the card's scientific name
+697	Cyanoloxia brissonii	Cyanocompsa brissonii	gbif-list	follow-up	confirmed on 2026-12-09		the name GBIF's list files the bird under; confirmed by a person on 9 Dec 2026
+698	Geospiza septentrionalis	Geospiza septentrionalis	card	yes	yes		keys.tsv, the card's scientific name
+699	Sporophila corvina	Sporophila corvina	card	yes	yes		keys.tsv, the card's scientific name
+699	Sporophila corvina	Sporophila aurita	wikidata-alias	no	yes		Wikidata Q3121257: English alias, revision 2572601992, read on 2026-12-05
+700	Auriparus flaviceps	Auriparus flaviceps	card	yes	yes		keys.tsv, the card's scientific name
+701	Pyrocephalus rubinus	Pyrocephalus rubinus	card	yes	yes		keys.tsv, the card's scientific name
+702	Jacana jacana	Jacana jacana	card	yes	yes		keys.tsv, the card's scientific name
+703	Eudyptes chrysocome	Eudyptes chrysocome	card	yes	yes		keys.tsv, the card's scientific name
+703	Eudyptes chrysocome	Aptenodytes chrysocome	wikidata-synonym	no	yes		Wikidata Q688641 names Q23793896 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2569464898, read on 2026-12-05; Q23793896 at revision 2533969736, read on 2026-12-08
+704	Leptasthenura xenothorax	Leptasthenura xenothorax	card	yes	yes		keys.tsv, the card's scientific name
+705	Cyanocorax formosus	Cyanocorax formosus	card	yes	yes		keys.tsv, the card's scientific name
+705	Cyanocorax formosus	Calocitta formosa	wikidata-synonym	no	yes		Wikidata Q28823117 names Q958459 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2576669081, read on 2026-12-05; Q958459 at revision 2534003518, read on 2026-12-08
+706	Leptotila verreauxi	Leptotila verreauxi	card	yes	yes		keys.tsv, the card's scientific name
+707	Setophaga petechia	Setophaga petechia	card	yes	to be confirmed		keys.tsv, the card's scientific name | waits for a person's yes: scripts/species/overrides.json says of this name "Setophaga petechia is now the resident Mangrove Yellow Warbler", and that the card's bird is the "Northern Yellow Warbler (Setophaga aestiva)"; GBIF's list of names of 9 Dec 2026 holds Setophaga aestiva beside this name
+707	Setophaga petechia	Dendroica petechia	wikidata-synonym	no	yes		Wikidata Q21962227 names Q754042 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2576890798, read on 2026-12-05; Q754042 at revision 2569372530, read on 2026-12-05
+707	Setophaga petechia	Setophaga aestiva	ebird	no	to be confirmed		scripts/species/ebird-match.json: `ebirdSci` of the card (eBird's taxonomy v2025-4, a hand decision of that file) | in GBIF's list of names of 9 Dec 2026
+708	Daptrius chimachima	Daptrius chimachima	card	yes	yes		keys.tsv, the card's scientific name
+708	Daptrius chimachima	Milvago chimachima	wikidata-taxon-name	follow-up	yes		Wikidata Q28484: taxon name (P225), revision 2569113095, read on 2026-12-05 | Wikidata Q28484: English alias, revision 2569113095, read on 2026-12-05 | in GBIF's list of names of 9 Dec 2026
+708	Daptrius chimachima	Milvago chimnachima	wikidata-alias	no	yes		Wikidata Q28484: English alias, revision 2569113095, read on 2026-12-05
+2000	Calliphlox amethystina	Calliphlox amethystina	card	yes	yes		keys.tsv, the card's scientific name
+2001	Mellisuga helenae	Mellisuga helenae	card	yes	yes		keys.tsv, the card's scientific name
+2002	Heliomaster furcifer	Heliomaster furcifer	card	yes	yes		keys.tsv, the card's scientific name
+2003	Panterpe insignis	Panterpe insignis	card	yes	yes		keys.tsv, the card's scientific name
+2004	Rhodopis vesper	Rhodopis vesper	card	yes	yes		keys.tsv, the card's scientific name
+2004	Rhodopis vesper	Rhodopsis vesper	wikidata-alias	no	yes		Wikidata Q593018: English alias, revision 2569223052, read on 2026-12-05
+2005	Myrmia micrura	Myrmia micrura	card	yes	yes		keys.tsv, the card's scientific name
+2006	Heliomaster squamosus	Heliomaster squamosus	card	yes	yes		keys.tsv, the card's scientific name
+2007	Chaetocercus mulsant	Chaetocercus mulsant	card	yes	yes		keys.tsv, the card's scientific name
+2008	Aglaiocercus kingii	Aglaiocercus kingii	card	yes	yes		keys.tsv, the card's scientific name
+2008	Aglaiocercus kingii	Heliangelus zusii	wikidata-synonym	no	yes		Wikidata Q432073 names Q1260910 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2569073104, read on 2026-12-05; Q1260910 at revision 2551167968, read on 2026-12-08
+2009	Loddigesia mirabilis	Loddigesia mirabilis	card	yes	yes		keys.tsv, the card's scientific name
+2010	Sappho sparganurus	Sappho sparganurus	card	yes	yes		keys.tsv, the card's scientific name
+2011	Lophornis delattrei	Lophornis delattrei	card	yes	yes		keys.tsv, the card's scientific name
+2012	Aglaeactis cupripennis	Aglaeactis cupripennis	card	yes	yes		keys.tsv, the card's scientific name
+2013	Adelomyia melanogenys	Adelomyia melanogenys	card	yes	yes		keys.tsv, the card's scientific name
+2014	Ensifera ensifera	Ensifera ensifera	card	yes	yes		keys.tsv, the card's scientific name
+2015	Ocreatus underwoodii	Ocreatus underwoodii	card	yes	yes		keys.tsv, the card's scientific name
+2016	Amazilia rutila	Amazilia rutila	card	yes	yes		keys.tsv, the card's scientific name
+2017	Thalurania colombica	Thalurania colombica	card	yes	yes		keys.tsv, the card's scientific name
+2018	Hylocharis chrysura	Hylocharis chrysura	card	yes	yes		keys.tsv, the card's scientific name
+2018	Hylocharis chrysura	Amazilia chrysura	wikidata-synonym	no	yes		Wikidata Q1273179 names Q110257401 as taxon synonym (P1420), and this is that item's taxon name (P225); revision 2533953612, read on 2026-12-05; Q110257401 at revision 2533954722, read on 2026-12-08
+2019	Stephanoxis loddigesii	Stephanoxis loddigesii	card	yes	yes		keys.tsv, the card's scientific name
+2020	Amazilia tzacatl	Amazilia tzacatl	card	yes	yes		keys.tsv, the card's scientific name
+2021	Microchera albocoronata	Microchera albocoronata	card	yes	yes		keys.tsv, the card's scientific name
+2022	Eupetomena macroura	Eupetomena macroura	card	yes	yes		keys.tsv, the card's scientific name
+2023	Campylopterus hemileucurus	Campylopterus hemileucurus	card	yes	yes		keys.tsv, the card's scientific name
+2024	Heliothryx auritus	Heliothryx auritus	card	yes	yes		keys.tsv, the card's scientific name
+2025	Anthracothorax nigricollis	Anthracothorax nigricollis	card	yes	yes		keys.tsv, the card's scientific name
+2026	Heliactin bilophus	Heliactin bilophus	card	yes	yes		keys.tsv, the card's scientific name
+2027	Augastes scutatus	Augastes scutatus	card	yes	yes		keys.tsv, the card's scientific name
+2028	Anthracothorax mango	Anthracothorax mango	card	yes	yes		keys.tsv, the card's scientific name
+2029	Eulampis jugularis	Eulampis jugularis	card	yes	yes		keys.tsv, the card's scientific name
+2030	Chrysolampis mosquitus	Chrysolampis mosquitus	card	yes	yes		keys.tsv, the card's scientific name
+2031	Colibri coruscans	Colibri coruscans	card	yes	yes		keys.tsv, the card's scientific name
+2032	Topaza pella	Topaza pella	card	yes	yes		keys.tsv, the card's scientific name
+2033	Phaethornis longirostris	Phaethornis longirostris	card	yes	yes		keys.tsv, the card's scientific name
+2034	Phaethornis idaliae	Phaethornis idaliae	card	yes	yes		keys.tsv, the card's scientific name
+2035	Glaucis hirsutus	Glaucis hirsutus	card	yes	yes		keys.tsv, the card's scientific name
+2036	Ramphodon naevius	Ramphodon naevius	card	yes	yes		keys.tsv, the card's scientific name
+2037	Phaethornis striigularis	Phaethornis striigularis	card	yes	yes		keys.tsv, the card's scientific name
+2038	Florisuga mellivora	Florisuga mellivora	card	yes	yes		keys.tsv, the card's scientific name
+2039	Eutoxeres aquila	Eutoxeres aquila	card	yes	yes		keys.tsv, the card's scientific name
