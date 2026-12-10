@@ -12,5 +12,6 @@
   { "code": "tr", "name": "Türkçe", "english": "Turkish", "dir": "ltr", "state": "shipped", "edition": "Troy Games" },
   { "code": "uk", "name": "українська", "english": "Ukrainian", "dir": "ltr", "state": "listed", "edition": "Igromag/Tower Rex" },
   { "code": "fi", "name": "suomi", "english": "Finnish", "dir": "ltr", "state": "shipped", "offer": "Tämä sivusto on myös suomeksi, konekäännöksenä." },
-  { "code": "it", "name": "italiano", "english": "Italian", "dir": "ltr", "state": "shipped", "offer": "Questo sito è disponibile anche in italiano, con traduzione automatica." }
+  { "code": "it", "name": "italiano", "english": "Italian", "dir": "ltr", "state": "shipped", "offer": "Questo sito è disponibile anche in italiano, con traduzione automatica." },
+  { "code": "sr", "name": "srpski", "english": "Serbian", "dir": "ltr", "state": "shipped", "offer": "Ovaj sajt je takođe na srpskom, kao mašinski prevod." }
 ]

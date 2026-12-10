@@ -248,6 +248,8 @@ describe('the language a visitor is shown', () => {
             ['pt-BR', 'pt-BR'],
             ['pt-PT', 'pt-BR'],
             ['pt-AO', 'pt-BR'],
+            ['sr-RS', 'sr'],
+            ['sr-Latn-RS', 'sr'],
         ]
 
         it('reads a browser\'s tag with a region or a script as the language of the list it names', () => {

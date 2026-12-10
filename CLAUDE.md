@@ -4312,6 +4312,13 @@ The other languages, in the order of the list:
   in Italian;
   its texts are a machine's but for the birds' names that are Wikidata's,
   and it has a rulings file.
+- Serbian (`sr`):
+  shipped,
+  with no printed edition and no reader recorded,
+  so a browser that asks for it gets the English site with the line that offers the language,
+  in Serbian;
+  its texts are a machine's but for the birds' names that are Wikidata's,
+  and it has a rulings file.
 
 ### The note on a card's texts that are not printed
 

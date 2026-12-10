@@ -15,6 +15,7 @@ import TrJson from '../../assets/data/i18n/tr.json'
 import UkJson from '../../assets/data/i18n/uk.json'
 import FiJson from '../../assets/data/i18n/fi.json'
 import ItJson from '../../assets/data/i18n/it.json'
+import SrJson from '../../assets/data/i18n/sr.json'
 import Today from '../../../test/languages-today.json'
 
 /**
@@ -148,6 +149,7 @@ describe('the committed i18n files', () => {
             ['uk', UkJson],
             ['fi', FiJson],
             ['it', ItJson],
+            ['sr', SrJson],
         ]
 
         it('are the files of every language the list has but English', () => {
