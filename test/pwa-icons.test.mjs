@@ -61,6 +61,14 @@ const TAB_SIZES = [16, 32, 48]
 // What a tab's icon lies on: an active tab and the strip behind the tabs, in a browser's light theme
 // and in its dark one. Approximations, written down from what such themes use; no strip was measured.
 const STRIPS = { 'a light tab': '#ffffff', 'a light tab strip': '#dee1e6', 'a dark tab': '#35363a', 'a dark tab strip': '#202124' }
+// A ground darker than any of those: pure black. In the picture of 16 px the outline is 0.8 of a
+// pixel wide, so the pixel beside the bird is part outline and part ground, and the measure falls
+// as the ground gets darker. On the darkest strip above it is 0.11 over the line of 3 to 1, and on
+// black it is under it. Both numbers are written here and in the guide ("The site's logo"), so
+// that nobody takes the icon for more than it is, and whoever changes the outline's width or the
+// drawing's size in the tab (TAB in the script) meets them: a heavier outline that is over the
+// line on black puts black among the strips above, and these two numbers go.
+const AT_16_PX = { 'a dark tab strip': '3.11', black: '2.96' }
 // The icons of the installed app and the manifest, byte for byte, as they were when the tab's icon
 // lost its square ground: that change was the tab's alone. Whoever changes an icon of the
 // installed app, or the manifest, changes its line here with it, on purpose.
@@ -267,6 +275,27 @@ function edgeOn(picture, shapes, size, ground) {
   return steps.sort((a, b) => a - b)[Math.floor(steps.length / 2)] ?? 1
 }
 
+/**
+ * The pixels of a picture of the tab's icon that are not the drawing's shapes over the outline's
+ * one colour, each as x and y. `shapes` are the shapes alone at the picture's size (RGBA).
+ * As a pixel is seen, a channel is the shapes' own for as much of the pixel as the shapes cover
+ * and the outline's for the rest of what shows, so: its colour times how much of it shows is the
+ * shapes' colour times how much they cover, and the outline's colour times the rest. A pixel
+ * holds its colour as it is: a file whose colours are multiplied by how much shows, which is how
+ * some pictures are kept, does not fit, and a browser would draw its edges too dark. Each of the
+ * four numbers is rounded once, which comes to under 3 of 255 (in the file as it is: 1.1).
+ */
+function notTheShapes(picture, shapes, size) {
+  const outline = hex(TAB.outline.colour), found = []
+  for (let at = 0; at < size * size * 4; at += 4) {
+    const shows = picture.data[at + 3], theirs = shapes[at + 3]
+    const fits = shows >= theirs - 1 && [0, 1, 2].every(c =>
+      Math.abs(picture.data[at + c] * shows - (shapes[at + c] * theirs + outline[c] * (shows - theirs))) <= 3 * 255)
+    if (!fits) found.push([at / 4 % size, Math.floor(at / 4 / size)])
+  }
+  return found
+}
+
 /** What is wrong with the tab's icon: `bytes` of an .ico whose pictures should show the shapes of the drawing `source` on nothing. */
 function tabFaults(bytes, source) {
   if (!bytes) return [`${FAVICON}: there is no such file`]
@@ -295,6 +324,12 @@ function tabFaultsIn(bytes, source) {
       if (edge < 3) {
         faults.push(`${what}: the drawing is not told on ${strip} (${colour}): its outer edge is ${edge.toFixed(2)} to 1 from what is around it there, and 3 to 1 is the least`)
       }
+    }
+    // Nothing is in the picture but the drawing's shapes and the outline's one colour, each as it is.
+    const off = shapes ? notTheShapes(picture, shapes, size) : []
+    if (off.length) {
+      faults.push(`${what}: ${off.length} of its pixels are not the drawing's shapes over the outline's colour ${TAB.outline.colour}, the first at ${off[0].join(',')}. `
+        + 'A pixel of the tab\'s icon holds a colour of the drawing as it is: not mixed with a ground, and not multiplied by how much of the pixel shows')
     }
   }
   return faults
@@ -447,8 +482,26 @@ test('every place of the logo shows the drawing: each icon is opaque, on the man
 })
 
 test('the icons of the installed app and the manifest are the files they were with the square tab\'s icon', () => {
-  for (const [path, hash] of Object.entries(APP_FILES)) assert.equal(sha256(readFileSync(join(root, path))), hash, path)
+  for (const [path, hash] of Object.entries(APP_FILES)) {
+    assert.equal(sha256(readFileSync(join(root, path))), hash, `${path} is not the file it was when the tab's icon lost its ground. `
+      + 'A change of the tab\'s icon leaves it alone; a change that is meant for it changes its line of APP_FILES in this test with it')
+  }
   assert.deepEqual(Object.keys(APP_FILES).sort(), [...ICONS.map(icon => `${FOLDER}/${icon.name}`), 'src/manifest.webmanifest'].sort())
+})
+
+test('at 16 px the tab\'s icon is close to the line: 3.11 to 1 on the dark strip and 2.96 on pure black, and at 32 and 48 px it is over it on black too', () => {
+  const text = read(LOGO), inIt = tabPictures(readFileSync(join(root, FAVICON)))
+  const edge = (size, ground) => edgeOn(inIt.find(picture => picture.width === size), shapesInTab(text, size), size, hex(ground))
+  const written = 'The guide ("The site\'s logo") and AT_16_PX in this test give this number: a changed icon changes both'
+  assert.equal(edge(16, STRIPS['a dark tab strip']).toFixed(2), AT_16_PX['a dark tab strip'], `the picture of 16 px on the dark strip. ${written}`)
+  assert.equal(edge(16, '#000000').toFixed(2), AT_16_PX.black, `the picture of 16 px on pure black. ${written}`)
+  // The line the strips are held to is 3 to 1: on black the picture of 16 px is under it, which is why black is none of them.
+  assert.ok(Number(AT_16_PX.black) < 3 && Number(AT_16_PX['a dark tab strip']) >= 3)
+  // In the two larger pictures the outline is wider than a pixel, and what the bird stands against is the outline whatever the ground is.
+  for (const size of [32, 48]) {
+    assert.ok(edge(size, '#000000') >= 3, `the picture of ${size} px on pure black`)
+    assert.equal(edge(size, '#000000').toFixed(2), edge(size, '#ffffff').toFixed(2), `the picture of ${size} px: the same on black and on white`)
+  }
 })
 
 test('the tab\'s icon shows nothing in its corners, and something of the drawing at every side', () => {
@@ -662,6 +715,22 @@ test('a fault of each kind is found', () => {
   const asItWas = faults(withFile(state, tab, changedTab(state.file(tab), blackShape)))
   says(asItWas, [FAVICON, 'picture of 16 px', 'is not told on a dark tab strip (#202124)'])
   says(asItWas, [FAVICON, 'is not what scripts/images/pwa-icons.mjs makes'])
+  // The colours multiplied by how much of each pixel shows, which is how some pictures are kept: every edge would be drawn too dark.
+  const multiplied = data => {
+    for (let at = 0; at < data.length; at += 4) for (let c = 0; c < 3; c++) data[at + c] = Math.round(data[at + c] * data[at + 3] / 255)
+  }
+  for (const [which, size] of TAB_SIZES.entries()) {
+    const found = faults(withFile(state, tab, changedTab(state.file(tab), multiplied, which)))
+    says(found, [FAVICON, `picture of ${size} px`, 'are not the drawing\'s shapes over the outline\'s colour', 'not multiplied by how much of the pixel shows'])
+    assert.ok(!found.some(fault => fault.includes('corners')), 'its corners are clear all the same')
+  }
+  // An outline in a colour that is not the outline's: the drawing's ground, where the file has the light colour (blue comes first in the file).
+  const light = hex(TAB.outline.colour), tealOutline = data => {
+    for (let at = 0; at < data.length; at += 4) if (data[at] === light[2] && data[at + 1] === light[1] && data[at + 2] === light[0]) data.set([teal[2], teal[1], teal[0]], at)
+  }
+  says(faults(withFile(state, tab, changedTab(state.file(tab), tealOutline))), [FAVICON, 'picture of 16 px', 'are not the drawing\'s shapes over the outline\'s colour'])
+  // The shapes without their outline are the drawing's shapes: that check says nothing of them, and the edge above does.
+  assert.ok(!noOutline.some(fault => fault.includes('over the outline\'s colour')))
   // A drawing that reaches past the safe zone: one dark pixel in a corner of a maskable file, and the same in a plain one, which may have it.
   const corner = data => { data[0] = data[1] = data[2] = 0 }
   says(faults(withFile(state, maskable, changed(state.file(maskable), corner))), [maskable, 'outside the safe zone', 'with a radius of 0.4 of the width'])

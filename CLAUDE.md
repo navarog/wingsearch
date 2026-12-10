@@ -436,6 +436,11 @@ a light tab strip,
 a dark tab and a dark tab strip;
 the outline of the tab's icon has a colour of the drawing's own,
 and with it the drawing fills its tile and stays inside it;
+each pixel of the tab's icon is the drawing's shapes over the outline's one colour,
+with its colour as it is;
+at 16 px the drawing's outer edge is 3.11 to 1 on the dark strip and 2.96 on pure black,
+which is under the line and darker than a strip,
+and at 32 and 48 px it is over the line on black too;
 the icons of the installed app and the manifest are,
 by their SHA-256,
 the files they were when the tab's icon lost its ground;
@@ -475,7 +480,9 @@ one of its three pictures left on that ground,
 a corner of it that shows something,
 the tab's icon without its outline,
 which is told on a light strip and not on a dark one,
-and as a black shape on nothing,
+as a black shape on nothing,
+with its colours multiplied by how much of each pixel shows,
+and with an outline of another colour,
 a dark pixel past the safe zone,
 a ground as dark as the drawing's lines,
 a ground that is not the drawing's,
@@ -1076,7 +1083,7 @@ with its outline drawn by the browser as a line made wider,
 and has to be clear in its four corners;
 it tries that look on the drawing with its eye a quarter of a pixel off,
 without its beak and with its wing in the body's colour,
-and on the tab's icon without its outline and with an outline a quarter wider.
+and on each of the three pictures of the tab's icon without its outline and with an outline a quarter wider.
 `src/app/store/local-packs.spec.ts` covers the select's list,
 the dialog and the visitor whose stored choice is a pack the build does not have;
 `src/ai-pack/ai-pack.spec.ts` what the local build's pack says about itself.
@@ -6696,6 +6703,13 @@ Until then the logo was a black magnifying glass with a hummingbird on no ground
   is then seven pixels wide and not five.
 - **The tab's icon keeps its address and its three sizes**: `favicon.ico`, with pictures of 16, 32 and 48 px, each a bitmap of 32 bits a pixel, as the file before had them.
   The fourth byte of a pixel says how much of it shows.
+  The service worker fetches `favicon.ico` with every version (it is a file of the `app` group), so a visitor whose worker has the site gets the new picture with the new version.
+  **No browser test and no screenshot of the visual comparison loads the tab's icon.**
+  The tests' headless browser asks for no tab's icon by itself,
+  and where a context has a route,
+  as every test's has,
+  Playwright ends a request for a `favicon.ico` before it is sent (tried on 9 Dec 2026: the page's own `fetch` of it failed and the server was not asked).
+  So the spec above is handed the file's bytes.
 - **The tab's icon has no ground.**
   What is beside the drawing's shapes is clear, and the tab strip shows there.
   It stood on a square of the drawing's ground at first, like the icons, and that square was a teal tile on every tab strip, a light one and a dark one.
@@ -6730,16 +6744,21 @@ Until then the logo was a black magnifying glass with a hummingbird on no ground
   The light strips were white, `#dee1e6` and `#f0f0f4`, and the dark ones `#35363a`, `#42414d`, `#202124` and `#1c1b22`: approximations of two browsers' themes.
   **No real tab strip was measured or photographed**, and the icon was not looked at in a browser's own tab.
   The data test holds each picture to 3 to 1 or more on two of the light grounds and two of the dark ones.
+  **At 16 px that is close to the line.**
+  On `#202124` the middle step is 3.11 and half of the steps are under 3, and on pure black, which is darker than every strip that was measured, it is 2.96: under the line.
+  The outline is 0.8 of a pixel wide there, so the pixel beside the bird is part outline and part strip, and the measure falls as the strip gets darker.
+  In the pictures of 32 and 48 px it does not depend on the ground: 4.98 and 4.19 to 1.
+  Two heavier outlines were measured that stay over the line on black, each with a smaller drawing: 24 units at five fourths of its size (3.29 to 1 on black) and 32 units at nineteen sixteenths (3.40).
+  At those sizes both rims of the search field fall between lines of pixels at 16 px.
+  The data test pins the 3.11 and the 2.96 (`AT_16_PX`),
+  and its floor of 3 to 1 is 0.11 under the icon as it is:
+  whoever changes the outline's width or the drawing's size in the tab (`TAB`) meets one or the other.
+  The same test holds each pixel of the three pictures to being the drawing's shapes over the outline's one colour,
+  with its colour as it is:
+  a file whose colours are multiplied by how much of each pixel shows does not pass.
   At 16 px the lower rim of the search field falls across two lines of pixels and is softer than it was on the square,
   where the drawing was three eighths larger and each rim lay on a line of pixels of its own;
   the outline needs the room.
-  The service worker fetches `favicon.ico` with every version (it is a file of the `app` group), so a visitor whose worker has the site gets the new picture with the new version.
-  **No browser test and no screenshot of the visual comparison loads the tab's icon.**
-  The tests' headless browser asks for no tab's icon by itself,
-  and where a context has a route,
-  as every test's has,
-  Playwright ends a request for a `favicon.ico` before it is sent (tried on 9 Dec 2026: the page's own `fetch` of it failed and the server was not asked).
-  So the spec above is handed the file's bytes.
 - **The two colours.**
   The manifest's `background_color` is the drawing's ground, `#67c1b8`, so the icons and the splash have one ground; the script's `--check` and the test fail where the two differ.
   The `theme_color`, and with it the page's `<meta name="theme-color">`, is `#62430f`, the brown of the drawing's lines, which is the brown of the site's own palette (`src/styles.scss`).

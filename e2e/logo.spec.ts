@@ -194,14 +194,20 @@ test('each file of the logo in the build is what this browser draws of the drawi
   const brownWing = shapes.replace('<path fill="#26a69a" d="M272 222', '<path fill="#62430f" d="M272 222')
   for (const other of [moved, noBeak, brownWing]) expect(other).not.toBe(shapes)
   const icon = (name: string) => pictures.find(picture => picture.what.endsWith(name))
-  const large = icon('512-maskable-perch.png'), small = icon('192-maskable-perch.png'), tab = icon('picture of 48 px')
+  const large = icon('512-maskable-perch.png'), small = icon('192-maskable-perch.png')
   expect((await seenIn(large, moved)).largest, 'the eye a quarter of a pixel off').toBeGreaterThan(LIMIT)
   expect((await seenIn(small, noBeak)).largest, 'no beak').toBeGreaterThan(2 * LIMIT)
   expect((await seenIn(small, brownWing)).largest, 'a wing in the body\'s colour').toBeGreaterThan(2 * LIMIT)
-  // And in the tab's icon, on the dark ground: no beak, no outline, and an outline a quarter wider.
+  // And in each picture of the tab's icon, on the dark ground: no beak, no outline, and an outline a quarter wider.
   // The dark ground is the one that tells: on a light one the outline hardly shows, and neither would its loss.
+  // In the picture of 16 px, the one a tab shows, the outline is 0.8 of a pixel wide and a quarter of it a
+  // fifth of a pixel: that is past the limit (55 measured) and not past twice the limit by much.
   const dark = STRIPS[1], { width, colour } = SCRIPT.tabOutline
-  expect((await seenIn(tab, noBeak, dark)).largest, 'no beak, in the tab\'s icon').toBeGreaterThan(2 * LIMIT)
-  expect((await seenIn(tab, shapes, dark, null)).largest, 'no outline, in the tab\'s icon').toBeGreaterThan(2 * LIMIT)
-  expect((await seenIn(tab, shapes, dark, { width: width * 5 / 4, colour })).largest, 'an outline a quarter wider, in the tab\'s icon').toBeGreaterThan(2 * LIMIT)
+  for (const size of SCRIPT.tabSizes) {
+    const tab = icon(`picture of ${size} px`)
+    expect((await seenIn(tab, noBeak, dark)).largest, `no beak, in the tab's icon at ${size} px`).toBeGreaterThan(2 * LIMIT)
+    expect((await seenIn(tab, shapes, dark, null)).largest, `no outline, in the tab's icon at ${size} px`).toBeGreaterThan(2 * LIMIT)
+    expect((await seenIn(tab, shapes, dark, { width: width * 5 / 4, colour })).largest, `an outline a quarter wider, in the tab's icon at ${size} px`)
+      .toBeGreaterThan(size > 16 ? 2 * LIMIT : LIMIT)
+  }
 })

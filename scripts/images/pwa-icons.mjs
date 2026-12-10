@@ -74,6 +74,10 @@ export const ICONS = [
  * A tab shows the icon 16 pixels wide and whole, so there the shapes are 21/16 of their size and
  * reach, with their outline, to 0.49 of the width at either side: at 16 pixels the bird is then
  * seven pixels wide and its outline 0.8 of a pixel.
+ * These two numbers are close to a line. test/pwa-icons.test.mjs holds the drawing's outer edge
+ * to 3 to 1 or more on a light and on a dark strip, and at 16 pixels it is at 3.11 on the dark
+ * strip (#202124) and at 2.96 on pure black, which is darker than the strips the test has. A step
+ * of the scale or of the outline's width meets that line, and the test then says where.
  */
 export const TAB = { sizes: [16, 32, 48], scale: [21, 16], outline: { width: 20, colour: '#f5f6f1' } }
 

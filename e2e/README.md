@@ -263,7 +263,7 @@ which stand for a tab strip,
 before they are compared.
 Each of the three has to be clear in its four corners and over a third of its pixels.
 As a control it holds the same files against the drawing with its eye a quarter of a pixel off, without its beak and with its wing in the body's colour, and each has to be found.
-In the tab's icon, on the dark ground, it does the same without the outline and with an outline a quarter wider.
+In each of the three pictures of the tab's icon, on the dark ground, it does the same without the outline and with an outline a quarter wider.
 It reads the files from the build's folder and asks the server for nothing:
 where a context has a route,
 as every test's has,
