@@ -135,11 +135,17 @@ for (const [width, height] of WITH_FAR_CARDS) {
       await tiles(page).nth(17).scrollIntoViewIfNeeded()
       await expect.poll(async () => (await cards(page)).slice(0, 18).filter(tile => !tile.picture).map(tile => tile.name),
         'cards of the first eighteen that are not painted at the end of them').toEqual([])
-      await page.waitForLoadState('networkidle')
-      const asked = askedFor(guard.requests)
-      expect(asked.length, 'a picture was asked for twice').toBe(new Set(asked).size)
-      const painted = (await cards(page)).filter(tile => tile.picture).map(tile => tile.picture)
-      expect(asked.sort()).toEqual(painted.sort())
+      // The list has gone on by now, and the cards it added are painted as they come near, so the
+      // page and the requests are read until they agree: what was asked for is what is painted.
+      await expect.poll(async () => {
+        const painted = (await cards(page)).filter(tile => tile.picture).map(tile => tile.picture)
+        const asked = askedFor(guard.requests)
+        return {
+          paintedAndNotAskedFor: painted.filter(picture => !asked.includes(picture)),
+          askedForAndNotPainted: asked.filter(picture => !painted.includes(picture)),
+          askedForTwice: asked.filter((picture, at) => asked.indexOf(picture) !== at),
+        }
+      }).toEqual({ paintedAndNotAskedFor: [], askedForAndNotPainted: [], askedForTwice: [] })
     })
 
   test(`a visitor who chose the silhouettes is asked to wait the same way, and is sent no plate, at ${width}x${height}`,
