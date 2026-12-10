@@ -33,7 +33,7 @@ import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { asTitle, staysEnglish } from '../scripts/i18n/build.mjs'
+import { asTitle, staysEnglish, taken } from '../scripts/i18n/build.mjs'
 import { importWorkbook, run as runImport } from '../scripts/i18n/import.mjs'
 import { Memory, fromWorkbook } from '../scripts/i18n/memory.mjs'
 import { FLAGS, GOAL_FIELDS, BIRD_FIELDS, BONUS_FIELDS, places, readSite } from '../scripts/i18n/site.mjs'
@@ -447,14 +447,25 @@ test('a made-up language: the rows are the texts of the file the builder makes, 
 })
 
 test('a mark that is not its line\'s is refused: the maker stops where the file and the memory say two things', () => {
-  // The planted fault of the first kind: the built entry calls a text a machine's and its line is a person's.
-  const memory = memoryOf(LINES)
-  const lying = new Proxy(memory, { get: (target, name) => name === 'get'
-    ? (kind, en, ctx) => kind === 'name' && en === third && !ctx ? { ...target.get(kind, en, ctx), from: 'community' } : target.get(kind, en, ctx)
-    : Reflect.get(target, name) })
-  // The builder reads the changed line throughout, so the file and the row agree; that is no fault.
-  assert.doesNotThrow(() => textsOf(site, lying, { stays: STAYS }))
-  // A row that names another writer than its line is one: writtenBy is the one place that says it.
+  // The fault: a text that the built file marks as a machine's, of which the memory then says that people wrote it.
+  // The builder and the maker read the same lines, so the test makes a line that answers the builder one way and the
+  // maker another: a machine's while the builder runs (the maker listens to the builder just then), people's after.
+  const twoFaced = (memory, wanted) => {
+    const [key, line] = [...memory.lines].find(([, one]) => wanted(one))
+    memory.lines.set(key, Object.defineProperty({ ...line }, 'from', { enumerable: true, get: () => taken.heard ? 'machine' : 'community' }))
+    return line
+  }
+  const ofACard = memoryOf(LINES)
+  const power = twoFaced(ofACard, line => line.from === 'machine' && line.kind === 'power')
+  assert.throws(() => textsOf(site, ofACard, { stays: STAYS }),
+    new RegExp(`${ZZ.code}: Power text of .* is marked as machine and was built from a line that is community`), power.en)
+  const ofTheSite = memoryOf(LINES)
+  const word = twoFaced(ofTheSite, line => line.from === 'machine' && line.kind === 'ui')
+  assert.throws(() => textsOf(site, ofTheSite, { stays: STAYS }), /the interface's .* is marked otherwise than its line/, word.en)
+  // As the memory is, the maker goes through, and it leaves the builder's ear as it found it.
+  assert.doesNotThrow(() => textsOf(site, memoryOf(LINES), { stays: STAYS }))
+  assert.equal(taken.heard, undefined)
+  // What a row says of a line is said in one place, and it says each kind of line by its own words.
   assert.equal(writtenBy({ from: 'machine' }), WRITTEN.machine)
   assert.equal(writtenBy({ from: 'community', by: 'x' }), WRITTEN.people)
   assert.equal(writtenBy({ from: 'official', source: `i18n/${ZZ.code}.xlsx, sheet Birds` }), WRITTEN.typed)
