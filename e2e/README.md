@@ -814,7 +814,7 @@ and where the page holds a room for the credit the credit must fit it.
 
 [rules-page.spec.ts](rules-page.spec.ts) is about the rules question page as a whole, which is behind one flag (`RULES_PAGE` in `src/app/store/rules-page.ts`).
 It reads the flag and holds the build to the state it says, as [fan-art-filter.spec.ts](fan-art-filter.spec.ts) does for its filter; the tests of the other state are skipped.
-The flag is off, so the tests that run are those of the site without the page.
+While the flag is off, the tests that run are those of the site without the page.
 One holds the row between the search panel and the cards:
 the puzzle's link alone in it,
 with its words,

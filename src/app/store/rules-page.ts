@@ -19,9 +19,10 @@
  * list's own address in place of that entry, the count is never told of the page, the sitemap does
  * not list it and `rulings.html` is the list's page.
  *
- * Set it to `true` and the page is back as it was. Nothing else has to change: the specs of the
- * page set the state they are about themselves, and the page tool and the browser tests read this
- * line.
+ * Set it to `true` and the page is back as it was. Nothing else of the site or of its tests has to
+ * change: the specs of the page set the state they are about themselves, and the page tool and the
+ * browser tests read this line. (The guide's section on this page begins with the sentence that the
+ * site has none, which is then put right by hand.)
  *
  * Nothing of the page is taken away for it: its code and the search behind it
  * (store/ruling-finder.ts), the route's name, the rows of the translators' sheets and the word a

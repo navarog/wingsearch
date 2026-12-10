@@ -989,7 +989,9 @@ test.describe('on a first visit, with the cookie question unanswered', () => {
 
       const times = [['with the question unanswered', asked], ['once it is answered', answered], ['on a later visit', later]] as const
       for (const [when, at] of times) {
-        if (phone) expect(at.puzzle - at.rules, `the puzzle's link under the rules link, ${when}`).toBe(RULES_PAGE ? 48 : 0)
+        // Alone in its row the puzzle's link is the row's first link: there is no second link to stand under or beside.
+        if (!RULES_PAGE) break
+        if (phone) expect(at.puzzle - at.rules, `the puzzle's link under the rules link, ${when}`).toBe(48)
         else expect(at.puzzle, `the two links in one row, ${when}`).toBe(at.rules)
       }
       expect(answered.card - answered.without, 'what the links cost the cards once the question is answered').toBe(rows)

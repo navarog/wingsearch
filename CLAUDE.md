@@ -2515,7 +2515,8 @@ Those numbers move whenever `rulings.tsv` or a general predicate changes, exactl
 
 **The site has no rules question page today: `RULES_PAGE` in [src/app/store/rules-page.ts](src/app/store/rules-page.ts) is `false`.**
 The rules search is taken off the front page until it is better.
-**Set that line to `true` and the page is back as this section describes it; nothing else has to change.**
+**Set that line to `true` and the page is back as this section describes it; nothing else of the site or of its tests has to change.**
+One sentence is then to be put right by hand, because it says what the line says today: the first line of this section.
 The flag stands in front of the page's four doors.
 Three ask it through `rulesPage()`, and the page tool reads the line:
 
@@ -2555,9 +2556,10 @@ A browser test imports the constant and runs the tests of the state the build ha
 `e2e/rules-page.spec.ts` holds the site without the page;
 the page's own tests,
 and the tests of other files that open the page,
-are skipped until the flag is set,
-so they run only on a build made with the flag set,
-which CI does not make.
+are skipped while the flag is off,
+so CI,
+whose one build is the site as the line has it,
+runs them only once the flag is set.
 As after any deploy, a visitor whose service worker has the site gets the page of the version before on the first load, which here still has the link and the page; that was not tried for this change.
 **The rest of this section describes the page as it is with the flag set.**
 
