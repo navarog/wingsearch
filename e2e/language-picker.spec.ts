@@ -1,18 +1,21 @@
 import { Page } from '@playwright/test'
-import { test, expect, tiles, languageButton, languagePanel, languageRow, searchBox } from './fixtures'
+import { test, expect, tiles, openFilters, languageButton, languagePanel, languageRow, searchBox } from './fixtures'
 import { manyLanguages, withLanguages } from './made-up-languages'
 import { QUESTION } from './count-lines'
 
-// The language picker: a button at the end of the search row, before the arrow that opens the
-// filters, and the panel it opens. It is made for sixty languages and more, and the site's own list
-// has twelve, so these tests show the build with a list of 72 (made-up-languages.ts): the site's
-// twelve as they are and sixty more that are only listed.
+// The language picker: a button among the filters, where the language select stood, and the panel
+// it opens. It is made for sixty languages and more, and the site's own list has twelve, so these
+// tests show the build with a list of 72 (made-up-languages.ts): the site's twelve as they are and
+// sixty more that are only listed. language-in-filters.spec.ts has the build as it is: the header
+// that holds nothing of the language, and the flags.
 //
 // A size has a test of its own, so that a size more is a test more and no test gets longer
 // (README, "How long a test may take").
 
 const LIST = manyLanguages()
 const EDGE = 8
+// The panel's width where the window has the room (language-picker.component.ts).
+const WIDE = 640
 
 /** The picker's panel and its parts, where they are in the window. */
 const measured = (page: Page) => page.evaluate(() => {
@@ -55,6 +58,7 @@ async function open(page: Page, address = './') {
   await page.goto(address)
   await expect(tiles(page)).toHaveCount(18)
   expect(made.times(), 'the list of languages was put into the site\'s script').toBe(1)
+  await openFilters(page)
   await languageButton(page).click()
   await expect(languagePanel(page)).toBeVisible()
   // The rows are drawn a moment after the panel is shown: a key that came before them would find none.
@@ -83,74 +87,86 @@ const labelLoses = (page: Page) => page.evaluate(() => {
   return Math.max(0, Math.round((words.getBoundingClientRect().right - edge) * 10) / 10)
 })
 
-test('the button is at the end of the search row, before the arrow, and names the language', async ({ page, isMobile }) => {
+/** The picker's button in the open filters: its box, its name's, and whether the name is cut. */
+const buttonNow = (page: Page) => page.evaluate(() => {
+  const box = (selector: string) => { const b = document.querySelector(selector).getBoundingClientRect(); return { left: b.left, right: b.right, top: b.top, bottom: b.bottom } }
+  const name = document.querySelector('app-language-picker .language-button .name')
+  return {
+    button: box('app-language-picker .language-button'), name: box('app-language-picker .language-button .name'),
+    filters: box('mat-expansion-panel .mat-expansion-panel-body'), head: box('mat-expansion-panel-header'),
+    cut: name.scrollWidth - name.clientWidth,
+    sideways: document.documentElement.scrollWidth - document.documentElement.clientWidth,
+  }
+})
+
+test('the button stands among the filters, names the language, and opens the picker over the open filters', async ({ page, isMobile }) => {
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
+  await expect(page.locator('mat-expansion-panel-header app-language-picker')).toHaveCount(0)
+  await openFilters(page)
   const button = languageButton(page)
   await expect(button).toHaveAccessibleName('Language: English')
   await expect(button).toHaveAttribute('aria-expanded', 'false')
-  // A globe and the language's own name on a wide row; the globe and the code on a narrow one.
-  await expect(button.locator('mat-icon')).toHaveText('language')
-  await expect(button.locator('.name')).toBeVisible({ visible: !isMobile })
-  await expect(button.locator('.code')).toBeVisible({ visible: isMobile })
-  await expect(button.locator(isMobile ? '.code' : '.name')).toHaveText(isMobile ? 'EN' : 'English')
+  // The flag and the language's own name, whole, on a wide window and on a narrow one.
+  await expect(button.locator('img')).toHaveAttribute('src', 'assets/icons/i18n/en.webp')
+  await expect(button.locator('.name')).toBeVisible()
+  await expect(button.locator('.name')).toHaveText('English')
+  await expect(button.locator('mat-icon')).toHaveCount(0)
 
-  const at = await page.evaluate(() => {
-    const box = (selector: string) => { const b = document.querySelector(selector).getBoundingClientRect(); return { left: b.left, right: b.right, top: b.top, bottom: b.bottom } }
-    return { button: box('app-language-picker .language-button'), field: box('mat-panel-title mat-form-field'), arrow: box('.mat-expansion-indicator'),
-      label: box('mat-panel-title mat-form-field label'), row: box('mat-expansion-panel-header') }
-  })
-  expect(at.button.left).toBeGreaterThanOrEqual(at.field.right)
-  expect(at.button.right).toBeLessThanOrEqual(at.arrow.left)
-  // The field's label is whole beside it.
-  expect(at.label.right).toBeLessThanOrEqual(at.button.left)
+  await button.scrollIntoViewIfNeeded()
+  const at = await buttonNow(page)
+  expect(at.button.top).toBeGreaterThanOrEqual(at.head.bottom)
+  expect(at.button.left).toBeGreaterThanOrEqual(at.filters.left)
+  expect(at.button.right).toBeLessThanOrEqual(at.filters.right)
+  expect(at.button.bottom).toBeLessThanOrEqual(at.filters.bottom)
+  expect(at.cut).toBe(0)
+  // The search field's label is whole in the header, which holds no button beside it.
   expect(await labelLoses(page), 'pixels of the label\'s words that are cut off').toBeLessThan(0.5)
-  expect(at.button.top).toBeGreaterThanOrEqual(at.row.top)
-  expect(at.button.bottom).toBeLessThanOrEqual(at.row.bottom)
   // A finger gets 44 by 44 pixels.
   if (isMobile) {
     expect(at.button.bottom - at.button.top).toBeGreaterThanOrEqual(44)
     expect(at.button.right - at.button.left).toBeGreaterThanOrEqual(44)
   }
-  // A press opens the picker and not the filters. A second press closes it; on a phone the sheet's
-  // veil lies over the button, and the sheet has a button of its own for that.
+  // A press opens the picker and leaves the filters as they are. A second press closes it; on a
+  // phone the sheet's veil lies over the button, and the sheet has a button of its own for that.
   await button.click()
   await expect(languagePanel(page)).toBeVisible()
   await expect(button).toHaveAttribute('aria-expanded', 'true')
+  await expect(page.locator('mat-expansion-panel-header')).toHaveAttribute('aria-expanded', 'true')
   await (isMobile ? languagePanel(page).getByRole('button', { name: 'Close' }) : button).click()
   await expect(languagePanel(page)).toHaveCount(0)
-  await expect(page.locator('mat-expansion-panel-header')).toHaveAttribute('aria-expanded', 'false')
+  await expect(page.locator('mat-expansion-panel-header')).toHaveAttribute('aria-expanded', 'true')
 })
 
-// The narrowest phones. Below 344px the button is the globe alone, and the row gives the field the
-// margins it keeps on a wider one: the label of the search field was whole there before the button came.
-for (const width of [320, 325, 330, 343, 344, 360]) {
-  test(`on a phone ${width}px wide the search field's label is whole beside the language's button`, async ({ page, isMobile }) => {
+// The narrowest phones. The header holds the search field and the arrow, so the field's label is
+// whole there; the button stands in the filters, in a row that wraps, with its name whole. (The
+// widths were six while the button stood in the header, around a rule for 343px that left with it.)
+for (const width of [320, 340, 360]) {
+  test(`on a phone ${width}px wide the search field's label is whole, and the language's button is a finger's size with its name whole`, async ({ page, isMobile }) => {
     test.skip(!isMobile, 'a phone\'s width')
     await page.setViewportSize({ width, height: 700 })
     await page.goto('./')
     await expect(tiles(page)).toHaveCount(18)
     await page.evaluate(() => document.fonts.ready)
-    const button = languageButton(page)
-    await expect(button.locator('mat-icon')).toHaveText('language')
-    await expect(button.locator('.code')).toBeVisible({ visible: width >= 344 })
     expect(await labelLoses(page), 'pixels of the label\'s words that are cut off').toBeLessThan(0.5)
-
-    const at = await page.evaluate(() => {
-      const box = (selector: string) => { const b = document.querySelector(selector).getBoundingClientRect(); return { left: b.left, right: b.right, top: b.top, bottom: b.bottom } }
-      return { button: box('app-language-picker .language-button'), field: box('mat-panel-title mat-form-field'), arrow: box('.mat-expansion-indicator'),
-        sideways: document.documentElement.scrollWidth - document.documentElement.clientWidth }
-    })
-    // The field, the button and the arrow one after the other, the button a finger's size, and nothing wider than the window.
-    expect(at.button.left).toBeGreaterThanOrEqual(at.field.right)
-    expect(at.button.right).toBeLessThanOrEqual(at.arrow.left)
+    await openFilters(page)
+    const button = languageButton(page)
+    await button.scrollIntoViewIfNeeded()
+    await expect(button.locator('.name')).toHaveText('English')
+    const at = await buttonNow(page)
+    // The button inside the filters, a finger's size, its name whole, and nothing wider than the window.
+    expect(at.button.left).toBeGreaterThanOrEqual(at.filters.left)
+    expect(at.button.right).toBeLessThanOrEqual(at.filters.right)
     expect(at.button.right - at.button.left).toBeGreaterThanOrEqual(44)
     expect(at.button.bottom - at.button.top).toBeGreaterThanOrEqual(44)
+    expect(at.cut).toBe(0)
+    expect(at.name.right).toBeLessThanOrEqual(at.button.right + 0.5)
     expect(at.sideways).toBe(0)
-    // A press on it opens the picker and not the filters.
+    // A press on it opens the picker and leaves the filters open.
     await button.click()
     await expect(languagePanel(page)).toBeVisible()
-    await expect(page.locator('mat-expansion-panel-header')).toHaveAttribute('aria-expanded', 'false')
+    await expect(page.locator('mat-expansion-panel-header')).toHaveAttribute('aria-expanded', 'true')
+    expect((await buttonNow(page)).sideways).toBe(0)
   })
 }
 
@@ -160,17 +176,20 @@ test('72 languages: the panel hangs from the button with two columns that read a
   const now = await measured(page)
   expect(now.names).toHaveLength(72)
   expect(now.kind).toBe('panel')
-  expect(now.panel.width).toBe(560)
+  expect(now.panel.width).toBe(WIDE)
   expect(now.focus, 'the search field has the keyboard').toBe(true)
   expect(columns(now.rows)).toEqual({ count: 2, across: true })
   // More rows than the box shows: they scroll in the panel, and the page does not move for them.
   expect(now.listHeight).toBeGreaterThan(now.boxHeight)
-  expect(now.panel.bottom).toBeLessThanOrEqual(now.window.tall - EDGE)
-  expect(now.panel.top).toBeGreaterThanOrEqual(now.button.bottom)
+  // In the open filters the button stands low in a window 800px tall, so the panel stands over it.
+  expect(now.side).toBe('above')
+  expect(now.panel.top).toBeGreaterThanOrEqual(EDGE)
+  expect(now.panel.bottom).toBeLessThanOrEqual(now.button.top)
   expect(Math.round(now.panel.right)).toBe(Math.round(now.button.right))
   expect(now.overflow).toBe(0)
-  // No flag, and no picture of any kind.
-  await expect(languagePanel(page).locator('img, picture, svg')).toHaveCount(0)
+  // Every row begins with a flag, and the panel holds no other picture.
+  await expect(languagePanel(page).locator('.row > img.flag:first-child')).toHaveCount(73)
+  await expect(languagePanel(page).locator('picture, svg, img:not(.flag)')).toHaveCount(0)
 })
 
 test('72 languages on a phone: a sheet from the bottom over 86% of the height, one column, rows 46px high', async ({ page, isMobile }) => {
@@ -188,10 +207,11 @@ test('72 languages on a phone: a sheet from the bottom over 86% of the height, o
   for (const row of now.rows.slice(0, 10)) expect(row.height).toBeGreaterThanOrEqual(46)
   expect(now.listHeight).toBeGreaterThan(now.boxHeight)
   expect(now.overflow).toBe(0)
-  // The page behind takes no press while the sheet is up: a press beside the sheet closes it.
+  // The page behind takes no press while the sheet is up: a press beside the sheet, where the
+  // header of the filters is, closes the sheet and leaves the filters open.
   await page.touchscreen.tap(now.window.wide / 2, 40)
   await expect(languagePanel(page)).toHaveCount(0)
-  await expect(page.locator('mat-expansion-panel-header')).toHaveAttribute('aria-expanded', 'false')
+  await expect(page.locator('mat-expansion-panel-header')).toHaveAttribute('aria-expanded', 'true')
 })
 
 test('"Your languages" come first: the one in use, the browser\'s that the site has, and English', async ({ page, context, baseURL }) => {
@@ -237,6 +257,7 @@ test('a language that is only partly there says so, and one that has shipped doe
   await page.goto('./')
   await expect(tiles(page)).toHaveCount(18)
   expect(made.times()).toBe(1)
+  await openFilters(page)
   await languageButton(page).click()
   for (const name of ['Deutsch', 'suomi', 'English']) await expect(languageRow(page, name).locator('.partly')).toHaveCount(0)
   await expect(languageRow(page, 'Polski').locator('.partly')).toHaveText('partly translated')
@@ -261,10 +282,10 @@ test('the arrow keys go through the rows, and Escape closes the panel and gives 
   await page.keyboard.press('Escape')
   await expect(languagePanel(page)).toHaveCount(0)
   await expect(languageButton(page)).toBeFocused()
-  // Enter on the button opens the picker and not the filters; Enter on a row picks it.
+  // Enter on the button opens the picker and leaves the filters open; Enter on a row picks it.
   await page.keyboard.press('Enter')
   await expect(languagePanel(page)).toBeVisible()
-  await expect(page.locator('mat-expansion-panel-header')).toHaveAttribute('aria-expanded', 'false')
+  await expect(page.locator('mat-expansion-panel-header')).toHaveAttribute('aria-expanded', 'true')
   await page.keyboard.type('deutsch')
   // The rows follow the typing a moment later, and the test's keys come faster than a hand's: an
   // arrow key that came before the rows had followed went to a row that was then taken away.
@@ -330,10 +351,11 @@ for (const size of SIZES) {
     expect(now.panel.right).toBeLessThanOrEqual(now.window.wide - EDGE)
     expect(now.panel.top).toBeGreaterThanOrEqual(EDGE)
     expect(now.panel.bottom).toBeLessThanOrEqual(now.window.tall - EDGE)
-    expect(now.panel.width).toBe(560)
+    // As wide as it is made to be, or as the window leaves it between its two margins.
+    expect(now.panel.width).toBe(Math.min(WIDE, size.width - 2 * EDGE))
     expect(now.focus).toBe(true)
     expect(now.overflow).toBe(0)
-    // The button itself is whole in the row, and the first rows and the search field take a press at their middle.
+    // The first rows and the search field take a press at their middle, and the button itself is whole in the filters.
     const missed = await page.evaluate(() => {
       const controls = [document.querySelector('app-language-picker .find input'), ...Array.from(document.querySelectorAll('app-language-picker .row')).slice(0, 5)]
       return controls.filter(control => {
@@ -343,20 +365,16 @@ for (const size of SIZES) {
       }).map(control => control.textContent.trim() || control.tagName)
     })
     expect(missed).toEqual([])
-    const row = await page.evaluate(() => {
-      const box = (selector: string) => { const b = document.querySelector(selector).getBoundingClientRect(); return { left: b.left, right: b.right } }
-      return { button: box('app-language-picker .language-button'), arrow: box('.mat-expansion-indicator'), content: box('mat-expansion-panel-header .mat-content') }
-    })
-    expect(row.button.right).toBeLessThanOrEqual(row.arrow.left)
-    expect(row.button.right).toBeLessThanOrEqual(row.content.right + 0.5)
+    const at = await buttonNow(page)
+    expect(at.button.left).toBeGreaterThanOrEqual(at.filters.left)
+    expect(at.button.right).toBeLessThanOrEqual(at.filters.right)
+    expect(at.cut).toBe(0)
   })
 }
 
 test('the panel stands above its button where less than 320px are free under it and more above', async ({ page, isMobile }) => {
   test.skip(isMobile, 'the desktop\'s panel')
-  // The search row is near the top of every page of the site, so the test moves it down itself.
-  await page.setViewportSize({ width: 1280, height: 1000 })
-  await page.addInitScript(() => addEventListener('DOMContentLoaded', () => { document.body.style.paddingTop = '400px' }))
+  // The button stands at the foot of the open filters: in a window 800px tall that is low.
   await open(page)
   const now = await measured(page)
   expect(now.window.tall - now.button.bottom).toBeLessThan(320 + EDGE)
@@ -367,10 +385,23 @@ test('the panel stands above its button where less than 320px are free under it 
   expect(now.focus).toBe(true)
 })
 
+test('the panel hangs under its button where the window has the room there', async ({ page, isMobile }) => {
+  test.skip(isMobile, 'the desktop\'s panel')
+  await page.setViewportSize({ width: 1280, height: 1100 })
+  await open(page)
+  const now = await measured(page)
+  expect(now.window.tall - now.button.bottom).toBeGreaterThanOrEqual(320 + EDGE + 6)
+  expect(now.kind).toBe('panel')
+  expect(now.side).toBe('below')
+  expect(now.panel.top).toBeGreaterThanOrEqual(now.button.bottom)
+  expect(now.panel.bottom).toBeLessThanOrEqual(now.window.tall - EDGE)
+  expect(now.focus).toBe(true)
+})
+
 // ---- A first visit: the button and the panel with the cookie question unanswered ----
 
 for (const size of [{ width: 1280, height: 800 }, { width: 1000, height: 800 }, { width: 390, height: 844 }]) {
-  test(`with the cookie question unanswered at ${size.width}x${size.height}, the button and every part of the open picker take a press at their middle`, async ({ page, context, isMobile }) => {
+  test(`with the cookie question unanswered at ${size.width}x${size.height}, the button, its neighbours in the filters and every part of the open picker take a press at their middle`, async ({ page, context, isMobile }) => {
     test.skip(isMobile !== (size.width < 600), 'a phone\'s size in the phone project, the others in the desktop project')
     await context.clearCookies()
     await page.setViewportSize(size)
@@ -379,25 +410,39 @@ for (const size of [{ width: 1280, height: 800 }, { width: 1000, height: 800 }, 
     await expect(tiles(page)).toHaveCount(18)
     expect(made.times()).toBe(1)
     await expect(page.getByRole('region', { name: QUESTION })).toBeVisible()
+    await openFilters(page)
 
-    // A row counts where its middle is in the part of the list that the panel shows.
-    const missed = (selector: string) => page.evaluate(selector => Array.from(document.querySelectorAll(selector)).filter(control => {
-      const box = control.getBoundingClientRect()
-      const within = control.closest('.scroll')?.getBoundingClientRect() ?? { top: 0, bottom: innerHeight }
-      const y = box.top + box.height / 2
-      if (!box.width || y <= within.top || y >= within.bottom) return false
-      const hit = document.elementFromPoint(box.left + box.width / 2, y)
-      return !(hit === control || control.contains(hit))
-    }).map(control => control.textContent.trim().replace(/\s+/g, ' ') || control.tagName), selector)
+    // What a press at the middle of each such control would hit instead of it. A control outside a
+    // list that scrolls is first brought on screen; a row counts where its middle is in the part of
+    // the list that the panel shows.
+    const missed = (selector: string) => page.evaluate(selector => {
+      const controls = Array.from(document.querySelectorAll(selector))
+      return { tried: controls.length, missed: controls.filter(control => {
+        const list = control.closest('.scroll')
+        if (!list) control.scrollIntoView({ block: 'nearest', behavior: 'instant' })
+        const box = control.getBoundingClientRect()
+        const within = list?.getBoundingClientRect() ?? { top: 0, bottom: innerHeight }
+        const y = box.top + box.height / 2
+        if (!box.width || (list && (y <= within.top || y >= within.bottom))) return false
+        const hit = document.elementFromPoint(box.left + box.width / 2, y)
+        return !(hit === control || control.contains(hit))
+      }).map(control => control.getAttribute('aria-label') || control.textContent.trim().replace(/\s+/g, ' ') || control.tagName) }
+    }, selector)
 
-    expect(await missed('app-language-picker .language-button')).toEqual([])
+    // The button, and what stands beside it in the filters: the beaks before it, the expansions after it.
+    const beside = 'app-language-picker .language-button, .beak-wrapper [role="button"], .expansion-wrapper mat-select'
+    expect(await missed(beside)).toEqual({ tried: 4, missed: [] })
     await languageButton(page).click()
     await expect(languagePanel(page)).toBeVisible()
-    expect(await missed('app-language-picker .find input, app-language-picker .find button, app-language-picker .row')).toEqual([])
-    // With the panel closed again the question and the search field are where a press finds them.
+    await expect(page.locator('app-language-picker .row').first()).toBeVisible()
+    const parts = await missed('app-language-picker .find input, app-language-picker .find button, app-language-picker .row')
+    expect(parts.tried).toBeGreaterThan(70)
+    expect(parts.missed).toEqual([])
+    // With the panel closed again the button, its neighbours, the question and the search field are
+    // where a press finds them.
     await page.keyboard.press('Escape')
     await expect(languagePanel(page)).toHaveCount(0)
-    expect(await missed('app-consent button, mat-panel-title mat-form-field, app-language-picker .language-button')).toEqual([])
+    expect((await missed(`${beside}, app-consent button, mat-panel-title mat-form-field`)).missed).toEqual([])
     await expect(searchBox(page)).toBeEditable()
     await expect(page.getByRole('region', { name: QUESTION })).toBeVisible()
     // Nothing was stored by looking: the question is still unanswered and no language is kept.

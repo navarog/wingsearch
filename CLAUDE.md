@@ -188,7 +188,9 @@ its half second by the stylesheet's clock,
 its line told to a screen reader once,
 and its name and its line saying when they are English.
 `search.component.spec.ts` also renders the real search template,
-to cover the toggle's keyboard handling and the rows of filter buttons,
+to cover the toggle's keyboard handling,
+the counts standing in the header from the width the row holds them at and inside the panel in a narrower window,
+and the rows of filter buttons,
 with the names of their buttons in a stand-in German (the language's where it has them, English that says so where not),
 and `src/app/store/filter-choice.spec.ts` holds what a click in such a row does (see "The rows of filter buttons").
 `src/app/analytics.service.spec.ts` pins the consent rules below against the test browser's real `document.cookie`.
@@ -253,11 +255,21 @@ one that is offered and one that is only listed,
 a choice that counts only once the cookie question has an answer,
 when the first visit's line is there,
 and what the picker lists and finds.
+It also holds what a page view that opens off the list holds back (`heldBack`):
+on each kind of page,
+for a visitor who never chose,
+one who keeps a choice,
+an address that names a language,
+and a browser the site shows English to.
 `src/app/language-picker/language-picker.component.spec.ts` holds the language picker (see "The language picker"):
 where its panel stands for a button anywhere in a window of any size,
 the button's two names,
+the flag of the language in use on the button,
 the rows and their marks,
-that it draws no flag and holds no address,
+the flag that begins every row,
+by the language's code,
+with an empty `alt` and its box before the picture is there,
+that it holds no address,
 the search field,
 the arrow keys and Escape,
 what a pick hands on,
@@ -327,6 +339,16 @@ The specs of a bird's page and of a bonus card's dialog also hold where the note
 and the rules question kept there with it:
 what is written and read,
 and when (see "View in the address").
+`src/app/view-address.service.spec.ts` also holds a page view that opens off the list (see "A first visit's language, and what is kept of a choice"):
+English on a card,
+on the rules question page and on the daily puzzle,
+the browser's language told to the list's form once,
+when the router is at the list's own address and the form listens,
+which coming from the puzzle is after the router has arrived,
+a choice that is kept,
+a language the address names and a pick followed on every page,
+filters alone and a search text,
+and a reload off the list.
 `src/app/browser-history.spec.ts` covers what keeps that view from a script that follows the address:
 the writes that go through the browser's own history functions,
 the mark that says an entry was written by the site,
@@ -472,8 +494,23 @@ written so that `<base href>` puts it under the site's own folder,
 and its `theme-color` is the manifest's `theme_color`;
 the page names the tab's icon once,
 as `favicon.ico`,
-which holds three opaque pictures of 16,
-32 and 48 px;
+which holds three pictures of 16,
+32 and 48 px,
+each without a ground:
+its four corners are clear,
+and the drawing's outer edge is 3 to 1 or more from what is around it as the picture is seen on a light tab,
+a light tab strip,
+a dark tab and a dark tab strip;
+the outline of the tab's icon has a colour of the drawing's own,
+and with it the drawing fills its tile and stays inside it;
+each pixel of the tab's icon is the drawing's shapes over the outline's one colour,
+with its colour as it is;
+at 16 px the drawing's outer edge is 3.11 to 1 on the dark strip and 2.96 on pure black,
+which is under the line and darker than a strip,
+and at 32 and 48 px it is over the line on black too;
+the icons of the installed app and the manifest are,
+by their SHA-256,
+the files they were when the tab's icon lost its ground;
 the manifest's `background_color` is the ground of the drawing;
 every named file is one the build copies,
 no PNG of the folder that the build copies is named by nothing,
@@ -499,10 +536,20 @@ beak,
 wing and tail,
 the search field,
 its rim,
-the word typed into it and the magnifying glass) and nothing but the ground beside the drawing;
+the word typed into it and the magnifying glass) and nothing but the ground beside the drawing,
+or in the tab's icon nothing at all beside the drawing and its outline;
 and no PNG or `.ico` under `src` or beside the script is a file of the logo the site had before (`scripts/images/logo-before.json` has their SHA-256).
-It tries the check on copies with one fault each (a transparent pixel in an icon and in the tab's icon,
-an icon and a tab's icon on no ground,
+It tries the check on copies with one fault each (a transparent pixel in an icon,
+an icon on no ground,
+the tab's icon on its square ground,
+which is the file the site had,
+one of its three pictures left on that ground,
+a corner of it that shows something,
+the tab's icon without its outline,
+which is told on a light strip and not on a dark one,
+as a black shape on nothing,
+with its colours multiplied by how much of each pixel shows,
+and with an outline of another colour,
 a dark pixel past the safe zone,
 a ground as dark as the drawing's lines,
 a ground that is not the drawing's,
@@ -593,6 +640,56 @@ and the repository to having no built file committed,
 the package's build scripts to beginning with the builder,
 and every language file to naming birds exactly where its language has a pages memory,
 which today is no language.
+`test/flags.test.mjs` holds the flag pictures that came in with their source on record to that record,
+`scripts/flags/flags.json` (see "Flag pictures"):
+every flag of the record has its two files,
+each 80 px high,
+as wide as the proportions of the fetched file make that,
+and the file its entry pins;
+a code has the flag of the country the test names for it;
+no flag file is in the folder without an entry,
+but for the files that were there before the record,
+which the test names by their twelve codes and holds to being the files they were,
+so that no flag and no other picture comes in under them;
+an entry names a file page of Wikimedia Commons and the file of that page as it was uploaded,
+each with the time of its request,
+its size and its SHA-256,
+and quotes words of the page that say public domain,
+with every licence box of the page named public domain or CC0,
+and the two lines about rights of the page's structured data;
+what an entry says of its page is held to a mark of what was read there,
+so that a changed word fails until it was held to the fetched page again;
+the one entry whose page says something else than public domain in its structured data is named,
+with the words (Serbia's, whose page says "copyrighted" there beside its statements of public domain);
+and the table of the folder's README is the record's,
+row for row.
+It tries the check of `scripts/flags/flags.mjs` on copies with one fault each (an entry taken out,
+a file missing,
+a file of another size,
+a file that was encoded again,
+a file without an entry,
+a page under a licence,
+a rendition in the file's place,
+a host that only looks like the file host and others) and fails on a fault that is not found.
+A record that is not in order ends the script with what is wrong there, by name, also when it is handed the fetched files, which it then leaves alone.
+So do a record that is no record and a folder of fetched files that is not there.
+It starts the script by a path that has a link in it, where the script once did nothing and ended without a word, and holds it to checking there as well.
+It holds the script's readers to made-up pages and drawings:
+a picture's size from its own header,
+a page's words,
+the names of its licence boxes,
+its notices and the lines of its structured data,
+a page that writes its structured data in a way the reader does not know,
+which is named and not read as a page without the lines,
+and what an SVG holds that could run or fetch while it is drawn.
+With `FLAGS_FETCHED=<folder>` it runs the script on a folder that holds the fetched pages and files,
+which are not in the repository:
+every quoted word is looked up on its page,
+every box a page sets as a notice has to be quoted,
+and the two lines of the structured data have to be the page's.
+A test of its own is about the pictures, which are made again there; on a machine whose ImageMagick is not the one the record names it is skipped and says so.
+It runs the making with a folder of temporary files of its own and holds it to leaving nothing there, also no link of ImageMagick's.
+Which flags a build ships is not that test's: `test/languages.test.mjs` holds the folder to the list of languages and to the build.
 `test/i18n-markers.test.mjs` holds the language files to the symbols the site has pictures of (see "Internationalization").
 `test/languages.test.mjs` holds the list of languages (see "Internationalization"):
 the files to the list in both directions,
@@ -601,7 +698,9 @@ the two old codes to staying readable,
 every language to saying whether it has shipped,
 a language that would be offered to having its sentence,
 today's state by name (English alone has shipped),
-and that no file of the site names a flag and no build ships one.
+and that every language has its flag,
+which the picker names by the language's code and every build ships,
+and that no build copies a flag of the folder whose language is not in the list.
 `test/translation-form.test.mjs` holds the form for a better translation to the address the site opens it with (see "The form for a better translation"):
 the form's fields,
 their kinds,
@@ -1152,8 +1251,14 @@ is a file of the logo the site had before or the drawing itself.
 `e2e/logo.spec.ts` holds each file of the logo in the build to what the tests' browser draws of the drawing:
 the browser decodes each icon and each picture of the tab's icon and draws the drawing itself,
 and no channel of any pixel may be more than 24 of 255 away;
+a picture of the tab's icon,
+which has no ground,
+is compared as it is seen on a light ground and on a dark one,
+with its outline drawn by the browser as a line made wider,
+and has to be clear in its four corners;
 it tries that look on the drawing with its eye a quarter of a pixel off,
-without its beak and with its wing in the body's colour.
+without its beak and with its wing in the body's colour,
+and on each of the three pictures of the tab's icon without its outline and with an outline a quarter wider.
 `src/app/store/local-packs.spec.ts` covers the select's list,
 the dialog and the visitor whose stored choice is a pack the build does not have;
 `src/ai-pack/ai-pack.spec.ts` what the local build's pack says about itself.
@@ -1522,7 +1627,7 @@ the page a card's address is served with,
 in a browser that runs no script;
 and a bonus card's dialog,
 which has neither.
-`e2e/card-page-scrollbar.spec.ts` is the one spec that runs in a browser with its scrollbars drawn, and holds a page to one scrollbar and the list behind it to its width.
+`e2e/card-page-scrollbar.spec.ts` runs in a browser with its scrollbars drawn, and holds a page to one scrollbar and the list behind it to its width.
 `e2e/every-card.spec.ts` opens the page of every bird and every hummingbird card in English,
 of the cards with the longest strings in each other language and of the cards with the widest values at more widths between 320px and 1920px,
 and fails on anything that reaches sideways past its box,
@@ -1776,17 +1881,64 @@ the mark on what is English inside another language and none on the English site
 a link with `lang=jp` and a cookie `language=dk` showing Japanese and Danish from the files under their codes of today,
 and a Turkish name in Turkish capitals beside an English one in English capitals.
 `e2e/language-picker.spec.ts` holds the language picker with a list of 72 languages (see "The language picker"):
-the button at the end of the search row and its name,
-the search field's label whole beside the button on phones from 320px wide,
-the panel hung from the button with two columns and the sheet on a phone,
+the button among the filters,
+with its flag and its name,
+the button a finger's size with its name whole on phones from 320px wide,
+and the search field's label whole in the header there,
+the panel hung from the button with two columns,
+a flag at the start of every row,
+and the sheet on a phone,
 "Your languages",
 the search field,
 the tag of a language that is only partly there,
 the keyboard,
 that no element of the list holds an address with a language in it,
 the way to the dialog about helping with a language,
-the panel inside the window at eighteen sizes of the window and above its button where the room is there,
-and with the cookie question unanswered every part of the open picker taking a press at its middle at three sizes.
+the panel inside the window at eighteen sizes of the window,
+above its button where the room is there and under it where it is there,
+and with the cookie question unanswered the button,
+the beaks and the Expansions field beside it and every part of the open picker taking a press at its middle at three sizes.
+`e2e/language-in-filters.spec.ts` holds the build as it is to the picker's place (see "The language picker"):
+the header of the filter panel holding the search field,
+that field's own button and the arrow and nothing of the language,
+twenty presses in a row at the arrow and at three more places of the header outside the search field each opening or closing the filters,
+with a mouse and with a finger,
+the picker after the beaks and before the Expansions field,
+no page wider than its window with the filters closed,
+open and with the picker open,
+at 1280x800,
+390x844 and 320x640,
+the open panel inside the window at those sizes,
+and under its button and going with it where the page is scrolled,
+every language's flag loaded in the open picker,
+before its name,
+in a row of one line,
+and a pick by its row showing the page in that language and its flag on the button,
+with the filters left open.
+`e2e/search-row-counts.spec.ts` holds the search row to what it has room for (see "The search field sits inside the filter panel's header"):
+at ten widths of window from 599 to 1280px,
+the width the counts come into the row at and the one before it among them,
+a test a width,
+no count cut off,
+none under the arrow's drawing or over the search field,
+each taking a press at its middle,
+the page no wider than its window,
+and a press at the arrow opening and closing the filters;
+the counts in the row from that width and inside the filters below it,
+on a page that is loaded so and on one whose window changes;
+the row with the widest numbers each count can show,
+at that width,
+at 849,
+850 and 1280px;
+a press on each count in the row being that count's own;
+the counts inside the filters taking the same room under the whole list,
+a short one and one without a bird,
+at 640px and at the last width at which they stand there;
+and on a first visit at 620 and 700px,
+with the cookie question unanswered,
+each count in the open filters and the arrow taking their presses.
+`e2e/search-row-scrollbar.spec.ts` holds that width in a browser that draws its scrollbars, where the row is narrower than the window, with the widest numbers.
+`e2e/search-row.ts` is the measure the two share: where the search field, the counts and the arrow's drawing lie, and what is wrong with a count's place.
 `e2e/first-visit.spec.ts` holds a first visit's language with lists of its own (see "A first visit's language, and what is kept of a choice"):
 a browser whose language the site shows by itself,
 with the line and its two ways,
@@ -1806,6 +1958,30 @@ in a window from 850px wide;
 and what Analytics is told,
 which is nothing before an answer and after Decline and no language after Accept.
 `e2e/made-up-languages.ts` is how those two bring a list of languages the build does not have: it answers the request for the site's script with the script as it was built but for that list.
+`e2e/first-visit-off-list.spec.ts` holds a first visit that opens off the list (see "A first visit's language, and what is kept of a choice"),
+with a list of its own in which German has shipped,
+brought the same way,
+and a German browser:
+the daily puzzle,
+a bird's page,
+a bonus card's dialog and the rules question page in English,
+with no language file asked for;
+the list in German with its line when a card or the rules question page is closed and when the puzzle is left for it,
+with the language file asked for then;
+the puzzle after the list in German,
+with the birds that were guessed under their German names;
+a page loaded again off the list,
+which is English again;
+"English" and "Keep German" on the list that is seen after a card;
+a card's address with filters alone and with a search text;
+a choice that is kept and a language the address names on every kind of page;
+a language that is offered;
+the build as it is;
+the line and everything beside it taking their own presses with the question unanswered at three sizes,
+and the picker's button its own in the filters once they are open;
+and what Analytics is told,
+which is nothing before an answer and after Decline,
+and after Accept the language it was always told and no address with a language in it.
 `e2e/search-scripts.spec.ts` types what the cards print in Ukrainian and in Japanese and reads the three figures of the stats bar and the tiles:
 the first word of several Ukrainian names,
 the second word of one of them,
@@ -1818,6 +1994,19 @@ an English word,
 which lists the cards it listed before in their order,
 and a Cyrillic word on the English site,
 which lists nothing.
+`e2e/list-end.spec.ts` holds the list's end (see "One reducer does everything"):
+at 390px wide in windows 568,
+667,
+700 and 844px tall and at 1280x800 and 1280x600,
+each with the footer as it is and with the footer made 120px taller by a style of the test's own,
+for a visitor who has not answered the cookie question,
+one who declined and one who accepted,
+one scroll to the page's end brings 18 more cards and no more in the three seconds after them,
+the page stands where it stood with some of the new cards in the window,
+and a second scroll to the end brings the next 18;
+and for a search that finds one card and one that finds none,
+a scroll takes nothing and tells Analytics nothing,
+with the same scroll over the whole list as the control.
 `e2e/translated-rulings.spec.ts` holds a language's translated rulings (see "The translation memory, and the files built from it"),
 with a language that is made up,
 built by the repository's builder when the test runs and answered in the place of German's files:
@@ -2474,6 +2663,29 @@ Pagination is manual: `SLICE_WINDOW = 18`.
 Results are split into `displayedCards` (rendered) and `displayedCardsHidden` (rest);
 `ngx-infinite-scroll` in [src/app/display/display.component.ts](src/app/display/display.component.ts) dispatches `scroll` to move the next 18 across,
 and `scrollDisabled` flips true when the hidden list empties.
+**The list listens for a scroll only while it has cards it does not show.**
+`applySearch` sets `scrollDisabled` by the same rule as `scroll` does, so a result that fits the first page, an empty one among them, is not armed.
+`search` used to arm whatever it found, and the next scroll over a list with nothing to take was still told to Analytics as `Scroll cards`, which `onScroll` sends for every page the list takes.
+**One arrival at the page's end is one page of cards, in every window.**
+The library takes a page when it hears a scroll within its distance of the list's end,
+once for each height the list has had,
+and it hears a scroll the browser makes by itself like one a visitor makes.
+A browser holds a page still by the first thing in view when something above it changes its height (its scroll anchor), and the list's next cards are such a change for everything under the list.
+In a window no taller than the footer nothing but the footer is in view at the page's end.
+There the browser moved the page down with the footer when the cards came, to its end again, and the list went on by itself until it held every card.
+So nothing under the list is what the browser keeps its place by: `app-display ~ *` in `app.component.scss` is `overflow-anchor: none`.
+The page then stays where it stood when the cards come,
+as it does in a taller window,
+where the list's own box is in view and is the anchor (its tiles are no anchor, for a reload's sake: `display.component.scss`).
+The new cards are where the footer was and the footer is under them.
+In a window lower than the footer the first of the new cards begin above the window's top, by what the footer is taller than the window.
+**What it costs**: while nothing but the footer is in view and the page is not at its end, the page no longer follows a change of height above the footer.
+One such change was found: the cookie question leaving the search form when the footer's "Cookie settings" is pressed before the question is answered.
+The footer then goes up in the window by what the page lacked to its end, where it used to stay in its place.
+That is at most what the footer is taller than the window (100px where the page was 100px short of its end at 390×700).
+With the page at its end, or with part of the list in view, nothing differs, and a phone turned on its side ends where it ended.
+**Whatever the shell's template puts under the list is covered by that rule; a thing put under the list in another way needs the same.**
+`e2e/list-end.spec.ts` holds both points.
 
 Step 1 goes through a lazy wrapper.
 `birdCardsSearch`/`bonusCardsSearch` in [src/app/store/cards-search.ts](src/app/store/cards-search.ts) no longer return a FlexSearch index — they return an object with a `search` method that builds one on first use,
@@ -3502,8 +3714,8 @@ There is no compile-time locale build.
   which is a link (`?lang=jp`) and a cookie (`language=dk`, which lasts 180 days from the visitor's last choice),
   and takes a word that names no language as none.
   `test/languages.test.mjs` holds the files to the list in both directions, every code to being one `Intl` has a language for, and the two old codes to staying readable.
-  Adding a language is a line in the list, the three files, the memory that `npm run i18n` makes of the workbook, and nothing in the app.
-  It needs no flag: the picker draws none (see "The language picker").
+  Adding a language is a line in the list, the three files, the memory that `npm run i18n` makes of the workbook, its flag, and nothing in the app.
+  The flag is `src/assets/icons/i18n/<code>.webp`, which the picker draws (see "The language picker").
 - **A renamed file starts again in the service worker.**
   The worker carries a file from one version of the site to the next under its own address only,
   so the version that renamed `dk.json` and `jp.json` had neither language kept,
@@ -3986,42 +4198,76 @@ No language has one yet, so the folder is not there, and every ruling is shown i
 
 ### The language picker
 
-The language is chosen in the search row: a button at the row's end, before the arrow that opens the filters, and the panel it opens ([src/app/language-picker/](src/app/language-picker/)).
-It took the place of the select in the filter panel, which showed a flag for each language and its name only in the open list.
-A flag stands for a country and a language is not one,
-a list of flags is nothing to find one of sixty languages in,
-and a visitor who does not read English had to open the filters to find the select at all.
+The language is chosen among the filters: a button in the open filter panel, where the language select stood, and the panel it opens ([src/app/language-picker/](src/app/language-picker/)).
+The picker took the place of that select, which showed a flag for each language and its name only in the open list.
+For a time its button stood in the search row, at the row's end before the arrow that opens the filters.
+The search row is the header of the filter panel, and the header is one button that opens and closes the filters (see "The search field sits inside the filter panel's header").
+With the language's button in it, less of the row was left for that.
+On a phone 390px wide a finger's tap opened the filters on 44px of the row's width,
+and does on 98px without the button (a tap every 2px across the row's middle in the tests' browser, which gives a tap that lands a few pixels beside the search field to the field).
+**So the header holds nothing of the language**:
+the search field,
+the counts where they fit,
+and the arrow,
+and a press on it outside the search field and the counts opens or closes the filters,
+every time.
+A visitor who does not read English finds the button in the open filters, as they found the select.
 
-- **The button** is the globe of the icon font (`language`) and the name of the language in use, in the language itself.
-  Below 700px of window it shows the language's code in the name's place (`DE`), and below 344px the globe alone.
-  Its name for a screen reader is one sentence, `Language: Deutsch` (a row with the place `{name}`), so its two spans are not read.
+- **The button** stands in the filters' right-hand column, after the beaks and before the Expansions field, at every width (`search.component.html`).
+  It is drawn as a field of the filters,
+  like the Expansions field under it:
+  the word "Language" (the row the picker's panel is named by),
+  under it the flag of the language in use and the language's own name,
+  whole at every width,
+  and a line under them.
+  It is a button and no `mat-select`.
+  Its box is 50px high, as the select's field was, so the open filters are as tall as they were with the select (measured at 1280x800 and at 390x844).
+  From 461px of window it is at least 144px wide, as wide as the Expansions field under it; in a narrower window that column is a row that wraps, and the button takes the room of its words.
+  A finger has its 44 by 44px on it at every width.
+  Its name for a screen reader is one sentence, `Language: Deutsch` (a row with the place `{name}`), so its label and its name are not read, and its flag has an empty `alt`.
   The name on the button says its own language (`lang`, `dir`) only while the page is not in it yet: its file is on the way, or could not be fetched.
-  Below 600px and on a coarse pointer the button is 44 by 44px.
-  It stands inside the panel's title, so it stops its own clicks, and the title stops the two keys (see "The search field sits inside the filter panel's header").
-- **The row was laid out anew for it.**
-  The search field is 300px where the row has them and gives room where it has not (`flex: 0 1 300px`).
-  The counts stand at the row's end before the button, 12px apart where they were 16px.
-  And they stand in the row from 640px of window (`STATS_IN_THE_ROW` in `search.component.ts`) where it was 600px: beside the field's label and the button they need that much.
-  From 600 to 639px they therefore stand inside the open panel, as on a phone, where they stood in the row before.
-  Up to 343px of window the title and the search field have no margin at their end.
-  The button is the globe alone there, in a finger's 44px, and its own padding keeps the globe clear of the field and of the arrow.
-  The field's label needs 216px and has 220px at 320px; with the margins the field was 204px wide and the label was cut short ("Search birds and bonus carc").
+  A press on it opens the picker and leaves the filters open.
+  While the filters are closed the button is hidden with them and takes no press:
+  `pickLanguage` in `e2e/fixtures.ts` opens the filters for a pick and closes them after it,
+  and a test that only reads the language in use reads the button's text (`languageName`),
+  which is there while the filters are closed too.
+- **The header is the one the site had before the picker.**
+  The search field is 300px wide, 70% of the window at the most, with 16px after it.
+  The counts are 16px apart and stand in the row where the row has room for them, which is from 706px of window (`STATS_IN_THE_ROW`; see "The search field sits inside the filter panel's header").
+  On a build of the commit before the picker and on one with the picker in the filters,
+  the header,
+  the search field,
+  the counts and the arrow had the same boxes at 1280x800,
+  1000x800,
+  600x800,
+  390x844 and 320x640.
+  That was also the row with what it cannot hold:
+  the counts stood in it from 600px of window,
+  where the three counts of the habitats were cut off at the row's end and the last count lay under the arrow.
+  While the button stood in the row the counts stood there from 640px, beside a search field that gave them room.
+  The globe that the button showed in the row is no icon of the icon font any more (see "Fonts are files of the site").
 - **The panel** has a search field on top, which takes the keyboard when the panel opens and finds a language by its own name, by its English name or by the start of its code.
   Under it are "Your languages": the one in use, the browser's languages that the site has, and English, always.
   Then every language by its own name, with its English name beside it, so that a name in a script the device cannot draw can still be read.
   They are sorted by the root collation, which keeps each script together whatever language the page is in; sorted by the page's language, the list would be in another order for every visitor.
   A row's own name says its language and its direction, and the English name beside it says `lang="en"`.
-  No row has a flag, and the panel holds no picture at all.
+  **Every row begins with the language's flag**, in both lists (the point about the flags, below, says which file).
   A language that is only partly there (`state: "listed"`, next section) is tagged "partly translated".
   At the panel's foot is the way to the dialog about helping with a language, which the `help_outline` mark beside the select used to open: the same dialog and the same analytics event.
   The rows are drawn only while the panel is open, so a closed picker adds no `lang` to a page.
-  The panel's search field is in the page while the panel is closed too, and the panel is written inside the search row's header.
-  So that header holds two `input` elements,
-  and a test that means the site's own search field names it by its form field (`mat-expansion-panel-header mat-form-field input`) or by its role and name (`searchBox` in `e2e/fixtures.ts`).
-- **It is a `popover`**, placed by the component in the window's coordinates (`place()`), so nothing of the row it stands in can cut it off.
-  From 600px of window it hangs under the button, its far edge at the button's, 560px wide with two columns that read across and then down.
-  It is no taller than the window has room under the button, and 600px at the most, so it scrolls by itself and not with the page.
+  The panel's search field is in the page while the panel is closed too, among the filters.
+  So the page holds two search fields,
+  and a test that means the site's own names it by its form field (`mat-expansion-panel-header mat-form-field input`) or by its role and name (`searchBox` in `e2e/fixtures.ts`).
+- **It is a `popover`**, placed by the component in the window's coordinates (`place()`), so nothing of the filters it stands in can cut it off.
+  From 600px of window it hangs from the button, its far edge at the button's, 640px wide with two columns that read across and then down.
+  The width is what a row of a column needs for its flag, both names and the tag "partly translated" in one line; it was 560px while a row had no flag.
+  In a window narrower than 656px it is as wide as its two margins leave the window.
+  It is no taller than the window has room on its side of the button, and 600px at the most, so it scrolls by itself and not with the page.
   Where less than 320px are free under the button and more above, it stands above.
+  The button stands at the foot of the open filters,
+  so that is where the panel stands in a window 800px tall with the page at its top;
+  with the page scrolled until the button is near the window's top it hangs under the button,
+  and it goes with the button when the page is scrolled under it.
   It is never nearer than 8px to an edge of the window.
   In a narrower window,
   and in one too low for a panel on either side of the button,
@@ -4046,10 +4292,29 @@ and a visitor who does not read English had to open the filters to find the sele
   A spec hands the picker a list the site does not have and is a browser of another language.
   A browser test cannot provide a token, and the build has no door for a list: a door would be a way for an address or a stored value to change the site's languages.
   So `e2e/made-up-languages.ts` answers the request for the site's script with the script as the build made it but for the one list in it, and a test fails where the list is not found exactly once.
-- **No flag is shipped.**
-  The pictures the select showed (`src/assets/icons/i18n/`) are still in the repository, one for each of the twelve languages the select listed.
-  `angular.json` leaves the folder out of both of its copies of `src/assets`, and `test/languages.test.mjs` fails on a file of the site that names one and on a copy that would ship them.
-  A language that joins the list needs no flag.
+- **Every language has a flag, and the build ships it.**
+  The flag is `src/assets/icons/i18n/<code>.webp`, one for each language of the list.
+  They are the pictures the language select showed: none was chosen or drawn anew.
+  (The `.jpg` beside each is its master and is not shipped; see "The app serves WebP only".)
+  **No build ships a flag of the folder whose language is not in the list yet** (see "Flag pictures"):
+  `angular.json` leaves each such flag out of both of its copies of `src/assets`,
+  by a line of its own (`"icons/i18n/<code>.*"`),
+  so no visitor's worker fetches it.
+  The picker draws the flag of the language in use on its button and each language's flag at the start of its row, before the language's own name.
+  A flag is drawn 16px high, as the select's options drew it, whole in a box of 32 by 16px: the files are 80 or 81px high and 107 to 160px wide, so the flags are not of one shape.
+  The `<img>` has its `width` and `height`, so the box is there before the picture and no row moves when it arrives.
+  Its `alt` is empty: a flag stands for a country and not for a language, so it never stands alone, and the name beside it is what says the language.
+  The flags are the panel's only pictures.
+  **Without a connection the flags are there**:
+  `ngsw-config.json` takes every `.webp` under `assets/icons/` into `first-screen-pictures`,
+  so each visitor's worker fetches the twelve flags by itself with every version (6.9 kB together).
+  `test/languages.test.mjs` holds every language of the list to its flag file,
+  the picker's template to naming a flag by its language's code,
+  `angular.json` to shipping the flag of every language of the list in every one of its copies of `src/assets`,
+  and to leaving out of every one of them a flag of the folder that is no language's of the list.
+  **A language that joins the list needs its flag**: the test fails until the file is there, and says its name.
+  Where the flag is in the folder already, the test fails until its two lines are out of `angular.json`, and names the language.
+  A browser test that brings a made-up list answers the flags of its made-up languages with the build's flag of English (`e2e/made-up-languages.ts`).
 - **Analytics hears what it heard**: the language as `site_language`, for a visitor who accepted, as the select told it (`AnalyticsService.setLanguage`).
   The service is started with the language that is kept, or with English where none is, and is told again at a choice.
   So a visitor who is shown a language by itself is handed to the tag as `en` until they pick a language or keep the one they are shown.
@@ -4103,6 +4368,32 @@ the browser's languages and the choice;
   a pick in this page view,
   or an address that named the language when the page opened.
   From 850px the list stays where it is when the line goes; below, the line is in the flow and the list moves up by it, as it does when the question is answered.
+- **A page view that opens off the list is English until the list is seen.**
+  The line and the picker stand in the list's form: the line under the search panel, and the picker among the filters, which a visitor opens for it (see "The language picker").
+  The daily puzzle is drawn in that form's place, and a card's page and the rules question page lie over it, so a page view that opens there has neither in reach.
+  Shown in the browser's language, a visitor who followed a link to a card or opened the puzzle had the site in a language they had not asked for, with no way to English on the page.
+  So where no choice is kept and the address names no language,
+  a page view that opens on a card's address,
+  on the rules question page or on the puzzle holds the browser's language back (`heldBack()` in `language-choice.ts`) and is English.
+  It asks for no language file.
+  **The list is seen when the router is at the list's own address and the list's form is on the page** (`seeList()` in `ViewAddressService`).
+  From then on the page view is as one that opened on the list: in the browser's language, with the line.
+  The form is told through `moved`, as it is told the view of a Back or Forward, and the language file is asked for then.
+  Coming from a card or from the rules question page that is when the router arrives at the list.
+  Coming from the puzzle the form is drawn after the router has arrived, so it is when the form begins to listen.
+  A page that is opened later in the same page view is in the browser's language:
+  a card from the list,
+  and the puzzle,
+  where the birds that were guessed stand under their names in that language from then on.
+  **Nothing is kept for it**: no cookie, no store and no mark in the history.
+  So a page that is loaded again off the list is a page view that opens off the list, and is English again until the list is seen once more.
+  "Keep German" and a pick in the picker are a choice, and once one is made the page view holds nothing back.
+  A choice that is kept and a language the address names are followed on every page, as they always were.
+  A pick that is made before the cookie question is answered is held by the address alone, and the puzzle's address carries nothing: the puzzle loaded again after such a pick is English.
+  A card's address with filters alone is English, and the list behind it is in the browser's language, with the filters, once the card is closed.
+  One with a search text is English on the list too, as a link with a text always was.
+  A card's address that names no card shows the list at that address: English, with the picker among its filters and no line, until the list's own address is opened.
+  A language that is offered was never shown by itself, on the list or off it, and nothing changed for it.
 - **A choice is a pick in the picker, "English", or "Keep German"**, and all three go through `ViewAddressService.choose()`.
   English is a choice like any other: before, no cookie meant English, and now no cookie means "never chose".
   Once the cookie question has an answer the choice is kept in the `language` cookie for 180 days.
@@ -4495,7 +4786,7 @@ A bonus card keeps its dialog.
   which is what makes the browser put the list's scrollbar back while the list is still held.
   The rule is not tied to Material's own class,
   because a page reached from a bonus card's dialog through a ruling's link is open without it (Material pins the list once, for the dialog that was open first).
-  Playwright starts Chromium with `--hide-scrollbars`, so no other test and no screenshot sees a scrollbar; `e2e/card-page-scrollbar.spec.ts` starts it without.
+  Playwright starts Chromium with `--hide-scrollbars`, so no other test of a card's page and no screenshot sees a scrollbar; `e2e/card-page-scrollbar.spec.ts` starts it without.
 - **The page scrolls, not the dialog.**
   `.detail-container.card-page` (the `matDialogContent`) covers the pane and is the one scroller at every width; `app-card-page-bar` is `position: sticky` in it.
   Three things follow.
@@ -6312,10 +6603,8 @@ Under the card, a bird's and a hummingbird's page links to the real species: eBi
 
 ### The search field sits inside the filter panel's header
 
-`mat-expansion-panel-header` in `search.component.html` holds the search field,
-its clear button,
-from 640px up the count chips,
-and at its end the language picker's button (see "The language picker").
+`mat-expansion-panel-header` in `search.component.html` holds the search field, its clear button, and in a window wide enough for them the count chips.
+It holds nothing of the language: the language picker's button stood at its end for a time and stands among the filters (see "The language picker").
 The header is a button:
 it opens or closes the panel on a click and on **every Enter and Space keydown that reaches it**,
 its own or one from anything inside it,
@@ -6334,6 +6623,38 @@ the count chips in `StatsComponent`.
 The chips cannot take the keyboard focus; a click on one leaves the focus on the header, as a click on the header does.
 So an Enter or Space pressed after a click on a chip still opens the panel, as it always did; that goes away only when the chips become controls of their own, which take the focus themselves.
 **A control added to the header has to go inside the title and stop its own clicks**, or it will open the panel.
+And it takes its room from what opens the panel: the language picker's button was such a control, and is among the filters for that reason.
+**The counts stand in the header only where it has room for them**,
+which is from 706px of window (`STATS_IN_THE_ROW` in `src/app/search/stats-in-the-row.ts`, a file that imports nothing, so that the browser tests read the number).
+In a narrower window they stand inside the open panel, above the rows of filter buttons, as they always did on a phone.
+The number is a sum that was measured on a build.
+The header holds its two paddings of 24px,
+the search field's 300px with the 16px after it,
+the six counts,
+and the arrow,
+whose box is 8px wide and whose drawing reaches 1.7px past the box on either side.
+The counts are 299.81px wide with the numbers of the whole list,
+in every language of the site,
+and 314.81px with the widest numbers each of them can show:
+Pangolin draws `20` wider than `61` and `200` wider than `707`,
+so a list that a search has made shorter can need more of the row than the whole list.
+That is 689px of the header's own width, where the whole list's numbers need 674px.
+The form goes by the window's width (`window.innerWidth`),
+and a browser that draws its scrollbar as part of the window leaves the header that much less:
+15px in the tests' browser,
+and the other 17px of the number are for that.
+So with the widest numbers the last count ends 19px before the arrow's box at 706px, 4px in the tests' browser with its scrollbar drawn, and 13px in the 700px panel of a window from 850px.
+**Not covered:** a scrollbar wider than 17px, and a letter size that the visitor's own settings make larger; no scrollbar but the tests' browser's was measured.
+Until this the counts stood in the header from 600px of window,
+as they had before the picker:
+up to 671px a part of each of the three habitat counts was cut off at the header's end,
+up to 643px none of the three took a press at its middle,
+and up to 673px the last count lay under the arrow's drawing.
+**Whatever is added to the header, or made wider in it, changes that sum**, and `e2e/search-row-counts.spec.ts` fails until the number has followed.
+The search field's part of the header is larger than its box.
+The line under the field holds the field's hint,
+which is part of the field and keeps its clicks,
+and a finger's tap that lands within a few pixels of the field is given to the field by the browser (measured in the tests' browser as a phone).
 
 Enter in the field does nothing on a desktop, because the list already follows the typing.
 Where the main pointer is a finger (`(pointer: coarse)`) the field also gives up the focus, which is what puts an on-screen keyboard away so that the list shows.
@@ -6555,7 +6876,8 @@ The three kinds:
   A new row of one-value buttons needs a `choose` call, a `...Filters()` getter for its mark and its way back, and an entry in `clearRow`.
 
 **On a phone the count chips stand above these rows, inside the panel, and must take the same room under every list.**
-They stand there below 640px (`STATS_IN_THE_ROW`; it was 600px until the language's button came into the search row),
+They stand there in every window narrower than the search row needs to hold them,
+which is below 706px (`STATS_IN_THE_ROW`),
 in two lines,
 the three kinds and under them the habitats (`.habitat-container.mobile` in `stats.component.scss`, `flex-basis: 100%`).
 Left to wrap by themselves,
@@ -6567,6 +6889,7 @@ aimed at where a button had been,
 set the eggs slider or a food.
 From 437px the full list's chips used to fit on one line and are two lines now, so they take 33px more of the panel there.
 `e2e/filter-buttons.spec.ts` taps twice at the places the buttons had when the panel opened, and holds the rows in place at widths from 320 to 599px.
+`e2e/search-row-counts.spec.ts` holds them in place at 640px and at the last width at which the chips stand there.
 
 **The rows' rules are in a stylesheet of their own**,
 `src/app/search/filter-rows.scss`,
@@ -7088,8 +7411,9 @@ The one real download saved is the bonus-card expansion indicators, which had no
 
 ### The site's logo
 
-The logo is a round bird sitting on a search field, on a teal ground.
+The logo is a round bird sitting on a search field, drawn on a teal ground.
 It is one drawing, `scripts/images/logo.svg`, 512 units wide.
+The icons of the installed app show it on that ground, and the tab's icon shows it on nothing.
 The logo was drawn as code by an AI model for this site in December 2026; it is original work, not modelled on the game's art or logo or on another brand; the site's owner chose it on 9 Dec 2026.
 It is the one picture of the public site that a model made (see "The AI-made pack is for a local build only").
 Until then the logo was a black magnifying glass with a hummingbird on no ground, a PNG of 512 px, and no file of the repository says who drew it.
@@ -7098,7 +7422,11 @@ Until then the logo was a black magnifying glass with a hummingbird on no ground
   The head of every page names both, because every page of the build is a copy of the shell.
   The picture that a shared link shows (`src/assets/ogimage.jpg`) never was the logo and is as it was: a screenshot of the list under a plain magnifying glass, beside the site's name.
 - **`node scripts/images/pwa-icons.mjs` makes every file of the logo from the drawing, and no file is made another way.**
-  The script reads the drawing's shapes and draws them itself: a ground of the drawing's own colour, and on it the shapes as the file gives them, scaled as a whole about the middle.
+  The script reads the drawing's shapes and draws them itself,
+  as the file gives them,
+  scaled as a whole about the middle:
+  on a ground of the drawing's own colour for an icon of the installed app,
+  and on nothing for the tab's icon.
   No shape is changed, left out or recoloured, and a pixel is the plain average of what the shapes cover of it.
   It needs Node and nothing else.
   It gives the same bytes on every machine:
@@ -7121,20 +7449,22 @@ Until then the logo was a black magnifying glass with a hummingbird on no ground
   which is what the script's pixel is:
   drawn at the file's own size the browser's picture was up to 64 of 255 away at single pixels along the curves,
   and drawn finer 13 at the most (9 Dec 2026).
+  A picture of the tab's icon is clear in places, so the spec lays the file and the browser's drawing each on a light ground and on a dark one and compares what is seen: 8 of 255 at the most.
 - **The drawing does not ship.**
   It lies beside the script and not under `src/assets`: an SVG there is copied into the build, where nothing would ask for it, and is one more line of the list every visitor's service worker downloads.
   The build has the pictures made of it.
   The data test fails on a file under `src` that has the drawing's bytes, whatever its name, and the build test on such a file in a build.
 - **How large the drawing is in a file goes by who shows it** (`ICONS` and `TAB` in the script).
   In a `maskable` icon it has the size it was drawn in, and in an icon for `any` purpose and in the one for iOS it is a quarter larger (next section).
-  In the tab's icon it is three eighths larger and reaches the tile's sides:
+  In the tab's icon it is five sixteenths larger and reaches,
+  with the outline about it,
+  the tile's sides:
   a tab shows that picture whole and 16 pixels wide,
   where the bird,
   from its back to the tip of its beak,
   is then seven pixels wide and not five.
 - **The tab's icon keeps its address and its three sizes**: `favicon.ico`, with pictures of 16, 32 and 48 px, each a bitmap of 32 bits a pixel, as the file before had them.
-  It stands on the drawing's ground like the icons.
-  Without a ground the drawing's brown lines would stand on the tab strip's own colour, and against a dark one they hardly show (1.8 to 1 against `#202124`).
+  The fourth byte of a pixel says how much of it shows.
   The service worker fetches `favicon.ico` with every version (it is a file of the `app` group), so a visitor whose worker has the site gets the new picture with the new version.
   **No browser test and no screenshot of the visual comparison loads the tab's icon.**
   The tests' headless browser asks for no tab's icon by itself,
@@ -7142,6 +7472,55 @@ Until then the logo was a black magnifying glass with a hummingbird on no ground
   as every test's has,
   Playwright ends a request for a `favicon.ico` before it is sent (tried on 9 Dec 2026: the page's own `fetch` of it failed and the server was not asked).
   So the spec above is handed the file's bytes.
+- **The tab's icon has no ground.**
+  What is beside the drawing's shapes is clear, and the tab strip shows there.
+  It stood on a square of the drawing's ground at first, like the icons, and that square was a teal tile on every tab strip, a light one and a dark one.
+  Without a ground the drawing's brown lines stand on the tab strip's own colour, and against a dark one they hardly show (1.8 to 1 against `#202124`, 1.3 to 1 against `#35363a`).
+  **So the shapes have an outline about them**:
+  every shape once more,
+  under the shapes,
+  20 units of the drawing larger all round,
+  in the light colour the drawing has,
+  `#f5f6f1`,
+  which is the search field's and the eye's (`TAB.outline` and `outlined()` in the script).
+  It is as wide as the rim of the search field: 0.8 of a pixel in the picture of 16 px, 1.6 in the one of 32 px and 2.5 in the one of 48 px.
+  On a light strip it hardly shows (1.1 to 1 on white, 1.2 to 1 on `#dee1e6`), and on a dark one it is the light edge that the bird is told by (14.8 to 1 on `#202124`).
+  **No shape is redrawn for it and no colour is new.**
+  A shape made larger all round is what a browser paints when the shape's line is made that much wider on either side with round joins,
+  which is how `e2e/logo.spec.ts` has the browser draw it,
+  and the script stops at an outline's colour that no shape of the drawing has.
+  **Three pictures were drawn and measured,
+  and this one was built**:
+  the shapes on nothing,
+  with an outline and without,
+  the shapes on a round ground of the drawing's teal,
+  and the shapes on a rounded square of it.
+  The measure is the drawing's outer edge in the picture of 16 px as it is seen on a strip:
+  for every pair of neighbouring pixels of which one is the shapes' and the other is not,
+  how far apart the two are,
+  and of those numbers the middle one.
+  On its square the icon was at 2.7 to 1.
+  Without a ground and without an outline it is at 3.6 to 4.5 to 1 on a light strip and at 1.1 to 1.7 to 1 on a dark one, where the bird is not told at all.
+  With the outline it is at 3.4 to 3.5 to 1 on a light strip and at 3.1 to 3.3 to 1 on a dark one.
+  On a round ground, where the drawing has to be smaller to stay inside the circle, it was at 1.9 to 2.4 to 1, and on a rounded square at 2.1 to 2.7 to 1, by the corners' radius and the drawing's size.
+  The light strips were white, `#dee1e6` and `#f0f0f4`, and the dark ones `#35363a`, `#42414d`, `#202124` and `#1c1b22`: approximations of two browsers' themes.
+  **No real tab strip was measured or photographed**, and the icon was not looked at in a browser's own tab.
+  The data test holds each picture to 3 to 1 or more on two of the light grounds and two of the dark ones.
+  **At 16 px that is close to the line.**
+  On `#202124` the middle step is 3.11 and half of the steps are under 3, and on pure black, which is darker than every strip that was measured, it is 2.96: under the line.
+  The outline is 0.8 of a pixel wide there, so the pixel beside the bird is part outline and part strip, and the measure falls as the strip gets darker.
+  In the pictures of 32 and 48 px it does not depend on the ground: 4.98 and 4.19 to 1.
+  Two heavier outlines were measured that stay over the line on black, each with a smaller drawing: 24 units at five fourths of its size (3.29 to 1 on black) and 32 units at nineteen sixteenths (3.40).
+  At those sizes both rims of the search field fall between lines of pixels at 16 px.
+  The data test pins the 3.11 and the 2.96 (`AT_16_PX`),
+  and its floor of 3 to 1 is 0.11 under the icon as it is:
+  whoever changes the outline's width or the drawing's size in the tab (`TAB`) meets one or the other.
+  The same test holds each pixel of the three pictures to being the drawing's shapes over the outline's one colour,
+  with its colour as it is:
+  a file whose colours are multiplied by how much of each pixel shows does not pass.
+  At 16 px the lower rim of the search field falls across two lines of pixels and is softer than it was on the square,
+  where the drawing was three eighths larger and each rim lay on a line of pixels of its own;
+  the outline needs the room.
 - **The two colours.**
   The manifest's `background_color` is the drawing's ground, `#67c1b8`, so the icons and the splash have one ground; the script's `--check` and the test fail where the two differ.
   The `theme_color`, and with it the page's `<meta name="theme-color">`, is `#62430f`, the brown of the drawing's lines, which is the brown of the site's own palette (`src/styles.scss`).
@@ -7726,9 +8105,10 @@ Helpers are in [src/app/store/fan-art.ts](src/app/store/fan-art.ts).
     alone under the switch and the "Bird display" field.
     At those widths it now ends its line like everywhere else, which at 454 to 460px is 307 to 313px further right.
     The widths were read in the test browser at every pixel from 320 to 470px and follow the fonts.
-    They were read while the language select stood in the panel's right-hand column,
-    which it has left for the search row,
-    and were not read again;
+    They were read while the language select stood in the panel's right-hand column.
+    The language picker's button stands there now and is as wide as the name of the language in use,
+    so the widths follow the language as well,
+    and they were not read again;
     `e2e/fan-art-filter.spec.ts` holds the rule,
     Reset at the right end of its line up to 460px,
     and not the widths.
@@ -7976,7 +8356,7 @@ while the toggle is not drawn (see "The Fan Art Pack") the field has its 144px o
 with the name on one line.
 Up to 451px it starts the line that Reset ends.
 From 452 to 460px it fits beside the promo packs and stands there, and Reset is alone on the line under it, at the right end; the open panel is then 3px shorter than with the toggle drawn.
-(Those two widths were read while the language select stood in that column, and were not read again since it left for the search row.)
+(Those two widths were read while the language select stood in that column, and were not read again since the language picker's button stands there.)
 `e2e/plates.spec.ts` holds each pack's name,
 in every language that has one,
 to being whole at 1280,
@@ -9268,6 +9648,7 @@ tooling in [scripts/plates/](scripts/plates/README.md).
 `rulings/` (the official-rulings pipeline),
 `species/` (the species links),
 `images/` (card art),
+`flags/` (the flag pictures of the languages, each with where it is from),
 `plates/` (the historical plates pack),
 `ci/` (what a run of the workflow's browser tests took, from its log) — with Python deps in `scripts/requirements.txt` and an orientation map in [scripts/README.md](scripts/README.md).
 **But for one script,
@@ -9284,6 +9665,9 @@ with `--check` and on copies in a temp folder,
 `pwa-icons.test.mjs` runs `images/pwa-icons.mjs`,
 which needs Node and nothing else,
 in memory,
+`flags.test.mjs` runs the check of `flags/flags.mjs`,
+which needs Node and nothing else,
+on the committed record and on changed copies in a temp folder,
 `slow-browser-tests.test.mjs` runs `ci/slow-browser-tests.mjs` on the log of a run that it makes up in a temp folder,
 `plates.test.mjs` and `plates-large.test.mjs` run `plates/import-plates.py`,
 plain Python with no package to install,
@@ -9487,6 +9871,64 @@ reads the logo's drawing,
 `logo.svg` beside it,
 and writes the installed app's icons into `src/assets/icons/pwa/` and the tab's icon,
 `src/favicon.ico` (see "The site's logo").
+
+### Flag pictures
+
+`src/assets/icons/i18n/` holds a flag for a language, two files a code, `<code>.webp` and `<code>.jpg`.
+The language picker draws the `.webp` of every language of the site's list, and a build ships those flags and no other (see "The language picker").
+Twelve of them are the pictures the language select showed, and no file of the repository says where they are from.
+The others are there for languages that are being added, and each came in with its source on record.
+**Until its language is in the list such a flag is copied by no build**:
+`angular.json` leaves its files out of both of its copies of `src/assets`,
+by a line of its own in each (`"icons/i18n/<code>.*"`),
+so no build holds it and no visitor's service worker fetches it.
+`test/languages.test.mjs` fails on a build that would copy it, and once the language is in the list it fails until the flag's two lines are taken out.
+No build copies a `.jpg`, and nothing of the site reads the `.jpg` of a flag: it is in the folder because the flags from before stand in both forms.
+`scripts/flags/flags.json` is the record:
+for each flag the country,
+the title and the address of the file's page on Wikimedia Commons,
+what that page states about the file's rights,
+quoted,
+the address of the file that was fetched,
+the time of each request,
+the size and the SHA-256 of what came,
+and the two pictures made of it.
+The twelve from before are listed there by their codes and nothing else is said of them.
+The test names those twelve and holds each of their files to being the file it was, so the list never grows.
+**A flag comes in only where its page states that the file is in the public domain or under CC0**: every licence box of the page is named so, and the entry quotes the page's words.
+An entry also quotes the two lines about rights of the page's part "Structured data", "copyright status" and "copyright license", which volunteers and programs fill in apart from the page's own text.
+**Serbia's page says "copyrighted" there**, as a second value beside "copyrighted, dedicated to the public domain by copyright holder", while its licence box and its licence line say public domain.
+The flag is in the folder with that on record: the check says it at every run, and the test names it, so that a second such page is looked at before its flag comes in.
+What a page says beside that about laws other than copyright (most say that the use of a flag is restricted in many countries, whatever its copyright) is quoted in the entry as well,
+under `also`,
+and keeps no flag out.
+A flag stands for a country and a language is not one,
+so which flag a language has is a choice:
+the flag of the country the language is named after,
+and Brazil's and Portugal's for the two kinds of Portuguese.
+The pictures are 80 px high and as wide as the fetched file's own proportions make that, with no border, no rounded corner, no shadow and nothing drawn on them.
+`node scripts/flags/flags.mjs make <folder>` makes them from the fetched files,
+which are SVGs,
+with ImageMagick,
+in the versions the record names:
+the file drawn large,
+on white,
+and averaged down,
+the `.webp` lossless and the `.jpg` at quality 95.
+No model draws or changes a pixel.
+`node scripts/flags/flags.mjs --check` holds the record to the files and needs Node and nothing else; `npm run test:data` runs it (`test/flags.test.mjs`).
+The script asks no server for anything,
+and the fetched pages and files are not in the repository;
+with a folder that holds them,
+`--check <folder>` looks every quoted word up on its page,
+holds the page's notices and the two lines of its structured data to the entry,
+names a page whose structured data its reader cannot read,
+and makes every picture again.
+The pictures are drawn in a scratch folder that the script makes among the temporary files and takes away again whatever stops it;
+ImageMagick is handed that folder as its own,
+because it leaves a link for every SVG it reads where it keeps its temporary files.
+**A flag file that is put into the folder needs its entry**, or the test fails, and so does another picture under the name of one of the twelve from before.
+[scripts/flags/README.md](scripts/flags/README.md) has the table of the flags, how to read an entry and how to add one.
 
 ### Bird art sent by players
 
