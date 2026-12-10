@@ -1,0 +1,26 @@
+{
+ "bird": "Geospiza septentrionalis",
+ "files": {
+  "sections/wikipedia/Vampire_ground_finch.html": {
+   "url": "https://en.wikipedia.org/wiki/Vampire_ground_finch",
+   "fetched": "2026-12-07T13:00:08Z",
+   "bytes": 136138,
+   "sha256": "220ff5aa663b88b1c2eecc3f729987a18a1ff330b535ca1077999d81fc8d8c7e",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q55118761.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q55118761.json",
+   "fetched": "2026-12-05T05:37:15Z",
+   "bytes": 56653,
+   "sha256": "a102768c5835b7c1bae6a043c54e37cb5c2e2c2a26be4cd835dc42830fd69215",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q55118761.html": {
+   "url": "https://www.wikidata.org/wiki/Q55118761",
+   "fetched": "2026-12-07T13:00:13Z",
+   "bytes": 239137,
+   "sha256": "63ef2def807eb97ecfb99090c49b9d96d3c80b9e3510e6de74bfc257e82906bf",
+   "licence": "CC0 1.0"
+  }
+ }
+}

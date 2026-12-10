@@ -1,0 +1,902 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male in breeding plumage wears a gorget that shimmers in the colour of amethyst.",
+   "key_sha256": "2b0cd7fbf84db2692104c06393172320c7a9adae3e8e05a85ba456a7cde8bd7c",
+   "note": "Matches \"Males in breeding […]\"; 'shimmers' is a plain word for iridescent.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Right under it lies a whitish band.",
+   "key_sha256": "5be1f582270b4bd17dbed2ad58d4db577679d62dff012d9d585feab87a960cd2",
+   "note": "\"with a whitish […]\"; 'right under it' is a fair plain rendering of 'below it' for a band beneath a gorget.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name is Calliphlox amethystina. The first word goes back to the Ancient Greek kalliphlox, which means “beautifully blazing”; the second is Latin for “amethyst-coloured”.",
+   "key_sha256": "8bdf477c0c33c2fe6aa35a6a82413bbb8040d10a64c4df8fc6fd21cedae71516",
+   "note": "Matches the name and both etymology sentences: kalliphlox \"beautifully blazing\", and Latin \"amethyst-colored\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_systematics/p2/s6",
+    "wp:Taxonomy_and_systematics/p2/s7"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Outside breeding, in what is called eclipse plumage, a male’s throat is pale, with some shimmering discs on it.",
+   "key_sha256": "b64b66f657601dcbf344314076644059a1c3b963aed7b771ffc9a1fc6031af8f",
+   "note": "\"Males in non […]\"; the hedge 'some' is kept.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 6–8.4 cm",
+   "key_sha256": "dd6665e31fcc7dc0c88ef4bb0c117e9ff6beaea008c2bbababcf08a57fdb32e2",
+   "note": "\"6 to 8.4 cm ... long\"; the number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 3.2–2.5 g",
+   "key_sha256": "207151484fa0d248d9b3b4c77b092380982796d76bf81ff254d7ee9262fa7699",
+   "note": "\"weighs 3.2 to […]\"; the figure is given exactly as the sentence has it, reversed order included.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female share a straight black bill of medium length. Above, they are a dark bronzy green, with a big white spot on each side of the rump.",
+   "key_sha256": "93b2235e3f27d2c1d082b92c89f21a28e67dac63a0f4e2d7c5c4d72dfdfca311",
+   "note": "\"Both sexes have […]\" and \"dark bronzy green […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The mark behind the eye differs between the sexes: a little white spot on a male, a narrow white stripe on a female.",
+   "key_sha256": "c66efe3faf448cf4f784a0202c3f7d8bf36f0c38b55b0bbc8f4a357b59646ea7",
+   "note": "\"Males have a […].\"",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Below the gorget and its band, a breeding male is greenish; his lower flanks are brownish. His tail is deeply forked and purplish black; its feathers have green tips.",
+   "key_sha256": "23d269393af6033996eae57d42dc10bb2964639bbeb1fc94a1ac37b6504f19ed",
+   "note": "\"The rest of […]\" and \"deeply forked tail […]\".",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female is whitish below. A few green spangles dot her throat, and her flanks and the feathers under her tail are rufous. Her short tail is dull green; a black band runs close to its end, and the feather tips are pale.",
+   "key_sha256": "1977193da24f5edc5345a70177ed540a9cfff8b69b7fb3c9cceb2683c548b02c",
+   "note": "\"whitish underparts with […]\" and \"short and dull […]\".",
+   "rests_on": [
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in many kinds of open and half-open country, among them savanna, scrubby woodland, clearings in forest and the edges of humid forest.",
+   "key_sha256": "912384ecbc75ac53af5d1a19951a8547015ce3b8db51e90f9d6b93378c6cbfa7",
+   "note": "The grounds say 'a wide variety […]'. The line restates this faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The inside of closed forest it avoids.",
+   "key_sha256": "aa7afde92ec8af9c7799799413a00e9358adc336b4521b4006327bbeec02c3e9",
+   "note": "The grounds say 'It shuns the […]', and the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "alt",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high up it goes: 1,500 m",
+   "key_sha256": "d1dc8350e725bdd437186c9899a86509852091083ffa8f5c7784018eacdf0bad",
+   "note": "The grounds say 'from sea level […]'. A figure named 'how high up it goes' is the upper limit, and that is 1,500 m.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It readily takes to places that people have reshaped, gardens and parks among them.",
+   "key_sha256": "3c54526d4b29b3b667dc16820d7ef48f7cdd74f95b5377a2f030ea19dc221abd",
+   "note": "The grounds say 'readily accepts human […]', and the line matches.",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It gathers nectar from a great many kinds of flowering plants, and forages on small trees and in low bushes.",
+   "key_sha256": "8593216c8d53caecbfd6a019ce62c1fb827e54380aadddf18ee8d9fe4e799548",
+   "note": "The grounds say 'forages in low […]'. Saying 'on' rather than 'in' small trees adds nothing.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "More than 30 genera of plants are known to be on its menu.",
+   "key_sha256": "a009bd53c31e86c0978fbbe2f3eb8b9f086efa4abde9d3212e68e18782374c36",
+   "note": "The grounds say 'known to feed […]', and the line keeps both the 'more than' and the 'known'.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Besides nectar it eats insects, which it sets off from a perch to catch.",
+   "key_sha256": "d1951a617c1dba3859554734c658d8deb6414f3b45998b83da81dbea46f3b819",
+   "note": "The grounds say 'feeds on insects […]'. Setting off from a perch to catch them is a plain rendering of hawking.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "522a0b60d45dfc80a76bc62c48f4b03540df48dae318624e3f36095fd737f82a",
+   "note": "The grounds say 'the clutch of […]', which matches the figure of 2 eggs.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the female sits on the eggs: 13–14 days",
+   "key_sha256": "25c640d26c844edb32d03198f6c1c8a7eb61dda459be57cc5057420d281e53ae",
+   "note": "The grounds say 'The female incubates […]', which matches both the span and the name of the figure.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "From hatching to fledging: 20–22 days",
+   "key_sha256": "9bb0c3885a17dc2cfbb4ab34ac28fcd92becd37e0f53c9172768c8587dc15c55",
+   "note": "The grounds say 'fledging occurs 20 […]', which matches the 20–22 day span from hatching to fledging.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is the female’s work: a cup made of soft bits of plants, its outside decorated with lichen.",
+   "key_sha256": "40c4045b8f9c3b6b20a9b7a79920f499468a0c2f6cd66b05dbf650f06ff1e601",
+   "note": "\"The female builds […]\" carries the whole line.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a rule it sits on a horizontal branch, with vegetation around it.",
+   "key_sha256": "d102719e7cb3e509e689acda59676322b60a565b72014c0c7af14cd47a101699",
+   "note": "\"typically placed on […]\": \"As a rule\" keeps the hedge \"typically\", and \"with vegetation around it\" is \"within vegetation\" in plainer words.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is the female that keeps the eggs warm until they hatch.",
+   "key_sha256": "b4c5766e2be524b7340a65b70099b3483ce2db3b3e24ffb244d2dc332fa5b603",
+   "note": "\"The female incubates […]\" carries the line; leaving out the clutch size and the days is no fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its breeding season runs from November to April in the east of Brazil. For other places nobody has defined it.",
+   "key_sha256": "7fb1af8345c0f077de6ddd8897c01b38496245086d4b10a0ecccd541c75edcc8",
+   "note": "\"breeding season in […]\" matches the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "call1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Trr”: that is roughly how its call goes, a rattle that is very sharp and low.",
+   "key_sha256": "61720f29a07b3edcb0909a0e528282c8a64bec270ee2837a49d794d8acf2b157",
+   "note": "\"low, very sharp […]'\": \"roughly how its call goes\" keeps the \"like\", and the rattle is described the same way.",
+   "rests_on": [
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "call1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nobody has described its song, and very few recordings of its voice are known.",
+   "key_sha256": "d5b4bab4ac1a478a45023202e018809476d536a91a1144255d01b20e5a1160de",
+   "note": "\"Its song has […]\" and \"Very few recordings ... are known\" match the line.",
+   "rests_on": [
+    "wp:Vocalization/p1/s2",
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "move1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is thought to stay in one area for the most part. But how it moves about is very poorly understood.",
+   "key_sha256": "813e5f83f94b77aa9c1eaa034682d20242a39081dc830c082b07ca7d48ed8d10",
+   "note": "\"thought to be […]\" keeps its hedge as \"thought to\" and \"for the most part\", and \"movements are very […]\" matches.",
+   "rests_on": [
+    "wp:Movement/p1/s2",
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "move2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the Chapada Diamantina, in Brazil’s state of Bahia, it is known only from January to July.",
+   "key_sha256": "fd21ff652cd40b314c82514dba4bdbf94110703c1a2f23dd1b5c9a33d5dded51",
+   "note": "\"known only between […]\" matches the line.",
+   "rests_on": [
+    "wp:Movement/p1/s3"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "move2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Venezuela there are parts where every record falls between August and January.",
+   "key_sha256": "e83c278a93b6d19dddfcfa0e3c7582756a838b27dc64d4fd29c1a656b8269bf8",
+   "note": "\"in some parts […]\" is the same as saying that in those parts every record falls in that span.",
+   "rests_on": [
+    "wp:Movement/p1/s3"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "false",
+   "line": "Colombia and Brazil are filled whole, though the sentence gives only the east and a little of the south of Colombia, and most of Brazil without the main Amazon basin. “The Guianas” are drawn as Guyana, Suriname and French Guiana. Ecuador’s fill takes in the Galapagos Islands, which belong to that land on the map.",
+   "key_sha256": "d4c454d0a02883ff46a437b63e77320625e7bdc7e39c5ec7ca54ed7bcd54ac44",
+   "note": "The grounds never name the Galapagos Islands, and the picture spans only \"84° W to 30° W\", which leaves out the islands' longitudes, so \"Ecuador's fill takes in the Galapagos Islands\" is unsupported. The rest (\"eastern Colombia\", \"slightly into southern Colombia\", \"most of Brazil […]\", the Guianas drawn as Guyana, Suriname and French Guiana) matches the legend.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in every country of mainland South America but two, Chile and Uruguay.",
+   "key_sha256": "3737cfd0dcb0ce0a20118faa74f30ec627ab453021c9a3973ac63c2ec8ec6932",
+   "note": "The grounds say \"found in every […]\", which the line restates.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Trinidad has it on record as well, though as a vagrant.",
+   "key_sha256": "14e87ef0f4e97062dfb66206ebbc25ff13e0fbdafd4d2c643c6407520e6b2196",
+   "note": "The grounds say \"has been recorded […]\", and the line keeps the word vagrant.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Guianas, Venezuela and eastern Colombia have it, and so does most of Brazil, but not the main basin of the Amazon.",
+   "key_sha256": "6a6292b1011d8a1dc1f57f384665de8577053d42eafcec80e7b9035405ec7a6e",
+   "note": "The grounds say \"from eastern Colombia […]\", and the line keeps \"most\" and the exception.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Southward the range ends in the far north-east of Argentina. From there it turns north and west: Paraguay comes first, then Bolivia, Peru and Ecuador, and at last a little of southern Colombia.",
+   "key_sha256": "fb01a1f47b4f8acc1b028f1e5204115e38d810a776d25bc792d0a5dde34741b0",
+   "note": "The grounds say \"as far south […]\". The order and \"a little\" (for \"slightly\") match.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nobody knows how many of these birds there are. Their number is believed to be going down.",
+   "key_sha256": "0203dd9638c1adad73ee05d3266c3805e745d08a58bbde69c95f17bf8c15c3ea",
+   "note": "The grounds say \"its population size […]\". The line keeps the hedge \"believed\" and only leaves out the Least Concern status.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over much of its range it is a common bird. Round the edges, as in Peru, Venezuela and Colombia, it is uncommon to rare.",
+   "key_sha256": "b613d8ef2db7814648b170d6a6a06689575ad8ba4e5311e04fb859b52104f430",
+   "note": "The grounds say \"common in much […]\". The line keeps \"much of\" and \"such as\" (as \"as in\").",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A hummingbird once described under a name of its own, Calliphlox iridescens, is now thought to be a hybrid. Its parents would be the glittering-bellied emerald and the amethyst woodstar.",
+   "key_sha256": "b0e8fd00cbe6042c8f33b86ef0c428a48fcfa4d7f72d2d84687c5d2cd06e9837",
+   "note": "The grounds say \"originally described as […]\". The line keeps the hedge with \"thought\" and \"would be\" and leaves out the later name.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p4/s1"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives the bird a birth weight of 0.47 g. That is less than half a gram.",
+   "key_sha256": "428596132cb4afbdceba5b5ece5eff09179d1717d81a04cc2edb2ead34b00264",
+   "note": "Wikidata gives \"mass: 0.47 gram\" with the role \"birth weight\", and 0.47 g is indeed less than half a gram.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most other hummingbirds get the better of it: they dominate it.",
+   "key_sha256": "439107afdd53f61cfcea3dace3e5248e746e140b2af711a73ae6a6e2e5d64c03",
+   "note": "The grounds say \"It is dominated […]\", and the line keeps \"most\".",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Comte de Buffon, Georges-Louis Leclerc, a French polymath, described the bird in 1781. The work was the Histoire Naturelle des Oiseaux.",
+   "key_sha256": "8418f3b7c49d09c60defdafab8bdb55ad98c9634116f89d91ff30d7079c723c9",
+   "note": "The grounds say \"described by the […]\". The name, year and work all match.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s1"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To go with Buffon’s text, François-Nicolas Martinet engraved a plate of the bird, which was coloured by hand.",
+   "key_sha256": "0205decde6386eb6c218325e8706b0588e095a7b54d21ff0a7e0f8d967c224e6",
+   "note": "The grounds say \"a hand-colored […] ... to accompany Buffon's text\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s2"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Neither Buffon nor the caption of the plate gave a scientific name. In 1783 Pieter Boddaert, a Dutch naturalist, coined one: Trochilus amethystinus.",
+   "key_sha256": "d8cb797ad445f6f5521b534207dd99bb6f5038c9959dcdc8c90e3dc6b76baacd",
+   "note": "The grounds say \"Neither the plate […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s3"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its genus today is Calliphlox, a name that Friedrich Boie, a German zoologist, introduced in 1831.",
+   "key_sha256": "93102804fe5d4967dd1fcfce64c1682cb48c7cb60a9f5e7f494726f015281aea",
+   "note": "The grounds say \"now placed in […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p2/s5"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Three of the four bird lists the article names treat it as the only member of that genus.",
+   "key_sha256": "e4478ddbe684f4bf634717de1e5680c51ee8ce62351817fa2ce32be5e747f41a",
+   "note": "SACC, IOC and Clements \"consider the amethyst […]\", while HBW, the fourth one named, includes two more.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fourth, BirdLife International’s, adds two more woodstars: the purple-throated and the magenta-throated.",
+   "key_sha256": "3ce6df3e0abf51d7b01897a1bb58170a863391ddb9749724ec23204abec6338c",
+   "note": "The grounds say \"BirdLife International's Handbook […] ... and purple-throated woodstar ... in that genus\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is one of the “bee hummingbirds”, as its group among the hummingbirds is known.",
+   "key_sha256": "e33279508a8c4314c4d78ce625aa0b33589b8c7c83428e83c6df19d3e327236d",
+   "note": "The grounds say \"in tribe Mellisugini […]\\\"\"; the line names the group by its common name.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Amethyst woodstar”, the revision of 8 October 2026: no sentence gives one. Wikidata, item Q694749, as it stood on 15 November 2026: no wingspan.",
+   "key_sha256": "4a490612b96bdc36c13b47c99364f0fe0feadc26b6c2b78cfb66b1b19225c784",
+   "note": "No sentence, list, table, caption or box row of the article gives a wingspan, and the Wikidata statements carry no P2050 (wingspan)."
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”.",
+   "key_sha256": "e0a0658187b4404ccd0a1215ecf48e69c6eff7a1d52bfb61256ba968c5436918",
+   "note": "The bird \"feeds on insects […]\", and the picture is a scarab beetle that is held to be a stand-in for the word.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Filled only for one sentence of Wikipedia’s, which follows the range from land to land. Argentina is left plain: that sentence names only its far north-east. Trinidad is not filled either, since the bird is on record there as a vagrant. So the map shows less than the first line below, which counts every mainland country but Chile and Uruguay.",
+   "key_sha256": "1938d9169a28e1ee9c65652a877be71394e061fa50f33663e5b90f5bb8db2811",
+   "note": "The map's Lives list does omit Argentina and Trinidad (a \"vagrant\"), and the lead counts \"every mainland South […]\". But the reason given for Argentina, that the sentence names only \"extreme northeastern Argentina\", sits ill with the map filling Colombia whole for \"eastern Colombia\" under a part-fills-whole rule; Argentina is named there more as a southward limit, so the note's stated reason is unclear.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “eastern Colombia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "952cf82009ab29cf31a2a0192c87faa0ab60347a1baf08e9f6666c38043613e3",
+   "note": "The sentence says the bird \"is found from […]\"; that is a part of the land where the bird lives, and the rule fills a part as the land whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Venezuela” is filled and listed under “Lives”, for these words of Wikipedia’s: “Venezuela”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "ef2e736bcff586d1d3aefa3eaee21c64f958e6567b15fe4da38af9c8366cb408",
+   "note": "The sentence says the bird is found \"through Venezuela\", with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Guyana”, “Suriname” and “French Guiana” are filled and listed under “Lives”, for these words of Wikipedia’s: “the Guianas”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "dba5fb90de0769970a40abd3a436856114a93ca09e1adfc339518b3482c97530",
+   "note": "The sentence says it is found \"through Venezuela and […] covers Guyana, Suriname and French Guiana, and under the 6 Dec 2026 ruling a name that holds several areas fills each of them.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “most of Brazil”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "5b44a2762f4133712db10c822bd4b1087cd99452c00e3cd6a626f054b2d990f6",
+   "note": "The sentence says it is found \"into most of […]\". This is a part of Brazil, which the stated clause lets fill the land whole; the note should say only part is meant.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Paraguay” is filled and listed under “Lives”, for these words of Wikipedia’s: “Paraguay”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "dfae668e21b8911029be860825c37826d67770f997ec95b64d2e80b3e7b59745",
+   "note": "The sentence says \"west and north […]\" as part of the bird's range, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Bolivia”, “Peru” and “Ecuador” are filled and listed under “Lives”, for these words of Wikipedia’s: “Bolivia, Peru, and Ecuador”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "21004711e77f94772760e1e8244e949e7eadbfaff229f0afe35f4419ea23115d",
+   "note": "The sentence says the range runs \"through Bolivia, Peru […]\" as places where the bird is found.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "23f2cb8301abc5845da6188a01ba4a275093c99b5ff8b609f5158f5908fd4bc1",
+   "note": "The sentence states only \"Least Concern\" and gives no year. Its words on population size and trend are not another status.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The amethyst gorget",
+   "key_sha256": "60b8f89842039cff32f31e99b5611bd4afb30a563075707133710c7c694e9dac",
+   "note": "The part under the title opens with \"an iridescent amethyst gorget\" of breeding males, and the name lines tie to \"amethyst-colored\". The title claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s5",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_systematics/p2/s6",
+    "wp:Taxonomy_and_systematics/p2/s7",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The article puts the larger number first.",
+   "key_sha256": "a904a75edd5021cb06363c5eb78ad78414267a4e54ff369ae2396b79d1da8057",
+   "note": "The article says \"weighs 3.2 to […]\", which does put the larger number first.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "c7cc72ac49e6c5d0d866207f94fcdcdc0bcf20e28a730a58126505c720231a24",
+   "note": "The figure 6–8.4 cm is what the article gives as the length: \"6 to 8.4 cm ... long\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "f790d9817144a73caba2c80a51b937306aeb5ffbbc7c38cf3ca6640885f70434",
+   "note": "The part holds the length and weight figures and the plumage description (bill, upperparts, gorget, tail), all from the given sentences. \"Size and look\" fits them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The lowest places it lives in are at sea level.",
+   "key_sha256": "89cf2878c0df2c349b50c8b0cb2efe8da3ec78455cef8a1e3de4c44883452c4c",
+   "note": "The sentence says 'In elevation it […]', so the lowest end of its range is sea level, as the line says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "d7f6612d4672154d45c99b625003e34bd74c7fa412301e44c341b8d9562f38bd",
+   "note": "The figure 2 is from Wikidata's item Q694749, 'litter size: 2', so 'Wikidata has:' names the right source.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the eggs",
+   "key_sha256": "a7e7a80dd140a4460d43d37e7f2d951720b08620e2914ff9d27c86958d165ca2",
+   "note": "The sentence 'The female incubates […]' makes 13–14 days the time on the eggs, which the row name says plainly.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "The game card prints 'nest: none', and the line only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Colombia and Brazil are filled whole, though the sentence gives only the east and a little of the south of Colombia, and most of Brazil without the main Amazon basin. “The Guianas” are drawn as Guyana, Suriname and French Guiana.",
+   "key_sha256": "2cbf604283a867c04380f98c91003cb1c13766d806df9562d1124a1e128a6529",
+   "note": "The sentence gives 'eastern Colombia' and 'slightly into southern Colombia', and 'most of Brazil […]'. The legend fills Colombia and Brazil whole and draws 'the Guianas' as Guyana, Suriname and French Guiana, as the line says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Calliphlox amethystina",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s, which follows the range from land to land. Argentina is left plain, though that sentence has the range end in the land’s extreme north-east. Trinidad is not filled either: the bird is on record there as a vagrant. So the map shows less than the first line below, which counts every mainland country but Chile and Uruguay.",
+   "key_sha256": "016bb98bb1e41fc0416d83da815462deb6669fda4261de94b068da11ac9c319c",
+   "note": "The map's Lives list has no Argentina, though the sentence runs 'as far south […]'. Trinidad is unfilled and 'has been […]'. The line 'every mainland South […]' takes in Argentina, so the map does show less.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  }
+ ]
+}

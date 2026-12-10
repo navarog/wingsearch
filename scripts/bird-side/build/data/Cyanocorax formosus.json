@@ -1,0 +1,51 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Cyanocorax formosus",
+ "common": "White-Throated Magpie-Jay",
+ "card": {
+  "id": 705,
+  "common": "White-Throated Magpie-Jay",
+  "set": "americas",
+  "points": 3.0,
+  "wingspan_cm": 59,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest",
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "These highly social birds breed cooperatively, with female offspring staying to help their parents.",
+  "power": "Choose any number of birds adjacent to this one and tuck 1 [card] from your hand behind each. For each, draw 1 [card] from the deck.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Cyanocorax formosus.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 32,
+  "volumes_not_searched": 0,
+  "headings_found": 18,
+  "lines_to_read": 32,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, every leaf the look names, and the leaves of the bird’s older name, Calocitta formosa. Two headings are this bird’s: “1. Calocitta formosa.” in the British Museum’s Catalogue of Birds, vol. 3, leaves 106 and 107 (printed pages 88 and 89), a catalogue’s entry (older names, plumage, a line of where it is found); and “2. Calocitta formosa.” in Salvin and Godman’s Biologia Centrali-Americana, Aves, vol. 1 (item cu31924000110472), leaves 557 and 558 (printed pages 508 and 509): older names, a Latin diagnosis, a list of places, and three paragraphs on its range with three or four sentences on how it behaves (noisy flocks that follow travellers, thin scrubby forest). That text is held as a catalogue and is no volume of the build, so the bird is written without a book. The other lines the look names are other birds’ (a tree-pie, an oriole, a laughing-thrush, the Kentucky Warbler, a fruiteater, a toucanet, a green pigeon, a teal, the jays Cyanocorax chrysops and C. caeruleus of Sclater and Hudson, vol. 1, leaf 152)."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

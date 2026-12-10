@@ -1,0 +1,50 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Ara macao",
+ "common": "Scarlet Macaw",
+ "card": {
+  "id": 675,
+  "common": "Scarlet Macaw",
+  "set": "americas",
+  "points": 5.0,
+  "wingspan_cm": 116,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "seed": 1,
+   "fruit": 1,
+   "nectar": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "This is the national bird of Honduras, where it features in Mayan sculptures.",
+  "power": "Tuck 1 [card] from your hand behind this bird to return 1 hummingbird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Ara macao.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 32,
+  "volumes_not_searched": 0,
+  "headings_found": 5,
+  "lines_to_read": 16,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, every leaf the look names. In the volumes of the build none is this bird’s: Sclater and Hudson’s book has no entry for it, and the heading in Swainson’s Zoological Illustrations, vol. 1, leaf 139, is the Blue-fronted Ground Parrakeet’s. Gray’s Genera of Birds, vol. 3, has its name in two lists (leaves 461 and 486), with nothing under it. One heading is this bird’s in a held text that is no volume of the build: “2. Ara macao.” in Salvin and Godman’s Biologia Centrali-Americana, Aves, vol. 2 (item cu31924000110480), leaves 574 and 575 (printed pages 565 and 566): older names, a Latin diagnosis, a long list of places, and one paragraph on its range with two or three sentences on how it lives (its cries, flying in pairs, forest clearings and pine savannas, two eggs found in a felled tree). That text is held as a catalogue; the bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

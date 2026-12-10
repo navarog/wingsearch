@@ -1,0 +1,1520 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Buteo regalis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This is North America’s largest buteo hawk. People often take it for an eagle, for its size, build and behaviour.",
+   "key_sha256": "1998025cb1e2f2bcce4058420455037c8245f82906845fb00637ac15ae70588e",
+   "note": "The grounds say \"the largest of […]\"; the line keeps \"often\" and all three reasons.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1853–55 counts it among North America’s largest and most handsomely plumaged birds of prey.",
+   "key_sha256": "993c133cc02006027e6b121bc7231c7f7efda006d84b2cdfdd85fc9b14d24d5b",
+   "note": "Cassin's book of 1853–55 says \"one of the largest and most handsomely plumaged of the Rapacious birds of North America\"; \"counts it among\" keeps the \"one of\".",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 51–71 cm",
+   "key_sha256": "39e5f06d88692fe548d2d5bad76cbc8f91baa1095a0e5d2c22d82b10aad229c0",
+   "note": "\"Length in this […]\" matches the number, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 122–158 cm",
+   "key_sha256": "e4910f11a03bd90d7a401c421fcac92a0c7e33711ec5beda90206dce0d6967fa",
+   "note": "\"wingspan from 122 […]\" matches, and it is said of the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 907–2,268 g",
+   "key_sha256": "f872b2c469905d0499a80d6edd2e9868f53c20abe8ccea6671887f6c40f13dfc",
+   "note": "\"weight from 907 […]\" matches the number, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "w-mn",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "false",
+   "line": "Males, on average: 1,163 g",
+   "key_sha256": "99bbf32db100a6fa3ebfd7d27a7d31ca247ee05d946e46a039118ee5d8b99bd0",
+   "note": "The sentence gives 1,163 g only for males \"in the northern […]\", where \"the hawks are heavier\". The name \"Males, on average\" claims it as the average for all males.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "w-fn",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "false",
+   "line": "Females, on average: 1,776 g",
+   "key_sha256": "6c6d92997b2f54314f81aefc175ca823539fdf60d9de7981c1cb522fac215819",
+   "note": "The sentence gives 1,776 g only for females in \"the northern […]\", where birds are heavier. The name claims it as the average for all females.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Perched, it shows a white breast, dark legs and a white head with a dark streak behind the eye. Its back is rusty brown.",
+   "key_sha256": "37cd7e75f07b6c32508c21f4b02bb00b755e5b0c5a774d010299fbde028e8440",
+   "note": "Grounds: \"Perched birds have […].\"",
+   "rests_on": [
+    "wp:Identification/p1/s3",
+    "wp:Identification/p1/s4",
+    "wp:Identification/p1/s5"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its legs are feathered down to the toes. Only one other hawk has that, the rough-legged hawk; so has the golden eagle.",
+   "key_sha256": "48f1f2224bf3cc3fabed1bab964d7f1817b2c85839b3311776afedc7016ff2a4",
+   "note": "\"one of only […])\", which the grounds also call the rough-legged hawk […]).",
+   "rests_on": [
+    "wp:Identification/p2/s10",
+    "wp:Identification/p2/s11",
+    "wp:Description/p2/s2",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It likes dry or half-dry grassland best: open prairie, and foothills or plateaus with hardly a tree.",
+   "key_sha256": "2efd750f7f33227282444ebb1714b39820653ba22ff4fbb7b1c306f576380296",
+   "note": "\"preferred habitat ... arid and semiarid grassland\" and \"open, level, or […]\". \"Hardly a tree\" keeps the hedge \"largely\", and leaving out the shelterbelts is no fault.",
+   "rests_on": [
+    "wp:Habitat/p1/s1",
+    "wp:Habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It needs perches: poles, fence posts, lone trees, hills, boulders or rocky outcrops.",
+   "key_sha256": "14b450e2bda0711cd90a2c626bab3492af79b03f99c0be2834d96fdcc388bd25",
+   "note": "The grounds say 'One requisite of […]'. The line keeps the same list.",
+   "rests_on": [
+    "wp:Habitat/p3/s4"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "hab3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A doctor quoted in a book of 1853–55 saw it sit for hours on the ground, a tuft of grass or a stone, watching for prey.",
+   "key_sha256": "c1e3a516fd56af09d603df6db1a573d0e9713e532e624e6cbb21283bb153a034",
+   "note": "The quoted words match: 'alights on the ground or on some slightly elevated tuft of grass or a stone, where it sits patiently for hours watching for its prey'. But nothing in the grounds shows the writer was a doctor, and the passage itself does not show it is a quotation within Cassin's book.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "mammals",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How much of its prey is mammals: usually 80–90%",
+   "key_sha256": "1b8933ba66a02be7c1e3b1a6f6cbab79033dfa69f670994785678fbed8a8f7d5",
+   "note": "The grounds say 'Mammals generally comprise […]'. 'Usually' keeps the hedge of 'generally'.",
+   "rests_on": [
+    "wp:Dietary_biology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main prey is small to middle-sized mammals; reptiles, birds and some insects are taken too.",
+   "key_sha256": "6cc617c6ada5ee15c94a5a81f16f0f7a8ca33da1b10991d929d79b13f92853b7",
+   "note": "The grounds say it 'primarily hunts small […]'. The line matches.",
+   "rests_on": [
+    "wp:Dietary_biology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A doctor quoted in a book of 1853–55 cut birds open and found almost only small four-footed animals: chiefly mice, and once a ground-squirrel.",
+   "key_sha256": "6582a81ce0d903a819ffc2df6ba81cf22ebf4c35397170b54a9acbd7498ce4f6",
+   "note": "The content matches: 'on dissection… almost entirely of small quadrupeds, principally various species of mice, and in one instance… a ground-squirrel'. The first-person 'I found' suggests a quoted observer, but the grounds do not show that he was a doctor.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "false",
+   "line": "Eggs in a clutch: 3–4 eggs",
+   "key_sha256": "424f159276a47f1d06e40a108d05c1558feed200932dcc4534addff39bbbadb6",
+   "note": "The sentence says 'The average clutch […]'. The figure drops 'average', and so states the span as the clutch itself.",
+   "rests_on": [
+    "wp:Reproduction_and_life_history/p6/s2"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "false",
+   "line": "Days the eggs are sat on: 32 days",
+   "key_sha256": "1888809fd9270ad4f2c97a2e41d51b4da4e9e536f923def73ccf755b845b7bd7",
+   "note": "The sentence gives a '32-day average […]'. The figure drops the hedge 'average'.",
+   "rests_on": [
+    "wp:Reproduction_and_life_history/p1/s6"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Few birds of prey are as adaptable about where they nest: in a tree, on a ledge, the ground, a haystack, a power pole or a nest platform.",
+   "key_sha256": "f7dc129289f0467669e8cb2b734e2681aa0bc2552157bd1c91d7b7a069cfc159",
+   "note": "'One of the […]' is rendered fairly as 'few birds of prey are as adaptable'. The sites listed (trees, ledges, ground, haystacks, power poles, nest platforms) are all in the grounds.",
+   "rests_on": [
+    "wp:Reproduction_and_life_history/p4/s1"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are whitish with reddish-brown spots and blotches. A clutch may hold one to eight, probably depending on the food supply.",
+   "key_sha256": "28c113faed99357ddb71d1b8f53759fe035e58be9a590fb5a0cbded4385d6b2c",
+   "note": "The grounds give 'whitish… spotted or speckled […]' and 'varies from one […]'. 'Probably' keeps the hedge of 'likely'.",
+   "rests_on": [
+    "wp:Reproduction_and_life_history/p6/s3",
+    "wp:Reproduction_and_life_history/p6/s1"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It looks for prey from a perch, or flying over open country. It may also lie in wait outside its prey’s burrow.",
+   "key_sha256": "e78c8c998ec70ee1d6058eb28edb01b313464431037b9b238b11965ba349c108",
+   "note": "The grounds say 'search for prey […]' and 'may also wait […]'. The hedge 'may' is kept.",
+   "rests_on": [
+    "wp:Method_of_predation/p1/s1",
+    "wp:Method_of_predation/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In flight its wing beats are slow, much as a small eagle’s are.",
+   "key_sha256": "5aef5c0d88ac1b64fd7c4d0277b711fde8fb746a2b1fde5ca00894de2af9c9a2",
+   "note": "The grounds say \"slow wing beats […]\". The line keeps this and leaves out \"active\", which is allowed.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One alarm call, a harsh kaah, kaah, is like some calls of the herring gull.",
+   "key_sha256": "3a51ac56ea2bcd1d5e51401b4a32a494a07cfbbd5f4511a2ff2fa81b0aaf72c9",
+   "note": "The grounds say \"harsh kaah, kaah […]\". The line keeps \"some\" and calls it one of the alarm calls, as the source does.",
+   "rests_on": [
+    "wp:Voice/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "California is filled whole; the book’s birds were seen by the Sacramento river and in the state’s south. The continent’s north, where the book only expects the bird, is not drawn.",
+   "key_sha256": "b5053f024d4e5a0ee18cd7a9a61623a7a5fc41bb12a41803d949afe7002531cb",
+   "note": "The book says \"only been observed in California\", seen \"in the valley of the Sacramento river\" and \"in the southern part of the state\". It says the bird \"will, very probably ... be found to inhabit also the northern regions\", and the map lists those regions as \"not drawn\". The book means only parts of California, which the rule allows.",
+   "rests_on": [
+    "range7",
+    "abundant1"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found only in the inner parts of North America.",
+   "key_sha256": "e63e29917233d1075d52c1ea15bd4ea0a15de002b3c3d3072f43b7876abaf7c5",
+   "note": "The grounds say \"endemic to the […]\", and the line puts this in plainer words.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The north of its breeding range lies in southern Canada and in North Dakota, Idaho and Washington; the south in Utah, Arizona and New Mexico.",
+   "key_sha256": "7653c204b3ff4599565f68f4d1976f78ca0f8d66588af5e91743444e8a9c1701",
+   "note": "The grounds say \"southern reaches of […]\" and \"northern stretches of […] line matches both.",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In winter in Colorado it was seen to catch only black-tailed prairie dogs; other food it found dead or stole.",
+   "key_sha256": "214cae19709d5a636b22fd291513ea909160e043c01ef3ecf272bde1632df86f",
+   "note": "The grounds say \"the only prey […]\". The line keeps \"seen\" (observed) and gives the rest plainly.",
+   "rests_on": [
+    "wp:Prey_species/p1/s4"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "it was once ranked Near Threatened, then found common and widespread again, and in 2008 moved down to Least Concern.",
+   "key_sha256": "72a708d29ff3839194ec38b4cc46aa8cef90c94cc73017a68dc6c41bb25c3a99",
+   "note": "The grounds say \"formerly classified as […]\", \"common and widespread again\" and \"downlisted to Least […]\". The line matches.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s2",
+    "wp:Status_and_conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "pairs-can",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "All Canada, as numbers seemed to fall: 500–1,000 pairs",
+   "key_sha256": "927b67561d0a37c9fa647597a0ae3bdc70853ca6e3288bfd650b45e82bddb210",
+   "note": "The source says the Canadian population \"was […]\". The figure drops the hedge \"estimated\", though \"as numbers seemed to fall\" is faithful to \"generally felt to […]\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p4/s2"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "pairs-ab",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Alberta alone, by 1987: 1,800 pairs",
+   "key_sha256": "7be43b53055179fbb8d65916ba3b2dcabc326ad2451587db3a6c9aa3e19377f0",
+   "note": "The source says \"the Alberta population […]\" by 1987. Number, place and date match, but the figure drops the hedge \"estimated\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p4/s3"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "pairs-na",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "North America, in 1984: 3,000–4,000 pairs",
+   "key_sha256": "c75d89323fb726180f1b9cc5206a036ea9dc4ec8dab85f0a5e713749ae3deb94",
+   "note": "The source says \"In 1984, the […]\". Number, unit and year match, but the figure drops the hedge \"estimate\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p4/s7"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it has declined, the loss of good habitat is mostly to blame. It is also often shot.",
+   "key_sha256": "7032bc31845b11439ec63c6b65c527521ea6be2f2e4b60d76ed479f090597e21",
+   "note": "\"Declines are mostly […]\" and \"they are also […]\" carry the line. The pesticide hedge is only left out.",
+   "rests_on": [
+    "wp:Status_and_conservation/p2/s1",
+    "wp:Status_and_conservation/p2/s5"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "life1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most probably die before they are five years old, yet wild birds are known to have reached 20.",
+   "key_sha256": "0893a092e77f94e4de9700e414e457f57b8f3212b92d4e4755b1abe0f718593c",
+   "note": "\"known to live […]\": the hedge \"probably\" is kept.",
+   "rests_on": [
+    "wp:Reproduction_and_life_history/p10/s1"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While bison still roamed its range, it often built their bones, fur and dung into its nest.",
+   "key_sha256": "7b8a5f9d17073290832c11b2ad6e84e101ebb76eda0bdc0a42910bfa0c8841d8",
+   "note": "\"Prior to the […]\" matches the line, \"often\" included.",
+   "rests_on": [
+    "wp:Reproduction_and_life_history/p5/s6"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "false",
+   "line": "In 1851 a doctor climbed a tree to look at magpies’ nests, and a hawk flew out of a big bunch of mistletoe: her own nest was hidden in it.",
+   "key_sha256": "951f979a7e90e7d882cca8f3656b96a3a0ff8431d78821bd42226b361055dbe2",
+   "note": "The grounds say only \"having occasion to climb the tree to examine some Magpie's nests\" and never name the climber a doctor. That word is added.",
+   "rests_on": [
+    "misletoe1",
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1853–55 tells it. The nest, in the forks of an oak, held two eggs.",
+   "key_sha256": "533ac4734eb2efd4e9cddc88a0315d4ab258925e01a923bc7dd13572da3a19e2",
+   "note": "Cassin's book, dated 1853–55, says \"The nest was in the forks of an oak\" and \"the eggs, two in number\".",
+   "rests_on": [
+    "nest2",
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The parents often eat the head of a catch first, and only then bring it to the nest.",
+   "key_sha256": "eae0a7b3ccd2e36a21da489592e34112b4a7e8eb8ba1089a4d2f0108170d8cda",
+   "note": "\"Before bringing prey […]\": \"often\" is kept.",
+   "rests_on": [
+    "wp:Method_of_predation/p2/s3"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its name comes from its colour: ferruginous is a word for rusty or reddish brown.",
+   "key_sha256": "efbe40d7cbf36b33988b1eec998a6f6f4195770aa02bac70aadd03b5771d7b1b",
+   "note": "\"The common name […]'\" carries the line.",
+   "rests_on": [
+    "wp:lead/p2/s3"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name is Buteo regalis: buteo is Latin for a buzzard, and regalis means royal, from rex, king.",
+   "key_sha256": "dd88f39895941820cfdcc7949616aa04b67e524c8e57d5e11467487ecd710d6f",
+   "note": "\"buteo is Latin […]'\" and \"regalis is Latin […]')\" carry the line.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1853–55 heads its account Archibuteo ferrugineus and calls the bird “The Ferruginous Buzzard”.",
+   "key_sha256": "5347df2ab6e25c36a253b0bf847d67fb31cd594d98ad6d1aeafd155d8626b5b2",
+   "note": "The heading \"ARCHIBUTEO FERRUGINEUS. — (Lichtenstein). The Ferruginous Buzzard\" is in Cassin's book of 1853–55, p. 159.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weighed in the north of its breeding range.",
+   "key_sha256": "5d635d8a96e937a3bf0d6782b1db546ea9d5269936bc33f18047fd7177d79dae",
+   "note": "Both averages are given for \"the northern stretches […]\", so the note is true of the figures beside it.",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both are major foods where they share the hawk’s range; so are pocket gophers.",
+   "key_sha256": "892dac846cb4db4f3cf50dd99e3998e4cf2712debb416f974c80351feda4e6d8",
+   "note": "The sentence says that where the hawk's range overlaps theirs, \"rabbits and hares […]\". The line follows that and keeps the condition.",
+   "rests_on": [
+    "wp:Prey_species/p1/s1",
+    "wp:Prey_species/p1/s1"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the northern regions of this continent”, and the map does not draw it: a guess of the book’s about a part of the continent told by a direction: it says the bird had not yet been seen there.",
+   "key_sha256": "00658979a894d86a2f76cfc49ea39a4776fc19d339dc865ae0e4abb7152f5f3c",
+   "note": "Cassin says it has \"as yet, only been observed in California, but will, very probably … be found to inhabit also the northern regions of this continent\". That is a guess about an area named only by a direction, where the bird had not yet been seen.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “Rapacious birds of North America”, and the map does not draw it: the book names the continent for the birds of prey it counts this one among; of this bird it says that it had been seen only in California.",
+   "key_sha256": "bd9eaa62e392b66e10c942d78a88d9cdef64349d1d2282e86fce85d72fa93caa",
+   "note": "The p. 159 ground does carry \"one of the largest … of the Rapacious birds of North America\". The claim that the book says the bird had been seen only in California comes from p. 162, which is not among this item's grounds.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "California is filled from a book of 1853–55, the other places for sentences of Wikipedia’s. North America, which this page names, is drawn only as the states and provinces that sentences name; so is “southern Canada”, as Alberta and Saskatchewan, each filled whole for its south.",
+   "key_sha256": "566b3cc962c938846a768cbb44c50db923d1d662bcb5dc243f108d93c550b694",
+   "note": "The California fill from the 1853–55 book and the state fills from Wikipedia sentences match the grounds. But Alberta and Saskatchewan are filled from the diet sentence \"in southern Alberta […]\", not from \"southern Canada\", so calling them the drawing of \"southern Canada\" says more than the grounds show.",
+   "rests_on": [
+    "range7",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s8",
+    "wp:Prey_species/p1/s5",
+    "wp:Prey_species/p1/s2",
+    "wp:Prey_species/p1/s4",
+    "wp:lead/p3/s1",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1",
+    "habits1",
+    "wp:Status_and_conservation/p4/s2",
+    "wp:Status_and_conservation/p4/s7"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Every figure here is an estimate.",
+   "key_sha256": "6bf8e4445d5bc8919a0d018bdd6e3cef04b2daf706edd8edab982fe191c360fa",
+   "note": "Each figure is hedged in its sentence: Canada \"was estimated at […]\", Alberta \"was estimated at […]\", and North America 1984 was \"the population estimate\".",
+   "rests_on": [
+    "wp:Status_and_conservation/p4/s2",
+    "wp:Status_and_conservation/p4/s3",
+    "wp:Status_and_conservation/p4/s7"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “California” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “only been observed in California”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f2318be5b7bc9c09f8dc93a43342d0c4ed0c1ec789ba5946f4cca8e459f3d0d7",
+   "note": "The book says \"It has, as yet, only been observed in California\". That names the area and says the bird is found there, which fits \"Lives\".",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Arizona” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Arizona”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5a0b6f4a63a7fd297262dd58b6ac07e2023325e176a798391d9fbc92fb259af1",
+   "note": "\"In the southern […] …\" places Arizona within the breeding range, without a hedge.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New Mexico” is filled and listed under “Breeds”, for these words of Wikipedia’s: “New Mexico”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "5efaa2cd92ca78a148f3e808444adf0735d2a0e7564fff70f2b7450c05ccf766",
+   "note": "\"In the southern […]\" places New Mexico within the breeding range.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Utah” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Utah”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "23afae58e9e6ff354bafd6c2f9f1b11d388758a5d98de16ae7d1d5cfd2cd2183",
+   "note": "\"In the southern […]\" places Utah within the breeding range.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Washington” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Washington”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "8a6696617aaff7a0fa2f6e24413ea0994ff190ea5a907a511df83e4f917a7eae",
+   "note": "\"In the northern […]\" places Washington within the breeding range.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Idaho” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Idaho”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "974d4b9ca946da233f93ceeca95ca413f4b865818740838350611028bb31feed",
+   "note": "The sentence speaks of weights, but it places Idaho within 'the northern stretches […]', with no hedge. That carries Breeds.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North Dakota” is filled and listed under “Breeds”, for these words of Wikipedia’s: “North Dakota”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4ce09ed4242efb953b166c307359d04d190775a67fdd307ecc7f218cc52aebe9",
+   "note": "The same sentence names North Dakota as part of 'the breeding range', with no hedge. That carries Breeds.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Alberta” and “Saskatchewan” are filled and listed under “Lives”, for these words of Wikipedia’s: “Alberta and Saskatchewan”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "a415a509c9a5624dcdd6366f96fef0e1a3bb89cb5788d2b2cdc6ca495c097a7c",
+   "note": "'Ferruginous hawk diets […]' places the bird there, which carries Lives. Only the southern part is named, which the part-fills-whole rule allows.",
+   "rests_on": [
+    "wp:Prey_species/p1/s5"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Dakota” is filled and listed under “Lives”, for these words of Wikipedia’s: “South Dakota”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e1653c7f96b44c5b28282bf7a9deb0d1b07c3519cb55da8c91aaea06b10ee3a5",
+   "note": "'In South Dakota […] ... are dominant prey' of the hawk places the bird there, which carries Lives.",
+   "rests_on": [
+    "wp:Prey_species/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Colorado” is filled and listed under “Winters”, for these words of Wikipedia’s: “Colorado”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c41685a63ec40e202242c7876fdf117a8716b3ae6bc0530508c910fa47324cb6",
+   "note": "'Prey observed captured […]' says the bird is in Colorado in winter, which carries Winters.",
+   "rests_on": [
+    "wp:Prey_species/p1/s4"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "f42cd14ffe1aeca4a259f9a6e72058dc5d4bb6b3fce06db753de68a6f62baa78",
+   "note": "'Considered threatened, endangered […]' names no Red List status and no year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p1/s1"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "6e6a627056f0939cf47e366a13ff306c052640ee3962dda3859af2e8e4cdccd7",
+   "note": "The 'blue' status and 'Special Concern' listing for 1971–1986 belong to other lists, not to the IUCN Red List, and give no newer year.",
+   "rests_on": [
+    "wp:Status_and_conservation/p3/s2"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "status-read-3",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "54798cebb3375f1f353465bd5030a1afcb6af28b9e175e31cd27c1062ac560bc",
+   "note": "The 1973 'undetermined' category is the US Fish and Wildlife Service's, and 'Threatened'/'Endangered' are states' categories. None is a Red List status.",
+   "rests_on": [
+    "wp:Status_and_conservation/p3/s3"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "status-read-4",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "86d65fecbe9f12ef7735ff486c2dca171a67b92a3ead65a39a5b40b13a8254e7",
+   "note": "The 1980 'Threatened' status is COSEWIC's, a Canadian list, not the IUCN Red List.",
+   "rests_on": [
+    "wp:Status_and_conservation/p3/s4"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "bfc35423fbfeac6a12194cbb6453b078f37567a1edd4778fde9905a20cf351e4",
+   "note": "'Length in this […]' matches the figure 51–71 cm under the row name 'Its length'.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "b8ac7c1bd87e77b0b384f5a68f6f9f1607304298dc1acf2d49d2d98730dd7f46",
+   "note": "The row stands beside 122–158 cm, which the sentence gives as the 'wingspan from 122 […]', so 'Its wings, spread' names the right figure.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The hawk taken for an eagle",
+   "key_sha256": "f85e698c24be377db1222d847a40536523855f290accaf14b1293720b57915a2",
+   "note": "The grounds say the bird 'is often mistaken […]', and the line under the title keeps 'often'. As a title it claims no more than that.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1",
+    "habits1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "fbff373d1a4061fceca5b44866286d542f19634ec06a66f9f0e37759b559074a",
+   "note": "Under it stand average weights (1,163 g, 1,776 g) and the plumage and feathered legs ('white breast', 'brownish rust color', 'feathered to the talons'), which are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s8",
+    "wp:Identification/p1/s3",
+    "wp:Identification/p1/s4",
+    "wp:Identification/p1/s5",
+    "wp:Identification/p2/s10",
+    "wp:Identification/p2/s11",
+    "wp:Description/p2/s2",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On average.",
+   "key_sha256": "81b9ca4cbcc9023f19e67dce3f95ff4d8ecc4055504865ff9c8b9f9fb497980a",
+   "note": "The sentence reads 'The average clutch […]', so 'On average.' fits 3–4 eggs.",
+   "rests_on": [
+    "wp:Reproduction_and_life_history/p6/s2"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On average.",
+   "key_sha256": "c630fcf2f73764fc3e8f5dc1f801a7259f70f7d7652104e00d2b93c25a8b5d83",
+   "note": "The sentence reads 'the 32-day […]', so 'On average.' fits 32 days.",
+   "rests_on": [
+    "wp:Reproduction_and_life_history/p1/s6"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "It introduces what the game card prints: 'nest: platform'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "39ae7025912814e2cbc5ded017255f69b955ca492cbd783d06b995bb17d1410f",
+   "note": "Under it stand hunting behaviour ('search for prey ... from a perch', 'wait in ambush'), flight ('slow wing beats') and the alarm calls ('harsh kaah, kaah'), which are behaviour and voice.",
+   "rests_on": [
+    "wp:Method_of_predation/p1/s1",
+    "wp:Method_of_predation/p1/s2",
+    "wp:Behavior/p1/s1",
+    "wp:Voice/p1/s2"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "030423d410d835b6a5afacd47eac98ed1230539c81d9caf49da36f4c0c845c9f",
+   "note": "Under it stand range statements: 'endemic to the […]', the breeding range's northern and southern reaches, winter in Colorado, and the book's 'only been observed in California'. The title claims only that this is where the bird lives; whether each map fill is carried is a matter for the map items.",
+   "rests_on": [
+    "range7",
+    "wp:Prey_species/p1/s5",
+    "wp:Prey_species/p1/s2",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s8",
+    "wp:Prey_species/p1/s4",
+    "range7",
+    "habits1",
+    "range7",
+    "abundant1",
+    "wp:lead/p3/s1",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Prey_species/p1/s4"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "label-10",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "54de4031ff60f70f26e363dd7e1cfc1b3c2784b777ece002e3e6649dd71b8823",
+   "note": "Under it stand the Red List status ('Least Concern', 'downlisted ... in 2008'), population estimates, threats and life span ('live for 20 […]').",
+   "rests_on": [
+    "wd:P141",
+    "wp:Status_and_conservation/p1/s2",
+    "wp:Status_and_conservation/p1/s3",
+    "wp:Status_and_conservation/p4/s2",
+    "wp:Status_and_conservation/p4/s3",
+    "wp:Status_and_conservation/p4/s7",
+    "wp:Status_and_conservation/p2/s1",
+    "wp:Status_and_conservation/p2/s5",
+    "wp:Reproduction_and_life_history/p10/s1"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "w-mn",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Males in the north, on average: 1,163 g",
+   "key_sha256": "a1134519da515cfd02e353769bd07d3fd18ff04561bb68cb5b656bc56effad20",
+   "note": "The ground gives 'averaging 1,163 g […]' for 'the northern stretches […]'. The name and figure match.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "w-fn",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Females in the north, on average: 1,776 g",
+   "key_sha256": "42a49966ad3af20dbfb0e9f3516e23aab06904c24d5c7a9b9d4d80679d1bcc2c",
+   "note": "The ground gives '1,776 g (62.6 […]' for the northern stretches […]. The name and figure match.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "hab3b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A book of 1853–55 tells how it sits patiently for hours on the ground, on a tuft of grass or on a stone, watching for prey.",
+   "key_sha256": "3f5a01b18ca381e25659f5a72bb9ac25dd1557e05311ea960452731aaa84ae85",
+   "note": "Cassin 1853–55 says 'it alights on the ground or on some slightly elevated tuft of grass or a stone, where it sits patiently for hours watching for its prey.' The line keeps this and adds nothing.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In birds cut open, a book of 1853–55 reports, the food was almost only small four-footed animals: chiefly mice, and once a ground-squirrel.",
+   "key_sha256": "e1c69c522e7769cd98fab60620dcf0f1472f3d412090d28d2e768391fa6326b2",
+   "note": "Cassin says the food 'on dissection' was 'almost entirely of small quadrupeds, principally various species of mice, and in one instance ... a ground-squirrel.' The line keeps the hedges 'almost' and 'chiefly'.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "clutch-avg",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Eggs in a clutch On average:: 3–4 eggs",
+   "key_sha256": "d4d6a58b4cacad9ef4464fc5403440dd22fa1576661953fa1f18ed5ca948a3f5",
+   "note": "The ground says 'The average clutch […].' The figure and its name match, though the label has a stray double colon.",
+   "rests_on": [
+    "wp:Reproduction_and_life_history/p6/s2"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Days the eggs are sat on, on average: 32 days",
+   "key_sha256": "bf727d3965e675ca8e066a0e16366385515fae144032a8d04f10b84406056f04",
+   "note": "The ground speaks of 'the 32-day […].' The line matches.",
+   "rests_on": [
+    "wp:Reproduction_and_life_history/p1/s6"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The eggs are whitish with reddish-brown spots and blotches. How many are laid probably depends on the food supply.",
+   "key_sha256": "07c02c0ccc9d1a0282defbe19a01c039da8ad3cb432d9512fa71a68aa5ac8566",
+   "note": "The ground says 'whitish in color […]' and the clutch size 'is likely linked […].' The line's 'probably depends' keeps that hedge.",
+   "rests_on": [
+    "wp:Reproduction_and_life_history/p6/s3",
+    "wp:Reproduction_and_life_history/p6/s1"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "pairs-can",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Estimate for all Canada, as numbers seemed to fall: 500–1,000 pairs",
+   "key_sha256": "39fe6d0d17b62c62ba43b30313066f76a9734d57082e6bcb59f7565ffdcd1f07",
+   "note": "The ground says 'Numbers were generally […].' 'Seemed to fall' keeps the hedge, and the span matches.",
+   "rests_on": [
+    "wp:Status_and_conservation/p4/s2"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "pairs-ab",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Estimate for Alberta alone, by 1987: 1,800 pairs",
+   "key_sha256": "fa8b419301480e4737138d079d0c7b3373129e491e02e560afc64bbba6764d60",
+   "note": "The ground says 'By 1987 ... the Alberta population […].' The line matches.",
+   "rests_on": [
+    "wp:Status_and_conservation/p4/s3"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "pairs-na",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "North America in 1984, an estimate: 3,000–4,000 pairs",
+   "key_sha256": "c3e50d384b81157c7aad0e5d28aa5d873378ff09f4df9fa375ad5919ba693a9b",
+   "note": "The ground says 'In 1984, the […].' The line matches.",
+   "rests_on": [
+    "wp:Status_and_conservation/p4/s7"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In 1851 someone climbed a tree to look at magpies’ nests. Out of a large bunch of mistletoe flew a hawk: her own nest was hidden there.",
+   "key_sha256": "62430fc32ecc90ed3e2f979e221ab8f10317590b0719bce1a2b5db032faf0dfd",
+   "note": "Cassin says he procured 'the nest and eggs … in 1851', and 'This nest' was 'in the centre of a large bunch of Misletoe'. It was found when someone climbed 'to examine some Magpie's nests' and 'the Hawk in flying off betrayed her retreat'. The line follows this.",
+   "rests_on": [
+    "misletoe1",
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "North: the north of its breeding range.",
+   "key_sha256": "c968863b750d78be81432a136a8bc6ae17de21ea1c34254bc573e3edb0bd47e1",
+   "note": "The figures are said of 'the northern stretches […]', so 'North' meaning the north of its breeding range is what the sentence says.",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “Rapacious birds of North America”, and the map does not draw it: the book names the continent for all the birds of prey it ranks this one among; these words do not say where this bird was seen.",
+   "key_sha256": "f8628a868ab75af7adc3b56c074f4ccfbfc7b02dcd59d54add41e2995d706e7a",
+   "note": "Cassin's words 'one of the largest … of the Rapacious birds of North America' name the continent only for the group the bird is ranked among. They give no place where it was seen, so leaving it undrawn is right.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "California is filled from a book of 1853–55, the other places for sentences of Wikipedia’s. North America and Canada, named on this page, are not filled whole: only the states and provinces that sentences name. Alberta and Saskatchewan are filled whole for a sentence on their south; “southern Canada”, in the second line below, is no area of the map.",
+   "key_sha256": "7a0006a657fbc4bfdd18d2d990dd6a54b70248668ec8dda9bf18d4dbf3e52bbd",
+   "note": "The map fills California from Cassin's 'only been observed in California' and the other states from Wikipedia sentences. Alberta and Saskatchewan are filled for 'southern Alberta and Saskatchewan', and 'southern Canada' is not a map area. The note describes the map's own statement correctly.",
+   "rests_on": [
+    "range7",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s8",
+    "wp:Prey_species/p1/s5",
+    "wp:Prey_species/p1/s2",
+    "wp:Prey_species/p1/s4",
+    "wp:lead/p3/s1",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1",
+    "habits1",
+    "wp:Status_and_conservation/p4/s2",
+    "wp:Status_and_conservation/p4/s7"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "fa88250665d4cac37d470df018d21d9b00db85770cbdf4f69a9962dd9b0e6eb1",
+   "note": "'Clutch size varies […]' stands under the label, so 'Eggs in a clutch' names what the figure is.",
+   "rests_on": [
+    "wp:Reproduction_and_life_history/p6/s1"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "California is filled whole, though the book saw the bird in parts of it. Its rivers, its directions and the north it only guesses at are not drawn.",
+   "key_sha256": "521180202eacf40cadc25aafa96e98499109d48dcefe4a8034641cd1295d3be5",
+   "note": "The book says \"only been observed in California\" and places it in parts of that state: \"valley of the Sacramento river\", \"southern part of the state\" and \"on the Consumnes river\". The map's \"Named in the book, not drawn\" list holds the rivers, \"exclusively a Western species\" and \"the northern regions of this continent\", which the book only guesses at (\"very probably\").",
+   "rests_on": [
+    "range7",
+    "abundant1",
+    "nest5",
+    "western1"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The book names “exclusively a Western species”, and the map does not draw it: a direction, not a land.",
+   "key_sha256": "732d2f3851fbc3fa9eb84dbd6a1cefb92c13caffe6e6a7c1bbcf16f28b5ee107",
+   "note": "\"so far as known, exclusively a Western species\" gives a direction, not an area, and the map lists it as not drawn.",
+   "rests_on": [
+    "western1"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The book names “valley of the Sacramento river”, and the map does not draw it: a river’s valley, not a land.",
+   "key_sha256": "277d30876195d62c1a48e83507e18932c0f5bd4c506745934c323e22b89f5786",
+   "note": "\"in the valley of the Sacramento river\" names a river's valley, which is no area of the map, and the map lists it as not drawn.",
+   "rests_on": [
+    "abundant1"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The book names “about sixty miles east of San Diego”, and the map does not draw it: a distance from a town; no area of the map’s set has that name.",
+   "key_sha256": "f2881dc45e316277951489260c7bf3ad17031f45bba315c57a88e6bd112626c6",
+   "note": "\"about sixty miles east of San Diego\" is a distance from a town; the map lists it as not drawn, and no area named San Diego is filled.",
+   "rests_on": [
+    "abundant1"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The book names “on the Consumnes river”, and the map does not draw it: a river, not a land.",
+   "key_sha256": "d233dbded0a5394f6421d864847b613a75a47e92db705f08ea40139513cd6300",
+   "note": "\"procured on the Consumnes river\" names a river, and the map lists it as not drawn.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "California is filled from a book of 1853–55, the other places for sentences of Wikipedia’s. North America and Canada, named on this page, are not filled whole: only the states and provinces that sentences name. Alberta and Saskatchewan are filled whole for a sentence on their south; “southern Canada”, in the second line below, is no area of the map.",
+   "key_sha256": "3d1ec807db43c04786dff16077265ec6402a1003fb9af0bd04124c31c69a06cc",
+   "note": "The legend fills California from the book's \"only been observed in California\" and the other areas from Wikipedia sentences. Alberta and Saskatchewan are filled for \"southern Alberta and Saskatchewan\", and \"southern Canada\" appears in the second line listed after the map lines but is not filled.",
+   "rests_on": [
+    "range7",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s8",
+    "wp:Prey_species/p1/s5",
+    "wp:Prey_species/p1/s2",
+    "wp:Prey_species/p1/s4",
+    "wp:lead/p3/s1",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1",
+    "habits1",
+    "wp:Status_and_conservation/p4/s2",
+    "wp:Status_and_conservation/p4/s7"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "108a75de4c5052872a815420f08923239de672170387e0a732b057cf3a344ad2",
+   "note": "The title stands over the map and range lines: the breeding range sentences, winter in Colorado, prey sentences for South Dakota, Alberta and Saskatchewan, and the book's \"observed in California\". All of these speak of where the bird is found, so the title claims nothing beyond them.",
+   "rests_on": [
+    "range7",
+    "wp:Prey_species/p1/s5",
+    "wp:Prey_species/p1/s2",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s8",
+    "wp:Prey_species/p1/s4",
+    "range7",
+    "habits1",
+    "western1",
+    "abundant1",
+    "abundant1",
+    "nest5",
+    "range7",
+    "abundant1",
+    "nest5",
+    "western1",
+    "wp:lead/p3/s1",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Prey_species/p1/s4"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "611",
+   "verdict": "doubt",
+   "line": "The picture shows a squirrel of the trees; it stands for “ground squirrels”. Both pictured foods are major ones where they share the hawk’s range; so are pocket gophers.",
+   "key_sha256": "d2c59efdd0aef0ae0186473bcd4297cb6d285bcec3cbade4a3d2a6ae9871625c",
+   "note": "The diet sentence carries the rest of the line: 'where the range […].' But the picture reader wrote only 'a squirrel … with a big bushy tail' and judged it a 'stand-in'; nothing in the grounds says it is a squirrel 'of the trees', so that part goes beyond them.",
+   "rests_on": [
+    "wp:Prey_species/p1/s1",
+    "wp:Prey_species/p1/s1"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "612",
+   "verdict": "true",
+   "line": "A squirrel with a big bushy tail stands for “ground squirrels”. Both pictured foods are major ones where they share the hawk’s range; so are pocket gophers.",
+   "key_sha256": "5d8e0fecabaa437c23a684eae0970209f47ac96b74d0bc824ff450f199b8a528",
+   "note": "The grounds say \"where the range […]\", and the line keeps that condition for both pictured foods and for pocket gophers. The line also openly calls the bushy-tailed squirrel a stand-in for \"ground squirrels\", which is what the picture check found.",
+   "rests_on": [
+    "wp:Prey_species/p1/s1",
+    "wp:Prey_species/p1/s1"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "641",
+   "verdict": "doubt",
+   "line": "In the panhandles of Texas and Oklahoma and the north-east of New Mexico, the prey it delivered in 2003 and 2004 was mostly pocket gophers of two kinds.",
+   "key_sha256": "59db7e8f2c5fa30eab96d25d43b11441d2a3e71a0c6c7b0b276afecfd25ecfe1",
+   "note": "The grounds say \"the northwest Texas panhandle\", but the line says \"the panhandles of Texas\", which can be read as the whole Texas panhandle. The rest is carried: \"primarily delivered\" is fairly \"mostly\", \"2003–2004\" is right, and two pocket gopher species are named.",
+   "rests_on": [
+    "wp:Prey_species/p1/s6"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "641",
+   "verdict": "true",
+   "line": "California is filled from a book of 1853–55, the other places for sentences of Wikipedia’s. North America and Canada, named on this page, are not filled whole: only the states and provinces that sentences name. Alberta and Saskatchewan are filled whole for a sentence on their south; “southern Canada”, in the second line below, is no area of the map. Texas and Oklahoma are not filled, since a line below names only their panhandles.",
+   "key_sha256": "1a9ef73fb2546f8581d63440e1808c4f5a2d555b762916900e500a8cc9187bc1",
+   "note": "The map statement bears it out: California is filled from the 1853–55 book, Alberta and Saskatchewan are filled from \"southern Alberta and Saskatchewan\", and Texas and Oklahoma are absent from the fill. \"Southern Canada\" stands in the second line of the range text, and no Canada-wide area is filled.",
+   "rests_on": [
+    "range7",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s8",
+    "wp:Prey_species/p1/s5",
+    "wp:Prey_species/p1/s2",
+    "wp:Prey_species/p1/s4",
+    "wp:lead/p3/s1",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Prey_species/p1/s6",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1",
+    "habits1",
+    "wp:Status_and_conservation/p4/s2",
+    "wp:Status_and_conservation/p4/s7"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "641",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "594d18149baff1ebe54a258091a002e1d85a93574f3fce7042b95f475ccd1b6e",
+   "note": "The title stands over the range lines and the map, whose legend covers living, breeding and wintering places. \"Where it lives\" claims nothing beyond the statements under it.",
+   "rests_on": [
+    "range7",
+    "wp:Prey_species/p1/s5",
+    "wp:Prey_species/p1/s2",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s8",
+    "wp:Prey_species/p1/s4",
+    "range7",
+    "habits1",
+    "western1",
+    "abundant1",
+    "abundant1",
+    "nest5",
+    "range7",
+    "abundant1",
+    "nest5",
+    "western1",
+    "wp:lead/p3/s1",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Prey_species/p1/s4",
+    "wp:Prey_species/p1/s6"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "642",
+   "verdict": "true",
+   "line": "In the north-west panhandle of Texas, the panhandle of Oklahoma and the north-east of New Mexico, the prey it delivered in 2003 and 2004 was mostly pocket gophers of two kinds.",
+   "key_sha256": "15926777eac94034113c27f3141effee3659efb511e0f5bf16141c6ea70a16d6",
+   "note": "The grounds say 'in 2003–2004 […]'. 'Mostly' keeps 'primarily', and the places, the years and the two kinds all match.",
+   "rests_on": [
+    "wp:Prey_species/p1/s6"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "642",
+   "verdict": "true",
+   "line": "California is filled from a book of 1853–55, the other places for sentences of Wikipedia’s. North America and Canada, named on this page, are not filled whole: only the states and provinces that sentences name. Alberta and Saskatchewan are filled whole for a sentence on their south; “southern Canada”, in the second line below, is no area of the map. Texas and Oklahoma are not filled, since a line below names only their panhandles.",
+   "key_sha256": "fa0b7747912a9c7c0530be0d56af0da28280f280b97ea43d29189ebca4c651d5",
+   "note": "The map's grounds bear the note out. California is filled from Cassin 1853–55 ('only been observed in California'), Alberta and Saskatchewan are filled whole for 'southern Alberta and Saskatchewan', 'southern Canada' is no filled area, and Texas and Oklahoma are not on the map, the sentence naming only 'the northwest Texas […]'.",
+   "rests_on": [
+    "range7",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s8",
+    "wp:Prey_species/p1/s5",
+    "wp:Prey_species/p1/s2",
+    "wp:Prey_species/p1/s4",
+    "wp:lead/p3/s1",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Prey_species/p1/s6",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s1",
+    "habits1",
+    "wp:Status_and_conservation/p4/s2",
+    "wp:Status_and_conservation/p4/s7"
+   ]
+  },
+  {
+   "bird": "Buteo regalis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "642",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "408f8928735f71c5ca2ec9821934746cdeb13df8d5faf140b105de9e851fae55",
+   "note": "The title is general, and what stands under it (the map, 'endemic to the […]', the breeding range north and south, the places named in the book) is all about where the bird is found. The title claims nothing beyond them.",
+   "rests_on": [
+    "range7",
+    "wp:Prey_species/p1/s5",
+    "wp:Prey_species/p1/s2",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s8",
+    "wp:Prey_species/p1/s4",
+    "range7",
+    "habits1",
+    "western1",
+    "abundant1",
+    "abundant1",
+    "nest5",
+    "range7",
+    "abundant1",
+    "nest5",
+    "western1",
+    "wp:lead/p3/s1",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s8",
+    "wp:Prey_species/p1/s4",
+    "wp:Prey_species/p1/s6"
+   ]
+  }
+ ]
+}

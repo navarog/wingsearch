@@ -1,0 +1,1438 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Vanellus indicus",
+ "common": "Red-Wattled Lapwing",
+ "card": {
+  "id": 420,
+  "common": "Red-Wattled Lapwing",
+  "set": "asia",
+  "points": 4.0,
+  "wingspan_cm": 81,
+  "egg_limit": 3.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "Lapwings aggressively defend their nests, diving at potential predators while calling loudly.",
+  "power": "Discard any number of [card] from the tray, then refill it. If at least 1 of the discarded birds is a [predator], lay 1 [egg] on this bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "legge1880-2",
+   "leaf": 346,
+   "page": "962",
+   "lines": [
+    [
+     346,
+     0
+    ],
+    [
+     346,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 346,
+     "page": "962",
+     "text_layer": "LOBIVANELLUS INDICUS. (THE RED-WATTLED LAPWING.)",
+     "text": "LOBIVANELLUS INDICUS. (THE RED-WATTLED LAPWING.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Red-wattled Lapwing”, Lobivanellus indicus: the card’s bird under an older genus name",
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n345/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 347,
+   "page": "963",
+   "lines": [
+    [
+     347,
+     12
+    ],
+    [
+     347,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 347,
+     "page": "963",
+     "text_layer": "Distribution.—This Lapwing, though widely distributed throughout the low country, is somewhat partial in its choice of locality.",
+     "text": "Distribution.—This Lapwing, though widely distributed throughout the low country, is somewhat partial in its choice of locality.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n346/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n346/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size6",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 347,
+   "page": "963",
+   "lines": [
+    [
+     347,
+     25
+    ],
+    [
+     347,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 347,
+     "page": "963",
+     "text_layer": "Tn India it is, writes Dr. Jerdon, one of the best-known birds in the country, extending from the extreme south up to Cashmir, to the west of which, in the Suliman hills, Mr. Ball met with it in the higher valleys up to an altitude of 3500 feet.",
+     "text": "In India it is, writes Dr. Jerdon, one of the best-known birds in the country, extending from the extreme south up to Cashmir, to the west of which, in the Suliman hills, Mr. Ball met with it in the higher valleys up to an altitude of 3500 feet.",
+     "differences": [
+      {
+       "text_layer": "Tn India",
+       "scan": "In India"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n346/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n346/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range7",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 347,
+   "page": "963",
+   "lines": [
+    [
+     347,
+     27
+    ],
+    [
+     347,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 347,
+     "page": "963",
+     "text_layer": "In the Persian Gulf Captain Butler procured it on the island of Henjam.",
+     "text": "In the Persian Gulf Captain Butler procured it on the island of Henjam.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n346/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n346/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range8",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 347,
+   "page": "963",
+   "lines": [
+    [
+     347,
+     27
+    ],
+    [
+     347,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 347,
+     "page": "963",
+     "text_layer": "In the north-western corner of the peninsula, composed of Cutch, Kattiawar, and Guzerat, it is common, and in Sindh is everywhere abundant, though not so much so, according to Mr. Hume, as in the North-west Provinces.",
+     "text": "In the north-western corner of the peninsula, composed of Cutch, Kattiawar, and Guzerat, it is common, and in Sindh is everywhere abundant, though not so much so, according to Mr. Hume, as in the North-west Provinces.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n346/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n346/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range10",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 347,
+   "page": "963",
+   "lines": [
+    [
+     347,
+     34
+    ],
+    [
+     347,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 347,
+     "page": "963",
+     "text_layer": "In Furreedpore Mr. Cripps found it to be a permanent resident; but further east it becomes scarce, for in North-east Cachar it is only a straggler in March and April, and in Burmah it is replaced by the allied species above mentioned.",
+     "text": "In Furreedpore Mr. Cripps found it to be a permanent resident; but further east it becomes scarce, for in North-east Cachar it is only a straggler in March and April, and in Burmah it is replaced by the allied species above mentioned.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n346/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n346/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 347,
+   "page": "963",
+   "lines": [
+    [
+     347,
+     40
+    ],
+    [
+     347,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 347,
+     "page": "963",
+     "text_layer": "Habits.—This is one of the most well-known Waders in Ceylon, taking there the place of the equally familiar Lapwing in the British Isles.",
+     "text": "Habits.—This is one of the most well-known Waders in Ceylon, taking there the place of the equally familiar Lapwing in the British Isles.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n346/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n346/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice3",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 347,
+   "page": "963",
+   "lines": [
+    [
+     347,
+     48
+    ],
+    [
+     347,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 347,
+     "page": "963",
+     "text_layer": "When on the wing or when approached while on the ground, particularly at night, it is constantly uttering its harsh and rather amusing notes; these consist of a shrill cry, followed by others resembling the words ‘ Pity to do it,” “ Did you do it?”",
+     "text": "When on the wing or when approached while on the ground, particularly at night, it is constantly uttering its harsh and rather amusing notes; these consist of a shrill cry, followed by others resembling the words “ Pity to do it,” “ Did you do it?”",
+     "differences": [
+      {
+       "text_layer": "‘ Pity to do it,”",
+       "scan": "“ Pity to do it,”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n346/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n346/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; corrected: the passage now ends at “Did you do it?”, on the line before: “6 H” at the foot of the page is the printer’s sheet signature and no word of the sentence; read again after the correction: the same",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "to the inexperienced 6H",
+        "picture_has": "to the inexperienced [end of the last line of the page; then, alone on a line of its own at the right foot of the page] 6 H",
+        "class": "word"
+       }
+      ],
+      "note": "From 'When on the wing' to 'inexperienced' print and words agree in every letter and mark. The words then end with '6H'. In the print the sentence stops at 'inexperienced' at the end of the page's last line; the figure 6 and a small capital H stand below it, set apart at the right foot of the page with a space between them. This looks like the printer's sheet signature and not a word of the sentence (the sentence goes on with 'sportsman' in voice3-2). The two characters 6 and H are in the picture; what differs is that the words run them together as one word joined to the sentence.",
+      "words": "When on the wing or when approached while on the ground, particularly at night, it is constantly uttering its harsh and rather amusing notes; these consist of a shrill cry, followed by others resembling the words “ Pity to do it,” “ Did you do it?”—which are particularly annoying to the inexperienced 6H",
+      "then": "corrected: the passage now ends at “Did you do it?”, on the line before: “6 H” at the foot of the page is the printer’s sheet signature and no word of the sentence; read again after the correction: the same",
+      "read_again": {
+       "same": true,
+       "note": "Print reads the same, with curly double quotation marks; the words begin mid-line and the print runs on after the last closing mark with a dash (not compared). The space the words set after each opening mark is a matter of width only.",
+       "words": "When on the wing or when approached while on the ground, particularly at night, it is constantly uttering its harsh and rather amusing notes; these consist of a shrill cry, followed by others resembling the words “ Pity to do it,” “ Did you do it?”"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "voice4",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 348,
+   "page": "964",
+   "lines": [
+    [
+     348,
+     1
+    ],
+    [
+     348,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "964",
+     "text_layer": "At night it is a most watchful bird, and ever ready in the jungle to alarm slumbering nature around it with utterance of these cries.",
+     "text": "At night it is a most watchful bird, and ever ready in the jungle to alarm slumbering nature around it with utterance of these cries.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice5",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 348,
+   "page": "964",
+   "lines": [
+    [
+     348,
+     7
+    ],
+    [
+     348,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "964",
+     "text_layer": "Layard alludes to this habit of annoying the native tank-shooters, by whom, it may be remarked, the market at Trincomalie used to be supplied with venison; and in India the same notes have gained for it its popular name of “ Did youdoit?”",
+     "text": "Layard alludes to this habit of annoying the native tank-shooters, by whom, it may be remarked, the market at Trincomalie used to be supplied with venison; and in India the same notes have gained for it its popular name of “ Did you do it?”",
+     "differences": [
+      {
+       "text_layer": "youdoit",
+       "scan": "you do it"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 348,
+   "page": "964",
+   "lines": [
+    [
+     348,
+     14
+    ],
+    [
+     348,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "964",
+     "text_layer": "Its food consists of worms, crickets, beetles, and aqueous insects; and it may not unfrequently be found in newly-burnt clearings in the low country jungles searching for larve &c. in the charred and blackened soil.",
+     "text": "Its food consists of worms, crickets, beetles, and aqueous insects; and it may not unfrequently be found in newly-burnt clearings in the low country jungles searching for larvæ &c. in the charred and blackened soil.",
+     "differences": [
+      {
+       "text_layer": "larve",
+       "scan": "larvæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 348,
+   "page": "964",
+   "lines": [
+    [
+     348,
+     16
+    ],
+    [
+     348,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "964",
+     "text_layer": "Col. Sykes records the finding of corn in its stomach.",
+     "text": "Col. Sykes records the finding of corn in its stomach.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 348,
+   "page": "964",
+   "lines": [
+    [
+     348,
+     26
+    ],
+    [
+     348,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "964",
+     "text_layer": "Nidification.—This Lapwing breeds in the Western Province in May, June, and July, and in the latter month I have taken its nest at Hurullé tank, not far from Anaradhapura.",
+     "text": "Nidification.—This Lapwing breeds in the Western Province in May, June, and July, and in the latter month I have taken its nest at Hurullé tank, not far from Anaradhapura.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat7",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 348,
+   "page": "964",
+   "lines": [
+    [
+     348,
+     27
+    ],
+    [
+     348,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "964",
+     "text_layer": "It chooses an elevated spot in a meadow, a bund in a paddy-field, or a dry place in a marsh or weedy tank, and scrapes out a hollow in the soil, which is sometimes lined with little rounded pellets of mud, which have the appearance of being made by the bird with its bill; amongst these are mixed some dried grass-stalks cut up into short pieces, and tiny twigs or fragments of leaves.",
+     "text": "It chooses an elevated spot in a meadow, a bund in a paddy-field, or a dry place in a marsh or weedy tank, and scrapes out a hollow in the soil, which is sometimes lined with little rounded pellets of mud, which have the appearance of being made by the bird with its bill; amongst these are mixed some dried grass-stalks cut up into short pieces, and tiny twigs or fragments of leaves.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 348,
+   "page": "964",
+   "lines": [
+    [
+     348,
+     31
+    ],
+    [
+     348,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "964",
+     "text_layer": "The interior of the nest is sometimes of the same colour as the eggs, which are generally three in number and of a stone-grey or olive colour, much stained or clouded with dusky bluish grey, and over this thickly covered with short streaks, blotches, spots, and markings of all shapes of blackish sepia, which are thickest round the large end.",
+     "text": "The interior of the nest is sometimes of the same colour as the eggs, which are generally three in number and of a stone-grey or olive colour, much stained or clouded with dusky bluish grey, and over this thickly covered with short streaks, blotches, spots, and markings of all shapes of blackish sepia, which are thickest round the large end.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size7",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 348,
+   "page": "964",
+   "lines": [
+    [
+     348,
+     35
+    ],
+    [
+     348,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "964",
+     "text_layer": "A small series im my possession measure 1°62 to 1°71 inch in length, and 1:15 to 1:2 in breadth.",
+     "text": "A small series in my possession measure 1·62 to 1·71 inch in length, and 1·15 to 1·2 in breadth.",
+     "differences": [
+      {
+       "text_layer": "series im my",
+       "scan": "series in my"
+      },
+      {
+       "text_layer": "1°62 to 1°71",
+       "scan": "1·62 to 1·71"
+      },
+      {
+       "text_layer": "1:15 to 1:2",
+       "scan": "1·15 to 1·2"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 348,
+   "page": "964",
+   "lines": [
+    [
+     348,
+     35
+    ],
+    [
+     348,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 348,
+     "page": "964",
+     "text_layer": "When frightened from her eggs the parent bird stealthily leaves the nest and flies to a little distance, alighting and running to and fro; but when young are concealed in the grass the old birds are very noisy, flying round and round with loud cries.",
+     "text": "When frightened from her eggs the parent bird stealthily leaves the nest and flies to a little distance, alighting and running to and fro; but when young are concealed in the grass the old birds are very noisy, flying round and round with loud cries.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n347/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n347/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name5",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 346,
+   "page": "962",
+   "lines": [
+    [
+     346,
+     14
+    ],
+    [
+     346,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 346,
+     "page": "962",
+     "text_layer": "Goa Sandpiper, Gmelin; Indian Lapwing, Plover, Pewit; “Pity to do it,’ “Did you do it?” Sportsmen, from their cry. Zitat, Titi, Tituri, Titiri, in different parts of India; Yennepa chitawa, 'Telugu (Jerdon); Verklikker, Dutch in Ceylon; Al-kati, Ceylonese Tamils, lit. “* Man pointer.”",
+     "text": "Goa Sandpiper, Gmelin; Indian Lapwing, Plover, Pewit; “Pity to do it,” “Did you do it?” Sportsmen, from their cry. Titai, Titi, Tituri, Titiri, in different parts of India; Yennepa chitawa, Telugu (Jerdon); Verklikker, Dutch in Ceylon; Al-kati, Ceylonese Tamils, lit. “ Man pointer.”",
+     "differences": [
+      {
+       "text_layer": "do it,’ “Did",
+       "scan": "do it,” “Did"
+      },
+      {
+       "text_layer": "Zitat,",
+       "scan": "Titai,"
+      },
+      {
+       "text_layer": "'Telugu",
+       "scan": "Telugu"
+      },
+      {
+       "text_layer": "“* Man",
+       "scan": "“ Man"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n345/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n345/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name6",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 346,
+   "page": "962",
+   "lines": [
+    [
+     346,
+     18
+    ],
+    [
+     346,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 346,
+     "page": "962",
+     "text_layer": "Kiralla, Kibulla, Sinhalese.",
+     "text": "Kiralla, Kibulla, Sinhalese.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n345/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n345/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size11",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 346,
+   "page": "962",
+   "lines": [
+    [
+     346,
+     19
+    ],
+    [
+     346,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 346,
+     "page": "962",
+     "text_layer": "Adult male and female (Ceylon). Length 12-6 to 13-0 inches; wing 8:0 to 8-4; tail 3°9 to 4:3; tarsus 3:0 to 3:1; bare tibia 1:5; middle toe and claw 1:2 to 1°42; bill to gape 13 to 1-4; spur, in the breeding-season, 0-2.",
+     "text": "Adult male and female (Ceylon). Length 12·6 to 13·0 inches; wing 8·0 to 8·4; tail 3·9 to 4·3; tarsus 3·0 to 3·1; bare tibia 1·5; middle toe and claw 1·2 to 1·42; bill to gape 1·3 to 1·4; spur, in the breeding-season, 0·2.",
+     "differences": [
+      {
+       "text_layer": "12-6 to 13-0",
+       "scan": "12·6 to 13·0"
+      },
+      {
+       "text_layer": "8:0 to 8-4",
+       "scan": "8·0 to 8·4"
+      },
+      {
+       "text_layer": "3°9 to 4:3",
+       "scan": "3·9 to 4·3"
+      },
+      {
+       "text_layer": "3:0 to 3:1",
+       "scan": "3·0 to 3·1"
+      },
+      {
+       "text_layer": "tibia 1:5",
+       "scan": "tibia 1·5"
+      },
+      {
+       "text_layer": "1:2 to 1°42",
+       "scan": "1·2 to 1·42"
+      },
+      {
+       "text_layer": "gape 13 to 1-4",
+       "scan": "gape 1·3 to 1·4"
+      },
+      {
+       "text_layer": "season, 0-2",
+       "scan": "season, 0·2"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n345/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n345/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 8 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range3",
+     "size6",
+     "range7",
+     "range8",
+     "range10",
+     "habits1",
+     "voice3",
+     "voice4",
+     "voice5",
+     "food1",
+     "food2",
+     "nest3",
+     "habitat7",
+     "nest4",
+     "size7",
+     "nest5",
+     "name5",
+     "name6",
+     "size11"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 346,
+   "parts": [
+    [
+     "B. p. 261 (1849);",
+     "Ann. & Mag."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 346,
+   "parts": [
+    [
+     "Hist. 1854, xiv.",
+     "1875, p. 401."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 346,
+   "parts": [
+    [
+     "Feath. 1873, p.",
+     "Hume, Str."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 346,
+   "parts": [
+    [
+     "Feath. 1876, p.14;",
+     "of India)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 346,
+   "parts": [
+    "Sportsmen, from their cry."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 346,
+   "parts": [
+    [
+     "Length 12-6 to",
+     "breeding-season, 0-2."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 346,
+   "parts": [
+    [
+     "Females are the",
+     "spur reddish."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 346,
+   "parts": [
+    [
+     "Specimens from Kamptee,",
+     "1°3 to 1-4."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 347,
+   "parts": [
+    "Wing 8-5 inches; tail 43; tarsus 3-1 (Brit."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "number1",
+   "leaf": 347,
+   "parts": [
+    "Wing 8-5 inches"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 347,
+   "parts": [
+    [
+     "In Australia are",
+     "personatus, Gould."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 347,
+   "parts": [
+    [
+     "The former has",
+     "wing 9-9."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 347,
+   "parts": [
+    [
+     "The latter species",
+     "the tips."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 347,
+   "parts": [
+    [
+     "It is very common",
+     "one visits."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 347,
+   "parts": [
+    [
+     "Im the Western",
+     "large paddy-fields."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 347,
+   "parts": [
+    [
+     "In the Amblangoda,",
+     "that place."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 347,
+   "parts": [
+    [
+     "In the dry maritime",
+     "the jungle."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 347,
+   "parts": [
+    [
+     "Further north, in",
+     "considerable altitude."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 347,
+   "parts": [
+    [
+     "It is also to",
+     "4000 feet."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 347,
+   "parts": [
+    [
+     "It likewise frequents",
+     "low country."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 347,
+   "parts": [
+    [
+     "About the Sambhur",
+     "until July."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 347,
+   "parts": [
+    [
+     "In Oodeypore Mr.",
+     "every hamlet."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range9",
+   "leaf": 347,
+   "parts": [
+    [
+     "In the north-west,",
+     "is common."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range11",
+   "leaf": 347,
+   "parts": [
+    [
+     "Mr. Ball records",
+     "Godaveri valley."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range12",
+   "leaf": 347,
+   "parts": [
+    "In the Deccan it is abundant, and is found, says the Rev."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range13",
+   "leaf": 347,
+   "parts": [
+    [
+     "Tn the south",
+     "imagine, common."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 347,
+   "parts": [
+    [
+     "In common, however,",
+     "village ones."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 347,
+   "parts": [
+    [
+     "Though not strictly",
+     "the intruder."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 348,
+   "parts": [
+    [
+     "When watching for",
+     "to drink!"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range14",
+   "leaf": 348,
+   "parts": [
+    [
+     "Jerdon observes that",
+     "his strength.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 348,
+   "parts": [
+    [
+     "The flight of",
+     "the latter."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 348,
+   "parts": [
+    [
+     "When pressed by",
+     "and vultures."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 348,
+   "parts": [
+    [
+     "Now at this time",
+     "putrid flesh.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 348,
+   "parts": [
+    [
+     "In India, particularly",
+     "disregard of man."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 348,
+   "parts": [
+    [
+     "Mr. Hume, after",
+     "June... .."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 348,
+   "parts": [
+    [
+     "They lay almost",
+     "the neighbourhood."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 348,
+   "parts": [
+    [
+     "Banks of rivers,",
+     "drier situations."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 348,
+   "parts": [
+    [
+     "It is very usual",
+     "the garden."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size9",
+   "leaf": 348,
+   "parts": [
+    "How they carried them the 40 feet from the",
+    {
+     "leaf": 349,
+     "p": [
+      "[)1] parapet of",
+      "not ascertain."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest10",
+   "leaf": 349,
+   "parts": [
+    [
+     "These particular eggs",
+     "rainy season."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest11",
+   "leaf": 349,
+   "parts": [
+    [
+     "Very generally the",
+     "of sand.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size10",
+   "leaf": 349,
+   "parts": [
+    [
+     "The average size",
+     "1:2 inch."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range3",
+  "size6",
+  "range7",
+  "range8",
+  "range10",
+  "habits1",
+  "voice3",
+  "voice4",
+  "voice5",
+  "food1",
+  "food2",
+  "nest3",
+  "habitat7",
+  "nest4",
+  "size7",
+  "nest5",
+  "name5",
+  "name6",
+  "size11"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Haematopus unicolor",
+ "files": {
+  "sections/wikipedia/Variable_oystercatcher.html": {
+   "url": "https://en.wikipedia.org/wiki/Variable_oystercatcher",
+   "fetched": "2026-12-07T12:40:19Z",
+   "bytes": 184438,
+   "sha256": "ba88f19fd0d00929c963c5a4cdf17c140aaff469aeb785163ccdef54416e216a",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q974671.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q974671.json",
+   "fetched": "2026-12-05T05:52:43Z",
+   "bytes": 129790,
+   "sha256": "81378f656f76d2aea2d1ad3fabbf4f6518d942177f5f9ef78d2e223776efaa94",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q974671.html": {
+   "url": "https://www.wikidata.org/wiki/Q974671",
+   "fetched": "2026-12-07T12:41:06Z",
+   "bytes": 458681,
+   "sha256": "95db94a2f62efc34f19a727f72e5f82b744664c8dcd8e523b49ce11cdef58df4",
+   "licence": "CC0 1.0"
+  }
+ }
+}

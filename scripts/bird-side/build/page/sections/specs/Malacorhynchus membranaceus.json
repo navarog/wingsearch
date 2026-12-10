@@ -1,0 +1,647 @@
+{
+ "bird": "Malacorhynchus membranaceus",
+ "slug": "pink-eared-duck",
+ "name": "Pink-Eared Duck",
+ "sources": {
+  "wikipedia": "Pink-eared_duck",
+  "wikidata": "Q917578"
+ },
+ "why": [
+  "The lead is the pink spot: the bird’s name comes from it, the 1865 book describes it, and the article says that no other bird of its order is known to carry such pigments in its feathers. The page has no picture: the leaves of the book’s account hold no figure.",
+  "The article is short, so the 1865 book carries much of Habitat, Behaviour and Range, each line named as the book’s. Where a source gives numbers they are drawn: male against female on a ruler of Wikidata’s weights, the rain of the dry inland, the size of a company in the book’s own words. No source in hand gives a clutch; a note in the sources says so. The map is the 1865 book’s alone."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The pink spot",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This duck’s common name points to a spot of pink in a corner of the black pattern on its head. The spot can be noticed only from close by.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "A seldom-used Australian name is zebra duck; where that name comes from is easier to see.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1865 book describes the spot as an oblong mark of rose-pink, behind the dark patch that surrounds the eye.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The pink spot holds carotenoid pigments. No other member of its order, the Anseriformes, is known to have such pigments in its feathers.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "38–40",
+        "unit": "cm",
+        "as": "38–40 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A grown male’s weight",
+        "stat": {
+         "id": "w-m",
+         "wd": "P2067:1"
+        }
+       },
+       {
+        "label": "A grown female’s weight",
+        "other": true,
+        "stat": {
+         "id": "w-f",
+         "wd": "P2067:2"
+        }
+       }
+      ],
+      "note": "Both weights are Wikidata’s: one for a grown male, one for a grown female."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its back and the crown of its head are brown, and its sides are barred in black and white. Black patches at the eyes stand on a face that is white otherwise. Together these make the bird unmistakable.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "An 1865 book adds colours: a bill that varies from greenish grey to bluish olive, and legs and toes that are emerald-green in some specimens and yellow-brown in others.",
+      "on": [
+       "size2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "An 1865 book found male and female so alike in plumage that they could not be told apart for certain; the male, it says, is generally the larger.",
+      "on": [
+       "size1"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Young birds are a little duller. Apart from that, every plumage looks much the same.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Wherever water is standing, this duck can appear, above all in the dry regions inland.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Yearly rain in the dry inland regions, rarely over",
+       "stat": {
+        "id": "rain",
+        "fig": "380",
+        "unit": "mm",
+        "as": "380 mm",
+        "on": [
+         "wp:Distribution/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1865 book says shallow freshwater lagoons seem to be the places it likes best.",
+      "on": [
+       "food1"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "In New South Wales, the book goes on, it could be looked for at all times in the rainy season, when flats and hollows were filled with water for a while. In seasons of drought it was seldom met with.",
+      "on": [
+       "food1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "When years are good, they crowd in large numbers onto shallow flood plains.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/shrimp",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food/p1/s1",
+        "from": "crustaceans"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food/p1/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”. Both words under the pictures are Wikipedia’s."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It depends on plankton, and on insects, mollusks and crustaceans as well.",
+      "on": [
+       "wp:Food/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "bill1",
+      "say": "Its bill is big and spatula-shaped, as the Australasian shoveler’s is; the shoveler is the larger bird.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "bill1b",
+      "say": "The bill is well made for straining tiny living things out of the water. Bendy flaps on it steer the water so that the duck can filter plankton, algae among it, efficiently.",
+      "on": [
+       "wp:Food/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1865 book says it feeds on the “lower animals”, and that rain filling the flats and hollows gives life to myriads of them.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "line": {
+      "id": "nest1",
+      "say": "These ducks are moved to nest when pools dry out and fill again, which raises the levels of organic material.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "Where conditions are not right for it, breeding may be cut off completely.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest3",
+      "say": "An 1865 book could tell nothing of its breeding: no particulars whatever had yet been found out. Its writer supposed that the bird finds places that suit it toward the interior, and doubtless breeds there.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "In an 1865 book, generally seen in small companies of",
+       "stat": {
+        "id": "company",
+        "word": "voice1",
+        "from": "from six to twenty in number",
+        "to": "from six to twenty in number"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "An 1865 book says it is generally seen in small companies, swimming over the calm lagoons.",
+      "on": [
+       "voice1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Of all its tribe that the writer had watched in the wild, none looked more elegant or graceful than this little duck.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "fly1",
+      "say": "An 1865 book calls its flight very powerful and swift.",
+      "on": [
+       "habits1"
+      ]
+     },
+     "more": {
+      "id": "fly1b",
+      "say": "Wikipedia’s article calls these ducks highly mobile.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-AUS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range3",
+       "from": "Although this is by no means a common bird",
+       "to": "the southern portion of that country"
+      }
+     },
+     {
+      "area": "AU-NSW",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "food1",
+       "from": "in New South Wales during the rainy season",
+       "to": "in New South Wales during the rainy season"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range3",
+       "from": "it also occasionally visits Tasmania",
+       "to": "is very irregular"
+      },
+      "why": "the book says the bird visits it occasionally, and that its coming there is very irregular; a land of such visits is not filled"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat2",
+       "from": "the northern shores of that country",
+       "to": "the northern shores of that country"
+      },
+      "why": "the book says the bird had never yet been seen there; and shores told by a direction are no area of the map’s set"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The mainland of Australia is filled whole, though the book speaks of its southern portion; New South Wales, which it names for the rainy season, is filled too. Tasmania, which the book says the bird visits occasionally and very irregularly, is not filled.",
+    "on": [
+     "range3",
+     "habitat2",
+     "food1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a book of 1865. The north of the mainland is filled too, though the book’s line below has the bird never yet seen on the northern shores. Tasmania is left plain, though the line from Wikipedia’s article has the bird all through Australia.",
+    "of": [
+     "map1",
+     "map2",
+     "nd1",
+     "nd2",
+     "rng1",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "This duck is found in Australia, and is spread widely all through the country.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1865 book has it very generally spread over the southern portion of Australia, though its writer found it by no means common in any part he visited.",
+      "on": [
+       "range3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Tasmania, the book says, it visits occasionally and very irregularly; the writer put the length of the gaps down to some peculiarity of the season.",
+      "on": [
+       "range3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The same 1865 book says it had never yet been seen outside Australia, nor even on that country’s northern shores.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "People hunt this duck in every region of Australia except Tasmania.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Animal welfare groups are against the hunting. They hold it to be unacceptably cruel.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "Hunting ducks with shotguns causes injuries, Australian studies say. One study X-rayed ducks caught with nets in Victoria, and found how large a share of all the ducks that are hunted go on living with shot pellets lodged in their bodies.",
+      "on": [
+       "wp:Relationship_with_humans/p1/s2",
+       "wp:Relationship_with_humans/p1/s3"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Share of hunted ducks carrying shot",
+       "stat": {
+        "id": "shot",
+        "fig": "6–19",
+        "unit": "%",
+        "as": "between 6% and 19%",
+        "on": [
+         "wp:Relationship_with_humans/p1/s3"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "These ducks also feed by “vortexing”: two of them spin round a middle point, each with its head at the other one’s tail. The turning column of water gathers the food together.",
+      "on": [
+       "wp:Food/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "An 1865 book found this little duck so unafraid and so little shy when a man came near that it stood in singular contrast to the other members of its family.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "No other member of its genus, Malacorhynchus, is alive today. A close relative from New Zealand, Scarlett’s duck, was slightly larger; it is extinct.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "An 1865 book already heads its account Malacorhynchus membranaceus, the scientific name still in use, and calls the bird the Pink-eyed Duck.",
+      "on": [
+       "H:s",
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "By that book, Pink-eyed Duck was the name among the colonists of Swan River, and Wrongi the name among the Aborigines of New South Wales.",
+      "on": [
+       "habitat1",
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "John Latham, an ornithologist from England, described it first, in 1801, as Anas membranacea.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "In Western Australia, early colonists reportedly called it the New Holland duck.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Who its nearest relatives are is a puzzle. They may be the shelducks; or it may stand nearer to the stiff-tails and the musk duck. The dabbling ducks, in any case, are no close relatives of it.",
+      "on": [
+       "wp:Taxonomy_and_systematics/p1/s3",
+       "wp:Taxonomy_and_systematics/p1/s4"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "It was once placed among the “perching ducks”, a group the article calls paraphyletic.",
+   "on": [
+    "wp:Taxonomy_and_systematics/p1/s4"
+   ],
+   "why": "“paraphyletic” is a hard word that no source in hand explains; the line on its relatives stops before it"
+  },
+  {
+   "say": "An 1865 book goes through the plumage tract by tract: a greyish brown crown that is paler on the forehead, a dark brown rump, buffy white upper tail-coverts with a dark brown stripe, a white tip to the lower mandible, dark brown webs.",
+   "on": [
+    "size2"
+   ],
+   "why": "a long list of feather tracts; Size and look keeps the bars, the bill and the legs"
+  },
+  {
+   "say": "An 1865 book: the under surface is brownish white, crossed by numerous dark brown bars that are narrow on the head and neck and broad on the breast and flanks.",
+   "on": [
+    "size2"
+   ],
+   "why": "the article’s line on the barred sides says as much in fewer words"
+  },
+  {
+   "say": "An 1865 book gives the eye as dark reddish brown.",
+   "on": [
+    "size2"
+   ],
+   "why": "a small detail; the small line on colours has the bill and the legs"
+  },
+  {
+   "say": "The book’s own words for the spot, an oblong mark of rose-pink, could stand as a quotation.",
+   "on": [
+    "size2"
+   ],
+   "why": "the line of the lead tells them already, as the book’s"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "a count of the eggs in a clutch that a page may show.",
+   "looked": "Wikipedia, “Pink-eared duck”, the revision of 21 November 2026: no sentence, list, table or caption gives one. Gould, 1865, vol. 2, pp. 372–373: the book says that no particulars of the bird’s breeding had yet been found out. Wikidata, item Q917578, as it stood on 15 November 2026: a “litter size” of 7.24, a number with a fraction and by its look a mean, which a page does not show as a count."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan that a page may show.",
+   "looked": "Wikipedia, “Pink-eared duck”, the revision of 21 November 2026: no sentence, list, table or caption gives one. Gould, 1865, vol. 2, pp. 372–373: none. Wikidata, item Q917578, as it stood on 15 November 2026: a wingspan of 64, whose only source is a work that this site links and never copies."
+  }
+ ],
+ "doubts": [
+  "The name: the 1865 book calls the bird the Pink-eyed Duck, the article and the card the pink-eared duck. Both are shown, the book’s under Its names.",
+  "Where it lives: the 1865 book has the bird over the southern portion of Australia and never on the northern shores; the article has it all through Australia. Both are shown, each with its source, and the line under the map says where the map and the lines part.",
+  "How common: the 1865 book’s writer found it common in no part he visited; the article has large numbers gathering in good years. Both are shown.",
+  "Tasmania: the 1865 book has the bird there as an occasional and very irregular visitor; the article says only that it is not hunted there. I was not sure whether an occasional visitor is nearer to a land the book calls rare for the bird (filled) or to a straggler’s land (not filled). A map that filled Tasmania for the book’s words was tried; a second reader in round 603 doubted the fill, for the rule leaves a straggler’s land unfilled. So the map leaves Tasmania plain, and the lines under the map say so.",
+  "The map, the book’s fills: the book’s words for the southern portion hold the name Australia and fill the mainland whole (the area “Australia (main part)”, since the book names Tasmania by itself). New South Wales is filled for the book’s own words on the rainy season (the smallest area that holds the name); it lies inside the filled mainland and changes nothing on the map. Not drawn, each with its reason in “About this map”: Tasmania, and the northern shores where the book had not seen the bird. “Wrongi, Aborigines of New South Wales” and “Pink-eyed Duck, Colonists of Swan River” are names, not statements of range.",
+  "The map, Wikipedia’s sentences: no place rests on a sentence. The article names Australia as a whole, which would paint over the book’s fill; Tasmania and Victoria are named only for hunting, Western Australia only for an old name, New Zealand only for an extinct relative.",
+  "The clutch: no sentence gives one and the 1865 book knew nothing of the breeding. Wikidata’s “litter size” is 7.24: a number with a fraction, by its look a mean, which a page may not show as a count. A note in the sources says so.",
+  "The nest: the game card prints “cavity”; no source in hand says where the bird nests. The card’s word is shown as the card’s.",
+  "The weights are Wikidata’s (404 g for an adult male, 344 g for an adult female; its source is a paper on avian body sizes). The article gives no weight. They agree with the 1865 book, which calls the male generally the larger.",
+  "Days on the eggs and the wingspan: Wikidata’s 26 days and its wingspan of 64 name as their source a printed handbook that this site links and never copies; they may not be shown. The game card prints a wingspan of 64 cm, and a page shows of the card only the nest.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article names a status; its box of the species says Least Concern too.",
+  "Wikidata’s “endemic to: Australia” names no source and is not shown. Its range map image is a file of someone else’s; a page reads nothing from a map it did not draw.",
+  "Hunting: the article’s sentences on shot pellets speak of hunted ducks of all kinds, studied in Victoria, not of this species alone. The page keeps their words (“all hunted ducks”) and does not say the figure is this duck’s.",
+  "The legs: the 1865 book writes “tarsi and toes”; the page says legs and toes, the plainer word.",
+  "“Aborigines” and “colonists of Swan River” in the small line of Its names are the 1865 book’s words and are kept as the book’s.",
+  "The food pictures: “crustaceans” under the shrimp is a new pair, to be read by the reader of pictures; the same picture was read as a stand-in under “minute crustaceans”. The beetle under “insects” was read as a stand-in before. The build holds no picture for plankton or mollusks, so they stand in a line.",
+  "“Vortexing” is the article’s word and is kept in quotation marks; the line explains it from the same sentence.",
+  "Length: 55 statements and about 1,140 words on the face, above the guide’s aim. The article is short and the book’s lines are told as the book’s, which takes words; the map with its legend, its two lines and the lines of the Range takes about 230 of them."
+ ]
+}

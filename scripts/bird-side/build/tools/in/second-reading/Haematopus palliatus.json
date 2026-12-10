@@ -1,0 +1,51 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The stress mark after pallia is printed as a short slanting stroke (a prime); the words give a straight apostrophe in that place, read as the same mark. Common names are in capitals and small capitals as type style.",
+   "words": "H. pallia'tus. (Lat. palliatus, wearing the pallium, a cloak.) American Oyster-catcher. Mantled Oyster-catcher. Brown-backed Oyster-catcher."
+  },
+  "size3-1": {
+   "same": true,
+   "words": "Bill 3 or 4 inches long, varying in shape with almost every specimen, with wear and tear under the rough usage to which it is subjected; ordinarily both mandibles truncated; often the lower, sometimes both, acute."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "Bills worn thinnest and most like a knife-blade toward the end are often bent sideways, as if from habitual use of them in a particular direction."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Eggs 2 or 3, not known to be ever 4, buff of varying shade, spotted irregularly with blackish, dark brown, and neutral tints; size about 2.20 × 1.55."
+  },
+  "range1-1": {
+   "same": true,
+   "words": "North, Central, and South America, almost entirely coastwise, and chiefly along Atlantic side but also on Pacific to Mexico."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "Mi-gratory is divided at a line end.",
+   "words": "Migratory all along, wintering southerly, N. regularly only to the Middle States, casually to Mass. and Maine, breeding in abundance but irregularly at different points."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "well- stands at a line end and known begins the next line, so the print alone cannot show whether the hyphen belongs to the word; the words keep it (well-known).",
+   "words": "There are well-known breeding resorts along the S. Atlantic coast."
+  },
+  "plumage1-1": {
+   "same": true,
+   "note": "ver-milion is divided at a line end.",
+   "words": "Adult ♂ ♀: Bill vermilion or coral-red, changing to yellow at end."
+  },
+  "plumage2-1": {
+   "same": true,
+   "note": "glossy- and smoky- each stand at a line end, with black and brown beginning the next lines, so the print alone cannot show whether the hyphens belong to the words; the words keep them (glossy-black, smoky-brown).",
+   "words": "Whole head and neck all around glossy-black, frequently overcast with an ashy or glaucous shade. Back and wing-coverts smoky-brown — the contrast with head and neck decided."
+  },
+  "size4-1": {
+   "same": true,
+   "note": "17.00– stands at a line end with its dash, 21.00 on the next line.",
+   "words": "Length 17.00–21.00; extent 30.00–36.00"
+  }
+ }
+}

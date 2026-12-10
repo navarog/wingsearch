@@ -1,0 +1,716 @@
+{
+ "bird": "Platycercus eximius",
+ "slug": "eastern-rosella",
+ "name": "Eastern Rosella",
+ "sources": {
+  "wikipedia": "Eastern_rosella",
+  "wikidata": "Q827866"
+ },
+ "why": [
+  "Both sources dwell on its colours: the article goes through them from head to tail, and the 1865 book sets the scarlet and yellow of its breast beside the blossoms of the acacias. So the lead is its colours, with its length as the one figure; the packet names no figure of the book, so the page has no picture.",
+  "A large share of the article is about the birds that people took to New Zealand. The page tells that story in Range, Conservation and the fun facts, each time with the word introduced. The map has the two lands that the book names in the bird’s native country, and the North Island for a sentence of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A parrot of many colours",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This parrot has a red head and white cheeks. Its breast is red at the top and yellow lower down, and turns pale green on the belly. Its wings are bluish, its tail dark green.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s6"
+      ]
+     },
+     "big": true
+    },
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "30",
+        "unit": "cm",
+        "as": "30 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "An 1865 book calls it a beautiful bird. It may be seen in small companies among the branches of acacias, the book says, where the rich scarlet and yellow of the birds’ breasts vie with the blossoms.",
+      "on": [
+       "habitat3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "How it looks",
+   "tiles": [
+    {
+     "line": {
+      "id": "back1",
+      "say": "Black feathers with yellowish and greenish edges give its back and shoulders a scalloped look. That look differs between males and females, and between subspecies.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sex1",
+      "say": "A female is coloured much like a male, though duller overall, and she has a stripe under the wing.",
+      "on": [
+       "wp:Description/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "sex1b",
+      "say": "An 1865 book calls the sexes alike in plumage.",
+      "on": [
+       "look2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "A young bird is duller than a female and has the stripe under its wing too.",
+      "on": [
+       "wp:Description/p1/s8",
+       "wp:Description/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "young1b",
+      "say": "The 1865 book has the young in bright colours from the nest on, though birds of the year are not so brilliant as adults. Their bill and nostrils, a delicate gamboge-yellow, always tell them apart.",
+      "on": [
+       "look2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It generally prefers the lowlands. In Australia, and in New Zealand, where it was introduced, it favours open country and farmland.",
+      "on": [
+       "wp:Habitat/p1/s1",
+       "wp:Habitat/p1/s5",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1865 book puts it in the open parts of the country: grassy hills and plains, studded here and there with large trees or belts of low acacias or banksias. Sandy districts, small plains, open spots among the hills and thinly timbered country where grass abounds are its natural home, the book says.",
+      "on": [
+       "habitat3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "It is often seen among crops and in towns as well. In towns it prefers well-kept lawns, as in gardens and on golf courses.",
+      "on": [
+       "wp:Habitat/p1/s3",
+       "wp:Habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "seeds",
+        "to": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/cherry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Diet_and_foraging_behaviour/p1/s1",
+        "from": "fruits"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat4",
+        "word": "food1",
+        "from": "caterpillars",
+        "to": "caterpillars"
+       }
+      }
+     ],
+     "tiles_note": "A cherry stands for “fruits”, a flying beetle for “insects”. “Fruits” is Wikipedia’s word; the three other words are an 1865 book’s."
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Plant species it is reported to feed on",
+        "stat": {
+         "id": "plants",
+         "fig": "50",
+         "unit": "species",
+         "as": "50 different plant species",
+         "on": [
+          "wp:Diet_and_foraging_behaviour/p1/s2"
+         ]
+        }
+       },
+       {
+        "label": "Animal species it is reported to feed on",
+        "other": true,
+        "stat": {
+         "id": "animals",
+         "fig": "15",
+         "unit": "species",
+         "as": "15 species of animals",
+         "on": [
+          "wp:Diet_and_foraging_behaviour/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It mostly eats grass seeds, fruits, nectar, flowers and buds, and insects and their larvae as well.",
+      "on": [
+       "wp:Diet_and_foraging_behaviour/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "An 1865 book names seeds of various kinds, those of grasses above all, and now and then insects and caterpillars.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch, on average",
+       "stat": {
+        "id": "clutch",
+        "fig": "5–6",
+        "unit": "eggs",
+        "as": "5 to 6 eggs on average",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ]
+       },
+       "also": {
+        "label": "An 1865 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "size1",
+         "from": "from seven to ten",
+         "to": "from seven to ten"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "18–22",
+        "unit": "days",
+        "as": "18 to 22 days",
+        "on": [
+         "wp:Breeding/p1/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It nests in holes: it builds its nest in a hollow tree or a nest box. Now and then it may nest in something people have built, a hole in a wall for instance.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "In Australia it usually breeds from August to February, the southern summer. The eggs usually come in mid-November and in mid-December, each 1 to 3 days after the one before.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p1/s6",
+       "wp:Breeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1865 book gives October and the three months after it. It calls the eggs beautiful and white, one inch and an eighth long by seven-eighths of an inch broad, and has them laid in the hollow of a gum-tree.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "chicks1",
+      "say": "The chicks fledge about one month after they hatch. By 40 days from hatching the young are largely on their own, able to feed without their parents.",
+      "on": [
+       "wp:Breeding/p1/s7",
+       "wp:Breeding/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "chicks1b",
+      "say": "In one season it may lay as many as two broods, which give twelve young at the most.",
+      "on": [
+       "wp:Breeding/p1/s9"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It can be highly territorial: when others of its own species nest too close to its nest, it may destroy their eggs.",
+      "on": [
+       "wp:Breeding/p1/s10"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "An 1865 book calls its flight short and undulating: it rarely flies farther than a quarter of a mile at a stretch.",
+      "on": [
+       "habits1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "The book’s reason: the bird often alights on a leafless branch, always flying a little below it and rising again just before it settles.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "The 1865 book calls its note a somewhat pleasing whistling sound, uttered very frequently.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "AU-NSW",
+       "AU-TAS"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat1",
+       "from": "one of the commonest birds of New South Wales and Tasmania",
+       "to": "one of the commonest birds of New South Wales and Tasmania"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat1",
+       "from": "on the south side of the Derwent",
+       "to": "on the south side of the Derwent"
+      },
+      "why": "one side of a river, not a land; the writer says he never saw the bird there"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range4",
+       "from": "the district of the Upper Hunter",
+       "to": "the neighbourhood of Rose Hill"
+      },
+      "why": "a district, a place and its neighbourhood; no area of the map’s set has any of these names"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "New South Wales and Tasmania are each filled whole, though the book calls the bird very local. The Derwent, the district of the Upper Hunter, Paramatta and Rose Hill, which the book also names, are not drawn.",
+    "on": [
+     "habitat1",
+     "range4"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-NZN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s3",
+      "from": "the North Island"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "New South Wales and Tasmania are filled from a book of 1865, each whole. The North Island of New Zealand is filled for a sentence of Wikipedia’s; people brought the bird there. The South Island is not filled: the sentence names only the hills around Dunedin there. The first line below names south-eastern Australia, a part of that land; Australia is not filled whole for it.",
+    "of": [
+     "map1",
+     "mapw1",
+     "rng1",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is native to south-eastern Australia, and endemic there: by nature it lives nowhere else.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "An 1865 book calls it one of the commonest birds of New South Wales and Tasmania, and yet very local: a river is often the boundary of where it lives.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "People introduced it to New Zealand. It first came in cages; later, birds were set free on purpose or escaped by accident. Today it is established on the North Island, and on the South Island in the hills round Dunedin.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "The North Island’s populations are spread widely and now live in most of that island. Otago’s population, on the South Island, has stayed fairly small.",
+      "on": [
+       "wp:Distribution_in_New_Zealand/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "The writer of the 1865 book never saw the bird on the south side of the Derwent. In the forests of the opposite shore, no more than a quarter or half a mile away, it was very numerous.",
+      "on": [
+       "habitat1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In Otago, on New Zealand’s South Island, sightings of the introduced birds fell from 1950 to the 1970s, and reports spoke of a population in decline. Strychnine poison meant for rabbits was blamed, and so was trapping for the pet trade.",
+      "on": [
+       "wp:Distribution_in_Otago/p1/s2",
+       "wp:Distribution_in_Otago/p1/s3",
+       "wp:Distribution_in_New_Zealand/p2/s4",
+       "wp:lead/p1/s2",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "From the 1980s on, the birds have been sighted more often: a sign that the population round Dunedin has been recovering.",
+      "on": [
+       "wp:Distribution_in_Otago/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "There is some worry that it may outcompete native birds that nest in holes, such as Cyanoramphus parakeets, for suitable places to nest.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Its first introduction to New Zealand came around 1910. The Customs Department refused entry to a small shipment of the birds, and the ship’s crew released them off Otago Heads before going back to Sydney.",
+      "on": [
+       "wp:Distribution_in_New_Zealand/p1/s2",
+       "wp:Distribution_in_New_Zealand/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "Another time, about 12 caged rosellas got away in Dunedin after a gale damaged their cages.",
+      "on": [
+       "wp:Distribution_in_New_Zealand/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Like the Sparrow in England, says an 1865 book, this beautiful parrakeet may constantly be seen on the public roads.",
+      "on": [
+       "habits2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "An 1865 book heads its account “Rose-hill Parrakeet”, and gives that as the name used by the colonists of New South Wales.",
+      "on": [
+       "H:s",
+       "range1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "The book says the name comes from Rose Hill: the bird was formerly very numerous at Paramatta, particularly in that neighbourhood.",
+      "on": [
+       "range4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It has three subspecies.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The 1865 book found specimens from Tasmania rather larger than those from New South Wales and altogether less brilliant, with the markings of the upper surface a greener yellow.",
+      "on": [
+       "range5"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "Its beak is white, the irises of its eyes are brown and its legs are grey.",
+   "on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s6"
+   ],
+   "why": "the lead and three lines already tell its colours; left out for length"
+  },
+  {
+   "say": "An 1865 book has the feathers of the back black, edged all round with rich yellow, and the cheeks white.",
+   "on": [
+    "look1"
+   ],
+   "why": "the article’s line on the scalloped back says the same; the book’s colours stand in the lead"
+  },
+  {
+   "say": "In New Zealand it lives along the edges and leftover patches of open forest, and in orchards, gumlands and shelter belts.",
+   "on": [
+    "wp:Habitat/p1/s2"
+   ],
+   "why": "Habitat has its lines on open country, crops and towns; left out for length"
+  },
+  {
+   "say": "In New Zealand its food may include native plants and plants that are not native, among them eucalypts, willow, poplar, ngaio and karaka.",
+   "on": [
+    "wp:Diet_and_foraging_behaviour/p1/s3"
+   ],
+   "why": "a list of plant names; the ruler of plant and animal species says how wide its food is"
+  },
+  {
+   "say": "Wikidata has a clutch of 6.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "it lies inside the article’s 5 to 6, which stands as the figure; the 1865 book’s seven to ten, which disagrees, stands under it"
+  },
+  {
+   "say": "It stands in the genus Platycercus and the subgenus Violania with three other species: the northern, the pale-headed and the western rosella.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "names of groups that a child would not repeat; left out for length"
+  },
+  {
+   "say": "An early study held the pale-headed rosella to be its nearest relative; a newer study of mitochondria has it branch off before the pale-headed and the northern rosella parted.",
+   "on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "two studies that disagree, hard to say plainly; left out"
+  },
+  {
+   "say": "In towns it is reported to be disturbed more by other birds that nest in holes, and so to visit its nest less often; fewer visits often go with more nests lost to predators.",
+   "on": [
+    "wp:Breeding_success_in_urban_areas/p1/s1",
+    "wp:Breeding_success_in_urban_areas/p1/s2"
+   ],
+   "why": "a finding about nest boxes in towns, told in the article with several hedges; left out for length"
+  },
+  {
+   "say": "Given extra nest boxes over several breeding seasons, the birds were seen to use more of them; such boxes could help it against the common myna, an introduced bird.",
+   "on": [
+    "wp:Breeding_success_in_urban_areas/p2/s2",
+    "wp:Breeding_success_in_urban_areas/p2/s3"
+   ],
+   "why": "the article does not say in which country; left out for length"
+  },
+  {
+   "say": "By the 1970s it was well established through Auckland and Northland, and it is believed that New Zealand’s birds spread from three places: Dunedin, Auckland and Wellington.",
+   "on": [
+    "wp:Distribution_in_New_Zealand/p2/s1",
+    "wp:Distribution_in_New_Zealand/p2/s5"
+   ],
+   "why": "the history of the spread, district by district, fills a third of the article; Range gives where the birds are today"
+  },
+  {
+   "say": "On Kapiti and Mana Islands it has not occurred.",
+   "on": [
+    "wp:Distribution_in_Wellington/p1/s2"
+   ],
+   "why": "two small islands; no area of the map’s set has either name"
+  },
+  {
+   "say": "An 1865 book has it in great numbers in the district of the Upper Hunter.",
+   "on": [
+    "range4"
+   ],
+   "why": "the line under the legend names the district; said again in Range it only made the part longer"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Eastern rosella”, the revision of 6 October 2026: no sentence, list, table or caption gives one. Wikidata, item Q827866, as it stood on 15 November 2026: no mass. Gould, 1865, vol. 2, pp. 55–57: none."
+  },
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Eastern rosella”, the revision of 6 October 2026: no sentence, list, table or caption gives one. Wikidata, item Q827866, as it stood on 15 November 2026: no wingspan. Gould, 1865, vol. 2, pp. 55–57: none."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and its one figure of length. The article gives a single length and no second figure in centimetres, so the lead has a figure and no ruler.",
+  "The book’s fills (Gould, 1865): New South Wales and Tasmania, each filled whole for the words that call the bird one of the commonest birds of both. The kind is Lives; the book also says that it breeds abundantly in both.",
+  "Australia is not filled whole. The article’s first sentence names south-eastern Australia, a part for which the map’s set has no area; by the ruling of 7 Dec 2026 on a part that the set lacks, the land may stay unfilled where the part is small beside it, and the line under the map says which part the source names. The south-east is one corner of the continent, and the two states the book names lie in it; filled whole in the same colour, Australia would hide them. Two other sentences name Australia by itself, in passing: one for the months of breeding, one for the kind of country the bird favours. A reader may rule that the land should be filled whole, by the clause for a part.",
+  "New Zealand: the North Island is filled as Lives, marked as Wikipedia’s, for the sentence of the opening that has the bird established there now (clause: named; the map’s set has the island, and the sentence puts no hedge on it). People introduced the bird there, and the line under the map says so; an introduced population that holds most of an island is not what the rule of the named lands calls a cut-off population, and the Tree Sparrow’s page fills the Philippines and Missouri in the same way. The South Island is not filled: the sentence names only the hills around one town there, a land named for one district, and another sentence calls Otago’s population fairly small. New Zealand as a whole is not filled: the sentence names its parts. A first form of this page left the North Island plain; it is filled by the rule of 6 Dec 2026 on the parts that a sentence names. Every line that names New Zealand as a place of the bird says introduced.",
+  "Not drawn from the book: one side of the Derwent, where its writer never saw the bird; the district of the Upper Hunter, Paramatta and Rose Hill, for which the map’s set has no area. England is named in the book only for the Sparrow, a bird it likens this one to: a land named in passing for another bird is no place of this bird, and it is not listed among the places not drawn. The book’s line that gives the colonists’ name is a name, not a place.",
+  "The clutch: the article gives an average of 5 to 6 eggs (the figure, named as an average); the 1865 book says from seven to ten, which stands under it in the book’s own words; Wikidata has 6, which lies inside the article’s span and stands under candidates.",
+  "Days on the eggs: the article’s 18 to 22 days is shown. Wikidata’s 19 days names as its source a handbook that this site may link to and may not copy; it is not shown.",
+  "The breeding months: the article says usually August to February in Australia, the 1865 book October and the three months after it. Both are on the page, each named.",
+  "Male and female: the article has the female duller, with a stripe under the wing; the 1865 book calls the sexes alike in plumage. Both are on the page.",
+  "The eggs’ laying time: the article’s sentence joins the middle of November and the middle of December with “and”, where one might expect a span; the page keeps the “and”.",
+  "The egg’s measures stand in the book’s own inches: the passage is a quotation and gives no metric figure.",
+  "Food pictures: the grain, the flying beetle and the caterpillar carry the 1865 book’s words, the cherry Wikipedia’s one word; all four pairs were read before. The build has no picture for nectar, flowers or buds: they stand in the line.",
+  "Wikidata’s “endemic to: Australia” has no reference and is not shown; the first line of Range rests on the article’s first sentence.",
+  "The game card prints a wingspan of 48 cm; no source in hand gives a wingspan or a weight, and two notes in the sources say so.",
+  "The names: the 1865 book derives its English name, Rose-hill Parrakeet, from Rose Hill. No source in hand says where the word rosella comes from, and the page does not join the two.",
+  "S3: no sentence of the article names a status, the IUCN or a list; one sentence speaks of concern about native hole-nesting birds, which is no status. Nothing is added to the status tile.",
+  "Fledging: the article says the chicks fledge about a month after hatching; the page keeps the word fledge and does not say that they leave the nest then.",
+  "Length: 55 statements, the place of the map that rests on a sentence among them; to keep to that number, the book’s hollow of a gum-tree stands in the line on the eggs and no longer in a line of its own. The words on the face are above the 500 to 800 aimed at, because the legend, the fixed lines of the status and the lines of the map are counted too. Twelve further facts were weighed and stand under candidates."
+ ]
+}

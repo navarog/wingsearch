@@ -1,0 +1,14 @@
+{
+ "bird": "Philesturnus carunculatus",
+ "readings": [
+  {
+   "icon": "lorc/maggot",
+   "word": "grubs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a fat grub (beetle larva) curled into a C, seen from the side; lumpy scalloped back of body segments, a row of short stubby legs on the inner side, an oval head with a hooked jaw at the right end (could also be: at a quick look a curly wig or head of hair, a cloud or a broccoli floret; also a curled caterpillar or maggot; a curled grub is likelier)",
+   "verdict": "fits",
+   "note": "The picture shows a fat C-curled larva with lumpy segments, stubby legs and an oval head, which is a grub, though at a quick look the scalloped outline could be taken for a curly wig or a cloud.",
+   "round": "620"
+  }
+ ]
+}

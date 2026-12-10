@@ -1,0 +1,969 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Pavo cristatus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male, the peacock, is known above all for his long train: stiff feathers set with colourful eyespots. In courtship he lifts them into a fan and makes them quiver.",
+   "key_sha256": "c1f11c17905d3781b87b0511748d1fef6d3b599012297fc98e92868d52a9df76",
+   "note": "'best known for […]' and 'These stiff feathers […]' carry the line. 'Peacock' is only a plainer name for the male.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The train is made of upper tail coverts grown very long, and it starts at the rump.",
+   "key_sha256": "2f5efb44acb66ac706d3ee3f274b5f36778198811a795938d04de9c8cca20060",
+   "note": "'made up of […]' and 'elongated train, which […]' carry both parts of the line.",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "len-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male, bill to tail (average): 100–120 cm",
+   "key_sha256": "cee10d0078ad6c0e0d933166f1cfbc21ada30fc7649846ac0a6e97bc813b0bed",
+   "note": "'average bill to […]' is said of the male peacock; the figure, unit and label match.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "len-t",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male with a full train: up to 200–230 cm",
+   "key_sha256": "12192d7b0d04902cab60a5db172c30df51f83b58cddb6e1637d4c435cd7a713c",
+   "note": "'as much as […]' is kept, with 'up to' for 'as much as'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "len-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female: about 97 cm",
+   "key_sha256": "3e7c8672c903cce5f9f3047b20f19b0d7d7ab32299a994f30022b8e86582d644",
+   "note": "'smaller at around […]' is said of the peahens; 'about' keeps the hedge 'around'.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female, the peahen, has no such train. She is mostly brown; her face is white and her lower neck a shining green.",
+   "key_sha256": "826f03cde8b1271369c69ce844a6b27a9d5c466ecfd193fef28a49d7c2c83113",
+   "note": "'predominantly brown in […]'; 'mostly' and 'shining' are plainer words for the source's.",
+   "rests_on": [
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young male begins to grow his train only in his second year, and it is not fully grown until he is four.",
+   "key_sha256": "26b4cb7767e7368ab31620ff9a329a39f2b2677d1c278a3a2dc1f916291d45c9",
+   "note": "'The train feathers ... start developing only […]' and 'not fully developed […]' carry the line.",
+   "rests_on": [
+    "wp:Description/p2/s7",
+    "wp:Description/p2/s8"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A male’s weight: 4.1–5.2 kg",
+   "key_sha256": "ade57b7366a1907dd7ecce16153d215cdf357a661413b5e2e2dda44e16bebfd4",
+   "note": "The ground says only 'It weighs 4.1 […]'. The sentence as given does not name the male, so it is unclear from the grounds alone whether the figure is the male's or the species'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight: 2.7–4.1 kg",
+   "key_sha256": "1554e730fcd943e6efd2b3ef693dd31cd6c971069a8162379df2cf4d179876c7",
+   "note": "'The females or peahens ... weigh 2.7–4.1 kg' matches the figure and the label.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male’s crown is a metallic blue and his long neck is blue as well. His crest is shaped like a fan: bare black shafts with bluish-green tips.",
+   "key_sha256": "118f84f7ce5eef9784ffa00042d3af26f3df69019d8356b8b5a863c0e4607360",
+   "note": "'metallic blue crown', 'long blue neck' and 'fan-shaped crest […]' carry the line. The 'It' of the crest and neck sentences follows the sentence naming the male.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No pigment colours the train’s feathers. What we see comes from their fine structure and the way it plays with light.",
+   "key_sha256": "53f02230276a9a748003ca569c2ae5087b6102e20400a1b4dbf9b45341df6a7d",
+   "note": "Grounds: \"do not have […].\" The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka gives these measures of a grown male:",
+   "key_sha256": "f07ea6d55d0d6d6ef5f7ca222a473921b84e776db143cde64144584ce1ead2e4",
+   "note": "Legge's \"A History of the Birds of Ceylon\" is dated 1880, and Ceylon is Sri Lanka. The measures are headed \"Adult male\".",
+   "rests_on": [
+    "size8"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Generally it keeps to bushy places near water, to small hills and to forests. It also lives on farmland, and half-tame where people have their homes.",
+   "key_sha256": "bfdb5deda2355f77eb780acc062021c7c1173710fe3f75a5e371e49a2cab3833",
+   "note": "Grounds: \"generally found in […]\" and \"occupies cultivable lands […]\". \"Half-tame\" renders \"semi-domesticated\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "hab4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "At night it sleeps high up in tall trees; sometimes it may make do with rocks or buildings.",
+   "key_sha256": "0532d3b42acbc8e5decf234ea8b64682bfdadb7de29193db24f4d897a18d142d",
+   "note": "Grounds say only \"roosts on tall […]\". \"High up\" adds a height the source does not state. The hedge \"may sometimes\" is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "hab4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book: after feeding in forest country it mounts the lower limbs of large trees to dry the morning dew from its feathers; towards evening the birds take to trees again and rest on large limbs, with a view over the thickets around.",
+   "key_sha256": "2bbe0a428b4af7d7bb3b122eec0c810756c0671fa725e7366879dcb9f180299c",
+   "note": "Grounds: \"mount up to the lower limbs of large trees and dry the morning dew from its plumage\" and \"Towards evening... again take to trees, and rest on large limbs, where they can have an outlook on the surrounding thickets\". The line follows these, and the book is dated 1880 in the grounds.",
+   "rests_on": [
+    "food2",
+    "habitat10"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats plants and animals alike: small reptiles, insects, fruits, flower buds, seeds and grass. Small rodents, lizards and snakes are prey too.",
+   "key_sha256": "f882fff9b80a58a31b3ba0e6162a6bf8c735714860b9d05dd5e502a447d5c58b",
+   "note": "Grounds: \"omnivorous and feeds […]\" and \"preys on snakes […]\".",
+   "rests_on": [
+    "wp:Diet/p1/s4",
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two peafowl were once watched as they pecked at a cobra and teased it, but the snake was not killed by them.",
+   "key_sha256": "0dc95e7d2ac578f9aeb761330f0171f95643b13b14a44af37907de5fae8527e8",
+   "note": "Grounds: \"Two Indian peafowl […].\"",
+   "rests_on": [
+    "wp:Diet/p1/s9"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book calls the wild peacock chiefly a grain-eater, feeding on seeds, grain and buds, with insects as well. A tame one, it says, eats anything it can get hold of.",
+   "key_sha256": "dfb4317c3d8b9ef17d826b4c305c770c6d39d62ce02865343fd4cd552b31033d",
+   "note": "Grounds: \"In a state of nature the Peacock is chiefly granivorous, feeding on seeds, grain, and buds, but it likewise consumes insects; in a domestic state it is... omnivorous... nor any thing that it can get hold of, coming amiss to it\". The book is dated 1880 in the grounds.",
+   "rests_on": [
+    "food5"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 3–8 eggs",
+   "key_sha256": "ee9c4dce4fd7c63ca4806cff37d2f70a8cac1006740c2a31aa1406869c1bb177",
+   "note": "Grounds: \"The female lays […].\"",
+   "rests_on": [
+    "wp:Breeding/p6/s3"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: about 28–30 days",
+   "key_sha256": "b8c0616167117f017d73c2be7c08a119330d1b6c21d295a238848ddaa207be31",
+   "note": "Grounds: \"incubated by the […]\". The figure, its span and the hedge \"about\" match.",
+   "rests_on": [
+    "wp:Breeding/p6/s9"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is usually a shallow scrape on the ground, with a lining of sticks, leaves and other bits. The bird also nests in crevices of buildings and in old nests that vultures have left.",
+   "key_sha256": "0c6b00ca55d1b97504fcb7cdf6a5145948181f8e9ee99795a8460bd2b3e36023",
+   "note": "The grounds say nests are 'usually […]', and the bird 'nests on crevices […]'. The hedge is kept and the paraphrase is faithful.",
+   "rests_on": [
+    "wp:Breeding/p6/s2",
+    "wp:Breeding/p6/s1"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the Hambantota district, an 1880 book on the birds of Sri Lanka says, it breeds from January till April and lays in a hollow in the ground lined with dry grass and leaves.",
+   "key_sha256": "eb9acee166a922fe7c09439de071cf1a62dd8ae50c931015e4b979317d1aba7e",
+   "note": "Legge's 1880 'History of the Birds of Ceylon' says that in the Hambantota district it 'breeds from January till April' and lays 'in a depression in the ground, lined with dry grass and leaves'. 'Hollow' is a fair plain word for 'depression'.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are oval, with thick shells that look polished and have pits and pores. Some are pale white, others buff or reddish brown. An egg is about 6.2 to 7.6 cm long and 3.6 to 5.6 cm wide. An 1880 book on the birds of Sri Lanka measured two eggs from the island in inches:",
+   "key_sha256": "982bdf9f24a136668765008f2ae3d239d81c0aaa78df939f70cc79b48c5271c4",
+   "note": "The grounds give oval eggs, 'polished', 'thick shells with […]', colour 'from pale white […]', and 'about 2.45–3 […])' by '1.42–2.2 in […])'. The 1880 Ceylon book measures 'two eggs… from this part of the island' in inches; 'from the island' is less precise but claims no more.",
+   "rests_on": [
+    "wp:Breeding/p6/s3",
+    "wp:Breeding/p6/s4",
+    "wp:Breeding/p6/s5",
+    "wp:Breeding/p6/s6",
+    "size6"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "chicks",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male takes no part in hatching the eggs or raising the young. Chicks follow their mother about once they hatch; sometimes a downy chick may climb onto her back, and she may carry it, flying, to a safe branch in a tree.",
+   "key_sha256": "d8ee8e85a1163cdf7af37b757d58cc3966825f623828725a61dd03acce3d731f",
+   "note": "The grounds say 'males take no […]' and chicks 'follow the mother […]'. They add that downy young 'may […]'. The hedges are kept.",
+   "rests_on": [
+    "wp:Breeding/p6/s7",
+    "wp:Breeding/p7/s1",
+    "wp:Breeding/p7/s2"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds in small groups, on the ground. A group is called a muster; usually three to five peahens go with a single peacock.",
+   "key_sha256": "2cfb3e8546b2548dd878a53dd89dee226740b6d623bcec9eeccdf26eacc10e67",
+   "note": "The grounds say it 'forages on […]'. The hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Big as it is, it can fly, but it rarely does. When disturbed it often gets away on foot, running through the undergrowth.",
+   "key_sha256": "43c8a661fa8c2aebf18df6ff44cbab61ee3b27920dfd98ce346156bf966483f7",
+   "note": "The grounds say 'Despite its size… capable of flight', and that it 'rarely flies […]'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s7",
+    "wp:Behaviour_and_ecology/p1/s8"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Several cocks, often close relatives, gather at one display ground, a lek. A displaying peacock raises his train as an arched fan and makes it quiver. The peahens appear to take no interest, and usually go on feeding.",
+   "key_sha256": "d706159e7ae899fd129371c9caf15b66efb02a57199b732be249b9da0d25eac4",
+   "note": "The grounds say 'Several often closely […]' and that the peacock 'raises the tail […]'. They add that peahens 'appear not […]'. The hedges are kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p3/s1",
+    "wp:Breeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "beh4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book tells of half a dozen full-plumaged birds in a small opening in the forest, each vying with the others to show off his gorgeous attire.",
+   "key_sha256": "7a2e8abda13b5982fe09513efd38989d6c8a27e5462b994d22f4f9a071c362d1",
+   "note": "Legge 1880 writes of 'half a dozen full-plumaged birds… occupying a small opening in the forest, holding one of these displays, each vieing with the other in his efforts to exhibit his gorgeous attire'. The line matches.",
+   "rests_on": [
+    "habitat17"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Sri Lanka is filled whole, though the book calls the bird one of the island’s dry districts. India is filled whole for the book’s report that the bird inhabits the whole of India proper, though it adds that the bird seems local there, keeping to forest and well-wooded districts.",
+   "key_sha256": "76fea4d5813719497558611ffcef5d827994eee7620fedb5f2286ec6f5de0a12",
+   "note": "The book says the bird is 'essentially a bird of the dry districts of Ceylon', but the line garbles this into the book calling the bird 'one of the island's dry districts' and drops 'essentially'. The India part is faithful to 'inhabits the whole of India proper' and 'appears to be local… keeping to forest and well-wooded districts'; that this is Jerdon's report carried by the book is not a fault.",
+   "rests_on": [
+    "range1",
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is the Indian subcontinent, where it stays all year and breeds. It lives in most parts of Sri Lanka and India.",
+   "key_sha256": "7d5f22e1316b51f697ab3ce1d4f37500c76eb24b87fb14e341f8d96ebcafd402",
+   "note": "The grounds say the bird is 'native to the […]' and 'a resident breeder […]'. 'Stays all year and breeds' renders 'resident breeder'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Within India its range runs from the Himalayas to the southern tip. Its north-eastern end is Assam, its north-western end the valley of the Indus. Only the Sunderbans marshes of the east are without it.",
+   "key_sha256": "54bc7e04d04cf3f2e9d3fad8c5f5f81455911a50717ecc700fbde67a99957d18",
+   "note": "The ground gives the range from the Indus valley (north-west) to Assam (north-east) and from the Himalayas to the southern […]'. 'Only' holds within India, which is the frame the line sets.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka calls it essentially a bird of the island’s dry districts; today, too, it is said to live there largely in the drier lowlands.",
+   "key_sha256": "f052c8de9a94c97ec156645fb3e3e6b63127331798a0ec39485e8703a90dc7ae",
+   "note": "Legge's 1880 book on the birds of Ceylon says 'essentially a bird of the dry districts of Ceylon'. The article says 'largely inhabits the […]', and the line keeps the hedge 'largely'.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "People have carried it to many lands far from its home, and in some areas it now lives wild.",
+   "key_sha256": "065b2e0f514831611791797b57d1d4894da759488fd49c93a8c68cf837bab85f",
+   "note": "The grounds say 'introduced in many […] 'feral in some areas'. 'Far from its home' adds a distance the grounds do not state.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is said that Alexander the Great brought it to Europe. But it may have come earlier: by 450 BCE it was already in Athens.",
+   "key_sha256": "c60e756e17d8995825b7bdd4c9a7eeede59134aece1a6854e737226dca968d86",
+   "note": "The ground says 'supposedly introduced into […]'. The line keeps both hedges.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s8"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cautious estimate of 2002 put its numbers at more than 100,000, and people do not think they have fallen. Wild birds are known to be threatened by poaching, for meat and feathers, and by accidental poisoning when they eat seed treated with pesticide.",
+   "key_sha256": "9470e8f30335ce068caebb7c9fc1af2b90750608ce0e3e08535b810be7372076",
+   "note": "The grounds give 'Conservative estimates of […] ... more than 100,000', 'not thought to […] the named threats of poaching for meat and feathers and pesticide-treated seeds. The line matches all of these.",
+   "rests_on": [
+    "wp:Threats_and_conservation/p1/s2",
+    "wp:Threats_and_conservation/p1/s3",
+    "wp:Threats_and_conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "India has made it its national bird. In India and in Sri Lanka it is protected by law and by custom alike, and Indian law lets people collect only feathers that the birds have shed.",
+   "key_sha256": "2482db106b2aca61dd7ae9885e4ad69e1732aab5475866983f0e0880817178bf",
+   "note": "The grounds say 'national bird of India', 'protected both culturally […]', and 'Indian law allows […]'.",
+   "rests_on": [
+    "wp:In_culture/p1/s2",
+    "wp:Threats_and_conservation/p3/s1",
+    "wp:Threats_and_conservation/p3/s2"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book says that in Rajputana and Guzerat it is found everywhere where there is cover, for people there hold it sacred and protect it.",
+   "key_sha256": "848a11d777a63191ed5085d361cdb31be159c45fb9d9661ccaccbbc92be5a5be",
+   "note": "Legge's 1880 book says 'found everywhere in Rajputana and Guzerat where there is cover, for it is held sacred and protected by the natives'. Leaving out 'north-west of the empire' is no fault.",
+   "rests_on": [
+    "range9"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "life-c",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In captivity: up to 23 years",
+   "key_sha256": "e9928b4e7ec9d7afe433b4bb56868a8e5af0056c0a4cbae76929cc0bfd8907e9",
+   "note": "The ground says 'up to 23 […]', so the hedge, number and unit all match.",
+   "rests_on": [
+    "wp:Lifespan_and_mortality/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "life-w",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the wild (estimated): about 15 years",
+   "key_sha256": "c04b9d9260f35073dd5cdceb252d7c08a589f82945328467d8384ee7663fb774",
+   "note": "The ground says 'estimated to live […]', and the line keeps both 'estimated' and 'about'.",
+   "rests_on": [
+    "wp:Lifespan_and_mortality/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Charles Darwin could see no advantage in so extravagant a tail: to him it seemed only a burden. The sight of one of its feathers, he wrote to the botanist Asa Gray, made him sick!",
+   "key_sha256": "d548eaddd6df9b9c33591f0a9f35b9740b2df9fc7c43d8eb87550f35bb893e04",
+   "note": "The grounds say 'failed to see […]', and he wrote to Asa Gray 'the […] ... makes me sick!'.",
+   "rests_on": [
+    "wp:Sexual_selection/p1/s2",
+    "wp:Sexual_selection/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it is alarmed it calls loudly, and in the forest those calls often tell that a predator, such as a tiger, is about.",
+   "key_sha256": "9dcc7b898b36a91c71effad090c7986021b7c11dcea043dd85217d971984995e",
+   "note": "Matches \"raises loud sounds […]\"; the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Communication/p1/s2",
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1880 book has it from other writers that local people believe tigers always keep to forest where peacocks abound.",
+   "key_sha256": "b26d0acd33893e83f0a38746d37df03865731a454afcfa206b6a08a46e9a8261",
+   "note": "The book says tigers \"always frequent forest where Peacocks abound\". \"Keep to\" can be read as tigers staying only in such forest, which is more than \"frequent\". The 1880 book and the \"other writers\" are right.",
+   "rests_on": [
+    "habitat15"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1526 Cardinal Wolsey thought it important enough to call together all the English judges for one question: are peacocks wild birds or tame fowl? Tame, was their opinion.",
+   "key_sha256": "b2374501b29f63f21a46acbdb5dd7b001d62c65bb071859f0614388e1394a327",
+   "note": "Matches \"In 1526 … sufficiently important for […]\"; \"tame\" is a plainer word for domestic.",
+   "rests_on": [
+    "wp:In_culture/p3/s2"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus described it in 1758 as Pavo cristatus, the name it still bears. Pavo is Latin for a peacock, and cristatus is Latin too: crested. The Latin word goes back by way of Greek taos and Persian tavus to tokei, a word of Tamil.",
+   "key_sha256": "0ac90a84ca5465caf627039bf4fcc0dcda2679103fdd5ee36c220d36e847dd1c",
+   "note": "Matches \"formally described in 1758 … Carl Linnaeus … current binomial name […]\" and \"cristatus is Latin […]'\".",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is also called the common peafowl or the blue peafowl. A male is a peacock and a female a peahen, though in everyday talk people often say “peacock” for either sex.",
+   "key_sha256": "b14f2e23013ae6fadfe204a0b9af90e205c45c4d457569d971d68d207c0cd0c6",
+   "note": "Matches \"also known as […]\" and \"both sexes are […]'\"; the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The word is first met in written English in the 14th century. Geoffrey Chaucer used it in Troilus and Criseyde, a poem of his, in a comparison: “proud a pekok”. Old spellings also include pacok, pecok, pokok and pocok.",
+   "key_sha256": "034920e5871e2ff7d8959747a64b8d9549595e953df58d85768d4a7c4eb8e065",
+   "note": "Matches \"earliest usage … in written English […] … Chaucer … simile 'proud a […]\". The spellings listed are among \"Various spelling variants included … pacok, pecok, pekok […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p2/s1",
+    "wp:Taxonomy/p2/s2"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka heads its account “The Peacock”. Among the names it lists are Monara in Sinhalese, Miyil among Tamils and Nimili in Telugu; the island’s Dutch said Mayal and its Portuguese Pavaan.",
+   "key_sha256": "606b907e5781f4255739a899299b91cb900d9c80ee5d1231b9a6c20294e14495",
+   "note": "Legge, A History of the Birds of Ceylon, 1880, heads it \"(THE PEACOCK.)\" and lists \"Monara, Sinhalese\", \"Miyil, Tamils\", \"Nimili, Telugu\", \"Mayal, Dutch in Ceylon\" and \"Pavaan, Portuguese in Ceylon\".",
+   "rests_on": [
+    "H:s",
+    "name6",
+    "name7"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Indian peafowl”, the revision of 30 November 2026: no sentence gives one. Wikidata, item Q61865, revision 2572130304: no wingspan. Legge, 1880, vol. 2, pp. 731–735: the only measure of a wing is “wing 18·0 to 22·0” for the grown male; no spread of the wings is given.",
+   "key_sha256": "08498fe99fb7f9ec956e8fda3b7e82875219d8b26e3a4478dc2a785768ff9930",
+   "note": "No sentence, list, table or box row of the article gives a wingspan, and the Wikidata item has no P2050 statement. Of the passages given, Legge's only wing measure is \"wing 18·0 to 22·0\" for the adult male; the page range 731–735 cannot be checked beyond those passages."
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A beetle stands for “insects”, cherries stand for “fruits”.",
+   "key_sha256": "d61e86b6a0803f3e192bf86bdcab206c01859b9d47c6ef9fb9e24efe4fc56840",
+   "note": "\"Seeds\", \"fruits\" and \"insects\" all come from Wikipedia's \"feeds on grass […]\". The pictures are described as a scarab beetle and three cherries, both judged stand-ins for their words.",
+   "rests_on": [
+    "wp:Diet/p1/s4",
+    "wp:Diet/p1/s4",
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a book of 1880: Sri Lanka and India, each whole, though the book calls it a bird of Sri Lanka’s dry districts and a line below leaves out the Sunderbans marshes. The Indian subcontinent, which the first line below names as a whole, is not filled as such: only the two lands the book names are. Europe and the other lands to which people brought the bird are not filled.",
+   "key_sha256": "8d155052a7b6a488b932994133e6f021085ddb696e140004030b4802868d02a9",
+   "note": "The map fills only \"Lives: Sri Lanka, India\", from Legge's \"essentially a bird of the dry districts of Ceylon\" and \"inhabits the whole of India proper\". The line below does name the Indian subcontinent and leaves out \"the marshlands of Sunderbans\"; the lands where the bird was introduced are not filled.",
+   "rests_on": [
+    "range1",
+    "habitat4",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s8"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long a peafowl lives.",
+   "key_sha256": "d51cb9a1751515c181ea4b2c80d61a9d9c2bcfd8bdaab0e3e1ede912f025313b",
+   "note": "The note only names what the figures beside it are, 'up to 23 […]' and 'about 15 years […]'. It adds no claim of its own.",
+   "rests_on": [
+    "wp:Lifespan_and_mortality/p1/s1",
+    "wp:Lifespan_and_mortality/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “a bird of the dry districts of Ceylon”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c84763b5a74114f9aaab822e0a5761692130ac2dc090a3c45807718abc8c2381",
+   "note": "Ceylon is the older name of Sri Lanka, and 'essentially a bird of the dry districts of Ceylon' says the bird lives there. The book means only the dry districts, which the rule allows.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “inhabits the whole of India proper”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "847affad9bd1885c087c2319fd42466a3e2650c3d881e2055e1d8614a0982b48",
+   "note": "'The Peafowl inhabits the whole of India proper' says the bird lives there; the book reports this from Jerdon and adds that it 'appears to be local'. 'India proper' of 1880 does not have exactly the bounds of the map's India, but a partial match is no fault under the rule.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "7cfad8f6e7489c42ec93294b449d138f45b50b32c80abf6c4f6fa79a399ee9e9",
+   "note": "The sentence says only 'listed as Least […]', with no other status and no year.",
+   "rests_on": [
+    "wp:lead/p5/s1"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "7936ce46845b929db993f47a4814be2ed6c5a994aa7d62861695115beec64444",
+   "note": "The sentence says only 'classified as least […]', with no other status and no newer year.",
+   "rests_on": [
+    "wp:Threats_and_conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The peacock’s train",
+   "key_sha256": "ec9ac845f70d5848b3473da607612176fdf3bb9caa975f7d1f21d0dc1b16d30a",
+   "note": "What stands under the title concerns the male's train: 'best known for […]', what it is made of, its length, its growth, and that the female 'lacks the elaborate train'. The title claims nothing more.",
+   "rests_on": [
+    "wp:lead/p2/s2",
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s4",
+    "wp:lead/p2/s3",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p3/s1",
+    "wp:lead/p2/s5",
+    "wp:Description/p2/s7",
+    "wp:Description/p2/s8"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "0731d3961ddfb4c45bae4689eb3bb970f82fc892ba3f250a248b6044e4c2e8ce",
+   "note": "Under the title stand weights, lengths and measures from the 1880 book, and descriptions of the crown, crest, neck and train colour. All of these are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p3/s1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s9",
+    "wp:Description/p2/s5",
+    "size8",
+    "size8"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The label introduces what the game card prints, 'nest: ground'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its calls, in Wikipedia’s words",
+   "key_sha256": "0732f4dacc3efef8464696419003fb509b8fca62dfabe5ed1f2f620320f1c287",
+   "note": "The block shows Wikipedia's own words, 'The most common […]', which is a shortened quote of the sentence.",
+   "rests_on": [
+    "wp:Communication/p1/s1"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "weight",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A male weighs 4.1 to 5.2 kg, which puts him among the heaviest birds of his group, the Phasianidae. A female weighs 2.7 to 4.1 kg.",
+   "key_sha256": "f25558bf6898d0028fe971390a8ba0bef9112d6c4d407afe1a9bc78115e3180b",
+   "note": "The grounds give 4.1–5.2 kg for the male, \"amongst the heaviest […]\", and 2.7–4.1 kg for the female; the figures and the 'among' hedge are kept.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "hab4",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "At night it sleeps in tall trees; sometimes it may make do with rocks or buildings.",
+   "key_sha256": "7aa0b2dc461a3fd9815695d2f09fe397c4f9df89f8bea1f77625f36f23a6a251",
+   "note": "\"It roosts on […]\": the line keeps both hedges, 'sometimes' and 'may'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Sri Lanka is filled whole, though the book calls it essentially a bird of the island’s dry districts. India is filled whole for the book’s report that the bird inhabits the whole of India proper, though it adds that the bird seems local there, keeping to forest and well-wooded districts.",
+   "key_sha256": "28babeba8bd4d7bdf4d802fe584f6ae8e919117d8b86ec0f78beba661c4cb691",
+   "note": "The book says \"essentially a bird of the dry districts of Ceylon\" and, after Jerdon, \"inhabits the whole of India proper\", with the caveat \"local… keeping to forest and well-wooded districts\". Under the rule a part of an area is no fault, and the line states these limits.",
+   "rests_on": [
+    "range1",
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "People have introduced it in many other places around the world, and in some areas it has gone wild.",
+   "key_sha256": "ec0590560d049ef6f4eedb696c35a93eee23f1626f0396fccbd7be184555b615",
+   "note": "\"introduced in many […]\": 'gone wild' is a plain rendering of 'feral', and 'some' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1880 book has it from other writers that local people believe tigers always frequent forest where peacocks abound.",
+   "key_sha256": "965e20c607d72b71786d489694b9429d3e2a20aad3b911134ea36a2dda143b93",
+   "note": "\"Other writers, likewise, tell us that the natives believe tigers always frequent forest where Peacocks abound\" is from Legge's 1880 book. The line gives the source and the claim correctly.",
+   "rests_on": [
+    "habitat15"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled from a book of 1880: Sri Lanka and India, each whole, though the book calls it a bird of Sri Lanka’s dry districts and a line below leaves out the Sunderbans marshes. The Indian subcontinent, which the first line below names as a whole, is not filled as such: only the two lands the book names are. Europe and the other lands to which people brought the bird are not filled.",
+   "key_sha256": "db6b9bf5f657db54f2b243ab151938418cfebda0ca36b036ffa1de0563d8f4d6",
+   "note": "The map's rule gives \"Lives: Sri Lanka, India\" and the grounds give \"except for the […]\". The first page line names the Indian subcontinent, and no introduced land is filled, so each claim of the note matches its grounds.",
+   "rests_on": [
+    "range1",
+    "habitat4",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s8"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "c69de9a95d22af7d0a0f4b70ceb9586fd734136626859bfa2c52aca19ece5796",
+   "note": "Under the title stand the weights, the colours of crown, crest and neck, the structural colour of the train, and the 1880 measures. 'Size and look' claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p3/s1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s9",
+    "wp:Description/p2/s5",
+    "size8",
+    "size8"
+   ]
+  },
+  {
+   "bird": "Pavo cristatus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Filled from a book of 1880: Sri Lanka and India, each whole, though the book calls it a bird of Sri Lanka’s dry districts and a line below leaves out the Sunderbans marshes. The Indian subcontinent, which the first line below names as a whole, is not filled as such: only the two lands the book names are. The valley of the Indus, named below as the range’s north-western end within India, is not drawn as a place of its own. Europe, with Athens, and the other places where people introduced the bird are not filled.",
+   "key_sha256": "b4991ba10f52044d4e8e98c38cb35733da606dfaafd17c303adfca303bcbc23c",
+   "note": "The map lists only Sri Lanka and India, and the 1880 book gives both: \"essentially a bird of the dry districts of Ceylon\" and \"inhabits the whole of India proper\". The note's mentions of the Sunderbans, the Indian subcontinent, the Indus valley, Europe, Athens and the introduced places all match the page lines and their grounds, and the map fills none of those places.",
+   "rests_on": [
+    "range1",
+    "habitat4",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2",
+    "range1",
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s7",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s8"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,923 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After cereal crops have been harvested, stubble quail are frequently found on the farmland, where they eat insects and grain.",
+   "key_sha256": "1aada1832491edac705ad67ac8e249f6966ffcd18a79e74b2a1ddf6fc8c3a510",
+   "note": "The grounds say 'frequently found in […].' The line keeps 'frequently' and adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s8"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book tells where the name comes from: the colonists of Tasmania called it the Stubble Quail, for the great numbers that visit the fields once the harvest is over.",
+   "key_sha256": "1926804eba3c4988f85fc636d7b32279c7a9c36f49370cf7552b82f9505d0dba",
+   "note": "Gould's 1865 Handbook says 'hence the name of Stubble Quail has been given to it by the colonists of Tasmania, from the great numbers that visit the fields after the harvest is over.' The source kind and year are right.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "These quail often nest in a crop that is about to be cut. The harvest then destroys the nest.",
+   "key_sha256": "6da0cbd8b91aba2274dc95dc9f2e0a00fc9caa480b1284eb0426505217be5f9f",
+   "note": "The grounds say 'Often stubble quail […].' The line keeps 'often', and the destruction is said only of those nests.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long, a grown male: about 18–18.5 cm",
+   "key_sha256": "0cdac719614e18568a21bee48c618e7026fe789cd586168bc4aa1e779abe2057",
+   "note": "The grounds give 'Male birds will […].' The number, unit, span, hedge and sex all match.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 25–33 cm",
+   "key_sha256": "ee8035302be4ea23f72a53883f520b5e2cae33d244ff1e199a96e77a2ee251c9",
+   "note": "The grounds give 'all birds having […].' The figure is said of the wingspan and of all birds.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male: about 100 g",
+   "key_sha256": "f0af589d9dde67e6d074dc2ac95b186c6a2329c477763589004274710046ae16",
+   "note": "The grounds give 'Adult males weigh […].' The line's 'about' keeps the hedge 'around'.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown female: about 110 g",
+   "key_sha256": "3b28801cd94003a1f15353d1f3be9f83d5eb10fdbb3ece7ae0d0a18e4ef291fc",
+   "note": "The grounds give 'the females around […].' The figure and the hedge match.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A plump bird of the ground. Down the middle of each dark brown feather runs a cream-coloured strip, and together the strips make stripes along the whole bird.",
+   "key_sha256": "d9535af939a804514a89458c9701697eefacbc4184c06f2c625fa5c5340d2164",
+   "note": "The grounds give 'ground dwelling bird', 'dark brown feathers […]', and 'a plump species'. The line restates these.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "sex1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article has females generally slightly larger than males. An 1865 book says the female rarely equals the male in size, and tells her by a white throat and no black markings on the chest.",
+   "key_sha256": "7d0e1818fd710fc5a391fac81e8bc0858b08585637c2319eacd1eb01e5fd227e",
+   "note": "Wikipedia says 'females are generally […]'. Gould 1865 says the female 'rarely equals the male in size' and is known 'by the total absence of the black markings on the chest, and by the throat being white'. Both are given correctly.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found in many kinds of habitat, with alpine grasslands at one end and Australia’s very dry regions at the other.",
+   "key_sha256": "7b2c5838495f5b32c49c848b619e1ae308807b36d7e51dd09509eca2fbc10f21",
+   "note": "The grounds say 'found in a […].' The line restates this.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It prefers tall grassland, of native grasses or introduced ones, and crops. How dense the ground cover is matters greatly, for it prefers very dense plants.",
+   "key_sha256": "e264c889928f7dc2b0f06216aa72619d821b9fb2c7a7ce2693efca1997a8f3bc",
+   "note": "Matches 'prefer a habitat […]' and 'density of the […] ... prefer very dense vegetation'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s6"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the mainland it tends to keep out of wooded country: the canopy there hinders the growth of the thick, grassy undergrowth it prefers.",
+   "key_sha256": "3a7a28b4d2829a1abdd1711fb9768548e8c552be7711d8dda038bc8dfb674a64",
+   "note": "Matches 'On the mainland ... tend to avoid […]'. The hedge 'tend to' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many kangaroos and rabbits in one area, or many grazing animals of any kind, can make the grass lower and thinner. Then the place no longer suits this quail.",
+   "key_sha256": "4b01a814e99bf76f4b9d93956c3c0398279d322d4899e42c54bed8fa6aa4b627",
+   "note": "Matches 'A high density […] ... make the habitat unsuitable'. The hedge 'can' is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s7"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By night, too, these quail have been observed foraging, in places where it gets very hot.",
+   "key_sha256": "38953f3e90f0170e67aee01a6abea87325c2456451346d3a001a8f04b80c9197",
+   "note": "Matches 'In areas where […]'.",
+   "rests_on": [
+    "wp:Evolutionary_adaptations/p1/s5"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: about 7–8 eggs",
+   "key_sha256": "0d513b9ee5045c6c35b12fb6db60f9262d4d283d85ec73c1bf65c5e06f3c424d",
+   "note": "The sentence says 'lays about seven […]'. The hedge 'about' and the span 7–8 are kept, and the name 'Eggs in a clutch' fits a single laying.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 18 days",
+   "key_sha256": "fafb6601ca52d734a1d1e2ff34f52ef460ef47f3dad6aa0b7973abea9b05cb2a",
+   "note": "The sentence says 'incubated solely by […]'. The number, unit and name match.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are yellow. The female alone sits on them.",
+   "key_sha256": "1cee61c232335f552fde8985dd2a56be595d05ac33b69da453df4610105cd2a8",
+   "note": "Matches 'yellow eggs which […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book found the eggs coloured in many ways: some with large brown blotches all over a straw-white ground, some finely spotted, and every kind between the two.",
+   "key_sha256": "ace7477fd08159ad19754ccb7c56a139ecb6313c8ce7ed7bcb63444effbf2ef7",
+   "note": "Gould's Handbook, 1865, says 'much variation exists in their colouring, some being largely blotched all over with brown on a straw-white ground, while from this to a finely spotted marking every variety occurs'. The kind of source and the year are right.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By an 1865 book the nest is placed in many kinds of spot: sometimes among the thick grass of lush flats, sometimes cleverly hidden by a tuft of plants on the open plain.",
+   "key_sha256": "63b3adefc96e79104bbf0897e752cc5da956c3bf19e1737f329dd538e837e19f",
+   "note": "Gould, 1865, says 'situations chosen for the nest are much diversified; sometimes ... among the thick grass of the luxuriant flats ... at others artfully concealed by a tuft of herbage on the open plains'.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "seas1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Victoria it breeds from August to December, though environmental conditions can shift the season.",
+   "key_sha256": "4e35dfa3c4f87fd2e8397e0ed7d5f90d0859ab1f93679348d3697aa875ff1ccc",
+   "note": "Matches 'In Victoria the […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "seas1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book gives September and the three months after it as the breeding season, and has it somewhat later in Tasmania than in South Australia and New South Wales.",
+   "key_sha256": "c30ed949230779379145dc7f94ccb51dd07ce711cf954aea85e9b0cbda9301f0",
+   "note": "The book says \"September and the three following months constitute the breeding-season; but it is somewhat later in Tasmania than in South Australia and New South Wales\". The Handbook, vol. 2, 1865, matches \"An 1865 book\".",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it is disturbed on the ground and takes off, its wings make a loud whirring noise. The bird can be identified by that noise too.",
+   "key_sha256": "6563131028a7658aab650ee624903e81da8a3f89f80a5ab9b4a2fe7ee3404b1e",
+   "note": "The source says \"can also be […]\". The line restates this without adding anything.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book: when flushed, it flies as swiftly as an arrow to a far part of the plain.",
+   "key_sha256": "f5d14e1c1279d984fbfd00007a4bba81aefb8a1590a80422e6055b2b18c190e5",
+   "note": "The book says \"when flushed, it wings its way with arrow-like swiftness to a distant part of the plain\". The 1865 Handbook is correctly named.",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "far",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Farthest distance recorded: 1,142 km",
+   "key_sha256": "066e6a143b51206b2465cd976e8752c0797673b195a61495705399277902b46e",
+   "note": "The source says \"the furthest recorded […]\". The number, the unit and the name \"farthest distance recorded\" all match.",
+   "rests_on": [
+    "wp:Travel/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a nomad and moves to where it can find what it needs. When there is very little of that, the birds tend to scatter in every direction.",
+   "key_sha256": "f1322cda3b06a36dc0b7e6cfdd5a7619bc3b3ab10241c508c3e7ea53a5d63ed6",
+   "note": "The source says \"nomadic and move […]\". The hedge \"tend to\" is kept.",
+   "rests_on": [
+    "wp:Travel/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is usually seen alone or as one of a pair, though sometimes in a small group. Where conditions are good there will be larger groups.",
+   "key_sha256": "7bb9cdc4bcedb40be365dae239ea5e0cc4d71a782f6acfb12006fc10ce84851f",
+   "note": "The sources say \"usually sighted individually […]\" and \"Larger groups will […]\". Leaving out \"up to 20\" is allowed.",
+   "rests_on": [
+    "wp:Travel/p1/s3",
+    "wp:Travel/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A breeding pair may stay together the whole year. If the two are parted when they are flushed, they call so as to find each other again.",
+   "key_sha256": "04aff53da584cc6a14c914e3844677f4b7c1635e1b7a12d2886c6f032825c05b",
+   "note": "The source says \"Breeding pairs may […]\". The hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At dusk and at dawn the males call. It is a territorial display.",
+   "key_sha256": "68e64732c604626332010bb728285665c8f15d85e48831e810eab292dd7e8967",
+   "note": "The source says \"Males call at […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "South Australia, New South Wales and Western Australia are each filled whole; from Western Australia the book had only received specimens. Tasmania is left plain for a sentence of Wikipedia’s. The book’s single bird from “the north coast” is not drawn.",
+   "key_sha256": "b3028173795b5f66816439184a2e352d71026cea250547a5dd5b91263c93edd7",
+   "note": "The map's own words list Tasmania under \"Lives\" (from the book's \"very abundant in Tasmania\") and also under \"Not here\", so it is unclear that Tasmania is \"left plain\". The book also says only \"I have also received specimens from Western Australia\", so \"had only received specimens\" reads a little more into it.",
+   "rests_on": [
+    "voice1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is native to Australia. On the mainland it is widespread, and it can be found in every state and territory but Tasmania.",
+   "key_sha256": "3cc141f490af8e16ee2b7c83c53534a18287c37350045fbad1d1bf1a26ba7daa",
+   "note": "The sources say \"native to Australia\" and \"widespread in mainland Australia ... can be found […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tasmania once had it too, like every other Australian state. There it became extinct in the 1940s to the 1960s.",
+   "key_sha256": "1870b3e443749fc75ae0f456f4ee0cec3fb03f77b4b818dbc7361bd8f30396c5",
+   "note": "The grounds say \"found in all […]\". The line matches this, span included.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is commoner in the south-east and the west of Australia, in the areas where rainfall is high. When more rain than average has fallen, the arid zone often has these quail too.",
+   "key_sha256": "fdeebcde3b13c00b3bac27dcb43f2852178c4eca59815190a3a859451e8022db",
+   "note": "The grounds say \"more common in […]\". The line keeps the hedge \"often\" and the rainfall condition.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its biggest predators are foxes and feral cats, above all while it is nesting.",
+   "key_sha256": "ba2051ddf19fc2a65c68ca0a4c44efcf10cf497d9b084172ecde81fc8c8dda68",
+   "note": "The grounds say \"Foxes and feral […]\". \"Above all\" renders \"especially\" faithfully.",
+   "rests_on": [
+    "wp:Threats/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other native upland game bird may be hunted by law in Australia, and for this one the game laws are strict.",
+   "key_sha256": "7807623c342e45a4c54848beda4e8214b50808d6ab7171c5a4bd90a34dd8c828",
+   "note": "\"The only native […]\" is restated as \"no other native upland game bird may be hunted by law\", with strict game laws. The meaning is the same.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hunting, legal in certain parts of Australia, lowers its numbers too. Seasons and bag limits are among the strict rules meant to spare it when the population is easily harmed, as in breeding or moulting.",
+   "key_sha256": "880323ef914dc95ef4ad57d23c0c335f472a339855cb6fa893ea832fd55ba095",
+   "note": "The grounds say \"legally be hunted […]\" and \"strict regulations (including […])\" to spare it \"when the population […]\". The line keeps \"some parts\" as \"certain parts\" and lists only examples the grounds give.",
+   "rests_on": [
+    "wp:Threats/p1/s2",
+    "wp:Threats/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It need not drink at all: with green leaves as well as grain to eat, it can survive without any drinking water.",
+   "key_sha256": "2fd387eb62f7309019d575a4944520a2ad0514110d6f067b07d999db0f75be6d",
+   "note": "The grounds are conditional: \"If the birds […].\" The line's opening \"It need not drink at all\" is stated without that condition, although the condition follows after the colon.",
+   "rests_on": [
+    "wp:Evolutionary_adaptations/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is fitted for very dry country in other ways too: it needs little water in a day and can stand water that is salty.",
+   "key_sha256": "08321025e18ec735fd5968398ff7425d5bb9e2792d4c5f9d4de5bbd776e50745",
+   "note": "The grounds give \"adaptations that enable […]\", including \"low daily water […]\". The line says no more than this.",
+   "rests_on": [
+    "wp:Evolutionary_adaptations/p1/s1",
+    "wp:Evolutionary_adaptations/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The New Zealand quail, now extinct, was a close relative. Once the Tasman Sea had widened so much that the birds could no longer make the flight, those on each side were cut off, and two species arose.",
+   "key_sha256": "1d27ffed3121b9b617bf9bc1b6676901f4ae85ee1f71e4fe321b0e43393654c1",
+   "note": "The grounds name the extinct New […] with a \"close phylogenetic relationship\", and isolation \"when the Tasman […]\", which \"enabled genetic divergence... two separate species […]\". The line matches.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p1/s6"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The chicks are guarded by both parents until they are nearly full-sized. But at six weeks, when they are fully feathered, their own parents make them leave the breeding grounds.",
+   "key_sha256": "e74015d137fa486c2d1e536eaf8550d4fde5452ff6e2648cb6213c56224997b1",
+   "note": "The grounds say \"Both parents guard […]\" and, \"once the chicks […]\". \"Make them leave\" is a fair plain rendering of \"remove\".",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other common names for it include pectoral quail and grey quail.",
+   "key_sha256": "01ef7c9dd5c8f122a6494f1d34885ad9416586ffa048afa9fff4b65863d39b78",
+   "note": "The grounds say \"other common names […]\". The line gives the same two names, with \"include\" kept.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book heads its account “Pectoral Quail”.",
+   "key_sha256": "32e19d668ad62603b58e70fcee4b6f5c0ba796e88f6687f5abe7997aeb4bb628",
+   "note": "The grounds give the heading 'COTURNIX PECTORALIS, Gould. Pectoral Quail.' in Gould's Handbook to the Birds of Australia, vol. 2, 1865.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has sometimes been counted as one species with the New Zealand quail, which is extinct. If that were right, the name of the other bird would take priority, and this one would be named Coturnix novaezelandiae pectoralis.",
+   "key_sha256": "ea6884eba1e2b24dfbff8891bad68d00da41b9fe60f3adb7f5fdf7d98f4d7016",
+   "note": "This matches 'sometimes been considered […]' and 'the latter species […] … Coturnix novaezelandiae pectoralis'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An analysis of 2009 showed the two birds to be closely related, and confirmed them as two species.",
+   "key_sha256": "ef7a58e9e4ad55254b3e72cadf1e817627bdb87e53a1daf2cb0028a4bec92241",
+   "note": "This matches 'Phylogenetic analysis … in 2009 showed […]'. Leaving out the method is no fault.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The two weights of grown birds are from Wikipedia’s article; the weight at birth is Wikidata’s figure.",
+   "key_sha256": "7596c800c3aab4f23db5b3d1200732d68ac09f963631aa0aa68412a06b12929d",
+   "note": "'Adult males weigh […]' is Wikipedia's sentence, and the 8.6 g birth weight is Wikidata's statement, as the note says.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. The three words are an 1865 book’s, which calls these the chief food of the bird.",
+   "key_sha256": "54c52796c201f9848e62c982e18cc3885ddc4487647f55c20f9beddeff567f92",
+   "note": "Gould 1865 says 'The chief food of this species is grain, seeds and insects'. The beetle picture is marked a stand-in for 'insects', which the note says.",
+   "rests_on": [
+    "food1",
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “a single example from the north coast”, and the map does not draw it: a coast told only by a direction, and one single bird from it; no area of the map’s set has that name.",
+   "key_sha256": "26932288092d984ce9c123522521dc0944f09105fcadbf2d170735f90e2ca211",
+   "note": "The book has 'a single example from the north coast'. That is a coast given only by direction, from one specimen, and it names no area of the set.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The fills are from a book of 1865, but for Victoria, which a sentence of Wikipedia’s adds. Another sentence leaves Tasmania plain, where the book found the bird very abundant: it is no longer found there. Australia is filled in these states only: Queensland, the Northern Territory and the Australian Capital Territory stay plain, though the first line below has the bird in every state and territory of the mainland.",
+   "key_sha256": "a8d02227ff0a08e5fd0087781f76976c5cb658173f4ec6dca62ba49209f91a2b",
+   "note": "The note says Tasmania is left plain, but the map's own description lists Tasmania under both 'Lives' and 'Not here', and map-1 has it filled whole. The note's claim about Tasmania conflicts with what the map is said to do.",
+   "rests_on": [
+    "voice1",
+    "voice1",
+    "wp:Breeding/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tasmania” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “very abundant in Tasmania, South Australia, and New South Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ebc9dc76b2327ab790de5ede5b353dbae0c82c7674a8497a309a25ed7055999f",
+   "note": "The book says 'very abundant in Tasmania', which names the area and says the bird is found there. That Wikipedia now says it is extinct there does not bear on this book-based fill.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Australia” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “very abundant in Tasmania, South Australia, and New South Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "35a7980c543a0f322b914e6879c509f2b45795a7e2278d19c29411b27e7db03f",
+   "note": "The book says 'very abundant in … South Australia', which names the area and says the bird is found there.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New South Wales” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “very abundant in Tasmania, South Australia, and New South Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4d4242e6b572709170e85d7ccec319c7f3f1d1ee7f9ff24ef567b2fb96f91f6b",
+   "note": "The book says 'very abundant in … New South Wales', which names the area and says the bird is found there.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Western Australia” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “I have also received specimens from Western Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "268ec55495e0f3906fad14066dfcc0c8cc1965db994d4805046b931b7febae81",
+   "note": "The book says \"I have also received specimens from Western Australia\", so the bird is found there, which fits \"Lives\". The book may mean only a part of the state, which the rule allows.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Victoria” is filled and listed under “Lives”, for these words of Wikipedia’s: “Victoria”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9031f8267c9c10838029cc1dcfb72f61641201602eac194d5d84f117ab4f6cc3",
+   "note": "\"In Victoria the […]\" names Victoria as a place where the bird breeds, so it lives there. The hedge on the breeding season does not touch its presence.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tasmania” is left unfilled and listed under “Not here” (the bird is missing there), for these words of Wikipedia’s: “Tasmania”.",
+   "key_sha256": "81e1bfb87d3092d12e99bbc501ed76426ef5d594ec58a7d533a3745167606573",
+   "note": "\"can be found […]\" says the bird is missing from Tasmania.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "1fdac5c9d22597972938f0514f5fd128f1f03e1597f0af75b3867e2b28d8d004",
+   "note": "The sentence says only \"listed as least […]\". It gives no other status and no year.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "After the harvest",
+   "key_sha256": "16d6261ffcae77a64a83d64f19f7399ba3adfcc7627efa853fd4a12ccd3254a0",
+   "note": "Every ground under the title speaks of the harvest: birds found on farmland after cereal crops are harvested, the name given for the visits to fields \"after the harvest is over\", and nests destroyed at harvest.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s8",
+    "food1",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Total length in an 1865 book:",
+   "key_sha256": "6492ae8b4532c991032b70b4bc48b21ca10e0d8f02b2f9339ee17093ed998f18",
+   "note": "Gould's 1865 Handbook gives \"Total length 6¾ inches\". The label names the right kind of source and year.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s length",
+   "key_sha256": "dc50458dfe73da1a41f6646e76d762487b089a2e78d2753db39e38b9512dcb22",
+   "note": "\"Male birds will […]\" is a male's length. The figure under the label keeps the hedge \"about\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "6579b4092a0a3bc08969280874031c7fee9eb714bdb178cb3dfd655d26fae70b",
+   "note": "\"a wingspan of […]\" is the spread wings, not the wing alone.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight at birth (Wikidata)",
+   "key_sha256": "c0a19f962e35e6aef08bbc48b1284c5f2b5de08355868822569f1b82c4d7545d",
+   "note": "Wikidata gives \"mass: 8.6 gram\" with the role \"birth weight\", which is what the label says.",
+   "rests_on": [
+    "wd:P2067:1"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a2f2c288be988aea9fa9ca9d35c875262d34500d0e3c501fc8c685b12665e21f",
+   "note": "The lengths, wingspan, weights, plumage stripes and the differences between the sexes all fall under size and look.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "number1",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wd:P2067:1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says:",
+   "key_sha256": "2d4086b37e3738faf34bf73d397fcc8950f7e0482d351090c6bbe022320bc40b",
+   "note": "The ground is John Gould's Handbook to the Birds of Australia, vol. 2, 1865, a book of 1865, and it says \"the number of eggs in each nest varies from eleven to fourteen\", which the page shows as \"from eleven to fourteen\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", and the page shows \"ground\" under the title \"On the game card, the nest is:\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "South Australia, New South Wales and Western Australia are each filled whole; the book’s words for Western Australia are that specimens were received from it. Tasmania stands in the list twice: under “Lives” for the book’s words, and under “Not here” for a sentence of Wikipedia’s, by which the bird is missing there today. A land that is “Not here” is left plain on the map. The book’s single bird from “the north coast” is not drawn.",
+   "key_sha256": "59b9cc5247a1a946b7b34d9b7e678852b9456cd066f05ac19b2a1cee7c1a0f7e",
+   "note": "Gould's words carry Lives for South Australia and New South Wales (\"very abundant\") and for Western Australia (\"received specimens from\"), and the north-coast bird is listed as not drawn. But the map grounds put Tasmania under both \"Lives\" and \"Not here\", and nothing in them shows that a \"Not here\" land is left plain rather than filled.",
+   "rests_on": [
+    "voice1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "If it has green leaves to eat as well as grain, this quail can survive without any water to drink.",
+   "key_sha256": "428ab95b9345648809f4c0a6aca046ae631260db7a562b81c5befebf6d060564",
+   "note": "The line restates \"If the birds […]\" with no added claim.",
+   "rests_on": [
+    "wp:Evolutionary_adaptations/p1/s4"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The fills are from a book of 1865, but for Victoria, which a sentence of Wikipedia’s adds. Tasmania is listed twice: under “Lives”, since the book found the bird very abundant there, and under “Not here” for a sentence of Wikipedia’s. The map leaves it plain: the bird is no longer found there. Australia is filled in these states only: Queensland, the Northern Territory and the Australian Capital Territory stay plain, though the first line below has the bird in every state and territory of the mainland.",
+   "key_sha256": "9bd047ea52a86117b9b171ad284ab3342ca427bfe7dbeb6d5cd5cf81cd172242",
+   "note": "Most of the note holds. The 1865 book carries Tasmania, South Australia, New South Wales and Western Australia, \"In Victoria the […]\" carries Victoria, the extinction sentence carries \"no longer found there\", and Queensland, the Northern Territory and the ACT are not on the map's Lives list. But the map grounds list Tasmania under \"Lives\" as well as \"Not here\", so \"The map leaves it plain\" is not shown by them.",
+   "rests_on": [
+    "voice1",
+    "voice1",
+    "wp:Breeding/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "South Australia, New South Wales and Western Australia are each filled whole; the book’s words for Western Australia are that specimens were received from it. Tasmania stands in the list twice: under “Lives” for the book’s words, and under “Not here” for a sentence of Wikipedia’s, by which the bird is missing there today. The book’s single bird from “the north coast” is not drawn.",
+   "key_sha256": "ec81c7e7e3540af0e81449537ff669834609a1bc58adabc552183a72db43f220",
+   "note": "The line matches the legend and the map: Tasmania, South Australia and New South Wales under Lives for \"very abundant in…\", Western Australia for \"I have also received specimens from Western Australia\", Tasmania also under Not here for \"except Tasmania\", and \"a single example from the north coast\" named but not drawn.",
+   "rests_on": [
+    "voice1",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Coturnix pectoralis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The fills are from a book of 1865, but for Victoria, which a sentence of Wikipedia’s adds. Tasmania is listed twice: under “Lives”, since the book found the bird very abundant there, and under “Not here” for a sentence of Wikipedia’s, since the bird is no longer found there. Australia is filled in these states only: Queensland, the Northern Territory and the Australian Capital Territory stay plain, though the first line below has the bird in every state and territory of the mainland.",
+   "key_sha256": "de6995377da198e0f310c748c4d77dc40906c7df5a786e11ac700038d960928d",
+   "note": "The 1865 Gould book gives Tasmania, South Australia, New South Wales and Western Australia, and Victoria comes from \"In Victoria the […]…\". \"Became extinct in Tasmania\" carries \"no longer found there\", and the map's Lives list leaves Queensland, the Northern Territory and the ACT plain against \"every state and territory but Tasmania\".",
+   "rests_on": [
+    "voice1",
+    "voice1",
+    "wp:Breeding/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  }
+ ]
+}

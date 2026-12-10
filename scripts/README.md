@@ -211,6 +211,19 @@ need ImageMagick, `cwebp` and OpenCV, and are the least load-bearing thing here.
 | `index-extra-assets.sh` | regenerate `extra-assets.json` (every pack the site has) and `src/ai-pack/pictures.json` (the pack only a local build has) from the `.webp` files; checked in CI by `test/extra-assets.test.mjs` |
 | `ai-bird-art/` | made the AI-generated pictures in `src/assets/cards/birds-diffusion/`, which the public site does not have (a local build does: `npm run start:ai-pack`); has its own `requirements.txt` |
 
+One tool here is of another kind. `pwa-icons.mjs` makes the icons of the installed app (the
+manifest's four and the `apple-touch-icon` for iOS) from the logo file,
+`src/assets/icons/pwa/original.png`, by plain compositing on the manifest's `background_color`.
+It needs Node and `pngjs` and nothing else, and gives the same bytes on every machine:
+
+```bash
+node scripts/images/pwa-icons.mjs           # writes the five files into src/assets/icons/pwa/
+node scripts/images/pwa-icons.mjs --check   # writes nothing; names a file that is not what it makes
+```
+
+Run it after a change of the logo file, of the manifest's `background_color` or of the table at
+its top, and commit the files; `test/pwa-icons.test.mjs` holds them to what it makes.
+
 ## [plates/](plates/) — the historical plates
 
 The art pack behind "Historical plates" in the "Bird display" select: public-domain plates from
@@ -312,6 +325,16 @@ and so is `add-labels.py`, which adds the fixed words of the pages to the transl
 needs the spreadsheet packages. **Every statement needs its record**:
 [bird-side/README.md](bird-side/README.md) has the rule, the checks and where each runs.
 
+[bird-side/sightings/](bird-side/sightings/) is the map of recorded sightings that a bird's page can
+show in one frame with its range map: `sightings.py` draws every bird's map from one download of GBIF's
+counts, which the site's owner makes (no program here asks GBIF for anything), and
+`sightings_take_in.py <run>` is the one way the maps come into the repository
+(`bird-side/sightings/record/`, `src/assets/data/bird-sightings/`). The tool's tests, the way in's and
+`sightings_check.py` run in CI, inside `npm run test:data` (`test/bird-sightings.test.mjs`), in plain
+Python on made-up counts, which never come in. No bird has a map yet.
+[bird-side/sightings/README.md](bird-side/sightings/README.md) is the guide, and `RULES.md` beside it
+says what a map rests on.
+
 ## [bird-art/](bird-art/) — pictures players sent
 
 `bird-art.mjs` is the way a bird picture that a player sent through the issue form gets into
@@ -373,3 +396,12 @@ language JSON. `list-strings.mjs` is where it gets them: the sentences as the co
 drop a sentence, take the workbooks and `src/assets/data/i18n/*.json` from `master` again and
 run it once more. `test/daily-words.test.mjs` fails while a sentence has no row. Both need
 Node 22.18 or newer, which runs the page's TypeScript as it is.
+
+## [languages/](languages/) — the words of the language picker and of the note on a translation
+
+`add-strings.py` puts every text of `src/app/language-words.ts` into the `Other` sheet of
+`i18n/template.xlsx`, has `transform/sync-i18n-sheets.py` copy the new rows into every
+language's workbook and regenerates the language JSON; `--check` writes nothing and says what
+is missing. The work is `daily/add-strings.py`'s, which it loads. It only adds rows and writes
+no translation, and `test/interface-words.test.mjs` fails while a text has no row. It needs
+Node 22.18 or newer, which reads the TypeScript file as it is.

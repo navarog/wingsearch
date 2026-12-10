@@ -29,7 +29,6 @@ import { AssetPackDialogComponent } from './asset-pack-dialog/asset-pack-dialog.
 import { tryFanArtFilter } from '../store/fan-art-filter'
 import { THREE_STATES } from './three-states'
 import { defaultQuery } from '../store/view-address'
-import { LANGUAGE_CODES } from '../store/languages'
 import { FakeAddressBar } from '../view-address.fake'
 import { ADDRESS_BAR } from '../view-address.service'
 
@@ -218,12 +217,6 @@ describe('SearchComponent', () => {
       expect(bar.writes).toEqual([])
     })
 
-    it('offers the languages the address knows', () => {
-      open()
-
-      expect(component.supportedLanguages.map(language => language.value)).toEqual(LANGUAGE_CODES)
-    })
-
     it('puts every change into the address', () => {
       open()
       component.toggleNest('bowl')
@@ -341,28 +334,60 @@ describe('SearchComponent', () => {
 
   describe('the language', () => {
     it('chosen by the visitor is stored, loaded and reported, and is not a step in the history', () => {
+      cookieJar = { consent: 'denied' }
       open()
       component.query.main = 'Fischadler'
       component.onQueryChange()
-      component.language = 'de'
       component.languageChange('de')
 
       expect(cookies.setCookie).toHaveBeenCalledOnceWith('language', 'de', 180)
+      expect(component.language).toBe('de')
       expect(dispatched(changeLanguage.type).map(action => action.language)).toEqual(['de'])
       expect(analytics.setLanguage).toHaveBeenCalledOnceWith('de')
       expect(bar.entries).toEqual(['', '?find=Fischadler&lang=de'])
     })
 
-    it('chosen back to English forgets the cookie and needs no parameter', () => {
+    // English used to be stored as no cookie. Since the site can follow the browser's language,
+    // "never chose" and "chose English" have to differ: the cookie holds `en`.
+    it('chosen back to English is stored like any other language, and needs no parameter', () => {
       cookieJar = { consent: 'granted', language: 'de' }
       open()
-      component.language = 'en'
       component.languageChange('en')
 
-      expect(cookies.deleteCookie).toHaveBeenCalledOnceWith('language')
+      expect(cookies.setCookie).toHaveBeenCalledOnceWith('language', 'en', 180)
+      expect(cookies.deleteCookie).not.toHaveBeenCalledWith('language')
       expect(dispatched(resetLanguage.type).length).toBe(1)
       expect(analytics.setLanguage).toHaveBeenCalledOnceWith('en')
       expect(bar.writes).toEqual([])
+    })
+
+    it('chosen before the cookie question has an answer is stored nowhere: the address carries it', () => {
+      open()
+      component.languageChange('de')
+
+      expect(cookies.setCookie).not.toHaveBeenCalled()
+      expect(cookies.deleteCookie).not.toHaveBeenCalled()
+      expect(dispatched(changeLanguage.type).map(action => action.language)).toEqual(['de'])
+      expect(bar.entries).toEqual(['?lang=de'])
+
+      // English again, still without an answer: written too, so that a reload does not bring German back.
+      component.languageChange('en')
+
+      expect(cookies.setCookie).not.toHaveBeenCalled()
+      expect(bar.entries).toEqual(['?lang=en'])
+    })
+
+    // "Keep German" on the first visit's line, and the language in use picked in the picker.
+    it('that is in use and is chosen again is kept, and is not loaded a second time', () => {
+      cookieJar = { consent: 'denied' }
+      open()
+      component.languageChange('de')
+      cookies.setCookie.calls.reset()
+      component.languageChange('de')
+
+      expect(cookies.setCookie).toHaveBeenCalledOnceWith('language', 'de', 180)
+      expect(dispatched(changeLanguage.type).map(action => action.language)).toEqual(['de'])
+      expect(component.language).toBe('de')
     })
   })
 
@@ -413,7 +438,6 @@ describe('SearchComponent', () => {
       component.query.main = 'owl'
       component.onQueryChange()
       component.toggleFanArt()
-      component.language = 'de'
       component.languageChange('de')
       cookies.setCookie.calls.reset()
       analytics.setLanguage.calls.reset()

@@ -1,0 +1,909 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Larosterna inca",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This tern wears a moustache: long, satiny white feathers that fan out along the side of its neck.",
+   "key_sha256": "13a72cdc8fbb8857a836d685011aeab9e4c5199aeb48aa6b451deb50c130729f",
+   "note": "The grounds say a white stripe 'fans out like […]'. The line's 'wears a moustache' is a plain figure of that simile.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is the end of a white stripe that begins where the bill does.",
+   "key_sha256": "d90ef0a92c582c22cf3a2ef005e1bc684c377aee3616d8c4cbb6bbaf23486bc6",
+   "note": "The grounds say 'A white stripe […]', so the moustache is where the stripe from the bill base ends.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No other tern is coloured like it.",
+   "key_sha256": "72dfe87959969b0aa19501b12f9bd5df1e3a730b7fcb87da826cd79042095506",
+   "note": "The grounds say 'Its plumage is […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is popular in zoos, thanks to its unusual feathers.",
+   "key_sha256": "616f012fe07813b7c8bdc71b5737e065e42b0ebeb95e44d67620729c2718f404",
+   "note": "The grounds say 'Because of its […]'.",
+   "rests_on": [
+    "wp:Captivity/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article likens the moustache to one in the style of Salvador Dalí.",
+   "key_sha256": "516cd169c180390264428522b56ce71daa2a048d5e87cab866edf076d33b563a",
+   "note": "The Wikipedia sentence says the stripe fans out 'like […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 39–42 cm",
+   "key_sha256": "709dfb56ee6c691531f6cf3846d693bc3614a3a4e576a64019467c4a8a0b4837",
+   "note": "The grounds say 'roughly 39 to […] ... long'. 'About' keeps the hedge, and the figure is the length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 180–210 g",
+   "key_sha256": "174d3b5c8a6c8c27841ab776ddc8b79e39473575c53633320f25e246a14ac55f",
+   "note": "The grounds say 'weighs between 180 […]', with no hedge. The number, unit and span all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird is mostly dark slate-grey. Its throat is a little paler, and so are some feathers under the wing.",
+   "key_sha256": "04b8559bc43467c6c76811a1b0aedd04700478d95a729bdb00c515d4a8d2f09b",
+   "note": "The grounds say 'adults have a […]'. 'Some feathers under the wing' is a plainer word for underwing coverts.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The hind edge of the wing is white. The black tail has a moderate fork.",
+   "key_sha256": "1fe2994e7709edf5fbcd29c129e91316ec85fc7d8a36f107f325cdfecdea1329",
+   "note": "The grounds say 'The trailing edge […] ... are white' and 'The tail is […]'.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill is red, anywhere from bright to dark, and the bare skin where the bill begins is yellow. Legs and feet are dark red.",
+   "key_sha256": "8528559c78263bdc3db486730dfe8211f2d378e79e80e428290a54aa21b3881b",
+   "note": "The grounds say 'The bill is […]' and 'legs and feet […]'.",
+   "rests_on": [
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "chick1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chick is purplish-brown when it hatches. Then it turns brownish-grey, before its grown-up feathers come.",
+   "key_sha256": "97470261d243d57d4660ed67445f9b4397f726f433f9bc49a1b08d9e09a8da8e",
+   "note": "Grounds: 'on hatching, are […].' The line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "chick1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its bill and legs start out dark, the colour of horn, and little by little turn red like a grown bird’s.",
+   "key_sha256": "2f0842702c0efabf06c52ffd5da4c0b64505684a9700a49aa5ccfff12a92fa5b",
+   "note": "Grounds: 'bills and legs […].' The line matches.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests on guano islands and sea cliffs, and also on things people made: a ledge under a pier, say, or a barge left unused.",
+   "key_sha256": "cee12c559c1f0d05d595d48e158b032c2eafb06be73e3e54bd49c6324115f9ec",
+   "note": "Grounds: 'sea cliffs and […].' The line keeps the pier ledge as an example and the barge as unused.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sandy beaches are where it will flock together with other seabirds and shore birds.",
+   "key_sha256": "10e6ecacea4e4ca4a40f7ee052593bb911fa65673fc8b692cee4aac752d88b93",
+   "note": "Grounds: 'It will gather […].' The line says the same in plainer words and does not say this happens only there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its main food is small fish, anchoveta for one.",
+   "key_sha256": "71dfda4f7cdce449ade9db43d6972ed95e686c33d51bc699e66db448b844bb0d",
+   "note": "Grounds: 'feeds primarily on […]'. 'Main food' keeps 'primarily', and 'for one' keeps 'such as'.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats crustaceans from the plankton too, and offal or carrion: the remains of dead animals.",
+   "key_sha256": "800c3f4f648b63c3cfb4ac4939443a7982eb3d78baa5a1aef734235bf699f4c7",
+   "note": "Grounds: 'also consumes planktonic […]'. The gloss 'remains of dead animals' fairly explains offal or carrion and adds nothing.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It catches its prey mainly with a plunging dive. It also picks things off the surface, in flight or while it floats.",
+   "key_sha256": "3b19f4da56dfc704f2c46fa741d857893b2854ac5b41e7cb8edb100a0dbacfa2",
+   "note": "Grounds: 'mainly by plunge […]'. The line keeps 'mainly' and both ways of picking.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "flock",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A feeding flock can have: over 5,000 birds",
+   "key_sha256": "632112c47bb61cfab248f3a4349f05b96bec6eeb5de0fae4098e6213c173c775",
+   "note": "Grounds: 'Feeding flocks can […].' The figure, the 'over' and the name all match.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 2 eggs",
+   "key_sha256": "913de82a0cf9150cf9d199a025996aa5961121cab00400bc31015e82a88c1d89",
+   "note": "Grounds: 'usually two eggs […]'. The line keeps 'usually'; leaving out 'sometimes one' is an omission, not a fault.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "From hatching to fledging: about 4 weeks",
+   "key_sha256": "45a2975770a6d83140dd90206e2794417e5d106d972eefbfeff78f7f734eece2",
+   "note": "Grounds: 'fledging occurs about […]'. The line keeps 'about' and names the span from hatching correctly.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A nest may be in a crack or a cave of a rocky cliff, between boulders on an island’s slope, or in a burrow that penguins or petrels have left.",
+   "key_sha256": "4f6f985b177789937603faeefebc1812e04ae63bc3a22590f6facd98e98d7d67",
+   "note": "Matches \"fissures and caves […]\". \"May be\" keeps the sense of \"a variety of […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also nests on and under things people have built.",
+   "key_sha256": "73d363e2b4fa7a3d65bcfe1e1a63b01929ac0e99fd0eb60f6880479ad40b9eb3",
+   "note": "Matches \"and on and […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It seems to have no set season for breeding. Eggs have been found from April to July and from October to December.",
+   "key_sha256": "d96361a65f0bf2c9626f7ac7016dc7c7f9d39b4c1dc6cad2b5963e69cdc9fae9",
+   "note": "\"Does not appear […]\" carries \"seems to have no set season\", hedge kept. The months match \"between April and […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In August, other signs of breeding have been noted.",
+   "key_sha256": "d5c35ae5c6d4b21be7452382c1aab8ea4f3a95b5e849dcb8650e8e9285d3f88e",
+   "note": "Matches \"other evidence of […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "par1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents sit on the eggs, and both bring food to the young.",
+   "key_sha256": "869a8562ad2c0a6a359fb76498ce234ba591ff2c0a393acb88bfb4605cebc1f4",
+   "note": "\"Both sexes incubate […]\" is said plainly in the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "par1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long the eggs take to hatch is not known. Once fledged, the young still depend fully on the grown birds for a month or more.",
+   "key_sha256": "a4dacd05096ef5ff686550f762c112c1c27d47fa7affe1a193b2b681abbfa5cf",
+   "note": "Matches \"The incubation period […]\" and \"fully dependent on […]\". \"A month or more\" keeps \"at least\"; the fledging age is left out, which is allowed.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is at its noisiest in the colonies where it nests.",
+   "key_sha256": "67eb69582d34655539300e09890152f5ab23487779042c47dffd14352aafd7c0",
+   "note": "Matches \"most vocal at […]\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among its calls are harsh, cackling notes and a mewing.",
+   "key_sha256": "468c8e0926a8b3badda38ed5616e136148f8f6e4e8afe0de1ec70c2b4b82bbf8",
+   "note": "Matches \"Its calls include […]'\". \"Among its calls\" keeps \"include\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The mewing has been compared to a kitten’s.",
+   "key_sha256": "d245965a814f0baf1bcc07673139f6cc20bd991103faa0437e6ba42307000259",
+   "note": "Matches \"the latter call […]\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hardly migrates at all, though some birds move north once breeding is over.",
+   "key_sha256": "199bb14208598f028033cc76e6f46edf6d4a9aa51d90c9bea8456b082e71950c",
+   "note": "\"Essentially non-migratory […]\" is carried by \"hardly migrates at all, though some birds move north once breeding is over\". Both the hedge and \"some\" are kept.",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some stray birds have flown a very long way.",
+   "key_sha256": "a6e95474c3bc57bb1929a957f4e29e7cd25bcfdc684cc154888e410d57317a62",
+   "note": "\"Some rogue individuals […]\" is carried by \"some stray birds have flown a very long way\".",
+   "rests_on": [
+    "wp:Movement/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Peru, Chile and Ecuador are filled whole, though the sentences say less: the bird breeds from a place in northern Peru down to a river near Valparaíso in Chile, and is found on Ecuador’s Pacific coast.",
+   "key_sha256": "2ea1f35998aa0aa81c4809dfaeebd48ac9cb39ab916895ee05a82903f1c4eff0",
+   "note": "The line correctly says the map fills Peru, Chile and Ecuador whole, beyond what the sentences say. It restates \"breeds from Lobos […]\" and \"found along the […] … Ecuador\" without adding anything.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives along the Pacific coast of three lands: Peru, Chile and Ecuador.",
+   "key_sha256": "daf9fba468d1f94f3099dc435b080e0bb7548eeafacca2df47ebbe67e89f732d",
+   "note": "\"It is found […]\" carries the line. It may leave out the vagrant records.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is the region of the Humboldt Current.",
+   "key_sha256": "79b541a70e50e269f27d65618f752dd3a2cb783386b6af3b2bdab503529fcb49",
+   "note": "\"An inhabitant of […]\" matches \"its home is the region of the Humboldt Current\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Lobos de Tierra, which is in the north of Peru, is where its breeding range begins. It ends at the river Aconcagua, near Valparaíso in Chile.",
+   "key_sha256": "e584d43dbb9d028d461e7a8b084229dcb8fc5921d666a5a5a1b2a6cc3e035932",
+   "note": "\"Breeds from Lobos […]\" is restated faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When breeding is over, some wander north into Ecuador, and south as far as the area of Puerto Montt in Chile.",
+   "key_sha256": "710bd8e1bc75aada620cd609c4cf9dbf0ed64a2765a560c264f3083c9ca7f03c",
+   "note": "\"Some disperse north […]\" keeps the hedge \"some\", and \"to\" is fairly rendered as \"as far as\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To Costa Rica and Panama it comes as a casual visitor. In Hawaii and in Guatemala, strays have been recorded.",
+   "key_sha256": "f2a8e73a5ce4a9c46c37aa7c241ee0b3f896735d9f4675ca49d8841ba666124f",
+   "note": "\"Casual visitor to […]\" match the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nobody knows how many there are. The numbers are believed to be falling, and the bird’s range is somewhat limited.",
+   "key_sha256": "0dd50d7c372177ce62dad0ab53bc5c63ca9bccabc13b9081b2c7c141792b6f25",
+   "note": "\"Somewhat restricted range […]\" keeps both \"somewhat\" and \"believed\".",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For 2011, one estimate put the population at about 150,000.",
+   "key_sha256": "b5c7186901782a1e1e286ef75a2193cfacf07b5874afda04348f968626349a9a",
+   "note": "\"One estimate placed […]\" keeps \"one estimate\" and \"about\".",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "During an El Niño, its breeding succeeds far less than at other times.",
+   "key_sha256": "1e9b209f35b2c5a6e0bc494f65465d2339e8e8807562e50f0ba6742166a2ccc8",
+   "note": "\"Reproductive success is […]\" is fairly rendered as \"succeeds far less\".",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People catch its main prey, small fish, and that is probably a threat. So is climate change.",
+   "key_sha256": "93eee40ba1010b309a7dc86e5a2752ce28a70aec11822a2e95cf3114fcb9a7e7",
+   "note": "\"Human harvesting of […]\" and \"feeds primarily on […]\" carry the line. The hedge \"probably\" is kept and carries over to climate change through \"So is\".",
+   "rests_on": [
+    "wp:Status/p1/s4",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Big flocks crowd round fishing boats. They also follow the feeding of whales and dolphins, sea lions and cormorants.",
+   "key_sha256": "6efdcc59017e8ae60586d514d9249340e14eaaf9a98a9e067763c49a99136f7c",
+   "note": "\"Large flocks congregate […].\"",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The strays recorded in Hawaii stayed on those islands from March right through November.",
+   "key_sha256": "9660d78c409dc0509f1ddab7b31caec4debac2ba3bf77064e0115f4d10471264",
+   "note": "\"The documented Hawaiian birds... remained from March […]\" and \"recorded as a […]... Hawaii\" carry the line.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s5",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds can escape from captivity. That makes it hard to tell whether one seen far from home is a true stray.",
+   "key_sha256": "9b755ab5848d0889605ca9582edca3b3b92bae885f00a74eb35603970eb07789",
+   "note": "\"Escapes from captivity […].\" The line keeps \"can\".",
+   "rests_on": [
+    "wp:Captivity/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Larosterna, its genus, holds no other bird. No subspecies of it are accepted.",
+   "key_sha256": "eb5cc8a6bb51e0dd0b372170930a716e5574b1c71d19be59cb08cfa9ad74accc",
+   "note": "\"sole member of […].\"",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Gulls, skimmers and terns make up its family, the Laridae. Among them it is one of the terns.",
+   "key_sha256": "dfe5cbc0b0210133a373769ec06c114a1134700b79236d96d7b1de60411f477c",
+   "note": "\"a... species of tern […]).\"",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its feathers set it apart, yet it is a closer relative of the typical terns, Sterna, than five other groups of terns that look far more like them.",
+   "key_sha256": "36db0e69c328cc34cd5ccd20ea713a8852fb849be6d06b43609d3fa2b97c71e7",
+   "note": "\"Given its highly […]\" carries the line. The source names five genera: Gelochelidon, Hydroprogne […] and Sternula; \"look far more like them\" renders \"superficially much more similar\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Inca tern”, the revision of 3 December 2026: no sentence gives one, and no list, table, caption or box. Wikidata, item Q839862, revision 2569283406: no wingspan.",
+   "key_sha256": "3a39cbcf2427d16a62a9bfd20aabbee46690b607fec32cd96d9f4edb58772503",
+   "note": "No sentence, caption or box row of the article gives a wingspan; it gives only length and weight. The Wikidata statements list no P2050 (wingspan)."
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A shrimp stands for “planktonic crustaceans”, which it eats besides fish.",
+   "key_sha256": "1ed2d3cbb2c8d2f72e0b7c3d93f564ccdf9a189b34ca9363cc7d2331cdaec34b",
+   "note": "\"also consumes planktonic crustaceans\" besides \"primarily... small fish\" carries the line, and the picture is delapouite/shrimp. The reader check of the picture is empty and unread.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Peru and Chile are filled whole as lands where it breeds, but the second line below gives the two ends of the breeding range: a place in the north of Peru and a river near Valparaíso in Chile. Ecuador is filled whole for its Pacific coast. Costa Rica, Panama, Guatemala and Hawaii, in the last line below, are left plain: there the bird is a casual visitor or a stray.",
+   "key_sha256": "de651a0f352a1659e6f75a375d3bf70a2300e0178e421c4bf40a158a3eb57f1d",
+   "note": "\"breeds from Lobos […]\" carries the breeding fill and its two ends. \"found along the […]\" carries the Ecuador fill. \"casual visitor to […]\" carries the plain lands. There are no book passages, so \"only for sentences of Wikipedia's\" holds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Breeds”, for these words of Wikipedia’s: “northern Perú”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "435c0fba9afeabb61e9397e57d9715a60df8ebe4b1567d270b6fcf0efb054106",
+   "note": "\"It breeds from […] …\" says the bird breeds in Peru. The sentence names only the north as the start, but the range runs south from there through Peru.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Chile” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Chile”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "eb08d0db172bf231b8d6af8eac84ed8520be3e6f8bd0f72836a498814e61c1f2",
+   "note": "The breeding range runs \"south to the […]\", so it breeds in Chile. The sentence covers only the northern part of Chile, up to that limit.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ecuador” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ecuador”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "efbf7bc561c0f5b7b17eacf449830ab3a1129fb711a1e0f3d4288c9f21779d7a",
+   "note": "\"It is found […]\" says it lives in Ecuador. The sentence means only the coast, which is a part of the land.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "d48489ddf289e35353abe81388f07c9bd46a84672f9fb589d982e1c0cde48874",
+   "note": "\"a near-threatened […]\" states the same status as Wikidata and gives no year.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “near threatened” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "ecaefbd3c147787a37dc5b9085e160e6caf462efe1b48b3ea7c42e141859dced",
+   "note": "\"The IUCN has […]\" states the same status and gives no year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The white moustache",
+   "key_sha256": "7b677ec6cc1d4e00030b0077a60805a6983215aaa98d30f14d4597271c944034",
+   "note": "The part is mostly about \"A white stripe … fans out like […]\". The title claims nothing beyond that.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s2",
+    "wp:Captivity/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "3c113fb0bc33caeccef96320eb1dec30681c76e4eda639164289e6dc4cb12d2e",
+   "note": "What stands under the title is size (\"roughly 39 to […]\", \"180 to 210 g\") and plumage, bill and leg colours, so the title fits.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes there is only one.",
+   "key_sha256": "559dfa3954286bac345228c88a32aeed512be3da8b59d45f6dd147683e4099cc",
+   "note": "\"The clutch size […]\" carries \"Sometimes there is only one.\"",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "\"The game card: nest: ground.\" The words before it claim nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its family",
+   "key_sha256": "15d0dd9e67bfe4012da44087345f8f975ec6433414d57aedcfb14d18c71ea2df",
+   "note": "Under the title stand its family (\"the family Laridae\"), its genus and its relations among the terns. A title over its kin claims nothing the grounds do not say.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "chick1b",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "A chick’s bill and legs start out dark, the colour of horn, and little by little turn red like a grown bird’s.",
+   "key_sha256": "b002559d0b305fcdaa31d18980e6dcb60a1f3d6e316be4eacdeb82daf18e2df8",
+   "note": "The grounds say the chicks' bills […]\"; the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "It seems to have no set season for breeding. Eggs have been found from April to July and from October to December; in August, other signs of breeding were noted.",
+   "key_sha256": "5e246059e73b3b8149e472cd97a0633726aaf5f829b092efcfa7cbd5e619d413",
+   "note": "\"Does not appear […]\" carries \"seems to have no set season\", and the hedge is kept. The months match \"between April and […] the \"other evidence of breeding\" in August.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Wikidata’s one figure is the lower end of Wikipedia’s span.",
+   "key_sha256": "a75a66d8fe11377c91eec33750df95a715bfa20cf693ff5187cbf4ed394923ad",
+   "note": "Wikidata gives one mass, \"180 gram\", and that is the lower end of Wikipedia's \"between 180 to […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Wikipedia’s span",
+   "key_sha256": "0f6917dbcb21c774c3c4a26d60645033f570facab2f5f1d812d2dd51025d8658",
+   "note": "The 180–210 g under the label is Wikipedia's span: \"weighs between 180 […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Wikidata, for an adult",
+   "key_sha256": "d4a04f942cd8f6a21e3619c9db01ac3b4cd0c5ef3d88afc92f393c87ce8214e6",
+   "note": "The 180 g is Wikidata's figure, marked \"object of statement has role: adult weight\", so \"for an adult\" is carried.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "817adb6aac74c22b6523cc0b75863dc4e027bf631418688ea994bf6479378f7f",
+   "note": "Under the title stand the length and weight figures and lines on plumage, bill, legs and the chick's colouring. All of these are size or look, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2067",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Larosterna inca",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "608",
+   "verdict": "true",
+   "line": "A shrimp stands for “planktonic crustaceans”, which it eats besides fish.",
+   "key_sha256": "da333191b939212389a280dc9eb04e261cfb703489d50f0b3b2a21a34d8a2a1f",
+   "note": "The article says it \"feeds primarily on […]\", so \"which it eats besides fish\" holds. The picture is judged a stand-in for the word, and the line says only that the shrimp \"stands for\" planktonic crustaceans.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  }
+ ]
+}

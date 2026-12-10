@@ -912,6 +912,85 @@
     "wp:Distribution_and_habitat/p1/s5",
     "range1"
    ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "981",
+   "verdict": "true",
+   "line": "The call an American crow gives most often and a fish crow’s commonest call are not alike. The fish crow’s is a nasal sound.",
+   "key_sha256": "185bf91428951ea3d828d0e1ca404dc557f5dd3397f3f21df4448a3b90997be5",
+   "note": "The grounds set the American crow's most common call, \"a distinct 'caw caw'\", against the fish crow's \"nasal 'nyuh unh'\", so the two are not alike and the fish crow's is nasal.",
+   "rests_on": [
+    "wp:Description/p4/s4"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "981",
+   "verdict": "true",
+   "line": "People have also written the fish crow’s call down as a begging one.",
+   "key_sha256": "50861ad2073829c2d0594abf41024f043ed5ff3bc6c9899980f9126fa6105bd2",
+   "note": "The grounds say the call \"has been described […] begging 'waw-waw'\", which the line keeps as something people have written.",
+   "rests_on": [
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "981",
+   "verdict": "true",
+   "line": "Where the two crows share their range, birders often tell them apart by voice.",
+   "key_sha256": "11dc54896d352af43ce466e8880ff05021a9fa28f0170a432f17be9f61e4b25a",
+   "note": "The grounds say \"Birders often distinguish […] a mnemonic that rests on their calls. The line keeps \"often\" and the overlap.",
+   "rests_on": [
+    "wp:Description/p4/s3",
+    "wp:Description/p4/s4"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "981",
+   "verdict": "true",
+   "line": "Told by its voice",
+   "key_sha256": "c5e3e87a26bd9fea20e0e78619f5db0f96d69d4b056c83918bba30afff354079",
+   "note": "The grounds call the voice \"the most outwardly […]\", say sight is \"extremely difficult […]\", and say birders tell the species apart by call. The title claims no more than that.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p4/s1",
+    "voice1",
+    "nest1",
+    "wp:Description/p4/s4",
+    "wp:Description/p4/s2",
+    "wp:Description/p4/s3",
+    "wp:Description/p4/s4"
+   ]
+  },
+  {
+   "bird": "Corvus ossifragus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "982",
+   "verdict": "true",
+   "line": "Told by its voice",
+   "key_sha256": "e088893835da6b774754ac174eeb796073d7306fccf15b68ba225246980e59cc",
+   "note": "The grounds say \"The voice is […]\" and \"Birders often distinguish […]... with the mnemonic\" about its call. They also say that telling it apart by eye is \"extremely difficult […]\", so the title claims nothing beyond what stands under it.",
+   "rests_on": [
+    "wp:Description/p3/s1",
+    "wp:Description/p4/s1",
+    "voice1",
+    "nest1",
+    "wp:Description/p4/s4",
+    "wp:Description/p4/s3",
+    "wp:Description/p4/s4"
+   ]
   }
  ]
 }

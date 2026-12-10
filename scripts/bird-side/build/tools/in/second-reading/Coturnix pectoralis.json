@@ -1,0 +1,59 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Second line of the heading is set in capitals and small capitals (PECTORAL QUAIL) as type style; 'Gould.' is in italics.",
+   "words": "Sp. 486. COTURNIX PECTORALIS, Gould. Pectoral Quail."
+  },
+  "name2-1": {
+   "same": true,
+   "words": "Stubble Quail of the Colonists of Tasmania."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "Print divides 'speci-mens' and 'sur-face' at line ends.",
+   "words": "The present species is very abundant in Tasmania, South Australia, and New South Wales; I have also received specimens from Western Australia and a single example from the north coast, from both of which localities the specimens are smaller, and have a more buffy tint pervading the under surface; I am not, however, prepared to affirm that they are specifically distinct."
+  },
+  "habitat1-1": {
+   "same": true,
+   "note": "Print divides 'de-scriptive' at the line end.",
+   "words": "Open grassy plains, extensive grass flats, and the parts of the country under cultivation, are situations favourable to the habits of the bird; in its economy and mode of life, in fact, it so closely resembles the Quail of Europe (Coturnix communis) that a description of one is equally descriptive of the other."
+  },
+  "habitat2-1": {
+   "same": true,
+   "words": "when flushed, it wings its way with arrow-like swiftness to a distant part of the plain; it lies well to a pointer, and has from the first settlement of the colony always afforded considerable amusement to the sportsman."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "During my rambles in the districts resorted to by this bird, I frequently found its nest and eggs; they bear a strong resemblance to those of our own Quail; but much variation exists in their colouring, some being largely blotched all over with brown on a straw-white ground, while from this to a finely spotted marking every variety occurs; the number of eggs in each nest varies from eleven to fourteen."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "The situations chosen for the nest are much diversified; sometimes it is placed among the thick grass of the luxuriant flats, while at others it is artfully concealed by a tuft of herbage on the open plains."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "The chief food of this species is grain, seeds and insects, the grain, as a matter of course, being only procured in cultivated districts; and hence the name of Stubble Quail has been given to it by the colonists of Tasmania, from the great numbers that visit the fields after the harvest is over."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "September and the three following months constitute the breeding-season; but it is somewhat later in Tasmania than in South Australia and New South Wales."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "Print divides 'mark-ings' at the line end.",
+   "words": "The average weight of the male is four ounces and a half; the female, which rarely equals the male in size, may at all times be distinguished by the total absence of the black markings on the chest, and by the throat being white instead of buff."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "The fractions are printed as small stacked figures (3 over 4, 1 over 2, 7 over 8, 7 over 8); they are very small but read as given.",
+   "words": "Total length 6¾ inches; bill ½; wing 3⅞; tarsi ⅞."
+  },
+  "number1-1": {
+   "same": true,
+   "note": "The fraction is a small stacked 3 over 4.",
+   "words": "Total length 6¾ inches"
+  }
+ }
+}

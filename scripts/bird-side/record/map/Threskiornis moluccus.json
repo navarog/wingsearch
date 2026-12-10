@@ -1,0 +1,37 @@
+{
+ "bird": "Threskiornis moluccus",
+ "fills": [
+  {
+   "area": "AU-NSW",
+   "kind": "lives",
+   "words": "to visit New South Wales in such abundance during the year 1839 acted equally on the present bird",
+   "fact": "map1"
+  },
+  {
+   "area": "AU-WA",
+   "kind": "lives",
+   "words": "Perth, Western Australia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AU-VIC",
+   "kind": "lives",
+   "words": "Victoria",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "some unknown part of Australia, doubtless towards the interior",
+   "why": "the writer only supposes that the bird goes there, and he calls the part unknown; “towards the interior” is a direction",
+   "fact": "nd1"
+  },
+  {
+   "words": "a single skin from the north coast",
+   "why": "a coast told by a direction; no area of the map’s set has that name",
+   "fact": "nd2"
+  }
+ ]
+}

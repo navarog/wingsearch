@@ -996,6 +996,42 @@
     "wp:Diet_and_feeding/p1/s4",
     "wp:Diet_and_feeding/p1/s4"
    ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "981",
+   "verdict": "true",
+   "line": "Its common call is a falling sound. Attacking in defence, it gives a threat call: a low, harsh one.",
+   "key_sha256": "ab1a68f576fa19da964025b25d3279e9cbe81c133c4fe3cd73c957a06b39bdbb",
+   "note": "The grounds say \"a descending kerr\" for the common call and \"low harsh zaar\" for the threat call […]\". The line keeps both and drops only the sound words, which is allowed.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Sterna forsteri",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "981",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "a8b9b2cbc649a2f7aee33bab54a258dc758a97d7454288fd2b2c7901e4754b78",
+   "note": "The lines under the title cover colonial nesting, mobbing, brood care and courtship, which is behaviour, and the common, threat and begging calls, which is voice. The title claims nothing beyond these grounds.",
+   "rests_on": [
+    "wp:Behavior/p2/s1",
+    "wp:Behavior/p2/s2",
+    "wp:Mobbing/p1/s1",
+    "wp:Behavior/p3/s1",
+    "wp:Behavior/p3/s2",
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s2",
+    "wp:lead/p4/s4",
+    "wp:Vocalization/p1/s3",
+    "wp:Reproduction/p1/s4"
+   ]
   }
  ]
 }

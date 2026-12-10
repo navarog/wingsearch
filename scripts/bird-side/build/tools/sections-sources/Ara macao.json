@@ -1,0 +1,26 @@
+{
+ "bird": "Ara macao",
+ "files": {
+  "sections/wikipedia/Scarlet_macaw.html": {
+   "url": "https://en.wikipedia.org/wiki/Scarlet_macaw",
+   "fetched": "2026-12-07T12:57:22Z",
+   "bytes": 283056,
+   "sha256": "f5c1397294b0808957698252f50a32abb380d4921ba69348a1ebf0bda7034ac9",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q243761.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q243761.json",
+   "fetched": "2026-12-05T05:35:17Z",
+   "bytes": 154707,
+   "sha256": "e8bb024f6197a7529fcdffc379348c4210b557abff50c3d13f11a9206d330ec8",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q243761.html": {
+   "url": "https://www.wikidata.org/wiki/Q243761",
+   "fetched": "2026-12-07T12:57:58Z",
+   "bytes": 560622,
+   "sha256": "6a67272a3ce43b71564831ed50b8cbba3ba690b8d52a6b689e9c040b5634d04f",
+   "licence": "CC0 1.0"
+  }
+ }
+}

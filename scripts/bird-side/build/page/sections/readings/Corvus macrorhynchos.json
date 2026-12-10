@@ -1,0 +1,1304 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A large bill gave this crow its scientific name. In Ancient Greek, macrorhynchos means “long-billed”.",
+   "key_sha256": "1bae54f0fca54725a20e3f87193ef470fb412f2cb08c3f50d110426543ee2306",
+   "note": "Grounds: 'It has a […]\")'.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its subspecies are not all alike: they differ in overall size, in the size of the bill and in how glossy the feathers are.",
+   "key_sha256": "4c40e75516ff5b33197b46f904b60f82c67776b58c6b56034724d554b67b0b59",
+   "note": "Grounds: 'The subspecies differ […].'",
+   "rests_on": [
+    "wp:Description/p1/s11"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "bill-big",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bill, largest subspecies: 70–80 mm",
+   "key_sha256": "7091be199bf58967bb1a5f70e51244baf161f6c2e19b8327788af3b5db46f5ca",
+   "note": "Grounds: 'The largest subspecies […] ... in length.' The number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s12"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "bill-small",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bill, smallest subspecies: 52–67 mm",
+   "key_sha256": "4f21b90459fd65f7fdfc25a992e1b9ca2468793fdc84babae8e36c1d01df5af1",
+   "note": "Grounds: 'The smallest subspecies […].' The number, unit and span match.",
+   "rests_on": [
+    "wp:Description/p1/s13"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The bill is black, and its top ridge, called the culmen, is arched.",
+   "key_sha256": "4fa84ebc4fd0ff4139785e4d1d8a06603d64529569d587a4d1e415db1951a975",
+   "note": "Grounds say only 'a large black […]'. The gloss that the culmen is the bill's 'top ridge' is not given by the grounds.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 46–59 cm",
+   "key_sha256": "c4a636974f0c850e5ae7c0b053a0a7093c62f1662c02d4590aaf50910527555e",
+   "note": "Grounds: 'It is 46 […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 450–1,000 g",
+   "key_sha256": "04dcb00d8f0581a9be4bbf634c2caaa06ada16f6804b22bc9f7dc6069aa72980",
+   "note": "Grounds: '450–1,000 g […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A fairly large crow, black all over. Its glossy feathers have a purple sheen.",
+   "key_sha256": "68d26dc0c6a1e63c025c4fd07e81c38f0f3ea1f78c85e14e2d0a1def6aad375f",
+   "note": "Grounds: 'relatively large all […]' and 'The glossy black […].'",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At their bases the feathers of the neck are pale grey; the throat has long hackle feathers.",
+   "key_sha256": "2fff67c6c3ad4882da57622d014ac5f72f610f9c539de5a3757e110fa7e607ef",
+   "note": "Grounds: 'The bases of […]' and 'The throat has […].'",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female have similar plumage. The female is smaller on average, and her culmen has less of an arch.",
+   "key_sha256": "311b63859720971ceae99dcee1d0526f6e3c1a12add23028629f3ec88e91b9f3",
+   "note": "Grounds: 'The sexes are […].' The line keeps the hedge 'on average'.",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A young bird is less glossy, and its irises are smoky blue where an adult’s are dark brown.",
+   "key_sha256": "6ea95f4324b0cdbd3f2701466b4ef4b7252dbf3b0ff94fffccd51a3c7c281f4f",
+   "note": "The grounds say the juvenile \"has […]\" and that \"The irises are […]\". The line says no more than this.",
+   "rests_on": [
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s8"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "look3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "You can mistake it for a common raven.",
+   "key_sha256": "5073a1714e7b26d1bac9a0856cd1a58f8c7182ea0e61dd400446e281d5d0991f",
+   "note": "The grounds say \"It can also […].\" The line restates it.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found in woodland, in parks and gardens, and on farmed land with at least a few trees.",
+   "key_sha256": "4ce32cbdbcb8b113e458515f95bc165f41306c221648622c039b1fd9eda92fe3",
+   "note": "The grounds say \"woodland, parks and […]\". \"Farmed land with at least a few trees\" is a plainer wording of the same thing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the southern part of its range, more open country is its home. It has no competition there from the carrion crow and the common raven of the north.",
+   "key_sha256": "9ea39227eb0ced52f13ca7f6e428724cc95b33aff6c22000d36664bec4debcca",
+   "note": "The grounds say \"a bird of […]\". The line matches this.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It will try to eat anything that looks edible, plant or animal, alive or dead.",
+   "key_sha256": "260292b7fa5e0facca5490677069c75f757d9af434db491a8cf80071204f7af9",
+   "note": "The grounds say it \"will attempt to […]\". The line matches this, keeping \"try\".",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It is extremely versatile, and feeds in trees as well as on the ground.",
+   "key_sha256": "8c1ea73c929e688c12088ed633eb1e5c0ce76917edf41f7e0144e9d1a0f8c806",
+   "note": "The grounds say \"Extremely versatile in […]\". The line drops \"in its feeding\", so it can be read as versatile in general. Feeding \"from the ground […]\" is carried.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "bold1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is quite bold, in towns above all, and counts among the most persistent of species.",
+   "key_sha256": "cac56d89827d737c2665ed4184bb289c399c993352e6863cea507ac81f4c34ea",
+   "note": "The grounds say \"one of the […]\". The line matches this.",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "pest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Japan people count crows as pests, because they tear open rubbish bags.",
+   "key_sha256": "bfe7dba787fb24a88bb7f7e5dd12fb404aa5813b35ead362ea68acc569a28a58",
+   "note": "The grounds say \"In Japan, crows […]\". The line leaves out the coat hangers, which is allowed.",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Sri Lanka it may be an important hunter of the small animals that live there.",
+   "key_sha256": "d18a56e7d32c8564fbefdc5d3ec4ff85307dc7a6a550b7d082f05bcdf981f0e3",
+   "note": "The grounds say \"In Sri Lanka […]\". The hedge \"might\" is kept as \"may be\", and the jungle crow is this bird.",
+   "rests_on": [
+    "wp:Diet/p1/s6",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is very practised at catching lizards.",
+   "key_sha256": "a15134ff1ae3668047270a6e4ea3a88140de79434c5b3ea86401cfcecace9ef1",
+   "note": "The grounds say \"jungle crows are […]\", which the line restates. The clause stands in the Sri Lanka sentence, but it is worded generally.",
+   "rests_on": [
+    "wp:Diet/p1/s6",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The subspecies culminatus has been noted to hoard.",
+   "key_sha256": "f83efe9cfb84898ac05f74847c4dfc5c043f390a9377f191bf75ff88ebc15787",
+   "note": "The grounds say \"Hoarding behaviour has […]\", which the line restates.",
+   "rests_on": [
+    "wp:Diet/p2/s1"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 17–19 days",
+   "key_sha256": "b2bae44b0d874b9415ebb7a64d667d285c80562c920392f0d6f5e42ddb37418f",
+   "note": "The grounds say \"incubated for 17 […]\". The number, unit and span match, and the name matches what the figure is.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "eggs2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Elsewhere the article says a normal clutch has four or five eggs; six or seven are rare.",
+   "key_sha256": "51cf6005ea4fda736c224e1732d52b08268a110eb32a621f562dcf9e278e2708",
+   "note": "The grounds say \"normal clutch consists […]\", which the line matches. The grounds do not show which part of the article this stands in, so 'elsewhere the article says' is judged only on what they show.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each egg is broad and oval, rather pointed at its smaller end. The colour is some shade of blue-green, with blotches, speckles and streaks of grey, pale sepia and dull reddish-brown.",
+   "key_sha256": "57458f7f00e9a874ae563581510b3f33e75066a7989fd41f1aa0db8787a2b2c2",
+   "note": "The grounds say \"broad oval, rather […]\" and \"any shade of […]\". The line leaves out 'neutral tint', which is only an omission.",
+   "rests_on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s4"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It builds a platform of twigs for a nest, usually high in a tree. Tall conifers such as pine or fir are preferred.",
+   "key_sha256": "2458a3feb0a5fb3904c6a3f78aee52b12d16a80a07aa9e80d4b9c68f283a706a",
+   "note": "The grounds say \"platform of twigs […]\". The line keeps 'usually'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The article also describes the nest as a shallow cup made of sticks in the fork of a tree, lined with wool, rags, grass roots, plant fibre and the like.",
+   "key_sha256": "4d57d4761733db2296ddb51ff5c8635912112769e8eb866fea408c20b364e158",
+   "note": "The grounds say \"built in a […]… shallow cup […]… lined with grass […]\". The line only leaves out the remark on how neat the nest is.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "season1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In India it breeds from March to May; on the plains some begin as early as the middle of December.",
+   "key_sha256": "79410f4b3379d046dbaef80f7d313757ec3868e96b4270a96ddbc019f4a7656f",
+   "note": "The grounds say \"In India… breed from March […]\". The line keeps 'some'.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By about day 35 the young have usually fledged. Birds do not breed in their first year.",
+   "key_sha256": "914906b24f80bb2a52983ed076ee6fe2b3842b6197ed7016231f5fc4d34ed967",
+   "note": "The grounds say \"fledged usually by […]\" and \"they do not […]\". The line keeps both 'usually' and 'about'.",
+   "rests_on": [
+    "wp:Breeding/p1/s3",
+    "wp:Roosting/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is sociable where it roosts: some roost sites hold many thousands.",
+   "key_sha256": "f228ba75bba2a6dd4602bee37c2cdbf9cd46eb2ac51acde3797c444516499096",
+   "note": "The grounds say \"Gregarious at roosts […]\". The line keeps 'some'.",
+   "rests_on": [
+    "wp:Roosting/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At dusk, big flocks may be seen flying in to the main roosts.",
+   "key_sha256": "87d7be9577916dcd5085dd5040bb6bd1778a3f98161ccd4be086bca5932dceea",
+   "note": "The grounds say \"Large flocks may […]\". The line keeps 'may'.",
+   "rests_on": [
+    "wp:Roosting/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair may defend its territory by day and still join a big group to roost at night.",
+   "key_sha256": "2f000ffec384b24ddec790f8b75461d3242f40e502efbd207610a1555b2bbb69",
+   "note": "The source says \"pairs may be […]\". The line's \"may\" keeps the hedge for both parts.",
+   "rests_on": [
+    "wp:Roosting/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "They have a line of rank among themselves, and remember it by recognising one another as individuals.",
+   "key_sha256": "2c02334816decd163ba4888fa74fd40f53a61ad308159b2bc257ec6ddbf90756",
+   "note": "The source says \"linear dominance hierarchies […]\". The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Roosting/p1/s5"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "attack1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Japan the local subspecies is known for attacking people regularly without being provoked, above all people who pass close to its nesting places.",
+   "key_sha256": "e3a29e76c21658edc4f93d63aeb3e0bf29cd7fcec4e62f9c7837c79973620883",
+   "note": "The source says \"Japanese subspecies ... known for their […]\". The line keeps \"regular\", \"unprovoked\" and \"especially\".",
+   "rests_on": [
+    "wp:Diet/p1/s5"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "India, Nepal, Sri Lanka and Japan are each filled whole. “Southeast Asia” is drawn as the ten lands that the legend lists, each filled whole.",
+   "key_sha256": "eba19e28ba549dcb687ef39dc2f4a50d7fd24f82934c9559a6daf590ebb15d2e",
+   "note": "The legend and the map's rule list India, Nepal, Sri Lanka and Japan, and give \"Southeast Asia\" as the ten lands Myanmar to East Timor. The line describes this as the grounds show it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Description/p1/s14",
+    "wp:Diet/p1/s6",
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This is a widespread Asian crow. Its wide range begins on Asia’s north-eastern seaboard and reaches west as far as eastern Iran and Afghanistan.",
+   "key_sha256": "5a89f5e7d24ff3b2d93711b41594e0a7152edfe6299c8aead29cc7bc6f1c57d7",
+   "note": "The grounds say \"widespread Asian species […]\" and that the range is extensive, \"from the northeastern […]\". The line matches.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Southeast Asia, Sri Lanka and India lie within it; in the south-east it ends at Cambodia and the Lesser Sundas.",
+   "key_sha256": "f46368b61079bb9283d40455d1a4f9339520aee319b49a3e3482465eeb3285be",
+   "note": "The source says \"through South to […]\". The line matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Being very adaptable, it gets by on many kinds of food, and that lets it colonise new areas.",
+   "key_sha256": "077994d1a7729181b24848e50ad6f31d5d16c45ae1ee5331716dd8f2433e5709",
+   "note": "The source says \"very adaptable ... survive on a […]\". The line matches.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For that reason it is often counted a nuisance, on islands above all.",
+   "key_sha256": "f5b8d74d4c1f2756dffdd4ef73302c60d4363668897ec92280832046df7bcca8",
+   "note": "The source says \"due to which […]\". The line keeps \"often\" and \"especially\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This species has few predators.",
+   "key_sha256": "2d4c901b27a6d6dfe60d87efc9ed5344b3ece1073fc62be5256dd5e8468fe013",
+   "note": "The source says \"There are few […].\"",
+   "rests_on": [
+    "wp:Mortality_factors/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Japan, deaths have been noted from H5N1 and other viruses that cause disease.",
+   "key_sha256": "ad7d8ac6ddff2b6fe867312fcfe60c72cff65b3150f9bcd93a5d34aa0d6c108d",
+   "note": "The source says \"Pathogenic viruses such […]\". Its \"such as\" carries the \"other viruses\" of the line.",
+   "rests_on": [
+    "wp:Mortality_factors/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Deaths on a large scale have also been put down to enteritis and to infection with Clostridium.",
+   "key_sha256": "d24fd29f92a17405faa5de8323ff59119d50eb7055f512d218dfeb8b524c1ec1",
+   "note": "Matches \"Large scale deaths […]\"; \"put down to\" keeps the sense of \"noted to be caused\".",
+   "rests_on": [
+    "wp:Mortality_factors/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Crows in Japan carry off coat hangers made of wire for their nests.",
+   "key_sha256": "bd46d969afa01463344391c8ea4a16e2a107b843fa406d13051b9b28d4403a1b",
+   "note": "Matches \"In Japan, crows ... take wire coat […]\"; the line adds nothing.",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "At Horton Plains National Park in Sri Lanka, finding, catching and eating four lizards took these crows only 45 minutes.",
+   "key_sha256": "3c98dc45d6911183e94d6a0720287041708012696f07bb28ecab04fba0d8f784",
+   "note": "Matches \"taking only 45 […] is the large-billed crow, so \"these crows\" fits.",
+   "rests_on": [
+    "wp:Diet/p1/s6",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A listener could take some of its calls for the drumming of a woodpecker.",
+   "key_sha256": "79a5c20e7ef6148ae781cd703e0add6e4228065e8fac4788fdee83f86bf32e6d",
+   "note": "Matches \"others that could […]\"; the line keeps \"some\" and \"could\".",
+   "rests_on": [
+    "wp:Voice/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It used to be widely known as the jungle crow. It is sometimes called the thick-billed crow.",
+   "key_sha256": "e52ec3c22c8988fec9b8fa5fd04716f6598050624f623ef65b15ebbcdaf3ccd5",
+   "note": "Matches \"formerly referred to […]\" and \"sometimes known by […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Johann Georg Wagler, a German naturalist, was the first to describe it formally. The name he gave it, Corvus macrorhynchos, is still in use.",
+   "key_sha256": "ed349d0c9f97dcfdc2b8976806a7701e33ba8aa374583a6a48d64606f0f7d1a2",
+   "note": "Matches \"formally described in […]\"; leaving out the year is no fault.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the early 20th century it was counted as one species with the Australian raven. In 1929 Ernst Hartert, a German ornithologist, divided that wide species into several.",
+   "key_sha256": "951a001063b8ddcf976fd29d65023d5b1db5a67aaa559478e50b6ad57b563ab1",
+   "note": "Matches \"Early in the […]\" and \"In 1929 the […]\".",
+   "rests_on": [
+    "wp:Taxonomy/p3/s1",
+    "wp:Taxonomy/p3/s2"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "subsp",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Recognised subspecies: 10 subspecies",
+   "key_sha256": "9963bbb164437df923de015f580768fd3c2725a427832acad42a28ec3874be3d",
+   "note": "Matches \"Ten subspecies are recognised.\"",
+   "rests_on": [
+    "wp:Taxonomy/p4/s1"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two of them have at times been treated as species in their own right: the Indian jungle crow (culminatus) and the eastern jungle crow (levaillantii).",
+   "key_sha256": "8dca57c5b8d7f903089939efcbe1e1ddac5bd8503fcb3e41e8a7ec232659d43b",
+   "note": "Matches \"Two of the […]\"; the line's \"at times\" keeps the hedge, and the two names agree.",
+   "rests_on": [
+    "wp:Taxonomy/p5/s1"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Philippine jungle crow was once counted as a subspecies too. Today it is treated as a species of its own, on the ground of a DNA study published in 2012.",
+   "key_sha256": "5d67d3ddb9172706ea040c7fa5b2d93ea038bc03af2f2d2b926a6b9c7fa81988",
+   "note": "Matches \"formerly also considered […]\"; \"DNA study\" is a plainer word for it.",
+   "rests_on": [
+    "wp:Taxonomy/p5/s2"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Large-billed crow”, the revision of 7 December 2026: no sentence gives one. Wikidata, item Q111674, as it stood on 14 November 2026: one wingspan, whose own source is a work that this site links and never copies; so this page does not show it.",
+   "key_sha256": "d048ee59c6736a318135274d84784905b5955e70e537b22029aa28de642999bd",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan. Wikidata's P2050 'wingspan: 115 Q174728' does have its own source, 'Handbook of the Birds of the World', as the line says. That the site links this work and never copies it is page policy and cannot be checked from the grounds."
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Japonensis is the largest subspecies and culminatus the smallest.",
+   "key_sha256": "531b6cd01b11c9ee3b1ec585bcccba068001da33e9f39569d7fb7e4c8f4ad40a",
+   "note": "'The largest subspecies […]' and 'The smallest subspecies […]' carry the line as worded.",
+   "rests_on": [
+    "wp:Description/p1/s12",
+    "wp:Description/p1/s13"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. The Philippines, a land of Southeast Asia, are left plain: the article counts the Philippine jungle crow as a species of its own. Afghanistan and Iran, the western ends of the range, would stand apart from the other fills and are not filled. The north-eastern seaboard and the Lesser Sundas, a group of islands, are no areas of the map. Cambodia is filled as one of the lands of Southeast Asia.",
+   "key_sha256": "14e94ac44778f3536c116f54fc9cd51bceda0e00c5fd395515fd82270c388e7d",
+   "note": "'now treated as […]' carries the Philippines remark, and 'to Afghanistan and […]' carries the western ends. The map's 'Lives' list matches the note: Cambodia is filled, while Afghanistan, Iran and the Philippines are not. The seaboard and the 'Lesser Sundas' are not names of the map's areas.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Description/p1/s14",
+    "wp:Diet/p1/s6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Diet/p1/s4",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Taxonomy/p5/s2"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “India” is filled and listed under “Lives”, for these words of Wikipedia’s: “India”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "87325d1142fe9be6ac55cec72c5343eb0aa4bd0f572b94622e89fc97b488a6bb",
+   "note": "The sentence does carry 'Lives' for India: 'through South to […]'. But it names India along the way, not as an end of the range; the ends are 'Afghanistan and eastern […]' and 'the Lesser Sundas […]'. So the clause the line cites is against the sentence.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Nepal” is filled and listed under “Lives”, for these words of Wikipedia’s: “Nepal”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "81898ed7a6f49c76b89c9c49e92a910bb1bfb04802a185bac45ed797e8c7e8f2",
+   "note": "'in Nepal, the […]' speaks of calls. It names Nepal only in passing while comparing voices, and does not plainly say that the bird lives there.",
+   "rests_on": [
+    "wp:Description/p1/s14"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” is filled and listed under “Lives”, for these words of Wikipedia’s: “Sri Lanka”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "53ea9d7ec48e1c96a24f405ca8b062f11f72bda34c5d9c95839e4f4013fa5f2e",
+   "note": "'In Sri Lanka ... jungle crows are […]' places the bird there. The hedge 'might' bears on its role as a predator, not on whether it is present.",
+   "rests_on": [
+    "wp:Diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the areas “Myanmar”, “Thailand”, “Laos”, “Vietnam”, “Cambodia”, “Malaysia”, “Singapore”, “Brunei”, “Indonesia” and “East Timor” are filled and listed under “Lives”, for these words of Wikipedia’s: “Southeast Asia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "31ce738e570fced3bb0c85007f8245da04120c99a2edbc97a379896e8b0cc306",
+   "note": "'through ... Southeast Asia, to […]' names a whole region, not these ten lands. It is unclear that it carries each of them, and the page itself leaves the Philippines out of that same region.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Japan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Japan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "68775f531c83b0a00324be0cd2403b11912d58bfc380e10557a811afaf2a5e87",
+   "note": "'In Japan, crows […]' speaks of crows in general, not plainly of this species. It also says something other than where the bird lives.",
+   "rests_on": [
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "d3a5ed1eb5a882eb46619903e7984e5ac76fd5e511b60dd225d2c2fc0fbe347f",
+   "note": "'critically endangered endemic lizards' is the status of other animals, not of the bird. The sentence states no Red List status or year for the crow.",
+   "rests_on": [
+    "wp:Diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The big bill",
+   "key_sha256": "bb300adb23ab255b93a1db0e57ee0c0308279a50aaf3970090dbb9b43639a3bf",
+   "note": "'It has a […]' and the bill figures stand under the title. 'The big bill' claims nothing more than they say.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Taxonomy/p1/s3",
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s12",
+    "wp:Description/p1/s13",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "c0e519fd338752ec84310cd2f61e2a40c8bb2333487df54c0732bc8dc275af25",
+   "note": "The title fits what stands under it: length 46–59 cm and weight 450–1,000 g, all-black glossy plumage with a purple sheen, the grey bases of the […] and the throat hackles, how male, female and young differ, and confusion with the common raven. It claims nothing beyond these.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s8",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "06d3f569c9de90cff64bdbff98b394f10fbe753d41449f64eb03a08649af8449",
+   "note": "The ground says \"There are normally […] the figure keeps the hedge \"normally\". \"Eggs in a clutch\" is a fair name for the number of eggs laid.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The game card prints \"nest: platform\", and the label only introduces what the card prints.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its voice, in Wikipedia’s words",
+   "key_sha256": "2b2d608e836da7fd5fd5a359fd9b7f824e826424d3dac2fd8c4cafc8b4b13ebf",
+   "note": "The block is word for word the article's sentence \"The voice is […]...\", so calling it the voice in Wikipedia's words is right.",
+   "rests_on": [
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "cd8d805270023d9b60d090101c098f8139431136447708fdd0a889e456118046",
+   "note": "Under the title stand behaviour (roosting, territory, dominance hierarchies, attacks by the Japanese subspecies) and the voice sentence. The title claims nothing more than these.",
+   "rests_on": [
+    "wp:Roosting/p1/s1",
+    "wp:Roosting/p1/s2",
+    "wp:Roosting/p1/s4",
+    "wp:Roosting/p1/s5",
+    "wp:Diet/p1/s5",
+    "wp:Voice/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The bill is black and has an arched culmen.",
+   "key_sha256": "305e021b041e89da4e5f32cccaa928c6e4dda7619ea7be5c08852eee3dd1938e",
+   "note": "The ground says \"a large black […]\". The line keeps the black bill and the arched culmen and only leaves out \"large\".",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In its feeding it is extremely versatile: it takes food in trees as well as on the ground.",
+   "key_sha256": "b39b5efe61dec5044ad6969e0cddc36f460fe19b4f6b2be1980b83a0196fa9db",
+   "note": "The ground says \"Extremely versatile in […]\". The line says the same in plainer words and loses no hedge.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "India, Sri Lanka and Japan are each filled whole. For “Southeast Asia” the map fills its own region of that name, every land of it.",
+   "key_sha256": "d5822f49b190747498663ea49c3385241825e8d3587ce7e03f47e17b7de6b789",
+   "note": "The legend and the map's own words show India, Sri Lanka, Japan and South-Eastern Asia under \"Lives\", with \"Southeast Asia\" matched to the region South-Eastern Asia. The line describes that correctly. Whether each fill is right is judged in the map items.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Diet/p1/s6",
+    "wp:Diet/p1/s5"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Southeast Asia is filled whole for its one name; that takes in the Philippines, though the article counts the Philippine jungle crow as a species of its own. Afghanistan and Iran, the western ends of the range, would stand apart from the other fills and are not filled. The north-eastern seaboard and the Lesser Sundas, a group of islands, are no areas of the map.",
+   "key_sha256": "e33d06fbfa522cae2328eb11bd00d6006f99c2ee7f22780af2f3e4d9ae170abe",
+   "note": "The map lists India, Sri Lanka, South-Eastern Asia and Japan, and neither Afghanistan nor Iran. The article treats the Philippine jungle crow as \"a distinct species\". The note's claims about the north-eastern seaboard and the Lesser Sundas, \"a group of islands\", match these grounds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Diet/p1/s6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Diet/p1/s5",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Taxonomy/p5/s2"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “India” is filled and listed under “Lives”, for these words of Wikipedia’s: “India”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "0abfce115477509a216d52d64137f93890175bc019db25193c26eeb7fb448562",
+   "note": "The sentence gives the range as stretching \"through South to India\", naming India as part of the bird's range with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "602",
+   "verdict": "true",
+   "line": "On the map the area “South-Eastern Asia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Southeast Asia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6f9b70923d46e0e4c18e86accb10af2b5c76a8a28bd43021dd3c19ce4ec4bd35",
+   "note": "The same range sentence names \"Southeast Asia\" as part of the range with no hedge. The name is that of the map's region.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "On the map the area “Japan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Japanese”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "9f364a2a30104f5900d982af68d638e990c5271e8fc1bef68a236b10f7d8faa9",
+   "note": "The sentence speaks of attacks on humans, saying \"The Japanese subspecies... are also known […]\". Japan appears only in passing, as the adjective \"Japanese\". The sentence does not itself state that the bird lives in Japan.",
+   "rests_on": [
+    "wp:Diet/p1/s5"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "The big bill",
+   "key_sha256": "adccbb219fa188f284f3345fa79296fe1103352ede25e0ec5e2766e2d33376c0",
+   "note": "Everything under the title concerns the bill: \"It has a […]\", the bill sizes and the \"large black bill\". \"The big bill\" claims nothing beyond these grounds.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Taxonomy/p1/s3",
+    "wp:Description/p1/s11",
+    "wp:Description/p1/s12",
+    "wp:Description/p1/s13",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "India and Sri Lanka are each filled whole. For “Southeast Asia” the map fills its own region of that name, every land of it.",
+   "key_sha256": "a942c837b91079f40889104324705f79285e2f2fac4b3fb8d8a745c2979ebe2e",
+   "note": "The legend fills India, Sri Lanka and South-Eastern Asia under \"Lives\". This rests on the range sentence, \"through South to […]\", which names each land as part of the bird's range.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "Filled only for sentences of Wikipedia’s. Southeast Asia is filled whole for its one name; that takes in the Philippines, though the article counts the Philippine jungle crow as a species of its own. Japan is left plain: its sentences speak of pests, of attacks and of deaths there, and none says outright that this bird lives in the land. Afghanistan and Iran, the western ends of the range, would stand apart from the fills and are not filled. The north-eastern seaboard and the Lesser Sundas, a group of islands, are no areas of the map.",
+   "key_sha256": "3a54739d1bc75afd22aae5af628ea87f803e2f0602dab4737a1497c28c43b6e3",
+   "note": "The Philippines point is borne out by \"now treated as […]\". But \"The Japanese subspecies … when passing through […]\" can fairly be read as saying the bird nests in Japan, so \"none says outright that this bird lives in the land\" is open to question. The grounds also give no reason why Afghanistan and Iran, named in the range sentence (\"to Afghanistan and […]\"), are left unfilled; \"would stand apart from the fills\" is the page's rule, not anything the sentence says.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Diet/p1/s6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Taxonomy/p5/s2",
+    "wp:Diet/p1/s4",
+    "wp:Diet/p1/s5",
+    "wp:Mortality_factors/p1/s3",
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Southeast Asia is filled whole for its one name; that takes in the Philippines, though the article counts the Philippine jungle crow as a species of its own. Afghanistan and Iran are not filled: their sentence names them as the western ends of the range, and no land between them and India. Japan is not filled, though lines of this page name it: the sentences behind those lines are about other things, about pests, attacks and deaths there. The north-eastern seaboard and the Lesser Sundas, a group of islands, are no areas of the map.",
+   "key_sha256": "ca29f50282cfc447e48fc77faa416507c01f4894177b5743bf93b4932c96f5d0",
+   "note": "The note matches its grounds. The range sentence names Afghanistan and eastern Iran only as where the range stretches 'in the west', and names no land between them and India. The Philippine jungle crow 'is now treated […]', and the Japan sentences are about pests ('rip open garbage bags'), attacks by 'the Japanese subspecies', and deaths from H5N1. The map's stated fill (India, Sri Lanka, South-Eastern Asia) agrees with this.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Diet/p1/s6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Taxonomy/p5/s2",
+    "wp:Diet/p1/s4",
+    "wp:Diet/p1/s5",
+    "wp:Mortality_factors/p1/s3",
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "which",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "India and Sri Lanka are each filled whole. For “Southeast Asia” the map fills its own region of that name, every land of it.",
+   "key_sha256": "0c642ae9b02bb1b6509de469b3382e188b629135b77bd4849efc20d49f3df22c",
+   "note": "The legend fills India and Sri Lanka as themselves and fills \"Southeast Asia\" with the full set of lands of the map's region. The line describes exactly that and claims nothing further.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "606",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Southeast Asia is filled whole for its one name; that takes in the Philippines, though the article counts the Philippine jungle crow as a species of its own. Afghanistan and Iran are not filled: their sentence names them as the western ends of the range, and no land between them and India. Japan is not filled, though lines of this page name it: the sentences behind those lines are about other things, about pests, attacks and deaths there. The north-eastern seaboard and the Lesser Sundas, a group of islands, are no areas of the map.",
+   "key_sha256": "c4cda395228be381734b180d8daa18e6a96bb82194158692603a23d402138056",
+   "note": "Each part of the note matches its grounds. The range sentence names Afghanistan and eastern Iran only as the western ends; the Japan sentences speak of pests, attacks and H5N1 deaths; the Philippine jungle crow sentence says it is now a distinct species; and the legend lists the Philippines under Southeast Asia.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Diet/p1/s6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Taxonomy/p5/s2",
+    "wp:Diet/p1/s4",
+    "wp:Diet/p1/s5",
+    "wp:Mortality_factors/p1/s3",
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "606",
+   "verdict": "doubt",
+   "line": "On the map the areas “Myanmar”, “Thailand”, “Laos”, “Vietnam”, “Cambodia”, “Malaysia”, “Singapore”, “Brunei”, “Indonesia”, “East Timor”, “Philippines” and “Australian Indian Ocean Territories” are filled and listed under “Lives”, for these words of Wikipedia’s: “Southeast Asia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "bd1a8203e09b75b9b35b931d6a23fac08748e5ef7031af4730d34ff4977e1120",
+   "note": "The sentence says the range runs \"through ... Southeast Asia, to […]\", so it names the region as a place of the bird. It is unclear that this carries every area of the map's set, notably \"Australian Indian Ocean Territories\", which lie beyond the Lesser Sundas limit the sentence sets.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "which",
+   "kind": "say",
+   "round": "607",
+   "verdict": "true",
+   "line": "India and Sri Lanka are each filled whole. For “Southeast Asia” the map fills the eleven lands that the legend lists, each whole.",
+   "key_sha256": "54beef3b396d0bdffd2376f9151f423470bb14272f9ae3083caf1aea5506e1ae",
+   "note": "The legend lists India and Sri Lanka each as 'on the map: India' / 'Sri Lanka', and […]' as the eleven lands from Myanmar to the Philippines. The map's 'Lives' list holds exactly these, so the line describes the map correctly.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "607",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. For its one name, Southeast Asia is filled as the eleven lands that the legend lists; that takes in the Philippines, though the article counts the Philippine jungle crow as a species of its own. Afghanistan and Iran are not filled: their sentence names them as the western ends of the range, and no land between them and India. Japan is not filled, though lines of this page name it: the sentences behind those lines are about other things, about pests, attacks and deaths there. The north-eastern seaboard and the Lesser Sundas, a group of islands, are no areas of the map.",
+   "key_sha256": "8542cbb5ae208dc50c6633051ff012960926ec05ae3395618b6c5eb845be0d82",
+   "note": "The grounds carry each claim. The Philippine jungle crow 'is now treated […]'. Afghanistan and eastern Iran stand only as the range's limit 'in the west'. The Japan sentences speak of pests, attacks and H5N1 mortality. The map list holds none of Afghanistan, Iran, Japan, the seaboard or the Lesser Sundas.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Diet/p1/s6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Taxonomy/p5/s2",
+    "wp:Diet/p1/s4",
+    "wp:Diet/p1/s5",
+    "wp:Mortality_factors/p1/s3",
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "607",
+   "verdict": "doubt",
+   "line": "On the map the areas “Myanmar”, “Thailand”, “Laos”, “Vietnam”, “Cambodia”, “Malaysia”, “Singapore”, “Brunei”, “Indonesia”, “East Timor” and “Philippines” are filled and listed under “Lives”, for these words of Wikipedia’s: “Southeast Asia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "58a000439e5540537f1c44e016fcd9adc137b16000eb271594047700c1172040",
+   "note": "The sentence names 'Southeast Asia' as part of the range without a hedge, but it names only the region. It also sets the south-eastern end at 'the Lesser Sundas […]', so it is unclear that it carries all eleven lands, filled whole. That is most doubtful for all of Indonesia beyond the Lesser Sundas, and for the Philippines.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "which",
+   "kind": "say",
+   "round": "608",
+   "verdict": "doubt",
+   "line": "India is filled as its main part and Lakshadweep, Sri Lanka whole. For “Southeast Asia” the map fills its own region of that name, every land of it; in the map’s set that region holds India’s Andaman and Nicobar Islands.",
+   "key_sha256": "6899e8bb87e6ce2e42758e350dd5a5797cbca05ef942972428282133350126da",
+   "note": "The legend supports India → India (main part), Lakshadweep; Sri Lanka → Sri Lanka; and […] → South-Eastern Asia. Nothing in the grounds shows that the map's South-Eastern Asia region holds the Andaman and Nicobar Islands, so that part of the line is not carried.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "608",
+   "verdict": "doubt",
+   "line": "Filled only for sentences of Wikipedia’s. Southeast Asia is filled whole for its one name; that takes in the Philippines, though the article counts the Philippine jungle crow as a species of its own. Afghanistan and Iran are not filled: their sentence names them as the western ends of the range, and no land between them and India. Japan is not filled, though lines of this page name it: the sentences behind those lines are about other things, about pests, attacks and deaths there. The north-eastern seaboard and the Lesser Sundas, a group of islands, are no areas of the map.",
+   "key_sha256": "fcf1565bc21c4df65acf504484307ed2ed8b8244622e1fe7eef1de5411c05940",
+   "note": "The grounds give the Philippine jungle crow as a distinct species, and the Japan sentences are indeed about pests, attacks and deaths. But nothing in the grounds shows that the filled South-Eastern Asia region takes in the Philippines, or which areas the map's set lacks. Also, 'stretches … to Afghanistan and […]' reads as a range limit, but it is unclear whether those lands are meant to be inside the range.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Diet/p1/s6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Taxonomy/p5/s2",
+    "wp:Diet/p1/s4",
+    "wp:Diet/p1/s5",
+    "wp:Mortality_factors/p1/s3",
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "608",
+   "verdict": "true",
+   "line": "On the map the areas “India (main part)” and “Lakshadweep” are filled and listed under “Lives”, for these words of Wikipedia’s: “India”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e1f712d433a722ce71962b1b6c50096e83c52633b06bdb179fee4edbeda836f2",
+   "note": "'stretches … through South to […]' names India, without a hedge, as land within the range. Under the 6 Dec 2026 ruling, a name that holds two areas of the set fills both, here India (main part) and Lakshadweep.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "which",
+   "kind": "say",
+   "round": "609",
+   "verdict": "true",
+   "line": "India is filled as its main part and Lakshadweep, Sri Lanka whole. For “Southeast Asia” the map fills its own region of that name, every land of it.",
+   "key_sha256": "6c966cb89970a887d6aa99be3da6bbd02a3cab6b5cacacb399314144c8a719d2",
+   "note": "The legend gives “India” as India (main part) and Lakshadweep, “Sri Lanka” as Sri Lanka, and […]” as South-Eastern Asia. The map's rule lists exactly these, so the line describes the map as the grounds show it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "609",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Southeast Asia is filled whole for its one name; no land is taken out of it for the Philippine jungle crow, which the article counts as a species of its own. Afghanistan and Iran are not filled: the sentence has the range stretch to them in the west and names no land between them and India. Japan is not filled, though lines of this page name it: the sentences behind those lines are about other things, about pests, attacks and deaths there. The north-eastern seaboard has no fill, for the sentence names no land there; the Lesser Sundas, a group of islands, have none of their own.",
+   "key_sha256": "23f7e6336dae424af1a2db98ad12290528781789bcdf498b3ee17190e8d4fc3f",
+   "note": "The range sentence names Afghanistan and eastern Iran only as the western end, names no land on the north-eastern seaboard, and gives the Lesser Sundas as an end point. The Japan sentences speak of pests, attacks and H5N1 deaths, and the Philippine jungle crow sentence calls it a distinct species. The map fills South-Eastern Asia whole with nothing taken out, so each point of the note matches the grounds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Diet/p1/s6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Taxonomy/p5/s2",
+    "wp:Diet/p1/s4",
+    "wp:Diet/p1/s5",
+    "wp:Mortality_factors/p1/s3",
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "which",
+   "kind": "say",
+   "round": "641",
+   "verdict": "true",
+   "line": "India is filled as its main part and Lakshadweep, Sri Lanka whole. For “Southeast Asia” the map fills its own region of that name, every land of it.",
+   "key_sha256": "43b99e722f4679b736d4f9e0637bd06708cfc97e2384e6ea55b282ac9b797782",
+   "note": "The legend shows “India” as India (main part) and Lakshadweep, “Sri Lanka” as Sri Lanka, and […]” as South-Eastern Asia, which the line describes. The sentence names all three as within the range: “through South to […]”.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "641",
+   "verdict": "true",
+   "line": "Filled only for sentences of Wikipedia’s. Southeast Asia is filled whole for its one name; no land is taken out of it for the Philippine jungle crow, which the article counts as a species of its own. Afghanistan and Iran are not filled: the sentence has the range stretch to them in the west and names no land between them and India. Japan is not filled, though lines of this page name it: the sentences behind those lines are about other things, about pests, attacks and deaths there. The north-eastern seaboard has no fill, for the sentence names no land there; the Lesser Sundas, a group of islands, have none of their own.",
+   "key_sha256": "9af8ce8ced45abd7f0e77256c0d8310fb7dc5dc9123d1f8656c50ef8f3361db4",
+   "note": "The sentence gives Afghanistan and eastern Iran only as the western limit (“stretches … to Afghanistan and […]”), and the Lesser Sundas as a south-east end. The Japan sentences speak of pests, attacks and H5N1 deaths, and the article treats the Philippine jungle crow as “a distinct species”, so each part of the note matches the grounds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Taxonomy/p5/s2",
+    "wp:Diet/p1/s4",
+    "wp:Diet/p1/s5",
+    "wp:Mortality_factors/p1/s3",
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Corvus macrorhynchos",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "641",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” is filled and listed under “Lives”, for these words of Wikipedia’s: “Sri Lanka”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "cfc9b9dc231973b080630cd254d050351d87845226fc88a7d3af013b7bef8317",
+   "note": "The sentence names Sri Lanka without a hedge as part of the range (“through South to […]”), which carries “Lives”.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  }
+ ]
+}

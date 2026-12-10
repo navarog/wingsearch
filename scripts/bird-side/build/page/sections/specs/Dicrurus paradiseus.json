@@ -1,0 +1,795 @@
+{
+ "bird": "Dicrurus paradiseus",
+ "slug": "greater-racket-tailed-drongo",
+ "name": "Greater Racket-Tailed Drongo",
+ "sources": {
+  "wikipedia": "Greater_racket-tailed_drongo",
+  "wikidata": "Q856531"
+ },
+ "why": [
+  "The article’s first sentence says what sets the bird apart: the long outer tail feathers that carry a web at the tip only, the rackets of its name. So the lead is the racket tail, with the 1880 book’s measures of the male’s tail and racket in the book’s own inches; the page has no picture, because the packet names no figure of the book.",
+  "The second thing it is known for, its mimicry, fills Behaviour and voice and two of the fun facts. The book is one of the birds of Sri Lanka and tells of the island’s birds as a race with smaller rackets; the page tells that as the book’s, and fills the map from the book’s words and, for Hainan, Sumatra and Java, from the article’s sentences. The article gives three figures with a unit: the subspecies, the height of the foothills (the page’s one ruler) and the clutch."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The racket tail",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A medium-sized bird of Asia that stands out by its tail: the outer tail feathers are drawn out long, and only their tips carry a web. These are its rackets.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s1",
+       "wp:Description/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "The twirled rackets make the tail distinctive. When the bird flies, it can look as though a pair of big bees were after a black bird.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "In most of its Asian range it is the largest drongo. It is also easy to tell by its crest of curled feathers: the crest starts above the beak and runs back over the crown, farther in some subspecies than in others.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size-book",
+      "say": "An 1880 book on the birds of Sri Lanka gives these measures of the grown male:",
+      "on": [
+       "size16"
+      ]
+     },
+     "more": {
+      "id": "size-book-q",
+      "quote": "size16",
+      "from": "Length 17·0",
+      "to": "tip of outer feather"
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Recognised",
+       "stat": {
+        "id": "subsp",
+        "fig": "13",
+        "unit": "subspecies",
+        "as": "13 recognised subspecies",
+        "on": [
+         "wp:Taxonomy/p2/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Sri Lanka’s subspecies, ceylonicus, looks like the one of southern India but is slightly smaller.",
+      "on": [
+       "wp:Description/p2/s3",
+       "wp:Description/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "An 1880 book on the island’s birds calls them a race of their own: their racket feathers, it says, are almost constantly smaller than those from anywhere else in the bird’s wide range.",
+      "on": [
+       "range2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The largest subspecies, grandis, lives along the Himalayas and has long, glossy hackles on its neck. In the form of the Andaman Islands the neck hackles are shorter and the crest is much reduced; the form of the Nicobar Islands has a longer crest in front, and smaller hackles than the Andaman one.",
+      "on": [
+       "wp:Description/p2/s4",
+       "wp:Description/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "Spread so widely, and so different from region to region, these drongos have become a well-known example of how species form through isolation and genetic drift.",
+      "on": [
+       "wp:lead/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "The young are duller and can be without a crest. Birds that are moulting can be without the long tail streamers.",
+      "on": [
+       "wp:Description/p3/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It lives in forests and is easy to notice there. Its legs are short, so it sits upright, and it often perches on a high branch out in the open.",
+      "on": [
+       "wp:lead/p1/s3",
+       "wp:Behaviour_and_ecology/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "On its perch, an 1880 book on the birds of Sri Lanka says, it is constantly jerking up its tail and jumping to and fro while it calls to its companion.",
+      "on": [
+       "voice3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Foothills, below",
+        "stat": {
+         "id": "alt",
+         "fig": "1,200",
+         "unit": "m",
+         "as": "below 1,200 m",
+         "on": [
+          "wp:Distribution_and_habitat/p1/s1"
+         ]
+        }
+       }
+      ],
+      "note": "These foothills run from the western Himalayas across to the eastern Himalayas; the Mishmi Hills are named with them."
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In Sri Lanka, the 1880 book found it wherever the forest is luxuriant in the north and east of the island.",
+      "on": [
+       "voice2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Behaviour_and_ecology/p1/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "The word under the picture is Wikipedia’s. A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Insects are its main food, as they are for other drongos. It eats fruit as well, and it goes to trees in flower for nectar.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "food1b",
+      "say": "An 1880 book on the birds of Sri Lanka says it does not miss a chance of catching a passing beetle or locust with a few strokes of its powerful wings. It always sweeps down at its prey from its perch, the writer noted; he never saw it fly up.",
+      "on": [
+       "voice2",
+       "food5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "steal",
+      "say": "In a mixed feeding flock it will sometimes steal the insects that other birds have caught or stirred up.",
+      "on": [
+       "wp:lead/p1/s5",
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "wood",
+      "say": "Several observers have found it keeping company with woodpeckers that were looking for food, and one drongo is reported to have followed a troop of macaques.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s11"
+      ]
+     },
+     "more": {
+      "id": "woodb",
+      "say": "An 1880 book on the birds of Sri Lanka speaks of its antipathy for woodpeckers: the writer not rarely saw it follow both of the island’s red woodpeckers about and dart at them as they searched the tree trunks for food.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch, usually",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–4",
+        "unit": "eggs",
+        "as": "three to four eggs",
+        "on": [
+         "wp:Behaviour_and_ecology/p3/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a cup, set where a tree forks: often a tree with a smooth trunk and a crown that stands apart. The pair may even pick bits of bark off the trunk, so that it is smooth.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "At the broad end of each creamy white egg the reddish-brown blotches are densest. In India it breeds between April and August.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s6",
+       "wp:Behaviour_and_ecology/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nestbook",
+      "say": "An 1880 book on the birds of Sri Lanka could give no account of the nest. Its writer had shot young birds in nestling plumage in July, and reasoned that breeding starts with the rains of the south-west monsoon.",
+      "on": [
+       "nest4"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Behaviour_and_ecology/p2/s7",
+      "from": "a loud kwei-kwei-kwei",
+      "to": "sheecuckoo-why!"
+     },
+     "lead_in": "Its special alarm note near shikras, as Wikipedia writes it"
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "Its calls vary to an extreme. There are whistles repeated on and on, sounds that are nasal or metallic, notes of a more complex kind, and copies of other birds’ calls.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "It starts calling early: by moonlight as early as 4 in the morning, often with a run of metallic notes.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "mimic1",
+      "say": "It can copy other birds’ alarm calls accurately; it learns them from those birds in mixed flocks, and uses each call where it fits. That is quite unusual: until now, mimicry in birds was believed to pay no heed to what a call first meant.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s3",
+       "wp:Behaviour_and_ecology/p2/s4",
+       "wp:Behaviour_and_ecology/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "mimic1b",
+      "say": "The writer of an 1880 book on the birds of Sri Lanka had heard it mock, at one time or another, almost every bird in the forest.",
+      "on": [
+       "voice4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "why1",
+      "say": "Two ideas have been put forward for the mimicry. One: the imitations may help mixed flocks of insect-eating forest birds to form. The other: they distract smaller birds, which helps the drongo to rob them.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:lead/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "day",
+      "say": "It is aggressive, and sometimes it will mob larger birds, most of all when nesting. It is active by day, starting well ahead of dawn and going on late at dusk.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3",
+       "wp:lead/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "LKA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range4",
+       "from": "chiefly an inhabitant of the dry region of Ceylon",
+       "to": "chiefly an inhabitant of the dry region of Ceylon"
+      }
+     },
+     {
+      "area": "IND",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range8",
+       "from": "ranges through India",
+       "to": "ranges through India"
+      }
+     },
+     {
+      "area": "MMR",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range8",
+       "from": "into Burmah",
+       "to": "into Burmah"
+      }
+     },
+     {
+      "area": "THA",
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range8",
+       "from": "spreads eastwards through Siam",
+       "to": "spreads eastwards through Siam"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range8",
+       "from": "the peninsula of Malacca",
+       "to": "the peninsula of Malacca"
+      },
+      "why": "a peninsula, where the book says the bird is lost in its typical form and a smaller race lives"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "Sri Lanka is filled whole, though the book has the bird chiefly in the island’s dry region. Tenasserim, which the book names after Burmah, is not drawn as a place of its own. The peninsula of Malacca is not drawn either: there, the book says, the typical form is lost and a smaller race lives.",
+    "on": [
+     "range4",
+     "range8"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "su-CHH",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Description/p2/s10",
+      "from": "Hainan"
+     }
+    },
+    {
+     "area": [
+      "ID-AC",
+      "ID-SU",
+      "ID-SB",
+      "ID-RI",
+      "ID-JA",
+      "ID-SS",
+      "ID-BE",
+      "ID-LA"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Description/p2/s9",
+      "from": "Sumatra"
+     }
+    },
+    {
+     "area": [
+      "ID-BT",
+      "ID-JK",
+      "ID-JB",
+      "ID-JT",
+      "ID-YO",
+      "ID-JI"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Description/p2/s10",
+      "from": "Java"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Sri Lanka, India, Myanmar and Thailand are filled from a book of 1880; Hainan, Sumatra and Java for sentences of Wikipedia’s. Sri Lanka is filled whole, though the book has the bird chiefly in its dry region; Sumatra and Java are drawn as their provinces. Borneo, which the two lines below name, is not filled; nor is the peninsula of Malacca, where the book finds a smaller race, and the book’s Tenasserim is not drawn as a place of its own. Asia and Southeast Asia are filled only in the lands a source names; the first line below describes a wider range.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "nd1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its range runs through the foothills of the Himalayas, from the west of the mountains to their east, and of the Mishmi Hills. In India it is found in the Western Ghats, and in the peninsula’s hills. By way of the mainland and the islands the range reaches Java and Borneo in the east. It is a resident throughout, and breeds.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s3",
+       "wp:Behaviour_and_ecology/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Forms of the bird are known from Java, Thailand, northern Burma and Hainan; Sumatra’s form has a very reduced crest, Borneo’s none. Among the islands of Southeast Asia the bill, the crest, the hackles and the tail rackets vary considerably.",
+      "on": [
+       "wp:Description/p2/s10",
+       "wp:Description/p2/s9",
+       "wp:Description/p2/s8"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "An 1880 book on the birds of Sri Lanka has it chiefly in the island’s dry region: from the Vanni to Puttalam on the west side, through all the eastern part, and in the flat jungle country between Haputale and the south-east coast.",
+      "on": [
+       "range4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In parts of India, before the 1950s, people often kept it captive. By report the birds were very hardy and, as a crow does, took to a varied diet.",
+      "on": [
+       "wp:In_culture/p1/s3",
+       "wp:In_culture/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "In ceremonies of the Mizo people of north-east India, who call the bird Vakul, its tail feathers are used.",
+      "on": [
+       "wp:In_culture/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It is said to play a trick: it copies the call of a bird of prey, the other birds take fright, and in the panic it steals their prey.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It is known to copy the calls of babblers and other birds that typically belong to mixed flocks, and possibly even how they behave: one drongo, copying a jungle babbler’s calls, was once recorded fluffing itself up and moving its head and body like that bird.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s9"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Courtship may include hops and turns on a branch, and play: the bird drops something and catches it again in mid-air.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Brisson, a French zoologist, described it in 1760 from a specimen collected in Thailand. Linnaeus, citing him, coined the name Cuculus paradiseus in 1766. Its genus today, Dicrurus, was introduced in 1816.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s4",
+       "wp:Taxonomy/p1/s5",
+       "wp:Taxonomy/p1/s6",
+       "wp:Taxonomy/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "An 1880 book heads its account “Dissemurus paradiseus”, the Racket-tailed Drongo. Among its other names the book lists Paradise Cuckoo and, from Europeans in Sri Lanka, the Long-tailed King-Crow.",
+      "on": [
+       "H:s",
+       "name6"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "From the island it also gives the Sinhalese name Maha-kawuda and, from the Tamils of the north, Erattu valem kuruvi, which it translates “Double-tailed bird”.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "In a good many parts of India its common whistle has earned it the name kothwal, a policeman or guard, whose whistle made a similar note; the black drongo shares the name. Elsewhere it is the Bhimraj or Bhringaraj. The 1880 book lists Bhimraj too, marked “Hind.”, with the literal meaning “King of the Bees”.",
+      "on": [
+       "wp:In_culture/p1/s1",
+       "name6"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The racket is made of the feather’s inner web, yet seems to sit on the outer one, because the shaft is twisted just above it.",
+   "on": [
+    "wp:Description/p3/s2"
+   ],
+   "why": "a fine point of a feather that a child of ten cannot see without a picture; the lead says what the rackets are"
+  },
+  {
+   "say": "Where their ranges meet in the eastern Himalayas it can be taken for the lesser of the two racket-tailed drongos, whose rackets are flat and whose crest is almost missing.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "cut to keep the page at 58 statements; it tells more of the other bird than of this one"
+  },
+  {
+   "say": "The Sri Lanka drongo was once counted as a subspecies of this bird, since the two were thought to interbreed on the island; today it is held to be a species of its own, because their ranges overlap. Museum birds of the south Indian form have at times been taken for it.",
+   "on": [
+    "wp:Description/p2/s6",
+    "wp:Description/p2/s7"
+   ],
+   "why": "about another bird; it matters for the map (see the doubts), not for a child’s page"
+  },
+  {
+   "say": "The 1880 book reports from Tenasserim, on the word of two collectors, that it is common on hills and plains alike, mostly in forests, but in gardens and scrub jungle too.",
+   "on": [
+    "range11"
+   ],
+   "why": "cut for length; the province’s name would also need a line under the map, and the book’s Sri Lankan forest stands in Habitat"
+  },
+  {
+   "say": "The 1880 book quotes Jerdon: found in all jungles of India’s west coast, from Travancore up to Goa, most of all in the Wynaad and other high districts.",
+   "on": [
+    "range10"
+   ],
+   "why": "places inside India, which the map fills whole; the article’s Western Ghats stand in Range"
+  },
+  {
+   "say": "The 1880 book’s writer could not say where in Thailand it lives, but had seen specimens from Bangkok and elsewhere, and did not doubt that it was met with in every forest district where Europeans had collected.",
+   "on": [
+    "habitat8"
+   ],
+   "why": "a guess of the writer’s about a land the map fills already"
+  },
+  {
+   "say": "The 1880 book calls it a petty monarch among the birds of the woods, and describes it launching into the air with its long tail feathers on show, in a graceful flight down on its insect prey.",
+   "on": [
+    "voice2",
+    "food1"
+   ],
+   "why": "the writer’s impressions; the page keeps to what he saw the bird do"
+  },
+  {
+   "say": "In some places it has been found to rob the other birds of a mixed flock, laughingthrushes above all; more often its dealings with them profit both sides, or profit it and cost them nothing.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s10"
+   ],
+   "why": "cut for length; Food already says that it sometimes steals in a flock"
+  },
+  {
+   "say": "Its use of alarm calls in the right place has been likened to a person who picks up handy short phrases in several foreign tongues; grey parrots use human speech fittingly too, but not in the wild.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s6",
+    "wp:Behaviour_and_ecology/p2/s5"
+   ],
+   "why": "a comparison, not a thing the bird does; Behaviour and voice says the fact itself"
+  },
+  {
+   "say": "Copying the calls of flock birds such as babblers, a suggestion goes, plays a part in bringing mixed flocks together.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s9"
+   ],
+   "why": "said once already in Behaviour and voice, from the article’s opening"
+  },
+  {
+   "say": "The form of Borneo and the one the article places at Banggai have no crest (the second has feathers on the forehead that arch forwards); the form of the Natunas, Anambas and Tiomans has a very small one.",
+   "on": [
+    "wp:Description/p2/s9"
+   ],
+   "why": "small islands that the map’s set has no area for; the page names Borneo and Sumatra only"
+  },
+  {
+   "say": "The birds of central India were once counted with the form of northern Burma.",
+   "on": [
+    "wp:Description/p2/s10"
+   ],
+   "why": "a point of classification, not for a child’s page"
+  },
+  {
+   "say": "One writer held this drongo to be the bird behind a divine bird named in Buddhist texts of China and Japan.",
+   "on": [
+    "wp:In_culture/p1/s5"
+   ],
+   "why": "one scholar’s opinion, and the divine bird’s name has a letter that the page’s fonts may not hold"
+  },
+  {
+   "say": "Brisson’s French and Latin names for it both begin with the word for a cuckoo; his Latin names are not binomial, and the commission on zoological names does not recognise them. The 1880 book lists his French name too.",
+   "on": [
+    "wp:Taxonomy/p1/s2",
+    "wp:Taxonomy/p1/s3",
+    "name6"
+   ],
+   "why": "left out for length; that he took it for a cuckoo is nowhere said outright, only shown by the names"
+  },
+  {
+   "say": "Its family is that of the drongos, the Dicruridae.",
+   "on": [
+    "wp:lead/p1/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The 1880 book gives more measures of the grown male: the next tail feather 6·8 shorter in one bird, the racket never over 2·75, and the leg, toe, claw and bill.",
+   "on": [
+    "size16"
+   ],
+   "why": "the quotation in the lead is cut after the tail, so that a child can read it"
+  },
+  {
+   "say": "Wikidata has a “litter size” of 3.5.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "no whole number: by its look a mean, and the item does not say so; a page may not show it as a count. The article’s figure stands as the clutch"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Greater racket-tailed drongo”, the revision of 23 November 2026: no sentence gives one, nor does its box, a list or a caption. Wikidata, item Q856531, revision 2550836984: no wingspan. Legge, 1880, vol. 1, p. 399: the only measure of a wing is “wing 5·8 to 6·2”, of the grown male; no spread of the wings is given."
+  },
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “Greater racket-tailed drongo”, the revision of 23 November 2026: no sentence gives one, nor does its box, a list or a caption. Wikidata, item Q856531, revision 2550836984: no mass. Legge, 1880, vol. 1, pp. 399–403, the passages kept: none."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero. The lead has no ruler either: no figure of the article is of the tail, and the book’s measures of tail and racket are no numbers of the proved data, so they stand in the lead as a quotation in the book’s own inches. The page’s one ruler is in Habitat (the height the foothills stay under, 1,200 m).",
+  "Sri Lanka and ruling C: the 1880 book calls the island’s racket-tailed birds a race with smaller racket feathers. The article keeps them in this species as the subspecies ceylonicus, so Sri Lanka is filled for the book. The article also says that another bird of the island, the Sri Lanka drongo, once a subspecies of this one, now counts as a species; that is not the bird of the book’s account (its heading is the Racket-tailed Drongo, and its Ceylon is the dry region). Ruling C is not used: the article does not say that the racket-tailed bird of any land is counted apart.",
+  "The peninsula of Malacca: the book loses the bird there in its typical form and finds a smaller race, which it names D. platyurus. The article has a form of nearly that name as a subspecies of this bird, on Sumatra; no sentence names the Malay Peninsula or Malaysia (the article’s list of subspecies does, but a page cites sentences alone). So ruling C does not decide it; the place is not drawn because the book’s name is a peninsula’s, which no area of the set bears, and because the book does not plainly place its bird there. It is listed as not drawn and named under the map.",
+  "The map, the book’s fills (Legge, 1880; all “Lives”): Sri Lanka for the words on the dry region of Ceylon, filled whole (the set has no part of the island); India for “ranges through India” (the whole land, with its islands in the Bay of Bengal, where the article has two forms of the bird); Myanmar for “into Burmah”; Thailand for “spreads eastwards through Siam”. Tenasserim, named after Burmah, is the name of a province that no area of the set bears: no fill, and the line under the legend and the line under the map say so. Travancore, Goa, the Wynaad and Bangkok stand in passages that are not on the page; they lie in lands the map fills.",
+  "The map, the places from sentences (all “Lives”, clause “named”): Hainan, the land of one named form; Sumatra, the land of the form with the very reduced crest; Java, the land of another named form and, in the sentence on the range, one of its two eastern ends. Each sentence names the land in brackets behind the form’s name. The sentences do not say “resident” of these lands one by one, so the kind is “Lives”, not “All year”, though the article calls the bird a resident breeder in its whole range.",
+  "Between the rulings, Sumatra and Java: the set has no area of either name, only provinces. As on the Black Drongo’s and the Brown Shrike’s pages, Java is filled as its six provinces and Sumatra as the eight on the island itself (Aceh, Sumatera Utara, Sumatera Barat, Riau, Jambi, Sumatera Selatan, Bengkulu, Lampung); which provinces lie on which island is the writer’s own knowledge, not from a source in hand.",
+  "Between the rulings, Borneo: the article names it twice (the land of a form without a crest, and an eastern end of the range). It is not filled. The island is shared by three lands; the set has the four Indonesian provinces on it and Brunei, but nothing for Malaysia’s part, and filling Malaysia whole would paint the Malay Peninsula, which no sentence names. The guide’s rule for a book (an island that lands share is not filled) is followed here for a sentence. The line under the map says that Borneo is not filled and gives no reason: its second reader twice doubted a reason that speaks of the map’s set (rounds 601 and 602), since the set’s names are not among that line’s grounds. The reason stands here.",
+  "Between the rulings, the regions: the article speaks of the bird’s range in Asia and of the islands and mainland of Southeast Asia. Both hold lands the book fills, so neither can be a place from a sentence; the line under the map names both as filled only in the lands a source names (ruling B). The Himalayas, the Mishmi Hills and the Western Ghats are mountains, not areas of the set; Nepal and Bhutan are named by no sentence and stay plain.",
+  "The sentence on the eastward range is garbled: it has the range continue “into the west” and reach its two islands “in the east”. The page says only what is clear: by mainland and islands, to Java and Borneo in the east.",
+  "One form’s place: a sentence puts the form banguey at Banggai, the article’s list of subspecies puts it on islands off the north of Borneo. Neither is on the page (candidates).",
+  "Whose measures: the passage of measures does not say which birds were measured. The page calls them the book’s measures of the grown male and says only that the book is one of the birds of Sri Lanka; that the island’s birds are a race with smaller rackets stands beside it under Size and look, from another passage. The quotation is cut after the tail: what follows (the next feather, the racket “never exceeding 2·75”, leg, toe and bill) is under candidates.",
+  "Length, weight, wingspan: the article gives none of the three in a sentence, a list, its box or a caption, and the item has none. The book’s length stands in its own inches in the lead. The game card prints a wingspan of 45 cm, which a page does not show. Two notes in the sources say that a wingspan and a weight were looked for and not found.",
+  "Clutch: the article’s usual three to four eggs stand as the figure, with “usually” in its name for the article’s word. Wikidata’s 3.5 is a mean by its look and may not be shown; it does not disagree.",
+  "Breeding time: the article has April to August for India; the book’s writer, who knew no nest, inferred from young shot in July that breeding begins with the south-west monsoon. The two agree well enough; both are on the page, each as its source’s.",
+  "Woodpeckers: the article has observers who found the drongo in the company of woodpeckers at their feeding; the 1880 book saw it follow and dart at them and called that antipathy. Both stand in Food, each as its source’s; the page does not say which reading is right.",
+  "Bhimraj: the book marks the name “Hind.” and gives its literal meaning; the article has the name without a meaning. The page quotes the book’s mark and does not spell it out as a language.",
+  "The shikra: the article names it without saying what kind of bird it is; the page does not either. The fun fact about calls of birds of prey rests on another sentence, which does not name the shikra.",
+  "The lead’s first line says that the webbed tips are the rackets: the opening describes the feathers, a later sentence speaks of the tail rackets, a third of how the racket is formed from the web. No single sentence says it in one.",
+  "S3: no sentence of the article speaks of a status; its box has the same status as Wikidata’s. Nothing stands under status_read.",
+  "Food pictures: one picture only, the beetle under “insects” (a pair read before, as a stand-in, and named so under the picture). A first form also had cherries under “fruit”, a pair no reader of pictures has held yet; the line under the pictures then has to name the cherries as a stand-in, and its second reader doubted it in round 601 because the picture’s reading was still open. So the fruit and the nectar are said in the line of Food, and the page waits for no picture.",
+  "Length of the page: 57 statements and about 1,600 words on the face. The legend lists fourteen provinces by name for the two islands, and the line under the map has to name four lands left out or filled in part."
+ ]
+}

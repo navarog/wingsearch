@@ -1,0 +1,426 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Egretta caerulea",
+ "common": "Little Blue Heron",
+ "card": {
+  "id": 645,
+  "common": "Little Blue Heron",
+  "set": "americas",
+  "points": 3.0,
+  "wingspan_cm": 103,
+  "egg_limit": 3.0,
+  "nest": "platform",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fish": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "The young of this species have white plumage and so are often mistaken for egrets.",
+  "power": "Reset the birdfeeder. Cache 1 [invertebrate] or [fish] from the birdfeeder on this bird, if available.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 360,
+   "page": "880",
+   "lines": [
+    [
+     360,
+     35
+    ],
+    [
+     360,
+     36
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 360,
+     "page": "880",
+     "text_layer": "F. coeru'lea. (Lat. coerulea, blue.) Little Blue Heron. Little White Heron (not to be confused with Little White Egret).",
+     "text": "F. cœru'lea. (Lat. cœrulea, blue.) Little Blue Heron. Little White Heron (not to be confused with Little White Egret).",
+     "differences": [
+      {
+       "text_layer": "coeru'lea",
+       "scan": "cœru'lea"
+      },
+      {
+       "text_layer": "coerulea,",
+       "scan": "cœrulea,"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "F. cœrulea, “Little Blue Heron”: the card's bird under an older name",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n359/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 360,
+   "page": "880",
+   "lines": [
+    [
+     360,
+     38
+    ],
+    [
+     360,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 360,
+     "page": "880",
+     "text_layer": "Length about 24.00; extent 40.00-42.00; wing about 10.50: tail 4.25; bill 3.00-3.40, tarsus the same, or rather more; tibiie bare 2.00.",
+     "text": "Length about 24.00; extent 40.00–42.00; wing about 10.50; tail 4.25; bill 3.00–3.40, tarsus the same, or rather more; tibiæ bare 2.00.",
+     "differences": [
+      {
+       "text_layer": "10.50:",
+       "scan": "10.50;"
+      },
+      {
+       "text_layer": "tibiie",
+       "scan": "tibiæ"
+      },
+      {
+       "text_layer": "40.00-42.00",
+       "scan": "40.00–42.00"
+      },
+      {
+       "text_layer": "3.00-3.40",
+       "scan": "3.00–3.40"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n359/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n359/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 360,
+   "page": "880",
+   "lines": [
+    [
+     360,
+     47
+    ],
+    [
+     360,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 360,
+     "page": "880",
+     "text_layer": "S. Atlantic and Gulf States, resident, abundant; N. in summer often to the Middle States, casually to New England and Nova Scotia; W. to Kansas and Nebraska; S. through West Indies and Central America to South America.",
+     "text": "S. Atlantic and Gulf States, resident, abundant; N. in summer often to the Middle States, casually to New England and Nova Scotia; W. to Kansas and Nebraska; S. through West Indies and Central America to South America.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n359/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n359/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 360,
+   "page": "880",
+   "lines": [
+    [
+     360,
+     49
+    ],
+    [
+     360,
+     50
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 360,
+     "page": "880",
+     "text_layer": "Nesting as usual; eggs 3-4, 1.75 X 1.25, of usual shape and color.",
+     "text": "Nesting as usual; eggs 3–4, 1.75 × 1.25, of usual shape and color.",
+     "differences": [
+      {
+       "text_layer": "1.75 X 1.25",
+       "scan": "1.75 × 1.25"
+      },
+      {
+       "text_layer": "3-4",
+       "scan": "3–4"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n359/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n359/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 360,
+   "page": "880",
+   "lines": [
+    [
+     360,
+     40
+    ],
+    [
+     360,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 360,
+     "page": "880",
+     "text_layer": "In another phase, entirely white; but generally showing traces of blue here and there, especially on ends of primaries.",
+     "text": "In another phase, entirely white; but generally showing traces of blue here and there, especially on ends of primaries.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n359/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n359/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 360,
+   "page": "880",
+   "lines": [
+    [
+     360,
+     38
+    ],
+    [
+     360,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 360,
+     "page": "880",
+     "text_layer": "Length about 24.00",
+     "text": "Length about 24.00",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n359/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n359/mode/1up"
+   ],
+   "label": "Length",
+   "value": "24.00",
+   "unit": "inches",
+   "qualifier": "about",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "61.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-2",
+   "leaf": 360,
+   "page": "880",
+   "lines": [
+    [
+     360,
+     39
+    ],
+    [
+     360,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 360,
+     "page": "880",
+     "text_layer": "extent 40.00-42.00",
+     "text": "extent 40.00–42.00",
+     "differences": [
+      {
+       "text_layer": "40.00-42.00",
+       "scan": "40.00–42.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n359/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n359/mode/1up"
+   ],
+   "label": "Extent",
+   "value": "40.00–42.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "101.6–106.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: enlarged to 300 %, the stroke between 40.00 and 42.00 is lightly inked and 19 to 20 pixels wide on the cut-out, as wide as the stroke of “3.00–3.40” in the same line and of “16.00–19.00” in the Ivory Gull’s account of this book (19 to 21 pixels); a hyphen of the same print is 11 to 13 pixels wide. It is the dash that this book sets between the two ends of a span, and the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "40.00–42.00",
+        "picture_has": "40.00-42.00",
+        "class": "punctuation"
+       }
+      ],
+      "note": "Letters, figures and decimal points (full stops on the line) agree. The one doubtful place is the stroke between 40.00 and 42.00: the words have an en dash, and the print shows a short stroke that looks like a hyphen, narrower than a figure, the same short stroke as in 'bill 3.00-3.40' on the same line and shorter-looking than the dash in the Pagophila eburnea cut-out. The print is not worn; at this size I cannot tell for certain whether the sort is a hyphen or a short en dash, so I do not count it in favour of the words.",
+      "words": "extent 40.00–42.00",
+      "then": "kept: enlarged to 300 %, the stroke between 40.00 and 42.00 is lightly inked and 19 to 20 pixels wide on the cut-out, as wide as the stroke of “3.00–3.40” in the same line and of “16.00–19.00” in the Ivory Gull’s account of this book (19 to 21 pixels); a hyphen of the same print is 11 to 13 pixels wide. It is the dash that this book sets between the two ends of a span, and the first reading stands"
+     }
+    ]
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size2",
+     "range1",
+     "nest2",
+     "look1",
+     "len",
+     "ext"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 360,
+   "parts": [
+    [
+     "Bill and loral",
+     "eyes yellow."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 360,
+   "parts": [
+    [
+     "Pure white birds",
+     "the nest)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size2",
+  "range1",
+  "nest2",
+  "look1",
+  "len",
+  "ext"
+ ]
+}

@@ -1,0 +1,1061 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Philesturnus carunculatus",
+ "common": "South Island Saddleback",
+ "card": {
+  "id": 539,
+  "common": "South Island Saddleback",
+  "set": "promoNZ",
+  "points": 3.0,
+  "wingspan_cm": 35,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "Other native species frequently join this wattlebird during its enthusiastic foraging.",
+  "power": "Play an additional bird in your [forest]. Pay its normal food and egg cost. You may cache any food spent to play that bird on this bird.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "buller1873",
+   "leaf": 183,
+   "page": "149",
+   "lines": [
+    [
+     183,
+     1
+    ],
+    [
+     183,
+     2
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 183,
+     "page": "149",
+     "text_layer": "CREADION CARUNCULATUS. (THE SADDLE-BACK.)",
+     "text": "CREADION CARUNCULATUS. (THE SADDLE-BACK.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Creadion carunculatus, “The Saddle-back”: the card's bird under its older name; the account is of the Saddle-back of both islands of New Zealand, written before the North Island bird was made a species of its own",
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n182/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "name6",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 183,
+   "page": "149",
+   "lines": [
+    [
+     183,
+     11
+    ],
+    [
+     183,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 183,
+     "page": "149",
+     "text_layer": "Native names.—Tieke, Tiraweke, and Purourou.",
+     "text": "Native names.—Tieke, Tiraweke, and Purourou.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n182/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n182/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 183,
+   "page": "149",
+   "lines": [
+    [
+     183,
+     17
+    ],
+    [
+     183,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 183,
+     "page": "149",
+     "text_layer": "Adult male. General plumage glossy black; back, wing-coverts, upper and lower tail-coverts bright ferruginous.",
+     "text": "Adult male. General plumage glossy black; back, wing-coverts, upper and lower tail-coverts bright ferruginous.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n182/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n182/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 183,
+   "page": "149",
+   "lines": [
+    [
+     183,
+     20
+    ],
+    [
+     183,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 183,
+     "page": "149",
+     "text_layer": "Total length 10 inches; extent of wings 12°5; wing, from flexure, 4; tail 3:5; bill, along the ridge 1:25, along the edge of lower mandible 1:4; tarsus 1:5; middle toe and claw 1:25; hind toe and claw 1:1.",
+     "text": "Total length 10 inches; extent of wings 12·5; wing, from flexure, 4; tail 3·5; bill, along the ridge 1·25, along the edge of lower mandible 1·4; tarsus 1·5; middle toe and claw 1·25; hind toe and claw 1·1.",
+     "differences": [
+      {
+       "text_layer": "12°5",
+       "scan": "12·5"
+      },
+      {
+       "text_layer": "tail 3:5",
+       "scan": "tail 3·5"
+      },
+      {
+       "text_layer": "ridge 1:25",
+       "scan": "ridge 1·25"
+      },
+      {
+       "text_layer": "mandible 1:4",
+       "scan": "mandible 1·4"
+      },
+      {
+       "text_layer": "tarsus 1:5",
+       "scan": "tarsus 1·5"
+      },
+      {
+       "text_layer": "claw 1:25",
+       "scan": "claw 1·25"
+      },
+      {
+       "text_layer": "claw 1:1.",
+       "scan": "claw 1·1."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n182/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n182/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 7 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "buller1873",
+   "leaf": 183,
+   "page": "149",
+   "lines": [
+    [
+     183,
+     20
+    ],
+    [
+     183,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 183,
+     "page": "149",
+     "text_layer": "Total length 10 inches",
+     "text": "Total length 10 inches",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n182/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n182/mode/1up"
+   ],
+   "label": "Total length",
+   "value": "10",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "25.4",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look4",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 183,
+   "page": "149",
+   "lines": [
+    [
+     183,
+     24
+    ],
+    [
+     183,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 183,
+     "page": "149",
+     "text_layer": "Young. The entire plumage dark cinereous brown, paler on the underparts, and tinged with umber on the wings and scapulars; the upper and lower tail-coverts and a few spots on the small wing-coverts bright rufous.",
+     "text": "Young. The entire plumage dark cinereous brown, paler on the underparts, and tinged with umber on the wings and scapulars; the upper and lower tail-coverts and a few spots on the small wing-coverts bright rufous.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n182/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n182/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 183,
+   "page": "149",
+   "lines": [
+    [
+     183,
+     28
+    ],
+    [
+     183,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 183,
+     "page": "149",
+     "text_layer": "After examining the specimens in the Canterbury Museum exhibiting transitional states of plumage, I cannot resist the conclusion that my C. cinereus is nothing but the young of this species; but it is a very remarkable circumstance that it has never yet been met with by myself or, so far as I am aware, by any other collector in the North Island.",
+     "text": "After examining the specimens in the Canterbury Museum exhibiting transitional states of plumage, I cannot resist the conclusion that my C. cinereus is nothing but the young of this species; but it is a very remarkable circumstance that it has never yet been met with by myself or, so far as I am aware, by any other collector in the North Island.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n182/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n182/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 184,
+   "page": "150",
+   "lines": [
+    [
+     184,
+     5
+    ],
+    [
+     184,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 184,
+     "page": "150",
+     "text_layer": "Mr. Buchanan has observed the so-called C. cinereus in Otago in the summer, and Captain Hutton saw four birds in this plumage near Collingwood in the month of August; while, in the North Island, I have obtained fully coloured examples of C. carunculatus all the year round.",
+     "text": "Mr. Buchanan has observed the so-called C. cinereus in Otago in the summer, and Captain Hutton saw four birds in this plumage near Collingwood in the month of August; while, in the North Island, I have obtained fully coloured examples of C. carunculatus all the year round.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n183/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n183/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 184,
+   "page": "150",
+   "lines": [
+    [
+     184,
+     9
+    ],
+    [
+     184,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 184,
+     "page": "150",
+     "text_layer": "Tis bird derives its popular name from a peculiarity in the distribution of its two strongly contrasted colours, black and ferruginous, the latter of which covers the back, forms a sharply defined margin across the shoulders, and sweeps over the wings in a manner suggestive of saddle-flaps.",
+     "text": "This bird derives its popular name from a peculiarity in the distribution of its two strongly contrasted colours, black and ferruginous, the latter of which covers the back, forms a sharply defined margin across the shoulders, and sweeps over the wings in a manner suggestive of saddle-flaps.",
+     "differences": [
+      {
+       "text_layer": "Tis bird",
+       "scan": "This bird"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n183/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n183/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 184,
+   "page": "150",
+   "lines": [
+    [
+     184,
+     13
+    ],
+    [
+     184,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 184,
+     "page": "150",
+     "text_layer": "The bill is strong, sharply cut, and wedge-shaped, being well adapted for digging into decaying vegetable matter in search of larvee, grubs, and insects, on which this species largely subsists.",
+     "text": "The bill is strong, sharply cut, and wedge-shaped, being well adapted for digging into decaying vegetable matter in search of larvæ, grubs, and insects, on which this species largely subsists.",
+     "differences": [
+      {
+       "text_layer": "larvee",
+       "scan": "larvæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n183/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n183/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 184,
+   "page": "150",
+   "lines": [
+    [
+     184,
+     15
+    ],
+    [
+     184,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 184,
+     "page": "150",
+     "text_layer": "From the angle of the mouth on each side there hangs a fleshy wattle, or caruncle, shaped like a cucumber-seed, and of a changeable bright yellow colour.",
+     "text": "From the angle of the mouth on each side there hangs a fleshy wattle, or caruncle, shaped like a cucumber-seed, and of a changeable bright yellow colour.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n183/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n183/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 184,
+   "page": "150",
+   "lines": [
+    [
+     184,
+     17
+    ],
+    [
+     184,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 184,
+     "page": "150",
+     "text_layer": "The wings are short and feeble, and the flight of the bird, though rapid, is very laboured, and always confined to a short distance.",
+     "text": "The wings are short and feeble, and the flight of the bird, though rapid, is very laboured, and always confined to a short distance.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n183/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n183/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range6",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 184,
+   "page": "150",
+   "lines": [
+    [
+     184,
+     34
+    ],
+    [
+     184,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 184,
+     "page": "150",
+     "text_layer": "it occurs also, and more plentifully, in many parts of the South Island.",
+     "text": "it occurs also, and more plentifully, in many parts of the South Island.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n183/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n183/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits6",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 184,
+   "page": "150",
+   "lines": [
+    [
+     184,
+     36
+    ],
+    [
+     184,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 184,
+     "page": "150",
+     "text_layer": "Dr. Hector has informed me of a peculiarity in the habits of this species, as observed by him in Otago. It is accustomed to follow the flocks of Orthonyx ochrocephala through the bush; but for what purpose it is difficult to imagine. Wherever he saw a flock of Yellow-heads there was invariably one of these Saddle-backs in attendance, mingling freely with them and, as it were, exercising a general supervision over the flock.",
+     "text": "Dr. Hector has informed me of a peculiarity in the habits of this species, as observed by him in Otago. It is accustomed to follow the flocks of Orthonyx ochrocephala through the bush; but for what purpose it is difficult to imagine. Wherever he saw a flock of Yellow-heads there was invariably one of these Saddle-backs in attendance, mingling freely with them and, as it were, exercising a general supervision over the flock.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n183/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n183/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits5",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 185,
+   "page": "151",
+   "lines": [
+    [
+     185,
+     3
+    ],
+    [
+     185,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 185,
+     "page": "151",
+     "text_layer": "Active in all its movements, it seldom remains more than a few seconds in one position, but darts through the branches or climbs the boles of the trees, performing the ascent by a succession of nimble hops, and often spirally.",
+     "text": "Active in all its movements, it seldom remains more than a few seconds in one position, but darts through the branches or climbs the boles of the trees, performing the ascent by a succession of nimble hops, and often spirally.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n184/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n184/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice5",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 185,
+   "page": "151",
+   "lines": [
+    [
+     185,
+     5
+    ],
+    [
+     185,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 185,
+     "page": "151",
+     "text_layer": "It is naturally a noisy bird, and when excited or alarmed becomes very clamorous, hurrying through the woods with cries of “ tiaki-rere,’ quickly repeated. At other times it has a scale of short flute-notes, clear and musical; but the most remarkable exhibition of its vocal powers takes place during the breeding-season, when the male performs to his mate in a soft strain of exquisite sweetness.",
+     "text": "It is naturally a noisy bird, and when excited or alarmed becomes very clamorous, hurrying through the woods with cries of “tiaki-rere,” quickly repeated. At other times it has a scale of short flute-notes, clear and musical; but the most remarkable exhibition of its vocal powers takes place during the breeding-season, when the male performs to his mate in a soft strain of exquisite sweetness.",
+     "differences": [
+      {
+       "text_layer": "“ tiaki-rere,’",
+       "scan": "“tiaki-rere,”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n184/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n184/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "buller1873",
+   "leaf": 185,
+   "page": "151",
+   "lines": [
+    [
+     185,
+     20
+    ],
+    [
+     185,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 185,
+     "page": "151",
+     "text_layer": "I was informed by an intelligent Maori that this bird is accustomed to repair, for many successive seasons, to the cavity in which it has once reared its brood, and that, although the number of eggs is generally three, he has occasionally found a nest containing four.",
+     "text": "I was informed by an intelligent Maori that this bird is accustomed to repair, for many successive seasons, to the cavity in which it has once reared its brood, and that, although the number of eggs is generally three, he has occasionally found a nest containing four.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof00bull/page/n184/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof00bull/page/n184/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "name6",
+     "look1",
+     "size1",
+     "number1",
+     "look4",
+     "range1",
+     "voice1",
+     "range4",
+     "food1",
+     "food2",
+     "habits1",
+     "range6",
+     "habits6",
+     "habits5",
+     "voice5",
+     "nest4"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 183,
+   "parts": [
+    "Syn. iii. p. 9, pl. 86 (1783)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 183,
+   "parts": [
+    "Nat. i. p. 805 (1788, ex Lath.)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 183,
+   "parts": [
+    "Coq. i. p. 649, pl. xxiii. fig. 1 (1826)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 183,
+   "parts": [
+    "Voy. de l’Astr. i. p. 212, pl. 12. fig. 4 (1830)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 183,
+   "parts": [
+    [
+     "Dr. Haast’s southern",
+     "wattles x"
+    ],
+    {
+     "leaf": 184,
+     "p": [
+      "very small: No.",
+      "described above."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 184,
+   "parts": [
+    [
+     "It is sufficiently",
+     "of plumage."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 184,
+   "parts": [
+    [
+     "The colours, in",
+     "remarkable bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 184,
+   "parts": [
+    [
+     "The range of",
+     "met with."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 184,
+   "parts": [
+    [
+     "It is numerous",
+     "correspondent there."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 184,
+   "parts": [
+    [
+     "In the summer",
+     "with it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 184,
+   "parts": [
+    [
+     "Mr. Gilbert Mair",
+     "of Hauraki."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 184,
+   "parts": [
+    [
+     "It is comparatively",
+     "South Island."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 184,
+   "parts": [
+    [
+     "Dr. Hector has",
+     "in Otago."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 184,
+   "parts": [
+    [
+     "It is accustomed",
+     "to imagine."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 184,
+   "parts": [
+    [
+     "Wherever he saw",
+     "the flock."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 184,
+   "parts": [
+    "New-Zealand Inst, 1868, vol. i. p. 160."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 185,
+   "parts": [
+    [
+     "residence in the",
+     "curious fact."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 185,
+   "parts": [
+    [
+     "It is naturally",
+     "quickly repeated."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 185,
+   "parts": [
+    [
+     "At other times",
+     "exquisite sweetness."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 185,
+   "parts": [
+    [
+     "This love-song is",
+     "tender strains."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 185,
+   "parts": [
+    [
+     "Captain Hutton discovered",
+     "Barrier Island."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 185,
+   "parts": [
+    [
+     "It was situated",
+     "Saddle-back emerge."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 185,
+   "parts": [
+    [
+     "The nest was",
+     "sat upon."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 185,
+   "parts": [
+    [
+     "One of these",
+     "different shades."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "name6",
+  "look1",
+  "size1",
+  "number1",
+  "look4",
+  "range1",
+  "voice1",
+  "range4",
+  "food1",
+  "food2",
+  "habits1",
+  "range6",
+  "habits6",
+  "habits5",
+  "voice5",
+  "nest4"
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "bird": "Dendrocygna autumnalis",
+ "fills": [
+  {
+   "area": "con-south-america",
+   "kind": "lives",
+   "words": "South and Central America and Mexico",
+   "fact": "map1"
+  },
+  {
+   "area": "sub-central-america",
+   "kind": "lives",
+   "words": "South and Central America and Mexico",
+   "fact": "map1"
+  },
+  {
+   "area": "MEX",
+   "kind": "lives",
+   "words": "South and Central America and Mexico",
+   "fact": "map1"
+  },
+  {
+   "area": "US-TX",
+   "kind": "lives",
+   "words": "Texas, Arizona and Louisiana",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-AZ",
+   "kind": "lives",
+   "words": "Texas, Arizona and Louisiana",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-LA",
+   "kind": "lives",
+   "words": "Texas, Arizona and Louisiana",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "to Texas",
+   "why": "a limit (“to”): the book says how far the range reaches, so Texas is an end of the range here and not a place of its own",
+   "fact": "nd1"
+  },
+  {
+   "words": "on the Rio Grande",
+   "why": "a river, not a land; no area of the map’s set has that name",
+   "fact": "nd2"
+  }
+ ]
+}

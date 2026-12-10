@@ -1,0 +1,87 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "words": "BUCHANGA ATRA. (THE BLACK DRONGO.)"
+  },
+  "range1-1": {
+   "same": true,
+   "words": "Kari kuruvi, Tamils in Ceylon; Pastro barbeiro, Portuguese in North Ceylon."
+  },
+  "voice2-1": {
+   "same": true,
+   "note": "Red-legged stands across a line end in the print (Red- / legged), so the print cannot show for certain whether the hyphen belongs to the word or only to the division; the words have Red-legged.",
+   "words": "Distribution.—This Drongo has a very singular distribution in Ceylon, which, as in the case of the Red-legged Partridge, leaves the impression that it had found its way, at some remote period, to the island, and, not liking it, had determined not to continue its explorations much beyond the point of its arrival!"
+  },
+  "range3-1": {
+   "same": true,
+   "words": "It is confined to the Jaffna peninsula and the north-west coast, down as far south as Puttalam, perhaps occurring as a straggler about Colombo, though it is certainly not resident there."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "In the island of Manaar, on the open plains near Salavatori and to the north of Mantotte, it is very common, but it does not appear to take to the paddy-lands of the interior."
+  },
+  "range10-1": {
+   "same": true,
+   "words": "It is “very abundant in Chota Nagpur” (Ball), and also, further south, in the Deccan and the Carnatic."
+  },
+  "range11-1": {
+   "same": true,
+   "note": "A small stray mark of the press stands between as and the (as far as the island); it is no letter or point.",
+   "words": "It is spread throughout the country to the south of this district as far as the island of Ramisserum."
+  },
+  "range12-1": {
+   "same": true,
+   "words": "Turning to the north-east again, we trace it through north-eastern Cachar, where it is “extremely common” (Inglis) to Burmah, in which country Mr. Oates says that for many months of the year it is very abundant, being rare, however, from April to September."
+  },
+  "range13-1": {
+   "same": true,
+   "words": "Concerning the country which forms the eastern limit of its range, namely China, Mr. Swinhoe writes (P. Z. S. 1871) that it is found throughout it, including the peninsula of Hainan and the island of Formosa; southward it extends into Siam, and thence across to Java, where it is the Edolius longus of Temminck."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "Habits.—In Ceylon this Drongo frequents open lands, tobacco- and pasture-fields, bushy plains, and scattered thorny jungle on the outskirts of the latter. It is, like the rest of its genus, a tame bird, and is frequently to be seen sitting quietly on the backs of cattle or on the tops of fences near the bungalows in Jaffna, until a passing beetle attracts its notice, and it darts suddenly after it; sometimes a long chase occurs, and when the hapless insect is captured, it is dispatched on the nearest fence or tree, and the watch again commences."
+  },
+  "food2-1": {
+   "same": true,
+   "note": "grasshoppers is divided at a line end in the print (grass- / hoppers).",
+   "words": "Its principal food consists of Coleoptera, grasshoppers, winged termites, of which it is very fond, and ticks, which latter it takes from cattle."
+  },
+  "voice3-1": {
+   "same": true,
+   "words": "Its note is more melodious than that of the rest of its congeners in Ceylon."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "In India, May, June, and July are said to be the favourite months for nesting, although eggs are occasionally taken in April and August."
+  },
+  "size9-1": {
+   "same": true,
+   "note": "All four decimal points are raised points in the print.",
+   "words": "The average of 150 eggs was 1·01 by 0·75 inch, the smallest measuring 0·95 by 0·7 inch; the latter dimensions would be quite equalled, if not exceeded, by those of our Ceylonese birds."
+  },
+  "name4-1": {
+   "same": true,
+   "words": "The Drongo-Shrike of some; King-Crow, “ Flycatcher,” Europeans in Ceylon."
+  },
+  "name5-1": {
+   "same": true,
+   "note": "Tom-bird stands across a line end in the print (Tom- / bird), so the print cannot show for certain whether the hyphen belongs to the word or only to the division; the words have Tom-bird.",
+   "words": "Kolsa, Hind.; Finga, Bengal.; Japal kalchit, Punjab; Kunich in Sindh; Thampal, N.W. Prov.; Kotwal, Natives in Deccan; Yeti-inta, also Passala-poli-gadu, lit. “ Cattle Tom-bird,” Telugu; Kurri kurumah, Tam., Jerdon."
+  },
+  "size10-1": {
+   "same": true,
+   "note": "All decimal points raised in the print.",
+   "words": "Adult male and female. Length 10·75 to 11·1 inches; wing 5·0 to 5·45; tail 5·1 to 5·7, depth of fork 2·1; tarsus 0·8 to 0·85; mid toe and claw 0·82 to 0·9; bill to gape 1·05 to 1·15. Males slightly exceed females in size."
+  },
+  "range14-1": {
+   "same": true,
+   "words": "On the continent, the “Common King-Crow ” is found, according to Jerdon, throughout the whole of India, extending through Assam and Burmah into China, and is to be met with in every part of the country, except where there is dense and lofty jungle."
+  },
+  "range15-1": {
+   "same": true,
+   "words": "Commencing at the north-western limit of this wide range, I find that Mr. Ball observed it on the lower parts of the Suliman hills, and Mr. Hume procured it in Sindh; Captain Pinwill collected it in the N.W. Himalayas; Dr. Hinde at Kamptee; Messrs. Adam and Butler speak of it as common in the Sambhur-Lake district and in Northern Guzerat, though it is scarce, according to the latter gentleman, in the Mount-Aboo range."
+  }
+ }
+}

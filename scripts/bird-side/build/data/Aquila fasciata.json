@@ -1,0 +1,1465 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Aquila fasciata",
+ "common": "Bonelli's Eagle",
+ "card": {
+  "id": 48,
+  "common": "Bonelli's Eagle",
+  "set": "european",
+  "points": 8.0,
+  "wingspan_cm": 160,
+  "egg_limit": 1.0,
+  "nest": "platform",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "rodent": 3
+  },
+  "food_or": false,
+  "food_alt": true,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "Senu, the scouting eagle in Assassin’s Creed Origins, is a Bonelli’s eagle.",
+  "power": "For each [rodent] in this bird's cost, you may pay 1 [card] from your hand instead. If you do, tuck the paid [card] behind this card.",
+  "color": "white",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "legge1880-1",
+   "leaf": 96,
+   "page": "36",
+   "lines": [
+    [
+     96,
+     10
+    ],
+    [
+     96,
+     11
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 96,
+     "page": "36",
+     "text_layer": "NISAETUS FASCIATUS. (BONELLI’S EAGLE.)",
+     "text": "NISAETUS FASCIATUS. (BONELLI’S EAGLE.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Bonelli’s Eagle”, Nisaetus fasciatus: the card’s bird under an older genus name; “Aquila fasciata, Vieill.” is the first of the names the book lists under the heading",
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n95/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 97,
+   "page": "37",
+   "lines": [
+    [
+     97,
+     42
+    ],
+    [
+     97,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 97,
+     "page": "37",
+     "text_layer": "Distribution.—This powerful Eagle, the finest of the short, curved-billed genus Nisaetus, and so well known in Southern Europe and Northern India, has been once procured in Ceylon.",
+     "text": "Distribution.—This powerful Eagle, the finest of the short, curved-billed genus Nisaetus, and so well known in Southern Europe and Northern India, has been once procured in Ceylon.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n96/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n96/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 97,
+   "page": "37",
+   "lines": [
+    [
+     97,
+     43
+    ],
+    [
+     97,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 97,
+     "page": "37",
+     "text_layer": "It can therefore only be looked upon as a straggler to the island, and takes its place in our lists as such, in common with the Scavenger-Vulture and the Amurian Kestrel.",
+     "text": "It can therefore only be looked upon as a straggler to the island, and takes its place in our lists as such, in common with the Scavenger-Vulture and the Amurian Kestrel.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n96/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n96/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 98,
+   "page": "38",
+   "lines": [
+    [
+     98,
+     7
+    ],
+    [
+     98,
+     7
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 98,
+     "page": "38",
+     "text_layer": "Bonelli’s Eagle is, as far as the Indian peninsula is concerned, chiefly confined to the northern part of it.",
+     "text": "Bonelli’s Eagle is, as far as the Indian peninsula is concerned, chiefly confined to the northern part of it.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n97/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n97/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 98,
+   "page": "38",
+   "lines": [
+    [
+     98,
+     16
+    ],
+    [
+     98,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 98,
+     "page": "38",
+     "text_layer": "Lord Lilford and Mr. Howard Saunders speak of its common occurrence in Spain, and on the northern coasts of Africa it is also pretty freely distributed.",
+     "text": "Lord Lilford and Mr. Howard Saunders speak of its common occurrence in Spain, and on the northern coasts of Africa it is also pretty freely distributed.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n97/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n97/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 98,
+   "page": "38",
+   "lines": [
+    [
+     98,
+     18
+    ],
+    [
+     98,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 98,
+     "page": "38",
+     "text_layer": "Mr. Brooke has met with it in Sardinia; and Canon Tristram remarks that it is more common in Palestine than the next species, being generally found in the wooded hills about Carmel, Tabor, and the Lake of Galilee.",
+     "text": "Mr. Brooke has met with it in Sardinia; and Canon Tristram remarks that it is more common in Palestine than the next species, being generally found in the wooded hills about Carmel, Tabor, and the Lake of Galilee.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n97/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n97/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat3",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 98,
+   "page": "38",
+   "lines": [
+    [
+     98,
+     20
+    ],
+    [
+     98,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 98,
+     "page": "38",
+     "text_layer": "Habits.—Rocky wooded hills, mountainous jungles, and forests in the vicinity of high land are the habitat of this bold and daring Eagle.",
+     "text": "Habits.—Rocky wooded hills, mountainous jungles, and forests in the vicinity of high land are the habitat of this bold and daring Eagle.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n97/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n97/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size5",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 98,
+   "page": "38",
+   "lines": [
+    [
+     98,
+     24
+    ],
+    [
+     98,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 98,
+     "page": "38",
+     "text_layer": "The present species is very powerful in the legs and feet, and is known to kill the smaller kinds of game and hares with ease.",
+     "text": "The present species is very powerful in the legs and feet, and is known to kill the smaller kinds of game and hares with ease.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n97/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n97/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 98,
+   "page": "38",
+   "lines": [
+    [
+     98,
+     25
+    ],
+    [
+     98,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 98,
+     "page": "38",
+     "text_layer": "It is, however, so strong and active on the wing that it preys largely on various birds, such as Jungle-fowl, Partridges, Ducks, and Herons, and, according to Jerdon “ even Peafowl.”",
+     "text": "It is, however, so strong and active on the wing that it preys largely on various birds, such as Jungle-fowl, Partridges, Ducks, and Herons, and, according to Jerdon “ even Peafowl.”",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n97/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n97/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice3",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 98,
+   "page": "38",
+   "lines": [
+    [
+     98,
+     48
+    ],
+    [
+     98,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 98,
+     "page": "38",
+     "text_layer": "The note of this Hawk-Eagle is described as being a “ shrill croaking cry.”",
+     "text": "The note of this Hawk-Eagle is described as being a “ shrill croaking cry.”",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n97/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n97/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat4",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 98,
+   "page": "38",
+   "lines": [
+    [
+     98,
+     50
+    ],
+    [
+     98,
+     51
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 98,
+     "page": "38",
+     "text_layer": "Nidification—In the plains of India Bonelli’s Eagle breeds in December and January, and in the Himalayas and the district of Kumaon much later, commencing in April and continuing until June.",
+     "text": "Nidification.—In the plains of India Bonelli’s Eagle breeds in December and January, and in the Himalayas and the district of Kumaon much later, commencing in April and continuing until June.",
+     "differences": [
+      {
+       "text_layer": "Nidification—In",
+       "scan": "Nidification.—In"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n97/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n97/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; corrected: the full stop after “Nidification” is now set, as the print has it, and listed among the differences; read again after the correction: the same",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "Nidification—In the plains",
+        "picture_has": "Nidification.—In the plains",
+        "class": "punctuation"
+       }
+      ],
+      "note": "The print has a full stop after the italic word Nidification, before the dash (as it has in Distribution.— and Habits.—); the words leave it out. All the rest agrees; Hima-layas is divided at a line end.",
+      "words": "Nidification—In the plains of India Bonelli’s Eagle breeds in December and January, and in the Himalayas and the district of Kumaon much later, commencing in April and continuing until June.",
+      "then": "corrected: the full stop after “Nidification” is now set, as the print has it, and listed among the differences; read again after the correction: the same",
+      "read_again": {
+       "same": true,
+       "note": "Print reads the same; 'Himalayas' is divided at the line end (Hima-/layas) and the apostrophe in Bonelli's is curly in print.",
+       "words": "Nidification.—In the plains of India Bonelli’s Eagle breeds in December and January, and in the Himalayas and the district of Kumaon much later, commencing in April and continuing until June."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 99,
+   "page": "39",
+   "lines": [
+    [
+     99,
+     1
+    ],
+    [
+     99,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 99,
+     "page": "39",
+     "text_layer": "The nest is usually placed in the ledge of a cliff, but it has been found fixed in the branches of large trees.",
+     "text": "The nest is usually placed in the ledge of a cliff, but it has been found fixed in the branches of large trees.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n98/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n98/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 99,
+   "page": "39",
+   "lines": [
+    [
+     99,
+     2
+    ],
+    [
+     99,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 99,
+     "page": "39",
+     "text_layer": "It is a huge platform of sticks, containing in the centre a circle or layer of fresh green leaves, on which the eggs are laid, and which the bird covers them with on leaving the nest, in the same manner that I have myself seen the Grey-backed Sea-Eagle do.",
+     "text": "It is a huge platform of sticks, containing in the centre a circle or layer of fresh green leaves, on which the eggs are laid, and which the bird covers them with on leaving the nest, in the same manner that I have myself seen the Grey-backed Sea-Eagle do.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n98/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n98/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size6",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 99,
+   "page": "39",
+   "lines": [
+    [
+     99,
+     5
+    ],
+    [
+     99,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 99,
+     "page": "39",
+     "text_layer": "Mr. Hume, in his interesting account of the taking of this Eagle’s nest, given in ‘ The Ibis’ for 1869 (p. 143), speaks of one nest visited as being five feet in diameter.",
+     "text": "Mr. Hume, in his interesting account of the taking of this Eagle’s nest, given in ‘ The Ibis’ for 1869 (p. 143), speaks of one nest visited as being five feet in diameter.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n98/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n98/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest6",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 99,
+   "page": "39",
+   "lines": [
+    [
+     99,
+     17
+    ],
+    [
+     99,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 99,
+     "page": "39",
+     "text_layer": "The eggs are usually two in number; but some nests have been found with only one.",
+     "text": "The eggs are usually two in number; but some nests have been found with only one.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n98/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n98/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size10",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 99,
+   "page": "39",
+   "lines": [
+    [
+     99,
+     21
+    ],
+    [
+     99,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 99,
+     "page": "39",
+     "text_layer": "They average in size 2°78 by 2:1 inches.",
+     "text": "They average in size 2·78 by 2·1 inches.",
+     "differences": [
+      {
+       "text_layer": "2°78 by 2:1",
+       "scan": "2·78 by 2·1"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n98/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n98/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name6",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 96,
+   "page": "36",
+   "lines": [
+    [
+     96,
+     22
+    ],
+    [
+     96,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 96,
+     "page": "36",
+     "text_layer": "The Crestless Hawk-Eagle, Jerdon; The Genoese Eagle, Kelaart.",
+     "text": "The Crestless Hawk-Eagle, Jerdon; The Genoese Eagle, Kelaart.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n95/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n95/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name7",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 96,
+   "page": "36",
+   "lines": [
+    [
+     96,
+     23
+    ],
+    [
+     96,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 96,
+     "page": "36",
+     "text_layer": "Perdicero; Aguila blanca, Spanish.",
+     "text": "Perdicero; Aguila blanca, Spanish.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n95/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n95/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name8",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 96,
+   "page": "36",
+   "lines": [
+    [
+     96,
+     24
+    ],
+    [
+     96,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 96,
+     "page": "36",
+     "text_layer": "Mhorungi, lit. “ Peacock-killer,” Hind.; Rajali, Tam. (apud Jerdon).",
+     "text": "Mhorungi, lit. “ Peacock-killer,” Hind.; Rajali, Tam. (apud Jerdon).",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n95/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n95/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size11",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 96,
+   "page": "36",
+   "lines": [
+    [
+     96,
+     25
+    ],
+    [
+     96,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 96,
+     "page": "36",
+     "text_layer": "Adult male. Length to front of cere 25-0 to 26°5 inches; culmen from cere 1°6; wing 18-5 to 19°5, expanse 62-0; tail 11-5; tarsus 3°5 to 3-7; mid toe 2:3 to 2°5, claw (straight) 1-2; hind toe 1:5 to 1-6, claw (straight) 1:6; height of bill at cere 0°7.",
+     "text": "Adult male. Length to front of cere 25·0 to 26·5 inches; culmen from cere 1·6; wing 18·5 to 19·5, expanse 62·0; tail 11·5; tarsus 3·5 to 3·7; mid toe 2·3 to 2·5, claw (straight) 1·2; hind toe 1·5 to 1·6, claw (straight) 1·6; height of bill at cere 0·7.",
+     "differences": [
+      {
+       "text_layer": "25-0 to 26°5",
+       "scan": "25·0 to 26·5"
+      },
+      {
+       "text_layer": "cere 1°6",
+       "scan": "cere 1·6"
+      },
+      {
+       "text_layer": "18-5 to 19°5",
+       "scan": "18·5 to 19·5"
+      },
+      {
+       "text_layer": "62-0",
+       "scan": "62·0"
+      },
+      {
+       "text_layer": "11-5",
+       "scan": "11·5"
+      },
+      {
+       "text_layer": "3°5 to 3-7",
+       "scan": "3·5 to 3·7"
+      },
+      {
+       "text_layer": "2:3 to 2°5",
+       "scan": "2·3 to 2·5"
+      },
+      {
+       "text_layer": "(straight) 1-2",
+       "scan": "(straight) 1·2"
+      },
+      {
+       "text_layer": "1:5 to 1-6",
+       "scan": "1·5 to 1·6"
+      },
+      {
+       "text_layer": "(straight) 1:6",
+       "scan": "(straight) 1·6"
+      },
+      {
+       "text_layer": "0°7",
+       "scan": "0·7"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n95/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n95/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 11 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size12",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 96,
+   "page": "36",
+   "lines": [
+    [
+     96,
+     28
+    ],
+    [
+     96,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 96,
+     "page": "36",
+     "text_layer": "‘emale. Length to front of cere 26-0 to 27-0; culmen from cere 1:6 to 1:7; wing 18°6 to 20°3; tail 11-2 to 12-0; tarsus 3°6 to 4:0; mid toe 2°6, claw (straight) 1°3; hind toe 1°6.",
+     "text": "Female. Length to front of cere 26·0 to 27·0; culmen from cere 1·6 to 1·7; wing 18·6 to 20·3; tail 11·2 to 12·0; tarsus 3·6 to 4·0; mid toe 2·6, claw (straight) 1·3; hind toe 1·6.",
+     "differences": [
+      {
+       "text_layer": "‘emale.",
+       "scan": "Female."
+      },
+      {
+       "text_layer": "26-0 to 27-0",
+       "scan": "26·0 to 27·0"
+      },
+      {
+       "text_layer": "1:6 to 1:7",
+       "scan": "1·6 to 1·7"
+      },
+      {
+       "text_layer": "18°6 to 20°3",
+       "scan": "18·6 to 20·3"
+      },
+      {
+       "text_layer": "11-2 to 12-0",
+       "scan": "11·2 to 12·0"
+      },
+      {
+       "text_layer": "3°6 to 4:0",
+       "scan": "3·6 to 4·0"
+      },
+      {
+       "text_layer": "2°6",
+       "scan": "2·6"
+      },
+      {
+       "text_layer": "1°3",
+       "scan": "1·3"
+      },
+      {
+       "text_layer": "hind toe 1°6",
+       "scan": "hind toe 1·6"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n95/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n95/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 9 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range7",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 98,
+   "page": "38",
+   "lines": [
+    [
+     98,
+     8
+    ],
+    [
+     98,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 98,
+     "page": "38",
+     "text_layer": "It is not uncommon in portions of Bengal, but not so in the lower districts of the Province.",
+     "text": "It is not uncommon in portions of Bengal, but not so in the lower districts of the Province.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n97/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n97/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range8",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 98,
+   "page": "38",
+   "lines": [
+    [
+     98,
+     16
+    ],
+    [
+     98,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 98,
+     "page": "38",
+     "text_layer": "In Southern Europe, Bonelli’s Eagle is a well-known bird.",
+     "text": "In Southern Europe, Bonelli’s Eagle is a well-known bird.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n97/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n97/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food6",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 98,
+   "page": "38",
+   "lines": [
+    [
+     98,
+     27
+    ],
+    [
+     98,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 98,
+     "page": "38",
+     "text_layer": "It is very destructive among Fowls and Pigeons; and it is recorded, in the ‘ Birds of India,’ that a pair committed great devastation among several pigeon-houses in the Nilghiris.",
+     "text": "It is very destructive among Fowls and Pigeons; and it is recorded, in the ‘ Birds of India,’ that a pair committed great devastation among several pigeon-houses in the Nilghiris.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n97/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n97/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range2",
+     "range3",
+     "range5",
+     "habitat2",
+     "habitat3",
+     "size5",
+     "food2",
+     "voice3",
+     "habitat4",
+     "nest4",
+     "nest5",
+     "size6",
+     "nest6",
+     "size10",
+     "name6",
+     "name7",
+     "name8",
+     "size11",
+     "size12",
+     "range7",
+     "range8",
+     "food6"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 96,
+   "parts": [
+    [
+     "Orn. i. p. 83",
+     "Ann. & Mag."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 96,
+   "parts": [
+    [
+     "Hist. 1853, xii.",
+     "Egypt, p. 206."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 96,
+   "parts": [
+    [
+     "Eutolmactus bonellii, Blyth,",
+     "i. p. 189."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 96,
+   "parts": [
+    "Pseudaetus bonellii, Hume, Nests and Eggs, i. p. 33."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 96,
+   "parts": [
+    "B. of Ind. i. p. 67 (1862); Holdsw."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 96,
+   "parts": [
+    [
+     "Nisaetus fasciatus, Sharpe,",
+     "xxxiv. (1874)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 96,
+   "parts": [
+    [
+     "Length to front of cere 26-0",
+     "toe 1°6."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 96,
+   "parts": [
+    [
+     "In Hume’s ‘ Rough",
+     "largest 67-0."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 96,
+   "parts": [
+    [
+     "Iris bright yellow,",
+     "whitish brown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 97,
+   "parts": [
+    [
+     "Layard writes, in",
+     "was obtained."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 97,
+   "parts": [
+    [
+     "It has the wing",
+     "are bleached."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 98,
+   "parts": [
+    [
+     "In Madras and",
+     "rare visitor."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 98,
+   "parts": [
+    [
+     "In the north-east",
+     "well-known bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 98,
+   "parts": [
+    [
+     "The latter propensity",
+     "of Ceylon."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 98,
+   "parts": [
+    [
+     "The following interesting",
+     "at them."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 98,
+   "parts": [
+    [
+     "Concerning its economy",
+     "of observation."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food4",
+   "leaf": 98,
+   "parts": [
+    [
+     "I take it to",
+     "its congeners."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food5",
+   "leaf": 98,
+   "parts": [
+    [
+     "The Rock-Pigeons are",
+     "of Gennesaret."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 98,
+   "parts": [
+    [
+     "Its fondness for",
+     "its talons."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 98,
+   "parts": [
+    [
+     "This Eagle has",
+     "an assemblage."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 99,
+   "parts": [
+    [
+     "The situation of",
+     "Bonelli’s Eagle."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 99,
+   "parts": [
+    [
+     "Above and below",
+     "and broad."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size9",
+   "leaf": 99,
+   "parts": [
+    [
+     "The bottom of",
+     "the chff."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 99,
+   "parts": [
+    [
+     "It was a great",
+     "in state.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 99,
+   "parts": [
+    [
+     "In the Holy Land,",
+     "that country."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 99,
+   "parts": [
+    [
+     "He writes, in",
+     "single egg."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 99,
+   "parts": [
+    [
+     "One nest, which",
+     "its capture."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest10",
+   "leaf": 99,
+   "parts": [
+    [
+     "It was comfortably",
+     "longing eyes."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "range2",
+  "range3",
+  "range5",
+  "habitat2",
+  "habitat3",
+  "size5",
+  "food2",
+  "voice3",
+  "habitat4",
+  "nest4",
+  "nest5",
+  "size6",
+  "nest6",
+  "size10",
+  "name6",
+  "name7",
+  "name8",
+  "size11",
+  "size12",
+  "range7",
+  "range8",
+  "food6"
+ ]
+}

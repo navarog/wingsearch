@@ -1,0 +1,744 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Setophaga ruticilla",
+ "common": "American Redstart",
+ "card": {
+  "id": 10,
+  "common": "American Redstart",
+  "set": "core",
+  "points": 4.0,
+  "wingspan_cm": 20,
+  "egg_limit": 2.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "Redstarts get their name from the Old English word “steart,” meaning tail.",
+  "power": "Gain 1 [die] from the birdfeeder.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-1",
+   "leaf": 398,
+   "page": "342",
+   "lines": [
+    [
+     398,
+     19
+    ],
+    [
+     398,
+     21
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 398,
+     "page": "342",
+     "text_layer": "S. ruticilla. (Lat. ruticilla, red-tail; riitilus, reddish; '^ redstart \" is corrupted from rotlistert, red-tail. Figs. 200, 201.) American Eedstart. Little Oriole. Fire-tail. \" Live Coals.\"",
+     "text": "S. ruticil'la. (Lat. ruticilla, red-tail; rutilus, reddish; “redstart” is corrupted from rothstert, red-tail. Figs. 200, 201.) American Redstart. Little Oriole. Fire-tail. “Live Coals.”",
+     "differences": [
+      {
+       "text_layer": "S. ruticilla. (Lat.",
+       "scan": "S. ruticil'la. (Lat."
+      },
+      {
+       "text_layer": "riitilus",
+       "scan": "rutilus"
+      },
+      {
+       "text_layer": "'^ redstart \"",
+       "scan": "“redstart”"
+      },
+      {
+       "text_layer": "rotlistert",
+       "scan": "rothstert"
+      },
+      {
+       "text_layer": "Eedstart",
+       "scan": "Redstart"
+      },
+      {
+       "text_layer": "\" Live Coals.\"",
+       "scan": "“Live Coals.”"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "S. ruticilla, “American Redstart”",
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n395/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "male",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 398,
+   "page": "342",
+   "lines": [
+    [
+     398,
+     21
+    ],
+    [
+     398,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 398,
+     "page": "342",
+     "text_layer": "Adult $: Lustrous blue-black; belly, flanks, and crissum white. Sides of body and lining of wings rich flame-color, which often tinges the breast quite across. Basal portions of all wing-quills, excepting innermost secondaries, the same rich reddish-",
+     "text": "Adult ♂: Lustrous blue-black; belly, flanks, and crissum white. Sides of body and lining of wings rich flame-color, which often tinges the breast quite across. Basal portions of all wing-quills, excepting innermost secondaries, the same rich reddish-",
+     "differences": [
+      {
+       "text_layer": "Adult $:",
+       "scan": "Adult ♂:"
+      }
+     ]
+    },
+    {
+     "leaf": 398,
+     "page": "342",
+     "text_layer": "orange, brightest on outer webs, where it forms a conspicuous exposed spot, paler and more extensive on inner webs. All lateral tail-feathers similarly colored for half or more of their length, orange meeting black abruptly with transverse outline. Bill and",
+     "text": "orange, brightest on outer webs, where it forms a conspicuous exposed spot, paler and more extensive on inner webs. All lateral tail-feathers similarly colored for half or more of their length, orange meeting black abruptly with transverse outline. Bill and",
+     "differences": [],
+     "joins": "runs on in the middle of a word; the text layer has other lines between"
+    },
+    {
+     "leaf": 398,
+     "page": "342",
+     "text_layer": "feet black.",
+     "text": "feet black.",
+     "differences": [],
+     "joins": "runs on; the text layer has other lines between"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n395/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n395/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "len",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 398,
+   "page": "342",
+   "lines": [
+    [
+     398,
+     33
+    ],
+    [
+     398,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 398,
+     "page": "342",
+     "text_layer": "Length ,5.00-.5.50",
+     "text": "Length 5.00–5.50",
+     "differences": [
+      {
+       "text_layer": "Length ,5.00-.5.50",
+       "scan": "Length 5.00-5.50"
+      },
+      {
+       "text_layer": "5.00-5.50",
+       "scan": "5.00–5.50"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n395/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n395/mode/1up"
+   ],
+   "label": "Length, male",
+   "value": "5.00–5.50",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "12.7–14.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "ext",
+   "kind": "number",
+   "volume": "coues1903-1",
+   "leaf": 398,
+   "page": "342",
+   "lines": [
+    [
+     398,
+     33
+    ],
+    [
+     398,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 398,
+     "page": "342",
+     "text_layer": "extent 7.50- vH^:: .Ji^J^^^^^ 8.00",
+     "text": "extent 7.50–8.00",
+     "differences": [
+      {
+       "text_layer": "7.50- vH^:: .Ji^J^^^^^ 8.00",
+       "scan": "7.50-8.00"
+      },
+      {
+       "text_layer": "7.50-8.00",
+       "scan": "7.50–8.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n395/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n395/mode/1up"
+   ],
+   "label": "Extent, male",
+   "value": "7.50–8.00",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "19.1–20.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "female",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 398,
+   "page": "342",
+   "lines": [
+    [
+     398,
+     35
+    ],
+    [
+     398,
+     43
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 398,
+     "page": "342",
+     "text_layer": "Adult?: Black of ^ replaced on upper parts with olive, grow-",
+     "text": "Adult ♀: Black of ♂ replaced on upper parts with olive, grow",
+     "differences": [
+      {
+       "text_layer": "Adult?: Black of ^",
+       "scan": "Adult ♀: Black of ♂"
+      },
+      {
+       "text_layer": "with olive, grow-",
+       "scan": "with olive, grow"
+      }
+     ]
+    },
+    {
+     "leaf": 398,
+     "page": "342",
+     "text_layer": "^°S more ashy on head, on wings with",
+     "text": "ing more ashy on head, on wings with",
+     "differences": [
+      {
+       "text_layer": "^°S more",
+       "scan": "ing more"
+      }
+     ],
+     "joins": "runs on in the middle of a word; the text layer has other lines between"
+    },
+    {
+     "leaf": 398,
+     "page": "342",
+     "text_layer": "fuscous, and below with white. Sides rich yellow where ^ is orange, this color often",
+     "text": "fuscous, and below with white. Sides rich yellow where ♂ is orange, this color often",
+     "differences": [
+      {
+       "text_layer": "where ^ is",
+       "scan": "where ♂ is"
+      }
+     ],
+     "joins": "runs on; the text layer has other lines between"
+    },
+    {
+     "leaf": 398,
+     "page": "342",
+     "text_layer": "tingeing the breast across. Orange markings of wings and tail of ^ replaced by clear yellow. Lores dusky; eyelids and slight stripe from nostrils to eye whitish. Rather smaller than ^, about equal to the lesser several dimensions given.",
+     "text": "tingeing the breast across. Orange markings of wings and tail of ♂ replaced by clear yellow. Lores dusky; eyelids and slight stripe from nostrils to eye whitish. Rather smaller than ♂, about equal to the lesser several dimensions given.",
+     "differences": [
+      {
+       "text_layer": "tail of ^ replaced",
+       "scan": "tail of ♂ replaced"
+      },
+      {
+       "text_layer": "smaller than ^,",
+       "scan": "smaller than ♂,"
+      }
+     ],
+     "joins": "runs on; the text layer has other lines between"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n395/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n395/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "young",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 398,
+   "page": "342",
+   "lines": [
+    [
+     398,
+     43
+    ],
+    [
+     398,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 398,
+     "page": "342",
+     "text_layer": "^, young: Like the 9; but upper parts more brownish, tail quite black, and yellow of sides brighter.",
+     "text": "♂, young: Like the ♀, but upper parts more brownish, tail quite black, and yellow of sides brighter.",
+     "differences": [
+      {
+       "text_layer": "^, young: Like the 9;",
+       "scan": "♂, young: Like the ♀,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n395/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n395/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "moult",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 398,
+   "page": "342",
+   "lines": [
+    [
+     398,
+     44
+    ],
+    [
+     398,
+     48
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 398,
+     "page": "342",
+     "text_layer": "Males changing in spring to their final plumage are irregularly patched with black in the general olivaceous and white. The spring migration includes males in this condition, and others irregularly patched with black, as well as those in ]ierfect dress; whence it is evident that the Redstart does not acquire his full-dress suit until in his tliird year (see Birds Col. Vail., p. 340).",
+     "text": "Males changing in spring to their final plumage are irregularly patched with black in the general olivaceous and white. The spring migration includes males in this condition, and others irregularly patched with black, as well as those in perfect dress; whence it is evident that the Redstart does not acquire his full-dress suit until in his third year (see Birds Col. Vall., p. 340).",
+     "differences": [
+      {
+       "text_layer": "]ierfect",
+       "scan": "perfect"
+      },
+      {
+       "text_layer": "tliird",
+       "scan": "third"
+      },
+      {
+       "text_layer": "Vail.",
+       "scan": "Vall."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n395/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n395/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 398,
+   "page": "342",
+   "lines": [
+    [
+     398,
+     48
+    ],
+    [
+     398,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 398,
+     "page": "342",
+     "text_layer": "Temperate N. Am., but chiefly Eastern; W. to the Great Basin regularly, casually to Upper and Lower California.",
+     "text": "Temperate N. Am., but chiefly Eastern; W. to the Great Basin regularly, casually to Upper and Lower California.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n395/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n395/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 398,
+   "page": "342",
+   "lines": [
+    [
+     398,
+     49
+    ],
+    [
+     399,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 398,
+     "page": "342",
+     "text_layer": "Breeds in much of its U. S., and all of its British American range, abundantly from the Northern States northward; winters in",
+     "text": "Breeds in much of its U. S., and all of its British American range, abundantly from the Northern States northward; winters in",
+     "differences": []
+    },
+    {
+     "leaf": 399,
+     "page": "343",
+     "text_layer": "the West Indies, Mexico, and Cent, and S. Am.",
+     "text": "the West Indies, Mexico, and Cent. and S. Am.",
+     "differences": [
+      {
+       "text_layer": "Cent, and S. Am.",
+       "scan": "Cent. and S. Am."
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n395/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n395/mode/1up",
+    "https://archive.org/details/keytonorthameric01coue/page/n396/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 399,
+   "page": "343",
+   "lines": [
+    [
+     399,
+     2
+    ],
+    [
+     399,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 399,
+     "page": "343",
+     "text_layer": "Nest a neat, compact structure in fork of a shrub or sapling at little elevation; eggs 3-5, averaging 0.65 X 0.50, not distinguishable from other Warbler eggs.",
+     "text": "Nest a neat, compact structure in fork of a shrub or sapling at little elevation; eggs 3–5, averaging 0.65 × 0.50, not distinguishable from other Warbler eggs.",
+     "differences": [
+      {
+       "text_layer": "0.65 X 0.50",
+       "scan": "0.65 × 0.50"
+      },
+      {
+       "text_layer": "3-5",
+       "scan": "3–5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n396/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n396/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "eggs",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 399,
+   "page": "343",
+   "lines": [
+    [
+     399,
+     3
+    ],
+    [
+     399,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 399,
+     "page": "343",
+     "text_layer": "eggs 3-5",
+     "text": "eggs 3–5",
+     "differences": [
+      {
+       "text_layer": "3-5",
+       "scan": "3–5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n396/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n396/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "coues1903-1",
+   "leaf": 399,
+   "page": "343",
+   "lines": [
+    [
+     399,
+     5
+    ],
+    [
+     399,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 399,
+     "page": "343",
+     "text_layer": "During tlie nuptial ecstasies the lovely Redstart shines among the birds that throng the woodland, where his transparent beauty flashes like a lambent tongue of flame at play amidst the tender pale green foliage of the trees.",
+     "text": "During the nuptial ecstasies the lovely Redstart shines among the birds that throng the woodland, where his transparent beauty flashes like a lambent tongue of flame at play amidst the tender pale green foliage of the trees.",
+     "differences": [
+      {
+       "text_layer": "tlie",
+       "scan": "the"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric01coue/page/n396/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric01coue/page/n396/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "male",
+     "len",
+     "ext",
+     "female",
+     "young",
+     "moult",
+     "range1",
+     "voice1",
+     "nest1",
+     "eggs",
+     "habitat1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 398,
+   "parts": [
+    "Bill and _^^^^ feet black."
+   ],
+   "why": "proposed by the chooser and not kept: it is the end of the male's plumage, which is kept whole"
+  },
+  {
+   "item": "size2",
+   "leaf": 398,
+   "parts": [
+    [
+     "Length ,5.00-.5.50; extent",
+     "tars^us 0.66."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: the length and the extent are kept as numbers"
+  }
+ ],
+ "uses": [
+  "male",
+  "len",
+  "ext",
+  "female",
+  "young",
+  "moult",
+  "range1",
+  "voice1",
+  "nest1",
+  "eggs",
+  "habitat1"
+ ]
+}

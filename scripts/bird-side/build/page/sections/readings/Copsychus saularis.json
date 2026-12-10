@@ -1,0 +1,1007 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Copsychus saularis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird is especially well known for its songs. It is popular as a cage bird, too.",
+   "key_sha256": "458ebf31fe082f199f8d202be05ce48eb66a4bd1d308f7e145afb2b16709f3f7",
+   "note": "The source says \"particularly well known […]\", and the line keeps this.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka says its song is considered one of the finest of any bird on the island, and justly so: its notes are most varied and very sweet.",
+   "key_sha256": "bb1136b12e22631d69915acfdb73800782644d801d886857aa1d9bfc5bd51c74",
+   "note": "Legge 1880, A History of the Birds of Ceylon (Ceylon is Sri Lanka): \"considered, and justly so, one of the finest of any bird in the island; its notes are most varied and very sweet.\"",
+   "rests_on": [
+    "voice3"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Saularis, the second word of its scientific name, is a Latin form of saulary, a word of Hindi. That word could mean “hundred songs”.",
+   "key_sha256": "4a35611c87918c1ce86584ea371de06abdb842a94dd46443fc2961f049fad98a",
+   "note": "The article gives the Latinization of Hindi \"saulary\" as Edward Blyth's view, and also gives Jerdon's account that Linnaeus meant solaris. The line states Blyth's view as plain fact and drops who said it; it does keep \"could mean\".",
+   "rests_on": [
+    "wp:Etymology/p1/s5",
+    "wp:Etymology/p1/s4",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length, long tail included: 19 cm",
+   "key_sha256": "d5697004f4a44136c63148858c86228244ca3bb2379a0a5d7f84308e1f5dbd1b",
+   "note": "The source says \"19 centimetres (7.5 […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the breeding season a male sings loudly from a treetop or some other high perch. An 1880 book says its clear voice is heard first thing in the morning and last at night.",
+   "key_sha256": "c49186ddf466a3a06f60e2f53f8632d02d04fd87e49b3c25cf9ef6a2fc4ce6bf",
+   "note": "\"Males sing loudly […]\", and Legge 1880 says \"Its clear voice is heard the first thing in the morning and the last at night.\"",
+   "rests_on": [
+    "wp:Description/p3/s2",
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The male is black above, on the head and on the throat, with a white patch on the shoulder. The underparts are white, and so is each side of the long tail.",
+   "key_sha256": "c5afda307665521cb818f06dfcf7f5c8a151dc4a00da736f09f7fced65640f36",
+   "note": "\"black upperparts, head […]\" and \"underparts and the […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female is greyish black on top and greyish white underneath. A young bird’s head and upperparts are brown and scaly.",
+   "key_sha256": "2f24c59353e258a666f668d1d54c1d061b1a42e1c565c9772da69a5b916584c8",
+   "note": "\"greyish black above […]\" and \"Young birds have […].\"",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "tail",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually holds its long tail cocked upright as it hops over the ground. In shape it is like the European robin, a smaller bird with a shorter tail.",
+   "key_sha256": "e20db722438516261b8ca997f63e44d082a13f59f078cb968d4578181a49c82c",
+   "note": "\"usually held cocked […]\" and \"similar in shape […]\"; the hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka gives these measures of a grown male, in inches:",
+   "key_sha256": "c6cf7338f7b6c40684289840807cd458ce87b234b30d8bea2758e27b310cd3c2",
+   "note": "Legge 1880, p. 433, has \"Adult male. Length 8·0 to 8·5 inches; wing ...\", which matches a book on Ceylon's birds giving measures of a grown male in inches.",
+   "rests_on": [
+    "size12"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Open woodland and cultivated land are where it lives, often close to people’s homes. It is a common bird of town gardens, and of forests as well.",
+   "key_sha256": "8566a476cd3abb4c704a7d7febb39b6f2eac27f7d4ef719e116861588a4fe49c",
+   "note": "\"open woodland and […]\" and \"common birds in […]\"; the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book calls it a universal favourite in Sri Lanka, at home in the gardens of poor and rich alike. Yet it does not keep to people’s company, the book says: it is found on all open cultivated land, in thinly timbered forest and in scrubby and grassy wilds.",
+   "key_sha256": "890c5cd25da309f792b9870dd0c200e8eb3f7740fbdc955b754bc4e7af8b7c00",
+   "note": "Legge 1880 says it is 'a universal favourite in Ceylon, frequenting alike the gardens and compounds of the poor, and the grounds and lawns of the rich'. It 'does not, however, restrict itself to the society of man', being found in 'all open cultivated lands', 'sparsely-timbered forest', 'scrubby wastes' and 'grassy wilds'; the line leaves out the place qualifiers, which is allowed.",
+   "rests_on": [
+    "habits2",
+    "habitat5"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects and other invertebrates make up most of what it eats. Now and then it is known to take other things: geckos, leeches, centipedes, nectar from flowers, even fish.",
+   "key_sha256": "e5055ae9e1aa182db1b74a3f8e04ecd802cbd1c392284b69244b6b5cf8abfe3f",
+   "note": "'Includes mainly insects […]' and 'known to occasionally […]' carry both sentences, with the hedges kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p3/s1",
+    "wp:Behaviour_and_ecology/p3/s2"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book says it eats insects of all sorts, and that a tame one will come into the veranda of a bungalow to pick up crumbs, or anything else thrown out to it.",
+   "key_sha256": "cdb80a7d2f0d2d557b1f4883ac33fa16061e6fbdcf95bdfed5b3182ea46cfe3b",
+   "note": "Legge 1880: 'insects of all sorts; but when tame it will come into verandahs of bungalows and pick up crumbs or any thing that may be thrown out to it.'",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 4–5 eggs",
+   "key_sha256": "1a31f56a97521d9687ed39af638c05a26ed8f31efca9db936f4000c4424d5fa4",
+   "note": "'Four or five […]' matches 4–5 eggs.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s7"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 8–14 days",
+   "key_sha256": "5ddce2e678d2380eebd2333b25a4410338997d79624b9ea4b7d4cc63654d2cc9",
+   "note": "'The eggs are […]' matches the figure, and the name fits the incubation period.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s8"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It nests in a hollow of a tree or in a niche of a wall or a building, and often takes over a nest box. The hole is lined with grass. In most of the building the female takes part; it happens about a week ahead of egg-laying.",
+   "key_sha256": "9d73488f3275eec9892b05351b040308ab707c72c5ff82879df9ca83e9762bd4",
+   "note": "The line rests on 'tree hollows or […]', and 'female is involved […]'. The hedges are kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4",
+    "wp:Behaviour_and_ecology/p1/s5",
+    "wp:Behaviour_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka finds its nest in holes in walls, under roofs and in decaying coconut or jack trees. A nest in a niche of an old wall, it says, is sometimes a flat pad, and is often lined with hair, bits of rag or cotton gathered around people’s homes.",
+   "key_sha256": "452c4d2902c65910f3e37467abf51bd024925d233777e89cfcfc21da030cdacb",
+   "note": "Legge 1880: 'holes in walls, under roofs, in decaying cocoanut- or jack-trees' (the line omits 'in towns and about houses', which is allowed). It also says 'sometimes, however, when placed in a niche in an old wall, it is a flat, pad-shaped structure, and is often lined with hair, pieces of rag, cotton'.",
+   "rests_on": [
+    "nest10",
+    "size9"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One egg is laid every 24 hours, and the female alone sits on the eggs. Their shape is oval; in colour they are usually a pale blue-green, with speckles of a brownish colour like that of hay. An 1880 book gives their size in inches:",
+   "key_sha256": "f0901c79b3fb23d1910c12282ec3adb23d7116c66e228251601e0e6ed770edf5",
+   "note": "The line rests on 'laid at intervals […]' and 'incubated by the […]'. Legge 1880 gives the size in inches.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s7",
+    "wp:Behaviour_and_ecology/p1/s8",
+    "size10"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "season",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In India most breeding falls between March and July. In south-east Asia most of it falls between January and June.",
+   "key_sha256": "1f2c116119940d0358768cec2164c291249a48a95c5489924643916ed73e6ef0",
+   "note": "'Breed mainly from […]'; the line keeps the hedge 'mainly' as 'most'.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "terr",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male guards his territory, and at breeding time he is quite aggressive. He answers the song of an intruder, and even his own reflection.",
+   "key_sha256": "ba1622ffc26ea6ef03603686f029261a1ecc566bf7ec1ad3b50d117096100fe7",
+   "note": "'Males are quite […]' and 'respond to the […].'",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s2",
+    "wp:Behaviour_and_ecology/p2/s3"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "display",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A displaying male puffs up his feathers, lifts his bill, fans his tail and struts.",
+   "key_sha256": "1871eb361ba6351fe1d216bd14c3d3fca30488a2ade80fe4c14b8484f5ee46fa",
+   "note": "The line follows \"The display of […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "mimic",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A magpie-robin may weave imitations of many other species’ calls into its song.",
+   "key_sha256": "8751b8ffe555163269f12348c6c619132ef403e9265e4403e537177ad8c2fe1a",
+   "note": "The line keeps the hedge of \"The calls of […].\"",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s6"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "mimic-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book calls its powers of imitation considerable: they tempt it to mock the voice of fowls and other birds near its home.",
+   "key_sha256": "34c45fee51cf7a2b6ec8adf204c2dd7901d05ad6d2cea4bd5e0883e51ce8473c",
+   "note": "Legge's 1880 book says \"its powers of imitation are considerable, tempting it to mock the voice of fowls and other birds in the vicinity of its domicile\"; the source kind and year are right.",
+   "rests_on": [
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "India is drawn as its main part, since the book names the Andamans by themselves; both are filled. China is filled whole on the book’s one word; Tenasserim, which the book names after Burmah, has no fill of its own. Sindh, where the book says only that one observer has noticed the bird near Kurrachee, is not drawn.",
+   "key_sha256": "800ca8fec20161c353bc9ed3cc7471a6ee009ef1a8ce01efe1835b1eb65aac26",
+   "note": "The map lists India (main part), Andaman Is., People's Republic of China and Myanmar, with no separate Tenasserim. It also says \"Named in the book, not drawn: Captain Butler has noticed it near Kurrachee in Sindh\"; Sindh is not drawn as an area of its own, though Pakistan is filled on Wikipedia's word.",
+   "rests_on": [
+    "range4",
+    "range7",
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives and breeds all year round in the tropical south of Asia. The article names Sri Lanka, India, Nepal, Bangladesh and the east of Pakistan; then Thailand, Malaysia, Singapore, the south of China and Indonesia, of which it names the east.",
+   "key_sha256": "3a9f083b68b39e7124bd8d4128d2bea0b84b0962535f006daddd77f0c87f9899",
+   "note": "\"resident breeder in […]\" carries every name in the line, with \"eastern\" and \"south\" kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It occurs in parts of Southeast Asia and across the greater part of the Indian subcontinent.",
+   "key_sha256": "4c7b55a5ebc4d6916ed073f0bd7d67adae04cfa7606510130cb2e8d771523597",
+   "note": "The line follows \"Occurring across most […].\"",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka finds it all over the island, up to a height of 5500 feet. In the low country, it says, the bird may be seen from time to time everywhere except in the lonely, damp forests of the south and west.",
+   "key_sha256": "a7b060e748d07001f0c8cbbb5fa3caf5fea3d1295f89b2c056227b4b2b1a416f",
+   "note": "The book says \"universally distributed throughout the whole island up to an altitude of 5500 feet\" and \"save the solitudes of the damp southern and western forests, where it may not from time to time be observed\"; it is Legge's 1880 book on the birds of Ceylon.",
+   "rests_on": [
+    "size7"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of India the same book says the bird is spread throughout, growing scarcer towards the north-west. It calls it common in the Andamans, and has it reach east of “Burmah” into “Siam” and China.",
+   "key_sha256": "9649e2cb70500ca1a47da3f23fd55df5f518f7bfd5b3eb3c07fd15d6784c414a",
+   "note": "The book says \"spread throughout India, becoming scarcer towards the north-west\", \"In the Andamans it is likewise common\" and \"Eastward of the kingdom of Burmah it extends into Siam and China.\"",
+   "rests_on": [
+    "range4",
+    "range7"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There are areas where it is declining. Singapore had it as a common bird in the 1920s; the 1970s saw it decline there.",
+   "key_sha256": "44c25db5399cd3d812b64586a472768d464ecfc3f0420b6d3eb24f0deb9e7144",
+   "note": "The grounds say \"in some areas […]\" and \"In Singapore they […].\"",
+   "rests_on": [
+    "wp:Status/p1/s1",
+    "wp:Status/p2/s1"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Changes to its habitat have affected it too, and so has poaching for the trade in pet birds; locally the law protects it.",
+   "key_sha256": "b1f3f82024bd9e652bf22d853c9170142e700d4bec0f89652bda993a025d4193",
+   "note": "The line follows \"Poaching for the […].\"",
+   "rests_on": [
+    "wp:Status/p2/s2"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People in India once kept these birds widely in cages, for their singing and for fighting. In parts of Asia they are still sold as pets.",
+   "key_sha256": "1a72b2d43c1e0fae31ad464ea52d5f1f0d03a54f1951a6958e4ab786ce3bae67",
+   "note": "Both parts match the grounds: \"widely kept as […]\" and \"continue to be […]\".",
+   "rests_on": [
+    "wp:In_culture/p1/s1",
+    "wp:In_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka tells of males that meet towards evening in little troops and hold “a sort of tournament” on the grass: huge hops towards and away from each other, tails jerked right over the back, loud cheerful whistles. At a signal all dart off, except perhaps one, who seems to be left “master of the field”.",
+   "key_sha256": "dba21268550af93b62cdff9bf97301d7c75ed91aa70d3485c250413422ec0039",
+   "note": "Legge's 1880 History of the Birds of Ceylon (Ceylon is Sri Lanka) describes \"little troops\" of males meeting \"towards evening\" for \"a sort of tournament on the grassy swards\", with \"prodigious hops\", tails jerked \"completely over the back\" and \"loud, cheerful whistles\". At \"a given signal\" all leave \"except, perhaps, one\", who \"appears\" to be left \"master of the field\"; the hedge \"perhaps\" is kept.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A tree’s leaves can hold rainwater, and sometimes this bird takes a bath in it.",
+   "key_sha256": "5320f0e639627c9c7f3a7249bc1ead8165897430683c9649d33be8bc6440e5a8",
+   "note": "The ground says \"They sometimes bathe […]\", and the hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p4/s2"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bangladesh counts it as its national bird and uses it widely as a symbol. It is on a currency note there, and Dhaka has a landmark named Doel Chattar, which means Doel Square: doel, or doyel, is what the bird is called there.",
+   "key_sha256": "9afe903280d81569bd133aed96d309701d312b01f91fcf8b21c4cb868eb198e5",
+   "note": "The grounds give \"considered the national […]\", \"a widely used symbol\", \"appearing on a […])\" in Dhaka, and \"known as […]\".",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:In_culture/p2/s5",
+    "wp:In_culture/p2/s1"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Indian name dhyal, or dhayal, has caused much confusion. Eleazar Albin was the first to use it, as “dialbird”, in 1737; Levaillant thought it had to do with a sun dial and called the bird Cadran.",
+   "key_sha256": "57803ad8b78b374454872f62986e5715c2931cf7135c91076d8db9fb56632aa4",
+   "note": "The grounds say \"has led to […]\", and that Levaillant \"thought it referred […]\".",
+   "rests_on": [
+    "wp:Etymology/p1/s1",
+    "wp:Etymology/p1/s2",
+    "wp:Etymology/p1/s3"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Jerdon wrote that Linnaeus too had a sun-dial in mind, and that he wrote saularis for solaris by a slip of the pen. Edward Blyth identified that reading as incorrect.",
+   "key_sha256": "11bb492f967f839c604a1560718bcfd5e905e0706b5928cbe1dcb04d7630ea74",
+   "note": "Jerdon wrote that Linnaeus, \"thinking […]\", and the ground adds \"identified by Edward […]\".",
+   "rests_on": [
+    "wp:Etymology/p1/s4",
+    "wp:Etymology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book heads its account “The Magpie Robin”. It lists the Sinhalese name Pollichcha and, from the Tamils of Sri Lanka, Karavi-kuruvi, which it translates as “Charcoal-bird”. The article has Polkichcha as the bird’s name in Sri Lanka.",
+   "key_sha256": "62b6328afcf175aa2f95cf0724a8d49494059846e49a03fade5c21409b9f5eeb",
+   "note": "Legge 1880, p. 433 has the heading \"(THE MAGPIE ROBIN.)\" and \"Pollichcha, Sinhalese\" and \"Karavi-kuruvi, lit. 'Charcoal-bird,' Tamuls in Ceylon\". The article says \"In Sri Lanka […]\".",
+   "rests_on": [
+    "H:s",
+    "name8",
+    "wp:In_culture/p3/s1"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It was once classed with the thrushes, in the family Turdidae. Now it is placed among the Old World flycatchers.",
+   "key_sha256": "b6d824802c630b800ff70a5fd79b62d0de5cc9265d5d071b3e903fbdaed13784",
+   "note": "The ground says it was \"formerly classed […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some of its named races, mindanensis for one, are now usually counted as full species: that one is the Philippine magpie-robin.",
+   "key_sha256": "1b2fefe42b9b60e4c59efb3014d33dcd2bc60508a3c258828151307a80a09875",
+   "note": "The ground says \"Some, like mindanensis […])\", and the hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:Description/p2/s8",
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Oriental magpie-robin”, the revision of 2 December 2026: no sentence gives one. Wikidata, item Q266761, revision 2568697569: no wingspan. Legge, 1880, vol. 1, pp. 433–436: the folded wing of the male only (“wing 4·0 to 4·1”); no spread of the wings is given.",
+   "key_sha256": "b4b8d2cb31d6521ca40b4fcc3125a31799510abc2eae7d7f6e20b7c31aabaa9b",
+   "note": "No sentence, list, caption or box row of the article (revision 1389223301, last edited 2 December 2026) gives a wingspan, and Wikidata has no P2050 statement. Legge gives only \"Adult male... wing 4·0 to 4·1\", which is the folded wing, as the line says."
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, an 1880 book’s word.",
+   "key_sha256": "149690d50e304b95a8e21831dff276b1e03948510ab5669450b896f8ee7c08bb",
+   "note": "The book's words are \"insects of all sorts\" (Legge, 1880). The picture is a beetle, marked a stand-in for \"insects\".",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “Captain Butler has noticed it near Kurrachee in Sindh”, and the map does not draw it: the book says only that one observer has noticed it near Kurrachee, in Sindh.",
+   "key_sha256": "def97c50c1084a49a2381356733dff53b21cb46ab4acb59f88f1e39f77e02a2d",
+   "note": "The book does say only that \"Captain Butler has noticed it near Kurrachee in Sindh\". But Pakistan is filled whole from Wikipedia, so Karachi does lie in a filled area, and \"the map does not draw it\" can be misread.",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sri Lanka, India’s main part, the Andamans, Myanmar, Thailand and China are filled from a book of 1880; the places marked “Wikipedia” from the article. Three lands are filled whole though a source names less: Pakistan and Indonesia (the article names the east of each) and China (the article names its south; the book says just “China”). Southeast Asia and the Indian subcontinent, named below as regions, are filled only in the lands listed. The Philippines are not filled: the magpie-robin named for them is now usually counted as a species of its own.",
+   "key_sha256": "7ffca215eb3c2df63bfff730ad4c1707e82d0e76a8fcf2e5d465b12cb47fd5e6",
+   "note": "The book names Ceylon, India, Burmah, the Andamans, Siam and China. The article names \"eastern Pakistan, eastern Indonesia … south China\", and says of mindanensis that it is \"now … usually recognized as […])\". The regions sentence is \"most of the […]\".",
+   "rests_on": [
+    "habits2",
+    "range4",
+    "range7",
+    "range7",
+    "habitat4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s6",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3",
+    "size7",
+    "range4",
+    "range7",
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Description/p2/s8",
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “a universal favourite in Ceylon, frequenting alike the gardens and compounds of the poor”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4ef23459fc9f879c2cb940468cde279e0ab45b61e1f3bc5fed82453e5149904b",
+   "note": "\"a universal favourite in Ceylon\": Ceylon is an older name of Sri Lanka, and the bird is found there.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “The Dayal is spread throughout India, becoming scarcer towards the north-west, but not diminishing in numbers in the north-east sub-Himalayan region, Cachar, Burmah, and Tenasserim”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4192414b4095dc5c8dc6a50864544b8a50b54a927876387884c5007c83aa8f6b",
+   "note": "\"The Dayal is spread throughout India\" says the bird is found in India. Being scarcer to the north-west is no absence.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Myanmar” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “The Dayal is spread throughout India, becoming scarcer towards the north-west, but not diminishing in numbers in the north-east sub-Himalayan region, Cachar, Burmah, and Tenasserim”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9252fc327371859afc79a5e579a532547cbac25a30d7deed302e1c511614741f",
+   "note": "\"not diminishing in numbers in … Burmah, and Tenasserim\" says the bird is found in Burma (Myanmar). The book's 1880 Burmah may mean only a part of today's land, which the rule allows.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Andaman Is.” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In the Andamans it is likewise common”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ae6c2c8f463a737aaa1c74e0ecc5fa2c2ef7fe859837864a8c7bfcd96318879b",
+   "note": "\"In the Andamans it is likewise common\" names the islands and says the bird is found there.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Thailand” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it extends into Siam and China”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1eeaf3cb56f92d211242093582335a0f653377a2acfe9c094b21641807cdbd80",
+   "note": "\"it extends into Siam\": Siam is the older name of Thailand, and the bird is found there.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “People's Republic of China” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “it extends into Siam and China”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0e48a7059f4c2f8215f69d5d53956fffe7aaff42d6798d4874fe60baf581ad01",
+   "note": "\"it extends into … China\" says the bird is found in China. It likely means only a part of it, which the rule allows.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Nepal” and “Bangladesh” are filled and listed under “Lives”, for these words of Wikipedia’s: “Nepal, Bangladesh”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "afbc9758a73cfaf05e858aaa257cc94fd22f38c268bc013c51a7f85da5282408",
+   "note": "\"a resident breeder […]\" names both lands with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Pakistan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Pakistan”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "e3894e0c87ab0837bb09085d43c1a84081c3a5e085d45c124efa58203fcf51d4",
+   "note": "The sentence says the bird is a resident […] \"eastern Pakistan\", so it does live in Pakistan. It names only part of the land, which the page's rule fills whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Indonesia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Indonesia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "32ce15febec27354c54f80995aa95448510d0f80249cc517a4e2c3653e3b0e3a",
+   "note": "The sentence says the bird is a resident […] \"eastern Indonesia\", so it does live in Indonesia. It names only part of the land, which the page's rule fills whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Malaysia” and “Singapore” are filled and listed under “Lives”, for these words of Wikipedia’s: “Malaysia, and Singapore”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "eb59cfcd981b2eed4a322cae6639fabb3f05159024e92d78993cc16db3179258",
+   "note": "The sentence names \"Malaysia, and Singapore\" as places where the bird is a resident breeder, with no hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bhutan” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bhutan”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f22b096be1fd55370d376843f4a19bd8e03649d1f85efec00f16e0588b4b0ffe",
+   "note": "\"The eastern populations […]\" states that populations of the bird live in Bhutan, although the sentence is mainly about tail markings.",
+   "rests_on": [
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Hong Kong” is filled and listed under “Lives”, for these words of Wikipedia’s: “Hong Kong”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "0d264e0f080f9498ea61ea3c671e7fbfe0db5a17e96b8e1519c8eb7551de073f",
+   "note": "Hong Kong appears only in passing, as the place name in brackets after the race \"prosthopellus\" in a list of named races. The sentence does not plainly say the bird lives there.",
+   "rests_on": [
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "305ffc203fdc2a38b02b8cd5345e81d8ef956a98607c7350006500682936cb80",
+   "note": "The sentence states only \"least concern\" globally, with no year. \"In some areas […]\" is not a different Red List status.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Known for its songs",
+   "key_sha256": "533b2ab9eabf407121c3c2f998de8d3362e7b0c589f0a92253d1e234b8501688",
+   "note": "\"They are particularly […]\" carries the title, and the other parts under it are all about its song.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "voice3",
+    "wp:Etymology/p1/s5",
+    "wp:Etymology/p1/s4",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p3/s2",
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Weight of a grown bird",
+   "key_sha256": "8db209c5132de64a38a70448fd4ac248f1e99669caac602abdff90efd143bd3c",
+   "note": "Wikidata gives mass 36 gram with the role \"adult weight\", which matches \"Weight of a grown bird\".",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "c55d9a4f3b9ffa242f1a4f4ed2fea4740272485cb10fda8bac460863ea06a3b4",
+   "note": "The 36 g figure comes from Wikidata's item Q266761, so \"Wikidata's figure\" is correct.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "ed529d692bf668005a81c93f0604f7c99faf95cbefcfab9200bc2091a4f6a8e4",
+   "note": "What stands under the title is weight, length, plumage, shape and the 1880 measures, all of which are size and look.",
+   "rests_on": [
+    "wd:P2067",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "size12",
+    "size12"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book says:",
+   "key_sha256": "4b27cd46ba5d8e26765bcbeb61d438eff5cd155f983d84024e5b80cef44e8b5d",
+   "note": "The quotation comes from W. Vincent Legge, A History of the Birds of Ceylon, vol. 1, 1880, which is a book of 1880, and it says 'from two to four in number'.",
+   "rests_on": [
+    "nest11"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints 'nest: cavity', so the label claims nothing more than the card.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its typical mobbing call, in Wikipedia’s words",
+   "key_sha256": "83ab556ab40edca8d42d896d3467091b0f4007fb8239afd94f43c831b375712d",
+   "note": "Wikipedia says 'The typical mobbing […]', so the label names this as its typical mobbing call and adds nothing.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s10"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "c6fa77f6134c6f785766e1cce91bb83a4ea0a1394d760d900b7afab2b0eadf1f",
+   "note": "What stands under the title is territorial aggression, display and song with mimicry ('may be imitated') and the mobbing call, which are all behaviour or voice; the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s2",
+    "wp:Behaviour_and_ecology/p2/s3",
+    "wp:Behaviour_and_ecology/p1/s3",
+    "wp:Behaviour_and_ecology/p2/s6",
+    "voice4",
+    "wp:Behaviour_and_ecology/p2/s10"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Edward Blyth identified saularis, the second word of its scientific name, as a Latin form of saulary, a word of Hindi. That word could mean “hundred songs”.",
+   "key_sha256": "501fe0435a4f2beba3eef1e219383be6fab1d3762fadd43599da9da8a8e4b9f1",
+   "note": "The grounds say Blyth identified it as \"a Latinization of […]\"]\". The line keeps the hedge \"could\" and does not credit the meaning to Blyth himself.",
+   "rests_on": [
+    "wp:Etymology/p1/s5",
+    "wp:Etymology/p1/s4",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "India is drawn as its main part, since the book names the Andamans by themselves; both are filled. China is filled whole on the book’s one word; Tenasserim, which the book names after Burmah, has no fill of its own.",
+   "key_sha256": "7715e6c3b7bcb4381908b3792040c47125c19e5acd52a06cd3ea145a6d9f7b8e",
+   "note": "The book names India (\"spread throughout India\") and \"the Andamans\" separately, and the legend fills both India (main part) and Andaman Is. China is filled on \"extends into Siam and China\", and a partial area is no fault under the rule. Tenasserim, named after \"Burmah\", lies within Myanmar, which is filled, and gets no separate fill.",
+   "rests_on": [
+    "range4",
+    "range7"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Sri Lanka, India’s main part, the Andamans, Myanmar, Thailand and China are filled from a book of 1880; the places marked “Wikipedia” from the article. Three lands are filled whole though a source names less: Pakistan and Indonesia (the article names the east of each) and China (the article names its south; the book says just “China”). Southeast Asia and the Indian subcontinent, named below as regions, are filled only in the lands listed. The Philippines are not filled: the magpie-robin named for them is now usually counted as a species of its own.",
+   "key_sha256": "bdda222671c058e18111a54ec1bc652c722ca0848ceb989a2c15e914e33cb0de",
+   "note": "Each part of the note matches its grounds. The six lands match the 1880 book's \"Ceylon\", \"India\", \"Andamans\", \"Burmah\", \"Siam and China\". The partial names match \"eastern Pakistan, eastern Indonesia\" and \"south China\". The Philippines point matches \"mindanensis ... usually recognized as […])\".",
+   "rests_on": [
+    "habits2",
+    "range4",
+    "range7",
+    "range7",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Description/p2/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3",
+    "size7",
+    "range4",
+    "range7",
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Description/p2/s8",
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Known for its songs",
+   "key_sha256": "5951dc170aeb8cbcab4e9ad7e4912bdd37eb94afa3b032e39ba9c7c969679028",
+   "note": "The article says \"They are particularly […] the 1880 book praises its song. The title claims no more than this.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "voice3",
+    "wp:Etymology/p1/s5",
+    "wp:Etymology/p1/s4",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p3/s2",
+    "voice4"
+   ]
+  },
+  {
+   "bird": "Copsychus saularis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Sri Lanka, India’s main part, the Andamans, Myanmar, Thailand and China are filled from a book of 1880; the places marked “Wikipedia” from the article. Three lands are filled whole though a source names less: Pakistan and Indonesia (the article names the east of each) and China (the article names its south; the book says just “China”). The tropical south of Asia, Southeast Asia and the Indian subcontinent, named below as regions, are filled only in the lands listed. The Philippines are not filled: the magpie-robin named for them is now usually counted as a species of its own.",
+   "key_sha256": "4d13e8927f7d9e6fa82b0d4960f93d64aeaf67f20e5c937c86571b18c8348d4a",
+   "note": "The 1880 book names Ceylon, India ('spread throughout'), the Andamans, Burmah, Siam and China, and the map's Lives list matches. The article names 'eastern Pakistan', 'eastern Indonesia' and 'south China', and says of mindanensis that it is 'now been usually […])', so the three whole-land fills and the Philippine remark are stated rightly.",
+   "rests_on": [
+    "habits2",
+    "range4",
+    "range7",
+    "range7",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Description/p2/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3",
+    "size7",
+    "range4",
+    "range7",
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Description/p2/s8",
+    "wp:Description/p2/s6"
+   ]
+  }
+ ]
+}

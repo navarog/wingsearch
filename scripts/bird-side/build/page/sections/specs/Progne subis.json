@@ -1,0 +1,825 @@
+{
+ "bird": "Progne subis",
+ "slug": "purple-martin",
+ "name": "Purple Martin",
+ "sources": {
+  "wikipedia": "Purple_martin",
+  "wikidata": "Q1062485"
+ },
+ "why": [
+  "In the east this bird nests almost only in houses and gourds that people set out for it, and both sources carry that: the article at length, the 1903 book in a few words. So the lead is the martin house, with the gourds of the Cherokee as its oldest form on record.",
+  "The book’s account is short and clipped, so most lines rest on the article. The book stands where it has something of its own: a male’s measures behind the two figures of size, its count of eggs, its words for the colours, and its note that the bird was abundant in 1903, before the crash the article tells of. No figure is set for this bird; the page opens with its lead."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The martin house",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "In many places people put up houses for purple martins, or hang up hollow gourds. In the east the birds depend on such homes almost entirely.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "A 1903 book has it breed in the East usually “in boxes provided for its accommodation”, in the West “in holes in trees”.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Before colonial times the Cherokee were known to hang hollowed gourds on posts and wooden snags, so that the birds would nest there and feed their young on insects that would otherwise eat the crops.",
+      "on": [
+       "wp:Relationship_with_humans/p2/s1",
+       "wp:Relationship_with_humans/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long, on average",
+       "stat": {
+        "id": "len",
+        "fig": "20",
+        "unit": "cm",
+        "as": "20 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "others": [
+         {
+          "id": "len-book",
+          "number": "len"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "fig": "38",
+        "unit": "cm",
+        "as": "up to 38 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "up to",
+        "others": [
+         {
+          "id": "span-book",
+          "number": "ext"
+         }
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "wd": "P2067"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length, on average"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size1",
+      "say": "It is North America’s largest swallow.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The grown male is black all over with a steel-blue gloss; no other swallow of North America is coloured so. The female is dark above, with some of that gloss, and paler below.",
+      "on": [
+       "wp:Description/p3/s2",
+       "wp:Description/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A 1903 book calls the male “intense lustrous steel-blue”, and the female dark greyish-brown, glossed with steel-blue on the back and head.",
+      "on": [
+       "look",
+       "hen"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It breeds in open country. Because of the houses people put up, one form of the bird typically breeds in colonies close to people, even inside towns and cities.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2",
+       "wp:Distribution_and_habitat/p1/s4",
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Birds of the west often use natural hollows, such as an old woodpecker hole in a tree or in a saguaro cactus.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/ant",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s5",
+        "from": "ants"
+       }
+      }
+     ],
+     "tiles_note": "A flying beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It feeds mainly by “hawking”: it catches insects in the air as it flies.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Many people think it eats lots of mosquitoes. But it usually flies fairly high, so they are no large part of its food.",
+      "on": [
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "A study published in 2015 points to another food: invasive fire ants, which may be a significant share of what it eats.",
+      "on": [
+       "wp:Food_and_feeding/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p2/s2",
+        "from": "average clutch size is four to six eggs"
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "Eggs 3–5",
+         "to": "Eggs 3–5"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "15–16",
+        "unit": "days",
+        "as": "15–16 days",
+        "on": [
+         "wp:Breeding/p2/s4"
+        ]
+       }
+      },
+      {
+       "kicker": "Days in the nest after hatching",
+       "stat": {
+        "id": "fledge",
+        "fig": "26–32",
+        "unit": "days",
+        "as": "between 26 and 32 days",
+        "on": [
+         "wp:Breeding/p2/s6"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The female lays an egg a day. Sitting starts once the last egg but one is laid; she does most of it, and the male helps some.",
+      "on": [
+       "wp:Breeding/p2/s3",
+       "wp:Breeding/p2/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest lies inside the hole and looks rather flat. It has three main layers: a base, usually of mud, twigs and small pebbles; then grasses and finer twigs; and a small hollow for the eggs, usually lined with green leaves.",
+      "on": [
+       "wp:Breeding/p1/s5",
+       "wp:Breeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "care1",
+      "say": "It is generally known to raise just one brood. Both parents go on caring for the young for up to one month after these leave the nest.",
+      "on": [
+       "wp:Breeding/p2/s1",
+       "wp:Breeding/p2/s7"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "fly1",
+      "say": "It is known for speed and agility, and for its way of flying: quick flapping mixed with glides.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "calls",
+      "wpq": "wp:Description/p4/s3",
+      "from": "can be rendered as",
+      "to": "zwrack"
+     },
+     "lead_in": "Its calls, in Wikipedia’s words"
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "It is quite a vocal bird, known to croak, rattle, chortle and chirp.",
+      "on": [
+       "wp:Description/p4/s1",
+       "wp:Description/p4/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "flock1",
+      "say": "Outside the breeding time martins gather in large flocks, and great numbers roost in one place.",
+      "on": [
+       "wp:Migration/p3/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "su-USB",
+       "CAN"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "nest2",
+       "from": "U. S. and British Provinces",
+       "to": "U. S. and British Provinces"
+      },
+      "why": {
+       "id": "map1w",
+       "quote": "nest2",
+       "from": "breeds throughout its range",
+       "to": "breeds throughout its range"
+      }
+     },
+     {
+      "area": "con-south-america",
+      "kind": "winters",
+      "word": {
+       "id": "map2",
+       "word": "nest2",
+       "from": "winters extralimital, in S. Am.",
+       "to": "winters extralimital, in S. Am."
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "nest2",
+       "from": "in the East",
+       "to": "in the West"
+      },
+      "why": "“the East” and “the West” are sides of the range, told by directions, not areas of the map’s set; both lie inside the lands already filled"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "“British Provinces” is drawn as Canada: the site’s own match of an old name. The book does not say where in South America the bird winters; the continent is filled whole.",
+    "on": [
+     "nest2"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "MX-BCN",
+      "MX-BCS"
+     ],
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s3",
+      "from": "Baja California"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "This map is filled from a book of 1903, each land whole: more land than the lines below name. Both states of Baja California are filled for a sentence of Wikipedia’s.",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "rng1",
+     "rng2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in south-eastern Canada and across the east of the United States, and also in New Mexico, Arizona, Baja California and the coastal part of the Pacific Northwest.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "For the winter it flies to South America: to the Amazon basin, to Bolivia, Brazil and parts of Peru. Its winter range reaches into Ecuador.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s8",
+       "wp:Migration/p1/s1",
+       "wp:Distribution_and_habitat/p1/s9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "It comes north somewhat in stages. Southern places such as Texas and Florida see arrivals in January. The north of the United States follows in April; Canada’s birds can be as late as May.",
+      "on": [
+       "wp:Migration/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In the twentieth century its numbers crashed badly. The crash is widely linked to the European starling, which was released in North America and spread there.",
+      "on": [
+       "wp:Conservation_status/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "A 1903 book could still call it “abundant and generally distributed”.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "House sparrows and starlings nest in holes too. They rival martins for nest holes, and a martin house that nobody watches is often taken over by these more aggressive birds.",
+      "on": [
+       "wp:Relationship_with_humans/p3/s1",
+       "wp:Relationship_with_humans/p3/s2",
+       "wp:Conservation_status/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Nearly all the martins of the east nest only in man-made gourds and ‘condo’ units that human “landlords” put up, and this practice is in steady decline.",
+      "on": [
+       "wp:Conservation_status/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "con3b",
+      "say": "In one study almost 90% of the landlords were aged 50 or more.",
+      "on": [
+       "wp:Conservation_status/p2/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "The flocks can be so huge that weather radar picks them up: as the birds leave a roost to feed, they show on Doppler radar as rings.",
+      "on": [
+       "wp:Migration/p4/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Coming in to its nest site, a purple martin will dive out of the sky at great speed with wings tucked, much as a peregrine falcon does when it hunts smaller birds.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Recordings of its song are sold, to draw martins to bird houses that have only just been set up.",
+      "on": [
+       "wp:Description/p4/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "In 1750 George Edwards, an English naturalist, pictured and described the bird in a book and called it “The Great American Martin”.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Progne is a name from Greek myth: Progne, or Procne, a king’s daughter, was changed into a swallow.",
+      "on": [
+       "wp:Taxonomy/p2/s2",
+       "wp:Taxonomy/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Subis is Latin. Nigidius Figulus, a Roman author, wrote of a bird so named that could break the eggs of eagles. This bird may have got the name because it is aggressive to birds of prey when nesting.",
+      "on": [
+       "wp:Taxonomy/p2/s4",
+       "wp:Taxonomy/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "A 1903 book gives less: subis is Latin, the “name of an unknown bird”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation_status/p2/s1",
+   "why": "the same status as Wikidata’s (least concern), named as the IUCN’s; the sentence gives no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The article’s Description calls it the largest of all the swallow family, which has about 90 kinds.",
+   "on": [
+    "wp:Description/p1/s1"
+   ],
+   "why": "the article’s opening claims less, for North America only; the page keeps to the smaller claim"
+  },
+  {
+   "say": "The eastern birds have changed over completely: once they nested in the wild, now they rely on nest sites that people provide.",
+   "on": [
+    "wp:Relationship_with_humans/p1/s2"
+   ],
+   "why": "says again what the lead’s first line says; left out for length"
+  },
+  {
+   "say": "In 1808 African Americans were seen to hang gourds for martins on long canes by the Mississippi, and Choctaws and Chickasaws on stripped saplings by their cabins.",
+   "on": [
+    "wp:Relationship_with_humans/p2/s3"
+   ],
+   "why": "left out to keep the page near the guide’s length; the Cherokee gourds are the older case"
+  },
+  {
+   "say": "A young bird, male or female, needs two years to get its full adult feathers. Until then a young male looks much like a female, with patches of solid black coming out on his chest.",
+   "on": [
+    "wp:Description/p3/s5",
+    "wp:Description/p3/s7"
+   ],
+   "why": "Size and look has its four tiles; the grown birds’ colours come first"
+  },
+  {
+   "say": "A 1903 book: young birds of both sexes look like the grown female, the young males rather darker, and the steel-blue comes first in patches.",
+   "on": [
+    "young"
+   ],
+   "why": "Size and look has its four tiles; it agrees with the article’s line on young males, which is not shown either"
+  },
+  {
+   "say": "Where nobody offers a place to nest, it is usually missing; so it is found in patches.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s6"
+   ],
+   "why": "left out to keep the page near the guide’s length; it follows from the lead"
+  },
+  {
+   "say": "A “roost ring” on the radar begins small and gets bigger as the birds spread out, until it disappears.",
+   "on": [
+    "wp:Migration/p4/s2"
+   ],
+   "why": "left out to keep the page near the guide’s length; the fun fact says what the rings are"
+  },
+  {
+   "say": "The same study found younger people with neither the same enthusiasm nor the means to house martins.",
+   "on": [
+    "wp:Conservation_status/p2/s3"
+   ],
+   "why": "left out to keep the page near the guide’s length; the landlords’ age is told"
+  },
+  {
+   "say": "Grown birds have a tail that is forked a little.",
+   "on": [
+    "wp:Description/p3/s4"
+   ],
+   "why": "a small detail; Size and look is full"
+  },
+  {
+   "say": "A new colony is hard to get going. Once settled, it stays for as long as it has places to nest.",
+   "on": [
+    "wp:Relationship_with_humans/p1/s3"
+   ],
+   "why": "left out to keep the page near the guide’s length; the lead says the main thing without it"
+  },
+  {
+   "say": "Birds that raise a brood with success will often nest at the same site again, one year after another.",
+   "on": [
+    "wp:Relationship_with_humans/p1/s4"
+   ],
+   "why": "left out to keep the page near the guide’s length"
+  },
+  {
+   "say": "It is an agile hunter and eats many kinds of winged insects; only rarely does it land to feed on insects on the ground.",
+   "on": [
+    "wp:Food_and_feeding/p1/s2",
+    "wp:Food_and_feeding/p1/s3"
+   ],
+   "why": "left out to keep the page near the guide’s length; Food says how it usually feeds"
+  },
+  {
+   "say": "Males reach the breeding places before the females and set up a territory, which can hold several possible nest sites. Once paired, male and female look the nest sites over together.",
+   "on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ],
+   "why": "left out to keep the page near the guide’s length; Nesting keeps the eggs, the nest and the care of the young"
+  },
+  {
+   "say": "The male has a gurgling, guttural song for courtship, another for the dawn, and even a “subsong” that he uses as the breeding season ends.",
+   "on": [
+    "wp:Description/p4/s4"
+   ],
+   "why": "left out to keep the page near the guide’s length; the calls stand in the article’s own words"
+  },
+  {
+   "say": "The big roosts form shortly before the flight south, and go on in the winter lands.",
+   "on": [
+    "wp:Migration/p3/s5"
+   ],
+   "why": "left out for length; the roosts come again among the fun facts"
+  },
+  {
+   "say": "Older birds reach the breeding places first; birds in their first year typically come later, by as much as two months.",
+   "on": [
+    "wp:Migration/p2/s1",
+    "wp:Migration/p2/s3",
+    "wp:Migration/p2/s4"
+   ],
+   "why": "Range has its three lines under the map; the stages of the spring journey are told there by place"
+  },
+  {
+   "say": "In autumn some birds are gone by July, and others stay on into October.",
+   "on": [
+    "wp:Migration/p3/s2"
+   ],
+   "why": "Range has its three lines under the map"
+  },
+  {
+   "say": "Most stop for a short while on the Yucatán Peninsula or in Cuba, going north and coming back.",
+   "on": [
+    "wp:lead/p1/s4"
+   ],
+   "why": "Range has its three lines under the map; the map’s legend has no word for a stop on the way"
+  },
+  {
+   "say": "Generally the journey is made over land, across Central America and Mexico.",
+   "on": [
+    "wp:Migration/p3/s3"
+   ],
+   "why": "Range has its three lines under the map"
+  },
+  {
+   "say": "The winter range seems not to go far up the foothills of the Andes.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s9"
+   ],
+   "why": "a fine point of the winter range; left out for length"
+  },
+  {
+   "say": "Stray birds have been recorded far away: in Ireland (Europe’s first, in 1839 or 1840), in Scotland, on the Azores, on the Falkland Islands and in Alaska.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s2",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "a list of strays, of places and years; not where the bird lives"
+  },
+  {
+   "say": "On the west coast it breeds at some places between British Columbia and Mexico.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ],
+   "why": "the first line of Range names the western breeding lands more exactly"
+  },
+  {
+   "say": "Some count the purple martin and three other martins as one superspecies.",
+   "on": [
+    "wp:Description/p5/s1"
+   ],
+   "why": "needs “superspecies” explained; not for a child of ten"
+  },
+  {
+   "say": "Carl Linnaeus named it Hirundo subis in 1758. Today it stands in the genus Progne, which Friedrich Boie introduced in 1826.",
+   "on": [
+    "wp:Taxonomy/p1/s4",
+    "wp:Taxonomy/p1/s5",
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "names and years of naming; left out for length, the meaning of the two names is kept"
+  },
+  {
+   "say": "Edwards drew it from a preserved bird that James Isham had carried to London from Hudson Bay, in Canada.",
+   "on": [
+    "wp:Taxonomy/p1/s3"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Friends of the martin fear that, without such help, eastern North America would likely lose the bird.",
+   "on": [
+    "wp:Relationship_with_humans/p3/s3"
+   ],
+   "why": "a fear of its friends, not a finding; Conservation has its four tiles"
+  },
+  {
+   "say": "Where thousands once gathered, they were all but gone by the 1980s.",
+   "on": [
+    "wp:Conservation_status/p1/s3"
+   ],
+   "why": "Conservation has its four tiles; the crash itself is told"
+  },
+  {
+   "say": "A 1903 book gives the size of the egg as “0.95 to 1.00 × 0.70 to 0.75”.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the passage states no unit; a measure without its unit is not shown"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: the article gives an average of 20 cm; the 1903 book measured a male at 7.50–8.50 inches (19.1–21.6 cm). They agree. The article’s figure stands on the face, the book’s behind the “i”.",
+  "The spread of the wings: the article says up to 38 cm; the 1903 book’s extent of a male is 15.50 inches (39.4 cm), a little above the article’s upper figure, and the game card prints 46. The article’s figure stands on the face, the book’s behind the “i”; the card’s is not shown.",
+  "The weight: the article’s running text gives none (it has a list of measurements, which the page does not cite). Wikidata’s 48 g, marked there as an adult’s weight and resting on a paper on body sizes, is shown and named as Wikidata’s.",
+  "The clutch: the article gives four to six as an average, the 1903 book 3–5. Both are shown. The book’s measures of the egg stand in the passage without a unit (inches, by the book’s habit) and are not shown.",
+  "The article’s Description calls the bird the largest of the whole swallow family; its opening says only the largest swallow of North America. The page keeps to the opening.",
+  "Habitat: the article’s sentence on colonies near people speaks of “this subspecies” without naming it. A first wording said “in the east”, after the sentence before it; a second reader doubted that, so the page says “one form of the bird”.",
+  "The clutch as a figure: the article’s sentence calls four to six the average, and the generator’s figure has no word for an average; a second reader doubted the bare figure. So the clutch stands in the article’s own words, with “average” in them.",
+  "The map, the breeding lands (a case for a DECISION). The book’s “U. S. and British Provinces” is drawn as the main part of the United States (the table’s row “Western U. S.”: the United States, written as the main part) and Canada. “British Provinces” is no row of the table; it is taken as an older name of Canada by the rule of names, as two landed pages draw “British America”, and is of the kind of the rows “Eastern N. Am.” and “Temperate N. Am.”, which draw Canada whole. Two other landed pages left “adjoining British Provinces” undrawn, because there the book means only the provinces next to the border.",
+  "The map, the winter land: the book’s “winters extralimital, in S. Am.” names the continent, so South America is filled whole as “Winters” by the rule of names, as the Bobolink’s page does. That is far more land than the article’s Amazon basin, Brazil, Bolivia, parts of Peru and the edge of Ecuador; it takes in the Falkland Islands, for which the article has only one record of two birds. The lines under the map say where it winters. With the continent filled, no sentence’s fill of Brazil, Bolivia or Peru can be added: the generator names no land twice.",
+  "The map, Baja California (S1): added as “Breeds” for the article’s opening, which names it among the breeding lands (clause “named”). The name is taken as the peninsula’s, which holds two states of the map’s set; both are filled as one place.",
+  "The map, not filled: Cuba and the Yucatán Peninsula (a stop on the journey; the legend has no word for a passage), Mexico and Central America (crossed on migration), Mexico as the end of the west-coast breeding places (it would fill all Mexico for “some locations” on one coast), Alaska, Ireland, Scotland, the Azores and the Falkland Islands as lands of strays. British Columbia, Arizona, New Mexico, Florida and Texas lie inside the lands already filled.",
+  "The two migration routes: the article’s opening has most birds stop on the Yucatán Peninsula or in Cuba; its Migration section has them generally travel over land, by way of Central America and Mexico. Neither is on the page; both are among the candidates.",
+  "S3: the article names the same status as Wikidata’s, as the IUCN’s, with no year; nothing is added to the status tile.",
+  "The then and now of Conservation: “abundant and generally distributed” is the 1903 book’s judgement of its day, set under the article’s line on the crash of the twentieth century; neither source compares the two.",
+  "The 1903 book’s heading explains subis as the “name of an unknown bird”; the article names a Roman author and what his bird could do. Both are shown.",
+  "Food pictures: both pairs were read before (a flying beetle for “insects”, a stand-in; an ant for “ants”, fits). The word “ants” is taken out of the article’s “fire ants”; the line below the pictures says fire ants.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s).",
+  "The map’s line under the legend: a first wording said the United States is filled “without Alaska and Hawaii”; a second reader found that the grounds say only “United States (main part)”, so the line leaves it to the legend, which names the area so.",
+  "Length: cut twice, after a first build of 60 statements and 1420 words on the face; the cuts are among the candidates."
+ ]
+}

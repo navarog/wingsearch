@@ -17,6 +17,7 @@ import { WayBackService } from '../../way-back.service'
 import { WORDS } from '../../words.directive'
 import { PLATE_PACK, PlatePack } from '../../plates/plates.service'
 import { PART_SHEET_LOADER } from '../../bird-side/bird-side.service'
+import { ANSWER_WITHIN as MAP_WITHIN, BirdSightings, BirdSightingsService } from '../../bird-sightings/bird-sightings.service'
 import { fakeCommunityArt } from '../../fan-art/community-art.fake'
 import { ANSWER_WITHIN, CommunityArtService } from '../../fan-art/community-art.service'
 import { COMMUNITY_ART, CommunityArt } from '../../fan-art/fan-art'
@@ -24,6 +25,8 @@ import { FanArtComponent } from '../../fan-art/fan-art.component'
 import { partFaults } from '../../fan-art/part-rule'
 import { hasPlate } from '../../store/asset-packs'
 import { fanArtBeakDiffers } from '../../store/fan-art'
+import { CorrectionComponent } from '../../correction/correction.component'
+import { TranslationNoteComponent } from '../../translation-note/translation-note.component'
 import { initialState } from '../../store/app.reducer'
 import { BirdCard } from '../../store/app.interfaces'
 
@@ -61,6 +64,9 @@ describe('BirdCardDetailComponent', () => {
 
   // Whether the style sheet of the part about the bird can be had.
   let sheetArrives = true
+  // What is known of a bird's map of recorded sightings: no bird has one, unless a spec says otherwise.
+  let seenOf: (bird: string) => Observable<BirdSightings | null> = () => of(null)
+  let seenAsked: string[] = []
   // The file of the players' pictures has answered, and holds none, unless a spec says otherwise.
   const NO_PICTURES: CommunityArt = { pictures: {} }
 
@@ -90,6 +96,11 @@ describe('BirdCardDetailComponent', () => {
         ...(pack ? [{ provide: PLATE_PACK, useValue: pack }] : []),
         // The style sheet of the part about the bird is a file of the site, which the spec's page does not have.
         { provide: PART_SHEET_LOADER, useValue: () => of(sheetArrives) },
+        // The maps of recorded sightings are files of the site too; bird-sightings.spec.ts holds the service.
+        { provide: BirdSightingsService, useValue: { seenOf: (bird: string) => {
+          seenAsked.push(bird)
+          return seenOf(bird)
+        } } },
       ],
       schemas: [NO_ERRORS_SCHEMA],
     })
@@ -99,6 +110,8 @@ describe('BirdCardDetailComponent', () => {
 
   beforeEach(() => {
     sheetArrives = true
+    seenOf = () => of(null)
+    seenAsked = []
     configure()
   })
 
@@ -463,6 +476,163 @@ describe('BirdCardDetailComponent', () => {
 
         expect(el.querySelector('summary').textContent.trim()).withContext(phone ? 'a phone' : 'a wide screen').toBe('Die Karte in Worten')
       }
+    })
+  })
+
+  // The note on a card's texts that are not a printed edition's (translation-note.component.spec.ts
+  // has what it says). Here: which cards have it, where it stands, and what "Show the English text"
+  // does to the page. The cards are the site's own with a made-up German laid over them, as
+  // `setLanguage` leaves a card.
+  describe('the note on texts that are not a printed edition\'s', () => {
+    const parts = (el: HTMLElement) => Array.from(el.querySelector('.sheet').children)
+      .map(part => part.tagName.startsWith('APP-') ? part.tagName.toLowerCase() : part.className.split(' ')[0])
+    const inGerman = () =>
+      store.setState({ app: { bonusCards: [], birdCards: [], expansion: {}, language: 'de', translatedContent: {} } })
+    const note = (el: HTMLElement) =>
+      el.querySelector('app-translation-note') as unknown as HTMLElement & { card: BirdCard, english: boolean }
+    const cuckoo = byName('Common Cuckoo')
+    // The usual card: printed name, power and flavor text, and an appendix entry by a machine.
+    const mixed = {
+      ...cuckoo, 'Common name': 'Kuckuck', 'Power text': 'Legt dieser Vogel 1 [egg] …', Note: '[star]-Nester zählen als [bowl].',
+      translated: ['Common name', 'Power text', 'Note'], m: ['Note'],
+    } as BirdCard
+    const printed = { ...mixed, m: undefined } as BirdCard
+
+    it('is on no card that is printed throughout, in English or in another language', () => {
+      for (const card of [cuckoo, printed, byName('Amethyst Woodstar')]) {
+        const el = open(card)
+        expect(note(el)).withContext(card['Common name']).toBeNull()
+        expect(el.querySelector('.sheet').hasAttribute('data-names')).toBeFalse()
+        fixture.destroy()
+      }
+      // The part under the name is what it was: the appendix entry alone.
+      expect(Array.from(open(printed).querySelector('.how').children).map(part => part.className)).toEqual(['note'])
+    })
+
+    it('stands at the end of what the card says, after the appendix entry, and nothing is added to the card', () => {
+      const asPrinted = parts(open(printed))
+      fixture.destroy()
+      const el = open(mixed)
+      // The note is no part of its own: the sheet has the parts it has for the same card printed
+      // throughout. The last of them is the bird's plate, which the site has of this bird and
+      // shows after everything the card says, whatever is chosen for the cards (here nothing is).
+      expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'app-fan-art', 'app-page-plate'])
+      expect(parts(el)).toEqual(asPrinted)
+      const how = Array.from(el.querySelector('.how').children)
+      expect(how.map(part => part.tagName === 'DIV' ? part.className : part.tagName.toLowerCase()))
+        .toEqual(['note', 'app-translation-note'])
+      expect(el.querySelectorAll('app-translation-note').length).toBe(1)
+      expect(note(el).card).toBe(mixed)
+      expect(note(el).english).toBeFalse()
+      // The card's wrapper holds what it held: the card, and the species links under it.
+      const wrapped = Array.from(el.querySelector('.card-wrapper').children)
+      expect(wrapped.map(part => part.tagName.toLowerCase() + (part.className ? '.' + part.className : '')))
+        .toEqual(['div.card-content', 'app-species-links'])
+      expect(el.querySelector('.card-content').children.length).toBe(1)
+    })
+
+    it('has the part under the name to itself on a card without an appendix entry', () => {
+      const weaver = byName('Baya Weaver')
+      expect(weaver.Note).toBeFalsy()
+      const el = open({
+        ...weaver, 'Flavor text': 'Dieser Vogel webt viele Nester.', translated: ['Flavor text'], c: { 'Flavor text': 'Vogelfreunde' },
+      } as BirdCard)
+      expect(parts(el)).toContain('how')
+      expect(Array.from(el.querySelector('.how').children).map(part => part.tagName.toLowerCase())).toEqual(['app-translation-note'])
+      expect(el.querySelector('.note')).toBeNull()
+    })
+
+    it('ends the name\'s part on a hummingbird\'s page, which has no part under it', () => {
+      const woodstar = {
+        ...byName('Amethyst Woodstar'), 'Common name': 'Amethystkolibri', translated: ['Common name'], c: { 'Common name': 'Wikidata' },
+      } as BirdCard
+      const asPrinted = parts(open(byName('Amethyst Woodstar')))
+      fixture.destroy()
+      const el = open(woodstar)
+      // No part is added here either. The site has a plate of this hummingbird, which is the page's
+      // last part with the note and without it.
+      expect(parts(el)).toEqual(['rail', 'head', 'app-fan-art', 'app-page-plate'])
+      expect(parts(el)).toEqual(asPrinted)
+      expect(el.querySelector('.head > :last-child').tagName.toLowerCase()).toBe('app-translation-note')
+      expect(note(el).card).toBe(woodstar)
+    })
+
+    it('shows the named texts in English in place when asked, says that they are English, and leaves the printed ones', () => {
+      inGerman()
+      const el = open(mixed)
+      const name = () => el.querySelector<HTMLElement>('h1.name')
+      const entry = () => el.querySelector<HTMLElement>('.how .note > div')
+      expect(entry().textContent).toContain('-Nester zählen als')
+      expect(entry().getAttribute('lang')).toBeNull()
+
+      fixture.componentInstance.showEnglish(true)
+      fixture.detectChanges()
+      expect(entry().textContent).toContain('nests count as')
+      expect(entry().getAttribute('lang')).toBe('en')
+      expect(entry().getAttribute('dir')).toBe('ltr')
+      // The printed name stays, and is not said to be English.
+      expect(name().textContent).toBe('Kuckuck')
+      expect(name().getAttribute('lang')).toBeNull()
+      // The card is handed the same texts, and the note still the card as the language has it.
+      const card = el.querySelector('app-bird-card') as unknown as { card: BirdCard }
+      expect(card.card.Note).toBe(cuckoo.Note)
+      expect(card.card['Power text']).toBe(mixed['Power text'])
+      expect(card.card.translated).toEqual(['Common name', 'Power text'])
+      expect(note(el).card).toBe(mixed)
+      expect(note(el).english).toBeTrue()
+
+      fixture.componentInstance.showEnglish(false)
+      fixture.detectChanges()
+      expect(entry().textContent).toContain('-Nester zählen als')
+      expect(entry().getAttribute('lang')).toBeNull()
+      expect(note(el).english).toBeFalse()
+      expect((el.querySelector('app-bird-card') as unknown as { card: BirdCard }).card).toBe(mixed)
+    })
+
+    it('keeps the card component it has when the English texts are shown: the card is the same card', () => {
+      const el = open(mixed)
+      const before = el.querySelector('app-bird-card')
+      fixture.componentInstance.showEnglish(true)
+      fixture.detectChanges()
+      expect(el.querySelector('app-bird-card')).toBe(before)
+    })
+
+    it('shows the next card as the language has it, and that card again when its language file arrives', () => {
+      inGerman()
+      const el = open(mixed)
+      fixture.componentInstance.showEnglish(true)
+      fixture.detectChanges()
+      const other = {
+        ...byName('Baya Weaver'), 'Flavor text': 'Webt viele Nester.', translated: ['Flavor text'], m: ['Flavor text'],
+      } as BirdCard
+      fixture.componentInstance.showCard(other)
+      fixture.detectChanges()
+      expect(note(el).card).toBe(other)
+      expect(note(el).english).toBeFalse()
+      expect((el.querySelector('app-bird-card') as unknown as { card: BirdCard }).card).toBe(other)
+      // The same card, made anew by the store: the English texts are not kept over its new ones.
+      fixture.componentInstance.showEnglish(true)
+      const again = { ...other, 'Flavor text': 'Webt sehr viele Nester.' } as BirdCard
+      fixture.componentInstance.showCard(again)
+      fixture.detectChanges()
+      expect(note(el).english).toBeFalse()
+      expect((el.querySelector('app-bird-card') as unknown as { card: BirdCard }).card).toBe(again)
+    })
+
+    it('says on the sheet which texts the open note names, for the tint, and nothing once it is closed', () => {
+      TestBed.resetTestingModule()
+      configure(undefined, 'silhouette', [TranslationNoteComponent, CorrectionComponent])
+      const el = open({ ...mixed, m: ['Common name', 'Note'] } as BirdCard)
+      document.body.appendChild(el)
+      const sheet = el.querySelector('.sheet')
+      expect(sheet.hasAttribute('data-names')).toBeFalse()
+      el.querySelector<HTMLButtonElement>('app-translation-note .mark').click()
+      fixture.detectChanges()
+      expect(sheet.getAttribute('data-names')).toBe('name note')
+      el.querySelector<HTMLButtonElement>('app-translation-note .mark').click()
+      fixture.detectChanges()
+      expect(sheet.hasAttribute('data-names')).toBeFalse()
+      el.remove()
     })
   })
 
@@ -1324,6 +1494,96 @@ describe('BirdCardDetailComponent', () => {
       fixture.detectChanges()
 
       expect(el.querySelector('app-bird-side')).toBeNull()
+    })
+
+    // A bird can have a map of recorded sightings as well, with the part or without it.
+    describe('and the map of recorded sightings', () => {
+      const SEEN: BirdSightings = { bird: 'Melanerpes formicivorus', slug: 'acorn-woodpecker', labels: [], piece: '' }
+      const ROBIN: BirdSightings = { bird: 'Turdus migratorius', slug: 'american-robin', labels: [], piece: '' }
+      const drawnSide = () => fixture.debugElement.query(node => node.name === 'app-bird-side')
+
+      // The part is drawn once the answer about the bird's map is known, and the service gives a
+      // request up after a time of its own (bird-sightings.spec.ts holds that it does). One length,
+      // so that the part of a page is never held longer for a map than the page is held for anything.
+      it('waits for a map no longer than a page waits: the service’s limit is the page’s own three seconds', () => {
+        expect(MAP_WITHIN).toBe(WHOLE_WITHIN)
+        expect(MAP_WITHIN).toBe(3000)
+      })
+
+      it('is asked for by the bird’s scientific name on every bird’s page, with the part or without', () => {
+        open(byName('American Robin'))
+        fixture.componentInstance.showCard(byName('Acorn Woodpecker'))
+        fixture.detectChanges()
+
+        expect(seenAsked).toEqual(['Turdus migratorius', 'Melanerpes formicivorus'])
+        http.expectOne(FILE)
+      })
+
+      it('is handed to the part, which is drawn once both are known and not before', () => {
+        const answer = new Subject<BirdSightings | null>()
+        seenOf = () => answer
+        const el = open(byName('Acorn Woodpecker'))
+        http.expectOne(FILE).flush(SIDE)
+        fixture.detectChanges()
+        // The part is here and it is not known yet whether the bird has sightings: a part drawn now would
+        // be drawn again, with another map on, when the answer came.
+        expect(el.querySelector('app-bird-side')).toBeNull()
+
+        answer.next(SEEN)
+        answer.complete()
+        fixture.detectChanges()
+        expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'app-fan-art', 'app-page-plate', 'app-bird-side'])
+        expect(drawnSide().properties['side']).toEqual(SIDE)
+        expect(drawnSide().properties['seen']).toEqual(SEEN)
+      })
+
+      it('is not waited for by the page’s own parts, and a bird without it has the part as before', () => {
+        const answer = new Subject<BirdSightings | null>()
+        seenOf = () => answer
+        const el = open(byName('Acorn Woodpecker'))
+        http.expectOne(FILE).flush(SIDE)
+        fixture.detectChanges()
+        expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'app-fan-art', 'app-page-plate'])
+
+        answer.next(null)
+        answer.complete()
+        fixture.detectChanges()
+        expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'app-fan-art', 'app-page-plate', 'app-bird-side'])
+        expect(drawnSide().properties['side']).toEqual(SIDE)
+        expect(drawnSide().properties['seen']).toBeNull()
+      })
+
+      it('stands alone at the end of the sheet of a bird that has no part about the bird', () => {
+        seenOf = bird => of(bird === ROBIN.bird ? ROBIN : null)
+        const el = open(byName('American Robin'))
+
+        expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'app-fan-art', 'app-page-plate', 'app-bird-side'])
+        expect(drawnSide().properties['side']).toBeNull()
+        expect(drawnSide().properties['seen']).toEqual(ROBIN)
+        expect(drawnSide().properties['card']).toBe(byName('American Robin').id)
+        http.expectNone(request => /bird-side/.test(request.url))
+      })
+
+      it('stands alone as well when the bird’s part cannot be had', () => {
+        seenOf = () => of(SEEN)
+        const el = open(byName('Acorn Woodpecker'))
+        http.expectOne(FILE).error(new ProgressEvent('error'))
+        fixture.detectChanges()
+
+        expect(parts(el)).toEqual(['rail', 'head', 'how', 'rulings', 'app-fan-art', 'app-page-plate', 'app-bird-side'])
+        expect(drawnSide().properties['side']).toBeNull()
+        expect(drawnSide().properties['seen']).toEqual(SEEN)
+      })
+
+      it('follows the page to the next bird, and leaves with a bird that has neither', () => {
+        seenOf = bird => of(bird === ROBIN.bird ? ROBIN : null)
+        const el = open(byName('American Robin'))
+        expect(drawnSide().properties['seen']).toEqual(ROBIN)
+
+        fixture.componentInstance.showCard(byName('American Crow'))
+        fixture.detectChanges()
+        expect(el.querySelector('app-bird-side')).toBeNull()
+      })
     })
   })
 })

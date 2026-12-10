@@ -1,0 +1,62 @@
+{
+ "bird": "Certhia brachydactyla",
+ "fills": [
+  {
+   "area": "DEU",
+   "kind": "breeds",
+   "words": "Germany",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-FXX",
+   "kind": "breeds",
+   "words": "France",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CHE",
+   "kind": "breeds",
+   "words": "Switzerland",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-DNK",
+   "kind": "breeds",
+   "words": "Denmark",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SWE",
+   "kind": "breeds",
+   "words": "Sweden",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TUR",
+   "kind": "lives",
+   "words": "Turkey",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GRC",
+   "kind": "breeds",
+   "words": "Greece",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "sub-northern-africa",
+   "kind": "lives",
+   "words": "North Africa",
+   "fact": "mapw8",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

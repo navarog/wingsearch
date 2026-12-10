@@ -1,0 +1,48 @@
+{
+ "bird": "Caloenas nicobarica",
+ "fills": [
+  {
+   "area": "IN-AN",
+   "kind": "breeds",
+   "words": "Andaman and Nicobar Islands",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MYS",
+   "kind": "breeds",
+   "words": "Peninsular Malaysia",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "KHM",
+   "kind": "breeds",
+   "words": "southern Cambodia and Vietnam",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "VNM",
+   "kind": "breeds",
+   "words": "southern Cambodia and Vietnam",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IDN",
+   "kind": "lives",
+   "words": "the Indonesian Archipelago",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PLW",
+   "kind": "lives",
+   "words": "Palau",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

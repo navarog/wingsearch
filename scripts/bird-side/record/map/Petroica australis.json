@@ -1,0 +1,13 @@
+{
+ "bird": "Petroica australis",
+ "fills": [
+  {
+   "area": "su-NZS",
+   "kind": "lives",
+   "words": "South Island",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

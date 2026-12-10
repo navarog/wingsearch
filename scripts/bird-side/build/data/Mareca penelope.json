@@ -1,0 +1,1030 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Mareca penelope",
+ "common": "Eurasian Wigeon",
+ "card": {
+  "id": 552,
+  "common": "Eurasian Wigeon",
+  "set": "promoUK",
+  "points": 2.0,
+  "wingspan_cm": 80,
+  "egg_limit": 4.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "seed": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "These ducks are noisy—the male makes a clear whistle, while the female makes a low growl.",
+  "power": "Draw 1 face-up [card] from the tray with [seed] in its food cost. You may reset or refill the tray before doing so.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 697,
+   "page": "437",
+   "lines": [
+    [
+     697,
+     2
+    ],
+    [
+     697,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 697,
+     "page": "437",
+     "text_layer": "THE WIGEON. Mareca PENELOPE (Linnaius).",
+     "text": "THE WIGEON. Maréca penélope (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "Mareca PENELOPE (Linnaius)",
+       "scan": "Maréca penélope (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Wigeon”, Mareca penelope (Linnæus)",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n696/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 697,
+   "page": "437",
+   "lines": [
+    [
+     697,
+     4
+    ],
+    [
+     697,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 697,
+     "page": "437",
+     "text_layer": "Small parties of Wigeon begin to make their appearance on our coasts about the end of August, but the bulk of the immigrants arrive from the middle of October onwards, and immense numbers are often to be found in sheltered bays and tidal waters until the end of February, while in March and April the return migration from the south sets in.",
+     "text": "Small parties of Wigeon begin to make their appearance on our coasts about the end of August, but the bulk of the immigrants arrive from the middle of October onwards, and immense numbers are often to be found in sheltered bays and tidal waters until the end of February, while in March and April the return migration from the south sets in.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n696/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n696/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 697,
+   "page": "437",
+   "lines": [
+    [
+     697,
+     9
+    ],
+    [
+     697,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 697,
+     "page": "437",
+     "text_layer": "In Scotland the ^^'igeon has long been known as a partially resident species, breeding in some numbers over the greater part of Sutherland, and sparingly in Caithness, Ross and Cromarty, while eggs have been taken in the Orkneys and Shetlands, and of late Perthshire and Selkirkshire have been added to its nesting-area.",
+     "text": "In Scotland the Wigeon has long been known as a partially resident species, breeding in some numbers over the greater part of Sutherland, and sparingly in Caithness, Ross and Cromarty, while eggs have been taken in the Orkneys and Shetlands, and of late Perthshire and Selkirkshire have been added to its nesting-area.",
+     "differences": [
+      {
+       "text_layer": "^^'igeon",
+       "scan": "Wigeon"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n696/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n696/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 697,
+   "page": "437",
+   "lines": [
+    [
+     697,
+     13
+    ],
+    [
+     697,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 697,
+     "page": "437",
+     "text_layer": "In 1897 a nest was found near Scarborough, and there is presumptive evidence that the bird has bred exceptionally in the very south of England.",
+     "text": "In 1897 a nest was found near Scarborough, and there is presumptive evidence that the bird has bred exceptionally in the very south of England.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n696/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n696/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 697,
+   "page": "437",
+   "lines": [
+    [
+     697,
+     16
+    ],
+    [
+     697,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 697,
+     "page": "437",
+     "text_layer": "In Ireland it is common during the colder part of the year, and it seems possible that a few pairs may nest in cos. Fermanagh and Tyrone (Ussher).",
+     "text": "In Ireland it is common during the colder part of the year, and it seems possible that a few pairs may nest in cos. Fermanagh and Tyrone (Ussher).",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n696/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n696/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 697,
+   "page": "437",
+   "lines": [
+    [
+     697,
+     19
+    ],
+    [
+     697,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 697,
+     "page": "437",
+     "text_layer": "This Duck is a summer-visitor to the Faeroes and Iceland, occasionally wandering to Greenland.",
+     "text": "This Duck is a summer-visitor to the Færoes and Iceland, occasionally wandering to Greenland.",
+     "differences": [
+      {
+       "text_layer": "Faeroes",
+       "scan": "Færoes"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n696/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n696/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; kept: written by the builder's hand, after the place was looked at on the page's picture: the reader's cut-out lacks the first letters of its second line. On a band of the page at its full width (leaf 697) one line ends “to the Færoes and Iceland, occa-” and the next begins “sionally wandering to Greenland.”: “occasionally” is whole in the print, and the first reading stands",
+    "second_reading_found": [
+     {
+      "same": false,
+      "differences": [
+       {
+        "words_have": "occasionally wandering",
+        "picture_has": "occa- / onally wandering (the letters si at the start of the second line are cut off by the left edge of the cut-out)",
+        "class": "missing from the picture"
+       }
+      ],
+      "note": "The second line of the cut-out begins at its left edge with onally; the two letters si that should follow occa- are outside the picture and could not be compared. Everything else that is in the picture agrees with the words, including the æ ligature in Færoes, the hyphen in summer-visitor and the full stop after Greenland.",
+      "words": "This Duck is a summer-visitor to the Færoes and Iceland, occasionally wandering to Greenland.",
+      "then": "kept: written by the builder's hand, after the place was looked at on the page's picture: the reader's cut-out lacks the first letters of its second line. On a band of the page at its full width (leaf 697) one line ends “to the Færoes and Iceland, occa-” and the next begins “sionally wandering to Greenland.”: “occasionally” is whole in the print, and the first reading stands"
+     }
+    ]
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 697,
+   "page": "437",
+   "lines": [
+    [
+     697,
+     20
+    ],
+    [
+     697,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 697,
+     "page": "437",
+     "text_layer": "It is very abundant in Scandinavia and Finland, but Kolguev and AVaigats (70° N.) are about its limits; while it breeds in Russia as far south as Ekaterinburg; and sparingly in Denmark, Holland, and Northern Germany.",
+     "text": "It is very abundant in Scandinavia and Finland, but Kolguev and Waigats (70° N.) are about its limits; while it breeds in Russia as far south as Ekaterinburg; and sparingly in Denmark, Holland, and Northern Germany.",
+     "differences": [
+      {
+       "text_layer": "AVaigats",
+       "scan": "Waigats"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n696/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n696/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 697,
+   "page": "437",
+   "lines": [
+    [
+     697,
+     23
+    ],
+    [
+     698,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 697,
+     "page": "437",
+     "text_layer": "On",
+     "text": "On",
+     "differences": []
+    },
+    {
+     "leaf": 698,
+     "page": "438",
+     "text_layer": "passage it visits the rest of Europe, going as far west as the Azores; and in Africa it is found down to Abyssinia.",
+     "text": "passage it visits the rest of Europe, going as far west as the Azores; and in Africa it is found down to Abyssinia.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n696/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n696/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n697/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 698,
+   "page": "438",
+   "lines": [
+    [
+     698,
+     2
+    ],
+    [
+     698,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 698,
+     "page": "438",
+     "text_layer": "In Asia its range extends from about 71\" N. to Mongolia in summer, and in winter over the rest of that continent and its islands down to Borneo; a specimen has even been obtained in the Marshall group, Polynesia.",
+     "text": "In Asia its range extends from about 71° N. to Mongolia in summer, and in winter over the rest of that continent and its islands down to Borneo; a specimen has even been obtained in the Marshall group, Polynesia.",
+     "differences": [
+      {
+       "text_layer": "71\" N.",
+       "scan": "71° N."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n697/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n697/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 698,
+   "page": "438",
+   "lines": [
+    [
+     698,
+     6
+    ],
+    [
+     698,
+     10
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 698,
+     "page": "438",
+     "text_layer": "From Siberia we trace this species across Bering Sea, by way of the Aleutian Islands, to Alaska; and it is not infrequent on the coast of California, while in the east portion of the United States it occurs almost every winter, especially between Virginia and the Carolinas.",
+     "text": "From Siberia we trace this species across Bering Sea, by way of the Aleutian Islands, to Alaska; and it is not infrequent on the coast of California, while in the east portion of the United States it occurs almost every winter, especially between Virginia and the Carolinas.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n697/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n697/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 698,
+   "page": "438",
+   "lines": [
+    [
+     698,
+     11
+    ],
+    [
+     698,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 698,
+     "page": "438",
+     "text_layer": "The nest, placed in a tuft of rushes, coarse herbage or heather, is warmly lined with down, and may contain from 7-10 creamcoloured eggs: measurements 2 \"3 by i '5 in.",
+     "text": "The nest, placed in a tuft of rushes, coarse herbage or heather, is warmly lined with down, and may contain from 7–10 cream-coloured eggs: measurements 2·3 by 1·5 in.",
+     "differences": [
+      {
+       "text_layer": "creamcoloured",
+       "scan": "cream-coloured"
+      },
+      {
+       "text_layer": "2 \"3 by i '5 in",
+       "scan": "2·3 by 1·5 in"
+      },
+      {
+       "text_layer": "7-10",
+       "scan": "7–10"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n697/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n697/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 698,
+   "page": "438",
+   "lines": [
+    [
+     698,
+     13
+    ],
+    [
+     698,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 698,
+     "page": "438",
+     "text_layer": "On their arrival the birds, when undisturbed, feed by day on aquatic plants and grass, but after November they become nocturnal, and subsist largely upon Zostera marina.",
+     "text": "On their arrival the birds, when undisturbed, feed by day on aquatic plants and grass, but after November they become nocturnal, and subsist largely upon Zostera marina.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n697/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n697/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 698,
+   "page": "438",
+   "lines": [
+    [
+     698,
+     16
+    ],
+    [
+     698,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 698,
+     "page": "438",
+     "text_layer": "The call-note of the male is a shrill whistling whee-yoii, whence the local names \" Whew Duck \" and \" Whewer\"; but the female utters a low purr or croak; while both sexes rise in silence.",
+     "text": "The call-note of the male is a shrill whistling whēē-yoŭ, whence the local names “Whew Duck” and “Whewer”; but the female utters a low purr or croak; while both sexes rise in silence.",
+     "differences": [
+      {
+       "text_layer": "whee-yoii",
+       "scan": "whēē-yoŭ"
+      },
+      {
+       "text_layer": "\" Whew Duck \" and \" Whewer\"",
+       "scan": "“Whew Duck” and “Whewer”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n697/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n697/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 698,
+   "page": "438",
+   "lines": [
+    [
+     698,
+     19
+    ],
+    [
+     698,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 698,
+     "page": "438",
+     "text_layer": "Although it is a surface-feeder and does not dive for food, the Wigeon can submerge itself easily and turn rapidly under water when wounded and pursued.",
+     "text": "Although it is a surface-feeder and does not dive for food, the Wigeon can submerge itself easily and turn rapidly under water when wounded and pursued.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n697/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n697/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 698,
+   "page": "438",
+   "lines": [
+    [
+     698,
+     21
+    ],
+    [
+     698,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 698,
+     "page": "438",
+     "text_layer": "No other species offers such attractions to the punt-gunner; and it is taken in large numbers in those of our decoys which, as in Essex and in Pembrokeshire, are situated near the sea, though flocks sometimes resort to waters as much as 30 miles inland.",
+     "text": "No other species offers such attractions to the punt-gunner; and it is taken in large numbers in those of our decoys which, as in Essex and in Pembrokeshire, are situated near the sea, though flocks sometimes resort to waters as much as 30 miles inland.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n697/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n697/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 698,
+   "page": "438",
+   "lines": [
+    [
+     698,
+     28
+    ],
+    [
+     698,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 698,
+     "page": "438",
+     "text_layer": "The adult male has the forehead and crown buff; cheeks and hind-neck chestnut, minutely spotted with bottle-green; chin black; throat and upper neck chestnut; breast white passing into grey on the under parts, the flanks being pencilled with dark grey; mantle chiefly of a finely vermiculated grey; shoulder white with a terminal bar of black, followed by a green wing-patch tipped with black below; quills and tail dark brown; bill bluish-lead colour; legs and toes dark brown.",
+     "text": "The adult male has the forehead and crown buff; cheeks and hind-neck chestnut, minutely spotted with bottle-green; chin black; throat and upper neck chestnut; breast white passing into grey on the under parts, the flanks being pencilled with dark grey; mantle chiefly of a finely vermiculated grey; shoulder white with a terminal bar of black, followed by a green wing-patch tipped with black below; quills and tail dark brown; bill bluish-lead colour; legs and toes dark brown.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n697/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n697/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 698,
+   "page": "438",
+   "lines": [
+    [
+     698,
+     35
+    ],
+    [
+     698,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 698,
+     "page": "438",
+     "text_layer": "Early in July a plumage like that of the female is assumed, but the tints of the drake are always the brighter.",
+     "text": "Early in July a plumage like that of the female is assumed, but the tints of the drake are always the brighter.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n697/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n697/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 698,
+   "page": "438",
+   "lines": [
+    [
+     698,
+     36
+    ],
+    [
+     698,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 698,
+     "page": "438",
+     "text_layer": "Length i8\"5 in.; wing io'5 in.",
+     "text": "Length 18·5 in.; wing 10·5 in.",
+     "differences": [
+      {
+       "text_layer": "i8\"5",
+       "scan": "18·5"
+      },
+      {
+       "text_layer": "io'5",
+       "scan": "10·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n697/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n697/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 698,
+   "page": "438",
+   "lines": [
+    [
+     698,
+     36
+    ],
+    [
+     698,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 698,
+     "page": "438",
+     "text_layer": "Length i8\"5 in.",
+     "text": "Length 18·5 in.",
+     "differences": [
+      {
+       "text_layer": "i8\"5",
+       "scan": "18·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n697/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n697/mode/1up"
+   ],
+   "label": "Length",
+   "value": "18·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "47.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 698,
+   "page": "438",
+   "lines": [
+    [
+     698,
+     37
+    ],
+    [
+     698,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 698,
+     "page": "438",
+     "text_layer": "wing io'5 in.",
+     "text": "wing 10·5 in.",
+     "differences": [
+      {
+       "text_layer": "io'5",
+       "scan": "10·5"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n697/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n697/mode/1up"
+   ],
+   "label": "Wing",
+   "value": "10·5",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "26.7",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 698,
+   "page": "438",
+   "lines": [
+    [
+     698,
+     37
+    ],
+    [
+     698,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 698,
+     "page": "438",
+     "text_layer": "The female is smaller; the upper parts are mottled with greyish-brown, and the shoulders nearly white; the wing-patch is greyish-green, and the under parts are buflishwhite. As usual, the young bird resembles the female; the latter occasionally assumes nearly full male plumage.",
+     "text": "The female is smaller; the upper parts are mottled with greyish-brown, and the shoulders nearly white; the wing-patch is greyish-green, and the under parts are buffish-white. As usual, the young bird resembles the female; the latter occasionally assumes nearly full male plumage.",
+     "differences": [
+      {
+       "text_layer": "buflishwhite",
+       "scan": "buffish-white"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n697/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n697/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "nest1",
+     "nest2",
+     "nest3",
+     "range2",
+     "range3",
+     "range4",
+     "habitat1",
+     "range5",
+     "nest4",
+     "food1",
+     "voice1",
+     "food2",
+     "habits1",
+     "size2",
+     "size3",
+     "size1",
+     "number1",
+     "number2",
+     "size4"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [],
+ "uses": [
+  "range1",
+  "nest1",
+  "nest2",
+  "nest3",
+  "range2",
+  "range3",
+  "range4",
+  "habitat1",
+  "range5",
+  "nest4",
+  "food1",
+  "voice1",
+  "food2",
+  "habits1",
+  "size2",
+  "size3",
+  "size1",
+  "number1",
+  "number2",
+  "size4"
+ ]
+}

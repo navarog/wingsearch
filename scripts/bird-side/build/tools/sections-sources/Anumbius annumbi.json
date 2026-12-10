@@ -1,0 +1,26 @@
+{
+ "bird": "Anumbius annumbi",
+ "files": {
+  "sections/wikipedia/Firewood-gatherer.html": {
+   "url": "https://en.wikipedia.org/wiki/Firewood-gatherer",
+   "fetched": "2026-12-07T12:50:53Z",
+   "bytes": 241623,
+   "sha256": "3762ff517f78bfca54f35241c88362b48cffc63d403167fe35a7c71e7428186b",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1082127.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1082127.json",
+   "fetched": "2026-12-05T05:31:31Z",
+   "bytes": 113664,
+   "sha256": "ffdfa07ed5a1b7a9ee3d2b5031aff92b9b10d9c5130affc98b1f66f47fd993d8",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1082127.html": {
+   "url": "https://www.wikidata.org/wiki/Q1082127",
+   "fetched": "2026-12-07T12:51:29Z",
+   "bytes": 413791,
+   "sha256": "5b15908cf0a5d41412cbda181c2d9e7f1869ebb9bf2a004676e09d43bba33d7e",
+   "licence": "CC0 1.0"
+  }
+ }
+}

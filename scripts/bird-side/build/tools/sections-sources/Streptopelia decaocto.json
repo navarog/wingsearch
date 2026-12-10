@@ -1,0 +1,26 @@
+{
+ "bird": "Streptopelia decaocto",
+ "files": {
+  "sections/wikipedia/Eurasian_collared_dove.html": {
+   "url": "https://en.wikipedia.org/wiki/Eurasian_collared_dove",
+   "fetched": "2026-12-07T14:18:04Z",
+   "bytes": 294605,
+   "sha256": "f8d5510c2a3f227d914c13caff1764507e52b554928e9f7150f9f041512178c1",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q54696.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q54696.json",
+   "fetched": "2026-12-05T02:51:53Z",
+   "bytes": 197018,
+   "sha256": "3e855c27eaffe5cebd886863a33a10e14203858c83d39315ee68a8bbe44ee68a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q54696.html": {
+   "url": "https://www.wikidata.org/wiki/Q54696",
+   "fetched": "2026-12-07T14:18:09Z",
+   "bytes": 712566,
+   "sha256": "cce8e5b0d60d74e88359484a52abc8c0acbb5e87c94935296e8e6cbc5e2827e5",
+   "licence": "CC0 1.0"
+  }
+ }
+}

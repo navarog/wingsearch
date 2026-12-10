@@ -1,0 +1,822 @@
+{
+ "bird": "Rhipidura leucophrys",
+ "slug": "willie-wagtail",
+ "name": "Willie-Wagtail",
+ "sources": {
+  "wikipedia": "Willie_wagtail",
+  "wikidata": "Q642235"
+ },
+ "why": [
+  "The bird is named for one habit, the tail it wags from side to side, and both the article and the 1848 book dwell on it; so the lead is the wag, with the bird measured against its own tail and bill on one ruler. The packet names no figure of the book, so the page has no picture.",
+  "Gould’s account of 1848 is an eye-witness’s: the bird about the settlers’ houses and cattle, the nest hidden under cobwebs, the rattle of its cry, the song by moonlight. The page sets his words beside the article’s wherever both speak; the map is his Australia with the article’s islands added."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The tail that wags sideways",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Its name comes from a habit: it wags its tail sideways while it looks for food on the ground.",
+      "on": [
+       "wp:lead/p3/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "A grown bird’s length",
+        "stat": {
+         "id": "len",
+         "fig": "19–21.5",
+         "unit": "cm",
+         "as": "between 19 and 21.5 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its tail",
+        "other": true,
+        "stat": {
+         "id": "tail",
+         "fig": "10–11",
+         "unit": "cm",
+         "as": "10–11 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       },
+       {
+        "label": "Its bill",
+        "other": true,
+        "stat": {
+         "id": "bill",
+         "fig": "1.64–1.93",
+         "unit": "cm",
+         "as": "1.64–1.93 cm",
+         "on": [
+          "wp:Description/p1/s2"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "wag1",
+      "say": "Nobody knows exactly what the wagging is for. It is thought to scare up insects hiding among plants, which the bird can then catch more easily.",
+      "on": [
+       "wp:Feeding/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "oldname",
+      "say": "An 1848 book has the bird under an older name: Rhipidura motacilloïdes, the Black Fantailed Flycatcher.",
+      "on": [
+       "H:s",
+       "wp:Taxonomy_and_etymology/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "wag-book",
+      "say": "The 1848 book likens it to the English Black and White Wagtail, but says the tails move very differently: the European’s up and down, the Australian’s from side to side.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "17–24",
+        "unit": "g",
+        "as": "17–24 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its upper side, wings, tail, head, throat and upper breast are all black. Its underside, its eyebrow and its “whiskers” are white. Male and female look much alike.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Many kinds of country suit it, but it avoids thick forest such as rainforest. It likes half-open woodland best, or grassland dotted with trees, often near a wetland or other water.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:Distribution_and_habitat/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "It has done well where people changed the land: it is a common sight on the lawns and in the parks and gardens of towns.",
+      "on": [
+       "wp:lead/p3/s4"
+      ]
+     },
+     "more": {
+      "id": "hab3b",
+      "say": "An 1848 book calls it one of the tamest Australian birds: always about the settlers’ houses, gardens and stock yards, and even coming into the rooms to catch insects.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food2",
+        "from": "insects",
+        "to": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s2",
+        "from": "flies"
+       }
+      }
+     ],
+     "tiles_note": "A flying beetle stands for “insects”, an 1848 book’s word. “Flies” is Wikipedia’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "From a low branch, a fence or a post it watches the air and the ground for insects and for other small creatures without backbones.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Usually it hunts flying insects in the air: small moths, flies, gnats and the like. Occasionally it picks food off the ground.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "kill",
+      "say": "It kills its catch by beating it on something hard, or it holds it and pulls off the wings before getting at the soft insides.",
+      "on": [
+       "wp:Feeding/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "It often follows people and animals over grass, hopping and flitting behind horses, sheep or cattle to catch whatever creatures they disturb.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "An 1848 book: it often runs along the backs of the cattle, and close to their noses, after the insects that the heat of their nostrils draws.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–4",
+        "unit": "eggs",
+        "as": "two to four small cream-white eggs",
+        "on": [
+         "wp:Breeding/p2/s5"
+        ]
+       },
+       "also": {
+        "label": "An 1848 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "generally three in number",
+         "to": "generally three in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "14",
+        "unit": "days",
+        "as": "14 days",
+        "on": [
+         "wp:Breeding/p2/s5"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Spider web holds the nest together: a cup woven of grass stalks, bark strips and other fibres. It sits less than 5 m up on a branch of a tree, clear of leaves or other cover.",
+      "on": [
+       "wp:Breeding/p1/s4",
+       "wp:Breeding/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1848 book’s usual site: the top of a fallen branch, about three or four feet from the ground. At times, it says, the cobwebs over the nest make it look like a lump of the wood.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are small and cream-white, with brownish marks. They measure 16 mm by 21 mm.",
+      "on": [
+       "wp:Breeding/p2/s5"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1848 book has them dull greenish white, banded with blackish and chestnut-brown blotches and spots, and gives the medium egg as nine and a half lines long by seven lines broad.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "fam1",
+      "say": "A pair usually stays together for life. Both parents feed the young, which spend around 14 days in the nest.",
+      "on": [
+       "wp:Breeding/p1/s1",
+       "wp:Breeding/p3/s2",
+       "wp:Breeding/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "fam1b",
+      "say": "Between July and December a pair may raise up to four broods. An 1848 book says it starts in September and generally rears two or three.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3",
+       "nest1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "By day it is on the move almost all the time, and it rarely keeps still longer than a few moments.",
+      "on": [
+       "wp:Behaviour/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "In guarding its territory it can be quite fearless. It harasses small birds and much bigger ones too, such as the wedge-tailed eagle, the laughing kookaburra, the raven and the Australian magpie.",
+      "on": [
+       "wp:Behaviour/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "It may even go for dogs, cats and people that come too near its nest.",
+      "on": [
+       "wp:Behaviour/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "terr",
+      "say": "A territory covers 1 to 3 ha. A pair defends it against other pairs with a diving display: one bird stays put while the other dives and loops, then they change places.",
+      "on": [
+       "wp:Behaviour/p3/s3",
+       "wp:Behaviour/p3/s4",
+       "wp:Behaviour/p3/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rattle",
+      "say": "When someone comes near the nest, an 1848 book says, the birds fly about and hover over his head, and all the time they utter a cry. The book describes the cry so:",
+      "on": [
+       "nest3"
+      ]
+     },
+     "more": {
+      "id": "rattle-q",
+      "quote": "nest3",
+      "from": "a peculiar cry",
+      "to": "steam-mill"
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-AUS",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "found in every part of Australia yet visited by Europeans",
+       "to": "found in every part of Australia yet visited by Europeans"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "With the exception of Van Diemen’s Land",
+       "to": "With the exception of Van Diemen’s Land"
+      },
+      "why": "the book makes it the exception to where the bird had been found"
+     }
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "su-PNX",
+      "ID-PA",
+      "ID-PB"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s1",
+      "from": "New Guinea"
+     }
+    },
+    {
+     "area": "SLB",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:lead/p1/s1",
+      "from": "the Solomon Islands"
+     }
+    },
+    {
+     "area": "IDN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:lead/p1/s1",
+      "from": "Eastern Indonesia"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "The mainland of Australia is filled whole, though the 1848 book speaks only of the parts that Europeans had visited by then. Van Diemen’s Land, which the book names as the one exception, is not filled.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_note": {
+    "text": "Australia’s mainland is filled from a book of 1848; the Solomon Islands, New Guinea and Indonesia for a sentence of Wikipedia’s. Indonesia is filled whole, though the sentence names only its east. The Bismarck Archipelago is not drawn as a place of its own. Tasmania, where the bird only strays, and Hawaii, where it did not last, are left unfilled.",
+    "of": [
+     "map1",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its home is Australia (most of it), New Guinea, the Bismarck Archipelago, the Solomon Islands and the east of Indonesia. Across most of Australia it does not migrate.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1",
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1848 book had found it in every part of Australia that Europeans had yet visited, except Van Diemen’s Land. Wikipedia has it in Tasmania only as a vagrant: a stray.",
+      "on": [
+       "range1",
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Around 1922 it was set free in Hawaii to keep down the insects on farm animals. It did not take hold: the last one was seen there in 1937.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Over much of its range this bird is common and familiar. Wikipedia calls it widespread and abundant.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Fiercely as it guards its nest, predators take many eggs and young. About two eggs in three hatch; a third get as far as leaving the nest as fledglings.",
+      "on": [
+       "wp:Breeding/p6/s1",
+       "wp:Breeding/p6/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It pulls ticks off pigs, cattle and other grazing animals, and even off sleeping lions in a zoo.",
+      "on": [
+       "wp:Feeding/p2/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "It sings in the dark. An 1848 book says its song, a few rather loud and shrill notes, is poured out all night long, especially by moonlight.",
+      "on": [
+       "voice1"
+      ]
+     },
+     "more": {
+      "id": "ff2b",
+      "say": "Wikipedia: it is mostly males that sing at night, and only in the breeding season; the brighter the moon, the more they sing.",
+      "on": [
+       "wp:Breeding/p6/s5",
+       "wp:Breeding/p6/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "In a Tinputz tale from Bougainville Island, all the birds compete at flying highest. The Willie Wagtail wins by riding on the eagle’s back.",
+      "on": [
+       "wp:Cultural_depictions/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "John Latham, an English ornithologist, was the first to describe it. That was in 1801, and he named it Turdus leucophrys. Leucophrys comes from Ancient Greek words for “white” and “eyebrow”.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p1/s1",
+       "wp:Taxonomy_and_etymology/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It is no relative of the true wagtails: it is a fantail. Rhipidura, the name of the fantails’ genus, is built from Ancient Greek words for “fan” and “tail”.",
+      "on": [
+       "wp:lead/p2/s2",
+       "wp:Taxonomy_and_etymology/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "The colonists of Swan River called it the Wagtail Flycatcher, an 1848 book says.",
+      "on": [
+       "habitat2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Many Aboriginal names imitate its scolding call. One name, from the Noongar region in the South West of Western Australia, is Djididjidi.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p3/s2",
+       "wp:Taxonomy_and_etymology/p3/s3"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "In the Pijin of the Solomon Islands it sometimes goes by polis bird (police) or pris bird (priest), for its black-and-white colours.",
+      "on": [
+       "wp:Taxonomy_and_etymology/p4/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "Wikidata has a weight of 20 gram, marked as an adult weight, and one of 2.42 gram, marked as a birth weight.",
+   "on": [
+    "wd:P2067:2",
+    "wd:P2067:1"
+   ],
+   "why": "the 20 g lies inside Wikipedia’s span of 17–24 g, which stands as the figure; the article has no weight at hatching to set beside the other"
+  },
+  {
+   "say": "Wikidata has a “litter size” of 2.8.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "a count with a fraction is by its look a mean, and the item does not say so: the rule shows none"
+  },
+  {
+   "say": "A young bird is duller, tinged with brown above, with a few pale brown scallop marks on head and breast; the bill ends in a small hook.",
+   "on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p1/s2"
+   ],
+   "why": "left out for length; Size and look has its three tiles"
+  },
+  {
+   "say": "Its legs are longer than those of other fantails, perhaps because it looks for food on the ground.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "left out for length when the page stood at 59 statements and well over a thousand words; the lead already has it feeding on the ground"
+  },
+  {
+   "say": "In New Guinea it lives in clearings made by people, grasslands, open forest and mangroves; a report from Guadalcanal has it on open ground and among coconut palms.",
+   "on": [
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s4"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Once the Wheatbelt of Western Australia had been cleared for farming, the bird spread into it.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s2"
+   ],
+   "why": "Habitat already says that it has done well where people changed the land; taken out when the page stood at 63 statements"
+  },
+  {
+   "say": "In some areas it moves with the seasons: it visits the north-east of New South Wales and the south-east of Queensland in autumn and winter, and also two stretches of the far north (the country round the Gulf, and some of Cape York).",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ],
+   "why": "parts of two states, both inside the mainland the book fills; a line that named them would ask for a word under the map, and a fill of two whole states as “Winters” would say more than the sentence"
+  },
+  {
+   "say": "Now and then it reaches Lord Howe Island, and there is a single record, of 2002, from an island of the Chatham group.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5"
+   ],
+   "why": "stray birds: not places of the bird, and not worth a line"
+  },
+  {
+   "say": "An 1848 book on its flight: at times gracefully undulating, at others a series of sudden zigzag starts, always very short, never higher than the tops of the trees. The article has deep wingbeats broken by a quick dip, and a wag of the tail on landing.",
+   "on": [
+    "habits1",
+    "wp:Behaviour/p1/s5",
+    "wp:Behaviour/p1/s6"
+   ],
+   "why": "Behaviour has its four tiles: the restlessness, the fearlessness, the territory and the book’s rattle"
+  },
+  {
+   "say": "It spends much time on the ground, which other fantails do not; mostly it is met alone or in pairs, though small flocks may form.",
+   "on": [
+    "wp:Behaviour/p1/s3",
+    "wp:Behaviour/p1/s4"
+   ],
+   "why": "left out for length; the lead and the food lines already have it on the ground"
+  },
+  {
+   "say": "In Western Australia it has been seen harassing tiger snakes and a kind of turtle; in an aggressive display its white eyebrows flare, and they are more hidden when it gives way.",
+   "on": [
+    "wp:Behaviour/p2/s3",
+    "wp:Behaviour/p4/s1"
+   ],
+   "why": "a fourth and a fifth fun fact; the page has its three"
+  },
+  {
+   "say": "It may build under rafters and eaves, and near the nests of the magpie-lark, possibly to profit from that bird’s fierceness; the 1848 book has it nesting beneath the verandah.",
+   "on": [
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s6",
+    "food1"
+   ],
+   "why": "Nesting has its four tiles"
+  },
+  {
+   "say": "The nest may hold hair of cats and dogs kept as pets; one breeder found alpaca fleece in nests.",
+   "on": [
+    "wp:Breeding/p2/s2",
+    "wp:Breeding/p2/s4"
+   ],
+   "why": "one person’s observation in the second case; left out for length"
+  },
+  {
+   "say": "Out of the nest, the young hide close by for a day or two; when the second week is nearly over the parents stop feeding them, and soon drive them from the territory.",
+   "on": [
+    "wp:Breeding/p4/s1",
+    "wp:Breeding/p4/s2"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "The pallid cuckoo lays eggs in its nest, but the wagtails often know the strange eggs and throw them out.",
+   "on": [
+    "wp:Breeding/p5/s1"
+   ],
+   "why": "a good fourth fun fact; the three chosen are the bird’s own more than this one"
+  },
+  {
+   "say": "Butcherbirds, a drongo, a currawong, feral cats and rats may prey on nestlings.",
+   "on": [
+    "wp:Breeding/p6/s3"
+   ],
+   "why": "a list of names; the line on eggs lost says the thing"
+  },
+  {
+   "say": "One study in Papua New Guinea recorded it killing lizards of small kinds; lizards are 1 to 3% of what it eats.",
+   "on": [
+    "wp:Feeding/p3/s1",
+    "wp:Feeding/p3/s3"
+   ],
+   "why": "one study at one place; the article itself is unsure whether the whole lizard was eaten"
+  },
+  {
+   "say": "Its best-known sound is an alarm call, written in the article as a row of four “chit”.",
+   "on": [
+    "wp:Vocalisation/p1/s2"
+   ],
+   "why": "a call written out can only be shown as Wikipedia’s own words in a block; the 1848 book’s rattle and cog-wheels stand instead, as the book’s own words"
+  },
+  {
+   "say": "Some Aboriginal peoples of south-eastern Australia take it for a bringer of bad news, and it was thought to listen at camps and steal secrets; in the Kimberley people honoured it as the cleverest of animals; for the Kalam of New Guinea it is a good sign for a new garden.",
+   "on": [
+    "wp:Cultural_depictions/p1/s2",
+    "wp:Cultural_depictions/p1/s3",
+    "wp:Cultural_depictions/p1/s5",
+    "wp:Cultural_depictions/p3/s1"
+   ],
+   "why": "one tale stands as a fun fact (the contest of the birds); more would make the part a list"
+  },
+  {
+   "say": "Other names it has had: shepherd’s companion, frogbird, morning bird, Australian nightingale. The name willie wagtail won out some time after 1916, and where “willie” comes from is not known.",
+   "on": [
+    "wp:Taxonomy_and_etymology/p3/s1",
+    "wp:Taxonomy_and_etymology/p2/s2",
+    "wp:Taxonomy_and_etymology/p2/s3"
+   ],
+   "why": "Its names has its four tiles"
+  },
+  {
+   "say": "Three subspecies are recognised, the one of New Guinea larger and the one of northern Australia smaller.",
+   "on": [
+    "wp:lead/p2/s1"
+   ],
+   "why": "not worth a child’s while"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Willie wagtail”, the revision of 26 October 2026: no sentence gives one, and no list, table, caption or box of the article does. Wikidata, item Q642235, as it stood on 14 November 2026: no wingspan."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler. No picture file was opened.",
+  "The older name: the 1848 book heads its account Rhipidura motacilloïdes, Black Fantailed Flycatcher; the lead says so once, where the page first cites the book. The article gives the scientific name as one of the early ones (1827, without the two dots) and says that Gould, like other writers of his day, used a different English name, one that calls it a fantail and names its two colours. The page gives the heading of 1848 as the book’s and does not repeat the article’s remark.",
+  "Van Diemen’s Land: the book’s word for the one exception to its range. No source in hand says that this is today’s Tasmania, so the page does not say it; it sets the book’s exception and the article’s Tasmania (a vagrant there) side by side in one line. A reader of the page may want the two names tied by a fixed line.",
+  "The map, the book’s part: “every part of Australia yet visited by Europeans” fills the mainland (the area “Australia (main part)”, since the book sets the island apart as an exception). Van Diemen’s Land is in not_drawn as a place where the book says the bird had not been found.",
+  "The map, Wikipedia’s part, all from the first sentence of the opening, which names the lands outright: New Guinea is one place of three areas (the main part of Papua New Guinea and the two Indonesian provinces on the island), the Solomon Islands one, and Indonesia is filled whole for its east by the clause “part”. The set has no area “eastern Indonesia”; the answer of 7 Dec 2026 on such a part lets the land be filled whole, and the line under the map says that the sentence names only the east. The west of Indonesia is thereby coloured though no source puts the bird there: a question for the builder.",
+  "Not filled: the Bismarck Archipelago (no area of the set has the name; it is said under the map), Tasmania (a vagrant: a hedge), Lord Howe Island and the Chatham group (strays), Hawaii (released there and gone since 1937), Bougainville (named only for a tale and for two names of the bird), New South Wales and Queensland as lands of a season (parts of them, inside the book’s fill).",
+  "The other sentence on the range puts “most of” before Australia and New Guinea together; the opening names New Guinea without it. The first Range line says “most of it” of Australia alone and rests on both sentences.",
+  "The eggs: the article has them cream-white with brownish markings, 16 mm by 21 mm; the 1848 book dull greenish white with blackish and chestnut-brown blotches and spots, nine and a half lines by seven. Both stand, each as its source’s. The book’s measure is told in its own unit, the line; the page does not turn it into millimetres.",
+  "The clutch: the article’s two to four is the figure; the book’s “generally three in number” stands under it; Wikidata’s 2.8 is not shown (a fraction).",
+  "Broods and season: the article has up to four broods between July and December, the book two or three from September. Both are told in one small line.",
+  "The nest’s height: the article says less than 5 m, the book’s usual site is three or four feet up. Both stand, the book’s in its own feet.",
+  "Wikidata’s 14 days on the eggs names the Handbook of the Birds of the World as its source, a work this site links and never copies; it is not shown. The article’s 14 days is.",
+  "The wingspan: no source in hand gives one (the game card prints 30 cm, which a page does not show). A note says so.",
+  "The game card’s own line of fact (it joins mixed flocks and steals food) is in no source in hand and is not on the page.",
+  "The share of eggs that hatch and of young that leave the nest: the article gives two fractions and does not say of what the second is a third; the line keeps to its words.",
+  "S3: no sentence of the article names the Red List, the IUCN or a status; status_read is empty and the generator asked for nothing.",
+  "Food pictures: “insects” under the flying beetle (a stand-in, the 1848 book’s word) and “flies” under the fly were both read before; no new pair.",
+  "Length: the page stood at 63 statements after its first build; six were taken out or joined (the Wheatbelt, the long legs, the sexes alike as a line of its own, the two habitat lines made one, the seasonal movements, the meaning of leucophrys as a line of its own), and several lines were shortened. It is still long in words: the 1848 book speaks to nearly every part, and its lines stand beside the article’s."
+ ]
+}

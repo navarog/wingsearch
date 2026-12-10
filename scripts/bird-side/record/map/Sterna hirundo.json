@@ -1,0 +1,47 @@
+{
+ "bird": "Sterna hirundo",
+ "fills": [
+  {
+   "area": "con-europe",
+   "kind": "lives",
+   "words": "wide-ranging in many parts of the world; Europe, Asia, Africa, and South America",
+   "fact": "map1"
+  },
+  {
+   "area": "con-asia",
+   "kind": "lives",
+   "words": "wide-ranging in many parts of the world; Europe, Asia, Africa, and South America",
+   "fact": "map1"
+  },
+  {
+   "area": "con-africa",
+   "kind": "lives",
+   "words": "wide-ranging in many parts of the world; Europe, Asia, Africa, and South America",
+   "fact": "map1"
+  },
+  {
+   "area": "con-south-america",
+   "kind": "lives",
+   "words": "wide-ranging in many parts of the world; Europe, Asia, Africa, and South America",
+   "fact": "map1"
+  },
+  {
+   "area": "con-north-america",
+   "kind": "lives",
+   "words": "in North America throughout, both coastwise and inland",
+   "fact": "map2"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "most numerous east of the Great Plains; breeding irregularly from Arctic regions to Gulf of Mexico, and wintering from the Southern States southward",
+   "why": "limits and directions (“east of”, “from … to”, “from … southward”): the book says where the bird is most numerous and how far its breeding and its wintering reach; the names in these words are edges of a range, not lands the book fills",
+   "fact": "nd1"
+  },
+  {
+   "words": "on pasture sward at Penikese Island",
+   "why": "an island; no area of the map’s set has that name",
+   "fact": "nd2"
+  }
+ ]
+}

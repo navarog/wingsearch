@@ -1,0 +1,81 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Both lines of the heading are set in capitals, as the words have them.",
+   "words": "CREADION CARUNCULATUS. (THE SADDLE-BACK.)"
+  },
+  "name6-1": {
+   "same": true,
+   "words": "Native names.—Tieke, Tiraweke, and Purourou."
+  },
+  "look1-1": {
+   "same": true,
+   "words": "Adult male. General plumage glossy black; back, wing-coverts, upper and lower tail-coverts bright ferruginous."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "All decimal points stand raised in the print (12·5, 3·5, 1·25, 1·4, 1·5, 1·25, 1·1), as in the words. The cut-out is small but every figure is legible.",
+   "words": "Total length 10 inches; extent of wings 12·5; wing, from flexure, 4; tail 3·5; bill, along the ridge 1·25, along the edge of lower mandible 1·4; tarsus 1·5; middle toe and claw 1·25; hind toe and claw 1·1."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Total length 10 inches"
+  },
+  "look4-1": {
+   "same": true,
+   "note": "'underparts' is printed as one word.",
+   "words": "Young. The entire plumage dark cinereous brown, paler on the underparts, and tinged with umber on the wings and scapulars; the upper and lower tail-coverts and a few spots on the small wing-coverts bright rufous."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "The print begins the paragraph with 'Obs.' before the first word given.",
+   "words": "After examining the specimens in the Canterbury Museum exhibiting transitional states of plumage, I cannot resist the conclusion that my C. cinereus is nothing but the young of this species; but it is a very remarkable circumstance that it has never yet been met with by myself or, so far as I am aware, by any other collector in the North Island."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "Mr. Buchanan has observed the so-called C. cinereus in Otago in the summer, and Captain Hutton saw four birds in this plumage near Collingwood in the month of August; while, in the North Island, I have obtained fully coloured examples of C. carunculatus all the year round."
+  },
+  "range4-1": {
+   "same": true,
+   "note": "The first word is set as a capital T and small capitals (THIS), a type style at the opening of the text.",
+   "words": "This bird derives its popular name from a peculiarity in the distribution of its two strongly contrasted colours, black and ferruginous, the latter of which covers the back, forms a sharply defined margin across the shoulders, and sweeps over the wings in a manner suggestive of saddle-flaps."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "The print has the ligature in 'larvæ', as the words have it.",
+   "words": "The bill is strong, sharply cut, and wedge-shaped, being well adapted for digging into decaying vegetable matter in search of larvæ, grubs, and insects, on which this species largely subsists."
+  },
+  "food2-1": {
+   "same": true,
+   "words": "From the angle of the mouth on each side there hangs a fleshy wattle, or caruncle, shaped like a cucumber-seed, and of a changeable bright yellow colour."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "The wings are short and feeble, and the flight of the bird, though rapid, is very laboured, and always confined to a short distance."
+  },
+  "range6-1": {
+   "same": true,
+   "words": "it occurs also, and more plentifully, in many parts of the South Island."
+  },
+  "habits6-1": {
+   "same": true,
+   "words": "Dr. Hector has informed me of a peculiarity in the habits of this species, as observed by him in Otago. It is accustomed to follow the flocks of Orthonyx ochrocephala through the bush; but for what purpose it is difficult to imagine. Wherever he saw a flock of Yellow-heads there was invariably one of these Saddle-backs in attendance, mingling freely with them and, as it were, exercising a general supervision over the flock."
+  },
+  "habits5-1": {
+   "same": true,
+   "words": "Active in all its movements, it seldom remains more than a few seconds in one position, but darts through the branches or climbs the boles of the trees, performing the ascent by a succession of nimble hops, and often spirally."
+  },
+  "voice5-1": {
+   "same": true,
+   "note": "Double curly quotation marks round tiaki-rere with the comma inside, as in the words. The full stop after 'repeated' stands at the very edge of the cut-out but is visible.",
+   "words": "It is naturally a noisy bird, and when excited or alarmed becomes very clamorous, hurrying through the woods with cries of “tiaki-rere,” quickly repeated. At other times it has a scale of short flute-notes, clear and musical; but the most remarkable exhibition of its vocal powers takes place during the breeding-season, when the male performs to his mate in a soft strain of exquisite sweetness."
+  },
+  "nest4-1": {
+   "same": true,
+   "note": "The full stop after 'four' is faintly printed but visible.",
+   "words": "I was informed by an intelligent Maori that this bird is accustomed to repair, for many successive seasons, to the cavity in which it has once reared its brood, and that, although the number of eggs is generally three, he has occasionally found a nest containing four."
+  }
+ }
+}

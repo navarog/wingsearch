@@ -1,0 +1,969 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male has a black chin, a black throat, and black down the middle of his chest.",
+   "key_sha256": "31f3dc7b49fc9119ff4514f3df9d44c1ed87349afcd7eb83fb532106aa1a61d0",
+   "note": "Grounds: adult males have 'a black […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s17"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Beside the black he is a metallic bluish green.",
+   "key_sha256": "1d8429cdc47444f91817649754d5a7721178dc4ac22d28501e1e311b1b6cbc2e",
+   "note": "Grounds: 'with metallic bluish […]'. Leaving out the vent is an omission, not a fault.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s17"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On a female the black is a thin, ragged stripe on chin and throat, with a white border.",
+   "key_sha256": "11fc50d6dd37a6b703288b2fcb0ef365a49043e137556e9a92214c0d980a8cdb",
+   "note": "Grounds: females have 'a thin […]'.",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s17"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds look somewhat like grown females, but chin, throat and breast are white, with a thin black line down the centre.",
+   "key_sha256": "5be05ee4d026ac575de22bf5c305e5e8f8084e332919fdfeb5a8562ea59f7d2e",
+   "note": "Grounds: juveniles are 'somewhat […]'.",
+   "rests_on": [
+    "wp:Description/p1/s12"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 10.2–14 cm",
+   "key_sha256": "f5c3985431e3eefbf5f7031a044dca00e271cca7099f2d33fea0c4fcabfc8540",
+   "note": "Grounds: 'is 10.2 to […] ... long'. The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 6–9 g",
+   "key_sha256": "bd8937d169529e0d2e378a667bc66b9d5a98b1a42df4f180cd52ca5f9d6031c7",
+   "note": "Grounds: 'weighs 6 to […]'. The number, unit, span and name all match.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Crown, nape and upperparts of a grown male are a metallic bronze-green; his wings are greyish brown.",
+   "key_sha256": "a8837eef3e8e17c35a45a343257ee20eb8f2b9a186fd47bc2829fad2fc0462ef",
+   "note": "Grounds: males have a 'metallic […]' and 'Their wings are […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s17"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Violet shimmers on the four outer pairs of his tail feathers: they are a metallic magenta-rufous, and their edges are dark blue.",
+   "key_sha256": "d87ba425503a4a3f56a54a5a1dc8854163b1a6c355b360516577810ccde9ffff",
+   "note": "Grounds: 'the outer four […]'.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s17"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males and females alike have a black bill that curves slightly downward.",
+   "key_sha256": "15e358c278ddb9b9a385cbdc37b03b3b5a71d6c69b0bd0a8ea79e7b276b7ac17",
+   "note": "Grounds: 'Both sexes of […]'.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female is metallic green above and lacks the bronzy tone of the male. Her four outer pairs of tail feathers are rufous; the base is wide and purple, the tips are whitish.",
+   "key_sha256": "28f67beb229897b1b5d402753bbfd635e730a23c688088567f59a8a7a09a7373",
+   "note": "Grounds: females have 'metallic green ... without the male's […]' and outer four pairs 'rufous with a […]'.",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s17"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in many kinds of landscape in the tropical lowlands; most of them are open or semi-open. Gallery forests are among them, and dense forest at its edges.",
+   "key_sha256": "fec3f7892d30053e329b1f3ef1d0f675c4c4f7bd0dd485ade11beeea2433422b",
+   "note": "Matches \"a variety of […]\" and \"These include gallery forests ... the edges of […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "h-ven",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Venezuela: it reaches: up to 1,400 m",
+   "key_sha256": "b7e79dbdd3a38e5c64a65974e40fa0b54afa2b628724607572cffabdb37c4b51",
+   "note": "\"reaches 1,400 m […]\"; \"up to\" only restates \"reaches\" as an upper limit.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "h-col",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Colombia: it reaches: 1,700 m",
+   "key_sha256": "3457e4b51d5507278afe3a12a76ce5d1228146c9b3ddf40fda1a889d6f08125c",
+   "note": "\"reaches ... 1,700 m (5,600 […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "h-bra",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eastern Brazil: it reaches: 2,000 m",
+   "key_sha256": "28955342a03b844a269aba085e932525b3ecf0141ea693bc0b9e96300abe0d83",
+   "note": "\"reaches ... 2,000 m (6,600 […]\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds on nectar, and it favours flowers that grow on tall trees.",
+   "key_sha256": "01f662de8b1f518003bcd629b5a5ebe971ab80e7b34ea49692b22eabbf24822c",
+   "note": "\"feeds on nectar […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Trees of six genera are named as known sources, Eucalyptus and Tabebuia among them. Shrubs and vines of many genera feed it too, native ones as well as introduced ones.",
+   "key_sha256": "c7244ee3256a0f6ca8ea4081585886a3600f7165780ff59af8dedca8f29a13e4",
+   "note": "Six genera are listed: Erythrina, Eucalyptus, Mabea […]. Also \"vines and shrubs […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most often it hawks insects from a high perch. Much less often it does so low down, for example along a road or a stream.",
+   "key_sha256": "bdfda5dd8692ff63143e399ec39c12c263b73cd4a8b42ff7f5607ffe5991a162",
+   "note": "\"mostly from a […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "food3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also picks insects off leaves, though less commonly than it hawks them.",
+   "key_sha256": "b3ff380312bb3a60d217fa53c8421e81933b8f774cf97dfc7e31c87272818dbe",
+   "note": "\"gleans insects from […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "e3328b0c93d3dd195f3ff2f21573a0d5f35a8fab82987e26495152c1affc3a6d",
+   "note": "\"The clutch size […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days on the eggs: 16–18 days",
+   "key_sha256": "733032d489c00d4e2ad5b041e32abdaf5aa72520f2449851f199bcaf32274528",
+   "note": "\"The incubation period […]\"; \"Days on the eggs\" is a plain name for incubation.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hatching to fledging: 20–26 days",
+   "key_sha256": "600bc98bf22f3550075a756f57e3657b5d374112ff2a954010809dd62d6f505b",
+   "note": "The ground says \"fledging occurs 20 […]\". The number, the span and the name all match.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The female builds the nest: a cup of soft plant matter, such as rootlets and seed down, held together by spider silk. Lichen covers its outside.",
+   "key_sha256": "9eed6bf699c07dc1cf54be533f068a5028722cab0bec304e6dbcf79e25505bc4",
+   "note": "The ground says \"The female builds […]\". The line only rewords it.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A clutch is two eggs. Only the female sits on them, and she alone feeds the nestlings.",
+   "key_sha256": "1c424c6055521d99f9a36a3d3bb8d8213dd33fa11bde6497824b358f75b9f388",
+   "note": "The grounds say \"The clutch size […]\" and \"The female alone […]\", which carry the \"only\" and the \"alone\".",
+   "rests_on": [
+    "wp:Breeding/p1/s5",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "season1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The breeding season changes from place to place. On Trinidad the bird’s nesting runs from December to July, on Venezuela’s coast between January and April.",
+   "key_sha256": "de6f0e7cc30cd6ca696dbe517f59a8e2d78fe6b219abc8f9912e1774d3e95702",
+   "note": "The grounds say \"breeding season varies […]\" and \"between January and […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "season1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Amazonian Brazil has its nests in July and August, the rest of Brazil from November to February. In Colombia it perhaps nests all year round.",
+   "key_sha256": "d439692b9541821d5d14ad0e7b34fb59d361c46b8af787d16156d563a24487f8",
+   "note": "The ground says \"November to February […]\". The line's \"the rest of Brazil\" can be read as all the rest, which is more than \"other parts\". July and August for Amazonian Brazil and \"perhaps year […]\" are carried.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male keeps a feeding territory in trees and defends it, though less vigorously than some other hummingbirds do.",
+   "key_sha256": "0f7e827d5bb111ba3f5019a660be59f7ab7687a37512b0d23b33460d9d4f6268",
+   "note": "The ground says \"Males defend feeding […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is not a very vocal bird. Males sing from trees; the song is written as a string of “hsl” sounds.",
+   "key_sha256": "5ff44b8bd70681f76afbb7cbca3379460f13a3f10c5cd2c7af745390cf6411fa",
+   "note": "The grounds say \"not highly vocal\" and \"Males sing from […]...\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among its calls are “tsick”, and “twick” or “tiuck”.",
+   "key_sha256": "1f3702a92985a04b450631ec664e52fc115c4d2ffa2d1f982e25fdc051543cde",
+   "note": "The ground says \"Its calls include […]\"; \"Among its calls\" keeps the \"include\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eight lands are filled whole though the sentence names only a part of each: the west of Panama, much of Venezuela and of Colombia, the east of Ecuador, of Peru and of Paraguay, the north and east of Bolivia, most of Brazil. “The Guianas” is drawn as Guyana, Suriname and French Guiana. Argentina, named only for its far north, is not filled.",
+   "key_sha256": "d9390acb69698fb80056bfbccd62204e0f91c2baff2a28fb4aa00cf2c32939dc",
+   "note": "The sentence names western Panama, much of Colombia […] and most of Brazil: eight partial lands, and the map fills all eight whole. The Guianas are drawn as three lands, and Argentina (\"far northern Argentina\") is absent from the map's list.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its lands are Panama, Trinidad and Tobago, and every country on the mainland of South America except Chile.",
+   "key_sha256": "e73ae460ebf74ddac398a3fd75f0be3e08cd1424a470c18bfb24a16335f95d4a",
+   "note": "The ground says \"found in Panama […]\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Uruguay it has turned up as a vagrant.",
+   "key_sha256": "2c33dc44bd16ca27031f713e90a2c4aef2b417867ce830bf657171ab5cae1973",
+   "note": "The grounds say \"It has also […]\", and the line says the same.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The subspecies A. n. nigricollis lives from western Panama on: in much of Venezuela and Colombia, in the Guianas, in most of Brazil, in the east of Ecuador, of Peru and of Paraguay, in the north and east of Bolivia, in the far north of Argentina, on Trinidad and on Tobago.",
+   "key_sha256": "272ec2cddbd8fd87fe0a1d4722aded9b84f20ccc9cba2dc3ca04534c478031e3",
+   "note": "Every area in the line matches the grounds: \"from western Panama […].\"",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The other subspecies, A. n. iridescens, lives in the extreme south-west of Colombia, in western Ecuador, and in the extreme north-west of Peru.",
+   "key_sha256": "2bf21893e36d19a085b5eb1f3ff8aac591bbc6ebd7f07b2da4ef9a0d32174b0d",
+   "note": "The line matches \"extreme southwestern Colombia […]\", and the grounds name two subspecies, so \"the other\" holds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It generally stays in one place. Some populations, though, apparently move at times: with the seasons, or to where plants are in flower.",
+   "key_sha256": "719e4b1020cfb207f19a0e98c4ba6847f86bc1346e43c9bf137120a6fc8d4e6b",
+   "note": "The line keeps the hedges \"generally sedentary\", \"some populations\" and \"apparently\", and both causes: \"seasonally or in […]\".",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The birds of eastern Brazil are reported to migrate over a long distance. The details of such movements have not been worked out.",
+   "key_sha256": "87da4e34305899140c48c542b4d322de21f0ed1ba85d5790cebc0277ed857713",
+   "note": "The line keeps the hedge \"is reported to […]\" and matches \"Details of the […].\"",
+   "rests_on": [
+    "wp:Movement/p1/s2",
+    "wp:Movement/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the places it lives in are cacao plantations and shade coffee, and the parks and gardens of populated areas.",
+   "key_sha256": "4c8a157f8d46eb99f1820aae354e27c403264e480d414a7f82004a772a151f97",
+   "note": "The grounds list \"shade coffee, and […]\"; the line's \"among the places\" is a fair partial list.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Stinging ants lived in the tree that held one nest, found in Ecuador’s Cuyabeno Faunistic Reserve.",
+   "key_sha256": "9fa6e13a34514b828d02e256843378768501278cb3d426e6b21d47afac2420fc",
+   "note": "The grounds say \"A black-throated […]\"; the line drops only the genus.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The ants would likely keep predators away. Whether the birds pick such trees on purpose is not known.",
+   "key_sha256": "6990abf61ab871696d983521398a7f737ebd58f2c8202f18ac64ad1d84f3a2ed",
+   "note": "The line keeps \"It is likely […]\" and \"it is not […]\".",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most of its nests sit out in the open like a saddle: on a leafless part of a tree, say, or on something people made, such as a utility wire.",
+   "key_sha256": "d90a8113b3b963c7f625d3d14d4c3d4546f21a743f40cb53b8053af4797abcb9",
+   "note": "The line matches \"Most are placed […]\"; \"say\" and \"such as\" keep the examples as examples.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a hummingbird, of the family Trochilidae, and belongs to the subfamily Polytminae.",
+   "key_sha256": "7dc5394e707d9e6931e6381a1eb8c0220e32e50eb9016e2d8b07b26882d97092",
+   "note": "The grounds say \"a species in […]\", and the line says the same.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Like many hummingbirds, it was moved about between several genera before it settled in Anthracothorax, its genus today.",
+   "key_sha256": "e40baf9993417f230469e361bbd30217dff8d7203296331b0af2747d6b17025f",
+   "note": "The source says it 'bounced among several […]', like many hummingbirds. The line says the same.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As of early 2023 it has two subspecies in the world’s taxonomic systems: A. n. iridescens and the nominate one, A. n. nigricollis.",
+   "key_sha256": "5458daca216352c4fde8442872eac733e810005ac54889764fc93aa074be3723",
+   "note": "The source says 'As of early […] and A. n. iridescens. The line matches.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A. n. iridescens was earlier counted as part of another bird, the green-breasted mango.",
+   "key_sha256": "270290cf1e961539686a00da859a30784cf9580dfc50796243b0532ee7a951f5",
+   "note": "The source says iridescens 'had previously […])'. The line says the same in plainer words.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Black-throated mango”, the revision of 5 November 2025: no sentence, list, table or caption gives one. Wikidata, item Q998729, as it stood on 15 November 2026: no wingspan.",
+   "key_sha256": "f769a8cf9958fa10d1d0bb5a3b23281b23733b88ae290d315e67aad898395323",
+   "note": "No sentence, list, table, caption or box entry of the article gives a wingspan. The Wikidata statements read have no P2050."
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "nf-threats",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a threat to the bird, or whether its numbers rise or fall. Read for it: Wikipedia, “Black-throated mango”, the revision of 5 November 2025: no sentence speaks of either. Wikidata, item Q998729, as it stood on 15 November 2026: the status alone.",
+   "key_sha256": "57d0670b53722cf292e7fdbbaee7e244372cd316cea896c672345b0988cbc476",
+   "note": "No part of the article names a threat or a rise or fall in numbers. The box gives only 'Least Concern (IUCN 3.1)' and 'CITES Appendix II', which are statuses, not threats. Wikidata's only conservation statement is P141, the status."
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The lower row is Wikidata’s figure; the item marks it as a birth weight.",
+   "key_sha256": "b98849e3acaf561ef7066ca283b58ac8adf5c1169a7ac61e38f6d411d572ec79",
+   "note": "Wikidata gives 'mass: 0.87 gram; marked: object of statement has role: birth weight', which is the lower row 'Its weight at birth: 0.87 g'.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a rule this is a lowland bird. The rows show how high it gets in three places.",
+   "key_sha256": "d0078dc2864b5d854650c0d9c58db492f89835d55e7558b358b8d2c3e104d1eb",
+   "note": "The source says 'In general, it […] … Venezuela, 1,700 m … Colombia, and 2,000 m … eastern Brazil'. 'As a rule' keeps the hedge, and the rows are the three places.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s3",
+    "wp:Distribution_and_habitat/p2/s3"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, which the bird eats as well as nectar.",
+   "key_sha256": "ac247331462c69508299f57bd2740ce8fc1292d07ee21b40ee4b67c18add0cc0",
+   "note": "The source says 'In addition to […]'. The picture is a scarab beetle standing in for the word 'insects'.",
+   "rests_on": [
+    "wp:Feeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "After fledging, it takes about two weeks until the young are independent.",
+   "key_sha256": "597ecea365ed99fd7ab3db0b9ffa26dcc2b2719ec62d383d4c1f8dcd22082d1e",
+   "note": "The source says 'young are independent […]'. The hedge 'about' is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Filled only for one sentence of Wikipedia’s: the one that the second line below rests on. In eight lands the map shows more land than that line tells of, for it has no areas for their parts. Trinidad and Tobago is filled as one country. Left plain: Argentina, named only for its far north; Uruguay, where the bird has been a vagrant; Chile, which is without it.",
+   "key_sha256": "0ced711fceed0dd437701f4da156518156f1a615ef867f49c70291d9034245ab",
+   "note": "The eight partial lands are right: western Panama, much of Colombia […], eastern Ecuador, Peru and Paraguay, northern and eastern Bolivia, and most of Brazil. Argentina ('far northern'), Uruguay ('vagrant') and Chile ('except Chile') are also right. But the map rests on the nominate sentence, which is the third 'On the page' line in the grounds, not clearly 'the second line below', so the pointer cannot be confirmed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Panama” is filled and listed under “Lives”, for these words of Wikipedia’s: “Panama”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "907d900cb6eb3946b91408af93c3db983c4b63f260352371988fc690c8a0bc10",
+   "note": "\"found from western Panama\": the sentence names a part of Panama as where the bird is found. Under the page's rule a part fills the whole land.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Colombia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Colombia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "27ecea323daced3c485fc36dea24b9fdeb729e77d500fecd89c3acb2d925d570",
+   "note": "\"into much of Colombia\": a part of Colombia is named as range, which fills the land under the part rule.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Venezuela” is filled and listed under “Lives”, for these words of Wikipedia’s: “Venezuela”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "16efaa36f700be6c3e3b27f17b3e5c9253c4833dd456d041844af4733718a918",
+   "note": "\"much of Colombia […]\": a part of Venezuela is named as range, which fills the land under the part rule.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Guyana”, “Suriname” and “French Guiana” are filled and listed under “Lives”, for these words of Wikipedia’s: “the Guianas”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7cf935343afcee94ac1821b32123a8a3642f30331f3a50d04e3fdddd0931899e",
+   "note": "\"the Guianas\" are named without hedge as where the bird is found. The name holds Guyana, Suriname and French Guiana, so it fills each of them, as the ruling allows for a name holding several areas.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Ecuador” is filled and listed under “Lives”, for these words of Wikipedia’s: “Ecuador”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "c7db2d14ba723742386d21bbbe4a6a63b3cd8087fbc536ed210760f1109ed359",
+   "note": "\"eastern Ecuador\": a part of Ecuador is named as range, which fills the land under the part rule.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Peru” is filled and listed under “Lives”, for these words of Wikipedia’s: “Peru”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "524e972e8e086415c1f71247f9accd9b90ffbd8e50ed0f60c78880ac6d742a37",
+   "note": "\"eastern Ecuador and Peru\": a part of Peru is named as range, which fills the land under the part rule.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bolivia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Bolivia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "02373b6a7d86b46c60f4ad673e48852fe2457e2edbce96c5b02c5398d798e307",
+   "note": "\"northern and eastern Bolivia\": parts of Bolivia are named as range, which fill the land under the part rule.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Paraguay” is filled and listed under “Lives”, for these words of Wikipedia’s: “Paraguay”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "c6948fe9cad8c3d43f713bf3ec2fa3dc9e6fb90eb2e238d0edc3a43cb1de4226",
+   "note": "\"eastern Paraguay\": a part of Paraguay is named as range, which fills the land under the part rule.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Lives”, for these words of Wikipedia’s: “Brazil”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "ca7b7b5b3d48e6246851c083d38943f9882f4f8773ab529f3787806a147f8472",
+   "note": "\"most of Brazil\": a part of Brazil is named as range, which fills the land under the part rule.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Trinidad and Tobago” is filled and listed under “Lives”, for these words of Wikipedia’s: “Trinidad and Tobago”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "b3b97d5f4d2a2fd71587fa36fb3c71e2cf6c4779a22df88f74cbc62badc1eb8a",
+   "note": "\"on both Trinidad […]\": both islands that make up the area are named, without hedge, as where the bird is found.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The black throat",
+   "key_sha256": "893120913ca6f9983b5e3601d6c0cbdd2e9754a3958695bc2905c06ceb2a1c82",
+   "note": "The lines under the title all describe the black of the chin and throat: in the male ('black chin, throat […]'), in the female ('thin and ragged […]') and in the juvenile ('thin black central line'). The title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s17",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s17",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s10",
+    "wp:Description/p1/s17",
+    "wp:Description/p1/s12"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight",
+   "key_sha256": "b6c67494536607de3ed24c710131aeb5fcd1ec0cc227e0c43206d1d6ac8704f0",
+   "note": "The sentence says the bird 'weighs 6 to […]', so 'Its weight' names the figure rightly.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its weight at birth",
+   "key_sha256": "61a1c23cf7a59f4193db8fdb8afceb89627b3dd3977a6fcdc745f4d44cabf3ba",
+   "note": "Wikidata gives 'mass: 0.87 gram' with the role 'birth weight', which the row's name matches.",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "b3418b213ab410529eb12e23441ccab1ff56fcaf6195d4f9715871d2dac58f43",
+   "note": "What stands under the title is length, weight and plumage and bill description ('10.2 to 14 cm … long', 'weighs 6 to […]', bronze-green upperparts, 'slightly decurved black bill'). That is size and look and nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wd:P2067",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s17",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s17",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s17"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "3adcf154539e0ff6d415cc548d5a2ad22008926ffefe8d3e109fc450ee3c0f91",
+   "note": "The figure 2 is Wikidata's 'litter size: 2', so 'Wikidata has:' names the right source.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "The game card prints 'nest: none', and the line introduces exactly that.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "season1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Amazonian Brazil has its nests in July and August, other parts of Brazil from November to February. In Colombia it perhaps nests all year round.",
+   "key_sha256": "4f7fd3cc8475fcaeb13aa0f3c78eda6efb796a6421b38947a39f1c80041f395f",
+   "note": "The grounds say \"in July and […]\". The line keeps the months and the hedge \"perhaps\"; its wording \"has its nests\" is awkward but adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s: the one behind the line below that tells where the subspecies A. n. nigricollis lives. In eight lands the map shows more land than that line tells of, for it has no areas for their parts. Trinidad and Tobago is filled as one country. Left plain: Argentina, named only for its far north; Uruguay, where the bird has been a vagrant; Chile, which is without it.",
+   "key_sha256": "94f959ec5977bf48267aca43ef0529492c635a87af5f549c5b087b156639d905",
+   "note": "The sentence names only parts of eight lands: western Panama, much of Colombia […] and most of Brazil. It also says \"on both Trinidad […]\" and \"far northern Argentina\"; other sentences give \"vagrant in Uruguay\" and \"except Chile\". The map's list matches these.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Distribution_and_habitat/p1/s2",
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anthracothorax nigricollis",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "It is not a very vocal bird. Males sing from trees; the song is written out as one sound, repeated in a string.",
+   "key_sha256": "048e16f428d7d62591b3388d6f98724af282538b31e07736ac3d8f8a77744a5d",
+   "note": "\"not highly vocal\" carries \"not a very vocal bird\". \"Males sing from […]\" is fairly described as one sound written out and repeated in a string.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1",
+    "wp:Vocalization/p1/s2"
+   ]
+  }
+ ]
+}

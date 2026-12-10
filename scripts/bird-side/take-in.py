@@ -63,6 +63,7 @@ TAKE = (
     'build/page/sections.py', 'build/page/make.py', 'build/page/test_facts.py',
     # the checker, its test of the fonts' list, the checker on changed copies
     'build/page/test_sections.py', 'build/page/test_sections_fonts.py', 'build/page/red_run_sections.py',
+    'build/page/red_run_ties.py',                     # the checker on changed copies of the pages of the birds the list of ties takes
     'build/page/page.css', 'build/page/page-fit.css', 'build/page/page-lines.css', 'build/page/sections.css',
     'build/page/icons.json', 'build/page/icons/*', 'build/page/pictures-read.json',
     'build/page/pictures-read/*.json',                # a second reader's verdicts on the lines about a later bird's picture, a file a bird
@@ -76,6 +77,7 @@ TAKE = (
     # the tools the generator, the checker and the map's tests load
     'build/tools/booktext.py', 'build/tools/map_rule.py', 'build/tools/overlap.py', 'build/tools/proof.py',
     'build/tools/lists.py',                           # the build's lists, each read as the shared list with what later birds added
+    'build/tools/ties.py',                            # the list of ties, read and held: the generator builds a bird of the list by its row, the checker holds it
     'build/tools/wikidata_entity.py', 'build/tools/wikidata_figures.py', 'build/tools/wikidata_hold.py',
     'build/tools/wikidata_read.py', 'build/tools/wikipedia_read.py',
     'build/tools/sections_readings.py', 'build/tools/sections_scrub.py', 'build/tools/sections_handover.py',
@@ -90,6 +92,12 @@ TAKE = (
     'build/tools/in/figures.json',                    # where each picture of the first twenty stands on its page scan, and who made it
     'build/tools/in/scans/*/*.json',                  # the record of each page picture among the sources (address, time, SHA-256): never the picture
     'build/tools/in/second-reading/*.json',           # a second reader's answers on the passages of a book, a file a bird: the checker reads them
+    # a book a later bird brought, and each of its volumes with the files of it among the sources (address, time, SHA-256):
+    # the build's lists read them beside the shared lists, for the credit of a passage and for a page picture's volume
+    'build/tools/in/works/*.json', 'build/tools/in/volumes/*.json',
+    'build/tools/in/ties.json',                       # the list of ties: for each bird whose item of Wikidata is odd, what its page takes from where
+    # the two files the list of ties is made from: the checker makes the list again from them, and its planted faults copy them
+    'build/lists/THE-44.tsv', 'build/lists/THE-44-ANSWERS.md',
 )
 
 # What a hand-over holds beside that, and why the repository does not keep it. Asked after TAKE.
@@ -106,8 +114,6 @@ LEFT = (
     ('build/tools/in/picks/*', 'which passages of a book were chosen for a bird: the proved data holds what was chosen'),
     ('build/tools/in/figures/*', 'a picture’s box on its page scan, set by eye: build/figures/made holds what was cut'),
     ('build/tools/in/people/*', 'a maker or a writer a batch added, with the year of death: read when a picture is cut, not when a page is made'),
-    ('build/tools/in/works/*', 'a book a batch added: read when its passages are proved'),
-    ('build/tools/in/volumes/*', 'a volume a batch added: read when its passages are proved'),
     ('build/tools/in/second-then/*', 'a round of second readings as it was handed out'),
     ('build/tools/in/wikidata/*', 'a round of readings of Wikidata as it was handed out'),
     ('build/workshop/**', 'what the writers and the readers of a new page work with: guides, the packet, the merge of a reading'),
@@ -132,6 +138,7 @@ LEFT = (
     ('REQUESTS.tsv', 'what the hand-over fetched'),
     ('TEXTS-TO-TRANSLATE.tsv', 'the texts for a translation, which is not in the repository yet'),
     ('BIRDS-DONE.tsv', 'the table of a batch’s birds (statements, words, minutes): a report'),
+    ('MAP-NAMED.tsv', 'the lines under the maps with the lands each names, as a batch reads them against the map’s rule: a report'),
     ('SET-ASIDE.tsv', 'the birds a batch set aside, each with the reason: a report'),
     ('FROZEN.sha256', 'the hashes a batch holds its copy of the build to; the repository’s copy is held by taken-in.json'),
 )

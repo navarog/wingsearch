@@ -1,0 +1,693 @@
+{
+ "bird": "Vireo olivaceus",
+ "slug": "red-eyed-vireo",
+ "name": "Red-Eyed Vireo",
+ "sources": {
+  "wikipedia": "Red-eyed_vireo",
+  "wikidata": "Q582976"
+ },
+ "why": [
+  "The article says most about the song: a record count of songs for one day and a study’s count of song types; the 1903 book calls the bird a tireless songster and “The Preacher”. So the lead is the singing, with the record as a large figure, and the song types stand on a ruler under Behaviour and voice.",
+  "The book has no figure of this bird, so the page opens with its lead. Size and look sets the book’s two measures on a ruler; the article’s own measurements stand in a list, which a page does not cite. The map is the 1903 book’s “Eastern N. Am.”, drawn by the ruling of 7 Dec 2026, and South America is added as the winter land from a sentence of the article."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The tireless singer",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This small American songbird is among the birds that sing the most in all the bird world.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Song/p1/s1"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "A 1903 book calls it “a voluble, tireless songster”: a talkative singer that does not tire.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "A record day of singing",
+       "stat": {
+        "id": "songs",
+        "fig": "20,000",
+        "unit": "songs",
+        "as": "more than 20,000 songs",
+        "on": [
+         "wp:Song/p1/s3"
+        ],
+        "q": "over"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "No other kind of bird is on record with so many songs in one day.",
+      "on": [
+       "wp:Song/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It usually sings from high in the trees and keeps on for a long time, in a rhythm like a question and its answer.",
+      "on": [
+       "wp:Song/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "number": "len"
+       },
+       "whose": "From a 1903 book."
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "number": "ext"
+       },
+       "whose": "From the same book, which calls it the “extent”."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "span",
+        "label": "Its wings, spread",
+        "kind": "span"
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "A grown bird is mainly olive-green above and white below. Its crown is grey with a black edge, and the iris of its eye is red.",
+      "on": [
+       "wp:Description_and_systematics/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "Through the eye runs a dark, blackish line, and just over it lies a broad stripe of white.",
+      "on": [
+       "wp:Description_and_systematics/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "Its legs are thick and blue-grey, and its bill is stout. The flanks and the feathers under the tail are yellowish, though only faintly in some populations.",
+      "on": [
+       "wp:Description_and_systematics/p1/s3",
+       "wp:Description_and_systematics/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "A 1903 book finds it little different with age, sex or season; young birds and birds in fall are the brightest coloured.",
+      "on": [
+       "age"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its breeding places are open wooded areas.",
+      "on": [
+       "wp:Ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "A 1903 book finds it in woodland, and in most places the most abundant bird of its genus.",
+      "on": [
+       "voice1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Ecology/p3/s2",
+        "from": "caterpillars"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Ecology/p3/s2",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "lorc/blackcurrant",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Ecology/p4/s2",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A flying beetle stands for “beetles”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "In its summer range it eats mainly insects. That diet, rich in protein, feeds its young and builds up fat for the later journey south.",
+      "on": [
+       "wp:Ecology/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It picks insects off the leaves of trees, and sometimes snatches them while hovering. It mainly favours aphids, beetles and caterpillars.",
+      "on": [
+       "wp:Ecology/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "In its winter quarters it lives almost wholly on fruit. Trees in fruit, such as the tamanqueiro or the gumbo-limbo, draw it into parks and gardens.",
+      "on": [
+       "wp:Ecology/p4/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its cup-shaped nest sits in the fork of a branch of a tree.",
+      "on": [
+       "wp:Ecology/p5/s1"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book: the nest is often in a sapling, a young tree.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "A 1903 book measures the eggs as “0.80 × 0.55”. It prints no unit beside the two numbers.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "cow1",
+      "say": "The brown-headed cowbird is a nest parasite of this vireo, which is among the hosts it uses most commonly.",
+      "on": [
+       "wp:Ecology/p5/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "It has a large repertoire: a big store of different song types.",
+      "on": [
+       "wp:Song/p2/s3"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "One study’s average per bird",
+        "stat": {
+         "id": "types-avg",
+         "fig": "31.4",
+         "unit": "types",
+         "as": "31.4 song types",
+         "on": [
+          "wp:Song/p2/s3"
+         ]
+        }
+       },
+       {
+        "label": "One single bird sang",
+        "stat": {
+         "id": "types-one",
+         "fig": "73",
+         "unit": "types",
+         "as": "73 different song types",
+         "on": [
+          "wp:Song/p2/s3"
+         ]
+        },
+        "other": true
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "Its songs usually come 0.8 to 1 second apart, though at times the rate may be slower or faster.",
+      "on": [
+       "wp:Song/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "CAN",
+       "su-USB"
+      ],
+      "kind": "breeds",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "Eastern N. Am.",
+       "to": "Eastern N. Am."
+      },
+      "why": {
+       "id": "map1w",
+       "say": "the book says it “breeds throughout its N. Am. range”. The page’s rule here is a ruling of the map’s owner (7 Dec 2026): for a book’s “Eastern N. Am.” Canada and the main part of the United States are filled, each whole",
+       "on": [
+        "range1"
+       ]
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "N. to Hudson’s Bay and even Greenland",
+       "to": "N. to Hudson’s Bay and even Greenland"
+      },
+      "why": "a limit (“N. to”): the book says how far north the range reaches; Hudson’s Bay is a bay of the sea, and Greenland is named only as the farthest end"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "W. sometimes to Utah, Washington, and British Columbia",
+       "to": "W. sometimes to Utah, Washington, and British Columbia"
+      },
+      "why": "a limit (“W. … to”) that the book hedges with “sometimes”: how far west the bird now and then reaches"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range1",
+       "from": "winters from the Gulf States southward to northern S. Am.",
+       "to": "winters from the Gulf States southward to northern S. Am."
+      },
+      "why": "the two ends of the winter range (“from … southward to”); no area of the map’s set is named the Gulf States, and northern S. Am. is a part of a continent told by a direction"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The two lands are filled whole, which is more land than the book means: “Eastern N. Am.” is the east of North America. The limits the book names to the north, to the west and for the winter are not drawn; “About this map” lists them.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "con-south-america",
+     "kind": "winters",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Ecology/p1/s2",
+      "from": "South America"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The breeding lands are filled from a book of 1903, each whole, though the first line below has the bird breed only in the east and north-west of the United States. South America is filled whole for a sentence of Wikipedia’s; the book ends the winter range in northern South America. Mexico, named below as a stop on migration, is not filled.",
+    "of": [
+     "map1",
+     "mapw1",
+     "rng1",
+     "rng2",
+     "rng2b",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds across Canada, and in the east and north-west of the United States. To some western states, California above all, it comes as a visitor.",
+      "on": [
+       "wp:Ecology/p1/s1",
+       "wp:Vagrancy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "A 1903 book has it north to Hudson’s Bay “and even Greenland”, and west sometimes as far as Utah, Washington and British Columbia.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "For the winter it migrates to South America.",
+      "on": [
+       "wp:Ecology/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "The 1903 book has it winter from the Gulf States southward to northern South America.",
+      "on": [
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "Mexico and Latin America are important stops on its migration. No population lives there permanently: the species is wholly migratory.",
+      "on": [
+       "wp:Ecology/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "It migrates mainly in May and in September.",
+      "on": [
+       "wp:Ecology/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "It is a common bird throughout its vast range.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "As with other kinds of birds, climate change has made it shift the timing of its migration forward.",
+      "on": [
+       "wp:Ecology/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "Whether this affects how well it breeds is unclear.",
+      "on": [
+       "wp:Ecology/p2/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "It is often quite an acrobat when it reaches for fruit, and will even hang upside down to get at particular berries.",
+      "on": [
+       "wp:Ecology/p4/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Birds that breed in the boreal forest of the north-west first fly east, and only afterwards start their journey south.",
+      "on": [
+       "wp:Ecology/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Of the American passerines that stray to Europe, it is among the more frequent. There are more than a hundred records, chiefly from Great Britain and Ireland.",
+      "on": [
+       "wp:Vagrancy/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The word “vireo” is Latin. It named some green bird that migrates: possibly the European greenfinch, or perhaps the female of the golden oriole.",
+      "on": [
+       "wp:lead/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "“Olivaceus” is Neo-Latin and means olive-green; it comes from oliva, the Latin word for olive.",
+      "on": [
+       "wp:lead/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "A 1903 book calls it the Red-eyed Greenlet, and also The Preacher.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "It looks somewhat like a warbler, but it is no close relative of the New World warblers.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Three other vireos were once counted as one species with it: the Noronha vireo, the chivi vireo and the yellow-green vireo. Of the three, the chivi was the last to be split off.",
+      "on": [
+       "wp:Description_and_systematics/p2/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:lead/p1/s3",
+   "why": "says the IUCN does not count the species as threatened: no other status than Wikidata’s Least Concern, and no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A song generally has one to five syllables, pitched between 2 and 6 kilohertz.",
+   "on": [
+    "wp:Song/p2/s1"
+   ],
+   "why": "kilohertz is a hard word for a child of ten, and the voice has its ruler and a line already"
+  },
+  {
+   "say": "Two kinds of parasite, Haemoproteus and trypanosomes, might trouble these birds rather often: studies in Colombia looked at just three of these vireos, and every one carried at least one of the two.",
+   "on": [
+    "wp:Ecology/p5/s3"
+   ],
+   "why": "hard names, three birds only, and no word in the article on what the parasites do to the bird"
+  },
+  {
+   "say": "In some regions of the tropics it has been seen joining flocks of mixed species that feed together.",
+   "on": [
+    "wp:Ecology/p4/s3"
+   ],
+   "why": "a thin fact beside the song, and the page ran long; Behaviour and voice keeps to the voice"
+  },
+  {
+   "say": "The Yucatan vireo and the black-whiskered vireo are close relatives too.",
+   "on": [
+    "wp:Description_and_systematics/p2/s2"
+   ],
+   "why": "two more names of birds the page says nothing else about; Its names has the three that were once counted with it"
+  },
+  {
+   "say": "A 1903 book translates olivaceus as “olive-colored”.",
+   "on": [
+    "H:s"
+   ],
+   "why": "the article’s line on the word says the same, with where the word comes from"
+  },
+  {
+   "say": "A 1903 book: feet leaden-blue, eyes red, bill dusky above and pale below.",
+   "on": [
+    "size1"
+   ],
+   "why": "the article’s sentences give the same look in plainer words; the book’s long line of plumage terms is left to the book"
+  },
+  {
+   "say": "A 1903 book: young and fall birds are brightest on the sides, the crissum and the lining of the wings.",
+   "on": [
+    "age"
+   ],
+   "why": "“crissum” needs explaining; the line under the look says that young and fall birds are the brightest"
+  },
+  {
+   "say": "Wikidata says it is active by day (diel cycle: diurnality).",
+   "on": [
+    "wd:P9566"
+   ],
+   "why": "the statement’s source is given only as an item number, and “diurnality” is no word for a child of ten"
+  },
+  {
+   "say": "Wikidata gives a “litter size” of 3.9.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "no whole number: by its look a mean, and the item does not say so; a page may not show it as a count of eggs"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-clutch",
+   "what": "clutch",
+   "none": "how many eggs it lays in a clutch.",
+   "looked": "Wikipedia, “Red-eyed vireo”, the revision of 28 November 2026: no sentence, list or caption gives a number of eggs. Coues, 1903, vol. 1, pp. 363–364: the size of the eggs only, no number of them. Wikidata, item Q582976, as it stood on 14 November 2026: a “litter size” of 3.9, which is no whole number; by its look it is a mean, the item does not say so, and so this page does not show it as a count."
+  },
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "how much it weighs. Wikipedia has a weight only in a list of measurements, and this page cites sentences alone.",
+   "looked": "Wikipedia, “Red-eyed vireo”, the revision of 28 November 2026: its section “Description and systematics” has a weight in a list of measurements, not in a sentence, so the figure is not shown. Coues, 1903, vol. 1, pp. 363–364: none. Wikidata, item Q582976, as it stood on 14 November 2026: no mass.",
+   "stands": true
+  }
+ ],
+ "doubts": [
+  "The length: the 1903 book’s 5.75–6.25 inches (14.6–15.9 cm) stands on the face. The article has a length only in its list of measurements (12–13 cm), which a page does not cite; the book’s figure is the larger, and the page cannot say why. The page names the book under the figure.",
+  "The wings: the book’s “extent” of 9.75–10.75 inches (24.8–27.3 cm) is shown as the wings spread. The article’s list has a wingspan of 23–25 cm; the card prints 25. The two spans meet at their ends.",
+  "The eggs: the book prints “Eggs 0.80 × 0.55” with no unit. The book’s other measures are given in inches by the packet, but the passage itself names none, so the line says that no unit is printed and turns the figures into nothing.",
+  "The clutch: no source in hand gives a number of eggs but Wikidata’s “litter size” of 3.9, which is no whole number and may not be shown as a count. Nesting therefore has no figure, and the sources carry the note.",
+  "The map, the book’s fill: by the ruling of 7 Dec 2026 (the table’s row “Eastern N. Am.”) Canada and the main part of the United States are filled, each whole; the legend’s word “Breeds” rests on the book’s “breeds throughout its N. Am. range”. That is more land than the book means (it has the bird west only sometimes to Utah, Washington and British Columbia) and more than the article says (the east and north-west of the United States, with visits to some states of the west, California above all). The line under the legend and the line under the map say so.",
+  "The map, the ground of the book’s fill: in the first round the second reader passed both fills (Canada, the main part of the United States) and doubted the ground’s own line, because the book’s passage cannot show a ruling of 7 Dec 2026. The ground was worded once more, with the same ruling in the same words after “The page’s rule here is”; the line and both fills were then read true. The first half of the ground is the book’s own “breeds throughout its N. Am. range”.",
+  "The song types: the article gives one study’s average for a bird (31.4) and one bird that sang 73. A second reader would not take it as plain that the bird with 73 was of the same study, so the rows are named “One study’s average per bird” and “One single bird sang”, and no line under the ruler says where both come from.",
+  "The map, what the book names and the map leaves undrawn: “N. to Hudson’s Bay and even Greenland” and “W. sometimes to Utah, Washington, and British Columbia” are limits; “winters from the Gulf States southward to northern S. Am.” gives the two ends of a winter range, which the rulings’ clauses count as not of the kind that is filled. Greenland stays plain; Utah, Washington and British Columbia lie inside the lands filled whole.",
+  "The map, South America: filled whole as “Winters” for the article’s sentence that names the continent as the winter home (clause “named”). The book has the winter range end in northern South America, and begin at the Gulf States; the map shows no winter fill in the United States, and the line under the map tells the book’s end.",
+  "The map, Mexico: the article names Mexico and Latin America as important stops on migration and says no population stays there. The legend has no word for a land of passage, so Mexico is not filled; the line under the map says so. The same sentence is loosely written: South America, where the bird winters, is itself a part of Latin America; the page keeps the article’s two names and adds nothing.",
+  "The map, California and the west: the article has the bird in some states of the west only as a visitor, in its section on vagrancy; they lie inside the main part of the United States, which is filled whole as “Breeds”. A “not here” for California was weighed and not made: the sentence says the bird comes there. Ireland and Great Britain are named for vagrants and are not filled.",
+  "Winter: the book has the bird winter from the Gulf States southward; the article has it winter in South America and stay nowhere in Mexico or Latin America. Both stand on the page, each named for its source.",
+  "The timing of migration: the article says the timing is being moved “forward” because of climate change and does not say in plain words whether that is earlier or later. The page keeps the article’s word.",
+  "The record of songs: the article gives more than 20,000 songs for one day and names no year, place or counter.",
+  "The book’s species: the article says three other vireos were once counted with this one, the chivi vireo of late. The 1903 book may have meant some of them too, but it names only North America for the breeding range, so no fill hangs on it.",
+  "The book’s heading names a figure (Fig. 219); the packet sets none for this bird, so the page has no picture.",
+  "“Passerines” in the third fun fact is the article’s word and is not explained: no source in hand says what a passerine is.",
+  "The status: Wikidata’s Least Concern, with the Red List’s edition 2021.3; the article’s opening says only that the IUCN does not consider the species threatened, with no year. Nothing is added to the status tile.",
+  "Not used from Wikidata: the range map image (no source, and a page reads nothing from a map of someone else’s), the “litter size” of 3.9, and “diel cycle: diurnality”, whose source is given only as an item number."
+ ]
+}

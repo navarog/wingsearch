@@ -1,0 +1,983 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its face and breast are pink. Its back is pale, silver to grey, and its light pink crest can move.",
+   "key_sha256": "34738827bbcb3a5a1774d7f68d97fafe5b9e71ad5167529ab26c4111328df523",
+   "note": "Matches \"a pale silver […]\"; leaving out the rump is no fault.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book tells how flocks often pass over the plains in a long, sweeping flight, and how they look as they turn:",
+   "key_sha256": "7b0610cc1d6bef2fba4713300f3cb3ad12de70067853c5d2216c48f8a2b7c58c",
+   "note": "Gould's 1865 Handbook says \"frequently passes in flocks over the plains with a long sweeping flight\" and describes how the backs and breasts show as the flock turns; \"often\" keeps the hedge.",
+   "rests_on": [
+    "habitat3"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the birds of Australia it is one of the most plentiful, and one of the most widely spread.",
+   "key_sha256": "794701226977cfe01301d2fc27ed25ee7f78fcc471517a42286d9b446dd91666",
+   "note": "Matches \"one of Australia's […].\"",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 35 cm",
+   "key_sha256": "dc75abacf0fde24b14008a088c20df547aa57bcdcd6eac55ee133ad226b1cfb3",
+   "note": "\"about 35 cm […]\": the number, unit and hedge are kept, and the figure is the length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 270–350 g",
+   "key_sha256": "75e30b4482611064885205bf22b94f0d6d7934585fb756db4368f70605df31b4",
+   "note": "\"weighs 270–350 g\": the span and unit are the sentence's.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "beak",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its beak is the colour of bone, and its legs are grey.",
+   "key_sha256": "3a36e5b1f2f177a12b291c6d3a9c7ab934516f4c6a6db07065bebd93d5344c90",
+   "note": "Matches \"a bone-coloured […] \"It has grey legs.\"",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "sexes",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look much alike. In grown birds the eyes tell them apart: a male’s irises are almost black, a very dark brown, and a female’s are red or mid-brown.",
+   "key_sha256": "f5eb7700c5d9fce254d6df20e62bde8b0976f9c68a5711aad6e07144dfb50e4f",
+   "note": "Matches \"The sexes appear similar\", \"Adult birds differ […]\" and \"very dark brown […].\"",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "young",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds are less brightly coloured than adults. Their breast, crown and crest are greyish, and their irises brown.",
+   "key_sha256": "6d68ac37957e5090f44608b97ea8322647f5b3b1a9e6e7debc16d60cde066966",
+   "note": "Matches \"Adults are more […]\" and \"a greyish breast […]\"; leaving out the eye rings is no fault.",
+   "rests_on": [
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "young-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says the young are covered at first with long, fine down, which at an early age gives way to the adult’s colours.",
+   "key_sha256": "a7547fcc7c0cbc92fc3e5b5d8518fe71339db01749699ebe82d2f8fd51a9026b",
+   "note": "Gould's 1865 Handbook says \"at first are covered with long, fine downy feathers, which at an early age give place to the colours... of the adult.\"",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is abundant in open country with at least a few scattered trees for shelter. Throughout its range it is common everywhere except in dense forest, above all forest with much rain.",
+   "key_sha256": "ff3efb4104782b25ea16f997c18a30432f6fb408e00644029b18e064741af8d4",
+   "note": "Matches \"abundant in open […]\" and \"common in all […]\"; \"above all\" keeps \"especially\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4",
+    "wp:Distribution_and_habitat/p1/s5"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "hab4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is mostly a bird of inland country, but it is fast settling regions by the coast. Melbourne, Perth and Adelaide are among the city areas where the bird is common.",
+   "key_sha256": "0a2fd06ff0c90b418d30333423977057d0b6eb4b301da7212d964d0239f03af8",
+   "note": "\"mostly found in […]\" and \"rapidly colonising coastal regions\" carry the first sentence. \"common in metropolitan […]\" carries the second.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "hab4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1865 book saw it in great numbers on the plains by the river Namoi. People of the Namoi told him it had only lately arrived there; they supposed it had migrated from the north.",
+   "key_sha256": "92fb8ba2561f17e3d4d851b4e1519487ab1bb0e118154ab468f80f580e83cad8",
+   "note": "Gould's 1865 Handbook says \"I myself saw it in great numbers on the plains bordering the river Namoi\". It also says \"the natives of the Namoi\" told him it \"had but recently arrived\" and \"supposed it had migrated from the north\".",
+   "rests_on": [
+    "habitat1",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "feed1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats seeds, which it picks up from the ground. Morning and late afternoon are its main feeding times.",
+   "key_sha256": "62de1e0d64180ddeee41ced5c324d1bbd752d22170cf65ce545508497f40ddb2",
+   "note": "The source says \"feeds on seeds […]\". The hedge \"mainly\" is kept as \"main feeding times\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s6"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "feed2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Australia the writer of an 1865 book saw it as tame as the animals of a farm-yard, coming round the door to be fed with the pigeons and poultry.",
+   "key_sha256": "d1b3add6e93fb756f1744ed03e00ca6b0cc5c119e17d5519ae4874d7fa3452d5",
+   "note": "The 1865 Handbook says \"In Australia I have seen it as tame as the ordinary denizens of the farm-yard ... coming round the door to receive food in company with the pigeons and poultry\".",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 2–5 eggs",
+   "key_sha256": "26c882e9abd09f057d027ee189553b2bb73927e329631c910937461f82bf9ec2",
+   "note": "\"usually two to […]\" matches the number, the span and the hedge.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 25 days",
+   "key_sha256": "a8da601f3d5b11fbf2b025de218dcfb58bd75c3a48c269e5e2e8fd5b073f9d50",
+   "note": "\"incubated for about […]\" matches the figure and its hedge.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "From hatching to leaving the nest: about […]",
+   "key_sha256": "f587df75deb1fca928f5a2f72c06c6001cea2b305809e59c48e513f9f5031a8f",
+   "note": "\"leave the nest […]\" matches the figure and its hedge.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "nestline",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It makes its nest in hollows of trees.",
+   "key_sha256": "c5725ead1dccdb1cfa82fe2932f927bbcbcda0c186a4fabcc3e4e6c3d8fecae3",
+   "note": "\"The galah nests […]\" says the same.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its eggs are white. The female and the male both sit on them.",
+   "key_sha256": "6cee3710ff1254541a1391bb977ef4c3a66de66e04f27a278fad71cbb59599bd",
+   "note": "\"The eggs are white\" and \"the male […]\" carry both sentences.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book gives their size as about an inch and a half long by an inch and an eighth broad.",
+   "key_sha256": "88b7fc0cc176081b3ea64ec1a2b38b3b4159d26200b23ab89e359c0fdfc3fa67",
+   "note": "Gould's 1865 Handbook says \"about an inch and a half long by an inch and an eighth broad\". The figures and the hedge are kept.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "flock",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Birds in a flock: 10–1,000 birds",
+   "key_sha256": "bd6de613d9e6e41a83a32f8601ec6d796e6d17d8fbab265416537a33fff491a8",
+   "note": "The source says the galah is […]\". The figure gives the span as a plain fact and drops the hedge \"often\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is often met in flocks. A flock can be mixed: pink cockatoos, little corellas and sulphur-crested cockatoos may be among its members.",
+   "key_sha256": "170e72eba4836d46aca84b472f769768a9066d0056b9e7b6dd0832fa8021c1a1",
+   "note": "This matches \"often found in flocks\" and \"These can be […]\". The hedges \"can\" and \"may\" are kept.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1",
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As most other cockatoos do, partners form a strong bond that lasts for life.",
+   "key_sha256": "66680839e3355c7ab3ef8c08ecc3e94d0f65070e7413852edf051c2dc8cebf73",
+   "note": "This matches \"Like most other […].\"",
+   "rests_on": [
+    "wp:Lifespan/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A tame galah can be friendly and affectionate, can learn to speak, and can copy other sounds that it hears around it.",
+   "key_sha256": "a1b8105f323fdc34943b97ed14598d620e18ea852cbb1ec6934d28af63f75493",
+   "note": "This matches \"When tame, it […].\"",
+   "rests_on": [
+    "wp:Aviculture/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Australia is filled whole, though the book speaks of a great part of its interior, and though its writer had seen no specimen from the Swan River colony and no bird in the parts of South Australia he visited. New South Wales is filled for the birds the book has from there. The mountains, the river, the range and the coast that the book names are not drawn, nor is Europe, where the birds lived in cages.",
+   "key_sha256": "86baa19135cdfc31545d12fe201efdc36b508810c928a73baeaecb665196a8e3",
+   "note": "Filling Australia from \"a great part of the interior\" is allowed under the rule, and the line says so; New South Wales rests on \"the birds from New South Wales\", and the Swan River and South Australia remarks match p. 9. The book does not say the birds in Europe lived in cages, only that the bird \"is perfectly contented in a cage\" and that many are \"living in Europe\".",
+   "rests_on": [
+    "habitat1",
+    "habitat4",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can be found all over Australia. It is missing only where the land is driest, and from Cape York Peninsula’s far north.",
+   "key_sha256": "a54b303c1ab5c7b3ef73e393064b37f89e9d65ae6d8dfca12677d22e464d316b",
+   "note": "This matches \"can be found […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is native to mainland Australia alone. People brought it to Tasmania in the middle of the twentieth century; today it is widespread there.",
+   "key_sha256": "a1ad82b97eaa2cdbf6ed8a42ce8f4752285d34a43e50d2073a82b43457393006",
+   "note": "This matches \"endemic to mainland Australia\" and \"introduced to Tasmania […]\".",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People also brought it to New Zealand, late in the twentieth century; it became established in the area of South Auckland.",
+   "key_sha256": "de309e0d30c93da216c4114dffef156bc4ecdbd7e26779d89f7d6306126bdc5f",
+   "note": "This matches \"introduced to New […].\"",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The writer of an 1865 book had seen no specimen from the Swan River colony, and did not observe the bird in any part of South Australia that he visited. He judged that it most frequented the east and the north of Australia.",
+   "key_sha256": "79dba0ae74e08cb6a584b3ac5eddc40ac2f8a5a951ff6d85758793f6f6fdec85",
+   "note": "The 1865 Gould Handbook says \"not yet seen specimens ... from any part of the Swan River colony, neither did I observe it in any part of South Australia that I visited; the eastern and northern portions of Australia are evidently those most frequented by it\". The line's \"judged\" fairly renders \"evidently\".",
+   "rests_on": [
+    "habitat4"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The same book says young birds were sold in Sydney to be shipped to England, and that Europe then held perhaps more of this species, living in cages, than of any other of its genus.",
+   "key_sha256": "6f70b319c5b64deccefc7c271274f5de5cf0908c5771cb4adf637b45caac262c",
+   "note": "The sale in Sydney \"to be shipped to England\" and \"perhaps, more of this species living in Europe at the present time than of any other member of the genus\" match the book. \"Living in cages\" goes beyond the text, which says only that the bird \"is perfectly contented in a cage\".",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "European settlement cleared forests where the soil is fertile and gave dry country watering points for livestock. For many species the changes were a disaster; for the galah they were highly beneficial.",
+   "key_sha256": "38de16f506f9aea35d922ad1d1262443f3e72de80559e2b060e193360ffcd169",
+   "note": "The grounds say settlement has been \"disastrous for […]\" but \"highly beneficial for […]\", through \"clearing of forests […]\". The line restates this faithfully.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "age-cap",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Age reached in captivity: up to 72 years",
+   "key_sha256": "d4c3b276cf5af3d627c08802b4f23707732f3905a8b66bec5e69d591e744b5a2",
+   "note": "The figure \"up to 72 years\" matches the grounds. But the line drops the condition \"when a good […]\", which can make 72 years read as a general captive lifespan.",
+   "rests_on": [
+    "wp:Lifespan/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "age-wild",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wild: unlikely to reach: 20 years",
+   "key_sha256": "53142eaaf6d1560fa21c804893117b0a34ceb56ef2ed448938b0bcbb7c3e5728",
+   "note": "The grounds say \"galahs are unlikely […]\" \"in their natural habitat\". The figure, unit and hedge all match.",
+   "rests_on": [
+    "wp:Lifespan/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wild galahs fall to traffic and to predators, the little eagle, the black falcon and the peregrine falcon among them, and to what people do in some farming areas.",
+   "key_sha256": "080add15ff622a54a3fa242ef79a3798ef5df4d2b1cee78dc09c30ff35910185",
+   "note": "The grounds give \"falling victim to […]\". \"Among them\" keeps the \"such as\", and \"some\" is kept.",
+   "rests_on": [
+    "wp:Lifespan/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Landowners of South Australia may shoot galahs without a permit: the bird counts there as “unprotected native fauna”.",
+   "key_sha256": "5e4843fa2047f32ca8bf0683e8a6b20cae1aae4266ba130501ca18d61e448c90",
+   "note": "The grounds say galahs are \"considered […])... by landowners\" in South Australia. Leaving out trapping and gassing, which need a permit, is an allowed omission.",
+   "rests_on": [
+    "wp:Relationship_to_humans/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Galah” is also an insult: Australian slang from early in the twentieth century for a fool, a clown or an idiot.",
+   "key_sha256": "aae959fd3f786c2a797ab7d30e80e81aa7f117239a79d20281db086b11df4740",
+   "note": "This matches the grounds: \"derogatory Australian slang […]'\".",
+   "rests_on": [
+    "wp:Cultural_references/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cross between a galah and a cockatiel is often called a “galatiel”.",
+   "key_sha256": "b3cc386d61baeb11a59b0e032517c1d5fe255ef04b17b74bade7f76bef72fb81",
+   "note": "This matches the grounds: \"Galah x cockatiel […]'\". The hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Hybrids/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Big flocks have been seen to kill trees by stripping them of their leaves.",
+   "key_sha256": "d81a0c86e95744390f86b6ed41099a5d3229b4866c84d91351c323ec676525f4",
+   "note": "This matches the grounds: \"large flocks have […]\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s7"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its name comes from gilaa, a word of the Yuwaalaraay language and of Aboriginal languages near it, spoken in the north-west of New South Wales.",
+   "key_sha256": "327e2bcfce4447574cd03719e0e53925c8840c75c5f2592e1814ef1a0f8a6f6f",
+   "note": "This matches the grounds: \"derived from gilaa […]\".",
+   "rests_on": [
+    "wp:Etymology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Less common names for it are rose-breasted cockatoo, galah cockatoo, and pink and grey cockatoo. An 1865 book heads its account “Rose-breasted Cockatoo”, with the scientific name Cacatua roseicapilla.",
+   "key_sha256": "74582a88f7d795ebfdcd19dba4c59d6fcb0ccb96ca80788268211646cc37fee5",
+   "note": "The article says \"less commonly known […]\". Gould's Handbook, vol. 2, 1865, heads the species \"CACATUA ROSEICAPILLA. Rose-breasted Cockatoo\", which matches the line's source kind, year and heading.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is the only member of its genus, Eolophus. In form it is plainly like the white cockatoos of the genus Cacatua, and it was first described as Cacatua roseicapilla.",
+   "key_sha256": "eefd95e318c0d1135d35eda7363fca04e44614018be179a22a92a1664b4e612e",
+   "note": "The grounds say \"the only member […]\" and \"Obvious morphological similarities […]\". They also say it \"was initially described […]\"; the line only uses plainer words.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Classification/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually three subspecies are recognised, though the northern one’s standing as a subspecies is uncertain. The writer of an 1865 book saw a difference between the birds of New South Wales and those of the north coast, which he thought might one day prove to be one between species.",
+   "key_sha256": "6ecead045b144bf129bde7ceb583b54a9925a66540569739706c6273fce14821",
+   "note": "The grounds say \"Three subspecies are […]\" and of kuhli \"its status as […]\". Gould 1865 says \"A difference, however, which may hereafter prove to be specific, exists between the birds from New South Wales and those of the north coast\"; the line keeps his hedge.",
+   "rests_on": [
+    "wp:Subspecies/p1/s1",
+    "wp:Subspecies/p1/s5",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Galah”, the revision of 8 November 2026: no sentence, list, table or caption gives one. Gould, 1865, vol. 2, pp. 8–10: none. Wikidata, item Q1253755, as it stood on 4 December 2026: no wingspan.",
+   "key_sha256": "0184e696910a0a89525e76dac01b0169fa9ffab649769a8100d6a43c222aa324",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan (only \"tapered wings\", with no figure), and Wikidata has no P2050 statement. The Gould passages given name none, but they are extracts, so pp. 8–10 as a whole cannot be checked here."
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the country to the north-west of the Blue Mountains”, and the map does not draw it: a direction from a range of mountains, not a land; no area of the map’s set has that name.",
+   "key_sha256": "3abc4defd129e2e1bc15f05ef4ba25144ec20fd992d1e96d87f0d5e6c9ee9283",
+   "note": "The book speaks of \"the country to the north-west of the Blue Mountains\", which is a direction from a mountain range, not a named land.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the plains bordering the river Namoi, particularly under the Nundewar range”, and the map does not draw it: plains named by a river and a range of mountains; no area of the map’s set has either name.",
+   "key_sha256": "c3b997dc940fd196e3277eed749a293006e8fbcdcc56ec37292f910a4cf9d29e",
+   "note": "\"the plains bordering the river Namoi, particularly under the Nundewar range\" names a river and a range of mountains, not an area of the map.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the north coast”, and the map does not draw it: a coast named by its direction; no area of the map’s set has that name.",
+   "key_sha256": "bad8357f848b64cb44471c54f7246b37a64aaee9a11def812c9712ede17948de",
+   "note": "\"the north coast\" is named only by its direction.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “living in Europe at the present time”, and the map does not draw it: a land across the sea from Australia, named for birds kept there in cages, not for wild ones.",
+   "key_sha256": "e539f53bcf7a785d6242fdd408694cef4e1e425da2634e4392843498b2da165f",
+   "note": "The book says the birds were \"shipped to England\" and that the species \"is perfectly contented in a cage\" with \"more of this species living in Europe\". So Europe is named for caged birds, not wild ones.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The map is filled from a book of 1865: Australia whole, and New South Wales by name. The picture ends at 41° south, so the island of Tasmania, where the lines below say people brought the bird, is not seen on it. The driest country and Cape York Peninsula’s far north, which the first line says lack the bird, are not taken out. New Zealand and Europe, both named in the lines below, are not filled.",
+   "key_sha256": "b39b3efd07eba24ddf0fe54f615860ba4ec23c8e3327e2539281ce2645007c9f",
+   "note": "The map rule gives \"Lives: Australia, New South Wales\" and a picture to 41° S, and New Zealand and Europe are not filled, as the line says. But the grounds do not say where Tasmania lies, so \"not seen on it\" goes beyond them, and northern Tasmania may reach above 41° S.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p3/s1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 72 years are on record for captive birds kept strictly to a good diet.",
+   "key_sha256": "23cebf791ed806076831a01617fbbd57f62d2b29f4359489b571368f6e94a2f0",
+   "note": "The ground says \"Living in captivity […]\". The figure beside the note keeps the words \"up to\".",
+   "rests_on": [
+    "wp:Lifespan/p1/s1",
+    "wp:Lifespan/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Australia” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “abundantly dispersed over a great part of the interior of Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "607a34a7687abdf13aeafc984ecc452f6e020544edee8f6ce2b5d06fbbeeff19",
+   "note": "\"abundantly dispersed over a great part of the interior of Australia\" names Australia and says the bird is found there, which fits the legend's \"Lives\". The book means only part of the country (\"a great part of the interior\"), which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “New South Wales” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “the birds from New South Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "5dffe981c0270da6cb4f89f1eb5da8e3adf5370e581330f34de90c52576db94c",
+   "note": "The book names New South Wales only in passing, in \"a difference ... exists between the birds from New South Wales and those of the north coast\". It implies the bird is there but does not plainly say it lives there; the Namoi and Blue Mountains passages do not name the state.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pink and grey",
+   "key_sha256": "b45e2b3b81d0ebf36c0c62cff020162ee517cfad7db75ad7b7cd3023fc056064",
+   "note": "The grounds carry both colours: \"a pale silver […] Gould's \"silvery grey backs ... rich rosy breasts\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "habitat3",
+    "habitat3",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "e658fe5bff08414519738ab5f2e7d97ae15d9f78b47cacae9df81071fa344cba",
+   "note": "The part gives length (\"about 35 cm\"), weight and the colours of beak, legs, irises and young, so \"Size and look\" claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4",
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book says:",
+   "key_sha256": "592b9fc785ffd7067ae0593909235d36bc8e011bf405d22e48d73561e90eb183",
+   "note": "The quotation \"generally three in number\" is cited to Gould, Handbook to the Birds of Australia, 1865, a book of that year.",
+   "rests_on": [
+    "size2"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sitting on the eggs",
+   "key_sha256": "0c4684fbe41cfe3c4252d0a7a48b4cd24ef8e0d6976accac4c26ef80bb4fb6b5",
+   "note": "\"The eggs are […]\"; \"Sitting on the eggs\" is a plain name for incubation.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", which the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "flock",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Often in flocks of: 10–1,000 birds",
+   "key_sha256": "3680271ce326d6d9e6ab2043f5200f1ffd30dbdae9a0ed39251706e14a6710aa",
+   "note": "The sentence says \"often found in […]\". The line keeps the hedge \"often\" and the span 10–1,000.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Australia is filled whole, though the book speaks of a great part of its interior, and though its writer had seen no specimen from the Swan River colony and no bird in the parts of South Australia he visited. The mountains, the river, the range and the coast that the book names are not drawn, nor is Europe, where the book has the bird living, hardy and contented in a cage.",
+   "key_sha256": "423f1423a89ee5082055051bfe3ac92ba7209b16097e5efc31427ada28102c99",
+   "note": "Gould says \"a great part of the interior\" and that he had not seen \"specimens … from any part of the Swan River colony\" nor observed it \"in any part of South Australia that I visited\". Of Europe he says \"more of this species living in Europe\" and that the bird is \"perfectly contented in a cage\". The map's words list the Blue Mountains, the Namoi, the Nundewar range, the north coast and Europe as not drawn.",
+   "rests_on": [
+    "habitat1",
+    "habitat4",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The same book says young birds were sold in Sydney to be shipped to England. The bird is hardy and contented in a cage, it says, and so Europe then held perhaps more of this species than of any other of its genus.",
+   "key_sha256": "e5aeedf03554d1330939bde0b26d18529bdcc0eb7e451729b143e96c68837909",
+   "note": "The book says young birds were \"sold for a considerable sum to be shipped to England\". It gives the reason with \"as the bird is very hardy … perfectly contented in a cage, there are, perhaps, more of this species living in Europe at the present time than of any other member of the genus\". The line keeps the hedge \"perhaps\" and the causal link.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "age-cap",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Captive, kept strictly to a good diet: up to 72 years",
+   "key_sha256": "15bae9771d188479f9185b8235d22391d5c40cdd4a31aaf718a7522c44722ecd",
+   "note": "The sentence says \"Living in captivity […]\". The line keeps \"up to\", the figure and the condition.",
+   "rests_on": [
+    "wp:Lifespan/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1865 and shows Australia, filled whole. Tasmania, where the lines below say people brought the bird, has no place of its own in the legend, and the picture ends at 41° south. The driest country and Cape York Peninsula’s far north, which the first line says lack the bird, are not taken out. New Zealand and Europe, both named in the lines below, are not filled.",
+   "key_sha256": "d33610765a20f2eb21afa3ba32f2120d85a59beb8009149c132764c1337d5fa8",
+   "note": "The map rests on Gould's 1865 book and gives \"Lives: Australia\", with the picture at \"9° S to 41° S\". The page lines name Tasmania as introduced, the driest areas and Cape York's far north as lacking the bird, and New Zealand and Europe; none of these is filled or taken out on the map.",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p3/s1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Australia is filled whole, though the book speaks of a great part of its interior, and though its writer had seen no specimen from the Swan River colony and no bird in the parts of South Australia he visited. The mountains, the river, the range and the coast that the book names are not drawn; nor are England, to which young birds were shipped, and Europe, where the book has the bird living, hardy and contented in a cage.",
+   "key_sha256": "034f4b58e62e600d676bc7a26fea130bb25015b9b0d0e70b28666bfa9a63a9e1",
+   "note": "The book says \"a great part of the interior of Australia\" and \"I have not yet seen specimens of this bird from any part of the Swan River colony, neither did I observe it in any part of South Australia that I visited\". The map shows \"Lives: Australia\", and the Blue Mountains, the Namoi, the Nundewar range, the north coast, England and Europe are listed as named but not drawn, as the line says.",
+   "rests_on": [
+    "habitat1",
+    "habitat4",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The book names “to be shipped to England; and as the bird is very hardy, bears cold and confinement extremely well, and is perfectly contented in a cage, there are, perhaps, more of this species living in Europe at the present time”, and the map does not draw it: lands across the sea from Australia, named for birds shipped there for sale and living there, not for wild ones.",
+   "key_sha256": "d6a2016a21ab747fcd303b5363229a2380273b08c1b9580a26c9554fd923f5e2",
+   "note": "The book says the young birds \"were sold for a considerable sum to be shipped to England\", so the sale was in Sydney. \"Shipped there for sale\" can be read to put the sale in England, and \"not for wild ones\" is a reading the book does not state in those words.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1865 and shows Australia, filled whole. Tasmania, where the lines below say people brought the bird, has no place of its own in the legend, and the picture ends at 41° south. The driest country and Cape York Peninsula’s far north, which the first line says lack the bird, are not taken out. New Zealand, England and Europe, all named in the lines below, are not filled.",
+   "key_sha256": "7299148ae04a43363b8c7f3b22c0574ce04a77f1ef94d75e5530e4b8cc03473b",
+   "note": "The grounds give \"Lives: Australia\", a picture from 9° S to 41° S, and Tasmania only in the introduction line. The page's line \"missing only where the land is driest, and from Cape York Peninsula's far north\" is not reflected on the map, and New Zealand, England and Europe are named in the lines but not filled, all as the note says.",
+   "rests_on": [
+    "habitat1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p3/s1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The book names “to be shipped to England; and as the bird is very hardy, bears cold and confinement extremely well, and is perfectly contented in a cage, there are, perhaps, more of this species living in Europe at the present time”, and the map does not draw it: lands across the sea from Australia; the book names them for birds shipped from Sydney and for a bird that is contented in a cage.",
+   "key_sha256": "9f0157e1b052bf7bbd0da0b16443230f8ad62ed50c46137eaf4364a3c08343f1",
+   "note": "The book names England and Europe only because young birds were 'sold for a considerable sum to be shipped to England' from Sydney, and because the bird 'is perfectly contented in a cage', with 'more of this species living in Europe'. It is not saying the bird lives wild there, so the note is right that the map does not draw these lands.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "which",
+   "kind": "say",
+   "round": "605",
+   "verdict": "true",
+   "line": "The mainland of Australia is filled whole, though the book speaks of a great part of its interior, and though its writer had seen no specimen from the Swan River colony and no bird in the parts of South Australia he visited. The mountains, the river, the range and the coast that the book names are not drawn; nor are England, to which young birds were shipped, and Europe, where the book has the bird living, hardy and contented in a cage.",
+   "key_sha256": "35a845f4eb1ed340d97ac7ec0d3a1dab705e0d6c954295873fe3f90af81e44cb",
+   "note": "The book says \"a great part of the interior of Australia\" and \"I have not yet seen specimens of this bird from any part of the Swan River colony, neither did I observe it in any part of South Australia that I visited\". The map lists the Blue Mountains, the Namoi, the Nundewar range, the north coast, England and Europe as named but not drawn, and Europe is where \"more of this species [are] living\", \"perfectly contented in a cage\".",
+   "rests_on": [
+    "habitat1",
+    "habitat4",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "The mainland of Australia is filled from a book of 1865. Tasmania is filled for a sentence of Wikipedia’s: people brought the bird there in the middle of the twentieth century. The driest country and Cape York Peninsula’s far north, which the first line says lack the bird, are not taken out. New Zealand, where people brought the bird and it became established in one area, is not filled; nor are England and Europe, named in the last line.",
+   "key_sha256": "3a6324f4f924847b99e7fb2e5f7a7fa312cc5c9d8d79987635d3d7cc68b1c1d8",
+   "note": "Mainland Australia rests on Gould 1865; Tasmania on \"introduced to Tasmania ... in the mid […]\" is not cut from the fill. The map fills only mainland Australia and Tasmania, so New Zealand (\"becoming established in […]\"), England and Europe are not filled.",
+   "rests_on": [
+    "habitat1",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p3/s1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "605",
+   "verdict": "true",
+   "line": "On the map the area “Australia (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “abundantly dispersed over a great part of the interior of Australia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e48ef5839ca26a1152c4a8372a418f1b4163f81cc93d6941da9c12bc40e7b8a1",
+   "note": "\"abundantly dispersed over a great part of the interior of Australia\" names Australia and says the bird is found there, which fits Lives. The book means only part of the mainland, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "605",
+   "verdict": "true",
+   "line": "On the map the area “Tasmania” is filled and listed under “Lives”, for these words of Wikipedia’s: “Tasmania”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "937a93b6e0d3a547289af24a186bfdeaa5f385e928acbd1f748d170dc35160b5",
+   "note": "\"It was introduced […]\" names Tasmania as a place where the bird lives, with no hedge, so it carries Lives.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "An 1865 book heads its account “Rose-breasted Cockatoo”, with the scientific name Cacatua roseicapilla.",
+   "key_sha256": "5c3c701941ad6d3e17cc820fdfe8754ecfe850d3f0797d1a65af0ca5042b0da6",
+   "note": "The 1865 Gould Handbook, vol. 2, p. 8, heads the species \"CACATUA ROSEICAPILLA. Rose-breasted Cockatoo.\" The line gives the same kind of source, year, name and scientific name.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Eolophus roseicapilla",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "623",
+   "verdict": "true",
+   "line": "It was set apart in a genus of its own, Eolophus, which holds no other species. In form it is plainly like the white cockatoos of the genus Cacatua, and it was first described as Cacatua roseicapilla.",
+   "key_sha256": "cefca42ea58484969ee739ed91ceef627e47139ff9e9a2d6455e05812a260b3f",
+   "note": "\"Separated in the […]\" carries \"a genus of its own … which holds no other species\". \"Obvious morphological similarities … with the white cockatoos […]\" carry the rest. Leaving out \"further relationships were […]\" is an omission, not an addition.",
+   "rests_on": [
+    "wp:Classification/p1/s2",
+    "wp:Classification/p1/s3"
+   ]
+  }
+ ]
+}

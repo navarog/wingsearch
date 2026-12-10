@@ -4,7 +4,7 @@
   [appEnglish]="englishOnly(data.card, 'Bonus card')">{{data.card['Bonus card']}}</h2>
 <div #content matDialogContent class="detail-container" [ngClass]="layout" (window:resize)="onResize($event)">
   <div class="flex-content">
-    <mat-card #cardWrapper class="card-wrapper">
+    <mat-card #cardWrapper class="card-wrapper" [attr.data-names]="names() || null">
       <div class="card-content">
         <app-bonus-card [card]="data.card"></app-bonus-card>
       </div>
@@ -14,8 +14,15 @@
           <div [innerHTML]="data.card.Note | iconize | safe" appLinkWatcher [appEnglish]="englishOnly(data.card, 'Note')"></div>
         </div>
       }
+      <!-- Under the card's texts and before its rulings: the note on the texts that are not a printed
+           edition's. It is handed the card as the language has it, also while the dialog shows those
+           texts in English. A card that is printed throughout has no such line. -->
+      @if (hasNote) {
+        <app-translation-note class="about" [class.alone]="!data.card.Note" [card]="noted" [english]="showsEnglish"
+          (englishChange)="showEnglish($event)" (names)="names.set($event)"></app-translation-note>
+      }
       @if (data.card.rulings.length) {
-        <div class="rulings" [ngClass]="{'negative-margin': !data.card.Note}">
+        <div class="rulings" [ngClass]="{'negative-margin': !data.card.Note && !hasNote}">
           @if (data.card.rulings.length) {
             <!-- In `{{ }}` and not with appWords, like the two names below: this part is also drawn
                  where the site's directives are not at hand. -->
@@ -44,6 +51,10 @@
                   }
                   <app-ruling-note [ruling]="ruling"></app-ruling-note>
                 </span>
+                <!-- Under a ruling that is shown in translation: the way to the English text, which is the official one. -->
+                @if (!rulingTexts.inEnglish(ruling.text)) {
+                  <app-ruling-original [text]="ruling.text"></app-ruling-original>
+                }
               </div>
             }
           </div>

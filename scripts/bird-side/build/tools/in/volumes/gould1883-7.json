@@ -1,0 +1,38 @@
+{
+ "book": {
+  "item": "BirdsAsiaJohnGoVIIGoul",
+  "server": "ia803205.us.archive.org",
+  "dir": "/10/items/BirdsAsiaJohnGoVIIGoul",
+  "work": "gould1883",
+  "volume": "vol. 7",
+  "text_file": "BirdsAsiaJohnGoVIIGoul/BirdsAsiaJohnGoVIIGoul_djvu.xml",
+  "scandata_file": "BirdsAsiaJohnGoVIIGoul/BirdsAsiaJohnGoVIIGoul_scandata.xml",
+  "record_file": "BirdsAsiaJohnGoVIIGoul/record.json"
+ },
+ "files": {
+  "BirdsAsiaJohnGoVIIGoul/BirdsAsiaJohnGoVIIGoul_djvu.xml": {
+   "url": "https://ia803205.us.archive.org/10/items/BirdsAsiaJohnGoVIIGoul/BirdsAsiaJohnGoVIIGoul_djvu.xml",
+   "sha256": "ff2952981ce59658d5be54a3420e820c0a69cb419a975d99755ba46b3fb9e396",
+   "bytes": 6188617,
+   "fetched": "2026-12-07T00:05:09Z",
+   "kind": "text layer",
+   "log": "fetch-log line 7687 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "BirdsAsiaJohnGoVIIGoul/BirdsAsiaJohnGoVIIGoul_scandata.xml": {
+   "url": "https://ia803205.us.archive.org/10/items/BirdsAsiaJohnGoVIIGoul/BirdsAsiaJohnGoVIIGoul_scandata.xml",
+   "sha256": "0584ada5fb93858e8bd6a7f1e2e25ac3809eb661e63d8023268636a48e05bb6c",
+   "bytes": 170869,
+   "fetched": "2026-12-07T00:05:15Z",
+   "kind": "scan data",
+   "log": "fetch-log line 7688 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "BirdsAsiaJohnGoVIIGoul/record.json": {
+   "url": "https://archive.org/metadata/BirdsAsiaJohnGoVIIGoul",
+   "sha256": "8e80679c7666be61afee931b3558a4a45178e4d8b6676bd9778240cb391d4ba7",
+   "bytes": 55336,
+   "fetched": "2026-12-04T17:47:23Z",
+   "kind": "record",
+   "log": "fetch-log line 3965 of an earlier log; taken from the fetch tool’s cache"
+  }
+ }
+}

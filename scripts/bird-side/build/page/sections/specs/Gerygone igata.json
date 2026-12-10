@@ -1,0 +1,848 @@
+{
+ "bird": "Gerygone igata",
+ "slug": "grey-warbler",
+ "name": "Grey Warbler",
+ "sources": {
+  "wikipedia": "Grey_warbler",
+  "wikidata": "Q313390"
+ },
+ "why": [
+  "The lead is the nest: the article sets the hanging, pear-shaped nest apart from that of every other bird of New Zealand, and the 1873 book opens its account with the builder of a beautiful nest. How long the building takes stands there as a figure and comes back on a ruler of days under Nesting.",
+  "The shining cuckoo has no part of its own: it stands under Conservation, which is titled for it, beside the 1873 book’s word that the bird was common and safe from the rat. The book names no land the map has, so the map is filled for one sentence of the article. The page has no picture: the packet names no figure of the book."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The hanging nest",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "Among New Zealand’s birds, only the grey warbler builds a nest in the shape of a pear, with the entrance at the side, near the top. The nest hangs, and it is domed.",
+      "on": [
+       "wp:Nesting_and_Parental_Care/p1/s1",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "An 1873 book calls the nest beautiful, large and remarkably ingenious. It says the nest is of great size compared with the bird and takes a considerable time to build.",
+      "on": [
+       "nest1",
+       "nest2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Days of nest building",
+       "stat": {
+        "id": "build",
+        "fig": "7–27",
+        "unit": "days",
+        "as": "7–27 days",
+        "on": [
+         "wp:Nesting_and_Parental_Care/p1/s7"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Only the female gathers the material and builds. The male comes along on her trips from the nest; this is likely a way of guarding his mate.",
+      "on": [
+       "wp:Nesting_and_Parental_Care/p1/s7",
+       "wp:Nesting_and_Parental_Care/p1/s8",
+       "wp:Aggression_and_territoriality/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead4",
+      "say": "The outer wall is often of stout stuff such as rootlets, together with moss and sheep’s wool. Cobwebs bind it all.",
+      "on": [
+       "wp:Nesting_and_Parental_Care/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Average length",
+       "stat": {
+        "id": "len",
+        "fig": "10",
+        "unit": "cm",
+        "as": "around 10 cm",
+        "on": [
+         "wp:Description/p1/s3"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "6.5",
+        "unit": "g",
+        "as": "around 6.5g",
+        "on": [
+         "wp:Description/p1/s3"
+        ],
+        "q": "about"
+       }
+      },
+      {
+       "kicker": "Wings spread, in an 1873 book",
+       "stat": {
+        "id": "span-book",
+        "number": "ext"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length, on average"
+       },
+       {
+        "label": "Its length in an 1873 book",
+        "other": true,
+        "stat": {
+         "id": "len-book",
+         "number": "len"
+        }
+       },
+       {
+        "of": "span-book",
+        "label": "Its spread wings, 1873",
+        "kind": "span"
+       }
+      ],
+      "note": "The 1873 book gives its measures in inches: 4·5 for the total length and 6 for the extent of the wings."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its body is grey-brown and its long tail is darker. The tail is white underneath and has white marks at its end.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "A grown bird’s eye is ruby red. A young bird’s is brown, and it has yellowish feathers about the face and on its underside.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its natural home is forest. It is at home in forests both native and exotic, and nearly any place with some cover of trees or shrubs may hold it.",
+      "on": [
+       "wp:lead/p1/s5",
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "You will not find it in alpine areas or in open country.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "It also thrives in suburbs that have plants growing.",
+      "on": [
+       "wp:lead/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "hab3b",
+      "say": "An 1873 book calls it “the familiar frequenter of our gardens and hedgerows”.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/fly",
+       "word": {
+        "id": "eat1",
+        "word": "food2",
+        "from": "flies",
+        "to": "flies"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "word": "food2",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are an 1873 book’s. A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It lives mostly on insects. Flies, beetles and spiders are among the creatures it feeds on.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It feeds on insects that live in shrubs: it hovers about the shrubs and picks its prey off the leaves. Often it feeds on the wing.",
+      "on": [
+       "wp:lead/p1/s6",
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Now and then it has been seen to eat fruit.",
+      "on": [
+       "wp:Feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food3b",
+      "say": "An 1873 book says it seems to spend every waking moment eagerly chasing tiny flies, insects and their larvae.",
+      "on": [
+       "food2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch, often",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–5",
+        "unit": "eggs",
+        "as": "around 2–5 eggs",
+        "on": [
+         "wp:Nesting_and_Parental_Care/p2/s4"
+        ],
+        "q": "about"
+       },
+       "also": {
+        "label": "An 1873 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest2",
+         "from": "from three to six eggs",
+         "to": "from three to six eggs"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "17–21",
+        "unit": "days",
+        "as": "17–21 days",
+        "on": [
+         "wp:Nesting_and_Parental_Care/p2/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "Clutches in a season",
+       "stat": {
+        "id": "broods",
+        "fig": "2",
+        "unit": "clutches",
+        "as": "two clutches",
+        "on": [
+         "wp:Nesting_and_Parental_Care/p2/s7"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "build",
+        "label": "Building the nest"
+       },
+       {
+        "of": "incub",
+        "label": "Sitting on the eggs"
+       },
+       {
+        "label": "Young in the nest",
+        "stat": {
+         "id": "nestling",
+         "fig": "17",
+         "unit": "days",
+         "as": "around 17 days",
+         "on": [
+          "wp:Nesting_and_Parental_Care/p2/s6"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "label": "Fed after leaving",
+        "other": true,
+        "stat": {
+         "id": "fed",
+         "fig": "35",
+         "unit": "days",
+         "as": "around 35 days",
+         "on": [
+          "wp:Nesting_and_Parental_Care/p2/s6"
+         ],
+         "q": "about"
+        }
+       }
+      ],
+      "note": "Only the female sits on the eggs. She starts once she has laid the last one."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "They nest in many kinds of shrubs and trees that have small leaves, kānuka above all.",
+      "on": [
+       "wp:Nesting_and_Parental_Care/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "They breed from August to January, which is an especially long season.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Once the nest is finished, the female often waits only about 8 days before she lays. Between one egg and the next she leaves at least 2 days.",
+      "on": [
+       "wp:Nesting_and_Parental_Care/p2/s1",
+       "wp:Nesting_and_Parental_Care/p2/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "An 1873 book found the eggs of this bird highly variable, yet all the eggs in one nest were always alike.",
+      "on": [
+       "nest27"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and song",
+   "tiles": [
+    {
+     "line": {
+      "id": "song1",
+      "say": "Three squeaks in a row often open the male’s song. Then comes a long trill, plaintive and wavering, that rises and falls.",
+      "on": [
+       "wp:Song/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "song1b",
+      "say": "Only the males sing all the year round. That is how to tell a male, for the two sexes look alike except in size.",
+      "on": [
+       "wp:Song/p1/s2",
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "song2",
+      "say": "An 1873 book heard a trilling note, very sweet though of little variety, which the bird utters at short intervals as it moves nimbly about.",
+      "on": [
+       "food2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "terr1",
+      "say": "A pair usually claims a territory about late July to August. It guards that ground until breeding is over for the year. The male chases others away and sings loudly and without a stop.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "young1",
+      "say": "Both parents feed the young, and only with small invertebrates.",
+      "on": [
+       "wp:Nesting_and_Parental_Care/p3/s1",
+       "wp:Nesting_and_Parental_Care/p3/s2"
+      ]
+     },
+     "more": {
+      "id": "young1b",
+      "say": "An 1873 book: young just out of the nest are extremely nimble and somewhat shy. For several days they keep near it, following the old birds about.",
+      "on": [
+       "nest10",
+       "voice3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": [
+      "su-NZN",
+      "su-NZS"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "New Zealand's main islands"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "The North Island and the South Island are filled, because a sentence names the main islands of New Zealand as the bird’s land. New Zealand is filled in these two parts only.",
+    "on": [
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled for one sentence of Wikipedia’s, which has the bird common all over the main islands of New Zealand and on many islands off the shore. The North Island and the South Island are filled for it, each whole, though another line says the bird is absent from alpine areas and open country. New Zealand, which the first line below names as the bird’s only land, is filled in these two parts only: the islands off the shore have no fill of their own, because the sentence gives none of them a name. Norway, which a line of this page names in the name of a rat, and France, the land of two naturalists in another line, are no places of the bird and are not filled.",
+    "of": [
+     "mapw1",
+     "rng1",
+     "rng2",
+     "hab2",
+     "con1b",
+     "nam2"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "The grey warbler lives in New Zealand and nowhere else.",
+      "on": [
+       "wd:P183",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "It is common all over the main islands of New Zealand and on many islands off the shore.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and the cuckoo",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "An 1873 book says that, instead of being scarce, the bird was still “one of our commonest species”.",
+      "on": [
+       "nest9"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "The book puts this down, in some measure, to the hanging nest, which escapes the Norway rat. It calls that rat the great enemy of the native birds.",
+      "on": [
+       "nest9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "cuck1",
+      "say": "The shining cuckoo lays its eggs in the nests of grey warblers during the second clutch, so the warbler parents have to bring up the cuckoo’s young.",
+      "on": [
+       "wp:Begging/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "cuck1b",
+      "say": "A cuckoo chick grows bigger than the warbler chicks, and so it often ends by pushing them out of the nest.",
+      "on": [
+       "wp:Begging/p2/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "cuck2",
+      "say": "Grey warblers start their season early, likely because of the shining cuckoo. When the cuckoos’ season opens, around September or October, the warbler chicks can already have left the nest, so it is the second clutch alone that suffers.",
+      "on": [
+       "wp:Nesting_and_Parental_Care/p1/s3",
+       "wp:Nesting_and_Parental_Care/p1/s4",
+       "wp:Nesting_and_Parental_Care/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "cuck2b",
+      "say": "An 1873 book calls the little bird the willing victim of two migratory cuckoos. Its writer had frequently watched a greedy young cuckoo being fed by its foster-parent.",
+      "on": [
+       "nest4",
+       "nest5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Māori read the coming weather from this bird’s nest: by tradition, a grey warbler sets the entrance facing the opposite way to the prevailing wind.",
+      "on": [
+       "wp:In_Māori_culture/p1/s1",
+       "wp:In_Māori_culture/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "So an entrance facing east pointed to a poor season with winds from the west, and one facing north to a pleasant season.",
+      "on": [
+       "wp:In_Māori_culture/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "After an alarm call, studies found, grey warbler chicks do not stop begging, as the chicks of a lot of bird species do. They change the build of their call.",
+      "on": [
+       "wp:Begging/p1/s7",
+       "wp:Begging/p1/s8"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "An 1873 book says that someone called Layard compares this bird’s note to the creaking sound of a wheelbarrow.",
+      "on": [
+       "voice2"
+      ]
+     },
+     "more": {
+      "id": "ff3b",
+      "say": "The book’s writer sometimes heard the note so subdued and regular that it could scarcely be told from the musical chirping of the native cricket.",
+      "on": [
+       "voice2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "title": "Its names and a proverb",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its Māori name is riroriro. Sometimes it is called the rainbird as well.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Around the world, bird scientists usually call it the grey gerygone or the New Zealand gerygone, so that it is not mixed up with unrelated birds that are also called warblers.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "The word igata in its scientific name comes from two French naturalists, Quoy and Gaimard. They claimed it was what local Māori called the bird, which was likely a misunderstanding: no iwi is known to call the bird anything like it.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "An 1873 book heads its account “Gerygone flaviventris (Grey Warbler)”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "In spring, Māori are said to take the bird’s song as the sign to begin planting. A proverb scolds those who paid the call no heed, did not help to plant, and later want some of the harvest for themselves.",
+      "on": [
+       "wp:In_Māori_culture/p2/s1",
+       "wp:In_Māori_culture/p2/s2"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "prov",
+      "wpq": "wp:In_Māori_culture/p3/s2",
+      "from": "Where were you when the riroriro was singing",
+      "to": "Where were you when the riroriro was singing"
+     },
+     "lead_in": "Asked of one who did not work for food"
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Some nests have a middle layer as well, of wool or of clematis seeds.",
+   "on": [
+    "wp:Nesting_and_Parental_Care/p1/s10"
+   ],
+   "why": "the lead has four tiles; the outer wall and the cobwebs say enough"
+  },
+  {
+   "say": "What a nest is made of often matches what the bird can find where it lives.",
+   "on": [
+    "wp:Nesting_and_Parental_Care/p1/s11"
+   ],
+   "why": "the page ran long; the line on the outer wall names the stuff"
+  },
+  {
+   "say": "It also tends to live among lower growth than forest.",
+   "on": [
+    "wp:lead/p1/s5"
+   ],
+   "why": "vague; the lines of Habitat say where it is found"
+  },
+  {
+   "say": "On islands off the shore it is found where shrub grows.",
+   "on": [
+    "wp:lead/p1/s7"
+   ],
+   "why": "the second line of Range names the islands; Habitat says what cover it needs"
+  },
+  {
+   "say": "The song is a soft, pleasant warble, and it differs from one population to the next.",
+   "on": [
+    "wp:Song/p1/s4"
+   ],
+   "why": "the page ran long; the line on the squeaks and the trill says more of the song"
+  },
+  {
+   "say": "The males sing loudest in spring and summer, when they breed.",
+   "on": [
+    "wp:Song/p1/s3"
+   ],
+   "why": "the page ran long; the small line under the song keeps to who sings"
+  },
+  {
+   "say": "Over 7 years its song was found to move to a higher pitch; one idea is that native species brought back to its habitat were the cause.",
+   "on": [
+    "wp:Song/p1/s5",
+    "wp:Song/p1/s6"
+   ],
+   "why": "the cause is only a hypothesis, and the sentence does not say where or when"
+  },
+  {
+   "say": "Males flutter their wings fast in a display, perhaps to strengthen the bond of the pair.",
+   "on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7"
+   ],
+   "why": "the page ran long; Behaviour keeps to song, territory and the young"
+  },
+  {
+   "say": "The female tends to join the male’s chases, more so when an intruder comes too near the nest.",
+   "on": [
+    "wp:Breeding/p1/s4"
+   ],
+   "why": "the page ran long; the line on the territory tells what the male does"
+  },
+  {
+   "say": "Grey warblers were seen chasing young riflemen in silence, never the grown ones.",
+   "on": [
+    "wp:Aggression_and_territoriality/p1/s7",
+    "wp:Aggression_and_territoriality/p1/s8",
+    "wp:Aggression_and_territoriality/p1/s10"
+   ],
+   "why": "needs another bird explained; the three fun facts are plainer"
+  },
+  {
+   "say": "After a feed the parents often carry the chicks’ droppings away, 15 m from the nest, to a perch.",
+   "on": [
+    "wp:Nesting_and_Parental_Care/p3/s3"
+   ],
+   "why": "the page ran long, and Nesting has its four tiles"
+  },
+  {
+   "say": "Young warblers had a little grass in their guts, likely swallowed by accident.",
+   "on": [
+    "wp:Nesting_and_Parental_Care/p3/s2"
+   ],
+   "why": "a detail; the line says what the parents bring"
+  },
+  {
+   "say": "A hungrier chick calls in a narrower band of pitch and more quietly; an older chick’s calls are shorter and higher.",
+   "on": [
+    "wp:Begging/p2/s2",
+    "wp:Begging/p2/s3"
+   ],
+   "why": "hard for a child of ten; the fun fact on the alarm call is the plainer one"
+  },
+  {
+   "say": "Six months pass between the first nest begun and the last young fledged.",
+   "on": [
+    "wp:Nesting_and_Parental_Care/p1/s2"
+   ],
+   "why": "the small line on the season gives the months, August to January"
+  },
+  {
+   "say": "Eggs are laid during 15 to 16 weeks in a year.",
+   "on": [
+    "wp:Nesting_and_Parental_Care/p2/s3"
+   ],
+   "why": "a figure in weeks beside a ruler of days; the season is told in a line"
+  },
+  {
+   "say": "An 1873 book’s writer was inclined to think the bird breeds twice in the season.",
+   "on": [
+    "nest2"
+   ],
+   "why": "an opinion of the writer’s; the article’s two clutches stand as a figure"
+  },
+  {
+   "say": "An 1873 book: ordinary specimens measure ·7 of an inch in length by ·5 in breadth.",
+   "on": [
+    "size7"
+   ],
+   "why": "the passage itself does not say that the specimens are eggs; a reader given it alone could not tell what was measured"
+  },
+  {
+   "say": "An 1873 book calls it a little bird of sombre plumage and unobtrusive habits.",
+   "on": [
+    "nest1"
+   ],
+   "why": "the page ran long; the article’s line on its colours says more"
+  },
+  {
+   "say": "An 1873 book names the two cuckoos Warauroa and Koheperoa, and says that the first, at any rate, lays its egg in this bird’s nest.",
+   "on": [
+    "nest4"
+   ],
+   "why": "two old names that the page could not explain from its sources; the cuckoos stand in the small line under Conservation"
+  }
+ ],
+ "not_found": [],
+ "doubts": [
+  "The length: the article gives an average of about 10 cm, the 1873 book a total length of 4·5 inches, which is 11.4 cm. Both stand on one ruler, each named for its source.",
+  "The wingspan: the article gives none. The 1873 book’s extent of wings, 6 inches (15.2 cm), is shown and named as the book’s; the card prints 16 cm.",
+  "The clutch: the article gives 2–5 eggs, hedged with “often” and “around”; the 1873 book has three to six. Both are shown. Wikidata’s “litter size” is 3.2, by its look a mean, and is not shown.",
+  "Days on the eggs: the article’s 17–21 days stand on the face. Wikidata’s 20 days names the Handbook of the Birds of the World as its source, a work this site links and never copies; it is not shown.",
+  "Wikidata’s only mass is 1.28 gram, marked “birth weight”; it is not shown. The adult’s weight is the article’s.",
+  "The cuckoos: the 1873 book speaks of two migratory cuckoos that leave their young to this bird, and says that one of them, at any rate, lays its egg in the nest. The article names the shining cuckoo alone. The page tells the article’s cuckoo in its lines and the book’s two in a small line named as the book’s.",
+  "Who sings: one sentence says that only the males sing all year, another that the male’s singing all year tells the sexes apart. The page says no more than that; whether a female ever sings the sources do not say.",
+  "The season: one sentence gives August to January, another six months, counted between the first nest begun and the last young fledged. The page shows the months; the other is among the candidates.",
+  "The scientific name: the 1873 book heads its account Gerygone flaviventris; the card and the article write Gerygone igata. The page tells the book’s heading as the book’s and does not say that it is an older name, which the sources in hand do not state.",
+  "The book’s measure of ·7 by ·5 of an inch (p. 110) stands between passages on the eggs and is by its place a measure of an egg; the passage itself does not say so, and it is not shown.",
+  "The map: the 1873 book names no land of the map’s set in its passages (it speaks of “our” gardens and “our” birds), so there is no map of the book’s. The North Island and the South Island are filled for the article’s sentence on where the bird is common, which speaks of the main islands of New Zealand (clause “named”: the two are the areas the set has for the main islands). The article’s first sentence names New Zealand alone; by the ruling of 6 Dec 2026 a land of which a sentence names parts is filled in those parts, so New Zealand is not filled whole and the far island groups of the set’s New Zealand stay plain. The line under the map says so. The page was first written with New Zealand filled whole for the first sentence; the builder changed the place to the two islands after the proof of the half, and the three changed items were read again.",
+  "Two lands stand on the page that are no places of the bird: Norway, in the 1873 book’s name for a rat, and France, as the land of the two naturalists who gave the scientific name. The line under the map names both and says that neither is filled.",
+  "A bay of New Zealand that the article names where it tells how the bird came by its scientific name is left out of the line under Its names: it is the place where two naturalists said they heard a word, named in passing, and no area of the map’s set.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. No sentence of the article speaks of a status, so nothing stands beside it and status_read is empty.",
+  "The card’s nest is “wild”, the game’s own word; the sources describe a hanging, domed nest. The card’s word is shown as the card’s.",
+  "The proverb: the article gives it in Māori and in English. The page shows the first eight words of the English as Wikipedia’s own, in a marked block; the Māori wording is not shown.",
+  "The food pictures: both words are the 1873 book’s (flies, insects), pairs of picture and word that readers of pictures have held already. Spiders, which the article names, have no picture in the build and are said in a line."
+ ],
+ "status_read": []
+}

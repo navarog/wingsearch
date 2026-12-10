@@ -1,0 +1,921 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some of its wing feathers end in red tips that look like sealing wax. That is how the bird got its common name.",
+   "key_sha256": "301fc04456502469c2d561e60137113c812fd780c36b6ea7520208ed7bec3c28",
+   "note": "Matches 'Some of the […].'",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The wax-like drops sit in a small cluster at the tips of the secondaries, which are flight feathers of the wing. Nothing on the bird stands out more. The Bohemian waxwing has them too; the Japanese waxwing does not.",
+   "key_sha256": "7737da7e8391e369c11aaf028165a9b3e81f424411a91e0bc68bd6d22c69ef8e",
+   "note": "'most prominent feature', 'small cluster of […]', and 'share with the […])' are all kept.",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book notes that birds which look grown up and fully feathered often have no wax tips.",
+   "key_sha256": "bbceff3911d6ef9998f66fba2e9e6c93ab45ebf3bef29d3c2426df44989c3462",
+   "note": "Coues, Key to North American Birds, 1903 is a book of that year. 'apparently mature and full-feathered frequently lack' is kept as 'look grown up and fully feathered often have no'.",
+   "rests_on": [
+    "wax1"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It thinks the tips possibly drop off by themselves, apart from the moult of the feather. What they are for, it says, is unknown.",
+   "key_sha256": "c040130f5fea35b428a28a84e3a2dd90e79a39ef6e860ef5787aebfcf0935731",
+   "note": "'possibly deciduous, independently of moult of the feather' and 'Their use is unknown' are rendered with the hedge kept.",
+   "rests_on": [
+    "wax2",
+    "wax1"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long, roughly: 15–18 cm",
+   "key_sha256": "dcf1b1d62c59cf3cf809c559aad06fe2b105c87dc501ef0881aaf14e5ff753a8",
+   "note": "'around 6–7 […]' gives the same span and unit, with the hedge kept as 'roughly'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 22–30 cm",
+   "key_sha256": "b4a2c124fa44abe792f838bb1134ac1523a6e0a2244cce5d80d1ed72f0546373",
+   "note": "'Wingspan ranges from […])' gives the same figure, named as the wingspan.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: about 30 g",
+   "key_sha256": "85b0ce28b1ebf61bf3ddfbce3b89ec6755b0359dd7e75d76c34ce4ef807ded2d",
+   "note": "'weighing roughly 30 g' is kept as 'about 30 g'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its colours are mainly brown, grey and yellow. A thin white border runs round its black mask, and the crest is often laid flat, drooping behind the head.",
+   "key_sha256": "a94aaa2d37510073e0b0da4b08c0dcfd32f9cb9a5d57f5dc80d3cb069b07a9a7",
+   "note": "'mainly brown, gray […]' and 'often lies flat […]' are all kept with their hedges.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s15",
+    "wp:Description/p1/s13"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look the same. A young bird is streaked on the flanks and the throat, and the black mask is often missing.",
+   "key_sha256": "a6a07a5ac226c1f23af90692556c91c86f3b809e20db21af9eaf5e9143967d49",
+   "note": "'Males and females […]' and 'Immature birds are […]' are kept, including 'often'.",
+   "rests_on": [
+    "wp:Description/p1/s17",
+    "wp:Description/p1/s16"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It likes best the trees along the edges of woods and forests, above all where it can get at berries, and at water as well.",
+   "key_sha256": "05a1ec97fd8bb3784662496ed94327f346c7c802ca3243a81b0a81aadf9fe0e7",
+   "note": "'preferred habitat consists […]' is matched, including 'especially' as 'above all'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Running water draws waxwings by its sound. They like to drink from shallow creeks and to bathe in them.",
+   "key_sha256": "88dfca151851471dc7b29ab79faa6dd1609084ec12b835f64971a3c63ac41b35",
+   "note": "The grounds say 'attracted to the […]'. The line says the same.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In towns and suburbs it often favours parkland, golf courses, cemeteries and other planted grounds where the trees stand well apart; also bushes that bear berries, and water close by, a birdbath or a fountain for example.",
+   "key_sha256": "3ec314abb1cff09040882cd3c84e91fc5a001d1943cbe04c96a33f170388c923",
+   "note": "The line keeps 'often' and lists the same places: 'parkland with well […]'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All year round it eats sugary fruit and berries: those of dogwood, hawthorn, serviceberry, winterberry, juniper and cedar, for example. In the breeding season insects become an important part of its food as well.",
+   "key_sha256": "94df8608f06f30b3ef5769e1352bd475a572dd164057ff53da966b7c813d2256",
+   "note": "The grounds say 'berries and sugary […]', name the same six plants, and say 'insects becoming an […]'. The line matches.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It can live on fruit alone, because it digests fruits that hold simple sugars so well.",
+   "key_sha256": "4752a992cf94d918c9439d83c88ad8f092cd56b3e807df43b36be730f5528b76",
+   "note": "The grounds say 'efficient digestion of […]'. The line restates this faithfully.",
+   "rests_on": [
+    "wp:Digestion/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "share-fruit",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Fruit: 84%",
+   "key_sha256": "337308c369bff9699a3a0b52211fcd7b563ca5003827bc9136dfe9dad09d4015",
+   "note": "The grounds give '84% fruit' as the 'stomach contents' of '212 individuals' in one study, under a condition ('In such cases'). The bare name 'Fruit' can be read as the bird's general diet share, which drops that condition and the study.",
+   "rests_on": [
+    "wp:Digestion/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "share-inv",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Invertebrates: 12%",
+   "key_sha256": "ec1e787fc5a19b2e19b9698f660ac08e7b3571d18d8abceeac2fab3bcf03cf7d",
+   "note": "The figure '12% invertebrates' is from the stomach contents of 212 birds 'in such cases'. The name 'Invertebrates' alone can be read as a general diet share, losing that condition.",
+   "rests_on": [
+    "wp:Digestion/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "share-flowers",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Flowers: 4%",
+   "key_sha256": "bcf716c3e0af00707fb45a544b3a3b4367b6f51561283e78db5e2fb5b9199173",
+   "note": "The figure '4% flowers' is from the stomach contents of 212 birds 'in such cases'. The name 'Flowers' alone can be read as a general diet share, losing that condition.",
+   "rests_on": [
+    "wp:Digestion/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It swallows berries whole. Insects it sometimes catches by flying out over water.",
+   "key_sha256": "833e1bf9744bd805c77e415d8b3f1d6b5ac55e8d6856aaca497216874710dc4d",
+   "note": "The grounds say 'They eat berries whole' and 'They sometimes fly […]'. The line keeps the hedge 'sometimes'.",
+   "rests_on": [
+    "wp:Diet/p1/s3",
+    "wp:Diet/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Seeds that can still sprout turn up in its droppings, which suggests it may play an important part in spreading seeds.",
+   "key_sha256": "3c9941e24613d026a4e92e78b02bca4c36889e7f4f82943ba39de6b8f802abd7",
+   "note": "The grounds say 'viable seeds found […]'. The line keeps both 'suggests' and 'may'.",
+   "rests_on": [
+    "wp:Digestion/p3/s2"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 5–6 eggs",
+   "key_sha256": "0318a481e7d6d4db32a7cde5757c34504954e72875f98998ce89a8380a756e75",
+   "note": "The grounds say 'Usually, five or […]'. The figure 'usually 5–6 eggs' matches, with the hedge kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 11–13 days",
+   "key_sha256": "9785cb7ef90c3aedda9f20eb94b09e4b3206da557bf928cd56d6b28ba1a8b381",
+   "note": "\"the female incubates […]\". The figure and the name match, and the \"Usually\" belongs to the egg count, not to the incubation span.",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days in the nest after hatching: about 14–18 days",
+   "key_sha256": "3a58e5e146c9720075f988ee48f43dc50ec051d6ba77a5f874e361bc919c098a",
+   "note": "\"Young leave the […]\". The span and the hedge \"about\" are kept, and the name fits the time spent in the nest.",
+   "rests_on": [
+    "wp:Breeding/p1/s15"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is an open cup, loosely built of twigs and grass and lined with softer stuff. A tree branch holds it up, on average 2 to 6 metres above the ground, though sometimes a good deal higher.",
+   "key_sha256": "53195380dfff9a90181771e3b7c58be55802a90cddc0d668453b99805d11d046",
+   "note": "\"loose, open cup […]\". All parts and hedges are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has the nest in trees or bushes, in the crotch of a bough or saddled on a limb, and says the bird breeds late, in June and July, in orchards and groves.",
+   "key_sha256": "f86e047009cf3feacbd761891ac13a05cf787a65790e989220d7a73557ce3a2b",
+   "note": "Coues, Key to North American Birds, 1903: \"breeds late (June, July), in orchards and groves; nest in trees or bushes, in crotch of a bough or saddled on a limb\". The kind of source and the year are right.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are oval and smooth, with very little gloss or none. The shells are light grey or bluish grey, in various shades, marked irregularly with spots of dark brown or blotches of greyish brown.",
+   "key_sha256": "93d166ae897869d121f8f718d89b0baabc479c60cfb2065c047e99142f88aa70",
+   "note": "\"oval-shaped with […]\" and \"various shades of […]\". The line matches both sentences.",
+   "rests_on": [
+    "wp:Breeding/p1/s11",
+    "wp:Breeding/p1/s12"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "build1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Building a nest takes about five or six days, and as many as 2,500 trips there and back. Sometimes the female steals stuff for her nest out of the nests of other species.",
+   "key_sha256": "39bfd3f9dbef8bd9306a01c0ae9c8cd8b34ce14199c192181735d1cd85a19c55",
+   "note": "\"Around five or […]\" and \"Sometimes, the female […]\". The hedges are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s7",
+    "wp:Breeding/p1/s8"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a sociable bird, seen in flocks the whole year. It holds no territory, and birds will often groom one another.",
+   "key_sha256": "7a6a53ee254ac1e74bf8218f49abdcd2968859a0341b3853d9e6d88312180660",
+   "note": "\"sociable, seen in […]\" and \"nonterritorial birds and […].'\"",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s1",
+    "wp:Behavior_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it is not breeding, hundreds of birds often feed together in one big flock.",
+   "key_sha256": "8f0050184578e9eaca8d5c28fbaa5a705870449a516fd1b38a07ab7910a88454",
+   "note": "\"Outside the breeding […]\". The \"often\" is kept.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "court1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To court a female, the male hops about in a kind of dance; an interested female hops back. In courtship the two also sit side by side and pass small things to and fro, such as a flower petal or an insect.",
+   "key_sha256": "724b07e2f1179534cc2c2894826ea98b18aa472ab37f201e97e52636060d5bc9",
+   "note": "\"hopping dance\", \"If she is […]\", and \"sit together and […]\". The line gives the same things in plainer words.",
+   "rests_on": [
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its two common calls are whistles, very high in pitch, and buzzy trills that last about half a second. They are often written “see” or “sree”.",
+   "key_sha256": "dc62bc496501cdbcd8c553037aeb77c9425e11123e2106f8d505d7853a27d8a8",
+   "note": "\"The two common calls ... very high-pitched […]\". The hedges \"about\" and \"often\" are kept.",
+   "rests_on": [
+    "wp:Vocalizations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "speed",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How fast it flies: 40 km/h",
+   "key_sha256": "a10aabc15683cd4ab7714e819f04ad570eb522c7521ff1702c7d7c263c2af9ed",
+   "note": "The ground says \"fly at 40 […])\"; the number, the unit and the name of the figure match.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "height",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How high it flies: up to 610 m",
+   "key_sha256": "7c9a7d9d4fac0420f759f9e4e09a5a52f8da0405b396ffb67a778e57e108d944",
+   "note": "The ground says \"at an altitude […]\"; the line keeps the \"up to\" and names the figure rightly as how high it flies.",
+   "rests_on": [
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book’s “N. Am. at large” is drawn as the whole continent of North America; its northern limit, “to lat. 54° N. at least”, is not drawn. The United States is filled whole, without Alaska and Hawaii, as a winter land, though the book says “most of the U. S.” The book also has the bird breed throughout its North American range; no fill is marked “Breeds” for those words.",
+   "key_sha256": "2537986851e719dd183038395ba3abd4bedba266d716e47a9a0ebc5137309554",
+   "note": "The map grounds show Lives: North America, \"Named in the book, not drawn: to lat. 54° N. at least\", and Winters: \"United States (main part)\" against the book's \"most of the U. S.\". Breeds is filled only for Wikipedia's \"southern Canada\", so the book's \"breeds indifferently throughout its N. Am. range\" has no Breeds fill, as the line says.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is native to North and Central America. It nests in the south of Canada, in open country with trees. Winter takes it to the United States, into the southern half of that land, to Central America and to the far north-west of South America.",
+   "key_sha256": "103c2dbc265fc72f0f4eb3a9a212744dbbb2bc294885e540d8797c226de5ad90",
+   "note": "The ground has \"native of North […]\"; the line restates this faithfully.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a nomad, and its winter movements are erratic. Even so, most of the birds migrate farther south, to the United States and past them, and sometimes as far as the north of South America.",
+   "key_sha256": "e994fdf6e0641b9135167f9df02f994e9135eabc9e968cbd267eb4c32a1de937",
+   "note": "The ground has \"nomadic and irruptive […]\"; the line keeps \"most\" and \"sometimes\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s2"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says it migrates, or rather wanders, according to its food supply.",
+   "key_sha256": "253c7e8373d20a37f8f8370eb6683315bcd861c8b1622566453a10aa39a17ada",
+   "note": "The ground is Coues, Key to North American Birds, 1903, which says \"migrates or rather wanders according to food-supply\"; the source is rightly named as a book of 1903.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Rare strays have got as far as western Europe. For the United Kingdom there are seven reported sightings.",
+   "key_sha256": "8026888d50bf8a6af78d6ed7e07bd47013378eb3cd0e3efc76e9b80f08770a84",
+   "note": "The ground has \"Rare vagrants have […]\"; the line matches.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers are going up within its range. One reason is that fields are being left to grow into shrubland and forest. Another is that people plant mountain ash and other fruiting trees as landscaping.",
+   "key_sha256": "f74352a94956ea3e84a8c24e9b25a3b9d641034b0bad16d3c6b21f50a3facafb",
+   "note": "The ground has \"increasing in their […]\"; \"One reason\" keeps the sense of \"partly\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Waxwings do sometimes fly into windows. Cars hit them too, when they look for food along roadsides.",
+   "key_sha256": "92bffeb00e25639d36c7bc6cb7bf9e9c7326ca061d3a52f9fbab9521702180ca",
+   "note": "The ground has \"do sometimes crash […]\"; the line keeps \"sometimes\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "life1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The oldest cedar waxwing that anyone has observed had lived eight years plus two months.",
+   "key_sha256": "126c5f92bdf2f460e47e7a3c149dd4721ce4a0d05efe9755430b83856168cc90",
+   "note": "The ground has \"The oldest observed […]\"; the line matches.",
+   "rests_on": [
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When berries hang at the very tip of a twig, where no more than one bird at once can get at them, birds of a flock may sit in a row along the twig and hand berries from bill to bill, so that each gets its chance to eat.",
+   "key_sha256": "c21fae94fe7f4dfea891ce61d7cae72477d9d9e047756976716921bf9a1922d6",
+   "note": "The line matches 'only one bird […]' and 'so that each […]'. It keeps the hedge 'may'.",
+   "rests_on": [
+    "wp:Diet/p2/s1"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes it eats overripe fruit that has started to ferment, and gets drunk on it.",
+   "key_sha256": "02e264913f99dd5561aaec7c362434b76104bb5db0d05452330ffff502e3d757",
+   "note": "'Sometimes', 'overripe and has […]' and 'intoxicating the bird' carry every part of the line, and 'drunk' is a plainer word for 'intoxicating'.",
+   "rests_on": [
+    "wp:Diet/p3/s1"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tail is usually yellow or orange, and which of the two depends on what the bird eats. A bird that fed on the berries of Eurasian honeysuckles, plants brought in from elsewhere, while it grew its tail feathers has tail tips of a darker orange.",
+   "key_sha256": "bc63e97d7c398c8764aa3545ccd86c4929e3bcad00c4e99e3ba7d0559aaa73a1",
+   "note": "'Typically yellow or […]' is rendered as 'usually … depends on what the bird eats'. 'Introduced Eurasian honeysuckles […]' and 'darker orange-tipped […]' carry the second sentence.",
+   "rests_on": [
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It owes its common name to a juniper, the eastern redcedar: the bird is fond of that tree’s small cones.",
+   "key_sha256": "d004c3a70f855d6c2bddb26f5af7904c36695a376ed5e0f2bd6f722e7c2423a9",
+   "note": "'Their fondness for […]' carries the line.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Latin word cedrorum in its scientific name means “of the cedars”.",
+   "key_sha256": "482e7983111ce24459cf745344773330e97950dc39ad134b5880e57934046606",
+   "note": "'The specific epithet […]\"' is stated directly, and Coues gives 'gen. pl. cedrorum'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s5",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Louis Pierre Vieillot gave the three kinds of waxwing a genus of their own, Bombycilla, in 1808. The name was his try at putting “silktail” into Latin.",
+   "key_sha256": "66f101ec2cb4a0caf2a454f98def8787fa6d33fc1472ac5376f5b103a64cc495",
+   "note": "'moved to their […]' and 'Vieillot's attempt at […]\"' carry both sentences of the line.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s1",
+    "wp:Taxonomy/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other names for it are cedar bird, cherry bird, Canada robin and southern waxwing.",
+   "key_sha256": "084b56f13b2568dc827906a1a8c938b8b31d57c22e09c101a2e0f03f56daa706",
+   "note": "All four names (cedar bird, cherry bird, Canada robin, southern waxwing) stand in 'also known as […]'. Leaving out 'recellet' is no fault.",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book lists Carolina Waxwing, Canada Waxwing, Cedar-bird, Cherry-bird and “The Polite Bird”.",
+   "key_sha256": "2093798ddbc42736229da9bbef9668f6a0d3eec7f8642acc6bb2e640b4cd2c7d",
+   "note": "Coues, Key to North American Birds, 1903, p. 359 lists 'Carolina Waxwing. Canada Waxwing. Cedar-bird. Cherry-bird. The Polite Bird.' Leaving out other names is allowed.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A cherry stands for “fruits” and a beetle for “insects”. “Berries” is a 1903 book’s word; the other two words are Wikipedia’s.",
+   "key_sha256": "44dadd5e68545bdc95227fdeaf946233e99944cc52e150080c8b66c060d24d14",
+   "note": "The cherry and beetle pictures are marked as stand-ins under 'fruits' and 'insects'. 'Berries' comes from Coues 1903 ('to feed upon the berries'), and 'fruits' and 'insects' come from the Wikipedia sentences.",
+   "rests_on": [
+    "food1",
+    "wp:Digestion/p1/s1",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Shares of what one study found in the stomachs of 212 waxwings.",
+   "key_sha256": "1e1f8aa818e878d425de8d3340d22c2ca0bc0e4ea50c05e037f008d5e135d033",
+   "note": "The figures (84% fruit, 12% invertebrates, 4% flowers) and '212 individuals involved […]' match. However, the source frames them with 'In such cases', a limit of scope that the note drops, so it may read as the bird's general diet.",
+   "rests_on": [
+    "wp:Digestion/p1/s4",
+    "wp:Digestion/p1/s4",
+    "wp:Digestion/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “to lat. 54° N. at least”, and the map does not draw it: a limit (“to”): the book says how far north, at least, the bird goes, and tells it by a line of latitude, which is no area of the map’s set.",
+   "key_sha256": "cfe1dd4f9f5270926f154fad69657fe635006d25b1f7d5541b3620e0406850ea",
+   "note": "The book says \"to lat. 54° N. at least\". That is a northward limit given as a line of latitude, not an area, so the map leaving it undrawn is rightly described.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "North America is filled for a 1903 book’s “N. Am. at large”, and the United States (without Alaska and Hawaii) as a winter land for the same book’s words. For a sentence of Wikipedia’s, Canada is marked as a breeding land, whole, though the sentence names only its south, and seven lands of Central America, from Belize to Panama, as winter lands. The far north-west of South America, named in the first line below, is not filled. Nor are western Europe and the United Kingdom, where the last line has only rare strays and reported sightings.",
+   "key_sha256": "4ff632f417eb4d263fb33e4a5b61ce5c0e36e5f28d9b32f4d2a1c5f85701bce0",
+   "note": "Each point matches the grounds: \"N. Am. at large\", \"winters in most of the U. S.\", \"southern Canada\" filled whole, Central America's seven lands filled, and the far […] not filled. \"Rare vagrants have […] ... sightings ... in the United Kingdom\" are rightly called strays and reported sightings.",
+   "rests_on": [
+    "food1",
+    "food1",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p2/s4"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North America” (a continent of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Belize, Bermuda, Barbados, Canada, Costa Rica, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Greenland, Guatemala, Honduras, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Mexico, Montserrat, Nicaragua, Caribbean Netherlands, Panama, Puerto Rico, El Salvador, Saint Pierre and Miquelon, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Alaska, United States (main part), Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “N. Am. at large”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9b3ca886bb56b693ad7316cbec63617724441f3ed6dbdc76e58b81f6aa334201",
+   "note": "\"N. Am. at large\" names North America by a shorter name as a place where the bird is found. The book means only the part up to \"lat. 54° N. at least\", which the rule allows.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “United States (main part)” (a subunit of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “winters in most of the U. S.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "be08d20786a993308835148b066bc8fdb3c0589699f175ca02cf32892fbc0ff4",
+   "note": "\"winters in most of the U. S.\" names the United States as a winter land, matching \"Winters\". \"Most of\" means only a part, which the rule allows, and the area given is the main part only.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Canada” is filled and listed under “Breeds”, for these words of Wikipedia’s: “southern Canada”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "01c728233f4f255f08cb121a74a3155d741db45e2bd13597d49f983e96e5a6be",
+   "note": "\"breeding in open […]\" says the bird breeds in Canada. Only the south is meant, and the stated clause fills a part whole.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Belize”, “Guatemala”, “Honduras”, “El Salvador”, “Nicaragua”, “Costa Rica” and “Panama” are filled and listed under “Winters”, for these words of Wikipedia’s: “Central America”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7bf7e690ff2d39da26ab5895a83a4f59bd0601c75d80d660b9124315dc912718",
+   "note": "\"wintering in ... Central America\" names the region without a hedge. Under the ruling a name holding several areas fills all of them, here the seven lands from Belize to Panama.",
+   "rests_on": [
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "f703607ff1a8c4818f16dfcc5bccd6ba45163be4d4d08baabaad522af9a2e480",
+   "note": "\"listed as least […]\" gives the same status and no year.",
+   "rests_on": [
+    "wp:lead/p1/s6"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "ef6f5f84e20cecc8afa188d151445d70eb09011e3ef1606191e410942a586a2b",
+   "note": "\"Waxwings are evaluated […]\" states no other status and no newer year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The sealing-wax tips",
+   "key_sha256": "c87e30c383045050bfd409103d4eef48139d06e02b57e2e98432adf4b3153109",
+   "note": "Everything under the title is about the red tips \"which […]\" and Coues's remarks on \"the sealing-wax tips\".",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s6",
+    "wax1",
+    "wax2",
+    "wax1"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "b2efe8c36ef4f2dbd364eb38ec3c47ef19914b4cae2a3aae56f73dd4b24190ef",
+   "note": "The figure stands over \"around 6–7 […]\", so \"Its length\" names it rightly. The hedge \"around\" belongs to the figure, not to the label.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "9ece21764ea5f221f02548df6de40a08b04446eb93bd91b85a8e8ff2c596a041",
+   "note": "The row stands over 22–30 cm, which the source calls the wingspan: \"Wingspan ranges from […]).\" \"Its wings, spread\" is a plain way of saying that.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "431a40b9aee351a88ba61ccd71f99574cd6333cebe88a17058bd51628a174c08",
+   "note": "Everything under the title is about size or looks: length, wingspan, weight, colours, the mask, the crest, the sexes alike and the young bird's streaks. The title claims nothing more than these grounds.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Description/p1/s15",
+    "wp:Description/p1/s13",
+    "wp:Description/p1/s17",
+    "wp:Description/p1/s16"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book says:",
+   "key_sha256": "ae5a554759ba016a2992b0621324cd551dcf530945a7c2ece6af67685ade3120",
+   "note": "The quotation is from Elliott Coues, Key to North American Birds, vol. 1, 1903, p. 360. That is a book of 1903, and the \"eggs 3–6\" it introduces are its words.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", and the page shows \"bowl\" under this label.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "8ca4a4476109f7f4b5f7e86c688a84c3de45da94aab11be64e9b75898ed51d62",
+   "note": "The grounds cover flocking, being nonterritorial, grooming, the courtship dance, the calls (\"see\" or \"sree\"), and flight speed and height. All of these are behaviour or voice.",
+   "rests_on": [
+    "wp:Behavior_and_ecology/p1/s1",
+    "wp:Behavior_and_ecology/p1/s2",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Breeding/p1/s2",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s4",
+    "wp:Vocalizations/p1/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s2"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Conservation and life span",
+   "key_sha256": "847f96b42c8de45d0e3e246026eb6756a4583aed489850358dbeef52023f6d78",
+   "note": "Under the title are the Red List status from Wikidata (least concern), rising numbers, deaths from windows and cars, and the oldest bird observed (eight years and […]). These are conservation and life span.",
+   "rests_on": [
+    "wd:P141",
+    "wp:Conservation_status/p1/s2",
+    "wp:Conservation_status/p1/s3",
+    "wp:Description/p4/s1"
+   ]
+  },
+  {
+   "bird": "Bombycilla cedrorum",
+   "fact": "food3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "It relies mainly on fruit until the fruit runs out in spring, when the birds begin eating flowers and insects. For such cases, a study of 212 birds found that fruit made up 84% of what was in the stomachs, invertebrates 12% and flowers 4%.",
+   "key_sha256": "d574e95b5ae212ecbe8a37350a30463b0f59902c7f2c1fc8bdd9dc3e58f2950d",
+   "note": "The grounds say \"reliance on primarily […]\" and give \"stomach contents of […]\". The line's hedge \"mainly\", its season and its three figures all match these words.",
+   "rests_on": [
+    "wp:Digestion/p1/s3",
+    "wp:Digestion/p1/s4"
+   ]
+  }
+ ]
+}

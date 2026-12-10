@@ -1,0 +1,868 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Menura novaehollandiae",
+ "common": "Superb Lyrebird",
+ "card": {
+  "id": 348,
+  "common": "Superb Lyrebird",
+  "set": "oceania",
+  "points": 5.0,
+  "wingspan_cm": 73,
+  "egg_limit": 1.0,
+  "nest": "wild",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 2,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "Male lyrebirds attract mates with their huge tails and an extraordinary ability for mimicry.",
+  "power": "Copy a brown power on one bird in the [forest] of the player to your right.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1848-3",
+   "leaf": 65,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     65,
+     0
+    ],
+    [
+     65,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 65,
+     "page": "unnumbered page",
+     "text_layer": "MENU R A SUPERBA, Davies. Lyre-Bird.",
+     "text": "MENURA SUPERBA, Davies. Lyre-Bird.",
+     "differences": [
+      {
+       "text_layer": "MENU R A",
+       "scan": "MENURA"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Menura superba, “Lyre-Bird”: the name the book gives the card's bird, the Superb Lyrebird",
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n64/mode/1up",
+   "page_from": "read on the picture",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 65,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     65,
+     14
+    ],
+    [
+     65,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 65,
+     "page": "unnumbered page",
+     "text_layer": "Were I requested to suggest an emblem for Australia among its birds, I should without the slightest hesitation select the Menura as the most appropriate, being not only strictly peculiar to Australia, but, as far as is yet known, to the colony of New South Wales.",
+     "text": "Were I requested to suggest an emblem for Australia among its birds, I should without the slightest hesitation select the Menura as the most appropriate, being not only strictly peculiar to Australia, but, as far as is yet known, to the colony of New South Wales.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n64/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n64/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 65,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     65,
+     43
+    ],
+    [
+     65,
+     46
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 65,
+     "page": "unnumbered page",
+     "text_layer": "As I have before stated, the great stronghold of the Lyre-bird is the colony of New South Wales, and from what I could learn, its range does not extend so far to the eastward as Moreton Bay; neither have I been able to trace it to the westward of Port Philip on the southern coast; but further research can alone determine these points.",
+     "text": "As I have before stated, the great stronghold of the Lyre-bird is the colony of New South Wales, and from what I could learn, its range does not extend so far to the eastward as Moreton Bay; neither have I been able to trace it to the westward of Port Philip on the southern coast; but further research can alone determine these points.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n64/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n64/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits4",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 65,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     65,
+     50
+    ],
+    [
+     65,
+     51
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 65,
+     "page": "unnumbered page",
+     "text_layer": "Of all the birds I have ever met with, the Menura is by far the most shy and difficult to procure.",
+     "text": "Of all the birds I have ever met with, the Menura is by far the most shy and difficult to procure.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n64/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n64/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 66,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     66,
+     12
+    ],
+    [
+     66,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 66,
+     "page": "unnumbered page",
+     "text_layer": "The Lyre-bird is of a wandering disposition, and although it probably keeps to the same brush, it is constantly engaged in traversing it from one end to the other, from mountain-top to the bottom of the gullies, whose steep and rugged sides present no obstacle to its long legs and powerful muscular thighs; it is also capable of performing extraordinary leaps; and I have heard it stated that it will spring ten feet perpendicularly from the ground.",
+     "text": "The Lyre-bird is of a wandering disposition, and although it probably keeps to the same brush, it is constantly engaged in traversing it from one end to the other, from mountain-top to the bottom of the gullies, whose steep and rugged sides present no obstacle to its long legs and powerful muscular thighs; it is also capable of performing extraordinary leaps; and I have heard it stated that it will spring ten feet perpendicularly from the ground.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n65/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n65/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice5",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 66,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     66,
+     21
+    ],
+    [
+     66,
+     25
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 66,
+     "page": "unnumbered page",
+     "text_layer": "Among its many curious habits, the only one at all approaching to those of the Gallinacece is that of forming small round hillocks, which are constantly visited during the day, and upon which the male is continually trampling, at the same time erecting and spreading out its tail in the most graceful manner and uttering his various cries, sometimes pouring forth his natural notes, at others mocking those of other birds, and even the howling of the native dog or Dingo.",
+     "text": "Among its many curious habits, the only one at all approaching to those of the Gallinaceæ is that of forming small round hillocks, which are constantly visited during the day, and upon which the male is continually trampling, at the same time erecting and spreading out its tail in the most graceful manner and uttering his various cries, sometimes pouring forth his natural notes, at others mocking those of other birds, and even the howling of the native dog or Dingo.",
+     "differences": [
+      {
+       "text_layer": "Gallinacece",
+       "scan": "Gallinaceæ"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n65/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n65/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 66,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     66,
+     27
+    ],
+    [
+     66,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 66,
+     "page": "unnumbered page",
+     "text_layer": "It may truly be said that all the beauty of this bird lies in the plumage of his tail, the new feathers of which appear in February or March, but do not attain their full beauty and perfection until June; during this and the four succeeding months it is in its finest state; after this the feathers are gradually shed, to be resumed again at the period above-stated.",
+     "text": "It may truly be said that all the beauty of this bird lies in the plumage of his tail, the new feathers of which appear in February or March, but do not attain their full beauty and perfection until June; during this and the four succeeding months it is in its finest state; after this the feathers are gradually shed, to be resumed again at the period above-stated.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n65/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n65/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice7",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 66,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     66,
+     39
+    ],
+    [
+     66,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 66,
+     "page": "unnumbered page",
+     "text_layer": "Independently of its loud full call, which may be heard reverberating over the gullies to the distance of at least a quarter of a mile, it possesses an inward and varied song, the lower notes of which can only be heard when you have successfully approached to within a few yards of the bird during the time it is singing.",
+     "text": "Independently of its loud full call, which may be heard reverberating over the gullies to the distance of at least a quarter of a mile, it possesses an inward and varied song, the lower notes of which can only be heard when you have successfully approached to within a few yards of the bird during the time it is singing.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n65/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n65/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 66,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     66,
+     45
+    ],
+    [
+     66,
+     46
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 66,
+     "page": "unnumbered page",
+     "text_layer": "The food of the Me?iura appears to consist principally of insects, particularly centipedes and coleoptera; I also found the remains of shelled snails in the gizzard, which is very strong and muscular.",
+     "text": "The food of the Menura appears to consist principally of insects, particularly centipedes and coleoptera; I also found the remains of shelled snails in the gizzard, which is very strong and muscular.",
+     "differences": [
+      {
+       "text_layer": "Me?iura",
+       "scan": "Menura"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n65/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n65/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 66,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     66,
+     47
+    ],
+    [
+     66,
+     54
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 66,
+     "page": "unnumbered page",
+     "text_layer": "I regret that circumstances did not admit of my acquiring a perfect knowledge of the nidifieation of this very singular bird; I never found the nest but once, and this unfortunately was after the breedingseason was over; but all those of whom I made inquiries respecting it, agreed in assuring me that it is either placed on the ledge of a projecting rock, at the base of a tree, or on the top of a stump, but always near the ground; and a cedar cutter whom I met in the brushes informed me that he had once found a nest, which, to use his own expression, was “ built like that of a magpie,” adding that it contained but one egg, and that upon his visiting the nest again some time afterwards he found in it a newly-hatched young, which was helpless and destitute of the power of vision.",
+     "text": "I regret that circumstances did not admit of my acquiring a perfect knowledge of the nidification of this very singular bird; I never found the nest but once, and this unfortunately was after the breeding-season was over; but all those of whom I made inquiries respecting it, agreed in assuring me that it is either placed on the ledge of a projecting rock, at the base of a tree, or on the top of a stump, but always near the ground; and a cedar cutter whom I met in the brushes informed me that he had once found a nest, which, to use his own expression, was “built like that of a magpie,” adding that it contained but one egg, and that upon his visiting the nest again some time afterwards he found in it a newly-hatched young, which was helpless and destitute of the power of vision.",
+     "differences": [
+      {
+       "text_layer": "nidifieation",
+       "scan": "nidification"
+      },
+      {
+       "text_layer": "breedingseason",
+       "scan": "breeding-season"
+      },
+      {
+       "text_layer": "“ built",
+       "scan": "“built"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n65/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n65/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 66,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     66,
+     55
+    ],
+    [
+     66,
+     59
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 66,
+     "page": "unnumbered page",
+     "text_layer": "The nest seen by myself, and to which my attention was drawn by my black companion Natty, was placed on the prominent point of a rock, in a situation quite secluded from observation behind, hut affording the bird a commanding view and easy retreat in front; it was deep and shaped like a basin, and had the appearance of having been roofed; was of a large size, formed outwardly of sticks, and lined with the inner bark of trees and fibrous roots.",
+     "text": "The nest seen by myself, and to which my attention was drawn by my black companion Natty, was placed on the prominent point of a rock, in a situation quite secluded from observation behind, but affording the bird a commanding view and easy retreat in front; it was deep and shaped like a basin, and had the appearance of having been roofed; was of a large size, formed outwardly of sticks, and lined with the inner bark of trees and fibrous roots.",
+     "differences": [
+      {
+       "text_layer": "hut affording",
+       "scan": "but affording"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n65/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n65/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice9",
+   "kind": "quotation",
+   "volume": "gould1848-3",
+   "leaf": 66,
+   "page": "unnumbered page",
+   "lines": [
+    [
+     66,
+     68
+    ],
+    [
+     66,
+     69
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 66,
+     "page": "unnumbered page",
+     "text_layer": "The female differs in wanting the singularly formed tail, and in having the bare space round the eye less extensive and less brilliantly coloured.",
+     "text": "The female differs in wanting the singularly formed tail, and in having the bare space round the eye less extensive and less brilliantly coloured.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/birdsAustraliav3Goul/page/n65/mode/1up",
+   "page_from": "read on the picture",
+   "scans": [
+    "https://archive.org/details/birdsAustraliav3Goul/page/n65/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range2",
+     "habits4",
+     "size3",
+     "voice5",
+     "range3",
+     "voice7",
+     "food2",
+     "nest1",
+     "nest3",
+     "voice9"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 65,
+   "parts": [
+    "Trans., vol. vii. p. 207. pi. 22. — Lath."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 65,
+   "parts": [
+    [
+     "Supp., p. lxi.",
+     "Shaw, Gen."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 65,
+   "parts": [
+    [
+     "Gal. des Ois.,",
+     "Birds, p. 71."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 65,
+   "parts": [
+    "Man., tom. 1. p. lvii. — Less."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 65,
+   "parts": [
+    "Class, of Birds, vol. ii. p. 351."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name6",
+   "leaf": 65,
+   "parts": [
+    "Supp., vol. ii. p. 271. — lb."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name7",
+   "leaf": 65,
+   "parts": [
+    "Hist., vol. viii. p. 159. pi. cxxiv."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 65,
+   "parts": [
+    [
+     "Perhaps no bird",
+     "their opinions."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 65,
+   "parts": [
+    [
+     "Aware of this",
+     "form a part."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 65,
+   "parts": [
+    [
+     "Notwithstanding the great",
+     "here expressed."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 65,
+   "parts": [
+    [
+     "In the structure",
+     "of Kittlitz."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 65,
+   "parts": [
+    [
+     "Another singular circumstance",
+     "possessing sixteen."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 65,
+   "parts": [
+    [
+     "The immense feet",
+     "to fulfil."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 65,
+   "parts": [
+    [
+     "Thus Menura passes",
+     "and reed-beds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 65,
+   "parts": [
+    [
+     "It inhabits equally",
+     "a denizen."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 65,
+   "parts": [
+    [
+     "While among the",
+     "the Menura."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 65,
+   "parts": [
+    [
+     "Independently of climbing",
+     "by magic."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 65,
+   "parts": [
+    [
+     "Another successful mode",
+     "concealing the"
+    ],
+    {
+     "leaf": 66,
+     "p": [
+      "person among the",
+      "the gully."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits5",
+   "leaf": 66,
+   "parts": [
+    [
+     "So totally different",
+     "the bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits6",
+   "leaf": 66,
+   "parts": [
+    [
+     "The Menura seldom,",
+     "of running."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 66,
+   "parts": [
+    [
+     "It appears to",
+     "such times."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 66,
+   "parts": [
+    [
+     "I am led to believe",
+     "same length."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice6",
+   "leaf": 66,
+   "parts": [
+    [
+     "Upon reference to",
+     "Liverpool range."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice8",
+   "leaf": 66,
+   "parts": [
+    [
+     "This animated strain",
+     "the tail."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 66,
+   "parts": [
+    [
+     "The natives state",
+     "spots of red."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 66,
+   "parts": [
+    [
+     "General plumage brown;",
+     "scales mealy."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "range2",
+  "habits4",
+  "size3",
+  "voice5",
+  "range3",
+  "voice7",
+  "food2",
+  "nest1",
+  "nest3",
+  "voice9"
+ ]
+}

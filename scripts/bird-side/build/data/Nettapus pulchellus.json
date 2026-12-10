@@ -1,0 +1,575 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Nettapus pulchellus",
+ "common": "Green Pygmy-Goose",
+ "card": {
+  "id": 290,
+  "common": "Green Pygmy-Goose",
+  "set": "oceania",
+  "points": 4.0,
+  "wingspan_cm": 54,
+  "egg_limit": 4.0,
+  "nest": "cavity",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "seed": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia",
+   "Oceania"
+  ],
+  "fact_line": "This bird’s scientific name, pulchellus, is derived from the Latin word for “pretty.”",
+  "power": "Draw 2 [card] from the deck. Keep 1 and give the other to another player.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-2",
+   "leaf": 369,
+   "page": "357",
+   "lines": [
+    [
+     369,
+     5
+    ],
+    [
+     369,
+     6
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 369,
+     "page": "357",
+     "text_layer": "Sp. 581. NETTAPUS PULCHELLUS, Gould. Green Pygmy Goose.",
+     "text": "Sp. 581. NETTAPUS PULCHELLUS, Gould. Green Pygmy Goose.",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Nettapus pulchellus, Gould”, “Green Pygmy Goose”: the card’s bird under the card’s own scientific name",
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n368/mode/1up",
+   "note": "The print sets the English name in capitals and small capitals; it is set here with small letters after the first of each word, as the text layer has it.",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 369,
+   "page": "357",
+   "lines": [
+    [
+     369,
+     8
+    ],
+    [
+     369,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 369,
+     "page": "357",
+     "text_layer": "Loon-byte, Aborigines of the northern coast of Australia.",
+     "text": "Loon-byte, Aborigines of the northern coast of Australia.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n368/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n368/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 369,
+   "page": "357",
+   "lines": [
+    [
+     369,
+     9
+    ],
+    [
+     369,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 369,
+     "page": "357",
+     "text_layer": "Litile Goose, Residents at Port Essington.",
+     "text": "Little Goose, Residents at Port Essington.",
+     "differences": [
+      {
+       "text_layer": "Litile Goose,",
+       "scan": "Little Goose,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n368/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n368/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 369,
+   "page": "357",
+   "lines": [
+    [
+     369,
+     11
+    ],
+    [
+     369,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 369,
+     "page": "357",
+     "text_layer": "The acquisition of an entirely new species of Wettapus, a generic name applied to these Pygmy Geese by M. Brandt of St. Petersburg, is not one of the least valuable results of the exploration of the northern coast of Australia; independently of its great beauty, the present species is interesting, as uniting most completely, in the character and disposition of some of its markings, the two previously known species, LV. coromandelianus and NN. madagascariensis, which differ very considerably in these points.",
+     "text": "The acquisition of an entirely new species of Nettapus, a generic name applied to these Pygmy Geese by M. Brandt of St. Petersburg, is not one of the least valuable results of the exploration of the northern coast of Australia; independently of its great beauty, the present species is interesting, as uniting most completely, in the character and disposition of some of its markings, the two previously known species, N. coromandelianus and N. madagascariensis, which differ very considerably in these points.",
+     "differences": [
+      {
+       "text_layer": "species of Wettapus,",
+       "scan": "species of Nettapus,"
+      },
+      {
+       "text_layer": "LV. coromandelianus and NN. madagascariensis",
+       "scan": "N. coromandelianus and N. madagascariensis"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n368/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n368/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 369,
+   "page": "357",
+   "lines": [
+    [
+     369,
+     19
+    ],
+    [
+     369,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 369,
+     "page": "357",
+     "text_layer": "Although very gooselike in the form of its head, particularly in the elevation of the upper mandible, its largely webbed feet indicate a strictly aquatic mode of life; and in the notes accompanying the two specimens shot at Port Essington by Gilbert, he states that he first saw a pair of these beautiful birds on the 16th of January, swimming on a quiet secluded lake, shut in on all sides by very high grass: both of these he succeeded in killing at a shot; he further states that they are rare in the Peninsula, only one specimen having been procured prior to his obtaining these two.",
+     "text": "Although very goose-like in the form of its head, particularly in the elevation of the upper mandible, its largely webbed feet indicate a strictly aquatic mode of life; and in the notes accompanying the two specimens shot at Port Essington by Gilbert, he states that he first saw a pair of these beautiful birds on the 16th of January, swimming on a quiet secluded lake, shut in on all sides by very high grass: both of these he succeeded in killing at a shot; he further states that they are rare in the Peninsula, only one specimen having been procured prior to his obtaining these two.",
+     "differences": [
+      {
+       "text_layer": "very gooselike in",
+       "scan": "very goose-like in"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n368/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n368/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 369,
+   "page": "357",
+   "lines": [
+    [
+     369,
+     29
+    ],
+    [
+     369,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 369,
+     "page": "357",
+     "text_layer": "It is an extremely shy species, and at the slightest movement of anything near it, dives and remains under water a long time.",
+     "text": "It is an extremely shy species, and at the slightest movement of anything near it, dives and remains under water a long time.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n368/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n368/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 369,
+   "page": "357",
+   "lines": [
+    [
+     369,
+     31
+    ],
+    [
+     370,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 369,
+     "page": "357",
+     "text_layer": "Having, on dissecting the female, found a nearly developed egg in the ovarium, he was induced",
+     "text": "Having, on dissecting the female, found a nearly developed egg in the ovarium, he was induced",
+     "differences": []
+    },
+    {
+     "leaf": 370,
+     "page": "358",
+     "text_layer": "to seek for the nest, which he found built up in the long grass about a foot above the water, the, bottom of the nest resting on its surface; it was composed of long dried grasses, slightly hollowed for the reception of the eggs: the nest in this instance was destitute of any kind of lining; but one afterwards brought him by the natives was interiorly constructed with feathers and contained six eggs, which are white, one inch and seven-eighths long by one inch and three-eighths broad.",
+     "text": "to seek for the nest, which he found built up in the long grass about a foot above the water, the bottom of the nest resting on its surface; it was composed of long dried grasses, slightly hollowed for the reception of the eggs: the nest in this instance was destitute of any kind of lining; but one afterwards brought him by the natives was interiorly constructed with feathers and contained six eggs, which are white, one inch and seven-eighths long by one inch and three-eighths broad.",
+     "differences": [
+      {
+       "text_layer": "the, bottom",
+       "scan": "the bottom"
+      }
+     ],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n368/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n368/mode/1up",
+    "https://archive.org/details/handbooktobirdso02gou/page/n369/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 370,
+   "page": "358",
+   "lines": [
+    [
+     370,
+     14
+    ],
+    [
+     370,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 370,
+     "page": "358",
+     "text_layer": "The male has the head brownish green, indistinctly barred with light brown; beneath the eye an oval spot of white; neck, back and wings deep glossy green; primaries black; outer webs of the secondaries snow-white; feathers of the chest, sides and back of the neck white, with a number of greenish-black circles one within the other, so numerous that the white is nearly lost; flanks similarly marked, but in them the circles, bars, and pencillings are broader and more apparent; tail black glossed with green; abdomen white; under tailcoverts black; irides dark brown; bill dark greenish grey; legs and feet blackish brown, with a yellowish-white nail; under mandible greenish grey, irregularly blotched with a lighter colour.",
+     "text": "The male has the head brownish green, indistinctly barred with light brown; beneath the eye an oval spot of white; neck, back and wings deep glossy green; primaries black; outer webs of the secondaries snow-white; feathers of the chest, sides and back of the neck white, with a number of greenish-black circles one within the other, so numerous that the white is nearly lost; flanks similarly marked, but in them the circles, bars, and pencillings are broader and more apparent; tail black glossed with green; abdomen white; under tail-coverts black; irides dark brown; bill dark greenish grey; legs and feet blackish brown, with a yellowish-white nail; under mandible greenish grey, irregularly blotched with a lighter colour.",
+     "differences": [
+      {
+       "text_layer": "under tailcoverts black",
+       "scan": "under tail-coverts black"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n369/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n369/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size5",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 370,
+   "page": "358",
+   "lines": [
+    [
+     370,
+     35
+    ],
+    [
+     370,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 370,
+     "page": "358",
+     "text_layer": "Total length 124 inches; bill 1£; wing 62; tail 3; tarsi 1.",
+     "text": "Total length 12½ inches; bill 1⅛; wing 6½; tail 3; tarsi 1.",
+     "differences": [
+      {
+       "text_layer": "length 124 inches",
+       "scan": "length 12½ inches"
+      },
+      {
+       "text_layer": "bill 1£;",
+       "scan": "bill 1⅛;"
+      },
+      {
+       "text_layer": "wing 62;",
+       "scan": "wing 6½;"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n369/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n369/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "gould1865-2",
+   "leaf": 370,
+   "page": "358",
+   "lines": [
+    [
+     370,
+     35
+    ],
+    [
+     370,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 370,
+     "page": "358",
+     "text_layer": "Total length 124 inches",
+     "text": "Total length 12½ inches",
+     "differences": [
+      {
+       "text_layer": "length 124 inches",
+       "scan": "length 12½ inches"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n369/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n369/mode/1up"
+   ],
+   "label": "Total length",
+   "value": "12½",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "31.8",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "name2",
+     "range2",
+     "size1",
+     "habits1",
+     "size2",
+     "size3",
+     "size5",
+     "number1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 369,
+   "parts": [
+    [
+     "Nettapus pulchellus, Gould,",
+     "vii. pl. 4."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 370,
+   "parts": [
+    [
+     "Mr. Gregory informs",
+     "Sherlock river."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 370,
+   "parts": [
+    [
+     "It is remarkable",
+     "the water."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits3",
+   "leaf": 370,
+   "parts": [
+    "It was seen in flights of eight or ten together.”"
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 370,
+   "parts": [
+    [
+     "The female resembles",
+     "dark brown."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "name2",
+  "range2",
+  "size1",
+  "habits1",
+  "size2",
+  "size3",
+  "size5",
+  "number1"
+ ]
+}

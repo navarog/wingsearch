@@ -1,0 +1,26 @@
+{
+ "bird": "Platycercus eximius",
+ "files": {
+  "sections/wikipedia/Eastern_rosella.html": {
+   "url": "https://en.wikipedia.org/wiki/Eastern_rosella",
+   "fetched": "2026-12-07T12:31:09Z",
+   "bytes": 228663,
+   "sha256": "0edf7c79b44cb7b48a40aadb3e06c0ac90a76127b0b7ba29abafb60c09c52e3f",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q827866.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q827866.json",
+   "fetched": "2026-12-05T03:01:41Z",
+   "bytes": 139247,
+   "sha256": "100b3a96de4e4ec9e7f629986eacf0cbbc3033c6c26228f9f41f1f0cf452bb9f",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q827866.html": {
+   "url": "https://www.wikidata.org/wiki/Q827866",
+   "fetched": "2026-12-07T12:31:25Z",
+   "bytes": 501969,
+   "sha256": "4728f7b3cd745b178601844f18dc2c1f4a3b3960ac6108685837971fac6d3f86",
+   "licence": "CC0 1.0"
+  }
+ }
+}

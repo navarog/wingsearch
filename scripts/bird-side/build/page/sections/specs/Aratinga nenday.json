@@ -1,0 +1,588 @@
+{
+ "bird": "Aratinga nenday",
+ "slug": "nanday-parakeet",
+ "name": "Nanday Parakeet",
+ "sources": {
+  "wikipedia": "Nanday_parakeet",
+  "wikidata": "Q27074973"
+ },
+ "why": [
+  "The article says outright what marks this parrot out: the black of its face and beak, which also gave it its other names. So the lead is the mask, and the rest of the colours stand under Size and look.",
+  "The bird has no book and no picture: the page rests on a short article, the item’s status and two of its statements, and the card’s nest. The map is filled for the one sentence on its home; the flocks that grew from released cage birds stay in words. The two ages the article gives stand on one ruler."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The black mask",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A black mask covers this parrot’s face, and its beak is black too. Nothing else about it stands out so much.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Its other names come from that black face: black-hooded parakeet, for one, and black-headed parakeet.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The rest of it is mostly green. It is a medium-small parrot, at home in the south-central part of South America’s mainland.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Description/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "32–37",
+        "unit": "cm",
+        "as": "32–37 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "120–140",
+        "unit": "g",
+        "as": "120–140 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its tail is long, with a blue edge at the tip. The flight feathers that trail on its wings are black.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "High on the chest the green has a touch of blue; lower down it is paler.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The feathers over its thighs are red.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look3",
+      "say": "Round the eye it has a bare ring, with no feathers.",
+      "on": [
+       "wp:Description/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Scrub forest, and clearings in the forest round settlements, are what wild birds mainly use.",
+      "on": [
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In South America they are often on open savannah, on pastures and in stockyards.",
+      "on": [
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s1",
+        "from": "berries"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "It also eats fruit and palm nuts, buds and flowers.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Birds that have gone wild in new places also visit bird feeders.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2",
+       "wp:Feral_distribution/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "3–4",
+        "unit": "eggs",
+        "as": "three or four eggs",
+        "on": [
+         "wp:Breeding/p1/s2"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "For its nest it usually finds a hole in a tree.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "It is the female that lays the eggs.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "Wikidata’s number for a clutch is 4.",
+      "on": [
+       "wd:P7725"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Its habits, and how long it lives",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Once the young are raised, all the birds gather in shared roosts, and rather large ones. They do so until it is time to breed again.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "This bird is loud, and it is full of energy.",
+      "on": [
+       "wp:Aviculture/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "It is active by day.",
+      "on": [
+       "wd:P9566"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Longest life, checked",
+        "stat": {
+         "id": "life-sure",
+         "fig": "18.7",
+         "unit": "years",
+         "as": "18.7 years",
+         "on": [
+          "wp:Aviculture/p1/s6"
+         ]
+        }
+       },
+       {
+        "label": "Reported in captivity",
+        "other": true,
+        "stat": {
+         "id": "life-rep",
+         "fig": "30",
+         "unit": "years",
+         "as": "30 years",
+         "on": [
+          "wp:Aviculture/p1/s6"
+         ]
+        }
+       }
+      ],
+      "note": "The 30 years are only reports of birds kept by people; the 18.7 years have been checked."
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map_wikipedia": [
+    {
+     "area": "BOL",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "southeast Bolivia"
+     }
+    },
+    {
+     "area": "BRA",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "southwest Brazil"
+     }
+    },
+    {
+     "area": "PRY",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "central Paraguay"
+     }
+    },
+    {
+     "area": "ARG",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution/p1/s1",
+      "from": "northern Argentina"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "Bolivia, Brazil, Paraguay and Argentina are each filled whole, though the sentence names only a part of each: the south-east of Bolivia, the south-west of Brazil, the middle of Paraguay and the north of Argentina.",
+    "on": [
+     "wp:Distribution/p1/s1"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for one sentence of Wikipedia’s, the one on the bird’s home. Bolivia, Brazil, Paraguay and Argentina are filled whole, though that sentence names only the south-east of Bolivia, the south-west of Brazil, the middle of Paraguay and the north of Argentina. The Pantanal is a region and has no fill of its own. Israel, Tenerife, Florida, Texas and California, in the last line below, are not filled: the sentence names them only for populations that released cage birds have founded, and the map shows only where the bird is native. Of Florida the sentence names only several areas, of Texas only San Antonio, of California only Los Angeles.",
+    "of": [
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng2b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It comes from South America: from south-eastern Bolivia to south-western Brazil, the middle of Paraguay and the north of Argentina.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Wikipedia names the Pantanal as the region it is from.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Cage birds that people let go have settled in Israel, on Tenerife, in several parts of Florida, in San Antonio in Texas and in Los Angeles in California.",
+      "on": [
+       "wp:Feral_distribution/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "These flocks now keep themselves going.",
+      "on": [
+       "wp:Feral_distribution/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In some areas of South America people count these birds as pests.",
+      "on": [
+       "wp:Food_and_feeding/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "People sometimes keep it as a pet parrot.",
+      "on": [
+       "wp:Aviculture/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "To do well, such a bird needs a lot to keep its mind busy, a lot of company, and plenty of time out of its cage.",
+      "on": [
+       "wp:Aviculture/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "A bird kept by people may learn to talk. It is able to learn tricks as well.",
+      "on": [
+       "wp:Aviculture/p1/s4"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A DNA study of 2005 found that the sun conure is its closest relative, and that the two went separate ways 0.5 to 1.3 million years ago.",
+      "on": [
+       "wp:Taxonomy/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Its beak is so strong that the bird may be the wrong pet for small children.",
+      "on": [
+       "wp:Aviculture/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "title": "Its names and relatives",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Another name for it is nanday conure.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Scientists used to place it alone in a group of its own, the genus Nandayus (Bonaparte, 1854).",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "Then evidence of how the parrots are related showed that it belongs to the genus Aratinga. When that genus was split into four, this bird stayed in Aratinga.",
+      "on": [
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Three other parrots form one group with it, a DNA study of 2004 found: the golden-capped parakeet, the jandaya parakeet and the sun conure.",
+      "on": [
+       "wp:Taxonomy/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "Mixed young, called hybrids, are known from pairs with a sun conure, a jandaya parakeet or a blue-crowned parakeet.",
+      "on": [
+       "wp:Taxonomy/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Fossils found in Argentina, from the Late Pliocene, belong to a relative of long ago: Aratinga vorohuensis.",
+      "on": [
+       "wp:Taxonomy/p3/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "For a bird that is kept, the World Parrot Trust advises an aviary 2 to 3 metres long.",
+   "on": [
+    "wp:Aviculture/p1/s5"
+   ],
+   "why": "advice to keepers, not a fact about the bird; the lines on pets say enough"
+  },
+  {
+   "say": "Its old genus was one of about 16 in a tribe of American parrots that also holds the macaws.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "a count of genera in a tribe is nothing a child would ask; the sentence’s own number is hedged oddly"
+  },
+  {
+   "say": "In Florida the flocks are in seven counties, Pasco and Miami-Dade among them.",
+   "on": [
+    "wp:Feral_distribution/p1/s1"
+   ],
+   "why": "a list of counties; the line says several parts of Florida"
+  },
+  {
+   "say": "The study of 2005 looked at 29 species of American parrots.",
+   "on": [
+    "wp:Taxonomy/p1/s6"
+   ],
+   "why": "how the study was made; the fun fact keeps what it found"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Nanday parakeet”, the revision of 17 November 2026: no sentence, list, table or caption gives one. Wikidata, item Q27074973, revision 2569983120: no wingspan."
+  },
+  {
+   "id": "nf-threats",
+   "what": "threats",
+   "none": "a threat to the bird, or whether its numbers rise or fall.",
+   "looked": "Wikipedia, “Nanday parakeet”, the revision of 17 November 2026: it names no threat and no count of birds, and does not say whether the numbers rise or fall. Wikidata, item Q27074973, revision 2569983120: the status alone."
+  }
+ ],
+ "doubts": [
+  "The article is short (30 sentences): the page is as thin as its source and is not padded.",
+  "The wingspan: the card prints 55 cm; neither the article nor the item gives one, and a page shows of the card only the nest.",
+  "The clutch: the article gives three or four; Wikidata’s one number is 4, under the property “litter size”, from a study of clutch sizes. It is a whole number and has a reference of its own, so it stands in a small line as Wikidata’s.",
+  "The two ages: 18.7 years is the article’s longest checked life, 30 years what is reported of cage birds. Both are on one ruler, each named for what it is.",
+  "“Loud” and “full of energy” come from the article’s part on birds kept by people; the sentence says it of the bird as such, and the line does too.",
+  "“Active by day” is Wikidata’s “diurnality”; its reference is a paper on another parrot’s brain case, which lists many birds.",
+  "The sentence on the bird’s home ends with a clause on the Pantanal whose link to the rest is loose; the small line says only that Wikipedia names that region.",
+  "The article names the mask as the source of the bird’s other names without saying which; the lead names the two that speak of black, and “nanday conure” stands under the names.",
+  "The map rests on one sentence. Filled whole, each by the clause “part”: Bolivia (its south-east is named), Brazil (its south-west), Paraguay (its middle), Argentina (its north). The set has two states of Brazil’s south-west, but the sentence names neither, so Brazil is filled whole as the ruling of 7 Dec 2026 on a part the set does not have says.",
+  "Not filled: Israel, Tenerife (the set has the Canary Islands, not the island), Florida, Texas and California. The sentence gives them for flocks grown from released cage birds: populations cut off from the home range, which the rule of names does not fill. The line under the map names all five and the part the sentence gives for the three states.",
+  "Argentina is also named in the sentence on a fossil relative; that is no place of this bird, and the fill rests on the other sentence.",
+  "The status is of the Red List’s edition 2021.3, as Wikidata holds it. The article names no status.",
+  "Wikidata’s range map is a file without a source and is never shown.",
+  "The card’s foods (seed, fruit, nectar) and habitats (forest, grassland, wetland) are not shown; the article has flowers and buds, and no wetland by that word.",
+  "The food pictures: grain under “seeds” and a raspberry under “berries” are pairs a reader of pictures has held before; fruit, palm nuts, buds and flowers are said in a line."
+ ],
+ "status_read": []
+}

@@ -1,0 +1,774 @@
+{
+ "bird": "Chenonetta jubata",
+ "slug": "maned-duck",
+ "name": "Maned Duck",
+ "sources": {
+  "wikipedia": "Australian_wood_duck",
+  "wikidata": "Q837402"
+ },
+ "why": [
+  "The article describes the bird first by its shape, a goose’s on a small scale, and by its grazing; the genus name joins goose and duck, and the 1865 book heads its account “Maned Goose” while denying it much kinship with geese. So the lead is the duck that looks like a goose.",
+  "The bird has a book and no picture, so the page opens with its lead alone. Numbers are few: the length and the clutch are the article’s, and the two weights, an adult’s and a hatchling’s, are Wikidata’s and share the page’s one ruler. The map is the book’s two states and, for one sentence of the article, the rest of Australia; where the 1865 book and the article differ (Tasmania, the north coast, how far the nest is from water) both are told."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The duck that looks like a goose",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This duck has the look of a small goose. Grazing is how it mostly feeds, and it does that in flocks.",
+      "on": [
+       "wp:Description/p1/s1"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Its scientific name says both: Chenonetta is built from the Greek words for “goose” and “duck”.",
+      "on": [
+       "wp:Etymology/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "An 1865 book calls it the Maned Goose, though its writer says it has but little relationship to the typical goose.",
+      "on": [
+       "H:s",
+       "goose1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "45–51",
+        "unit": "cm",
+        "as": "45–51 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "wd": "P2067:2"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "weight",
+        "label": "An adult’s weight"
+       },
+       {
+        "label": "Weight at birth",
+        "other": true,
+        "stat": {
+         "id": "hatch",
+         "wd": "P2067:1"
+        }
+       }
+      ],
+      "note": "Both weights are Wikidata’s figures."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The male’s body is grey and his head dark brown. His breast is mottled, and very thin stripes of black and white run along his flanks.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The female has a white stripe over the eye and another under it; her underparts are mottled.",
+      "on": [
+       "wp:Description/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "In flight it shows dark wingtips and white secondary feathers. No other duck has both.",
+      "on": [
+       "wp:Similar_species/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Its homes are wetlands, grasslands and open woodlands, and pastures under flood. On the coast it uses bays and inlets.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "hab1b",
+      "say": "It is common, too, on farmland that has dams, at sewage ponds and rice fields, and in city parks.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "Deeper lakes often have it, though they may not suit other water birds for feeding: this duck prefers to feed on land.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "grains"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, which it eats only occasionally."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Clover and other herbs, grains and grasses are what it eats. Insects it takes only occasionally.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "It is seldom seen on open water: it prefers to dabble in the shallows, or to feed on grassland and among crops.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "An 1865 book lists grasses and water plants, snails and insects as its food.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "9–11",
+        "unit": "eggs",
+        "as": "9–11 cream-white eggs",
+        "on": [
+         "wp:Reproduction/p2/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "Its nest is a tree hollow or a nest box, over water or near it, lined with a heap of down.",
+      "on": [
+       "wp:Reproduction/p1/s1",
+       "wp:Reproduction/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1865 book says it usually breeds in hollow parts of large trees, often far away from water.",
+      "on": [
+       "habitat4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "The eggs are cream-white. The female sits on them while her mate keeps guard.",
+      "on": [
+       "wp:Reproduction/p2/s1",
+       "wp:Reproduction/p2/s2"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "voice1",
+      "say": "The call heard most is the female’s: a loud, croaky, rising “gnow”. A male’s call is the same, only higher, shorter and smoother.",
+      "on": [
+       "wp:Call/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "voice1b",
+      "say": "In flocks there is staccato chattering too.",
+      "on": [
+       "wp:Call/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "An 1865 book says it frequently utters a loud barking note, unlike the voice of any other goose.",
+      "on": [
+       "voice1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh1",
+      "say": "An 1865 book saw it fly up and down the brooks in flocks of six to thirty.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "AU-SA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range2",
+       "from": "In South Australia it is one of the commonest of the water birds",
+       "to": "In South Australia it is one of the commonest of the water birds"
+      }
+     },
+     {
+      "area": "AU-NSW",
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "early1",
+       "from": "the colony of New South Wales",
+       "to": "the colony of New South Wales"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat2",
+       "from": "any of the islands in Bass’s Straits",
+       "to": "any of the islands in Bass’s Straits"
+      },
+      "why": "the book says the bird seldom, if ever, goes there, and no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat2",
+       "from": "at Swan River",
+       "to": "at Swan River"
+      },
+      "why": "a river; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "habitat2",
+       "from": "on the east coast generally",
+       "to": "on the east coast generally"
+      },
+      "why": "a coast told by a direction; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "habitat2",
+       "from": "between the 25th and 30th degrees of south latitude",
+       "to": "between the 25th and 30th degrees of south latitude"
+      },
+      "why": "two lines of latitude, given as the limits of a range that the book calls only probable"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "range3",
+       "from": "No specimen has yet been procured at Port Essington",
+       "to": "any part of the north coast"
+      },
+      "why": "the book says the bird had not been found there, and names a port and a coast, which are no areas of the map’s set"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "South Australia and New South Wales are filled whole, though the book speaks of brooks and rivers there. For Wikipedia’s “Australia” the map fills the rest of the mainland.",
+    "on": [
+     "range2",
+     "early1",
+     "wp:Distribution_and_habitat/p1/s1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "AU-WA",
+      "AU-NT",
+      "AU-QLD",
+      "AU-VIC",
+      "AU-ACT",
+      "AU-X02"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Australia"
+     }
+    },
+    {
+     "area": "AU-TAS",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Tasmania"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "South Australia and New South Wales are filled from a book of 1865; the rest of the mainland and Tasmania for a sentence of Wikipedia’s, though the book says otherwise of Tasmania and the north coast. Not filled: New Zealand (a vagrant there, though one pair has bred); Belgium, Germany, the Netherlands and the United Kingdom (not native there: people brought the bird).",
+    "of": [
+     "map1",
+     "map2",
+     "mapw1",
+     "mapw2",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It is found through much of Australia and is widespread there. Tasmania is part of its range.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "An 1865 book tells it otherwise: the bird seldom, if ever, visited Tasmania, and no specimen was known from the north coast.",
+      "on": [
+       "habitat2",
+       "range3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In New Zealand it counts as a vagrant, yet one pair bred there with success in 2015 and 2016.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "People have brought it to western Europe, in particular to Belgium, Germany, the Netherlands and the United Kingdom.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s6"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "title": "Conservation and hunting",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "Its numbers are thought to be going up, because it adapts so well to its surroundings.",
+      "on": [
+       "wp:Protection/p7/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Farms and towns have helped it: both bring plenty of fresh water.",
+      "on": [
+       "wp:Protection/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It counts as a game bird wherever hunting for sport is allowed. Only in the Australian Capital Territory may licensed hunters not take it.",
+      "on": [
+       "wp:Protection/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "An 1865 book calls its flesh excellent: not rarely a welcome meal for the settler and the weary traveller.",
+      "on": [
+       "flesh1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Leaving the nest takes a jump. The mother flies to the ground first; then the ducklings leap down too, and follow their parents.",
+      "on": [
+       "wp:Reproduction/p2/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "No other species of its genus, Chenonetta, is alive today. One that has died out, Finsch’s duck of New Zealand, could not fly.",
+      "on": [
+       "wp:lead/p1/s2",
+       "wp:Taxonomy/p3/s1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "A duck in the treetops: an 1865 book tells of it sitting on the topmost branches of high gum-trees.",
+      "on": [
+       "nest1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "It goes by three English names: maned duck, maned goose and Australian wood duck.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Jubata comes from a Latin word for “maned” or “crested”.",
+      "on": [
+       "wp:Etymology/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "An 1865 book describes lengthened plumes, black ones, down the back of the male’s neck.",
+      "on": [
+       "size1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "John Latham, an English ornithologist, first described it in 1801, as Anas jubata.",
+      "on": [
+       "wp:Taxonomy/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "An 1865 book has it as Chlamydochen jubata, and says colonists called it the Wood Duck.",
+      "on": [
+       "H:s",
+       "habitat1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "Its name in the language Dja Dja Wurrung is ngawurk.",
+      "on": [
+       "wp:Protection/p6/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "A young bird resembles a grown female, but it is lighter and its breast is more streaked.",
+   "on": [
+    "wp:Description/p2/s4"
+   ],
+   "why": "Size and look has its four tiles; the line on the bird in flight was kept before this one"
+  },
+  {
+   "say": "Male and female both have grey wings; the primaries are black and the speculum white.",
+   "on": [
+    "wp:Description/p2/s3"
+   ],
+   "why": "two words a child of ten does not know; the line on the bird in flight tells the wing’s white and dark"
+  },
+  {
+   "say": "Pygmy geese are smaller birds with bold marks of white on the face, usually seen on water; whistling ducks are longer in neck and leg, and often walk more upright.",
+   "on": [
+    "wp:Similar_species/p1/s1",
+    "wp:Similar_species/p1/s2"
+   ],
+   "why": "about other birds more than about this one"
+  },
+  {
+   "say": "It was once linked with the ringed teal; newer genetic work puts it with an early branch of the diving ducks, nearest to New Zealand’s blue duck and the comb ducks.",
+   "on": [
+    "wp:Taxonomy/p2/s1"
+   ],
+   "why": "a family tree of many names; too hard for a child of ten"
+  },
+  {
+   "say": "In New South Wales landowners and hunters who have passed a test on telling waterfowl apart, and who hold a game licence, may take it on private land.",
+   "on": [
+    "wp:Protection/p4/s1"
+   ],
+   "why": "one state’s hunting rules; the line on hunting covers the whole country"
+  },
+  {
+   "say": "In Queensland it may be culled or driven off under a permit where it risks damage to property or crops.",
+   "on": [
+    "wp:Protection/p5/s1"
+   ],
+   "why": "one state’s rules; left out for length"
+  },
+  {
+   "say": "Traditional owners, too, may harvest it in every state and territory, by traditional and modern methods.",
+   "on": [
+    "wp:Protection/p6/s1"
+   ],
+   "why": "the page ran long; the same sentence gives the bird’s Dja Dja Wurrung name, which stands under Its names"
+  },
+  {
+   "say": "The article likens its eggs to those of the Mandarin duck.",
+   "on": [
+    "wp:Reproduction/p2/s1"
+   ],
+   "why": "says little to someone who does not know the other duck’s eggs"
+  },
+  {
+   "say": "An 1865 book thought its probable range ran across the country between the 25th and 30th degrees of south latitude.",
+   "on": [
+    "habitat2"
+   ],
+   "why": "a guess of the book’s, in degrees; it is listed under “About this map”"
+  },
+  {
+   "say": "An 1865 book describes the male feather by feather: a speculum of rich glossy green edged with white, flanks of silver-grey pencilled with fine wavy black lines.",
+   "on": [
+    "size1"
+   ],
+   "why": "a long list of feathers; the article’s two lines on the look are plainer"
+  },
+  {
+   "say": "An 1865 book gives the female a pale brown head and neck, speckled with white on the sides of the face.",
+   "on": [
+    "female1"
+   ],
+   "why": "the article’s line on the female says the same more shortly"
+  },
+  {
+   "say": "An 1865 book says that in South Australia it was one of the commonest water birds, on the brooks of the interior.",
+   "on": [
+    "range2"
+   ],
+   "why": "its words stand in the map’s legend, where South Australia is filled for them"
+  },
+  {
+   "say": "The writer of the 1865 book found the bird tolerably tame, which let him procure numerous examples without difficulty.",
+   "on": [
+    "tame1"
+   ],
+   "why": "the page ran long; that he shot many adds little about the bird"
+  },
+  {
+   "say": "It is widespread in the kinds of country it lives in, and in the area it covers.",
+   "on": [
+    "wp:Protection/p1/s1"
+   ],
+   "why": "Range and Habitat already say so, with the places"
+  },
+  {
+   "say": "An 1865 book says the male far exceeds the female in size, and in the beauty of his plumage.",
+   "on": [
+    "sexes1"
+   ],
+   "why": "the page ran long; the article’s two lines tell how male and female differ in colour"
+  },
+  {
+   "say": "Next to other ducks of Australia it is very common in towns, most of all near water that is always there, such as dams and ponds.",
+   "on": [
+    "wp:Protection/p1/s3"
+   ],
+   "why": "the page ran long; Habitat already names city parks and farm dams"
+  },
+  {
+   "say": "Fathers as well as mothers stay close to their ducklings and keep them secure.",
+   "on": [
+    "wp:Reproduction/p2/s4"
+   ],
+   "why": "the page ran long, and the sentence’s verb can be read in more than one way; Nesting has the male on guard"
+  },
+  {
+   "say": "An 1865 book tells of the rivers near Sydney: very common there in the colony’s early days, the bird was by then seen only sometimes, though it was still numerous on the Hunter and on other rivers further inland.",
+   "on": [
+    "early1"
+   ],
+   "why": "the page ran long; the book’s words on New South Wales stand in the map’s legend"
+  },
+  {
+   "say": "In Western Australia’s South West Land Division, the law counts it as a pest of farming.",
+   "on": [
+    "wp:Protection/p3/s1"
+   ],
+   "why": "one state’s rule; the line on hunting covers the whole country"
+  },
+  {
+   "say": "Possibly Finsch’s duck lasted as late as 1870: someone reported catching a goose that could not fly.",
+   "on": [
+    "wp:Taxonomy/p3/s2"
+   ],
+   "why": "about the extinct relative, not about this bird; the fun fact names it and stops"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Australian wood duck”, the revision of 18 November 2026: no sentence gives one. Wikidata, item Q837402, revision 2569364863: its one wingspan names as its source a work that this site links and never copies, so it is not shown. Gould, 1865, vol. 2, pp. 354–356: the passages in hand give no spread of the wings."
+  }
+ ],
+ "doubts": [
+  "The name: the card calls the bird Maned Duck, the article Australian wood duck, the 1865 book Maned Goose (under the scientific name Chlamydochen jubata). The page’s head is the card’s; Its names tells all three.",
+  "Tasmania: the 1865 book says the bird seldom, if ever, visits Tasmania; the article counts Tasmania into its range. Both are told in Range, and the map fills Tasmania for the article’s sentence.",
+  "The north coast: the 1865 book knew no specimen from Port Essington or any part of the north coast. The article names no part of Australia where the bird is missing; its opening has the bird over much of the land, not all. The map fills the Northern Territory, Queensland and Western Australia whole for the article’s one word “Australia”.",
+  "The nest and water: the article puts the nest hole over water or near it; the 1865 book says the trees chosen are often far away from water. Both are shown in Nesting.",
+  "Food: the 1865 book adds water plants and snails, which the article does not name; the article adds grains and clover. The pictures show two of the article’s words; grass, the main food, has no picture in the build and is said in a line.",
+  "The weights are Wikidata’s alone (807 g marked as an adult’s weight, 54 g marked as a birth weight; both cite one paper on avian body sizes). The article gives no weight. “Weight at birth” keeps Wikidata’s mark; for a bird that is the weight at hatching.",
+  "Not shown from Wikidata: the “litter size” of 9.4 (a count with a fraction; the clutch is the article’s 9 to 11); the wingspan of 79 cm (its source is a work this site links and never copies; the card prints 79 too); the range map image and “endemic to Australia” (no source of their own).",
+  "The wings in flight: the article’s sentence stands among its notes on similar ducks of Australia and says “the only duck”; the page keeps that as the sentence has it.",
+  "The 1865 book’s passage reads “at Swan River in South Australia”, as if the river lay in that colony. The page does not repeat the pairing: South Australia is filled for another passage of the book, and Swan River is listed as named and not drawn (a river). The book’s line of the colonists’ name also names Swan River; the page’s line leaves the places out.",
+  "The map, Australia: the book’s words fill South Australia and New South Wales. The article’s sentence names Australia as a whole land, with Tasmania counted in; since a fill may not lie over a book’s fill, “Australia” is drawn as the mainland states and territories that the book does not fill (Western Australia, the Northern Territory, Queensland, Victoria, the Australian Capital Territory, the Jervis Bay Territory), and Tasmania for its own name. The article’s sentences on hunting law name three states; they are about law, not range, and no fill rests on them.",
+  "The map, lands left plain: New Zealand (a vagrant; one pair bred in two years) and the four lands of western Europe the bird was brought to (a population cut off from the rest, far away; the generator counts “introduced” among the words that keep a land plain). Macquarie Island and the Indian Ocean territories of Australia are no part of the fill.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3. The article says in its own words that the bird is not threatened and names no year.",
+  "The extinct relative: the article says Finsch’s duck has been placed in this genus and that this duck is the genus’s only living species; it does not say that the genus has only these two. The fun fact says no more than that.",
+  "The article’s sentence with the Dja Dja Wurrung name has a bracket that is never closed; the name and the language are clear all the same.",
+  "The flesh: the 1865 book’s “not unfrequently” is told as “not rarely”; a second reader would not pass “often”.",
+  "The gum-trees: in the 1865 book’s sentence the “small companies” perch on fallen trees; of the topmost branches of the gum-trees it gives no number, so the fun fact says only that the bird sits there. The flocks of six to thirty are the book’s birds on the wing.",
+  "The map’s line for New South Wales shows only the book’s words that hold the name (“the colony of New South Wales”); the same passage goes on to say that in 1865 the bird was still numerous on the Hunter and other rivers of the colony, which is why the state is filled as “Lives”.",
+  "Length: 55 statements and 911 words on the face, a little above the aim; the map with its legend and its two lines takes about 230 of them. What was cut for length stands among the candidates."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Protection/p7/s1",
+   "why": "says in other words what Wikidata’s status says (not threatened); it names no Red List category and no year"
+  }
+ ]
+}

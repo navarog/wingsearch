@@ -1,0 +1,26 @@
+{
+ "bird": "Cygnus atratus",
+ "files": {
+  "sections/wikipedia/Black_swan.html": {
+   "url": "https://en.wikipedia.org/wiki/Black_swan",
+   "fetched": "2026-12-07T12:36:41Z",
+   "bytes": 352810,
+   "sha256": "3e0732d661998bddc2b2805f1738099b1bc958975d0acbd25ccffa30e779c90c",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q131044.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q131044.json",
+   "fetched": "2026-12-05T03:00:34Z",
+   "bytes": 224091,
+   "sha256": "1c4ef1085cbc6fbd222b000ba51b1c7247bb6c4ad4874954acc8ce14cc591347",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q131044.html": {
+   "url": "https://www.wikidata.org/wiki/Q131044",
+   "fetched": "2026-12-07T12:37:07Z",
+   "bytes": 815682,
+   "sha256": "5492c27ed76f74ce82badf8611e6f759f979fd10b2a315d3f2769712be314be0",
+   "licence": "CC0 1.0"
+  }
+ }
+}

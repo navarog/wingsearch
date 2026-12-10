@@ -1,0 +1,793 @@
+{
+ "bird": "Petroica australis",
+ "slug": "south-island-robin",
+ "name": "South Island Robin",
+ "sources": {
+  "wikipedia": "South_Island_robin",
+  "wikidata": "Q1051396"
+ },
+ "why": [
+  "The lead is the food store: the article is at its fullest on how this robin puts its prey away piece by piece, finds it again and tells a bigger store from a smaller one. A child remembers a bird that hides its dinner and can count.",
+  "The 1873 book has only a short account (a grown male’s look and measures, and that the habits are those of a near relative), so it stands under Size and look, under Behaviour and under Its names. Its words name no land: the map is filled from one sentence of the article, for the South Island alone. The page has no picture, since the leaves of the book’s account hold no figure."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The hidden food stores",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This robin keeps stores of food. Its prey may be put away whole or in pieces, and each item is hidden in a place of its own.",
+      "on": [
+       "wp:Feeding/p1/s2",
+       "wp:Feeding/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Nobody trained them, and still these robins have shown that they can tell stores of different sizes apart and choose which comes first, with up to 12 items in all.",
+      "on": [
+       "wp:Feeding/p1/s7"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "That appears to be the best skill with numbers on record for any wild animal.",
+      "on": [
+       "wp:Feeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "It typically hides its prey no more than 10 metres from the spot where it got it, even when that spot lies beyond its own territory.",
+      "on": [
+       "wp:Feeding/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "10–18",
+        "unit": "cm",
+        "as": "10–18 cm",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       },
+       "also": {
+        "label": "An 1873 book’s measure:",
+        "stat": {
+         "id": "len-book",
+         "number": "number1"
+        }
+       }
+      },
+      {
+       "kicker": "How heavy",
+       "stat": {
+        "id": "weight",
+        "fig": "35",
+        "unit": "g",
+        "as": "around 35 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ],
+        "q": "about"
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "len",
+        "label": "Its length"
+       },
+       {
+        "of": "len-book",
+        "label": "In an 1873 book",
+        "other": true
+       }
+      ],
+      "note": "The book’s measure comes out just above the top of Wikipedia’s span."
+     }
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The male is dark grey, but for a clear-cut lower chest of yellowish white. Females and young birds are a lighter grey, and their breast is less clear-cut.",
+      "on": [
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "It is a bird about as big as a sparrow.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "An 1873 book describes a grown male: head, neck, sides of the body and all the upper surface dark sooty grey, with a small yellowish-white spot at the root of the upper half of the bill.",
+      "on": [
+       "look1"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "The same book tells it from its near relative Miro longipes: it is appreciably larger and darker, and the yellowish-white patch on its under surface is more clearly marked.",
+      "on": [
+       "look2",
+       "habits1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "It prefers forests of a simple build: a dense, even roof of leaves above, and fallen leaves all over the ground.",
+      "on": [
+       "wp:Distribution/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "On the South Island it is strongly drawn to plantations of Douglas fir, more than to the native kanuka forests or to plantations of Monterey pine.",
+      "on": [
+       "wp:Distribution/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "hab2b",
+      "say": "The cause seems to be the build of the forest, and not so much the food to be had there or the places fit for a nest.",
+      "on": [
+       "wp:Distribution/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Feeding/p1/s1",
+        "from": "beetles"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Feeding/p1/s9",
+        "from": "berries"
+       }
+      }
+     ],
+     "tiles_note": "A flying beetle stands for “beetles”. Both words under the pictures are Wikipedia’s. On occasion the robins were seen eating berries."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Most of its food is small animals without a backbone, which it finds among the fallen leaves: beetles and other arthropods, and earthworms.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "The part of a winter day a robin might spend finding or storing food",
+        "stat": {
+         "id": "pct",
+         "fig": "90",
+         "unit": "%",
+         "as": "as much as 90%",
+         "on": [
+          "wp:Feeding/p1/s8"
+         ],
+         "q": "up to"
+        }
+       }
+      ],
+      "note": "The article gives the reason: the robin’s high metabolic rate."
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "In winter the stores hold mainly earthworms. In summer they lean towards cicadas.",
+      "on": [
+       "wp:Feeding/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "food2b",
+      "say": "Now and then it has been seen eating berries, but berries are not stored.",
+      "on": [
+       "wp:Feeding/p1/s9"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "wpw": "wp:Breeding/p2/s6",
+        "from": "Modal clutch size is two eggs"
+       },
+       "whose": "Modal: the size met most often."
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Days the eggs are sat on",
+        "stat": {
+         "id": "incub",
+         "fig": "18",
+         "unit": "days",
+         "as": "18 days",
+         "on": [
+          "wp:Breeding/p2/s4"
+         ]
+        }
+       },
+       {
+        "label": "The young go out of the nest after",
+        "other": true,
+        "stat": {
+         "id": "fledge",
+         "fig": "21",
+         "unit": "days",
+         "as": "21 days",
+         "on": [
+          "wp:Breeding/p2/s4"
+         ]
+        }
+       },
+       {
+        "label": "From then until the two may breed once more",
+        "stat": {
+         "id": "again",
+         "fig": "5–25",
+         "unit": "days",
+         "as": "Five to 25 days",
+         "on": [
+          "wp:Breeding/p2/s5"
+         ]
+        }
+       },
+       {
+        "label": "After a predator takes eggs or nestlings, a new clutch can come within",
+        "other": true,
+        "stat": {
+         "id": "replace",
+         "fig": "3–10",
+         "unit": "days",
+         "as": "3–10 days",
+         "on": [
+          "wp:Breeding/p2/s7"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is an open cup. It is built in the fork of a tree or inside a tree hole.",
+      "on": [
+       "wp:Breeding/p2/s3"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "The female alone builds it and sits on the eggs. The male brings food for her and for the hatchlings.",
+      "on": [
+       "wp:Breeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Breeding starts in September or in August, the spring of the southern half of the world, which is fairly early. When eggs or nestlings are lost to a predator, a new clutch can follow fairly fast.",
+      "on": [
+       "wp:Breeding/p2/s2",
+       "wp:Breeding/p2/s7"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "These robins do not migrate. A pair typically stays together and keeps to its breeding territory the whole year.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "Outside the breeding season the male and the female of a territory compete for food, and each will steal from its mate’s store when it gets the chance.",
+      "on": [
+       "wp:Breeding/p1/s2",
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "The males dominate. A male will drive the female off food aggressively, so she gets to a food source only when no male is at it.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "beh2b",
+      "say": "An 1873 book says its habits differ in no respect from those of Miro longipes, a near relative.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice1",
+      "say": "In the breeding season a male courts the female with his full song: loud, clear and without a stop. It can last over half an hour with only very short pauses. He typically sings it from the canopy or from a tree that stands out above it.",
+      "on": [
+       "wp:Vocalisation/p1/s2",
+       "wp:Vocalisation/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "voice2",
+      "say": "Outside the breeding season a male’s call is a string of loud notes that fall in pitch. They begin in quick succession and end slowly.",
+      "on": [
+       "wp:Vocalisation/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "title": "Where it lives",
+   "map_wikipedia": [
+    {
+     "area": "su-NZS",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:lead/p1/s2",
+      "from": "South Island"
+     }
+    }
+   ],
+   "which": {
+    "id": "which",
+    "say": "The South Island is filled whole, though the sentence calls the birds thinly spread there, with gaps in their range. Stewart Island / Rakiura, named with it, has no fill of its own. An 1873 book’s heading calls the bird the “South-Island Robin”: a name, for which nothing is filled.",
+    "on": [
+     "wp:lead/p1/s2",
+     "H:s"
+    ]
+   },
+   "map_note": {
+    "text": "Filled only for one sentence of Wikipedia’s. Of New Zealand, only the South Island is filled. The North Island stays plain: that sentence does not name it, and the bird called the North Island robin is now considered a species of its own. The gaps in the range and the small islands in the lines below are not shown.",
+    "of": [
+     "mapw1",
+     "rng1",
+     "nam4",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives in no land but New Zealand. There it is thinly spread over Stewart Island / Rakiura and the South Island, and its range has gaps.",
+      "on": [
+       "wp:lead/p1/s1",
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "In the past it lived in a large part of the South Island’s lowland. Over the last hundred years, loss of habitat and predators brought in by people have left its range far more patchy.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Two populations live on the island’s east coast. In the west and north of the island the birds are slightly more common.",
+      "on": [
+       "wp:Distribution/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "People have moved robins to islands free of predators, among them Nukuwaiata Island, Ulva Island and Motuara Island. New populations took hold fairly well: Motuara alone has around 600 robins.",
+      "on": [
+       "wp:Distribution/p1/s5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "A couple of times lately, the Stewart Island robin has been squeezed down to very few birds. The causes were the clearing of forest and the loss of habitat, and predators brought in by people, such as feral cats, stoats and rats.",
+      "on": [
+       "wp:Conservation/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "The Stewart Island robin is left with three subpopulations, all in swampy Leptospermum scrub. That is not the habitat these birds like best, but fewer predatory mammals live there.",
+      "on": [
+       "wp:Distribution/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "People have tried several times to move Stewart Island robins to nearby islands that have no introduced predators, or none any more. Many of these moves began with 12 birds or fewer, so inbreeding could hardly be avoided.",
+      "on": [
+       "wp:Conservation/p1/s3",
+       "wp:Conservation/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "The inbreeding seems to have weakened the birds’ defences against disease and has brought problems with breeding. It remains a worry for this subspecies.",
+      "on": [
+       "wp:Conservation/p1/s5",
+       "wp:Conservation/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con3",
+      "say": "Where pests are fought with 1080 poison dropped from the air, robins have generally done well: more chicks and more adults survive, and the populations grow.",
+      "on": [
+       "wp:South_Island_robins_and_1080_poison/p1/s1",
+       "wp:South_Island_robins_and_1080_poison/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "These robins remember very well where their stores are. A male was once watched emptying as many as five of them in a row before he took the food back to his mate, who was sitting on the eggs.",
+      "on": [
+       "wp:Feeding/p1/s6"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Two robins may begin a day at different weights and still end it at similar weights. A robin that has had more food does more of what costs energy, singing for example, to reach a certain weight by dusk.",
+      "on": [
+       "wp:Vocalisation/p1/s6",
+       "wp:Vocalisation/p1/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "New Zealand robins live a fairly long time. In the wild, some have been recorded at 14 years of age or more.",
+      "on": [
+       "wp:Description/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "title": "Names and relatives",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Its Māori name is kakaruai.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "An 1873 book heads its account “Miro albifrons. (South-Island Robin.)”. Today its scientific name is Petroica australis.",
+      "on": [
+       "H:s",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "It has two subspecies. One of them is the Stewart Island robin. The ranges of the two do not overlap.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "The evidence suggests that the two subspecies have been apart for only 10,000 years, but this bird and the North Island robin for about three million.",
+      "on": [
+       "wp:Fossil_record/p1/s3",
+       "wp:Fossil_record/p1/s4",
+       "wp:Taxonomy/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "Its close relatives are the tomtit, the black robin of the Chatham Islands and the North Island robin.",
+      "on": [
+       "wp:Taxonomy/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam3b",
+      "say": "The black robin is extremely rare. It seems to have come from this species.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "The North Island robin once went under this bird’s scientific name, as Petroica australis longipes. Now it is considered a species of its own.",
+      "on": [
+       "wp:lead/p1/s4",
+       "wp:lead/p1/s1"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "say": "Some robins did die of 1080 by accident; most of those deaths belong to four operations of the 1980s, which used carrot baits of poor quality.",
+   "on": [
+    "wp:South_Island_robins_and_1080_poison/p1/s3",
+    "wp:South_Island_robins_and_1080_poison/p1/s4"
+   ],
+   "why": "the page ran long; the line on 1080 keeps its hedge (generally) and tells the outcome"
+  },
+  {
+   "say": "Robins sing in the dawn chorus and on through the day, and seem to sing more when more food is to be had.",
+   "on": [
+    "wp:Vocalisation/p1/s5"
+   ],
+   "why": "the page ran long; the second fun fact tells what the singing has to do with food"
+  },
+  {
+   "say": "When robins were brought to Ulva Island, there was more nesting where broad-leaved plants of the coast grew.",
+   "on": [
+    "wp:Distribution/p1/s8"
+   ],
+   "why": "a finding on one island, in words (a correlation) that are hard for a child of ten; Habitat keeps to what the bird prefers"
+  },
+  {
+   "say": "At one point the total population was below 500 birds.",
+   "on": [
+    "wp:Distribution/p1/s4"
+   ],
+   "why": "the sentence does not say of which birds: of the Stewart Island robin, named just before it, or of the whole species; a figure a reader cannot place is not shown"
+  },
+  {
+   "say": "So early in the season the birds can still use what is left of the winter’s food stores.",
+   "on": [
+    "wp:Breeding/p2/s2"
+   ],
+   "why": "the page ran long; the line on the early start of breeding stands without it"
+  },
+  {
+   "say": "Birds on the South Island show little loss of genetic variety against the populations of the past, though their range on the island is more and more broken up.",
+   "on": [
+    "wp:Conservation/p2/s1"
+   ],
+   "why": "Conservation has four tiles already, and the line on the patchy range says the second half"
+  },
+  {
+   "say": "On Motuara Island many eggs failed to hatch, and fewer clutches were seen.",
+   "on": [
+    "wp:Conservation/p1/s6"
+   ],
+   "why": "the page ran long; the line on inbreeding says what followed from the small beginnings"
+  },
+  {
+   "say": "A 2012 study, made at the University of Otago on marked robins while 1080 was dropped in cereal baits, found no harm to them.",
+   "on": [
+    "wp:South_Island_robins_and_1080_poison/p1/s2"
+   ],
+   "why": "one study; the line before it says the same of the pest control in general"
+  },
+  {
+   "say": "The family of the Australasian robins has 49 species, most of them in New Guinea, Australia and New Zealand.",
+   "on": [
+    "wp:Taxonomy/p1/s5"
+   ],
+   "why": "a fact about the family, not about this bird; Names and relatives is full"
+  },
+  {
+   "say": "The genus seems to have reached New Zealand from Australia in two waves; this robin and the North Island robin go back to the first, the tomtit to the second.",
+   "on": [
+    "wp:Fossil_record/p1/s1",
+    "wp:Fossil_record/p1/s2"
+   ],
+   "why": "hard for a child of ten; the small line on how long the relatives have been apart is the plainer fact"
+  },
+  {
+   "say": "Fossils show that robins lived all over lowland New Zealand until the forests were cleared, first by the Māori’s Polynesian ancestors and then by settlers from Europe.",
+   "on": [
+    "wp:Fossil_record/p1/s6"
+   ],
+   "why": "said of New Zealand’s robins as a group, the North Island’s with them; the line on the range of the past keeps to this bird"
+  },
+  {
+   "say": "A pair is faithful: young fathered outside the pair are rare.",
+   "on": [
+    "wp:Breeding/p1/s1"
+   ],
+   "why": "the first line of Behaviour says that a pair stays together; the genetic finding needs explaining"
+  },
+  {
+   "say": "They are ready to breed at six to 12 months of age.",
+   "on": [
+    "wp:Breeding/p2/s1"
+   ],
+   "why": "the page ran long; Nesting has its four tiles"
+  },
+  {
+   "say": "Singing seems to be one of the ways a robin regulates its weight; a long song might also show how good a male is at finding food, and so make him a better mate.",
+   "on": [
+    "wp:Vocalisation/p1/s4",
+    "wp:Vocalisation/p1/s8"
+   ],
+   "why": "the second fun fact tells the finding; the thought about mates is given by the article only as a possible side-effect"
+  },
+  {
+   "say": "North Island robins look like the females and young of this bird and like all Stewart Island robins, so the three can be hard to tell apart.",
+   "on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s6"
+   ],
+   "why": "mostly about the look of another species; Size and look keeps to this bird"
+  },
+  {
+   "say": "An 1873 book’s measures of a grown male: wing from the flexure 4 inches, tail 3, tarsus 1·5.",
+   "on": [
+    "size2"
+   ],
+   "why": "measures of parts in inches; the book’s whole length is shown, turned into centimetres"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “South Island robin”, the revision of 16 March 2026: no sentence, list, table or caption gives one. Wikidata, item Q1051396, as it stood on 21 August 2026: no wingspan. Buller, 1873, p. 122: the folded wing only (“wing, from flexure, 4”)."
+  }
+ ],
+ "doubts": [
+  "The length: Wikipedia gives 10–18 cm; the 1873 book’s total length is 7·25 inches, which is 18.4 cm and lies just above the top of that span. Both are shown, and the note under the ruler says so. The book’s data name the measure as a male’s (its description begins “Adult male”), but the passage of the measure does not say so by itself, and a second reader doubted “a grown male” over the figure; the names over it now say only whose measure it is.",
+  "The clutch: the article calls two eggs the modal clutch size. A plain figure “2 eggs” was read false (the word “modal” was lost), so the figure stands in the article’s own words, with a small line that says what modal means. Wikidata’s “litter size” is 2.8: a count with a fraction, by its look a mean, and not shown.",
+  "Days on the eggs: the article gives 18 days and the page shows that. Wikidata has 18 days too, but its source is a handbook that this site links and never copies, so the item’s figure is not used.",
+  "The 21 days: the article’s sentence does not say from which day they are counted; the page words the row as the sentence does.",
+  "That the bird lives in New Zealand alone rests on the article. Wikidata’s “endemic to: New Zealand” names no source and is not used; nor is its range map image, a file of someone else’s that names only the project it was imported from.",
+  "The status: Wikidata’s Least Concern is of the Red List’s edition 2021.3; the article says the same and names no year. The lead’s words on a protected species of New Zealand alone state no Red List status.",
+  "The map, the book: the 1873 book’s passages name no land. Its heading calls the bird the South-Island Robin; a name is not a place where the book says the bird is, so nothing is filled for the book, and the line under the legend says so. The book’s species is this bird alone (it keeps Miro longipes apart as a near relative), so no land of another bird’s is in question for the book.",
+  "The map, the article: one place, the South Island (the set’s main part of New Zealand of that name), filled whole as “Lives” for the lead’s sentence on where the birds are spread (clause “named”). New Zealand as a whole is not filled, though the lead’s first sentence names it: where a sentence names a part that the set has, the part is filled and not the land, and the article says that the North Island’s robin is counted today as a distinct species. The line under the map says that the land is filled in this part only. A second reader doubted, twice, that line’s reason for the plain North Island (first “for its robin is counted as a species of its own”, then “the robin there”): the grounds do not say why a map leaves a land plain, nor where the North Island robin lives. The line now says two plain things: the sentence does not name that island, and the bird called the North Island robin is now considered a species of its own.",
+  "The map, Stewart Island / Rakiura: the same sentence names it, and the map’s set has no area of that name; it has no fill and no word in the legend of its own. The three small islands named for the moved birds (Ulva, Motuara, Nukuwaiata) are no areas of the set either. The Stewart Island robin is a subspecies of this bird in the article, not a bird counted apart.",
+  "The map shows the island whole; the article says the birds are thinly spread, with gaps, and far more patchy than a century ago. The lines under the map say so. The line on the North Island robin’s former name stood under the map at first; a second reader found that it tells nothing of where this bird lives and so did not fit the title “Where it lives”, and it now stands under Names and relatives (the line under the map still rests on it).",
+  "A figure not shown: the article says the total population was once below 500, right after a sentence on the Stewart Island robin, and does not say of which birds. It is among the candidates.",
+  "The book’s Miro longipes: the page gives the name as the book writes it and calls the bird a near relative, as the book does. That it is the North Island robin (the article’s Petroica longipes) is likely, but no source in hand says so in so many words.",
+  "The article’s first sentence of Description runs on into a second one after “35 g” (the full stop after the unit was not taken for an end); the two figures are read from it as written.",
+  "The life span (14 years or more) is said by the article of New Zealand robins, not of this species alone; the fun fact says so.",
+  "Food pictures: a beetle (a stand-in, already read for “beetles”) and a raspberry (read for “berries”). Earthworms and cicadas, the main things stored, have no picture in the build and are said in lines. The line under the pictures says that eating berries was seen on occasion; a first wording (“eaten only on occasion”) was doubted for its “only”.",
+  "The Stewart Island robin’s three subpopulations: a first wording called them small and began with “It”; a second reader doubted both (the sentence gives no size, and “it” could be read of the whole species). The line now names the subspecies and says “three subpopulations”.",
+  "Not shown from the card: its wingspan of 24 cm (a page shows only the card’s nest type)."
+ ],
+ "status_read": [
+  {
+   "on": "wp:Conservation/p1/s1",
+   "why": "the same status as Wikidata’s (least concern); the sentence names no year"
+  }
+ ]
+}

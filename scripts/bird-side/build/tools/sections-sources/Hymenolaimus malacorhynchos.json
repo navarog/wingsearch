@@ -1,0 +1,26 @@
+{
+ "bird": "Hymenolaimus malacorhynchos",
+ "files": {
+  "sections/wikipedia/Blue_duck.html": {
+   "url": "https://en.wikipedia.org/wiki/Blue_duck",
+   "fetched": "2026-12-07T12:37:33Z",
+   "bytes": 463687,
+   "sha256": "333cd1dc075965f8d08fc515c624d10627132d1339af08925e902e4661245259",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q420499.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q420499.json",
+   "fetched": "2026-12-07T12:38:51Z",
+   "bytes": 133819,
+   "sha256": "c8fbe3aab3855d6b04acf987887fd13afe75a8c2a72a7ba2d1171dd5078a777a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q420499.html": {
+   "url": "https://www.wikidata.org/wiki/Q420499",
+   "fetched": "2026-12-07T12:38:10Z",
+   "bytes": 477763,
+   "sha256": "ec06f5dd23e7bd3c634d83c7e520e8f98ee3ce12a034634db6252f898948a62b",
+   "licence": "CC0 1.0"
+  }
+ }
+}

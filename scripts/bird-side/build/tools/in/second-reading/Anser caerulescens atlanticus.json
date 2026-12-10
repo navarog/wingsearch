@@ -1,0 +1,33 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Letters, points and brackets agree. The stress mark after 'niva' is in the print a short straight slanting stroke (like a prime), which the words give as a straight apostrophe; it is not a curly apostrophe in the print, so no difference is counted, but the character is not the identical sign. The English names are set in capitals and small capitals (type style).",
+   "words": "C. h. niva'lis. (Lat. nivalis, like snow, snowy, relating to nivis, snow.) Greater Snow Goose. Red Goose. White Brant. Yellow Wavey. Common Wavey."
+  },
+  "size3-1": {
+   "same": true,
+   "note": "All figures agree; decimal points stand on the line as full stops; the rules between figures are short dashes as in the words.",
+   "words": "Large: Length 27.00–31.00 or more; extent 57.00–62.00; wing 17.00 or more; tail 6.50; bill 2.35–2.65; tarsus 3.00–3.50; middle toe and claw the same."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "North America; breeds in high latitudes, migrating and wintering in the U. S.; S. to Cuba; chiefly along the Atlantic coast."
+  },
+  "range3-1": {
+   "same": true,
+   "note": "The print has curly double quotation marks round 'eastern', as the words have.",
+   "words": "It is a mistake to suppose that these large white Brant are confined to “eastern” North America."
+  },
+  "plum1-1": {
+   "same": true,
+   "note": "'Plumage' is divided at a line end (Plu-mage); the apostrophe in 'Swan's' is curly in the print as in the words.",
+   "words": "Plumage pure white, the head usually found washed or stained with rusty-brown, like a Swan’s; ends of primaries black, their bases gray, like their coverts and spurious quills of thumb."
+  },
+  "weight1-1": {
+   "same": true,
+   "words": "Weight 5 or 6 lbs."
+  }
+ }
+}

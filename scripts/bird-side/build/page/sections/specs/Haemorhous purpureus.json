@@ -1,0 +1,685 @@
+{
+ "bird": "Haemorhous purpureus",
+ "slug": "purple-finch",
+ "name": "Purple Finch",
+ "sources": {
+  "wikipedia": "Purple_finch",
+  "wikidata": "Q27075782"
+ },
+ "why": [
+  "The lead is the male’s colour beside the bird’s name: Wikipedia has him raspberry red, and the 1903 book finds his red almost anything but purplish and thinks Crimson Finch the better name. The picture is that book’s own figure of the male.",
+  "The article is short (34 sentences), so the page is short too: its figures of length and weight, the food, the nest and the songs, the book’s eggs and flocks, the house finch that crowds it out in the east, and a map with the United States from the book and Canada from a sentence of Wikipedia’s."
+ ],
+ "hero": {
+  "figure": "coues1903-1-leaf438",
+  "alt": "An old black-and-white engraving of a small bird perched on a thin twig, its head in profile to the right. It has a short, thick bill, a dark wing and tail and a pale breast; leafy sprays stand behind it.",
+  "caption": {
+   "id": "cap",
+   "quote": "cap242"
+  },
+  "credit": "From Coues, 1903, vol. 1, p. 382, in the upper part of the page. The caption says “Sheppard del. Nichols, sc.”: drawn by Sheppard, engraved by Nichols. The cut has the initials “E. S.” at its foot, lower right."
+ },
+ "parts": [
+  {
+   "part": "lead",
+   "title": "The male’s raspberry red",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A grown male is the red of a raspberry on his head and breast, his back and his rump.",
+      "on": [
+       "wp:Description/p1/s3"
+      ]
+     },
+     "big": true,
+     "more": {
+      "id": "lead1b",
+      "say": "A 1903 book finds the shade of red very variable, and “almost anything but purplish”.",
+      "on": [
+       "plumage2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A 1903 book gives its name as Purple Finch and adds: “better Crimson Finch”.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "The same book of 1903 calls it “An engaging bird, of bright colors, sweet song, and many amiable traits”.",
+      "on": [
+       "nest2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "How long",
+        "stat": {
+         "id": "len",
+         "fig": "12–16",
+         "unit": "cm",
+         "as": "12–16 cm",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Weight",
+       "stat": {
+        "id": "weight",
+        "fig": "19.8–28.4",
+        "unit": "g",
+        "as": "19.8 to 28.4 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      },
+      {
+       "kicker": "Mean weight",
+       "stat": {
+        "id": "w-mean",
+        "fig": "23.3",
+        "unit": "g",
+        "as": "a mean 23.3 g",
+        "on": [
+         "wp:Description/p1/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look-f",
+      "say": "The grown female is light brown above and white below, with dark brown streaks all over. A white line runs across her face, above the eye.",
+      "on": [
+       "wp:Description/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "look-tail",
+      "say": "The tail is short, forked and brown, and the wings are brown too.",
+      "on": [
+       "wp:Description/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look-book",
+      "say": "A 1903 book has the grown male rose-red: paler below, crimson on the crown, and darker and more brownish-red on the back, with dark brown streaks there.",
+      "on": [
+       "plumage1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "For nesting it likes lowland forest best, of conifers or of mixed trees. It keeps away from the more crowded towns, but is sometimes found in the countryside.",
+      "on": [
+       "wp:Breeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "A 1903 book tells of its “fondness for the society of man”: it “comes fearlessly about our houses to build its own”.",
+      "on": [
+       "nest2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/grain",
+       "word": {
+        "id": "eat1",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "seeds"
+       }
+      },
+      {
+       "icon": "delapouite/raspberry",
+       "word": {
+        "id": "eat2",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "berries"
+       }
+      },
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat3",
+        "wpw": "wp:Food_and_feeding/p1/s2",
+        "from": "insects"
+       }
+      },
+      {
+       "icon": "delapouite/caterpillar",
+       "word": {
+        "id": "eat4",
+        "wpw": "wp:Food_and_feeding/p1/s3",
+        "from": "caterpillars"
+       }
+      }
+     ],
+     "tiles_note": "The words under the pictures are Wikipedia’s. A beetle stands for “insects”."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Its main foods are insects, berries and seeds. It also eats beetles, caterpillars and the buds of trees.",
+      "on": [
+       "wp:Food_and_feeding/p1/s2",
+       "wp:Food_and_feeding/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "food2",
+      "say": "It looks for food in bushes and trees, and sometimes among plants on the ground.",
+      "on": [
+       "wp:Food_and_feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "A 1903 book feared that in spring the birds harm the blossoms of fruit trees.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch-book",
+        "word": "nest3",
+        "from": "4 or 5",
+        "to": "4 or 5"
+       },
+       "whose": "A 1903 book’s words. It adds that two broods are often reared."
+      },
+      {
+       "kicker": "Weeks in the nest after hatching",
+       "stat": {
+        "id": "fledge",
+        "fig": "2–3",
+        "unit": "weeks",
+        "as": "two to three weeks",
+        "on": [
+         "wp:Breeding/p1/s5"
+        ]
+       },
+       "whose": "Mother and father both feed the nestlings."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The female usually builds the nest on a level branch of a conifer, out from the trunk. Occasionally it is in a fork of a tree.",
+      "on": [
+       "wp:Breeding/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "A 1903 book has it “generally situated on a horizontal bough or fork”.",
+      "on": [
+       "nest2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nest2",
+      "say": "It is an open cup made of twigs, weeds and rootlets, with a lining of moss, grass and hair.",
+      "on": [
+       "wp:Breeding/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs0",
+      "say": "Commonly there are three to six eggs.",
+      "on": [
+       "wp:Breeding/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "eggs1",
+      "say": "A 1903 book describes the eggs as pale dull greenish or almost whitish, thinly sprinkled and scratched with blackish marks and lilac spots.",
+      "on": [
+       "nest3"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Males sing several kinds of musical song. One is a dense warble that goes on and on, as many kinds of finch have; another is a quick string of musical notes, low and high.",
+      "on": [
+       "wp:Song/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "The quick one is used in a flock, to announce a territory or to draw a mate.",
+      "on": [
+       "wp:Song/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "The long warble rises and falls, on notes of several kinds. Females that are nesting have songs of their own.",
+      "on": [
+       "wp:Song/p1/s2",
+       "wp:Song/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "A 1903 book: when not breeding, the birds “are generally found in flocks”.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "su-USB",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habitat2",
+       "from": "U. S.",
+       "to": "U. S."
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "habitat2",
+       "from": "from Atlantic to the Great Plains",
+       "to": "from Atlantic to the Great Plains"
+      },
+      "why": "the two ends of a stretch (“from … to …”), an ocean and plains: limits, and no area of the map’s set has either name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "habitat2",
+       "from": "N. to Labrador, Hudson’s Bay, and the Saskatchewan",
+       "to": "N. to Labrador, Hudson’s Bay, and the Saskatchewan"
+      },
+      "why": "a limit (“N. to”): the three names say how far north the range reaches; they are ends of the range, not places of their own"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "range1",
+       "from": "Breeds from the Middle States, Minnesota and N. Dakota northward",
+       "to": "Breeds from the Middle States, Minnesota and N. Dakota northward"
+      },
+      "why": "a limit and a direction (“from … northward”): the book says from where northward it breeds, not that it breeds all through those states; and no area of the map’s set is named the Middle States"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "range1",
+       "from": "winters in most of the U. S., particularly the Middle and S. States",
+       "to": "winters in most of the U. S., particularly the Middle and S. States"
+      },
+      "why": "the United States is already filled, as “Lives”, for the book’s words on the whole range; “the Middle and S. States” are groups of states that the map’s set does not have under those names"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "For the book’s “U. S.” the United States is filled whole, without Alaska and Hawaii, though the book has the bird only from the Atlantic to the Great Plains. The land is filled once, as “Lives”: the book’s words on where it breeds and where it winters there are not drawn, and neither are its northern limits, Labrador, Hudson’s Bay and the Saskatchewan.",
+    "on": [
+     "habitat2",
+     "range1"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": "CAN",
+     "kind": "breeds",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Canada"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "The United States (without Alaska and Hawaii) is filled from a 1903 book, whole, though the book ends the range at the Great Plains. Canada is filled whole, as “Breeds”, for a sentence of Wikipedia’s. That is more land than the first line below gives the bird: it names only the south of Canada, the north of the United States and the west coast. Where the bird winters, which the second and third lines tell, is not marked on the map.",
+    "of": [
+     "map1",
+     "mapw1",
+     "rng1",
+     "rng2",
+     "rng3"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It breeds in the south of Canada, in the north of the United States and along North America’s west coast.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "Birds from Canada’s north fly to the south and the Midwest of the United States. Others stay in one place all year.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "A 1903 book runs its range north to Labrador, Hudson’s Bay and the Saskatchewan. It has the bird breed from the Middle States, Minnesota and North Dakota northward, and winter in most of the United States.",
+      "on": [
+       "habitat2",
+       "range1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In the east of the United States it has been pushed out of some places where it lived in the breeding season, after the house finch was introduced.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "The two species fill a similar place in nature, and in summer the house finch often gets the better of it.",
+      "on": [
+       "wp:Distribution_and_habitat/p3/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "In 1957 New Hampshire chose it as state bird. A breed of chicken named New Hampshire red hen was proposed as well, and not chosen.",
+      "on": [
+       "wp:Cultural_depictions/p1/s1",
+       "wp:Cultural_depictions/p1/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "“Chiantototl”, the chia seed bird: under that name Richard Brookes described the female in 1763.",
+      "on": [
+       "wp:Cultural_depictions/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "Johann Friedrich Gmelin, a German naturalist, formally described it in 1789 and named it Fringilla purpurea. He gave Carolina as its locality.",
+      "on": [
+       "wp:Taxonomy/p1/s1",
+       "wp:Taxonomy/p1/s2",
+       "wp:Taxonomy/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "He worked from the “purple finch” that Mark Catesby, an English naturalist, had described and pictured in a book.",
+      "on": [
+       "wp:Taxonomy/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Today it is one of three finches in the genus Haemorhous, which William Swainson, an English naturalist, set up in 1837.",
+      "on": [
+       "wp:Taxonomy/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "It and the other two once stood in the genus Carpodacus, alongside Eurasia’s rosefinches. The three are not close relatives of those Old World birds, and so were moved.",
+      "on": [
+       "wp:Taxonomy/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "A 1903 book writes it C. purpureus, explains purpureus as Latin for purple, and adds the names Purple Linnet and Red Linnet.",
+      "on": [
+       "H:s"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "sub1",
+      "say": "Two subspecies are told apart. One, californicus, has a longer tail, shorter wings and a longer bill than the other; its males and females are darker, and its females more greenish.",
+      "on": [
+       "wp:Taxonomy/p2/s1",
+       "wp:Description/p2/s1",
+       "wp:Description/p2/s2",
+       "wp:Description/p2/s3"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [],
+ "candidates": [
+  {
+   "say": "A 1903 book measures “Length 6.00–6.25; extent 10.00–10.60”.",
+   "on": [
+    "size2"
+   ],
+   "why": "the passage names no unit; Wikipedia’s length stands with its unit, and the note on the wingspan says what the book has"
+  },
+  {
+   "say": "A 1903 book gives the size of an egg as about 0.85 × 0.65.",
+   "on": [
+    "nest3"
+   ],
+   "why": "the passage names no unit"
+  },
+  {
+   "say": "Wikidata has one mass, 2.34 gram, marked “birth weight”.",
+   "on": [
+    "wd:P2067"
+   ],
+   "why": "not a grown bird’s weight, and nothing read says whether an egg or a hatchling was weighed; the grown bird’s weight is Wikipedia’s"
+  },
+  {
+   "say": "Wikidata has a litter size of 4.5.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "a count with a fraction is by its look a mean, and the item does not say so; a page shows no such count"
+  },
+  {
+   "say": "The grown male’s back is streaked.",
+   "on": [
+    "wp:Description/p1/s3"
+   ],
+   "why": "the 1903 book’s line on the male tells the streaks of the back"
+  },
+  {
+   "say": "It breeds in coniferous and mixed forest, and in wooded places of several kinds along the Pacific coast of the United States.",
+   "on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ],
+   "why": "the line on where it likes to nest names the same forests, and the first line of Range the coast; the sentence fills Canada on the map"
+  },
+  {
+   "say": "The house finch is at home in the western United States and in Mexico.",
+   "on": [
+    "wp:Distribution_and_habitat/p3/s1"
+   ],
+   "why": "the home of another bird; the line on the house finch tells what it does to this one"
+  },
+  {
+   "say": "Catesby’s book names Florida, Carolina and the Bahamas in its title.",
+   "on": [
+    "wp:Taxonomy/p1/s4"
+   ],
+   "why": "the title of a book, for a grown reader; the lands in it are not given as places of the bird"
+  },
+  {
+   "say": "The work in which Gmelin did so was an edition of the Systema Naturae, first written by Linnaeus.",
+   "on": [
+    "wp:Taxonomy/p1/s1"
+   ],
+   "why": "a point of naming for a specialist"
+  },
+  {
+   "say": "It is a finch; its family is called Fringillidae.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "the card’s name says finch already; the family’s name is for a grown reader"
+  },
+  {
+   "say": "A 1903 book has the nest usually lined with hair.",
+   "on": [
+    "nest3"
+   ],
+   "why": "Wikipedia’s line on the nest names hair in the lining too"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan with its unit.",
+   "looked": "Wikipedia, “Purple finch”, the revision of 17 October 2026: no sentence, list, table or caption gives one. Wikidata, item Q27075782, as it stood on 31 October 2026: no wingspan. Coues, 1903, vol. 1, p. 381: “extent 10.00–10.60”, in a row of measures that names no unit, so this page does not show it."
+  }
+ ],
+ "doubts": [
+  "The colour: Wikipedia calls the grown male raspberry red; the 1903 book calls him rose-red, crimson on the crown, and says the shade is very variable, almost anything but purplish. Both are shown, each as its source’s. The book’s “better Crimson Finch” is told as the book’s view of the name.",
+  "People: Wikipedia has the bird keep away from the more heavily peopled urban areas when it nests; the 1903 book has it fond of the society of man and nesting fearlessly about houses. The two stand side by side under Habitat, each as its source’s; nothing read says whether the bird or the towns changed.",
+  "The clutch: Wikipedia’s sentence calls three to six eggs common and does not use the word clutch. A second reader doubted the figure “3–6 eggs” under the name “Eggs in a clutch”: it drops “common” and can be read as the full span of a clutch. So the figure of that name is the 1903 book’s words, “4 or 5”, and the article’s numbers are told in the line on the eggs, with “commonly”. Wikidata has a litter size of 4.5, a count with a fraction, which is not shown.",
+  "The book’s measures (“Length 6.00–6.25; extent 10.00–10.60”, the egg “about 0.85 × 0.65”) name no unit in their passages, so they are not shown as figures. No source in hand gives a wingspan with a unit; the note in the sources says so. The game card prints a wingspan of 25 cm; the card’s nest alone is shown.",
+  "The weight: one sentence gives a mean and a span; both stand as figures, the mean under the name “Mean weight”.",
+  "The map: the 1903 book says “U. S. from Atlantic to the Great Plains”, with northern limits (Labrador, Hudson’s Bay, the Saskatchewan), and then where it breeds (from the Middle States, Minnesota and N. Dakota northward) and winters (most of the U. S.). By the rule of names the main part of the United States is filled whole for “U. S.”, as “Lives”; the limits are not drawn, and the words on breeding and wintering are not drawn a second time on the same land. Minnesota and North Dakota are named as where the breeding range begins (“from … northward”): a limit, so they are not filled as places of their own; they lie inside the fill.",
+  "S1: Canada is added as “Breeds” for the sentence wp:Distribution_and_habitat/p1/s1, which names Canada outright as a land of its breeding habitat (clause “named”). The book names no land of Canada but as a northern limit. The opening of the article names only southern Canada, and another sentence has birds of northern Canada migrate; the land is filled whole, and the line under the map says what the first line of Range names.",
+  "The west coast of the continent and the Pacific coast of the United States, which the article names, are coasts, for which the map’s set has no area; they lie inside the fills of the United States and Canada. Alaska is not filled: no source in hand names it for the bird.",
+  "Mexico stands in two sentences of the article: as part of the house finch’s home, and in the sentence on Richard Brookes’s description of the female in 1763. Neither says that the purple finch lives there, so Mexico is not filled, and the page’s lines do not name it. The fun fact gives the name and the year and leaves the land out.",
+  "New Hampshire (the state whose bird it is) and Carolina (the locality Gmelin gave) are named for other things than the range; both lie inside the fill of the United States, and neither is filled as a place of its own.",
+  "The book lists a western form of the Purple Finch apart, under a heading of its own; only the account of the bird itself was read for this page. The article’s second subspecies, californicus, is told from its own sentences.",
+  "The book’s heading names two figures, 241 and 242; the picture is Fig. 242, whose legend calls it the Purple Finch, male, reduced, and names Sheppard as the draughtsman and Nichols as the engraver. The initials “E. S.” stand at the foot of the cut.",
+  "S3: no sentence of the article was found that names a Red List status or a year of listing; nothing stands beside Wikidata’s status.",
+  "Wikidata’s two other statements with a reference are a mass marked “birth weight” (2.34 gram) and a litter size of 4.5; neither is shown (see the candidates).",
+  "Who builds the nest: the sentence has the female usually build it on horizontal branches of conifers; a second reader found that “usually” there can belong to the place as well as to the builder. The line keeps the sentence’s order, so that the hedge stands where the sentence has it.",
+  "Parts of the United States: the article names its north, its north-east and its Pacific coast for breeding, its south and its Midwest as where migrants go, its east for the house finch. The map’s set has census regions named Northeast, South and Midwest; they are not used. Such words are drawn as the United States, which the book’s “U. S.” fills already as “Lives”, and a sentence may not paint over the whole of a book’s fill. So the map marks no winter quarters, and the line under it says so."
+ ]
+}

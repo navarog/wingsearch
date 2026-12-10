@@ -74,8 +74,15 @@
     <br><br>
     <span appWords="This is not an official Stonemaier Games app and has no official connection to Wingspan"></span>
     <br><br>
-    @if (counted(); as line) {
-      <span class="counted" [appEnglish]="countedInEnglish()">{{ line }}</span><br>
+    <!-- In a language that has machine-translated texts: where a card's texts come from, and the way
+         to the form for a better wording. Nothing in any other language. -->
+    <app-translation-footer></app-translation-footer>
+    @if (counting) {
+      <span class="counted">
+        @for (said of counted(); track $index) {
+          <span [appEnglish]="said.english">{{ said.text }}</span>@if (!$last) {&ngsp;}
+        }
+      </span><br>
     }
     <button type="button" class="cookie-settings" (click)="openConsent()" appWords="Cookie settings"></button>
   </div>

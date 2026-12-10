@@ -1,0 +1,26 @@
+{
+ "bird": "Microcarbo melanoleucos",
+ "files": {
+  "sections/wikipedia/Little_pied_cormorant.html": {
+   "url": "https://en.wikipedia.org/wiki/Little_pied_cormorant",
+   "fetched": "2026-12-07T14:19:48Z",
+   "bytes": 176252,
+   "sha256": "f7d8048889d68f9f0cfe582ab542f58b1e5c0927e1c668812b2ac15cf68b65bc",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q783177.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q783177.json",
+   "fetched": "2026-12-05T03:03:34Z",
+   "bytes": 128359,
+   "sha256": "3723e367a3b82d0d31067cff41f2c50b9444e11669fe5b5f19d5d13628e3e162",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q783177.html": {
+   "url": "https://www.wikidata.org/wiki/Q783177",
+   "fetched": "2026-12-07T14:19:53Z",
+   "bytes": 457421,
+   "sha256": "aec90b6dede35b9983947a0728582450ef8be79d01e4ad30db5db57b600a1c24",
+   "licence": "CC0 1.0"
+  }
+ }
+}

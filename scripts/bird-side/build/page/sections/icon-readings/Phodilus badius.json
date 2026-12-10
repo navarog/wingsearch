@@ -1,0 +1,23 @@
+{
+ "bird": "Phodilus badius",
+ "readings": [
+  {
+   "icon": "lorc/snake",
+   "word": "snakes",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a snake in an S-shaped coil seen from the side, head at the top right with an eye and an open mouth, tail tapering in the middle (could also be: a letter S, or an eel or worm; snake is much likelier)",
+   "verdict": "fits",
+   "note": "It is plainly a snake in an S-shaped coil with head, eye and open mouth.",
+   "round": "icons-06b"
+  },
+  {
+   "icon": "lorc/frog",
+   "word": "frogs",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a frog sitting, seen from the front: two bulging eyes on top, wide body, bent hind legs at the sides, webbed feet (could also be: a toad)",
+   "verdict": "fits",
+   "note": "It is plainly a sitting frog seen from the front, with bulging eyes and webbed feet.",
+   "round": "icons-06b"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Eumyias thalassinus",
+ "files": {
+  "sections/wikipedia/Verditer_flycatcher.html": {
+   "url": "https://en.wikipedia.org/wiki/Verditer_flycatcher",
+   "fetched": "2026-12-07T14:11:52Z",
+   "bytes": 119789,
+   "sha256": "62134ff89edb6119d1cdd71fdf270ff731aae881e9199fd70848d1a85fdb76af",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1591254.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1591254.json",
+   "fetched": "2026-12-05T05:28:41Z",
+   "bytes": 125225,
+   "sha256": "e9eb4a10cc1037dd446cc0fcb6187c7322b01e9102f9c3f127fc4359aca0cd94",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1591254.html": {
+   "url": "https://www.wikidata.org/wiki/Q1591254",
+   "fetched": "2026-12-07T14:11:57Z",
+   "bytes": 444483,
+   "sha256": "41453efeba8e77c05db0df57b305a2f9d38c946fb1ac99fdef5fd4b1c5951c01",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,798 @@
+{
+ "bird": "Haematopus palliatus",
+ "slug": "american-oystercatcher",
+ "name": "American Oystercatcher",
+ "sources": {
+  "wikipedia": "American_oystercatcher",
+  "wikidata": "Q692644"
+ },
+ "why": [
+  "The lead is the bill: both sources are at their best on it. Wikipedia tells how the bird opens a shell with it, the 1903 book how the bill wears with use. No picture of this bird is held, so the page opens with its lead and one figure.",
+  "The days of a young bird stand on one ruler, up to the day its bill is strong enough; two counts of the birds that do not agree stand on another. The map is the book’s, which names the three Americas; the line under it says how much more land that fills than the coasts the bird keeps to."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "A bill for opening shells",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "A long, thick orange bill marks this bird. It is large and heavy, and the bird uses it to lever bivalve mollusks open.",
+      "on": [
+       "wp:lead/p1/s5",
+       "wp:Behavior/p1/s3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "A 1903 book gives the bill as 3 or 4 inches long. Its shape, the book says, varies with almost every specimen, through the wear and tear of rough use.",
+      "on": [
+       "size3"
+      ]
+     },
+     "more": {
+      "id": "lead2b",
+      "say": "Bills worn thinnest, most like a knife-blade toward the end, are often bent sideways, the book adds: as if from the habit of using them in one particular direction.",
+      "on": [
+       "habits1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "Walking over a bed of shellfish, it looks for a mollusk whose shell stands partly open. It jabs its bill inside and cuts through the muscle that clamps the shell shut.",
+      "on": [
+       "wp:Feeding/p1/s4",
+       "wp:Feeding/p1/s5"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Time a chick’s bill needs to grow strong enough",
+       "stat": {
+        "id": "strong",
+        "fig": "60",
+        "unit": "days",
+        "as": "up to 60 days",
+        "on": [
+         "wp:Chicks/p1/s3"
+        ],
+        "q": "up to"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "How long",
+       "stat": {
+        "id": "len",
+        "fig": "42–52",
+        "unit": "cm",
+        "as": "42–52 cm",
+        "on": [
+         "wp:Description/p1/s6"
+        ]
+       }
+      },
+      {
+       "kicker": "Wings spread",
+       "stat": {
+        "id": "span",
+        "wd": "P2050"
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "Its head and its breast are black; back, wings and tail are greyish-black. It is white below, and white feathers of the inner wing show when it flies.",
+      "on": [
+       "wp:Description/p1/s2",
+       "wp:Description/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "A 1903 book calls the back and wing-coverts smoky-brown, in decided contrast with the glossy-black head and neck.",
+      "on": [
+       "plumage2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "look2",
+      "say": "The eyes have yellow irises and orange rings round them. Its legs are pink.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look2b",
+      "say": "A 1903 book has the bill vermilion or coral-red, changing to yellow at the end.",
+      "on": [
+       "plumage1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Oystercatchers are tied closely to the coast and its habitats. A 1903 book has this one “almost entirely coastwise”.",
+      "on": [
+       "wp:Behavior/p1/s1",
+       "range1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "In the breeding season it can be found on beaches of sand or shell, in dunes and salt marshes, on mudflats and marsh islands, and on dredge-spoil islands made from gravel or sand.",
+      "on": [
+       "wp:Habitat/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab3",
+      "say": "On migration and in winter it feeds on mud flats or salt flats that the tide has laid bare. At that time it is found on shellfish beaches as well.",
+      "on": [
+       "wp:Habitat/p1/s2",
+       "wp:Habitat/p1/s3"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "line": {
+      "id": "food1",
+      "say": "Almost all it eats is shellfish and other sea animals without a backbone.",
+      "on": [
+       "wp:Feeding/p1/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "Oysters are a staple, as its name suggests. It also eats crabs and worms, starfish and sea urchins, limpets, clams and mussels.",
+      "on": [
+       "wp:Feeding/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food3",
+      "say": "Loose shellfish it carries from the water and hammers at the shell. It also probes the sand for razor clams or soft-shell clams.",
+      "on": [
+       "wp:Feeding/p1/s7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "2–3",
+        "unit": "eggs",
+        "as": "two or three eggs",
+        "on": [
+         "wp:Behavior/p1/s4"
+        ]
+       },
+       "also": {
+        "label": "A 1903 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest1",
+         "from": "Eggs 2 or 3, not known to be ever 4",
+         "to": "Eggs 2 or 3, not known to be ever 4"
+        }
+       }
+      },
+      {
+       "kicker": "Eggs a female lays in a nest",
+       "stat": {
+        "id": "pernest",
+        "fig": "2–4",
+        "unit": "eggs",
+        "as": "2–4 eggs",
+        "on": [
+         "wp:Nests/p1/s5"
+        ]
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "25–27",
+        "unit": "days",
+        "as": "25 to 27 days",
+        "on": [
+         "wp:Nests/p4/s1"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "of": "incub",
+        "label": "Days on the eggs"
+       },
+       {
+        "label": "Days until a chick fledges",
+        "stat": {
+         "id": "fledge",
+         "fig": "35",
+         "unit": "days",
+         "as": "about 35 days",
+         "on": [
+          "wp:Chicks/p1/s3"
+         ],
+         "q": "about"
+        }
+       },
+       {
+        "of": "strong",
+        "label": "Days its bill needs to grow strong enough",
+        "other": true
+       }
+      ],
+      "note": "The source does not say from which day the bill’s 60 days are counted."
+     }
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "The nest is a shallow hollow that an adult scrapes into the sand, about 20 cm across and 6.4 cm deep.",
+      "on": [
+       "wp:Nests/p1/s2",
+       "wp:Nests/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "It breeds between April and July, and nests on beaches of coastal islands.",
+      "on": [
+       "wp:Nests/p1/s1",
+       "wp:Behavior/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "Its gray eggs are speckled with dark brown. They are well camouflaged, yet skunks, coyotes, raccoons, foxes, rats, crows and gulls may prey on them.",
+      "on": [
+       "wp:Nests/p1/s7",
+       "wp:Nests/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "eggs1b",
+      "say": "A 1903 book calls the eggs buff of varying shade, spotted irregularly with blackish, dark brown and neutral tints.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "tiles": [
+    {
+     "line": {
+      "id": "beh1",
+      "say": "Courting birds walk together and give a single piping note. Next they lean towards each other, stretch out and lower their necks, and run side by side, calling.",
+      "on": [
+       "wp:Mating/p2/s1",
+       "wp:Mating/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "beh1b",
+      "say": "After that the pair may burst into the air and fly round their territory in tight formation.",
+      "on": [
+       "wp:Mating/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh2",
+      "say": "Both parents take turns sitting on the eggs. While the fledged chicks still rely on them for food, the two share the care of the chicks evenly.",
+      "on": [
+       "wp:Nests/p4/s1",
+       "wp:Chicks/p1/s3",
+       "wp:Chicks/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "beh3",
+      "say": "A chick hatches covered in tan down. Soon afterwards it can leave the nest, though it still depends on its parents for food.",
+      "on": [
+       "wp:Chicks/p1/s1",
+       "wp:Chicks/p1/s2"
+      ]
+     }
+    },
+    {
+     "figs": [
+      {
+       "kicker": "Age when it first breeds",
+       "stat": {
+        "id": "firstbreed",
+        "fig": "3–4",
+        "unit": "years",
+        "as": "3–4 years",
+        "on": [
+         "wp:Mating/p1/s1"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": [
+       "con-north-america",
+       "con-south-america"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "range1",
+       "from": "North, Central, and South America",
+       "to": "North, Central, and South America"
+      }
+     }
+    ],
+    "not_drawn": [
+     {
+      "word": {
+       "id": "nd1",
+       "word": "range1",
+       "from": "chiefly along Atlantic side",
+       "to": "chiefly along Atlantic side"
+      },
+      "why": "a side of the land, told by its ocean; no area of the map’s set has that name"
+     },
+     {
+      "word": {
+       "id": "nd2",
+       "word": "range1",
+       "from": "also on Pacific to Mexico",
+       "to": "also on Pacific to Mexico"
+      },
+      "why": "a coast told by its ocean, and a limit (“to”): the book says how far along the Pacific the bird goes, not that it is found all through Mexico"
+     },
+     {
+      "word": {
+       "id": "nd3",
+       "word": "nest2",
+       "from": "N. regularly only to the Middle States",
+       "to": "N. regularly only to the Middle States"
+      },
+      "why": "a limit (“N. … to”): the book says how far north the bird comes regularly; and no area of the map’s set has the name “Middle States”"
+     },
+     {
+      "word": {
+       "id": "nd4",
+       "word": "nest2",
+       "from": "casually to Mass. and Maine",
+       "to": "casually to Mass. and Maine"
+      },
+      "why": "the book says the bird comes to these two states only casually, as a straggler: no place of its own on the map"
+     },
+     {
+      "word": {
+       "id": "nd5",
+       "word": "nest3",
+       "from": "along the S. Atlantic coast",
+       "to": "along the S. Atlantic coast"
+      },
+      "why": "a coast named by its sea; no area of the map’s set has that name"
+     }
+    ]
+   },
+   "which": {
+    "id": "which",
+    "say": "The book names North, Central and South America, and says the bird is almost entirely on the coasts, chiefly on the Atlantic side. The map fills the continents of North America and South America whole, inland as well; the map’s North America holds Central America too.",
+    "on": [
+     "range1"
+    ]
+   },
+   "map_note": {
+    "text": "The map is filled from a 1903 book that names North, Central and South America: North America and South America are each filled whole. The book has the bird almost entirely on the coasts, and the lines below speak of coasts, but the map fills whole areas, not coasts. So the inland and the far north are filled too, where no line below places the bird.",
+    "of": [
+     "map1",
+     "rng1",
+     "rng2",
+     "rng3",
+     "rng3b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "Its Atlantic range runs along North America’s coast, from the coast of Massachusetts down to the north of Florida, where it is on the Gulf coast as well. It goes on to the Caribbean and, farther south, as far as Argentina, Uruguay and Brazil.",
+      "on": [
+       "wp:Distribution/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "Along the United States’ Atlantic and Gulf coasts there are an estimated 1,500 breeding pairs.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "On the Pacific side it is found on the coasts of Chile and Peru, of Central America and Mexico, and of California.",
+      "on": [
+       "wp:Distribution/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng3",
+      "say": "When it breeds, its range takes in the Gulf and Atlantic coasts and stretches from Massachusetts southward to Chile and Argentina. In winter, flocks are found on the coast between central New Jersey and the Gulf of Mexico.",
+      "on": [
+       "wp:Distribution/p2/s1",
+       "wp:Distribution/p2/s2"
+      ]
+     },
+     "more": {
+      "id": "rng3b",
+      "say": "A 1903 book calls it migratory all along, wintering southerly; northward it came regularly only to the Middle States, and casually to Massachusetts and Maine.",
+      "on": [
+       "nest2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Estimated in 2018",
+        "stat": {
+         "id": "pop-abc",
+         "fig": "43,000",
+         "unit": "birds",
+         "as": "43,000 individuals",
+         "on": [
+          "wp:Status/p1/s9"
+         ]
+        }
+       },
+       {
+        "label": "The IUCN’s estimate, mature birds",
+        "stat": {
+         "id": "pop-iucn",
+         "fig": "50,000–99,999",
+         "unit": "birds",
+         "as": "mature individuals between 50,000 – 99,999",
+         "on": [
+          "wp:Status/p1/s9"
+         ]
+        },
+        "other": true
+       }
+      ],
+      "note": "The two estimates do not agree. The one of 2018 is the American Bird Conservancy’s; the IUCN’s counts mature birds only and is called the most recent."
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "In the nineteenth century it was hunted almost to extinction, for plumage and eggs. Since the 1918 Migratory Bird Treaty Act was passed it has recovered significantly.",
+      "on": [
+       "wp:Status/p1/s1",
+       "wp:Status/p1/s2"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Hunting for the market and the taking of eggs made it die out locally, in the nineteenth century, in the lower part of the northeastern United States. Protected by that Act, its range grew northward again and it took back old habitat on the Northeast’s coast.",
+      "on": [
+       "wp:Distribution/p1/s3",
+       "wp:Distribution/p1/s4"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "It is vulnerable to losing habitat, through building on the coasts and the rise of the sea level. It is also threatened by disease, by pollution and by invasive species which can affect the supply of food.",
+      "on": [
+       "wp:Status/p1/s7",
+       "wp:Status/p1/s8"
+      ]
+     },
+     "more": {
+      "id": "con2b",
+      "say": "The reasons given for its status: its range is very wide, and its numbers as a whole are thought to be stable, and in the United States actually to be growing.",
+      "on": [
+       "wp:Status/p1/s3",
+       "wp:Status/p1/s4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "Opening shells can be dangerous. Birds are sometimes drowned, when the muscle is not cut right through and the shell snaps shut on the bill.",
+      "on": [
+       "wp:Feeding/p1/s5",
+       "wp:Feeding/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "ff1b",
+      "say": "A mollusk that is strong and firmly rooted can keep the bird held till the tide comes in.",
+      "on": [
+       "wp:Feeding/p1/s7"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "Breeding adults scrape five or more hollows in the sand, then choose one of them to line with shells, pebbles or both.",
+      "on": [
+       "wp:Nests/p1/s2",
+       "wp:Nests/p1/s3"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Before it is two hours old, a chick can run.",
+      "on": [
+       "wp:Chicks/p1/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "At first it was called the “sea pie”. The new name came in 1731, when Mark Catesby, a naturalist, claimed he had seen the bird eating oysters.",
+      "on": [
+       "wp:lead/p1/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam2",
+      "say": "Occasionally it goes by the name American pied oystercatcher.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam2b",
+      "say": "A 1903 book also calls it the Mantled Oyster-catcher and the Brown-backed Oyster-catcher. Its Latin name palliatus, the book explains, means wearing a cloak.",
+      "on": [
+       "H:s"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s3",
+   "why": "the same status as Wikidata’s (Least Concern); the sentence names no year"
+  },
+  {
+   "on": "wp:Status/p1/s5",
+   "why": "a listing by some states of the United States, out of concern for low numbers: not a Red List status, and no year"
+  },
+  {
+   "on": "wp:Status/p1/s6",
+   "why": "a watch list of 2014 for North America’s birds: another list, not the Red List"
+  },
+  {
+   "on": "wp:Status/p1/s7",
+   "why": "says the bird is not on the federal list of the United States; “vulnerable” is said there of the loss of habitat, not as a Red List category"
+  },
+  {
+   "on": "wp:Status/p1/s9",
+   "why": "names the IUCN for a count of mature birds, not for a status; the count stands on the ruler"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "An egg measures 5.6–5.8 cm in length and 3.8–4.1 cm across.",
+   "on": [
+    "wp:Nests/p1/s6"
+   ],
+   "why": "a fine point; the part on nesting was full. The book’s size of the egg (“about 2.20 × 1.55”) is printed without a unit"
+  },
+  {
+   "say": "A 1903 book measures “Length 17.00–21.00; extent 30.00–36.00”.",
+   "on": [
+    "size4"
+   ],
+   "why": "printed without a unit in the passage: a figure without its unit is no measure"
+  },
+  {
+   "say": "A 1903 book: ordinarily both halves of the bill end squarely; often the lower one, sometimes both, are sharp.",
+   "on": [
+    "size3"
+   ],
+   "why": "a fine point of the bill’s tip; the wear and the sideways bend tell it"
+  },
+  {
+   "say": "A 1903 book: the glossy black of head and neck is frequently overcast with an ashy or glaucous shade.",
+   "on": [
+    "plumage2"
+   ],
+   "why": "a shade of a shade; the brown back is the book’s point"
+  },
+  {
+   "say": "A 1903 book has it breeding in abundance but irregularly at different points, with well-known breeding resorts on the southern Atlantic coast.",
+   "on": [
+    "nest2",
+    "nest3"
+   ],
+   "why": "the map’s box shows the book’s words on that coast; the range had its three lines"
+  },
+  {
+   "say": "In Florida it may be eaten by invasive snakes at some stage of their growth, pythons, boas and anacondas among them.",
+   "on": [
+    "wp:Nests/p3/s1"
+   ],
+   "why": "said with “may”, of one state, in a list of nine kinds of snake"
+  },
+  {
+   "say": "Some states list it for concern, since their populations are low and declining.",
+   "on": [
+    "wp:Status/p1/s5"
+   ],
+   "why": "a listing of states is at most an ordinary line; the part was full, and the sentence is named in status_read"
+  },
+  {
+   "say": "North America’s birds were put on a watch list in 2014.",
+   "on": [
+    "wp:Status/p1/s6"
+   ],
+   "why": "a dated list that is not the Red List; named in status_read"
+  },
+  {
+   "say": "Its young are called semi-precocial.",
+   "on": [
+    "wp:Chicks/p1/s2"
+   ],
+   "why": "a word for a specialist; the line says what it means"
+  },
+  {
+   "say": "It belongs to the family Haematopodidae.",
+   "on": [
+    "wp:lead/p1/s1"
+   ],
+   "why": "a family name for a specialist"
+  },
+  {
+   "say": "In general it uses its bill to catch shellfish.",
+   "on": [
+    "wp:Feeding/p1/s3"
+   ],
+   "why": "the lead says it with the how"
+  },
+  {
+   "say": "Crabs are among its foods, and the build holds a picture of a crab.",
+   "on": [
+    "wp:Feeding/p1/s2"
+   ],
+   "why": "no food picture is shown: the build holds none of an oyster, a mussel or a clam, and a lone crab would stand for a lesser food"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-weight",
+   "what": "weight",
+   "none": "a weight.",
+   "looked": "Wikipedia, “American oystercatcher”, the revision of 11 June 2026: no sentence gives one. Wikidata, item Q692644, as it stood on 14 November 2026: no mass. Coues, 1903, vol. 2, pp. 788–789: none in the passages held."
+  }
+ ],
+ "doubts": [
+  "No picture: the figure that stands on the leaves of the book’s account is of the European bird, not of this one, and is not held. The page has no picture and opens with its lead.",
+  "The eggs: one sentence of the article gives two or three eggs to a clutch, another has a female lay 2–4 in a nest; the 1903 book says “Eggs 2 or 3, not known to be ever 4”. The figure named “Eggs in a clutch” is the sentence that uses the word clutch, with the book’s words right under it; the 2–4 stands beside it under a name of its own.",
+  "The look: the article has greyish-black for the back, the wings and the tail, and an orange bill; the 1903 book has the back and wing-coverts smoky-brown and the bill vermilion or coral-red, yellow at the end. The eggs are gray with dark brown speckles in the article, buff with dark spots in the book. Each is told as its source’s.",
+  "The count of birds: the American Bird Conservancy’s 43,000 of 2018 and the IUCN’s 50,000 to 99,999 mature birds stand in one sentence and do not agree; both are on one ruler, with a line under it. The opening gives the same span without naming the IUCN.",
+  "The book’s measures (“Length 17.00–21.00; extent 30.00–36.00”, and the egg’s “about 2.20 × 1.55”) are printed without a unit in the passages and are not shown. The bill’s “3 or 4 inches” names its unit and stands in a line, in the book’s own inches.",
+  "The wingspan is Wikidata’s 0.87 m, whose source is a paper on the allometry of wings; the article gives none. The game card prints 81 cm (not shown). A ruler of length and wingspan was not possible: the one is in centimetres, the other in metres.",
+  "The 60 days of the bill: the sentence does not say from which day they count, and the note under the ruler says so. In the pinned article that sentence and the one on fledging run together (a full stop is missing), so both figures cite one place.",
+  "“During this time” in the sentence on the shared care points back to the weeks in which the fledged chicks still depend on their parents; the line says so and cites both sentences.",
+  "The article’s section on behaviour says “Oystercatchers” where it speaks of the coast, the bill, the nest and the clutch; the page takes these as said of this bird, whose article it is.",
+  "The map: the 1903 book names “North, Central, and South America” and says the bird is almost entirely coastwise. By the rule of names the continents the book names are filled whole (North America, which in the map’s set holds Central America and the Caribbean, and South America), as “Lives”. That fills Canada, Greenland and all the inland, far more than the book or the article give the bird; the line under the legend and the line under the map say so. Not drawn: the Atlantic side and the Pacific “to Mexico” (coasts told by their ocean, and a limit), “N. regularly only to the Middle States” (a limit, and no area), “casually to Mass. and Maine” (a straggler there in 1903; both states lie inside the fill of the continent, and the article has the bird breed from Massachusetts south today), and the southern Atlantic coast (a coast). No fill rests on a sentence of the article: every land the article names lies inside the book’s fill, and a second kind for single lands would say less than the lines do.",
+  "S3: the article’s sentence on the Red List gives the same status as Wikidata’s and no year. Four more sentences speak of listings or name the IUCN: some states’ lists, a watch list of 2014, the federal list (the bird is not on it), and the IUCN’s count of birds. None states another Red List status; each is named in status_read, and nothing stands beside Wikidata’s status.",
+  "No food pictures: the build holds no picture of an oyster, a mussel or a clam, the main foods; a crab alone would stand for a lesser food. The foods are said in lines.",
+  "Then and now: the 1903 book has the bird north regularly only to the Middle States and casually to Massachusetts and Maine; the article has it from Massachusetts south, and tells of a return to the coastal Northeast after protection. Both stand in the Range and Conservation parts, each as its source’s."
+ ]
+}

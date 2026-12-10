@@ -1,0 +1,49 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Leistes militaris",
+ "common": "Red-Breasted Meadowlark",
+ "card": {
+  "id": 662,
+  "common": "Red-Breasted Meadowlark",
+  "set": "americas",
+  "points": 5.0,
+  "wingspan_cm": 29,
+  "egg_limit": 2.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "seed": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "This bird’s plumage inspired the species name “militaris;” on Trinidad it is the “soldier bird.”",
+  "power": "Discard 1 [card] from your hand to lay 1 [egg] on any bird.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Leistes militaris.json",
+  "result": "a heading carries the species word under another genus: read the leaf",
+  "volumes_searched": 32,
+  "volumes_not_searched": 0,
+  "headings_found": 3,
+  "lines_to_read": 14,
+  "read_by_a_person": "The look names headings that carry the species word under another genus. Sclater and Hudson, Argentine Ornithology, volume 1, leaf 146, “103. TRUPIALIS MILITARIS (Linn.). (PATAGONIAN MARSH-STARLING.)” is the bird of Patagonia and the Rio Negro, another bird (the book itself says on leaf 147 that the old name militaris is in question there); leaf 142, “100. LEISTES SUPERCILIARIS, Bp.”, is another bird of the genus. Godman's Biologia Centrali-Americana (cu31924000110472, leaf 508, under the head “LEISTES.—ICTERUS.”) has the bird's entry, a catalogue's (a Latin description, measures, “Hab. Panama … South America from Colombia to Ecuador, Amazons Valley, and Guiana”, and the words “Nothing has been recorded of its habits”): no account. The rest are catalogue entries of other birds and lines of lists. No account of the bird in a held book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

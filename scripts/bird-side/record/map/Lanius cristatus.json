@@ -1,0 +1,220 @@
+{
+ "bird": "Lanius cristatus",
+ "fills": [
+  {
+   "area": "LKA",
+   "kind": "winters",
+   "words": "a very abundant species in Ceylon during the cool season",
+   "fact": "map1",
+   "why": "“Its departure from the island takes place at the latter end of April.”",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "su-INX",
+   "kind": "winters",
+   "words": "spread throughout India during the cold season",
+   "fact": "map2"
+  },
+  {
+   "area": "MNG",
+   "kind": "breeds",
+   "words": "Mongolia to Siberia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-RUA",
+   "kind": "breeds",
+   "words": "Mongolia to Siberia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "RU-SAK",
+   "kind": "breeds",
+   "words": "Sakhalin, Kuril and Japan",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "JPN",
+   "kind": "breeds",
+   "words": "Sakhalin, Kuril and Japan",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PRK",
+   "kind": "breeds",
+   "words": "Korea",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "KOR",
+   "kind": "breeds",
+   "words": "Korea",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-CHI",
+   "kind": "breeds",
+   "words": "China",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MMR",
+   "kind": "winters",
+   "words": "Myanmar",
+   "fact": "mapw9",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MYS",
+   "kind": "winters",
+   "words": "Malay Peninsula",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-CHH",
+   "kind": "winters",
+   "words": "Hainan, Sumatra, Java",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-AC",
+   "kind": "winters",
+   "words": "Hainan, Sumatra, Java",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-SU",
+   "kind": "winters",
+   "words": "Hainan, Sumatra, Java",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-SB",
+   "kind": "winters",
+   "words": "Hainan, Sumatra, Java",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-RI",
+   "kind": "winters",
+   "words": "Hainan, Sumatra, Java",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-JA",
+   "kind": "winters",
+   "words": "Hainan, Sumatra, Java",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-SS",
+   "kind": "winters",
+   "words": "Hainan, Sumatra, Java",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-BE",
+   "kind": "winters",
+   "words": "Hainan, Sumatra, Java",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-LA",
+   "kind": "winters",
+   "words": "Hainan, Sumatra, Java",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-BT",
+   "kind": "winters",
+   "words": "Hainan, Sumatra, Java",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-JK",
+   "kind": "winters",
+   "words": "Hainan, Sumatra, Java",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-JB",
+   "kind": "winters",
+   "words": "Hainan, Sumatra, Java",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-JT",
+   "kind": "winters",
+   "words": "Hainan, Sumatra, Java",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-YO",
+   "kind": "winters",
+   "words": "Hainan, Sumatra, Java",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ID-JI",
+   "kind": "winters",
+   "words": "Hainan, Sumatra, Java",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TWN",
+   "kind": "winters",
+   "words": "Taiwan and the Philippines",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PHL",
+   "kind": "winters",
+   "words": "Taiwan and the Philippines",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-INA",
+   "kind": "winters",
+   "words": "Andaman Islands",
+   "fact": "mapw8",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "not found in the Nicobars",
+   "why": "the book says the bird is missing there",
+   "fact": "nd1"
+  },
+  {
+   "words": "a cold-weather visitant to the Province of Tenasserim",
+   "why": "a province, named on Mr. Hume’s word",
+   "fact": "nd2"
+  }
+ ]
+}

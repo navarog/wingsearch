@@ -1,0 +1,26 @@
+{
+ "bird": "Antrostomus vociferus",
+ "files": {
+  "sections/wikipedia/Eastern_whip-poor-will.html": {
+   "url": "https://en.wikipedia.org/wiki/Eastern_whip-poor-will",
+   "fetched": "2026-12-07T12:33:45Z",
+   "bytes": 220474,
+   "sha256": "871a8526c95ef041ff6cb7f190351ec9363cf55be645b23938463447deee8024",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1268205.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1268205.json",
+   "fetched": "2026-12-05T05:44:54Z",
+   "bytes": 125951,
+   "sha256": "ba96856025ff7b270d3830e99369ae6b5f49dd504bada2477b7092b5d4d5edb1",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1268205.html": {
+   "url": "https://www.wikidata.org/wiki/Q1268205",
+   "fetched": "2026-12-07T12:34:01Z",
+   "bytes": 460346,
+   "sha256": "393f6fb7c991a29836b8cc9e934d74968803b4c3447d70b77ca638cf4a1e7bcb",
+   "licence": "CC0 1.0"
+  }
+ }
+}

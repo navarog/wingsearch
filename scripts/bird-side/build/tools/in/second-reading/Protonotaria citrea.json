@@ -1,0 +1,41 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The stress mark after cit is printed as a short straight slanting stroke (a prime), not a curly apostrophe; the words set it as a straight mark. PROTHONOTARY WARBLER is in small capitals and divided at the line end (WAR- / BLER).",
+   "words": "P. cit'rea. (Lat. citrea, pertaining to the citron; i. e., yellow.) Prothonotary Warbler."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "Adult ♂ ♀: Golden-yellow, paler on belly, changing to olivaceous on back, thence to bluish-ashy on rump, wings, and tail; most of the tail-feathers largely white on inner webs; no other special markings; bill entirely black, very large, at least 0.50 long."
+  },
+  "len-1": {
+   "same": true,
+   "note": "Length ends one line and about 5.50 begins the next.",
+   "words": "Length about 5.50"
+  },
+  "ext-1": {
+   "same": true,
+   "words": "extent 9.25"
+  },
+  "orange-1": {
+   "same": true,
+   "note": "highest is divided at a line end (high- / est). The m of becomes is a little broken in the print; read as m.",
+   "words": "In highest feather the yellow of the head sometimes becomes orange-red."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "extra-limital is printed with a hyphen in mid-line.",
+   "words": "Eastern U. S., southerly; N. to Virginia, southern Michigan, and S. E. Minnesota, casually to Maine and Ontario, W. to Kansas, Nebraska, Indian Territory, and Texas; winters extra-limital."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "A beautiful species, of striking form and colors, and sedate manners, inhabiting swamps and thickets; nest in holes or other sheltered cavities in trees, stumps, and logs, of the most miscellaneous materials; eggs usually 4–5, but varying 3–7, 0.68 × 0.54, creamy white, profusely speckled with brown and gray."
+  },
+  "eggs-1": {
+   "same": true,
+   "words": "eggs usually 4–5, but varying 3–7"
+  }
+ }
+}

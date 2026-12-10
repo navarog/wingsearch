@@ -1,0 +1,906 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It sews. It pierces a big leaf along its edges and stitches them together with spider silk or fibre from plants. The leaf becomes a cradle, and the real nest is built inside.",
+   "key_sha256": "aa37ad4a953249ae286de46c1feaf9c35adb73f91bdb71810f466627d1055061",
+   "note": "The grounds say: \"The edges of […].\" The line matches this.",
+   "rests_on": [
+    "wp:lead/p1/s7"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The name tailorbird comes from this way of building, though many Prinia warblers make such a nest too.",
+   "key_sha256": "99885dc3def0405524dffa3b88f8499dfa690de42a660744f154ef986865a05d",
+   "note": "The grounds say: \"get their name […]\" and \"the nest is […].\"",
+   "rests_on": [
+    "wp:lead/p1/s6",
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It ties no knots. For a stitch it pierces two leaves and draws a fibre through; outside, the fibre fluffs out, so that a stitch works more like a rivet.",
+   "key_sha256": "ca2b087a9bc793a6d697d0dc7675733ca16aaa3347d927033f02de1aa014c7cc",
+   "note": "The grounds say: \"no knots are used\", \"piercing two leaves […]\" and \"The fibres fluff […].\"",
+   "rests_on": [
+    "wp:Breeding/p2/s5",
+    "wp:Breeding/p2/s9",
+    "wp:Breeding/p2/s10"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 10–14 cm",
+   "key_sha256": "c241d807fbf04a1ee3728f646da1740b371140d220ac5acb856c380d711dd58d",
+   "note": "The grounds say: \"range in size […]\". The number, unit and span match, and size here is the bird's length.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In town gardens it is common, and lives there all year. It is shy and usually hidden among the plants, but people know its loud calls, and those tell where it is.",
+   "key_sha256": "63407fbf83093665ce1850c204b47b0baf82f29510a99b6ef59ca32d4c977c42",
+   "note": "The grounds say: \"a common resident […]\", which carries common and all year. They also say \"shy birds that […]\", and the hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 6–10 g",
+   "key_sha256": "4961538010652020719b69b5d111e8f811f960ca1672b77c976b374def0c6673",
+   "note": "The grounds say: \"weigh 6 to […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bright green above, olive green for the most part, and creamy white below, with a rust-coloured cap over forehead and crown.",
+   "key_sha256": "23036ec6159747d4780ffee7f90bcb07b1375b8ddc77486e819231e407ceb5d9",
+   "note": "The grounds say: \"bright green upperparts\", \"upperparts are predominantly […]\", \"underside is creamy white\" and \"rust coloured […]\". \"For the most part\" stands after \"above\" and stands for \"predominantly\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is wren-like: the long tail stands upright and is often moved about.",
+   "key_sha256": "0860884917a5afb1138afdc7365f87654c74bdb6c9ab3fdf9e183dca468d372e",
+   "note": "The grounds say: \"wren-like with […]\".",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "sexes",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look the same, but in the breeding season the male has long feathers in the middle of his tail. (How reliably the museum birds behind this finding were sexed has been questioned.)",
+   "key_sha256": "68069e4e4e867a78e5dde485627b3b15e6b9f46bb4b93b90e4403b950bf56d4d",
+   "note": "The grounds say: \"sexes are identical […]\". The line keeps the caveat that \"the reliability of […] ... has been questioned\".",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "size-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka measures the grown male in inches, and calls the grown female smaller than the male:",
+   "key_sha256": "555141cb15bf7fb60805fd6c66f91f5afde70b72c48e9903e70c3abd9650f50a",
+   "note": "The grounds cite Legge, \"A History of the Birds of Ceylon\", 1880. Ceylon is Sri Lanka. The book gives \"Adult male. Length 4·2 to 5·0 inches\" and \"Adult female. Smaller than male\".",
+   "rests_on": [
+    "size13"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Gardens, scrub, the edges of forest and open farmland are its typical places.",
+   "key_sha256": "3c415ee57fa5d1ec09c82b2c5ad36815ca7335882e0dc900b2bcf528905a5fb8",
+   "note": "\"typically found in […]\". The line keeps the hedge as \"typical places\".",
+   "rests_on": [
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "hab1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually it stays low, in trees or undergrowth, one bird or a pair; sometimes it hops over the ground.",
+   "key_sha256": "801c27b538085f5e43e7f99be5b87f3ac6b1c4e8178c576ad6938db54bd31435",
+   "note": "\"found singly or […]\". Both hedges, \"usually\" and \"sometimes\", are kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s4"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Sri Lanka, an 1880 book found that it seemed to have no choice of place: gardens, farmed land and open country, but thick jungle and the depths of the forest as well.",
+   "key_sha256": "fd3d2963da0eaefbf32b2243a65672bfaf6240278dcc7a582424ed0ee6e30e88",
+   "note": "Legge, Birds of Ceylon, 1880: \"appears to have no choice of situation, frequenting gardens, cultivated districts, and open country, as well as thick jungle and the depths of the forest\". Ceylon is Sri Lanka, and \"seemed\" keeps \"appears\".",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Near houses it is particularly at home, the same book says, in the broad leaves of the “Lettuce”-tree and other shady shrubs.",
+   "key_sha256": "8539bc153eb175d0932878904a6a67797f64fbc179b7826ce6a7cef001715bb3",
+   "note": "Same 1880 book: \"In the vicinity of habitations... particularly at home... delighting in the broad foliage of the 'Lettuce'-tree and other umbrageous shrubs\". \"Shady\" is a plain word for \"umbrageous\".",
+   "rests_on": [
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is an insect eater, like most warblers. Beetles and bugs of several kinds are known to be among the insects it forages for.",
+   "key_sha256": "752f63c429962d861a37863f26f398db8f1fc46bdc0898a8d047a520115451f9",
+   "note": "\"Like most warblers […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s1",
+    "wp:Behaviour_and_ecology/p1/s5"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka has the family going about together for some months once the brood is reared, feeding on larvae and insects taken among the leaves of trees.",
+   "key_sha256": "571ac39b5e6dcfb5d60c2733fe2d40fd8fffb7f7bb343bd77da0dfca03dba906",
+   "note": "Legge 1880: \"After rearing its young brood... the little family go about in company for some months... feeding on larvæ and insects which they secure among the leaves of trees\".",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Insects at flowers attract it, and mango flower clusters are a known favourite.",
+   "key_sha256": "500b27ae9445b88ed5634d070a3f5fc5707d3001826b49a7eb8a5ef82563e691",
+   "note": "\"attracted to insects […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s6"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nectar is on its menu as well: it visits flowers for it, those of Bombax and Salmalia among them.",
+   "key_sha256": "b04fad820313596c0b503d38044e06e08dfcab02dd8256da8ad731be9cc4ebc8",
+   "note": "\"They also visit […]\".",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s7"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch, usually: 3 eggs",
+   "key_sha256": "b3584e77ca5117576fdaff66247f5759cb11a065e41a252a8150eedaae37bbe7",
+   "note": "\"The usual clutch […]\". The number and the hedge \"usually\" match.",
+   "rests_on": [
+    "wp:Breeding/p2/s13"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: about 12 days",
+   "key_sha256": "36fbc41cef839d27bbf874d5707714443ad68a57452986610a4cbf3722907355",
+   "note": "\"The incubation period […]\". The figure, the unit and \"about\" match.",
+   "rests_on": [
+    "wp:Breeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until the young fledge: about 14 days",
+   "key_sha256": "11c2f46b538a52c58c55325824ccfcf097be7101d6810219082abb4857f6f626",
+   "note": "The ground says \"fledge in about […]\". The figure, its unit and the hedge \"about\" all match.",
+   "rests_on": [
+    "wp:Breeding/p3/s4"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest itself is a deep cup with a soft lining, set among thick leaves. The leaves that hold it turn their upper sides outwards, so it is hard to spot.",
+   "key_sha256": "0a4587201a3b43d1e9cce16774eabedfad96037f10af08897e9d913a1aaad6c5",
+   "note": "The ground says \"deep cup, lined […] that the leaves have \"upper surfaces outwards […]\". The line follows this closely.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka has two or perhaps three leaves that grow side by side chosen for it; the nest inside is of fine grass, bits of cotton, thread, coir fibre, wool, small roots and the like. In the island’s Central Province, it says, the bird frequently builds in a coffee bush and sews four or five leaves together.",
+   "key_sha256": "30b60757af7f0895ec721ca360e4c4ee1ad1088c8e71119e483f0ecc9b64d73d",
+   "note": "Legge's 1880 History of the Birds of Ceylon says \"Two, or perhaps three, adjacent leaves … are selected\" and lists the same materials. It also says \"in the Central Province it frequently builds in a coffee-bush, sewing four or five leaves together\". The line leaves out the height, which is allowed.",
+   "rests_on": [
+    "size9",
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The same book describes the eggs: whitish or greenish white, spotted with light brown and brownish red, chiefly at the large end. They measure, it says,",
+   "key_sha256": "5117dfb0f8c53959a26f82c3d202b3325171e37088f094bcbfb182388d5f9f66",
+   "note": "The book has \"whitish or greenish-white ground-colour, spotted … chiefly at the large end, with … rather light brown and brownish red\". \"Light brown\" for \"rather light brown\" is a near-equivalent plainer wording.",
+   "rests_on": [
+    "nest7",
+    "size11"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "season",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In India it breeds from March to December, most of all from June to August, when the wet season comes. In Sri Lanka it can breed in any month, but mainly in two spells: March to May, then August and September.",
+   "key_sha256": "83057d97f941540ef603e69f51a4df85285316b4575d47772514e0cceecacce1",
+   "note": "The grounds say India is \"March to […]\". For Sri Lanka they give main periods \"March to May […]\". The line matches both.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "season-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1880 book has the breeding season in the west and south of Sri Lanka lasting from about March until November, with probably more than one brood reared in that time.",
+   "key_sha256": "513e6fc6ac45dac2aeaeae8bcc6bd977eac4d4619a07b77f245a1c45a4f8d0df",
+   "note": "The book says \"in the west and south of the island lasts from about March until November, during which period probably more than one brood is reared\". The line keeps both hedges.",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "call-book",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka says the male in the breeding season is most persistent with his sharp “te-wike, twike” and with a metallic call, somewhat like the sharpening of a saw, which he repeats close to the verandah till it becomes deafening.",
+   "key_sha256": "9552192fe336529e2c6fe8b2e40ebf947e59828a7a148f8c4ffc2753923bf1b4",
+   "note": "The book says the male is \"most persistent in giving forth his sharp te-wike, twike\" and a \"metallic-sounding call somewhat like the sharpening of a saw\". It adds \"close to one's verandah … till it becomes deafening\". The 1880 Ceylon source is named correctly.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "call-b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "While it calls, dark patches show at the sides of its neck: bare, dark skin that males and females both have.",
+   "key_sha256": "41f63fbfcf7865bd4475cacb21c5e6f5c5f7a77ae05118ac800fe1263f980f03",
+   "note": "The grounds say \"When calling, the […]\" and that this is \"dark pigmented and […]\".",
+   "rests_on": [
+    "wp:Description/p1/s9",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "roost",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Outside the breeding season each bird roosts alone. When breeding, two may sleep side by side, sometimes with a just-fledged young bird sandwiched between the grown ones.",
+   "key_sha256": "adfba7e46cc9e7b8b9b6043b71545445ff681513614737ffd96eebe5631e4f5a",
+   "note": "The ground says \"roost alone during […]\". The hedges \"may\" and \"sometimes\" are kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p2/s1"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "care",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents feed the young and keep the nest clean. Some sources say that only the female sits on the eggs, others suggest that both do; the male is said to feed her while she sits.",
+   "key_sha256": "1e80be0694cf10d913468386ca93105cd22b1a52c200c575647fd4606860a90f",
+   "note": "The grounds say \"both parents take […]\" and \"The female alone […]\". They add \"The males are […]\"; the line keeps \"is said\".",
+   "rests_on": [
+    "wp:Breeding/p3/s2",
+    "wp:Breeding/p3/s5",
+    "wp:Breeding/p3/s6"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Pakistan is filled whole, though the book names only Sindh, a part of that land. Myanmar is filled for the book’s “Burmah”. The Himalayas, a range of mountains, are not drawn.",
+   "key_sha256": "43ed1b37f90de4cbfc9e93983378a7583533103466902e7865e4edc909ccd50d",
+   "note": "The legend fills Pakistan for \"in Sindh it has likewise been procured\" and Myanmar for \"thence into Burmah\". The map lists \"In the Himalayas it breeds up to 4000 feet\" as named in the book but not drawn, so all three statements match the grounds.",
+   "rests_on": [
+    "range7",
+    "range8"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is found across the tropical and subtropical parts of Asia. Its wide range lies in Southeast Asia and South Asia, and several subspecies are told apart within it.",
+   "key_sha256": "cc2cff58ab70081918915a51d102b706647e3dae7a5710dd6bb99ee661fe088d",
+   "note": "\"found across tropical […]\" and \"A number of […]\" carry the line. \"Several\" is a fair plain word for \"a number of\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_systematics/p3/s1"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka calls it ubiquitous there: it lives over the whole island, whatever the place is like, from the sea-coast to the highest parts of the upper hills.",
+   "key_sha256": "66646b97a903da58c8fa7a84161b56818e1c20448032d43172bb6507bd084f33",
+   "note": "\"ubiquitous in Ceylon, inhabiting the whole island, without regard to the nature of the locality, from the sea-coast to the highest parts of the upper hills\" carries the line, and the source is Legge's 1880 book on the birds of Ceylon.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Of India the same book says that it is spread through the whole country as far as the Himalayas, and from there into Burma, which it spells “Burmah”.",
+   "key_sha256": "3f6332dd5bb1754374dfa230dde6604c12ffc0a1e3eedef5f8507f6ea4db39d9",
+   "note": "\"spread throughout the whole country to the Himalayas and thence into Burmah\" carries the line. Leaving out Tenasserim is an omission, not a fault.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many eggs and chicks die: lizards, cats, rodents, crow-pheasants and other hunters prey on them.",
+   "key_sha256": "8c8cdc4f16d11663513205417a69c2e48047ceb6ed34b28ee992ec99b48a8ef8",
+   "note": "\"Mortality of eggs […]\" carries the line, with the same predators named.",
+   "rests_on": [
+    "wp:Breeding/p3/s3"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The plaintive cuckoo is sometimes a parasite of its nests.",
+   "key_sha256": "96cbb81d96aedb791b463c7c388c096371c4bbfa689302e2af6625f4ac6edbc8",
+   "note": "\"Nests are sometimes […]\" carries the line, and the hedge \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Breeding/p3/s8"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flowers can make its head look golden: a bird that visits them for nectar is sometimes covered in pollen.",
+   "key_sha256": "4d32cb8faa0452d6223f1a8176fb2fc4aabfcd011cfeb0fb130e9fc34f425a6a",
+   "note": "\"visit flowers ... for nectar and […]\" carries the line, and \"sometimes\" is kept.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s7"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka says the coir in its nests is mostly pulled from the mats on the verandahs of houses, near which the nest is often built.",
+   "key_sha256": "752d69e4e5eba5f4fb45b69e5841b2bef4fca0998da2be6e2615178de80a18ca",
+   "note": "\"The coir used is mostly pulled from the mats in the verandahs of houses near which the nest is often built\" (Legge, 1880) carries the line, and both hedges, \"mostly\" and \"often\", are kept.",
+   "rests_on": [
+    "nest6"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Rudyard Kipling put a tailorbird couple into his Jungle Book: the two are key characters of the story “Rikki-Tikki-Tavi”. Of the wife it is said that she pretended to be hurt; real tailorbirds are not known to do that.",
+   "key_sha256": "1860e6270325901a1164b638e1453c9424207976a5cca0768f8511876c806dd3",
+   "note": "\"Rikki-Tikki-Tavi […]\". The grounds also say \"Darzee's wife is […]\".",
+   "rests_on": [
+    "wp:In_culture/p1/s1",
+    "wp:In_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Straight-cutting” is what Orthotomus means. As for sutorius, that word is a “cobbler” rather than a “tailor”.",
+   "key_sha256": "29fb5f7a28724bf48327de56219d6c17e31ff62fae87e0da964a695cd465b512",
+   "note": "\"sutorius means 'cobbler […]'\" carries the line.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Kipling’s tailorbird is named Darzee: in Urdu and Hindi the word means “tailor”.",
+   "key_sha256": "07d1186ae33c7769d709ea6996bc10c3665ac611f6fcd47716feac7941ca3093",
+   "note": "The grounds say \"Darzee (which means […])\", naming the tailorbird of Kipling's \"Rikki-Tikki-Tavi\".",
+   "rests_on": [
+    "wp:In_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Tuntuni, a local name of the bird, gave a classic Bengali book of folk tales for children its title: “Tuntunir Boi”, by Upendrakishore Ray.",
+   "key_sha256": "864fdb1689438e556aec1ce81d8b972b6204ecaf2d0c68da3e6cd0a2d19b3381",
+   "note": "The grounds say \"A classic book […]\".",
+   "rests_on": [
+    "wp:In_culture/p1/s3"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book heads its account “The Indian Tailor-bird”. Among the names it lists are Tavik, a Sinhalese name it says comes from the note; Tuntuni; and Patia, which it gives as literally “Leaf-bird”.",
+   "key_sha256": "472066e27c222a5730445ae88841cd0ccf1d0d526f3b6073d5d97ff4d79de741",
+   "note": "Legge 1880, p. 517 heads \"(THE INDIAN TAILOR-BIRD.)\" and gives \"Tavik, Sinhalese, from the note\", \"Tuntuni, Beng.\" and \"Patia, lit. 'Leaf-bird,' Nepal.\"; the kind of source and the year match.",
+   "rests_on": [
+    "H:s",
+    "voice1",
+    "name12"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Common tailorbird”, the revision of 22 August 2026: no sentence gives one. Wikidata, item Q795556, as it stood on 11 September 2026: no wingspan. Legge, 1880, vol. 1, pp. 517–519: the folded wing only (“wing 1·8 to 1·9”); no spread of the wings is given.",
+   "key_sha256": "c5c91d3f94d3eb04d20526198a539f54349968bd6c0543869bae6e4907ebd413",
+   "note": "No sentence, list, table or box of the article gives a wingspan, and Wikidata has no P2050. Legge's size passage gives only \"wing 1·8 to 1·9\" (male) and \"wing 1·7\" (female), with no spread of the wings."
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are an 1880 book’s. A beetle stands for “insects”.",
+   "key_sha256": "1343c39ac9e9d0b45e093f8043d863533f99a5c3761d76d18af89ea6749f6ef0",
+   "note": "\"insects\" and \"larvæ\" are from Legge 1880, p. 518, and the picture under \"insects\" is a scarab beetle held as a stand-in. The note claims nothing about the unread larvæ picture.",
+   "rests_on": [
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In the Himalayas it breeds up to 4000 feet”, and the map does not draw it: a range of mountains, which is no area of the map’s set.",
+   "key_sha256": "6f78d4d9045284eb353fdd0757974faf404e8e6dec1bc407c98302a775621956",
+   "note": "\"In the Himalayas it breeds up to 4000 feet\" names a range of mountains, which the rule does not fill.",
+   "rests_on": [
+    "range8"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a book of 1880 alone. Pakistan is filled whole for one part of it, Sindh. Southeast Asia and South Asia, named as whole regions in the first line below, are not filled as regions: of their lands the map fills only the four that the book names, so it shows less than that line says.",
+   "key_sha256": "b7f075b5b6fd7e8533dfd98abf80743d026fd6114a0047a26a7b8158203076f2",
+   "note": "The map lists Lives: Sri Lanka, India, Myanmar, Pakistan, all from Legge 1880; Pakistan rests on \"in Sindh it has likewise been procured\", a part of it. The first line's \"Southeast Asia and South Asia\" are wider than those four lands, as the note says.",
+   "rests_on": [
+    "range3",
+    "range7",
+    "range7",
+    "range8",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_systematics/p3/s1"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sri Lanka” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “ubiquitous in Ceylon, inhabiting the whole island”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e212cf2a77dd9591f0bb8e705b3ffc6d97431935a802e2a46281abbcdf97d640",
+   "note": "\"ubiquitous in Ceylon, inhabiting the whole island\": Ceylon is the older name of Sri Lanka, and the words say the bird is found there.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In India this little bird is spread throughout the whole country”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0ebb4b6974c3af7151c0144d145891b7d498065be99cafd5a238940917407cfe",
+   "note": "\"In India this little bird is spread throughout the whole country\" says the bird is found there. The 1880 India held more than today's India, so today's area is covered.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Myanmar” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “thence into Burmah and Tenasserim”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "cdeda8eca0209aa62210001834243fb0f5be9f6546544f28a751c2f3be18cea5",
+   "note": "\"thence into Burmah and Tenasserim ... generally distributed\": Burmah is the older name of Myanmar, and the bird is said to be found there. The book may mean only part of the land, which the rule allows.",
+   "rests_on": [
+    "range7"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "false",
+   "line": "On the map the area “Pakistan” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in Sindh it has likewise been procured”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "51f01ebbc97629122334a3c95b9dc7541aec490a1a829d91cdaceabc30f04991",
+   "note": "The book says \"in Sindh it has likewise been procured\". Sindh is a province, not an older or shorter name for Pakistan, so the book's words do not name the area \"Pakistan\".",
+   "rests_on": [
+    "range8"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The sewn nest",
+   "key_sha256": "9a9835e900582d54b2a79d963d079548284e0ab9f9aaf03062c73c6600592068",
+   "note": "The grounds say \"leaves 'sewn' together\" and \"The edges of […]\". The title claims nothing beyond this, though the part also covers size and gardens.",
+   "rests_on": [
+    "wp:lead/p1/s7",
+    "wp:lead/p1/s6",
+    "wp:Breeding/p2/s1",
+    "wp:Breeding/p2/s5",
+    "wp:Breeding/p2/s9",
+    "wp:Breeding/p2/s10",
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "64d4dc7aad3b83017ae7982c368038bb9e8401b1eaaa8417d676b95c86e53f63",
+   "note": "The 7.5 g figure stands under it and comes from \"Wikidata's item of the bird (Q795556) says: mass: 7.5 gram\".",
+   "rests_on": [
+    "wd:P2067"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "da93cb6133696a2184ae1b38db596d187b13a3091ce2f37a25c3c6da7316d44d",
+   "note": "What stands under the title is size, weight and plumage, from \"range in size […]\" and the Legge measurements. The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wd:P2067",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:lead/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s7",
+    "size13",
+    "size13"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book says:",
+   "key_sha256": "cc66b7f216f8a13f5a987efcd9a6a493de471c3f183d21ffbd9dd06492230c7e",
+   "note": "The quotation is from \"W. Vincent Legge, A History of the Birds of Ceylon, vol. 1, 1880, p. 519\", which is a book of 1880.",
+   "rests_on": [
+    "nest7"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its song, in Wikipedia’s words",
+   "key_sha256": "56e1d72e07b55d07de678bcabd2642f8dd482e888bfa60ee49ce640d35545131",
+   "note": "Wikipedia's sentence reads \"The song is […]\", which matches the block word for word.",
+   "rests_on": [
+    "wp:Behaviour_and_ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Myanmar is filled for the book’s “Burmah”. Sindh, where the book says the bird has been procured, and the Himalayas, a range of mountains, are not drawn.",
+   "key_sha256": "c3e704ca39d1d9afd986ea8ecba4f88034b073165099bd6c204148f7a96c993e",
+   "note": "The book says the bird is spread \"thence into Burmah and Tenasserim\", so filling Myanmar under Lives is carried; Burmah is an older name for the same land, though in 1880 it meant only part of today's Myanmar, which the rule allows. The book also says \"in Sindh it has likewise been procured\", and the Himalayas are a mountain range, so leaving both undrawn agrees with the map's own words.",
+   "rests_on": [
+    "range7",
+    "range8"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "The book names “in Sindh it has likewise been procured”, and the map does not draw it: no area of the map’s set has that name; Sindh is a part of today’s Pakistan, a land the book does not name.",
+   "key_sha256": "ea9e2db704a9e739e2c533b3eaaf15d8ff9bdbe37400f9b20c31b812c8eefc98",
+   "note": "The quote \"in Sindh it has likewise been procured\" matches the book. The grounds do not say that Sindh is part of today's Pakistan, and they do not give the map's set of names, so it is unclear whether a Pakistan area exists and should have been filled under the rule that a part of an area is no fault.",
+   "rests_on": [
+    "range8"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "Filled from a book of 1880 alone: Sri Lanka, India and Myanmar. Sindh, a part of today’s Pakistan that the book names, is not filled: the map has no area of that name. Southeast Asia and South Asia, named as whole regions in the first line below, are not filled as regions: of their lands the map fills only the three that the book names, so it shows less than that line says.",
+   "key_sha256": "b549bb45fa11b8fe6ef42b52cc795e4f29142cc3fd56a9eea9865b8f728d8377",
+   "note": "Sri Lanka (\"ubiquitous in Ceylon\"), India (\"spread throughout the whole country\") and Myanmar (\"thence into Burmah\") match the 1880 book, and the remark that the regions line claims more than the map is fair. The claim that Sindh is \"a part of today's Pakistan\" is not in the grounds, and no name list shows the map lacks such an area.",
+   "rests_on": [
+    "range3",
+    "range7",
+    "range7",
+    "range8",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_systematics/p3/s1"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "The book names “in Sindh it has likewise been procured”, and the map does not draw it: no area of the map’s set has that name.",
+   "key_sha256": "2ab4d3129047869aec6566b9c258cc3f4685dd7fb22012ef392b7262dd19471a",
+   "note": "The book does say \"in Sindh it has likewise been procured\". But this item's grounds hold neither the map's set of area names nor the map itself, so they cannot show that no area bears that name or that the map does not draw it.",
+   "rests_on": [
+    "range8"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Filled from a book of 1880 alone: Sri Lanka, India and Myanmar. Sindh, where the book says the bird has been procured, is not filled: it is listed as named in the book and not drawn. Southeast Asia and South Asia, named as whole regions in the first line below, are not filled as regions: of their lands the map fills only the three that the book names, so it shows less than that line says.",
+   "key_sha256": "e9a8020dd50ddcf45166d9e47ea4f30a4ccc993e2481bb08443f9c056265ae68",
+   "note": "The map fills \"Lives: Sri Lanka, India, Myanmar\", resting on Legge 1880's \"Ceylon\", \"India\" and \"Burmah and Tenasserim\". It lists Sindh under \"Named in the book, not drawn\". The first line names \"Southeast Asia and South Asia\", and the note rightly says the map shows less than that.",
+   "rests_on": [
+    "range3",
+    "range7",
+    "range7",
+    "range8",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_systematics/p3/s1"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The book names “in Sindh it has likewise been procured”, and the map does not draw it: the book says only that the bird has been procured there.",
+   "key_sha256": "0794860cb3e6295abc6f85912f04d8295727c39f15ef991e69cedb4b16a2a18f",
+   "note": "The book says \"in Sindh it has likewise been procured\", which is only a record of the bird having been procured there, not that it lives, breeds or winters there. The note quotes these words rightly and claims nothing more.",
+   "rests_on": [
+    "range8"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "606",
+   "verdict": "true",
+   "line": "Filled from a book of 1880 alone: Sri Lanka, India and Myanmar. Sindh, where the book says the bird has been procured, is not filled: it is listed as named in the book and not drawn. Asia’s tropical and subtropical parts, and Southeast Asia and South Asia, which the first line below names as wide regions, are not filled as regions: of their lands the map fills only the three that the book names, so it shows less than that line says.",
+   "key_sha256": "b935fb4c5591b90139a90286d467b84b34e566ecdecb488619b859f6d0e37de2",
+   "note": "The 1880 Legge book has the bird in the whole of Ceylon and India and \"thence into Burmah and Tenasserim\", matching the map's Lives fill of Sri Lanka, India and Myanmar. The map lists Sindh (\"in Sindh it has likewise been procured\") as named in the book and not drawn, and the page's broad regions are rightly said to be unfilled. The note leaves out the Himalaya line, which is no fault.",
+   "rests_on": [
+    "range3",
+    "range7",
+    "range7",
+    "range8",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_systematics/p3/s1"
+   ]
+  },
+  {
+   "bird": "Orthotomus sutorius",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "620",
+   "verdict": "true",
+   "line": "The words under the pictures are an 1880 book’s. A beetle stands for “insects”.",
+   "key_sha256": "227d2527b143bf1b6c15e940f18ede609e89389a73802fd4c7a1f142dfd6205b",
+   "note": "Both words, “insects” and “larvæ”, come from Legge's A History of the Birds of Ceylon (1880), so “an 1880 book” fits. The picture under “insects” is a scarab beetle and was judged a stand-in, which the line says plainly.",
+   "rests_on": [
+    "food1",
+    "food1"
+   ]
+  }
+ ]
+}

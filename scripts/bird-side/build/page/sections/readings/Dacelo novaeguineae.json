@@ -1,0 +1,907 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird is named for its call: a laugh, with which family groups mark out their territories. Often several birds laugh at once.",
+   "key_sha256": "b70259983d4b5c08345de261eb30bcf28f1228fa53db663e49c1d9aa3eb619fd",
+   "note": "The grounds say the name \"refers to the […]\" and that the laugh \"is often delivered […]\"; the line keeps the \"often\".",
+   "rests_on": [
+    "wp:lead/p1/s6",
+    "wp:Call/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "learn1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The laugh has to be learned: the breeding pair teach it to the young after these leave the nest.",
+   "key_sha256": "603f282a55c9aeb252b79ff8ddfcc4c6b73b4c91ed9af59163b39fc5e3d7a1e2",
+   "note": "The grounds say \"the kookaburra's song […]\" and that \"The breeding pair ... teach the fledglings […].\"",
+   "rests_on": [
+    "wp:Call/p2/s3",
+    "wp:Call/p2/s4"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "lessons",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long the lessons tend to go on: 2 weeks",
+   "key_sha256": "60fc5de5d841f41fcf7063048e8735c07d60f45d67de8be04f8f8b1900703839",
+   "note": "The grounds say \"The singing lessons […]\"; the line keeps the hedge \"tend to\" and the figure.",
+   "rests_on": [
+    "wp:Call/p2/s6"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 41–47 cm",
+   "key_sha256": "fd23567d65623573634b4b3673519bb8949e7cf278d8d7241bd0ab2cedbd5aaa",
+   "note": "The grounds give \"41–47 cm […]\", the same span and unit as the line.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male, on average: 307 g",
+   "key_sha256": "f6456012be6c603db9fbdf70f76bd54b4a8ec22f3ca22d81b2d8da74c4a68d95",
+   "note": "The grounds say \"The male weighs ... mean 307 g\", and the figure is said of the male.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female, on average: 352 g",
+   "key_sha256": "74d701ce91a5c11a94cc3d131b4e76c23f42dc7580f4a5e47638c61422dab028",
+   "note": "The grounds say \"the female 190 […] ..., mean 352 g\", and the figure is said of the female.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A stout bird with a big head and a long, strong bill. Head and body are white or cream, each eye crossed by a dark brown stripe; back and wings are brown, the shoulders spotted sky blue.",
+   "key_sha256": "8eadf3537c9534efd4333d1fefb0f4de18bf0d4b3e4e301e4bc9656999417933",
+   "note": "The grounds give \"stout, stocky\", \"large head\", \"long and robust bill\", \"white or cream […]\". The line only leaves out the fainter stripe over the head.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No kingfisher species is larger: it outweighs even the one called the giant kingfisher.",
+   "key_sha256": "1863394fee27d01ea6638f8d1a1e70115de8f4bd896d52c70dca8d9e0ff7c978",
+   "note": "The grounds say it \"is the largest […]\"; the line's \"outweighs\" matches \"in body mass\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in dry eucalypt forest, in woodland, and in city parks and gardens.",
+   "key_sha256": "2a8847acd8b5db2527e87d2ad5f56bcc71cd9c2a486e020fedd79131b2f08a44",
+   "note": "The grounds say \"It occupies dry […].\"",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "An 1865 book met it in every kind of country, from brush on the coast to parched plains, yet thinly spread and nowhere very numerous.",
+   "key_sha256": "715254933ab9b201340812a8809f7fa2a3e272d990d2403317d0708cb1ffeefc",
+   "note": "Gould's Handbook of 1865 is rightly named a book of that year, and it says \"frequents every variety of situation\" and \"rather thinly dispersed, being nowhere very numerous\". But \"met it\" claims the author saw it himself, which the words do not state, and the book names \"the belts of trees studding the parched plains\", not the plains themselves.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Snakes are its most famous prey. It also commonly takes lizards, frogs, small fish, snails, earthworms, insects, small birds and mice.",
+   "key_sha256": "1859543bf1082e46dbea8dfd6c2a6044739f1ca9c98f0f58768574c4f36e5887",
+   "note": "Grounds: 'Common prey include mice … insects, earthworms and snails … small fish, lizards […] most famously, snakes.' The line only leaves things out (small mammals, yabbies, nestlings).",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It prefers small prey, yet sometimes takes venomous snakes far longer than its own body.",
+   "key_sha256": "0e4350fc2cd8dded94b0e7f47fd05ef44564b2d97a597190fbe58dea0382bd48",
+   "note": "Grounds: 'Small prey are […].' The hedge 'sometimes' is kept.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is known to raid garden ponds for goldfish.",
+   "key_sha256": "168c4f7c550ea2aef249c3c5dfafed5c49f4003f71e68484c93cf75a12a51fcc",
+   "note": "Grounds: 'it is known […].' 'Raid garden ponds for goldfish' is a plainer wording of the same claim.",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls it no rare sight to see one carry off a snake in its bill.",
+   "key_sha256": "dee0232e5146cc74a8b45f976263f0b95833fffe97ba627c5ef29f2fff99ebf5",
+   "note": "Grounds: Gould's Handbook, 1865, says 'it is not an unfrequent sight to see it bearing off a snake in its bill.' The line has the right kind of source and year, and 'no rare sight' matches 'not an unfrequent sight'.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "false",
+   "line": "Eggs in a clutch: 3 eggs",
+   "key_sha256": "570ee78b27d8f8fe848926a9f321ccea24ca7f48f16d8ab5980ff41d25fd397f",
+   "note": "The sentence says 'The usual clutch […]'. The figure '3 eggs' drops the hedge 'usual' and presents three as the clutch size outright.",
+   "rests_on": [
+    "wp:lead/p2/s7"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 24–26 days",
+   "key_sha256": "49b13b2d9aebbb042c001e32e76c8d19654f6426533dd47ab0b659f9ada8b2a3",
+   "note": "Grounds: 'incubate the eggs […].' The number, unit and span match, and the name fits.",
+   "rests_on": [
+    "wp:Breeding/p2/s2"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is generally a tree hole with no lining, or a hole dug into a termite nest up in a tree.",
+   "key_sha256": "416cf007d67313a1350d81de5a9d92c377bc111d95348d82f2663556f07e0dce",
+   "note": "Grounds: 'generally breeds in […].' 'Generally' is kept, and 'up in a tree' renders 'arboreal'.",
+   "rests_on": [
+    "wp:lead/p2/s6"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book: generally a hole in a large gum-tree, the pearl-white eggs laid on the rotten wood at the bottom.",
+   "key_sha256": "7d6ffa2ed88fc68a1dcc62c5a03a201620c8469802b14cc391c71cc408c1ddbc",
+   "note": "Gould 1865 says it 'generally selects a hole in a large gum-tree … deposits its beautiful pearl-white eggs … on the decomposed wood at the bottom.' 'Rotten wood' is a fair rendering of 'decomposed wood'.",
+   "rests_on": [
+    "eggs1"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white and measure 36 mm by 45 mm; they are laid about two days apart.",
+   "key_sha256": "384937e6e0156119e6ee0b2316128f432ee6031f74048858658b451d5ce8cb0c",
+   "note": "Grounds: 'white … eggs, measuring 36 […].' The figure and the hedge 'about' are kept.",
+   "rests_on": [
+    "wp:Breeding/p2/s1"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair stays together for life and keeps to one territory the whole year.",
+   "key_sha256": "eaf82ac4d7b330292276c05de113140cca50fbbb007f8c1067127c62ed5b1c05",
+   "note": "Grounds: 'monogamous, retaining the […].' The line restates both.",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Up to five grown young of earlier years may stay on and help to defend the territory and raise new chicks.",
+   "key_sha256": "cfa7c05697fb8d7e3dcf008479cc645221ece1a930242e3a13168feecf9f7104",
+   "note": "The grounds say \"can be accompanied […]\". The line keeps \"up to\" and its \"may\" carries the \"can be\".",
+   "rests_on": [
+    "wp:lead/p2/s5"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It typically hunts by waiting: perched on a branch, it watches the ground, then flies down to pounce.",
+   "key_sha256": "c94abce9060f9c5d501deb3330679dc08de2d7b8da98a755e5cd5131bdfb1952",
+   "note": "The grounds say \"typically waits perched […]\". The line keeps \"typically\" and adds nothing.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book: once its young have hatched it defends the nest with great courage, darting down on anyone who climbs the tree.",
+   "key_sha256": "1a976d36a90e83fe33016fae5dc72523127e0c6b12178ed6b5209c0ff8875b3f",
+   "note": "Gould's Handbook is dated 1865 in the grounds, which say \"defends its breeding-place with great courage and daring, darting down upon any intruder who may attempt to ascend the tree\". \"Anyone who climbs\" is a plainer wording of \"any intruder who may attempt to ascend\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "New South Wales is filled whole for the book’s words. England, which the book names for captive birds, is not drawn.",
+   "key_sha256": "474393688172225440cfc19000efcd0439fa62133762a5f359f2f07c75a712c4",
+   "note": "The book says \"every resident and traveller in New South Wales is more or less familiar\" with the bird, which makes it a bird found there. The book names England only for birds \"brought alive to England\", and the map lists that as \"not drawn\".",
+   "rests_on": [
+    "voice1",
+    "captive1"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is native to the east of mainland Australia. Southwards its range ends at Cape Otway, northwards at the Cape York Peninsula.",
+   "key_sha256": "2ed2755cae36753a2f004b988d005b4c8f315e549b35065cd307f9ac1265161e",
+   "note": "The grounds say \"native to eastern […]\" and \"extends from the […]\".",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People also brought it to parts of Western Australia, Tasmania and New Zealand, probably for its fame as a snake-killer.",
+   "key_sha256": "58ec0b4a82ece0565938c95f4a6170f0ddca75666d20fbfae8697d692b1bf205",
+   "note": "The grounds say \"introduced to parts […]\" and \"introduced into many […]\". The hedge \"probably\" is kept.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In Western Australia its range today is the south-west only; in New Zealand it now breeds in one small region.",
+   "key_sha256": "3a63d494ce0c6968c715cf9e489d02020a44c32a2b85ff8c18100877a74db365",
+   "note": "The grounds say \"present range in […] ... and Hopetoun\" and \"now breeds in […]\". The other ground places the Hauraki Gulf in New Zealand.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p4/s2",
+    "wp:Distribution_and_habitat/p5/s2",
+    "wp:Distribution_and_habitat/p5/s4"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "There may be as many as 65 million, if on average 0.3 birds live on each hectare.",
+   "key_sha256": "46a253eddaa866e8da4c4ff4e8c6dacf687e6f04ef7a3d920d8fe477122a8e4b",
+   "note": "The grounds say \"Assuming an average […]\". The hedge and the condition are both kept.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "rate00",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Reporting rate in 2000: 25%",
+   "key_sha256": "8dd7d0ac6ec14e1a6299c40e8b65e983e2aab6a2488b601a4a86a3dad97458c7",
+   "note": "The grounds say \"a drop in […]\", that period being 2000 to 2019. So the 25% is the 2000 figure.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "rate19",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Reporting rate in 2019: 15%",
+   "key_sha256": "c50a715800a313d3d2b64034d190717023dd163b95cb97ecb29d06adfbccc02b",
+   "note": "The grounds say \"a drop in […]\", that period being 2000 to 2019. So the 15% is the 2019 figure.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its laugh is in wide use as a ready-made jungle sound. Hollywood has cut recordings of it into films for decades, first in the Tarzan series of the 1930s.",
+   "key_sha256": "5b46e0fb36ec449e461c42ba9ded421889ab7b95427196825c29b6e15815fd4e",
+   "note": "The grounds say the call is 'widely used […]'. They also say recordings 'have been edited […]'.",
+   "rests_on": [
+    "wp:lead/p1/s6",
+    "wp:Relationship_with_humans/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A chick has a hook on its upper bill, gone by the time it flies. Chicks short of food quarrel and use the hook as a weapon; the smallest may even be killed.",
+   "key_sha256": "136143b590ce6aa856f75e97f96fbfd2a265b6293336e6da07e453ca83e0ebd0",
+   "note": "The grounds say the hook 'disappears by the […]' and that hungry chicks 'quarrel, with the […]'. They also say 'The smallest chick […]'; 'by the time it flies' is a plainer word for fledging.",
+   "rests_on": [
+    "wp:Breeding/p2/s5",
+    "wp:Breeding/p2/s6",
+    "wp:Breeding/p2/s7"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is so tame that it will often eat from a person’s hand. Not rarely one swoops in from afar and snatches food from a hand without warning.",
+   "key_sha256": "a99ff479daa25af5f13c158e37cb3622498430088d6e67f7540fcfe38083e304",
+   "note": "The grounds say the birds 'are so tame […]'. They also say 'It is not […]'; 'often' is kept.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s1",
+    "wp:Relationship_with_humans/p1/s2"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1865 book calls it Dacelo gigas, the Great Brown Kingfisher, and gives “Laughing Jackass” as the colonists’ name.",
+   "key_sha256": "739456cf915289464a3ad78cee9cf2b8b45c0f2ba4cf5a907bb59923fa8626ab",
+   "note": "Gould's Handbook, 1865, p. 122, prints 'DACELO GIGAS. Great Brown Kingfisher.' and 'Laughing Jackass of the Colonists.' The line names the right kind of source and year.",
+   "rests_on": [
+    "H:s",
+    "name7"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "nam1c",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Science long used the name Dacelo gigas; in 1926 another description was shown to be the earlier one, and so to come first.",
+   "key_sha256": "702b3da7b59008255e3b8b07ea85fa71811b78d275a49c1286534951069cfd5d",
+   "note": "The grounds say 'Dacelo gigas was […]' for many years. They also say 'in 1926… Mathews showed that […]… and thus had precedence'.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s5"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The name’s second word, novaeguineae, rests on a mistake: the belief that the first specimen came from New Guinea. The bird does not live there.",
+   "key_sha256": "43a21f115777d4e73252a0836733cd22ed47a2ab75e57ce1efffa55b6d8a840a",
+   "note": "The grounds say 'based on the […]' and 'does not occur there'. The line's 'first specimen' adds 'first', which the grounds do not say of the specimen.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s4",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Dacelo is an anagram: the letters of Alcedo, Latin for a kingfisher, in another order.",
+   "key_sha256": "bf493501bb3a82a0f68c1dfbca21577c86340ffa2312f9407911a9ac9551a794",
+   "note": "The grounds say Dacelo 'is an anagram […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s3"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“Kookaburra” comes from Gugubarra, a Wiradjuri term.",
+   "key_sha256": "9aa21a89103dd27c9fba207c5ca08711487da76fa7ae09cbefffcc59d482dec2",
+   "note": "The grounds say 'The name comes […]\"'.",
+   "rests_on": [
+    "wp:Taxonomy/p3/s6"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Laughing kookaburra”, the revision of 16 October 2026: no sentence gives one. Wikidata, item Q824974, as it stood on 14 November 2026: no wingspan. Gould, 1865, vol. 1, pp. 122–124: the passages in hand give no spread of the wings.",
+   "key_sha256": "9f5d5e965f60d0cdd69eea59bda57e57882939c781f52857e964438949481cc5",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan, and the Wikidata statements have no P2050. Gould's passages in hand give no spread of the wings either."
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A rat stands for “small mammals”, a beetle for “insects”. “Crabs” is an 1865 book’s word; the other three are Wikipedia’s.",
+   "key_sha256": "fd4e34c4d0ab937366144b66e708be33cb37273bb040a0ad39f317471f34ac77",
+   "note": "The rat picture was read as a small rodent and the flying-beetle as a beetle, so both are fair stand-ins for 'small mammals' and 'insects'. 'Crabs' is from Gould 1865 ('reptiles, insects, and crabs'), and snakes, small mammals and insects are in Wikipedia's 'Common prey include…' sentence.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s2",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “many examples have been brought alive to England; and several are now living in the Gardens of the Zoological Society of London”, and the map does not draw it: these are birds carried there alive and kept in a society’s gardens; the book does not say the bird lives wild there.",
+   "key_sha256": "ee586979f86b24b2eb5acadbaab4aec4718894de37f8e43a1ac9fe6966c11362",
+   "note": "Gould says only that \"many examples have been brought alive to England; and several are now living in the Gardens of the Zoological Society of London\". These are captive birds, and he does not say the bird lives wild in England.",
+   "rests_on": [
+    "captive1"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The 1865 book fills New South Wales, sentences of Wikipedia’s the other four states, each whole: Australia is filled in these parts only. Not filled: Western Australia (the range there is the south-west corner alone), New Zealand (one small breeding region), New Guinea (the bird does not live there) and England (the book’s birds were captives).",
+   "key_sha256": "34fe6006f891e0ba274092aa02bf1a801cb8c1de4e06ed1e68277377edeccd3d",
+   "note": "The grounds carry each part. The 1865 book fills New South Wales and Wikipedia's sentences fill the other four. In Western Australia the range is \"southwest of […] … and Hopetoun\". In New Zealand it \"breeds in a […]\". It \"does not occur\" in New Guinea. The England birds were captives.",
+   "rests_on": [
+    "voice1",
+    "wp:Distribution_and_habitat/p6/s6",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p4/s2",
+    "wp:Distribution_and_habitat/p5/s2",
+    "wp:Distribution_and_habitat/p5/s4",
+    "wp:Taxonomy/p2/s4",
+    "wp:Taxonomy/p1/s3",
+    "captive1"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birdata’s figures. The bird seems to be in marked decline, so the estimate of its numbers may be much too high.",
+   "key_sha256": "0caa0b4fad13bcc93b5e5bd2664f2f2e8ae00a7c37a6da14ad6dcc5cf38d905c",
+   "note": "The source says \"may represent a […]\". The line keeps both hedges, \"seems\" and \"may\".",
+   "rests_on": [
+    "wp:Conservation_status/p1/s3",
+    "wp:Conservation_status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “New South Wales” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “every resident and traveller in New South Wales”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "0ac450d683570a9afa58d52cecea0cb53195dbfcdbd593130fe5478bfd5c9b6c",
+   "note": "\"every resident and traveller in New South Wales is more or less familiar\" with the bird says it is found there. The book names the area itself.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Queensland” is filled and listed under “Lives”, for these words of Wikipedia’s: “eastern Queensland”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "8eb0b3c05c79b82f939a6cdb0739e7801c313f51f4f69294dbbb609bbdc12fe8",
+   "note": "The sentence places the bird's range in \"an area […]\" from Cape York to near Brisbane, so the bird lives in that part of Queensland. Under the rule a part fills the whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p6/s6"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Victoria” is filled and listed under “Lives”, for these words of Wikipedia’s: “Victoria”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "3eb254d8936bdf9a51638a72e670a9cc532c61e02e9598a1c1e4103224ee6824",
+   "note": "\"the range extends […] …\" names Victoria only as the starting end of a stretch of range. It is unclear whether the sentence says the bird lives in Victoria or only uses it as a limit.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Australia” is filled and listed under “Lives”, for these words of Wikipedia’s: “South Australia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "6e41a2b21069a1f46b6153a4205962f11fcec1073de7b317859b96736540432f",
+   "note": "The range extends \"to the Yorke […]\", so it reaches into part of South Australia. Under the rule a part fills the whole.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Tasmania” is filled and listed under “Lives”, for these words of Wikipedia’s: “Tasmania”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "7d40b0e47404c30710a6bc2d163fa7b7294fc79b084d5643d963afd0c2667654",
+   "note": "The bird \"has also been […] … Tasmania\", so it lives in part of Tasmania. Under the rule a part fills the whole.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "8c6d154217586cc41b36f28ad058e1829f3c6d4c0a0d88a9600df8be44f90cb3",
+   "note": "The sentence says the IUCN \"has classed […]\". It gives no other status and no year.",
+   "rests_on": [
+    "wp:lead/p4/s1"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "status-read-2",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "ca783c30b26cd854526a1d86e7c60098366013e5cfe68039433c33d078e70e32",
+   "note": "The sentence says the bird is \"evaluated as […]\". It gives no other status and no year.",
+   "rests_on": [
+    "wp:Conservation_status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "How the laughing starts, in Wikipedia’s words",
+   "key_sha256": "a077b060428e9d1e465af7412fef4375fe1462433a634284c92909fd66ced769",
+   "note": "The block begins \"One bird starts […]\", which is how the laughing starts.",
+   "rests_on": [
+    "wp:Call/p3/s1"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The laugh",
+   "key_sha256": "03c5d6edf70c2099d4b08b98f5cbf89f661a9a9949d471f82867294a509da758",
+   "note": "Everything under the title concerns the call: \"a distinctive laugh\", the name referring to the bird's \"laugh\", how the laughing starts, and that the \"laughing call\" is learned. The title claims nothing more.",
+   "rests_on": [
+    "wp:lead/p1/s6",
+    "wp:Call/p1/s1",
+    "wp:Call/p3/s1",
+    "wp:Call/p2/s3",
+    "wp:Call/p2/s4",
+    "wp:Call/p2/s6"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "a96244c7f9d9dce3d789d03b4eafa567d50ae6985df3ff1e62ca7a090621c190",
+   "note": "What stands under it is length (\"41–47 cm\"), weights (\"mean 307 g\", \"mean 352 g\"), plumage and build (\"stout, stocky\", \"white or cream […] the size comparison (\"largest species of kingfisher\"). All of it is size or look.",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The usual number.",
+   "key_sha256": "e5e13835c6b48c2145d1786d751ec2ec4c5ee69b039fe501e93935ccbf98cc94",
+   "note": "\"The usual clutch […]\" carries \"The usual number\" for 3 eggs, and the hedge \"usual\" is kept.",
+   "rests_on": [
+    "wp:lead/p2/s7"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The game card prints \"nest: cavity\", which matches the line and the value shown.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "An 1865 book says it frequents every kind of country, from brush along the coast to belts of trees on parched plains, yet is thinly spread and nowhere very numerous.",
+   "key_sha256": "881c8a0a57a22e7675b75166fa543ed8312a4ce481639cf086dc5dadf6a947ad",
+   "note": "Gould 1865 says it \"frequents every variety of situation; the luxuriant brushes stretching along the coast… the belts of trees studding the parched plains\" and is \"rather thinly dispersed, being nowhere very numerous\". The line keeps all of this, and the source kind and year match.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The name’s second word, novaeguineae, rests on a mistake: the specimen was wrongly believed to come from New Guinea. The bird does not live there.",
+   "key_sha256": "c14a5f46ea5ce1762e97f6ab721e9a60f1a8e5ffad64d3db70df1f1f64f6b5cd",
+   "note": "The grounds say the epithet is \"based on the […]\" and that the bird \"does not occur there\". The line says the same.",
+   "rests_on": [
+    "wp:Taxonomy/p2/s4",
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "false",
+   "line": "The 1865 book fills New South Wales, sentences of Wikipedia’s the other four states, each whole: Australia is filled in these parts only. Not filled: Western Australia (the range there is the south-west corner alone), New Zealand (one small breeding region), New Guinea (the bird does not live there) and England (the book’s birds were captives).",
+   "key_sha256": "3046c63d12bf7414db28c8eced617d922489589da74389d4928b30693fbccef4",
+   "note": "\"each whole\" claims more than the grounds carry. They name only \"an area of […]\", a South Australian range reaching only \"to the Yorke […]\", and introduction to \"parts of… Tasmania\". The note's own reason for leaving Western Australia unfilled (only part of the land) would apply to these as well.",
+   "rests_on": [
+    "voice1",
+    "wp:Distribution_and_habitat/p6/s6",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Distribution_and_habitat/p4/s2",
+    "wp:Distribution_and_habitat/p5/s2",
+    "wp:Distribution_and_habitat/p5/s4",
+    "wp:Taxonomy/p2/s4",
+    "wp:Taxonomy/p1/s3",
+    "captive1"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "On the map the area “Victoria” is filled and listed under “Lives”, for these words of Wikipedia’s: “Victoria”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "048e361611f943dead74de36a858e2066dc14ee245d0d98d757e23d684773f25",
+   "note": "\"the range extends […]\" uses Victoria as the starting point of a direction. It can be read as placing the bird in Victoria, but it does not plainly say the bird lives there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "57a8cf2d7bdbfb6757bbe030778657bbca61724fe5603c321fb07a0ef2463362",
+   "note": "The label \"Eggs in a clutch\" stands over \"The usual clutch […]\". It names what the figure is and claims nothing more; the hedge \"usual\" belongs to the figure under it.",
+   "rests_on": [
+    "wp:lead/p2/s7"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "New South Wales is filled whole for the book’s words. England, which the book names for captive birds, is not drawn.",
+   "key_sha256": "26107d80c9ae0dbcd9411363aa8171d7353688121e5fa5f54a3a4fb2cec9cfbb",
+   "note": "The map fills New South Wales as 'Lives' for the book's words \"every resident and traveller in New South Wales is more or less familiar\" with the bird. England is named only for birds \"brought alive to England\" and living in the Zoological Society's Gardens, and the map lists it as named but not drawn.",
+   "rests_on": [
+    "voice1",
+    "captive1"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "603",
+   "verdict": "true",
+   "line": "Its southern range runs west out of Victoria into South Australia, as far as the Flinders Ranges and the Yorke Peninsula.",
+   "key_sha256": "393e5ee37c69bcc83f87215797006e945eb57728a2c50d06bd50cc036094ecc9",
+   "note": "This restates \"In the south […]\" and adds nothing.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "The 1865 book fills New South Wales and a sentence of Wikipedia’s fills Queensland, whole, though it names only eastern Queensland. Of Australia only these two states are filled. Not filled: Victoria and South Australia (the sentence names the one only as the start of a stretch of the range, and of the other only two places at its end); Western Australia, Tasmania and New Zealand (not native there: people brought it); New Guinea (it does not live there); England (the book’s birds were captives).",
+   "key_sha256": "034e6c01c39eed66377e437a4bd989ec7f51f62fa3196d0f4f1ffbdc9b863803",
+   "note": "The map fills only New South Wales (the 1865 book) and Queensland (the sentence naming \"eastern Queensland\"). The reasons given for the unfilled lands match the grounds: Victoria is named only as where the westward range starts, and South Australia only through the Yorke Peninsula and Flinders Ranges. The bird was \"introduced to parts […]\", \"does not occur\" in New Guinea, and in England lived only as captives.",
+   "rests_on": [
+    "voice1",
+    "wp:Distribution_and_habitat/p6/s6",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s3",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p2/s1",
+    "wp:Taxonomy/p2/s4",
+    "wp:Taxonomy/p1/s3",
+    "captive1"
+   ]
+  },
+  {
+   "bird": "Dacelo novaeguineae",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "621",
+   "verdict": "true",
+   "line": "A rat stands for “small mammals”, a beetle for “insects”. “Crabs” is an 1865 book’s word; the other three are Wikipedia’s.",
+   "key_sha256": "b62af609d7d276633d946b06096091cc06edc18fb296aab9e4ec343ab8ea48fc",
+   "note": "Wikipedia's sentence names 'small mammals', 'insects' and 'snakes', and the rat and beetle pictures are marked as stand-ins for the first two. 'Crabs' comes only from Gould's 'Handbook to the Birds of Australia', 1865, so 'an 1865 book' names the right kind of source and year.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s2",
+    "food1"
+   ]
+  }
+ ]
+}

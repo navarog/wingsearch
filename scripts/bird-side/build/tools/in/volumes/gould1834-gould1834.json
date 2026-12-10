@@ -1,0 +1,38 @@
+{
+ "book": {
+  "item": "monographrampha00goul",
+  "server": "ia600708.us.archive.org",
+  "dir": "/12/items/monographrampha00goul",
+  "work": "gould1834",
+  "volume": "gould1834",
+  "text_file": "monographrampha00goul/monographrampha00goul_djvu.xml",
+  "scandata_file": "monographrampha00goul/monographrampha00goul_scandata.xml",
+  "record_file": "monographrampha00goul/record.json"
+ },
+ "files": {
+  "monographrampha00goul/monographrampha00goul_djvu.xml": {
+   "url": "https://ia600708.us.archive.org/12/items/monographrampha00goul/monographrampha00goul_djvu.xml",
+   "sha256": "bbab410c0bc3d965636bbc2b49e9c9841e55005625e8b8291b7d657cf4defcbc",
+   "bytes": 3278216,
+   "fetched": "2026-12-07T00:13:06Z",
+   "kind": "text layer",
+   "log": "fetch-log line 7768 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "monographrampha00goul/monographrampha00goul_scandata.xml": {
+   "url": "https://ia600708.us.archive.org/12/items/monographrampha00goul/monographrampha00goul_scandata.xml",
+   "sha256": "2fe600cac34647df4a1869c424e2b435c3972208d36b9acdcd7c318f60f306d4",
+   "bytes": 78095,
+   "fetched": "2026-12-07T00:13:11Z",
+   "kind": "scan data",
+   "log": "fetch-log line 7769 of an earlier log; taken from the fetch tool’s cache"
+  },
+  "monographrampha00goul/record.json": {
+   "url": "https://archive.org/metadata/monographrampha00goul",
+   "sha256": "ac9431344d0eb1f887e21d821d968cee77ab7bea8a988eea7c2414cda8b793f5",
+   "bytes": 42626,
+   "fetched": "2026-12-04T17:55:40Z",
+   "kind": "record",
+   "log": "fetch-log line 4122 of an earlier log; taken from the fetch tool’s cache"
+  }
+ }
+}

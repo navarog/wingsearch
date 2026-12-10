@@ -1,0 +1,920 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Streptopelia chinensis",
+ "common": "Spotted Dove",
+ "card": {
+  "id": 433,
+  "common": "Spotted Dove",
+  "set": "asia",
+  "points": 0.0,
+  "wingspan_cm": 45,
+  "egg_limit": 3.0,
+  "nest": "platform",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "seed": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "This bird is native to southern Asia, but has been introduced in North America and Oceania.",
+  "power": "If this bird has no birds to the right of it, you may move it (only the card) to the player mat of the player on your right (you choose its habitat). If you do, draw 3 [card].",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "legge1880-2",
+   "leaf": 83,
+   "page": "705",
+   "lines": [
+    [
+     83,
+     0
+    ],
+    [
+     83,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 83,
+     "page": "705",
+     "text_layer": "TURTUR SURATENSIS*. (THE SPOTTED DOVE.)",
+     "text": "TURTUR SURATENSIS*. (THE SPOTTED DOVE.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Turtur suratensis, “The Spotted Dove”: the card’s bird under an older name; the account is of the spotted doves of Ceylon and India",
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n82/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 83,
+   "page": "705",
+   "lines": [
+    [
+     83,
+     17
+    ],
+    [
+     83,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 83,
+     "page": "705",
+     "text_layer": "Length 11-2 to 11:5 inches; wing 5:1 to 5°4; tail 5°25, lateral feathers 1:5 shorter than the central; tarsus 0°8 to 0-9; middle toe 1:05 to 1:1; bill to gape 0°65 to 0°7.",
+     "text": "Length 11·2 to 11·5 inches; wing 5·1 to 5·4; tail 5·25, lateral feathers 1·5 shorter than the central; tarsus 0·8 to 0·9; middle toe 1·05 to 1·1; bill to gape 0·65 to 0·7.",
+     "differences": [
+      {
+       "text_layer": "11-2 to 11:5",
+       "scan": "11·2 to 11·5"
+      },
+      {
+       "text_layer": "5:1 to 5°4",
+       "scan": "5·1 to 5·4"
+      },
+      {
+       "text_layer": "5°25",
+       "scan": "5·25"
+      },
+      {
+       "text_layer": "1:5 shorter",
+       "scan": "1·5 shorter"
+      },
+      {
+       "text_layer": "0°8 to 0-9",
+       "scan": "0·8 to 0·9"
+      },
+      {
+       "text_layer": "1:05 to 1:1",
+       "scan": "1·05 to 1·1"
+      },
+      {
+       "text_layer": "0°65 to 0°7",
+       "scan": "0·65 to 0·7"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n82/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n82/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 7 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size6",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 84,
+   "page": "706",
+   "lines": [
+    [
+     84,
+     16
+    ],
+    [
+     84,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 84,
+     "page": "706",
+     "text_layer": "Distribution.—This is an exceedingly numerous bird in Ceylon, being more or less diffused over the whole of the low country, im parts of which it is remarkably abundant, and is likewise an inhabitant of the Kandyan province up to an altitude of 3000 feet or more.",
+     "text": "Distribution.—This is an exceedingly numerous bird in Ceylon, being more or less diffused over the whole of the low country, in parts of which it is remarkably abundant, and is likewise an inhabitant of the Kandyan province up to an altitude of 3000 feet or more.",
+     "differences": [
+      {
+       "text_layer": "im parts",
+       "scan": "in parts"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n83/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n83/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size7",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 84,
+   "page": "706",
+   "lines": [
+    [
+     84,
+     30
+    ],
+    [
+     84,
+     31
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 84,
+     "page": "706",
+     "text_layer": "It is generally distributed throughout India from the extreme south to the Himalayas, which it ascends to an altitude of 7000 feet.",
+     "text": "It is generally distributed throughout India from the extreme south to the Himalayas, which it ascends to an altitude of 7000 feet.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n83/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n83/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 84,
+   "page": "706",
+   "lines": [
+    [
+     84,
+     50
+    ],
+    [
+     85,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 84,
+     "page": "706",
+     "text_layer": "Habits.—Wherever there are trees surrounding, or encircled by, open places, this familiar little Dove",
+     "text": "Habits.—Wherever there are trees surrounding, or encircled by, open places, this familiar little Dove",
+     "differences": []
+    },
+    {
+     "leaf": 85,
+     "page": "707",
+     "text_layer": "is sure to be found.",
+     "text": "is sure to be found.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n83/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n83/mode/1up",
+    "https://archive.org/details/historyofbirdsof02legg/page/n84/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 85,
+   "page": "707",
+   "lines": [
+    [
+     85,
+     1
+    ],
+    [
+     85,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "707",
+     "text_layer": "It delights in the bushy trees which here and there have been left standing in the cinnamon-gardens, and after it has satisfied its appetite on the grass-seeds which it finds in abundance in this locality, flies about from tree to tree, or takes up its perch on an outspreading branch and coos to its mate.",
+     "text": "It delights in the bushy trees which here and there have been left standing in the cinnamon-gardens, and after it has satisfied its appetite on the grass-seeds which it finds in abundance in this locality, flies about from tree to tree, or takes up its perch on an outspreading branch and coos to its mate.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n84/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n84/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 85,
+   "page": "707",
+   "lines": [
+    [
+     85,
+     12
+    ],
+    [
+     85,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "707",
+     "text_layer": "Its coo is a plaintive note, not nearly so deep as that of the last species.",
+     "text": "Its coo is a plaintive note, not nearly so deep as that of the last species.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n84/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n84/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 85,
+   "page": "707",
+   "lines": [
+    [
+     85,
+     14
+    ],
+    [
+     85,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "707",
+     "text_layer": "Its flight is swift and graceful; and during the breeding-season it indulges in sundry careerings on the wing, rising in the air and then circling down with outspread wings to its perch, these performances being apparently for the mutual gratification of the happy pair during this joyous time of their existence.",
+     "text": "Its flight is swift and graceful; and during the breeding-season it indulges in sundry careerings on the wing, rising in the air and then circling down with outspread wings to its perch, these performances being apparently for the mutual gratification of the happy pair during this joyous time of their existence.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n84/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n84/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food4",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 85,
+   "page": "707",
+   "lines": [
+    [
+     85,
+     26
+    ],
+    [
+     85,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "707",
+     "text_layer": "They feed in the mornings until about 9 a.m., and then again in the afternoon, commencing about 3 o’clock, when they may generally be seen on the ground at the edges of woods, copses, and groves, or on native compounds often not far from the cottages.",
+     "text": "They feed in the mornings until about 9 a.m., and then again in the afternoon, commencing about 3 o’clock, when they may generally be seen on the ground at the edges of woods, copses, and groves, or on native compounds often not far from the cottages.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n84/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n84/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 85,
+   "page": "707",
+   "lines": [
+    [
+     85,
+     29
+    ],
+    [
+     85,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "707",
+     "text_layer": "Nidification.—In the Western Province this Dove breeds from March until June, after which it no doubt lays again, for the eggs may be taken almost at any time of the year.",
+     "text": "Nidification.—In the Western Province this Dove breeds from March until June, after which it no doubt lays again, for the eggs may be taken almost at any time of the year.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n84/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n84/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size8",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 85,
+   "page": "707",
+   "lines": [
+    [
+     85,
+     30
+    ],
+    [
+     85,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "707",
+     "text_layer": "I have found the nests in bushy umbrageous trees at about 10 or 15 feet from the ground, generally situated near the end of the branch, also on low date-palms (a favourite situation), placed near the trunk at the origin of the frond.",
+     "text": "I have found the nests in bushy umbrageous trees at about 10 or 15 feet from the ground, generally situated near the end of the branch, also on low date-palms (a favourite situation), placed near the trunk at the origin of the frond.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n84/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n84/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size9",
+   "kind": "quotation",
+   "volume": "legge1880-2",
+   "leaf": 85,
+   "page": "707",
+   "lines": [
+    [
+     85,
+     34
+    ],
+    [
+     85,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 85,
+     "page": "707",
+     "text_layer": "The eggs are two in number, exact ovals, glossy, and pure white",
+     "text": "The eggs are two in number, exact ovals, glossy, and pure white",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof02legg/page/n84/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof02legg/page/n84/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "size6",
+     "size7",
+     "habits1",
+     "food1",
+     "voice1",
+     "nest2",
+     "food4",
+     "nest4",
+     "size8",
+     "size9"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 83,
+   "parts": [
+    [
+     "A. S. B. p- 2386",
+     "Ann. & Mag."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 83,
+   "parts": [
+    [
+     "Hist. 1854, xiv.",
+     "150; Holdsw."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 83,
+   "parts": [
+    [
+     "Feath. 1873, p.",
+     "Hume, Str."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 83,
+   "parts": [
+    [
+     "Feath. 1876, p.",
+     "¢.c. p. 297."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 83,
+   "parts": [
+    [
+     "Iris mottled pink",
+     "feet lake-red."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 83,
+   "parts": [
+    [
+     "I find, for example,",
+     "graduated. 4x"
+    ],
+    {
+     "leaf": 84,
+     "p": "Himalayas, collected by Capt.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 84,
+   "parts": [
+    [
+     "Pinwell, measures 5-6",
+     "Ceylonese individuals."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 84,
+   "parts": [
+    [
+     "It differs chiefly",
+     "7’. swratensis."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 84,
+   "parts": [
+    [
+     "The wings of",
+     "5:7 inches."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 84,
+   "parts": [
+    [
+     "T. chinensis is",
+     "surface darker."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 84,
+   "parts": [
+    [
+     "Common and well",
+     "the island."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 84,
+   "parts": [
+    [
+     "It is independent",
+     "meet withit."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 84,
+   "parts": [
+    [
+     "It is found in",
+     "jungle villages."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 84,
+   "parts": [
+    [
+     "In the extreme",
+     "the last."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 84,
+   "parts": [
+    [
+     "I have observed",
+     "the Kandyans."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat7",
+   "leaf": 84,
+   "parts": [
+    [
+     "It breeds throughout",
+     "permanent residents."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 84,
+   "parts": [
+    [
+     "In dry tracts",
+     "commonest Dove.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 84,
+   "parts": [
+    [
+     "Dr. Fairbank as",
+     "last species."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 84,
+   "parts": [
+    [
+     "In the north-west",
+     "for Capt."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat8",
+   "leaf": 84,
+   "parts": [
+    [
+     "In the wooded",
+     "to Capt."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat9",
+   "leaf": 84,
+   "parts": [
+    [
+     "Butler, it is",
+     "Sambhur Lake."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 84,
+   "parts": [
+    "In Furreedpore and about Calcutta it is common and resident."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food2",
+   "leaf": 85,
+   "parts": [
+    [
+     "When perched it",
+     "inviting tree."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 85,
+   "parts": [
+    [
+     "In the interior",
+     "such resorts."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 85,
+   "parts": [
+    [
+     "From the clever",
+     "her bill."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 85,
+   "parts": [
+    [
+     "The fervour of",
+     "the nest.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 85,
+   "parts": [
+    [
+     "According to most",
+     "(Dendrocitta rufa)."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 85,
+   "parts": [
+    [
+     "Mr. Thompson, in",
+     "fresh eggs."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 85,
+   "parts": [
+    [
+     "“The female sits",
+     "the nest.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size10",
+   "leaf": 85,
+   "parts": [
+    [
+     "Mr. Hume gives",
+     "of wing."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "size6",
+  "size7",
+  "habits1",
+  "food1",
+  "voice1",
+  "nest2",
+  "food4",
+  "nest4",
+  "size8",
+  "size9"
+ ]
+}

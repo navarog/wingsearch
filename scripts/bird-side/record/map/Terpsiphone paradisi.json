@@ -1,0 +1,93 @@
+{
+ "bird": "Terpsiphone paradisi",
+ "fills": [
+  {
+   "area": "LKA",
+   "kind": "lives",
+   "words": "a partial migrant to Ceylon",
+   "fact": "map1"
+  },
+  {
+   "area": "BGD",
+   "kind": "lives",
+   "words": "Bangladesh, India",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "IND",
+   "kind": "lives",
+   "words": "Bangladesh, India",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NPL",
+   "kind": "lives",
+   "words": "Nepal, Pakistan",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PAK",
+   "kind": "lives",
+   "words": "Nepal, Pakistan",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "AFG",
+   "kind": "lives",
+   "words": "Afghanistan, Bhutan, China, Myanmar",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BTN",
+   "kind": "lives",
+   "words": "Afghanistan, Bhutan, China, Myanmar",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CHN",
+   "kind": "lives",
+   "words": "Afghanistan, Bhutan, China, Myanmar",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MMR",
+   "kind": "lives",
+   "words": "Afghanistan, Bhutan, China, Myanmar",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TJK",
+   "kind": "lives",
+   "words": "Tajikistan and Turkmenistan",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "TKM",
+   "kind": "lives",
+   "words": "Tajikistan and Turkmenistan",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "To the westward it extends to the province of Guzerat and the vicinity of Kattiawar",
+   "why": "the western end of the range",
+   "fact": "nd1"
+  },
+  {
+   "words": "In Cashmere Dr. Henderson found the nests of these birds",
+   "why": "named for nests that one man found there",
+   "fact": "nd2"
+  }
+ ]
+}

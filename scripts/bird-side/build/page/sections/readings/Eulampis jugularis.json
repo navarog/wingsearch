@@ -1,0 +1,970 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Grown birds of this hummingbird have a throat of fiery purplish red, and a chest of the same colour.",
+   "key_sha256": "54aa83101f33eaaba019e49c5630e05b05ef2d987c418b3f28b38f94a5fe1bd3",
+   "note": "The grounds say \"The adult male […]\" and \"the throat and […]\", which carries the line for grown birds.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The jugularis in its scientific name means “of the throat” in Medieval Latin.",
+   "key_sha256": "5f5675885b795c5d94b485a418defa7033119a439e1df35d709672c71868d292",
+   "note": "The grounds say \"The specific epithet […]'\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Lesser Antilles are its only home: it lives on their islands and nowhere else.",
+   "key_sha256": "bfb2550f66996dc5a087b39248e2a871d186382d89617f003837a7cba130d3e7",
+   "note": "The grounds say the bird \"is only found […]\", which carries the \"only\" and the \"nowhere else\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 11–12 cm",
+   "key_sha256": "18c3f3fe83241c6dd1879a69413902d72c889dffb6f3ef29682dd4b856b08a57",
+   "note": "The grounds say \"11 to 12 […]\". The number, unit and span match, with no hedge lost.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s weight: 9–12 g",
+   "key_sha256": "8da4391728f83cc8fb85677fcf25469cf2f6f92459ff12b5ddd6edb6bb19918a",
+   "note": "The grounds say \"Males weigh 9 […]\". This figure is said of the male, as the line names it.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female’s weight: 7–10 g",
+   "key_sha256": "f2bb9e854b14185728be039a1abd83261e900d1b50a1c060ffbbf5ccef00dc0e",
+   "note": "The grounds say \"females 7 to […]\". This figure is said of the female, as the line names it.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On a grown bird the tail is a metallic greenish blue and the wings are a bright golden green; the back and the crown are velvety black.",
+   "key_sha256": "701c62d9ec29cef919c083ccbe2165a25eea0f1fc8361b7da561a99daadbd0a8",
+   "note": "The grounds say \"crown and back […] ... metallic greenish blue\". The adult plumage is the same in both sexes.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In young birds the chest and throat are orange, with red speckles.",
+   "key_sha256": "f039c80061f96b1b773ee2c831a5e9c532909cd4a7a1f4c66f162789fabf807d",
+   "note": "The grounds say \"Immatures have an […]\".",
+   "rests_on": [
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in primary forest and in secondary forest, both inside and at the edges.",
+   "key_sha256": "d70518db914ecd0c01d05814d8b700fabd337e3e86bf2c41bb067148c3245b84",
+   "note": "The grounds say \"inhabits the interior […]\". The line drops the elevation, which is allowed.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Mostly it lives at heights from 800 m up to 1,200 m.",
+   "key_sha256": "3910e3f5efb94c416014e27c3ae3544c4fa0c80b206c2bb005b6f86bbacaeeb8",
+   "note": "The grounds say \"mostly at elevations […]\". The line keeps the hedge \"mostly\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "hab2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Late May has brought records from sea level too, on St. Vincent and on St. Lucia.",
+   "key_sha256": "3f2620033ae446f307643dce2ddf7af79511832c14453bf623f851f06250e298",
+   "note": "The grounds say 'On St. Lucia […].' The line keeps the places, the time and the setting.",
+   "rests_on": [
+    "wp:Movement/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nectar is its main food. It takes it from flowering trees, from their middle levels up to the treetops.",
+   "key_sha256": "1be7461fada8341584bf3fff996c3adb294b30cf474ffbaded3db3e01de58054",
+   "note": "'Feeds primarily on […]' carries 'main food' and the span of levels.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also eats small arthropods. Some it catches in flight; others it picks off spider webs, flowers and leaves.",
+   "key_sha256": "02038648d4830a26cbc4b97a951b3c2fa0bf65ab9c1e326ab2f24ada45f75040",
+   "note": "'Small arthropods, catching […]' matches the line.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2 eggs",
+   "key_sha256": "860d7145466f883b6c5ed052c99acb2b76c04e4367370b144324ee5b9286d2a4",
+   "note": "'The clutch is […].' The number and the name of the figure agree.",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 17–19 days",
+   "key_sha256": "73091ba5f77bc398864596d1ca827977ed52f9190315d35166282aeb2511874c",
+   "note": "'The incubation time […].' The span and the unit match, and 'sat on' is incubation.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest is a small cup of soft plant fibres and spider silk. Sometimes the bird fixes lichens and strips of bark to its outside.",
+   "key_sha256": "60b3341daa37efe240caf590a1661a8e5353c65ced3418f4f4b2731851c89587",
+   "note": "'Small cup nest […].' The hedge 'sometimes' is kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is fixed to an upright branch of a tree, typically 3 to 5 m above the ground.",
+   "key_sha256": "ee41edb27e91585ce5bda3834ed58c24a8a51e269aeb9d4e668548a61bee9c7f",
+   "note": "'Attaches the nest […].' The hedge 'typically' and the figures are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once the eggs have hatched, the young take 17 to 20 days to fledge.",
+   "key_sha256": "174ea857602b4e0b1ffaa0e32e3d7bc217a91ea9ee1a8044c5a0d0a04de16925",
+   "note": "'Fledging 17 to […]' matches the line.",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "season",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most nesting falls in the months from February to May. Still, it may begin as early as January, or go on to September.",
+   "key_sha256": "7df0de97c66d587364b613438c1c7dad97259f2c07f5d0a35bbf646366b3b46e",
+   "note": "'Nests mostly between […].' The hedges 'mostly' and 'may' are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males defend feeding territories centred on flowers the whole year. Females do so outside the breeding season.",
+   "key_sha256": "ba884be7b499578b1e2f7dad2cb7c87199a4dca3b4fb5b255387a169e6ee162d",
+   "note": "'Males defend flower […]' matches the line.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Near her nest a female is strongly territorial.",
+   "key_sha256": "9e61daceecc10313416f9755ea63383eca8118176955722b6a1965e8b43eeaed",
+   "note": "The grounds say \"Females are strongly […]\", and the line says the same.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "call",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among its calls are a sharp “chewp” and a strident “tsip”. An agitated bird repeats these notes rapidly.",
+   "key_sha256": "0030c9e27152172a3bfbbe4b32c9d6e9cf98c5ca1308bc559c7d655259f8a3c0",
+   "note": "The grounds say \"calls include 'strident […]\". \"Among its calls are\" keeps the \"include\".",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Saint Vincent and the Grenadines is filled whole, though the sentence names Saint Vincent alone. Of Antigua and Barbuda only Antigua is filled: on Barbuda the bird has only been a vagrant. Saba and Sint Eustatius, which the sentence also names, are not drawn: no area of the map’s set bears either name.",
+   "key_sha256": "868f43160c63e20ee3a31e20d3fbd48cb1d004850860e4231263cb6e724e113a",
+   "note": "The legend does fill Saint Vincent and the Grenadines for \"Saint Vincent\" and only Antigua's main part, and Barbuda is named as a vagrant. But the claim that no area of the map's set bears the names Saba or Sint Eustatius cannot be checked, because the grounds do not give the map's set.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a resident of these islands: Saba, Sint Eustatius, Saint Kitts and Nevis, Antigua, Montserrat, Guadeloupe, Dominica, Martinique, Saint Lucia and Saint Vincent.",
+   "key_sha256": "e50d26366dbe13014faf14295bb04bc0dff767e4ca1e5aba0f3e9ae01c01453d",
+   "note": "The line lists the same ten places as \"resident on Antigua, Dominica, ... Saint Vincent and […]\", only in another order.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "rng1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As a vagrant it has reached Grenada, Barbuda and Barbados, and the Greater Antilles as well.",
+   "key_sha256": "55de42fa91128183d8d313be1050cc79d31935a6b73f67c5ca473a4ac7b150e3",
+   "note": "The grounds say \"occurred as a […]\", and the line names the same places.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It generally stays in one place.",
+   "key_sha256": "e44e27b7513bcc077149a44d2f287d133f390169d096b03181b9f8e199570db2",
+   "note": "\"Generally sedentary\" is rendered as \"generally stays in one place\", and the hedge is kept.",
+   "rests_on": [
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "How many of these birds there are is not known, nor whether their number is growing or shrinking.",
+   "key_sha256": "45e6ca5930f9655c4d0d456e4a94b7213ea58afdbe559eb1dd28552d35505358",
+   "note": "The grounds say \"its population size […]\", which the line restates.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its only home is one chain of small islands. At the heights where it is found, though, it is common.",
+   "key_sha256": "8fca13ff73af5b1374fda5a722fe426307033904c9120f074923697ea2ecfc74",
+   "note": "The grounds say \"restricted to a […]\" and \"a common resident […]\", which the line restates in plainer words.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "con3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It readily settles in places that people have made. That suggests it is not likely to suffer from losing habitat.",
+   "key_sha256": "434400b2db21c1350c36b93e5d2c070a019ab01207f1c7faec54682801b45aa2",
+   "note": "The grounds say \"Ready occupation of […]\". The line keeps \"suggests\" and \"unlikely\".",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown male and a grown female are alike in plumage, but not in the bill: his is of medium length and curves down slightly; hers is longer, with a stronger curve.",
+   "key_sha256": "a140c7bd9443bf7bc5cb12149738b8f11bfc766d1ec1a3ba44b11454103232ba",
+   "note": "The grounds say the adults have \"the same plumage\", the male has […]\", and the female's is […]\", matching the line.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two men whose descriptions Linnaeus used got the bird’s home wrong. George Edwards, an English naturalist, believed his specimen was from Suriname; Mathurin Jacques Brisson, a French zoologist, believed his was from Cayenne.",
+   "key_sha256": "237622dfc0125564d27050f6aae77b4905ead25ed81702543561d50494e084b9",
+   "note": "The grounds say Edwards believed Suriname and Brisson Cayenne, \"but both […]\". They also call Edwards an English naturalist and Brisson a French zoologist, and say Linnaeus based his description on their accounts.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2",
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Carl Linnaeus, the Swedish naturalist, described it formally in 1766. He named it Trochilus jugularis.",
+   "key_sha256": "ac91df53baf3fd936cc074774273506a966056cb4e6ab0dc36b2c4b647d9038c",
+   "note": "\"formally described by […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For it he drew on two earlier accounts: a “red breasted humming bird” in a work of George Edwards, and a “colibry violet de Cayenne” in one of Mathurin Jacques Brisson.",
+   "key_sha256": "ba582153bb31cd514f6ab4b0b42c5ec3ac822213119094ad648687d5d4936305",
+   "note": "\"based his short […]' ... Mathurin Jacques Brisson\". Calling these \"a work\" by each is a plainer wording of \"described and illustrated by\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Friedrich Boie, a zoologist from Germany, introduced its genus, Eulampis, in 1831. The green-throated carib belongs to that genus as well.",
+   "key_sha256": "72666c12ccfe0f83b651691c3b0572089bb0ddb8b18528219ef83251bf11ca38",
+   "note": "\"genus Eulampis that […]\".",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s5"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No subspecies of it are recognised.",
+   "key_sha256": "ecea8eef5970a9974c3ac87579ac0ef2816f568cd2a87f094b7cd779286e8019",
+   "note": "\"The species is […].\"",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s6"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Purple-throated carib”, the revision of 30 November 2026: no sentence, list, table or caption gives one. Wikidata, item Q784919, as it stood on 30 October 2026: no wingspan.",
+   "key_sha256": "c4c3de58f67e959fedd6a765c9d4219888dd8e716c4d323cb4ed693ff314c2f2",
+   "note": "No sentence, box row, caption or list of the article gives a wingspan; it gives only the length of 11 to 12 cm and the weights. The Wikidata statements include no P2050."
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds weighed without a note of their sex came to between 6.7 g and 10.8 g.",
+   "key_sha256": "2c65f2f64f812a36315414cf76a99bb5f7e8a17135471bbf70f60200fa036c8a",
+   "note": "\"specimens of unrecorded […]\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Filled only for one sentence of Wikipedia’s: the one behind the first line below. Two islands of that line, Saba and Sint Eustatius, are not drawn: the map’s set has no area for either. Saint Vincent is drawn together with the Grenadines, and Antigua without Barbuda. The places of the small line, where the bird has only been a vagrant, are left plain.",
+   "key_sha256": "d7a85d7fd4330b21dcb824ece866bb37b27124146b8890b3a225484db4f32759",
+   "note": "The fills match the map's line \"All year: Antigua (main part) ... Saint Vincent and the Grenadines\", and the vagrant places Barbados, Barbuda and Grenada are left unfilled. But the reason given, that \"the map's set has no area for either\" Saba or Sint Eustatius, is not carried by the grounds, which do not give the set.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Antigua (main part)” is filled and listed under “All year”, for these words of Wikipedia’s: “Antigua”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "8e736f057b2fbdb7d0027b94a61c66f416751974320542bc117d1ef82ce857e9",
+   "note": "\"The purple-throated […]\", with no hedge. Filling under All year for \"resident\" fits, and the main part only leaves Barbuda out, where the bird is a vagrant.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Dominica” is filled and listed under “All year”, for these words of Wikipedia’s: “Dominica”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "a6c8fc54de22feafb378e97ac1b4dbccd1cfb98d338ef00431842a45cb6b19f3",
+   "note": "\"The purple-throated […] ... Dominica\", with no hedge, so the All year fill is carried.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Guadeloupe” is filled and listed under “All year”, for these words of Wikipedia’s: “Guadeloupe”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "105868ff1d11f6cd2f9f90996be47465aacf08103a463cc77dea0bfdd0ced1b6",
+   "note": "The sentence says the bird \"is resident on ... Guadeloupe\". Resident carries the \"All year\" fill, and no hedge is attached.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Martinique” is filled and listed under “All year”, for these words of Wikipedia’s: “Martinique”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "2652dbbe1dfa8dc0317e6f3b44c3007269879c70b765dea5290a84df2106156b",
+   "note": "The sentence says the bird \"is resident on ... Martinique\". It names the land plainly as a place where the bird stays the year.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Montserrat” is filled and listed under “All year”, for these words of Wikipedia’s: “Montserrat”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "499517d7b4dd7615f4c346974d367bad30187742de0531f82e43cae8938635d8",
+   "note": "The sentence says the bird \"is resident on ... Montserrat\". It names the land plainly as a place where the bird stays the year.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Saint Kitts and Nevis” is filled and listed under “All year”, for these words of Wikipedia’s: “Saint Kitts and Nevis”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "36a9d78ceac6caabfe913682f67622472d839869f6850bd3dcae35881cc966a0",
+   "note": "The sentence says the bird \"is resident on ... Saint Kitts and Nevis\". It names the whole land, and \"resident\" carries \"All year\".",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Saint Lucia” is filled and listed under “All year”, for these words of Wikipedia’s: “Saint Lucia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "6fab2c7c26878c93eb8dd6749c875383e0fb97713bcb43ab72ad822abc9580fd",
+   "note": "The sentence says the bird \"is resident on ... Saint Lucia\". It names the land plainly as a place where the bird stays the year.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "On the map the area “Saint Vincent and the Grenadines” is filled and listed under “All year”, for these words of Wikipedia’s: “Saint Vincent”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "82b61efc6072faf7b59b4a531b74daf787e789d67344f00fdbb385e9b3b87c26",
+   "note": "The sentence names only \"Saint Vincent\", the main island. The filled area \"Saint Vincent and the Grenadines\" also holds the Grenadines, which the sentence does not cover, so it is unclear whether the words carry the whole area.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "e19f6fbe82a17e064ee0c18104ec4c77a5dc3f52aefd898820aecc9e2d4db0c7",
+   "note": "The sentence says \"assessed ... as being of […]\". It states no other Red List status and no year, so nothing newer than 2021 is given.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The fiery throat",
+   "key_sha256": "8b23e0b08d3d47073db77cb8aad8e6993770678d6533854ce611cdc8746121dc",
+   "note": "The grounds say \"the throat and […]\" of adults of both sexes. The title \"The fiery throat\" claims nothing beyond this.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Taxonomy_and_systematics/p1/s4",
+    "wp:Taxonomy_and_systematics/p1/s3"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "19ffd12e9a4928e607e1804e10ff52ed91600a1a301f8ba7e43a7e01d681988f",
+   "note": "The title stands over a length (11 to 12 cm long), weights (males 9 to 12 g, females 7 to […]) and plumage colours. All of these are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "7c898c1255a350f6cd7d997a6327e4a4e6ba263f20230c077e2a8f5872644889",
+   "note": "The words introduce what the game card prints, and the card says \"nest: none\". The label claims nothing more.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Saint Vincent and the Grenadines is filled whole, though the sentence names Saint Vincent alone. Of Antigua and Barbuda only Antigua is filled: on Barbuda the bird has only been a vagrant. Saba and Sint Eustatius, which the sentence also names, are no areas of this map and have no fill of their own.",
+   "key_sha256": "b2b69e771e8577b8b2421aa4ff2a994015ff6cbf390429bc5cc97ee8cad9ba28",
+   "note": "The line describes the map correctly. The legend fills Saint Vincent and the Grenadines for \"Saint Vincent\" and only Antigua's main part, while the second sentence lists Barbuda among the places \"as a vagrant\". Saba and Sint Eustatius stand in the resident sentence but in no area of the legend.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s: the one behind the first line below. Two islands of that line, Saba and Sint Eustatius, are no areas of the map and have no fill of their own. Saint Vincent is drawn together with the Grenadines, and Antigua without Barbuda. The places of the small line, where the bird has only been a vagrant, are left plain.",
+   "key_sha256": "049901aec875ed03d6b7e703c150fd2adbb9e75b61f9c1628d59ebc4f6f9e8a6",
+   "note": "The fills match the one \"is resident on\" sentence, and the vagrant places (Barbados, Barbuda, Grenada, Greater Antilles) are left unfilled. The note says openly that Saint Vincent is drawn with the Grenadines and Antigua without Barbuda, and that Saba and Sint Eustatius have no area.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "602",
+   "verdict": "doubt",
+   "line": "On the map the area “Saint Vincent and the Grenadines” is filled and listed under “All year”, for these words of Wikipedia’s: “Saint Vincent”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "f296332d2d9d150e711f63c065f05c38ea480c93875530e0aa6c6c5980a093cc",
+   "note": "The sentence says the bird \"is resident on ... Saint Vincent\", which carries the island, not the Grenadines. The fill covers the whole of Saint Vincent and the Grenadines, though the map can show a part (\"Antigua (main part)\"). So the fill can be read as saying more than the grounds.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "which",
+   "kind": "say",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "Of Antigua and Barbuda only Antigua is filled: on Barbuda the bird has only been a vagrant. Saba, Sint Eustatius and Saint Vincent, which the sentence also names, are no areas of this map by themselves and have no fill of their own.",
+   "key_sha256": "e8ed16a6240052b4bd1ebd715889534f72d26a6d62db324bd5fef8963085ad57",
+   "note": "The grounds support that only Antigua (main part) is filled and that Barbuda appears only in \"has occurred as […] … Barbuda\". The map lists no fill for Saba, Sint Eustatius or Saint Vincent. But the grounds do not give the map's set of area names, so the claim that these three \"are no areas of this map by themselves\" cannot be checked; Antigua itself is drawn as a \"main part\", so the set may well hold parts of states.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "603",
+   "verdict": "doubt",
+   "line": "Filled only for one sentence of Wikipedia’s: the one behind the first line below. Three islands of that line, Saba, Sint Eustatius and Saint Vincent, are no areas of the map by themselves and have no fill of their own. Antigua is drawn without Barbuda. The places of the small line, where the bird has only been a vagrant, are left plain.",
+   "key_sha256": "f1adb27671d4befb3b8d115d95514bf0596a27793985ae7283b0c14dc6de994f",
+   "note": "The map's fills (Antigua (main part), Dominica, Guadeloupe, Martinique, Montserrat, Saint Kitts and […]) all come from the \"is resident on …\" sentence. The vagrant places (Barbados, Barbuda, Grenada, Greater Antilles) are left plain, as the note says. Still, the grounds do not show the map's area set, so \"Saba, Sint Eustatius and Saint Vincent are no areas of the map by themselves\" is not carried.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Of Antigua and Barbuda only Antigua is filled: on Barbuda the bird has only been a vagrant. Saba, Sint Eustatius and Saint Vincent, which the sentence also names, are not drawn: the legend above has no area for any of them.",
+   "key_sha256": "7245153086dde94ee86ce9238772a17fe61c8d6440f325477e2f3c0b189fa728",
+   "note": "The grounds say \"It has occurred […] ... Barbuda\", and the map fills only \"Antigua (main part)\". The legend as shown lists only seven areas and none of Saba, Sint Eustatius or Saint Vincent, though all three are named in the resident sentence.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "604",
+   "verdict": "doubt",
+   "line": "Filled only for one sentence of Wikipedia’s: the one behind the first line below. Three islands of that line, Saba, Sint Eustatius and Saint Vincent, are not among the areas the map draws, and stay plain. Antigua is drawn without Barbuda. The places of the small line, where the bird has only been a vagrant, are left plain too.",
+   "key_sha256": "61373f29c0261c63982aaaad2ae32e4bbe92bec1e1fd143e3dead909bd141bc8",
+   "note": "The fill matches the resident sentence, Barbuda is left out, and the vagrant places (Barbados, Barbuda, Grenada, Greater Antilles) are unfilled. But no ground gives the map's set of areas, so \"not among the areas the map draws\" is not shown; the grounds only show that these three are not filled or listed in the legend.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "605",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s: the one behind the first line below. Three islands of that line, Saba, Sint Eustatius and Saint Vincent, are not filled. Antigua is drawn without Barbuda. The places of the small line, where the bird has only been a vagrant, are left plain too.",
+   "key_sha256": "42e5043478b0ae0abc2e7f0f3ba600f3342ab7a96d09bb231f1ea40fc83d1e55",
+   "note": "The map fills all year only Antigua (main part), Dominica, Guadeloupe, Martinique, Montserrat, Saint Kitts and Nevis and Saint Lucia. That leaves out Saba, Sint Eustatius and Saint Vincent of the 'resident on …' sentence, shows Antigua without Barbuda, and leaves unfilled every place of the vagrant sentence (Barbados, Barbuda, Grenada, Greater Antilles).",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "which",
+   "kind": "say",
+   "round": "610",
+   "verdict": "true",
+   "line": "Of Antigua and Barbuda only Antigua is filled: on Barbuda the bird has only been a vagrant. Saba, Sint Eustatius and Saint Vincent, which the sentence also names, are not drawn: the legend above has no area for any of them.",
+   "key_sha256": "d5b94a5f565effc06fb0b0f3dbaeb54fb600ed2f74c2814d18ffe02e4359d232",
+   "note": "The sentence 'resident on Antigua … Saba … Saint Vincent and […]' and 'occurred as a […] … Barbuda' carry the line. The legend fills 'Antigua (main part)' and lists no area for Saba, Sint Eustatius or Saint Vincent.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "610",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s: the one behind the first line below. Three islands of that line, Saba, Sint Eustatius and Saint Vincent, are not filled. Antigua is drawn without Barbuda. The places of the small line, where the bird has only been a vagrant, are left plain too.",
+   "key_sha256": "521b49f8feee0d45cc4911fcb21e0baefd986d7e7b5cb38531d6dfe5b25cf347",
+   "note": "Every filled area in the legend rests on the one 'resident on' sentence, and the map fills 'Antigua (main part)' only. Saba, Sint Eustatius, Saint Vincent and the vagrant places of 'occurred as a […]' are absent from 'All year'.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "call",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "Among its calls are two notes, one sharp and one strident. An agitated bird repeats them rapidly.",
+   "key_sha256": "bbb36b81b956a254003c07a290c93dc2bcbfb5bd11370fac02f91435ed6ba109",
+   "note": "The grounds say its calls include \"strident […]\". The line keeps both notes, the 'include' hedge as 'Among its calls', and the agitated repetition.",
+   "rests_on": [
+    "wp:Vocalization/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "which",
+   "kind": "say",
+   "round": "620",
+   "verdict": "true",
+   "line": "Saint Vincent and the Grenadines is filled whole, though the sentence names the island of Saint Vincent alone. Of Antigua and Barbuda only Antigua is filled: on Barbuda the bird has only been a vagrant. Saba and Sint Eustatius, which the sentence also names, are not filled: the legend above has no area for either.",
+   "key_sha256": "9c3e289709937778b55a1da6c580b4339826a32940f01ab07afdda4bee4c1f3c",
+   "note": "The legend fills \"Saint Vincent and the Grenadines\" for the words \"Saint Vincent\" and \"Antigua (main part)\" for \"Antigua\"; Barbuda stands among the vagrant places. The legend as shown has no entry for Saba or Sint Eustatius, though the sentence names both as places where the bird is resident.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "620",
+   "verdict": "doubt",
+   "line": "Filled only for one sentence of Wikipedia’s: the one behind the first line below. Saint Vincent is drawn together with the Grenadines, though that line names the island alone, and Antigua without Barbuda. Two islands of that line, Saba and Sint Eustatius, are not filled: this map has the two only in one area with a third island, Bonaire, which the line does not name. The places of the small line, where the bird has only been a vagrant, are left plain too.",
+   "key_sha256": "e9af2e10e5eac4e4bb62893d51b421e2b1dfcde6b72612e3f2cd5e02208cc618",
+   "note": "Most of the note matches the grounds: Saint Vincent is drawn with the Grenadines, Antigua is the main part only, and the vagrant places are not filled. But no ground shows that the map has Saba and Sint Eustatius only in one area together with Bonaire.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "620",
+   "verdict": "doubt",
+   "line": "On the map the area “Saint Vincent and the Grenadines” is filled and listed under “All year”, for these words of Wikipedia’s: “Saint Vincent”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "82b61efc6072faf7b59b4a531b74daf787e789d67344f00fdbb385e9b3b87c26",
+   "note": "The sentence says the bird \"is resident on ... Saint Vincent\", which carries 'All year' for that island. It does not name the Grenadines, yet the fill covers the whole country, so the fill may claim more than the words carry.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "which",
+   "kind": "say",
+   "round": "621",
+   "verdict": "true",
+   "line": "Of Antigua and Barbuda only Antigua is filled: on Barbuda the bird has only been a vagrant. Saint Vincent, which the sentence also names, is left plain: the sentence names the island alone, and the page does not fill the Grenadines along with it. Saba and Sint Eustatius, which it names too, are not drawn: the legend above has no area for either.",
+   "key_sha256": "4ab5000746b8dcaaddbe52177752af2a917374ecab699eb60a0af7fe9106e51c",
+   "note": "The grounds say the bird is 'resident on Antigua … Saint Vincent and […] … Barbuda'. The map fills 'Antigua (main part)' and has no Saint Vincent, Saba or Sint Eustatius, and the legend shown has no entry for Saba or Sint Eustatius.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "621",
+   "verdict": "doubt",
+   "line": "Filled only for one sentence of Wikipedia’s: the one behind the first line below. Three islands of that line are not filled. Saint Vincent: the line names the island alone, and the map does not fill the Grenadines along with it. Saba and Sint Eustatius: the map’s list has no area for either. Antigua is drawn without Barbuda. The places of the small line, where the bird has only been a vagrant, are left plain too.",
+   "key_sha256": "8211d4a8c3d92ffc71617311ab770aa44c6a0f54e3669c758ab795e0b20a45b2",
+   "note": "Most of the note matches the grounds: seven islands are filled, Saint Vincent, Saba and Sint Eustatius are not, 'Antigua (main part)' is drawn without Barbuda, and the vagrant places are unfilled. But 'the map's list has no area for either' speaks of the map's fixed set of areas, which the grounds do not give; they show only what is filled.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Eulampis jugularis",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "622",
+   "verdict": "true",
+   "line": "Filled only for one sentence of Wikipedia’s: the one behind the first line below. Three islands of that line, Saba, Sint Eustatius and Saint Vincent, are not filled. Of Saint Vincent the line names the island alone, and the map does not fill the Grenadines along with it. Antigua is drawn without Barbuda. The places of the small line, where the bird has only been a vagrant, are left plain too.",
+   "key_sha256": "fe1ba22f865bcbf1c21cd662e2c50cf837c5c3f0c21ab2b72816cb1dfe79b933",
+   "note": "The map's 'All year' list (Saint Kitts and Nevis, Antigua (main part), Montserrat, Guadeloupe, Dominica, Martinique, Saint Lucia) leaves out Saba, Sint Eustatius and Saint Vincent of the 'resident on' sentence, and draws Antigua as 'main part' only. The vagrant places (Barbados, Barbuda, Grenada, Greater Antilles) are not filled, so the note matches what stands beside it.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  }
+ ]
+}

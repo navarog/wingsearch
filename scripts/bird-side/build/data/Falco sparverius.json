@@ -1,0 +1,733 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Falco sparverius",
+ "common": "American Kestrel",
+ "card": {
+  "id": 8,
+  "common": "American Kestrel",
+  "set": "core",
+  "points": 5.0,
+  "wingspan_cm": 56,
+  "egg_limit": 3.0,
+  "nest": "cavity",
+  "habitats": [
+   "grassland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "rodent": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "Kestrels track rodents by their urine and will cache surplus kills for later.",
+  "power": "Roll all dice not in birdfeeder. If any are [rodent], cache 1 [rodent] from the supply on this bird.",
+  "color": "brown",
+  "predator": true,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "coues1903-2",
+   "leaf": 154,
+   "page": "674",
+   "lines": [
+    [
+     154,
+     24
+    ],
+    [
+     154,
+     25
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 154,
+     "page": "674",
+     "text_layer": "F. (T.) sparve'rius. (Lat. SjMrvenus, a sparrower. Figs. 462, 463, 464.) American Kestrel or Windhover. Rusty-crowxed Falcon. Sparrow Hawk.",
+     "text": "F. (T.) sparve'rius. (Lat. sparverius, a sparrower. Figs. 462, 463, 464.) American Kestrel or Windhover. Rusty-crowned Falcon. Sparrow Hawk.",
+     "differences": [
+      {
+       "text_layer": "SjMrvenus,",
+       "scan": "sparverius,"
+      },
+      {
+       "text_layer": "Rusty-crowxed",
+       "scan": "Rusty-crowned"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "F. (T.) sparverius, of the subgenus Tinnunculus of Falco, “American Kestrel or Windhover”, “Rusty-crowned Falcon”, “Sparrow Hawk”: the card's bird",
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n153/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 155,
+   "page": "675",
+   "lines": [
+    [
+     155,
+     6
+    ],
+    [
+     155,
+     6
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 155,
+     "page": "675",
+     "text_layer": "Temperate N. Am., very abundant.",
+     "text": "Temperate N. Am., very abundant.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n154/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n154/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 155,
+   "page": "675",
+   "lines": [
+    [
+     155,
+     12
+    ],
+    [
+     155,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 155,
+     "page": "675",
+     "text_layer": "Its characteristic habit is to ho\\er or ])oise in the air over some object which seems to promise a meal, and then pounce down upon the prey; whence the name \" Windhover\" for the corresponding Eurojieaii species.",
+     "text": "Its characteristic habit is to hover or poise in the air over some object which seems to promise a meal, and then pounce down upon the prey; whence the name “Windhover” for the corresponding European species.",
+     "differences": [
+      {
+       "text_layer": "ho\\er",
+       "scan": "hover"
+      },
+      {
+       "text_layer": "])oise",
+       "scan": "poise"
+      },
+      {
+       "text_layer": "\" Windhover\"",
+       "scan": "“Windhover”"
+      },
+      {
+       "text_layer": "Eurojieaii",
+       "scan": "European"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n154/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n154/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 4 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 155,
+   "page": "675",
+   "lines": [
+    [
+     155,
+     18
+    ],
+    [
+     155,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 155,
+     "page": "675",
+     "text_layer": "Tlie birds are very ivctive and noisy during the breeding season.",
+     "text": "The birds are very active and noisy during the breeding season.",
+     "differences": [
+      {
+       "text_layer": "Tlie",
+       "scan": "The"
+      },
+      {
+       "text_layer": "ivctive",
+       "scan": "active"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n154/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n154/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest5",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 155,
+   "page": "675",
+   "lines": [
+    [
+     155,
+     23
+    ],
+    [
+     155,
+     26
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 155,
+     "page": "675",
+     "text_layer": "Eggs 3-7, mostly 4 or 5, nearly s]>heroidal, about 1.33 X 1.12; ground-c<dor usually buffy, or pale yellowishbrown; blotched all over witli dark brown, the splashes of which are usually largest and most numerous toward the greater end, at or around whicli they may run into a crown or wreath.",
+     "text": "Eggs 3–7, mostly 4 or 5, nearly spheroidal, about 1.33 × 1.12; ground-color usually buffy, or pale yellowish-brown; blotched all over with dark brown, the splashes of which are usually largest and most numerous toward the greater end, at or around which they may run into a crown or wreath.",
+     "differences": [
+      {
+       "text_layer": "s]>heroidal",
+       "scan": "spheroidal"
+      },
+      {
+       "text_layer": "1.33 X 1.12",
+       "scan": "1.33 × 1.12"
+      },
+      {
+       "text_layer": "ground-c<dor",
+       "scan": "ground-color"
+      },
+      {
+       "text_layer": "yellowishbrown",
+       "scan": "yellowish-brown"
+      },
+      {
+       "text_layer": "witli",
+       "scan": "with"
+      },
+      {
+       "text_layer": "whicli",
+       "scan": "which"
+      },
+      {
+       "text_layer": "3-7",
+       "scan": "3–7"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n154/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n154/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 7 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 154,
+   "page": "674",
+   "lines": [
+    [
+     154,
+     25
+    ],
+    [
+     154,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 154,
+     "page": "674",
+     "text_layer": "Smallest of our Falconince; sexes unlike in color, but of nearly the same size, contrary to the rule in this family.",
+     "text": "Smallest of our Falconinæ; sexes unlike in color, but of nearly the same size, contrary to the rule in this family.",
+     "differences": [
+      {
+       "text_layer": "Falconince;",
+       "scan": "Falconinæ;"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n153/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n153/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 154,
+   "page": "674",
+   "lines": [
+    [
+     154,
+     48
+    ],
+    [
+     154,
+     49
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 154,
+     "page": "674",
+     "text_layer": "Length, either sex, 10.00-11.00; extent 20.00-23.00; win^ 6.50-8.00; tail 4.50-6.00; tarsus 1.35",
+     "text": "Length, either sex, 10.00–11.00; extent 20.00–23.00; wing 6.50–8.00; tail 4.50–6.00; tarsus 1.35",
+     "differences": [
+      {
+       "text_layer": "win^",
+       "scan": "wing"
+      },
+      {
+       "text_layer": "10.00-11.00",
+       "scan": "10.00–11.00"
+      },
+      {
+       "text_layer": "20.00-23.00",
+       "scan": "20.00–23.00"
+      },
+      {
+       "text_layer": "6.50-8.00",
+       "scan": "6.50–8.00"
+      },
+      {
+       "text_layer": "4.50-6.00",
+       "scan": "4.50–6.00"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n153/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n153/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 5 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look2",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 155,
+   "page": "675",
+   "lines": [
+    [
+     155,
+     7
+    ],
+    [
+     155,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 155,
+     "page": "675",
+     "text_layer": "Despite its great variation in niai'kiugs, aside from the normal sexual differences, tliis elegant little Falcon will be immediately recognized by the subgeneric characters of Imnunctihis, its small size, and entirely peculiar coloration.",
+     "text": "Despite its great variation in markings, aside from the normal sexual differences, this elegant little Falcon will be immediately recognized by the subgeneric characters of Tinnunculus, its small size, and entirely peculiar coloration.",
+     "differences": [
+      {
+       "text_layer": "niai'kiugs,",
+       "scan": "markings,"
+      },
+      {
+       "text_layer": "tliis",
+       "scan": "this"
+      },
+      {
+       "text_layer": "Imnunctihis,",
+       "scan": "Tinnunculus,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n154/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n154/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest7",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 155,
+   "page": "675",
+   "lines": [
+    [
+     155,
+     20
+    ],
+    [
+     155,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 155,
+     "page": "675",
+     "text_layer": "They build no nest, but lay in hollows of trees",
+     "text": "They build no nest, but lay in hollows of trees",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n154/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n154/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest8",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 155,
+   "page": "675",
+   "lines": [
+    [
+     155,
+     22
+    ],
+    [
+     155,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 155,
+     "page": "675",
+     "text_layer": "or similar nooks in rocks or about buildings, occasionally in a hole in the ground of a cut bank, but very rarely occupy the open nest of some other bird.",
+     "text": "or similar nooks in rocks or about buildings, occasionally in a hole in the ground of a cut bank, but very rarely occupy the open nest of some other bird.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n154/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n154/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest9",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 155,
+   "page": "675",
+   "lines": [
+    [
+     155,
+     28
+    ],
+    [
+     155,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 155,
+     "page": "675",
+     "text_layer": "They are laid from March to June in different localities, and have even been found fresh in July and August.",
+     "text": "They are laid from March to June in different localities, and have even been found fresh in July and August.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n154/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n154/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "cap464",
+   "kind": "quotation",
+   "volume": "coues1903-2",
+   "leaf": 155,
+   "page": "675",
+   "lines": [
+    [
+     155,
+     21
+    ],
+    [
+     155,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 155,
+     "page": "675",
+     "text_layer": "i'^^- it-4.-Spanow Ua«k, Florida, uat. .ize. (L. A. Faerie..;",
+     "text": "Fig. 464. — Sparrow Hawk, Florida, nat. size. (L. A. Fuertes.)",
+     "differences": [
+      {
+       "text_layer": "i'^^- it-4.-Spanow Ua«k, Florida, uat. .ize. (L. A. Faerie..;",
+       "scan": "Fig. 464. — Sparrow Hawk, Florida, nat. size. (L. A. Fuertes.)"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/keytonorthameric02coue/page/n154/mode/1up",
+   "scans": [
+    "https://archive.org/details/keytonorthameric02coue/page/n154/mode/1up"
+   ],
+   "role": "caption",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "food1",
+     "nest2",
+     "nest5",
+     "look1",
+     "size3",
+     "look2",
+     "nest7",
+     "nest8",
+     "nest9",
+     "cap464"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "size1",
+   "leaf": 154,
+   "parts": [
+    "Bill dark horn; cere and feet yellow or orange."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 154,
+   "parts": [
+    [
+     "Length, either sex,",
+     "nat. size."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 155,
+   "parts": [
+    [
+     "Tliey may be",
+     "white down."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 155,
+   "parts": [
+    [
+     "They build no",
+     "uat. .ize."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 155,
+   "parts": [
+    [
+     "(L. A. Faerie..;",
+     "other bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 155,
+   "parts": [
+    [
+     "Some eggs are",
+     "any markings."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name1",
+   "leaf": 154,
+   "parts": [
+    [
+     "Rusty-crowxed Falcon.",
+     "Sparrow Hawk."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "cap463",
+   "leaf": 154,
+   "parts": [
+    "Fio. 4G3. — Sparrow Hawk, nat. size. (Ad. nat. del. E. C.)"
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "food1",
+  "nest2",
+  "nest5",
+  "look1",
+  "size3",
+  "look2",
+  "nest7",
+  "nest8",
+  "nest9",
+  "cap464"
+ ]
+}

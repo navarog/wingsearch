@@ -12,13 +12,13 @@ import { QUESTION } from './count-lines'
 const banner = (page: Page) => page.getByRole('region', { name: QUESTION })
 
 /**
- * Everything in the panel a player can tap: the toggles (`.pointer`), the language help icon, the
- * text and select fields, the slider handles and the buttons. A text field counts as its whole form
- * field, because a tap on its floating label is a tap on the field.
+ * Everything in the panel a player can tap: the toggles (`.pointer`), the text and select fields,
+ * the slider handles and the buttons, the language picker's in the panel's header among them. A
+ * text field counts as its whole form field, because a tap on its floating label is a tap on the
+ * field.
  */
 const CONTROLS = [
   '.pointer',
-  '[appanalyticsevent="Show language support"]',
   'mat-form-field',
   '.ngx-slider-pointer',
   'button',

@@ -1,0 +1,47 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Mergus octosetaceus",
+ "common": "Brazilian Merganser",
+ "card": {
+  "id": 616,
+  "common": "Brazilian Merganser",
+  "set": "americas",
+  "points": 3.0,
+  "wingspan_cm": 90,
+  "egg_limit": 4.0,
+  "nest": "cavity",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "fish": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "South America"
+  ],
+  "fact_line": "This freshwater duck is one of the most critically endangered birds in the Americas.",
+  "power": "For each bird in your [wetland], draw 1 new bonus card; keep 1.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Mergus octosetaceus.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 27,
+  "volumes_not_searched": 0,
+  "headings_found": 1,
+  "lines_to_read": 6,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, the leaves the look names. The one line with the bird’s name, “Mergus octosetaceus, Vieill.”, stands in the British Museum’s Catalogue, vol. 27, leaf 507, among the older names of the entry “7. Merganser brasilianus.”. That entry is this bird’s and is a catalogue’s entry: the older names with where each was printed, the plumage with its measures, where it is found and the museum’s specimens. It tells nothing of how the bird lives, feeds or nests. The genus headings open other mergansers’ entries. By the plan’s rule a catalogue’s entry is no account: the bird is written without a book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

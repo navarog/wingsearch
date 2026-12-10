@@ -1,0 +1,27 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "The vernacular names are printed in capitals and small capitals (type style); their large initials agree with the capitals of the words (small b in CEDAR-BIRD and CHERRY-BIRD, large B in THE POLITE BIRD), and the E of RECOLLET carries its acute accent in the print as in the words. 'WAX-/WING' in the third name is divided at a line end. The stress mark in cedro'rum is printed as a slanted prime-like stroke after the o; the words give it as a straight apostrophe in the same place (not counted as a difference).",
+   "words": "A. cedro'rum. (Lat. cedrus, gen. pl. cedrorum, the cedar. Figs. 215, 216.) Cedar Waxwing. Carolina Waxwing. Canada Waxwing. Cedar-bird. Cherry-bird. The Polite Bird. Récollet."
+  },
+  "size2-1": {
+   "same": true,
+   "words": "Length 6.50–7.25; extent 11.50–12.00; wing 3.50–3.75; tail 2.25."
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'food-' stands at a line end and 'supply' begins the next line, so the cut-out cannot show whether the hyphen of 'food-supply' belongs to the word or only to the line division. The print has a space before the semicolon after 'U. S.' (spacing only).",
+   "words": "N. Am. at large to lat. 54° N. at least; breeds indifferently throughout its N. Am. range, and migrates or rather wanders according to food-supply; winters in most of the U. S.; goes in flocks nearly the whole year, and is especially fond of resorting to cedar thickets to feed upon the berries; breeds late (June, July), in orchards and groves; nest in trees or bushes, in crotch of a bough or saddled on a limb; eggs 3–6, livid or pale bluish, sharply and usually thickly marked with blackish surface spots and others paler in the shell; narrow and elongate, about 0.82 × 0.60."
+  },
+  "wax1-1": {
+   "same": true,
+   "words": "Specimens apparently mature and full-feathered frequently lack the sealing-wax tips."
+  },
+  "wax2-1": {
+   "same": true,
+   "words": "They are possibly deciduous, independently of moult of the feather. Their use is unknown."
+  }
+ }
+}

@@ -508,6 +508,17 @@ def f_maps_style_reaches_the_page():
     return slug, {app(slug): as_file(d)}, 'does not begin at a map: .page-bar'
 
 
+def f_maps_style_asks_for_a_file():
+    """A map's own id holds its bird's name, which the gate reads as a name; what a rule of that map sets is read as before."""
+    slug, _ = a_map()
+    d = doc(slug)
+    m = re.search(r'(#map-%s-b :is\([^)]*\)\{fill:)var\(--map-[a-z]+\)\}' % re.escape(slug), d['part'])
+    if not m:
+        raise CannotPlant('the map has no rule of its own')
+    d['part'] = d['part'].replace(m.group(0), m.group(1) + 'url(https://example.org/x.svg#a)}', 1)
+    return slug, {app(slug): as_file(d)}, 'holds more than rules of fill and stroke: url'
+
+
 def f_maps_style_lays_the_map_over_the_page():
     slug, _ = a_map()
     d = doc(slug)
@@ -635,6 +646,7 @@ FAULTS = (
     ('markup: a style on an element that covers the page and asks for a file', ('markup',), f_style_that_covers_the_page),
     ('markup: a rule for the page’s own bar in a map’s style', ('markup',), f_maps_style_reaches_the_page),
     ('markup: a rule in a map’s style that lays the map over the page', ('markup',), f_maps_style_lays_the_map_over_the_page),
+    ('markup: a rule of a map’s own that asks for a file', ('markup',), f_maps_style_asks_for_a_file),
     ('a path of a machine on the page', ('path',), f_machine_path),
     ('a path of a machine in a working list of the build', ('path',), f_machine_path_in_a_working_list),
     ('a file of the build changed by hand', ('files',), f_file_changed_by_hand),
@@ -658,6 +670,11 @@ MEASURES = (
     ('a word of the page that ends in “data” before a colon is no address', not check.markup_problems('<p data-label>its weight on Wikidata:</p>', '')),
     ('an address that carries its own content is named', any('data:' in w for w in check.markup_problems('<a href="data:text/html,planted">x</a>', ''))),
     ('so is one in a style', any('data:' in w for w in check.markup_problems('<p style="background:url( data:image/png;base64,AAAA)">x</p>', ''))),
+    ('a map’s own id is its bird’s name, whatever letters it has: “url” in “curlew” is no word of the style',
+     not check.map_style_problems('#map-eurasian-curlew-b :is(#a-GBR,#a-IRL){fill:var(--map-lives)}#map-eurasian-curlew-b #a-FRA{fill:var(--map-winters)}')),
+    ('a file asked for in a rule of such a map is named', any(w.endswith(': url') for w in check.map_style_problems('#map-eurasian-curlew-b #a-FRA{fill:url(https://example.org/x.svg#a)}'))),
+    ('so is the word where a map’s id does not end', any(w.endswith(': url') for w in check.map_style_problems('#map-made-up-burl{fill:none}'))),
+    ('and in a class of a rule', any(w.endswith(': url') for w in check.map_style_problems('.rangemap .curlew{fill:none}'))),
 )
 
 

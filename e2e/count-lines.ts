@@ -6,7 +6,8 @@ import { join } from 'node:path'
 //
 // The lines are `<meta name="count-visits">` and `<meta name="count-views">` of src/index.html
 // (see src/app/count.service.ts). Each is a switch: with the first empty the site counts nothing
-// and says nothing of a count, and the second switches the page views and Birdle's games on. The
+// and says nothing of a count, and the second switches the page views by kind on. With the first
+// set the site counts a visit, Birdle's own line and what is told of a game of Birdle. The
 // browser tests follow the lines as they follow the flag of the Fan Art Pack filter: every test
 // that finds the cookie question by its heading, or that looks at what the build itself sends or
 // says, asks here. So no test changes when a line does, and a build with either line changed is
@@ -42,28 +43,34 @@ export const LINES_AS_BUILT = [
 /** The heading of the cookie question while visits are counted without cookies, and the one it always had. */
 export const HEADING = 'May Google Analytics count your visit too?'
 export const OLD_HEADING = 'May we count your visit?'
-/** What is counted of every visit, and what else once page views and Birdle's games are counted. */
+/** What is counted of every visit, what else once page views are counted, and what is counted of Birdle wherever visits are. */
 export const LINE = 'Every visit is counted without cookies by GoatCounter: the site you came from and your country.'
-export const MORE = 'It also counts the kind of page you open and each Birdle game started and finished.'
+export const MORE = 'It also counts the kind of page you open.'
+export const PUZZLE = 'A visit to Birdle, a game\'s guesses and how it ends are counted too.'
+/** The row of that last sentence in the translators' sheet: the puzzle's name is a name, and has a place. */
+export const PUZZLE_ROW = PUZZLE.replace('Birdle', '{name}')
 /** The sentence about Google Analytics, which the question always had. */
 export const GOOGLE = 'If you accept, Google Analytics counts visits and which features get used. '
   + 'Your language and expansion settings are kept in cookies on this device either way.'
-/** Birdle's sentence in its two sheets, once games are counted. */
-export const BIRDLE = 'Every game is counted without cookies at its start and its end, with the puzzle\'s number alone.'
+/** Birdle's sentence in its two sheets, wherever visits are counted. */
+export const BIRDLE = 'Counted without cookies: a guess\'s number and result, how a game ended. No bird, nothing typed.'
 
 export interface Said {
   /** The question's heading, which is also the name it is found by. */
   heading: string
   /** The line about the count, in the question and in the footer. Empty where no page speaks of a count. */
   line: string
+  /** That line sentence by sentence: each is an element of its own on the page. */
+  sentences: string[]
   /** Birdle's two sheets have their sentence about the count. */
   games: boolean
 }
 
 /** What a build says, in English, that counts visits, or visits and page views, or nothing. */
 export function says(visits: boolean, views: boolean): Said {
-  if (!visits) return { heading: OLD_HEADING, line: '', games: false }
-  return { heading: HEADING, line: views ? `${LINE} ${MORE}` : LINE, games: views }
+  if (!visits) return { heading: OLD_HEADING, line: '', sentences: [], games: false }
+  const sentences = views ? [LINE, MORE, PUZZLE] : [LINE, PUZZLE]
+  return { heading: HEADING, line: sentences.join(' '), sentences, games: true }
 }
 
 /** What this build says. */
@@ -74,8 +81,8 @@ export const QUESTION = SAYS.heading
 
 /** This build's state in a few words, for the title of a test that holds the build to it. */
 export const STATE = !COUNTS.visits ? 'no visits address: nothing is counted'
-  : COUNTS.views ? 'a visits and a views address: visits, page views and Birdle\'s games are counted'
-    : 'a visits address and no views address: visits are counted, page views and Birdle\'s games are not'
+  : COUNTS.views ? 'a visits and a views address: visits, Birdle and its games, and page views by kind are counted'
+    : 'a visits address and no views address: visits and Birdle and its games are counted, page views by kind are not'
 
 // ---- what this build sends, under the published name ----
 
@@ -83,26 +90,36 @@ export type Kind = 'list' | 'card' | 'rulings' | 'birdle'
 
 /** A request of a test's browser: every one carries the mark of an automated browser, which the counter does not count. */
 const visit = () => `${LINES.visits}?p=%2F&b=153`
+const puzzle = () => `${LINES.visits}?p=%2Fbirdle&b=153`
+const told = (name: string) => `${LINES.visits}?p=${name}&e=true&b=153`
 const view = (kind: Kind) => `${LINES.views}?p=wingsearch-view-${kind}&e=true&b=153`
 
-/** What this build asks the counter for when a page of that kind is loaded: the visit, and with a views address its page view. */
+/**
+ * What this build asks the counter for when a page of that kind is loaded: the visit, on Birdle
+ * its own line after it, and with a views address the page view.
+ */
 export function loads(kind: Kind): string[] {
   if (!COUNTS.visits) return []
-  return COUNTS.views ? [visit(), view(kind)] : [visit()]
+  return [visit(), ...(kind === 'birdle' ? [puzzle()] : []), ...(COUNTS.views ? [view(kind)] : [])]
 }
 
-/** What it asks for when a page of that kind takes the screen afterwards: with a views address, the page view. */
-export function opens(kind: Kind): string[] {
-  return COUNTS.views ? [view(kind)] : []
+/**
+ * What it asks for when a page of that kind takes the screen afterwards: Birdle's own line the
+ * first time Birdle does since the page loaded (`first`), and with a views address the page view.
+ */
+export function opens(kind: Kind, first = false): string[] {
+  return [...(COUNTS.visits && kind === 'birdle' && first ? [puzzle()] : []), ...(COUNTS.views ? [view(kind)] : [])]
 }
 
-/** What it asks for when a game of Birdle starts or ends, with `N` where the puzzle's number stands. */
-export function plays(what: 'start' | 'finish'): string[] {
-  return COUNTS.views ? [`${LINES.views}?p=wingsearch-birdle-${what}-N&e=true&b=153`] : []
+/** What it asks for when a guess of a game of Birdle is made: its number in the game, and whether it solved the puzzle. */
+export function guesses(number: number, solved = false): string[] {
+  return COUNTS.visits ? [told(`birdle-try-${number}-${solved ? 'successful' : 'unsuccessful'}`)] : []
 }
 
-/** A request to the counter as `plays` writes it: the puzzle's number, which follows the day, as `N`. */
-export const numberless = (url: string) => url.replace(/(wingsearch-birdle-(?:start|finish))-\d+/, '$1-N')
+/** What it asks for when a game ends that no guess solved: out of guesses, or given up. */
+export function ends(how: 'out-of-tries' | 'gave-up'): string[] {
+  return COUNTS.visits ? [told(`birdle-${how}`)] : []
+}
 
 /** The hosts of the counter this build asks. */
 export const COUNTER_ORIGINS = [...new Set([...(COUNTS.visits ? [LINES.visits] : []), ...(COUNTS.views ? [LINES.views] : [])]

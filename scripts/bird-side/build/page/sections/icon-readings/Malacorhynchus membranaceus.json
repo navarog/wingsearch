@@ -1,0 +1,14 @@
+{
+ "bird": "Malacorhynchus membranaceus",
+ "readings": [
+  {
+   "icon": "delapouite/shrimp",
+   "word": "crustaceans",
+   "where": "a picture under a food word",
+   "seen_before_the_word": "a shrimp or prawn seen from the side: curled body in segments, pointed head with a round eye, long feelers, small legs, tail fan below (could also be: a crayfish or small lobster; shrimp is likelier (no big claws))",
+   "verdict": "fits",
+   "note": "A shrimp seen from the side is a plain example of the group crustaceans.",
+   "round": "icons-06b"
+  }
+ ]
+}

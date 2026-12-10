@@ -1,0 +1,882 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A smallish bird with a very big nest: a cylinder that it weaves out of thorny twigs.",
+   "key_sha256": "a8f9757dc5944d5d1a0c3b1582a9d31214629bc5c8bcfdf2bb3ea9e7da015a16",
+   "note": "The source says \"a very large […]\". The line drops the sizes but adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says its best known name, Leñatero or “Firewood-Gatherer”, comes from the quantity of sticks it collects for building.",
+   "key_sha256": "5210e5546fd4ab531b5d637226f00d539129d8eb716a5fc6a9fdc67d5fd495ba",
+   "note": "The book (Sclater and Hudson, 1888–89) says \"its best known name is Leñatero, or 'Firewood-Gatherer,' from the quantity of sticks which it collects for building-purposes\".",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird’s length: 18–20 cm",
+   "key_sha256": "d5ecf3eb5d46d3afd1befcb6b14b851e18b73ff0ea25cea103306c2700909af4",
+   "note": "The source says \"18 to 20 cm ... long\", and the line names it as the bird's length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "nesth",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest’s height, usually: up to […]",
+   "key_sha256": "8e56014e2e3a2afeea50a506d638aacb0baa2e50a5bba64150936e039e5300eb",
+   "note": "The source says \"usually up to […]\". The line keeps both \"usually\" and \"up to\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "nestw",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest’s width, usually up to: 40 cm",
+   "key_sha256": "e027fcb36c9b6cf0ed6831b71d205d61e533f7a09bd286d9817cb591dddba428",
+   "note": "The source says \"usually up to […] ... high and 40 cm ... wide\", so \"usually up to\" covers the width as well.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It builds with large sticks and drops a great many: often, a book of 1888–89 says, as much fallen material lies under the tree as would fill a barrow.",
+   "key_sha256": "95f1f16443e34ead49e06764d9b00ce43c98e8e0fd7adc76532ae436f1498636",
+   "note": "The book says \"uses large sticks for building, and drops a great many; frequently as much fallen material as would fill a barrow lies under the tree\". \"Often\" keeps the hedge of \"frequently\".",
+   "rests_on": [
+    "nest11"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 has the nest resting aslant among the branches, and gives its size in feet and inches:",
+   "key_sha256": "28025a189ae46881df150a36587b03bdda9e359fbd825b03913e45aba58a852d",
+   "note": "The book says the nest \"rests in an oblique position amongst the branches\" and gives \"about two feet in depth, and from ten to twelve inches in diameter\", so feet and inches are right. The line states no figure itself.",
+   "rests_on": [
+    "size3"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 27–45 g",
+   "key_sha256": "3f17c5e129586557aeaaacd415af837a15bc46a8b17ac801016df863896e1f3a",
+   "note": "The source says \"weighs 27 to […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the ovenbirds, its family, it is an unusual one: it looks somewhat like a pipit.",
+   "key_sha256": "d0af7e479a4182eabf573e16e97cd9cfc5d380da5a7ef7c1a0a6407276bef00e",
+   "note": "The source says \"an unusual furnariid […]\", and \"the ovenbird family Furnariidae\".",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female share one plumage. Grown birds have a dull brown back, a crown with narrow blackish streaks, a wide whitish stripe over the eye, and a white throat with black speckles in a line at its side.",
+   "key_sha256": "f10c569656c54d4af1162b9ca5b37628ec3d326d287ece3c3d3779b9f72bd8ce",
+   "note": "The sources say \"The sexes have […]\" and give, for adults, \"back is dull brown\", \"crown has narrow […]\", \"wide whitish supercilium\" and \"throat is white […]\".",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in open landscapes of many kinds: savanna and scrub, pastures and farm fields, grasslands (some of them wet for part of the year), the rims of open woods, and clumps of trees close to farmhouses.",
+   "key_sha256": "aeb4db559db6bb88b994beff29a5834a7f0b5792117b569399c8dbe3028c220c",
+   "note": "Matches 'a wide variety […].'",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 calls it utterly unconcerned by the presence of people: a tree to its liking may stand close to a house, or much exposed to the winds.",
+   "key_sha256": "ffa90936711b89e8b8fe7275c6ddcc95d3b3ba1739261f29d9dd716033f0e045",
+   "note": "Matches 'it matters not how much exposed to the winds it may be, or how close to a human habitation, for the bird is utterly unconcerned by the presence of man.' The book is Sclater and Hudson, 1888–89, as the line says.",
+   "rests_on": [
+    "habits2"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Often the nest sits in plain view: in a lone tree, on a utility pole’s crossbar, on some other exposed support. Usually it is at most 4 m above the ground, though one can be as much as 24 m up.",
+   "key_sha256": "0632865fff495e4cc5fef860b11a5816fbb4b47b83788e047e51e5269a0604d4",
+   "note": "Keeps the hedges 'often placed conspicuously' and 'usually within 4 m … but can be […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s6",
+    "wp:Breeding/p1/s7"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "hab3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says it builds in an isolated tree in the open and prefers a dwarf tree with very scanty foliage: small twigs and leaves that stick out hinder it as it carries sticks up.",
+   "key_sha256": "0becafd116751519cf39d4cde42fae115c97f0842395e48b9e92b1bd92c8c50f",
+   "note": "Matches 'makes choice of an isolated tree in an open situation, and prefers a dwarf tree with very scanty foliage; for small projecting twigs and leaves hinder the worker when carrying up sticks.' The book's year is right.",
+   "rests_on": [
+    "nest10"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its food is arthropods, grown ones and larvae alike, and seeds.",
+   "key_sha256": "87957de40878c55a18ab13844a187a51b68bea84d4f7d901acd2e05ecf47bc95",
+   "note": "Matches 'feeds on adult […].'",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says it feeds on the ground only, creeping about with its body carried level and searching intently for insects.",
+   "key_sha256": "1b3d58d1cb7ca2e856274b712c2d629d2222a023006356a5a8858efb69fc94fe",
+   "note": "'Feed exclusively on the ground … creep about, carrying the body horizontally and intently searching for insects' carries 'on the ground only'. The book of 1888–89 is named rightly.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually a pair looks for food together, sometimes a group, in which there may be nest helpers. Food is picked from the ground and off low plants.",
+   "key_sha256": "c5c99184cb42daebe1ff0c15a3b7e608f9d61cd2cc0c2d4401c35706eb506581",
+   "note": "Keeps 'usually forages in […] [small] groups that may […]' and 'gleans on the […]'. Leaving out 'small' is an omission, not a fault.",
+   "rests_on": [
+    "wp:Feeding/p1/s2",
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 3–5 eggs",
+   "key_sha256": "4dadf71ae0820208e3966c7b3d13bc5b8732fd8289626d896ce352c42b5adb44",
+   "note": "Matches 'The clutch size […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s9"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sitting on the eggs: about 16 days",
+   "key_sha256": "8092a5c15ee51ce01e1d03da98fe372c29ffb763d13afea592e671005411ca2c",
+   "note": "Matches 'The incubation period […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "From hatching to fledging: about 17–18 days",
+   "key_sha256": "5578cfffb672404204a3e589829283538cbee695e5d385a98ed2911451b7c3df",
+   "note": "Matches 'fledging occurs about […].' The hedge is kept and the span is the same.",
+   "rests_on": [
+    "wp:Breeding/p1/s10"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The door is a hole near the nest’s top. A tunnel winds from it to the chamber, where the lining is soft: feathers, plant fibres and other soft stuff.",
+   "key_sha256": "94fb4c93c0b7139a9c74843f5b3aa603abbba82e7944da8c696c48fce8b70c5f",
+   "note": "Matches 'an entrance hole […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 has the entrance at the top, a crooked or spiral passage leading down, and the breeding-chamber at the lower end, lined with wool and soft grass.",
+   "key_sha256": "d814397d344c776ef60e0993ec734d40a477a80ad1ebd63bc80c55815568357d",
+   "note": "Matches the 1888–89 book's 'entrance is at the top, and a crooked or spiral passage-way leads down to the lower extremity, where the breeding-chamber is situated; this is lined with wool and soft grass.'",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says the eggs are white and vary considerably in shape: some are much more sharply pointed than others.",
+   "key_sha256": "97e8681e8830ba80997b0fd31af5a4815e24ffa375aaeb9662a87474ad16570b",
+   "note": "The book says 'five white eggs are laid, varying considerably in form, some being much more sharply pointed than others'; 'shape' for 'form' is a plainer word.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding falls in the southern spring and summer, roughly from September to February, and there are often two broods in that time.",
+   "key_sha256": "8593cf31f3ae03cf50f298e71f1c92d22e34f4d8dad8c6077717bdf04a53cf74",
+   "note": "Keeps both hedges: 'roughly September to February' in the 'austral […]', and 'often has two […]'.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "All the year round, a book of 1888–89 says, the birds resort to the nest and its tree. There they sit perched a great deal and repeat at intervals a song or call of:",
+   "key_sha256": "f2a17b9146eec696b3fdf28042d90ce809cff10c3fc9bcc245b847e1a43c6cfa",
+   "note": "Rests on 'a favourite resort all the year round' (p. 189) and 'Here the birds sit perched a great deal, and repeat at intervals a song or call' (p. 190). The book's year is given right; the call itself stands after the colon.",
+   "rests_on": [
+    "nest1",
+    "voice2"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Often a pair sings a duet, both birds together.",
+   "key_sha256": "cb8970c52bf212e3f0d113fffedd2d9b7bfcbae8d77c014286e821894f695684",
+   "note": "Matches 'Both members of […]', with 'often' kept.",
+   "rests_on": [
+    "wp:Vocalization/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes, says a book of 1888–89, the young stay with their parents for three or four months; the whole family feeds in company and roosts together in the old nest.",
+   "key_sha256": "08516eacd37a12e43d88494431938e51230b1fe8fe53efca59add301b662f049",
+   "note": "Keeps 'Sometimes' and 'three or four months', and matches 'all the family going about and feeding in company, and roosting together in the old nest.'",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says it pairs for life; by Wikipedia’s article, the bird is believed to be monogamous: to keep to one mate.",
+   "key_sha256": "bf3c50ab39b4e0c3007971ef2eeaa3fd1e0a373c1cd770282dadbf0a0a4c849a",
+   "note": "The book's 'pairs for life' is given right. 'Believed to be monogamous' keeps the hedge of 'It is thought […]', and the gloss adds nothing.",
+   "rests_on": [
+    "habitat1",
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "beh4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young birds of the season’s first brood often lend a hand when the nest for the second is built.",
+   "key_sha256": "af599b78fe7130d1fe26aeb2646fbcb72ff3b5e3f9c1d3a70082cb7f75b576bf",
+   "note": "Matches 'the young of […]', with 'often' kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each of the three lands in the book’s list is filled whole. Patagonia, which the book names beside the Argentine country, is a region and has no fill of its own.",
+   "key_sha256": "0cf5c1b5bfd8c2b4184f424d9031f9816787f96f15fd90e95a44ff98bb590d8a",
+   "note": "The legend fills Argentina, Uruguay and Paraguay, the book's 'Hab.' list, and the book says 'throughout the Argentine country'. The map lists Patagonia as 'Named in the book, not drawn', as the line says.",
+   "rests_on": [
+    "range1",
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Four countries have it: Uruguay, Paraguay, Brazil and Argentina. Wherever it lives, it stays all year.",
+   "key_sha256": "e6437bc7c2a4e7dac6ba1eefc70ebf33829cc0a12a0a28b6399bab9a1d5355ba",
+   "note": "'It is found […]' and 'a year-round […]' carry both sentences.",
+   "rests_on": [
+    "wp:lead/p1/s2",
+    "wp:Movement/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives in essentially the whole of Uruguay and the centre and east of Paraguay; in Brazil from Minas Gerais and Goiás southward across Rio Grande do Sul; in northern Argentina from the provinces of Misiones and Formosa down to Río Negro Province.",
+   "key_sha256": "38d5221e307a1917c653eb1ead6ca57c6550b87470170044e84603fb9049d4b3",
+   "note": "Every place and limit matches the ground: Goiás and Minas […] Formosa and Misiones south to Río Negro.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Bolivia has a recent first record of the bird too.",
+   "key_sha256": "629c2ec3b36c129ec66a575fb96e7ad4b3ef172bab5935b0b9d2fbedfbe62583",
+   "note": "'recently recorded in […]' carries 'a recent first record'.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "rng4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 calls it common and very well known throughout the Argentine country and Patagonia, and in Uruguay and Paraguay too; in Argentina, it says, the bird is a resident.",
+   "key_sha256": "77ef698d7f1485090350f08b36c814db1c39c261867976bf1fb965e8e72f4a63",
+   "note": "'common and very well-known species throughout the Argentine country and Patagonia, also in Uruguay and Paraguay' and 'a resident in Argentina' match, and the book is dated 1888–89.",
+   "rests_on": [
+    "voice1",
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is very large. Nobody knows how many there are, but the number is believed to be growing.",
+   "key_sha256": "7a83d23a4d605a7d184ba7477a7fdffaa6007fe5ce5517bf246bde7933b43755",
+   "note": "'very large range […]' keeps the hedge 'believed'.",
+   "rests_on": [
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "No immediate threats to it have been found. Several protected areas have it; it is counted as anything from uncommon to common in places.",
+   "key_sha256": "67402c620b282a5ce6575c157500846e3e90170dc33223dfd269ca718c306121",
+   "note": "'No immediate threats […]' and 'uncommon to locally […]' are restated faithfully, with 'locally' kept as 'in places'.",
+   "rests_on": [
+    "wp:Status/p1/s3",
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 tells how it fetches a stick from far afield, takes it up exactly by the middle and carries it like a balancing-pole. If one end hits a twig at the nest, the stick drops.",
+   "key_sha256": "29f3142ef13b82d051dcd61ea932f729f0800ce67eb748971d3c99f5f7b5f323",
+   "note": "'goes far afield in quest of a fresh one', 'takes it up exactly by the middle', 'carrying it like a balancing-pole' and 'if one end happens to hit against a projecting twig, it drops' match the 1888–89 book.",
+   "rests_on": [
+    "nest3",
+    "nest11"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird is not discouraged, the book says: after a brief interview with its mate it flies cheerfully away to gather more wood.",
+   "key_sha256": "e5d9321f3ec59793dd8cdfa3306d14973cc6472f689c98d5c4eed227e471799d",
+   "note": "This is a near-verbatim restatement of 'The bird is not discouraged, but, after a brief interview with its mate, flies cheerfully away to gather more wood.'",
+   "rests_on": [
+    "habitat2"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Two or three nests are sometimes seen on one tree, says a book of 1888–89, and it adds that Azara says he has seen as many as six.",
+   "key_sha256": "b80783cbf0d0f7c63a94fa37e0ce1df595897713e77c6551fc6420d5464f6eb1",
+   "note": "'Two or three nests are sometimes seen on one tree, and Azara says he has seen as many as six' is matched, with 'sometimes' kept.",
+   "rests_on": [
+    "nest9"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 has word from a Mr. Barrows at Concepcion of nests sometimes four feet long, of several nests sometimes joined together and all occupied at once, and of one nest used, in some cases, for several seasons running.",
+   "key_sha256": "6290c3bd62695894697a9a54be8280d2136d894ce674c065b9d40e55a0042618",
+   "note": "'sometimes four feet long', 'the same nest in some cases is used for several seasons successively' and 'several nests are sometimes joined together and all occupied at the same time' keep their hedges, and Mr. Barrows at Concepcion is named as in the ground.",
+   "rests_on": [
+    "size4"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 lists the names it goes by: Leñatero, the best known; Espinero, which the book gives in English as Thorn-bird; Tiru-riru, in imitation of its note; and Añumbi, the Guarani name.",
+   "key_sha256": "6403ae875df144b1207ecdbace65bb3126afc0922ece224b7e12cc2c7d7a12b9",
+   "note": "The book gives \"variously called Espinero (Thorn-bird), Tiru-riru, in imitation of its note, and Añumbi (the Guarani name); but its best known name is Leñatero\". The line follows this, and the book is dated 1888–89.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 heads its account “Anumbius acuticaudatus”; Wikipedia’s article gives the scientific name as Anumbius annumbi. Its genus holds no other bird, and no subspecies of it are recognised.",
+   "key_sha256": "290e66370b238ec0f210a3e3c9a8ae0a5f0d67304e20126663728fd998ebdd87",
+   "note": "The book's heading reads \"ANUMBIUS ACUTICAUDATUS (Less.)\". Wikipedia gives \"Anumbius annumbi\" and \"the only member […].\"",
+   "rests_on": [
+    "H:s",
+    "wp:lead/p1/s1",
+    "wp:Taxonomy_and_systematics/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By its genes, its closest relative is the lark-like brushrunner; the two may be sister species.",
+   "key_sha256": "6a0e5a9243cbfd35864790c8e31a74bd8d826985bcd8f1bd83373447868e8570",
+   "note": "\"genetically most closely […]\": the hedge \"may\" is kept.",
+   "rests_on": [
+    "wp:Taxonomy_and_systematics/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Firewood-gatherer”, the revision of 30 November 2026: no sentence gives one. Wikidata, item Q1082127, revision 2557975960: no wingspan. Sclater and Hudson, 1888–89, vol. 1, p. 189: the only measure of a wing is “wing 3·6”; no spread of the wings is given.",
+   "key_sha256": "64f01cd40fca39e4cf7802cc36a98b72fdd71ed61896f0ff5e8a32c06f81e81b",
+   "note": "No sentence, list, table, caption or box row of the article gives a wingspan. Wikidata has no P2050 statement. The book's passages give only \"wing 3·6\"."
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some known nests are double that size.",
+   "key_sha256": "448dc3bcf6d4c0f924c1f785147c20f51600e1ca508176e7a4f007f417a2baa3",
+   "note": "Wikipedia says \"usually up to […] ... high and 40 cm ... wide, though nests […]\". The note speaks of the nest figures beside it.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”, the word of a book of 1888–89; “seeds” is Wikipedia’s word.",
+   "key_sha256": "7a429611aa46d5a5be47be4acd309b3fa7250e394f88a0500a22bfb0ac2e9b50",
+   "note": "The book has \"intently searching for insects\" and Wikipedia has \"arthropods and seeds\". The beetle is a stand-in for \"insects\", which the note's \"stands for\" allows.",
+   "rests_on": [
+    "food2",
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Patagonia”, and the map does not draw it: the name of a region, not of a country; the book names it beside the Argentine country.",
+   "key_sha256": "a82a208f709ee098d0e04ad6cd20cefb58cfbae528fa442ac0d489b2dfafce7e",
+   "note": "The book says \"throughout the Argentine country and Patagonia\". Patagonia is named there beside the country and is not drawn on the map.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Argentina, Uruguay and Paraguay are filled whole from a book of 1888–89, though the first lines below have the bird only in Argentina’s north, as far south as Río Negro Province, and in Paraguay’s centre and east. Of Brazil only Rio Grande do Sul is filled, for a sentence of Wikipedia’s: Goiás and Minas Gerais, the other end of the range there, would stand apart on the map. Bolivia, with one recent first record, is not filled.",
+   "key_sha256": "ed4b70b9315dd543fda953335b03195f07e458a83f74625828d8760a862b58fa",
+   "note": "The ranges match \"from Goiás and […] ... northern Argentina ... south to Río […]\" and \"recently recorded in […]\". But the reason that Goiás and Minas Gerais \"would stand apart on the map\" is the note's own and not in the grounds; the sentence gives them only as a limit (\"from ...\").",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Movement/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Argentina, Uruguay, Paraguay”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "e88dd873e18c7e21cb312bcd8a78567feabb8fb3b6bb5143c553bdc5f180a87d",
+   "note": "\"Hab. Argentina, Uruguay, Paraguay\" names Argentina as a place where the bird is found, which fits \"Lives\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Uruguay” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Argentina, Uruguay, Paraguay”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "970fbce8088cc867145b26dbab1a03302f95ecda31fd44c0241d1f2a6c66f45f",
+   "note": "\"Hab. Argentina, Uruguay, Paraguay\" names Uruguay as a place where the bird is found, which fits \"Lives\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Paraguay” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “Argentina, Uruguay, Paraguay”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "d1bc635ddf25041a9866e59a4a0618f7fbd46d41e6f4548f44f0ab43ba5fa34b",
+   "note": "The book's \"Hab. Argentina, Uruguay, Paraguay\" names Paraguay as a place where the bird is found, which carries \"Lives\".",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Rio Grande do Sul” is filled and listed under “Lives”, for these words of Wikipedia’s: “Rio Grande do Sul”. The page fills it by this clause of its rule: the sentence names the land as an end of the bird’s range, and on the map it joins the other fills.",
+   "key_sha256": "8040bc50fd1c3076e4a72d1edd4bb3b40e43eff0a2af41d862bb193e8d7f6677",
+   "note": "\"found in Brazil […]\": \"through\" takes the range into Rio Grande do Sul, so the sentence says the bird is found there.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "bbe52c845bf43a9258aaba2d34cb006d288d2d1242c3ec740d4b3383b9bc5ff7",
+   "note": "The sentence states only \"Least Concern\" and gives no year, so it names no other status and no newer year.",
+   "rests_on": [
+    "wp:Status/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A house of sticks",
+   "key_sha256": "9634631af09d17d583c78781730bf5986018c5894827728172297d8552d04b0e",
+   "note": "Everything under the title is about the nest, which the grounds call one woven of \"thorny twigs\" and built of \"large sticks\"; \"a house of sticks\" claims no more than that.",
+   "rests_on": [
+    "wp:Breeding/p1/s4",
+    "voice1",
+    "wp:Description/p1/s1",
+    "wp:Breeding/p1/s4",
+    "wp:Breeding/p1/s4",
+    "nest11",
+    "size3",
+    "size3"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "52304595819b3d78c196b40d97dff50c6e7771d621ba04c5765dd7227b823447",
+   "note": "\"18 to 20 cm ... long\" is the bird's length, which the row's name says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Whole length, in a book of 1888–89",
+   "key_sha256": "cdf783ce01e506d7a0283f9120023fa02c36f6e2208ce4d7b272e3e2bfb17f0b",
+   "note": "The book has \"whole length 8·3 inches\" (about 21.1 cm), and the 1888–89 year matches the source shown.",
+   "rests_on": [
+    "number1"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wing, in a book of 1888–89",
+   "key_sha256": "03f818c0b396e0606096755165a351a3ee5064a55eec2853108ed9f988078a32",
+   "note": "The book has \"wing 3·6\" inches (about 9.1 cm), which is the wing and not the wingspan, as the row's name says; the year matches.",
+   "rests_on": [
+    "number2"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "496d0a36a2ddc62318e108cebd9d0f7eb71e96b1542ff6057783bdb883a83ee8",
+   "note": "Under the title stand the weight, the length, the wing and the plumage (\"same plumage\", back, crown, throat), all of which are size or look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "number1",
+    "number2",
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s1",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s7",
+    "wp:Description/p1/s10"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "A book of 1888–89 says:",
+   "key_sha256": "0b8bdc7d87c122af479f5a691970e71fe843283dd83252caaa4613b2fff2e492",
+   "note": "The words \"five white eggs are laid\" come from the Sclater and Hudson book of 1888–89.",
+   "rests_on": [
+    "nest5"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\".",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "06215e576ba1d434b9fbbb5826f951239842e26a97cbeab8a981ce8dbf35d6dd",
+   "note": "The part holds behaviour (sitting perched at the nest tree, the family feeding and roosting together, pairing for life or monogamy, young helping build the nest) and voice (the song of 'four or five loud ticking chirps, followed by a long trilling note', the duets). 'Behaviour and voice' claims nothing beyond these grounds.",
+   "rests_on": [
+    "nest1",
+    "voice2",
+    "voice2",
+    "wp:Vocalization/p1/s3",
+    "food1",
+    "habitat1",
+    "wp:Breeding/p1/s3",
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "Argentina, Uruguay and Paraguay are filled whole from a book of 1888–89, though the first lines below have the bird only in Argentina’s north, as far south as Río Negro Province, and in Paraguay’s centre and east. Of Brazil only Rio Grande do Sul is filled, for a sentence of Wikipedia’s; Goiás and Minas Gerais, which the second line below names as the other end of the range in Brazil, are left plain. Bolivia, with one recent first record, is not filled.",
+   "key_sha256": "697f1963b42826fc868334028955b73586f17881c421244c3c1240f9e939c3d0",
+   "note": "The note matches its grounds. The map's 'Lives: Argentina, Uruguay, Paraguay' rests on Sclater & Hudson 1888–89, 'Hab. Argentina, Uruguay, Paraguay', and Rio Grande do Sul rests on the Wikipedia sentence. That sentence and the page line give Goiás and Minas Gerais, northern Argentina south to Río Negro, and central and eastern Paraguay, none of which the map fills, and Bolivia ('recently recorded in […]') is likewise not filled. Which page line counts as 'first' or 'second' is not shown, so the line references are taken as given.",
+   "rests_on": [
+    "range1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Movement/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Anumbius annumbi",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "603",
+   "verdict": "true",
+   "line": "Argentina, Uruguay and Paraguay are filled whole from a book of 1888–89, though the first lines below have the bird only in Argentina’s north, as far south as Río Negro Province, and in Paraguay’s centre and east. Patagonia, a region that the book names beside that country, has no fill of its own. Of Brazil only Rio Grande do Sul is filled, for a sentence of Wikipedia’s; Goiás and Minas Gerais, which the second line below names as the other end of the range there, are left plain. Bolivia, with one recent first record, is not filled.",
+   "key_sha256": "eb1239c1a70ae20b952ce3f2b29f263b91d9e50588a1fdf1b8d03bbe10e3ff02",
+   "note": "The map lists 'Lives: Argentina, Uruguay, Paraguay, Rio Grande do Sul' and 'Named in the book, not drawn: Patagonia', which rest on the book's 'Hab. Argentina, Uruguay, Paraguay' and 'throughout the Argentine country and Patagonia'. The page lines give 'northern Argentina … down to Río Negro Province', 'the centre and east of Paraguay' and 'from Minas Gerais and Goiás southward'; Goiás, Minas Gerais and Bolivia are not filled, and 'recently recorded in […]' carries 'one recent first record'.",
+   "rests_on": [
+    "range1",
+    "voice1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:Movement/p1/s1",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:lead/p1/s3",
+    "voice1",
+    "habitat1"
+   ]
+  }
+ ]
+}

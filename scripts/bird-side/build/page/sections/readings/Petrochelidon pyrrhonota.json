@@ -1,0 +1,861 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its nest is built of mud and shaped like a gourd, with a small hole to go in by.",
+   "key_sha256": "0a64242bc98cd96aaed1bb620f319a2bb23725a14d8ca27855ab23db911475c1",
+   "note": "Matches \"build gourd-shaped […].\"",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book speaks of its “curious retort-shaped or bottle-nosed nests of mud”.",
+   "key_sha256": "56286bf600bad12f2c4352bdbc58aa9794a3d212254c9bfe48cca6f0542d31d2",
+   "note": "The quote stands word for word in Coues, Key to North American Birds, 1903: \"curious retort-shaped or bottle-nosed nests of mud\".",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "nests",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nests a large colony can reach: over 2,000 nests",
+   "key_sha256": "b8d85ab33afda1dc7c4fbf6b27245d64920b12a04a0dc2545170d3de1ce39111",
+   "note": "Matches \"large nesting colonies […]\". The number, the unit and the hedge \"over\" are all kept.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nest sits tight against nest, some on top of others, under a bridge or on a mountain cliff.",
+   "key_sha256": "414532873ff14f4cf1853b1df8bcfec5b5680f7c65246fe1746cb2ff3247936c",
+   "note": "Matches \"build their nests […]\". The line only puts it in plainer words.",
+   "rests_on": [
+    "wp:lead/p3/s2"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is an extremely social songbird. In the breeding season a great many pairs share one nesting place.",
+   "key_sha256": "6ee806e7fd6870f4214483514f91078984c3465a63d4d096e93e7c0aec795894",
+   "note": "Matches \"extremely social songbirds\" and \"colonial lifestyle during […].\"",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long, on average: 13 cm",
+   "key_sha256": "e68021fdbc7056954d24f9d146e9b77ded765bf49dd4580ce699ba0682602cf4",
+   "note": "Matches \"average body length […]\". It is the same figure and unit, and the line also says it is an average.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown bird is dark brownish on back and wings and white below, with a white forehead, rich red cheeks, a dark throat and a buff rump. In good light its crown and mantle feathers shimmer.",
+   "key_sha256": "4095e2e75143cfa01ee504d57c8c7a706571fabcbfa3c136102f7b6d4c13f6b1",
+   "note": "Every colour comes from \"dark brownish plumage […]\". The shimmer comes from \"In good lighting […].\"",
+   "rests_on": [
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "sex1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female wear the same plumage.",
+   "key_sha256": "0893c07f076ba56bb0ebd70610581d745ccf7959ac36bb8b65e753331d777bf1",
+   "note": "Matches \"The male and […].\"",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book has the back, the top of the head and a spot on the throat “deep lustrous steel-blue”, with a greyish collar between crown and back.",
+   "key_sha256": "0ab987ecf1130627ec99c3ce34ba44e86cfbca35e822c330df9231475dfdc2b2",
+   "note": "Coues 1903 has \"Back and top of head, with spot on throat, deep lustrous steel-blue, that of crown and back separated by a grayish nuchal collar.\" The line renders this faithfully.",
+   "rests_on": [
+    "look1"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "tail1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its tail is square. The barn swallow, a relative coloured much like it, shows a forked tail in flight.",
+   "key_sha256": "d1c504637cefa24db9321a14086b4a7e7b1983e5474b2157c296981d9b727aa5",
+   "note": "The square tail comes from \"square-shaped tail\". The barn swallow part comes from \"similar in body […].\"",
+   "rests_on": [
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "True to its name, it has through history nested mainly along mountain cliffs, above all near the west coast of North America.",
+   "key_sha256": "ade561767f7757689937c2bf375bf77d5ca3c7f6c942849e0f436a43e720788e",
+   "note": "The line keeps the grounds' 'concentrated their nesting […]'. 'Mainly' and 'above all' carry 'concentrated' and 'primarily'.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Highways, buildings and concrete bridges now give this adaptable bird new places for its mud nests, and it is spreading further east.",
+   "key_sha256": "f39f0d1d7fe23ff3fd66505b1cbed9f9f401d7b03823fd0380dda137135849b5",
+   "note": "The grounds name 'highways, concrete bridges […]' and say 'populations expanding further […]'. The line adds nothing beyond this.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "hab3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Most colonies lie near fields, ponds or other places rich in flying insects, which feed the birds through the breeding season.",
+   "key_sha256": "daf1d1c1f0cf88bb77e37e4f1a24fe78bc3dc3ed409f7bd3129823212a87e9c8",
+   "note": "'The majority of […].' 'Most' keeps 'the majority'.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s4"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It feeds on flying insects, above all those that swarm: moths and butterflies, bees, mayflies, lacewings and damselflies among them.",
+   "key_sha256": "8696d46392f0c1e3148ee35aa6fddea3470f179a57de81d1120cad18799838ef",
+   "note": "The grounds say 'flying insects, particularly […]'. The line names a subset with 'among them', which is allowed.",
+   "rests_on": [
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts high above fields or marshes, usually at 50 m or more. In bad weather with strong winds it tends to rely on water, such as ponds.",
+   "key_sha256": "6b3f86926732434d989d1078bfc737f0525444705bc6bce3616b26f812a90752",
+   "note": "The grounds say 'forage high (usually […]'. The hedges 'usually' and 'tend' are kept.",
+   "rests_on": [
+    "wp:Diet/p1/s2"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "food2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It hunts by day and returns to the nests at dusk. In cold or rain, when prey is scarce, it is not very active.",
+   "key_sha256": "b923b2f345933a7670ecd937080bcc69f1d473702551bdbb6dbc88de1ab17745",
+   "note": "The grounds say 'day-hunters (diurnal […]'. The line matches this.",
+   "rests_on": [
+    "wp:Diet/p1/s3"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "young",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Young in a brood: about 3–4 young",
+   "key_sha256": "550c6b7d84c72386fa111678507ee0bb5a029898c91c9550a8af07483f45a4bc",
+   "note": "The grounds say 'about 3–4 […]'. The number, the span, the hedge 'about' and the unit 'per brood' all match the line.",
+   "rests_on": [
+    "wp:Reproduction/p3/s1"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On arriving at the nesting place, the swallows choose: repair a nest left from the season before, or build a new one.",
+   "key_sha256": "e01e734e83a566887e975011befcd66086ab8ac93af2adaa7ec4bd2f11372f51",
+   "note": "The grounds say 'decide upon arrival […]'. The line says the same.",
+   "rests_on": [
+    "wp:Reproduction/p2/s1"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Fewer parasites may be the gain of a new nest, but building it costs much time and energy.",
+   "key_sha256": "06bcfadfc09b3b6e074d44cced0e84d2784513b88991c8a120ead20252c0414d",
+   "note": "The grounds say 'may have the […]'. The line keeps the hedge 'may'.",
+   "rests_on": [
+    "wp:Reproduction/p2/s2"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "mud1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds of one colony fetch mud together: they are seen gathering at small spots and carrying lumps of it home in their bills.",
+   "key_sha256": "8197a017659102ff5f9b74f6eff933f9016107c03726547c980d3afb9f3df9ab",
+   "note": "The grounds say 'from the same […]'. The line matches this.",
+   "rests_on": [
+    "wp:Reproduction/p2/s5"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female may lay eggs in a neighbour’s nest, or carry eggs of her own into it.",
+   "key_sha256": "7a876de7df6418d215e76750ca9c554cd7e6cc6337b707db9753e5081e5161ad",
+   "note": "Grounds: \"the females may […]\". The line keeps the \"may\" for both acts.",
+   "rests_on": [
+    "wp:Reproduction/p3/s2"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Life in a crowd cuts both ways: the birds can learn from each other where food is, but parasites and diseases spread much more easily.",
+   "key_sha256": "09cd7b2e3d9269409a41a124a9ab80ab2bb282602ddd1e9ad73f66842fbe0cc5",
+   "note": "Grounds: \"some benefits and disadvantages\", \"group learning about […]\". Leaving out habitat preferences is an omission, not a fault.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has an unusually large community of parasites, swallow bugs, fleas and ticks among them, and they have been shown to harm the growth and development of its young.",
+   "key_sha256": "e84dcb67f1cb1e3ab79d277c77a185895c1dde048886094f4c03e01f11fdfb66",
+   "note": "Grounds: \"unusually large parasite […]\" and \"shown to negatively […]\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s3",
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some pairs come back to one site every year. But swallows have also been seen to wait one to five years before they breed in a place again, to avoid its parasites.",
+   "key_sha256": "81f01709127118ea7548043adc61c375053c4d09fd001238629076d90ae5cccd",
+   "note": "Grounds: \"observed to skip […]\".",
+   "rests_on": [
+    "wp:Reproduction/p1/s3"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Five calls have been made out, used by young birds and adults alike. They are described as alarm, begging, squeak and recognition calls, each with some variations.",
+   "key_sha256": "3109e8b01bdec70818f9010e64002819de5471fb8237113c5e310b3c57ac380b",
+   "note": "Grounds: \"Five vocalisations have […]\". The line keeps the source's own wording.",
+   "rests_on": [
+    "wp:Vocalisations/p1/s2",
+    "wp:Vocalisations/p1/s3"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "voice1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "By about 15 days old a chick is said to have a call all its own, so its parents can tell it from the others in the colony.",
+   "key_sha256": "eacf9340380975b07900be81a6f186a3c2c04b84b62e33c466ae153a6a141b96",
+   "note": "Grounds: \"said to have […]\". Both the \"said\" and the \"about\" are kept.",
+   "rests_on": [
+    "wp:Vocalisations/p1/s4"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "alarm1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An alarm call signals danger near the nests. When the others hear it, birds flee out of their nests and away in a mass.",
+   "key_sha256": "671de914d23e00990be069b0f5dbaa1434d7bdbe89409b5a80228242707b7280",
+   "note": "Grounds: \"serve as a […]\" and \"a mass fleeing […]\".",
+   "rests_on": [
+    "wp:Vocalisations/p3/s1",
+    "wp:Vocalisations/p3/s2"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book’s “N. Am. at large” is drawn as the whole continent of North America, from Greenland to Panama, with the islands of the Caribbean. The book’s two limits, north to the limit of trees and south to Central and South America, are not drawn.",
+   "key_sha256": "0ca00c3af480a3d13dd2239fed57c3e1fbcc9c875f5930685e4f04f27d0ab0db",
+   "note": "The grounds say only \"Lives: ... on the map: North America\" and \"Named in the book, not drawn: N. to the limit of trees in Brit. Am., S. to Cent. and S. Am.\". Nothing in the grounds says the drawn area runs from Greenland to Panama or includes the Caribbean islands.",
+   "rests_on": [
+    "nest1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds across large parts of the United States and of Canada, though not in some of their northern and southern areas.",
+   "key_sha256": "453b952e16b548855fe3115435aa98a7b41e99f38d2290355da73ecdaf306053",
+   "note": "Grounds: \"includes large areas […]\".",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its winter grounds have been recorded in South America, in countries such as Uruguay, the south of Brazil and parts of Argentina.",
+   "key_sha256": "716fa0e62af3727ce9f91fcc0ac31dd805b5429e0b1a3d36a3e6950ae45c4757",
+   "note": "Grounds: \"wintering grounds have […]\".",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It migrates far, by day, and generally follows the coasts of North America. Eastern birds go by way of Florida; western birds by way of Mexico and Central America.",
+   "key_sha256": "2f7004bced6aa47c7680deff47a9c2acc9d2a9dfd13f0e0b77444add9914c649",
+   "note": "The grounds say \"long-distance day […]\" and that Eastern populations go \"through Florida\" and Western ones \"through Mexico and […]\"; the line keeps the hedge \"generally\".",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p2/s3",
+    "wp:Habitat_and_distribution/p2/s4"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "House sparrows, which nest in holes too, can prey on its colonies: searching the swallows’ nests for one to nest in, they destroy many eggs.",
+   "key_sha256": "77d6e063ab444adac8896a9391330ee3024c22b370f58788b1e5712ef5cdf526",
+   "note": "The grounds say \"vulnerable to predation […]\" and \"search a number […]... destroying numerous eggs\". \"Can prey\" keeps the source's \"can be vulnerable\".",
+   "rests_on": [
+    "wp:Reproduction/p4/s1",
+    "wp:Reproduction/p4/s2"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Once sparrows have stuffed a nest with grass and other things, the swallows cannot win it back. Colonies with sparrows do less well overall.",
+   "key_sha256": "1521af6848e0bccdbc07b1d06a9861918658b46e46253f695937190262f23b05",
+   "note": "The grounds say \"bring in grass […]\" and \"colonies with house […]\".",
+   "rests_on": [
+    "wp:Reproduction/p5/s1",
+    "wp:Reproduction/p5/s2"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Snakes are a danger to the nests too, above all to those at the edge of a colony.",
+   "key_sha256": "c395e2a97b5d05e7abb27d816155f7d11f9cc1a74d98b93c11b1ec46eeb4bd55",
+   "note": "The grounds say \"Nests, especially those […].\"",
+   "rests_on": [
+    "wp:Reproduction/p4/s3"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A swallow that comes upon a good feeding place away from the colony gives a special “squeak” call. Hearing it, its neighbours from the colony arrive in large groups.",
+   "key_sha256": "6d32b07adc1d14231717375e3d266bb547544d2006dea5002c9232b86975e227",
+   "note": "The grounds say \"special vocalisation made […]\" and \"large groups of […]\".",
+   "rests_on": [
+    "wp:Vocalisations/p2/s1",
+    "wp:Vocalisations/p2/s2"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Few animals with backbones are known to call others to food like this, to their own disadvantage.",
+   "key_sha256": "890a4ef9d9803171a926a305074eada7716921bb48ff4de38f8ffc396986796e",
+   "note": "The grounds say \"one of the […]\"; the line keeps \"few\" and \"known\".",
+   "rests_on": [
+    "wp:Vocalisations/p2/s4"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is famous for coming back, year after year, to San Juan Capistrano in California. There it nests at the mission church, and people celebrate its return.",
+   "key_sha256": "3d5dbfbc0656564db102c746aeab71d7645978af2163ad61ce5f8dd6dfa1b125",
+   "note": "The grounds say \"famous for their […]\" and \"annual migration is […]\".",
+   "rests_on": [
+    "wp:Swallows_of_Capistrano/p1/s1",
+    "wp:Swallows_of_Capistrano/p1/s2"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Coming home at dusk, the swallows often fly overhead as one tight flock, so well in step that the flock may look like a single large creature.",
+   "key_sha256": "84841f5091c66f587f126cbd324ab078d2b51389c3a702b2f6950810ca43e9ad",
+   "note": "The grounds say \"often fly in […]\"; the line keeps both \"often\" and \"may\".",
+   "rests_on": [
+    "wp:Diet/p1/s5"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "ff3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A large group flying in such a formation has a name: a creche.",
+   "key_sha256": "03f2064fe6032aedda73175bd8342a6a9b0d7e47be60d5dfcf1aa9b0c0e768f4",
+   "note": "The grounds say \"These large group […].\"",
+   "rests_on": [
+    "wp:Diet/p1/s6"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Petrochelidon is made from Ancient Greek words for “stone” and “swallow”. The second part of its name, pyrrhonota, joins words for “flame-coloured” and “-backed”.",
+   "key_sha256": "18e97ecd2e4ec8eb324a47f493252b2f3ff8b1fc0898e74ed947e7175cf58ac3",
+   "note": "The grounds say \"petros meaning 'stone […] that \"pyrrhonota comes from […]'\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 1903 book lists it as P. lunifrons, from the Latin for the moon, or a crescent, and for the forehead. Besides Cliff Swallow, it calls it Eaves Swallow, Crescent Swallow and Mud Swallow.",
+   "key_sha256": "18ff9af1246798eedd7d8b328df2f89a18c0f875e92b788e92b487039731b33e",
+   "note": "Coues 1903, p. 354, gives 'P. lu'nifrons. (Lat. luna, the moon, or a crescent; frons, forehead.)' and the names Cliff, Eaves, Crescent and Mud Swallow, as the line says.",
+   "rests_on": [
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book adds that, according to Sharpe in 1885, its proper name is P. pyrrhonota, a name of 1817. That is its name today.",
+   "key_sha256": "0ed711179ab0ff60896a4581978584f193f6b17a1f9d60864981642b72ab89dd",
+   "note": "The book says 'According to Sharpe, Cat. B. Brit. Mus., x, 1885 ... the proper name ... is P. pyrrhonota (Vieill., 1817)'. The line leaves out the 'possibility of P. americana', which is an omission, not a fault. Wikipedia's 'Petrochelidon pyrrhonota' carries 'its name today'.",
+   "rests_on": [
+    "name1",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Not shown: how much it weighs. Wikipedia gives it only in a table of measurements, which this page does not cite. Read for it: Wikipedia, “Cliff swallow”, the revision of 21 October 2026: a table under the heading “Description” has a row for the weight; no sentence gives one, and this page cites sentences alone, so the figure is not shown. Coues, 1903, vol. 1, pp. 354–355: none. Wikidata, item Q1591775, as it stood on 3 December 2026: no mass.",
+   "key_sha256": "a4540e9a6fc027f0f69aa6de7836dfb235833992fd44faf6c8a94e56d42784f8",
+   "note": "The weight '19–31 g' stands only in the 'Average Measurements' table under Description, and no sentence of the article gives one. The Coues passages give no weight, and the Wikidata item has no P2067 mass."
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A scarab beetle stands for “insects”.",
+   "key_sha256": "3c9e98bcf626230ad1d722ced3b1424994678fee8c563c68a9a10ab8037ac0a8",
+   "note": "The picture under 'insects' was seen as 'a scarab beetle in the Egyptian style' and was judged a 'stand-in' for the word.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “N. to the limit of trees in Brit. Am., S. to Cent. and S. Am.”, and the map does not draw it: limits (“N. to”, “S. to”): the book says how far north and how far south the bird has been traced, not that it lives all through those lands; the northern limit is told by where the trees end.",
+   "key_sha256": "c8c7e21ea9bdb4cae554b36e7d777dc5f29a6feebc523b1b286b81588f93b298",
+   "note": "The book says 'It has been traced N. to the limit of trees in Brit. Am., S. to Cent. and S. Am.' These words are limits of where the bird was traced, not a statement that it lives through those lands, as the note says.",
+   "rests_on": [
+    "range2"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "North America is filled for a 1903 book’s “N. Am. at large”. For sentences of Wikipedia’s, the United States (without Alaska and Hawaii) and Canada are marked as breeding lands, and Brazil, Uruguay and Argentina as winter lands: each whole, though the sentences name only large areas of the first two, the south of Brazil and parts of Argentina. Florida, Mexico and Central America, named in the last line below, lie inside the filled continent.",
+   "key_sha256": "996e4443f9e4f609c21cbb634db852beeccbf039f3ec19b1bd8f769388f70ada",
+   "note": "The map legend gives 'Lives: North America. Breeds: Canada, United States (main part). Winters: Brazil, Uruguay, Argentina', and the sentences name 'large areas across […]' and 'Southern Brazil, Uruguay […]'. Mexico and Central America are in the North America set, and Florida is in the main part of the United States.",
+   "rests_on": [
+    "nest1",
+    "wp:Habitat_and_distribution/p1/s3",
+    "wp:Habitat_and_distribution/p2/s1",
+    "wp:Habitat_and_distribution/p2/s1",
+    "wp:Habitat_and_distribution/p2/s1",
+    "wp:Habitat_and_distribution/p1/s3",
+    "wp:Habitat_and_distribution/p2/s1",
+    "wp:Habitat_and_distribution/p2/s3",
+    "wp:Habitat_and_distribution/p2/s4"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North America” (a continent of the map’s set; it holds: Aruba, Anguilla, Antigua and Barbuda, The Bahamas, Saint Barthélemy, Belize, Bermuda, Barbados, Canada, Costa Rica, Cuba, Curaçao, Cayman Islands, Dominica, Dominican Republic, Martinique, Guadeloupe, Grenada, Greenland, Guatemala, Honduras, Haiti, Jamaica, Saint Kitts and Nevis, Saint Lucia, Saint Martin, Mexico, Montserrat, Nicaragua, Caribbean Netherlands, Panama, Puerto Rico, El Salvador, Saint Pierre and Miquelon, Sint Maarten, Turks and Caicos Islands, Trinidad and Tobago, Alaska, United States (main part), Saint Vincent and the Grenadines, British Virgin Islands, United States Virgin Islands) is filled whole and listed under “Lives”, for these words of the book: “N. Am. at large”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4cbdc862d7337d41dd47fdb0b0504941b62f3d2ea0deb4affecaf054caf54547",
+   "note": "'N. Am. at large, abundantly but irregularly distributed' says the bird is found across North America, which carries 'Lives'. The rule fills the whole area even where the book may mean only a part of it, such as Greenland or the Caribbean.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Canada” and “United States (main part)” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Canada and the United States”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "42d413438942fd43bc7e9ad66584d26805572ee091099dfcd17069c1e5908386",
+   "note": "'the cliff swallow's […]' names both lands as breeding lands. The sentence means only parts of them ('excluding some Southern […]'), which the part clause of the rule allows.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Brazil” is filled and listed under “Winters”, for these words of Wikipedia’s: “Southern Brazil”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "c2e24773d95a6be90d941179b4503538b441dd7b708b571262f925c9d247b8f9",
+   "note": "'wintering grounds have […] ... Southern Brazil' names a part of Brazil as a winter ground, and the part clause of the rule fills the whole land.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Uruguay” is filled and listed under “Winters”, for these words of Wikipedia’s: “Uruguay”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "36c72941f1203696c18125feaa5cf0650a91542056795faf02b8e0bfe01be646",
+   "note": "'wintering grounds have […] ... Uruguay' names the whole land as a winter ground, with no hedge on it.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Argentina” is filled and listed under “Winters”, for these words of Wikipedia’s: “parts of Argentina”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "56c2412b86de88e2a59bc81b7a5cefc9ffd57d9e1973ac33b3b32a0db493b849",
+   "note": "The sentence says the wintering grounds \"have […] ... parts of Argentina\". That names Argentina as a place where the bird winters. It covers only part of the land, which the page's stated rule allows.",
+   "rests_on": [
+    "wp:Habitat_and_distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The mud-nest colony",
+   "key_sha256": "4f14535e472d68935b657ddd87ef99efe98acce8fa30fabb4c76d9b05a278ce1",
+   "note": "The grounds say the bird builds \"gourd-shaped nests […]\", so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:lead/p3/s1",
+    "nest1",
+    "wp:lead/p2/s1",
+    "wp:lead/p3/s2",
+    "wp:lead/p2/s1",
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread",
+   "key_sha256": "c7e8431fa2a4fb52303b2e18a160b13753104be24538f7ca8ce58e2bab3b5524",
+   "note": "The figure under it is Wikidata's \"wingspan: 0.282 metre\", and \"Wings spread\" names the wingspan correctly.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata’s figure.",
+   "key_sha256": "3244596615dc0253215b05a77fce989f101b58c4e243e8591c91d8bc1853f29b",
+   "note": "The 0.282 m figure is given as Wikidata's statement \"wingspan: 0.282 metre\" on item Q1591775.",
+   "rests_on": [
+    "wd:P2050"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "01ac577aaebf13209d1aaa613c0e5a0fef254cde008949a7e7a54baf808e487d",
+   "note": "Everything under the title is size (13 cm body length, 0.282 m wingspan) or appearance (plumage, iridescence, sexes alike, square tail), so the title fits.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2050",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p2/s1",
+    "look1",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch, most often",
+   "key_sha256": "def182a9ee6ec9da5d9a5c1d3bc637fcd7e47192f17de83b56f134fb29879e8d",
+   "note": "The source says \"a clutch size […]\", which carries \"Eggs in a clutch, most often\" over the figure 4.",
+   "rests_on": [
+    "wp:Reproduction/p3/s1"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "248b79cfcb03da0417a0a9ea502bf026f058f41350eb4da703d7f8016e7621a5",
+   "note": "The game card prints \"nest: wild\", and the label only introduces that word.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "d4f585cfa904354408259d2c451bfab8c7cec22a79fc8a661ccb916416d88628",
+   "note": "Under the title stand group living, parasites and site return (behaviour) and the five vocalisations and alarm calls (voice), so it claims nothing more.",
+   "rests_on": [
+    "wp:Behaviour/p1/s2",
+    "wp:Behaviour/p1/s3",
+    "wp:Behaviour/p1/s4",
+    "wp:Reproduction/p1/s3",
+    "wp:Vocalisations/p1/s2",
+    "wp:Vocalisations/p1/s3",
+    "wp:Vocalisations/p1/s4",
+    "wp:Vocalisations/p3/s1",
+    "wp:Vocalisations/p3/s2"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book’s “N. Am. at large” is drawn as the whole continent of North America. The book’s two limits, north to the limit of trees and south to Central and South America, are not drawn.",
+   "key_sha256": "cbc633021f45435e5367c35efd155aa77ef150d97eb278be893f96153e8bf4b6",
+   "note": "The map's rule gives \"Lives: North America\" for the book's \"N. Am. at large\". It lists \"Named in the book, not drawn: N. to the limit of trees in Brit. Am., S. to Cent. and S. Am.\", which matches the line, though the line leaves out \"Brit. Am.\" and calls \"has been traced\" limits.",
+   "rests_on": [
+    "nest1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "d7dae14d7b03cb04152bb4626a9941e16914b6cb11cec86e012319d3f07343f8",
+   "note": "The row name \"Its length\" stands over 13 cm, which the sentence gives as the bird's \"average body length\", so the name is right. Whether the figure itself should say \"average\" is a question for the figure, not for this label.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "603",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "6cfed18d4d75dae211d29b88ad5dfcad13ebb74a852175635c7bf997e40a8a7c",
+   "note": "The title \"Size and look\" stands over the body length (13 cm), the wingspan (0.282 m) and descriptions of plumage, tail and the sexes. These are all size or appearance, so the title claims nothing beyond them.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wd:P2050",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "look1",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Petrochelidon pyrrhonota",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "610",
+   "verdict": "true",
+   "line": "A scarab beetle stands for “insects”.",
+   "key_sha256": "9f713cd4f2f2a2ea769ed01b630e458d00fdc879edc7c7623f86ab3134e18bb9",
+   "note": "The grounds say the picture under “insects” was read as “a scarab beetle in the Egyptian style” and was judged a “stand-in”, which is what the note says. “insects” stands on the page, resting on “a diet […]”.",
+   "rests_on": [
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1",
+    "wp:Diet/p1/s1"
+   ]
+  }
+ ]
+}

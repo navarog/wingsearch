@@ -1,0 +1,774 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Beside most other parrots, its head looks unusually small.",
+   "key_sha256": "26fd9bf07481bc6747fe538f680a05c41bd0972f8d03f4615053052b3876039c",
+   "note": "Matches \"Compared to most […]\"; the line keeps \"looks\" for \"appears\".",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Part of the reason is the bare black skin of its face, together with its long, hooked bill.",
+   "key_sha256": "2fd8c9daac6e72e6dc606842b6ed05daf6016a356adf85033daf641bba7ffc97",
+   "note": "Matches \"in part due […]\"; the hedge \"in part\" is kept as \"Part of the reason\". Leaving out the fruit adaptation is no fault.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its outline is like a vulture’s, and that is where its other common names come from.",
+   "key_sha256": "9d763503fca8322e040b9dd5bd565e2de816b45058de59eaeba201fcdd5a7a7b",
+   "note": "Matches \"This vulture-like […].\"",
+   "rests_on": [
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Those names are bare-headed parrot and vulturine parrot. The second usually means another species, Pyrilia vulturina of South America.",
+   "key_sha256": "336040c015f33733d8d564386e1c05f921fb3fdd9e106358100953c4d1a15f5a",
+   "note": "The ground names both \"vulturine parrot (though […]\", and the hedge \"usually\" is kept.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Presumably part of its head is bare so that sticky fruit does not mat its feathers.",
+   "key_sha256": "4df2338e94edff55829713ceb6e593db2e829f5eb50444aab93b7ce937b457df",
+   "note": "Matches \"The bare part […]\", and \"presumably\" is kept.",
+   "rests_on": [
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 46 cm",
+   "key_sha256": "1cb52512a0f2ed105af00070fc7e0ea3cf064458ce3037c0b9d8c0c0d795d198",
+   "note": "Matches \"total length of […]\"; \"about\" keeps the hedge, and the name \"How long\" fits total length.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 680–800 g",
+   "key_sha256": "d99511070df699e8dbcca751d631713bf82d9ae9b6320741b6ed6f44a57cab7e",
+   "note": "Matches \"a weight of […]\" in number, unit and span.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a large parrot. Its feathers are black, with a greyish, scaly pattern on the chest.",
+   "key_sha256": "b12a14b272858446ac21a2fc86c5878712b845834f8f7a349cc9ba8b50f547e7",
+   "note": "Matches \"a large parrot\" and \"Its plumage is […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The belly is bright red. So are panels on the wings, and the feathers that cover the base of the tail from above (the uppertail coverts).",
+   "key_sha256": "d936286ed10b5350469548e7f203f374240fc21809ccbb10ee399038a0fbcef7",
+   "note": "Matches \"a bright red […]\"; the gloss of uppertail coverts adds no claim.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behind the eye of a grown male sits a little spot of dull red. Females have no such spot.",
+   "key_sha256": "b37ea9cfa2d7f673d978f94a6a0c2f4280bcd765dde874a4157b2368d6bc47a1",
+   "note": "Matches \"The adult male […]\"; \"grown male\" stands for adult male.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "look2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "On birds that are not yet grown, the red is less bright.",
+   "key_sha256": "77b94860385748a1e19599d0d572c8d80cf0a09949dd75d07e2ee587baffebd1",
+   "note": "The ground says \"The red is […]\"; birds not yet grown are immatures, and \"less bright\" means duller.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its home is rainforest on hills and mountains.",
+   "key_sha256": "83451b110a40406ba4ceaa41fbe0b0c360cbddd566c628e7c6dd2b76b0d68f40",
+   "note": "The ground says \"endemic to hill […]\". The line leaves out New Guinea but adds nothing.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In parts of the land where it lives, it roams with the seasons, as fruit comes and goes.",
+   "key_sha256": "30ced5fa4b24327817cb695f7a2ae7c190e074556cb52bbe155e274b3ae95578",
+   "note": "The ground says \"In parts of […]\". The line keeps \"in parts\" and the link to fruit.",
+   "rests_on": [
+    "wp:Behaviour/p1/s3"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is a very specialised fruit-eater. Almost all it feeds on is figs, and only a few kinds of them.",
+   "key_sha256": "b3756ecda9feb03f8e9045c0578ab0f7697a2f402daf1b7d39bcd9fb9e35198d",
+   "note": "The ground says \"highly specialised frugivore […]\". The line keeps \"almost\" and \"a few\"; \"only a few kinds\" says no more than \"a few species\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Other fruit is eaten too, mangos for one.",
+   "key_sha256": "ebb0e7e221d3ef89ea998fdbf3ad4826b8b2694111f1936b90243676dca21e69",
+   "note": "The ground says \"but also on […]\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Flowers and nectar are on its menu as well.",
+   "key_sha256": "1fb4b509f65f30595f2f516e5a11dc358939f73f5d5b252604a9bd18c7a801e7",
+   "note": "The ground says \"Flowers and nectar […].\"",
+   "rests_on": [
+    "wp:Behaviour/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bill, long and hooked, is suited to a diet of fruit.",
+   "key_sha256": "bdbd763a215c91b2235bc59500bf534b83ae1f4b62497c7adbf2534ebf2ef363",
+   "note": "The ground says \"its long, hooked […]\".",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 2 eggs",
+   "key_sha256": "1388d8e1aedfa457fb58c630fca1fdb3f21e5a3dbf5da99ae86556e48a325b4e",
+   "note": "The ground says \"Typically, it lays […]\"; \"usually 2 eggs\" keeps both the hedge and the number.",
+   "rests_on": [
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The nest lies in a tree hollow, a large one.",
+   "key_sha256": "9c30942ee9abefbcabb624293ad1b3d9f569c2a276746929e53289d319a4cc81",
+   "note": "The ground's \"Typically, it lays […]\" carries \"Typically\", which may cover the nest site as well. The line states the large tree hollow without that hedge.",
+   "rests_on": [
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The eggs are laid there.",
+   "key_sha256": "0427243c88c66651d9dc1a27df76b5a50c446d855fc1a7b00b14fe6c8c667cef",
+   "note": "The ground's sentence is hedged by \"Typically\". The line says plainly that the eggs are laid in the large tree hollow, which loses that hedge.",
+   "rests_on": [
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "breed1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People know little of how it breeds in the wild.",
+   "key_sha256": "c67b6e5e94e7b91a554cfe694be3a7344a5eb352cb37c4858bf52ed5da7cabf4",
+   "note": "Restates \"Little is known […].\"",
+   "rests_on": [
+    "wp:Behaviour/p2/s1"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "breed1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds ready to breed have been reported from February to May, and fledged young have been seen in December.",
+   "key_sha256": "740e608b67c8bfb64f9fefadf92175a2d3703a0d8b9eff42d3b63411c0aba55e",
+   "note": "\"In breeding condition […]\" are kept, and \"reported\" and \"seen\" are not strengthened.",
+   "rests_on": [
+    "wp:Behaviour/p2/s3"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "group",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Birds in a group: up to 20 birds",
+   "key_sha256": "35eb387758045f71c36cc038b340e353f7f9b8ccada5670e661bcd3fecc100fa",
+   "note": "\"Groups up to […]\": the number, the \"up to\" hedge and the thing measured all match.",
+   "rests_on": [
+    "wp:Behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Typically one sees two of them together, or a group.",
+   "key_sha256": "23009758754614136acd54f2153fc7f3c8733cb8550f5b3d452cc883ceaf5927",
+   "note": "\"Typically seen in […]\": the hedge \"typically\" is kept, and \"two of them together\" is a plain word for pairs.",
+   "rests_on": [
+    "wp:Behaviour/p3/s1"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It flies by turns: quick flapping, then a short glide, and so on.",
+   "key_sha256": "f6d641032422d5841b2a2fc4a5956ca9466dc0dbfea10d480aca873982dcaf80",
+   "note": "\"Alternates between rapid […]\" carries the back-and-forth that \"by turns\" and \"and so on\" describe.",
+   "rests_on": [
+    "wp:Behaviour/p3/s2"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "“New Guinea” is drawn as three areas of the map: the main part of Papua New Guinea, Papua and Papua Barat. Each is filled whole, though the sentence puts the bird only in rainforest on hills and mountains.",
+   "key_sha256": "2a005886bca19138773ffb79528c2b83cc85e054c4f503495d2ca0428ad56ac0",
+   "note": "The legend maps \"New Guinea\" to Papua New Guinea (main part), Papua and Papua Barat, and the sentence limits the bird to \"hill and […]\", as the line says.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "New Guinea is the only place in the world where it lives.",
+   "key_sha256": "e2e2e59acb072ad0345e45693d4a8e2e4e8e81efcf1aaeabf277b59d2ba21ca0",
+   "note": "\"Endemic to … New Guinea\" carries \"the only place in the world where it lives\".",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "CITES has the bird in its Appendix II.",
+   "key_sha256": "2fc479993cea0fd90d64c435f4c62b14d7529c95da555b876582bc7572e6df88",
+   "note": "Matches \"listed on Appendix […]\".",
+   "rests_on": [
+    "wp:Status/p1/s5"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People prize its feathers highly, and those who keep birds pay high prices for it. Together, this has led to overhunting.",
+   "key_sha256": "bb57f5d2de1d51a0820b1bc1afbb4cc618b795169d412710543fe88889516374",
+   "note": "\"Feathers are highly prized\" plus \"high prices in aviculture\" together \"resulted in overhunting\"; the line keeps that link.",
+   "rests_on": [
+    "wp:Status/p1/s1",
+    "wp:Status/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Another lasting problem is the loss of its habitat.",
+   "key_sha256": "20ab9d067371162458a13511a68496f8050450707c7909d2475d5b9ac6e838fd",
+   "note": "\"Habitat loss also […]\": \"another\" renders \"also\" and \"lasting\" renders \"ongoing\".",
+   "rests_on": [
+    "wp:Status/p1/s3"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "As one story has it, the specimen the bird was named from arrived with word that it came from Patagonia. Lesson, who named it, later noted that it had probably come from New Guinea instead.",
+   "key_sha256": "f6f936de00ff57c9393de354cc7e895a1887672a88fd0d70c3f7799d3b542d6b",
+   "note": "Grounds: 'One story is that... had come from […]'. The line keeps the hedge, with 'probably' for 'likely'.",
+   "rests_on": [
+    "wp:Naming/p2/s1",
+    "wp:Naming/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1879 a writer called Salvadori listed synonyms for it, no fewer than twelve of them: other names given to the same bird.",
+   "key_sha256": "db157bf0950a4fb0edfae80ee4dc597a464e1ded7231c16641f02a02047dfa53",
+   "note": "Grounds: 'Salvadori (1879) gives […]'. The line matches the year, the count and the hedge.",
+   "rests_on": [
+    "wp:Naming/p1/s3",
+    "wp:Naming/p1/s1",
+    "wp:Naming/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its first scientific name, Banksianus fulgidus, was given by Lesson in 1830.",
+   "key_sha256": "03d00c59c48c88f928762311fe9e2e305d1784e51f704b8e154843df5f242b1b",
+   "note": "Grounds: 'Lesson first named […])'.",
+   "rests_on": [
+    "wp:Naming/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "nam1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He also used three other names for it: two in 1831 and one in 1838.",
+   "key_sha256": "fcae4d5d05fe8d0f702c9bcea8c1cf74832906e56dc6e7aba50b80df159f7a8e",
+   "note": "Grounds: 'Psittacus pecquetii (1831 […])'. That is two names in 1831 and one in 1838.",
+   "rests_on": [
+    "wp:Naming/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "One story says it is named after a man called M. Pecquet, who got the bird on a voyage round the world aboard the French ship L’Astrolabe.",
+   "key_sha256": "3aa4f0215e185d8071f635275cdc5f40dc0ca73584e7540633132c87f642af2e",
+   "note": "Grounds: 'One story is […]' and 'obtained by Pecquet […]'. 'Round the world' fairly renders 'circumnavigation'.",
+   "rests_on": [
+    "wp:Naming/p2/s1",
+    "wp:Naming/p2/s2"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "His first name is a mystery, and even the spelling of his surname is unsure.",
+   "key_sha256": "4b5a90aafafba83bc718ef724b23dda25ba1652099f4f8b8bb2d2cda96395ea8",
+   "note": "Grounds: 'The first name […]'.",
+   "rests_on": [
+    "wp:Naming/p2/s3"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "nam3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A writer in 2004, Watkins, claims it is more likely that no such man existed: Lesson got the specimen straight from his brother, and renamed the bird in honour of Jean Pecquet, a French anatomist.",
+   "key_sha256": "ee27a914cbb9e00a0def93c09f0ffe1dd9eaed0601411ce3ecfe375b875ee876",
+   "note": "Grounds: 'Watkins (2004) claims […]'. The line keeps all of this inside Watkins's claim.",
+   "rests_on": [
+    "wp:Naming/p3/s1"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "nam3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "That brother, Pierre-Adolphe, was on the L’Astrolabe voyage.",
+   "key_sha256": "4234180ea76382cbdc2d178dbb8d5e10fdb6608498b07e776a0ad949f38259c3",
+   "note": "Grounds: 'a voyage on […]'.",
+   "rests_on": [
+    "wp:Naming/p2/s2"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The genus Psittrichas holds this one species and no other.",
+   "key_sha256": "efa859f308d5a53b119a060f9f618c0f6602ed2b396bc6b7eb39f09b694aedce",
+   "note": "Grounds: 'It is the […]'.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "nam4b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its family, Psittaculidae, is that of the Old World parrots.",
+   "key_sha256": "242b5490eff6985a0fb20597227adca38d6c5b636e4a7adde14c143c25543fda",
+   "note": "Grounds: 'a member of […]'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Pesquet’s parrot”, the revision of 20 October 2026: no sentence gives one, and no list, table, caption or box of the article does. Wikidata, item Q80736, as it stood on 13 November 2026: no wingspan.",
+   "key_sha256": "331b85c22ff42a7721784d6ef1d299fe65ad5b2ef2fca0a3a8ec0c4cf11f89ea",
+   "note": "No sentence, box row, caption or list of the article gives a wingspan; the only figures are 'total length of […]' and 'weight of 680 […]'. The Wikidata text holds only P141 and has no P2050 statement."
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The cherries stand in for fruit in general. It feeds almost only on figs; mangos are named as another fruit.",
+   "key_sha256": "340b2a18a2687aa645cd638fb8ed4a83585d7a7996198f91362ea1766528e2ea",
+   "note": "'feeding almost exclusively […]' carries 'almost only on figs' and mangos as another fruit. Leaving out 'a few species of' is an omission, not a fault, and the cherry is only a stand-in picture.",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled for one sentence of Wikipedia’s, which names New Guinea. The three areas that stand for it are filled whole, though the bird’s home there is only rainforest on hills and mountains. Patagonia, which a fun fact names, is not filled: by the article, New Guinea is the bird’s true home.",
+   "key_sha256": "888ecfe5ac1fc964ae7e6fdecc4ff1fa53ce4052033a976a8a5aa2fcee5d6b94",
+   "note": "'endemic to hill […]' carries the fill of the three areas, and the note itself states the habitat limit. 'Lesson later noted […])' carries leaving Patagonia unfilled.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Naming/p2/s1",
+    "wp:Naming/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Papua New Guinea (main part)”, “Papua” and “Papua Barat” are filled and listed under “Lives”, for these words of Wikipedia’s: “New Guinea”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "aa164067ec80b301af434123d4e73b5f0b24ab5d139b32a39ab02caf40ed5892",
+   "note": "'The species is […] ... in New Guinea' names the land without hedge as the bird's home. The three areas named are those that make up New Guinea.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “vulnerable” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "d366cf29ba1122c54305f275a4e67395178c0bd995540fd5b61c721b49fdf7dd",
+   "note": "'evaluated as Vulnerable […]' states the same status and gives no year, so it shows no newer one.",
+   "rests_on": [
+    "wp:Status/p1/s4"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The vulture look",
+   "key_sha256": "27566be093d36a1da31c096e39b53cf54ca558ed68cc2647edfc05d0b1544e3b",
+   "note": "'This vulture-like […]' carries the title. The small head, bare facial skin, hooked bill and the names stand under it.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s5",
+    "wp:lead/p1/s1",
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "2be90db3a4cddb0ea968c751799932f1950f5f470ad2d787691a6aba10abf971",
+   "note": "The part under this title gives the length ('approximately 46 cm'), the weight ('680–800 g') and the plumage. The title claims nothing more than that.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "ab247ea35f3b4496bdfdaa891b8f27a7c4b64e6c1a4f7c075638a52eb3e58d19",
+   "note": "The words introduce what the card prints, and the card prints 'nest: cavity'.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Typically the nest lies in a tree hollow, a large one.",
+   "key_sha256": "403ab9ae5e77ea7054add855ceca4aeaf75497f3b914c619f09f3ceddb3f7e78",
+   "note": "The grounds say 'Typically, it lays […].' The line keeps the hedge 'typically' and the 'large hollow in […]' and adds nothing.",
+   "rests_on": [
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "That, typically, is where the eggs are laid.",
+   "key_sha256": "716d0681b7084959c9c69d280d6c372bef7ceba2f2afb80d4b92edf0609b8bc9",
+   "note": "The grounds say 'Typically, it lays […].' The line says the eggs are typically laid there, keeping the hedge. Leaving out the number of eggs is no fault.",
+   "rests_on": [
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Those names are bare-headed parrot and vulturine parrot.",
+   "key_sha256": "d25d26fc5204019f01c28318db715c5f7953de988d32a06340f40fbadc9f8d2f",
+   "note": "The ground gives 'also known as […] ... or bare-headed parrot', which are exactly the two names the line lists.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Say “vulturine parrot” and people usually mean another species: Pyrilia vulturina of South America.",
+   "key_sha256": "e130a3f76171b6fd07f5c69b13d84c8782a142dc673d0f7769c534acb8b0139d",
+   "note": "The ground says '(though this usually […])', and the line keeps the hedge 'usually'.",
+   "rests_on": [
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "By one account, a man named Pecquet got the bird on a voyage round the world aboard the French ship L’Astrolabe.",
+   "key_sha256": "b1c68630bf86ef752668be1cb759a406e91f995544ffa53649d4154a0199d4bb",
+   "note": "The ground says 'The bird was […]'. 'By one account' properly hedges this, since Watkins (2004) doubts that Pecquet existed.",
+   "rests_on": [
+    "wp:Naming/p2/s2",
+    "wp:Naming/p3/s1"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Pierre-Adolphe, a brother of Lesson’s, was on that voyage too.",
+   "key_sha256": "59a71012773ff20c381feb24069c77c3bef3d8a4edff6ca4bce144c38708585c",
+   "note": "The ground says 'a voyage on […]'.",
+   "rests_on": [
+    "wp:Naming/p2/s2"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "The map is filled for one sentence of Wikipedia’s, which names New Guinea. The three areas that stand for it are filled whole, though the bird’s home there is only rainforest on hills and mountains. South America, which a fun fact names, is the home of another species and is not filled.",
+   "key_sha256": "9dde957795344a21ecc3b918d2c2dbab5195d64fa42c78c9e0e69dd6260987eb",
+   "note": "The sentence 'endemic to hill […]' is what the map fills, and the map lists three areas (Papua New Guinea main part, Papua, Papua Barat), filled under 'Lives'. South America is named only for Pyrilia vulturina and lies outside the picture (92° E to 160° E), so it is not filled.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s1"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "The vulture look",
+   "key_sha256": "3937c7b020f7536af9d3694d10841f36c910d2f4a5d2bfd0ef2bb2c425a1d97a",
+   "note": "'This vulture-like […]' carries the title. The other lines under it (small-headed look, bare facial skin, hooked bill) are part of the same vulture-like appearance.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s6",
+    "wp:Description/p1/s5",
+    "wp:lead/p1/s1",
+    "wp:Behaviour/p1/s4"
+   ]
+  },
+  {
+   "bird": "Psittrichas fulgidus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "611",
+   "verdict": "true",
+   "line": "The cherries stand in for fruit in general. It feeds almost only on figs; mangos are named as another fruit.",
+   "key_sha256": "c9c5b9ef847e34328a8bea82eeed8c9c73d0dcb59991765362066b78ae141aac",
+   "note": "The source says \"feeding almost exclusively […]\". \"Almost only on figs\" keeps the hedge, and leaving out \"a few species\" is an omission, not a fault. The picture note fits the word \"fruit\".",
+   "rests_on": [
+    "wp:Behaviour/p1/s1"
+   ]
+  }
+ ]
+}

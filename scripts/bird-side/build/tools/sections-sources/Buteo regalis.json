@@ -1,0 +1,26 @@
+{
+ "bird": "Buteo regalis",
+ "files": {
+  "sections/wikipedia/Ferruginous_hawk.html": {
+   "url": "https://en.wikipedia.org/wiki/Ferruginous_hawk",
+   "fetched": "2026-12-07T14:12:34Z",
+   "bytes": 306257,
+   "sha256": "655211bc6fa35a4029c8eecc6675f1e9405b9fc01d1336a8a32bddf6cfe87f4e",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q1072109.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q1072109.json",
+   "fetched": "2026-12-05T00:41:14Z",
+   "bytes": 133022,
+   "sha256": "a4d7a291cf6bd0bd4cecaa72619e3d30003d8940ed56ac5216fe67af5ce80c4e",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q1072109.html": {
+   "url": "https://www.wikidata.org/wiki/Q1072109",
+   "fetched": "2026-12-07T14:12:39Z",
+   "bytes": 497236,
+   "sha256": "063da2b67215ec6521e5f7bbe9068fed7c5e5d9deee26b278e24ab36145e78ec",
+   "licence": "CC0 1.0"
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "bird": "Cyanistes caeruleus",
+ "readings": [
+  {
+   "figure": "saunders1899-leaf249",
+   "kind": "alt",
+   "text": "An old black-and-white engraving of one small bird perched on a bare, knotted twig, seen from the side with its bill pointing to the right. It has a dark cap, a dark stripe through the eye, a pale cheek ringed by a dark band, and pale tips on some of its wing feathers.",
+   "agrees": true,
+   "remark": "The figure is a black-ink engraving on cream paper of a single small bird gripping a bare, gnarled, knotted twig with both feet, its head in profile with the short bill pointing right; the dark cap, the dark stripe through the eye, the pale cheek enclosed by a dark band and the pale tips on the wing feathers are all there, and nothing is said that is not in the picture. The body is seen from the side but turned a little so that the back shows, sitting upright with the tail slanting down to the lower left. It leaves out the pale band between the cap and the eye stripe, the dark band running on down the throat, the pale underparts, and the background: light horizontal line shading behind the bird and a faint sketch of foliage at the lower right.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  },
+  {
+   "figure": "saunders1899-leaf249",
+   "kind": "credit",
+   "text": "From Saunders, 1899, p. 109, in the upper part of the page. No maker’s name was read on the picture.",
+   "agrees": true,
+   "remark": "The top of the page carries the running head PARIDAE (printed with the ligature) and the printed page number 109, and the figure stands in the upper part of the page, above the heading THE BLUE TITMOUSE and the text. I searched all four quarters and read no name, initials or monogram on the figure; the only mark is a very faint grey scrawl, something like 23, below the foliage at the lower right, much paler than the engraving's ink and in line with the show-through of print from the back of the leaf, not readable as a maker's name. That the book is by Saunders and of 1899 cannot be seen on these pictures, so that part is not judged.",
+   "reader": "a second reader in a fresh context, who saw the picture as the page shows it, the page of the book around it, the top of that page, its quarters enlarged, and these words; nothing else of the work",
+   "on": "2026-12-07",
+   "round": "701"
+  }
+ ]
+}

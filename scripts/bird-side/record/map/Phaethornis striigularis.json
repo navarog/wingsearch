@@ -1,0 +1,90 @@
+{
+ "bird": "Phaethornis striigularis",
+ "fills": [
+  {
+   "area": "MX-OAX",
+   "kind": "lives",
+   "words": "Oaxaca",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MX-VER",
+   "kind": "lives",
+   "words": "Veracruz",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "MX-ROO",
+   "kind": "lives",
+   "words": "Quintana Roo",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BLZ",
+   "kind": "lives",
+   "words": "Belize",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GTM",
+   "kind": "lives",
+   "words": "Guatemala",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "NIC",
+   "kind": "lives",
+   "words": "Nicaragua, Costa Rica, Panama",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "CRI",
+   "kind": "lives",
+   "words": "Nicaragua, Costa Rica, Panama",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PAN",
+   "kind": "lives",
+   "words": "Nicaragua, Costa Rica, Panama",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "HND",
+   "kind": "lives",
+   "words": "Honduras",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "COL",
+   "kind": "lives",
+   "words": "Colombia",
+   "fact": "mapw8",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ECU",
+   "kind": "lives",
+   "words": "Ecuador",
+   "fact": "mapw9",
+   "source": "wikipedia"
+  },
+  {
+   "area": "VEN",
+   "kind": "lives",
+   "words": "Venezuela",
+   "fact": "mapw10",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

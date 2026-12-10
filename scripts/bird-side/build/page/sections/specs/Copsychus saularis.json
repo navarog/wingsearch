@@ -1,0 +1,831 @@
+{
+ "bird": "Copsychus saularis",
+ "slug": "oriental-magpie-robin",
+ "name": "Oriental Magpie-Robin",
+ "sources": {
+  "wikipedia": "Oriental_magpie-robin",
+  "wikidata": "Q266761"
+ },
+ "why": [
+  "The article’s opening says what the bird is known for: its songs, for which it is also kept in cages; the 1880 book praises the song of the island’s birds, and the second word of the scientific name may itself come from a word for many songs. So the lead is the song, with the bird’s length on a ruler; the page has no picture, because the packet names no figure of the book.",
+  "The book is one of the birds of Sri Lanka and tells how the bird lives beside people there; the page tells that as the book’s, gives the book’s measures in the book’s own inches, and fills the map from the book’s words and, for the lands the book does not name, from the article’s sentences."
+ ],
+ "parts": [
+  {
+   "part": "lead",
+   "title": "Known for its songs",
+   "tiles": [
+    {
+     "line": {
+      "id": "lead1",
+      "say": "This bird is especially well known for its songs. It is popular as a cage bird, too.",
+      "on": [
+       "wp:lead/p1/s4"
+      ]
+     },
+     "more": {
+      "id": "lead1b",
+      "say": "An 1880 book on the birds of Sri Lanka says its song is considered one of the finest of any bird on the island, and justly so: its notes are most varied and very sweet.",
+      "on": [
+       "voice3"
+      ]
+     },
+     "big": true
+    },
+    {
+     "line": {
+      "id": "lead2",
+      "say": "Edward Blyth identified saularis, the second word of its scientific name, as a Latin form of saulary, a word of Hindi. That word could mean “hundred songs”.",
+      "on": [
+       "wp:Etymology/p1/s5",
+       "wp:Etymology/p1/s4",
+       "wp:lead/p1/s1"
+      ]
+     }
+    },
+    {
+     "ruler": {
+      "rows": [
+       {
+        "label": "Its length, long tail included",
+        "stat": {
+         "id": "len",
+         "fig": "19",
+         "unit": "cm",
+         "as": "19 centimetres",
+         "on": [
+          "wp:Description/p1/s1"
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "lead3",
+      "say": "In the breeding season a male sings loudly from a treetop or some other high perch. An 1880 book says its clear voice is heard first thing in the morning and last at night.",
+      "on": [
+       "wp:Description/p3/s2",
+       "voice4"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "size",
+   "title": "Size and look",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Weight of a grown bird",
+       "stat": {
+        "id": "weight",
+        "wd": "P2067"
+       },
+       "whose": "Wikidata’s figure."
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "look1",
+      "say": "The male is black above, on the head and on the throat, with a white patch on the shoulder. The underparts are white, and so is each side of the long tail.",
+      "on": [
+       "wp:Description/p1/s4",
+       "wp:Description/p1/s5"
+      ]
+     },
+     "more": {
+      "id": "look1b",
+      "say": "The female is greyish black on top and greyish white underneath. A young bird’s head and upperparts are brown and scaly.",
+      "on": [
+       "wp:Description/p1/s6",
+       "wp:Description/p1/s7"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "tail",
+      "say": "It usually holds its long tail cocked upright as it hops over the ground. In shape it is like the European robin, a smaller bird with a shorter tail.",
+      "on": [
+       "wp:Description/p1/s1",
+       "wp:Description/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "size-book",
+      "say": "An 1880 book on the birds of Sri Lanka gives these measures of a grown male, in inches:",
+      "on": [
+       "size12"
+      ]
+     },
+     "more": {
+      "id": "size-book-q",
+      "quote": "size12",
+      "from": "Length 8·0 to 8·5 inches",
+      "to": "bill to gape 1·15"
+     }
+    }
+   ]
+  },
+  {
+   "part": "habitat",
+   "tiles": [
+    {
+     "line": {
+      "id": "hab1",
+      "say": "Open woodland and cultivated land are where it lives, often close to people’s homes. It is a common bird of town gardens, and of forests as well.",
+      "on": [
+       "wp:Distribution_and_habitat/p2/s1",
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "hab2",
+      "say": "An 1880 book calls it a universal favourite in Sri Lanka, at home in the gardens of poor and rich alike. Yet it does not keep to people’s company, the book says: it is found on all open cultivated land, in thinly timbered forest and in scrubby and grassy wilds.",
+      "on": [
+       "habits2",
+       "habitat5"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "food",
+   "tiles": [
+    {
+     "tiles": [
+      {
+       "icon": "delapouite/flying-beetle",
+       "word": {
+        "id": "eat1",
+        "word": "food1",
+        "from": "insects",
+        "to": "insects"
+       }
+      }
+     ],
+     "tiles_note": "A beetle stands for “insects”, an 1880 book’s word."
+    },
+    {
+     "line": {
+      "id": "food1",
+      "say": "Insects and other invertebrates make up most of what it eats. Now and then it is known to take other things: geckos, leeches, centipedes, nectar from flowers, even fish.",
+      "on": [
+       "wp:Behaviour_and_ecology/p3/s1",
+       "wp:Behaviour_and_ecology/p3/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "food2",
+      "say": "An 1880 book says it eats insects of all sorts, and that a tame one will come into the veranda of a bungalow to pick up crumbs, or anything else thrown out to it.",
+      "on": [
+       "food1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "nesting",
+   "tiles": [
+    {
+     "figs": [
+      {
+       "kicker": "Eggs in a clutch",
+       "stat": {
+        "id": "clutch",
+        "fig": "4–5",
+        "unit": "eggs",
+        "as": "Four or five eggs",
+        "on": [
+         "wp:Behaviour_and_ecology/p1/s7"
+        ]
+       },
+       "also": {
+        "label": "An 1880 book says:",
+        "stat": {
+         "id": "clutch-book",
+         "word": "nest11",
+         "from": "from two to four in number",
+         "to": "from two to four in number"
+        }
+       }
+      },
+      {
+       "kicker": "Days the eggs are sat on",
+       "stat": {
+        "id": "incub",
+        "fig": "8–14",
+        "unit": "days",
+        "as": "8 to 14 days",
+        "on": [
+         "wp:Behaviour_and_ecology/p1/s8"
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "line": {
+      "id": "nest1",
+      "say": "It nests in a hollow of a tree or in a niche of a wall or a building, and often takes over a nest box. The hole is lined with grass. In most of the building the female takes part; it happens about a week ahead of egg-laying.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s4",
+       "wp:Behaviour_and_ecology/p1/s5",
+       "wp:Behaviour_and_ecology/p1/s6"
+      ]
+     },
+     "more": {
+      "id": "nest1b",
+      "say": "An 1880 book on the birds of Sri Lanka finds its nest in holes in walls, under roofs and in decaying coconut or jack trees. A nest in a niche of an old wall, it says, is sometimes a flat pad, and is often lined with hair, bits of rag or cotton gathered around people’s homes.",
+      "on": [
+       "nest10",
+       "size9"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "eggs1",
+      "say": "One egg is laid every 24 hours, and the female alone sits on the eggs. Their shape is oval; in colour they are usually a pale blue-green, with speckles of a brownish colour like that of hay. An 1880 book gives their size in inches:",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s7",
+       "wp:Behaviour_and_ecology/p1/s8",
+       "size10"
+      ]
+     },
+     "more": {
+      "id": "eggs-book-q",
+      "quote": "size10",
+      "from": "from 0·91 to 0·96 inch in length",
+      "to": "from 0·65 to 0·75 in breadth"
+     }
+    },
+    {
+     "line": {
+      "id": "season",
+      "say": "In India most breeding falls between March and July. In south-east Asia most of it falls between January and June.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s1"
+      ]
+     }
+    },
+    {
+     "card": {
+      "id": "card-nest",
+      "card": "nest"
+     },
+     "label": "On the game card, the nest is:"
+    }
+   ]
+  },
+  {
+   "part": "behaviour",
+   "title": "Behaviour and voice",
+   "tiles": [
+    {
+     "line": {
+      "id": "terr",
+      "say": "A male guards his territory, and at breeding time he is quite aggressive. He answers the song of an intruder, and even his own reflection.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s2",
+       "wp:Behaviour_and_ecology/p2/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "display",
+      "say": "A displaying male puffs up his feathers, lifts his bill, fans his tail and struts.",
+      "on": [
+       "wp:Behaviour_and_ecology/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "mimic",
+      "say": "A magpie-robin may weave imitations of many other species’ calls into its song.",
+      "on": [
+       "wp:Behaviour_and_ecology/p2/s6"
+      ]
+     },
+     "more": {
+      "id": "mimic-b",
+      "say": "An 1880 book calls its powers of imitation considerable: they tempt it to mock the voice of fowls and other birds near its home.",
+      "on": [
+       "voice4"
+      ]
+     }
+    },
+    {
+     "wp": {
+      "id": "call",
+      "wpq": "wp:Behaviour_and_ecology/p2/s10",
+      "from": "a harsh hissing",
+      "to": "krshhh"
+     },
+     "lead_in": "Its typical mobbing call, in Wikipedia’s words"
+    }
+   ]
+  },
+  {
+   "part": "range",
+   "map": {
+    "fills": [
+     {
+      "area": "LKA",
+      "kind": "lives",
+      "word": {
+       "id": "map1",
+       "word": "habits2",
+       "from": "a universal favourite in Ceylon",
+       "to": "the gardens and compounds of the poor"
+      }
+     },
+     {
+      "area": [
+       "su-INX",
+       "MMR"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map2",
+       "word": "range4",
+       "from": "The Dayal is spread throughout India",
+       "to": "Cachar, Burmah, and Tenasserim"
+      }
+     },
+     {
+      "area": "su-INA",
+      "kind": "lives",
+      "word": {
+       "id": "map3",
+       "word": "range7",
+       "from": "In the Andamans it is likewise common",
+       "to": "In the Andamans it is likewise common"
+      }
+     },
+     {
+      "area": [
+       "THA",
+       "CHN"
+      ],
+      "kind": "lives",
+      "word": {
+       "id": "map4",
+       "word": "range7",
+       "from": "it extends into Siam and China",
+       "to": "it extends into Siam and China"
+      }
+     }
+    ],
+    "not_drawn": []
+   },
+   "which": {
+    "id": "which",
+    "say": "India is drawn as its main part, since the book names the Andamans by themselves; both are filled. China is filled whole on the book’s one word; Tenasserim, which the book names after Burmah, has no fill of its own.",
+    "on": [
+     "range4",
+     "range7"
+    ]
+   },
+   "map_wikipedia": [
+    {
+     "area": [
+      "NPL",
+      "BGD"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw1",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Nepal, Bangladesh"
+     }
+    },
+    {
+     "area": "PAK",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw2",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Pakistan"
+     }
+    },
+    {
+     "area": "IDN",
+     "kind": "lives",
+     "rule": "part",
+     "word": {
+      "id": "mapw3",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Indonesia"
+     }
+    },
+    {
+     "area": [
+      "MYS",
+      "SGP"
+     ],
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw4",
+      "wpw": "wp:Distribution_and_habitat/p1/s1",
+      "from": "Malaysia, and Singapore"
+     }
+    },
+    {
+     "area": "BTN",
+     "kind": "lives",
+     "rule": "named",
+     "word": {
+      "id": "mapw5",
+      "wpw": "wp:Description/p2/s4",
+      "from": "Bhutan"
+     }
+    }
+   ],
+   "map_note": {
+    "text": "Sri Lanka, India’s main part, the Andamans, Myanmar, Thailand and China are filled from a book of 1880; the places marked “Wikipedia” from the article. Three lands are filled whole though a source names less: Pakistan and Indonesia (the article names the east of each) and China (the article names its south; the book says just “China”). The tropical south of Asia, Southeast Asia and the Indian subcontinent, named below as regions, are filled only in the lands listed. The Philippines are not filled: the magpie-robin named for them is now usually counted as a species of its own.",
+    "of": [
+     "map1",
+     "map2",
+     "map3",
+     "map4",
+     "mapw1",
+     "mapw2",
+     "mapw3",
+     "mapw4",
+     "mapw5",
+     "rng1",
+     "rng1b",
+     "rng2",
+     "rng2b",
+     "season",
+     "nam4b"
+    ]
+   },
+   "tiles": [
+    {
+     "line": {
+      "id": "rng1",
+      "say": "It lives and breeds all year round in the tropical south of Asia. The article names Sri Lanka, India, Nepal, Bangladesh and the east of Pakistan; then Thailand, Malaysia, Singapore, the south of China and Indonesia, of which it names the east.",
+      "on": [
+       "wp:Distribution_and_habitat/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "rng1b",
+      "say": "It occurs in parts of Southeast Asia and across the greater part of the Indian subcontinent.",
+      "on": [
+       "wp:lead/p1/s3"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "rng2",
+      "say": "An 1880 book on the birds of Sri Lanka finds it all over the island, up to a height of 5500 feet. In the low country, it says, the bird may be seen from time to time everywhere except in the lonely, damp forests of the south and west.",
+      "on": [
+       "size7"
+      ]
+     },
+     "more": {
+      "id": "rng2b",
+      "say": "Of India the same book says the bird is spread throughout, growing scarcer towards the north-west. It calls it common in the Andamans, and has it reach east of “Burmah” into “Siam” and China.",
+      "on": [
+       "range4",
+       "range7"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "conservation",
+   "tiles": [
+    {
+     "status": {
+      "id": "status",
+      "wd": "P141"
+     }
+    },
+    {
+     "line": {
+      "id": "con1",
+      "say": "There are areas where it is declining. Singapore had it as a common bird in the 1920s; the 1970s saw it decline there.",
+      "on": [
+       "wp:Status/p1/s1",
+       "wp:Status/p2/s1"
+      ]
+     },
+     "more": {
+      "id": "con1b",
+      "say": "Changes to its habitat have affected it too, and so has poaching for the trade in pet birds; locally the law protects it.",
+      "on": [
+       "wp:Status/p2/s2"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "con2",
+      "say": "People in India once kept these birds widely in cages, for their singing and for fighting. In parts of Asia they are still sold as pets.",
+      "on": [
+       "wp:In_culture/p1/s1",
+       "wp:In_culture/p1/s2"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "fun",
+   "facts": [
+    {
+     "head": {
+      "id": "ff1",
+      "say": "An 1880 book on the birds of Sri Lanka tells of males that meet towards evening in little troops and hold “a sort of tournament” on the grass: huge hops towards and away from each other, tails jerked right over the back, loud cheerful whistles. At a signal all dart off, except perhaps one, who seems to be left “master of the field”.",
+      "on": [
+       "nest1"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff2",
+      "say": "A tree’s leaves can hold rainwater, and sometimes this bird takes a bath in it.",
+      "on": [
+       "wp:Behaviour_and_ecology/p4/s2"
+      ]
+     }
+    },
+    {
+     "head": {
+      "id": "ff3",
+      "say": "Bangladesh counts it as its national bird and uses it widely as a symbol. It is on a currency note there, and Dhaka has a landmark named Doel Chattar, which means Doel Square: doel, or doyel, is what the bird is called there.",
+      "on": [
+       "wp:lead/p2/s1",
+       "wp:In_culture/p2/s5",
+       "wp:In_culture/p2/s1"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "part": "names",
+   "tiles": [
+    {
+     "line": {
+      "id": "nam1",
+      "say": "The Indian name dhyal, or dhayal, has caused much confusion. Eleazar Albin was the first to use it, as “dialbird”, in 1737; Levaillant thought it had to do with a sun dial and called the bird Cadran.",
+      "on": [
+       "wp:Etymology/p1/s1",
+       "wp:Etymology/p1/s2",
+       "wp:Etymology/p1/s3"
+      ]
+     },
+     "more": {
+      "id": "nam1b",
+      "say": "Jerdon wrote that Linnaeus too had a sun-dial in mind, and that he wrote saularis for solaris by a slip of the pen. Edward Blyth identified that reading as incorrect.",
+      "on": [
+       "wp:Etymology/p1/s4",
+       "wp:Etymology/p1/s5"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam3",
+      "say": "An 1880 book heads its account “The Magpie Robin”. It lists the Sinhalese name Pollichcha and, from the Tamils of Sri Lanka, Karavi-kuruvi, which it translates as “Charcoal-bird”. The article has Polkichcha as the bird’s name in Sri Lanka.",
+      "on": [
+       "H:s",
+       "name8",
+       "wp:In_culture/p3/s1"
+      ]
+     }
+    },
+    {
+     "line": {
+      "id": "nam4",
+      "say": "It was once classed with the thrushes, in the family Turdidae. Now it is placed among the Old World flycatchers.",
+      "on": [
+       "wp:lead/p1/s1"
+      ]
+     },
+     "more": {
+      "id": "nam4b",
+      "say": "Some of its named races, mindanensis for one, are now usually counted as full species: that one is the Philippine magpie-robin.",
+      "on": [
+       "wp:Description/p2/s8",
+       "wp:Description/p2/s6"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "status_read": [
+  {
+   "on": "wp:Status/p1/s1",
+   "why": "the same status as Wikidata’s (least concern), said of the whole world; the sentence names no year"
+  }
+ ],
+ "candidates": [
+  {
+   "say": "The female puts more effort than the male into feeding the young; the male gives more time to defending the nest.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s1",
+    "wp:Behaviour_and_ecology/p2/s4"
+   ],
+   "why": "left out for length: Behaviour has its four tiles"
+  },
+  {
+   "say": "Its song has dialects, studies show: a bird’s songs differ from its neighbours’.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s5",
+    "wp:Behaviour_and_ecology/p2/s7"
+   ],
+   "why": "left out for length; the sentence two further on draws a conclusion about birds moving away from where they hatched, and it is not clear which finding it draws it from"
+  },
+  {
+   "say": "A female may sing for a short while when a male is near.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s8"
+   ],
+   "why": "left out for length"
+  },
+  {
+   "say": "Besides the song it has calls of many kinds: for its territory, for threat and submission, for begging and distress, for coming out and for going to roost.",
+   "on": [
+    "wp:Behaviour_and_ecology/p2/s9"
+   ],
+   "why": "a list of kinds of call without what they sound like; the block of the article’s own words gives the one call that is written out"
+  },
+  {
+   "say": "People say that a nest of this bird has a smell of its own.",
+   "on": [
+    "wp:Behaviour_and_ecology/p1/s9"
+   ],
+   "why": "hearsay in the article itself, with nothing on what the smell is"
+  },
+  {
+   "say": "It is often still active late, at dusk, and is mostly seen low down, hopping along a branch or searching fallen leaves with its tail cocked.",
+   "on": [
+    "wp:Behaviour_and_ecology/p4/s1",
+    "wp:Description/p3/s1"
+   ],
+   "why": "left out for length; the lead has the book’s line on its voice at the end of the day, and Size and look has the cocked tail"
+  },
+  {
+   "say": "While it sings, the tail is held like any other bird’s.",
+   "on": [
+    "wp:Description/p1/s2"
+   ],
+   "why": "the sentence is loosely worded and a child would not know what a normal tail is"
+  },
+  {
+   "say": "The birds differ from land to land, the females more than the males. Females of the Indian subcontinent are the palest; those of the Andaman Islands are darker, with a heavier bill and a shorter tail; in Sri Lanka and the south of India the female is almost as dark as the male; in Bangladesh and Bhutan the tail has more black; from Myanmar southward the birds bear another race’s name.",
+   "on": [
+    "wp:Description/p2/s1",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s4",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s9"
+   ],
+   "why": "too much for a child’s page; Bhutan is on the map for it, and the line on the Philippine bird stands under Its names"
+  },
+  {
+   "say": "Few birds prey on it. Several disease germs and parasites are reported from it: those of bird malaria, worms of the eye and, a few times, an infection the article names only by two codes of letters and numbers.",
+   "on": [
+    "wp:Status/p3/s1",
+    "wp:Status/p3/s2",
+    "wp:Status/p3/s3",
+    "wp:Status/p3/s4"
+   ],
+   "why": "the article does not say what the two codes stand for, and the page may not add it; a list of parasites is no line for a child"
+  },
+  {
+   "say": "A surgeon, Edward Bulkley, sent a male from Madras under the Hindi name to James Petiver, who was the first to describe the bird.",
+   "on": [
+    "wp:Etymology/p1/s6"
+   ],
+   "why": "cut to keep the page under 60 statements; Its names has the story of the sun dial"
+  },
+  {
+   "say": "In the south of Thailand it has a local name, Binlha, which it shares with a related bird; songs of today often mention it.",
+   "on": [
+    "wp:In_culture/p4/s1",
+    "wp:In_culture/p4/s2"
+   ],
+   "why": "the sentence carries the name in Thai script as well, and the page shows no name in another script; left out for length"
+  },
+  {
+   "say": "A professor of Dhaka University proposed it as national bird, because it is seen in town and village all over Bangladesh.",
+   "on": [
+    "wp:In_culture/p2/s2",
+    "wp:In_culture/p2/s3",
+    "wp:In_culture/p2/s4"
+   ],
+   "why": "left out for length: the fun fact says that it is the national bird and where it is shown"
+  },
+  {
+   "say": "The 1880 book has it breeding from February to July in the west and south of Sri Lanka, apparently with more than one brood in a season.",
+   "on": [
+    "nest8"
+   ],
+   "why": "cut to keep the page under 60 statements; the article’s months for India and for south-east Asia stand, and the book’s lie between them"
+  },
+  {
+   "say": "The 1880 book describes the usual nest as an ample, shallow, loosely made cup of grass, dry roots and fine twigs, about 3 inches across, and the eggs as pale bluish green or light greenish, thickly speckled and blotched with bluish grey and umber brown.",
+   "on": [
+    "size9",
+    "nest11"
+   ],
+   "why": "left out for length; the book’s egg colours agree with the article’s, and the book’s measure of the eggs stands in its own words"
+  },
+  {
+   "say": "The 1880 book lists more names: Dial-bird, Dyal-bird in India, Dayal in Bengal, Dayyur, Thabeitgyee in Arracan, Pedda nalanchi in Telugu, Sa-ka in Siam, Pega among the Portuguese of Sri Lanka, Manathee in the Jaffna district.",
+   "on": [
+    "name7",
+    "name8"
+   ],
+   "why": "a list of names without their meaning is no line for a child; the one name the book translates stands on the page"
+  },
+  {
+   "say": "The 1880 book says the bird is not common about Mount Aboo or in the Sambhur district, is found in Kattiawar, and that one observer thought the climate of the regions bordering Sindh too arid for it; in the Andamans another found it abundant about Port Blair.",
+   "on": [
+    "habitat4",
+    "range7"
+   ],
+   "why": "places inside lands the map fills, or named for where the bird is scarce; left out for length"
+  },
+  {
+   "say": "Wikidata has a “litter size” of 3.2.",
+   "on": [
+    "wd:P7725"
+   ],
+   "why": "no whole number: by its look a mean, and the item does not say so; a page may not show it as a count. The article’s clutch and the book’s stand"
+  },
+  {
+   "say": "Wikidata has 12 days for the eggs.",
+   "on": [
+    "wd:P7770"
+   ],
+   "why": "its source is the Handbook of the Birds of the World, a work this site links and never copies; the article’s 8 to 14 days stand"
+  },
+  {
+   "say": "The game card prints a wingspan of 33 cm.",
+   "on": [
+    "card:wingspan_cm"
+   ],
+   "why": "of the card a page shows only the nest; no source in hand gives a wingspan"
+  }
+ ],
+ "not_found": [
+  {
+   "id": "nf-span",
+   "what": "wingspan",
+   "none": "a wingspan.",
+   "looked": "Wikipedia, “Oriental magpie-robin”, the revision of 2 December 2026: no sentence gives one. Wikidata, item Q266761, revision 2568697569: no wingspan. Legge, 1880, vol. 1, pp. 433–436: the folded wing of the male only (“wing 4·0 to 4·1”); no spread of the wings is given."
+  }
+ ],
+ "doubts": [
+  "The picture: the packet names no figure of the book, so the page has no hero and opens with its lead and a ruler of one row (the length).",
+  "The east of Indonesia: the article’s one sentence on the range gives “eastern” before Indonesia, right after it gives the same word before Pakistan, and its list opens with “from” and has no “to”. It reads as if words that once led eastward to Indonesia had been changed. By the writer’s own knowledge, which is no source, the bird’s Indonesian range lies in the west of that land; the book’s reading notes say the book knew birds of Java and Sumatra (as another species). Nothing in hand settles it, so the page does not say on its own account that the bird lives in the east of Indonesia: the range line says that the article names the east, the line under the map says the same, and Indonesia is filled whole by the clause “part”. A finding for the builder.",
+  "The map, the book’s fills (Legge, 1880; all “Lives”): Sri Lanka for “a universal favourite in Ceylon …”; India’s main part and Myanmar for “The Dayal is spread throughout India … Cachar, Burmah, and Tenasserim”; the Andaman Islands for “In the Andamans it is likewise common”; Thailand and China for “it extends into Siam and China”. India is taken as its main part because the book names the Andamans by themselves (the guide’s rule for a land the set has whole and as its main part); the Nicobars and Lakshadweep, which no source in hand names, so stay plain.",
+  "The map, named by the book and not filled: Sindh (the book says only that one observer noticed the bird near Kurrachee, and that the regions bordering Sindh are too arid for it). It is on no list of the map: a first wording listed it as named and not drawn, and a second reader doubted that in round 601, because today’s Pakistan, where it lies, is filled for the article’s sentence; so it only says where in a filled land. Tenasserim stands inside the words of the fill of Myanmar and has no fill of its own. Cachar, Mount Aboo, the Sambhur district, Kattiawar and Port Blair likewise only say where in a filled land.",
+  "The map, the places from sentences (all “Lives”): Nepal and Bangladesh by “named” (the list that names them opens with “from”, but it is a list of lands, not one end of a range); Pakistan by “part” (the east); Indonesia by “part” (the east, see above); Malaysia and Singapore by “named”; Bhutan by “named” (the sentence on the eastern populations). Hong Kong was filled in the first build for the sentence that lists the named races, where it stands in brackets after one race’s name; a second reader doubted the fill in round 601 (named in passing), and it was taken out. No line of the page names Hong Kong.",
+  "The birds the book sets apart: by the notes of the book’s reading, a sentence that is not kept calls the birds of Malacca, Java and Sumatra another species (C. musicus) and thinks the Andaman bird may be distinct. The article counts both with this bird (musicus and andamanensis are races in it) and names Malaysia and Indonesia as places of the bird, so they are filled for the article’s sentence. Ruling C is not used: the article nowhere says that the bird of a land the book fills is counted apart. It does say so of one named race, the Philippine magpie-robin; no source in hand names the Philippines as a place of this bird, they are not filled, and the line under the map says why.",
+  "China: the book has only the one word; the article names the south. The book’s fill of the whole land stands (rule of names), and the line under the map says that the article names the south. By the notes of the book’s reading, a quotation that is not kept limits it to southern China, westwards to Szechuen, and Hainan.",
+  "Regions the article names whole (between the rulings): tropical southern Asia, the Indian subcontinent, Southeast Asia. They hold lands the book fills and cannot be places from a sentence; they are not filled as regions, and the line under the map says so (ruling B). Lands inside them that no source in hand names (Vietnam, Laos, Cambodia, Brunei) stay plain.",
+  "Length: the article gives 19 cm with the tail; the book’s grown male measures 8·0 to 8·5 inches, which is a little more. Both are on the page, the book’s in its own unit and not as a figure. The kept passage does not say where the measured males came from, so the page says only that the book is one of the birds of Sri Lanka; the article counts the island’s birds as a race of their own.",
+  "Clutch: the article has four or five eggs, the book from two to four; both are shown, the article’s as the figure and the book’s words under it. Wikidata’s 3.2 is by its look a mean and may not be shown.",
+  "Days on the eggs: the article’s 8 to 14 days is a wide span; Wikidata’s 12 days rests on a work this site never copies and is not shown.",
+  "Weight: the article gives none. Wikidata’s 36 gram is marked there as an adult’s weight and rests on the Handbook of the Birds of India and Pakistan; it stands as Wikidata’s figure.",
+  "Wingspan: no source in hand gives one (a note of not found); the card’s 33 cm is not shown.",
+  "The lead’s line on the name: the article gives the meaning of the Hindi word with “could”, inside square brackets, and gives the derivation as Edward Blyth’s; the page keeps “could” and names Blyth (a first wording that left him out was doubted in round 601). The slip of the pen is the page’s plain English for the article’s two Latin words.",
+  "Conservation: the sentence on poaching, changed habitat and protection by law follows the one on Singapore and says “them”; whether it is meant of Singapore’s birds or of the species is not clear. The page keeps the article’s “locally” and names no place. The article gives no cause for the decline in Singapore.",
+  "Two spellings of the Sinhalese name: the book has Pollichcha, the article Polkichcha. Both are shown, each as its source’s.",
+  "S3: one sentence of the article speaks of a status (the same as Wikidata’s, for the whole world, no year). It is named in status_read; the second half of it, the decline in some areas, is a line of Conservation.",
+  "Food pictures: one picture, a beetle under the book’s word “insects”; that pair was read before as a stand-in and is named under the picture. The article’s other foods (geckos, leeches, centipedes, nectar, fish) have no picture in the build and stand in a line.",
+  "Length of the page: 57 statements by the generator’s count and about 1,530 words on the face, above what a page with a map usually has: the legend quotes four stretches of the book and lists five places from sentences, and the line under the map has to name three lands filled whole for a part, three regions and one land left out."
+ ]
+}

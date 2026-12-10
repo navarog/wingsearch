@@ -83,6 +83,11 @@ const NOT_WORDS = {
   'Can I look through the discard pile?': 'an example question to the English rulings, as above',
   'CC BY 4.0': 'the name of a licence, which the credit of a player\'s picture prints as the licence writes it',
   'Bird art:': 'what the title of an issue begins with in the form a picture is sent with, on GitHub: part of an address, never shown',
+  'Ruling …': 'what the title of an issue about a ruling\'s translation is in the form for a better wording, on GitHub, where the '
+    + 'form is English: part of an address, never shown',
+  'it is not one piece of a page': 'why a map of recorded sightings is not drawn, said in the console to whoever keeps the site',
+  'it holds a link, a button or a picture': 'why a map of recorded sightings is not drawn, said in the console, as above',
+  'an id of it is an id of the part about the bird': 'why a map of recorded sightings is not drawn, said in the console, as above',
   // The three lines below are said to a screen reader and are English in every language, on
   // elements that say so, until they are rows of the sheets: src/app/search/three-states.ts.
   'Not used as a filter. Press to keep only the birds that match.': 'a line that describes a filter button of three states to a '

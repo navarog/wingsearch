@@ -1,0 +1,133 @@
+{
+ "bird": "Mareca americana",
+ "fills": [
+  {
+   "area": "sub-central-america",
+   "kind": "winters",
+   "words": "an annual winter-visitor to Mexico, the West India Islands and Central America",
+   "fact": "map1",
+   "why": "the book’s words “an annual winter-visitor”; that such a land is filled, with the season as the legend’s word, is the map’s own rule (its owner’s ruling of 7 Dec 2026) and not something the book says",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "sub-caribbean",
+   "kind": "winters",
+   "words": "an annual winter-visitor to Mexico, the West India Islands and Central America",
+   "fact": "map1",
+   "why": "the book’s words “an annual winter-visitor”; that such a land is filled, with the season as the legend’s word, is the map’s own rule (its owner’s ruling of 7 Dec 2026) and not something the book says",
+   "why_fact": "map1w"
+  },
+  {
+   "area": "US-region-south",
+   "kind": "lives",
+   "words": "It frequents the rice-fields of the South",
+   "fact": "map2"
+  },
+  {
+   "area": "CAN",
+   "kind": "breeds",
+   "words": "Canada and Alaska",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-USK",
+   "kind": "breeds",
+   "words": "Canada and Alaska",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-ID",
+   "kind": "breeds",
+   "words": "Idaho, Colorado, the Dakotas, and Minnesota",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-CO",
+   "kind": "breeds",
+   "words": "Idaho, Colorado, the Dakotas, and Minnesota",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-ND",
+   "kind": "breeds",
+   "words": "Idaho, Colorado, the Dakotas, and Minnesota",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-SD",
+   "kind": "breeds",
+   "words": "Idaho, Colorado, the Dakotas, and Minnesota",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-MN",
+   "kind": "breeds",
+   "words": "Idaho, Colorado, the Dakotas, and Minnesota",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-WA",
+   "kind": "breeds",
+   "words": "Washington and Oregon",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-OR",
+   "kind": "breeds",
+   "words": "Washington and Oregon",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-CA",
+   "kind": "winters",
+   "words": "California",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-LA",
+   "kind": "winters",
+   "words": "Louisiana and Texas",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "US-TX",
+   "kind": "winters",
+   "words": "Louisiana and Texas",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "from Alaska eastward throughout the Fur-countries to Hudson Bay",
+   "why": "limits (“from … eastward … to”): the book says from where to where the bird is found in summer, and no area of the map’s set is named “the Fur-countries”",
+   "fact": "nd1"
+  },
+  {
+   "words": "over the greater part of that continent, being numerous on the Chesapeake",
+   "why": "a part of a continent, told only by its share (“the greater part”), which no area of the map’s set is; and no area of the set has the name “the Chesapeake”",
+   "fact": "nd2"
+  },
+  {
+   "words": "wanders to the Bermudas",
+   "why": "the book has the bird only wander there: a straggler’s place is not filled",
+   "fact": "nd3"
+  },
+  {
+   "words": "abundant during winter at New Orleans",
+   "why": "no area of the map’s set has that name",
+   "fact": "nd4"
+  }
+ ]
+}

@@ -1,0 +1,1608 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Pitangus sulphuratus",
+ "common": "Great Kiskadee",
+ "card": {
+  "id": 630,
+  "common": "Great Kiskadee",
+  "set": "americas",
+  "points": 1.0,
+  "wingspan_cm": 38,
+  "egg_limit": 4.0,
+  "nest": "wild",
+  "habitats": [
+   "forest",
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "North America",
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "The black stripe around kiskadees’ eyes may reduce glare, aiding hunting in bright light.",
+  "power": "If this is the rightmost bird in its habitat, move it with the action cube to another habitat and continue your turn in the new habitat.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "sclater1888-1",
+   "leaf": 191,
+   "page": "147",
+   "lines": [
+    [
+     191,
+     25
+    ],
+    [
+     191,
+     26
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 191,
+     "page": "147",
+     "text_layer": "158. PITANGUS BOLIVIANUS (Lafr.). (BIENTEVEO TYRANT.)",
+     "text": "158. PITANGUS BOLIVIANUS (Lafr.). (BIENTEVEO TYRANT.)",
+     "differences": []
+    }
+   ],
+   "level": "species",
+   "speaks_of": "Pitangus bolivianus (Lafr.), “Bienteveo Tyrant”: the Great Kiskadee as it lives in Argentina; the book gives Saurophagus sulphuratus, Burm., among its names",
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n190/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 191,
+   "page": "147",
+   "lines": [
+    [
+     191,
+     32
+    ],
+    [
+     191,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 191,
+     "page": "147",
+     "text_layer": "Description. — Above brown; head black; front, superciliaries, and lino round the nape white; large vertical crest yellow, tipped with black; wings and tail brown with rufous margins; beneath sulphur-yellow, inner margins of wingand tail-feathers pale rufous; bill and feet black: whole length 8-0 inches, wing 4-2, tail 3-3.",
+     "text": "Description.—Above brown; head black; front, superciliaries, and line round the nape white; large vertical crest yellow, tipped with black; wings and tail brown with rufous margins; beneath sulphur-yellow, inner margins of wing- and tail-feathers pale rufous; bill and feet black: whole length 8·0 inches, wing 4·2, tail 3·3.",
+     "differences": [
+      {
+       "text_layer": "Description. — Above",
+       "scan": "Description.—Above"
+      },
+      {
+       "text_layer": "lino",
+       "scan": "line"
+      },
+      {
+       "text_layer": "wingand",
+       "scan": "wing- and"
+      },
+      {
+       "text_layer": "8-0",
+       "scan": "8·0"
+      },
+      {
+       "text_layer": "4-2",
+       "scan": "4·2"
+      },
+      {
+       "text_layer": "3-3",
+       "scan": "3·3"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n190/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n190/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "sclater1888-1",
+   "leaf": 191,
+   "page": "147",
+   "lines": [
+    [
+     191,
+     35
+    ],
+    [
+     191,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 191,
+     "page": "147",
+     "text_layer": "whole length 8-0 inches",
+     "text": "whole length 8·0 inches",
+     "differences": [
+      {
+       "text_layer": "8-0",
+       "scan": "8·0"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n190/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n190/mode/1up"
+   ],
+   "label": "Whole length",
+   "value": "8·0",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "20.3",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 192,
+   "page": "148",
+   "lines": [
+    [
+     192,
+     12
+    ],
+    [
+     192,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 192,
+     "page": "148",
+     "text_layer": "The Bienteveo has a wide range in South America, and inhabits the whole of the Argentine country down to Buenos Ayres, where it is very common.",
+     "text": "The Bienteveo has a wide range in South America, and inhabits the whole of the Argentine country down to Buenos Ayres, where it is very common.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n191/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n191/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits3",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 192,
+   "page": "148",
+   "lines": [
+    [
+     192,
+     14
+    ],
+    [
+     192,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 192,
+     "page": "148",
+     "text_layer": "It is resident and lives in pairs, the sexes being always faithful.",
+     "text": "It is resident and lives in pairs, the sexes being always faithful.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n191/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n191/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 192,
+   "page": "148",
+   "lines": [
+    [
+     192,
+     15
+    ],
+    [
+     192,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 192,
+     "page": "148",
+     "text_layer": "The body is stout, somewhat large for a Tyrant-bird; the length being nine and a half inches, including the beak, which is a little over an inch in length.",
+     "text": "The body is stout, somewhat large for a Tyrant-bird; the length being nine and a half inches, including the beak, which is a little over an inch in length.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n191/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n191/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 192,
+   "page": "148",
+   "lines": [
+    [
+     192,
+     17
+    ],
+    [
+     192,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 192,
+     "page": "148",
+     "text_layer": "The wings are blunt and comparatively short, measuring, when spread, fourteen inches.",
+     "text": "The wings are blunt and comparatively short, measuring, when spread, fourteen inches.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n191/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n191/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 192,
+   "page": "148",
+   "lines": [
+    [
+     192,
+     18
+    ],
+    [
+     192,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 192,
+     "page": "148",
+     "text_layer": "The head is large, and a broad, black band extends from the beak its entire length, and above this is a pure white stripe; the crown is black, concealing in its loose, abundant feathers a brilliant yellow crest, which shows only when the bird is excited.",
+     "text": "The head is large, and a broad, black band extends from the beak its entire length, and above this is a pure white stripe; the crown is black, concealing in its loose, abundant feathers a brilliant yellow crest, which shows only when the bird is excited.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n191/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n191/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 192,
+   "page": "148",
+   "lines": [
+    [
+     192,
+     25
+    ],
+    [
+     192,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 192,
+     "page": "148",
+     "text_layer": "In Buenos Ayres the Bienteveo is found in every orchard and plantation; it is familiar with man and invariably greets his approach with loud notes — especially with a powerful three-syllabled cry, in which people fancy there is a resemblance to the words Bien-te-veo (\" I see you well \"); while its big head and beak, and strongly contrasted colours, especially the black and white head-stripes, seem to give it a wonderfully knowing look, as it turns its head from side to side to examine the intruder.",
+     "text": "In Buenos Ayres the Bienteveo is found in every orchard and plantation; it is familiar with man and invariably greets his approach with loud notes—especially with a powerful three-syllabled cry, in which people fancy there is a resemblance to the words Bien-te-veo (“I see you well”); while its big head and beak, and strongly contrasted colours, especially the black and white head-stripes, seem to give it a wonderfully knowing look, as it turns its head from side to side to examine the intruder.",
+     "differences": [
+      {
+       "text_layer": "notes — especially",
+       "scan": "notes—especially"
+      },
+      {
+       "text_layer": "(\" I see you well \")",
+       "scan": "(“I see you well”)"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n191/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n191/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 192,
+   "page": "148",
+   "lines": [
+    [
+     192,
+     32
+    ],
+    [
+     192,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 192,
+     "page": "148",
+     "text_layer": "It is a loud-voiced garrulous bird, and has a great range of sounds, from grating screams to long, clear, almost mellow call-notes.",
+     "text": "It is a loud-voiced garrulous bird, and has a great range of sounds, from grating screams to long, clear, almost mellow call-notes.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n191/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n191/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice3",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 192,
+   "page": "148",
+   "lines": [
+    [
+     192,
+     38
+    ],
+    [
+     192,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 192,
+     "page": "148",
+     "text_layer": "One of a couple (say the female) returns to the trees where they are accustomed to meet, and after a time, becoming impatient or anxious at the delay of her consort, utters a very long, clear call-note.",
+     "text": "One of a couple (say the female) returns to the trees where they are accustomed to meet, and after a time, becoming impatient or anxious at the delay of her consort, utters a very long, clear call-note.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n191/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n191/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice4",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 192,
+   "page": "148",
+   "lines": [
+    [
+     192,
+     41
+    ],
+    [
+     193,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 192,
+     "page": "148",
+     "text_layer": "He is perhaps a quarter of a mile away, watching for a frog beside a pool, or beating, harrier-like, over a thistle-bed, but he hears the",
+     "text": "He is perhaps a quarter of a mile away, watching for a frog beside a pool, or beating, harrier-like, over a thistle-bed, but he hears the",
+     "differences": []
+    },
+    {
+     "leaf": 193,
+     "page": "149",
+     "text_layer": "note and presently responds with one of equal power.",
+     "text": "note and presently responds with one of equal power.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n191/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n191/mode/1up",
+    "https://archive.org/details/argentineornitho01sclarich/page/n192/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice5",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 193,
+   "page": "149",
+   "lines": [
+    [
+     193,
+     1
+    ],
+    [
+     193,
+     4
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 193,
+     "page": "149",
+     "text_layer": "Then, perhaps, for half an hour, at intervals of half a minute, the birds answer each other, though the powerful call of the one must interfere with his hunting.",
+     "text": "Then, perhaps, for half an hour, at intervals of half a minute, the birds answer each other, though the powerful call of the one must interfere with his hunting.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n192/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n192/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice6",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 193,
+   "page": "149",
+   "lines": [
+    [
+     193,
+     4
+    ],
+    [
+     193,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 193,
+     "page": "149",
+     "text_layer": "At length he returns; then the two birds, perched close together, with their yellow bosoms almost touching, crests elevated, and beating the branch with their wings, scream their loudest notes in concert — a confused jubilant noise that rings through the whole plantation.",
+     "text": "At length he returns; then the two birds, perched close together, with their yellow bosoms almost touching, crests elevated, and beating the branch with their wings, scream their loudest notes in concert—a confused jubilant noise that rings through the whole plantation.",
+     "differences": [
+      {
+       "text_layer": "concert — a",
+       "scan": "concert—a"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n192/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n192/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 193,
+   "page": "149",
+   "lines": [
+    [
+     193,
+     14
+    ],
+    [
+     193,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 193,
+     "page": "149",
+     "text_layer": "Except when breeding the Bienteveo is a peaceful bird, never going out of its way to make gratuitous attacks on individuals of its own or of other species; but in the pursuit of its prey it is cunning, bold, and fierce.",
+     "text": "Except when breeding the Bienteveo is a peaceful bird, never going out of its way to make gratuitous attacks on individuals of its own or of other species; but in the pursuit of its prey it is cunning, bold, and fierce.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n192/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n192/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 193,
+   "page": "149",
+   "lines": [
+    [
+     193,
+     17
+    ],
+    [
+     193,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 193,
+     "page": "149",
+     "text_layer": "Like the true Tyrant-birds it preys a great deal on large insects when they are abundant in the warm season, and is frequently seen catching its prey in the air.",
+     "text": "Like the true Tyrant-birds it preys a great deal on large insects when they are abundant in the warm season, and is frequently seen catching its prey in the air.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n192/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n192/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 193,
+   "page": "149",
+   "lines": [
+    [
+     193,
+     19
+    ],
+    [
+     193,
+     20
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 193,
+     "page": "149",
+     "text_layer": "A large beetle or grasshopper it invariably beats against a branch before devouring it.",
+     "text": "A large beetle or grasshopper it invariably beats against a branch before devouring it.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n192/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n192/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 193,
+   "page": "149",
+   "lines": [
+    [
+     193,
+     22
+    ],
+    [
+     193,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 193,
+     "page": "149",
+     "text_layer": "It frequently carries off the fledglings of the smaller birds from their nests, in the face of the brave defence often made by the parents.",
+     "text": "It frequently carries off the fledglings of the smaller birds from their nests, in the face of the brave defence often made by the parents.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n192/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n192/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits5",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 193,
+   "page": "149",
+   "lines": [
+    [
+     193,
+     24
+    ],
+    [
+     193,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 193,
+     "page": "149",
+     "text_layer": "It is also fond of fishing, and may be seen perched by the hour on a bank or overhanging branch beside a stream, watching the water like a Kingfisher, and at intervals dashing down to capture the small fry.",
+     "text": "It is also fond of fishing, and may be seen perched by the hour on a bank or overhanging branch beside a stream, watching the water like a Kingfisher, and at intervals dashing down to capture the small fry.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n192/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n192/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food4",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 193,
+   "page": "149",
+   "lines": [
+    [
+     193,
+     27
+    ],
+    [
+     193,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 193,
+     "page": "149",
+     "text_layer": "In shallow pools, where there are tadpoles and other prey, the Bienteveo does not mind getting a little wet, but alights in the water and stands belly-deep watching for its prey.",
+     "text": "In shallow pools, where there are tadpoles and other prey, the Bienteveo does not mind getting a little wet, but alights in the water and stands belly-deep watching for its prey.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n192/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n192/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food5",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 193,
+   "page": "149",
+   "lines": [
+    [
+     193,
+     31
+    ],
+    [
+     193,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 193,
+     "page": "149",
+     "text_layer": "They are often seen, as Darwin remarks, hovering like a Kestrel over the grass, and then dashing down to seize their prey.",
+     "text": "They are often seen, as Darwin remarks, hovering like a Kestrel over the grass, and then dashing down to seize their prey.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n192/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n192/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits7",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 193,
+   "page": "149",
+   "lines": [
+    [
+     193,
+     33
+    ],
+    [
+     193,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 193,
+     "page": "149",
+     "text_layer": "Small snakes, frogs, mice, and lizards all minister to its appetite, and with a capture of this kind it invariably flies to the nearest stone or branch, against which it beats the life of its victim out before devouring it.",
+     "text": "Small snakes, frogs, mice, and lizards all minister to its appetite, and with a capture of this kind it invariably flies to the nearest stone or branch, against which it beats the life of its victim out before devouring it.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n192/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n192/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size4",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 193,
+   "page": "149",
+   "lines": [
+    [
+     193,
+     36
+    ],
+    [
+     193,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 193,
+     "page": "149",
+     "text_layer": "I once saw one fly out of some weeds carrying a little wriggling snake of a very brittle species and about eight inches long in its beak.",
+     "text": "I once saw one fly out of some weeds carrying a little wriggling snake of a very brittle species and about eight inches long in its beak.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n192/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n192/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 193,
+   "page": "149",
+   "lines": [
+    [
+     193,
+     38
+    ],
+    [
+     193,
+     39
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 193,
+     "page": "149",
+     "text_layer": "Alighting on a gate it proceeded to kill its capture, and at the first blow on the wood the snake flew into two pieces.",
+     "text": "Alighting on a gate it proceeded to kill its capture, and at the first blow on the wood the snake flew into two pieces.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n192/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n192/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food6",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 193,
+   "page": "149",
+   "lines": [
+    [
+     193,
+     39
+    ],
+    [
+     193,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 193,
+     "page": "149",
+     "text_layer": "A mouse gives it a great deal of trouble, for after it has been killed it cannot be devoured until reduced by repeated blows to a soft pulp, after which it is with great labour pulled to pieces and eaten.",
+     "text": "A mouse gives it a great deal of trouble, for after it has been killed it cannot be devoured until reduced by repeated blows to a soft pulp, after which it is with great labour pulled to pieces and eaten.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n192/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n192/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "hab1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 191,
+   "page": "147",
+   "lines": [
+    [
+     191,
+     37
+    ],
+    [
+     191,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 191,
+     "page": "147",
+     "text_layer": "Hab. Bolivia, S. Brazil, Uruguay, and Argentina.",
+     "text": "Hab. Bolivia, S. Brazil, Uruguay, and Argentina.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n190/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n190/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "intro1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 192,
+   "page": "148",
+   "lines": [
+    [
+     192,
+     1
+    ],
+    [
+     192,
+     2
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 192,
+     "page": "148",
+     "text_layer": "The Bienteveo is in its habits the most interesting member of the Tyrannine family.",
+     "text": "The Bienteveo is in its habits the most interesting member of the Tyrannine family.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n191/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n191/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "female1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 191,
+   "page": "147",
+   "lines": [
+    [
+     191,
+     36
+    ],
+    [
+     191,
+     36
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 191,
+     "page": "147",
+     "text_layer": "Female similar, but yellow crest not so much developed.",
+     "text": "Female similar, but yellow crest not so much developed.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n190/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n190/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "versatile1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 192,
+   "page": "148",
+   "lines": [
+    [
+     192,
+     2
+    ],
+    [
+     192,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 192,
+     "page": "148",
+     "text_layer": "It would be difficult to find two species more dissimilar in disposition than are the Silver-bill, already described, and the Bienteveo; the former being like an automaton, having only a few set motions, gestures, and instincts, while the other is versatile in an extraordinary degree, and seems to have studied to advantage the various habits of the Kestrel, Flycatcher, Kingfisher, Vulture, and fruiteating Thrush; and when its weapons prove weak it supplements them with its cunning.",
+     "text": "It would be difficult to find two species more dissimilar in disposition than are the Silver-bill, already described, and the Bienteveo; the former being like an automaton, having only a few set motions, gestures, and instincts, while the other is versatile in an extraordinary degree, and seems to have studied to advantage the various habits of the Kestrel, Flycatcher, Kingfisher, Vulture, and fruit-eating Thrush; and when its weapons prove weak it supplements them with its cunning.",
+     "differences": [
+      {
+       "text_layer": "fruiteating",
+       "scan": "fruit-eating"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n191/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n191/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "look1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 192,
+   "page": "148",
+   "lines": [
+    [
+     192,
+     22
+    ],
+    [
+     192,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 192,
+     "page": "148",
+     "text_layer": "The upper plumage, including wings and tail, is pale brown; the entire under surface sulphur-yellow. In both sexes the plumage is alike.",
+     "text": "The upper plumage, including wings and tail, is pale brown; the entire under surface sulphur-yellow. In both sexes the plumage is alike.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n191/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n191/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "apart1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 192,
+   "page": "148",
+   "lines": [
+    [
+     192,
+     35
+    ],
+    [
+     192,
+     38
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 192,
+     "page": "148",
+     "text_layer": "Though the male and female are greatly attached, they do not go afield to hunt in company, like the Short-winged Tyrant, but separate to meet again at intervals during the day.",
+     "text": "Though the male and female are greatly attached, they do not go afield to hunt in company, like the Short-winged Tyrant, but separate to meet again at intervals during the day.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n191/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n191/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "diet1",
+   "kind": "quotation",
+   "volume": "sclater1888-1",
+   "leaf": 193,
+   "page": "149",
+   "lines": [
+    [
+     193,
+     20
+    ],
+    [
+     193,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 193,
+     "page": "149",
+     "text_layer": "But even in summer, when insect prey is most abundant, it prefers a more substantial diet whenever such is to be had.",
+     "text": "But even in summer, when insect prey is most abundant, it prefers a more substantial diet whenever such is to be had.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/argentineornitho01sclarich/page/n192/mode/1up",
+   "scans": [
+    "https://archive.org/details/argentineornitho01sclarich/page/n192/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "size1",
+     "number1",
+     "range1",
+     "habits3",
+     "size2",
+     "size3",
+     "range2",
+     "voice1",
+     "voice2",
+     "voice3",
+     "voice4",
+     "voice5",
+     "voice6",
+     "food1",
+     "food2",
+     "habitat1",
+     "nest1",
+     "habits5",
+     "food4",
+     "food5",
+     "habits7",
+     "size4",
+     "habitat2",
+     "food6",
+     "hab1",
+     "intro1",
+     "female1",
+     "versatile1",
+     "look1",
+     "apart1",
+     "diet1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 191,
+   "parts": [
+    [
+     "Nomencl. p. 50;",
+     "Barrows, Bull."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 191,
+   "parts": [
+    "Cl vol. viii. p. 200 (Entrerios)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 191,
+   "parts": [
+    "L2",
+    {
+     "leaf": 192,
+     "p": [
+      "The Bienteveo is",
+      "Tyrannine family."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 192,
+   "parts": [
+    [
+     "It would be difficult",
+     "its cunning."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits4",
+   "leaf": 192,
+   "parts": [
+    [
+     "It has one pretty",
+     "its character."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice7",
+   "leaf": 193,
+   "parts": [
+    [
+     "I have frequently",
+     "two birds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food3",
+   "leaf": 193,
+   "parts": [
+    [
+     "But even in summer,",
+     "to be had."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits6",
+   "leaf": 193,
+   "parts": [
+    [
+     "I have seen a",
+     "Glossy Ibises."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food7",
+   "leaf": 194,
+   "parts": [
+    [
+     "In spring they",
+     "only hops."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food8",
+   "leaf": 194,
+   "parts": [
+    [
+     "In the autumn",
+     "easily eaten."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 194,
+   "parts": [
+    [
+     "In its nidification",
+     "complete it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 194,
+   "parts": [
+    [
+     "It is placed",
+     "chiefly wool."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 194,
+   "parts": [
+    [
+     "Outside, the nest",
+     "nest I know."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 194,
+   "parts": [
+    [
+     "The eggs are",
+     "and purple."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "size1",
+  "number1",
+  "range1",
+  "habits3",
+  "size2",
+  "size3",
+  "range2",
+  "voice1",
+  "voice2",
+  "voice3",
+  "voice4",
+  "voice5",
+  "voice6",
+  "food1",
+  "food2",
+  "habitat1",
+  "nest1",
+  "habits5",
+  "food4",
+  "food5",
+  "habits7",
+  "size4",
+  "habitat2",
+  "food6",
+  "hab1",
+  "intro1",
+  "female1",
+  "versatile1",
+  "look1",
+  "apart1",
+  "diet1"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "bird": "Phylloscopus collybita",
+ "files": {
+  "sections/wikipedia/Common_chiffchaff.html": {
+   "url": "https://en.wikipedia.org/wiki/Common_chiffchaff",
+   "fetched": "2026-12-07T14:17:53Z",
+   "bytes": 371557,
+   "sha256": "6c942b66c053de39156b7270e474291a5957549ba0554c86ec83c91f913b95e5",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q185784.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q185784.json",
+   "fetched": "2026-12-05T02:50:46Z",
+   "bytes": 179369,
+   "sha256": "9a414eabaefda90b3e7bc880153260541deaee03408a83bf4c737df54e61ad3a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q185784.html": {
+   "url": "https://www.wikidata.org/wiki/Q185784",
+   "fetched": "2026-12-07T14:17:59Z",
+   "bytes": 639002,
+   "sha256": "06b9ec18c8d099aaa055f84d781f024ebc638399393428853f8378abebb4506d",
+   "licence": "CC0 1.0"
+  }
+ }
+}

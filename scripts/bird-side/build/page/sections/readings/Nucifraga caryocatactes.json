@@ -1,0 +1,944 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "This bird always stores the seed it has to spare, to use later. And it is the one that sows new trees of its favourite pines.",
+   "key_sha256": "f6cb431e27a019ae00a8692e88dcb8e769cc4c7616d0582939c025723fefd76c",
+   "note": "Matches 'Surplus seed is […].'",
+   "rests_on": [
+    "wp:Feeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Over wide stretches of the Alps, in central Europe, the Swiss pine had been cleared: people had cut too much of it. The nutcracker’s sowing brought the tree back there.",
+   "key_sha256": "951847a7633da44fbf4c84ac451e93180da584d84939a11cc2d4d19c62422e4e",
+   "note": "Matches 'including the re […].'",
+   "rests_on": [
+    "wp:Feeding/p3/s1"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says the bird can carry a dozen hazel-nuts in its pouch, which can stretch, and its gullet.",
+   "key_sha256": "46a212b25a15c4796ed0f851f92457e88ba76ceafef2ec14b7aa6e85b51cfc46",
+   "note": "Saunders' Manual, 1899: 'hazel-nuts, of which the bird can carry a dozen in its dilatable pouch and œsophagus'. The source kind and year are right.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "For many months the young follow their parents, to learn the food-storing skills they need to survive in a harsh home.",
+   "key_sha256": "a97d897d0e1708e1d0fac148680cc5cf88815bc23f9bb0516fa460d0a2a45d0f",
+   "note": "Matches 'stay with their […].'",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: 32–38 cm",
+   "key_sha256": "418411d4765821b717ed6899fa9a3f0cecc0be94291fa2898903e82673d77b8c",
+   "note": "'ranges from 32 […])'. The sentence names the bird 'Northern nutcracker', which the article uses for this bird.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wings spread: 49–53 cm",
+   "key_sha256": "a3fb2063bbd462ac7b07b0cb52cfc8cd8f82d6e95521455a5ddf6d1bd091acaa",
+   "note": "'has a wingspan […]'. The figure is the wingspan, as the label says.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its body feathers are mostly chocolate brown, with clear white spots and patches. The wings and the top of the tail are black, glossed with greenish blue.",
+   "key_sha256": "e7cddef12a4ec9d8a547293fd5eedfc1a62746b6efbf353cd30826ac575bbcb0",
+   "note": "Matches 'predominantly chocolate brown […]' and 'wings and upper […]'.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "look2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Eurasian jay is slightly bigger. But the nutcracker has the far larger bill, and a head that looks slimmer and wears no crest.",
+   "key_sha256": "917bd4823cc570ad09d683733bcd536ae18e1e272211d194f52d2c77a04359e6",
+   "note": "'It is slightly […]' is restated faithfully.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its most important food is pine seeds, known as pine nuts: chiefly those of cold-climate pines with large seeds, such as the Swiss pine, the Siberian pine and the Korean pine.",
+   "key_sha256": "7193e5c4a4f53279a514fd5636f4fdd1367e385d5c480350359a1bd5144059ae",
+   "note": "'most important food resources ... seeds (pine nuts […], principally the cold-climate ... species of white pine ... with large seeds'. The examples named (Swiss, Siberian, Korean) are all in the list.",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Hazel nuts and spruce seeds are an important food too, in regions that have none of these pines.",
+   "key_sha256": "5de9ea65a301f12f63d2dece6127e6cb419110eafdd9a1b68d6f93d8520b113e",
+   "note": "The source says 'In some regions […] line drops 'some' and can be read as true of every region without these pines.",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When a shell proves too hard, the bird holds the nut with its feet. Then it hacks away with the bill, as with a chisel.",
+   "key_sha256": "4720b3bc6b4f7d996712f9a3ed722babfdd1ae22b4fdf3c3d4b2dfff10e8775d",
+   "note": "Matches \"If the shell […].\"",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "food3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It also takes various insects, small rodents, and small birds with their eggs and nestlings. Carrion is eaten too, roadkill for example.",
+   "key_sha256": "f33c309163e3202b517394736896c68fca16df824b01728fbb747b7f46199d26",
+   "note": "Matches \"Various insects... small birds, their […].\" Nothing is added.",
+   "rests_on": [
+    "wp:Feeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 18 days",
+   "key_sha256": "53331d523885783b604e9c59960e7554c0e3bd35d0ce38bdae690470941a8c9c",
+   "note": "\"incubated for 18 days\" carries no hedge. The \"normally\" applies to the 2-4 eggs, not to the incubation time.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days until the young usually fledge: about 23 days",
+   "key_sha256": "a176f17f0093e7fcdf2fd29b57b19005dab2b90dd59b05d0dc9068454dbf1877",
+   "note": "\"usually fledged by […]\": the line keeps both \"usually\" and \"about\".",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Usually the nest sits high up in a conifer, and the sunny side is the usual choice. Sometimes a broadleaved tree is used.",
+   "key_sha256": "84145198b3e884f7bebb38f98cc09c58b3fafa390ad74f7ed4f4a86904c42a57",
+   "note": "\"usually built high […]\": the hedges are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book: a rather bulky nest of twigs, fifteen to thirty feet up a spruce fir, close to the stem.",
+   "key_sha256": "65dcc85bb74d531512ba3ddc7532c6df7160c8b265fe9161f7cdeec2c0089961",
+   "note": "Saunders 1899: \"rather bulky nest, composed of twigs... from fifteen to thirty feet from the ground in a spruce fir, close to the stem.\"",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book calls the eggs pale bluish-green, spotted with ash-brown.",
+   "key_sha256": "1e80c8ddd12e59e6b60a9e2fccedc3e812ae6f687d2f65e358c27740f938bd5e",
+   "note": "Saunders 1899: \"they are pale bluish-green, spotted with ash-brown\".",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "early1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Everywhere in its range it always nests early. That way the best use is made of the pine nuts stored the autumn before.",
+   "key_sha256": "748eaf1ab64a547618b1737ebdc8e5c8b6ea49687cc6cd39f396275be5f23f49",
+   "note": "Matches \"Nesting is always […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "pair1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair of nutcrackers stays together for life.",
+   "key_sha256": "dea4273ad9c480fd1c0bb4d49f2f501d8f568bb8805ee60aa694f52256e89045",
+   "note": "Matches \"Nutcracker pairs stay […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "terr",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A pair’s territory: 20–30 ha",
+   "key_sha256": "fb3325fddca243fe9f3e554b445d8285d6f0b32f04058dc976bab8d0bade272d",
+   "note": "\"their territory expands […]\": the figure, unit and span all match.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It has a loud, harsh voice, rather like the Eurasian jay’s, but pitched slightly lower and kept more to one tone.",
+   "key_sha256": "3e587dcdfd47446fa680bbcc513b8dbc5f112c8c0bfe21dbf4769f2d0855620e",
+   "note": "The line matches \"loud and harsh […]\".",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "voice2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book writes one note as “gurre, gurre” and likens another to a rattle being sprung. Before nesting begins, it says, the birds turn silent and very wary.",
+   "key_sha256": "e5b47f1a38a82c65dfe05d105be6d3ae162f1eff807f190a752a1683dde4facc",
+   "note": "The grounds are Saunders' 1899 Manual: \"gurre, gurre\", \"resembles the noise made by springing a rattle\", and \"before nesting begins the birds become silent and very wary\".",
+   "rests_on": [
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "map1w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "the book has the bird breeding “south of lat. 67° in Scandinavia”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole",
+   "key_sha256": "42b9290e00fd1190ba5602b31f1a7aa74fef5141683c204664c8e0714672e9f9",
+   "note": "The book says \"breeds in the coniferous forests south of lat. 67° in Scandinavia\". The fill of Norway's main part and Sweden rests on the named ruling of 7 Dec 2026, which I judge by as stated.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "map2w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "the book has the bird breeding in “West Russia”; and a ruling of the map’s owner (7 Dec 2026): such a region of Russia, like a book’s “Southern Russia”, is drawn as Russia in Europe, filled whole",
+   "key_sha256": "57a38cf41c830883c3893fb26c64c6ca42a3e39ec249606f0489530be81238fd",
+   "note": "The book says \"breeds in ... West Russia\". Filling Russia in Europe whole rests on the named ruling of 7 Dec 2026.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "map3w",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "the book tells here of the bird’s eggs: first “obtained in the French Alps”, then “some specimens taken on the island of Bornholm, followed by others from Germany, Switzerland, &c.”",
+   "key_sha256": "294ae2303e8118a28490ec9ef6630bb219e9b84c298458525a7a5650ea9ee333",
+   "note": "Both quotations match the book: \"eggs were obtained in the French Alps\" and \"some specimens taken on the island of Bornholm, followed by others from Germany, Switzerland, &c.\"",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each land is filled whole, though the book has the bird only south of latitude 67° in Scandinavia and, in Siberia, from the Ob and the Yenesei eastward. “About this map” lists the places the book names that are not drawn.",
+   "key_sha256": "b7bc8a0e6cbc215bbff6c5f03a6dcd237f2e5fd097f405a5302f345c26bd47f6",
+   "note": "The book has \"south of lat. 67° in Scandinavia\" and \"In Siberia, from the Ob and the Yenesei eastward\", and the legend fills whole lands. The \"Named in the book, not drawn\" list carries the claim about \"About this map\".",
+   "rests_on": [
+    "habitat1",
+    "range6"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its range is a broad band running east to west: from Scandinavia across northern Europe and across Siberia to eastern Asia, Japan included. There it lives in the huge conifer forests of the taiga.",
+   "key_sha256": "fd31069d098450195c3c8d199a60b573a3a3f6772f31ffe879fcc2a7b9f4239b",
+   "note": "The line matches \"broad swathe east […]\".",
+   "rests_on": [
+    "wp:Distribution/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Farther south, populations cut off from the rest live in mountain forests of conifers: in the Carpathians, the Alps and the mountains of the Balkan Peninsula.",
+   "key_sha256": "a1c4440767948c51ed313758dad9be52062120e37897649fb7b4aa6bedc96ff0",
+   "note": "\"Disjunct populations occur […]\": \"cut off from the rest\" renders \"disjunct\".",
+   "rests_on": [
+    "wp:Distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nutcrackers do not migrate. But when the cone crop fails and food runs short they break out of their range; the eastern race, which has a thin bill, is the likeliest to do so.",
+   "key_sha256": "9ac7cbfe6a8109bd1eaed62949987b5a7e53f900ecd31c88ab2979b48bb57090",
+   "note": "The line matches \"not migratory, but […] ... being the most likely\".",
+   "rests_on": [
+    "wp:Distribution/p4/s1"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "pop",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Nutcrackers in Europe, an estimate: 800,000–1,700,000 birds",
+   "key_sha256": "a05095eaf73b2096893495e2a1b6f4557bfb67774503160ee5bb34c40ad4d6db",
+   "note": "The figure and its hedge match \"an estimate of […]\".",
+   "rests_on": [
+    "wp:Distribution/p3/s2"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The tip of its tongue is forked into two long points with nail-like surfaces. People think this helps it to handle conifer seeds and to shell them.",
+   "key_sha256": "4ef18a18383f89ea29c753a08cc7eb381864fb220c186d3ba5fe68955ca60153",
+   "note": "The grounds say 'forks with two […]' and 'This is thought […]'. 'People think' keeps the hedge.",
+   "rests_on": [
+    "wp:Feeding/p2/s1",
+    "wp:Feeding/p2/s2",
+    "wp:Feeding/p2/s3"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In 1968 more than 300 nutcrackers came to Britain, part of a bigger wave into western Europe; the likely cause was a spell of cold weather that came early in Siberia.",
+   "key_sha256": "7fa252dd967bb57ab831283012f931e4aa74605ded7a1947338c6ca09f355ddb",
+   "note": "'over 300' is rendered as 'more than 300', 'larger irruption into […]' as 'bigger wave', and 'probably due to […]' as 'likely cause'. The hedge is kept.",
+   "rests_on": [
+    "wp:Distribution/p4/s2"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book had about thirty fairly well-attested visits to England and Wales on record, all of them in autumn so far as was known.",
+   "key_sha256": "2a5ce8d98c1d2a2f2de45d6b479c38795d799e52fa6a57f3883c703bdf3bf618",
+   "note": "Saunders 1899 says 'about thirty fairly authenticated occurrences are on record ... all of them, so far as is known, in autumn', of 'England and Wales'. The source kind, year, hedge and figure all match.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eagerly digs out the nests of bumble bees and of wasps to reach the grubs.",
+   "key_sha256": "b3d90c4a47ade53029fe9e5e3d6460580b23f441b7cdc017eb601c3fa0c32dfe",
+   "note": "'It digs out […]' matches the line, with 'eagerly' for 'avidly'.",
+   "rests_on": [
+    "wp:Feeding/p4/s2"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The English name “nutcracker” first turns up in 1693, when a travel guide was translated from German. It copies the German name; the first record of the bird in Britain is only from 1753.",
+   "key_sha256": "8a7432583ba060dc5470dd5c4830299ad1fb9d6bf28b088218a72160fbe412d5",
+   "note": "'first appears in […]' and 'not recorded in […]' all match.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its scientific name says one thing twice. Nucifraga is built from Latin words for “nut” and “to shatter”, and caryocatactes from Greek words that mean the same.",
+   "key_sha256": "d7f4633d69632d32ef4b446d6683fcd9015a7b955ab80c8a5ef40e86cc10d371",
+   "note": "'The scientific name […] from Latin nucis 'nut […] is from Greek karuon 'nut […]'.",
+   "rests_on": [
+    "wp:Taxonomy/p1/s3"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "nam4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikipedia’s article calls it the northern nutcracker; Eurasian nutcracker and spotted nutcracker are earlier names, it says. An 1899 book heads its account simply “The Nutcracker”.",
+   "key_sha256": "eedde9e2facb9692d8014e014ceff0afb90d6b72fbfd78332d28a01c3bc54ccf",
+   "note": "The lead says 'The northern nutcracker ..., previously known as […]'. Saunders 1899 heads the account 'THE NUTCRACKER'.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "H:s"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "nf-weight",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: how much it weighs. Read for it: Wikipedia, “Northern nutcracker”, the revision of 18 November 2026: no sentence gives a weight. Wikidata, item Q184820, revision 2575299856: no mass. Saunders, 1899, pp. 233–234: none.",
+   "key_sha256": "a7562c89512101390a6bd901ce78993487223a17bd44feac0b154d504f0cd1b8",
+   "note": "No sentence, list, caption or box row of the article gives a weight. The Wikidata statements include no P2067 mass. None of the Saunders passages gives a weight. The revision date of 18 November 2026 matches the article."
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. “Seeds” is an 1899 book’s word, “insects” is Wikipedia’s.",
+   "key_sha256": "0d8096f1572c867757402dce57363c635cad52ed8c246528a094baba0f0902e9",
+   "note": "'seeds' is the book's word ('The seeds of fir-cones are a favourite food', 1899), and 'insects' is Wikipedia's ('Various insects are […]'). The insect picture is a beetle, held as a stand-in.",
+   "rests_on": [
+    "food1",
+    "wp:Feeding/p4/s1"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “an irregular visitor to England and Wales”, and the map does not draw it: the book calls it an irregular visitor there, with about thirty occurrences on record: a straggler, not a bird that lives there.",
+   "key_sha256": "91a1494dc47930da5d2f507f1341a29149392192090b9bec1aaba1865688ea84",
+   "note": "Saunders calls it 'an irregular visitor to England and Wales' with 'about thirty fairly authenticated occurrences'. That carries 'straggler, not a bird that lives there', so leaving the area unfilled is right.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “In Scotland one was shot at Invergarry and one in Orkney, both in October 1868; while Sir Herbert E. Maxwell has recorded an occurrence in Wigtownshire in 1891. As yet there is no evidence that the bird has visited Ireland”, and the map does not draw it: single birds on record in Scotland, which makes it a straggler there; and the book has no evidence of it in Ireland.",
+   "key_sha256": "63d1aa4ed0595e25c25f963dd13f6b4d097fe6aa9b1fb2c8eec5c5a72181729a",
+   "note": "The book gives single birds shot at Invergarry and in Orkney and one occurrence in Wigtownshire, which supports calling it a straggler in Scotland. It also says “As yet there is no evidence that the bird has visited Ireland”.",
+   "rests_on": [
+    "range5"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “some of the islands of the Baltic”, and the map does not draw it: the book names no island here, and no area of the map’s set has that name; Bornholm is filled for another passage, which names it.",
+   "key_sha256": "b044509bcc646a572f0aff4cebd9e3e827a4484bd27479edf4a796de97c4cd4c",
+   "note": "“some of the islands of the Baltic” names no island. The map's listing shows Bornholm filled for the passage “specimens taken on the island of Bornholm”, which names it.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “East Prussia, the Hartz Mountains, the Jura, the Black Forest, the French, Swiss and Italian Alps, and eastward, by the Carpathians, to Transylvania”, and the map does not draw it: an old province that no area of the map’s set matches, ranges of mountains, a forest, and a limit told by a direction (“eastward … to”); France and Italy are not filled for their Alps alone.",
+   "key_sha256": "4e25f75f11bb09f44f1d582e0e43630ccda2f3ef65a18a4f0b83d377752797d6",
+   "note": "The words are an old province (East Prussia), ranges of mountains (Hartz, Jura, Alps, Carpathians), a forest (Black Forest) and a limit told by “eastward … to Transylvania”. The map's listing leaves France and Italy unfilled.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "note-6",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “from the Ob and the Yenesei eastward—perhaps to portions of China”, and the map does not draw it: two rivers and a direction, and a limit that the book tells with “perhaps”.",
+   "key_sha256": "743996a37a3b0527b1a1ff12e88876358b46d87ffacf81aae5266505b289435b",
+   "note": "“from the Ob and the Yenesei eastward—perhaps to portions of China” is two rivers, a direction and a limit hedged by “perhaps”.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "note-7",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Manchuria, Corea, Japan and the Kuril Islands”, and the map does not draw it: Manchuria and the Kuril Islands are names that no area of the map’s set has; Corea and Japan, named between them, are filled.",
+   "key_sha256": "5e9dae122d0068e007c9d168afae84c7f0239838e2ce545500c0185a2a855ea2",
+   "note": "Manchuria and the Kuril Islands are not map areas. The map's listing has North Korea, South Korea and Japan under “Lives”, matching “Corea, Japan”.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "note-8",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “the chief visitor to Western Europe, including Great Britain”, and the map does not draw it: a wanderer that comes at irregular intervals, not a bird that lives there; and “Western Europe” is a part of a continent told by a direction.",
+   "key_sha256": "2e024865bd84acb5158f8b8bc6bc3626881db08c53d4dc6b2fe2169b65934f7e",
+   "note": "The book says the form “is known to wander westward in autumn, at irregular intervals”, so it is a visitor, not a resident. “Western Europe” is a direction-defined part of a continent.",
+   "rests_on": [
+    "range3"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "note-9",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “occurs in the Pyrenees and has been observed in Estremadura; it has also been found in Sicily and Sardinia; but not yet in Greece, Turkey, or the Caucasus”, and the map does not draw it: a range of mountains; then places where the book says only that the bird “has been observed” (Estremadura) or “has also been found” (Sicily and Sardinia): a bird met with, not one that lives there; then lands where it has not been found.",
+   "key_sha256": "1a39beca1d4607ba5c0b4a7f898bea8d0dc4253691bdd4f267f632728c60c960",
+   "note": "The words are “occurs in the Pyrenees” (a range), “has been observed in Estremadura” and “has also been found in Sicily and Sardinia” (birds met with), and “not yet in Greece, Turkey, or the Caucasus” (absent).",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "note-10",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The map is filled from a book of 1899: Sweden and the main part of Norway for its “Scandinavia”, Russia in Europe for “West Russia”, Russia in Asia for “Siberia”. France and Italy, of which the book names only the Alps, stay plain. So do the Balkan mountains and the Carpathians of the second line below, and the northern lands that no source names one by one.",
+   "key_sha256": "e16c93fc1fbd135592c7f569fffd2a0535d7d45e23aed570119bbceceaa8135a",
+   "note": "The map's listing has Norway (main part), Sweden and Russia (in Europe) under Breeds and Russia (in Asia) under Lives, matching “Scandinavia”, “West Russia” and “In Siberia”. France, Italy and the Balkan and Carpathian lands are not filled.",
+   "rests_on": [
+    "habitat1",
+    "habitat1",
+    "nest1",
+    "range6",
+    "range6",
+    "habitat1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Norway (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Scandinavia”. The legend’s word rests on: the book has the bird breeding “south of lat. 67° in Scandinavia”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "052126a2cd94e321ec9c0ba03e1d1d4cd46728fd76fa2656697c346b66236f80",
+   "note": "The book says the bird “breeds … south of lat. 67° in Scandinavia”, and the ruling of 7 Dec 2026 fills the main part of Norway for “Scandinavia”. The book means only the part south of 67°, which is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Sweden” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “Scandinavia”. The legend’s word rests on: the book has the bird breeding “south of lat. 67° in Scandinavia”; and a ruling of the map’s owner (7 Dec 2026): for a book’s “Scandinavia” the main part of Norway and Sweden are filled, each whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "da7222c05b4993fbd27a692a9fc1040456684c62acd3e504047a4cbf90d5203e",
+   "note": "The book says the bird “breeds … south of lat. 67° in Scandinavia”, and the ruling of 7 Dec 2026 fills Sweden whole for “Scandinavia”. The book means only the part south of 67°, which is no fault under the rule.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “West Russia”. The legend’s word rests on: the book has the bird breeding in “West Russia”; and a ruling of the map’s owner (7 Dec 2026): such a region of Russia, like a book’s “Southern Russia”, is drawn as Russia in Europe, filled whole. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "96bbe24163114b1a12aa8dfc77888914255466e822a29822108babf160279a87",
+   "note": "The book says a form 'breeds in the coniferous forests ... West Russia'. The 7 Dec 2026 ruling draws such a region as Russia in Europe, filled whole. The book means only part of the area, which the rule allows.",
+   "rests_on": [
+    "habitat1"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Bornholm” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “taken on the island of Bornholm, followed by others from Germany, Switzerland”. The legend’s word rests on: the book tells here of the bird’s eggs: first “obtained in the French Alps”, then “some specimens taken on the island of Bornholm, followed by others from Germany, Switzerland, &c.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "1d3c926cefd6a4379fab61d7d67fc95345ef944c518bf2248a61f0ccb2b23cf9",
+   "note": "In context the 'specimens taken on the island of Bornholm' are the bird's eggs, which is a breeding record there and carries 'Breeds'. Bornholm is named by its own name.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Germany” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “taken on the island of Bornholm, followed by others from Germany, Switzerland”. The legend’s word rests on: the book tells here of the bird’s eggs: first “obtained in the French Alps”, then “some specimens taken on the island of Bornholm, followed by others from Germany, Switzerland, &c.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "eb76468c166c1e3e6ed2877e90807677a9a9f5e529e49bbb39c8689e13ef2be2",
+   "note": "The book has egg specimens 'followed by others from Germany', so eggs were taken there and the bird nests there. The book likely means only part of Germany, which the rule allows.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Switzerland” (a country of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “taken on the island of Bornholm, followed by others from Germany, Switzerland”. The legend’s word rests on: the book tells here of the bird’s eggs: first “obtained in the French Alps”, then “some specimens taken on the island of Bornholm, followed by others from Germany, Switzerland, &c.”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "3a4cbe1301d9d645529e3e7b89990946adab40045c8350ca3f7aabcfa9db03c4",
+   "note": "The book has egg specimens 'followed by others from ... Switzerland', which is a breeding record there. Partial coverage is allowed by the rule.",
+   "rests_on": [
+    "nest1"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Asia)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “In Siberia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "7edf2202b4d8c7171b0299637cc677e3cedf0ab1e113925afbbb285359614880",
+   "note": "'In Siberia, from the Ob and the Yenesei eastward ... occurs a form', so the bird is found there. Siberia is a part of Russia in Asia, which the rule allows.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “North Korea” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in birds from Manchuria, Corea, Japan”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c06a9239d36d75b48c6aafb91903e6ee28f46fef1ce395a12320b4405631f42b",
+   "note": "'in birds from Manchuria, Corea, Japan' says the bird is found in Corea, an older spelling of Korea. By the 6 Dec 2026 ruling the name fills both North and South Korea.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “South Korea” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in birds from Manchuria, Corea, Japan”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ca178880cc1534700dfc7021efc5a7dbc81c6b1fd37dceb4b93b998af7652f73",
+   "note": "'in birds from ... Corea' says the bird is found in Korea. By the 6 Dec 2026 ruling the name fills both Korean areas, including South Korea.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Japan” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “in birds from Manchuria, Corea, Japan”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4dcdfb6b5fe6cee6da868c0f73ca1df5f0a92e9a19dc8b4c8328194d67d1f93a",
+   "note": "'in birds from Manchuria, Corea, Japan' names Japan as a place the bird is found, which carries 'Lives'.",
+   "rests_on": [
+    "range6"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bird that sows pine trees",
+   "key_sha256": "d594976d66d8ca80c86ce9c859b919cfbc288d47df6bacfa50a816167b107f30",
+   "note": "The article says 'it is this […]'. The title claims no more than this.",
+   "rests_on": [
+    "wp:Feeding/p3/s1",
+    "wp:Feeding/p3/s1",
+    "food1",
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length",
+   "key_sha256": "de5a21ddc755341f687c18e18282b0c9697cb14d5c984655a4ff8146f0f14db4",
+   "note": "The sentence says the bird 'ranges from 32 […])'. The row's name matches the figure, which is the length and not the wingspan; the sentence names the bird as 'Northern nutcracker', taken here as the article's name for this bird.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wings, spread",
+   "key_sha256": "142c2d058c400ecbb645276effe0074db5e0f90972da5aee103e419159cccbe2",
+   "note": "The row name stands over 49–53 cm, which the sentence calls the bird's wingspan: \"has a wingspan […]\".",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "bf4e355dffe9acb01f3660d1b9b7aabe7ff77d383bb09d91ce95835959d78a92",
+   "note": "Under the title stand the length (32–38 cm), the wingspan (49–53 cm), the plumage (\"predominantly chocolate brown […] the comparison with the jay. All of these are size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch",
+   "key_sha256": "cd09b1d09ba9b5f908f0d6eca5c7f6ba361bdb8ae4a4a1e632db0be3cee1b874",
+   "note": "\"There are normally […]\" is a clutch figure, and the page keeps the hedge \"normally\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "label-6",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1899 book says:",
+   "key_sha256": "024784b90ff0c408059b640d0acb8c3973eae0c2a9a4f26fefc0ad22ed3f8d9d",
+   "note": "The quotation is from Howard Saunders, An Illustrated Manual of British Birds, 1899, p. 234. That is a book of 1899, as the label says.",
+   "rests_on": [
+    "nest2"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "label-7",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "8014e804355ab4ce8bb53d256a0ee133fa4ed4fafc17e5fcff0ecdfb0d6853fc",
+   "note": "The game card prints \"nest: bowl\", which is what the label introduces.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "2882acaa6f9610e83df97326b1b8db6d811185a798d1771a8a226edc64d3d4b1",
+   "note": "Under the title stand pair bonds, territory size and voice (\"loud and harsh\", \"gurre, gurre\", \"silent and very wary\"). All of these are behaviour and voice.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s1",
+    "wp:Description/p2/s1",
+    "nest3"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "label-9",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Where it lives",
+   "key_sha256": "a15775c620095d4bdad503f9cab77447329c80afbda6e7e54b716483882fee35",
+   "note": "The part gives the bird's range from Wikipedia (\"extensive range… from Scandinavia… to eastern Asia\") and from the 1899 book, with its breeding areas and wanderings. The title \"Where it lives\" fairly heads range material and claims nothing more.",
+   "rests_on": [
+    "range6",
+    "range6",
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "habitat1",
+    "nest1",
+    "nest1",
+    "range1",
+    "range5",
+    "habitat1",
+    "habitat1",
+    "range6",
+    "range6",
+    "range3",
+    "range4",
+    "habitat1",
+    "range6",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p4/s1"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "In some regions these pines are all missing; there, hazel nuts and spruce seeds are an important food too.",
+   "key_sha256": "a08148540921d9d4d7cd30bf84605d1bf237e287c0299be1fb60af3cfdf61a50",
+   "note": "The ground says \"In some regions […].\" The line keeps \"some regions\" and the absence of the pines, and \"an important food\" is a plain rewording of \"an important part […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Nucifraga caryocatactes",
+   "fact": "label-8",
+   "kind": "label",
+   "round": "604",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "813a0d59b6c708dd99ff7e0c80dff60b1524632e727c0596c524a2b12d0a83cc",
+   "note": "The title stands over pair and territory lines (\"pairs stay together […]\"), which are behaviour, and the 1899 book's notes (\"gurre, gurre\", \"springing a rattle\", \"become silent and very wary\"), which are voice and behaviour. It claims nothing beyond them.",
+   "rests_on": [
+    "wp:Breeding/p1/s1",
+    "wp:Breeding/p1/s1",
+    "nest3"
+   ]
+  }
+ ]
+}

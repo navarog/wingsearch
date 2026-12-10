@@ -1,0 +1,72 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "First line in capitals as in the words. Second line is set in small capitals with a large initial S (type style); STERNA carries no stress mark, CANTÍACA has one on the I, as in the words; comma after it; 'J. F. Gmelin.' with both full stops and the final one.",
+   "words": "THE SANDWICH TERN. Sterna cantíaca, J. F. Gmelin."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "Semicolon after Islands (set off by a space, as this print does); commas after Tern, 1784, March and April as in the words.",
+   "words": "The Sandwich Tern, which derives its name from the place where it was first observed in 1784, is a regular visitor to the British Islands; arriving in some localities towards the end of March, though on the east coast usually about the middle of April, and leaving for the south early in autumn."
+  },
+  "nest3-1": {
+   "same": true,
+   "words": "On migration it visits the shores of France, and in 1898 several pairs bred on an islet near Guernsey; while it is common on passage in Spain, where some remain to nest, as they do in Sardinia, and perhaps in Sicily."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "It nests in the Canaries, and frequents the northern waters of Africa, going down the west coast in winter as far as Cape Colony, and reaching Natal on the east."
+  },
+  "nest6-1": {
+   "same": true,
+   "note": "'sea-campion' with its hyphen in mid line.",
+   "words": "The nests are frequently mere shallow holes scratched in the sand among sea-campion or other plants, but on Walney Island and elsewhere tolerably solid structures of bents have been noticed."
+  },
+  "nest7-1": {
+   "same": true,
+   "note": "The print divides 'creamy-' / 'white' at a line end, so this picture cannot show whether the hyphen belongs to the word; the words give 'creamy-white'. Colon after white; raised point in 1·5; the hyphens of stone-colour, ash-grey, reddish-brown and ground-colour stand in mid line. All else agrees.",
+   "words": "The eggs are usually 2 and rarely 3 in number, and while many are of a warm stone-colour, thickly scrolled and spotted with ash-grey, black or deep reddish-brown, in others the ground-colour is creamy-white: measurements 2 in. by 1·5 in."
+  },
+  "name2-1": {
+   "same": true,
+   "note": "Curly single marks round 'the Tern,' (comma inside the closing mark) and round 'Sea-Swallows.' (full stop inside the closing mark), as in the words.",
+   "words": "By fishermen this species is distinguished as ‘the Tern,’ and other species pass under the general name of ‘Sea-Swallows.’"
+  },
+  "food1-1": {
+   "same": true,
+   "note": "'sand-lance' and 'gar-fish' with their hyphens in mid line.",
+   "words": "It subsists chiefly upon fish, especially the sand-lance and young gar-fish."
+  },
+  "voice1-1": {
+   "same": true,
+   "note": "Semicolon after pinions; 'kirhitt, kirhitt,' in italics (type style) with a comma after each, as in the words.",
+   "words": "Its flight is strong and rapid, the bird making a great advance at each stroke of the pinions; and, except when engaged in incubation, it is usually on the wing, uttering at intervals a hoarse and grating cry, kirhitt, kirhitt, audible at a long distance."
+  },
+  "range2-1": {
+   "same": true,
+   "note": "The f of 'of' at the end of the first line stands at the right edge of the scan and its upper hook is cut short; it is as tall as the h of 'much' and has the cross-stroke, so it reads as f.",
+   "words": "In June the black on the forehead begins to diminish, and much of it has disappeared by the end of August, but the nape remains mottled throughout the winter."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "Raised point in 2·5; full stop inside the closing bracket and comma after it; 'wing' ends the first line and '12 in.' begins the second. The figure 1 of 16 and 12 is the old-style 1 of this type (shaped like a small capital I).",
+   "words": "Length 16 in. (bill 2·5 in.), wing 12 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length 16 in."
+  },
+  "number2-1": {
+   "same": true,
+   "note": "Raised point in 2·5.",
+   "words": "bill 2·5 in."
+  },
+  "number3-1": {
+   "same": true,
+   "note": "'wing' ends the first line and '12 in.' begins the second.",
+   "words": "wing 12 in."
+  }
+ }
+}

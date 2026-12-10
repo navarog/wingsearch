@@ -1,0 +1,26 @@
+{
+ "bird": "Rhodopis vesper",
+ "files": {
+  "sections/wikipedia/Oasis_hummingbird.html": {
+   "url": "https://en.wikipedia.org/wiki/Oasis_hummingbird",
+   "fetched": "2026-12-07T13:01:21Z",
+   "bytes": 192879,
+   "sha256": "c8ddb2e18b97051fd2eed8082419238491b14d862d236a486157fd94b44415aa",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q593018.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q593018.json",
+   "fetched": "2026-12-05T05:39:34Z",
+   "bytes": 106438,
+   "sha256": "04e40803d4626e16ca494474ba3ec2a36e190ab38c5c7631c6eaf751b55b88d0",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q593018.html": {
+   "url": "https://www.wikidata.org/wiki/Q593018",
+   "fetched": "2026-12-07T13:01:26Z",
+   "bytes": 391254,
+   "sha256": "15da4b59444452d3d71468d5687e8643c7dcb8e44170a47dc4bd117a82c9fa93",
+   "licence": "CC0 1.0"
+  }
+ }
+}

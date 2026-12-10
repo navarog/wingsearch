@@ -1,0 +1,1217 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A large bird, mostly white; the wings have black on them, and a grown one has long red legs and a long, pointed red beak. It nests close to where people live and on rooftops, in Europe often on buildings, and has little fear of people, so long as it is not disturbed.",
+   "key_sha256": "41b0c9ab6e9ad46a5e09608f2d5f37364e0211e38057146027a618ed5015ad04",
+   "note": "Each part is in the grounds: \"mainly white, with […]\", and \"little fear of […]\".",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Cultural_associations/p1/s1",
+    "wp:Cultural_associations/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "lead1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book says that in Europe the stork was strictly protected: people looked out with great interest for its return each year, and many held it very lucky to have a stork’s nest built on their chimney.",
+   "key_sha256": "090005a7f60bf461ce39eda509ac50d13ff6b75ec238b9227af4b6dc7878f8bd",
+   "note": "The 1880 Legge book says \"strictly preserved\", that its annual return \"is looked for with great interest\", and that many \"consider it a very lucky circumstance to have a Stork's nest built on their chimneys\". The source is rightly named as an 1880 book.",
+   "rests_on": [
+    "nest7"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Many legends are told about it. The best known is very old, and a 19th-century story by Hans Christian Andersen made it popular: the stork brings babies to their new parents.",
+   "key_sha256": "2a1522ba68aaf70864342d52846d371fcd019c495b35ee8b69067eea6bf4328e",
+   "note": "The grounds give \"many legends across […]\", and \"very ancient, but […]\".",
+   "rests_on": [
+    "wp:lead/p5/s1",
+    "wp:Storks_and_delivery_of_babies/p1/s1",
+    "wp:Storks_and_delivery_of_babies/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its length: 100–115 cm",
+   "key_sha256": "b0ddbd0c646b7ab522896362bfb391a0d952f4d4fdef95a838d260e876a6dcda",
+   "note": "The grounds say \"It has a […]\"; the line has the same figure, unit and name.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "span",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its wingspan: 155–215 cm",
+   "key_sha256": "cb93ac3d7aa9e39f71c13831e8b031bc0f28aab3330bb702b3690243ee54e00b",
+   "note": "The grounds say \"The wingspan is […]\"; the line has the same figure, unit and name.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "weight",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How heavy: 2.3–4.5 kg",
+   "key_sha256": "0155e2a82594903f996fe29441690fd32619fcd5db3b748559fe9a7242add956",
+   "note": "The grounds say \"its weight is […]\"; the line has the same figure, unit and name.",
+   "rests_on": [
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "sexes",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Male and female look the same, but males are on average the larger. An 1880 book gives the measures of one adult female, from Furreedpore:",
+   "key_sha256": "03af6a3093c7beed491c36179133177fb39e06a5b834e0daa10dee963962c93a",
+   "note": "The grounds say \"sexes are identical […]\". The 1880 Legge book gives \"Adult female (Furreedpore)\" with measures.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "size9"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "red",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The bright red of a grown bird’s beak and legs comes from its food: from substances in it called carotenoids.",
+   "key_sha256": "ec872e112c67b256d6fc0d377b610dec0c064c3d507192499ef069078ab069a4",
+   "note": "The grounds say \"bright red beak […]\".",
+   "rests_on": [
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The feeding grounds it likes best are shallow wetlands, farmland and meadows of grass; ground where shrubs and tall grass have grown over it avoids.",
+   "key_sha256": "7c31b554ff0b34e13aed5e58be1c64035b3f33ff9bcbfe882bdaccbabc7b7f10",
+   "note": "The grounds say \"preferred feeding grounds […]\" and \"avoids areas overgrown […]\". The line's word order is awkward, but it says nothing more.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "It eats animals only, and a wide range of them; fish, reptiles and small birds are on the list as well. Most of its food it picks up off the ground, from among low plants, or out of shallow water.",
+   "key_sha256": "e22b80e4bd0f85c048224840165acb05a9dee5785c1e8d7426bd1b7af4d79436",
+   "note": "The grounds say \"A carnivore, the […]\". The line's \"animals only\" adds an \"only\" that the source does not state outright. The rest matches \"takes most of […]\".",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Common prey: insects, above all crickets, locusts, grasshoppers and beetles; earthworms; frogs; and shrews, moles and voles among the small mammals.",
+   "key_sha256": "69375cfb4978c2eff57addebe9b1ef77ea2481e55a5ca4ab072a8fbb553a63e4",
+   "note": "Matches 'Common food items […] … frog species … small mammals such […]'. Leaving out reptiles is only an omission.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "food2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book tells of Palestine in April: flocks so vast that the whole country was covered with them moved north a few miles a day, and stayed until they had cleared off all the snakes, lizards, frogs or fish.",
+   "key_sha256": "4a39b9806f6788777a9d706d4c2d3c471a7a4e3fce802afda8a0843dc58c357f",
+   "note": "The source is Legge's 1880 book. Its words match: 'passing northward in April … in such vast flocks that the entire country … is covered with them; they remain, moving north a few miles a day, till they have cleared off all the snakes, lizards, frogs, or fish'.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: usually 4 eggs",
+   "key_sha256": "0d9e51d1c4503013d34aee4cc21561d44524e11730688b68d7cca0449f8d9c07",
+   "note": "'one clutch of […]', and the hedge 'usually' is kept.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs hatch after: 33–34 days",
+   "key_sha256": "4483be8167a6989a50b6c6b8273aa8b70a26430019101fc9d50dc55b6e58af9b",
+   "note": "'hatch asynchronously 33 […]'.",
+   "rests_on": [
+    "wp:lead/p2/s4"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "In the nest for: 58–64 days",
+   "key_sha256": "bc5deb1a2e28dc54e74d9cf82a69eb3fae727a9dab0ea4a68c2e21e03222b1cc",
+   "note": "'The young leave […]' carries a nest period of 58–64 days from hatching.",
+   "rests_on": [
+    "wp:lead/p2/s6"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both birds of a pair build the nest, a large one of sticks: in a tree, on a building, or on a platform that people have put up for the purpose. A nest may serve for several years.",
+   "key_sha256": "0b550551f7d63a76ff1da4327663d3a251306052015d83eb1125d278fa1a5356",
+   "note": "'both members of […]' and 'in trees, on […]'.",
+   "rests_on": [
+    "wp:lead/p2/s3",
+    "wp:Breeding_and_lifespan/p1/s1"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Both parents feed the young. The stork has even been noted to use a tool: it squeezes moss in its beak so that water drips into the mouths of the chicks.",
+   "key_sha256": "469018a87161852a6c58181624bbdddc93e7a5e78dc7eebc4a2e891e10ce504d",
+   "note": "'both feed the young' and 'noted for tool […]'.",
+   "rests_on": [
+    "wp:lead/p2/s5",
+    "wp:Behaviour/p2/s4"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eggs are white, though a sticky coating often makes them look dirty or yellowish; an egg typically measures 73 mm by 52 mm. An 1880 book says:",
+   "key_sha256": "a9e36af4a92f798d9452d478dea075e7d2c20aea4f07f39647f6c538115cc6a9",
+   "note": "'The eggs are […]' and 'typically measure 73 […]'. The hedges are kept, and the book's year 1880 is shown.",
+   "rests_on": [
+    "wp:Breeding_and_lifespan/p3/s3",
+    "wp:Breeding_and_lifespan/p3/s4",
+    "size8"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A grown stork’s main sound is a loud clatter of the bill: it opens and shuts its beak quickly, and each closing makes a knock. The throat pouch works as a resonator and makes the clatter louder; people have compared the noise to machine-gun fire far off.",
+   "key_sha256": "dfacced399297b1c91f0ef10102f473b02717ae24b8b3d663177658540b05015",
+   "note": "'main sound is […]'.",
+   "rests_on": [
+    "wp:Communication/p1/s1",
+    "wp:Communication/p1/s2",
+    "wp:Communication/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book had heard that storks utter no note, and describes the clatter: under any emotion they throw back their heads and snap the two halves of the bill violently together. By the article, a grown bird’s only voiced sound is a weak hiss that can barely be heard.",
+   "key_sha256": "88412f7094d72ffde087b5eba564ec568c5db2b06e4327175106325bbebd1f86",
+   "note": "'Storks are said to utter no note' is rendered as 'had heard'. 'when under the influence of any emotion … throwing back their heads … violently snapping their mandibles together' matches the book. 'The only vocal […]' matches the article.",
+   "rests_on": [
+    "voice1",
+    "habits4",
+    "wp:Communication/p1/s5"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It travels by soaring on thermals, rising warm air, and none forms above water. So on the way from Europe to Africa and back it goes round the Mediterranean Sea instead of across it: in the east by way of the Levant, in the west by the Strait of Gibraltar.",
+   "key_sha256": "8cb2197b747c79a8d9b1bf7d02d87438a43cb3527fd5abba06b1bf20012b0a71",
+   "note": "Grounds: it 'avoids crossing […]', and flocks rise 'on rising warm air'.",
+   "rests_on": [
+    "wp:lead/p1/s6",
+    "wp:Energetics/p1/s4"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "spring",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Back to Europe, on average: 49 days",
+   "key_sha256": "cd797b61e7de25bd2f10cd9e675d505b24baaf68a341845b05c91a5285fc5d18",
+   "note": "Grounds: 'They arrive back […]'. The name and the hedge 'on average' match the sentence.",
+   "rests_on": [
+    "wp:Routes/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "autumn",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Autumn journey: about 26 days",
+   "key_sha256": "c929c73af11abf6597e14784b911297372221cfaef722e99c21af7a9cf21ea89",
+   "note": "Grounds: 'the autumn journey […]'. The figure and the hedge 'about' are kept.",
+   "rests_on": [
+    "wp:Routes/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Sometimes it aims its droppings at its own legs, which then look white. As the wet dries off, the bird is cooled.",
+   "key_sha256": "18f86c9fb1216d183ae3b69bcc256948019cbdb0e52c64e4126cfc7227d6f510",
+   "note": "Grounds: droppings 'are sometimes directed […]', and 'The resulting evaporation […]'. The line keeps 'sometimes'.",
+   "rests_on": [
+    "wp:Behaviour/p2/s1",
+    "wp:Behaviour/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "Spain, France, Denmark and Italy are drawn as their main parts, and Spain is filled whole though the book speaks of portions of it. Russia in Europe is filled for the book’s Southern Russia, and Southern Africa is drawn as the region of that name. Not drawn for the book’s words: Kashgharia, Palestine, the Low countries and the Mediterranean isles; Norway, Sweden and the British Isles, which it only strays to or visits from time to time; and Sri Lanka, where the book knows of one sighting.",
+   "key_sha256": "8e12662cfd0f366e656f5cfc9eb9d41a34cad076c6ab8e68de59af5cdef6a05f",
+   "note": "The map lists Spain as 'Spain (main part)', so 'filled whole' is unclear against the map's own words. The book gives Mr. Bligh's meeting near Yāla as 'undoubted evidence of its occurrence', which only loosely carries 'one sighting'. The other parts match the legend and the book's words.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "nest2",
+    "food2",
+    "range4",
+    "nest4",
+    "range7",
+    "range8",
+    "range9",
+    "range10",
+    "range11"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It breeds in Europe, in north-western Africa and eastwards as far as the south of Kazakhstan; a quarter of the world’s white storks are concentrated in Poland. Finland is the northern end: the bird is rare there, and the first breeding ever known in that country was in 2015.",
+   "key_sha256": "4a38e8724629384e3ffd9dddf3d91c5eb0ee0625550e0c42556fdb0749cfc701",
+   "note": "Grounds: 'breed in Europe […]'.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s7",
+    "wp:Conservation/p3/s10"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It migrates far. The storks of Europe leave in August and September for Africa, and winter there from the tropics south of the Sahara down to South Africa, where a few pairs also breed. Others winter on the Indian subcontinent.",
+   "key_sha256": "c4fd6e6982bf8319e33c61d636433e5c29975a523dfed39fc9adb59175965281",
+   "note": "Grounds: 'long-distance migrant […]', 'fly south ... in August and […]'.",
+   "rests_on": [
+    "wp:lead/p1/s5",
+    "wp:Routes/p1/s1",
+    "wp:Conservation/p3/s4"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book on the birds of Sri Lanka says the stork had never been noticed on the island until very recently: a Mr. Bligh met with it near Yāla, in the south-east, and as far as the writer knew no specimen had been procured. In India the book calls it a common cold-weather visitor that does not go beyond Bengal.",
+   "key_sha256": "d91c30fff4adbecfcfea1592dc2411b7be0c874801dbb876db1467b1ca9d46da",
+   "note": "Grounds are Legge, A History of the Birds of Ceylon, 1880: 'Until very recently ... never been noticed in Ceylon', 'no specimens have actually been procured', 'Mr. Bligh met with it near Yāla' in the south-east, and 'common cold-weather visitant ... beyond the confines of Bengal it does not extend'.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "range11"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "least concern since 1994; before that, in 1988, near threatened.",
+   "key_sha256": "26f3312203b80912f61005faef2010383c5d225139d6d0b78fe3f8ffdbfb4cac",
+   "note": "Grounds: 'rated as least […]'.",
+   "rests_on": [
+    "wp:Conservation/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its fall in numbers began during the 19th century, as industry spread and farming changed: above all, wetlands were drained, and maize and other crops took the place of meadows. Belgium saw its last wild stork in 1895, the Netherlands in 1991. Programmes of conservation and reintroduction, all over Europe, have since brought it back to breed in both, and in Switzerland, among other lands.",
+   "key_sha256": "5b7d39f72ad1630b2efe2f6b1adb29b9718773dd9093578e7a604d2d95ff8e3f",
+   "note": "Grounds: decline 'due to […]', last wild bird seen in Belgium in 1895 and the Netherlands in 1991, and programmes 'across Europe' led to breeding resuming in the Netherlands […] and others.",
+   "rests_on": [
+    "wp:Conservation/p1/s1",
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book already knew this from Denmark: the stork used to be very abundant there before the country’s wide marshes were drained. In 2008 Denmark had no breeding pair; it has come back since, and 2023 saw ten pairs.",
+   "key_sha256": "ab297185557ef48ad42889b72c91f8236f3a582c5f778333119c30d2f36283a3",
+   "note": "The book says \"where it used to be very abundant prior to the draining of the extensive marshes\". The article gives \"none in 2008\", \"it has reestablished […]\".",
+   "rests_on": [
+    "nest4",
+    "wp:Conservation/p2/s10",
+    "wp:Conservation/p2/s11",
+    "wp:Conservation/p2/s12"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Among the threats: wetlands are still being lost, birds crash into overhead power lines, long-lasting pesticides such as DDT are used against locusts in Africa, and storks are hunted, mostly against the law, on the migration routes and in the winter lands.",
+   "key_sha256": "db5f1134ebd7857c957962c17a008bf5d607b336f2c79d17eca9dad8cd4dd613",
+   "note": "Each threat matches the sentence: \"continued loss of […]\".",
+   "rests_on": [
+    "wp:Conservation/p1/s7"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some of the earliest understanding of bird migration began with curiosity about white storks: birds carrying African arrows in their bodies were found in Europe, and are called Pfeilstörche, “arrow storks”. A well-known one, found at Klütz in Germany in summer 1822, was mounted with its arrow; the University of Rostock has it today.",
+   "key_sha256": "9c588ebf1e57e5be583477dfc63efd46caf3d78168546d08b6d789ff32864033",
+   "note": "The grounds give \"earliest understandings... initiated by an […]\", \"summer of 1822\", \"Klütz in Mecklenburg\", \"complete with the […]\" and \"now in the […]\".",
+   "rests_on": [
+    "wp:Cultural_associations/p2/s2",
+    "wp:Cultural_associations/p2/s3"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "From top to bottom a nest measures 1–2 m, across it 0.8–1.5 m, and it weighs 60–250 kg. An 1880 book says it is added to year after year, until it is so massive that now and then part of it has to be removed in winter, to spare the roof of the house the weight.",
+   "key_sha256": "efb6816cf92cf93bd536624cb5ac8329cdc4f30f7d77459ce281b4eccad06611",
+   "note": "The figures match \"1–2 m in depth, 0.8 […]\". \"Now and then\" renders the book's \"occasionally part of it has to be removed during the winter to relieve the roof\".",
+   "rests_on": [
+    "wp:Breeding_and_lifespan/p1/s2",
+    "nest10"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book tells a belief of country people in Denmark. A dead chick or a spoiled egg is often thrown out of a stork’s nest: that, they said, is the bird throwing them down to pay its rent.",
+   "key_sha256": "f1dc3a245dd0eb340dfbfde868a472d1b36b271ecc0a97bdea06e0fe3733ac85",
+   "note": "The book has \"a dead young one or an addled egg being often thrown out of the nest\" and \"the superstition among the peasantry that the bird throws them down to pay its rent\", said of Denmark.",
+   "rests_on": [
+    "nest8"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Ciconia is Latin for “stork”, and the bird bears the word twice: as the name of its genus and as its species name. Linnaeus first named it Ardea ciconia; in 1760 Brisson moved it to a new genus, Ciconia, and made it that genus’s type species.",
+   "key_sha256": "5b7ddca4f619d6ccafae02a1528571f7d9a94b98422c37990cb3705b3adf94ea",
+   "note": "The grounds give \"originally described by […]... Ardea ciconia\", \"type species of […]\" and \"Both the genus […]'\".",
+   "rests_on": [
+    "wp:Taxonomy_and_evolution/p1/s4",
+    "wp:Taxonomy_and_evolution/p1/s5",
+    "wp:Taxonomy_and_evolution/p1/s6"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "An 1880 book heads its account “Ciconia alba”, a name that the English naturalist Francis Willughby gave the bird during the 17th century. Among the names the book lists are “Cegonha, Portuguese” and, marked “Hind.”, Lag-lag and Haji lag-lag.",
+   "key_sha256": "de0052ae969ae4980eaea23cc1590fc80ca580db4b3e340a81e83f4d95c65f65",
+   "note": "The book's heading is \"CICONIA ALBA. (THE WHITE STORK […] article says Willughby, in the 17 […], \"named it Ciconia alba\". The book lists \"Cegonha, Portuguese. Lag-lag, Haji lag-lag, Hind.\"",
+   "rests_on": [
+    "H:s",
+    "wp:Taxonomy_and_evolution/p1/s1",
+    "wp:Taxonomy_and_evolution/p1/s2",
+    "name2"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The words under the pictures are Wikipedia’s. A beetle stands for “insects”, a frog for “amphibians” and a rat for “small mammals”.",
+   "key_sha256": "f4cc1ce6291f1f78f70f6c2c6cf0ddbb904e2140d4eee7e1beff7272729b3d43",
+   "note": "The words \"insects\", \"amphibians\" and \"small mammals\" stand in Wikipedia's sentence. The pictures are a beetle, a frog and the icon named rat (the reader saw a mouse or rat), all held as stand-ins.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "The book names “Until very recently the Stork has never been noticed in Ceylon; and up to the present time, so far as I am aware, no specimens have actually been procured in the island”, and the map does not draw it: by the book it was never noticed there until very recently, and no specimen had been procured.",
+   "key_sha256": "09647945a56209ad365543d831b568acb4e7550e056a3bb2f23852e6f42f358a",
+   "note": "The book says \"Until very recently the Stork has never been noticed in Ceylon\" and \"no specimens have actually been procured in the island\"; the line restates this faithfully.",
+   "rests_on": [
+    "range1"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "The book names “Palestine, passing northward in April through the latter country”, and the map does not draw it: the book has the flocks there in April only, on their way north; they then disappear.",
+   "key_sha256": "7c121edfb0f1cb39fa6a65ba9eee0000e245a4dbbf8939e3d8fe4079d694cc05",
+   "note": "The book says the flocks pass \"northward in April\" but \"remain, moving north a few miles a day, till they have cleared off all the snakes...\" before they disappear. The line's \"in April only\" is not carried, since their stay may run past April.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled from a book of 1880, but for the places marked “Wikipedia”. Most of the book’s lands stand under “Lives”: it says the bird is found there, and by the first line below the bird breeds in Europe. Europe, north-western Africa and the Indian subcontinent are filled only in the lands a source names, and the winter lands of Africa only as the region Southern Africa. Not filled: Finland, where it is rare; Kazakhstan, of which only the south is named, as the eastern end of the range; Sri Lanka, with one sighting in the book; and the book’s Palestine.",
+   "key_sha256": "e401ed63e15c851f4ff1fca9b6fe6aca5dd60cab0e8911e7d95a88d7bddf0366",
+   "note": "The map lists match the note. Lives holds ten book lands, Spain breeds by the book, and India and Southern Africa winter by the book. Finland ('rare'), southern Kazakhstan, Ceylon ('Mr. Bligh met with it near Yāla') and Palestine are left unfilled as the grounds show; 'one sighting' is a fair plain reading of the single report.",
+   "rests_on": [
+    "nest4",
+    "nest4",
+    "nest4",
+    "range9",
+    "range10",
+    "food2",
+    "range11",
+    "range4",
+    "range1",
+    "food2",
+    "wp:Distribution_and_habitat/p5/s2",
+    "wp:Conservation/p2/s1",
+    "wp:Conservation/p2/s2",
+    "wp:lead/p3/s3",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s7",
+    "wp:Conservation/p3/s10",
+    "wp:lead/p1/s5",
+    "wp:Routes/p1/s1",
+    "wp:Conservation/p3/s4",
+    "range1",
+    "range2",
+    "range11"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Spain (main part)” (a subunit of the map’s set) is filled whole and listed under “Breeds”, for these words of the book: “spreading over portions of Spain (in the south of which they commence to lay as early as the latter half of March)”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "892a92d517deee48c5a60f91fa5f9a0263b2932f67e47e6ab44a5ca4cac044bf",
+   "note": "'in the south of which they commence to lay' says the bird nests in Spain, which carries Breeds. The book means only the south ('portions of Spain'), which the rule allows.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Morocco” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “vast numbers of Storks pass through Morocco”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "781793a2e88cefbef81c81efe618f7045f8fb9f4b42d20a7e4623a7767dddeb4",
+   "note": "'vast numbers of Storks pass through Morocco' says the bird is found there, though only on passage. That meets the legend's 'it is found there'.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “France (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “extending northward through France to the Low countries, and eastward thence into Denmark”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "31bced855fc504fb7ddc2409154f5c5a7e74428918370ec88807e560d7447bf3",
+   "note": "'spreading over portions of Spain ... and extending northward through France to the Low countries' puts the bird's spread through France. 'Through France' is not a mere limit.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Denmark (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “extending northward through France to the Low countries, and eastward thence into Denmark”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c91f33a1a5bf2c84d87dafbb73335ba88f45d7cad0e08dd6b0734f4f06df0c7d",
+   "note": "'eastward thence into Denmark, where it used to be very abundant' says the bird reaches and is found in Denmark. The book adds that it was once more abundant there.",
+   "rests_on": [
+    "nest4"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Italy (main part)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “they pass through Italy in small numbers, visiting the Mediterranean isles on their way over from Africa, yet they muster in considerable force in Germany”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "cdcb5b1d8ab2b385dbafe1fb49f847e2dc134a27a1d21fea685f7ab4ffcbef13",
+   "note": "'they pass through Italy in small numbers' says the bird is found there on passage. Small numbers are not called stragglers.",
+   "rests_on": [
+    "range9"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "map-6",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Germany” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “they pass through Italy in small numbers, visiting the Mediterranean isles on their way over from Africa, yet they muster in considerable force in Germany”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "f621676a4383aec7a0ceae70d2f7c6b3cc47979415be32faa014a8ff91a69e89",
+   "note": "'they muster in considerable force in Germany' says the bird is found there.",
+   "rests_on": [
+    "range9"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "map-7",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Egypt” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “migrating abundantly from Egypt into Greece, and passing northward into Southern Russia; in Northern Russia it is rare, though it occurs in the Governments of Moscow and Jaroslaf, and further west, in Poland, is very common”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "394ce03665deaab053dd03dd8e4d9c6f21c8643e2ffe1c666245fa903983e1c1",
+   "note": "'migrating abundantly from Egypt into Greece' has the birds present in Egypt on their way north.",
+   "rests_on": [
+    "range10"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "map-8",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Greece” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “migrating abundantly from Egypt into Greece, and passing northward into Southern Russia; in Northern Russia it is rare, though it occurs in the Governments of Moscow and Jaroslaf, and further west, in Poland, is very common”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "4930925836948e081459746b938542c39bb382801c8ae1e7e165c9cee352075d",
+   "note": "'migrating abundantly from Egypt into Greece' says the bird is found in Greece.",
+   "rests_on": [
+    "range10"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "map-9",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Russia (in Europe)” (a subunit of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “migrating abundantly from Egypt into Greece, and passing northward into Southern Russia; in Northern Russia it is rare, though it occurs in the Governments of Moscow and Jaroslaf, and further west, in Poland, is very common”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6f28c68ab8e3eb5d56c48ac0135e20cbef54f47296574d172726d0a133729bd2",
+   "note": "'passing northward into Southern Russia; in Northern Russia it is rare, though it occurs in the Governments of Moscow and Jaroslaf' covers south and north of European Russia. In the north the book calls it rare but present, not a straggler.",
+   "rests_on": [
+    "range10"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "map-10",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Poland” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “migrating abundantly from Egypt into Greece, and passing northward into Southern Russia; in Northern Russia it is rare, though it occurs in the Governments of Moscow and Jaroslaf, and further west, in Poland, is very common”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "6daebcb6af2e2b604f7dc91a13868c48794ea5ffa573d8348fd49148f13801c1",
+   "note": "The book says \"further west, in Poland, is very common\", which names Poland and says the bird is found there, so \"Lives\" fits.",
+   "rests_on": [
+    "range10"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "map-11",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Iran” (a country of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “It is found in Persia”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "ec43fa8b4940afa5180698a9a3f1a882cdfa81e9926318379f7b5c09a7328e05",
+   "note": "\"It is found in Persia\": Persia is an older name for Iran, and \"found\" matches \"Lives\".",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "map-12",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “India” (a country of the map’s set) is filled whole and listed under “Winters”, for these words of the book: “In India the Stork is a common cold-weather visitant”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "428310d7a0aa6442a7e659dc195e6a3efa0c53ae7d0ba4017416bc879e606a25",
+   "note": "\"In India the Stork is a common cold-weather visitant\" carries \"Winters\". The book means only part of India (\"beyond the confines of Bengal it does not extend\"), which the rule allows.",
+   "rests_on": [
+    "range11"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "map-13",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Southern Africa” (a subregion of the map’s set; it holds: Botswana, Lesotho, Namibia, Eswatini, South Africa (main part)) is filled whole and listed under “Winters”, for these words of the book: “In Southern Africa it winters in abundance”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "9505c3408e6daf9f271eed185a448d6dc4f92c6b2cd4e26ed0b1850f5ebfcae9",
+   "note": "\"In Southern Africa it winters in abundance\" names the area and says it winters there, with Cape Colony and Damara Land given as examples. The book may mean only part of the subregion, which the rule allows.",
+   "rests_on": [
+    "range4"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "map-14",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Portugal (main part)” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Portugal”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "c44c4b79b34cdb241f2260b7c85d4628168250e007d81c46b8990133f566801d",
+   "note": "In a sentence about where storks still nest, it says \"the current strongholds […]\", so Portugal is named as a breeding place without a hedge.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p5/s2"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "map-15",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Ukraine (main part)” and “Turkey” are filled and listed under “Breeds”, for these words of Wikipedia’s: “central (Poland, Ukraine and Germany) and southern Europe (Spain and Turkey)”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "4e88f38f5887ddc08011b1613351bce7ffb0add0b9ce460c69d5b23cb1177a15",
+   "note": "\"A large population […])\" names both Ukraine and Turkey as breeding places.",
+   "rests_on": [
+    "wp:Conservation/p2/s1"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "map-16",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Belarus” and “Lithuania” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Belarus, 13,000 pairs in Lithuania”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "1fd492fc35d8438f70ed5c958dfcb158158ffa1e1a976b044743b00578852c58",
+   "note": "The census counts breeding \"pairs\": \"20,000 pairs in […]\".",
+   "rests_on": [
+    "wp:Conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "map-17",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Netherlands (main part)”, “Belgium” and “Switzerland” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Netherlands, Belgium, Switzerland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "be922647a182fc6e536e314e2d86a23ccc29d001d0271b25a6fc5a92e7afab06",
+   "note": "\"resuming breeding in […]\" names all three lands as places where it breeds.",
+   "rests_on": [
+    "wp:lead/p3/s3"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2021). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "cf0f139013538c3456e4f759c3902675312ccfa2893af0c4408e76a8f3c030f4",
+   "note": "The sentence says only \"rated as least […]\", with no other status and no year.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Stork on the roof",
+   "key_sha256": "b8c393db766f66f6d82e86e57f5c25888ae46507ccb4355e67afdc17850ad9f5",
+   "note": "Its grounds say \"nesting behaviour close […]\" and that many people were glad of \"a Stork's nest built on their chimneys\"; the title claims no more than this.",
+   "rests_on": [
+    "wp:lead/p1/s1",
+    "wp:lead/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Cultural_associations/p1/s1",
+    "wp:Cultural_associations/p3/s1",
+    "nest7",
+    "wp:lead/p5/s1",
+    "wp:Storks_and_delivery_of_babies/p1/s1",
+    "wp:Storks_and_delivery_of_babies/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s3"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "751b900b27046a939e2b7dfc0f8c2408bf81dd25ea51684c98fd2dc79e30983f",
+   "note": "The title stands over the weight (2.3–4.5 kg), the sexes' look and size, the 1880 measures of one adult female, and the red beak and legs. All of these are size and look, and the title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "size9",
+    "size9",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Food and feeding grounds",
+   "key_sha256": "f5f4d718c8c255d81ca3c19f93e0d6d3145999dfecaf6290c0b056fb9bb42566",
+   "note": "The title stands over the prey list ('insects, fish, amphibians...'), the 'preferred feeding grounds' and the 1880 account of flocks clearing 'snakes, lizards, frogs, or fish'. All of these are food or feeding grounds.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2",
+    "wp:Feeding/p1/s4",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The words introduce what the card prints, 'nest: platform', and claim nothing beyond it.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "food1",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A carnivore, it feeds on many kinds of animal; fish, reptiles and small birds are on the list as well. Most of its food it picks up off the ground, from among low plants, or out of shallow water.",
+   "key_sha256": "c4bd37d7520042ef182b88ade2e8840ce340408ab7bd5daa213f812fa1d05469",
+   "note": "The line follows \"A carnivore... wide range of […]... fish... reptiles... small birds\" and \"takes most of […]\". It keeps the hedge \"most\".",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "which",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "Spain, France, Denmark and Italy are drawn as their main parts; that of Spain is filled whole, though the book speaks of portions of Spain. Russia in Europe is filled for the book’s Southern Russia, and Southern Africa is drawn as the region of that name. Not drawn for the book’s words: Kashgharia, Palestine, the Low countries and the Mediterranean isles; Norway, Sweden and the British Isles, which it only strays to or visits from time to time; and Sri Lanka, where the book rests on Mr. Bligh’s meeting with the bird near Yāla and knows of no specimen.",
+   "key_sha256": "b3a63ac641a1b609c4e2c5b34c0aa3760a2385eafdcf11720d78c3a6cfa1eeed",
+   "note": "The line matches the map's rule list: Spain, France, Denmark and Italy are drawn as main parts, Spain whole against \"portions of Spain\", Russia (in Europe) for \"Southern Russia\", and Southern Africa as named. The places it calls not drawn are absent from the map's fills; the Netherlands and Belgium are filled only for Wikipedia's words. The Ceylon note fits \"Mr. Bligh met with it near Yāla\" and \"so far as I am aware, no specimens have actually been procured\".",
+   "rests_on": [
+    "range1",
+    "range2",
+    "nest2",
+    "food2",
+    "range4",
+    "nest4",
+    "range7",
+    "range8",
+    "range9",
+    "range10",
+    "range11"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The book names “Palestine, passing northward in April through the latter country”, and the map does not draw it: the book has the flocks pass northward through it in April, staying only until the food is cleared off; they then disappear.",
+   "key_sha256": "3cc2b85b66048c3e399b0937249f0df9453de62d5e6c51e434ed007ab9fcd5ba",
+   "note": "The book says \"passing northward in April through the latter country\" and \"they remain... till they have cleared off all the snakes, lizards, frogs, or fish, and they then disappear\". The map lists Palestine as named but not drawn.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "602",
+   "verdict": "true",
+   "line": "Food and feeding grounds",
+   "key_sha256": "7ec44fde2aa32e862ac14d9bb0515d90b30d1c4787da84020d638b95e372349e",
+   "note": "Everything under the title is about prey or feeding grounds: \"wide range of […]\", the common food items, and the 1880 book's Palestine passage on the flocks clearing off the snakes, lizards, frogs or fish. The title claims no more than these lines say.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2",
+    "wp:Feeding/p1/s4",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Spain, France, Denmark and Italy are drawn as their main parts; that of Spain is filled whole, though the book speaks of portions of Spain. Russia in Europe is filled for the book’s Southern Russia, and Southern Africa is drawn as the region of that name. Not drawn for the book’s words: Kashgharia, Palestine, the Low countries and the Mediterranean isles; Norway, Sweden and the British Isles, which it only strays to or visits from time to time; and Sri Lanka, where the book rests on Mr. Bligh’s meeting with the bird near Yāla and knows of no specimen.",
+   "key_sha256": "9379f5ab2bdcfb4778a3596cb1dba5f6b2b3617e424d5e22fbb5670c600447f1",
+   "note": "The map lists Spain, France, Denmark and Italy as '(main part)', Russia (in Europe) for 'passing northward into Southern Russia', and Southern Africa for 'In Southern Africa it winters'. Kashgharia, Palestine, the Low countries and the Mediterranean isles are not filled from the book; Norway is one it 'strays' to, as Sweden 'perhaps more numerously', and the British Isles are 'from time to time visited'. Sri Lanka rests on 'Mr. Bligh met with it near Yāla' and 'no specimens have actually been procured', all as the book says.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "nest2",
+    "food2",
+    "range4",
+    "nest4",
+    "range7",
+    "range8",
+    "range9",
+    "range10",
+    "range11"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "Filled from a book of 1880, but for the places marked “Wikipedia”. Most of the book’s lands stand under “Lives”: it says the bird is found there, and by the first line below the bird breeds in Europe. Europe, north-western Africa and the Indian subcontinent are filled only in the lands a source names, and the winter lands of Africa only as the region Southern Africa. Not filled: Finland, where it is rare; Kazakhstan, of which only the south is named, as the eastern end of the range; Sri Lanka, with one sighting in the book; and the book’s Palestine.",
+   "key_sha256": "375a0647fc38a7d40666d4c6a1b16e9723edb161914471087fc69026430efb53",
+   "note": "Most of the book's lands stand under Lives on the map, and the page line 'It breeds in Europe, in north-western Africa and eastwards as far as the south of Kazakhstan' carries the breeding. Finland 'the species […]', 'east to southern Kazakhstan', the single meeting near Yāla, and Palestine left undrawn all match the grounds.",
+   "rests_on": [
+    "nest4",
+    "nest4",
+    "nest4",
+    "range9",
+    "range10",
+    "food2",
+    "range11",
+    "range4",
+    "range1",
+    "food2",
+    "wp:Distribution_and_habitat/p5/s2",
+    "wp:Conservation/p2/s1",
+    "wp:Conservation/p2/s2",
+    "wp:lead/p3/s3",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s7",
+    "wp:Conservation/p3/s10",
+    "wp:lead/p1/s5",
+    "wp:Routes/p1/s1",
+    "wp:Conservation/p3/s4",
+    "range1",
+    "range2",
+    "range11"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "map-16",
+   "kind": "map",
+   "round": "604",
+   "verdict": "true",
+   "line": "On the map the areas “Belarus”, “Lithuania” and “Latvia” are filled and listed under “Breeds”, for these words of Wikipedia’s: “Belarus, 13,000 pairs in Lithuania (the highest known density of this species in the world), 10,700 pairs in Latvia”.",
+   "key_sha256": "f23592c9be87893a4311d9423bef66ea2f09e6b5251843b701c0447e3e962f56",
+   "note": "The sentence counts '20,000 pairs in […] ... 10,700 pairs in Latvia' in a census of the species. Pairs counted in each land carry the Breeds fill for all three.",
+   "rests_on": [
+    "wp:Conservation/p2/s2"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "sexes",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "Male and female look the same, but males are on average the larger. An 1880 book gives the measures of one adult female, marked “Furreedpore”:",
+   "key_sha256": "1e06c2911b6c2a8cf7ee269af546ec4039cbc0f4384562efd3b648aab6444da9",
+   "note": "The line matches \"The sexes are […].\" The 1880 Legge book's \"Adult female (Furreedpore)\" carries the one female and the label she is marked with.",
+   "rests_on": [
+    "wp:Description/p1/s5",
+    "size9"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "food2",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "An 1880 book tells of the country it calls Palestine, in April: flocks so vast that the whole country was covered with them moved north a few miles a day, and stayed until they had cleared off all the snakes, lizards, frogs or fish.",
+   "key_sha256": "997a278b77ab44073b0c0127622d7249be0dd79f37f582e70f9411159077440b",
+   "note": "The line follows Legge 1880: \"passing northward in April through the latter country in such vast flocks that the entire country … is covered with them; they remain, moving north a few miles a day, till they have cleared off all the snakes, lizards, frogs, or fish\". The past tense and the plainer wording add nothing.",
+   "rests_on": [
+    "food2"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "606",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "079462531363aa3b283a43226bee7511ce41d5d644873e5b4b9d28101e805f49",
+   "note": "Everything under this title is the bird's size or look: weight, the sexes' appearance and size, the 1880 measures, and the colour of beak and legs. The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s3",
+    "wp:Description/p1/s5",
+    "size9",
+    "size9",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "606",
+   "verdict": "true",
+   "line": "Food and feeding grounds",
+   "key_sha256": "830541121e4972d906b8cc91ea0bb15c170949609c240c2d47d42cf733d35948",
+   "note": "Under this title stand prey items, the preferred feeding grounds (\"grassy meadows, farmland […]\"), how it takes its food, and the Palestine flocks clearing off prey. All of these are food or feeding grounds.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution_and_habitat/p3/s1",
+    "wp:Distribution_and_habitat/p3/s2",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s2",
+    "wp:Feeding/p1/s4",
+    "food2"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "which",
+   "kind": "say",
+   "round": "608",
+   "verdict": "true",
+   "line": "Spain, France, Denmark and Italy are drawn as their main parts; that of Spain is filled whole, though the book speaks of portions of Spain. Russia in Europe is filled for the book’s Southern Russia, and Southern Africa is drawn as the region of that name. Not drawn for the book’s words: Kashgharia, Palestine, the Low countries and the Mediterranean isles; Norway, Sweden and the British Isles, which it only strays to or visits from time to time; and Sri Lanka, where the book rests on Mr. Bligh’s meeting with the bird near Yāla and knows of no specimen.",
+   "key_sha256": "c284232a992367b1f8b8a89c4337b7489c0efe1e89baaf7c56183706e1499d03",
+   "note": "The legend fills 'Spain (main part)' for 'spreading over portions of Spain' and 'Russia (in Europe)' for the passage naming Southern Russia. The book's Kashgharia, Palestine, Low countries and Mediterranean isles are not drawn for its words; it 'strays' to Norway and Sweden and 'from time to time visited the British Isles'. For Ceylon it rests on Mr. Bligh near Yāla with 'no specimens … procured' as far as the writer knows.",
+   "rests_on": [
+    "range1",
+    "range2",
+    "nest2",
+    "food2",
+    "range4",
+    "nest4",
+    "range7",
+    "range8",
+    "range9",
+    "range10",
+    "range11"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "608",
+   "verdict": "true",
+   "line": "It breeds in Europe, in north-western Africa and eastwards as far as the south of Kazakhstan; a quarter of the world’s white storks are concentrated in Poland. Finland is named as the northern end; yet the bird is rare there, and by the article a migrant passing through or a vagrant, north of where it breeds. The first breeding ever known in that country was in 2015.",
+   "key_sha256": "a50473d691334cc93aa8fbe4c3ab37c503300a77293de548a322fb9c54eab9af",
+   "note": "Grounds: 'breed in Europe […]'. Leaving out southern Africa is an omission, not a fault.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s6",
+    "wp:Distribution_and_habitat/p2/s7",
+    "wp:Conservation/p3/s10"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "608",
+   "verdict": "true",
+   "line": "Filled from a book of 1880, but for the places marked “Wikipedia”. Most of the book’s lands stand under “Lives”: it says the bird is found there, and by the first line below the bird breeds in Europe. Europe, north-western Africa and the Indian subcontinent are filled only in the lands a source names, and the winter lands of Africa only as the region Southern Africa. Not filled: Finland, which the article sets north of where the bird breeds, as a land it passes through or strays to; Kazakhstan, of which only the south is named, as the eastern end of the range; Sri Lanka, with one sighting in the book; and the book’s Palestine.",
+   "key_sha256": "ba6bc5971353fb47c97b1040d51f4f01bafd7be14b4653007f3d73d874954019",
+   "note": "The legend puts most of the book's lands under Lives, and India and Southern Africa under Winters. Finland is set 'North of the […]' as a passage migrant […], and only 'southern Kazakhstan' is named. Ceylon rests on Mr. Bligh's single meeting near Yāla, and Palestine is listed as not drawn.",
+   "rests_on": [
+    "nest4",
+    "nest4",
+    "nest4",
+    "range9",
+    "range10",
+    "food2",
+    "range11",
+    "range4",
+    "range1",
+    "food2",
+    "wp:Distribution_and_habitat/p5/s2",
+    "wp:Conservation/p2/s1",
+    "wp:Conservation/p2/s2",
+    "wp:lead/p3/s3",
+    "wp:Distribution_and_habitat/p2/s7",
+    "wp:lead/p1/s4",
+    "wp:Distribution_and_habitat/p1/s1",
+    "wp:Distribution_and_habitat/p2/s6",
+    "wp:Distribution_and_habitat/p2/s7",
+    "wp:Conservation/p3/s10",
+    "wp:lead/p1/s5",
+    "wp:Routes/p1/s1",
+    "wp:Conservation/p3/s4",
+    "range1",
+    "range2",
+    "range11"
+   ]
+  },
+  {
+   "bird": "Ciconia ciconia",
+   "fact": "map-17",
+   "kind": "map",
+   "round": "608",
+   "verdict": "true",
+   "line": "On the map the area “Estonia” is filled and listed under “Breeds”, for these words of Wikipedia’s: “Estonia”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "e6f806c556cb20172186e502fd49ea63251d03c8576518f0f41efc46cbbd0c8c",
+   "note": "'in Estonia there […]'. The hedge 'estimated' bears on the count, not on breeding there, so the sentence carries the Breeds fill.",
+   "rests_on": [
+    "wp:Distribution_and_habitat/p2/s7"
+   ]
+  }
+ ]
+}

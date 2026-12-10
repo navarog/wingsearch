@@ -1,0 +1,99 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Two lines. English name in capitals with full stop. Latin name set in small capitals with a capital C, stress mark on the I of NIGRA present; (Linnæus) with the ligature and a full stop.",
+   "words": "THE BLACK STORK. Ciconia nígra (Linnæus)."
+  },
+  "range1-1": {
+   "same": true,
+   "note": "con-gener divided at the line end; one word.",
+   "words": "The Black Stork is a far rarer visitor to England than its congener, and there is no authentic record of its occurrence in Scotland or Ireland."
+  },
+  "range4-1": {
+   "same": true,
+   "words": "In May 1814 a bird, disabled by a slight shot-wound, was captured on West Sedgemoor, Somersetshire, and lived in the possession of Montagu for more than twelve months; it is now in the British Museum."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "This species is only a straggler to Norway; but it breeds sparingly in the forests of the south of Sweden, Denmark, Brunswick, Hanover, Pomerania, East Prussia and some other parts of Germany; also in Poland, Central and Southern Russia, the Danubian Provinces, Turkey and Spain."
+  },
+  "range2-1": {
+   "same": true,
+   "words": "In the rest of Europe it occurs as a migrant,"
+  },
+  "range2-2": {
+   "same": true,
+   "words": "and is even said to visit Madeira."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "Both long dashes, the degree sign after 55 and the semicolon after Pekin are in the print; moun-tains divided at the line end.",
+   "words": "Eastward it breeds in Palestine, and can be traced—through Persia, Turkestan, Siberia up to 55° N. lat., and Mongolia—to China, where it nests on cliffs in the mountains near Pekin; while flocks winter in India as far south as the Deccan."
+  },
+  "range3-1": {
+   "same": true,
+   "words": "It is found throughout Northern Africa, from Morocco to Egypt, Nubia and Abyssinia; and appears to be generally distributed during our cold season down to Cape Colony."
+  },
+  "nest2-1": {
+   "same": true,
+   "words": "Unlike the White Stork, which frequents the society of man, the Black Stork has its breeding-haunts in the most secluded spots, and generally in marshy woods, where it builds its nest in high trees."
+  },
+  "size1-1": {
+   "same": true,
+   "words": "Mr. H. J. Elwes has described one in Jutland as a large and heavy mass of sticks, lined with tufts of green moss, and situated about thirty-five feet from the ground, in a good-sized beech; another was on an old nest of the White-tailed Eagle, in a smaller tree overlooking a wide swampy valley in the forest; and the late Mr. Seebohm found similar structures in oaks and firs."
+  },
+  "nest5-1": {
+   "same": true,
+   "words": "In Spain, Bulgaria and Turkey, clefts and ledges of cliffs are also used."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "The dash in 4-5 is a short dash, a little longer than the hyphen of greyish-white, read as the en dash the words have. A small speck stands at the foot of the line after the word of (of. a dull); it is taken as dirt, not a stop. The point in 2.6 is raised, as in the words. No comma after light, as in the words.",
+   "words": "The 4–5 eggs are coarse in texture and of a dull greyish-white colour, while, when the shell is held up to the light the lining membrane shows green, whereas it is yellowish in the egg of the White Stork; the dimensions also are smaller, being about 2·6 by 2 in."
+  },
+  "habits1-1": {
+   "same": true,
+   "words": "The male stands by the female whilst she is sitting, and little fear of intruders is shown."
+  },
+  "nest4-1": {
+   "same": true,
+   "words": "Incubation commences in the latter half of April, and, as a rule, the Black Stork arrives at its northern breeding-stations rather earlier than its congener; while it leaves later in the autumn, and has once been obtained in Sweden in winter."
+  },
+  "food1-1": {
+   "same": true,
+   "words": "Its food consists largely of fish; but frogs, reptiles, small mammals, and aquatic insects are also eaten."
+  },
+  "voice1-1": {
+   "same": true,
+   "words": "The young utter a peculiar guttural note; the adults, however, merely make a clattering noise with their bills."
+  },
+  "habits2-1": {
+   "same": true,
+   "note": "The apostrophe in Regent's is the curly form, as in the words.",
+   "words": "The illustration was taken from a bird which lived in the gardens of the Zoological Society in the Regent’s Park for about thirty years."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "coral-red falls across a line end (coral- / red.), so the print cannot show whether the hyphen belongs to the word; the hyphen of the words is consistent with orange-red and copper-coloured printed within a line.",
+   "words": "The adult has the head, neck, upper breast and mantle glossy black, with blue, purple, copper-coloured and green reflexions; under parts below the breast white; bill, orbits, pouch, legs and feet coral-red."
+  },
+  "size3-1": {
+   "same": true,
+   "words": "Length 38 in.; wing 21 in."
+  },
+  "number1-1": {
+   "same": true,
+   "words": "Length 38 in."
+  },
+  "number2-1": {
+   "same": true,
+   "words": "wing 21 in."
+  },
+  "size4-1": {
+   "same": true,
+   "words": "The sexes are alike in plumage. In the young bird the upper feathers are dull metallic-brown, margined with dirty-white; and the bill and legs are olive-green, afterwards turning to orange-red."
+  }
+ }
+}

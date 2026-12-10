@@ -7528,12 +7528,6 @@
     "Every visit is counted without cookies by GoatCounter: the site you came from and your country.": {
       "Translated": "Elk bezoek wordt zonder cookies geteld door GoatCounter: de site waar je vandaan kwam en je land."
     },
-    "It also counts the kind of page you open and each {name} game started and finished.": {
-      "Translated": "Het telt ook welk soort pagina je opent en elk {name}-spel dat wordt gestart en be\u00ebindigd."
-    },
-    "Every game is counted without cookies at its start and its end, with the puzzle's number alone.": {
-      "Translated": null
-    },
     "Edited for Wingsearch: {what}": {
       "Translated": null
     },
@@ -8165,6 +8159,162 @@
       "Translated": null
     },
     "\u00b0": {
+      "Translated": null
+    },
+    "Sightings": {
+      "Translated": null
+    },
+    "Range (books)": {
+      "Translated": null
+    },
+    "Previous map": {
+      "Translated": null
+    },
+    "Next map": {
+      "Translated": null
+    },
+    "Map": {
+      "Translated": null
+    },
+    "Map shown: {view}": {
+      "Translated": null
+    },
+    "Recorded sightings since 2000": {
+      "Translated": null
+    },
+    "This map shows where the bird has been reported since 2000. It is not a range map: empty land can simply mean that nobody reported a sighting there.": {
+      "Translated": null
+    },
+    "The darker a hexagon, the more records it holds.": {
+      "Translated": null
+    },
+    "Records in a hexagon": {
+      "Translated": null
+    },
+    "1 to 9": {
+      "Translated": null
+    },
+    "10 to 99": {
+      "Translated": null
+    },
+    "100 to 999": {
+      "Translated": null
+    },
+    "1,000 to 9,999": {
+      "Translated": null
+    },
+    "10,000 or more": {
+      "Translated": null
+    },
+    "A hexagon is drawn when one place in it has reports from at least two different years, or when it touches a hexagon that is drawn. So a single report far from all others does not show.": {
+      "Translated": null
+    },
+    "This site uses the counts for no commercial purpose.": {
+      "Translated": null
+    },
+    "Counted by half-degree square.": {
+      "Translated": null
+    },
+    "Coast: Natural Earth, public domain.": {
+      "Translated": null
+    },
+    "It also counts the kind of page you open.": {
+      "Translated": null
+    },
+    "A visit to {name}, a game's guesses and how it ends are counted too.": {
+      "Translated": null
+    },
+    "Counted without cookies: a guess's number and result, how a game ended. No bird, nothing typed.": {
+      "Translated": null
+    },
+    "Language: {name}": {
+      "Translated": null
+    },
+    "Search languages": {
+      "Translated": null
+    },
+    "Your languages": {
+      "Translated": null
+    },
+    "All languages": {
+      "Translated": null
+    },
+    "partly translated": {
+      "Translated": null
+    },
+    "No language found.": {
+      "Translated": null
+    },
+    "Shown in {language}, the language of your browser.": {
+      "Translated": null
+    },
+    "Keep {language}": {
+      "Translated": null
+    },
+    "This site is also in {language}, as a machine translation.": {
+      "Translated": null
+    },
+    "About this translation": {
+      "Translated": null
+    },
+    "Name": {
+      "Translated": null
+    },
+    "Power text": {
+      "Translated": null
+    },
+    "Flavor text": {
+      "Translated": null
+    },
+    "Condition": {
+      "Translated": null
+    },
+    "Explanatory text": {
+      "Translated": null
+    },
+    "machine translation": {
+      "Translated": null
+    },
+    "the bird's usual name in this language, from Wikidata": {
+      "Translated": null
+    },
+    "translated by players ({name})": {
+      "Translated": null
+    },
+    "A machine translated the texts named here, not the publisher. They may be wrong. When in doubt, the English text counts.": {
+      "Translated": null
+    },
+    "The texts named here are not the publisher's. They may be wrong. When in doubt, the English text counts.": {
+      "Translated": null
+    },
+    "The other texts on this card are from the printed edition.": {
+      "Translated": null
+    },
+    "Show the English text": {
+      "Translated": null
+    },
+    "Hide the English text": {
+      "Translated": null
+    },
+    "Suggest a better translation": {
+      "Translated": null
+    },
+    "English original": {
+      "Translated": null
+    },
+    "Translated from the English ruling. The English text is the official one.": {
+      "Translated": null
+    },
+    "It is shown here in a machine translation, which may be wrong.": {
+      "Translated": null
+    },
+    "It is shown here in a translation by players ({name}).": {
+      "Translated": null
+    },
+    "It is shown here in translation.": {
+      "Translated": null
+    },
+    "Card names and texts come from the printed edition where one exists. Everything else is machine translation. Open a card: its {mark} says which texts.": {
       "Translated": null
     }
   },

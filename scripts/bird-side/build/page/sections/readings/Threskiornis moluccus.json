@@ -1,0 +1,957 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "true",
+   "line": "This ibis is common in towns and cities, and has a habit of rummaging in rubbish left outdoors. That has earned it a string of names, “bin chicken” and “tip turkey” among them.",
+   "key_sha256": "3e59fa006c095755bbc74099859ae659daa3368f1374126f5c3aa728a979dd33",
+   "note": "The line matches \"commonness in urban areas\", \"habit of rummaging […]\" and \"a variety of […]'\".",
+   "rests_on": [
+    "wp:Etymology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "true",
+   "line": "Once it was rare in towns. From the late 1970s on, more and more of these birds have settled in the towns of the east coast.",
+   "key_sha256": "24d894ff28edbca7dd146282e0d652ff659597eb3c210a5db73550fcfd8ff060",
+   "note": "\"Historically rare in […]\" and \"established in urban […]\" carry both sentences.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "true",
+   "line": "A drought late in the 1970s drove birds eastwards, and the first town visits were noted after it. Sydney had no breeding record before the 1980s.",
+   "key_sha256": "1102446e21081ebe58ba55fa8c1844956541191aea895371f448b48c7ae13a9b",
+   "note": "\"First visits were […]\" match the line.",
+   "rests_on": [
+    "wp:Distribution/p1/s3"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "true",
+   "line": "It was able to settle in towns by growing less afraid when people are close, and by eating a much wider range of food, human refuse included.",
+   "key_sha256": "547dc0cad7c0ab8c52543e3fd2664014dd7fac03b326b434b53636257b790252",
+   "note": "\"Reducing its fear […]\" match the line; the left-out comparison with other species is no fault.",
+   "rests_on": [
+    "wp:Urban_populations/p1/s1"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "lead4",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "true",
+   "line": "It is a close relative of the sacred ibis of Africa, yet it is native to Australia. A town myth has it that people brought the bird in, or that it comes from Egypt: neither is true.",
+   "key_sha256": "c7a5d2f805567172a7a00000542a726660d6d1b1a0e53e56660fd42c3bf18c73",
+   "note": "\"Closely related to […]\", \"a native Australian bird\" and \"Contrary to urban […]\" carry it.",
+   "rests_on": [
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "len",
+   "kind": "fig",
+   "round": "3151",
+   "verdict": "true",
+   "line": "Its length: about 65–75 cm",
+   "key_sha256": "69faa6a4c2ae506e4f2c6211803443b39314a469b9a348990a70635ad2bc9340",
+   "note": "\"Around 65–75 […]\": the figure, the unit and the hedge are kept.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "bill",
+   "kind": "fig",
+   "round": "3151",
+   "verdict": "true",
+   "line": "The bill of a male: over 16.7 cm",
+   "key_sha256": "ad4772449a5e02e0ea3d1a09e18eb6d7522eb0eb23ac6ba536bba62c6e112315",
+   "note": "\"A long black […]\" gives this figure for the male's bill.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "3151",
+   "verdict": "true",
+   "line": "Weight of a male: 1.7–2.5 kg",
+   "key_sha256": "2957f1b301e4b0e6eecb9f3ce60c0bafe8f0ea0cd726471510c5a27af3f1b8c5",
+   "note": "\"The slightly heavier […]\" gives this span for the male.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "3151",
+   "verdict": "true",
+   "line": "Weight of a female: 1.4–1.9 kg",
+   "key_sha256": "b8a0e112d47f7685e1f190754cd1a9354b54e7d8625c5e0e43a10533e14348d4",
+   "note": "\"Compared to the […]\" gives this span for the female.",
+   "rests_on": [
+    "wp:Description/p1/s2"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "look1",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "true",
+   "line": "Its feathers are mostly white. Head and neck are bald and black, the long bill is black and curves down, and the legs are black.",
+   "key_sha256": "fd1163a51507060ffbe0add1beef1d89d0ce1aba2664d55dd68ff56630c11af7",
+   "note": "\"Predominantly white plumage\", \"bald black head […]\", \"long black downcurved beak\" and \"black legs\" carry each part of the line.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "true",
+   "line": "A young bird has a feathered head and neck, and its bill is shorter.",
+   "key_sha256": "97fc5e08a494b31ad23cbf14114b04a39ad88719349c6f4b65c5f5b8f6777f3b",
+   "note": "Grounds: \"Immature birds have […]\" and \"The head and […]\"; the line's \"young bird\" covers both.",
+   "rests_on": [
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "look2",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "true",
+   "line": "An 1865 book describes ten narrow bands of rose-pink across the back of its head and neck.",
+   "key_sha256": "af0bbeb066aaf50e436f07630bf0e7a8992de8ed1b97f2a0e80ebbbc5b0ea4c2",
+   "note": "Gould's 1865 Handbook says \"back of the head and neck crossed by ten narrow distinct bands of rose-pink\"; the line names the right kind of source and year.",
+   "rests_on": [
+    "size1"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "hab1",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "true",
+   "line": "It lives in marshy wetlands, often with open grassland near by.",
+   "key_sha256": "be5114bac2c4b5cf1ba9823f97b20b35536f078c31e42f5db57be64929c4fa12",
+   "note": "Grounds: \"It occurs in […]\"; the hedge \"often\" is kept.",
+   "rests_on": [
+    "wp:Distribution/p1/s2"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "doubt",
+   "line": "In 1839 the writer of an 1865 book noticed that it kept solely to wet hollows, river banks and lagoons, wading knee-deep among rushes and green plants in search of frogs, newts and insects.",
+   "key_sha256": "1d067e75c6f5842ba7f0fb902cda7988c1ba275c84843d699df4cb8ef20ec518",
+   "note": "The book says only \"one marked difference, however, was noticed\", in the passive, so it does not show that the writer himself noticed it. The rest (\"confined itself solely to the wet hollows of flats, the banks of rivers, lagoons\", wading \"knee-deep among the rushes and green herbage in search of frogs, newts, and insects\", 1839) matches.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "food1",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "true",
+   "line": "It eats animals without backbones, of the land and of the water, and scraps left by people.",
+   "key_sha256": "4067e2aa8a5d08798b371825af8b58fd3e4fb9e0740d0dd5104902f06efd97e7",
+   "note": "Grounds: \"range of food […]\".",
+   "rests_on": [
+    "wp:Feeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "food1b",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "true",
+   "line": "Crayfish and mussels are what it likes best. It digs for them with that long bill.",
+   "key_sha256": "ff56140dc6856482baaa02bc63c706784734a80e768e3528351aba34abee3022",
+   "note": "Grounds: \"The most favoured […].\"",
+   "rests_on": [
+    "wp:Feeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "food2",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "true",
+   "line": "Scavenging at tips and bins, it scatters the rubbish about. It is known even to snatch the sandwiches of picnickers.",
+   "key_sha256": "18f978e2001576987103e14f0a6f5b7b54ea57042153a50cdf477205506adf5f",
+   "note": "Grounds: \"scavenging activities, scattering […]\" and \"even known to […]\". Leaving out Victoria is not a fault.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p2/s1",
+    "wp:Relationship_with_humans/p2/s2"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "3151",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 2–3 eggs",
+   "key_sha256": "7e7a9585740a2333cd4567c739382d48357ba73e50d1ad4cacc568572d9d6b9b",
+   "note": "Grounds: \"Two to three […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "3151",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 21–23 days",
+   "key_sha256": "2c2940cc52fbdd45ffd3b3eb98a648c8f21787150b841156c7b47d40621b89d0",
+   "note": "Grounds: \"The clutch is […].\"",
+   "rests_on": [
+    "wp:Breeding/p1/s5"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "fledge",
+   "kind": "fig",
+   "round": "3151",
+   "verdict": "true",
+   "line": "Days a chick takes to fledge: 48 days",
+   "key_sha256": "395d4e9d878f44172633402a4bbda24ab734e6592be35ad8d4de94d1e938c5c0",
+   "note": "Grounds: hatchlings \"take 48 days […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "true",
+   "line": "Its nest is a platform of reeds, grasses or sticks, shallow and shaped like a dish. It is built in a tree, generally near water such as a lake, a swamp or a river.",
+   "key_sha256": "017bb31e3acef45238b75706fb7e160ce80fddc0901cf50b901aab625ed82613",
+   "note": "The ground says \"a shallow dish […]\". The line keeps \"generally\" and adds nothing.",
+   "rests_on": [
+    "wp:Breeding/p1/s2"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "true",
+   "line": "It commonly nests close to waterbirds of other kinds, such as cormorants, spoonbills, herons or egrets.",
+   "key_sha256": "749195d2e62efbe6c09a29d325c14668f04b3610a0987590c93082a2d058501a",
+   "note": "The ground says \"Ibises commonly nest […]\". The line keeps \"commonly\" and the same four examples.",
+   "rests_on": [
+    "wp:Breeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "true",
+   "line": "The eggs are dull white and measure 65 mm by 44 mm.",
+   "key_sha256": "662efd83a69d9f3474dc302783c6b9cadbd2b1fcb0959124ff938a84c4fd7a08",
+   "note": "The ground says \"dull white eggs […]\". The line leaves out the clutch size, which is allowed, and keeps the figures and unit.",
+   "rests_on": [
+    "wp:Breeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "true",
+   "line": "A chick hatches naked and helpless.",
+   "key_sha256": "9238fc500d3a91b3f60e9153ca847905006ae46ccd507e0e600f202aed6b933e",
+   "note": "The ground says \"Hatchlings are altricial […]\".",
+   "rests_on": [
+    "wp:Breeding/p1/s6"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "season",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "true",
+   "line": "When it breeds depends on the place: generally from August to November in Australia’s south, and from February to May in the north, once the wet season is over.",
+   "key_sha256": "71962eae4bc91c6382834f3621c435e21d62663ce9c708b5a616f989be3da0b4",
+   "note": "The ground says \"varies with the […]\". The hedge and both spans are kept.",
+   "rests_on": [
+    "wp:Breeding/p1/s1"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "true",
+   "line": "It calls with a long croak.",
+   "key_sha256": "6e94118c5f20a0067b1e8fd36e7769e52dc954cc5a919f7343fbe7757974128b",
+   "note": "The ground says \"The call is […].\"",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "true",
+   "line": "The writer of an 1865 book met it in pairs, or in small flocks of five to twenty.",
+   "key_sha256": "8d8b3e0f7fa55ab94d8401b3af292affcba18111d058d3500aba30531ee10344",
+   "note": "The ground is Gould's Handbook to the Birds of Australia, 1865: \"I encountered this bird either in pairs or in small flocks of from five to twenty in number\". The source kind and year are right.",
+   "rests_on": [
+    "habits1"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "beh2b",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "true",
+   "line": "Once it had eaten its fill, he wrote, it perched on bare branches of the big gum-trees by its feeding place, so watchful that it took the utmost caution to come within gunshot.",
+   "key_sha256": "4c1f0a6983ccc838d26e814dfb218db152455800866482134a269030bd575312",
+   "note": "The ground says \"when satiated it mounted upon the bare branches of the large gum-trees bordering the feeding-place, and then became so watchful that it could not be approached within gun-shot without the utmost caution\". The line follows it closely.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "true",
+   "line": "It can breed from the age of three years, and can live to twenty-eight.",
+   "key_sha256": "f7aaa33e0f0f0c8ba2b4dc9e3ae5f332eff720b26e696201bda1fd7b30353929",
+   "note": "The ground says \"reaches sexual maturity […]\". The line keeps \"can\".",
+   "rests_on": [
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "which",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "true",
+   "line": "New South Wales is filled whole for the book, which tells of the bird there in one year, 1839. The unknown part of Australia where its writer supposes the bird goes, and the north coast, are not drawn. Western Australia is filled whole, though its sentence names Perth and towns of the south-west.",
+   "key_sha256": "a7923a995a6dd2a9bf60bf0f1deb5df7859c682ada13e8c1b5ba9aa14729e382",
+   "note": "The legend shows Lives over New South Wales from the book's words about the year 1839, and over Western Australia from \"Perth, Western Australia\". The rule's text lists \"some unknown part of Australia\" and \"the north coast\" as named in the book but not drawn, so the line describes what stands beside it without claiming more.",
+   "rests_on": [
+    "food1",
+    "voice1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "true",
+   "line": "It is widespread in the east, the north and the south-west of Australia. Tasmania has none.",
+   "key_sha256": "8665720c89c2556a78c94e945e1675c0c09501395c76f004c5c0a887e935bc7a",
+   "note": "Matches \"widespread in eastern […]\" and \"absent from Tasmania\".",
+   "rests_on": [
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p2/s3"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "rng2",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "true",
+   "line": "Towns where people now commonly see it: Sydney, Melbourne, Brisbane, Adelaide, Darwin, Townsville, Wollongong and the Gold Coast.",
+   "key_sha256": "9216551df646130428a73ffe80726e6862bb3ab9c9c698d46502b1a91f5aee21",
+   "note": "The same eight places appear in \"now commonly seen […]\".",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "rng2b",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "true",
+   "line": "Of late it has also grown more common in Perth, and in towns around it in the south-west of Australia.",
+   "key_sha256": "6433d992a32dec19205152d1fb9fa1acba6bf2230bff537e27555b866d061a25",
+   "note": "Matches \"In recent years ... increasingly common in […]\".",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "rng3",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "true",
+   "line": "The writer of an 1865 book met it in New South Wales in 1839, and was assured that it was seldom so plentiful there. He believed that many seasons could pass without one appearing.",
+   "key_sha256": "df966bc216f430c817bb157cd98a9a0abc4433e4ad2971210d9d54615c74933c",
+   "note": "Gould's 1865 Handbook says the bird visited New South Wales in 1839 and \"I encountered this bird\". He writes that he was assured \"it was seldom so abundant as at the period of my visit\" and that \"many seasons sometimes elapse without its appearing\"; the line's \"could pass\" keeps that hedge.",
+   "rests_on": [
+    "food1",
+    "habits1",
+    "range2"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "doubt",
+   "line": "He supposed that it must retire to some part of Australia unknown to him, doubtless towards the interior.",
+   "key_sha256": "a528525c14e3c7d76679d21a8627eb642deeeb9a599db6e890a0b2a00ee99e54",
+   "note": "The source says \"some unknown part of Australia, doubtless towards the interior\". The line's \"unknown to him\" narrows this to Gould's own knowledge, which the words do not clearly carry.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "nests",
+   "kind": "fig",
+   "round": "3151",
+   "verdict": "true",
+   "line": "Nests reported, Macquarie Marshes, 1998: 11,000 nests",
+   "key_sha256": "5470575912215ffc3ccc5300b720b6d1ae0cb60c71fbde2429bafa343b926f69",
+   "note": "Matches \"with 11,000 nests […]\" at the Macquarie Marshes.",
+   "rests_on": [
+    "wp:Distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "con1",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "true",
+   "line": "Once, one of its main breeding places was the Macquarie Marshes, in the north-west of New South Wales.",
+   "key_sha256": "3fd016f681143dcb2b02c774d542ee3840bce4571f647d806adb7b696c3a80cb",
+   "note": "Matches \"The Macquarie Marshes […]\".",
+   "rests_on": [
+    "wp:Distribution/p2/s1"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "con1b",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "true",
+   "line": "Since 2000 no ibis has been reported breeding there.",
+   "key_sha256": "078ff7b17276a05def3da714529c08a4478c916747458d7e9dc14c82ddf163a6",
+   "note": "Matches \"since 2000, none […]\".",
+   "rests_on": [
+    "wp:Distribution/p2/s1",
+    "wp:Distribution/p2/s2"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "con2",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "true",
+   "line": "Of late people have argued over whether it is a pest, or a species that may be endangered.",
+   "key_sha256": "a389ef58cc82e4f84b1292870b653271f2046c992a8be4d7031df4e28da0fa07",
+   "note": "Matches \"debate in recent […]\"; \"may be\" keeps the hedge.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s1"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "con2b",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "true",
+   "line": "In Victoria, Queensland and New South Wales it is a protected species.",
+   "key_sha256": "5613ffcbe0b0ab14abc334b4b8a9ab6230fda95ca0fc581cf4f173b9e9e052d6",
+   "note": "Matches \"a protected species […]\".",
+   "rests_on": [
+    "wp:Relationship_with_humans/p3/s1"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "true",
+   "line": "It has been seen eating cane toads. It flicks a toad about so that the toad lets out its poison, washes it in water close by, and then eats it.",
+   "key_sha256": "cf2102a05edb6db054bc8958122f9641819ddb681473913d1ee2ab2dcfa97318",
+   "note": "The grounds say ibises 'have also […]'. The line follows this with nothing added.",
+   "rests_on": [
+    "wp:Feeding/p1/s3"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "true",
+   "line": "It is something the birds have learned, researchers said, and it was seen in several different regions.",
+   "key_sha256": "4d837f511fc6629a87f4c213a862df57b670c8a5cac0cebcedabd28781b22900",
+   "note": "The grounds say researchers 'called this […]\"', which the line restates plainly.",
+   "rests_on": [
+    "wp:Feeding/p1/s4"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "true",
+   "line": "The ibis came second in December 2017, when Guardian Australia first asked the nation to vote for a Bird of the Year: the favourite native bird of Australia.",
+   "key_sha256": "086f157581893424f42cfb9e312d364d2c81dc1dbfb849f0567a4924d612438a",
+   "note": "The grounds say 'In December 2017 […]'. 'First asked the nation' renders 'inaugural' and 'nationwide'.",
+   "rests_on": [
+    "wp:In_culture/p3/s1"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "ff2b",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "true",
+   "line": "For much of the vote it was in front. The magpie beat it in the end, by 843 votes.",
+   "key_sha256": "f0e2500410629259841a7d9ecda2b6b688f727690e4bc5a3e222bb5faa0e0811",
+   "note": "The grounds say it 'led the poll […]'. The figure and the wording match.",
+   "rests_on": [
+    "wp:In_culture/p3/s2"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "true",
+   "line": "Surplus birds at Healesville Sanctuary were moved away to Sale. Within a few days they had come back.",
+   "key_sha256": "73d5d98c899b1d04d225271578947e99025dcb97517fe34793fdb7c7c47c14e2",
+   "note": "The grounds say surplus birds were 'relocated from Healesville […]' and 'the birds returned […]'. 'Within a few days' does not go beyond this.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p2/s3",
+    "wp:Relationship_with_humans/p2/s4"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "true",
+   "line": "An 1865 book calls it the White Ibis, with the scientific name Threskiornis strictipennis, and gives “White Ibis” as the name used by the colonists of New South Wales.",
+   "key_sha256": "40216c267ee8a2839f4bbbe06141b7d464eb6fbd86e30f1d15b5cec592bb0f20",
+   "note": "Gould's 1865 Handbook gives 'THRESKIORNIS STRICTIPENNIS. White Ibis.' and 'White Ibis of the Colonists of New South Wales', so the source kind, year and names are right.",
+   "rests_on": [
+    "H:s",
+    "range1"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "3151",
+   "verdict": "true",
+   "line": "“Bin chicken” was a word of the week on the Macquarie Dictionary’s blog in March 2021.",
+   "key_sha256": "df8ff59f468f9ed6125eb912e895c69ef68765cce3388462eebac64324d8930a",
+   "note": "The grounds say 'In March 2021 […]'.",
+   "rests_on": [
+    "wp:In_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "3151",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan in a source that this page may show. Read for it: Wikipedia, “Australian white ibis”, the revision of 16 November 2026: no sentence gives one, and neither does a list, a table, a caption or the box. Gould, 1865, vol. 2, pp. 284–285: the total length only. Wikidata, item Q667540, as it stood on 15 November 2026: one wingspan, whose source is named as the Handbook of the Birds of the World; this page shows no figure from that work.",
+   "key_sha256": "3736022098dc41e27bf2db18a0b8c08a6857276c18209af7c85228826476caee",
+   "note": "No sentence, list, caption or box row of the article gives a wingspan. Gould's passages give only 'Total length 30 inches'. Wikidata has one wingspan (P2050, 117.5), sourced to the Handbook of the Birds of the World, exactly as the line says."
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "3151",
+   "verdict": "true",
+   "line": "The bill of a female measures less than that of a male.",
+   "key_sha256": "a96267cbc430d32b4e88f113c95fc7ece211af7c18a5b992ed5292eed72b5897",
+   "note": "The article gives the beak as 'measuring over 16.7 […]', which carries the line that the female's bill measures less.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "3151",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are an 1865 book’s.",
+   "key_sha256": "675b2338e2fe04caec2f65fdff4286dab83d46e35dbc0e90869203ac44d3c02e",
+   "note": "Gould 1865 (p. 284) has the bird in 'search of frogs, newts, and insects', so both words are the book's. The beetle picture is recorded as a 'stand-in' for 'insects'. The line claims nothing of the unread frog picture.",
+   "rests_on": [
+    "food1",
+    "food1"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "3151",
+   "verdict": "true",
+   "line": "The book names “some unknown part of Australia, doubtless towards the interior”, and the map does not draw it: the writer only supposes that the bird goes there, and he calls the part unknown; “towards the interior” is a direction.",
+   "key_sha256": "eeb94a5a5dc82abd96cda645648c083898ea7c1a58b69228523db64af23fba4c",
+   "note": "Gould writes it \"must retire to some unknown part of Australia, doubtless towards the interior\". That is his inference about an unknown part, and \"towards the interior\" is only a direction, so leaving it undrawn is right.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "note-4",
+   "kind": "note",
+   "round": "3151",
+   "verdict": "true",
+   "line": "The book names “a single skin from the north coast”, and the map does not draw it: a coast told by a direction; no area of the map’s set has that name.",
+   "key_sha256": "b8fade6a646d8deeed31899869c9d9d6da756eefdf7fb7aa68d3ba32ed71d762",
+   "note": "\"a single skin from the north coast\" names only a coast by a direction and no area of the map's set. The book also speaks of a single skin, not of the bird living there.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "3151",
+   "verdict": "true",
+   "line": "New South Wales is filled from a book of 1865; Western Australia, Victoria and Queensland for sentences of Wikipedia’s, each state whole. The first line below speaks of the east, the north and the south-west of Australia; the map fills only states that a source names. The rest stays plain, Tasmania with it.",
+   "key_sha256": "b54e4c69f17f0f2e599b01c0e5244e690a8bf1864c62bd9fba09c8627426d8f1",
+   "note": "The note matches the map's own words: \"Lives: New South Wales, Western Australia, Victoria, Queensland\", with NSW from the 1865 book and the others from Wikipedia sentences. It also matches \"widespread in eastern […]\" and \"absent from Tasmania\". Whether each fill is sound is judged in the map items.",
+   "rests_on": [
+    "food1",
+    "wp:lead/p2/s2",
+    "wp:Relationship_with_humans/p2/s1",
+    "wp:Relationship_with_humans/p3/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p2/s3"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "3151",
+   "verdict": "true",
+   "line": "On the map the area “New South Wales” (a state of the map’s set) is filled whole and listed under “Lives”, for these words of the book: “to visit New South Wales in such abundance during the year 1839 acted equally on the present bird”. The page’s rule for a book: a place is filled when the book says the bird is there and the book’s words hold the name of an area of the map, or an older or shorter name of the same land; the whole area is then filled, also where the book means only a part of it. A limit (“north to …”, “as far as …”), a direction, a river, a range of mountains, or a place where the book says the bird is missing or only a straggler is not filled.",
+   "key_sha256": "c0dc7135fae3cb16671f483f0b20552ed3d407b80f59e91f26ff490a02316291",
+   "note": "The book says the same cause that brought the Straw-necked Ibis \"to visit New South Wales in such abundance during the year 1839 acted equally on the present bird, which was ... observed at the same period\". So the bird was found in NSW in numbers, not as a straggler. The book speaks of one year's visit, and the rule fills the whole state.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "3151",
+   "verdict": "true",
+   "line": "On the map the area “Western Australia” is filled and listed under “Lives”, for these words of Wikipedia’s: “Perth, Western Australia”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "8ca7d3755398e8f19010cc052a3ed8146fc474d6b8f5d07516249e19d5723cd9",
+   "note": "\"increasingly common in […]\" says the bird lives in a part of Western Australia. Under the rule a part fills the whole state.",
+   "rests_on": [
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "3151",
+   "verdict": "true",
+   "line": "On the map the area “Victoria” is filled and listed under “Lives”, for these words of Wikipedia’s: “Victoria”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "7decc11eb213b279aebe980dfbfc51b0b88c61a1e84e93af064a831c259b8e70",
+   "note": "\"regarded as a […]\" describes the birds present and active in Victoria, with no hedge.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p2/s1"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "3151",
+   "verdict": "false",
+   "line": "On the map the area “Queensland” is filled and listed under “Lives”, for these words of Wikipedia’s: “Queensland”. The page fills it by this clause of its rule: the sentence names the land as a place of the bird, and no hedge and no cut-off population is meant of it.",
+   "key_sha256": "0dd5d5456d7efa5275e7d576cb9ddd0cb808b4806de470f053456072b24695bd",
+   "note": "\"They are a […]\" speaks of legal protection only. It names Queensland in passing for something else, not as a place where the bird lives, so it does not carry the fill.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p3/s1"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "status-read-1",
+   "kind": "status",
+   "round": "3151",
+   "verdict": "true",
+   "line": "Wikidata gives this bird the Red List status “least concern” (from the Red List’s edition of 2023). The sentence of Wikipedia’s given as the ground states no other Red List status of the bird, and no newer year for its Red List status: the page need not show it beside Wikidata’s.",
+   "key_sha256": "78d828dc3459763e1e5c2654c97c09771cb54308e4c96a4beca80553d56bb90a",
+   "note": "\"debate ... whether to consider […]\" states no Red List status and no year.",
+   "rests_on": [
+    "wp:Relationship_with_humans/p1/s1"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "3151",
+   "verdict": "true",
+   "line": "The bin chicken",
+   "key_sha256": "eb12e909642369cbb4ca3438915c0f506751fb0f6d18d17f72e4ce9f4cd4a839",
+   "note": "The part says the species \"has […]\\\"\" and covers its urban habits. The title names one of those nicknames and claims nothing more.",
+   "rests_on": [
+    "wp:Etymology/p1/s1",
+    "wp:lead/p2/s1",
+    "wp:Distribution/p1/s3",
+    "wp:Urban_populations/p1/s1",
+    "wp:lead/p1/s4",
+    "wp:lead/p1/s5"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "3151",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "50d64e9a4b24d38c3ddb583cc1c273ca0705224df14dfc42321aab13f5c18125",
+   "note": "What stands under the title is length (\"around 65–75 cm\"), bill length, weights and plumage, including the 1865 book's description. All of this is size and look.",
+   "rests_on": [
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s2",
+    "wp:Description/p1/s2",
+    "wp:lead/p1/s3",
+    "wp:Description/p1/s1",
+    "wp:Description/p1/s8",
+    "wp:Description/p1/s9",
+    "size1"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "3151",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "dc6d69fc33b5a0e66cc8506d72ef0e126b0579e03ea4458895a737579b16c1cf",
+   "note": "The card prints \"nest: platform\", and the label only introduces that word without adding anything.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "3151",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "fff97c6eca61b3a2fea2e4820d4aaa4089e2d707a1ade2d705810e702e9c31f0",
+   "note": "\"The call is […]\" gives the voice, and Gould's pairs/flocks and gum-tree perching passage gives the behaviour. The maturity and lifespan line (\"sexual maturity in […]… twenty-eight years\") is life history rather than behaviour, but the title claims nothing beyond what stands under it.",
+   "rests_on": [
+    "wp:Description/p2/s1",
+    "habits1",
+    "food1",
+    "wp:Description/p3/s1"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "3152",
+   "verdict": "doubt",
+   "line": "An 1865 book tells of the bird in 1839: it kept solely to wet hollows, river banks and lagoons, wading knee-deep among rushes and green plants in search of frogs, newts and insects.",
+   "key_sha256": "41ac1496aece03e6a7dd67d55b1f30dc1640ba23360ad9890e03ce8e206a79e4",
+   "note": "The book says it confined itself solely to \"the wet hollows of flats, the banks of rivers, lagoons, &c.\" The line drops the \"&c.\", so its list reads as closed under \"solely\" when the book's list is open. The rest (1839, wading knee-deep, frogs, newts and insects) matches.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "which",
+   "kind": "say",
+   "round": "3152",
+   "verdict": "true",
+   "line": "New South Wales is filled whole for the book, which tells of the bird there in one year, 1839. The unknown part of Australia where its writer supposes the bird goes, and the north coast, are not drawn. Western Australia is filled whole, though its sentence names Perth and towns of the south-west.",
+   "key_sha256": "797c1dc30fbd8521752e5e7adeabba386b411bf79f1756d3933db02ff709fc0a",
+   "note": "The legend and the map's words show New South Wales and Western Australia filled under Lives, and the book's \"some unknown part of Australia\" and \"the north coast\" listed as not drawn. The book ties the bird to New South Wales \"during the year 1839\", and the Wikipedia sentence names \"Perth, Western Australia […].\"",
+   "rests_on": [
+    "food1",
+    "voice1",
+    "wp:lead/p2/s2"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "rng3b",
+   "kind": "say",
+   "round": "3152",
+   "verdict": "true",
+   "line": "He supposed that it must retire to some unknown part of Australia, doubtless towards the interior.",
+   "key_sha256": "03eac2d351ea1bd8b263204cc40e51d8177733826c67ab43639a2a5c8fbef1e1",
+   "note": "Gould writes \"it must retire to some unknown part of Australia, doubtless towards the interior.\" Calling this a supposition does not go beyond his conjecture.",
+   "rests_on": [
+    "voice1"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "3152",
+   "verdict": "doubt",
+   "line": "New South Wales is filled from a book of 1865; Western Australia and Victoria for sentences of Wikipedia’s, each state whole. The first line below speaks of the east, the north and the south-west of Australia; the map fills only these three states, and the rest stays plain, Tasmania with it. Queensland is plain too: a sentence under Conservation names it, but only as a state where the bird is protected.",
+   "key_sha256": "aaae1772e863e88db685110bf61591fb03f0769b9fcd1bc8174024b5c7052bfb",
+   "note": "The map's words confirm New South Wales, Western Australia and Victoria filled, and the rest, Tasmania included, plain. The sentence \"They are a […]\" names Queensland only as a place of protection. But nothing in the grounds shows that this sentence stands under a Conservation heading.",
+   "rests_on": [
+    "food1",
+    "wp:lead/p2/s2",
+    "wp:Relationship_with_humans/p2/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p2/s3",
+    "wp:Relationship_with_humans/p3/s1"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "hab2",
+   "kind": "say",
+   "round": "3153",
+   "verdict": "true",
+   "line": "An 1865 book tells of the bird in 1839: it kept solely to wet hollows, river banks, lagoons and the like, wading knee-deep among rushes and green plants in search of frogs, newts and insects.",
+   "key_sha256": "490275e74835873d7e00c16be337c3034f0a2801171a9793146d8b9fd2f1506b",
+   "note": "Gould's 1865 Handbook (p. 284) says that in 1839 the bird \"confined itself solely to the wet hollows of flats, the banks of rivers, lagoons, &c., wading knee-deep among the rushes and green herbage in search of frogs, newts, and insects\". The line keeps the year, the place types and the prey, and leaving out New South Wales is no fault.",
+   "rests_on": [
+    "food1"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "note-5",
+   "kind": "note",
+   "round": "3153",
+   "verdict": "true",
+   "line": "New South Wales is filled from a book of 1865; Western Australia and Victoria for sentences of Wikipedia’s, each state whole. The first line below speaks of the east, the north and the south-west of Australia; the map fills only these three states, and the rest stays plain, Tasmania with it. Queensland is plain too: a line of this page names it, but only as a land where the bird is protected.",
+   "key_sha256": "75157c8713b4d957ca4c0693b98e720c193f33d9f72ef36bbf9f667b7b2728ac",
+   "note": "The map lists \"Lives: New South Wales, Western Australia, Victoria\", with NSW from Gould 1865 and WA and Victoria from the Perth and Victoria sentences, so the note describes it correctly. \"The species is […]\" and \"protected species in Queensland\" support what it says of those two states; the Victoria sentence is about scavenging, but the note only reports which sentence the fill rests on.",
+   "rests_on": [
+    "food1",
+    "wp:lead/p2/s2",
+    "wp:Relationship_with_humans/p2/s1",
+    "wp:Distribution/p1/s1",
+    "wp:Distribution/p2/s3",
+    "wp:Relationship_with_humans/p3/s1"
+   ]
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "3156",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan in a source that this page may show. Read for it: Wikipedia, “Australian white ibis”, the revision of 16 November 2026: no sentence gives one, and neither does a list, a table, a caption or the box. Gould, 1865, vol. 2, pp. 284–285: the total length only. Wikidata, item Q667540, as it stood on 15 November 2026: one wingspan, and the source it cites for it is a work this site links and never copies; so this page does not show it.",
+   "key_sha256": "e9027ac99200af6e200b8886d29cd2cc68bacb8b05897657861498d11b6a6a15",
+   "note": "No sentence, list, caption or box row of the 16 November 2026 revision gives a wingspan; its size figures are the length 65–75 cm, the bill, the weights and the eggs. Gould's passages give only \"Total length 30 inches\", and Wikidata's item (15 November 2026) has one wingspan, \"117.5 Q174728\", stated in Handbook of the Birds of the World. The site's rule that it links that work and never copies it is not in the grounds and cannot be checked, but nothing contradicts it."
+  },
+  {
+   "bird": "Threskiornis moluccus",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "3158",
+   "verdict": "true",
+   "line": "A beetle stands for “insects”. Both words are an 1865 book’s.",
+   "key_sha256": "e6addf1138358a29ec83f85857a78ec478b1b006e14a15f8c6a96eb76083f25b",
+   "note": "Gould's 1865 Handbook says it waded \"in search of frogs, newts, and insects, upon which it feeds\", so both words are that book's. The picture under \"insects\" is a beetle held as a stand-in, which the note says plainly.",
+   "rests_on": [
+    "food1",
+    "food1"
+   ]
+  }
+ ]
+}

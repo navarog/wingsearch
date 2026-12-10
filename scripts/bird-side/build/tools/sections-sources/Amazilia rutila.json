@@ -1,0 +1,26 @@
+{
+ "bird": "Amazilia rutila",
+ "files": {
+  "sections/wikipedia/Cinnamon_hummingbird.html": {
+   "url": "https://en.wikipedia.org/wiki/Cinnamon_hummingbird",
+   "fetched": "2026-12-07T13:56:50Z",
+   "bytes": 163630,
+   "sha256": "224b7aa4c36825844a787edb7986053b21b31bb35dc335481a7575f94a76462d",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q204066.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q204066.json",
+   "fetched": "2026-12-05T05:38:33Z",
+   "bytes": 119261,
+   "sha256": "28380aa93e41ab54171bf6e34a8b8062dbef8a758a1e997ce9b3101732ec8bb9",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q204066.html": {
+   "url": "https://www.wikidata.org/wiki/Q204066",
+   "fetched": "2026-12-07T13:56:55Z",
+   "bytes": 431629,
+   "sha256": "b73e90a3b8492110ef10adb65f58d852a8a14648cdcc4dbb90f1e7feb61de8e8",
+   "licence": "CC0 1.0"
+  }
+ }
+}

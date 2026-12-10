@@ -1,0 +1,48 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Eumomota superciliosa",
+ "common": "Turquoise-Browed Motmot",
+ "card": {
+  "id": 696,
+  "common": "Turquoise-Browed Motmot",
+  "set": "americas",
+  "points": 5.0,
+  "wingspan_cm": 49,
+  "egg_limit": 3.0,
+  "nest": "bowl",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 2
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Central America",
+   "South America"
+  ],
+  "fact_line": "The motmot often warns of possible danger by swinging its tail back and forth like a pendulum.",
+  "power": "All players may return 1 hummingbird, starting with the player of your choice.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Eumomota superciliosa.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 32,
+  "volumes_not_searched": 0,
+  "headings_found": 34,
+  "lines_to_read": 50,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, every leaf the look names. In the volumes of the build none is an account of this bird: Ridgway 1914 has it as three forms, “EUMOMOTA SUPERCILIOSA SUPERCILIOSA (Sandbach). TURQUOISE-BROWED MOTMOT.” and two more (leaves 503 to 507, printed pages 478 to 482), each a catalogue’s entry (plumage, measures, a line of where it is found, older names); Sharpe 1921, leaves 98 and 99, speaks of “The Motmot” in general and not of this bird. An account of it stands in a held text that is no volume of the build: “1. Eumomota superciliaris.” in Salvin and Godman’s Biologia Centrali-Americana, Aves, vol. 2 (item cu31924000110480), leaves 473 to 476 (printed pages 464 to 467): older names, a Latin diagnosis, a list of places, its range, and then how it lives (its note, the burrow in a bank, the eggs, birds that live in wells, the trimming of the tail feathers). That text is held as a catalogue; the bird is written without a book. The other headings the look names are other birds’ (sparrows, a spinetail, a woodpecker, a hermit hummingbird and others whose species word is superciliosa or superciliosus)."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}

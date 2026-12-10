@@ -1,0 +1,947 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Megapodius reinwardt",
+ "common": "Orange-Footed Scrubfowl",
+ "card": {
+  "id": 319,
+  "common": "Orange-Footed Scrubfowl",
+  "set": "oceania",
+  "points": 1.0,
+  "wingspan_cm": 43,
+  "egg_limit": 5.0,
+  "nest": "ground",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "seed": 1,
+   "fruit": 1
+  },
+  "food_or": true,
+  "food_alt": false,
+  "continents": [
+   "Asia",
+   "Oceania"
+  ],
+  "fact_line": "The mound nests of scrubfowl may be as tall as 4.5 meters.",
+  "power": "Lay 1 [egg] on each of your birds with a [ground] nest, including this one.",
+  "color": "yellow",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-2",
+   "leaf": 179,
+   "page": "167",
+   "lines": [
+    [
+     179,
+     9
+    ],
+    [
+     179,
+     10
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 179,
+     "page": "167",
+     "text_layer": "Sp. 478. MEGAPODIUS TUMULUS, Gould. AUSTRALIAN MEGAPODE.",
+     "text": "Sp. 478. MEGAPODIUS TUMULUS, Gould. Australian Megapode.",
+     "differences": [
+      {
+       "text_layer": "AUSTRALIAN MEGAPODE.",
+       "scan": "Australian Megapode."
+      }
+     ]
+    }
+   ],
+   "level": "form, as a species heading",
+   "speaks_of": "Megapodius tumulus, Gould, “Australian Megapode”: the Australian form of the card's species",
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n178/mode/1up",
+   "of": "of the form tumulus",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 179,
+   "page": "167",
+   "lines": [
+    [
+     179,
+     15
+    ],
+    [
+     179,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 179,
+     "page": "167",
+     "text_layer": "The discovery of a species of Megapodius in Australia is no more than might have been expected, considering that New | Guinea and the adjacent islands are the great nursery of this extraordinary tribe of birds.",
+     "text": "The discovery of a species of Megapodius in Australia is no more than might have been expected, considering that New Guinea and the adjacent islands are the great nursery of this extraordinary tribe of birds.",
+     "differences": [
+      {
+       "text_layer": "New | Guinea",
+       "scan": "New Guinea"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n178/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n178/mode/1up"
+   ],
+   "of": "of the form tumulus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 180,
+   "page": "168",
+   "lines": [
+    [
+     180,
+     5
+    ],
+    [
+     180,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 180,
+     "page": "168",
+     "text_layer": "The Megapodius tumulus is rather numerously spread over the whole of the Cobourg Peninsula on the north coast of the Australian continent; future research will doubtless require us to assign to it a much wider range, probably over many of the islands lying off the east coast.",
+     "text": "The Megapodius tumulus is rather numerously spread over the whole of the Cobourg Peninsula on the north coast of the Australian continent; future research will doubtless require us to assign to it a much wider range, probably over many of the islands lying off the east coast.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n179/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n179/mode/1up"
+   ],
+   "of": "of the form tumulus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size17",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 189,
+   "page": "177",
+   "lines": [
+    [
+     189,
+     4
+    ],
+    [
+     189,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 189,
+     "page": "177",
+     "text_layer": "Head and crest very deep cinnamon-brown; back of the neck and all the under surface very dark grey; back and wings cinnamon-brown; upper and under tail-coverts dark chestnutbrown; tail blackish brown; irides generally dark brown, but in some specimens light reddish brown; bill reddish brown, with yellow edges; tarsi and feet bright orange, the scales on the front of the tarsi from the fourth downwards and the scales of the toes dark reddish brown.",
+     "text": "Head and crest very deep cinnamon-brown; back of the neck and all the under surface very dark grey; back and wings cinnamon-brown; upper and under tail-coverts dark chestnut-brown; tail blackish brown; irides generally dark brown, but in some specimens light reddish brown; bill reddish brown, with yellow edges; tarsi and feet bright orange, the scales on the front of the tarsi from the fourth downwards and the scales of the toes dark reddish brown.",
+     "differences": [
+      {
+       "text_layer": "chestnutbrown",
+       "scan": "chestnut-brown"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n188/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n188/mode/1up"
+   ],
+   "of": "of the form tumulus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "native1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 179,
+   "page": "167",
+   "lines": [
+    [
+     179,
+     12
+    ],
+    [
+     179,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 179,
+     "page": "167",
+     "text_layer": "Oooregoorga, Aborigines of the Cobourg Peninsula.",
+     "text": "Oooregoorgā, Aborigines of the Cobourg Peninsula.",
+     "differences": [
+      {
+       "text_layer": "Oooregoorga,",
+       "scan": "Oooregoorgā,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n178/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n178/mode/1up"
+   ],
+   "of": "of the form tumulus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name8",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 179,
+   "page": "167",
+   "lines": [
+    [
+     179,
+     13
+    ],
+    [
+     179,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 179,
+     "page": "167",
+     "text_layer": "Jungle-fowl, Colonists of Port Essington.",
+     "text": "Jungle-fowl, Colonists of Port Essington.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n178/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n178/mode/1up"
+   ],
+   "of": "of the form tumulus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "hen1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 189,
+   "page": "177",
+   "lines": [
+    [
+     189,
+     12
+    ],
+    [
+     189,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 189,
+     "page": "177",
+     "text_layer": "The size of this bird is about that of a hen Pheasant (Pdasianus colchicus).",
+     "text": "The size of this bird is about that of a hen Pheasant (Phasianus colchicus).",
+     "differences": [
+      {
+       "text_layer": "Pdasianus",
+       "scan": "Phasianus"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n188/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n188/mode/1up"
+   ],
+   "of": "of the form tumulus",
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "notes1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 180,
+   "page": "168",
+   "lines": [
+    [
+     180,
+     10
+    ],
+    [
+     180,
+     13
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 180,
+     "page": "168",
+     "text_layer": "The following account of its habits is taken from Gilbert’s notes; and, novel and extraordinary as those of Zalegallus and ZLeipoa may have been considered, this will be read with even greater interest",
+     "text": "The following account of its habits is taken from Gilbert’s notes; and, novel and extraordinary as those of Talegallus and Leipoa may have been considered, this will be read with even greater interest",
+     "differences": [
+      {
+       "text_layer": "Zalegallus",
+       "scan": "Talegallus"
+      },
+      {
+       "text_layer": "ZLeipoa",
+       "scan": "Leipoa"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n179/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n179/mode/1up"
+   ],
+   "of": "of the form tumulus",
+   "cut": {
+    "start": false,
+    "end": true
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "range2",
+     "size17",
+     "native1",
+     "name8",
+     "hen1",
+     "notes1"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 179,
+   "parts": [
+    [
+     "Megapodius tumulus, Gould,",
+     "v. pl. 79."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 179,
+   "parts": [
+    [
+     "Interesting as this",
+     "expressed, that"
+    ],
+    {
+     "leaf": 180,
+     "p": [
+      "Megapodius, Talegallus, and",
+      "to Australia."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 180,
+   "parts": [
+    [
+     "The following account",
+     "this bird."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 180,
+   "parts": [
+    [
+     "Aware that the",
+     "always to be"
+    ],
+    {
+     "leaf": 181,
+     "p": "seen.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 181,
+   "parts": [
+    [
+     "I landed beside",
+     "in height."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest3",
+   "leaf": 181,
+   "parts": [
+    [
+     "On pointing it",
+     "or nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 181,
+   "parts": [
+    [
+     "I then scrambled",
+     "days old."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 181,
+   "parts": [
+    [
+     "So far I was",
+     "of sand."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 181,
+   "parts": [
+    [
+     "In scratching up",
+     "were, the sand"
+    ],
+    {
+     "leaf": 182,
+     "p": [
+      "was thrown behind",
+      "then seen."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 182,
+   "parts": [
+    [
+     "In this instance",
+     "the side."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 182,
+   "parts": [
+    [
+     "The birds are",
+     "rounded over."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size5",
+   "leaf": 182,
+   "parts": [
+    [
+     "It is easily",
+     "bird’s operations."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 182,
+   "parts": [
+    [
+     "Thus far it is",
+     "and perseverance."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 182,
+   "parts": [
+    [
+     "The natives dig",
+     "often put to"
+    ],
+    {
+     "leaf": 183,
+     "p": "severe trials.",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 183,
+   "parts": [
+    [
+     "In the present",
+     "gigantic proportions."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 183,
+   "parts": [
+    [
+     "It was fifteen",
+     "the hands."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest7",
+   "leaf": 183,
+   "parts": [
+    [
+     "The holes in",
+     "not uniform."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 184,
+   "parts": [
+    [
+     "“The mounds differ",
+     "heavy surf."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size9",
+   "leaf": 184,
+   "parts": [
+    [
+     "One remarkable specimen",
+     "in circumference."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat2",
+   "leaf": 184,
+   "parts": [
+    [
+     "These remarkable specimens",
+     "densest thickets."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest8",
+   "leaf": 184,
+   "parts": [
+    "I endeavoured to glean from the natives how",
+    {
+     "leaf": 185,
+     "p": [
+      "the young effect",
+      "the subject."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 185,
+   "parts": [
+    [
+     "“The Megapode is",
+     "of creeks."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "food1",
+   "leaf": 185,
+   "parts": [
+    [
+     "It is always",
+     "of coleoptera."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 185,
+   "parts": [
+    [
+     "Its flight is",
+     "if broken."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size10",
+   "leaf": 185,
+   "parts": [
+    [
+     "I did not myself",
+     "of it, it"
+    ],
+    {
+     "leaf": 186,
+     "p": [
+      "much resembles the",
+      "lines broad.”"
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest9",
+   "leaf": 186,
+   "parts": [
+    [
+     "The following interesting",
+     "Endeavour Straits."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice2",
+   "leaf": 186,
+   "parts": [
+    [
+     "It will be seen",
+     "the birds."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 186,
+   "parts": [
+    [
+     "During the survey",
+     "sole purpose."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 186,
+   "parts": [
+    [
+     "On this small",
+     "and myself."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size11",
+   "leaf": 186,
+   "parts": [
+    [
+     "The most recent,",
+     "the want"
+    ],
+    {
+     "leaf": 187,
+     "p": [
+      "of vegetable matter,",
+      "in circumference."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest10",
+   "leaf": 187,
+   "parts": [
+    [
+     "In this mound,",
+     "be addled."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size12",
+   "leaf": 187,
+   "parts": [
+    [
+     "All were imbedded",
+     "was considerable."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size13",
+   "leaf": 187,
+   "parts": [
+    [
+     "The egg, 34 by",
+     "surface beneath."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size14",
+   "leaf": 187,
+   "parts": [
+    [
+     "Another mound, situated",
+     "been derived."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size15",
+   "leaf": 187,
+   "parts": [
+    [
+     "Its form was",
+     "24 feet."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest11",
+   "leaf": 187,
+   "parts": [
+    [
+     "I found several-eggs",
+     "of ascertaining."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 188,
+   "parts": [
+    [
+     "“ Few birds are",
+     "hundred yards."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 188,
+   "parts": [
+    [
+     "When disturbed it",
+     "true Gallinacee."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 188,
+   "parts": [
+    [
+     "It seldom takes",
+     "within gun-shot."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 188,
+   "parts": [
+    [
+     "As an example",
+     "twenty yards."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size16",
+   "leaf": 188,
+   "parts": [
+    [
+     "Ince by a native,",
+     "in length.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat5",
+   "leaf": 188,
+   "parts": [
+    [
+     "The late Mr.",
+     "the lower"
+    ],
+    {
+     "leaf": 189,
+     "p": [
+      "Burdekin; always in",
+      "open ground."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat6",
+   "leaf": 189,
+   "parts": [
+    [
+     "They abound in",
+     "and Mackenzie.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "range2",
+  "size17",
+  "native1",
+  "name8",
+  "hen1",
+  "notes1"
+ ]
+}

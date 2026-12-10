@@ -1,0 +1,1273 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Psilopogon haemacephalus",
+ "common": "Coppersmith Barbet",
+ "card": {
+  "id": 376,
+  "common": "Coppersmith Barbet",
+  "set": "asia",
+  "points": 4.0,
+  "wingspan_cm": 23,
+  "egg_limit": 3.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 1,
+   "fruit": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Asia"
+  ],
+  "fact_line": "This bird’s call is a repetitive metallic ”tuk” that sounds like a copper sheet being beaten.",
+  "power": "Gain 1 [invertebrate] or [fruit] from the birdfeeder, if there is one.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "legge1880-1",
+   "leaf": 300,
+   "page": "218",
+   "lines": [
+    [
+     300,
+     0
+    ],
+    [
+     300,
+     1
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 300,
+     "page": "218",
+     "text_layer": "XANTHOLAMA HAMACEPHALA. (THE CRIMSON-BREASTED BARBET,)",
+     "text": "XANTHOLÆMA HÆMACEPHALA. (THE CRIMSON-BREASTED BARBET.)",
+     "differences": [
+      {
+       "text_layer": "XANTHOLAMA HAMACEPHALA.",
+       "scan": "XANTHOLÆMA HÆMACEPHALA."
+      },
+      {
+       "text_layer": "BARBET,)",
+       "scan": "BARBET.)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Crimson-breasted Barbet”, Xantholæma hæmacephala: the card’s bird under an older genus name; the book’s line of English names under the heading has “Copper-smith, Europeans in Ceylon”",
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n299/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 300,
+   "page": "218",
+   "lines": [
+    [
+     300,
+     16
+    ],
+    [
+     300,
+     18
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 300,
+     "page": "218",
+     "text_layer": "Le Barbut des Philippines, Brisson; Le Cabezon a gorge jaune, Vieill.; The Crimson-gorgeted Barbet, Marshall; Copper-smith, Europeans in Ceylon; MKat-khora, Hind., or Tambayat, lit. “* Copper-smith”; Chota bassant bairi, or Chota Benebo, Beng.; Tokoji, Telegu.",
+     "text": "Le Barbut des Philippines, Brisson; Le Cabezon à gorge jaune, Vieill.; The Crimson-gorgeted Barbet, Marshall; Copper-smith, Europeans in Ceylon; Kat-khora, Hind., or Tambayat, lit. “ Copper-smith”; Chota bassant bairi, or Chota Benebo, Beng.; Tokoji, Telegu.",
+     "differences": [
+      {
+       "text_layer": "Cabezon a gorge",
+       "scan": "Cabezon à gorge"
+      },
+      {
+       "text_layer": "MKat-khora",
+       "scan": "Kat-khora"
+      },
+      {
+       "text_layer": "“* Copper-smith”",
+       "scan": "“ Copper-smith”"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n299/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n299/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range7",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 301,
+   "page": "219",
+   "lines": [
+    [
+     301,
+     23
+    ],
+    [
+     301,
+     23
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 301,
+     "page": "219",
+     "text_layer": "Beyond the confines of Ceylon the Crimson-breasted Barbet has a wide range.",
+     "text": "Beyond the confines of Ceylon the Crimson-breasted Barbet has a wide range.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n300/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n300/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size5",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 301,
+   "page": "219",
+   "lines": [
+    [
+     301,
+     30
+    ],
+    [
+     301,
+     32
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 301,
+     "page": "219",
+     "text_layer": "In Southern India I find that Mr. Bourdillon does not state it to be an inhabitant of the Travancore Hills; but Mr. Fairbank found it common up to 4000 feet in the Palanis, which form an eastern spur of the former range, and are, I have no doubt, much drier.",
+     "text": "In Southern India I find that Mr. Bourdillon does not state it to be an inhabitant of the Travancore Hills; but Mr. Fairbank found it common up to 4000 feet in the Palanis, which form an eastern spur of the former range, and are, I have no doubt, much drier.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n300/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n300/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range8",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 301,
+   "page": "219",
+   "lines": [
+    [
+     301,
+     32
+    ],
+    [
+     301,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 301,
+     "page": "219",
+     "text_layer": "In Central India and Bengal it is widely distributed, extending westwards into the Guzerat district, but not as far as Sindh, nor is it found in the Punjab or the Himalayas.",
+     "text": "In Central India and Bengal it is widely distributed, extending westwards into the Guzerat district, but not as far as Sindh, nor is it found in the Punjab or the Himalayas.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n300/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n300/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 301,
+   "page": "219",
+   "lines": [
+    [
+     301,
+     34
+    ],
+    [
+     301,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 301,
+     "page": "219",
+     "text_layer": "Habits —This quaint little bird, being an imveterate fruit-eater, is found in all localities where trees affording it its favourite food are to be found.",
+     "text": "Habits.—This quaint little bird, being an inveterate fruit-eater, is found in all localities where trees affording it its favourite food are to be found.",
+     "differences": [
+      {
+       "text_layer": "Habits —This",
+       "scan": "Habits.—This"
+      },
+      {
+       "text_layer": "imveterate",
+       "scan": "inveterate"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n300/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n300/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat5",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 301,
+   "page": "219",
+   "lines": [
+    [
+     301,
+     35
+    ],
+    [
+     301,
+     37
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 301,
+     "page": "219",
+     "text_layer": "In the hills it affects scanty jungle and wooded ravines and hollows; but in the low country it is found, in addition to jungle, woods, groves, &c., in the gardens of the natives and the grounds surrounding the bungalows of the Europeans.",
+     "text": "In the hills it affects scanty jungle and wooded ravines and hollows; but in the low country it is found, in addition to jungle, woods, groves, &c., in the gardens of the natives and the grounds surrounding the bungalows of the Europeans.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n300/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n300/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food2",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 301,
+   "page": "219",
+   "lines": [
+    [
+     301,
+     38
+    ],
+    [
+     301,
+     41
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 301,
+     "page": "219",
+     "text_layer": "It appears not to indulge much in its powers of wing, but is a quiet retiring little bird, taking up its abode in the shady banyan or other such fruit-bearing monarch of the forest, and flying from branch to branch as it gorges itself with the ripe berry.",
+     "text": "It appears not to indulge much in its powers of wing, but is a quiet retiring little bird, taking up its abode in the shady banyan or other such fruit-bearing monarch of the forest, and flying from branch to branch as it gorges itself with the ripe berry.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n300/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n300/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice2",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 301,
+   "page": "219",
+   "lines": [
+    [
+     301,
+     41
+    ],
+    [
+     301,
+     44
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 301,
+     "page": "219",
+     "text_layer": "If disturbed it flies off a short distance, and sits on the top of a neighbouring tree, twisting its head about and looking intensely stupid, until it suddenly remembers that its mate must be somewhere near, and it then commences its singular metallic-sounding call, resembling the syllable wonk-wonkwonk.",
+     "text": "If disturbed it flies off a short distance, and sits on the top of a neighbouring tree, twisting its head about and looking intensely stupid, until it suddenly remembers that its mate must be somewhere near, and it then commences its singular metallic-sounding call, resembling the syllable wonk-wonk-wonk.",
+     "differences": [
+      {
+       "text_layer": "wonk-wonkwonk",
+       "scan": "wonk-wonk-wonk"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n300/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n300/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food3",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 302,
+   "page": "220",
+   "lines": [
+    [
+     302,
+     8
+    ],
+    [
+     302,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 302,
+     "page": "220",
+     "text_layer": "It congregates in large flocks, in company with Pigeons, to feed on the fruit of the Banyan-, Bo-, and Palutrees, and quickly returns to the feast after being frightened away.",
+     "text": "It congregates in large flocks, in company with Pigeons, to feed on the fruit of the Banyan-, Bo-, and Palu-trees, and quickly returns to the feast after being frightened away.",
+     "differences": [
+      {
+       "text_layer": "Palutrees",
+       "scan": "Palu-trees"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n301/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n301/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range9",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 302,
+   "page": "220",
+   "lines": [
+    [
+     302,
+     10
+    ],
+    [
+     302,
+     11
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 302,
+     "page": "220",
+     "text_layer": "Nidification.—This species breeds from January until June, April being, I imagine, the month in which most young are reared.",
+     "text": "Nidification.—This species breeds from January until June, April being, I imagine, the month in which most young are reared.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n301/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n301/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 302,
+   "page": "220",
+   "lines": [
+    [
+     302,
+     11
+    ],
+    [
+     302,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 302,
+     "page": "220",
+     "text_layer": "It generally nests in small decayed branches, boring them on the lower side when they happen to be slanting.",
+     "text": "It generally nests in small decayed branches, boring them on the lower side when they happen to be slanting.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n301/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n301/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size9",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 302,
+   "page": "220",
+   "lines": [
+    [
+     302,
+     33
+    ],
+    [
+     302,
+     34
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 302,
+     "page": "220",
+     "text_layer": "The eggs are usually three in number and are of an elongated shape; they are pure white, and have a pinkish tinge before being blown; they average 0:99 by 0°69 inch (Hume).",
+     "text": "The eggs are usually three in number and are of an elongated shape; they are pure white, and have a pinkish tinge before being blown; they average 0·99 by 0·69 inch (Hume).",
+     "differences": [
+      {
+       "text_layer": "0:99 by 0°69",
+       "scan": "0·99 by 0·69"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n301/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n301/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "name6",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 300,
+   "page": "218",
+   "lines": [
+    [
+     300,
+     19
+    ],
+    [
+     300,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 300,
+     "page": "218",
+     "text_layer": "Kotoruwa, Mal-kotoruwa, Sinhalese; Kokoorupan, Tamil (Layard).",
+     "text": "Kotoruwa, Mal-kotoruwa, Sinhalese; Kokoorupan, Tamil (Layard).",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n299/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n299/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size10",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 300,
+   "page": "218",
+   "lines": [
+    [
+     300,
+     20
+    ],
+    [
+     300,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 300,
+     "page": "218",
+     "text_layer": "Adult male and female. Length 6:0 to 6-1 inches; wing 3:0 to 3°15; tail 1:5; tarsus 0°38; outer anterior toe and claw 0°75; bill to gape 0-9 to 0-97.",
+     "text": "Adult male and female. Length 6·0 to 6·1 inches; wing 3·0 to 3·15; tail 1·5; tarsus 0·8; outer anterior toe and claw 0·75; bill to gape 0·9 to 0·97.",
+     "differences": [
+      {
+       "text_layer": "6:0 to 6-1",
+       "scan": "6·0 to 6·1"
+      },
+      {
+       "text_layer": "wing 3:0 to 3°15",
+       "scan": "wing 3·0 to 3·15"
+      },
+      {
+       "text_layer": "tail 1:5",
+       "scan": "tail 1·5"
+      },
+      {
+       "text_layer": "tarsus 0°38",
+       "scan": "tarsus 0·8"
+      },
+      {
+       "text_layer": "claw 0°75",
+       "scan": "claw 0·75"
+      },
+      {
+       "text_layer": "gape 0-9 to 0-97",
+       "scan": "gape 0·9 to 0·97"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n299/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n299/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 6 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range10",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 300,
+   "page": "218",
+   "lines": [
+    [
+     300,
+     43
+    ],
+    [
+     301,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 300,
+     "page": "218",
+     "text_layer": "Distribution.—The little ‘‘ Copper-smith ”’ is diffused throughout all the dry region of Ceylon, commencing",
+     "text": "Distribution.—The little “ Copper-smith ” is diffused throughout all the dry region of Ceylon, commencing",
+     "differences": [
+      {
+       "text_layer": "‘‘ Copper-smith ”’",
+       "scan": "“ Copper-smith ”"
+      }
+     ]
+    },
+    {
+     "leaf": 301,
+     "page": "219",
+     "text_layer": "in the south a few miles west of Tangalla, and extending round the east side of the island (including the interior from the coast to the eastern slopes of Madulsima) to the extreme north.",
+     "text": "in the south a few miles west of Tangalla, and extending round the east side of the island (including the interior from the coast to the eastern slopes of Madulsima) to the extreme north.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n299/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n299/mode/1up",
+    "https://archive.org/details/historyofbirdsof01legg/page/n300/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range11",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 301,
+   "page": "219",
+   "lines": [
+    [
+     301,
+     25
+    ],
+    [
+     301,
+     27
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 301,
+     "page": "219",
+     "text_layer": "Capt. Feilden and Mr. Oates speak of it as common throughout Pegu, and Dr. Armstrong found it in abundance in thin forest-jungle in the [rrawaddy deita.",
+     "text": "Capt. Feilden and Mr. Oates speak of it as common throughout Pegu, and Dr. Armstrong found it in abundance in thin forest-jungle in the Irrawaddy delta.",
+     "differences": [
+      {
+       "text_layer": "[rrawaddy deita",
+       "scan": "Irrawaddy delta"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n300/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n300/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range12",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 301,
+   "page": "219",
+   "lines": [
+    [
+     301,
+     27
+    ],
+    [
+     301,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 301,
+     "page": "219",
+     "text_layer": "In Tenasserim it is recorded as common; and Col. Tickell states that there appear to be two races of it in that Province, one of which inhabits the dense lofty forests, and the other the open country and villages, the two differing somewhat in voice. Mr. Davison procured it at Acheen.",
+     "text": "In Tenasserim it is recorded as common; and Col. Tickell states that there appear to be two races of it in that Province, one of which inhabits the dense lofty forests, and the other the open country and villages, the two differing somewhat in voice. Mr. Davison procured it at Acheen.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n300/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n300/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice5",
+   "kind": "quotation",
+   "volume": "legge1880-1",
+   "leaf": 301,
+   "page": "219",
+   "lines": [
+    [
+     301,
+     44
+    ],
+    [
+     301,
+     45
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 301,
+     "page": "219",
+     "text_layer": "This is slowly repeated, and sounds like the striking of a hollow copper vessel; it is very distinct from the quicker sharper wok-wok-wok of the Ceylonese Barbet.",
+     "text": "This is slowly repeated, and sounds like the striking of a hollow copper vessel; it is very distinct from the quicker sharper wok-wok-wok of the Ceylonese Barbet.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/historyofbirdsof01legg/page/n300/mode/1up",
+   "scans": [
+    "https://archive.org/details/historyofbirdsof01legg/page/n300/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat2",
+     "range7",
+     "size5",
+     "range8",
+     "food1",
+     "habitat5",
+     "food2",
+     "voice2",
+     "food3",
+     "range9",
+     "nest3",
+     "size9",
+     "name6",
+     "size10",
+     "range10",
+     "range11",
+     "range12",
+     "voice5"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "name1",
+   "leaf": 300,
+   "parts": [
+    [
+     "B. p- 68 (1849);",
+     "Ann. & Mag."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 300,
+   "parts": [
+    "Hist. 1854, xiii. p. 447."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 300,
+   "parts": [
+    [
+     "E. I. Co. ii.",
+     "1875, p. 284."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat1",
+   "leaf": 300,
+   "parts": [
+    "Xantholema hemacephala, Marshall, Mon."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name4",
+   "leaf": 300,
+   "parts": [
+    [
+     "Capit. pl. 42",
+     "(1873); id."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name5",
+   "leaf": 300,
+   "parts": [
+    [
+     "Feath. 1875, p.",
+     "1876, p. 311."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size1",
+   "leaf": 300,
+   "parts": [
+    [
+     "Length 6:0 to",
+     "feet coral-red."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size2",
+   "leaf": 300,
+   "parts": [
+    "Tris dark brown; legs and feet yellowish red."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size3",
+   "leaf": 300,
+   "parts": [
+    [
+     "An individual from",
+     "India” 3:25."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range1",
+   "leaf": 300,
+   "parts": [
+    [
+     "Distribution.—The little ‘‘",
+     "Ceylon, commencing"
+    ],
+    {
+     "leaf": 301,
+     "p": [
+      "a XANTHOLEMA HAMACEPHALA.",
+      "extreme north."
+     ],
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range2",
+   "leaf": 301,
+   "parts": [
+    [
+     "From the Jaffna",
+     "very common."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat3",
+   "leaf": 301,
+   "parts": [
+    [
+     "From Kurunegala it",
+     "is common."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size4",
+   "leaf": 301,
+   "parts": [
+    [
+     "From Badulla it",
+     "same ravine."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range3",
+   "leaf": 301,
+   "parts": [
+    [
+     "In the north-east",
+     "in February."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range4",
+   "leaf": 301,
+   "parts": [
+    [
+     "It is resident",
+     "at Hangerankette."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range5",
+   "leaf": 301,
+   "parts": [
+    [
+     "It will be seen",
+     "North-west Province."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "range6",
+   "leaf": 301,
+   "parts": [
+    [
+     "I should not",
+     "look for it."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits1",
+   "leaf": 301,
+   "parts": [
+    [
+     "Jerdon speaks thus",
+     "the isles.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habitat4",
+   "leaf": 301,
+   "parts": [
+    [
+     "Feilden and Mr.",
+     "[rrawaddy deita."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice1",
+   "leaf": 301,
+   "parts": [
+    [
+     "Tickell states that",
+     "in voice."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "habits2",
+   "leaf": 301,
+   "parts": [
+    [
+     "It was a constant",
+     "and manners."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest1",
+   "leaf": 301,
+   "parts": [
+    [
+     "In the breeding-season",
+     "exactly alike."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice3",
+   "leaf": 301,
+   "parts": [
+    [
+     "When, therefore, two",
+     "EF 9 -_ _"
+    ],
+    {
+     "leaf": 302,
+     "p": "notes, each sounding like the tone of a series of bells.”",
+     "joins": "continues"
+    }
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "voice4",
+   "leaf": 302,
+   "parts": [
+    [
+     "The difference in",
+     "being delivered."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest2",
+   "leaf": 302,
+   "parts": [
+    [
+     "This Barbet has",
+     "the trees."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest4",
+   "leaf": 302,
+   "parts": [
+    [
+     "As is the case",
+     "the cavity."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size6",
+   "leaf": 302,
+   "parts": [
+    [
+     "Should the branch",
+     "after year."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size7",
+   "leaf": 302,
+   "parts": [
+    [
+     "An instance of",
+     "5 feet.”"
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "size8",
+   "leaf": 302,
+   "parts": [
+    [
+     "Another entrance was",
+     "the nest."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest5",
+   "leaf": 302,
+   "parts": [
+    [
+     "Mr. Parker writes",
+     "of wood."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "nest6",
+   "leaf": 302,
+   "parts": [
+    [
+     "Mr. Adam describes",
+     "the hand."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "habitat2",
+  "range7",
+  "size5",
+  "range8",
+  "food1",
+  "habitat5",
+  "food2",
+  "voice2",
+  "food3",
+  "range9",
+  "nest3",
+  "size9",
+  "name6",
+  "size10",
+  "range10",
+  "range11",
+  "range12",
+  "voice5"
+ ]
+}

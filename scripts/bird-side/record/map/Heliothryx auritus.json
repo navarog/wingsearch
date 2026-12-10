@@ -1,0 +1,76 @@
+{
+ "bird": "Heliothryx auritus",
+ "fills": [
+  {
+   "area": "COL",
+   "kind": "lives",
+   "words": "Colombia",
+   "fact": "mapw1",
+   "source": "wikipedia"
+  },
+  {
+   "area": "ECU",
+   "kind": "lives",
+   "words": "Ecuador",
+   "fact": "mapw2",
+   "source": "wikipedia"
+  },
+  {
+   "area": "VEN",
+   "kind": "lives",
+   "words": "Venezuela",
+   "fact": "mapw3",
+   "source": "wikipedia"
+  },
+  {
+   "area": "GUY",
+   "kind": "lives",
+   "words": "the Guianas",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "SUR",
+   "kind": "lives",
+   "words": "the Guianas",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "su-GUF",
+   "kind": "lives",
+   "words": "the Guianas",
+   "fact": "mapw4",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BR-PA",
+   "kind": "lives",
+   "words": "Pará",
+   "fact": "mapw5",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BR-MA",
+   "kind": "lives",
+   "words": "Maranhão",
+   "fact": "mapw6",
+   "source": "wikipedia"
+  },
+  {
+   "area": "PER",
+   "kind": "lives",
+   "words": "Peru",
+   "fact": "mapw7",
+   "source": "wikipedia"
+  },
+  {
+   "area": "BOL",
+   "kind": "lives",
+   "words": "Bolivia",
+   "fact": "mapw8",
+   "source": "wikipedia"
+  }
+ ],
+ "not_drawn": []
+}

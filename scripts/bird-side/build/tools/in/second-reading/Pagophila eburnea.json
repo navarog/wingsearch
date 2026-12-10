@@ -1,0 +1,50 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Print and words agree. The common names stand in small capitals (type style). The stress mark after 'al' is printed as a short slanted tick (prime-like, not a curly apostrophe); the words give it as a straight apostrophe in the same place.",
+   "words": "P. al'ba. (Lat. alba, white.) Ivory Gull. Snow Gull."
+  },
+  "size1-1": {
+   "same": true,
+   "note": "All agree, including the comma after greenish-gray and the three semicolons.",
+   "words": "Bill greenish-gray, yellow at tip and along cutting edges; feet black; eyes brown; edges of eyelids red."
+  },
+  "size2-1": {
+   "same": true,
+   "note": "All figures, semicolons and the range dash agree; decimal points stand on the line as full stops.",
+   "words": "Length 16.00–19.00; extent 41.00; wing 13.25; bill above 1.40; along gape 2.10; height at nostrils 0.45; tarsus 1.45; middle toe and claw 1.75."
+  },
+  "nest1-1": {
+   "same": true,
+   "note": "All agree. Cir-/cumpolar is divided at a line end and read as one word; 'U. S.' is printed with a space between the two letters, as the words have it.",
+   "words": "Circumpolar regions, breeding only in very high latitudes, S. rarely to the U. S. in winter; New Brunswick casually."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "All agree; the words run over a line end (where it / usually).",
+   "words": "The bird abounds in summer in its Arctic breeding resorts, where it usually nests on cliffs like a Kittiwake, sometimes on low ground."
+  },
+  "nest3-1": {
+   "same": true,
+   "note": "All agree, including both range dashes, the multiplication sign at the line end, the hyphen in olivaceous-buff and the semicolon after gray.",
+   "words": "Eggs 2–4, 2.25–2.45 × about 1.70, olivaceous-buff, marked with different shades of brown and gray; laid late in June and in July."
+  },
+  "len-1": {
+   "same": true,
+   "note": "Print reads 'Length 16.00–19.00;' on one line: capital L, figures, full stops on the line as decimal points, and a dash between the figures that looks like an en dash (about the width of a figure). Clear print.",
+   "words": "Length 16.00–19.00"
+  },
+  "ext-1": {
+   "same": true,
+   "note": "Print reads 'extent 41.00;' with a full stop on the line as decimal point. Clear print. The cut-out is the same lines as len-1 and wing-1.",
+   "words": "extent 41.00"
+  },
+  "wing-1": {
+   "same": true,
+   "note": "Print reads 'wing 13.25;' with a full stop on the line as decimal point. Clear print. The cut-out is the same lines as len-1 and ext-1.",
+   "words": "wing 13.25"
+  }
+ }
+}

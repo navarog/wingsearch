@@ -1,0 +1,54 @@
+{
+ "about": "answers of the second reading, one per part (item id, then the number of the part), each with the words that were given",
+ "entries": {
+  "s-1": {
+   "same": true,
+   "note": "Letters, figures and punctuation agree; the name is set in capitals and small capitals (type style). The stress mark after 'pic' is printed as a slanted prime-like stroke (′); the words give it as a straight apostrophe ('). The mark stands in the same place and was not counted as a difference.",
+   "words": "S. pic'ta. (Lat. picta, painted. Fig. 202.) Painted Redstart."
+  },
+  "look-1": {
+   "same": true,
+   "note": "'carmine-' stands at a line end with 'red;' on the next line, so the print cannot show whether the hyphen belongs to the compound or only to the line division; the words have 'carmine-red'. 'primaries' and 'diminishing' are divided at line ends and read as one word each.",
+   "words": "Adult ♂ ♀: Lustrous black; middle of breast and belly carmine-red; eyelids, a large patch on wings formed by greater and middle coverts, broad edging of inner secondaries, edging of inner webs of primaries toward base, lining of wings, nearly all the outer tail-feather, and a diminishing space on next two or three, together with crissum, white. Bill and feet black."
+  },
+  "len-1": {
+   "same": true,
+   "words": "Length 5.00–5.50"
+  },
+  "hen-1": {
+   "same": true,
+   "note": "'particularly' is divided at a line end and read as one word.",
+   "words": "♀ not particularly different from ♂, though rather less richly colored."
+  },
+  "poor-1": {
+   "same": true,
+   "words": "In poor plumages, the black is not so lustrous; red of belly less extensive and of a more bricky-red tone; white of wings and tail more restricted."
+  },
+  "young-1": {
+   "same": true,
+   "note": "'tibiæ' has the ligature in print as in the words; 'primary' is divided at a line end.",
+   "words": "Very young: Dull black, or only slightly lustrous; white nearly as in the adult; spot on lower eyelid, patch on wing, outer edge of first primary only, outer edges of secondaries, inside of wings, axillars, crissum, tibiæ, outer tail-feather except at base, and a diminishing space on the 2d and 3d, white."
+  },
+  "habitat1-1": {
+   "same": true,
+   "words": "Mountains of Mexico, N. to Arizona, New Mexico, and doubtless also Texas; common in summer in Santa Rita, Santa Catalina, and"
+  },
+  "habitat1-2": {
+   "same": true,
+   "words": "Huachuca Mts. of Arizona."
+  },
+  "nest1-1": {
+   "same": true,
+   "words": "Nest on ground, usually under a projecting stone, or in a bank near water; large, flat, shallow, of bark, weed-fibre, grasses, and a few hairs."
+  },
+  "nest2-1": {
+   "same": true,
+   "note": "'reddish-brown' is divided at a line end (red-dish-brown). The dash in 'Apr.–June' is small; it looks a little longer than the hyphen in 'dish-brown' beside it and about as long as the dash in '3–4', so I read it as an en dash, but hyphen against en dash cannot be told for certain at this size.",
+   "words": "Eggs 3–4, 0.65 × 0.50, pure white, speckled and wreathed with pale reddish-brown; Apr.–June."
+  },
+  "eggs-1": {
+   "same": true,
+   "words": "Eggs 3–4"
+  }
+ }
+}

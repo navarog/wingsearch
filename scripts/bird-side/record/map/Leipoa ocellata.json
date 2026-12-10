@@ -1,0 +1,18 @@
+{
+ "bird": "Leipoa ocellata",
+ "fills": [
+  {
+   "area": "AU-WA",
+   "kind": "lives",
+   "words": "Western and Southern Australia",
+   "fact": "map1"
+  }
+ ],
+ "not_drawn": [
+  {
+   "words": "Southern Australia",
+   "why": "a name that no area of the map’s set has; it may mean the colony of South Australia or the south of the land, and the book’s words do not say which",
+   "fact": "nd1"
+  }
+ ]
+}

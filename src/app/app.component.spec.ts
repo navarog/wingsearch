@@ -12,7 +12,13 @@ import { MockStore, provideMockStore } from '@ngrx/store/testing'
 import { DAILY_TITLE, SHELL_WORDS, dailyTitle, isDailyUrl } from './daily/daily-route'
 import { HOME_TITLE } from './display/display.component'
 import { TranslatePipe } from './translate.pipe'
+import { ViewAddressService } from './view-address.service'
 import { WORDS } from './words.directive'
+
+// The shell tells the address service when the cookie question is answered, and asks nothing else
+// of it. The service itself reads cookies, the router and Analytics, which these specs stand in
+// for with a few members each; so it is a stand-in here too.
+const address = () => ({ provide: ViewAddressService, useValue: jasmine.createSpyObj('ViewAddressService', ['answered']) })
 
 // AppComponent's template is just the app-search / app-display / app-consent
 // shell, so NO_ERRORS_SCHEMA lets us assert on the component without pulling in
@@ -37,6 +43,7 @@ describe('AppComponent', () => {
       providers: [
         { provide: CookiesService, useValue: cookies },
         { provide: AnalyticsService, useValue: analytics },
+        address(),
         provideMockStore({ initialState: { app: { translatedContent: {} } } }),
         TranslatePipe,
       ],
@@ -93,6 +100,16 @@ describe('AppComponent', () => {
       component.onConsentChange()
 
       expect(component.displayConsent).toBe(false)
+    })
+
+    it('tells the address service of the answer, which can keep a language only from then on', () => {
+      const told = TestBed.inject(ViewAddressService) as jasmine.SpyObj<ViewAddressService>
+      component.ngOnInit()
+      expect(told.answered).not.toHaveBeenCalled()
+
+      component.onConsentChange()
+
+      expect(told.answered).toHaveBeenCalledTimes(1)
     })
 
     it('comes back from the footer link, so the answer can be changed', () => {
@@ -234,6 +251,7 @@ describe('AppComponent, started at an address', () => {
       providers: [
         { provide: CookiesService, useValue: jasmine.createSpyObj('CookiesService', { getCookie: '', setCookie: undefined }) },
         { provide: AnalyticsService, useValue: analytics },
+        address(),
         { provide: TranslatePipe, useValue: { transform: (text: string) => text } },
       ],
       schemas: [NO_ERRORS_SCHEMA],
@@ -264,13 +282,15 @@ describe('AppComponent, started at an address', () => {
 
 // The count without cookies (CountService). The shell tells it the kind of page, one of four
 // words, when the page loads and whenever the router arrives somewhere; the address itself, with
-// whatever a visitor typed into it, is never handed over. And the footer says for good what the
-// question says once.
+// whatever a visitor typed into it, is never handed over. Of a game of Birdle the shell tells it
+// nothing: the puzzle's page does. And the footer says for good what the question says once.
 describe('AppComponent and the count without cookies', () => {
   const WORD = 'zzyzxq'
+  /** The sentence about Birdle, with the puzzle's name in its place. */
+  const PUZZLE = COUNT_WORDS.puzzle.replace('{name}', 'Birdle')
 
   function startAt(path: string, countsVisits = true, countsViews = false) {
-    const count = jasmine.createSpyObj('CountService', ['visit', 'page', 'birdle'], { countsVisits, countsViews })
+    const count = jasmine.createSpyObj('CountService', ['visit', 'page', 'guessed', 'ended'], { countsVisits, countsViews })
     const analytics = jasmine.createSpyObj('AnalyticsService', ['start'])
     Object.defineProperty(analytics, 'consent', { get: () => 'denied' })
     TestBed.configureTestingModule({
@@ -279,6 +299,7 @@ describe('AppComponent and the count without cookies', () => {
       providers: [
         { provide: CookiesService, useValue: jasmine.createSpyObj('CookiesService', { getCookie: '', setCookie: undefined }) },
         { provide: AnalyticsService, useValue: analytics },
+        address(),
         { provide: CountService, useValue: count },
         { provide: TranslatePipe, useValue: { transform: (text: string) => text } },
       ],
@@ -294,7 +315,7 @@ describe('AppComponent and the count without cookies', () => {
     ])
     const fixture = TestBed.createComponent(AppComponent)
     fixture.detectChanges()
-    const told = () => [...count.visit.calls.allArgs(), ...count.page.calls.allArgs(), ...count.birdle.calls.allArgs()]
+    const told = () => [...count.visit.calls.allArgs(), ...count.page.calls.allArgs()]
     return { fixture, count, router, told, footer: fixture.nativeElement.querySelector('footer') as HTMLElement }
   }
 
@@ -333,21 +354,33 @@ describe('AppComponent and the count without cookies', () => {
     }
   })
 
-  it('says in the footer what is counted of every visit, above the cookie settings, to a visitor who answered long ago', () => {
+  it('tells the count nothing of a game: on Birdle\'s address it hands over the kind of page, like anywhere', async () => {
+    const { count, router } = startAt('/birdle')
+
+    for (const url of ['/', '/birdle', '/card/182', '/birdle'])
+      await router.navigateByUrl(url)
+
+    expect(count.visit.calls.allArgs()).toEqual([['birdle']])
+    expect(count.page.calls.allArgs().map(([kind]) => kind)).toEqual(['list', 'birdle', 'card', 'birdle'])
+    expect(count.guessed).not.toHaveBeenCalled()
+    expect(count.ended).not.toHaveBeenCalled()
+  })
+
+  it('says in the footer what is counted of every visit and of Birdle, above the cookie settings, to a visitor who answered', () => {
     const { footer } = startAt('')
     const line = footer.querySelector('.counted')
 
-    expect(line.textContent.trim()).toBe(COUNT_WORDS.visits)
+    expect(line.textContent.trim()).toBe(`${COUNT_WORDS.visits} ${PUZZLE}`)
+    // Each sentence is an element of its own, which says for itself whether it is English.
+    expect([...line.querySelectorAll(':scope > span')].map(sentence => sentence.textContent)).toEqual([COUNT_WORDS.visits, PUZZLE])
     expect(line.compareDocumentPosition(footer.querySelector('.cookie-settings')) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
     expect(footer.textContent).not.toContain('kind of page')
-    expect(footer.textContent).not.toContain('Birdle')
   })
 
-  it('adds the kinds of pages and Birdle\'s games to the footer\'s line only where they are counted', () => {
+  it('adds the kinds of pages to the footer\'s line only where they are counted, before the sentence about Birdle', () => {
     const { footer } = startAt('', true, true)
 
-    const views = 'It also counts the kind of page you open and each Birdle game started and finished.'
-    expect(footer.querySelector('.counted').textContent.trim()).toBe(`${COUNT_WORDS.visits} ${views}`)
+    expect(footer.querySelector('.counted').textContent.trim()).toBe(`${COUNT_WORDS.visits} ${COUNT_WORDS.views} ${PUZZLE}`)
   })
 
   it('has no such line where nothing is counted, and the footer is the one it was', () => {
@@ -362,7 +395,7 @@ describe('AppComponent and the count without cookies', () => {
   it('says the same on Birdle\'s page, whose footer is the shell\'s', () => {
     const { footer } = startAt('/birdle')
 
-    expect(footer.querySelector('.counted').textContent.trim()).toBe(COUNT_WORDS.visits)
+    expect(footer.querySelector('.counted').textContent.trim()).toBe(`${COUNT_WORDS.visits} ${PUZZLE}`)
   })
 })
 
@@ -376,6 +409,7 @@ describe('AppComponent with the real count service', () => {
       providers: [
         { provide: CookiesService, useValue: jasmine.createSpyObj('CookiesService', { getCookie: '', setCookie: undefined }) },
         { provide: AnalyticsService, useValue: analytics },
+        address(),
         { provide: TranslatePipe, useValue: { transform: (text: string) => text } },
       ],
       schemas: [NO_ERRORS_SCHEMA],
@@ -405,6 +439,7 @@ describe('AppComponent, in another language', () => {
       providers: [
         { provide: CookiesService, useValue: jasmine.createSpyObj('CookiesService', { getCookie: '', setCookie: undefined }) },
         { provide: AnalyticsService, useValue: analytics },
+        address(),
         provideMockStore({ initialState: { app: { language, translatedContent } } }),
         TranslatePipe,
       ],

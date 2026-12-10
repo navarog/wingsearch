@@ -21,7 +21,10 @@ import { BirdCard, BonusCard, RulingCard } from './app.interfaces'
 //
 // `any` for the index for the same reason AppState declares `search.birdCards` as `any`: flexsearch
 // 0.6 ships no types for the document API.
-const lazyIndex = (build: () => any) => {
+//
+// `plain` is the text of a field as the index was given it. It is read again for a query in a script
+// that is written without spaces (see `searchPieces` below), and for nothing else.
+const lazyIndex = (build: () => any, plain: (doc: any, field: string) => string = (doc, field) => doc[field]) => {
     let index: any
     let warming = false
     const ensure = () => index || (index = build())
@@ -37,7 +40,16 @@ const lazyIndex = (build: () => any) => {
                 }
                 return []
             }
-            return ensure().search(options)
+            const found: any[] = ensure().search(options)
+            // A text in a script without spaces is indexed in pieces, and the pieces of a longer query
+            // need not stand together in a text that has them all: such a text is read once more.
+            const whole = UNSPACED.test(options.query) ? searchWords(options.query).split(' ').filter(inPieces) : []
+            if (!whole.length)
+                return found
+            return found.filter(doc => {
+                const text = searchWords(plain(doc, options.field))
+                return whole.every(word => text.includes(word))
+            })
         }
     }
 }
@@ -47,22 +59,9 @@ export const birdCardsSearch = (cards: BirdCard[]) => lazyIndex(() => {
         doc: {
             id: 'id',
             field: {
-                'Common name': {
-                    encode: (value: string): string => removeDiacritics(value.toLowerCase()),
-                    tokenize: 'full',
-                    threshold: false,
-                },
-                'Scientific name': {
-                    encode: (value: string): string => removeDiacritics(value.toLowerCase()),
-                    tokenize: 'full',
-                    threshold: false
-                },
-                'Power text': {
-                    encode: (value: string): string => removeDiacritics(value.toLowerCase()),
-                    tokenize: 'reverse',
-                    threshold: 3,
-                    resolution: 9
-                },
+                'Common name': nameField(),
+                'Scientific name': nameField(),
+                'Power text': textField(),
             }
         }
     })
@@ -76,23 +75,9 @@ export const bonusCardsSearch = (cards: BonusCard[]) => lazyIndex(() => {
         doc: {
             id: 'id',
             field: {
-                'Bonus card': {
-                    encode: (value: string): string => removeDiacritics(value.toLowerCase()),
-                    tokenize: 'full',
-                    threshold: false,
-                },
-                Condition: {
-                    encode: (value: string): string => removeDiacritics(value.toLowerCase()),
-                    tokenize: 'reverse',
-                    threshold: 3,
-                    resolution: 9
-                },
-                VP: {
-                    encode: (value: string): string => removeDiacritics(value.toLowerCase()),
-                    tokenize: 'reverse',
-                    threshold: 3,
-                    resolution: 9
-                },
+                'Bonus card': nameField(),
+                Condition: textField(),
+                VP: textField(),
             }
         }
     })
@@ -110,24 +95,15 @@ export const rulingCardsSearch = (rulings: RulingCard[]) => lazyIndex(() => {
         doc: {
             id: 'key',
             field: {
-                name: {
-                    encode: (value: string): string => removeDiacritics((value || '').toLowerCase()),
-                    tokenize: 'full',
-                    threshold: false,
-                },
-                text: {
-                    encode: (value: string): string => removeDiacritics(stripMarkup(value).toLowerCase()),
-                    tokenize: 'reverse',
-                    threshold: 3,
-                    resolution: 9
-                },
+                name: nameField(),
+                text: textField(stripMarkup),
             }
         }
     })
 
     search.add(rulings)
     return search
-})
+}, (ruling, field) => field === 'text' ? stripMarkup(ruling.text) : ruling.name)
 
 // Ruling text is HTML with icon markers: `<strong applink="/card/53">Brown Pelican</strong>` and
 // `[fish]`. Indexed raw, a search for "card" would match every applink and a search for "strong" would
@@ -135,6 +111,84 @@ export const rulingCardsSearch = (rulings: RulingCard[]) => lazyIndex(() => {
 const stripMarkup = (text: string): string => (text || '')
     .replace(/<[^>]*>/g, ' ')
     .replace(/[[\]]/g, ' ')
+
+// One reading of a text for the index and for the query: small letters, one form for each letter
+// (NFKC: a letter and its mark as the one letter they make, a full-width digit as the digit), the
+// Latin letters without their accents, and a space wherever something stands that is neither a letter,
+// a mark nor a digit of any script. The index used to cut at /\W+/, which knows the letters a to z:
+// every letter of another script was a gap, so a Japanese or a Ukrainian word was no word at all.
+//
+// A mark is left out where people leave it out when they type, and is kept where it is part of the
+// letter. Left out: every mark that belongs to no one script (the accents, the stress mark of a
+// Ukrainian name, the vowel points Arabic shares with other scripts) and the points and signs of Hebrew
+// and Arabic. Kept: the marks of every other script, among them the vowel signs and tone marks of Thai,
+// Devanagari and Bengali, without which a word is another word. Greek loses its accents with the Latin
+// letters, and its final sigma is the sigma: a word in capitals has neither.
+const OPTIONAL_MARK = /(?=\p{M})[\p{Script=Inherited}\p{Script=Hebrew}\p{Script=Arabic}]/gu
+// What takes no place in a word: the joiners, the soft hyphen, the marks of direction.
+const FORMAT = /\p{Cf}/gu
+// A gap is whatever is neither a letter, a mark nor a digit, and the apostrophe that Unicode has as a
+// letter (U+02BC): the cards write the apostrophe inside a word as ' or \u2019, which are gaps, and a
+// word that is typed with the letter has to find them.
+const GAP = /(?:[^\p{L}\p{M}\p{N}_]|\u02bc)+/gu
+const GREEK = /[\u0370-\u03ff\u1f00-\u1fff]+/g
+// A text of nothing but the plain Latin letters, the digits and the signs of a keyboard has no accent to
+// lose and no other form: its reading is its small letters with a space for every run of anything else.
+// Nearly every English text is such a one, and so is nearly every query typed on the English site.
+const PLAIN = /^[\t\n\r -~]*$/
+const PLAIN_GAP = /[^a-z0-9_]+/g
+
+export const searchWords = (value: string): string => {
+    const small = String(value || '').toLowerCase()
+    if (PLAIN.test(small))
+        return small.replace(PLAIN_GAP, ' ')
+    return removeDiacritics(small.normalize('NFKC'))
+        .replace(GREEK, greek => greek.normalize('NFD').replace(/\u03c2/g, '\u03c3'))
+        .replace(OPTIONAL_MARK, '')
+        .replace(FORMAT, '')
+        .replace(GAP, ' ')
+}
+
+// The scripts that are written without spaces between words. A sentence in one of them is one run of
+// letters, and the index of a text has only the start and the end of a word (`reverse`). So a text's
+// runs are handed to it in pieces: every pair of neighbouring letters is a word of its own, and a query
+// is cut the same way. A pair is the shortest piece that works and the one that costs the least
+// memory; a query longer than a pair is then held to the text itself, in `lazyIndex`.
+//
+// The pieces of a run are given from its end to its start. FlexSearch notes the end of a word (the
+// second letter of a pair) with a lower score than its start, keeps the first score a document has for
+// a string, and leaves out what scores under the field's threshold. Given from the start, a letter
+// that was first seen as the end of a pair late in a text was left out, and was then not found as the
+// start of the next pair either.
+const UNSPACED = /[\p{scx=Han}\p{scx=Hiragana}\p{scx=Katakana}\p{scx=Thai}\p{scx=Lao}\p{scx=Khmer}\p{scx=Myanmar}]/u
+const RUNS = new RegExp(`${UNSPACED.source}+|(?:(?!${UNSPACED.source}).)+`, 'gu')
+const PIECE = 2
+
+// A word is cut where such a script meets another (a digit, a Latin word), and its runs into pieces.
+const pieces = (word: string): string => !UNSPACED.test(word) ? word : word.match(RUNS).map(run => {
+    if (!UNSPACED.test(run))
+        return run
+    const letters = Array.from(run)
+    return letters.map((_letter, at) => letters.slice(at, at + PIECE).join('')).reverse().join(' ')
+}).join(' ')
+
+const inPieces = (word: string): boolean => pieces(word) !== word
+
+export const searchPieces = (words: string): string => !UNSPACED.test(words) ? words : words.split(' ').map(pieces).join(' ')
+
+// The two kinds of field. Both keep the tokenizers and the scores they always had, so that a query in
+// Latin letters finds the cards it found, in the order it found them: a tokenizer of the site's own
+// would be scored by FlexSearch as whole words, which moves that order. What changed is the reading
+// before it (`encode`) and that the words are cut at the spaces of that reading (`split`).
+const nameField = () => ({ encode: searchWords, split: ' ', tokenize: 'full', threshold: false })
+
+const textField = (plain: (value: string) => string = value => value) => ({
+    encode: (value: string): string => searchPieces(searchWords(plain(value))),
+    split: ' ',
+    tokenize: 'reverse',
+    threshold: 3,
+    resolution: 9,
+})
 
 export const removeDiacritics = (str: string): string => {
     return defaultDiacriticsRemovalMap.reduce((acc, val) => acc.replace(val.letters, val.base), str)
@@ -211,7 +265,12 @@ const defaultDiacriticsRemovalMap = [
     { base: 'm', letters: /[\u006D\u24DC\uFF4D\u1E3F\u1E41\u1E43\u0271\u026F]/g },
     { base: 'n', letters: /[\u006E\u24DD\uFF4E\u01F9\u0144\u00F1\u1E45\u0148\u1E47\u0146\u1E4B\u1E49\u019E\u0272\u0149\uA791\uA7A5]/g },
     { base: 'nj', letters: /[\u01CC]/g },
-    { base: 'o', letters: /[\u006F\u24DE\uFF4F\u00F2\u00F3\u00F4\u1ED3\u1ED1\u1ED7\u1ED5\u00F5\u1E4D\u022D\u1E4F\u014D\u1E51\u1E53\u014F\u022F\u0231\u00F6\u022B\u1ECF\u0151\u01D2\u020D\u020F\u01A1\u1EDD\u1EDB\u1EE1\u1EDF\u1EE3\u1ECD\u1ED9\u01EB\u01ED\u00F8\u01FF\u0254\uA74B\uA74D\u0275\u043e]/g },
+    { base: 'o', letters: /[\u006F\u24DE\uFF4F\u00F2\u00F3\u00F4\u1ED3\u1ED1\u1ED7\u1ED5\u00F5\u1E4D\u022D\u1E4F\u014D\u1E51\u1E53\u014F\u022F\u0231\u00F6\u022B\u1ECF\u0151\u01D2\u020D\u020F\u01A1\u1EDD\u1EDB\u1EE1\u1EDF\u1EE3\u1ECD\u1ED9\u01EB\u01ED\u00F8\u01FF\u0254\uA74B\uA74D\u0275]/g },
+    // The Cyrillic о with a macron, and not the Cyrillic о alone, which stood in the row above until
+    // the index could read Cyrillic: there it made a Latin o of every о of a Ukrainian word, and the
+    // word was then searched as the letter o. One card's French name is written with this pair of
+    // characters in a Latin word, and is still found by its Latin letters.
+    { base: 'o', letters: /\u043e\u0304/g },
     { base: 'oi', letters: /[\u01A3]/g },
     { base: 'ou', letters: /[\u0223]/g },
     { base: 'oo', letters: /[\uA74F]/g },

@@ -1,0 +1,529 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Malacorhynchus membranaceus",
+ "common": "Pink-Eared Duck",
+ "card": {
+  "id": 324,
+  "common": "Pink-Eared Duck",
+  "set": "oceania",
+  "points": 4.0,
+  "wingspan_cm": 64,
+  "egg_limit": 3.0,
+  "nest": "cavity",
+  "habitats": [
+   "wetland"
+  ],
+  "food": {
+   "seed": 1,
+   "wild": 1
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Oceania"
+  ],
+  "fact_line": "These ducks sometimes spin around in pairs to concentrate food in a vortex.",
+  "power": "Draw 2 [card] from the deck. Keep 1 and give the other to another player.",
+  "color": "brown",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "gould1865-2",
+   "leaf": 384,
+   "page": "372",
+   "lines": [
+    [
+     384,
+     9
+    ],
+    [
+     384,
+     10
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 384,
+     "page": "372",
+     "text_layer": "Sp. 590. MALACORHYNCHUS MEMBRANACEUS. Pink-EYED Duck.",
+     "text": "Sp. 590. MALACORHYNCHUS MEMBRANACEUS. Pink-eyed Duck.",
+     "differences": [
+      {
+       "text_layer": "Pink-EYED Duck.",
+       "scan": "Pink-eyed Duck."
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“Malacorhynchus membranaceus”, “Pink-eyed Duck”: the card’s bird under the card’s own scientific name; the book’s English name says “eyed” where the card’s says “eared”",
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n383/mode/1up",
+   "note": "The print sets the English name in capitals and small capitals; it is set here with small letters after the first of each word (the “e” of “eyed” is a small capital in the print, as the colonists’ name below the heading has it: “Pink-eyed Duck”).",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 384,
+   "page": "372",
+   "lines": [
+    [
+     384,
+     19
+    ],
+    [
+     384,
+     19
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 384,
+     "page": "372",
+     "text_layer": "Wrongi, Aborigines of New South Wales.",
+     "text": "Wrongi, Aborigines of New South Wales.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n383/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n383/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 384,
+   "page": "372",
+   "lines": [
+    [
+     384,
+     21
+    ],
+    [
+     384,
+     21
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 384,
+     "page": "372",
+     "text_layer": "Pink-eyed Duck, Colonists of Swan River.",
+     "text": "Pink-eyed Duck, Colonists of Swan River.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n383/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n383/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range3",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 384,
+   "page": "372",
+   "lines": [
+    [
+     384,
+     24
+    ],
+    [
+     384,
+     29
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 384,
+     "page": "372",
+     "text_layer": "Although this is by no means a common bird in any part of Australia that I have visited, it is very generally distributed over the southern portion of that country, and it also occasionally visits Tasmania; its occurrence there, however, is very irregular, the shortness or duration of the intervals being evidently mfluenced by some peculiarity of the season.",
+     "text": "Although this is by no means a common bird in any part of Australia that I have visited, it is very generally distributed over the southern portion of that country, and it also occasionally visits Tasmania; its occurrence there, however, is very irregular, the shortness or duration of the intervals being evidently influenced by some peculiarity of the season.",
+     "differences": [
+      {
+       "text_layer": "evidently mfluenced by",
+       "scan": "evidently influenced by"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n383/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n383/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 384,
+   "page": "372",
+   "lines": [
+    [
+     384,
+     30
+    ],
+    [
+     385,
+     3
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 384,
+     "page": "372",
+     "text_layer": "Shallow freshwater lagoons seem to be its favourite places of resort; hence, in New South Wales during the rainy season, when the flats and hollows are temporarily filled with water, giving life to myriads of the lower animals upon which’ this",
+     "text": "Shallow freshwater lagoons seem to be its favourite places of resort; hence, in New South Wales during the rainy season, when the flats and hollows are temporarily filled with water, giving life to myriads of the lower animals upon which this",
+     "differences": [
+      {
+       "text_layer": "upon which’ this",
+       "scan": "upon which this"
+      }
+     ]
+    },
+    {
+     "leaf": 385,
+     "page": "373",
+     "text_layer": "Duck feeds, its presence may at all times be looked for, while on the other hand it is seldom to be met with during seasons of drought.",
+     "text": "Duck feeds, its presence may at all times be looked for, while on the other hand it is seldom to be met with during seasons of drought.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n383/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n383/mode/1up",
+    "https://archive.org/details/handbooktobirdso02gou/page/n384/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 385,
+   "page": "373",
+   "lines": [
+    [
+     385,
+     3
+    ],
+    [
+     385,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 385,
+     "page": "373",
+     "text_layer": "As it has never yet been seen out of Australia, or even on the northern shores of that country, we may reasonably suppose that toward the interior it finds situations suited to its existence, and where it doubtless breeds; but respecting this portion of its economy no particulars whatever have yet been ascertained.",
+     "text": "As it has never yet been seen out of Australia, or even on the northern shores of that country, we may reasonably suppose that toward the interior it finds situations suited to its existence, and where it doubtless breeds; but respecting this portion of its economy no particulars whatever have yet been ascertained.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n384/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n384/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 385,
+   "page": "373",
+   "lines": [
+    [
+     385,
+     8
+    ],
+    [
+     385,
+     14
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 385,
+     "page": "373",
+     "text_layer": "No one of the tribe that I have observed in a state of nature presents a more elegant or graceful appearance than this little Duck, which is generally seen in small companies of from six to twenty in number, swimming over the placid lagoons, and betraying so little fear and shyness on the approach of man, as to present a singular contrast in this respect to the other members of the family.",
+     "text": "No one of the tribe that I have observed in a state of nature presents a more elegant or graceful appearance than this little Duck, which is generally seen in small companies of from six to twenty in number, swimming over the placid lagoons, and betraying so little fear and shyness on the approach of man, as to present a singular contrast in this respect to the other members of the family.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n384/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n384/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 385,
+   "page": "373",
+   "lines": [
+    [
+     385,
+     15
+    ],
+    [
+     385,
+     15
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 385,
+     "page": "373",
+     "text_layer": "Its flight is very powerful and swift.",
+     "text": "Its flight is very powerful and swift.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n384/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n384/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 385,
+   "page": "373",
+   "lines": [
+    [
+     385,
+     16
+    ],
+    [
+     385,
+     17
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 385,
+     "page": "373",
+     "text_layer": "The sexes are so perfectly similar in plumage as not to be certainly distinguished; but the male is generally the larger.",
+     "text": "The sexes are so perfectly similar in plumage as not to be certainly distinguished; but the male is generally the larger.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n384/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n384/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "gould1865-2",
+   "leaf": 385,
+   "page": "373",
+   "lines": [
+    [
+     385,
+     18
+    ],
+    [
+     385,
+     35
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 385,
+     "page": "373",
+     "text_layer": "Sides of the face and chin white; crown greyish brown, becoming paler on the forehead; space round the eye, and a line from either eye uniting at the occiput and passing down the back of the neck brownish black; immediately beneath this lme and behind the dark patch surrounding the eye an oblong mark of rose-pink; back and wings brown, very minutely freckled with black; rump dark brown; upper tail-coverts buffy white, with a broad stripe of dark brown across the tip of each; tail dark brown, slightly tipped with white; sides of the head and neck, back of the neck, and all the under surface brownish white, crossed by numerous dark brown fasciz, which are narrow on the sides of the head and neck, broad and distinct on the back of the neck, the breast, and flanks, and nearly obliterated on the centre of the abdomen; under tail-coverts deep buff; irides dark reddish brown; bill varies from greenish grey to bluish olive; tip of the lower mandible white; tarsi and toes emerald-green in some specimens and yellow-brown in others; webs dark brown.",
+     "text": "Sides of the face and chin white; crown greyish brown, becoming paler on the forehead; space round the eye, and a line from either eye uniting at the occiput and passing down the back of the neck brownish black; immediately beneath this line and behind the dark patch surrounding the eye an oblong mark of rose-pink; back and wings brown, very minutely freckled with black; rump dark brown; upper tail-coverts buffy white, with a broad stripe of dark brown across the tip of each; tail dark brown, slightly tipped with white; sides of the head and neck, back of the neck, and all the under surface brownish white, crossed by numerous dark brown fasciæ, which are narrow on the sides of the head and neck, broad and distinct on the back of the neck, the breast, and flanks, and nearly obliterated on the centre of the abdomen; under tail-coverts deep buff; irides dark reddish brown; bill varies from greenish grey to bluish olive; tip of the lower mandible white; tarsi and toes emerald-green in some specimens and yellow-brown in others; webs dark brown.",
+     "differences": [
+      {
+       "text_layer": "this lme and",
+       "scan": "this line and"
+      },
+      {
+       "text_layer": "brown fasciz,",
+       "scan": "brown fasciæ,"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/handbooktobirdso02gou/page/n384/mode/1up",
+   "scans": [
+    "https://archive.org/details/handbooktobirdso02gou/page/n384/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "range1",
+     "habitat1",
+     "range3",
+     "food1",
+     "habitat2",
+     "voice1",
+     "habits1",
+     "size1",
+     "size2"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range2",
+   "leaf": 384,
+   "parts": [
+    "Wzym-bin, Aborigines of Perth, Western Australia."
+   ],
+   "why": "proposed by the chooser and not kept: the print sets the name’s first syllable with a mark of two upright strokes over it, which the reader could not name with certainty; the text layer’s letters are not the print’s"
+  },
+  {
+   "item": "name1",
+   "leaf": 384,
+   "parts": [
+    "Syn., Supp. vol. n. p. 359."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name2",
+   "leaf": 384,
+   "parts": [
+    "Class. of Birds, vol. ii. p. 366. fasciatus, Wag)."
+   ],
+   "why": "proposed by the chooser and not kept"
+  },
+  {
+   "item": "name3",
+   "leaf": 384,
+   "parts": [
+    [
+     "Malacorhynchus membranaceus, Gould,",
+     "vi. pl. 13."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept"
+  }
+ ],
+ "uses": [
+  "range1",
+  "habitat1",
+  "range3",
+  "food1",
+  "habitat2",
+  "voice1",
+  "habits1",
+  "size1",
+  "size2"
+ ]
+}

@@ -16,7 +16,8 @@ import { BirdCard } from '../store/app.interfaces'
 export const CLUES = ['habitat', 'food', 'nest', 'wingspan', 'points', 'eggs', 'power'] as const
 export type ClueKey = typeof CLUES[number]
 
-export const GUESS_LIMIT = 8
+// The limit is a file of its own, because the first load reads it (daily-limit.ts).
+export { GUESS_LIMIT } from './daily-limit'
 
 /** How far a number may be from the day's bird's and still be "close". */
 export const CLOSE: Partial<Record<ClueKey, number>> = { wingspan: 10, points: 1, eggs: 1 }

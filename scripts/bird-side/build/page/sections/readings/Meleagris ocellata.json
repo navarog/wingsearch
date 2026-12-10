@@ -1,0 +1,865 @@
+{
+ "about": "A second reader’s verdict on every line, note, title and name of a page in sections. Each reading is held to the very words read: “key_sha256” is the SHA-256 of the line, then “ ⟵ ”, then the words it rests on joined by “ ¦ ” (sections.reading_key); the generator makes those words anew from the pinned sources and looks the hash up. “rests_on” names where those words stand. The grounds themselves are not kept (they may be sentences of Wikipedia’s); a reader’s note is kept with any row of five words or more of such a sentence cut short. Written by tools/sections_readings.py.",
+ "readings": [
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "lead1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Near the end of its tail feathers sits a spot shaped like an eye. The bird is named after these spots.",
+   "key_sha256": "d4a87ed36a0eab38113eafdbd6ce87b4efb49364b0f36823e5021e68d0a63870",
+   "note": "Grounds: 'an eye-shaped […]' of the tail feathers, and 'The spots, or ocelli ... for which the […]'.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "lead2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The feathers are bluish-grey, the spot blue and bronze, the tip bright gold. Both sexes have them.",
+   "key_sha256": "bf230cae23d78d552d4e332d61c0ea55ddb8552f88d676f08411a255f105ab0c",
+   "note": "Grounds: 'Tail feathers of […]'. The line says the same.",
+   "rests_on": [
+    "wp:Description/p1/s4"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "lead2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "People have compared the spots, called ocelli, to the markings usually seen on peafowl.",
+   "key_sha256": "c268280e458e3e2fba077beee0c0d26eeb73978185fca7e11ffed5dd1aef27e6",
+   "note": "'have been likened […]' is carried by 'compared ... to the markings usually seen on peafowl'. The hedge 'typically' is kept as 'usually'.",
+   "rests_on": [
+    "wp:Description/p1/s5"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "lead3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Hens and males alike shimmer bronze and green on the body.",
+   "key_sha256": "0647c16c3b5058f2b7296b066afdcfa3ef326af22a43b6b1f12812686aed2eda",
+   "note": "'The body feathers […]'. 'Shimmer' is a plain word for 'iridescent'.",
+   "rests_on": [
+    "wp:Description/p1/s1"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "lead3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The head is blue, with some red or orange knobs that show more on males.",
+   "key_sha256": "c85cd79c316764ff08d8bae3972f4eb4b51d150c0b093ab9d1bdfd192f85614e",
+   "note": "'blue heads with […]'. The hedge 'some' is kept.",
+   "rests_on": [
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "len",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "How long: about 70–122 cm",
+   "key_sha256": "80af3c965d40f713bd6b36fac89cc13f6ffb982893524e37878f11a6cd495361",
+   "note": "The sentence gives 'around 70–122 […]'. The line keeps the number, unit, span and hedge ('about').",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "w-m",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male, on average: 5 kg",
+   "key_sha256": "7fa46a017eb1d8da7a3043a3d6d1d19440d5c3d72d2272ae7cfde3be63c6305b",
+   "note": "The sentence gives 'an average weight of ... 5 kg (11 […]'.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "w-f",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "A female, on average: 3 kg",
+   "key_sha256": "c5e86c6161ea1de3ab7fe47f6db04773bc9a8948eaaba5c888f7d81808a18e88",
+   "note": "The sentence gives 'an average weight […]'.",
+   "rests_on": [
+    "wp:lead/p1/s3"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "look1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male also wears a fleshy blue crown, set with knobs. In breeding season the crown swells, and its yellow-orange colour grows brighter.",
+   "key_sha256": "d7e4ff50a5e0cf8206a0a1099682cce91e2225cb2571f9229a076593bc5c5536",
+   "note": "'The males also […]' and 'During breeding season […]'. The line follows the source, including its blue and yellow-orange colours.",
+   "rests_on": [
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "look1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its legs are a deep red.",
+   "key_sha256": "027ad9103dc062cb757d3227a3c6892ba0b5b91fdf513a23590907a840dffc1b",
+   "note": "The grounds say 'The legs are […]'.",
+   "rests_on": [
+    "wp:Description/p2/s5"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "spur",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A male’s spur, on average: 4 cm",
+   "key_sha256": "08a07062f603dfe3901a190d0e776a18241b69af0b1e525f06067af318caa725",
+   "note": "The source gives the 4 cm average for 'males over one […]'. The line says just 'a male's spur', which drops that age limit and can be read as covering all males.",
+   "rests_on": [
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "spur-max",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Some spurs on record: over 6 cm",
+   "key_sha256": "472dd3ccdf57247c444e6aa84c865936b67b19f3cea3242b53500479281cc37b",
+   "note": "The source says 'lengths of over […]', which the line matches.",
+   "rests_on": [
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "food1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It eats many kinds of things; moths, nuts and leaves are among them.",
+   "key_sha256": "2d0afabb96459e906c899243467f53ae2a5eaa02243e70a31fdf79799ed84c70",
+   "note": "The source calls it 'a generalist' feeding on 'a wide […]' and lists 'moths', 'nuts, and leaves'. The line says no more than that.",
+   "rests_on": [
+    "wp:Behavior/p2/s1",
+    "wp:Behavior/p2/s2"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "clutch",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Eggs in a clutch: 8–15 eggs",
+   "key_sha256": "f4899b4385dfd267b84c0cf17892bcb044447114a4be93fc9905e43ddae41697",
+   "note": "The source says 'lay 8–15 eggs', which the line matches.",
+   "rests_on": [
+    "wp:Behavior/p4/s1"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "incub",
+   "kind": "fig",
+   "round": "601",
+   "verdict": "true",
+   "line": "Days the eggs are sat on: 28 days",
+   "key_sha256": "2c2b96ffd75ddcdc33f9c7272b5b702cd9c698c8ff513eb5a1dee4c38cff7a09",
+   "note": "The source says 'after a 28 […]', which the line matches.",
+   "rests_on": [
+    "wp:Behavior/p4/s2"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "nest1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The nest lies on the ground and is well hidden.",
+   "key_sha256": "648be28f042a2432a46c8a641f5ac37a0b413fd3e8e2ccc5f4a14290bc015d10",
+   "note": "The source says 'a well concealed […]', which the line matches.",
+   "rests_on": [
+    "wp:Behavior/p4/s1"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "nest1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Breeding starts early in February, peaks in March and is over when April ends.",
+   "key_sha256": "13bc84f356db73f363867f5e0c35f22137d696b9eac14d1f7dcab4b4a45706e1",
+   "note": "The source says the season 'begins in early February', 'peaks in March […]'. The line matches all three.",
+   "rests_on": [
+    "wp:Behavior/p3/s1",
+    "wp:Behavior/p3/s2"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "eggs1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The young hatch from their eggs from May to July.",
+   "key_sha256": "bf4605fb68ad313e6ec15e631705a8b6d3f20b99908a918f9ef9728827c61742",
+   "note": "The source says 'The poults hatch […]', which the line matches.",
+   "rests_on": [
+    "wp:Behavior/p4/s2"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "eggs1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Their reddish-brown first feathers let them blend in and hide from predators.",
+   "key_sha256": "242eebe48e9fcd0dbed2b87bf65a150fb500c672fdc01cbabb77bc1cfe976b9e",
+   "note": "The source says 'reddish brown juvenile […]'. The line puts this in plainer words.",
+   "rests_on": [
+    "wp:Behavior/p4/s3"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "young1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "After a single night the young can leave the nest. From then on they follow their mother.",
+   "key_sha256": "5b7653ddcc4998b8abbb0221c4c64d1cf5ddc33b163ea37b9ccd16fe48c925e1",
+   "note": "The source says 'able to leave […]' and 'They then follow […]'. The line leaves out the later ranging, which is allowed.",
+   "rests_on": [
+    "wp:Behavior/p4/s4",
+    "wp:Behavior/p4/s5"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "beh1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is on the ground most of the time, and by day it often runs from danger instead of flying.",
+   "key_sha256": "4ec789641ff33fdad1757797664f93ab3eaf047d78fd298cad5dd0b48f085c68",
+   "note": "The grounds say \"spend most of […]\". The line keeps \"often\" and \"by day\".",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "beh1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "When it must, it can fly fast and strongly for a short way.",
+   "key_sha256": "2261fdeafa3161e1de1f6695f29b73e0ff6c9de7a83680e96a5d21904b93e103",
+   "note": "The grounds say \"they can fly […]\"; the line says the same in plainer words.",
+   "rests_on": [
+    "wp:Behavior/p1/s1"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "beh2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It usually sleeps high up in the trees, away from jaguars and other hunters of the night, and usually as a family.",
+   "key_sha256": "b7c3cf8e523809020fac26976538c449be54810f5602d4128ae7190e6e4adb93",
+   "note": "The grounds say \"usually high in […]\". Both uses of \"usually\" are kept.",
+   "rests_on": [
+    "wp:Behavior/p1/s2"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "beh3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A male’s song has some six or seven deep, bongo-like notes that speed up and swell, and ends in a run of rather high but tuneful chops.",
+   "key_sha256": "792e02007fad8d3c6ee75ede394298bd0da72211afcb72e19129549fd9cc4bdc",
+   "note": "The grounds give \"some six to […]\" and \"a rather high […]\". The line keeps the hedge and the figures.",
+   "rests_on": [
+    "wp:Description/p4/s5"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "beh3b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "He usually starts to sing before sunrise, 20 to 25 minutes ahead of it.",
+   "key_sha256": "4c8d222810bac12e707b8b0371e3ac1b9d40ee9342420bf873476ed412c154d1",
+   "note": "The grounds say \"will typically begin […]\". \"Usually\" matches \"typically\" and the span is unchanged.",
+   "rests_on": [
+    "wp:Description/p4/s6"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "beh4",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "To win a female the male dances: he taps his feet fast on the ground, then moves his tail feathers from one side to the other, shakes his wings fast and drags their tips over the ground.",
+   "key_sha256": "5493d50a8bf0b7d31cae4bb81174c7930ad1c5aa7e7b1f1a7bb6ebe9a78df0fd",
+   "note": "The grounds say the display is \"to attract females\" and describe \"tapping their feet […]\", then \"move their tail […]\". The line follows these steps in order.",
+   "rests_on": [
+    "wp:Behavior/p3/s3",
+    "wp:Behavior/p3/s5",
+    "wp:Behavior/p3/s6"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "which",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Each of the five states is filled whole, though the range takes in all or a part of it. Belize and Guatemala are filled whole, though only parts of them are named.",
+   "key_sha256": "94f1380f966d04420c42953af19de28918805da6dac1c2f6f5d1f7d49585908a",
+   "note": "The sentence says the range \"includes all or […]\" and names only \"the northern and […]\". The map fills all five states, Belize and Guatemala whole, so the note describes the map correctly.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "rng1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It lives only on Mexico’s Yucatán Peninsula, in the north and west of Belize and in the north of Guatemala.",
+   "key_sha256": "214c878d8bd27e5c916a3ee22e060954447bccc27c22346c6a197ff2b50a72fe",
+   "note": "The grounds say \"lives only in a ... range in the […]\". The line leaves out the area figure, which is allowed.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "status-wp",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The IUCN has counted it as near threatened since 2004; Mexico’s authorities held it endangered as late as 2002.",
+   "key_sha256": "edef66c1e55e61ab5db01276d10f1c69644db77f0e9f093a6775695caa011f20",
+   "note": "The grounds say \"considered endangered by […]\". The line matches both.",
+   "rests_on": [
+    "wp:lead/p3/s1"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "con1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Its numbers are believed to have fallen: land is used in new ways, and more birds are hunted than the species can bear.",
+   "key_sha256": "d9513ab9debad3aeac8d0eabc55d52ce10c647e45082d64ddd4ecc0722ab7ebe",
+   "note": "The grounds say \"believed to have […]\". The line keeps \"believed\" and leaves out who does the hunting, which is allowed.",
+   "rests_on": [
+    "wp:Ecology/p1/s1"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "con2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "A 2011 study pointed out that on the Yucatán Peninsula this turkey was a large part of what four prominent peoples ate.",
+   "key_sha256": "547625f534cf4845f75ddb71d505b674e742e020630d451bf9966fd87774cce2",
+   "note": "\"A study conducted […]\". The line is a fair plain rewording.",
+   "rests_on": [
+    "wp:Ecology/p1/s2"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "ff1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "In a Maya story the nightjar gave the turkey his feathers and spoke up for him to be made king of the birds. For this the nightjar was to have a reward.",
+   "key_sha256": "fa8572e9f9b5d0cfde924af8234bc54052cf45984d947053c3877086222abbf9",
+   "note": "\"the turkey's feathers […]\". The line leaves out Nohochacyum but adds nothing.",
+   "rests_on": [
+    "wp:In_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "ff1b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "But the turkey forgot his debt. As a punishment his once tuneful voice was turned into throaty thumps.",
+   "key_sha256": "8a4ea518e46fca64ca396d720fa1bd328f91ac5c449f7925f422cd11601cd8d9",
+   "note": "\"the turkey completely […]\". The line carries this faithfully.",
+   "rests_on": [
+    "wp:In_culture/p1/s2"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "doubt",
+   "line": "A male’s gobble opens with several low-pitched thumps that sound much like a small petrol motor starting up.",
+   "key_sha256": "c304c01663471db1cda26c4d3a53fc1e4bf6ab47f0874726e8a0df07aab5419b",
+   "note": "The ground says only \"The gobble begins […]\". The \"male's\" of the line is not in this sentence; it rests on a sentence not given as ground.",
+   "rests_on": [
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "ff3",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "Maya chiefs made offerings of these turkeys’ bodies. Some have even turned up in the chiefs’ tombs.",
+   "key_sha256": "a2ee5a8a1cb8846f75eb35bdfb49c61d13e304d0ffa3f0fd341c574741259975",
+   "note": "\"Its carcasses were […]\". The line's \"some\" claims no more than this.",
+   "rests_on": [
+    "wp:In_culture/p1/s4"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "nam1",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "The Maya people have two names for it: kuuts and yuum kuuts.",
+   "key_sha256": "2f168a97cb80dbd09e2f3ee85cf4e651e39e30021bff656a609215355d210a57",
+   "note": "\"The Maya (who […])\". The line gives the same two names.",
+   "rests_on": [
+    "wp:In_culture/p1/s1"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "nam2",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It is related to the wild turkey, Meleagris gallopavo.",
+   "key_sha256": "1229d0a7f1c5eb8ce1a534dc35b6560ab807fb3934bf685ca4ad3e32c460d56b",
+   "note": "\"A relative of […])\". The line only drops \"North American\".",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "nam2b",
+   "kind": "say",
+   "round": "601",
+   "verdict": "true",
+   "line": "It was sometimes given its own genus, Agriocharis; today the two turkeys are thought to differ too little for that.",
+   "key_sha256": "4e548126042f9b0e27824c1493bb672d5e91b0386b6416e9e4b32893436e478b",
+   "note": "\"it was sometimes […]\". The line's past tense and \"today\" keep the time sense.",
+   "rests_on": [
+    "wp:lead/p1/s2"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "nf-span",
+   "kind": "none",
+   "round": "601",
+   "verdict": "true",
+   "line": "Looked for, and not found: a wingspan. Read for it: Wikipedia, “Ocellated turkey”, the revision of 30 November 2026: no sentence gives one, and neither does its box, a list or a caption. Wikidata, item Q94601, as it stood on 13 November 2026: no wingspan.",
+   "key_sha256": "8712622c22d8cc082ad00de0e9fa5180132830b8c12fbe6c6353f4902bd11825",
+   "note": "No sentence, box row, caption or list item of the article gives a wingspan. The Wikidata statements read include no P2050 (wingspan)."
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Males more than a year old have these spurs on their legs.",
+   "key_sha256": "1766ef1df52b04bda2b4b40d227b545e0d4c010442365f01a589d5a8a9083507",
+   "note": "\"Males over one […] ... being recorded\". The note matches both figures it stands beside.",
+   "rests_on": [
+    "wp:Description/p2/s6",
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "note-2",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "A beetle in flight stands for “beetles”. The ants are leafcutter ants, the seeds grass seeds.",
+   "key_sha256": "80617cce888a6c488cfaaa355ac5a06bd55b3b79c468e55d7baa58ffb0f83e01",
+   "note": "The sentence names \"beetles, moths, and […]\". The beetle picture, a winged beetle with wings spread, is marked a stand-in, so \"a beetle in flight stands for beetles\" fits.",
+   "rests_on": [
+    "wp:Behavior/p2/s2",
+    "wp:Behavior/p2/s2",
+    "wp:Behavior/p2/s2"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "601",
+   "verdict": "true",
+   "line": "Filled only for a sentence of Wikipedia’s. Mexico and its Yucatán Peninsula are drawn only as the five states that sentence lists. Of Belize the sentence names the north and west, of Guatemala the north; both are filled whole.",
+   "key_sha256": "094bb4436210b6dc439370be3a776cfca27829ecc0874cb53d8a23055c7d3b58",
+   "note": "The sentence lists \"all or part […]\" and \"the northern and […]\". The map fills those five states plus Belize and Guatemala whole, as the note says.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the areas “Quintana Roo”, “Campeche”, “Yucatán”, “Tabasco” and “Chiapas” are filled and listed under “Lives”, for these words of Wikipedia’s: “Quintana Roo, Campeche, Yucatán, Tabasco, and Chiapas”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "a23f6c47bd3099d84d00721b0c6fbfe9b52a6071b7d9f08098ae30f6df82a7a4",
+   "note": "\"lives only in ... the Yucatán […]\". Filling the whole of a state named in part is allowed by the stated clause.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Belize” is filled and listed under “Lives”, for these words of Wikipedia’s: “Belize”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "e51af455b8b734909661ba90834bef0aea0cc1e8f296d99514246db343c3f16a",
+   "note": "\"lives only in ... the northern and […]\". The sentence names a part of Belize, which the clause lets fill the whole.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the map the area “Guatemala” is filled and listed under “Lives”, for these words of Wikipedia’s: “northern Guatemala”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "a9318485fedbc341cc224bab5a54091a7e4c487aa086f2e641fdf923507b34c1",
+   "note": "\"lives only in ... northern Guatemala\". The sentence names a part of Guatemala, which the clause lets fill the whole.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "label-1",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "The eyes on its tail",
+   "key_sha256": "0d48f1ddcc174d3f039a8df28fa52893a7f4b46fb38d8219bc1418fb187d62f3",
+   "note": "Tail feathers have \"an eye-shaped […]\", and the bird is named for these \"spots, or ocelli […])\". The title claims nothing more.",
+   "rests_on": [
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s4",
+    "wp:Description/p1/s5",
+    "wp:Description/p1/s1",
+    "wp:Description/p2/s1"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "label-2",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Size and look",
+   "key_sha256": "aa8e1b8bb50ea4dee85193c7eb88a9a23a69e567ad69958bc73241522ef46e32",
+   "note": "What stands under the title is length, weight, crown, leg colour and spurs (\"around 70–122 cm\", \"average weight of […] ... 5 kg\", \"legs are deep red\", spurs \"average 4 cm\"), which is size and look.",
+   "rests_on": [
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:lead/p1/s3",
+    "wp:Description/p2/s2",
+    "wp:Description/p2/s3",
+    "wp:Description/p2/s5",
+    "wp:Description/p2/s6",
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "label-3",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Wikidata has:",
+   "key_sha256": "89367c2dbbe19fd5d96dd07321ae48cdc5b2e7dc0b6082bb631d4c94123d0849",
+   "note": "Wikidata's item Q94601 says \"litter size: 12\", which is what follows the title.",
+   "rests_on": [
+    "wd:P7725"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "label-4",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "On the game card, the nest is:",
+   "key_sha256": "19f3a8ba3a7a2b020a456259400214430df6aa798abd50db80fc9d96e3c66471",
+   "note": "The game card prints \"nest: ground\", which is what follows the title.",
+   "rests_on": [
+    "card:nest"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "label-5",
+   "kind": "label",
+   "round": "601",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "d94dcfee9326fa266b8947c71d5ff662a88e8067dbfd6e522e3176589d8f60e1",
+   "note": "Under the title stand ground habits, flight, roosting (\"Roosting is usually […]\"), the song (\"his song is […] the mating dance. These are behaviour and voice.",
+   "rests_on": [
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s1",
+    "wp:Behavior/p1/s2",
+    "wp:Description/p4/s5",
+    "wp:Description/p4/s6",
+    "wp:Behavior/p3/s3",
+    "wp:Behavior/p3/s5",
+    "wp:Behavior/p3/s6"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "spur",
+   "kind": "fig",
+   "round": "602",
+   "verdict": "true",
+   "line": "Spur of a male over a year old, on average: 4 cm",
+   "key_sha256": "05ae09077293922f457c41d5791911fdf4bb2d8af630ca158098c7eaa684a75e",
+   "note": "The source says the spurs of 'Males over one […]' 'average 4 cm'. The name, the figure, the unit and the 'on average' all match.",
+   "rests_on": [
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "ff2",
+   "kind": "say",
+   "round": "602",
+   "verdict": "true",
+   "line": "A male’s gobble opens with several low-pitched thumps that sound much like a small petrol motor starting up.",
+   "key_sha256": "39fc5bbc5f95f192c03c458c422aeb0e19d3102dfc92e4be4113a6ebba03aa82",
+   "note": "The source says 'The gobble begins […]', and the other sentence makes the gobble the male's call. 'Low-pitched' and 'petrol' are only plainer words, and 'much like' is kept.",
+   "rests_on": [
+    "wp:Description/p4/s1",
+    "wp:Description/p4/s2"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "note-1",
+   "kind": "note",
+   "round": "602",
+   "verdict": "true",
+   "line": "The spurs sit on a male’s legs.",
+   "key_sha256": "582931d470cb8df40e6a50cac457ca42c452b939188a93842e185dbeec0a471a",
+   "note": "The source says 'Males over one […]', and the note speaks of the spurs shown beside it. It adds nothing beyond that.",
+   "rests_on": [
+    "wp:Description/p2/s6",
+    "wp:Description/p2/s6"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "which",
+   "kind": "say",
+   "round": "604",
+   "verdict": "true",
+   "line": "Each of the five states is filled whole, though the range takes in all or a part of it. Belize and Guatemala are filled whole, though only parts of them are named.",
+   "key_sha256": "685ed82b318e19078a04e166af9a4f605a54ee34e538273b701c31b63bc15b8e",
+   "note": "The sentence says the range \"includes all or […]\" and names only \"the northern and […]\". The map fills all seven lands whole, as the line says.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "604",
+   "verdict": "true",
+   "line": "Filled only for a sentence of Wikipedia’s. Mexico and its Yucatán Peninsula are drawn only as the five states that sentence lists. Of Belize the sentence names the north and west, of Guatemala the north; both are filled whole.",
+   "key_sha256": "9dc28f2638737ce5a154839b34968ce375982756e362245a997089f49150a16a",
+   "note": "Only the five states the sentence lists stand for Mexico and its Yucatán Peninsula. The sentence names \"the northern and […]\", and the map fills Belize and Guatemala whole.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "604",
+   "verdict": "true",
+   "line": "On the map the area “Campeche” is filled and listed under “Lives”, for these words of Wikipedia’s: “Campeche”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "b1ffa7387fa71043cd03ef3cab6286d1dae6772cc4e3499e0ab76d1c6775c9df",
+   "note": "\"lives only in a ... range ... which includes all […] ... Campeche\" says the bird lives in Campeche. The sentence says \"all or part\" rather than naming a part, but either way it carries the Lives fill.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "map-2",
+   "kind": "map",
+   "round": "604",
+   "verdict": "true",
+   "line": "On the map the area “Chiapas” is filled and listed under “Lives”, for these words of Wikipedia’s: “Chiapas”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "39a3e3d381a4e5f51e6b11a1d7f04f2ab7319d4797f223b21b87231994bd3997",
+   "note": "\"lives only in a ... range ... which includes all […] ... Chiapas\" says the bird lives in at least part of Chiapas. That carries the Lives fill.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "map-3",
+   "kind": "map",
+   "round": "604",
+   "verdict": "true",
+   "line": "On the map the area “Quintana Roo” is filled and listed under “Lives”, for these words of Wikipedia’s: “Quintana Roo”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "9e8520dbb1c3af825e51d989fd1848c1d0999bd5bad0a78d749d7eacd4ad4b96",
+   "note": "\"lives only in a ... range ... which includes all […]\" says the bird lives in at least part of Quintana Roo. That carries the Lives fill.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "map-4",
+   "kind": "map",
+   "round": "604",
+   "verdict": "true",
+   "line": "On the map the area “Tabasco” is filled and listed under “Lives”, for these words of Wikipedia’s: “Tabasco”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "55e8271c146706ead1fb8a7d5300e8633499d824efa6dc4fbf530cfc1a37b495",
+   "note": "\"lives only in a ... range ... which includes all […] ... Tabasco\" says the bird lives in at least part of Tabasco. That carries the Lives fill.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "map-5",
+   "kind": "map",
+   "round": "604",
+   "verdict": "true",
+   "line": "On the map the area “Yucatán” is filled and listed under “Lives”, for these words of Wikipedia’s: “Yucatán”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "bdf52df5564198cb5c1ec569a586e32dc304750dc73ef3f58381ec80ac1b5358",
+   "note": "\"lives only in a ... range ... which includes all […] ... Yucatán\" names the state, not just the peninsula, as part of where the bird lives. That carries the Lives fill.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "which",
+   "kind": "say",
+   "round": "606",
+   "verdict": "true",
+   "line": "Each of the five states is filled whole, though the range takes in all or a part of it. Belize and Guatemala are filled whole, though only parts of them are named.",
+   "key_sha256": "26135a769d5489d18e587c65a0e1220aa40b2f7e96051394599a9477e3683d11",
+   "note": "The sentence says the range \"includes all or […]\" and \"the northern and […]\". The map fills all seven areas whole under Lives, as the line says.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "note-3",
+   "kind": "note",
+   "round": "606",
+   "verdict": "true",
+   "line": "Filled only for a sentence of Wikipedia’s. Mexico and its Yucatán Peninsula are drawn only as the five states that sentence lists. Of Belize the sentence names the north and west, of Guatemala the north; both are filled whole.",
+   "key_sha256": "67f16fedc4b6d9b5a784700195ecabb889e63d56f551693531bb008b2dd3b268",
+   "note": "The map fills only the five named states for \"in the Yucatán […]…\". It fills Belize and Guatemala whole, though the sentence names only \"the northern and […]\". The note says just this.",
+   "rests_on": [
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1",
+    "wp:lead/p2/s1"
+   ]
+  },
+  {
+   "bird": "Meleagris ocellata",
+   "fact": "map-1",
+   "kind": "map",
+   "round": "606",
+   "verdict": "true",
+   "line": "On the map the areas “Campeche”, “Chiapas”, “Quintana Roo”, “Tabasco” and “Yucatán” are filled and listed under “Lives”, for these words of Wikipedia’s: “Quintana Roo, Campeche, Yucatán, Tabasco, and Chiapas”. The page fills it by this clause of its rule: the sentence names a part of the land; a part fills the land whole, as a book’s part does.",
+   "key_sha256": "d4f51cbce0ecc4d2e20d165c0361abdd02064a7c58464e4b79155246360f94dc",
+   "note": "The sentence says the bird \"lives only in a … range\" that \"includes all or […]\". It names each state as where it lives, in all or a part, so the clause for a part filling the land whole fits.",
+   "rests_on": [
+    "wp:lead/p2/s1"
+   ]
+  }
+ ]
+}

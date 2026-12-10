@@ -1,0 +1,26 @@
+{
+ "bird": "Egretta caerulea",
+ "files": {
+  "sections/wikipedia/Little_blue_heron.html": {
+   "url": "https://en.wikipedia.org/wiki/Little_blue_heron",
+   "fetched": "2026-12-07T14:24:34Z",
+   "bytes": 236469,
+   "sha256": "f69317e81b8e17062c46cb4111c1896eb836e2c9f1da1a716c9a7a93f877593a",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q371028.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q371028.json",
+   "fetched": "2026-12-05T00:46:16Z",
+   "bytes": 158017,
+   "sha256": "56d7dddc9a2c1cb52cb79118f73dcebca414ff19d2c99c5b9435dad30afa757a",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q371028.html": {
+   "url": "https://www.wikidata.org/wiki/Q371028",
+   "fetched": "2026-12-07T14:24:39Z",
+   "bytes": 580127,
+   "sha256": "2473d332d7bf702eb51110794ad1d8b838132b05ba49a39198a79bb522d9c1a9",
+   "licence": "CC0 1.0"
+  }
+ }
+}

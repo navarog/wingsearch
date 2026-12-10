@@ -1,0 +1,26 @@
+{
+ "bird": "Cygnus cygnus",
+ "files": {
+  "sections/wikipedia/Whooper_swan.html": {
+   "url": "https://en.wikipedia.org/wiki/Whooper_swan",
+   "fetched": "2026-12-07T14:22:45Z",
+   "bytes": 248474,
+   "sha256": "fdf9c573adecd7e775022c50b3f025c0991cdbf45a29995668fd4b7088190be9",
+   "licence": "CC BY-SA 4.0"
+  },
+  "sections/wikidata/Q25612.json": {
+   "url": "https://www.wikidata.org/wiki/Special:EntityData/Q25612.json",
+   "fetched": "2026-12-05T05:53:25Z",
+   "bytes": 198521,
+   "sha256": "8faa3d616d36f41771f4c40afe9f0ed06eca8bceadd90d6a5ad7e76a0aca27b0",
+   "licence": "CC0 1.0"
+  },
+  "sections/wikidata/Q25612.html": {
+   "url": "https://www.wikidata.org/wiki/Q25612",
+   "fetched": "2026-12-07T14:22:50Z",
+   "bytes": 715787,
+   "sha256": "4e83dddf88382e6f76d44341176a761deb5c7676d211cf86490c5b8c50e5b492",
+   "licence": "CC0 1.0"
+  }
+ }
+}

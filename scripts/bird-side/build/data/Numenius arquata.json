@@ -1,0 +1,938 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Numenius arquata",
+ "common": "Eurasian Curlew",
+ "card": {
+  "id": 508,
+  "common": "Eurasian Curlew",
+  "set": "promoEurope",
+  "points": 7.0,
+  "wingspan_cm": 98,
+  "egg_limit": 3.0,
+  "nest": "ground",
+  "habitats": [
+   "grassland",
+   "wetland"
+  ],
+  "food": {
+   "invertebrate": 3
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "fact_line": "Curlew often nest near birds of prey such as kestrels, as they offer protection from other predators.",
+  "power": "If this bird is in the same habitat as a bird with a [predator] power, lay 2 [egg] on this bird.",
+  "color": "teal",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [
+  {
+   "id": "s",
+   "volume": "saunders1899",
+   "leaf": 947,
+   "page": "627",
+   "lines": [
+    [
+     947,
+     2
+    ],
+    [
+     947,
+     3
+    ]
+   ],
+   "parts": [
+    {
+     "leaf": 947,
+     "page": "627",
+     "text_layer": "THE COMMON CURLEW. NuMENius ARQUATA (Liniiseus).",
+     "text": "THE COMMON CURLEW. Numénius arquáta (Linnæus).",
+     "differences": [
+      {
+       "text_layer": "NuMENius ARQUATA (Liniiseus)",
+       "scan": "Numénius arquáta (Linnæus)"
+      }
+     ]
+    }
+   ],
+   "level": "species",
+   "speaks_of": "“The Common Curlew”, Numenius arquata (Linnæus)",
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n946/mode/1up",
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "habitat2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 947,
+   "page": "627",
+   "lines": [
+    [
+     947,
+     4
+    ],
+    [
+     947,
+     8
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 947,
+     "page": "627",
+     "text_layer": "This species is to be found during the whole year wherever sand and mud-flats or rocks covered with sea-weed are left exposed by the receding tide; for even in spring, when the adults retire inland, their places are taken by a few immature birds which remain during the summer.",
+     "text": "This species is to be found during the whole year wherever sand and mud-flats or rocks covered with sea-weed are left exposed by the receding tide; for even in spring, when the adults retire inland, their places are taken by a few immature birds which remain during the summer.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n946/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n946/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 947,
+   "page": "627",
+   "lines": [
+    [
+     947,
+     8
+    ],
+    [
+     947,
+     12
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 947,
+     "page": "627",
+     "text_layer": "The Curlew still breeds on the moors of Cornwall, Devon and Somerset, sparingly in Dorset, Wilts and Hants, freely in Wales and the neighbouring counties, and on the high ground northwards (including the Isle of Man) as far as the Border; also on low-lying heaths, such as Thorne Waste in South Yorkshire.",
+     "text": "The Curlew still breeds on the moors of Cornwall, Devon and Somerset, sparingly in Dorset, Wilts and Hants, freely in Wales and the neighbouring counties, and on the high ground northwards (including the Isle of Man) as far as the Border; also on low-lying heaths, such as Thorne Waste in South Yorkshire.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n946/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n946/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 947,
+   "page": "627",
+   "lines": [
+    [
+     947,
+     13
+    ],
+    [
+     947,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 947,
+     "page": "627",
+     "text_layer": "It is even more generally distributed over the mainland of Scotland, as well as in the Orkneys and Shetlands, but is not positively known to nest in the Outer Hebrides, though it occurs there in autumn and winter.",
+     "text": "It is even more generally distributed over the mainland of Scotland, as well as in the Orkneys and Shetlands, but is not positively known to nest in the Outer Hebrides, though it occurs there in autumn and winter.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n946/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n946/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range5",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 947,
+   "page": "627",
+   "lines": [
+    [
+     947,
+     16
+    ],
+    [
+     947,
+     16
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 947,
+     "page": "627",
+     "text_layer": "In Ireland it is common throughout the year.",
+     "text": "In Ireland it is common throughout the year.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n946/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n946/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "range2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 947,
+   "page": "627",
+   "lines": [
+    [
+     947,
+     17
+    ],
+    [
+     948,
+     1
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 947,
+     "page": "627",
+     "text_layer": "The Curlew is only a straggler to the Fjeroes, and is almost unknown in Iceland, where its representative in summer is the Whimbrel; but it breeds more or less plentifully in Scandinavia, Russia, Poland, North Germany, Denmark, Holland and Flanders,",
+     "text": "The Curlew is only a straggler to the Færoes, and is almost unknown in Iceland, where its representative in summer is the Whimbrel; but it breeds more or less plentifully in Scandinavia, Russia, Poland, North Germany, Denmark, Holland and Flanders,",
+     "differences": [
+      {
+       "text_layer": "Fjeroes",
+       "scan": "Færoes"
+      }
+     ]
+    },
+    {
+     "leaf": 948,
+     "page": "628",
+     "text_layer": "as well as on some of the wastes of Brittany.",
+     "text": "as well as on some of the wastes of Brittany.",
+     "differences": [],
+     "joins": "continues"
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n946/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n946/mode/1up",
+    "https://archive.org/details/illustratedmanua00saun/page/n947/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 948,
+   "page": "628",
+   "lines": [
+    [
+     948,
+     1
+    ],
+    [
+     948,
+     5
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 948,
+     "page": "628",
+     "text_layer": "Immense flights cross Heligoland on migration, and the species is well known on passage throughout Central and Southern Europe, ranging as far west as the Canaries and Azores; while it winters in Africa from the Mediterranean to Damara-land and Natal, and visits Madagascar.",
+     "text": "Immense flights cross Heligoland on migration, and the species is well known on passage throughout Central and Southern Europe, ranging as far west as the Canaries and Azores; while it winters in Africa from the Mediterranean to Damara-land and Natal, and visits Madagascar.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n947/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n947/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habitat1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 948,
+   "page": "628",
+   "lines": [
+    [
+     948,
+     5
+    ],
+    [
+     948,
+     9
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 948,
+     "page": "628",
+     "text_layer": "As regards Asia, the birds found between the Caspian and Lake Baikal exhibit more white on the rump and axillaries than our western form, though they intergrade with it; and these visit the Indian region in winter.",
+     "text": "As regards Asia, the birds found between the Caspian and Lake Baikal exhibit more white on the rump and axillaries than our western form, though they intergrade with it; and these visit the Indian region in winter.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n947/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n947/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 948,
+   "page": "628",
+   "lines": [
+    [
+     948,
+     17
+    ],
+    [
+     948,
+     22
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 948,
+     "page": "628",
+     "text_layer": "The shallow nest is on bare ground or in grass-pasture, or among the stems of bog-myrtle and heather; and the 4 large pearshaped eggs, which are olive-green blotched with brown, and measure about 275 by i\"g in., have been found near Carlisle early in April, while on the high moors of Northumberland incubation — in which both sexes take part — is not infrequent by the end of that month.",
+     "text": "The shallow nest is on bare ground or in grass-pasture, or among the stems of bog-myrtle and heather; and the 4 large pear-shaped eggs, which are olive-green blotched with brown, and measure about 2·75 by 1·9 in., have been found near Carlisle early in April, while on the high moors of Northumberland incubation—in which both sexes take part—is not infrequent by the end of that month.",
+     "differences": [
+      {
+       "text_layer": "pearshaped",
+       "scan": "pear-shaped"
+      },
+      {
+       "text_layer": "275 by i\"g in",
+       "scan": "2·75 by 1·9 in"
+      },
+      {
+       "text_layer": "incubation — in which both sexes take part — is",
+       "scan": "incubation—in which both sexes take part—is"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n947/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n947/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 3 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 948,
+   "page": "628",
+   "lines": [
+    [
+     948,
+     23
+    ],
+    [
+     948,
+     24
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 948,
+     "page": "628",
+     "text_layer": "Mr. Abel Chapman has remarked that for the first few days the young seldom go far from the nest.",
+     "text": "Mr. Abel Chapman has remarked that for the first few days the young seldom go far from the nest.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n947/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n947/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "food1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 948,
+   "page": "628",
+   "lines": [
+    [
+     948,
+     24
+    ],
+    [
+     948,
+     28
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 948,
+     "page": "628",
+     "text_layer": "As long as they remain on the moors and pastures their diet consists of berries, worms, snails, spiders, insects &c., and in early autumn the birds are excellent for the table; but after they have resorted to the sea-shore and fed on crustaceans and marine animals they become unpalatable.",
+     "text": "As long as they remain on the moors and pastures their diet consists of berries, worms, snails, spiders, insects &c., and in early autumn the birds are excellent for the table; but after they have resorted to the sea-shore and fed on crustaceans and marine animals they become unpalatable.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n947/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n947/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "habits2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 948,
+   "page": "628",
+   "lines": [
+    [
+     948,
+     28
+    ],
+    [
+     948,
+     30
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 948,
+     "page": "628",
+     "text_layer": "The Curlew has often been seen to perch on tall trees \\ its flight is rapid, and a wedgeshaped formation is assumed by flocks.",
+     "text": "The Curlew has often been seen to perch on tall trees; its flight is rapid, and a wedge-shaped formation is assumed by flocks.",
+     "differences": [
+      {
+       "text_layer": "trees \\ its",
+       "scan": "trees; its"
+      },
+      {
+       "text_layer": "wedgeshaped",
+       "scan": "wedge-shaped"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n947/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n947/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "voice1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 948,
+   "page": "628",
+   "lines": [
+    [
+     948,
+     30
+    ],
+    [
+     948,
+     33
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 948,
+     "page": "628",
+     "text_layer": "It is not only remarkably wary, but seems to take pleasure in alarming every living creature within hearing of its shrill cour-lie; while it has also a peculiar rippling and not unpleasant note.",
+     "text": "It is not only remarkably wary, but seems to take pleasure in alarming every living creature within hearing of its shrill cour-lie; while it has also a peculiar rippling and not unpleasant note.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n947/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n947/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 948,
+   "page": "628",
+   "lines": [
+    [
+     948,
+     34
+    ],
+    [
+     948,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 948,
+     "page": "628",
+     "text_layer": "The adult in spring-plumage has the feathers of the crown and upper parts pale brown, with darker central streaks; rump and upper tail-coverts white, the latter streaked with dark brown towards their tips; tail-feathers barred with dark brown and dull white; under-parts pale brown — nearly white on the belly — streaked with dark brown. The female is the larger bird and has the longer bill.",
+     "text": "The adult in spring-plumage has the feathers of the crown and upper parts pale brown, with darker central streaks; rump and upper tail-coverts white, the latter streaked with dark brown towards their tips; tail-feathers barred with dark brown and dull white; under-parts pale brown—nearly white on the belly—streaked with dark brown. The female is the larger bird and has the longer bill.",
+     "differences": [
+      {
+       "text_layer": "brown — nearly white on the belly — streaked",
+       "scan": "brown—nearly white on the belly—streaked"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n947/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n947/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size1",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 948,
+   "page": "628",
+   "lines": [
+    [
+     948,
+     40
+    ],
+    [
+     948,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 948,
+     "page": "628",
+     "text_layer": "Length 21-26 in. (bill 47 to 6), wing ii*5 to 12-25 i\"-",
+     "text": "Length 21–26 in. (bill 4·7 to 6), wing 11·5 to 12·25 in.",
+     "differences": [
+      {
+       "text_layer": "(bill 47 to 6), wing ii*5 to 12-25 i\"-",
+       "scan": "(bill 4·7 to 6), wing 11·5 to 12·25 in."
+      },
+      {
+       "text_layer": "21-26",
+       "scan": "21–26"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n947/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n947/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 2 differences from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number1",
+   "kind": "number",
+   "volume": "saunders1899",
+   "leaf": 948,
+   "page": "628",
+   "lines": [
+    [
+     948,
+     40
+    ],
+    [
+     948,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 948,
+     "page": "628",
+     "text_layer": "Length 21-26 in.",
+     "text": "Length 21–26 in.",
+     "differences": [
+      {
+       "text_layer": "21-26",
+       "scan": "21–26"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n947/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n947/mode/1up"
+   ],
+   "label": "Length",
+   "value": "21–26",
+   "unit": "inches",
+   "conversion": {
+    "unit": "cm",
+    "factor": 2.54,
+    "decimals": 1,
+    "value": "53.3–66.0",
+    "how": "1 inch = 2.54 cm"
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "number2",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 948,
+   "page": "628",
+   "lines": [
+    [
+     948,
+     40
+    ],
+    [
+     948,
+     40
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 948,
+     "page": "628",
+     "text_layer": "wing ii*5 to 12-25 i\"-",
+     "text": "wing 11·5 to 12·25 in.",
+     "differences": [
+      {
+       "text_layer": "wing ii*5 to 12-25 i\"-",
+       "scan": "wing 11·5 to 12·25 in."
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n947/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n947/mode/1up"
+   ],
+   "cut": {
+    "start": true,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "size3",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 948,
+   "page": "628",
+   "lines": [
+    [
+     948,
+     40
+    ],
+    [
+     948,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 948,
+     "page": "628",
+     "text_layer": "I^i winter the under-parts are almost white; in the young they are washed with buff.",
+     "text": "In winter the under-parts are almost white; in the young they are washed with buff.",
+     "differences": [
+      {
+       "text_layer": "I^i winter",
+       "scan": "In winter"
+      }
+     ]
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n947/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n947/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; 1 difference from the text layer, listed",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  },
+  {
+   "id": "nest4",
+   "kind": "quotation",
+   "volume": "saunders1899",
+   "leaf": 948,
+   "page": "628",
+   "lines": [
+    [
+     948,
+     42
+    ],
+    [
+     948,
+     42
+    ]
+   ],
+   "heading": "s",
+   "parts": [
+    {
+     "leaf": 948,
+     "page": "628",
+     "text_layer": "The Curlew does not breed until its second spring.",
+     "text": "The Curlew does not breed until its second spring.",
+     "differences": []
+    }
+   ],
+   "scan": "https://archive.org/details/illustratedmanua00saun/page/n947/mode/1up",
+   "scans": [
+    "https://archive.org/details/illustratedmanua00saun/page/n947/mode/1up"
+   ],
+   "cut": {
+    "start": false,
+    "end": false
+   },
+   "checks": {
+    "words_script": "proved",
+    "words_scan": "read against the picture of the page; no difference from the text layer",
+    "words_second_reading": "read against the picture a second time; the same"
+   }
+  }
+ ],
+ "page": {
+  "new_layout": {
+   "all": {
+    "items": [
+     "habitat2",
+     "range1",
+     "nest1",
+     "range5",
+     "range2",
+     "habits1",
+     "habitat1",
+     "nest2",
+     "nest3",
+     "food1",
+     "habits2",
+     "voice1",
+     "size2",
+     "size1",
+     "number1",
+     "number2",
+     "size3",
+     "nest4"
+    ]
+   }
+  }
+ },
+ "left_out": [],
+ "dropped": [
+  {
+   "item": "range3",
+   "leaf": 948,
+   "parts": [
+    [
+     "Eastern Siberia is",
+     "to Australia."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: a sentence that is only about another species, N. cyanopus of Eastern Siberia"
+  },
+  {
+   "item": "range4",
+   "leaf": 948,
+   "parts": [
+    [
+     "In the Mediterranean",
+     "pure white."
+    ]
+   ],
+   "why": "proposed by the chooser and not kept: a sentence that is only about another species, N. tenuirostris of the Mediterranean basin"
+  }
+ ],
+ "uses": [
+  "habitat2",
+  "range1",
+  "nest1",
+  "range5",
+  "range2",
+  "habits1",
+  "habitat1",
+  "nest2",
+  "nest3",
+  "food1",
+  "habits2",
+  "voice1",
+  "size2",
+  "size1",
+  "number1",
+  "number2",
+  "size3",
+  "nest4"
+ ]
+}

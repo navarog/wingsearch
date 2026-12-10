@@ -1,0 +1,215 @@
+// The checks of the part about the bird that run Python (test/bird-side.test.mjs: the pages against
+// their record, the faults planted for that check, the way in, the measure of a map's pixels) run in a
+// job of their own, `bird-pages` (.github/workflows/ci.yml), beside the build job and the browser
+// tests. They read every page of the part, so they take longer with every bird that gets one, and
+// the build job is the one the browser tests wait for.
+//
+// The build job's data step still runs that file with all the others, and tells it with a variable,
+// BIRD_SIDE_RECORD, to leave its Python tests to the other job. A variable that switches tests off
+// fails quietly: set in one place too many, the tests run nowhere and every job is green. This holds
+// the workflow and the test file, read as text, to running those tests once a run, in a job the
+// deploy waits for:
+//
+// 1. One job runs the file by itself, in a step whose whole command is
+//    `node --test test/bird-side.test.mjs`.
+// 2. The variable is set in one place of the workflow, on the build job's step that runs
+//    `npm run test:data`, to the one value the test file knows. So it is not set for the job of
+//    point 1, on its step, on the job or for the whole workflow.
+// 3. That job is red when a test is, and has run its tests when it is green: no
+//    `continue-on-error` and no `if` on the job or on the step.
+// 4. The deploy needs that job. (That the deploy's own `if` cannot let it run after a job it needs
+//    has failed is held by ci-browser-shards.test.mjs.)
+// 5. The test file reads the variable in one line, skips for that one value, and gives the skip to
+//    exactly its tests that run Python; nothing else under test/ or scripts/bird-side reads it.
+//
+// The workflow follows a fixed layout (two-space indents, jobs under `jobs:`, steps as `- ` items
+// six spaces in), so a small line reader is enough, as in ci-workflow.test.mjs.
+import { test } from 'node:test'
+import assert from 'node:assert/strict'
+import { readdirSync, readFileSync } from 'node:fs'
+
+const FILE = '.github/workflows/ci.yml'
+const TESTS = 'test/bird-side.test.mjs'
+const COMMAND = `node --test ${TESTS}`
+const VARIABLE = 'BIRD_SIDE_RECORD'
+const VALUE = 'in-its-own-job'
+const DATA = 'npm run test:data'
+
+const indentOf = line => line.match(/^ */)[0].length
+
+/** The jobs of a workflow by name: what each needs, the keys of the job itself, and its steps as texts. */
+function jobsOf(text) {
+  const lines = text.split('\n').filter(line => line.trim() && !/^\s*#/.test(line))
+  const jobs = {}
+  let name = null
+  for (const line of lines.slice(lines.findIndex(line => /^jobs:\s*$/.test(line)) + 1)) {
+    if (indentOf(line) === 0) break
+    const job = line.match(/^ {2}([\w-]+):\s*$/)
+    if (job) jobs[name = job[1]] = []
+    else if (name) jobs[name].push(line)
+  }
+  return Object.fromEntries(Object.entries(jobs).map(([job, own]) => {
+    const under = (key, indent) => {
+      const at = own.findIndex(line => new RegExp(`^ {${indent}}${key}:`).test(line))
+      if (at < 0) return []
+      const end = own.findIndex((line, i) => i > at && indentOf(line) <= indent)
+      return own.slice(at + 1, end < 0 ? own.length : end)
+    }
+    const value = key => own.find(line => new RegExp(`^ {4}${key}:`).test(line))?.replace(/^ {4}[\w-]+:\s*/, '')
+    const needs = value('needs')
+    const steps = []
+    for (const line of under('steps', 4)) {
+      if (/^ {6}- /.test(line)) steps.push(line)
+      else if (steps.length) steps[steps.length - 1] += '\n' + line
+    }
+    return [job, {
+      needs: needs === undefined ? [] : needs ? needs.replace(/^\[|\]$/g, '').split(',').map(item => item.trim()).filter(Boolean)
+        : under('needs', 4).map(line => line.trim().replace(/^- /, '')),
+      if: value('if'),
+      continueOnError: value('continue-on-error'),
+      steps,
+      // The job without its steps: its own keys, an `env:` of the job among them.
+      own: own.slice(0, Math.max(0, own.findIndex(line => /^ {4}steps:/.test(line)))).join('\n'),
+    }]
+  }))
+}
+
+// A key of the step itself (`- run:` or, further down, `  run:`).
+const key = (step, name) => step.match(new RegExp(`^ {6}(?:- | {2})${name}:\\s*(.+?)\\s*$`, 'm'))?.[1]
+// What a step runs: its lines from `run:` on, without those that only print.
+const commands = step => {
+  const lines = step.split('\n')
+  const at = lines.findIndex(line => /^ {6}(?:- | {2})run:/.test(line))
+  return at < 0 ? '' : lines.slice(at).filter(line => !/^\s*echo\b/.test(line)).join('\n')
+}
+const stopsOnError = value => (value ?? 'false').replace(/\s+#.*$/, '') === 'false'
+const sets = text => new RegExp(`\\b${VARIABLE}\\b`).test(text)
+
+/** What is wrong with the workflow as far as the part's own job goes; an empty list when nothing is. */
+function problems(text) {
+  const jobs = jobsOf(text)
+  const found = []
+  // 1. The job that runs the file by itself.
+  const naming = Object.keys(jobs).filter(job => jobs[job].steps.some(step => commands(step).includes(TESTS)))
+  if (naming.length !== 1) return [`one job runs ${TESTS} by itself, and here it is ${naming.length ? naming.join(' and ') : 'none'}`]
+  const [name] = naming
+  const job = jobs[name]
+  const runs = job.steps.filter(step => commands(step).includes(TESTS))
+  if (runs.length !== 1 || key(runs[0], 'run') !== COMMAND)
+    found.push(`"${name}" must run the file once, as "${COMMAND}" and nothing else on that line`)
+
+  // 2. The variable: on the build job's data step, with the value the file knows, and nowhere else.
+  const above = text.split(/^jobs:\s*$/m)[0].split('\n').filter(line => !/^\s*#/.test(line)).join('\n')
+  if (sets(above)) found.push(`${VARIABLE} must not be set for the whole workflow: "${name}" would skip the tests it is there to run`)
+  if (sets(job.own) || job.steps.some(sets))
+    found.push(`"${name}" must not set ${VARIABLE}: it would skip the tests it is there to run, and no other job runs them`)
+  const others = Object.keys(jobs).filter(other => other !== name)
+  const setting = others.flatMap(other => [
+    ...(sets(jobs[other].own) ? [`the job "${other}"`] : []),
+    ...jobs[other].steps.filter(sets).map(step => `a step of "${other}" (${key(step, 'name') ?? key(step, 'run')})`),
+  ])
+  const data = Object.keys(jobs).flatMap(other => jobs[other].steps.filter(step => key(step, 'run') === DATA).map(step => [other, step]))
+  if (data.length !== 1) found.push(`one step runs "${DATA}", and here ${data.length} do`)
+  else {
+    const [builder, step] = data[0]
+    const where = `a step of "${builder}" (${key(step, 'name') ?? key(step, 'run')})`
+    if (!new RegExp(`^ {8}env:\\n {10}${VARIABLE}: ${VALUE}$`, 'm').test(step))
+      found.push(`the step that runs "${DATA}" must set ${VARIABLE} to ${VALUE}: without it the build job runs the tests of "${name}" a second time, and with another value too`)
+    if (setting.some(place => place !== where))
+      found.push(`${VARIABLE} must be set on the step that runs "${DATA}" and nowhere else, and here it is also set on ${setting.filter(place => place !== where).join(' and ')}`)
+  }
+
+  // 3. A red job is red, and a green one has run its tests.
+  if (!stopsOnError(job.continueOnError)) found.push(`"${name}" must not have "continue-on-error": a failed check would count as passed, and the deploy would run`)
+  if (job.if !== undefined) found.push(`"${name}" must not have an "if": where it does not run, the tests it holds run nowhere`)
+  for (const step of runs) {
+    if (!stopsOnError(key(step, 'continue-on-error'))) found.push('the step that runs the file must not have "continue-on-error": a failed check would be green')
+    if (key(step, 'if')) found.push('the step that runs the file must not have an "if": a job whose tests are skipped is green and has run nothing')
+  }
+
+  // 4. The deploy.
+  const deploys = Object.keys(jobs).filter(other => jobs[other].steps.some(step => (key(step, 'uses') || '').startsWith('actions/deploy-pages@')))
+  if (!deploys.length) found.push('no job deploys with actions/deploy-pages: if the site is published another way, this check has to follow it')
+  for (const deploy of deploys)
+    if (!jobs[deploy].needs.includes(name)) found.push(`"${deploy}" must need "${name}"`)
+  return found
+}
+
+const workflow = readFileSync(FILE, 'utf8')
+
+test('the checks of the part about the bird run once a run, in a job of their own that the deploy needs', () => {
+  assert.deepEqual(problems(workflow), [])
+})
+
+test('the test file leaves its Python tests to that job for one value of one variable, and for nothing else', () => {
+  const file = readFileSync(TESTS, 'utf8')
+  // One line reads the variable, and it compares it with the value the workflow sets.
+  const reading = file.split('\n').filter(line => !/^\s*\/\//.test(line) && line.includes(VARIABLE))
+  assert.deepEqual(reading, [`const ELSEWHERE = process.env.${VARIABLE} === '${VALUE}'`])
+  // The skip stands in the one option the tests that run Python share, and nowhere else.
+  assert.equal(file.split('ELSEWHERE').length - 1, 2, 'ELSEWHERE is read once')
+  assert.match(file, /^const needsPython = \{ skip: ELSEWHERE \? '[^']+' : !hasPython && !process\.env\.CI && `needs \$\{python\}` \}$/m)
+  // Every test that runs a script has that option, and no test has it that runs none.
+  const tests = file.split(/^(?=test\()/m).filter(part => part.startsWith('test('))
+  const running = tests.filter(part => /\brun\('/.test(part))
+  assert.ok(running.length >= 4, `${running.length} tests run a script`)
+  for (const part of tests)
+    assert.equal(/^test\('[^\n]*', needsPython, /.test(part), running.includes(part), part.split('\n')[0])
+  // Nothing else reads the variable: no other test, and none of the part's scripts.
+  for (const folder of ['test', 'scripts/bird-side'])
+    for (const name of readdirSync(folder).filter(name => /\.(mjs|py)$/.test(name) && `${folder}/${name}` !== TESTS && `${folder}/${name}` !== 'test/ci-bird-pages.test.mjs'))
+      assert.ok(!readFileSync(`${folder}/${name}`, 'utf8').includes(VARIABLE), `${folder}/${name} names ${VARIABLE}`)
+})
+
+test('the check on the part’s own job finds what it is there for', () => {
+  // Each change is made to the workflow as it is, and must be found, alone.
+  const changed = (from, to) => {
+    const text = workflow.replace(from, to)
+    assert.ok(text !== workflow, `nothing to change: ${from}`)
+    return problems(text)
+  }
+  const one = (from, to, pattern) => {
+    const found = changed(from, to)
+    assert.equal(found.length, 1, `${from} -> ${to}:\n${found.join('\n')}`)
+    assert.match(found[0], pattern)
+  }
+  const step = name => workflow.match(new RegExp(`^ {6}- name: ${name}\\n(?: {8,}.*\\n)+\\n?`, 'm'))[0]
+  const under = (text, line) => text.replace('\n', `\n        ${line}\n`)
+  const own = workflow.match(/^ {6}- name: .*\n {8}run: node --test test\/bird-side\.test\.mjs\n/m)[0]
+  const data = step('Data checks')
+  const variable = `        env:\n          ${VARIABLE}: ${VALUE}\n`
+  assert.ok(data.includes(variable), 'the data step sets the variable')
+
+  // The job gone, or its step; the file run with another, in a command that cannot fail, or in two jobs.
+  one(own, '', /here it is none/)
+  one(/^ {2}bird-pages:\n(?: {4,}.*\n|\n)+?(?= {2}[\w-]+:\n| {2}#)/m, '', /here it is none/)
+  one(COMMAND, `${COMMAND} || true`, /must run the file once, as/)
+  one(COMMAND, `${COMMAND} test/plates.test.mjs`, /must run the file once, as/)
+  one(COMMAND, `node --test --test-name-pattern=record ${TESTS}`, /must run the file once, as/)
+  one(/^( {6})(- name: Lint)$/m, `$1- name: The same again\n$1  run: ${COMMAND}\n\n$1$2`, /here it is build and bird-pages/)
+
+  // The variable where it switches the tests off for good: for the workflow, for the job, on its step.
+  one(/^(jobs:\n)/m, `env:\n  ${VARIABLE}: ${VALUE}\n\n$1`, /must not be set for the whole workflow/)
+  one(/^( {2}bird-pages:\n)/m, `$1    env:\n      ${VARIABLE}: ${VALUE}\n`, /"bird-pages" must not set/)
+  one(own, own + variable, /"bird-pages" must not set/)
+  // Not set on the data step, or to a value the file does not know: the tests then run in both jobs.
+  one(data, data.replace(variable, ''), /must set BIRD_SIDE_RECORD to in-its-own-job/)
+  one(data, data.replace(`${VARIABLE}: ${VALUE}`, `${VARIABLE}: elsewhere`), /must set BIRD_SIDE_RECORD to in-its-own-job/)
+  // Set a second time, on a step that runs something else.
+  one(/^( {6}- name: Lint\n {8}run: npm run lint\n)/m, `$1${variable}`, /and nowhere else/)
+  // The data tests run a second time elsewhere, without the variable.
+  one(own, `${own}\n      - name: The data tests again\n        run: ${DATA}\n`, /here 2 do/)
+
+  // A red job that counts as passed, and a green one that has run nothing.
+  one(/^( {2}bird-pages:\n)/m, '$1    continue-on-error: true\n', /"bird-pages" must not have "continue-on-error"/)
+  one(/^( {2}bird-pages:\n)/m, "$1    if: github.event_name == 'pull_request'\n", /"bird-pages" must not have an "if"/)
+  one(own, under(own, 'continue-on-error: true'), /the step that runs the file must not have "continue-on-error"/)
+  one(own, under(own, "if: github.ref == 'refs/heads/master'"), /the step that runs the file must not have an "if"/)
+  assert.deepEqual(changed(own, under(own, 'continue-on-error: false')), [])
+
+  // The deploy: without the job a page that does not hold to its record is published.
+  const needs = workflow.match(/^ {2}deploy:\n(?: .*\n)*? {4}(needs: \[.*\])$/m)[1]
+  assert.match(needs, /\bbird-pages\b/)
+  one(needs, needs.replace(/bird-pages, |, bird-pages/, ''), /"deploy" must need "bird-pages"/)
+  one('uses: actions/deploy-pages@v4', 'run: npx gh-pages -d dist/wingsearch', /no job deploys with actions\/deploy-pages/)
+})

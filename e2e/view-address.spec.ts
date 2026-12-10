@@ -1,7 +1,7 @@
 import { Browser, BrowserContext, Page } from '@playwright/test'
 import { STAND_IN, Told, device, events, heard, leave, visitor } from './analytics-stand-in'
 import { FAN_ART_FILTER } from '../src/app/store/fan-art-filter'
-import { test, expect, searchBox, tiles, birdTile, openFilters } from './fixtures'
+import { test, expect, searchBox, tiles, birdTile, openFilters, languageButton, pickLanguage } from './fixtures'
 import { QUESTION } from './count-lines'
 
 // The view in the address: the search text and every filter are kept in the query string, so a
@@ -217,7 +217,7 @@ test('a card opened from a filtered list keeps the view, and closing it leaves t
   await expect(dialog(page).locator('.card-content .title')).toHaveText(OSPREY.name)
   await settled(page, `card/${OSPREY.id}?find=osprey&food=fish`)
 
-  await dialog(page).getByRole('button', { name: 'Close' }).click()
+  await dialog(page).getByRole('button', { name: 'Close', exact: true }).click()
   await expect(dialog(page)).toHaveCount(0)
   await settled(page, '?find=osprey&food=fish')
   expect(await list(page)).toEqual(filtered)
@@ -246,7 +246,7 @@ test('a link to a card with a view opens the card over the filtered list', async
   const behind = await figures(page)
   expect(behind).not.toEqual(everything)
 
-  await dialog(page).getByRole('button', { name: 'Close' }).click()
+  await dialog(page).getByRole('button', { name: 'Close', exact: true }).click()
   await expect(dialog(page)).toHaveCount(0)
   await settled(page, '?habitat=wetland&nest=platform')
   expect(await figures(page)).toEqual(behind)
@@ -266,7 +266,7 @@ test('the card page the build wrote opens the same way with a view after its add
   await expect(page).toHaveTitle(/Osprey/)
   await expect(dialog(page).locator('.card-content .title')).toHaveText(OSPREY.name)
   await settled(page, `card/${OSPREY.id}?habitat=wetland&nest=platform`)
-  await dialog(page).getByRole('button', { name: 'Close' }).click()
+  await dialog(page).getByRole('button', { name: 'Close', exact: true }).click()
   await settled(page, '?habitat=wetland&nest=platform')
 })
 
@@ -341,8 +341,7 @@ test.describe('what the visitor has stored', () => {
     await banner(page).getByRole('button', { name: 'Decline' }).click()
     await openFilters(page)
     await toggle(page, 'British Birds promo pack')
-    await page.getByRole('combobox', { name: 'Language' }).click()
-    await page.getByRole('option', { name: 'Deutsch' }).click()
+    await pickLanguage(page, 'Deutsch')
     await expect(tiles(page).first().locator('.title')).toHaveText('Abbott-Tölpel')
     // Their own choices need nothing in the address.
     expect(address(page)).toBe('')
@@ -354,7 +353,7 @@ test.describe('what the visitor has stored', () => {
     // Someone's link: the base game alone, no promo packs, in French.
     await page.goto('./?fanart=on&expansion=base&promo=&lang=fr')
     await settled(page, `?${FAN_ART}expansion=base&promo=&lang=fr`)
-    await expect(page.locator('.language-select img').first()).toHaveAttribute('alt', 'Français')
+    await expect(languageButton(page)).toHaveAccessibleName('Language: Français')
     expect(await figures(page)).not.toEqual(home.figures)
     expect(await stored(page)).toEqual(mine)
 
@@ -377,7 +376,7 @@ test.describe('what the visitor has stored', () => {
     await banner(page).getByRole('button', { name: 'Decline' }).click()
     await page.goto('./?fanart=on&expansion=base&promo=&lang=de')
     await settled(page, `?${FAN_ART}expansion=base&promo=&lang=de`)
-    await expect(page.locator('.language-select img').first()).toHaveAttribute('alt', 'Deutsch')
+    await expect(languageButton(page)).toHaveAccessibleName('Language: Deutsch')
     await page.reload()
     await settled(page, `?${FAN_ART}expansion=base&promo=&lang=de`)
 
@@ -388,9 +387,10 @@ test.describe('what the visitor has stored', () => {
 test.describe('the language', () => {
   test('is in the address beside a search that is not in English, and the link opens in it', async ({ page, browser, baseURL }) => {
     await page.goto('./')
-    await openFilters(page)
-    await page.getByRole('combobox', { name: 'Language' }).click()
-    await page.getByRole('option', { name: 'Deutsch' }).click()
+    // A pick is the visitor's own once the cookie question is answered; until then it rides in the
+    // address (e2e/first-visit.spec.ts).
+    await banner(page).getByRole('button', { name: 'Decline' }).click()
+    await pickLanguage(page, 'Deutsch')
     await expect(tiles(page).first().locator('.title')).toHaveText('Abbott-Tölpel')
     // A language alone needs no parameter: it is the visitor's own.
     expect(address(page)).toBe('')
@@ -415,9 +415,9 @@ test.describe('the language', () => {
 
   test('of a link with filters and no search is the reader\'s own', async ({ page, browser, baseURL }) => {
     await page.goto('./')
+    await banner(page).getByRole('button', { name: 'Decline' }).click()
+    await pickLanguage(page, 'Deutsch')
     await openFilters(page)
-    await page.getByRole('combobox', { name: 'Language' }).click()
-    await page.getByRole('option', { name: 'Deutsch' }).click()
     await toggle(page, 'platform nest')
     await settled(page, '?nest=platform')
     await expect(tiles(page).first().locator('.title')).toHaveText('Abbott-Tölpel')
@@ -581,7 +581,7 @@ test.describe('what Analytics is told', () => {
       await birdTile(told.page, OSPREY.name).locator('mat-card').click()
       await settled(told.page, `card/${OSPREY.id}?find=osprey&food=fish&nest=platform`)
       // The cross is a step back in the history, which the site makes itself; Forward and Back cross the card.
-      await dialog(told.page).getByRole('button', { name: 'Close' }).click()
+      await dialog(told.page).getByRole('button', { name: 'Close', exact: true }).click()
       await settled(told.page, '?find=osprey&food=fish&nest=platform')
       await told.page.goForward()
       await settled(told.page, `card/${OSPREY.id}?find=osprey&food=fish&nest=platform`)
@@ -627,7 +627,7 @@ test.describe('what Analytics is told', () => {
     // The stand-in started with the view in the address bar. The visit started on the card, so its
     // cross puts the list in the card's place: a write of the router's that adds no entry.
     const entries = await told.page.evaluate(() => history.length)
-    await dialog(told.page).getByRole('button', { name: 'Close' }).click()
+    await dialog(told.page).getByRole('button', { name: 'Close', exact: true }).click()
     await settled(told.page, '?find=osprey&habitat=wetland')
     await expect(dialog(told.page)).toHaveCount(0)
     expect(await told.page.evaluate(() => history.length), 'entries of the history once the list has the card\'s place').toBe(entries)
@@ -687,7 +687,7 @@ test.describe('what Analytics is told', () => {
       // came from with the page view it sends then, and reads it from the browser, where it is
       // the filtered list: so the scripts of the page do not hear of it at all.
       await shownAgain(tab)
-      await dialog(tab).getByRole('button', { name: 'Close' }).click()
+      await dialog(tab).getByRole('button', { name: 'Close', exact: true }).click()
       await openFilters(tab)
       await toggle(tab, 'bowl nest')
       await expect.poll(() => events(told)).toContain('Toggle nest')
@@ -800,7 +800,7 @@ test.describe('what Analytics is told', () => {
     await expect(tiles(told.page)).toHaveCount(18)
     await tiles(told.page).first().locator('mat-card').click()
     await expect(dialog(told.page)).toHaveCount(1)
-    await dialog(told.page).getByRole('button', { name: 'Close' }).click()
+    await dialog(told.page).getByRole('button', { name: 'Close', exact: true }).click()
     await expect(dialog(told.page)).toHaveCount(0)
     await expect.poll(() => events(told)).toContain('page_view')
 
@@ -830,7 +830,7 @@ test.describe('what Analytics is told', () => {
     // Closed by its button.
     await tile.click()
     await settled(told.page, `card/${KINGFISHER.id}${view}`)
-    await dialog(told.page).getByRole('button', { name: 'Close' }).click()
+    await dialog(told.page).getByRole('button', { name: 'Close', exact: true }).click()
     await settled(told.page, view)
     // Closed by Escape.
     await tile.click()
@@ -855,7 +855,7 @@ test.describe('what Analytics is told', () => {
     await told.page.goto('./?find=woodstar')
     await tiles(told.page).filter({ hasText: 'Amethyst Woodstar' }).locator('mat-card').click()
     await settled(told.page, 'card/2000?find=woodstar')
-    await dialog(told.page).getByRole('button', { name: 'Close' }).click()
+    await dialog(told.page).getByRole('button', { name: 'Close', exact: true }).click()
     await settled(told.page, '?find=woodstar')
 
     const sent = ['page_view', 'Bird detail', 'Bird detail', 'Bird detail', 'page_view', 'Hummingbird detail']

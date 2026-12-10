@@ -1,0 +1,47 @@
+{
+ "schema": "bird-side/1",
+ "scientific": "Leptasthenura xenothorax",
+ "common": "White-Browed Tit-Spinetail",
+ "card": {
+  "id": 704,
+  "common": "White-Browed Tit-Spinetail",
+  "set": "americas",
+  "points": 6.0,
+  "wingspan_cm": 27,
+  "egg_limit": 2.0,
+  "nest": "cavity",
+  "habitats": [
+   "forest"
+  ],
+  "food": {
+   "invertebrate": 3
+  },
+  "food_or": false,
+  "food_alt": false,
+  "continents": [
+   "South America"
+  ],
+  "fact_line": "This endangered species is found only in a few spots in Peru, including Machu Picchu.",
+  "power": "For each bird in your [forest], draw 1 new bonus card; keep 1.",
+  "color": "white",
+  "predator": false,
+  "from": "the site’s repository (github.com/navarog/wingsearch), src/assets/data/master.json at commit a9ccdc7 of its master branch (4 Dec 2026, 18:32 UTC)"
+ },
+ "names": [],
+ "headings": [],
+ "items": [],
+ "book": "none",
+ "look": {
+  "file": "look/Leptasthenura xenothorax.json",
+  "result": "a line set as a heading carries the name: read the leaf",
+  "volumes_searched": 27,
+  "volumes_not_searched": 0,
+  "headings_found": 2,
+  "lines_to_read": 5,
+  "read_by_a_person": "Read on the text layer, 7 Dec 2026, every leaf the look names. None is this bird’s. The headings are of two other birds of its genus, “189. LEPTASTHENURA ÆGITHALOIDES (Kittl.). (TIT-LIKE SPINE-TAIL.)” and “190. LEPTASTHENURA FULIGINICEPS … (BROWN-CRESTED SPINE-TAIL.)” (Sclater and Hudson 1888, vol. 1, leaf 223), and of a bird of another genus, “194. SYNALLAXIS ALBESCENS … (WHITE-THROATED SPINE-TAIL.)” (leaf 225). No account of this bird in a held book."
+ },
+ "page": {},
+ "left_out": [],
+ "dropped": [],
+ "uses": []
+}
