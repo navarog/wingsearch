@@ -234,7 +234,9 @@ export class CountService {
   /** The names of use that were sent since the page loaded: each is sent once for a page load. */
   private counted = new Set<string>()
   /** What the router is at, and the code of the words the site is shown in: each is told when it is known and the page has been seen. */
-  private at: { kind: PageKind, card?: number } | null = null
+  private at: { kind: PageKind, card?: number, own: boolean } | null = null
+  /** The router has been at Birdle and at nothing but cards since: such a card is of the game, and is not counted by its number. */
+  private fromPuzzle = false
   private words: string | null = null
 
   /**
@@ -337,13 +339,14 @@ export class CountService {
    * food of the row of foods, the section of a bird's part. Its name follows the control's, once
    * for a page load too, so the control's own name goes on counting every use of the control and
    * the members say how the uses are shared out. A member the site's data does not have sends
-   * nothing, and the control's name is sent all the same.
+   * nothing, and the control's name is sent all the same. A member never goes without its
+   * control's name: where that name found no room (sixteen names of controls wait), the use is
+   * dropped whole, and the control's next use is counted with which one it was.
    * (`CountDirective` is how a template says it: `appCount="filter-nest" [countOf]="button.nest"`.)
    */
   used<Control extends ControlName>(control: Control, member?: Control extends Family ? Members[Control] : never) {
-    if (!CONTROLS.has(control))
+    if (!CONTROLS.has(control) || !this.once(control))
       return
-    this.once(control)
     const name = isFamily(control) ? memberName(control, member) : undefined
     if (name)
       this.once(name, Turn.Which)
@@ -359,9 +362,23 @@ export class CountService {
    *
    * No press is needed: a page that an address opened is counted like one a press opened. It is
    * not counted before the page has been seen, and then for what is drawn at that moment.
+   *
+   * **A card that is reached from Birdle is counted by its kind and never by its number.** The
+   * one way from Birdle to a card's address is a link in a card that is open over the puzzle, a
+   * guessed bird's or the day's, and a ruling of a bird's page can link to that bird itself: the
+   * number of the card it leads to would say which bird was guessed, or narrow it down. So from
+   * the router's arrival at Birdle on, no card's own name is sent, for the card the link leads to
+   * and for every card gone on to from there, until the router is at the list or at the rules
+   * question page. Nothing is kept for it but this one flag in memory, so a page that is loaded
+   * again at such a card's address is a page load of a card's address like any other.
    */
   drawn(kind: PageKind, card?: number) {
-    this.at = { kind, card }
+    // An address that names no card shows the list, and is the list here too.
+    if (kind === 'birdle')
+      this.fromPuzzle = true
+    else if (kind !== 'card' || !cardOf(card))
+      this.fromPuzzle = false
+    this.at = { kind, card, own: !this.fromPuzzle }
     if (this.seen)
       this.tellDrawn()
   }
@@ -380,14 +397,15 @@ export class CountService {
   private tellDrawn() {
     if (!this.at)
       return
-    const { kind, card } = this.at
+    const { kind, card, own } = this.at
     const named = kind === 'card' ? cardOf(card) : undefined
     if (named) {
       const page: ViewName = `view-card-${named.kind}`
       this.once(page, Turn.Drawn)
       if (named.kind !== 'bonus')
         this.once(named.part ? 'view-bird-part' : 'view-no-bird-part', Turn.Drawn)
-      this.once(memberName(page, card), Turn.Which)
+      if (own)
+        this.once(memberName(page, card), Turn.Which)
     } else if (kind === 'rulings') {
       this.once('view-rulings', Turn.Drawn)
     } else if (kind !== 'birdle') {
@@ -405,12 +423,14 @@ export class CountService {
    * Sends a name of use unless it was sent since the page loaded. A name that could not be sent
    * (the page was not seen yet, or too many wait for their turn) is not held against it: the next
    * use, or the next drawing, is counted. `turn` says which of the four lists it waits in.
+   * Answers whether the name is counted for this page load, now or before.
    */
-  private once(name: string | undefined, turn = Turn.Pressed) {
-    if (!name || this.counted.has(name))
-      return
-    if (this.event(name, turn))
+  private once(name: string | undefined, turn = Turn.Pressed): boolean {
+    if (!name)
+      return false
+    if (!this.counted.has(name) && this.event(name, turn))
       this.counted.add(name)
+    return this.counted.has(name)
   }
 
   /**

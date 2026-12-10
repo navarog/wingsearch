@@ -156,10 +156,12 @@ export const cardOf = (number: number): { kind: CardKind, part: boolean } | unde
 /**
  * The number of the card an address of the app names, as the router writes it (`/card/182`), or
  * undefined. A number is read as the app reads it: digits as the card data writes them, so
- * `/card/017` names no card. Nothing else of the address is read.
+ * `/card/017` names no card. Nothing else of the address is read. What the router takes for a
+ * parameter of the segment (`/card/182;x=1`, which nothing on the site writes) is read past, as
+ * the router reads past it: the app shows the card there.
  */
 export const cardNumber = (url: string): number | undefined => {
-  const digits = /^\/card\/([1-9][0-9]{0,5})(?:[?#]|$)/.exec(url || '')?.[1]
+  const digits = /^\/card\/([1-9][0-9]{0,5})(?:;[^/?#]*)?(?:[?#]|$)/.exec(url || '')?.[1]
   return digits === undefined ? undefined : Number(digits)
 }
 

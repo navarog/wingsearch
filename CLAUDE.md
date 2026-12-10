@@ -198,12 +198,16 @@ a screen that is drawn,
 by its fixed name,
 without a press and before no page was seen,
 a card's page by the card's number,
+and by its kind alone where the router came to it from Birdle,
+until the router has been at the list or at the rules question page,
 the language by the site's code,
 after the visit and last of a page load,
 every name of use as a list made from the two lists of fixed names and from the site's data,
 with a digit in a card's number alone,
 fifty cards in a hurry and twenty controls pressed in one moment,
 with what leaves first and what is dropped,
+a control that finds no room dropped whole,
+with which one it was,
 and what the question and the footer say with each of the two addresses set and empty (see "The count without cookies").
 `src/app/count-families.spec.ts` holds the families of those names to the site's data:
 how many there are and each one's members in the data's order,
@@ -215,13 +219,17 @@ and the section of a bird's part that a press stands in.
 `src/app/count-search.spec.ts` holds what a typed search came to:
 one of four words by what the list shows,
 told once the typing has rested for a second and not for a word half typed,
+with the second and the waits written in milliseconds,
 never a word of the search,
 and nothing for a search that an address or a step back brings.
 `src/app/count-shown.spec.ts` holds the language the count is told:
 English at once where a visit starts in it,
 another language when its words are on the page and never English for the moment before,
 nothing for a language whose file does not arrive,
-and the language a visitor picks.
+the language a visitor picks,
+and with the real address service what a first visit is told as:
+English on the site as it is whatever the browser asks for,
+and the browser's language once a list has it shipped with an edition behind it.
 `src/app/count.directive.spec.ts` holds the directive a template counts a control with to stand-in controls of each kind:
 a click on a button,
 a link and a fold's line,
@@ -1811,7 +1819,9 @@ every button of every row of the filter panel,
 every count chip and every set by its own name,
 as the search form's query calls it;
 every section of the part about the bird by a name of its row and by a small "i";
-what a typed search came to;
+what a typed search came to,
+a second after the last letter and not before,
+by the page's clock;
 the language at the start,
 after a pick and after a page loaded again;
 a sample of the bonus cards as filters and of the cards of each kind by their numbers;
@@ -1821,7 +1831,9 @@ and a language whose file cannot be fetched;
 a game of Birdle played to its end with the card of a guessed bird and the card of the reveal opened,
 which tells no card and no bird;
 a ruling's link in a guessed bird's card,
-which is counted as the card it leads to;
+to the guessed bird itself and to another card,
+whose page is counted by its kind and never by its number,
+with a card from the list counted by its number again after it;
 and fifty cards opened in five seconds,
 which leave four requests a second with every fixed name sent and the cards' own names giving way.
 `e2e/count-names.ts` reads the lists of the fixed names from the service's own file and each family's members from the site's data, so no browser test writes either a second time.
@@ -6346,6 +6358,7 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   and for a card's page the card's number (`cardNumber` in `count-families.ts`):
   the digits after `/card/` as the router writes them,
   and nothing else of the address.
+  What the router takes for a parameter of that segment (`/card/182;x=1`, which nothing on the site writes) is read past, as the router reads past it.
   A number is sent only if the card data has a card with it.
   Birdle's page tells it the number of a guess and whether that guess solved the puzzle (`guessed()`), and how a game ended that no guess solved, one of two words (`ended()`).
   A number that is no whole number from 1 to the game's limit sends nothing, and neither does any other word for an end.
@@ -6532,7 +6545,7 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   **A typed search is told by what it came to**, a family of `search-typed`: cards the text found (`text`), the closest names in their place (`names`), a reading as a sentence (`sentence`), or nothing.
   `CountSearch` ([src/app/count-search.ts](src/app/count-search.ts)) reads it from what the list shows once the typing has rested for a second,
   because the list follows every letter and a half-typed word finds nothing.
-  Of the text it reads whether there is any; a search that an address or Back brings is told as nothing.
+  Of the text it reads whether there is any; of a search that an address or Back brings nothing is told at all, no name of the family and not the member `nothing`.
   **The one thing that plays a tab's part is the frame of a bird's two maps**, and its family is the view that was turned to (`seen`, `range`).
   **No family**:
   the sliders,
@@ -6560,7 +6573,20 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   The list under a card that a visit started on is counted when the card is left for it.
   **A card's page is also counted by the card's number**, a family of each of the three kinds (`view-card-bird-182`), once for each card for a page load.
   **A card opened over Birdle sends none of it**: it is not opened by an address, the router does not move, and nothing of the card is told, whether it is a guess's bird or the day's.
-  A link in such a card to another card leaves Birdle for that card's address, and that card's page is then counted like any card's.
+  **A card that is reached from Birdle is counted by its kind and never by its number.**
+  A ruling's link in a card over Birdle leaves Birdle for a card's address, and on 169 of the 707 birds a ruling of the bird's page links to the bird itself.
+  The number of the card such a link leads to would say which bird was guessed, or on the reveal's card which bird the day's is, and the number of another card would narrow it down.
+  So from the router's arrival at Birdle on,
+  the service sends no card's own name:
+  not for the card the link leads to,
+  not for a card that is gone on to from there,
+  and not at Back and Forward between them,
+  until the router is at the list or at the rules question page (`fromPuzzle` in the service).
+  Such a page is counted by the link (`card-link`), by its kind (`view-card-bird`) and by whether it ends with the part about the bird.
+  That a bird has that part is what a press on the part in a card over Birdle says already, by its control's name.
+  **A page that is loaded again at such a card's address is counted by the card's number**:
+  it is a page load of a card's address like any other,
+  and nothing is kept that could say where the card was reached from.
   **Nothing of this goes to the views address**, which gets what it got: one of four names for a page that is opened, where the address is set.
 - **The language the site is shown in is counted by the site's code for it** (`language-shown-de`),
   a family without a fixed name:
@@ -6619,6 +6645,7 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   **What is dropped is a name that says which one.**
   Of fifty cards opened in a hurry, every control and every kind of page is counted, and of the cards those the limit let through: the ones that left meanwhile and the sixteen that waited.
   A name that was dropped is not held to be sent: its card is counted the next time its page is drawn, and its button the next time it is pressed.
+  **A member never leaves without its control's name**: a control whose own name finds no room in the first list is dropped whole, with which one it was (`used()`).
   **A name that still waits when its page is left is lost**: at a reload, a closed tab, or a link that leaves the site in the same tab.
   A control's name waits a second and a tenth at the most, where four requests have just left.
   On a bird's own address the card's own name is the fourth request and the language the fifth, which leaves a second and a tenth after the visit.

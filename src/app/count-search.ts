@@ -31,8 +31,8 @@ export const searchKind = (app: SearchOutcome | null | undefined): SearchKind | 
  * Tells the count without cookies what kind of search a visitor's typing came to, once the typing
  * has rested for a second: the list follows every letter, and a half-typed word is a search that
  * finds nothing. Only typing starts it (`CountDirective`, on the search field), so a search that
- * an address or Back brings is told as nothing. The kind is the family of `search-typed`, and
- * each kind is sent once for a page load.
+ * an address or Back brings is not told at all, by no name of the family. The kind is the family
+ * of `search-typed`, and each kind is sent once for a page load.
  */
 @Injectable({ providedIn: 'root' })
 export class CountSearch {

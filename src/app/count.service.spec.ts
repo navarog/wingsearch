@@ -1416,6 +1416,69 @@ describe('CountService', () => {
       expect(names(sent)).toEqual(['/', 'view-list'])
     })
 
+    // A card over Birdle is open by no address, and a link in it leaves Birdle for a card's
+    // address. A ruling of a bird's page can link to that bird itself, so the number of the card
+    // such a link leads to would say which bird was guessed, or which bird the day's is.
+    it('is a card\'s page by its kind and never by its number when the router came to it from Birdle', () => {
+      const { count, said, pass } = browse()
+      count.visit('birdle')
+      count.drawn('birdle')
+      pass(2000)
+
+      count.drawn('card', A.birdWithPart)
+      pass(2000)
+
+      expect(said()).toEqual([visit, puzzle, told('view-card-bird'), told('view-bird-part')])
+    })
+
+    it('counts no card by its number that is gone on to from such a card, and none at Back and Forward between them and Birdle', () => {
+      const { count, sent, pass } = browse()
+      count.visit('list')
+      count.drawn('list')
+      count.page('birdle')
+      count.drawn('birdle')
+      pass(2000)
+
+      for (const card of [A.birdWithout, A.hummingbirdWithPart, A.bonus, A.birdWithPart]) {
+        count.drawn('card', card)
+        pass(2000)
+      }
+      count.drawn('birdle')
+      count.drawn('card', A.birdWithPart)
+      pass(2000)
+
+      expect(names(sent).filter(name => /\d/.test(name))).toEqual([])
+      expect(names(sent).slice(3)).toEqual([
+        'view-card-bird', 'view-no-bird-part', 'view-card-hummingbird', 'view-bird-part', 'view-card-bonus',
+      ])
+    })
+
+    it('counts a card by its number again once the router has been at the list or at the rules question page', () => {
+      for (const between of ['list', 'rulings'] as const) {
+        const { count, sent, pass } = browse()
+        count.visit('birdle')
+        count.drawn('birdle')
+        count.drawn('card', A.birdWithPart)
+        pass(2000)
+        expect(names(sent).filter(name => /\d/.test(name))).withContext(between).toEqual([])
+
+        count.drawn(between)
+        count.drawn('card', A.birdWithPart)
+        pass(2000)
+
+        expect(names(sent).filter(name => /\d/.test(name))).withContext(between).toEqual([`view-card-bird-${A.birdWithPart}`])
+      }
+    })
+
+    it('counts a card that a page load opened by its number, whatever the page before that load was', () => {
+      const { count, sent, pass } = browse()
+      count.visit('card')
+      count.drawn('card', A.birdWithPart)
+      pass(2000)
+
+      expect(names(sent)).toEqual(['/', 'view-card-bird', 'view-bird-part', `view-card-bird-${A.birdWithPart}`])
+    })
+
     it('is not counted before the page has been seen, and then for what is drawn at that moment', () => {
       const { count, said, show, pass } = browse({ visible: false })
       count.visit('list')
@@ -1660,6 +1723,29 @@ describe('CountService', () => {
       ])
       for (let first = before; first + 4 < sent.length; first++)
         expect(sent[first + 4].at - sent[first].at).withContext(`requests ${first} to ${first + 4}`).toBeGreaterThanOrEqual(1100)
+    })
+
+    it('never send which one it was without the control\'s name: a control that finds no room is dropped whole', () => {
+      const { count, sent, pass } = hurry()
+      const before = sent.length
+      const twenty: ControlName[] = [
+        'filters-opened', 'filter-eggs', 'filter-points', 'filter-wingspan', 'filter-food-cost', 'filter-rulings', 'filter-reset',
+        'language-opened', 'card-opened-bird', 'card-opened-hummingbird', 'card-opened-bonus', 'card-link', 'card-words-fold',
+        'related-rulings-fold', 'ruling-note', 'link-species', 'link-source', 'fan-art-submit', 'rules-link', 'birdle-link',
+      ]
+      for (const control of twenty)
+        count.used(control)
+      // Four have left and sixteen wait: the row of foods finds no room, and neither does which food it was.
+      count.used('filter-food', 'fish')
+      pass(60000)
+
+      expect(names(sent).slice(before)).toEqual(twenty)
+
+      // Its next use is counted, with which one it was after it.
+      count.used('filter-food', 'seed')
+      pass(60000)
+
+      expect(names(sent).slice(before + 20)).toEqual(['filter-food', 'filter-food-seed'])
     })
 
     it('drop a card\'s own name that finds no room, and never a name that waits for one that arrives', () => {

@@ -58,11 +58,18 @@ describe('CountSearch', () => {
 
   afterEach(() => jasmine.clock().uninstall())
 
+  // The waits of these two are written in milliseconds and not in the constant: measured in the
+  // constant they pass for any value of it, and a search that is told at every letter counts
+  // typing and not searches.
+  it('rests for a second: the wait is 1000 ms', () => {
+    expect(TYPING_RESTS).toBe(1000)
+  })
+
   it('tells the count what the search came to once the typing has rested for a second, and not before', () => {
     state(outcome('heron', { displayedCards: [card] }))
     search.typed()
 
-    jasmine.clock().tick(TYPING_RESTS - 1)
+    jasmine.clock().tick(999)
     expect(used).not.toHaveBeenCalled()
 
     jasmine.clock().tick(1)
@@ -73,7 +80,7 @@ describe('CountSearch', () => {
     for (const typed of ['h', 'he', 'her', 'hero']) {
       state(outcome(typed))
       search.typed()
-      jasmine.clock().tick(TYPING_RESTS - 100)
+      jasmine.clock().tick(900)
     }
     expect(used).not.toHaveBeenCalled()
 

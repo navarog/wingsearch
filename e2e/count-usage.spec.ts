@@ -23,8 +23,10 @@ import { test, expect, openFilters, pickLanguage, searchBox, tiles } from './fix
 // visitor can have given, at both sizes; every button of every row of the filter panel by its own
 // name; a sample of the bonus cards and of the cards of each kind by their numbers (every card's
 // name is made and sent in count.service.spec.ts); every section of the part about the bird;
-// what a typed search came to; every language; that a card opened over Birdle tells nothing; and
-// that fifty cards in a hurry leave four requests a second, with the cards' own names giving way.
+// what a typed search came to; every language; that a card opened over Birdle tells nothing, and
+// that a card reached from Birdle by a link in such a card is counted by its kind and never by
+// its number; and that fifty cards in a hurry leave four requests a second, with the cards' own
+// names giving way.
 // count-controls.spec.ts holds the controls' fixed names and what is never in a name.
 
 const visit = `${VISITS} p=/`
@@ -289,6 +291,48 @@ for (const [consent, who] of WHO) {
       await leave(told)
     })
 
+    // The second the typing has to rest is what keeps this count one of searches: told at every
+    // letter, a word half typed is a search of its own. The beginnings of "ospray" find cards by
+    // their text and the whole word finds none, so a count that did not wait would say "text".
+    // The page's clock is the test's: a pause is as long as the test says, however busy the
+    // machine is.
+    test('a typed search is told a second after the last letter and not before: a word half typed is not told, and each letter starts the second again', async ({ browser, baseURL }) => {
+      const told = await visitor(browser, baseURL)
+      const { page } = told
+      await page.clock.install()
+      await page.goto('./')
+      await expect(tiles(page)).toHaveCount(18)
+      await expect.poll(() => sinceVisit(told), soon).toEqual(sorted(['language-shown-en', 'view-list']))
+      await page.clock.pauseAt(Date.now() + 60_000)
+      /** What has arrived once the requests that left have had time to. */
+      const members = async () => {
+        await page.waitForTimeout(300)
+        return told.members()
+      }
+
+      // The keyboard goes to the field without a press: a press waits for the page to draw, and a held clock draws nothing.
+      await searchBox(page).focus()
+      for (const letter of 'ospra') {
+        await page.keyboard.press(letter)
+        await page.clock.runFor(900)
+      }
+      // Five letters, each nine tenths of a second after the one before: that something was typed, and not yet what it came to.
+      expect(await members()).toEqual([])
+      await page.keyboard.press('y')
+      await page.clock.runFor(900)
+      await expect(page.locator('.suggestion-note')).toContainText('closest names')
+      expect(await members()).toEqual([])
+      // Two tenths more, and the last letter is over a second old.
+      await page.clock.runFor(200)
+      await expect.poll(told.members, soon).toEqual([member('search-typed', 'names')])
+      await page.clock.resume()
+      await page.waitForTimeout(1500)
+      expect(told.members()).toEqual([member('search-typed', 'names')])
+      expect(told.controls()).toEqual(['search-typed'])
+      expectOnlyNames(told)
+      await leave(told)
+    })
+
     test('the language the site is shown in is told by its code: English at the start, and another once a visitor has picked it', async ({ browser, baseURL }) => {
       const told = await visitor(browser, baseURL)
       const { page } = told
@@ -313,12 +357,14 @@ for (const [consent, who] of WHO) {
       expect(told.controls()).toEqual(['language-opened'])
       expect(told.members()).toEqual([])
 
-      // A page loaded again: for a visitor who has answered, in the language that was picked last, which a cookie keeps.
+      // A page loaded again is shown in the language that was picked last, for every visitor: a cookie keeps it for one who
+      // has answered, and the address carries it for one who has not. It is told once its words are there, and English is not.
       await page.reload()
       await expect(tiles(page)).toHaveCount(18)
-      await expect.poll(() => sinceVisit(told), soon).toEqual(sorted([consent ? 'language-shown-fr' : 'language-shown-en', 'view-list']))
+      await expect(page.locator('html')).toHaveAttribute('lang', 'fr')
+      await expect.poll(() => sinceVisit(told), soon).toEqual(sorted(['language-shown-fr', 'view-list']))
       await page.waitForTimeout(1500)
-      expect(sinceVisit(told)).toEqual(sorted([consent ? 'language-shown-fr' : 'language-shown-en', 'view-list']))
+      expect(sinceVisit(told)).toEqual(sorted(['language-shown-fr', 'view-list']))
       expectOnlyNames(told)
       await leave(told)
     })
@@ -468,6 +514,8 @@ test.describe('Birdle', () => {
   const linked = (bird: Row) => (bird.rulings ?? []).some(ruling => [...ruling.text.matchAll(/applink="\/card\/(\d+)"/g)]
     .some(([, to]) => Number(to) !== bird.id && Number(to) !== ANSWER.id))
   const WRONG = wrongGuessThat(bird => linked(bird as Row))
+  /** A bird to guess wrong whose own page has a ruling that links to the bird itself: 162 birds have one. */
+  const ITSELF = wrongGuessThat(bird => ((bird as Row).rulings ?? []).some(ruling => ruling.text.includes(`applink="/card/${(bird as Row).id}"`)))
 
   test('a game played to its end, with the card of a guessed bird and the card of the reveal opened: Birdle\'s line and the game\'s names as they were, and no card', async ({ browser, baseURL }) => {
     const told = await counted(browser, baseURL, { more: ZONE })
@@ -511,35 +559,54 @@ test.describe('Birdle', () => {
     await leave(told)
   })
 
-  test('a ruling\'s link in a guessed bird\'s card leaves Birdle for the card it names: that card is counted as any card, and the guessed bird not at all', async ({ browser, baseURL }) => {
-    const told = await counted(browser, baseURL, { more: ZONE })
-    const { page } = told
-    const guessed = birdNamed(WRONG)
-    await openDaily(page)
-    await guess(page, WRONG)
-    await rows(page).getByRole('button', { name: `Open the card of ${WRONG}`, exact: true }).click()
-    await expect(cardPage(page).locator('h1')).toHaveText(WRONG)
-    await expect(cardPage(page).locator('.card-page')).not.toHaveClass(/arriving/)
+  // A link in a card that is open over Birdle leaves Birdle for a card's address, and a ruling of a
+  // bird's page can link to that bird itself. So a card that is reached from Birdle is counted by
+  // its kind and never by its number: the number of the guessed bird's own card would say which
+  // bird was guessed, and the number of another card would narrow it down.
+  for (const [what, name, itself] of [['the guessed bird itself', ITSELF, true], ['another card', WRONG, false]] as const) {
+    test(`a ruling's link to ${what} in a guessed bird's card leaves Birdle for that card's address: its page is counted by its kind and never by its number`, async ({ browser, baseURL }) => {
+      const told = await counted(browser, baseURL, { more: ZONE })
+      const { page } = told
+      const guessed = birdNamed(name)
+      await openDaily(page)
+      await guess(page, name)
+      await rows(page).getByRole('button', { name: `Open the card of ${name}`, exact: true }).click()
+      await expect(cardPage(page).locator('h1')).toHaveText(name)
+      await expect(cardPage(page).locator('.card-page')).not.toHaveClass(/arriving/)
 
-    const link = cardPage(page).locator('.rulings [applink]').first()
-    const other = cardOf(Number((await link.getAttribute('applink')).match(/\d+/)[0]))
-    expect(other.number).not.toBe(guessed.id)
-    await link.click()
-    await expect(page).toHaveURL(new RegExp(`/card/${other.number}$`))
-    await expect.poll(() => sinceVisit(told), soon).toEqual(sorted(['language-shown-en', 'card-link', ...pageOf(other)]))
-    // Back: Birdle, with the guessed bird's card open over it again. Nothing more.
-    await page.goBack()
-    await expect(cardPage(page).locator('h1')).toHaveText(WRONG)
-    await page.waitForTimeout(1500)
-    expect(sinceVisit(told)).toEqual(sorted(['language-shown-en', 'card-link', ...pageOf(other)]))
-    expect(told.cards()).toEqual([own(other)])
-    for (const count of told.counts) {
-      expect(decodeURIComponent(count.url).toLowerCase(), count.url).not.toContain(WRONG.toLowerCase())
-      expect(count.fields.p, 'the guessed bird\'s number').not.toMatch(new RegExp(`-${guessed.id}$`))
-    }
-    expectOnlyNames(told)
-    await leave(told)
-  })
+      const link = cardPage(page).locator(itself ? `.rulings [applink="/card/${guessed.id}"]` : '.rulings [applink]').first()
+      const led = cardOf(Number((await link.getAttribute('applink')).match(/\d+/)[0]))
+      expect(led.number === guessed.id, 'the link leads to the guessed bird itself').toBe(itself)
+      await link.click()
+      await expect(page).toHaveURL(new RegExp(`/card/${led.number}$`))
+      const byKind = sorted(['language-shown-en', 'card-link', ...pageOf(led).filter(said => said !== own(led))])
+      await expect.poll(() => sinceVisit(told), soon).toEqual(byKind)
+      // Back: Birdle, with the guessed bird's card open over it again. Forward: the card's address once more. Nothing more.
+      await page.goBack()
+      await expect(cardPage(page).locator('h1')).toHaveText(name)
+      await page.goForward()
+      await expect(page).toHaveURL(new RegExp(`/card/${led.number}$`))
+      await page.waitForTimeout(1500)
+      expect(sinceVisit(told)).toEqual(byKind)
+      expect(told.cards()).toEqual([])
+      for (const count of told.counts) {
+        expect(decodeURIComponent(count.url).toLowerCase(), count.url).not.toContain(name.toLowerCase())
+        expect(count.fields.p.replace(/^birdle-try-1-/, ''), `${count.fields.p}: a digit but the number of a guess`).not.toMatch(/[0-9]/)
+      }
+
+      // From the list a card is counted by its number again: back to Birdle, on to the list, and a tile.
+      await page.goBack()
+      await page.goBack()
+      await expect(cardPage(page)).toHaveCount(0)
+      await page.getByRole('link', { name: 'All cards' }).click()
+      await expect(tiles(page)).toHaveCount(18)
+      await tiles(page).first().click()
+      await expect(page).toHaveURL(/\/card\/\d+$/)
+      await expect.poll(told.cards, soon).toEqual([own(cardAt(page))])
+      expectOnlyNames(told)
+      await leave(told)
+    })
+  }
 })
 
 // The counter takes four requests a second from one browser. Fifty cards opened in five seconds

@@ -550,8 +550,10 @@ test('the app tells the count what is drawn and which language the site is shown
   const shown = codeFiles.filter(file => /\.shownIn\(/.test(read(file)) && file !== 'src/app/count.service.ts')
   assert.deepEqual(shown, ['src/app/count-shown.ts'])
   assert.match(read('src/app/app.module.ts'), /provideAppInitializer\(\(\) => inject\(CountShown\)\.follow\(\)\)/, 'the app starts CountShown')
-  // The number is read from the address as digits after /card/, and from nothing else of it.
-  assert.match(read('src/app/count-families.ts'), /\/\^\\\/card\\\/\(\[1-9\]\[0-9\]\{0,5\}\)\(\?:\[\?#\]\|\$\)\//)
+  // The number is read from the address as digits after /card/, and from nothing else of it: what the
+  // router takes for a parameter of that segment (`;x=1`) is read past and not read.
+  assert.ok(read('src/app/count-families.ts').includes("/^\\/card\\/([1-9][0-9]{0,5})(?:;[^/?#]*)?(?:[?#]|$)/.exec(url || '')?.[1]"),
+    'count-families.ts reads a card\'s number as the digits after /card/')
 })
 
 // ---- the guide's tables ----

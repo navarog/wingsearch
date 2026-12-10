@@ -333,8 +333,15 @@ by a name of the part's row and by a small "i",
 on the first bird of the data whose part has every section with an "i";
 what a typed search came to,
 one search of each of the four kinds;
+that such a search is told a second after the last letter and not before,
+with the page's clock held:
+six letters,
+each nine tenths of a second after the one before,
+of a word whose beginnings find cards by their text and that finds none whole,
+which is told as the closest names and never as text;
 and the language at the start,
-after three picks and after a page loaded again.
+after three picks in the language picker and after a page loaded again,
+which is shown in the language that was picked for every visitor.
 Then,
 for one visitor:
 a sample of the bonus cards picked as filters and of the cards of each kind opened through the router,
@@ -347,7 +354,11 @@ which is not told;
 a game of Birdle played to its end with the card of a guessed bird and the card of the reveal opened,
 which sends Birdle's line and the game's names as they were and no card;
 a ruling's link in a guessed bird's card,
-which leaves Birdle and is counted as the card it leads to and never as the guessed bird;
+once to the guessed bird itself and once to another card,
+which leaves Birdle for a card's address whose page is counted by its kind and never by its number,
+at Back and Forward too,
+and a card opened from the list after it,
+which is counted by its number again;
 and fifty cards opened in five seconds,
 with never more than four requests in a second,
 every fixed name sent,

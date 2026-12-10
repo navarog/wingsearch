@@ -103,8 +103,12 @@ describe('the families of the count without cookies', () => {
     expect(cardNumber('/card/182')).toBe(182)
     expect(cardNumber(`/card/182?find=${WORD}&q=${WORD}`)).toBe(182)
     expect(cardNumber(`/card/2003#${WORD}`)).toBe(2003)
+    // What the router takes for a parameter of the segment: the app shows the card, and the number is the card's.
+    expect(cardNumber('/card/182;x=1')).toBe(182)
+    expect(cardNumber(`/card/182;${WORD}=${WORD};y?find=${WORD}`)).toBe(182)
     for (const none of ['', '/', '/rulings', '/birdle', `/card/${WORD}`, '/card/', '/card/017', '/card/182/more', '/card/1e3', '/card/-182',
-      '/card/182.5', '/card/1234567', `/${WORD}/card/182`, 'card/182', '/?find=/card/182', undefined, null])
+      '/card/182.5', '/card/1234567', `/${WORD}/card/182`, 'card/182', '/?find=/card/182', '/card/182;x=1/more', '/card/;182',
+      undefined, null])
       expect(cardNumber(none)).withContext(String(none)).toBeUndefined()
   })
 
