@@ -51,8 +51,9 @@
 // It starts from what the row had of the closed panel's room: the 236px the form's grid kept less
 // the question, which stood in that room's corner and stands under the row once the panel is open
 // (77px: one row of the question, 56px, and its margins). So the cards do not jump when the panel
-// begins to open. A question of two rows, which a long translation can be, is 20px taller, and the
-// cards then start that much lower for the time of the slide.
+// begins to open. A question whose buttons stand under its line, which a long translation's do in
+// a narrow window, is 28px taller, and the cards then start that much lower for the time of the
+// slide.
 :host-context(app-search.with-question .search-area.expanded) {
     animation: room-opens 225ms cubic-bezier(0.4, 0, 0.2, 1);
 }

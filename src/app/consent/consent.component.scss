@@ -11,12 +11,23 @@ mat-card {
     // MDC's `mat-card` has no padding of its own. Less at the buttons' end, whose words stand
     // 12px inside their own boxes.
     padding: 6px 4px 6px 16px;
-    // One line of a translation that is longer than this goes on a second row, and the buttons
-    // under it: on a first visit the box is a column of the search form, beside the row that says
-    // how a search was read, and that row has what the box leaves it.
-    max-width: 560px;
+    // Wide enough for the longest line the site's languages have (the Japanese one) with the
+    // buttons beside it. A line that is longer still goes on a second row, and the buttons under it.
+    max-width: 640px;
     border-radius: 10px;
     background: #f5f6f1;
+}
+
+// On a first visit the box is a column of the search form, beside the row that says how a search
+// was read (search.component.scss), and that row has what the box leaves it. So from 850px,
+// where the two stand side by side, the box is no wider than leaves that row 327px: half the
+// window and 10px, which the form's columns and margins make of it. That is room for the English
+// question in one row in every such window. Where a longer line has no room beside its buttons,
+// the buttons go under it.
+@media screen and (min-width: 850px) {
+    :host-context(app-search) mat-card {
+        max-width: min(640px, calc(50vw + 10px));
+    }
 }
 
 #consent-heading {
