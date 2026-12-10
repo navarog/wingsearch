@@ -73,6 +73,16 @@ const deviceHas = (page: Page, name: string) => page.evaluate(async name => {
   }
 }, name)
 
+/**
+ * Which of the family's two names the device has a font of its own for: the family, which the
+ * texts are set in, and its bold face, which the names are set in. Where it has both, a page asks
+ * for no file; where it has one, the other is drawn from the site's file.
+ */
+const theDevice = async (page: Page) => ({
+  texts: await deviceHas(page, JAPANESE.family),
+  names: await deviceHas(page, `${JAPANESE.family} Bold`),
+})
+
 interface Piece {
   /** The element, as a reader of a failure finds it. */
   what: string
@@ -304,7 +314,9 @@ test.describe('loading', () => {
   })
 
   test('a page in Japanese asks for its script\'s file once', async ({ page, guard }) => {
-    const ofDevice = await page.goto('robots.txt').then(async () => await deviceHas(page, JAPANESE.family) && await deviceHas(page, `${JAPANESE.family} Bold`))
+    await page.goto('robots.txt')
+    const device = await theDevice(page)
+    const ofDevice = device.texts && device.names
     await page.goto('./?lang=ja')
     await expect(page.locator('html')).toHaveAttribute('lang', 'ja')
     await expect(tiles(page)).toHaveCount(18)
@@ -375,18 +387,25 @@ test.describe('drawing', () => {
       }
       return { inked, lean: upper[0] / upper[1] - lower[0] / lower[1] }
     }, font)
+    const device = await theDevice(page)
     const family = `'${JAPANESE.family}'`
     const [regular, light, bold, heavier] = [await ink(`400 80px ${family}`), await ink(`300 80px ${family}`), await ink(`700 80px ${family}`), await ink(`900 80px ${family}`)]
-    // The file has the weights 400 to 700: a lighter text is drawn at 400 and a heavier one at 700.
+    // The family has the weights 400 to 700: a lighter text is drawn at 400 and a heavier one at 700.
     expect(light.inked).toBe(regular.inked)
     expect(heavier.inked).toBe(bold.inked)
-    expect(bold.inked / regular.inked, 'weight 700 is heavier than weight 400').toBeGreaterThan(1.3)
-    // The family's second name is the same file at 700, whatever weight its text asks for.
+    // The family's second name is weight 700 whatever weight its text asks for: heavier than a text at 400.
     const named = await ink(`400 80px '${JAPANESE.family} Bold'`)
-    expect(named.inked).toBe(bold.inked)
+    expect(named.inked / regular.inked, 'a name is heavier than a text').toBeGreaterThan(1.3)
+    // From the site's file a text at 700 is that same weight. A device that has the family draws with
+    // its own copy, at the weights that copy has: tried with a stand-in of one weight, whose text at 700
+    // is no heavier than at 400.
+    if (!device.texts && !device.names) {
+      expect(bold.inked / regular.inked, 'weight 700 is heavier than weight 400').toBeGreaterThan(1.3)
+      expect(named.inked).toBe(bold.inked)
+    }
     // In italics both are upright: the same picture.
     expect(await ink(`italic 400 80px ${family}`)).toEqual(regular)
-    expect(await ink(`italic 400 80px '${JAPANESE.family} Bold'`)).toEqual(bold)
+    expect(await ink(`italic 400 80px '${JAPANESE.family} Bold'`)).toEqual(named)
 
     // On the page: the heading and the card's name stand in a title face and ask for that second name;
     // the power's text asks for the family itself.
@@ -429,7 +448,8 @@ test.describe('a visitor who has read the site in Japanese', () => {
     test.setTimeout(150_000)
     await context.addCookies([{ name: 'consent', value: 'denied', url: baseURL }, { name: 'language', value: 'ja', url: baseURL }])
     await page.goto('robots.txt')
-    const ofDevice = await deviceHas(page, JAPANESE.family) && await deviceHas(page, `${JAPANESE.family} Bold`)
+    const device = await theDevice(page)
+    const ofDevice = device.texts && device.names
     // A link with a search text is read in English unless it names its language.
     const find = `./?lang=ja&find=${encodeURIComponent(NAME)}`
     await page.goto(find)
@@ -471,7 +491,7 @@ test.describe('a visitor who has read the site in Japanese', () => {
     const pieces = await drawn(page, '.card-grid .card-tile app-bird-card')
     expect(pieces.reduce((sum, piece) => sum + [...piece.text].filter(inScript).length, 0), 'the Japanese characters of the tile').toBeGreaterThan(20)
     expect(leftToTheDevice(pieces)).toEqual([])
-    if (!ofDevice) {
+    if (!device.names) {
       const name = pieces.find(piece => piece.text.trim() === NAME)
       expect(name.fonts).toEqual([{ family: JAPANESE.family, own: true, glyphs: [...NAME].length }])
     }

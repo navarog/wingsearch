@@ -237,7 +237,11 @@ The last test is about a language without such a font: the lists of families of 
 A device that has the family draws with its own copy and asks for no file,
 because the rule names the device's copy first,
 so each test asks the browser whether this one has it and expects no request where it has.
-On the machine the tests were written on it has not, and the other half was not tried.
+On the machine the tests were written on it has not.
+The other half was tried there with a stand-in:
+two static files of the family under a fontconfig file of the run's own (`FONTCONFIG_FILE=<file> npx playwright test e2e/script-fonts.spec.ts`),
+with which every test passes and no page asks for the script's file.
+With such a copy of one weight a text at weight 700 is no heavier than at 400, so the test of the weights compares a text at 700 with a text at 400 only where the site's file draws both.
 
 [marks-over-letters.spec.ts](marks-over-letters.spec.ts) is about where the mark of a letter is drawn.
 A reader of the Kea's page saw "Maōri" where the text says "Māori".

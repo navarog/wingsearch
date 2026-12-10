@@ -7126,7 +7126,13 @@ Japanese is the first: Noto Sans JP, from `@fontsource-variable/noto-sans-jp` 5.
   Each has an italic rule that names the same file, so that a Japanese text inside italics (a flavour text, a note) is drawn upright; without it a browser slants the upright letters itself.
   The four rules ask for the file once (measured in Chromium, with the browser's cache and without).
   The rules name the family on the visitor's device first, `local('Noto Sans JP')`, so that a device that has it downloads nothing.
-  Whether a device's copy is found under that name was not tried on a device that has one.
+  That was tried with a stand-in and on no real device: two static files of the family, one of each of the two names, under a fontconfig file of the test run's own (`FONTCONFIG_FILE`).
+  Chromium finds them, a page in Japanese then asks for no file of the script's, and `e2e/script-fonts.spec.ts` passes both ways.
+  **A device's copy has the weights it has**:
+  with a copy of one weight,
+  a Japanese text at weight 500 to 700 inside running text is drawn no heavier than at 400,
+  where the site's file has those weights;
+  a name is drawn by the device's bold face.
 - **`:lang()` ties the family to its language, through two custom properties.**
   `:lang(ja)` sets `--script-face` and `--script-name-face` to the two names.
   **Every list of families of a stylesheet that ends in a generic family names one of the two before it**:
