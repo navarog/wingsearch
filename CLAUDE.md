@@ -6651,12 +6651,12 @@ Those requests are the whole count: no script of the counter's is loaded, and Go
   On a bird's own address the card's own name is the fourth request and the language the fifth, which leaves a second and a tenth after the visit.
   So for a visitor in a hurry the members of a family can add up to less than its total, and a visit that ends within a second of a bird's address is counted without its language.
   There is no most for a page load beyond that: a visitor who reads through a hundred cards slowly sends a hundred names.
-  **What it costs** was measured on 9 Dec 2026 in the test browser, with the counter answered on the machine.
+  **What it costs** was measured on 10 Dec 2026 in the test browser, with the counter answered on the machine.
   A request is its address and seven headers of the browser's, 363 to 393 bytes as HTTP/1.1 writes them, and has no body.
   A page that is loaded sends three of them on the list, on the rules question page and on Birdle, four on a bonus card's address and five on a bird's, where each sent one and Birdle two.
-  One walk through every screen, seven page loads with the controls of each pressed, sent 91 requests, 34.6 kB, where it sent 49, 18.5 kB.
-  Fifty cards opened in under six seconds sent 38: three names of screens, 34 of the cards' own names and the name of a control that was pressed at the end.
-  The scripts of the first load are 4.8 kB larger, 0.5 kB gzipped.
+  One walk through every screen, seven page loads with the controls of each pressed, sent 93 requests, 35.4 kB, where it sent 49, 18.5 kB.
+  Fifty cards opened in about six seconds sent 39: three names of screens, 35 of the cards' own names and the name of a control that was pressed at the end.
+  The scripts of the first load are 4.9 kB larger, 0.8 kB gzipped.
 - **A click is heard before anything else on the control hears it.**
   `CountDirective` listens for a click and for a typed letter from the moment it is made, which is before Angular adds the element's other listeners.
   A link to a card on the rules question page closes the page it stands on at the click, and a listener of an element that is gone is not called.
