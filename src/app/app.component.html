@@ -26,9 +26,9 @@
 
   <!-- The two links between the panel and the cards share a row where both fit; on a phone they are
   two rows. The rules link is first: it opens and closes the rules question page's dialog and has to
-  hear of an address before the list does (see RulingFinderLinkComponent). It is drawn only while
-  the site has that page (store/rules-page.ts); without it the puzzle's link has the row alone. -->
+  hear of an address before the list does (see RulingFinderLinkComponent). -->
   <div class="list-links">
+    <!-- Drawn only while the site has that page (store/rules-page.ts): without it the puzzle's link has the row alone. -->
     @if (hasRulesPage) {
       <app-ruling-finder-link></app-ruling-finder-link>
     }
