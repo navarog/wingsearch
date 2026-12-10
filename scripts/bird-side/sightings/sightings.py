@@ -501,7 +501,8 @@ def report(got, plans, asked, downloads, drew, far=None, site=None):
                        % (card, c['name'], slug, plan['frame']['id'], plan['width'] // 10, n(len(plan['drawn'])), n(plan['records']),
                           n(len(plan['left_out'])), n(plan['records_left_out']), w['where']))
         else:
-            out.append('- Card %d, %s: no map. %s' % (card, c['name'], sightings_words.fallback_words(plan)))
+            aside = apart_only(card, got)[2] if card in got['apart'] and card not in got['rows'] else None
+            out.append('- Card %d, %s: no map. %s' % (card, c['name'], sightings_words.fallback_words(plan, aside)))
     return '\n'.join(out) + '\n'
 
 

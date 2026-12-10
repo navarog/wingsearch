@@ -2353,6 +2353,10 @@ class TheTableOfNames(unittest.TestCase):
             report = f.read()
         self.assertIn('- Lines under a name that waits for a person\'s yes (`to be confirmed` in the table of names): Barn Owl (card 22, under '
                       'Tyto alba, 12 lines with 720 records). They are counted apart under the name\'s card and give it no square', report)
+        # and the card's own line does not say that the file has no line for the bird: it has, and they are counted apart
+        self.assertIn('- Card 22, Barn Owl: no map. Every line of this bird is counted apart (lines under a name that waits for a yes) and gives '
+                      'it no square. The page keeps its map filled by named lands.\n', report)
+        self.assertNotIn('The file has no line for this bird', report)
 
         # one changed cell, and the same lines are the card's: its squares, and a map
         def yes(rows):

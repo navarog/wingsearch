@@ -241,8 +241,11 @@ def words(plan, land, squares, made_up=False, download=None, ebird_included=True
     return out
 
 
-def fallback_words(plan):
-    """Why a bird has no map of sightings, in one sentence for the report."""
+def fallback_words(plan, apart=None):
+    """Why a bird has no map of sightings, in one sentence for the report. `apart`: why every line of the bird is
+    counted apart, for a bird that has lines in the file and none that is its own."""
+    if apart and plan['why'] == 'no lines':
+        return 'Every line of this bird is counted apart (%s) and gives it no square. The page keeps its map filled by named lands.' % apart
     why = {'no lines': 'The file has no line for this bird.',
            'nothing drawn': 'No place has reports from %d different years.' % MIN_YEARS,
            'beyond the map': 'Every hexagon that would be drawn lies north of %d° N, where no map reaches.' % NORTH,
