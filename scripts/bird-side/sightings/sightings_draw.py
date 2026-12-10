@@ -129,14 +129,16 @@ def block(plan, land, slug, words, base=False):
     e = html.escape
     parts = words['parts']
     key = ''.join('<li><span class="sw s%d"></span><span data-label>%s</span></li>' % (i + 1, e(w)) for i, w in enumerate(words['legend']))
+    # under the legend's title, where the records came under a name that is the bird's in one region alone: which name, and where
+    filed = ''.join('<p class="seen-key-title" data-label>%s</p>' % e(line) for line in words.get('filed_under') or ())
     return (
         '<div class="sx-map seen" id="seen-%s">'
         '<p class="kicker seen-head">%s</p>'
         '<div class="maprow"><figure class="mapfig">%s</figure>'
         '<div class="beside"><p class="seen-line">%s</p>'
-        '<p class="seen-key-title" id="%s-k" data-label>%s</p><ul class="seen-key" aria-labelledby="%s-k">%s</ul>'
+        '<p class="seen-key-title" id="%s-k" data-label>%s</p>%s<ul class="seen-key" aria-labelledby="%s-k">%s</ul>'
         '<p class="seen-rule">%s</p></div></div>'
         '<p class="seen-credit">%s</p>'
         '</div>'
     ) % (slug, _said(parts['heading']), svg(plan, land, uid, words['alt'], words['stamp'], base=base), _said(parts['line']),
-         uid, e(words['legend_title']), uid, key, _said(parts['rule']), _said(parts['credit']))
+         uid, e(words['legend_title']), filed, uid, key, _said(parts['rule']), _said(parts['credit']))

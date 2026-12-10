@@ -32,6 +32,12 @@ export interface Home {
     expansion: Expansion
     promoPack: PromoPack
     language: string
+    /**
+     * A language the address goes on saying although it is the visitor's own: one they picked, or one
+     * the address named, while nothing can be kept for them because the cookie question has no answer
+     * yet. The address is then the one place that holds it, so that a reload shows the same language.
+     */
+    carried?: string
 }
 
 /** The search form as a first visit shows it. */
@@ -210,6 +216,9 @@ export const QUESTION = 'ask'
  */
 export const VIEW_PARAMS: readonly string[] = [...ORDER, QUESTION]
 
+/** The language an address names, by its code or by a code the site once used for it; undefined when it names none. */
+export const languageIn = (search: string): string | undefined => languageCode(new URLSearchParams(search).get(LANGUAGE))
+
 /** The question an address asks on the rules question page; empty when it asks none. */
 export const questionIn = (search: string): string => new URLSearchParams(search).get(QUESTION) ?? ''
 
@@ -259,7 +268,9 @@ export const toParams = (asked: AddressView, home: Home): [string, string][] => 
     // While the Fan Art Pack filter is hidden (fan-art-filter.ts) no address says it. A view that asks
     // for it all the same is written as the view without it, so that the filter alone is the plain address.
     const view = fanArtFilter() || !asked.query.fanArt ? asked : { ...asked, query: { ...asked.query, fanArt: false } }
-    if (!changedFields(view, homeView(home)).length)
+    // A language that only the address can hold is said, also where it is the visitor's own.
+    const carried = home.carried !== undefined && view.language === home.carried
+    if (!carried && !changedFields(view, homeView(home)).length)
         return []
 
     const { query } = view
@@ -287,7 +298,7 @@ export const toParams = (asked: AddressView, home: Home): [string, string][] => 
     }
     if (query.bonus.length)
         params.set(BONUS, query.bonus.join(','))
-    if (view.language !== assumedLanguage(query, home))
+    if (carried || view.language !== assumedLanguage(query, home))
         params.set(LANGUAGE, view.language)
 
     // Every set is on, nothing else is said, and still this is not the visitor's home: their own sets are
