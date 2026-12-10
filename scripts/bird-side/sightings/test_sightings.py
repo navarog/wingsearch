@@ -2120,8 +2120,18 @@ class TheTableOfNames(unittest.TestCase):
             self.assertIn('confirmed by a person on 9 Dec 2026', row[7])
         self.assertEqual(sorted(row[2] for row in rows[1:] if row[6]), ['Taeniopygia guttata'])
         # a name that only eBird's taxonomy ties to its card waits for a person's yes
-        entry = by_name['tyto furcata']
-        self.assertEqual((entry['card'], entry['kind'], entry['request'], entry['joined'], entry['apart']), (22, 'ebird', 'no', False, 'to be confirmed'))
+        entry = by_name['oressochen jubatus']
+        self.assertEqual((entry['card'], entry['kind'], entry['request'], entry['joined'], entry['apart']), (657, 'ebird', 'no', False, 'to be confirmed'))
+        # two such names have it: the name the species' review gives for the bird of today, of two cards whose own name waits.
+        # Each is asked by a request that follows the full one, and joined
+        for card, name in ((22, 'Tyto furcata'), (707, 'Setophaga aestiva')):
+            entry = by_name[name.lower()]
+            self.assertEqual((entry['card'], entry['kind'], entry['request'], entry['joined'], entry['apart'], entry['region']),
+                             (card, 'ebird', 'follow-up', True, None, None), name)
+            row = next(row for row in rows if row[2] == name)
+            self.assertEqual(row[5], 'confirmed on 2026-12-10')
+            self.assertIn('scripts/species/ebird-match.json', row[7])
+            self.assertIn('confirmed by a person on 10 Dec 2026', row[7])
         for row in rows[1:]:
             if row[3] in sightings_read.BY_A_YES:
                 self.assertTrue(row[5] == 'to be confirmed' or row[5].startswith('confirmed on '), row)
@@ -2210,13 +2220,13 @@ class TheTableOfNames(unittest.TestCase):
     def test_one_changed_cell_turns_a_name_to_be_confirmed_into_a_joined_one(self):
         got = codes_read()
         # as the table stands: the lines under the name are read, counted apart under the card it is proposed for, and give it no square
-        code = next(key for (name, key) in got['apart'][22])
-        self.assertEqual(got['apart'][22], {('Tyto furcata', code): [2, 13, 'to be confirmed']})
-        self.assertNotIn(22, got['rows'])
-        self.assertNotIn(22, got['joined'])
+        code = next(key for (name, key) in got['apart'][657])
+        self.assertEqual(got['apart'][657], {('Oressochen jubatus', code): [2, 13, 'to be confirmed']})
+        self.assertNotIn(657, got['rows'])
+        self.assertNotIn(657, got['joined'])
 
         def yes(rows):
-            row = next(row for row in rows if row[2] == 'Tyto furcata')
+            row = next(row for row in rows if row[2] == 'Oressochen jubatus')
             self.assertEqual(row[5], 'to be confirmed')
             row[5] = 'confirmed on 2026-12-10'
 
@@ -2226,13 +2236,13 @@ class TheTableOfNames(unittest.TestCase):
         differ = [(a, b) for old, new in zip(names_rows(), after) for a, b in zip(old, new) if a != b]
         self.assertEqual(differ, [('to be confirmed', 'confirmed on 2026-12-10')])          # one cell, and no other
         now = read(made('codes'), KEYS, names_path=changed)
-        self.assertEqual(sorted(now['rows'][22].squares()), [(60, -200, 9, 3), (61, -200, 4, 2)])
-        self.assertEqual(now['joined'][22], {('Tyto furcata', code): [2, 13, 'name']})
-        self.assertNotIn(22, now['apart'])
+        self.assertEqual(sorted(now['rows'][657].squares()), [(60, -200, 9, 3), (61, -200, 4, 2)])
+        self.assertEqual(now['joined'][657], {('Oressochen jubatus', code): [2, 13, 'name']})
+        self.assertNotIn(657, now['apart'])
         # nothing else of the reading changed
         for what in ('lines', 'no_card', 'merged', 'key_forms'):
             self.assertEqual(now[what], got[what], what)
-        self.assertEqual({card: rows.squares() for card, rows in now['rows'].items() if card != 22}, {card: rows.squares() for card, rows in got['rows'].items()})
+        self.assertEqual({card: rows.squares() for card, rows in now['rows'].items() if card != 657}, {card: rows.squares() for card, rows in got['rows'].items()})
 
     # The names of old books that Wikispecies alone ties to their card's bird: each waits for a person's yes.
     BY_WIKISPECIES_ALONE = ('Archibuteo ferrugineus', 'Ardea coerulea', 'Ardea novaehollandiae', 'Centropus phasianus', 'Chelidon urbica',
@@ -2356,11 +2366,14 @@ class TheTableOfNames(unittest.TestCase):
                 self.assertIn(' | joined all the same: ', row[7])
                 self.assertIn('holds neither of those two names', row[7])
                 self.assertEqual((row[5], entry['joined'], entry['apart']), ('yes', True, None))
-        # the name the review says is the card's bird today waits for its own yes beside it
+        # the name the review says is the card's bird today is a row of its own beside it, joined by a yes of its own: the
+        # card's map is drawn from that name's lines, and the lines under the card's own name go on being counted apart
         for own, todays in (('Tyto alba', 'Tyto furcata'), ('Setophaga petechia', 'Setophaga aestiva')):
             self.assertIn('(%s)' % todays, rows[own][7])
             entry = by_name[todays.lower()]
-            self.assertEqual((entry['card'], entry['kind'], entry['apart']), (by_name[own.lower()]['card'], 'ebird', 'to be confirmed'))
+            self.assertEqual((entry['card'], entry['kind'], entry['joined'], entry['apart']), (by_name[own.lower()]['card'], 'ebird', True, None))
+            self.assertEqual((by_name[own.lower()]['joined'], by_name[own.lower()]['apart']), (False, 'to be confirmed'))
+            self.assertEqual(rows[own][5], 'to be confirmed')
 
     def test_a_cards_own_name_waits_where_the_look_at_its_map_found_another_cards_bird_under_it(self):
         cards, _ = sightings_read.read_keys(KEYS)
@@ -2541,7 +2554,7 @@ class TheJoinByName(unittest.TestCase):
                 '- Cards whose lines came under two names: Northern Goshawk (card 178: Accipiter gentilis, Astur gentilis).',
                 '- Lines of the whole species of a card that is one race of it: Greater Snow Goose (card 481, under Anser caerulescens, 3 lines with '
                 '49 records); New Zealand Fairy Tern (card 530, under Sternula nereis, 2 lines with 10 records). They are counted apart',
-                '- Lines under a name that waits for a person\'s yes (`to be confirmed` in the table of names): Barn Owl (card 22, under Tyto furcata, '
+                '- Lines under a name that waits for a person\'s yes (`to be confirmed` in the table of names): Orinoco Goose (card 657, under Oressochen jubatus, '
                 '2 lines with 13 records). They are counted apart under the name\'s card and give it no square',
                 '- Australian Zebra Finch (card 272) is joined to the name Taeniopygia guttata within the region "mainland Australia and Tasmania" '
                 'alone. Inside the region: 402 squares with 2,013 records. Outside the card\'s region: 6 squares with 124 records; they are counted '
@@ -2555,19 +2568,19 @@ class TheJoinByName(unittest.TestCase):
         with open(os.path.join(out, 'birds.tsv'), encoding='utf-8') as f:
             birds = {int(r[0]): r for r in (l.rstrip('\n').split('\t') for l in list(f)[1:])}
         self.assertEqual(birds[481][3:8], ['3', '49', 'species of its race', 'no map', 'lines of the whole species'])
-        self.assertEqual(birds[22][3:8], ['2', '13', 'name to be confirmed', 'no map', 'lines under a name that waits for a yes'])
+        self.assertEqual(birds[657][3:8], ['2', '13', 'name to be confirmed', 'no map', 'lines under a name that waits for a yes'])
         self.assertEqual((birds[272][3:7], birds[100][3:7]), (['402', '2013', 'other name', 'map'], ['3', '15', 'other name', 'falls back']))
         self.assertEqual((birds[178][5], birds[2][5], birds[3][5]), ('name and other name', 'name', ''))
         # joined.tsv: every name and key a card's lines came under; no-card.tsv: the others
         with open(os.path.join(out, 'joined.tsv'), encoding='utf-8') as f:
             joined = [l.rstrip('\n').split('\t') for l in f]
         self.assertEqual(tuple(joined[0]), sightings.JOINED_COLUMNS)
-        self.assertEqual([r[2:] for r in joined if r[0] in ('272', '481', '22', '399')], [
-            ['Tyto furcata', 'ebird', codes_of(22), 'name, counted apart: to be confirmed', '2', '13', 'made-up counts, not data'],
+        self.assertEqual([r[2:] for r in joined if r[0] in ('272', '481', '657', '399')], [
             ['Taeniopygia guttata', 'gbif-list', codes_of(272), 'name', '402', '2013', 'made-up counts, not data'],
             ['Taeniopygia guttata', 'gbif-list', codes_of(272), 'name, counted apart: outside the card\'s region', '6', '124', 'made-up counts, not data'],
             ['Phasianus versicolor', 'earlier-request', codes_of(399), 'name', '2', '16', 'made-up counts, not data'],
-            ['Anser caerulescens', 'species-of-race', codes_of(481), 'name, counted apart: the whole species of a race', '3', '49', 'made-up counts, not data']])
+            ['Anser caerulescens', 'species-of-race', codes_of(481), 'name, counted apart: the whole species of a race', '3', '49', 'made-up counts, not data'],
+            ['Oressochen jubatus', 'ebird', codes_of(657), 'name, counted apart: to be confirmed', '2', '13', 'made-up counts, not data']])
         with open(os.path.join(out, 'no-card.tsv'), encoding='utf-8') as f:
             no_card = [l.rstrip('\n').split('\t') for l in f]
         self.assertEqual(sorted(r[1:] for r in no_card[1:]), [['Avis ignota', '2', '6', 'made-up counts, not data'], ['Avis ignota', '3', '9', 'made-up counts, not data'],
@@ -2955,7 +2968,7 @@ class TheNamesOfGbifsList(unittest.TestCase):
         self.assertEqual(by_card[3], [['no lines'] + line('a name of the card\'s own', 'Recurvirostra americana', 'card', 'yes', 'yes'),
                                       ['no lines'] + line('a name in the card\'s genus', 'Recurvirostra ficta')])
         # a card whose only lines wait for a yes: the name that no request asks for, with what the table says of it
-        self.assertEqual(by_card[22], [['no map'] + line('a name of the card\'s own', 'Tyto furcata', 'ebird', 'no', 'no (to be confirmed)')])
+        self.assertEqual(by_card[657], [['no map'] + line('a name of the card\'s own', 'Oressochen jubatus', 'ebird', 'no', 'no (to be confirmed)')])
         # a card the list has a name for that a request following the full one asks, and that is joined
         self.assertEqual(by_card[95], [['no lines'] + line('a name of the card\'s own', 'Astur cooperii', 'gbif-list', 'follow-up', 'yes')])
         # a card the list holds nothing for

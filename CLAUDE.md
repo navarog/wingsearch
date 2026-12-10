@@ -5041,8 +5041,10 @@ What is here is the tool that writes the request and draws the maps, the one way
   and it asked for the birds by the numbers of the table of keys,
   which are not a download's keys (the next point).
   `--other-names`, with `--cards` for a list of cards, prints the request that follows the full one: the names of those cards that the table marks for it and that the full request does not ask.
-  **The files of the two requests are read as one**,
-  both handed to `sightings.py`,
+  A name that is marked later is asked in the same way, by a request for its cards alone.
+  **The files of the full request and of the requests that follow it are read as one**,
+  all handed to `sightings.py`,
+  the full request's first,
   and a name's lines lie in one file:
   the tool refuses two files that share a name,
   or a key whose lines carry no name,
@@ -5109,7 +5111,12 @@ What is here is the tool that writes the request and draws the maps, the one way
   the Yellow Warbler's (707),
   the Australasian Pipit's (264) and the Rufous-Naped Wren's (672),
   each row with the review's words.
-  Such a card has no map until a person has said yes.
+  Such a card has a map only from another name of its bird that the table joins.
+  For the Barn Owl and the Yellow Warbler that is the name the review gives for the card's bird of today (`Tyto furcata`, `Setophaga aestiva`),
+  a row of the kind `ebird` with a yes of its own,
+  answered on 10 December 2026.
+  A request that follows the full one asks for that name, and the card's map is drawn from its lines alone, while the card's own name goes on waiting beside it.
+  For the Australasian Pipit and the Rufous-Naped Wren nothing was confirmed, and they have no map.
   **A card's own name also waits where the look at its map found another card's bird under it**:
   the American Flamingo's (601),
   whose hexagons lay in Africa and Europe as well as in the Americas,

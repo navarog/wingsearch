@@ -26,7 +26,9 @@ A person sends it; the tool sends nothing. The request asks for every bird **by 
 (…)`): the names are the ones the table of names marks as asked ("How a line finds its card" below). The
 full request asks every card's own name and a few beside; the request that follows it asks the names GBIF
 files a card's bird under that are not the card's own, and no name of the full one. `--cards 95,99` writes
-either request for those cards alone. The text is the request the tool's first download was made from, with
+either request for those cards alone, which is how a name that is marked later is asked: the first two
+downloads are the full request's and the one that follows it as the table stood then, and the third is
+`--cards 22,707,526 --other-names`, the three names that were marked or left unasked after them. The text is the request the tool's first download was made from, with
 two changes. It asked for records whose status is `PRESENT`; in a download a record's status is `DETECTED`
 or `NOT_DETECTED` (the two words were read in a download that counted its records by their status), so
 the word is `DETECTED`. And it asked for the birds by the numbers of the table of keys, which a download's
@@ -48,6 +50,9 @@ lies beside its file under the download's own name):
     python3 -I -B scripts/bird-side/sightings/sightings.py gbif-<key>.zip gbif-<second key>.zip \
         --keys scripts/bird-side/sightings/keys.tsv --map scripts/bird-side/map \
         --index src/assets/data/bird-side/index.json --cards all --out <run>
+
+The file of a later request that follows is named after them, in the order the downloads were made: the
+run of 10 December 2026 read three files as one.
 
 The files have to be of one shape. **A name's lines are read from one file**: the tool refuses two files
 that both hold lines of one name, in a sentence that names the name and both files, because a square's
@@ -239,12 +244,16 @@ Which names are asked and joined:
   printed name is another bird's today, or names a species as it was before a split, and GBIF's list of
   names holds another name of that split, the card's own name waits for a person's yes**: its lines would
   draw another bird, or a part of the card's bird. Its cell says `to be confirmed`, its lines are read and
-  counted apart, and the card gets no square and no map until the cell says `confirmed on` and the day.
+  counted apart, and they give the card no square until the cell says `confirmed on` and the day. Such a card
+  has a map only from another name of its bird that the table joins.
   Four names wait: `Tyto alba` (the Barn Owl, card 22), `Setophaga petechia` (the Yellow Warbler, 707),
   `Anthus novaeseelandiae` (the Australasian Pipit, 264) and `Campylorhynchus rufinucha` (the Rufous-Naped
   Wren, 672). Each row's source quotes the review's words and says which other names of the split GBIF's
   list holds. For the first two the review names the card's bird of today (`Tyto furcata`, `Setophaga
-  aestiva`); that name is a row of the kind `ebird`, asked by no request yet, and waits for its own yes.
+  aestiva`); that name is a row of the kind `ebird`, and it has its own yes, answered on 10 December 2026:
+  its cell says `confirmed on 2026-12-10`, a request that follows the full one asks for it, and the card's
+  map is drawn from its lines. The card's own name goes on waiting beside it: its lines stay counted apart,
+  and no square of them is drawn. For the other two cards nothing was confirmed, and they have no map.
   A fifth name the review speaks of, `Cinnyris jugularis` (the Olive-Backed Sunbird, 410), is joined: GBIF's
   list holds neither of the two names that were split from it, so the name is the card's whole bird there,
   and the row's source says so.
