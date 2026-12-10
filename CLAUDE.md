@@ -366,7 +366,8 @@ what `scripts/images/pwa-icons.mjs` makes of `scripts/images/logo.svg`,
 which gives the same bytes twice;
 the drawing is the one that was chosen,
 by its SHA-256,
-and lies outside `src`;
+and lies outside `src`,
+where no file has its bytes under any name;
 it is a plain drawing by the test's own reading of its text:
 rects,
 circles and paths in flat colours,
@@ -404,7 +405,9 @@ with two pictures and with one byte changed,
 an icon and a tab's icon that the same script made of a drawing with one colour a shade off,
 a changed drawing with the script not run,
 a file of the logo before back under `src`,
-and one of its icons named again) and fails on a fault that is not found.
+one of its icons named again,
+and a copy of the drawing under `src`) and fails on a fault that is not found.
+It holds its search for such a copy to a folder it makes, with the drawing under its own name and under another, some folders down, and with two files that are nearly the drawing.
 It plants in the drawing,
 one at a time,
 a picture,
@@ -5785,6 +5788,7 @@ Until then the logo was a black magnifying glass with a hummingbird on no ground
 - **The drawing does not ship.**
   It lies beside the script and not under `src/assets`: an SVG there is copied into the build, where nothing would ask for it, and is one more line of the list every visitor's service worker downloads.
   The build has the pictures made of it.
+  The data test fails on a file under `src` that has the drawing's bytes, whatever its name, and the build test on such a file in a build.
 - **How large the drawing is in a file goes by who shows it** (`ICONS` and `TAB` in the script).
   In a `maskable` icon it has the size it was drawn in, and in an icon for `any` purpose and in the one for iOS it is a quarter larger (next section).
   In the tab's icon it is three eighths larger and reaches the tile's sides:

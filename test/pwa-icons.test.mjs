@@ -23,7 +23,8 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { createHash } from 'node:crypto'
-import { existsSync, readFileSync, readdirSync } from 'node:fs'
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs'
+import { tmpdir } from 'node:os'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { PNG } from 'pngjs'
@@ -64,6 +65,18 @@ function pictures(folder) {
   })
 }
 
+/**
+ * Every file under `folder` that has the bytes of `drawing`, whatever its name, as paths from `base`.
+ * A file's length is asked first, so that no file is read that cannot be the drawing.
+ */
+function copies(drawing, folder, base = root) {
+  return readdirSync(join(base, folder), { withFileTypes: true }).flatMap(entry => {
+    const path = `${folder}/${entry.name}`
+    if (entry.isDirectory()) return copies(drawing, path, base)
+    return entry.isFile() && statSync(join(base, path)).size === drawing.length && readFileSync(join(base, path)).equals(drawing) ? [path] : []
+  })
+}
+
 /** The repository as this test reads it. The tests below ask the same of copies with one fault each. */
 function repository() {
   const files = new Map() // a file is read once, so that what was found in its bytes can be kept for them
@@ -84,6 +97,8 @@ function repository() {
     made: make(root),
     /** Every PNG and .ico under src/ and beside the script, with its SHA-256. */
     hashes: new Map([...pictures('src'), ...pictures('scripts/images')].map(path => [path, sha256(readFileSync(join(root, path)))])),
+    /** Every file under src/ that is the drawing itself, byte for byte, under whatever name. */
+    copies: copies(readFileSync(join(root, LOGO)), 'src'),
   }
 }
 
@@ -240,7 +255,7 @@ function sourceFaults(text) {
 
 /** Everything that is wrong with the logo's places in `state`, as sentences. */
 function faults(state) {
-  const { manifest, page, angular, file, folder, source, made, hashes } = state
+  const { manifest, page, angular, file, folder, source, made, hashes, copies: ofTheDrawing } = state
   const found = []
   const ground = hex(manifest.background_color)
   if (!ground) return [`the manifest's background_color is ${JSON.stringify(manifest.background_color)}, not a colour written #rrggbb: it is the ground of every icon`]
@@ -335,6 +350,13 @@ function faults(state) {
     if (src.startsWith(prefix) && !made.has(`src/${src}`)) found.push(`${src} is named and scripts/images/pwa-icons.mjs does not make it`)
   }
 
+  // ---- The drawing itself, where a build takes files from ----
+  // The build copies src/assets whole, an SVG among it: there the drawing would be a file of the
+  // site that nothing asks for, and one more line of the list every visitor's service worker downloads.
+  for (const path of ofTheDrawing) {
+    found.push(`${path} is the drawing itself, a copy of ${LOGO}: the drawing is a file of the tools and lies under no folder a build takes files from`)
+  }
+
   // ---- The logo the site had before ----
   for (const [path, hash] of hashes) {
     if (BEFORE[hash]) found.push(`${path} is a file of the logo the site had until December 2026, ${BEFORE[hash]}: every place shows the drawing of ${LOGO}`)
@@ -351,8 +373,10 @@ test('the drawing is the one that was chosen, and it lies where no build takes i
     + 'It is shown as it was chosen: a changed drawing is a new choice, and then this line changes with it')
   // An SVG under src/assets is copied into the build, where nothing would ask for it, and is one
   // more line of the list every visitor's service worker downloads. The drawing is a file of the
-  // tools: the build has the pictures made of it.
+  // tools: the build has the pictures made of it. That holds for a copy of it as well, under
+  // whatever name: the first test fails on a file under src/ that has the drawing's bytes.
   assert.ok(!LOGO.startsWith('src/'), `${LOGO} lies under src/, where a build would copy it`)
+  assert.deepEqual(repository().copies, [], 'a file under src/ is the drawing itself')
 })
 
 // What the drawing shows at some of its places, in its own units (it is 512 wide): the colour, and
@@ -540,6 +564,30 @@ test('a fault of each kind is found', () => {
   const again = faults(manifest(m => { m.icons[0].src = 'assets/icons/pwa/192-any.png' }))
   says(again, ['assets/icons/pwa/192-any.png', 'no such file'])
   says(again, ['assets/icons/pwa/192-any.png is named and scripts/images/pwa-icons.mjs does not make it'])
+
+  // ---- The drawing itself under src/, where a build would copy it ----
+  says(faults({ ...state, copies: ['src/assets/logo.svg'] }), ['src/assets/logo.svg is the drawing itself', `a copy of ${LOGO}`])
+})
+
+test('a copy of the drawing under a folder is found under any name, and a file that is not the drawing is not', t => {
+  const drawing = readFileSync(join(root, LOGO))
+  const folder = mkdtempSync(join(tmpdir(), 'pwa-icons-'))
+  t.after(() => rmSync(folder, { recursive: true, force: true }))
+  const put = (path, bytes) => { mkdirSync(dirname(join(folder, path)), { recursive: true }); writeFileSync(join(folder, path), bytes) }
+  // As the repository is: the drawing beside the script, and nothing of it under src/.
+  put(LOGO, drawing)
+  put('src/assets/icons/svg/food-cost.svg', '<svg xmlns="http://www.w3.org/2000/svg"/>\n')
+  assert.deepEqual(copies(drawing, 'src', folder), [])
+  // A file as long as the drawing with one byte changed, and the drawing with a line more: neither is the drawing.
+  const shade = Buffer.from(drawing)
+  shade[shade.length - 2] ^= 1
+  put('src/assets/one-byte-off.svg', shade)
+  put('src/assets/a-line-more.svg', Buffer.concat([drawing, Buffer.from('\n')]))
+  assert.deepEqual(copies(drawing, 'src', folder), [])
+  // The drawing under its own name where the build copies it, and under another name some folders down.
+  put('src/assets/logo.svg', drawing)
+  put('src/assets/icons/pwa/deep/down/mark.bin', drawing)
+  assert.deepEqual(copies(drawing, 'src', folder).sort(), ['src/assets/icons/pwa/deep/down/mark.bin', 'src/assets/logo.svg'])
 })
 
 test('a drawing that is more than shapes in flat colours is refused, by this test\'s reading and by the script\'s', () => {
