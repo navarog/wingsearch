@@ -877,6 +877,36 @@
    "rests_on": [
     "range2"
    ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "voice1",
+   "kind": "say",
+   "round": "981",
+   "verdict": "true",
+   "line": "Its call is like a bark.",
+   "key_sha256": "a5e20e0037fee3b1fe65c2d40110ae1da8fad8dd4be45cf9ef2bf051e4d20c1a",
+   "note": "The ground says \"The call is […].\" \"Like a bark\" is a plainer wording of \"barking\" and adds nothing.",
+   "rests_on": [
+    "wp:Description/p1/s7"
+   ]
+  },
+  {
+   "bird": "Rynchops niger",
+   "fact": "label-11",
+   "kind": "label",
+   "round": "981",
+   "verdict": "true",
+   "line": "Behaviour and voice",
+   "key_sha256": "0a32b9456f3ca63723c9ae8f9d8b1f2f1d5f9d2cc1b36a26b8ca272797968abd",
+   "note": "The items under the title cover flight (\"light graceful flight\", \"fly in close flocks\"), voice (\"barking kak-kak-kak\", \"very hoarse and raucous\") and the parents' feeding of the young, all of which fit \"Behaviour and voice\". The title claims nothing beyond them, and the 1903 lines are rightly given of skimmers in general.",
+   "rests_on": [
+    "wp:Feeding/p1/s1",
+    "flight",
+    "wp:Description/p1/s7",
+    "voice",
+    "wp:Breeding/p1/s4"
+   ]
   }
  ]
 }
