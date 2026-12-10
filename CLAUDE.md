@@ -6102,7 +6102,7 @@ Tab passed them by, and a screen reader was told a number and nothing else.
   On a faint button of a row it is black:
   `opacity: 0.5` is on the button itself there (`e2e/filter-buttons.spec.ts` reads it on the button),
   so the ring is at half strength too,
-  and black at half strength is 3.98 to 1.
+  and black at half strength is 3.9 to 1 (a browser draws it `#797a77` or `#7a7b78` on the panel, 3.98 or 3.92 to 1).
   The header's ring is inside its edge, because the panel cuts off what reaches out of it.
   The panel's header,
   Reset and the two crosses that clear a field used to show a shade of their own ground (1.3 to 1.4 to 1),
